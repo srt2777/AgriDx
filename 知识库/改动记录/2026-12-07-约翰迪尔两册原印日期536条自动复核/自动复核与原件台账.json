@@ -1,0 +1,4179 @@
+{
+  "independent_new": 536,
+  "resulting_formal": 64633,
+  "sources": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": {
+      "manual": "OMTR158915",
+      "edition": "27OCT2026",
+      "manual_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+      "source_pages": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-001",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-002",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-003",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-004",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-005",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-006",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-007",
+          "KB-JD-OMTR158915-27OCT2026-INFO-001-008",
+          "KB-JD-OMTR158915-27OCT2026-ADDP001-001",
+          "KB-JD-OMTR158915-27OCT2026-ADDP001-002",
+          "KB-JD-OMTR158915-27OCT2026-ADDP001-003"
+        ],
+        "4": [
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-001",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-002",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-003",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-004",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-005",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-006",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-007",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-008",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-009",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-010",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-011",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-012",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-013",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-014",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-015",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-016",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-017",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-018",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-019",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-020",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-021",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-022",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-023",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-024",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-025",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-026",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-027",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-028",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-029",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-030",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-031",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-032",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-033",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-034",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-035",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-036",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-037",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-038",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-039",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-040",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-041",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-042",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-043",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-044",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-045",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-046",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-047",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-048",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-049",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-050",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-051",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-052",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-053",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-054",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-055",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-056",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-057",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-058",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-059",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-060",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-061",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-062",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-063",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-064",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-065",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-066",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-067",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-068",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-069",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-070",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-071",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-072",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P004-073",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-001",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-002",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-003",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-004",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-005",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-006",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-007",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-008",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-009",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-010",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-011",
+          "KB-JD-OMTR158915-27OCT2026-ADDP004-012"
+        ],
+        "5": [
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-001",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-002",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-003",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-004",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-005",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-006",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-007",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-008",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-009",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-010",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-011",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-012",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-013",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-014",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-015",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-016",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-017",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-018",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-019",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-020",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-021",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-022",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-023",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-024",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-025",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-026",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-027",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-028",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-029",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-030",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-031",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-032",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-033",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-034",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-035",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-036",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-037",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-038",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-039",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-040",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-041",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-042",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-043",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-044",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-045",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-046",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-047",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P005-048",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-001",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-002",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-003",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-004",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-005",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-006",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-007",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-008",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-009",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-010",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-011",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-012",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-013",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-014",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-015",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-016",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-017",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-018",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-019",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-020",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-021",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-022",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-023",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-024",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-025",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-026",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-027",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-028",
+          "KB-JD-OMTR158915-27OCT2026-ADDP005-029"
+        ],
+        "6": [
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-001",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-002",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-003",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-004",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-005",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-006",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-007",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-008",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-009",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-010",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-011",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-012",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-013",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-014",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-015",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-016",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-017",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-018",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-019",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-020",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-021",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-022",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-023",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-024",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-025",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-026",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-027",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-028",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-029",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-030",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-031",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-032",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-033",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-034",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-035",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-036",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-037",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-038",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-039",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-040",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-041",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-042",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-043",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-044",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-045",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-046",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-047",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-048",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-049",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-050",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-051",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-052",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-053",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-054",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-055",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-056",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P006-057",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-001",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-002",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-003",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-004",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-005",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-006",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-007",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-008",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-009",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-010",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-011",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-012",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-013",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-014",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-015",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-016",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-017",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-018",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-019",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-020",
+          "KB-JD-OMTR158915-27OCT2026-ADDP006-021"
+        ],
+        "7": [
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-001",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-002",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-003",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-004",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-005",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-006",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-007",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-008",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-009",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-010",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-011",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-012",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-013",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-014",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-015",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-016",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-017",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-018",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-019",
+          "KB-JD-OMTR158915-27OCT2026-DIR-P007-020",
+          "KB-JD-OMTR158915-27OCT2026-ADDP007-001",
+          "KB-JD-OMTR158915-27OCT2026-ADDP007-002",
+          "KB-JD-OMTR158915-27OCT2026-ADDP007-003",
+          "KB-JD-OMTR158915-27OCT2026-ADDP007-004"
+        ]
+      },
+      "raster": {
+        "1": "2a145a7c32fc962ab097b3df482f4380e8cfd601abb48392e23be77899fa3562",
+        "4": "32dd352942c6f2f2f79882f2c8d963afd42eaac330010ff069838960fb28fb41",
+        "5": "4087ec8f7b47e12be239ec53d86dd476392e70a135951de89c50989b58ac0dd6",
+        "6": "11649e87bce5b75a01a864c89f7bef313a4f713fece6cd6fac0511478ea19a3f",
+        "7": "3e594ef28b70a896c640c8eb4f73e0a9d4a6cdf13efffef40192c5edee1a20a8"
+      },
+      "directory_rows": 262,
+      "covers": 11,
+      "directory_original_anchors": 265,
+      "fully_split_pages": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "additional_verified_anchor_count": 64,
+      "additional_anchor_evidence": [
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Safety",
+          "original_topic": "Avoid Static Electricity Risk When Refueling",
+          "target_printed_page": "00A-4",
+          "target_physical_page": 17,
+          "title_rects": [
+            [
+              29.9906005859375,
+              294.8030090332031,
+              226.43099975585938,
+              304.781005859375
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            294.8030090332031,
+            275.9809875488281,
+            304.781005859375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "securely fastened 00a 4",
+          "target_sha256": "79a6fdfed90da06ff6f201d5baf726ad7992599ce02684558e6e383d49a775d8",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Safety",
+          "original_topic": "Read Operator’s Manuals for ISOBUS Controllers",
+          "target_printed_page": "00A-6",
+          "target_physical_page": 19,
+          "title_rects": [
+            [
+              29.9906005859375,
+              344.635986328125,
+              200.75,
+              354.614013671875
+            ],
+            [
+              41.95280075073242,
+              354.614013671875,
+              90.1417007446289,
+              364.5350036621094
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            354.614013671875,
+            275.9809875488281,
+            364.5350036621094
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "greenstar is a trademark of deere company 00a 6",
+          "target_sha256": "fd2a910273972d7efca6ffbda9d500fa18d05b745a70be8cac72bd47097bb855",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Safety",
+          "original_topic": "Use Caution on Slopes, Uneven Terrain, and Rough Ground",
+          "target_printed_page": "00A-10",
+          "target_physical_page": 23,
+          "title_rects": [
+            [
+              29.9906005859375,
+              464.2019958496094,
+              228.0189971923828,
+              474.12298583984375
+            ],
+            [
+              41.95280075073242,
+              474.12298583984375,
+              107.88700103759766,
+              484.10101318359375
+            ]
+          ],
+          "number_rect": [
+            243.89300537109375,
+            474.12298583984375,
+            275.9809875488281,
+            484.10101318359375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "00a 10",
+          "target_sha256": "6842163d0bed65b4f6d36fbaadc7cbea992c0e3ec063823fdbd5d8e6ac00868a",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Safety",
+          "original_topic": "Handle Electronic Components and Brackets Safely",
+          "target_printed_page": "00A-13",
+          "target_physical_page": 26,
+          "title_rects": [
+            [
+              29.9906005859375,
+              543.85498046875,
+              228.0189971923828,
+              553.8330078125
+            ],
+            [
+              41.95280075073242,
+              553.8330078125,
+              69.618896484375,
+              563.81103515625
+            ]
+          ],
+          "number_rect": [
+            243.89300537109375,
+            553.8330078125,
+            275.9809875488281,
+            563.81103515625
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "remove paint before heating 00a 13",
+          "target_sha256": "7590e55d8d4860d863b007ee0e54066c6acd4a5bd6fe19851ece4f5256db9b27",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Safety",
+          "original_topic": "Decommissioning — Proper Recycling and Disposal of Fluids and Components",
+          "target_printed_page": "00A-18",
+          "target_physical_page": 31,
+          "title_rects": [
+            [
+              300.0190124511719,
+              201.09002685546875,
+              491.5840148925781,
+              211.0679931640625
+            ],
+            [
+              311.9809875488281,
+              211.0679931640625,
+              471.4020080566406,
+              220.989013671875
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            211.0679931640625,
+            546.0089721679688,
+            220.989013671875
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "gy y g p 00a 18",
+          "target_sha256": "e304ba540b5dc7f1d7126dcbac2bcd91d6dc6d7bc823491b780d08f87788338b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Controls and Instruments",
+          "original_topic": "MFWD, Rate-of-Drop, and Seat Controls",
+          "target_printed_page": "10-3",
+          "target_physical_page": 38,
+          "title_rects": [
+            [
+              300.0190124511719,
+              376.49798583984375,
+              481.6059875488281,
+              386.47601318359375
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            376.49798583984375,
+            546.0089721679688,
+            386.47601318359375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "10 3",
+          "target_sha256": "2313ec65d923a0333193a211ff56aee8c64a7992f13e97c65072fd8fa15fb055",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Controls and Instruments",
+          "original_topic": "Information Display and Display Mode Switch",
+          "target_printed_page": "10-6",
+          "target_physical_page": 41,
+          "title_rects": [
+            [
+              300.0190124511719,
+              396.4540100097656,
+              497.9909973144531,
+              406.375
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            396.4540100097656,
+            546.0089721679688,
+            406.375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "10 6",
+          "target_sha256": "858e052ce3f0ce9625220b23d67af6f87fa657d6e085d5a16024fe893dcd1b82",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Engine Operation",
+          "original_topic": "Operate Throttle",
+          "target_printed_page": "20-1",
+          "target_physical_page": 47,
+          "title_rects": [
+            [
+              300.0190124511719,
+              449.2909851074219,
+              373.09600830078125,
+              459.2130126953125
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            449.2909851074219,
+            546.0089721679688,
+            459.2130126953125
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "20 1",
+          "target_sha256": "2a9a05245f454138ea21dcedc8ac82848fdf9d5133d222ea706e1e8a876fe9d5",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Operation",
+          "original_topic": "Exhaust Filter System Overview (3032E and 3038E)",
+          "target_printed_page": "30-1",
+          "target_physical_page": 50,
+          "title_rects": [
+            [
+              300.0190124511719,
+              572.8820190429688,
+              497.9909973144531,
+              582.8599853515625
+            ],
+            [
+              311.9809875488281,
+              582.8599853515625,
+              344.0690002441406,
+              592.8380126953125
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            582.8599853515625,
+            546.0089721679688,
+            592.8380126953125
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "30 1",
+          "target_sha256": "c4e2a099332da6cc4163b5cc325ec8e03c53a8e3b476171a2637bfca32caf6f7",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 4,
+          "chapter": "Operation",
+          "original_topic": "Aftertreatment Indicators Overview (3038E)",
+          "target_printed_page": "30-3",
+          "target_physical_page": 52,
+          "title_rects": [
+            [
+              300.0190124511719,
+              592.8380126953125,
+              493.2279968261719,
+              602.759033203125
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            592.8380126953125,
+            546.0089721679688,
+            602.759033203125
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "30 3",
+          "target_sha256": "2a657486aa417e520e33e3778790e17af5872064615b00871b000565529f896f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Electrical and Lighting Operation",
+          "original_topic": "Use Dash Panel Module (3025E)",
+          "target_printed_page": "40-1",
+          "target_physical_page": 54,
+          "title_rects": [
+            [
+              65.9906005859375,
+              102.5009765625,
+              213.8459930419922,
+              112.47900390625
+            ]
+          ],
+          "number_rect": [
+            292.0820007324219,
+            102.5009765625,
+            311.9809875488281,
+            112.47900390625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "time 40 1",
+          "target_sha256": "dfe644834c5fe2ca564ba4c886af85d92aa86f19ba4532b6833319411d1a44c1",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Electrical and Lighting Operation",
+          "original_topic": "Use Dash Panel Module (3032E and 3038E)",
+          "target_printed_page": "40-1",
+          "target_physical_page": 54,
+          "title_rects": [
+            [
+              65.9906005859375,
+              112.47900390625,
+              264.0190124511719,
+              122.4000244140625
+            ]
+          ],
+          "number_rect": [
+            292.0820007324219,
+            112.47900390625,
+            311.9809875488281,
+            122.4000244140625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "time 40 1",
+          "target_sha256": "dfe644834c5fe2ca564ba4c886af85d92aa86f19ba4532b6833319411d1a44c1",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Transmission Operation",
+          "original_topic": "Operating Cruise Control (If equipped)",
+          "target_printed_page": "50A-1",
+          "target_physical_page": 57,
+          "title_rects": [
+            [
+              65.9906005859375,
+              198.197998046875,
+              237.08999633789062,
+              208.176025390625
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            198.197998046875,
+            311.9809875488281,
+            208.176025390625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "50a 1",
+          "target_sha256": "9c2136aa4aea808f46f7cd16ea948ffa57e62124c17446928f58b4aae9d72c3c",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Differential and Rear Axle Operation",
+          "original_topic": "Use Brake/Differential Lock Pedal (Traction Assist)",
+          "target_printed_page": "50C-1",
+          "target_physical_page": 60,
+          "title_rects": [
+            [
+              65.9906005859375,
+              264.07598876953125,
+              258.69000244140625,
+              273.99700927734375
+            ],
+            [
+              77.95279693603516,
+              273.99700927734375,
+              107.83000183105469,
+              283.9750061035156
+            ]
+          ],
+          "number_rect": [
+            284.8819885253906,
+            273.99700927734375,
+            311.9809875488281,
+            283.9750061035156
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "50c 1",
+          "target_sha256": "34ef483ba7ddb537788fc6f347efdde8284f82a27f79f5dfd1b34589d76afad9",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Power Take Off (PTO) Operation",
+          "original_topic": "Operate Rear Power-Take-Off (PTO)",
+          "target_printed_page": "50D-1",
+          "target_physical_page": 61,
+          "title_rects": [
+            [
+              65.9906005859375,
+              306.93499755859375,
+              229.6060028076172,
+              316.9129943847656
+            ]
+          ],
+          "number_rect": [
+            284.8819885253906,
+            306.93499755859375,
+            311.9809875488281,
+            316.9129943847656
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "50d 1",
+          "target_sha256": "c0761a002ed978246a54eb7edbc9e44717fcc495bf669743aa7d8ccf1759bbf3",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Steering and Brake Operation",
+          "original_topic": "Operate Brake/Differential Lock Pedal",
+          "target_printed_page": "60-1",
+          "target_physical_page": 62,
+          "title_rects": [
+            [
+              65.9906005859375,
+              339.8739929199219,
+              234.65199279785156,
+              349.7950134277344
+            ]
+          ],
+          "number_rect": [
+            292.0820007324219,
+            339.8739929199219,
+            311.9809875488281,
+            349.7950134277344
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "60 1",
+          "target_sha256": "3ae59bf70869a3ea069456f4f2fdef2eb963877d5b5aedd2da6cca830a08a47f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Hitch and Drawbar Operation",
+          "original_topic": "Position Center Link",
+          "target_printed_page": "70A-1",
+          "target_physical_page": 64,
+          "title_rects": [
+            [
+              65.9906005859375,
+              445.54998779296875,
+              156.24600219726562,
+              455.47100830078125
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            445.54998779296875,
+            311.9809875488281,
+            455.47100830078125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "attached to the 3 point hitch 70a 1",
+          "target_sha256": "3a12a13f68ef9ee669254e57a318b45dd6954d9122f508264181d32b08a1bc2b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Hitch and Drawbar Operation",
+          "original_topic": "Operate Optional iMatch Quick-Attach Hitch System",
+          "target_printed_page": "70A-4",
+          "target_physical_page": 67,
+          "title_rects": [
+            [
+              65.9906005859375,
+              505.3039855957031,
+              261.4679870605469,
+              515.281982421875
+            ],
+            [
+              77.95279693603516,
+              515.281982421875,
+              111.17500305175781,
+              525.260009765625
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            515.281982421875,
+            311.9809875488281,
+            525.260009765625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "imatch is a trademark of deere company 70a 4",
+          "target_sha256": "c0ce339850113f622a32d2084a9aebae3a42948f92424fbfde93bf6437696089",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Hitch and Drawbar Operation",
+          "original_topic": "Operate Drawbar Hitch (If Equipped)",
+          "target_printed_page": "70A-5",
+          "target_physical_page": 68,
+          "title_rects": [
+            [
+              65.9906005859375,
+              525.260009765625,
+              229.88999938964844,
+              535.1810302734375
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            525.260009765625,
+            311.9809875488281,
+            535.1810302734375
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70a 5",
+          "target_sha256": "e571087f691ceaf1a102a707f2f85f88cb64e99259ea12ea9f455b09ffe84233",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Selective Control Valve (SCV)",
+          "target_printed_page": "70B-1",
+          "target_physical_page": 70,
+          "title_rects": [
+            [
+              65.9906005859375,
+              568.1199951171875,
+              239.13099670410156,
+              578.0980224609375
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            568.1199951171875,
+            311.9809875488281,
+            578.0980224609375
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 1",
+          "target_sha256": "e46605384b86f203c765bca4a00588380d94d8c970f166a5bf163d96f3e9c1b1",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Selective Control Valve (SCV) Lock Lever",
+          "target_printed_page": "70B-1",
+          "target_physical_page": 70,
+          "title_rects": [
+            [
+              65.9906005859375,
+              578.0980224609375,
+              263.5090026855469,
+              588.0189819335938
+            ],
+            [
+              77.95279693603516,
+              588.0189819335938,
+              102.89800262451172,
+              597.9970092773438
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            588.0189819335938,
+            311.9809875488281,
+            597.9970092773438
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 1",
+          "target_sha256": "e46605384b86f203c765bca4a00588380d94d8c970f166a5bf163d96f3e9c1b1",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Hydraulic Dual Rear (SCV) Selective Control Valve",
+          "target_printed_page": "70B-2",
+          "target_physical_page": 71,
+          "title_rects": [
+            [
+              65.9906005859375,
+              597.9970092773438,
+              225.97799682617188,
+              607.9749755859375
+            ],
+            [
+              77.95279693603516,
+              607.9749755859375,
+              181.3040008544922,
+              617.9530029296875
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            607.9749755859375,
+            311.9809875488281,
+            617.9530029296875
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "a rear selective control lever iv 70b 2",
+          "target_sha256": "dd5dff765de342b31b9e788157a83fdf6e0b4e323dc6c06609da1d14ae25fa1f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Use Power Beyond Outlet—If Equipped",
+          "target_printed_page": "70B-3",
+          "target_physical_page": 72,
+          "title_rects": [
+            [
+              65.9906005859375,
+              617.9530029296875,
+              243.21299743652344,
+              627.8740234375
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            617.9530029296875,
+            311.9809875488281,
+            627.8740234375
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "motionmatch is a trademark of deere company 70b 3",
+          "target_sha256": "e9358acd367793983e7a791b9cca539087d5bc43263c4473512b9099cd26c680",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Third Function Selective Control Valve (If Equipped)",
+          "target_printed_page": "70B-4",
+          "target_physical_page": 73,
+          "title_rects": [
+            [
+              65.9906005859375,
+              627.8740234375,
+              248.71200561523438,
+              637.8519897460938
+            ],
+            [
+              77.95279693603516,
+              637.8519897460938,
+              163.0489959716797,
+              647.8300170898438
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            637.8519897460938,
+            311.9809875488281,
+            647.8300170898438
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 4",
+          "target_sha256": "57ecd1b38f57df1d8f65e66ab980f07419d2b80d23f90493b85d3ab7bc0f85a6",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Wheels and Tires Operation",
+          "original_topic": "Tire Labeling, Ascertain the Load Capacity of Tires",
+          "target_printed_page": "80-1",
+          "target_physical_page": 74,
+          "title_rects": [
+            [
+              65.9906005859375,
+              670.791015625,
+              264.0190124511719,
+              680.7119750976562
+            ],
+            [
+              77.95279693603516,
+              680.7119750976562,
+              99.77950286865234,
+              690.6900024414062
+            ]
+          ],
+          "number_rect": [
+            292.0820007324219,
+            680.7119750976562,
+            311.9809875488281,
+            690.6900024414062
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "80 1",
+          "target_sha256": "2e3a5a97a5f2a0e3419b20566ab12b2b723c9cc97f605bbb1d742317be11eaad",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Ballast",
+          "original_topic": "Tire Capacities",
+          "target_printed_page": "80A-1",
+          "target_physical_page": 76,
+          "title_rects": [
+            [
+              336.0190124511719,
+              122.4000244140625,
+              402.69000244140625,
+              132.37799072265625
+            ]
+          ],
+          "number_rect": [
+            555.4199829101562,
+            122.4000244140625,
+            582.0089721679688,
+            132.37799072265625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "80a 1",
+          "target_sha256": "51ece0566c7eceacc82f2b2924c5d4a1634fcde7c72baec86fe2c3edcfeb0766",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Additional Equipment Operation",
+          "original_topic": "Front Loader Installation",
+          "target_printed_page": "80B-1",
+          "target_physical_page": 78,
+          "title_rects": [
+            [
+              336.0190124511719,
+              205.1719970703125,
+              444.52899169921875,
+              215.093017578125
+            ]
+          ],
+          "number_rect": [
+            555.4199829101562,
+            205.1719970703125,
+            582.0089721679688,
+            215.093017578125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "80b 1",
+          "target_sha256": "91976e14d928c2c966c386042019c7acb9e71ea80821e52007cb97cb33ebdb1f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Operator Station Operation",
+          "original_topic": "Raise and Lower Roll-Over Protective Structure (ROPS)",
+          "target_printed_page": "90-1",
+          "target_physical_page": 79,
+          "title_rects": [
+            [
+              336.0190124511719,
+              267.9310302734375,
+              504.8500061035156,
+              277.90899658203125
+            ],
+            [
+              347.9809875488281,
+              277.90899658203125,
+              426.5570068359375,
+              287.8869934082031
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            277.90899658203125,
+            582.0089721679688,
+            287.8869934082031
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "90 1",
+          "target_sha256": "e95d00c4d66f39040e863b8531123fa1740bb1b938eb14747a9959e24f125b2b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Maintenance Intervals",
+          "original_topic": "Test the Safety Interlock System Before Startup",
+          "target_printed_page": "200-2",
+          "target_physical_page": 85,
+          "title_rects": [
+            [
+              336.0190124511719,
+              453.3169860839844,
+              513.2410278320312,
+              463.29400634765625
+            ],
+            [
+              347.9809875488281,
+              463.29400634765625,
+              380.0690002441406,
+              473.2720031738281
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            463.29400634765625,
+            582.0089721679688,
+            473.2720031738281
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200 2",
+          "target_sha256": "c8dfd5335a34ffb0eb9c391701907eeb8179e49997b12e2a5f972b72f4adad01",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Maintenance Intervals",
+          "original_topic": "Avoid Damage to Plastic and Painted Surfaces",
+          "target_printed_page": "200-2",
+          "target_physical_page": 85,
+          "title_rects": [
+            [
+              336.0190124511719,
+              473.2720031738281,
+              503.1499938964844,
+              483.25
+            ],
+            [
+              347.9809875488281,
+              483.25,
+              387.2690124511719,
+              493.1719970703125
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            483.25,
+            582.0089721679688,
+            493.1719970703125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200 2",
+          "target_sha256": "c8dfd5335a34ffb0eb9c391701907eeb8179e49997b12e2a5f972b72f4adad01",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Carbon Dioxide Emissions (CO₂)",
+          "target_printed_page": "200A-1",
+          "target_physical_page": 87,
+          "title_rects": [
+            [
+              336.0190124511719,
+              536.0880126953125,
+              482.1730041503906,
+              546.009033203125
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            536.0880126953125,
+            582.0089721679688,
+            546.009033203125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 1",
+          "target_sha256": "d7904817c139319966a95e4b15aa0c726ce73bba2a520c1936b7120eb00c1257",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Emissions Performance and Tampering",
+          "target_printed_page": "200A-1",
+          "target_physical_page": 87,
+          "title_rects": [
+            [
+              336.0190124511719,
+              546.009033203125,
+              511.59698486328125,
+              555.9869995117188
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            546.009033203125,
+            582.0089721679688,
+            555.9869995117188
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 1",
+          "target_sha256": "d7904817c139319966a95e4b15aa0c726ce73bba2a520c1936b7120eb00c1257",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Diesel Fuel (3025E)",
+          "target_printed_page": "200A-1",
+          "target_physical_page": 87,
+          "title_rects": [
+            [
+              336.0190124511719,
+              555.9869995117188,
+              425.1400146484375,
+              565.9649658203125
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            555.9869995117188,
+            582.0089721679688,
+            565.9649658203125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 1",
+          "target_sha256": "d7904817c139319966a95e4b15aa0c726ce73bba2a520c1936b7120eb00c1257",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Diesel Fuel (3032E and 3038E)",
+          "target_printed_page": "200A-2",
+          "target_physical_page": 88,
+          "title_rects": [
+            [
+              336.0190124511719,
+              565.9649658203125,
+              477.1839904785156,
+              575.9429931640625
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            565.9649658203125,
+            582.0089721679688,
+            575.9429931640625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 2",
+          "target_sha256": "553de7c378da6b500b0caa1f884a447a21dbb72d0a6ff02cac1d592711404699",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Minimizing the Effect of Cold Weather on Diesel Engines",
+          "target_printed_page": "200A-3",
+          "target_physical_page": 89,
+          "title_rects": [
+            [
+              336.0190124511719,
+              595.843017578125,
+              519.4769897460938,
+              605.8200073242188
+            ],
+            [
+              347.9809875488281,
+              605.8200073242188,
+              414.93499755859375,
+              615.7979736328125
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            605.8200073242188,
+            582.0089721679688,
+            615.7979736328125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "y g y 200a 3",
+          "target_sha256": "e7e330c20bf616f5cd3061d295099b3e9bf8e07530776616a2c96f8c7d03800b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Engine Oil (3025E)",
+          "target_printed_page": "200A-4",
+          "target_physical_page": 90,
+          "title_rects": [
+            [
+              336.0190124511719,
+              625.719970703125,
+              421.2850036621094,
+              635.697998046875
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            625.719970703125,
+            582.0089721679688,
+            635.697998046875
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "torq gard is a trademark of deere company 200a 4",
+          "target_sha256": "e81c6c2360f7d8c873edc965b2c7defb3344ecae322b014e9cde3bfe8cce00c3",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Engine Oil (3032E and 3038E)",
+          "target_printed_page": "200A-5",
+          "target_physical_page": 91,
+          "title_rects": [
+            [
+              336.0190124511719,
+              635.697998046875,
+              473.3290100097656,
+              645.676025390625
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            635.697998046875,
+            582.0089721679688,
+            645.676025390625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "cool gard is a trademark of deere company 200a 5",
+          "target_sha256": "cf1f52bdea986750b603ee7432ee29b3e6ac3012e743916fd776867ea9a82694",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+          "target_printed_page": "200A-6",
+          "target_physical_page": 92,
+          "title_rects": [
+            [
+              336.0190124511719,
+              665.5750122070312,
+              527.583984375,
+              675.552978515625
+            ],
+            [
+              347.9809875488281,
+              675.552978515625,
+              533.9910278320312,
+              685.531005859375
+            ],
+            [
+              347.9809875488281,
+              685.531005859375,
+              434.3240051269531,
+              695.4520263671875
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            685.531005859375,
+            582.0089721679688,
+            695.4520263671875
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "cool gard is a trademark of deere company 200a 6",
+          "target_sha256": "3f432b9832c07a051c2c8b95a46ef7d644cc5870a59474f00c9a701d70ae7191",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Exhaust Filter Maintenance and Service",
+          "target_printed_page": "230-2",
+          "target_physical_page": 101,
+          "title_rects": [
+            [
+              29.9906005859375,
+              290.8909912109375,
+              208.2899932861328,
+              300.8689880371094
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            290.8909912109375,
+            275.9809875488281,
+            300.8689880371094
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "interval will depend on the rate at which ash 230 2",
+          "target_sha256": "1bb234cd0b3d7a60c4bdbbeb23928d32503cb7857a304b85864c8f87c3f41252",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Automatic (AUTO) Exhaust Filter Cleaning",
+          "target_printed_page": "230-3",
+          "target_physical_page": 102,
+          "title_rects": [
+            [
+              29.9906005859375,
+              300.8689880371094,
+              219.2310028076172,
+              310.84698486328125
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            300.8689880371094,
+            275.9809875488281,
+            310.84698486328125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 3",
+          "target_sha256": "43261ebb1e6f5010af4d52441bb70c0704b41247d569baa64647198b7d05537c",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Disabled Exhaust Filter Cleaning",
+          "target_printed_page": "230-3",
+          "target_physical_page": 102,
+          "title_rects": [
+            [
+              29.9906005859375,
+              310.84698486328125,
+              176.20199584960938,
+              320.7690124511719
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            310.84698486328125,
+            275.9809875488281,
+            320.7690124511719
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 3",
+          "target_sha256": "43261ebb1e6f5010af4d52441bb70c0704b41247d569baa64647198b7d05537c",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Parked Exhaust Filter Cleaning",
+          "target_printed_page": "230-4",
+          "target_physical_page": 103,
+          "title_rects": [
+            [
+              29.9906005859375,
+              320.7690124511719,
+              169.0019989013672,
+              330.7460021972656
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            320.7690124511719,
+            275.9809875488281,
+            330.7460021972656
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 4",
+          "target_sha256": "cd994f62e1e1966b275d0ab28d91856146f4bb92cd130f5f41e319e2ea39e67c",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Service Exhaust Filter Cleaning (3032E and 3038E)",
+          "target_printed_page": "230-6",
+          "target_physical_page": 105,
+          "title_rects": [
+            [
+              29.9906005859375,
+              330.7460021972656,
+              226.03500366210938,
+              340.7239990234375
+            ],
+            [
+              41.95280075073242,
+              340.7239990234375,
+              74.09760284423828,
+              350.7019958496094
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            340.7239990234375,
+            275.9809875488281,
+            350.7019958496094
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 6",
+          "target_sha256": "6bd6b911011c4c4090879ed278c2e5e977462245330613b0605d40578201dd5e",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Check and Clean Fuel Filter Sediment Bowl and Replace Filter (3025E)",
+          "target_printed_page": "230-6",
+          "target_physical_page": 105,
+          "title_rects": [
+            [
+              29.9906005859375,
+              350.7019958496094,
+              225.97799682617188,
+              360.6239929199219
+            ],
+            [
+              41.95280075073242,
+              360.6239929199219,
+              162.65199279785156,
+              370.60198974609375
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            360.6239929199219,
+            275.9809875488281,
+            370.60198974609375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 6",
+          "target_sha256": "6bd6b911011c4c4090879ed278c2e5e977462245330613b0605d40578201dd5e",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Check and Clean Fuel Filter Sediment Bowl and Replace Filter (3032E and 3038E)",
+          "target_printed_page": "230-7",
+          "target_physical_page": 106,
+          "title_rects": [
+            [
+              29.9906005859375,
+              370.60198974609375,
+              225.97799682617188,
+              380.5799865722656
+            ],
+            [
+              41.95280075073242,
+              380.5799865722656,
+              214.7530059814453,
+              390.5570068359375
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            380.5799865722656,
+            275.9809875488281,
+            390.5570068359375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 7",
+          "target_sha256": "c14f9ba4d8139fb4fb5042fddbce1c448d5072a9a73c75f2dfc612b637ade601",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Clean Radiator, Fuel, and Transmission Cooling Fins",
+          "target_printed_page": "230-11",
+          "target_physical_page": 110,
+          "title_rects": [
+            [
+              29.9906005859375,
+              460.2900085449219,
+              206.9290008544922,
+              470.21099853515625
+            ],
+            [
+              41.95280075073242,
+              470.21099853515625,
+              97.85199737548828,
+              480.1889953613281
+            ]
+          ],
+          "number_rect": [
+            245.70700073242188,
+            470.21099853515625,
+            275.9809875488281,
+            480.1889953613281
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "clean 230 11",
+          "target_sha256": "efe8b0de9115d9e7fac3218370aa8bbd3fb1bf688e215fa4705a91c89e157c92",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Electrical and Lighting Maintenance",
+          "original_topic": "Prevent Battery Explosions",
+          "target_printed_page": "240-1",
+          "target_physical_page": 111,
+          "title_rects": [
+            [
+              29.9906005859375,
+              503.1499938964844,
+              150.69000244140625,
+              513.1279907226562
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            503.1499938964844,
+            275.9809875488281,
+            513.1279907226562
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "240 1",
+          "target_sha256": "4e7e93fc66f4e06593e2f40ab9172ed1da68e43225d9b0f5213f0d68142fe041",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Electrical and Lighting Maintenance",
+          "original_topic": "Replace LED Headlight",
+          "target_printed_page": "240-2",
+          "target_physical_page": 112,
+          "title_rects": [
+            [
+              29.9906005859375,
+              543.0050048828125,
+              134.64599609375,
+              552.9830322265625
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            543.0050048828125,
+            275.9809875488281,
+            552.9830322265625
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "240 2",
+          "target_sha256": "41bcaf9e771a644c1bbb47bd89e36f70fd91f2ec2917074ab6a52d0f697f0797",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "MFWD and Front Axle Maintenance",
+          "original_topic": "Adjusting Front Axle Thrust Bolt Torque",
+          "target_printed_page": "250B-2",
+          "target_physical_page": 122,
+          "title_rects": [
+            [
+              29.9906005859375,
+              701.51806640625,
+              206.13499450683594,
+              711.49609375
+            ]
+          ],
+          "number_rect": [
+            243.89300537109375,
+            701.51806640625,
+            275.9809875488281,
+            711.49609375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "250b 2",
+          "target_sha256": "a2c1aa05ce0337305885ff4be5738b9f3364bba1190d7ca1e2e5c4c716c1f630",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "MFWD and Front Axle Maintenance",
+          "original_topic": "Lubricating Axle Trunnion",
+          "target_printed_page": "250B-2",
+          "target_physical_page": 122,
+          "title_rects": [
+            [
+              29.9906005859375,
+              711.49609375,
+              143.7729949951172,
+              721.4739990234375
+            ]
+          ],
+          "number_rect": [
+            243.89300537109375,
+            711.49609375,
+            275.9809875488281,
+            721.4739990234375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "250b 2",
+          "target_sha256": "a2c1aa05ce0337305885ff4be5738b9f3364bba1190d7ca1e2e5c4c716c1f630",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Differential and Rear Axle Maintenance",
+          "original_topic": "Rear Axle Maintenance",
+          "target_printed_page": "250C-1",
+          "target_physical_page": 123,
+          "title_rects": [
+            [
+              300.0190124511719,
+              102.5009765625,
+              404.67401123046875,
+              112.47900390625
+            ]
+          ],
+          "number_rect": [
+            513.2979736328125,
+            102.5009765625,
+            546.0089721679688,
+            112.47900390625
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "250c 1",
+          "target_sha256": "55e87f14ad62c058d15ad7cb1350f8786c5e33605bb3a7eed3616bfb51739f78",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Steering and Brake Maintenance",
+          "original_topic": "Check and Adjust Toe-In",
+          "target_printed_page": "260-1",
+          "target_physical_page": 125,
+          "title_rects": [
+            [
+              300.0190124511719,
+              168.32098388671875,
+              410.2869873046875,
+              178.29901123046875
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            168.32098388671875,
+            546.0089721679688,
+            178.29901123046875
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "260 1",
+          "target_sha256": "a69bdb5ea26a79dbf19ea87ab37ebeb59f12267f1189b43364c20646b356796a",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Hitch and Drawbar Maintenance",
+          "original_topic": "Lubricate 3-Point Hitch (If Equipped)",
+          "target_printed_page": "270A-1",
+          "target_physical_page": 127,
+          "title_rects": [
+            [
+              300.0190124511719,
+              254.0980224609375,
+              462.78399658203125,
+              264.07598876953125
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            254.0980224609375,
+            546.0089721679688,
+            264.07598876953125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "super lube is a registered trademark of synco chemical corp 270a 1",
+          "target_sha256": "3f9e0d1866b02b8bea6721e61a7741bd94ee67b64285b933e58af31640b55b82",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Selective Control Valve Maintenance",
+          "original_topic": "Check Selective Control Valve (If Equipped)",
+          "target_printed_page": "270B-1",
+          "target_physical_page": 128,
+          "title_rects": [
+            [
+              300.0190124511719,
+              286.9800109863281,
+              495.83599853515625,
+              296.9570007324219
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            286.9800109863281,
+            546.0089721679688,
+            296.9570007324219
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "270b 1",
+          "target_sha256": "053cee53ba14ff50d039a5961200575f76fa11c44233ef9dd439a0c48d2676d3",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Wheels and Tires Maintenance",
+          "original_topic": "Changing Wheel Spacing and Tread Width",
+          "target_printed_page": "280-2",
+          "target_physical_page": 130,
+          "title_rects": [
+            [
+              300.0190124511719,
+              369.7510070800781,
+              491.3009948730469,
+              379.6719970703125
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            369.7510070800781,
+            546.0089721679688,
+            379.6719970703125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "280 2",
+          "target_sha256": "99a5c99869e2d9cbca7318a254d5c2743e770b312da6af505840f8584b08a2d0",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Operator Station Maintenance",
+          "original_topic": "Hood Cowl Removal and Installation",
+          "target_printed_page": "290-1",
+          "target_physical_page": 133,
+          "title_rects": [
+            [
+              300.0190124511719,
+              498.3869934082031,
+              462.78399658203125,
+              508.364990234375
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            498.3869934082031,
+            546.0089721679688,
+            508.364990234375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "290 1",
+          "target_sha256": "a060b552eb157d6ddc4f88f187c2a02561a046fc0ee9219b805ee15f2743c0fb",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "Troubleshooting",
+          "original_topic": "Information Display Fault Messages",
+          "target_printed_page": "300-1",
+          "target_physical_page": 135,
+          "title_rects": [
+            [
+              300.0190124511719,
+              541.2470092773438,
+              460.0060119628906,
+              551.2249755859375
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            541.2470092773438,
+            546.0089721679688,
+            551.2249755859375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "separator 300 1",
+          "target_sha256": "20a2ca65dbd83119e7a02b05f970130e07afabb35461209f8ce44e7c23c56d2d",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "On-Board Diagnostics",
+          "original_topic": "On Board Diagnostic Display",
+          "target_printed_page": "300A-1",
+          "target_physical_page": 142,
+          "title_rects": [
+            [
+              300.0190124511719,
+              633.9400024414062,
+              428.9949951171875,
+              643.91796875
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            633.9400024414062,
+            546.0089721679688,
+            643.91796875
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "300a 1",
+          "target_sha256": "964ade0d8b47fa2595a32fb9d9638492cc69a3d3817ea3d20f50909768e23b1b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 6,
+          "chapter": "On-Board Diagnostics",
+          "original_topic": "Diagnostic Trouble Code (DTC)",
+          "target_printed_page": "300A-2",
+          "target_physical_page": 143,
+          "title_rects": [
+            [
+              300.0190124511719,
+              643.91796875,
+              440.843994140625,
+              653.89599609375
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            643.91796875,
+            546.0089721679688,
+            653.89599609375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "300a 2",
+          "target_sha256": "7e3325ff01ccbe443bc8f64c735f60d9d79c106cbb851c643601d6f7a9cedc99",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 7,
+          "chapter": "Specifications",
+          "original_topic": "Coupling Device",
+          "target_printed_page": "400-2",
+          "target_physical_page": 145,
+          "title_rects": [
+            [
+              65.9906005859375,
+              141.27899169921875,
+              139.0679931640625,
+              151.25701904296875
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            141.27899169921875,
+            311.9809875488281,
+            151.25701904296875
+          ],
+          "source_printed_page": "iv",
+          "visible_destination_footer": "400 2",
+          "target_sha256": "bdd1f6fc17344801d007e1952bc2d95b81c247e47ef7271e0014d188e55c7160",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 7,
+          "chapter": "Specifications",
+          "original_topic": "How to Calculate Maximum Permissible Download on Trailer Hitch",
+          "target_printed_page": "400-2",
+          "target_physical_page": 145,
+          "title_rects": [
+            [
+              65.9906005859375,
+              151.25701904296875,
+              243.72300720214844,
+              161.2349853515625
+            ],
+            [
+              77.95279693603516,
+              161.2349853515625,
+              193.88999938964844,
+              171.2130126953125
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            161.2349853515625,
+            311.9809875488281,
+            171.2130126953125
+          ],
+          "source_printed_page": "iv",
+          "visible_destination_footer": "400 2",
+          "target_sha256": "bdd1f6fc17344801d007e1952bc2d95b81c247e47ef7271e0014d188e55c7160",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 7,
+          "chapter": "Service Records",
+          "original_topic": "Every 10 Hour Service",
+          "target_printed_page": "500-1",
+          "target_physical_page": 156,
+          "title_rects": [
+            [
+              65.9906005859375,
+              319.74798583984375,
+              167.30099487304688,
+              329.72601318359375
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            319.74798583984375,
+            311.9809875488281,
+            329.72601318359375
+          ],
+          "source_printed_page": "iv",
+          "visible_destination_footer": "500 1",
+          "target_sha256": "8dd3d73e0d797ad007003ab7f4bc14588ce370686cc79ada03039e167e21a1dd",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 7,
+          "chapter": "Service Records",
+          "original_topic": "Yearly",
+          "target_printed_page": "500-2",
+          "target_physical_page": 157,
+          "title_rects": [
+            [
+              65.9906005859375,
+              369.58099365234375,
+              93.42990112304688,
+              379.5589904785156
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            369.58099365234375,
+            311.9809875488281,
+            379.5589904785156
+          ],
+          "source_printed_page": "iv",
+          "visible_destination_footer": "500 2",
+          "target_sha256": "13bf96b4a2d7483003d65f98016d7078d7d431c7a7019c28af9e11e0c762ef90",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+          "source_physical_page": 5,
+          "chapter": "Maintenance Intervals",
+          "original_topic": "Service Interval Charts",
+          "target_printed_page": "200-1",
+          "target_physical_page": 84,
+          "title_candidates": 2,
+          "footer_matches": true,
+          "title_matches": false,
+          "footer": "gard 200 1",
+          "source_printed_page": "ii",
+          "proof": "核对原图，两条同题链接均指向同一页；正文为两个原印 Maintenance Interval Chart 表。",
+          "destination_render_sha256": "53a3a1fea6d36d6b1cd7405cb08c243b1c3ce27ee139fe1ed8552998e386bbe2"
+        }
+      ]
+    },
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": {
+      "manual": "OMTR158922",
+      "edition": "27OCT2026",
+      "manual_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+      "source_pages": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-001",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-002",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-003",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-004",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-005",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-006",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-007",
+          "KB-JD-OMTR158922-27OCT2026-INFO-001-008",
+          "KB-JD-OMTR158922-27OCT2026-ADDP001-001"
+        ],
+        "3": [
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-001",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-002",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-003",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-004",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-005",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-006",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-007",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-008",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-009",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-010",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-011",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-012",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-013",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-014",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-015",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-016",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-017",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-018",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-019",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-020",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-021",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-022",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-023",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-024",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-025",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-026",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-027",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-028",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-029",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-030",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-031",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-032",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-033",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-034",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-035",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-036",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-037",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-038",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-039",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-040",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-041",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-042",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-043",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-044",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-045",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-046",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-047",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-048",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-049",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-050",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-051",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-052",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-053",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-054",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-055",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-056",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-057",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-058",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-059",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-060",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-061",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-062",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-063",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-064",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-065",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-066",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P003-067",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-001",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-002",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-003",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-004",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-005",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-006",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-007",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-008",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-009",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-010",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-011",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-012",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-013",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-014",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-015",
+          "KB-JD-OMTR158922-27OCT2026-ADDP003-016"
+        ],
+        "4": [
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-001",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-002",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-003",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-004",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-005",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-006",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-007",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-008",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-009",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-010",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-011",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-012",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-013",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-014",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-015",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-016",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-017",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-018",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-019",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-020",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-021",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-022",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-023",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-024",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-025",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-026",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-027",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-028",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-029",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-030",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-031",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-032",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-033",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-034",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-035",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-036",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-037",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-038",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-039",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-040",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-041",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-042",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-043",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-044",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-045",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-046",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-047",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-048",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-049",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-050",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-051",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-052",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-053",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P004-054",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-001",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-002",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-003",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-004",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-005",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-006",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-007",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-008",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-009",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-010",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-011",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-012",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-013",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-014",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-015",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-016",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-017",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-018",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-019",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-020",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-021",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-022",
+          "KB-JD-OMTR158922-27OCT2026-ADDP004-023"
+        ],
+        "5": [
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-001",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-002",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-003",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-004",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-005",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-006",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-007",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-008",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-009",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-010",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-011",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-012",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-013",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-014",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-015",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-016",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-017",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-018",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-019",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-020",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-021",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-022",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-023",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-024",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-025",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-026",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-027",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-028",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-029",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-030",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-031",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-032",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-033",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-034",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-035",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-036",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-037",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-038",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-039",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-040",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-041",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-042",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-043",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-044",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-045",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-046",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-047",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-048",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-049",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-050",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-051",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-052",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-053",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-054",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-055",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-056",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-057",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-058",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-059",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-060",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P005-061",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-001",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-002",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-003",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-004",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-005",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-006",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-007",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-008",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-009",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-010",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-011",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-012",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-013",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-014",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-015",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-016",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-017",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-018",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-019",
+          "KB-JD-OMTR158922-27OCT2026-ADDP005-020"
+        ],
+        "6": [
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-001",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-002",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-003",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-004",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-005",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-006",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-007",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-008",
+          "KB-JD-OMTR158922-27OCT2026-DIR-P006-009",
+          "KB-JD-OMTR158922-27OCT2026-ADDP006-001",
+          "KB-JD-OMTR158922-27OCT2026-ADDP006-002"
+        ]
+      },
+      "raster": {
+        "1": "a8a8fa7368662880ec5b007b881fc0e29d39105d2e91c784549fd3169212d58a",
+        "3": "a59c6211e862604835752fbe577d96d9288ad38668d6d439e7420b418060b8be",
+        "4": "0164df1faae101d7e9914808c19b5a340b87e717b2f4c710ef8665276eed43a2",
+        "5": "883495866ce34a12106ce5e5a1caf6ca1a30539bb0bdfce3d7d654a5f034a081",
+        "6": "2915de9cf2a39de5bf4d6b0e3a4ff2ce432ab2e3f7766338a97d377ee9165eb6"
+      },
+      "directory_rows": 250,
+      "covers": 9,
+      "directory_original_anchors": 252,
+      "fully_split_pages": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "additional_verified_anchor_count": 59,
+      "additional_anchor_evidence": [
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety",
+          "original_topic": "Avoid Static Electricity Risk When Refueling",
+          "target_printed_page": "00A-4",
+          "target_physical_page": 15,
+          "title_rects": [
+            [
+              65.9906005859375,
+              294.8030090332031,
+              262.4309997558594,
+              304.781005859375
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            294.8030090332031,
+            311.9809875488281,
+            304.781005859375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "securely fastened 00a 4",
+          "target_sha256": "79a6fdfed90da06ff6f201d5baf726ad7992599ce02684558e6e383d49a775d8",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety",
+          "original_topic": "Read Operator’s Manuals for ISOBUS Controllers",
+          "target_printed_page": "00A-6",
+          "target_physical_page": 17,
+          "title_rects": [
+            [
+              65.9906005859375,
+              344.635986328125,
+              236.75,
+              354.614013671875
+            ],
+            [
+              77.95279693603516,
+              354.614013671875,
+              126.14199829101562,
+              364.5350036621094
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            354.614013671875,
+            311.9809875488281,
+            364.5350036621094
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "greenstar is a trademark of deere company 00a 6",
+          "target_sha256": "fd2a910273972d7efca6ffbda9d500fa18d05b745a70be8cac72bd47097bb855",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety",
+          "original_topic": "Transport Towed Equipment at Safe Speeds",
+          "target_printed_page": "00A-9",
+          "target_physical_page": 20,
+          "title_rects": [
+            [
+              65.9906005859375,
+              444.2460021972656,
+              264.0190124511719,
+              454.2239990234375
+            ]
+          ],
+          "number_rect": [
+            285.3919982910156,
+            444.2460021972656,
+            311.9809875488281,
+            454.2239990234375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "g y p p g p 00a 9",
+          "target_sha256": "f7c39332261bcfb90b75189c2d4c6aca18c20dd4f6cfc1105d5b3b473670e44a",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety",
+          "original_topic": "Use Caution on Slopes, Uneven Terrain, and Rough Ground",
+          "target_printed_page": "00A-10",
+          "target_physical_page": 21,
+          "title_rects": [
+            [
+              65.9906005859375,
+              454.2239990234375,
+              264.0190124511719,
+              464.2019958496094
+            ],
+            [
+              77.95279693603516,
+              464.2019958496094,
+              143.88699340820312,
+              474.12298583984375
+            ]
+          ],
+          "number_rect": [
+            279.89300537109375,
+            464.2019958496094,
+            311.9809875488281,
+            474.12298583984375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "00a 10",
+          "target_sha256": "46b3e10bf481f3411c5e0b2c132d776efeff104f03b1429ce526f2b046533d12",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety",
+          "original_topic": "Handle Electronic Components and Brackets Safely",
+          "target_printed_page": "00A-13",
+          "target_physical_page": 24,
+          "title_rects": [
+            [
+              65.9906005859375,
+              533.9339599609375,
+              264.0190124511719,
+              543.85498046875
+            ],
+            [
+              77.95279693603516,
+              543.85498046875,
+              105.61900329589844,
+              553.8330078125
+            ]
+          ],
+          "number_rect": [
+            279.89300537109375,
+            543.85498046875,
+            311.9809875488281,
+            553.8330078125
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "falling while installing or removing electronic 00a 13",
+          "target_sha256": "fb806870a9bd1270066b98425e6c63fef35eee54f162c4065970765c83c15c8b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety",
+          "original_topic": "Decommissioning — Proper Recycling and Disposal of Fluids and Components",
+          "target_printed_page": "00A-18",
+          "target_physical_page": 29,
+          "title_rects": [
+            [
+              336.0190124511719,
+              191.11199951171875,
+              527.583984375,
+              201.09002685546875
+            ],
+            [
+              347.9809875488281,
+              201.09002685546875,
+              507.4020080566406,
+              211.0679931640625
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            201.09002685546875,
+            582.0089721679688,
+            211.0679931640625
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "00a 18",
+          "target_sha256": "487b6587decec6939c831a19c863347718202c5bb205218ed22c60beb5390fe2",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety Signs",
+          "original_topic": "ROPS in Normal Position, Riders, and Operator’s Manual",
+          "target_printed_page": "00B-1",
+          "target_physical_page": 31,
+          "title_rects": [
+            [
+              336.0190124511719,
+              243.95001220703125,
+              507.0610046386719,
+              253.927978515625
+            ],
+            [
+              347.9809875488281,
+              253.927978515625,
+              430.6390075683594,
+              263.906005859375
+            ]
+          ],
+          "number_rect": [
+            555.4199829101562,
+            253.927978515625,
+            582.0089721679688,
+            263.906005859375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "if this machine is equipped with a foldable roll 00b 1",
+          "target_sha256": "e13824847fb8513c7d5a2434257bae9d0b7113820c60addf73cecd87998a1937",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Safety Signs",
+          "original_topic": "Noise",
+          "target_printed_page": "00B-3",
+          "target_physical_page": 33,
+          "title_rects": [
+            [
+              336.0190124511719,
+              283.80499267578125,
+              361.4739990234375,
+              293.7829895019531
+            ]
+          ],
+          "number_rect": [
+            555.4199829101562,
+            283.80499267578125,
+            582.0089721679688,
+            293.7829895019531
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "00b 3",
+          "target_sha256": "cf9dbc02cd90357808a7aaf41cbfc87bd75d81c73ed168783406ba0dd71f94ac",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Controls and Instruments",
+          "original_topic": "MFWD, Rate-of-Drop, and Seat Controls",
+          "target_printed_page": "10-5",
+          "target_physical_page": 38,
+          "title_rects": [
+            [
+              336.0190124511719,
+              356.5979919433594,
+              517.6060180664062,
+              366.5199890136719
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            356.5979919433594,
+            582.0089721679688,
+            366.5199890136719
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "10 5",
+          "target_sha256": "922b315bade4f6dd51a5a8009bdb94507472da0425ca75e24c7dd41750c430db",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Controls and Instruments",
+          "original_topic": "Information Display and Display Mode Switch",
+          "target_printed_page": "10-8",
+          "target_physical_page": 41,
+          "title_rects": [
+            [
+              336.0190124511719,
+              376.49798583984375,
+              533.9910278320312,
+              386.47601318359375
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            376.49798583984375,
+            582.0089721679688,
+            386.47601318359375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "10 8",
+          "target_sha256": "e30bf6d82ff536d9c84cded45e292ccdc5f5f686d6d79923dcb98a752000d807",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Engine Operation",
+          "original_topic": "Operate Throttle",
+          "target_printed_page": "20-1",
+          "target_physical_page": 43,
+          "title_rects": [
+            [
+              336.0190124511719,
+              419.35699462890625,
+              409.09600830078125,
+              429.3349914550781
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            419.35699462890625,
+            582.0089721679688,
+            429.3349914550781
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "20 1",
+          "target_sha256": "50c50ca6a4a7aa8094d4b6e6f56efaf3d495df57383c51f5e3ac8ee8a6301f1f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Operation",
+          "original_topic": "Using Fuel Shutoff Valve",
+          "target_printed_page": "30-1",
+          "target_physical_page": 46,
+          "title_rects": [
+            [
+              336.0190124511719,
+              523.10595703125,
+              446.3429870605469,
+              533.0269775390625
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            523.10595703125,
+            582.0089721679688,
+            533.0269775390625
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "30 1",
+          "target_sha256": "86b9678e8f35710c412f7873e239a8390bd48e7622f2e9ac65854814df9f8ad5",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Electrical and Lighting Operation",
+          "original_topic": "Turn Signal and Hazard Lights",
+          "target_printed_page": "40-1",
+          "target_physical_page": 48,
+          "title_rects": [
+            [
+              336.0190124511719,
+              575.9429931640625,
+              472.47900390625,
+              585.864990234375
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            575.9429931640625,
+            582.0089721679688,
+            585.864990234375
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "40 1",
+          "target_sha256": "1240625f1b30e566e8108bfec94ea2c10dfa2b95d281d6c3f777fc609f2813df",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 3,
+          "chapter": "Electrical and Lighting Operation",
+          "original_topic": "Road, Work, and Warning Lights",
+          "target_printed_page": "40-1",
+          "target_physical_page": 48,
+          "title_rects": [
+            [
+              336.0190124511719,
+              585.864990234375,
+              481.7760009765625,
+              595.843017578125
+            ]
+          ],
+          "number_rect": [
+            562.0540161132812,
+            585.864990234375,
+            582.0089721679688,
+            595.843017578125
+          ],
+          "source_printed_page": "i",
+          "visible_destination_footer": "40 1",
+          "target_sha256": "1240625f1b30e566e8108bfec94ea2c10dfa2b95d281d6c3f777fc609f2813df",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Transmission Operation",
+          "original_topic": "Operating Cruise Control (If equipped)",
+          "target_printed_page": "50A-1",
+          "target_physical_page": 51,
+          "title_rects": [
+            [
+              29.9906005859375,
+              145.36102294921875,
+              201.08999633789062,
+              155.3389892578125
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            145.36102294921875,
+            275.9809875488281,
+            155.3389892578125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "50a 1",
+          "target_sha256": "9c2136aa4aea808f46f7cd16ea948ffa57e62124c17446928f58b4aae9d72c3c",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Differential and Rear Axle Operation",
+          "original_topic": "Use Brake/Differential Lock Pedal (Traction Assist)",
+          "target_printed_page": "50C-1",
+          "target_physical_page": 54,
+          "title_rects": [
+            [
+              29.9906005859375,
+              211.1810302734375,
+              222.69000244140625,
+              221.15899658203125
+            ],
+            [
+              41.95280075073242,
+              221.15899658203125,
+              71.82990264892578,
+              231.13702392578125
+            ]
+          ],
+          "number_rect": [
+            248.8820037841797,
+            221.15899658203125,
+            275.9809875488281,
+            231.13702392578125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "50c 1",
+          "target_sha256": "4188b3541ff17436e5836958cd192254caa31b716766a3476eeabab1e5931acb",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Power Take Off (PTO) Operation",
+          "original_topic": "Operate Rear Power-Take-Off (PTO)",
+          "target_printed_page": "50D-1",
+          "target_physical_page": 55,
+          "title_rects": [
+            [
+              29.9906005859375,
+              254.0980224609375,
+              193.6060028076172,
+              264.07598876953125
+            ]
+          ],
+          "number_rect": [
+            248.8820037841797,
+            254.0980224609375,
+            275.9809875488281,
+            264.07598876953125
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "50d 1",
+          "target_sha256": "c0761a002ed978246a54eb7edbc9e44717fcc495bf669743aa7d8ccf1759bbf3",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Steering and Brake Operation",
+          "original_topic": "Operate Brake/Differential Lock Pedal",
+          "target_printed_page": "60-1",
+          "target_physical_page": 56,
+          "title_rects": [
+            [
+              29.9906005859375,
+              286.9800109863281,
+              198.65199279785156,
+              296.9570007324219
+            ]
+          ],
+          "number_rect": [
+            256.0820007324219,
+            286.9800109863281,
+            275.9809875488281,
+            296.9570007324219
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "60 1",
+          "target_sha256": "3ae59bf70869a3ea069456f4f2fdef2eb963877d5b5aedd2da6cca830a08a47f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Hitch and Drawbar Operation",
+          "original_topic": "Positioning Center Link",
+          "target_printed_page": "70A-2",
+          "target_physical_page": 59,
+          "title_rects": [
+            [
+              29.9906005859375,
+              392.7120056152344,
+              133.56900024414062,
+              402.63299560546875
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            392.7120056152344,
+            275.9809875488281,
+            402.63299560546875
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70a 2",
+          "target_sha256": "2e7beede3d4bbe95fae337223244684aaccabca2f19ced146a9f4eb62bb2b3d6",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Hitch and Drawbar Operation",
+          "original_topic": "Operate Drawbar Hitch (If Equipped)",
+          "target_printed_page": "70A-4",
+          "target_physical_page": 61,
+          "title_rects": [
+            [
+              29.9906005859375,
+              452.46600341796875,
+              193.88999938964844,
+              462.4440002441406
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            452.46600341796875,
+            275.9809875488281,
+            462.4440002441406
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70a 4",
+          "target_sha256": "9cd1aff359c7745368c7bb64b19e6ee6642924388e603c3906879097ad8f7b40",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Selective Control Valve (SCV)",
+          "target_printed_page": "70B-1",
+          "target_physical_page": 62,
+          "title_rects": [
+            [
+              29.9906005859375,
+              495.32598876953125,
+              203.13099670410156,
+              505.3039855957031
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            495.32598876953125,
+            275.9809875488281,
+            505.3039855957031
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 1",
+          "target_sha256": "64028e894477b51d559d6c78709c69fecebd72f0a0d6bbe2224e5ad7ce5b9542",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Selective Control Valve (SCV) Lock Lever",
+          "target_printed_page": "70B-1",
+          "target_physical_page": 62,
+          "title_rects": [
+            [
+              29.9906005859375,
+              505.3039855957031,
+              227.50900268554688,
+              515.281982421875
+            ],
+            [
+              41.95280075073242,
+              515.281982421875,
+              66.89759826660156,
+              525.260009765625
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            515.281982421875,
+            275.9809875488281,
+            525.260009765625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 1",
+          "target_sha256": "64028e894477b51d559d6c78709c69fecebd72f0a0d6bbe2224e5ad7ce5b9542",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Hydraulic Dual Rear (SCV) Selective Control Valve",
+          "target_printed_page": "70B-2",
+          "target_physical_page": 63,
+          "title_rects": [
+            [
+              29.9906005859375,
+              525.260009765625,
+              189.97799682617188,
+              535.1810302734375
+            ],
+            [
+              41.95280075073242,
+              535.1810302734375,
+              145.3040008544922,
+              545.1589965820312
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            535.1810302734375,
+            275.9809875488281,
+            545.1589965820312
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 2",
+          "target_sha256": "70b1da0a30ac64df37f20334751173e7e802639522f7760a490acb413bd35ba8",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Selective Control Valve Operation",
+          "original_topic": "Operate Hydraulic Dual Rear (SCV) Lock Lever",
+          "target_printed_page": "70B-3",
+          "target_physical_page": 64,
+          "title_rects": [
+            [
+              29.9906005859375,
+              545.1589965820312,
+              214.3560028076172,
+              555.136962890625
+            ],
+            [
+              41.95280075073242,
+              555.136962890625,
+              66.89759826660156,
+              565.114990234375
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            555.136962890625,
+            275.9809875488281,
+            565.114990234375
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "70b 3",
+          "target_sha256": "bda981a8a21708b30aa6d0190caf210c04188932c4d6ac65a886f7e48b52d142",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Wheels and Tires Operation",
+          "original_topic": "Tire Labeling, Ascertain the Load Capacity of Tires",
+          "target_printed_page": "80-1",
+          "target_physical_page": 65,
+          "title_rects": [
+            [
+              29.9906005859375,
+              588.0189819335938,
+              228.0189971923828,
+              597.9970092773438
+            ],
+            [
+              41.95280075073242,
+              597.9970092773438,
+              63.77949905395508,
+              607.9749755859375
+            ]
+          ],
+          "number_rect": [
+            256.0820007324219,
+            597.9970092773438,
+            275.9809875488281,
+            607.9749755859375
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "80 1",
+          "target_sha256": "d9287e375ff099002c38613a36f2ea0d11756806e5e828b863a9746273dfcb56",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Ballast",
+          "original_topic": "Tire Capacities",
+          "target_printed_page": "80A-1",
+          "target_physical_page": 67,
+          "title_rects": [
+            [
+              29.9906005859375,
+              680.7119750976562,
+              96.6613998413086,
+              690.6900024414062
+            ]
+          ],
+          "number_rect": [
+            249.39199829101562,
+            680.7119750976562,
+            275.9809875488281,
+            690.6900024414062
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "stability 80a 1",
+          "target_sha256": "b6b0a2a17cc2e0641902165d1e5038c71226871fc50d73c5f405481b644da776",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Additional Equipment Operation",
+          "original_topic": "Front Loader Installation",
+          "target_printed_page": "80B-1",
+          "target_physical_page": 69,
+          "title_rects": [
+            [
+              300.0190124511719,
+              112.47900390625,
+              408.52899169921875,
+              122.4000244140625
+            ]
+          ],
+          "number_rect": [
+            519.4199829101562,
+            112.47900390625,
+            546.0089721679688,
+            122.4000244140625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "80b 1",
+          "target_sha256": "91976e14d928c2c966c386042019c7acb9e71ea80821e52007cb97cb33ebdb1f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Operator Station Operation",
+          "original_topic": "Roll Over Protection Structure (ROPS)",
+          "target_printed_page": "90-1",
+          "target_physical_page": 70,
+          "title_rects": [
+            [
+              300.0190124511719,
+              175.23797607421875,
+              472.19500732421875,
+              185.21600341796875
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            175.23797607421875,
+            546.0089721679688,
+            185.21600341796875
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "90 1",
+          "target_sha256": "4fdcd07f93efc14db2c6023db9aa43cd2a4d996f17aaba1ce4774023c21c3917",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Operator Station Operation",
+          "original_topic": "Using Horn",
+          "target_printed_page": "90-2",
+          "target_physical_page": 71,
+          "title_rects": [
+            [
+              300.0190124511719,
+              185.21600341796875,
+              350.36199951171875,
+              195.1939697265625
+            ]
+          ],
+          "number_rect": [
+            526.0540161132812,
+            185.21600341796875,
+            546.0089721679688,
+            195.1939697265625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "90 2",
+          "target_sha256": "87fd24d06113e6bc5719b5460cfff67c447769f034a6ea51e24ab53398f085e3",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Transport and Storage",
+          "original_topic": "Battery Isolation / Disconnect",
+          "target_printed_page": "100-3",
+          "target_physical_page": 74,
+          "title_rects": [
+            [
+              300.0190124511719,
+              297.864990234375,
+              430.6960144042969,
+              307.7860107421875
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            297.864990234375,
+            546.0089721679688,
+            307.7860107421875
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "100 3",
+          "target_sha256": "59272e0fbe8bbf6d72203c9e58165bed53042df01f0bdf6de356dbbafb2583ca",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Maintenance Intervals",
+          "original_topic": "Test the Safety Interlock System Before Startup",
+          "target_printed_page": "200-2",
+          "target_physical_page": 76,
+          "title_rects": [
+            [
+              300.0190124511719,
+              360.6239929199219,
+              477.2409973144531,
+              370.60198974609375
+            ],
+            [
+              311.9809875488281,
+              370.60198974609375,
+              344.0690002441406,
+              380.5799865722656
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            370.60198974609375,
+            546.0089721679688,
+            380.5799865722656
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "bystanders away 200 2",
+          "target_sha256": "05188f477062a569e288ed94a8605a9a26471dd94af97dc84d25e863dae38b66",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Maintenance Intervals",
+          "original_topic": "Avoid Damage to Plastic and Painted Surfaces",
+          "target_printed_page": "200-2",
+          "target_physical_page": 76,
+          "title_rects": [
+            [
+              300.0190124511719,
+              380.5799865722656,
+              467.1499938964844,
+              390.5570068359375
+            ],
+            [
+              311.9809875488281,
+              390.5570068359375,
+              351.2690124511719,
+              400.47900390625
+            ]
+          ],
+          "number_rect": [
+            520.4979858398438,
+            390.5570068359375,
+            546.0089721679688,
+            400.47900390625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "bystanders away 200 2",
+          "target_sha256": "05188f477062a569e288ed94a8605a9a26471dd94af97dc84d25e863dae38b66",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Carbon Dioxide Emissions (CO₂)",
+          "target_printed_page": "200A-1",
+          "target_physical_page": 78,
+          "title_rects": [
+            [
+              300.0190124511719,
+              443.3949890136719,
+              446.1730041503906,
+              453.3169860839844
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            443.3949890136719,
+            546.0089721679688,
+            453.3169860839844
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 1",
+          "target_sha256": "cafbe5df45609eddf5627737a2f903e431a68a5b6692490131ed6cb501a7064f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Emissions Performance and Tampering",
+          "target_printed_page": "200A-1",
+          "target_physical_page": 78,
+          "title_rects": [
+            [
+              300.0190124511719,
+              453.3169860839844,
+              475.59698486328125,
+              463.29400634765625
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            453.3169860839844,
+            546.0089721679688,
+            463.29400634765625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 1",
+          "target_sha256": "cafbe5df45609eddf5627737a2f903e431a68a5b6692490131ed6cb501a7064f",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Minimizing the Effect of Cold Weather on Diesel Engines",
+          "target_printed_page": "200A-2",
+          "target_physical_page": 79,
+          "title_rects": [
+            [
+              300.0190124511719,
+              493.1719970703125,
+              483.47698974609375,
+              503.1499938964844
+            ],
+            [
+              311.9809875488281,
+              503.1499938964844,
+              378.93499755859375,
+              513.1279907226562
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            503.1499938964844,
+            546.0089721679688,
+            513.1279907226562
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "200a 2",
+          "target_sha256": "bec019cd03691ae0bf76118fc8705e761b9c073f141683cbd9dd97be53e7f0e1",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Fuel, Lubricants, and Coolant",
+          "original_topic": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+          "target_printed_page": "200A-5",
+          "target_physical_page": 82,
+          "title_rects": [
+            [
+              300.0190124511719,
+              552.9830322265625,
+              491.5840148925781,
+              562.9039916992188
+            ],
+            [
+              311.9809875488281,
+              562.9039916992188,
+              497.9909973144531,
+              572.8820190429688
+            ],
+            [
+              311.9809875488281,
+              572.8820190429688,
+              398.3240051269531,
+              582.8599853515625
+            ]
+          ],
+          "number_rect": [
+            513.864990234375,
+            572.8820190429688,
+            546.0089721679688,
+            582.8599853515625
+          ],
+          "source_printed_page": "ii",
+          "visible_destination_footer": "cool gard is a trademark of deere company 200a 5",
+          "target_sha256": "d3b57d17c9c8991421fd74c11598104a025b5da843207871d50a60a9d2282b17",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Checking and Cleaning Fuel Filter Sediment Bowl and Replacing Filter",
+          "target_printed_page": "230-2",
+          "target_physical_page": 90,
+          "title_rects": [
+            [
+              65.9906005859375,
+              174.21697998046875,
+              263.6789855957031,
+              184.19500732421875
+            ],
+            [
+              77.95279693603516,
+              184.19500732421875,
+              192.58599853515625,
+              194.1729736328125
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            184.19500732421875,
+            311.9809875488281,
+            194.1729736328125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "230 2",
+          "target_sha256": "123cae20af81066e3ee47be141cf96374534cc82a11ad5edd15dfe41a57570e4",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Air, Fuel, Coolant, and Exhaust Maintenance",
+          "original_topic": "Clean Radiator, Fuel, and Transmission Cooling Fins",
+          "target_printed_page": "230-5",
+          "target_physical_page": 93,
+          "title_rects": [
+            [
+              65.9906005859375,
+              263.906005859375,
+              242.9290008544922,
+              273.8270263671875
+            ],
+            [
+              77.95279693603516,
+              273.8270263671875,
+              133.8520050048828,
+              283.80499267578125
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            273.8270263671875,
+            311.9809875488281,
+            283.80499267578125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "cool gard is a trademark of deere company 230 5",
+          "target_sha256": "b488b475205b59ecd52e341ee9cdd5b729c4b43acccb5f94ce6372749c86c258",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Electrical and Lighting Maintenance",
+          "original_topic": "Prevent Battery Explosions",
+          "target_printed_page": "240-1",
+          "target_physical_page": 95,
+          "title_rects": [
+            [
+              65.9906005859375,
+              316.7430114746094,
+              186.69000244140625,
+              326.6650085449219
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            316.7430114746094,
+            311.9809875488281,
+            326.6650085449219
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "240 1",
+          "target_sha256": "1055583e2b6d96bb240bdd64c426934ad69fa256f654917b3dbf5de2f35c4d7c",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Electrical and Lighting Maintenance",
+          "original_topic": "Replace LED Headlight",
+          "target_printed_page": "240-2",
+          "target_physical_page": 96,
+          "title_rects": [
+            [
+              65.9906005859375,
+              356.5979919433594,
+              170.64599609375,
+              366.5199890136719
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            356.5979919433594,
+            311.9809875488281,
+            366.5199890136719
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "y 240 2",
+          "target_sha256": "b2164456b2b2f1cf7577763045e698f5b2402ddbf207920afac50c9d994a39ad",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Electrical and Lighting Maintenance",
+          "original_topic": "Replacing Tail, Turn and Warning Light Bults",
+          "target_printed_page": "240-3",
+          "target_physical_page": 97,
+          "title_rects": [
+            [
+              65.9906005859375,
+              366.5199890136719,
+              264.0190124511719,
+              376.49798583984375
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            366.5199890136719,
+            311.9809875488281,
+            376.49798583984375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "the same ampere rating 7 install load center cover 240 3",
+          "target_sha256": "28055bcdcc8689c37c86fc8cb8040ed1bd89a69abf9b5641dcf1c2e88b6240fe",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Electrical and Lighting Maintenance",
+          "original_topic": "Replacing Fuses and Relays",
+          "target_printed_page": "240-3",
+          "target_physical_page": 97,
+          "title_rects": [
+            [
+              65.9906005859375,
+              376.49798583984375,
+              194.45700073242188,
+              386.47601318359375
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            376.49798583984375,
+            311.9809875488281,
+            386.47601318359375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "the same ampere rating 7 install load center cover 240 3",
+          "target_sha256": "28055bcdcc8689c37c86fc8cb8040ed1bd89a69abf9b5641dcf1c2e88b6240fe",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "MFWD and Front Axle Maintenance",
+          "original_topic": "Adjusting Front Axle Thrust Bolt Torque",
+          "target_printed_page": "250B-2",
+          "target_physical_page": 104,
+          "title_rects": [
+            [
+              65.9906005859375,
+              505.1340026855469,
+              242.13499450683594,
+              515.1119995117188
+            ]
+          ],
+          "number_rect": [
+            279.89300537109375,
+            505.1340026855469,
+            311.9809875488281,
+            515.1119995117188
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "250b 2",
+          "target_sha256": "9f208b149a10eb9f77e7ba0fef7c0d5b8de6761234fdafeee0c9abc5691ea35e",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "MFWD and Front Axle Maintenance",
+          "original_topic": "Lubricating Axle Trunnion",
+          "target_printed_page": "250B-2",
+          "target_physical_page": 104,
+          "title_rects": [
+            [
+              65.9906005859375,
+              515.1119995117188,
+              179.7729949951172,
+              525.0899658203125
+            ]
+          ],
+          "number_rect": [
+            279.89300537109375,
+            515.1119995117188,
+            311.9809875488281,
+            525.0899658203125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "250b 2",
+          "target_sha256": "9f208b149a10eb9f77e7ba0fef7c0d5b8de6761234fdafeee0c9abc5691ea35e",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Differential and Rear Axle Maintenance",
+          "original_topic": "Rear Axle Maintenance",
+          "target_printed_page": "250C-1",
+          "target_physical_page": 105,
+          "title_rects": [
+            [
+              65.9906005859375,
+              548.0499877929688,
+              170.64599609375,
+              557.9719848632812
+            ]
+          ],
+          "number_rect": [
+            279.32598876953125,
+            548.0499877929688,
+            311.9809875488281,
+            557.9719848632812
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "250c 1",
+          "target_sha256": "55e87f14ad62c058d15ad7cb1350f8786c5e33605bb3a7eed3616bfb51739f78",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Steering and Brake Maintenance",
+          "original_topic": "Check and Adjust Toe-In",
+          "target_printed_page": "260-1",
+          "target_physical_page": 107,
+          "title_rects": [
+            [
+              65.9906005859375,
+              613.8709716796875,
+              176.25799560546875,
+              623.8489990234375
+            ]
+          ],
+          "number_rect": [
+            286.5260009765625,
+            613.8709716796875,
+            311.9809875488281,
+            623.8489990234375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "260 1",
+          "target_sha256": "a69bdb5ea26a79dbf19ea87ab37ebeb59f12267f1189b43364c20646b356796a",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Hitch and Drawbar Maintenance",
+          "original_topic": "Lubricate 3-Point Hitch (If Equipped)",
+          "target_printed_page": "270A-1",
+          "target_physical_page": 109,
+          "title_rects": [
+            [
+              65.9906005859375,
+              699.647216796875,
+              228.81300354003906,
+              709.5684814453125
+            ]
+          ],
+          "number_rect": [
+            279.89300537109375,
+            699.647216796875,
+            311.9809875488281,
+            709.5684814453125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "super lube is a registered trademark of synco chemical corp 270a 1",
+          "target_sha256": "3f9e0d1866b02b8bea6721e61a7741bd94ee67b64285b933e58af31640b55b82",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Wheels and Tires Maintenance",
+          "original_topic": "Changing Wheel Spacing and Tread Width",
+          "target_printed_page": "280-2",
+          "target_physical_page": 112,
+          "title_rects": [
+            [
+              336.0190124511719,
+              185.21600341796875,
+              527.301025390625,
+              195.1939697265625
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            185.21600341796875,
+            582.0089721679688,
+            195.1939697265625
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "280 2",
+          "target_sha256": "14315e1457d03a8aee7f8135acf73ad5d2c7319eeb05a4f61bc82eb3902d3def",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Operator Station Maintenance",
+          "original_topic": "Hood Cowl Removal and Installation",
+          "target_printed_page": "290-1",
+          "target_physical_page": 115,
+          "title_rects": [
+            [
+              336.0190124511719,
+              313.85198974609375,
+              498.78399658203125,
+              323.8299865722656
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            313.85198974609375,
+            582.0089721679688,
+            323.8299865722656
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "290 1",
+          "target_sha256": "bb2178b9ab72f474d863fb89e3c79f605f186913c1d99975ae8b826dd1702b73",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Troubleshooting",
+          "original_topic": "Information Display Fault Messages",
+          "target_printed_page": "300-1",
+          "target_physical_page": 117,
+          "title_rects": [
+            [
+              336.0190124511719,
+              356.7690124511719,
+              496.0060119628906,
+              366.69000244140625
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            356.7690124511719,
+            582.0089721679688,
+            366.69000244140625
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "separator 300 1",
+          "target_sha256": "20a2ca65dbd83119e7a02b05f970130e07afabb35461209f8ce44e7c23c56d2d",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "On-Board Diagnostics",
+          "original_topic": "On Board Diagnostic Display",
+          "target_printed_page": "300A-1",
+          "target_physical_page": 124,
+          "title_rects": [
+            [
+              336.0190124511719,
+              449.46099853515625,
+              464.9949951171875,
+              459.38299560546875
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            449.46099853515625,
+            582.0089721679688,
+            459.38299560546875
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "300a 1",
+          "target_sha256": "964ade0d8b47fa2595a32fb9d9638492cc69a3d3817ea3d20f50909768e23b1b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "On-Board Diagnostics",
+          "original_topic": "Diagnostic Trouble Code (DTC)",
+          "target_printed_page": "300A-2",
+          "target_physical_page": 125,
+          "title_rects": [
+            [
+              336.0190124511719,
+              459.38299560546875,
+              476.843994140625,
+              469.3609924316406
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            459.38299560546875,
+            582.0089721679688,
+            469.3609924316406
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "300a 2",
+          "target_sha256": "1cc8e1d84fedb73277747738da53d3f739b6675908205177dc99e9a6e1eb26c8",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "On-Board Diagnostics",
+          "original_topic": "Come Home Mode",
+          "target_printed_page": "300A-2",
+          "target_physical_page": 125,
+          "title_rects": [
+            [
+              336.0190124511719,
+              469.3609924316406,
+              420.7179870605469,
+              479.3389892578125
+            ]
+          ],
+          "number_rect": [
+            549.864990234375,
+            469.3609924316406,
+            582.0089721679688,
+            479.3389892578125
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "300a 2",
+          "target_sha256": "1cc8e1d84fedb73277747738da53d3f739b6675908205177dc99e9a6e1eb26c8",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Specifications",
+          "original_topic": "Sound Level",
+          "target_printed_page": "400-4",
+          "target_physical_page": 130,
+          "title_rects": [
+            [
+              336.0190124511719,
+              621.8079833984375,
+              391.9179992675781,
+              631.7860107421875
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            621.8079833984375,
+            582.0089721679688,
+            631.7860107421875
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "92 630 113 1150 134 2120 155 3875 and rear axles 400 4",
+          "target_sha256": "5cfb75b418c8773d4f199caf9c5455661ab774f01184c30a08dc5200aca1b76d",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Specifications",
+          "original_topic": "Seat Vibration",
+          "target_printed_page": "400-4",
+          "target_physical_page": 130,
+          "title_rects": [
+            [
+              336.0190124511719,
+              631.7860107421875,
+              399.0050048828125,
+              641.7640380859375
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            631.7860107421875,
+            582.0089721679688,
+            641.7640380859375
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "92 630 113 1150 134 2120 155 3875 and rear axles 400 4",
+          "target_sha256": "5cfb75b418c8773d4f199caf9c5455661ab774f01184c30a08dc5200aca1b76d",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 5,
+          "chapter": "Specifications",
+          "original_topic": "How to Calculate Maximum Permissible Download on Trailer Hitch",
+          "target_printed_page": "400-4",
+          "target_physical_page": 130,
+          "title_rects": [
+            [
+              336.0190124511719,
+              641.7640380859375,
+              513.6939697265625,
+              651.7420043945312
+            ],
+            [
+              347.9809875488281,
+              651.7420043945312,
+              463.9179992675781,
+              661.6629638671875
+            ]
+          ],
+          "number_rect": [
+            556.4979858398438,
+            651.7420043945312,
+            582.0089721679688,
+            661.6629638671875
+          ],
+          "source_printed_page": "iii",
+          "visible_destination_footer": "92 630 113 1150 134 2120 155 3875 and rear axles 400 4",
+          "target_sha256": "5cfb75b418c8773d4f199caf9c5455661ab774f01184c30a08dc5200aca1b76d",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 6,
+          "chapter": "Service Records",
+          "original_topic": "Every 10 Hour Service",
+          "target_printed_page": "500-1",
+          "target_physical_page": 136,
+          "title_rects": [
+            [
+              29.9906005859375,
+              135.38299560546875,
+              131.30099487304688,
+              145.36102294921875
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            135.38299560546875,
+            275.9809875488281,
+            145.36102294921875
+          ],
+          "source_printed_page": "iv",
+          "visible_destination_footer": "500 1",
+          "target_sha256": "de625793e39efa07f251133bbd1b05d82787d7f93e28feedc2519a2f999e75de",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 6,
+          "chapter": "Service Records",
+          "original_topic": "Yearly",
+          "target_printed_page": "500-2",
+          "target_physical_page": 137,
+          "title_rects": [
+            [
+              29.9906005859375,
+              185.21600341796875,
+              57.429901123046875,
+              195.1939697265625
+            ]
+          ],
+          "number_rect": [
+            250.5260009765625,
+            185.21600341796875,
+            275.9809875488281,
+            195.1939697265625
+          ],
+          "source_printed_page": "iv",
+          "visible_destination_footer": "500 2",
+          "target_sha256": "d73dafe2e911523692a01d70712e77e5ca08624752a695e5af879dc5c33b3e6b",
+          "proof": "原件内链的标题各续行、末行页码及目标页脚、标题逐一匹配"
+        },
+        {
+          "source_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+          "source_physical_page": 4,
+          "chapter": "Maintenance Intervals",
+          "original_topic": "Service Interval Charts",
+          "target_printed_page": "200-1",
+          "target_physical_page": 75,
+          "title_candidates": 2,
+          "footer_matches": true,
+          "title_matches": false,
+          "footer": "gard 200 1",
+          "source_printed_page": "ii",
+          "proof": "核对原图，两条同题链接均指向同一页；正文为两个原印 Maintenance Interval Chart 表。",
+          "destination_render_sha256": "d691eb9bf25ff17ca45ae53fb08982d663a77a3bb79b1d665468ff6df79e6cf3"
+        }
+      ]
+    }
+  },
+  "agent_checks": {
+    "entries": 536,
+    "scopes": 1331,
+    "markets": 809,
+    "counts": {
+      "natural": 1331,
+      "exact": 1331,
+      "wrongBook": 1331,
+      "wrongModel": 1331,
+      "earlierSerial": 1331,
+      "otherSerialFamily": 1331,
+      "wrongDate": 1331,
+      "wrongIssue": 1331,
+      "wrongMarket": 809,
+      "otherModelInEdition": 17
+    },
+    "failures": 0
+  },
+  "documentation_answers": [
+    {
+      "manual": "OMTR158915",
+      "question": "整机外观图在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页），章节为 General Information。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第4页，印刷第i页，原厂目录 Product View。 KB-JD-OMTR158915-27OCT2026-DIR-P004-001"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "柴油机冷却液在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Diesel Engine Coolant」（柴油机冷却液）指向印刷第200A-5页（PDF物理第91页），章节为 Fuel, Lubricants, and Coolant。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第5页，印刷第ii页，原厂目录 Diesel Engine Coolant。 KB-JD-OMTR158915-27OCT2026-DIR-P005-044"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "驾驶员位置安全带使用在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Use Seat Belt」（驾驶员位置安全带使用）指向印刷第90-1页（PDF物理第79页），章节为 Operator Station Operation。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第5页，印刷第ii页，原厂目录 Use Seat Belt。 KB-JD-OMTR158915-27OCT2026-DIR-P005-028"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "选择轮胎充气压力在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Select Tire Inflation Pressure」（选择轮胎充气压力）指向印刷第80-1页（PDF物理第74页），章节为 Wheels and Tires Operation。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第5页，印刷第ii页，原厂目录 Select Tire Inflation Pressure。 KB-JD-OMTR158915-27OCT2026-DIR-P005-016"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "保养周期表在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第84页），章节为 Maintenance Intervals。目标页以 Maintenance Interval Chart 为实际表头。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第5页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR158915-27OCT2026-ADDP005-029"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "避免加油时产生的静电危险在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Avoid Static Electricity Risk When Refueling」（避免加油时产生的静电危险）指向印刷第00A-4页（PDF物理第17页），章节为 Safety。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第4页，印刷第i页，原厂目录 Avoid Static Electricity Risk When Refueling。 KB-JD-OMTR158915-27OCT2026-ADDP004-001"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "后处理指示灯概览在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Aftertreatment Indicators Overview (3038E)」（3038E 后处理指示灯概览）指向印刷第30-3页（PDF物理第52页），章节为 Operation。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 本条所指目录标题明确限定3038E。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第4页，印刷第i页，原厂目录 Aftertreatment Indicators Overview (3038E)。 KB-JD-OMTR158915-27OCT2026-ADDP004-010"
+    },
+    {
+      "manual": "OMTR158915",
+      "question": "封面刊印日期是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂封面印 27OCT2026，即 2026 年 10 月 27 日。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第1页，封面无印刷页号。 KB-JD-OMTR158915-27OCT2026-INFO-001-003"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "整机外观图在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Product View」（整机外观图）指向印刷第00-1页（PDF物理第7页），章节为 General Information。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第3页，印刷第i页，原厂目录 Product View。 KB-JD-OMTR158922-27OCT2026-DIR-P003-001"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "柴油机冷却液在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Diesel Engine Coolant」（柴油机冷却液）指向印刷第200A-4页（PDF物理第81页），章节为 Fuel, Lubricants, and Coolant。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第4页，印刷第ii页，原厂目录 Diesel Engine Coolant。 KB-JD-OMTR158922-27OCT2026-DIR-P004-044"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "Safety Signs 驾驶员位置安全带使用在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Use Seat Belt」（驾驶员位置安全带使用）指向印刷第00B-2页（PDF物理第32页），章节为 Safety Signs。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第3页，印刷第i页，原厂目录 Use Seat Belt。 KB-JD-OMTR158922-27OCT2026-DIR-P003-052"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "更换保险丝和继电器在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Replacing Fuses and Relays」（更换保险丝和继电器）指向印刷第240-3页（PDF物理第97页），章节为 Electrical and Lighting Maintenance。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第5页，印刷第iii页，原厂目录 Replacing Fuses and Relays。 KB-JD-OMTR158922-27OCT2026-ADDP005-006"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "选择轮胎充气压力在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Select Tire Inflation Pressure」（选择轮胎充气压力）指向印刷第80-1页（PDF物理第65页），章节为 Wheels and Tires Operation。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第4页，印刷第ii页，原厂目录 Select Tire Inflation Pressure。 KB-JD-OMTR158922-27OCT2026-DIR-P004-015"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "保养周期表在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第75页），章节为 Maintenance Intervals。目标页以 Maintenance Interval Chart 为实际表头。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR158922-27OCT2026-ADDP004-023"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "避免加油时产生的静电危险在原厂目录哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录「Avoid Static Electricity Risk When Refueling」（避免加油时产生的静电危险）指向印刷第00A-4页（PDF物理第15页），章节为 Safety。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第3页，印刷第i页，原厂目录 Avoid Static Electricity Risk When Refueling。 KB-JD-OMTR158922-27OCT2026-ADDP003-001"
+    },
+    {
+      "manual": "OMTR158922",
+      "question": "封面刊印日期是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂封面印 27OCT2026，即 2026 年 10 月 27 日。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第1页，封面无印刷页号。 KB-JD-OMTR158922-27OCT2026-INFO-001-003"
+    }
+  ],
+  "archive_index_errors": 0
+}

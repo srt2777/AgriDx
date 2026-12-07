@@ -697,7 +697,7 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
     if (/^PIN$/i.test(label[0]) && /^[ \t]*(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义)/.test(suffix)) return false;
     const preceding = text.slice(0, label.index);
     if (/(?:封面|手册|原册|原文)(?:上(?:的)?|的)?\s*$/.test(preceding) &&
-      /^[ \t]*(?:起点|下限|起始号|范围)(?=[\s，,。？?]|是(?:多少|什么|哪)|怎么|怎样|在哪里|$)/.test(suffix)) return false;
+      /^[ \t]*(?:(?:起点|下限|起始号|范围)(?=[\s，,。？?]|是(?:多少|什么|哪)|怎么|怎样|在哪里|$)|从(?:哪|什么))/.test(suffix)) return false;
     if (label[0] !== '序列号') return true;
     const before = preceding.replace(/[\s，,。]*$/, '');
     const model = modelMentions(before).find(mention => mention.end === before.length);
@@ -773,6 +773,9 @@ export function trialScopeForQuery(query: string) {
     !trial.sourceIds && !trial.sampleNumbers.length && !/试验|样机|报告|鉴定/.test(document);
   return { identity: reports.clean, trial: manualSerial || printedBrakeCutoff && !trial?.sourceIds && !trial?.sampleNumbers.length ? undefined : trial };
 }
+
+// Some Deere publications print a calendar date in place of an ISSUE code.
+const manualRevisionToken = '(?:[A-Z]\\d{1,2}|(?:0?[1-9]|[12][0-9]|3[01])(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)20\\d{2})';
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);
@@ -895,7 +898,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['lpg', /(?:液化石油气|液化气|\bLPG\b|\bLP[ -]gas\b)\s*(?:发动机|版|型|配置|engine\b|tractor\b|version\b)/i],
   ] as const;
   const engineFuels = fuelConfigurations.filter(([, pattern]) => equipmentMentioned(configurationText, pattern)).map(([fuel]) => fuel);
-  const manualIssues = [...documentQuery.toUpperCase().matchAll(/\bOM[A-Z]+\d+[A-Z]?\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE|\bEDITION)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+  const statedRevision = new RegExp(
+    `\\bOM[A-Z]+\\d+[A-Z]?\\s*(?:[,，(（-]\\s*)?(?:(?:ISSUE|EDITION|版次|版本)\\s*[:：]?\\s*)?(${manualRevisionToken})(?![A-Z0-9])|(?:版次|版本|\\bISSUE|\\bEDITION)\\s*[:：]?\\s*(${manualRevisionToken})(?![A-Z0-9])|\\b(${manualRevisionToken})\\s*版`, 'g');
+  const manualIssues = [...documentQuery.toUpperCase().matchAll(statedRevision)].map(hit => hit[1] || hit[2] || hit[3]);
   const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d)/i.test(documentQuery);
   const japaneseEdition = /日本(?:出口版|版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)|\bExport\s*[—–-]\s*Japan\b/i.test(queryIdentity);
   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:出口版|版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:出口版|版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:not|possibly)\s+(?:an?\s+)?Export\s*[—–-]\s*Japan\b|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
@@ -1095,7 +1100,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   // One publication can have revised editions with different table values.
   if (chunk.requiredManualNumber && scope.manualIssues?.length) {
     const publication = escapeRegex(chunk.requiredManualNumber);
-    const pattern = new RegExp(`\\b${publication}\\s*[,，(（-]?\\s*(?:ISSUE\\s+|EDITION\\s+|版次\\s*)?([A-Z]\\d{1,2})(?![A-Z0-9])`, 'i');
+    const pattern = new RegExp(`\\b${publication}\\s*[,，(（-]?\\s*(?:ISSUE\\s+|EDITION\\s+|版次\\s*)?(${manualRevisionToken})(?![A-Z0-9])`, 'i');
     const issue = chunk.version?.match(pattern)?.[1].toUpperCase();
     if (issue && scope.manualIssues.some(requested => requested !== issue)) return undefined;
   }

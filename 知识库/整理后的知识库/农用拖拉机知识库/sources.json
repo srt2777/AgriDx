@@ -23749,5 +23749,88 @@
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
     "required_market": "EU"
+  },
+  {
+    "source_id": "SRC-JD-OMTR158915-27OCT2026-NA",
+    "brand": "约翰迪尔",
+    "model": "3025E / 3032E / 3038E",
+    "models": [
+      "3025E",
+      "3032E",
+      "3038E"
+    ],
+    "model_ids": [
+      "3025E",
+      "3032E",
+      "3038E"
+    ],
+    "title": "John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026",
+    "version": "OMTR158915 27OCT2026 北美版",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "language": "英语",
+    "path": "知识库/原始农机说明书/约翰迪尔/OMTR158915-27OCT2026/来源记录.md",
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1",
+    "download_url": "https://techpubs.deere.com/api/download/free",
+    "scope_boundary": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。",
+    "title_status": "已核对",
+    "title_evidence": "实际封面原印日期、型号和机身编号及目录原页。",
+    "storage_type": "link_and_source_record",
+    "sha256": "cb63002883bcce063349bd889dd6a0f59be5ca1d26d52d02d085c0e7cf62f55f",
+    "bytes": 577,
+    "manual_sha256": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+    "manual_bytes": 7147401,
+    "manual_pdf_pages": 164,
+    "minimum_machine_serial": "V000001",
+    "require_explicit_brand": true,
+    "verified_pdf_pages": {
+      "1": "封面原图核对完整型号、原印日期、发布单位、市场、语言和整机序列范围。 已核对封面底部和警示栏。",
+      "4": "印刷第i页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。",
+      "5": "印刷第ii页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。",
+      "6": "印刷第iii页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。",
+      "7": "印刷第iv页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。"
+    },
+    "status": "原件封面与已登记目录页核对。",
+    "required_market": "NA"
+  },
+  {
+    "source_id": "SRC-JD-OMTR158922-27OCT2026-EXPORT",
+    "brand": "约翰迪尔",
+    "model": "3025E / 3038E",
+    "models": [
+      "3025E",
+      "3038E"
+    ],
+    "model_ids": [
+      "3025E",
+      "3038E"
+    ],
+    "title": "John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026",
+    "version": "OMTR158922 27OCT2026 英文出口版",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "language": "英语",
+    "path": "知识库/原始农机说明书/约翰迪尔/OMTR158922-27OCT2026/来源记录.md",
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E",
+    "download_url": "https://techpubs.deere.com/api/download/free",
+    "scope_boundary": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。",
+    "title_status": "已核对",
+    "title_evidence": "实际封面原印日期、型号和机身编号及目录原页。",
+    "storage_type": "link_and_source_record",
+    "sha256": "b68b528d9843321da674429267cdae2936ef32a367e796e61565776d04abbbd1",
+    "bytes": 568,
+    "manual_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+    "manual_bytes": 5733286,
+    "manual_pdf_pages": 148,
+    "minimum_machine_serial": "V000001",
+    "require_explicit_brand": true,
+    "verified_pdf_pages": {
+      "1": "封面原图核对完整型号、原印日期、发布单位、市场、语言和整机序列范围。 已核对封面底部和警示栏。",
+      "3": "印刷第i页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。",
+      "4": "印刷第ii页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。",
+      "5": "印刷第iii页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。",
+      "6": "印刷第iv页，按原件目录行、书签及目标标题核对已列条目。 已逐项核对续行及本页全部目录定位。"
+    },
+    "status": "原件封面与已登记目录页核对。"
   }
 ]
