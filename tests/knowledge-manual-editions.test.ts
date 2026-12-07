@@ -85,6 +85,28 @@ test('wiper and blower motor lookups retain the tractor and handbook identity', 
   assert.equal(resolveScope('我的电动拖拉机的雨刷电动机故障。', machine).electric, true);
 });
 
+test('MF355 engine specifications use the engine plate with inclusive serial boundaries', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF355', engineModel: 'AT3.1524' };
+  const prefix = '法语维修手册 1856 559 M1，发动机型号 AT3.1524。';
+  const left = 'KB-MF-300-1856559M1-FR-P053-015';
+  const right = 'KB-MF-300-1856559M1-FR-P053-016';
+  const lookup = (condition: string) => retrieve(prefix + condition + '。最高空载转速原表是多少？', 5, machine).map(hit => hit.entryId);
+  assert.ok(lookup('发动机序列号 U796441P').includes(left));
+  assert.ok(!lookup('发动机序列号 U796441P').includes(right));
+  assert.ok(lookup('发动机序列号 U796442P').includes(right));
+  assert.ok(!lookup('发动机序列号 U796442P').includes(left));
+  for (const condition of ['整机序列号 U796441P', '发动机序列号 U796441Q', '发动机序列号 U796441P 以上',
+    '发动机序列号 U796441P，发动机序列号 U796442P', '发动机序列号 U796441P - U796442P', '发动机序列号还没确认']) {
+    assert.ok(lookup(condition).every(id => id !== left && id !== right), condition);
+  }
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const reply = (await diagnose(parseDiagnosticRequest({ ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: prefix + '发动机序列号 U796442P。最高空载转速原表是多少？' }],
+  }))).diagnosticReply;
+  assert.match(reply.understanding, /2470 tr\/min/);
+  assert.match(reply.sourceNote ?? '', /PDF物理第53页/);
+});
+
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
   const query = '后挡泥板组合灯转向灯座往哪边转才能取下？';
   const context = {brand:'约翰迪尔', model:'6M-1654(G4)'};
