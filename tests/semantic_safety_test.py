@@ -57,7 +57,7 @@ class ReviewRegressions(unittest.TestCase):
         import os
         tools = self.fixture.root / '知识库/工具'
         tools.mkdir()
-        for name in ['校验索引.py', 'knowledge_quality.py', 'knowledge_semantic.py',
+        for name in ['校验索引.py', 'knowledge_quality.py', 'archive_index.py', 'knowledge_semantic.py',
                      'semantic_relations.py', 'semantic_embedding.py', '语义去重.py']:
             (tools / name).write_bytes((TOOLS / name).read_bytes())
         before = content(self.fixture.root)
