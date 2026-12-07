@@ -1,0 +1,50 @@
+{
+  "retrieval": {
+    "fixtureCount": 235,
+    "counts": {
+      "natural": 235,
+      "exact": 235,
+      "wrongModel": 235,
+      "wrongManual": 235,
+      "wrongEngine": 235
+    },
+    "failures": 0
+  },
+  "answers": [
+    {
+      "query": "MX车架编号是什么？",
+      "model": "6R 110",
+      "matched": true,
+      "answer": "这本手册的图表记载，6R 110 的 4045U、MY22 起原表行为 MX16，轴距 2,580 mm。",
+      "source": "仅适用 OMAL234790 07AUG2026 欧洲英语原册所列 6R 110、6R 120、6R 130、6R 140、6R 150，MY22 起，4045U 发动机。表中与该册封面不一致的 4045L 行仅供核对引用边界。 Tractors 6R 110, 6R 120, 6R 130, 6R 140, and 6R 150 (MY22- ) PDF物理第44页，印刷第10-2页，车架识别。 KB-JD-6R-OMAL234790-P044-01"
+    },
+    {
+      "query": "MX车架编号是什么？",
+      "model": "6R 150",
+      "matched": true,
+      "answer": "这本手册的图表记载，6R 150 的 4045U、MY22 起原表行为 MX56，轴距 2,580 mm。",
+      "source": "仅适用 OMAL234790 07AUG2026 欧洲英语原册所列 6R 110、6R 120、6R 130、6R 140、6R 150，MY22 起，4045U 发动机。表中与该册封面不一致的 4045L 行仅供核对引用边界。 Tractors 6R 110, 6R 120, 6R 130, 6R 140, and 6R 150 (MY22- ) PDF物理第44页，印刷第10-2页，车架识别。 KB-JD-6R-OMAL234790-P044-05"
+    },
+    {
+      "query": "设置管理器在哪？",
+      "model": "6R 120",
+      "matched": true,
+      "answer": "这本手册的图表记载，触屏打开 Menu，选 Applications，再选 Settings Manager。",
+      "source": "仅适用 OMAL234790 07AUG2026 欧洲英语原册所列 6R 110、6R 120、6R 130、6R 140、6R 150，MY22 起，4045U 发动机。表中与该册封面不一致的 4045L 行仅供核对引用边界。 Tractors 6R 110, 6R 120, 6R 130, 6R 140, and 6R 150 (MY22- ) PDF物理第114页，印刷第30D-10页，CommandCenter。 KB-JD-6R-OMAL234790-P114-01"
+    },
+    {
+      "query": "iTEC Ready 的含义是什么？",
+      "model": "6R 130",
+      "matched": true,
+      "answer": "这本手册的图表记载，iTEC 显示 Ready 时，正在等待按下已分配给该序列的 iTEC 按钮。",
+      "source": "仅适用 OMAL234790 07AUG2026 欧洲英语原册所列 6R 110、6R 120、6R 130、6R 140、6R 150，MY22 起，4045U 发动机。表中与该册封面不一致的 4045L 行仅供核对引用边界。 Tractors 6R 110, 6R 120, 6R 130, 6R 140, and 6R 150 (MY22- ) PDF物理第133页，印刷第40A-3页，iTEC。 KB-JD-6R-OMAL234790-P133-12"
+    },
+    {
+      "query": "SCV III颜色是什么？",
+      "model": "6R 140",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂 SCV 编码表中 III 号阀为棕色。",
+      "source": "仅适用 OMAL234790 07AUG2026 欧洲英语原册所列 6R 110、6R 120、6R 130、6R 140、6R 150，MY22 起，4045U 发动机。表中与该册封面不一致的 4045L 行仅供核对引用边界。 Tractors 6R 110, 6R 120, 6R 130, 6R 140, and 6R 150 (MY22- ) PDF物理第323页，印刷第70A-3页，液压连接。 KB-JD-6R-OMAL234790-P323-03"
+    }
+  ]
+}

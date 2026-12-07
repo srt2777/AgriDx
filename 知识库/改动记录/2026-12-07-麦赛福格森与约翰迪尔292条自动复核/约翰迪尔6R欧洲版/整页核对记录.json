@@ -1,0 +1,386 @@
+[
+  {
+    "sha256": "5a64b70680204ceebc4fcea50b12c5e9b7533d63aff0cdff70fcc5aee140b775",
+    "physical_page": 2,
+    "printed_page": null,
+    "render_sha256": "21910ff34284764a770707558ef5fd090852d8af312c7361dbd836527bc23b54",
+    "original_text_sha256": "51f63418d1134dbfe98160938bd64a2fa9c6a0c4007f8612b62952693f854db8",
+    "matching_book": "OMAL234820",
+    "matching_page": 2,
+    "stage": "目视核对；待检索验收",
+    "draft_entry_ids": [],
+    "scope": "前言逐项对照同图原文。保修和地区排放条款保留法规条件，未将多页条款当单页可直接回答。",
+    "draft_facts": [],
+    "prior_complete_refs": [
+      "KB-JD-6R-002",
+      "KB-JD-6R-003"
+    ]
+  },
+  {
+    "sha256": "5a64b70680204ceebc4fcea50b12c5e9b7533d63aff0cdff70fcc5aee140b775",
+    "physical_page": 44,
+    "printed_page": "10-2",
+    "render_sha256": "23050492b3a4e5be207bd1af96f61df3eedea1a55380019b907999ede7984142",
+    "original_text_sha256": "c83625709ae4b819e1f9fdc39a4203431dd70cb00791c852d0783580a7f8570a",
+    "matching_book": "OMAL234820",
+    "matching_page": 46,
+    "stage": "目视核对；待检索验收",
+    "draft_entry_ids": [
+      "KB-JD-6R-OMAL234790-P044-01",
+      "KB-JD-6R-OMAL234790-P044-02",
+      "KB-JD-6R-OMAL234790-P044-03",
+      "KB-JD-6R-OMAL234790-P044-04",
+      "KB-JD-6R-OMAL234790-P044-05",
+      "KB-JD-6R-OMAL234790-P044-06",
+      "KB-JD-6R-OMAL234790-P044-07"
+    ],
+    "scope": "表中两行 4045L 超出本册欧洲封面范围。限定本册 4045U 配置；4145 等相近命名不参照。",
+    "draft_facts": [
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-01",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "6R 110 4045U 的 MX 车架编号"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-02",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "6R 120 4045U 的 MX 车架编号"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-03",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "6R 130 4045U 的 MX 车架编号"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-04",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "6R 140 4045U 的 MX 车架编号"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-05",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "6R 150 4045U 的 MX 车架编号"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-06",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "车架识别图 A 的测量含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P044-07",
+        "prior_summary": "KB-JD-6R-045",
+        "title": "车架轴距差异涉及的部件类别"
+      }
+    ]
+  },
+  {
+    "sha256": "5a64b70680204ceebc4fcea50b12c5e9b7533d63aff0cdff70fcc5aee140b775",
+    "physical_page": 114,
+    "printed_page": "30D-10",
+    "render_sha256": "265be987b5d3207dc58273f1c31da93ead92e97e4990bc9b409efbecf4a1d906",
+    "original_text_sha256": "28519a58d657959585a47fd43d67fc2d2b9117ef63e2f4fde6a9ed2d7041e5da",
+    "matching_book": "OMAL234820",
+    "matching_page": 116,
+    "stage": "目视核对；待检索验收",
+    "draft_entry_ids": [
+      "KB-JD-6R-OMAL234790-P114-01",
+      "KB-JD-6R-OMAL234790-P114-02",
+      "KB-JD-6R-OMAL234790-P114-03",
+      "KB-JD-6R-OMAL234790-P114-04",
+      "KB-JD-6R-OMAL234790-P114-05",
+      "KB-JD-6R-OMAL234790-P114-06",
+      "KB-JD-6R-OMAL234790-P114-07",
+      "KB-JD-6R-OMAL234790-P114-08",
+      "KB-JD-6R-OMAL234790-P114-09",
+      "KB-JD-6R-OMAL234790-P114-10",
+      "KB-JD-6R-OMAL234790-P114-11",
+      "KB-JD-6R-OMAL234790-P114-12",
+      "KB-JD-6R-OMAL234790-P114-13",
+      "KB-JD-6R-OMAL234790-P114-14",
+      "KB-JD-6R-OMAL234790-P114-15",
+      "KB-JD-6R-OMAL234790-P114-16",
+      "KB-JD-6R-OMAL234790-P114-17"
+    ],
+    "scope": "完整核对菜单路径、导入确认、复选框和相关文档位置。",
+    "draft_facts": [
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-01",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "CommandCenter 设置管理器的菜单路径"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-02",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "CommandCenter 诊断中心的菜单路径"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-03",
+        "prior_summary": null,
+        "title": "设置导入完成后可移除 USB 的原厂提示"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-04",
+        "prior_summary": null,
+        "title": "设置管理器的配置示例所在层级"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-05",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的控制阀设置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-06",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的动力输出设置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-07",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的悬挂设置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-08",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的可重构控制"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-09",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的变速箱设置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-10",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的发动机设置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-11",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的布局管理器"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-12",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的 iTEC 配置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-13",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的 ATTA 配置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-14",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的 JD Horst 喷雾机配置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-15",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "设置管理器可关联的 JD 打捆机配置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-16",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "跨车转移设置的章节交叉引用"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P114-17",
+        "prior_summary": "KB-JD-6R-126",
+        "title": "显示屏设置细节的资料入口"
+      }
+    ]
+  },
+  {
+    "sha256": "5a64b70680204ceebc4fcea50b12c5e9b7533d63aff0cdff70fcc5aee140b775",
+    "physical_page": 133,
+    "printed_page": "40A-3",
+    "render_sha256": "2442262fb399c46ebf42e68dfcca146c46c98ebfa6b93bf7d5de21cbd6642112",
+    "original_text_sha256": "94e633608bbd5fd0c759e035e89b5d1d03f1cd7d63f820ee76d6527a9034e614",
+    "matching_book": "OMAL234820",
+    "matching_page": 135,
+    "stage": "目视核对；待检索验收",
+    "draft_entry_ids": [
+      "KB-JD-6R-OMAL234790-P133-01",
+      "KB-JD-6R-OMAL234790-P133-02",
+      "KB-JD-6R-OMAL234790-P133-03",
+      "KB-JD-6R-OMAL234790-P133-04",
+      "KB-JD-6R-OMAL234790-P133-05",
+      "KB-JD-6R-OMAL234790-P133-06",
+      "KB-JD-6R-OMAL234790-P133-07",
+      "KB-JD-6R-OMAL234790-P133-08",
+      "KB-JD-6R-OMAL234790-P133-09",
+      "KB-JD-6R-OMAL234790-P133-10",
+      "KB-JD-6R-OMAL234790-P133-11",
+      "KB-JD-6R-OMAL234790-P133-12",
+      "KB-JD-6R-OMAL234790-P133-13",
+      "KB-JD-6R-OMAL234790-P133-14",
+      "KB-JD-6R-OMAL234790-P133-15",
+      "KB-JD-6R-OMAL234790-P133-16",
+      "KB-JD-6R-OMAL234790-P133-17",
+      "KB-JD-6R-OMAL234790-P133-18",
+      "KB-JD-6R-OMAL234790-P133-19",
+      "KB-JD-6R-OMAL234790-P133-20",
+      "KB-JD-6R-OMAL234790-P133-21"
+    ],
+    "scope": "逐个核对两幅面板图、主页面 A 至 F、状态区 A 至 C、10 个状态、脚注及全部序列入口。",
+    "draft_facts": [
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-01",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面按钮位置"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-02",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面 A 的功能"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-03",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面 B 的功能"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-04",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面 C 的功能"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-05",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面 D 的功能"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-06",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面 E 的功能"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-07",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 主页面 F 的功能"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-08",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 状态区标注 A 对应的字段"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-09",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 状态区标注 B 对应的字段"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-10",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC 状态区标注 C 对应的字段"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-11",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Off 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-12",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Ready 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-13",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Active 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-14",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC RPM Limit 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-15",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Park 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-16",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Operator Presence 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-17",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Wheel Speed Low 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-18",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Complete 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-19",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Aborted 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-20",
+        "prior_summary": "KB-JD-6R-144",
+        "title": "iTEC Error 状态的含义"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P133-21",
+        "prior_summary": "KB-JD-6R-145",
+        "title": "iTEC 全部序列页面的进入按钮"
+      }
+    ]
+  },
+  {
+    "sha256": "5a64b70680204ceebc4fcea50b12c5e9b7533d63aff0cdff70fcc5aee140b775",
+    "physical_page": 323,
+    "printed_page": "70A-3",
+    "render_sha256": "e17afd49dad540dbbd217028d8c3569df865029f565901d3422d8acf36911c82",
+    "original_text_sha256": "68eb270c2b5a96481dbd3f710cfc1e993a88e0b806088b06b4cdc66307a728bd",
+    "matching_book": "OMAL234820",
+    "matching_page": 325,
+    "stage": "目视核对；待检索验收",
+    "draft_entry_ids": [
+      "KB-JD-6R-OMAL234790-P323-01",
+      "KB-JD-6R-OMAL234790-P323-02",
+      "KB-JD-6R-OMAL234790-P323-03",
+      "KB-JD-6R-OMAL234790-P323-04",
+      "KB-JD-6R-OMAL234790-P323-05",
+      "KB-JD-6R-OMAL234790-P323-06"
+    ],
+    "scope": "颜色表和软管标识套件已核对，断开软管的步骤接续下一页，尚需核完整操作。",
+    "draft_facts": [
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P323-01",
+        "prior_summary": "KB-JD-6R-371",
+        "title": "SCV I 号控制阀的标识颜色"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P323-02",
+        "prior_summary": "KB-JD-6R-371",
+        "title": "SCV II 号控制阀的标识颜色"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P323-03",
+        "prior_summary": "KB-JD-6R-371",
+        "title": "SCV III 号控制阀的标识颜色"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P323-04",
+        "prior_summary": "KB-JD-6R-371",
+        "title": "SCV IV 号控制阀的标识颜色"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P323-05",
+        "prior_summary": "KB-JD-6R-371",
+        "title": "SCV V 号控制阀的标识颜色"
+      },
+      {
+        "entry_id": "KB-JD-6R-OMAL234790-P323-06",
+        "prior_summary": "KB-JD-6R-371",
+        "title": "液压软管标识套件的取得渠道"
+      }
+    ],
+    "known_open_content": "液压软管拆卸步骤跨页。仅颜色和备件部分已拆。"
+  }
+]

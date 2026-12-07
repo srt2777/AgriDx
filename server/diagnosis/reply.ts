@@ -473,7 +473,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       (!namedManuals.length || namedManuals.length === 1 && chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0])) &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
     : [];
-  const publishedSpecifications = scope.model && coordination.route === 'local' && !scope.engineModel && !scope.faultCodes?.length &&
+  const publishedSpecifications = scope.model &&
+    (coordination.route === 'local' || coordination.route === 'safe' && namedManuals.length === 1) &&
+    !scope.engineModel && !scope.faultCodes?.length &&
     isManualValueLookup(question)
     ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiresExactModel && chunk.applicability === 'matched' &&
       !chunk.retrieval?.referenceOnly && hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&

@@ -12,7 +12,7 @@ import crypto from 'node:crypto';
 import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
-import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { hasIndexedReference, isManualValueLookup, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
@@ -869,7 +869,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // Within the user's named publication, each figure group identifies a required part, symptom or circuit.
     // The figure may match even when a different word in the question triggers a generic symptom group.
     const figureMatch = applicability === 'matched' && figureMatches(indexed) && (
-      (scope.manualNumbers?.length === 1 && c.version?.toUpperCase().includes(scope.manualNumbers[0])) ||
+      (scope.manualNumbers?.length === 1 && publicationIdsIn(c.version ?? '').includes(scope.manualNumbers[0])) ||
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
