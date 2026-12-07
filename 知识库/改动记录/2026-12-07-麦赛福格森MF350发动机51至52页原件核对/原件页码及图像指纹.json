@@ -1,0 +1,18 @@
+[
+  {
+    "physical_page": 51,
+    "printed": "3A-2",
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "ca0ce911245d7fbd1f22f78d13d05e4972aa2e5b1f4df486ea1b33913c6e7f4a",
+    "edition": 2,
+    "verified_parameters": 40
+  },
+  {
+    "physical_page": 52,
+    "printed": "3A-3",
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "8082cf322bacc7309627725183d40aac90b188fa7efb559c09ff4ad7f9750fbb",
+    "edition": 2,
+    "verified_parameters": 41
+  }
+]
