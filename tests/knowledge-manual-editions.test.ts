@@ -145,6 +145,21 @@ test('MF300 Multi-Power front shim lookup preserves the printed descending value
   assert.match(answer.sourceNote ?? '', /PDF物理第185页/);
 });
 
+test('MF300 main shaft shim suffix follows the selected transmission', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF365' };
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (condition: string, part: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + condition + '主轴止推垫片 ' + part + ' 厚度是多少？' }],
+  }))).diagnosticReply;
+  const multi = await ask('十二挡Multi-Power变速器', '1671 888 M1');
+  const mechanical = await ask('十二挡同步MK II变速器', '1671 888 M2');
+  assert.match(multi.sourceNote ?? '', /PDF物理第190页/);
+  assert.match(mechanical.sourceNote ?? '', /PDF物理第170页/);
+  for (const answer of [multi, mechanical]) assert.match(answer.understanding, /4\.14–4\.19 mm/);
+});
+
 test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });

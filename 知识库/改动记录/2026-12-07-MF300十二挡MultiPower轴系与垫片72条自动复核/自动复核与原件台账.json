@@ -1,0 +1,259 @@
+{
+  "independent_new": 72,
+  "resulting_formal": 63147,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "originals": {
+    "187": {
+      "physical_page": 187,
+      "printed_page": "7E-16",
+      "render_sha256": "5dc0994317ae2cbcb5b0717514a4bfed1bb41f9363a558442d9cc9407658673a",
+      "edition": "Émission 1"
+    },
+    "188": {
+      "physical_page": 188,
+      "printed_page": "7E-17",
+      "render_sha256": "f80daa5c1914cc5f8d4461bd0b699387a314f20400f2104e1ac7d4053bcf16e7",
+      "edition": "Émission 1"
+    },
+    "189": {
+      "physical_page": 189,
+      "printed_page": "7E-18",
+      "render_sha256": "7ad94eb79de4c4b7b8b30fbbdf078aea1efb97d528a4acce40ae3116ed470eef",
+      "edition": "Émission 1"
+    },
+    "190": {
+      "physical_page": 190,
+      "printed_page": "7E-19",
+      "render_sha256": "e741d0563da38d07e5ba6d9fe1b4b7a447320c3a953529a9d8ffee53edb085c4",
+      "edition": "Émission 1"
+    },
+    "191": {
+      "physical_page": 191,
+      "printed_page": "7E-20",
+      "render_sha256": "722665c872f7b5f65008d1b07d8207b9da35d9b6d15ae55490187d51029ee21e",
+      "edition": "Émission 1"
+    }
+  },
+  "pages": {
+    "187": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P187-001",
+        "KB-MF-300-1856559M1-FR-P187-002",
+        "KB-MF-300-1856559M1-FR-P187-003",
+        "KB-MF-300-1856559M1-FR-P187-004",
+        "KB-MF-300-1856559M1-FR-P187-005",
+        "KB-MF-300-1856559M1-FR-P187-006",
+        "KB-MF-300-1856559M1-FR-P187-007",
+        "KB-MF-300-1856559M1-FR-P187-008",
+        "KB-MF-300-1856559M1-FR-P187-009",
+        "KB-MF-300-1856559M1-FR-P187-010",
+        "KB-MF-300-1856559M1-FR-P187-011",
+        "KB-MF-300-1856559M1-FR-P187-012",
+        "KB-MF-300-1856559M1-FR-P187-013",
+        "KB-MF-300-1856559M1-FR-P187-014",
+        "KB-MF-300-1856559M1-FR-P187-015"
+      ],
+      "fully_split": true
+    },
+    "188": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P188-001",
+        "KB-MF-300-1856559M1-FR-P188-002",
+        "KB-MF-300-1856559M1-FR-P188-003",
+        "KB-MF-300-1856559M1-FR-P188-004",
+        "KB-MF-300-1856559M1-FR-P188-005",
+        "KB-MF-300-1856559M1-FR-P188-006",
+        "KB-MF-300-1856559M1-FR-P188-007",
+        "KB-MF-300-1856559M1-FR-P188-008",
+        "KB-MF-300-1856559M1-FR-P188-009"
+      ],
+      "fully_split": true
+    },
+    "189": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P189-001",
+        "KB-MF-300-1856559M1-FR-P189-002",
+        "KB-MF-300-1856559M1-FR-P189-003",
+        "KB-MF-300-1856559M1-FR-P189-004",
+        "KB-MF-300-1856559M1-FR-P189-005",
+        "KB-MF-300-1856559M1-FR-P189-006",
+        "KB-MF-300-1856559M1-FR-P189-007",
+        "KB-MF-300-1856559M1-FR-P189-008",
+        "KB-MF-300-1856559M1-FR-P189-009",
+        "KB-MF-300-1856559M1-FR-P189-010",
+        "KB-MF-300-1856559M1-FR-P189-011",
+        "KB-MF-300-1856559M1-FR-P189-012",
+        "KB-MF-300-1856559M1-FR-P189-013",
+        "KB-MF-300-1856559M1-FR-P189-014",
+        "KB-MF-300-1856559M1-FR-P189-015",
+        "KB-MF-300-1856559M1-FR-P189-016",
+        "KB-MF-300-1856559M1-FR-P189-017",
+        "KB-MF-300-1856559M1-FR-P189-018",
+        "KB-MF-300-1856559M1-FR-P189-019",
+        "KB-MF-300-1856559M1-FR-P189-020",
+        "KB-MF-300-1856559M1-FR-P189-021"
+      ],
+      "fully_split": true
+    },
+    "190": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P190-001",
+        "KB-MF-300-1856559M1-FR-P190-002",
+        "KB-MF-300-1856559M1-FR-P190-003",
+        "KB-MF-300-1856559M1-FR-P190-004",
+        "KB-MF-300-1856559M1-FR-P190-005",
+        "KB-MF-300-1856559M1-FR-P190-006",
+        "KB-MF-300-1856559M1-FR-P190-007",
+        "KB-MF-300-1856559M1-FR-P190-008",
+        "KB-MF-300-1856559M1-FR-P190-009",
+        "KB-MF-300-1856559M1-FR-P190-010",
+        "KB-MF-300-1856559M1-FR-P190-011",
+        "KB-MF-300-1856559M1-FR-P190-012",
+        "KB-MF-300-1856559M1-FR-P190-013",
+        "KB-MF-300-1856559M1-FR-P190-014",
+        "KB-MF-300-1856559M1-FR-P190-015",
+        "KB-MF-300-1856559M1-FR-P190-016",
+        "KB-MF-300-1856559M1-FR-P190-017",
+        "KB-MF-300-1856559M1-FR-P190-018",
+        "KB-MF-300-1856559M1-FR-P190-019"
+      ],
+      "fully_split": true
+    },
+    "191": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P191-001",
+        "KB-MF-300-1856559M1-FR-P191-002",
+        "KB-MF-300-1856559M1-FR-P191-003",
+        "KB-MF-300-1856559M1-FR-P191-004",
+        "KB-MF-300-1856559M1-FR-P191-005",
+        "KB-MF-300-1856559M1-FR-P191-006",
+        "KB-MF-300-1856559M1-FR-P191-007",
+        "KB-MF-300-1856559M1-FR-P191-008"
+      ],
+      "fully_split": true
+    }
+  },
+  "cross_reference_count": 4,
+  "previous_and_duplicate_citations": {
+    "187": [
+      "P173-026",
+      "P173-027"
+    ],
+    "188": [],
+    "189": [],
+    "190": [
+      "P173-006",
+      "P173-007"
+    ],
+    "191": []
+  },
+  "agent_rechecks": {
+    "rows": 72,
+    "modelTests": 288,
+    "restricted": 288,
+    "counts": {
+      "natural": 288,
+      "exact": 288,
+      "wrongModel": 288,
+      "wrongManual": 288,
+      "wrongDesign": 288,
+      "unknownDesign": 288
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器的主轴分解图 TL368 编号9b是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL368 的编号9b指一挡齿轮，它与同一步的接合套9a及主轴9c分别编号。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第187页，印刷第7E-16页，7E-12 步骤9；图TL368编号9b。 KB-MF-300-1856559M1-FR-P187-010"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器的主轴分解图 TL368 编号10b是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL368 编号10b为主轴前部止推垫片，与前轴承10a分开。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第187页，印刷第7E-16页，7E-12 步骤10；图TL368编号10b。 KB-MF-300-1856559M1-FR-P187-013"
+    },
+    {
+      "model": "MF375",
+      "text": "十二挡Multi-Power变速器中间轴检修图 TL369 的图面编号和正文编号有何不同？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-17复用配图 TL369，可见16a、16b、17a、17b、19a、19b、20a、20b和20c等图上编号。此 Multi-Power 叶上的正文为步骤13至16，正文部件编号另按本页条文。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第188页，印刷第7E-17页，7E-12 图TL369及正文。 KB-MF-300-1856559M1-FR-P188-001"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器倒挡惰轮的假轴是什么尺寸？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-12步骤16A原印倒挡惰轮假轴直径25 mm、长度55 mm（1 in×2 3/16 in），材料为钢棒。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第189页，印刷第7E-18页，7E-12 步骤16A。 KB-MF-300-1856559M1-FR-P189-001"
+    },
+    {
+      "model": "MF390",
+      "text": "十二挡Multi-Power变速器图 TL242 的编号38是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-12步骤38列装 Belleville 碟簧垫圈，图 TL242 标号38相符。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第189页，印刷第7E-18页，7E-12 步骤38；图TL242编号38。 KB-MF-300-1856559M1-FR-P189-021"
+    },
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器倒挡惰轮每组滚针多少根？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂先放惰轮隔套，再安第一组滚针和第二组，原印每组28根。图 TL242 对应隔套33、滚针34和35。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第189页，印刷第7E-18页，7E-12 步骤33–35；图TL242编号33–35。 KB-MF-300-1856559M1-FR-P189-017"
+    },
+    {
+      "model": "MF375",
+      "text": "十二挡Multi-Power变速器图 TL247 的编号27是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，配图 TL247 编号27指同步毂弹簧与限位片之间的柱塞。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第189页，印刷第7E-18页，7E-12 图TL247编号27；正文步骤28。 KB-MF-300-1856559M1-FR-P189-011"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器主轴止推垫片 1671 888 M1 厚度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-19零件表将该件号印为1671 888 M1，厚度4.14–4.19 mm（0.163–0.165 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第190页，印刷第7E-19页，7E-19 止推垫片表第1行。 KB-MF-300-1856559M1-FR-P190-012"
+    },
+    {
+      "model": "MF390",
+      "text": "十二挡Multi-Power变速器主轴止推垫片 1671 889 M1 厚度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-19零件表将1671 889 M1厚度印为4.39–4.44 mm（0.173–0.175 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第190页，印刷第7E-19页，7E-19 止推垫片表第2行。 KB-MF-300-1856559M1-FR-P190-013"
+    },
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器的图 TL371 上的专用工具 MF 550 和 MS550 是怎么写的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-19下方图原印 TL371，图内工装写 MF 550、两个画面均标号32。第7E-12正文使用 MS550。与 7D 章节图号根据各页实印分别查阅。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第190页，印刷第7E-19页，7E-19 图TL371；正文见第187和189物理页。 KB-MF-300-1856559M1-FR-P190-011"
+    },
+    {
+      "model": "MF375",
+      "text": "十二挡Multi-Power变速器图 TL249 主轴轴向间隙B在哪里量？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-12主轴步骤49先在工作台完整装配后量主轴前轴承与卡簧之间的轴向间隙 B。本页标这一剖面的图号为 TL249。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第190页，印刷第7E-19页，7E-12 步骤48–49；图TL249标注B。 KB-MF-300-1856559M1-FR-P190-009"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器高低常啮合齿轮之间四个直角凸舌的是什么垫片？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-12步骤52b所列钢质止推垫片带四个直角凸舌，安装在高、低范围常啮合齿轮之间。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第191页，印刷第7E-20页，7E-12 步骤52b。 KB-MF-300-1856559M1-FR-P191-002"
+    },
+    {
+      "model": "MF390",
+      "text": "十二挡Multi-Power变速器轴系回装的导杆和拨叉在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-12步骤57回装导杆和拨叉引用7E-04，正文实际在第179物理页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第191页，印刷第7E-20页，7E-12 步骤57。 KB-MF-300-1856559M1-FR-P191-007"
+    }
+  ],
+  "index_errors": 0
+}
