@@ -797,3 +797,16 @@ test('European 6R citation excludes an explicitly different installed engine', (
   assert.ok(!retrieve(query + '本车装的是 4045L 发动机。查阅 ' + id, 4, model)
     .some(entry => entry.entryId === id));
 });
+
+test('French MF catalog keeps tool numbers and package sizes distinct from tractors', () => {
+  const mf399 = { ...tractor, brand: '麦赛福格森', model: 'MF399' };
+  const book = 'MF399 法语维修手册 1856 559 M1。';
+  const tool = expectEntry(retrieve(book + '工具编号 MF 350 的用途是什么？', 4, mf399), 'KB-MF-300-1856559M1-FR-P026-003');
+  assert.match(tool.text, /液压泵阀卡簧/);
+  const part = expectEntry(retrieve(book + '3405 380 M1 的包装是什么？', 4, mf399), 'KB-MF-300-1856559M1-FR-P023-007');
+  assert.match(part.text, /10 mL/);
+  const [packageRow] = retrieve(book + '防冻液 25 升包装目录号是什么？', 8, mf399);
+  assert.equal(packageRow?.entryId, 'KB-MF-300-1856559M1-FR-P024-009');
+  assert.match(packageRow.text, /1891 781 M1/);
+  assert.equal(resolveScope(book + '我实际用的拖拉机是 MF350。', mf399).identityConflict, true);
+});
