@@ -677,6 +677,7 @@ export interface ResolvedScope {
   japaneseEdition?: boolean;
   incompatibleJapaneseMarket?: boolean;
   australianEdition?: boolean;
+  australianNewZealandEdition?: boolean;
   unitedStatesEdition?: boolean;
   northAmericanEdition?: boolean;
   incompatibleNorthAmericanMarket?: boolean;
@@ -934,14 +935,18 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d)/i.test(documentQuery);
   const japaneseEdition = /日本(?:出口版|版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)|\bExport\s*[—–-]\s*Japan\b/i.test(queryIdentity);
   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:出口版|版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:出口版|版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:not|possibly)\s+(?:an?\s+)?Export\s*[—–-]\s*Japan\b|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
-  const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
-  const otherMarketEdition = /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚)版|国行|美版|非欧(?:洲|盟)?版|(?:并非|不是|不是按|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?欧(?:洲|盟)?版|\b(?:North American|US|Chinese)\s+edition/i.test(queryIdentity);
+  const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:(?:\/\s*)?Export\s+)?(?:edition|版)\b/i);
+  const otherMarketEdition = /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚|新西兰)版|国行|美版|非欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|(?:并非|不是|不是按|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|\b(?:North American|US|Chinese)\s+edition|\b(?:not|possibly)\s+(?:an?\s+)?(?:EU|European)\s*(?:(?:\/\s*)?Export\s+)?edition/i.test(queryIdentity);
   const nonEnglishManual = /(?:中文|日文|日语|德文|法文|俄文)(?:版|手册|说明书)|\b(?:Chinese|Japanese|German|French|Russian)[ -]language\s+manual\b/i.test(queryIdentity);
   const australianMarket = /(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版|\bAustralian\s+(?:edition|market)\b/i;
   const uncertainAustralianMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?(?:(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版)|\b(?:not|possibly)\s+(?:an?\s+)?Australian\s+(?:edition|market)\b/i;
   const conflictingAustralianMarket = /(?:中国|国内|欧洲|欧盟|日本|北美|美国|加拿大|俄罗斯|新西兰)(?:版|市场|交付)|国行|美版|日版|欧版|\b(?:Chinese|European|Japanese|North American|New Zealand)\s+(?:edition|market)\b/i;
   const australianEdition = equipmentMentioned(queryIdentity, australianMarket) &&
     !uncertainAustralianMarket.test(queryIdentity) && !conflictingAustralianMarket.test(queryIdentity) && !nonEnglishManual;
+  const jointMarket = /(?:澳大利亚|澳洲)\s*(?:及|和|与|、|[／/])\s*新西兰(?:版|市场|规格)|\bAustralia(?:n)?\s+(?:and|&)\s+New Zealand\s+(?:edition|market)\b/i;
+  const jointMarketQuery = queryIdentity.replaceAll(new RegExp(jointMarket, 'gi'), '澳大利亚版');
+  const australianNewZealandEdition = equipmentMentioned(queryIdentity, jointMarket) &&
+    !uncertainAustralianMarket.test(jointMarketQuery) && !conflictingAustralianMarket.test(jointMarketQuery) && !nonEnglishManual;
   const unitedStatesMarket = /美国(?:版|市场|规格)|美(?:版|规)|\b(?:U\.?S\.?(?:A\.?)?|American)\s+(?:edition|market)\b/i;
   const uncertainUnitedStatesMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是|是否)\s*)?(?:美国(?:版|市场|规格)|美(?:版|规))|\b(?:not|possibly)\s+(?:an?\s+)?(?:U\.?S\.?(?:A\.?)?|American)\s+(?:edition|market)\b/i;
   const conflictingUnitedStatesMarket = /(?:中国|国内|欧洲|欧盟|日本|加拿大|俄罗斯|澳洲|澳大利亚|新西兰)(?:版|市场|交付)|国行|日版|欧版|澳版|\b(?:Chinese|European|Japanese|Canadian|Russian|Australian|New Zealand|North American)\s+(?:edition|market)\b/i;
@@ -1138,7 +1143,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -1155,7 +1160,9 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
       (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
         scope.regionalManualMarket && scope.regionalManualMarket !== market)) return undefined;
   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
-  if (chunk.requiredMarket === 'AU' && !scope.australianEdition) return undefined;
+  if (market === 'AU' && !scope.australianEdition &&
+      !(scope.australianNewZealandEdition && chunk.requiredManualNumber && scope.manualNumbers?.includes(chunk.requiredManualNumber) &&
+        chunk.version?.includes('原印范围含新西兰'))) return undefined;
   if (chunk.requiredMarket === 'US' && !scope.unitedStatesEdition) return undefined;
   if (chunk.requiredMarket === 'NA' && (scope.incompatibleNorthAmericanMarket || !scope.northAmericanEdition &&
       !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
