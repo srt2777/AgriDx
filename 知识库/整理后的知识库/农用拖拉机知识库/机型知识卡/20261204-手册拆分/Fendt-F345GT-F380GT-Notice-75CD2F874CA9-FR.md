@@ -177,3 +177,1736 @@
 - 适用范围：限原装图77至78干式空气过滤器及负压警示。
 - 来源：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第16、31页，印刷第14、29页，6.2.7 空气滤器负压警示与 7.2 干式过滤器。
 - 状态：引用选页图文已核对。批次人审通过。
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-001｜分组挡杆的作用
+
+- 手册要点：图22 c 为变速箱分组挡杆，用来选择快、慢挡组。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.1，图22 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-002｜分组挡杆向前对应快速组
+
+- 手册要点：图 22 c 的分组挡杆向前，对应兔子符号和快速挡组。手册把它列用于道路和田间工作。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.1，图22 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-003｜分组挡杆向后对应慢速组
+
+- 手册要点：图 22 c 的分组挡杆向后，对应乌龟符号和慢速挡组。手册把它列用于动力输出作业。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.1，图22 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-004｜换主变速挡前需要分离离合器
+
+- 手册要点：操作主变速挡杆换挡前，先分离离合器。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.2，图22 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-005｜超速挡只在快速组选择
+
+- 手册要点：原册规定 25、30 或 40 km/h 超速挡只能在分组挡杆位于兔子快速组时选用。40 km/h 只适用于图 26 所示的 40 km/h 版本。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.2，图22。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-006｜变矩器挡杆慢位在中位之后
+
+- 手册要点：与图23 b 相符的变矩器挡杆从 0 位向后选择慢位。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.3，图23 b。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-007｜变矩器挡杆中速位在中位之前
+
+- 手册要点：与图23 b 相符的变矩器挡杆从 0 位向前选择中速位。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.3，图23 b。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-008｜变矩器快速挡需要从 0 位按下按钮再向后移
+
+- 手册要点：手册说明先将图 23 b 挡杆置 0，按下 d 按钮后向后牵引 b 进入快速挡。快速挡组接合时 d 持续亮。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.3，图23 b 和 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-009｜超低速附件挡杆向后对应较慢挡
+
+- 手册要点：装有图24 e 所示超低速挡控制件时，挡杆向后对应较慢挡。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.4，图24 e。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-010｜超低速附件挡杆向前对应较快挡
+
+- 手册要点：装有图24 e 所示超低速挡控制件时，挡杆向前对应较快挡。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.4，图24 e。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-011｜30 km/h 变速箱的换挡图
+
+- 手册要点：本册把 30 km/h 变速箱的选挡及控制件集中在图25。应读取对应版本的挡位图。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.5，图25。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-012｜40 km/h 变速箱的换挡图
+
+- 手册要点：本册把 40 km/h 变速箱的选挡及控制件集中在图26。应读取对应版本的挡位图。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.6，图26。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-013｜用踏板接合差速锁
+
+- 手册要点：使用图27 a 的差速锁踏板，踩至锁止位置。结合本页对转弯和单侧制动的限制使用。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.4.1，图27 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-014｜差速锁接合后控制灯亮
+
+- 手册要点：图28 b 为差速锁控制灯。本节用亮灯提示差速锁接合。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.4.1，图28 b。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-015｜降低油门再释放差速锁踏板
+
+- 手册要点：释放差速锁时，原册先要求降低油门，再用脚跟触动踏板后端使踏板解除锁止。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.4.2，图27 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-016｜差速锁解除后的控制灯状态
+
+- 手册要点：图28 b 的差速锁控制灯在解除锁止后熄灭。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.4.2，图28 b。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-017｜转弯时禁用差速锁
+
+- 手册要点：本册的差速锁操作段落禁止在弯道上用差速锁。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.4.2。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-018｜差速锁接合时禁用单侧转向制动
+
+- 手册要点：差速锁接合期间，禁止用单侧转向制动。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.4.2。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-019｜F380GTA 前驱桥是否可在负载下接断
+
+- 手册要点：6.5 标题明确指 380 GTA，原册允许该图示前驱桥在承载时接合和断开。现场须核对完整 GTA 铭牌和图 29 所示操纵件。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.5，图29 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-020｜F380GTA 接合前驱的操纵杆方向
+
+- 手册要点：图29 c 的前驱操纵杆拉到最高位置为接合位置。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.5，图29 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-021｜F380GTA 脱开前驱的操纵杆方向
+
+- 手册要点：图29 c 的前驱操纵杆压到最低位置为脱开位置。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.5，图29 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-022｜F380GTA 前桥差速锁自动工作
+
+- 手册要点：前驱桥段落将该前桥差速锁描述为自动进入工作，无需驾驶员另行操作。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.5.1。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-023｜接装或拆卸动力输出传动轴前停机
+
+- 手册要点：装上或拆下动力输出传动轴以前，原册要求停止发动机。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-024｜动力输出防护装置就位后才可使用
+
+- 手册要点：原册要求只有相关防护装置已就位时才使用动力输出。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-025｜后动力输出模式选择杆 0 位指示
+
+- 手册要点：后动力输出模式选择杆放在 0 位时，段落记载无指示灯亮。按图31 d 找到对应选择杆。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.1，图31 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-026｜后动力输出模式对照图位置
+
+- 手册要点：本册把后动力输出模式的选择对照集中在图32。图中分标准装备及选装装备。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.2，图32。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-027｜前动力输出模式选择杆 0 位指示
+
+- 手册要点：前动力输出操作段落写明，选择杆位于 0 位时控制灯不亮。先确认装有本页所列装置。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.3，图35 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-028｜接合或脱开地速动力输出时要求载具停稳
+
+- 手册要点：手册只允许在载具（法语原文 porte-outil）停止时接合或脱开地速 PTO。适用图 35 g 对应的 WZ 机构。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.4，图35 g。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-029｜后动力输出数字显示将旋钮 h 置中
+
+- 手册要点：选择旋钮 h 位于中间时，下一页图 37 的数字仪表 j 显示后动力输出转速。正文写 h/35，页内旋钮实为图 36 h，下一页也引用 h/36。
+- 适用范围：按 Xaver Fendt 法语手册及本条所列机型与配置核对，包含图示选装件时须先确认实车有该装置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.5，图36 h，物理第21页的图37 j。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P017-01｜熄火后拉驻车制动并取出点火钥匙
+
+- 手册要点：按该册先拉停机手柄，保持到发动机停止，再拉驻车制动并取下点火钥匙。按原图识别停机手柄位置。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.2.11，图21。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P017-02｜主变速挡杆标示的车速范围由变速箱版本决定
+
+- 手册要点：本节给出的主挡杆车速从 5.3 km/h 至 30 或 40 km/h，具体上限取决于本机变速箱版本。图 25、26 分别给出 30 和 40 km/h 版本。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.2，图22 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P017-03｜变矩器快速挡组接合期间按钮 d 亮
+
+- 手册要点：图 23 按钮 d 在变矩器快速挡组接合时持续点亮。该状态提示与图 28 的差速锁控制灯分别读取。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第17页，印刷第15页，6.3.3，图23 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=17)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-01｜30 km/h 版左侧锁止区对应一挡和倒挡
+
+- 手册要点：30 km/h 版图 25 的 a 挡杆向左进入一挡和倒挡的挡位区。查该版本挡位图确定上下挡位。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于30 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.5，图25 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-02｜30 km/h 版中间挡位区对应二挡和三挡
+
+- 手册要点：在 30 km/h 版中，手册用自由挡区说明第 2、3 挡。以实机挡图为准。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于30 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.5，图25 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-03｜30 km/h 版右侧超速挡为 25 与 30 km/h
+
+- 手册要点：此版本的右侧锁止区有 25 和 30 km/h 超速挡，只在图 25 c 的快速组接合时可选择。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于30 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.5，图25 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-04｜F345GT 的 30 km/h 变速说明附有仅两挡组限制
+
+- 手册要点：30 km/h 变速说明在列出变矩器和挡组倍率后单独标注 F345GT 仅两个挡组。原句未逐项指定哪两个，按本机挡位图核实。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于F345GT 30 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.5，图25 b 和 c。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-05｜40 km/h 版另有 40 km/h 超速挡位置
+
+- 手册要点：图 26 的挡图列出 25、30、40 km/h 超速挡，仅在图 26 c 的兔子快速挡组中选择。40 km/h 对应更靠右的图示位置。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于40 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.6，图26 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-06｜40 km/h 版可侧推锁止的挡位是二三挡和 25 30 超速挡
+
+- 手册要点：原册所列可侧推锁止的范围为二挡、三挡，或 25 和 30 km/h 超速挡。核实实车使用图 26 的 40 km/h 版。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于40 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.6，图26 a。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P018-07｜一至三挡可通过变矩器挡位和快慢挡组组合
+
+- 手册要点：手册在 30 与 40 km/h 两个版本中，把一挡至三挡与变矩器慢、中、快选择及变速箱快慢组联合说明。F345GT 的 30 km/h 说明另附两个组的适用限制。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于30 或 40 km/h 变速箱。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第18页，印刷第16页，6.3.5–6.3.6，图25和26。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=18)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P019-01｜选择后动力输出模式前将操纵杆 c 向后
+
+- 手册要点：后动力输出接合说明先将 c 向后，把模式选择杆 d 置于实机配备的所需模式，再将 c 向前接合。使用前核对传动轴防护已就位。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于配有对应后动力输出机构。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.1，图30 c 和图31 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P019-02｜后动力输出模式选择杆未完全锁止时控制灯亮
+
+- 手册要点：后动力输出段落对选择杆 d 说明，未完全锁止时图 18 e 的控制灯亮，锁止后熄灭。0 位时无灯，与未锁止的提示分别读取。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于配有对应后动力输出机构。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.1，图18 e 和图31 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P019-03｜脱开后动力输出将模式选择杆 d 重新置于 0
+
+- 手册要点：脱开后动力输出时，将操纵杆 c 向后、模式选择杆 d 拨至 0，再将 c 向前。接装或拆卸传动轴前仍须停止发动机。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于配有对应后动力输出机构。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.1，图30 c 和图31 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P019-04｜后动力输出标准配置图列 540 和 1000 转每分
+
+- 手册要点：图 32 左侧 SÉRIE 是标准后 PTO 模式，上下列 540 与 1000，中间为 0 位。按实车模式牌确认。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于标准后动力输出配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.2，图32 标准装备。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P019-05｜后动力输出选装配置图列 540 和 750 转每分
+
+- 手册要点：图 32 右侧 OPTION 是选装后 PTO 模式，上下列 540 与 750，中间为 0 位。仅适用有该选装模式牌的机器。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于选装后动力输出配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第19页，印刷第17页，6.6.2，图32 选装装备。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=19)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-01｜动力输出模式选择杆 g 的 MZ 表示发动机动力输出
+
+- 手册要点：原册用 MZ 表示发动机动力输出模式，并用 g 指出模式选择杆。图 33 还画出 WZ 和中间 0 位。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于有图35对应 PTO 选择器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.3–6.6.4，图33和图35 g。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-02｜动力输出模式选择杆 g 的 WZ 表示地速动力输出
+
+- 手册要点：原册用 WZ 表示随行进速度成比例的动力输出模式。接合与脱开按本页停车和离合器要求。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于有图35对应 PTO 选择器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.3–6.6.4，图33和图35 g。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-03｜前动力输出接合先选择 MZ 和所需挡位
+
+- 手册要点：具备对应配置时，操纵杆 c 先向后，模式选择杆 g 置 MZ，再将 d 置于本机所需位置，最后 c 向前。防护就位才能使用。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于前动力输出发动机模式。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.3，图34 c 与图35 d、g。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-04｜前动力输出选择杆未锁止时控制灯亮
+
+- 手册要点：本册该段写明选择杆 d 未锁止时图 28 e 的控制灯点亮，锁止后熄灭。中间 0 位也无控制灯。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于前动力输出配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.3，图28 e 与图35 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-05｜脱开前动力输出时选择杆 d 置于 0
+
+- 手册要点：脱开时操纵杆 c 先向后，选择杆 d 置 0，再将 c 向前。传动轴拆装前仍须停止发动机。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于前动力输出配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.3，图34 c 与图35 d。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-06｜接合地速动力输出需停车并用离合器选择 WZ
+
+- 手册要点：只在载具（porte-outil）停止时接合。分离离合器，将 g 置于 WZ，再接合离合器。应先确认车辆具有该地速机构。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于地速动力输出配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.4，图35 g。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-07｜脱开地速动力输出需停车并将模式选择杆 g 置 0
+
+- 手册要点：只在载具停稳时脱开地速动力输出，先分离离合器，再将选择杆 g 置于 0。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于地速动力输出配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.4，图35 g。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P020-08｜后动力输出数字显示段落的旋钮图号有差异
+
+- 手册要点：正文把旋钮 h 写作 h/35，页内图号 36 实际画出了旋钮 h；下一页又用 h/36 指称该旋钮。数字显示器 j 在下一张图 37。
+- 适用范围：限本册 Xaver Fendt 法语版同款操纵机构和所列机型。选装件以实车铭牌、操纵标牌及本机手册为准。 本条适用于后动力输出数字转速显示配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第20页，印刷第18页，6.6.5，图36 h 与图37 j。 [已核原件页面](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=20)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-030｜数字仪表选择旋钮向右显示前动力输出轴转速
+
+- 手册要点：图 36 的旋钮 h 拨向右侧，图 37 数字指示器 j 显示前动力输出轴转速。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.6.5，图36 h 与图37 j。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-031｜数字仪表选择旋钮向左显示发动机转速
+
+- 手册要点：图 36 的旋钮 h 拨向左侧，图 37 数字指示器 j 显示发动机转速。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.6.5，图36 h 与图37 j。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-032｜每次出车前检查制动功能
+
+- 手册要点：6.7 的警告要求每次出车前检查制动器工作是否正常。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7 警告。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-033｜正常脚制动使用踏板 k
+
+- 手册要点：图 38 的踏板 k 用于脚制动。原册同段要求将转向制动杆置竖直位。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7.1，图38 k。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-034｜转向制动杆竖直时转向制动退出
+
+- 手册要点：图 39 转向制动控制杆位于竖直时，转向制动停用。手册要求正常脚制动时采用这个位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7.1，图39。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-035｜需要紧转弯时转向制动杆推向拟转一侧
+
+- 手册要点：原册要求在转弯半径较小的工况下，将图 39 的转向制动杆推向想转的一侧。此项限原册对应操纵机构。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7.2，图39。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-036｜松开踏板后转向制动杆自动回到 0 位
+
+- 手册要点：6.7.2 说明不再踩下踏板时，转向制动操纵杆自动返回标为 0 的位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7.2，图39。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-037｜手制动独立于脚制动，并用图40 m 杆操作
+
+- 手册要点：手制动装置独立于脚制动系统，用图 40 的独立操纵杆 m 控制。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7.3，图40 m。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P021-09｜转向制动图39在正文出现字母 i 与 l 的两种写法
+
+- 手册要点：6.7.1 与 6.7.2 在指向图 39 的文字中分别使用 l 和 i。用图 39 原照和本机的转向制动机构位置核对该杆。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第21页，印刷第19页，6.7.1 与 6.7.2，图39。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=21)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-01｜双手抬起座椅可将高度锁在所选卡位
+
+- 手册要点：原册要求双手抬起座椅，让其锁在所需高度的位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.8，图41。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-02｜座椅抬过第三个卡位会自动回到最低位置
+
+- 手册要点：座椅上抬越过第三个卡位后，会自动回落到低位。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.8，图41。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-03｜拉动座椅调节杆 o 可向前或向后调倾角
+
+- 手册要点：使用图 41 的杆 o 调整座椅前倾或后倾。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.8，图41 o。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-039｜座椅调节杆 p 用于前后移动座椅
+
+- 手册要点：图 41 的操纵杆 p 对应纵向位置调节。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.8，图41 p。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-040｜座椅手柄 r 用于按驾驶员体重调节
+
+- 手册要点：图 41 的手柄 r 用于随驾驶员体重调整座椅。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.8，图41 r。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-041｜辅助液压操纵杆的颜色对应液压接头
+
+- 手册要点：手册在辅助分配器章节说明，操纵杆颜色与相应的液压接头对应。连接前核对机身颜色和接头标牌。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9 警告。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-07｜前控制杆 a 横向朝座椅提升 1.1 回路
+
+- 手册要点：操作图 42 的前控制杆 a 时，向驾驶员座椅移动对应分配器 1.1 的提升。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.1，图42 a。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-08｜前控制杆 a 横向离开座椅下降 1.1 回路
+
+- 手册要点：使用图 42 前控制杆 a，向远离座椅的侧向移动对应分配器 1.1 下降。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.1，图42 a。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-09｜前控制杆 a 纵向后拉提升 1.2 回路
+
+- 手册要点：图 42 的前控制杆 a 向后移动时，分配器 1.2 对应提升。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.1，图42 a。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-10｜前控制杆 a 纵向前推下降 1.2 回路
+
+- 手册要点：图 42 的前控制杆 a 向前移动时，分配器 1.2 对应下降。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.1，图42 a。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-042｜后控制杆 b 后拉提升 1.3 回路
+
+- 手册要点：图 42 的后控制杆 b 向后移动时，分配器 1.3 对应提升。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.2，图42 b。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-12｜后控制杆 b 前推下降 1.3 回路
+
+- 手册要点：图 42 的后控制杆 b 向前移动时，分配器 1.3 对应下降。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.2，图42 b。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-13｜割草机控制杆 c 后拉提升分配器 1.4
+
+- 手册要点：图 43 的割草机控制杆 c 向后移动时，分配器 1.4 对应提升。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.3，图43 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-14｜液压驱动割草机对应 EW 1.2a 接口
+
+- 手册要点：使用手册所述液压驱动的割草机时，原册标出接往 EW、1.2a 口，应按实际接头标识和本机图核对。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.3，图43 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-15｜选装的第二液压回路仅列于 380 GT
+
+- 手册要点：6.9.4 明示图 43 d 对应第二液压回路，为 380 GT 的选装配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.4，图43 d。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-16｜380 GT 选装回路的杆 d 后拉使 2.1 提升
+
+- 手册要点：380 GT 装有图 43 d 所示第二液压回路时，操纵杆向后对应分配器 2.1 提升。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.4，图43 d。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-17｜380 GT 选装回路的杆 d 前推使 2.1 下降
+
+- 手册要点：380 GT 装有图 43 d 所示第二液压回路时，操纵杆向前对应分配器 2.1 下降。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.4，图43 d。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-18｜380 GT 带先导阀时把 s 杆抬起对应正常供油
+
+- 手册要点：380 GT 带先导阀时，图 44 的阀 s 将操纵杆抬到上方打开，对应正常供油，原册列用于液压马达或割草机情形。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.4，图44 s。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-19｜380 GT 带先导阀时把 s 杆放平对应合流供油
+
+- 手册要点：380 GT 带先导阀时，图 44 的阀 s 关闭且操纵杆水平时，对应合流供油。原册向第 III 组装载机配置推荐该模式。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.4，图44 s。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P022-20｜380 GT 先导阀图文标作 41 l 与 67 l
+
+- 手册要点：原册 6.9.4 在正常供油和合流旁分别印有 41 l. 与 67 l.，该页未印时间分母。选配或核对流量单位时需对照本机另附规格。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第22页，印刷第20页，6.9.4 油量原文。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=22)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P023-01｜基础液压接口图的后部为六孔和六个液压接头
+
+- 手册要点：6.9.5 的 AR 位置图下分别标有 6 个孔位与 6 个液压接头，对应图 45 的后部配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限 6.9.5 的基础接头配置，核对本机接头位置、色标和实际分配器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第23页，印刷第21页，6.9.5，图45，AR。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=23)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P023-02｜基础液压接口图的中部为八孔和八个液压接头
+
+- 手册要点：6.9.5 的 MILIEU 位置图下分别标有 8 个孔位与 8 个液压接头，对应图 46 的中置配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限 6.9.5 的基础接头配置，核对本机接头位置、色标和实际分配器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第23页，印刷第21页，6.9.5，图46，MILIEU。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=23)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P023-03｜基础液压图回油口中置为 RM、后置为 RH
+
+- 手册要点：6.9.5 的回油栏中，MILIEU（中部）标为 RM，ARRIÈRE（后部）标为 RH。用位置和图例互核。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限 6.9.5 的基础接头配置，核对本机接头位置、色标和实际分配器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第23页，印刷第21页，6.9.5，RETOUR。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=23)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P023-04｜基础液压表前杆对应位置 1 横向与位置 2 纵向
+
+- 手册要点：6.9.5 表格把分配器位置 1、2 列在前控制杆下面，并分别标注横向和纵向动作。位置 1 原文带单一纵向分配器条件。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限 6.9.5 的基础接头配置，核对本机接头位置、色标和实际分配器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第23页，印刷第21页，6.9.5，分配器位置1、2。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=23)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P023-05｜基础液压表位置 3 至 5 在后控制杆组
+
+- 手册要点：6.9.5 表中的分配器位置 3、4、5 位于 LEVIER ARRIÈRE（后控制杆）组。实际配置依机身连接位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限 6.9.5 的基础接头配置，核对本机接头位置、色标和实际分配器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第23页，印刷第21页，6.9.5，分配器位置3至5。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=23)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P023-06｜基础液压表位置 1 至 4 依次标黄、蓝、红、黑
+
+- 手册要点：6.9.5 表的设备颜色一栏依序标位置 1 黄色、2 蓝色、3 红色、4 黑色。位置 5 在此表没有独立列出颜色。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限 6.9.5 的基础接头配置，核对本机接头位置、色标和实际分配器。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第23页，印刷第21页，6.9.5，位置1至4的颜色。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=23)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P024-01｜380 GT 接头图的后部为六孔和八个液压接头
+
+- 手册要点：380 GT 专用页在 AR 图下标明 6 个孔位、8 个液压接头。此数据指本页所示配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第24页，印刷第22页，6.9.6，380 GT，AR。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=24)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P024-02｜380 GT 接头图的中部为十孔和十个液压接头
+
+- 手册要点：380 GT 专用页在 MILIEU 图下标明 10 个孔位、10 个液压接头。此数据指本页所示配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第24页，印刷第22页，6.9.6，380 GT，MILIEU。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=24)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P024-03｜380 GT 回油口中置为 RM、后置为 RH
+
+- 手册要点：380 GT 的 6.9.6 表单列回油栏，MILIEU（中置）是 RM，ARRIÈRE（后置）是 RH。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第24页，印刷第22页，6.9.6，380 GT，RETOUR。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=24)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P024-04｜380 GT 分配器 2.1 的接头照片含 2.1a 和 2.1c 标签
+
+- 手册要点：图 47、48 上部的帽签显示 2.1a 和 2.1c，核对选装第二液压回路时应使用本机铭牌与同版图的位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅适用 380 GT 及相应液压配置。第二回路和先导阀以实际配装为准。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第24页，印刷第22页，6.9.6，380 GT，图47与图48。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=24)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-043｜悬挂选择杆 b 向后是位置控制 Lage
+
+- 手册要点：图 49 的选择杆 b 向后置于 Lage（位置），使用液压悬挂位置控制。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.1，图49 b。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-044｜悬挂选择杆 b 向前是力控制 Zug
+
+- 手册要点：图 49 的选择杆 b 向前置于 Zug（力），使用悬挂牵引阻力控制。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.1，图49 b。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-045｜位置与力挡之间用于液压悬挂混合控制
+
+- 手册要点：将图 49 选择杆 b 调到 Lage 与 Zug 之间的档位，选择混合控制。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.1，图49 b。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-046｜液压悬挂提升控制杆 c 向后是提升
+
+- 手册要点：图 50 的控制杆 c 向后移动时，提升液压悬挂。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.2，图50 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-047｜液压悬挂提升控制杆 c 向前是下降
+
+- 手册要点：图 50 的控制杆 c 向前移动时，液压悬挂下降。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.2，图50 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P025-06｜液压悬挂提升控制杆 c 向前到底是浮动
+
+- 手册要点：图 50 的控制杆 c 向前推到底对应浮动位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.2，图50 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P025-07｜下降限速器逆时针旋至止点为关闭
+
+- 手册要点：图 51 的下降限速器控制件逆时针旋到底为关闭。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.3，图51 d。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P025-08｜下降限速器顺时针旋转为开启
+
+- 手册要点：按 6.10.3 的标注，顺时针旋转图 51 的下降限速器控制件使其开启。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.3，图51 d。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-048｜力控制或混合控制时须开启下降限速器
+
+- 手册要点：原页警告要求悬挂在力控制或混合控制下使用时，保持下降限速器开启。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.3 警告，图51 d。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-049｜后部悬挂操纵杆 e 用于升降已挂接机具
+
+- 手册要点：图 52 的后部控制杆 e 用于提升或降低已挂接机具。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第25页，印刷第23页，6.10.4，图52 e。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=25)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-050｜用力控制设犁深时先选 Zug 再用提升杆调节
+
+- 手册要点：原册犁作业示例先将选择杆 b 向前置于 Zug 力控制，再用提升杆 c 把犁调到所需深度。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.10.5，图53 b 与图54 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P026-02｜犁铧高度不一致时用三点悬挂上拉杆调整
+
+- 手册要点：原册示例的不同犁铧不在同一高度时，用三点悬挂上拉杆调整。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.10.5，三点悬挂上拉杆。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-051｜犁耕示例中上拉杆缩短使目标耕深加大
+
+- 手册要点：6.10.5 的犁作业示例表示较短的上拉杆对应较大的耕深。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.10.5，三点悬挂上拉杆。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-052｜犁耕示例中上拉杆加长使目标耕深减小
+
+- 手册要点：6.10.5 的犁作业示例表示较长的上拉杆对应较小的耕深。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.10.5，三点悬挂上拉杆。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P026-05｜三点悬挂的第三点有两个挂接位置
+
+- 手册要点：6.10.6 明确写有两个可选的第三点挂接位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.10.6，第三点位置。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P026-06｜第三点不同灵敏度条目都印为上挂点
+
+- 手册要点：原册先把上挂点列为低灵敏度，随后在第三点弱信号一项又把上挂点列为高灵敏度。应以实机标牌与经确认的同版资料核对两孔功能。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.10.6，第三点位置原文。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P026-07｜转动图55的杆 i 可调长三点悬挂上拉杆
+
+- 手册要点：6.11.1 说明通过转动图 55 的操纵杆 i 增加上拉杆长度。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.11.1，图55 i。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-053｜提升拉杆高度用曲柄 m 调节
+
+- 手册要点：图 55 的曲柄 m 调节提升拉杆长短，以设定机具高度。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.11.2，图55 m。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-054｜调完提升拉杆后用安全卡 n 固定曲柄
+
+- 手册要点：完成高度调整后，把安全卡 n 翻扣在图 55 的曲柄 m 上。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.11.2，图55 n。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P026-10｜用轴销 g 调节下拉杆高度与机具离地间隙
+
+- 手册要点：使用图 56 的轴销 g 调整下拉杆高度，使机具保有所需离地间隙。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第26页，印刷第24页，6.11.3，图56 g。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=26)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-055｜下拉杆侧向锁止由图57两侧控制杆 h 操纵
+
+- 手册要点：按原册，左右控制杆 h 用于对下拉杆执行侧向锁止。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.4，图57 h。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-056｜解除侧向锁止后下拉杆恢复侧向活动
+
+- 手册要点：解除图 57 的侧向锁止后，下拉杆可再次侧向活动。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.4，图57 h。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-057｜按 DIN 9674，II 类叉头之间尺寸为 825 mm
+
+- 手册要点：6.11.5 在下拉杆转换说明中标注 Taille II 为 825 mm，测量基准为叉头之间。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.5，DIN 9674。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-058｜按 DIN 9674，I 类叉头之间尺寸为 683 mm
+
+- 手册要点：6.11.5 在下拉杆转换说明中标注 Taille I 为 683 mm，测量基准为叉头之间。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.5，DIN 9674。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P027-05｜下拉杆由 II 类改 I 类时先解除侧向约束
+
+- 手册要点：转换开始时先解开侧向稳定器，再移去图 58 挂接横杆 r 与折叠式销 j，取出稳定器。适用原图所列转换方法。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.5，图58 r 与 j。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P027-06｜下拉杆转换时拆装支撑间距杆 g
+
+- 手册要点：6.11.5 使用图 58 的撑杆 g。松开撑杆后安装采用标准挂接的机具，再装回并固定撑杆。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.5，图58 g。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P027-07｜转换后锥形螺钉放入对应孔并用折叠销锁定
+
+- 手册要点：把图 58 锥形螺钉 h 装入下拉杆的对应孔，确保可以自由锁止。核对螺钉长度，再用折叠销 j 保险。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.11.5，图58 h 与 j。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-059｜轴间液压压力软管可接原图 EW 1.2a 口
+
+- 手册要点：轴间液压章节中，图 60 给出的压力软管示例是 EW、1.2a 接口。按本机接头标识与同版图核对。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.12.1，图60。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P027-09｜轴间液压供油时转换阀杆 s 拨向后方
+
+- 手册要点：在图 60 的轴间液压软管接法中，按手册将图 61 的转换阀杆 s 拨向后方使用。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.12.1，图61 s。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-060｜升起货台时转换阀杆 s 拨向前方
+
+- 手册要点：使用图 61 对应机构升起货台时，转换阀操纵杆 s 应拨向前。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第27页，印刷第25页，6.12.2，图61 s。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=27)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-061｜前提升压力软管接上方单作用口 1.2a 或 1.3a
+
+- 手册要点：原册让前提升压力软管接入上方的单作用 EW 接口，举例 1.2a 或 1.3a，引用前页图 60。按实际安装核对对应端口。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.13.1，图60。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-062｜前动力输出使用图62的延长传动件
+
+- 手册要点：原册图 62 标出该前动力输出配置使用的延长传动件。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.13.2，图62。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-063｜安装前动力输出延长件时将安全链固定在后方
+
+- 手册要点：原册要求按图 62 安装前动力输出延长件，并在其后方安装安全链。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.13.2，图62。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P028-04｜图63 r 是连接前机具传动轴用的防护帽位置
+
+- 手册要点：图 63 的 r 为该位置的防护帽。6.13.3 在前机具动力输出轴连接说明中引用该位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.13.3，图63 r。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-064｜前机具处于抬起位置时货台应保持落下
+
+- 手册要点：原册规定当前机具已提升时，货台不能同时抬起。此项限本册前悬挂和货台配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.13.3 货台限制。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P028-06｜安装货台时液压缸向前放倒
+
+- 手册要点：在手册图 64 的货台安装准备中，将两个液压缸向前放倒。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.14.1，图64 m。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P028-07｜货台安装时液压缸不使用主横梁上的卡箍 m 固定
+
+- 手册要点：6.14.1 在安装货台步骤明确，液压缸不应以图 64 的卡箍 m 固定于主横梁。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.14.1，图64 m。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P028-08｜货台安装时在两缸伸出后回推其中一缸
+
+- 手册要点：原册写先将两个液压缸伸出，再回推其中一缸，使另一缸起支撑作用。对应图片为本册货台安装状态。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.14.1，图64。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P028-09｜货台向前拉时保留向后倾翻的空间
+
+- 手册要点：在货台安装的 6.14.2，先向前拉货台，并留出它能向后倾翻所需的间隙。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.14.2，图65。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P028-10｜图65表示安装货台时抬起支撑件
+
+- 手册要点：安装货台的步骤 6.14.2 要求按图 65 抬起支撑件。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第28页，印刷第26页，6.14.2，图65。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=28)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P029-01｜货台安装首先接合伸出的第一只液压缸
+
+- 手册要点：原册先将货台向后倾转并接合已经伸出的液压缸，然后继续向后倾转至可接合第二只液压缸。图 66 示出两只液压缸在货台下方的接合位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.3，图66。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P029-02｜安装货台的两只液压缸需要插销锁定
+
+- 手册要点：接合两只液压缸后，原册要求分别用销固定并锁止，再下降液压装置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.4，图66。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P029-03｜货台安装下降后应落在主横梁上
+
+- 手册要点：两只液压缸的固定销锁妥并下降液压装置时，确认货台由主横梁承托。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.4。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-065｜货台牵引链从中央梁后管左侧穿入
+
+- 手册要点：牵引链由左侧穿入中央梁后部的管件，固定后用弹性销锁止。图 67 示出相应的链条布置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.5，图67。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-066｜货台牵引链脱挂时举升会使货台向前翻
+
+- 手册要点：原册警告，牵引链未挂妥时举升会令货台向前倾翻，可能损坏液压缸。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.5，图67。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-067｜液压举升货台后在主横梁左右两侧插销
+
+- 手册要点：图 68 是液压举升状态，图 69 是主横梁销的固定位置。原册要求左右两侧各固定，再把货台降下。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.6，图68–69。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-068｜倾倒作业时用链条约束货台前栏板
+
+- 手册要点：使用本册图示货台倾倒时，用链条固定前栏板。第 29 物理页给出要求，图 70 在第 30 物理页示意。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第29页，印刷第27页，6.14.6，图70在下页。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=29)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-069｜拆卸货台开始前让前悬挂完全下降
+
+- 手册要点：原册拆卸步骤起始要求完全放低前悬挂，再将拖拉机驶到墙前。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，6.14.7。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P030-02｜靠墙拆卸货台要预留货台落地空间
+
+- 手册要点：在墙前预留能够放下货台的空间，再做倾转和解锁。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，6.14.7。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P030-03｜拆货台完全倾转时前栏板应关闭
+
+- 手册要点：拆卸步骤要求完全倾转货台，此时货台前栏板保持关闭。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，6.14.7。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-070｜拆货台从前横梁取出两只解锁销
+
+- 手册要点：原文写明从前横梁取出两只销以解锁货台，操作顺序位于完全倾转之后、货台落地后的解链之前。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，6.14.7。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-071｜货台落在地面后才可解开提升链
+
+- 手册要点：货台已由地面承托时，才将提升链从拖拉机上解开。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，6.14.7。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-072｜货台倚墙存放要伸出并锁定两侧支腿
+
+- 手册要点：靠墙安放货台时，把左、右支腿均伸出并锁定。正文指向图 71 的 r，图中的两根支腿标为 R。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，货台防事故说明，图71 R。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P030-07｜不用的货台液压缸用卡箍固定到中央梁
+
+- 手册要点：货台液压缸不用时，原册要求用卡箍将它们固定在中央梁上。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，货台防事故说明。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-073｜货台不能可靠防倾倒时应平放地面
+
+- 手册要点：存放必须能预防风和儿童等因素使货台倾倒。做不到可靠防倾倒时，原册要求将货台平放在地面上。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第30页，印刷第28页，货台防事故说明，图71。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=30)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-01｜发动机机油在热机状态从图75的e处放出
+
+- 手册要点：发动机换油时，原册要求在发动机为热机状态时松开放油螺塞 e，让旧油流尽。热油和部件需要按设备安全要求避免烫伤。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第31页，印刷第29页，7.1，图75 e。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=31)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-03｜发动机机油加注口是图76的j位置
+
+- 手册要点：使用手册规定的机油，从图 76 标为 j 的发动机机油加注口加入。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第31页，印刷第29页，7.1，图76 j。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=31)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-04｜拖拉机在水平面上时发动机机油应到油尺上刻线
+
+- 手册要点：按手册加注机油后，把拖拉机放在水平地面核对液位，发动机机油应达到油尺上刻线。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第31页，印刷第29页，7.1，图76。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=31)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-05｜干式空气滤清器按图77的h排尘阀排出积尘
+
+- 手册要点：按压图 77 的 h 阀，使干式空滤积聚的杂质排出。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第31页，印刷第29页，7.2，图77 h。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=31)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P031-07｜干式空滤先拆滤芯盖再装清洁滤芯或新滤芯
+
+- 手册要点：图 78 展示开启空滤盖的位置。清洁或更换时先拆滤芯盖，再装回清洁后的滤芯或安装新滤芯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第31页，印刷第29页，7.2，图78。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=31)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-01｜变速箱换油涉及变速箱壳体和PTO壳体两个放油位置
+
+- 手册要点：原册要求在变速箱换油项目处理变速箱壳体与动力输出壳体两个放油螺塞。图 79 给出两处实物位置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.3，图79。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-02｜变速箱放油螺塞的正文编号和图79可见字母需要对照
+
+- 手册要点：正文将变速箱壳体放油螺塞引用为 s/79。图 79 的右图还有清晰的 T 标注，应按变速箱与动力输出壳体区分，并对照配套手册和实物核实定位。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.3，图79。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-03｜变速箱换油后抬起驾驶室露出图80的油液加注口
+
+- 手册要点：原册在变速箱换油回填步骤要求抬起驾驶室，再使用图 80 的 c 加注口。抬升和支承驾驶室须符合该机配置的安全说明。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.3，图80 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-04｜变速箱加油用油尺上刻线判断加注终点
+
+- 手册要点：抬起驾驶室后，从图 80 的 c 口补油，液位到该处油尺的上刻线。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.3，图80 c。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-05｜减速器放油使用图81壳体下部的放油螺塞
+
+- 手册要点：减速器换油先在图 81 所示壳体下部松开放油螺塞，让旧油排出。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.4，图81。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-06｜减速器放油位置正文n与图81可见u存在差异
+
+- 手册要点：正文把减速器放油螺塞写作 n/81，图 81 下部定位箭旁可看见 u。按本机原件和实物对应确认后识别螺塞。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.4，图81。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P032-07｜减速器从图82的o口加油到p检查孔
+
+- 手册要点：图 82 中较高的 o 是减速器加注孔，较低的 p 是检查孔。原册要求从 o 加入油品，直至到达 p 检查孔的液位。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第32页，印刷第30页，7.4，图82 o与p。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=32)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-01｜更换液压油前应让全部液压缸缩回
+
+- 手册要点：原册要求液压油放出时所有液压缸均处于缩回状态。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.5。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-02｜液压油经储油箱后部温度开关处排出
+
+- 手册要点：手册写明松开储油箱后部的温度开关（mano-contact de température）以排出旧液压油。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.5。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-03｜补充液压油从图83标为n的盖口加注
+
+- 手册要点：手册回填步骤写明抬起驾驶室，再打开图 83 的 n 盖并加入符合本机规定的液压油。抬升、支承驾驶室按相应配置的安全说明。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.5，图83 n。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-04｜保养图示前桥时应把前桥置于水平位置
+
+- 手册要点：原册 7.6.1 的标题明确要求把该图示前桥置于水平位置后进行油液检查。以随车手册确认本机具有相应前桥和减速器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅核对本册标为 380 GTA 的有前驱配置，还须核对前桥和减速器图示。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.6.1。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-05｜前桥从图84的t加注检查孔加油至溢流
+
+- 手册要点：对于配有本册图示前桥的机器，排出旧油后经图 84 标为 t 的加注与检查孔加油，直到油由该孔流出。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅核对本册标为 380 GTA 的有前驱配置，还须核对前桥和减速器图示。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.6.1，图84 t。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-06｜前桥减速器放油时把图85的u孔转到下方
+
+- 手册要点：原册要求在图示轮端减速器放油时把兼用的放油和检查孔 u 转至下方。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅核对本册标为 380 GTA 的有前驱配置，还须核对前桥和减速器图示。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.6.2，图85 u。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-07｜前桥轮端减速器把图85的u孔置水平后加油至溢流
+
+- 手册要点：原册要求给图示前桥减速器加油时把图 85 的 u 孔转到水平位置，加注至该孔溢流。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。仅核对本册标为 380 GTA 的有前驱配置，还须核对前桥和减速器图示。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.6.2，图85 u。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-08｜驾驶室翻转前要先释放并取出锁爪
+
+- 手册要点：原册在有图示翻转驾驶室的配置上要求翻转前先取出锁爪，释放动作参照图 86。操作前根据本机维修和支承要求确认安全状态。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.7，图86。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-09｜驾驶室锁爪的正文r与图86可见v需按原件对照
+
+- 手册要点：正文引用驾驶室翻转锁爪为 r/86，图 86 锁爪左上方可见 v 字样。对照随车版本和锁爪实物核实定位。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第33页，印刷第31页，7.7，图86。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=33)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-01｜电气图代号 A 表示起动机
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，A 对应「Démarreur」，即起动机。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 A。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-02｜电气图代号 AA 表示挂车照明插座
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，AA 对应「Prise pour éclairage de remorque」，即挂车照明插座。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋AA｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，AA 对应「Prise pour éclairage de remorque」，即挂车照明插座。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 AA。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-03｜电气图代号 AS 表示工作灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，AS 对应「Phare de travail」，即工作灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋AS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，AS 对应「Phare de travail」，即工作灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 AS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-04｜电气图代号 ASS 表示起动安全保护
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ASS 对应「Sécurité de démarrage」，即起动安全保护。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋ASS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ASS 对应「Sécurité de démarrage」，即起动安全保护。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 ASS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-05｜电气图代号 B 表示蓄电池
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，B 对应「Batterie」，即蓄电池。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 B。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-06｜电气图代号 BF 表示驾驶室照明
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BF 对应「Éclairage de la cabine」，即驾驶室照明。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋BF｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BF 对应「Éclairage de la cabine」，即驾驶室照明。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 BF。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-07｜电气图代号 BL 表示转向闪光灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BL 对应「Feux clignotants」，即转向闪光灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋BL｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BL 对应「Feux clignotants」，即转向闪光灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 BL。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-08｜电气图代号 BS 表示转向闪光开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BS 对应「Contacteur clignotant」，即转向闪光开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋BS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BS 对应「Contacteur clignotant」，即转向闪光开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 BS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-09｜电气图代号 BR 表示制动器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BR 对应「Freins」，即制动器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋BR｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，BR 对应「Freins」，即制动器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 BR。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-10｜电气图代号 DG 表示交流发电机
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DG 对应「Alternateur」，即交流发电机。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DG｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DG 对应「Alternateur」，即交流发电机。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DG。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-11｜电气图代号 DI 表示二极管
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DI 对应「Diodes」，即二极管。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DI｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DI 对应「Diodes」，即二极管。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DI。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-12｜电气图代号 DM 表示电流表
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DM 对应「Ampèremètre」，即电流表。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DM｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DM 对应「Ampèremètre」，即电流表。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DM。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-13｜电气图代号 DO 表示油压开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DO 对应「Mano-contact de pression d’huile」，即油压开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DO｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DO 对应「Mano-contact de pression d’huile」，即油压开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DO。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-074｜电气图代号 DS 表示按钮开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DS 对应「Bouton poussoir」，即按钮开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DS 对应「Bouton poussoir」，即按钮开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-15｜电气图代号 DSF 表示变矩器按钮
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DSF 对应「Bouton poussoir du convertisseur」，即变矩器按钮。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DSF｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DSF 对应「Bouton poussoir du convertisseur」，即变矩器按钮。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DSF。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-16｜电气图代号 DSE 表示外部按钮
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DSE 对应「Bouton poussoir extérieur」，即外部按钮。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋DSE｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，DSE 对应「Bouton poussoir extérieur」，即外部按钮。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 DSE。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-17｜电气图代号 EBZ 表示电动小时计
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，EBZ 对应「Compteur horaire électrique」，即电动小时计。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋EBZ｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，EBZ 对应「Compteur horaire électrique」，即电动小时计。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 EBZ。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-18｜电气图代号 GAS 表示预热开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，GAS 对应「Contacteur de préchauffage」，即预热开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋GAS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，GAS 对应「Contacteur de préchauffage」，即预热开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 GAS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-19｜电气图代号 GB 表示通风装置
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，GB 对应「Ventilation」，即通风装置。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋GB｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，GB 对应「Ventilation」，即通风装置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 GB。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-20｜电气图代号 GK 表示预热塞
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，GK 对应「Bougie de préchauffage」，即预热塞。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋GK｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，GK 对应「Bougie de préchauffage」，即预热塞。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 GK。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-21｜电气图代号 H 表示加热装置
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，H 对应「Chauffage」，即加热装置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 H。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-22｜电气图代号 IB 表示仪表板仪表照明
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，IB 对应「Éclairage des instruments du tableau de bord」，即仪表板仪表照明。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋IB｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，IB 对应「Éclairage des instruments du tableau de bord」，即仪表板仪表照明。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 IB。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-23｜电气图代号 IGE 表示脉冲发生器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，IGE 对应「Générateur d’impulsions」，即脉冲发生器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋IGE｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，IGE 对应「Générateur d’impulsions」，即脉冲发生器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 IGE。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-24｜电气图代号 KBI 表示转向闪光指示灯 I
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBI 对应「Voyant clignotant」，即转向闪光指示灯 I。图例连续两行的法语释义相同，分别标 KBI 和 KBII，并未在释义中标左或右。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KBI｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBI 对应「Voyant clignotant」，即转向闪光指示灯 I。图例连续两行的法语释义相同，分别标 KBI 和 KBII，并未在释义中标左或右。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KBI。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-25｜电气图代号 KBII 表示转向闪光指示灯 II
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBII 对应「Voyant clignotant」，即转向闪光指示灯 II。图例连续两行的法语释义相同，分别标 KBI 和 KBII，并未在释义中标左或右。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KBII｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBII 对应「Voyant clignotant」，即转向闪光指示灯 II。图例连续两行的法语释义相同，分别标 KBI 和 KBII，并未在释义中标左或右。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KBII。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-26｜电气图代号 KBB 表示制动液指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBB 对应「Témoin de liquide de freins」，即制动液指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KBB｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBB 对应「Témoin de liquide de freins」，即制动液指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KBB。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-27｜电气图代号 KD 表示差速锁指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KD 对应「Témoin de blocage de différentiel」，即差速锁指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KD｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KD 对应「Témoin de blocage de différentiel」，即差速锁指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KD。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-28｜电气图代号 KF 表示前照灯指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KF 对应「Témoin des phares」，即前照灯指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KF｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KF 对应「Témoin des phares」，即前照灯指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KF。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-075｜电气图代号 KFS 表示变矩器指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KFS 对应「Témoin convertisseur de couple」，即变矩器指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KFS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KFS 对应「Témoin convertisseur de couple」，即变矩器指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KFS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-30｜电气图代号 KG 表示预热指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KG 对应「Témoin de préchauffage」，即预热指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KG｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KG 对应「Témoin de préchauffage」，即预热指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KG。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-31｜电气图代号 KHB 表示手制动指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KHB 对应「Témoin du frein à main」，即手制动指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KHB｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KHB 对应「Témoin du frein à main」，即手制动指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KHB。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-32｜电气图代号 KL 表示充电指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KL 对应「Témoin de charge」，即充电指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KL｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KL 对应「Témoin de charge」，即充电指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KL。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-33｜电气图代号 KO 表示油压指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KO 对应「Témoin de pression d’huile」，即油压指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KO｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KO 对应「Témoin de pression d’huile」，即油压指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KO。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-34｜电气图代号 KOT 表示液压油温指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KOT 对应「Témoin de température d’huile hydraulique」，即液压油温指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KOT｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KOT 对应「Témoin de température d’huile hydraulique」，即液压油温指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KOT。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-076｜电气图代号 KRE 表示预热继电器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KRE 对应「Relais préchauffage」，即预热继电器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KRE｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KRE 对应「Relais préchauffage」，即预热继电器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KRE。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-077｜电气图代号 KS 表示盘式制动器指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KS 对应「Témoin freins à disques」，即盘式制动器指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KS 对应「Témoin freins à disques」，即盘式制动器指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-078｜电气图代号 KU 表示负压指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KU 对应「Témoin de dépression」，即负压指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KU｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KU 对应「Témoin de dépression」，即负压指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KU。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-079｜电气图代号 KWL 表示危险警示信号指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KWL 对应「Témoin signal de détresse」，即危险警示信号指示灯。图例和次页电气图字母均为 KWL。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KWL｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KWL 对应「Témoin signal de détresse」，即危险警示信号指示灯。图例和次页电气图字母均为 KWL。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KWL。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-39｜电气图代号 KZW 表示动力输出指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KZW 对应「Témoin de prise de force」，即动力输出指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KZW｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KZW 对应「Témoin de prise de force」，即动力输出指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KZW。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-40｜电气图代号 KBR 表示传动轴制动指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBR 对应「Témoin frein sur cardan」，即传动轴制动指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KBR｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KBR 对应「Témoin frein sur cardan」，即传动轴制动指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KBR。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-41｜电气图代号 KK 表示电气连接
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KK 对应「Connexion électrique」，即电气连接。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋KK｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，KK 对应「Connexion électrique」，即电气连接。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 KK。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-42｜电气图代号 LV 表示电气插座
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，LV 对应「Prise électrique」，即电气插座。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋LV｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，LV 对应「Prise électrique」，即电气插座。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 LV。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-43｜电气图代号 LVT 表示电气分配器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，LVT 对应「Distributeur électrique」，即电气分配器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋LVT｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，LVT 对应「Distributeur électrique」，即电气分配器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 LVT。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-44｜电气图代号 MH 表示前装载机电磁铁
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，MH 对应「Électro-aimant, chargeur frontal」，即前装载机电磁铁。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋MH｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，MH 对应「Électro-aimant, chargeur frontal」，即前装载机电磁铁。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 MH。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-45｜电气图代号 MHF 表示变矩器电磁铁
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，MHF 对应「Électro-aimant, convertisseur de couple」，即变矩器电磁铁。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋MHF｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，MHF 对应「Électro-aimant, convertisseur de couple」，即变矩器电磁铁。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 MHF。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-46｜电气图代号 MV 表示预热塞电磁阀
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，MV 对应「Électro-valve de la bougie de préchauffage」，即预热塞电磁阀。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋MV｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，MV 对应「Électro-valve de la bougie de préchauffage」，即预热塞电磁阀。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 MV。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-47｜电气图代号 P 表示位置灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，P 对应「Feux de position」，即位置灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 P。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-48｜电气图代号 R 表示制动信号
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，R 对应「Signaux de freins」，即制动信号。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 R。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-49｜电气图代号 R1 至 R4 表示附加电气继电器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，R1 至 R4 对应「Relais électrique supplémentaire」，即附加电气继电器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋R1 至 R4｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，R1 至 R4 对应「Relais électrique supplémentaire」，即附加电气继电器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 R1 至 R4。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-50｜电气图代号 RD 表示收音机
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，RD 对应「Radio」，即收音机。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋RD｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，RD 对应「Radio」，即收音机。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 RD。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-51｜电气图代号 S 表示前照灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，S 对应「Phares」，即前照灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 S。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-52｜电气图代号 S1 表示辅助照明灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，S1 对应「Phares éclairage, supplémentaire」，即辅助照明灯。图例把 S1（数字 1）和 SI（字母 I）分为两行。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋S1｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，S1 对应「Phares éclairage, supplémentaire」，即辅助照明灯。图例把 S1（数字 1）和 SI（字母 I）分为两行。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 S1。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-53｜电气图代号 SA 表示挂车制动开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SA 对应「Contacteur pour freins de remorque」，即挂车制动开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SA｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SA 对应「Contacteur pour freins de remorque」，即挂车制动开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SA。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-54｜电气图代号 SP 表示电动后视镜
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SP 对应「Rétroviseur électrique」，即电动后视镜。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SP｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SP 对应「Rétroviseur électrique」，即电动后视镜。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SP。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-55｜电气图代号 SBB 表示制动液储液罐开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SBB 对应「Contacteur du réservoir de liquide de freins」，即制动液储液罐开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SBB｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SBB 对应「Contacteur du réservoir de liquide de freins」，即制动液储液罐开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SBB。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-080｜电气图代号 SCH 表示倒车灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SCH 对应「Feux de recul」，即倒车灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SCH｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SCH 对应「Feux de recul」，即倒车灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SCH。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-57｜电气图代号 SD 表示插座
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SD 对应「Prise」，即插座。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SD｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SD 对应「Prise」，即插座。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SD。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-081｜电气图代号 SH 表示声音警报器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SH 对应「Avertisseur sonore」，即声音警报器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SH｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SH 对应「Avertisseur sonore」，即声音警报器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SH。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-59｜电气图代号 SI 表示熔断器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SI 对应「Fusible」，即熔断器。图例把 S1（数字 1）和 SI（字母 I）分为两行。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SI｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SI 对应「Fusible」，即熔断器。图例把 S1（数字 1）和 SI（字母 I）分为两行。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SI。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-60｜电气图代号 ST 表示制动开关
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ST 对应「Contacteur de freins」，即制动开关。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋ST｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ST 对应「Contacteur de freins」，即制动开关。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 ST。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-61｜电气图代号 STV 表示连接
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，STV 对应「Connexion」，即连接。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋STV｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，STV 对应「Connexion」，即连接。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 STV。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-62｜电气图代号 SU 在法语图例中的释义空缺
+
+- 手册要点：法语图例列出 SU，等号右边没有给出说明。第 35 物理页电气图也有 SU 标记，需查同版原始线路资料确认具体含义。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SU。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-63｜电气图代号 SWA 表示玻璃洗涤器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SWA 对应「Lave glace」，即玻璃洗涤器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋SWA｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，SWA 对应「Lave glace」，即玻璃洗涤器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 SWA。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-64｜电气图代号 T 表示储罐液位
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，T 对应「Niveau réservoir」，即储罐液位。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 T。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-65｜电气图代号 TWK 表示温度指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，TWK 对应「Voyant de température」，即温度指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋TWK｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，TWK 对应「Voyant de température」，即温度指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 TWK。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-66｜电气图代号 U 表示预热指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，U 对应「Voyant de préchauffage」，即预热指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 U。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-67｜电气图代号 VB 表示连接
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，VB 对应「Connexion」，即连接。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋VB｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，VB 对应「Connexion」，即连接。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 VB。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-68｜电气图代号 W 表示玻璃刮水器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，W 对应「Essuie glace」，即玻璃刮水器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 W。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-69｜电气图代号 WG 表示危险警告指示灯
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，WG 对应「Voyant de danger」，即危险警告指示灯。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋WG｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，WG 对应「Voyant de danger」，即危险警告指示灯。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 WG。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-70｜电气图代号 WH 表示后玻璃刮水器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，WH 对应「Essuie glace AR」，即后玻璃刮水器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋WH｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，WH 对应「Essuie glace AR」，即后玻璃刮水器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 WH。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-71｜电气图代号 Z 表示点烟器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，Z 对应「Allume cigare」，即点烟器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 Z。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-72｜电气图代号 ZE 表示电气中央单元
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZE 对应「Centrale électrique」，即电气中央单元。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋ZE｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZE 对应「Centrale électrique」，即电气中央单元。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 ZE。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-73｜电气图代号 ZU 表示时钟
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZU 对应「Montre」，即时钟。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋ZU｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZU 对应「Montre」，即时钟。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 ZU。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-74｜电气图代号 ZWS 表示动力输出接合指示器
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZWS 对应「Indicateur d’enclenchement de la PdF」，即动力输出接合指示器。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋ZWS｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZWS 对应「Indicateur d’enclenchement de la PdF」，即动力输出接合指示器。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 ZWS。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-75｜电气图代号 ZI 表示组合仪表
+
+- 手册要点：同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZI 对应「Combiné」，即组合仪表。
+- 图表查值：电气图、电路图、线路图、图例、代号、缩写、小时计＋ZI｜同册 F 345 GT、F 360 GT、F 380 GT 的法语电气图例中，ZI 对应「Combiné」，即组合仪表。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第34页，原件未印页码，电气图法语图例 ZI。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=34)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-01｜电气图 SI I 第1位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 1 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第1位、第 I 组第 1 位｜本版电气图的 SI I 熔断器（保险丝）组，第 1 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 1 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-02｜电气图 SI I 第2位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 2 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第2位、第 I 组第 2 位｜本版电气图的 SI I 熔断器（保险丝）组，第 2 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 2 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-03｜电气图 SI I 第3位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 3 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第3位、第 I 组第 3 位｜本版电气图的 SI I 熔断器（保险丝）组，第 3 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 3 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-04｜电气图 SI I 第4位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 4 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第4位、第 I 组第 4 位｜本版电气图的 SI I 熔断器（保险丝）组，第 4 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 4 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-05｜电气图 SI I 第5位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 5 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。同一位置旁还印有条件脚注「25 A bei HM」，实际选用须核对 HM 配置。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第5位、第 I 组第 5 位｜本版电气图的 SI I 熔断器（保险丝）组，第 5 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。同一位置旁还印有条件脚注「25 A bei HM」，实际选用须核对 HM 配置。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 5 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-06｜电气图 SI I 第6位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 6 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第6位、第 I 组第 6 位｜本版电气图的 SI I 熔断器（保险丝）组，第 6 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 6 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-07｜电气图 SI I 第7位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 7 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第7位、第 I 组第 7 位｜本版电气图的 SI I 熔断器（保险丝）组，第 7 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 7 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-08｜电气图 SI I 第8位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 8 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第8位、第 I 组第 8 位｜本版电气图的 SI I 熔断器（保险丝）组，第 8 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 8 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-09｜电气图 SI I 第9位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 9 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第9位、第 I 组第 9 位｜本版电气图的 SI I 熔断器（保险丝）组，第 9 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 9 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-10｜电气图 SI I 第10位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 10 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第10位、第 I 组第 10 位｜本版电气图的 SI I 熔断器（保险丝）组，第 10 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 10 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-11｜电气图 SI I 第11位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 11 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第11位、第 I 组第 11 位｜本版电气图的 SI I 熔断器（保险丝）组，第 11 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 11 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-12｜电气图 SI I 第12位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI I 熔断器（保险丝）组，第 12 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI I 第12位、第 I 组第 12 位｜本版电气图的 SI I 熔断器（保险丝）组，第 12 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 12 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-13｜电气图 SI II 第1位保险丝（熔断器）标注 25 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 1 位的符号内标注 25 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第1位、第 II 组第 1 位｜本版电气图的 SI II 熔断器（保险丝）组，第 1 位的符号内标注 25 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 1 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-14｜电气图 SI II 第2位保险丝（熔断器）标注 16 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 2 位的符号内标注 16 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第2位、第 II 组第 2 位｜本版电气图的 SI II 熔断器（保险丝）组，第 2 位的符号内标注 16 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 2 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-15｜电气图 SI II 第3位保险丝（熔断器）标注 16 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 3 位的符号内标注 16 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第3位、第 II 组第 3 位｜本版电气图的 SI II 熔断器（保险丝）组，第 3 位的符号内标注 16 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 3 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-16｜电气图 SI II 第4位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 4 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第4位、第 II 组第 4 位｜本版电气图的 SI II 熔断器（保险丝）组，第 4 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 4 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-17｜电气图 SI II 第5位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 5 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第5位、第 II 组第 5 位｜本版电气图的 SI II 熔断器（保险丝）组，第 5 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 5 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-18｜电气图 SI II 第6位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 6 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第6位、第 II 组第 6 位｜本版电气图的 SI II 熔断器（保险丝）组，第 6 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 6 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-19｜电气图 SI II 第7位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 7 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第7位、第 II 组第 7 位｜本版电气图的 SI II 熔断器（保险丝）组，第 7 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 7 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-20｜电气图 SI II 第8位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 8 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第8位、第 II 组第 8 位｜本版电气图的 SI II 熔断器（保险丝）组，第 8 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 8 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-21｜电气图 SI II 第9位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 9 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第9位、第 II 组第 9 位｜本版电气图的 SI II 熔断器（保险丝）组，第 9 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 9 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-22｜电气图 SI II 第10位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 10 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第10位、第 II 组第 10 位｜本版电气图的 SI II 熔断器（保险丝）组，第 10 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 10 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-23｜电气图 SI II 第11位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 11 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第11位、第 II 组第 11 位｜本版电气图的 SI II 熔断器（保险丝）组，第 11 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 11 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-24｜电气图 SI II 第12位保险丝（熔断器）标注 8 A
+
+- 手册要点：本版电气图的 SI II 熔断器（保险丝）组，第 12 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 图表查值：保险丝、熔断器、额定电流＋SI II 第12位、第 II 组第 12 位｜本版电气图的 SI II 熔断器（保险丝）组，第 12 位的符号内标注 8 A。维修时须逐项对照本机图号、配置和现装熔断器组。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI II 第 12 位。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-25｜SI I 第5位熔断器25 A旁注的条件是HM
+
+- 手册要点：本版第 5 位主图标注 8 A，另有箭头指向该处并写「25 A bei HM」。原图未将 HM 在此处展开，需核查本机配置及对应电气图后确认适用额定值。
+- 图表边界：保险丝、熔断器、额定电流＋SI I 第5位、第 I 组第 5 位＋HM、旁注、备注｜本版第 5 位主图标注 8 A，另有箭头指向该处并写「25 A bei HM」。原图未将 HM 在此处展开，需核查本机配置及对应电气图后确认适用额定值。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图 SI I 第 5 位旁注。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-26｜电气图RE 5继电器的原图标注为15
+
+- 手册要点：电气图上部的 RE 5 继电器印有「15」，用于定位15 标注对应的图中元件。型号与设备配装以本机手册为准。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图上部 RE 5。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-27｜电气图RE 6继电器的原图标注为ASS
+
+- 手册要点：电气图上部的 RE 6 继电器印有「ASS」，用于定位起动安全 ASS对应的图中元件。型号与设备配装以本机手册为准。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图上部 RE 6。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-28｜电气图RE 7继电器的原图标注为Fernst
+
+- 手册要点：电气图上部的 RE 7 继电器印有「Fernst」，用于定位Fernst 标注对应的图中元件。型号与设备配装以本机手册为准。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图上部 RE 7。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-29｜电气图RE 8继电器的原图标注为BL-li
+
+- 手册要点：电气图上部的 RE 8 继电器印有「BL-li」，用于定位左侧转向灯 BL-li对应的图中元件。型号与设备配装以本机手册为准。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图上部 RE 8。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-30｜电气图RE 9继电器的原图标注为BL-re
+
+- 手册要点：电气图上部的 RE 9 继电器印有「BL-re」，用于定位右侧转向灯 BL-re对应的图中元件。型号与设备配装以本机手册为准。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图上部 RE 9。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P035-31｜电气图的四个附加继电器符号标作RE1至RE4
+
+- 手册要点：电气图右上部相邻四只继电器标作 RE1、RE2、RE3、RE4。相邻法语图例页使用 R1 à R4 的合并释义。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第35页，原件未印页码，电气图右上部 RE1–RE4。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=35)
+
+## KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P036-01｜Fendt GT 法语说明书封底的历史出版者署名
+
+- 手册要点：封底印有 X. FENDT & Co. 和 8952 Marktoberdorf/Bavière。此条是本册原件的历史出版者定位，封底宣传文字无独立的操作、机具安装或维修规格。
+- 适用范围：适用本册 Xaver Fendt 法语手册所示机构。限图示控制件与随车说明书一致的机型和配置。
+- 证据：SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR。PDF物理第36页，原件未印页码，原件封底出版者署名。 [原件页](https://www.manualslib.fr/manual/1048819/Fendt-F-345-Gt-1985.html?page=36)

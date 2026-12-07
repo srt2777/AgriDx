@@ -1,0 +1,8 @@
+{
+  "fixtures": 141,
+  "natural": 141,
+  "exact": 141,
+  "wrongModel": 141,
+  "wrongManual": 141,
+  "failures": []
+}
