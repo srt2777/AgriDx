@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-07T22:34:26+08:00",
+  "observedAt": "2026-12-07T22:40:09+08:00",
   "stats": {
     "asOf": "2026-12-07",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 185,
+    "reviewedDrafts": 136,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-07T22:34:26+08:00",
+        "observedAt": "2026-12-07T22:40:09+08:00",
         "pagesWithCandidates": 627320,
         "pagesAwaitingRecognition": 12578,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 18947,
-        "pagesWithDraftCitations": 12
+        "pagesWithFormalCitations": 18950,
+        "pagesWithDraftCitations": 9
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-30e75b652b8024951ca588d5feeb5efcb76e78cc2733d6eead7fff585b7ff17b.json",
+  "indexAsset": "assets/manual-page-ledger-72c8340629cfb1e9f25c541e0fe171974775ea69c73db934c8b8a351ee855299.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -391,6 +391,13 @@
       "reference_pages": 4,
       "formal_source_commit": "6e4d16429fcf0a7d74619361ae7a555a5f1d745f",
       "at": "2026-12-07T22:34:26+08:00"
+    },
+    "mf300-multi-power-pto-and-clutch-49-auto-20261207": {
+      "approved_entries": 49,
+      "alternate_citations": 9,
+      "reference_pages": 3,
+      "formal_source_commit": "6752323f34efadf216df017dcfd0b4d879e7b69e",
+      "at": "2026-12-07T22:40:09+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
