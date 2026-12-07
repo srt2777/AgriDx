@@ -25,6 +25,23 @@ const archive = (chunks: KnowledgeChunk[]) => chunks.filter(chunk => chunk.sourc
 
 before(() => loadKnowledgeBase());
 
+test('recognizes the original Deere export market labels and limits the joint Australia and New Zealand edition', () => {
+  const context = { machineType: '拖拉机', brand: '约翰迪尔', model: '5075M' };
+  const euQuestion = '约翰迪尔 5075M 欧洲出口版 OMSU63500 B3，整机外观图在原厂目录哪一页？';
+  const eu = retrieve(euQuestion, 12, context).find(chunk => chunk.sourceId === 'SRC-JD-OMSU63500-B3-EU');
+  assert.equal(eu?.applicability, 'matched');
+  assert.equal(archiveApplicability(eu!, resolveScope(euQuestion.replace('欧洲出口版', '未确认是否是欧洲出口版'), context)), undefined);
+  assert.equal(archiveApplicability(eu!, resolveScope(euQuestion.replace('欧洲出口版', '澳大利亚及新西兰版'), context)), undefined);
+
+  const auQuestion = '约翰迪尔 5075M 澳大利亚及新西兰版 OMTR151712 L5，整机外观图在原厂目录哪一页？';
+  const au = retrieve(auQuestion, 12, context).find(chunk => chunk.sourceId === 'SRC-JD-OMTR151712-L5-AU');
+  assert.equal(au?.applicability, 'matched');
+  assert.equal(archiveApplicability(au!, resolveScope(auQuestion + ' ' + auQuestion, context)), 'matched');
+  assert.equal(archiveApplicability({ ...au!, version: 'OMTR151712 L5 澳大利亚版' }, resolveScope(auQuestion, context)), undefined);
+  assert.equal(archiveApplicability(au!, resolveScope(auQuestion.replace('澳大利亚及新西兰版', '未确认是否是澳大利亚及新西兰版'), context)), undefined);
+  assert.equal(archiveApplicability(au!, resolveScope(auQuestion.replace('澳大利亚及新西兰版', '澳大利亚及新西兰版，中国市场交付'), context)), undefined);
+});
+
 test('approved manual page text is recognized without inferring inspection or field validation', () => {
   assert.equal(referenceVerification('项目方审核通过。证据页文本已核验。附件核验仅限所列选页。'), 'verified');
   assert.equal(referenceVerification('项目方审核通过。证据页文本待核验。'), 'pending');
