@@ -446,6 +446,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const trialDocuments = trialSources ? chunks.filter(chunk => chunk.trialSample && chunk.sourceId && trialSources.includes(chunk.sourceId) &&
     hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified') : [];
   const namedManuals = manualNumbersIn(question);
+  const matchingDocumentEngine = (chunk: KnowledgeChunk) => !scope.engineModel ||
+    namedManuals.length === 1 && scope.engineModel.trim().toUpperCase() === chunk.engineModel?.trim().toUpperCase();
   // A reader can look up a specific manual's table before confirming a cab or driven axle.
   // Cite its configuration as a condition, and keep the route's safety advice.
   const configurationReferences = namedManuals.length === 1 && !scope.engineModel && !scope.faultCodes?.length
@@ -455,9 +457,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : [];
   // A confirmed booklet may answer a documentary specification question. Keep
   // machine information out of diagnosis and keep any restricted-route advice.
-  const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length &&
+  const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.faultCodes?.length &&
     !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(queryWithoutIdentity(question).replace(/维修手册/g, '手册'))
-    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] &&
+    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] && matchingDocumentEngine(chunk) &&
       chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
@@ -475,16 +477,16 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : [];
   const publishedSpecifications = scope.model &&
     (coordination.route === 'local' || coordination.route === 'safe' && namedManuals.length === 1) &&
-    !scope.engineModel && !scope.faultCodes?.length &&
+    !scope.faultCodes?.length &&
     isManualValueLookup(question)
-    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiresExactModel && chunk.applicability === 'matched' &&
+    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiresExactModel && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
       !chunk.retrieval?.referenceOnly && hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
       (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0])) &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
     : [];
-  const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length
-    ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' &&
+  const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.faultCodes?.length
+    ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
       chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]))

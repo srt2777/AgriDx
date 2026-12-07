@@ -49,7 +49,8 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     const manualNumber = required_manual_number ?? record.requiredManualNumber;
     const issue = record.requiredManualIssue;
     const attachment = record.requiredAttachment === 'front_hitch' ? '已装前置三点悬挂' : undefined;
-    const platform = record.requiredServiceOption === 'open_platform' ? '踏板平台型' : undefined;
+    const platform = record.requiredServiceOption === 'open_platform' ? '踏板平台型'
+      : record.requiredServiceOption === 'mf300_cab' ? '驾驶室型' : undefined;
     const equipment = [
       manualNumber && '随车手册 ' + [manualNumber, issue].filter(Boolean).join(' '),
       !manualNumber && issue && '版次 ' + issue, attachment, platform,
