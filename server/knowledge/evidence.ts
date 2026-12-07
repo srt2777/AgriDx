@@ -79,7 +79,13 @@ export function isManualValueLookup(question: string): boolean {
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
     /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
-  return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question)) &&
+  const manualFigure = /\bTL\d{3,4}\b/i.test(question) && /图|编号|部件|零件/.test(question);
+  const clutchSpecification = /离合器?|分离指/.test(question) &&
+    /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
+  const workshopTool = /(?:专用工具|工具编号|工装代号)\s*MF\s*(?:159A|215|314|407|446)\b/i.test(question) &&
+    /什么|用途|用于|哪项|哪种/.test(question);
+  return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
+    manualFigure || clutchSpecification || workshopTool) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
 }
 

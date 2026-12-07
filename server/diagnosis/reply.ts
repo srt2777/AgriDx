@@ -491,11 +491,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0])) &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
     : [];
-  const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.faultCodes?.length
+  const documentaryBoundaries = scope.model && !scope.faultCodes?.length
     ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
-      chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]))
+      (namedManuals.length === 1 && chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]) ||
+        !namedManuals.length && isManualValueLookup(question) && chunk.requiresExactModel && chunk.requiredServiceOption &&
+        !chunk.retrieval?.referenceOnly))
     : [];
   // A verified wiring legend can answer a read-only lookup even when it is
   // excluded from diagnostic evidence. Its dedicated figure fields select the row.

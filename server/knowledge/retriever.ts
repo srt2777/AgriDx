@@ -879,7 +879,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
-    const reviewedDocumentLookup = (manualValueLookup && (c.entryType === '机型资料' || airFilterLookup && isAirFilterManualEntry(c)) ||
+    const reviewedDocumentLookup = (manualValueLookup && (c.entryType === '机型资料' ||
+      c.entryType === '资料核验' && c.requiredServiceOption || airFilterLookup && isAirFilterManualEntry(c)) ||
       manualDirectoryLookup && c.entryType === '资料索引') && applicability === 'matched' &&
       c.requiresExactModel && hasIndexedReference(c) && referenceVerification(c.status) === 'verified' &&
       (!context.engineModel || c.engineModel?.trim().toUpperCase() === context.engineModel.trim().toUpperCase()) &&
