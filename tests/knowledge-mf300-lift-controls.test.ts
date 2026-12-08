@@ -75,3 +75,21 @@ test('MF300 lift pump procedures distinguish ground-speed from independent PTO',
     assert.ok(!options(description).includes(independent), description);
   }
 });
+
+test('MF300 lift-assist repair uses the original equipment scope', () => {
+  const identity = { brand: '麦赛福格森', machineType: '拖拉机', model: 'MF399' };
+  const option = 'mf300_lift_assist_cylinder';
+  const options = (description: string) => resolveScope(
+    `维修手册 1856 559 M1。${description}，图 TL629 的检修工序。`, identity,
+  ).serviceOptions;
+
+  assert.ok(options('装有辅助提升缸').includes(option));
+  assert.ok(options('实装提升助力油缸').includes(option));
+  for (const description of [
+    '辅助提升缸', '只装有主提升缸', '配备辅助液压', '没有装有辅助提升缸',
+    '不确定是否装有辅助提升缸', '装有辅助提升缸但没确认是否配备辅助提升缸',
+    '装有辅助提升缸，但没有辅助提升缸',
+  ]) {
+    assert.ok(!options(description).includes(option), description);
+  }
+});

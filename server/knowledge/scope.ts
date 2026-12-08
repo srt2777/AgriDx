@@ -1029,6 +1029,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       models.length === 1 && catalogModels.test(archiveModelKey(models[0])));
   const mfHydraulicTrailerBrake = /(?:液压(?:拖车|挂车)|(?:拖车|挂车)(?:的)?液压)(?:制动|刹车)|(?:拖车|挂车)(?:的)?制动分配阀|\b(?:hydraulic trailer brake|trailer brake valve)\b/i;
   const uncertainMfTrailerBrake = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:拖车|挂车|\btrailer brake)/i;
+  const liftAssistCylinder = /(?:液压)?辅助提升(?:油)?缸|(?:液压)?提升助力(?:油)?缸|\blift[ -]assist (?:hydraulic )?cylinder\b/i;
+  const uncertainLiftAssist = new RegExp(
+    '(?:未确认|没确认|没有确认|无法确认|不确定|不清楚|可能|假设|有无|是否|(?:没有|未)(?:装有|配有|带有)|\\b(?:possibly|uncertain if|not sure if)\\b)[^，,。！？?.；;]{0,16}(?:' +
+    liftAssistCylinder.source + ')', 'i');
+  const confirmedLiftAssist = new RegExp(
+    '(?:装有|配有|配备|带有|实装|已安装|原装|\\bequipped with (?:a |the )?)(?:原厂|原装|该)?\\s*(?:' +
+    liftAssistCylinder.source + ')', 'i');
   const mfBrakeSerial = explicitMachineSerial(documentQuery, 'V\\d{5}');
   const concentricBrake = /同心式(?:制动)?|\bTL(?:398|399|400|401|408)\b/i;
   const tangentialBrake = /切向式(?:制动)?|\bTL(?:108[23457]|110[567]|1114|1162|947\/1)\b/i;
@@ -1150,6 +1157,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不是|并非|非)[^，。！？]{0,10}\bPAVT\b/i.test(configurationText)],
     ['mf300_hydraulic_trailer_brake', brand === '麦赛福格森' && equipmentMentioned(configurationText, mfHydraulicTrailerBrake) &&
       !airBrakeMention && !uncertainMfTrailerBrake.test(configurationText) && !deniedOption(mfHydraulicTrailerBrake)],
+    ['mf300_lift_assist_cylinder', brand === '麦赛福格森' && confirmedLiftAssist.test(configurationText) &&
+      !uncertainLiftAssist.test(configurationText) && equipmentMentioned(configurationText, liftAssistCylinder) &&
+      !deniedOption(liftAssistCylinder)],
     ['mf300_concentric_brakes', mfBrakeOption(concentricBrake, tangentialBrake, (mfBrakeSerial ?? '') <= 'V39465')],
     ['mf300_tangential_brakes', mfBrakeOption(tangentialBrake, concentricBrake, (mfBrakeSerial ?? '') >= 'V39466')],
     ['mf300_single_speed_pto', mfSingleSpeedPto],

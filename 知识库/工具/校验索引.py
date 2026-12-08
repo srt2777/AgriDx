@@ -140,7 +140,7 @@ def check_conditions(record):
                 'mf300_independent_pto', 'mf300_single_speed_independent_pto', 'mf300_mechanical_pto_cover',
                 'mf300_front_wheel_2wd', 'mf300_front_wheel_4wd', 'mf300_pressed_front_wheel_disc',
                 'mf300_front_autolock', 'mf300_front_hydralock', 'deere_1_family_beacon', 'deere_1_family_cruise',
-                'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels',
+                'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels', 'mf300_lift_assist_cylinder',
                 'mf300_steering_without_auxiliary_hydraulics', 'mf300_steering_with_auxiliary_hydraulics',
                 'mf300_steering_combined_pump_reservoir', 'mf300_steering_sundstrand',
                 'mf300_steering_bendix') and check_models(record.get('models')),
