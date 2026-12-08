@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T07:54:01+08:00",
+  "observedAt": "2026-12-08T08:02:36+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 1072,
+    "reviewedDrafts": 989,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T07:54:01+08:00",
+        "observedAt": "2026-12-08T08:02:36+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19369,
-        "pagesWithDraftCitations": 50
+        "pagesWithFormalCitations": 19374,
+        "pagesWithDraftCitations": 45
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-2d7e473ee69534bbac68e53625c4158907589281cf42e92bad58f084c62e1b3c.json",
+  "indexAsset": "assets/manual-page-ledger-75fb2cee04a831c6ea72536cf74a741b10de7e7b5afbec9da2a4cb9679a98a48.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -651,6 +651,14 @@
       "fully_split_pages": 5,
       "formal_source_commit": "bff4396c6ddb999b62f0e329925163ba648b1e48",
       "at": "2026-12-08T07:54:01+08:00"
+    },
+    "mf300-steering-pump-makers-83-auto-20261207": {
+      "approved_entries": 83,
+      "alternate_citations": 13,
+      "reference_pages": 5,
+      "fully_split_pages": 5,
+      "formal_source_commit": "bfeb1b11251b41fce7de1c55b593b7bcbdcae5c2",
+      "at": "2026-12-08T08:02:36+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
