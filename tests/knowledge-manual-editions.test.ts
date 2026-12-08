@@ -56,6 +56,25 @@ test('3E I0 specification lookups cite the supplied edition and retain the origi
   assert.doesNotMatch(mismatched.sourceNote ?? '', /OMTR111942.*PDF物理第137页/);
 });
 
+test('A8 accepts a read-only comparison of two printed code rows within the named manual', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (question: string) => (await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '8530', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  const header = '英文出口版，随车手册 OMAR259985 A8。';
+  const comparison = '原厂手册原印 CLC 523907.2 有两行，显示与处置有何区别？';
+  const printed = await ask(header + comparison);
+  assert.match(printed.understanding, /PTO Remote Enable Fault.*PTO Remote Enable Switch Conflict/);
+  assert.match(printed.sourceNote ?? '', /PDF物理第430、431页/);
+  const wrongMarket = await ask(header.replace('英文出口版', '北美版') + comparison);
+  assert.doesNotMatch(wrongMarket.sourceNote ?? '', /PDF物理第430、431页/);
+  const diagnosis = await ask(header + '仪表报码 CLC 523907.2，是哪里坏了？');
+  assert.doesNotMatch(diagnosis.sourceNote ?? '', /PDF物理第430、431页/);
+});
+
 test('the battery feed in PLB-B and the ignition feed in PLB-C-3 do not substitute for each other', async () => {
   const diagnose = createDiagnosticService({hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); }});
   const ask = async (query: string) => (await diagnose(parseDiagnosticRequest({machineType: '拖拉机', brand: '约翰迪尔',

@@ -15,7 +15,7 @@ import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } 
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
-import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
+import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
 import { componentsForEvidence } from './common';
 
@@ -395,6 +395,7 @@ function spnFmiTableGap(requests: readonly FaultCodeQuery[], scope: ResolvedScop
 function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: ResolvedScope) {
   if (!chunksByFaultNumber.size) return undefined;
   const requests = requestedFaultCodes(queryWithoutIdentity(query), context.faultCodes ?? []);
+  const compareOriginal = scope.manualNumbers?.length === 1 && asksForPrintedFaultCodeComparison(query);
   const ambiguity: { number: string; controllers: string[] }[] = [];
   const resolved = new Map<KnowledgeChunk, KnowledgeChunk['applicability']>();
   let recognized = false;
@@ -405,6 +406,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
     const isThreeFieldCode = request.number.includes('/');
     const known = chunksByFaultNumber.get(isDotted ? faultCodeKey(request.number) : request.number);
     const eligible = (known ?? []).flatMap(({ controller, chunk }) => {
+      if (chunk.entryType === '资料核验' && (!compareOriginal || !request.controller)) return [];
       if (chunk.singleFaultRow) {
         if (!requests.every(item => matchesSingleFaultRow(chunk.faultCodes!, item)) || archiveApplicability(chunk, scope) !== 'matched') return [];
       } else if (request.controller && controller !== request.controller) return [];
