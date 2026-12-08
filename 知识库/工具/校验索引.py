@@ -144,7 +144,8 @@ def check_conditions(record):
                 'mf300_steering_without_auxiliary_hydraulics', 'mf300_steering_with_auxiliary_hydraulics',
                 'mf300_steering_combined_pump_reservoir', 'mf300_steering_sundstrand',
                 'mf300_steering_bendix', 'mf300_auxiliary_standard_pump_combined_flow',
-                'mf300_auxiliary_high_pump_combined_flow') and check_models(record.get('models')),
+                'mf300_auxiliary_high_pump_combined_flow', 'mf300_multi_power_solenoid',
+                'mf300_auxiliary_distributor_detent', 'mf300_auxiliary_cold_start_valve') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
