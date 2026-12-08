@@ -2933,6 +2933,13 @@
       "base": "4.1.272",
       "version": "4.1.273",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-engine-maintenance-nine-101-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.273",
+      "version": "4.1.274",
+      "date": "2026-12-08"
     }
   ]
 }

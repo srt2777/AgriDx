@@ -58,7 +58,16 @@ function verifyLibraryRecords() {
           const [sourceId, , answer] = line.replace(/^- 分册图表(?:查值|边界)：/, '').split('｜');
           assert.ok(index.edition_evidence.some((view: {source_id: string; summary: string}) => view.source_id === sourceId && answer && view.summary.includes(answer)), line);
         }
-        assert.equal(body, section.split('\n').filter(line => !citations.includes(line) && !otherFigures.includes(line)).join('\n').trim(), entry.entryId);
+        const otherFaultRows = section.split('\n').filter(line => line.startsWith('- 分册故障表：'));
+        for (const row of otherFaultRows) {
+          const [sourceId, ...fields] = row.slice('- 分册故障表：'.length).split('｜');
+          assert.ok(index.edition_evidence.some((view: { source_id: string }) => view.source_id === sourceId), row);
+          assert.equal(fields.length, 5, row);
+          assert.ok(fields.every(text => text.trim()), row);
+        }
+        const editionLines = new Set([...citations, ...otherFigures, ...otherFaultRows]);
+        const primary = section.split('\n').filter(line => !editionLines.has(line)).join('\n').trim();
+        assert.equal(body, primary, entry.entryId);
       } else {
         assert.ok(document.includes(body), `sole Markdown body: ${entry.entryId}`);
       }
