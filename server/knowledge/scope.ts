@@ -914,7 +914,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const frontLoader = (loader.test(configurationText) || loaderConnector) && !absentLoader.test(configurationText) &&
     !/(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|带|装|挂)?(?:该|任何)?装载机|后(?:置|部)?装载机|后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
   const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出轴|\s*PTO)|\bfront[ -]PTO\b/i);
-  const frontAxleSuspension = equipmentMentioned(configurationText, /前(?:驱动)?桥悬架|前桥悬挂|\bfront[ -]axle suspension\b/i);
+  const frontAxleSuspension = equipmentMentioned(configurationText, /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|\b(?:front[ -]axle suspension|suspended front axle)\b/i);
   const frontHitch = equipmentMentioned(configurationText, /前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
   const categoryThreeDrawbar = equipmentMentioned(configurationText, /(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)\s*(?:的)?牵引(?:杆|板)|牵引(?:杆|板)\s*(?:是|为|属|类别)?\s*(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)/i);
   const shanghaiEngine = equipmentMentioned(configurationText, /上柴(?:柴油机|发动机|机型)?/);
@@ -1198,6 +1198,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
     ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_powershift', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePowerShift) &&
+      !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
     ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText)],
     ['deere_active_seat', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereActiveSeat) &&
