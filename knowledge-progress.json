@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T12:44:44+08:00",
+  "observedAt": "2026-12-08T12:48:40+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 868,
+    "reviewedDrafts": 657,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T12:44:44+08:00",
+        "observedAt": "2026-12-08T12:48:40+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19584,
-        "pagesWithDraftCitations": 30
+        "pagesWithFormalCitations": 19602,
+        "pagesWithDraftCitations": 23
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-224b41f29c53badce91cfd6eec409c87f7978d237f56659bf67436c5527541dc.json",
+  "indexAsset": "assets/manual-page-ledger-d0f87c9846ad735ffd6ba2e91c343d0aa5b09ef65d0e6137482e8a44bdd9a48e.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -806,6 +806,15 @@
       "fully_split_pages": 27,
       "formal_source_commit": "d263810bbf18e0585697b56f7701490a81c9f076",
       "at": "2026-12-08T12:44:44+08:00"
+    },
+    "deere-8r-rt-ecu-hitch-jdl-211-auto-20261208": {
+      "approved_entries": 211,
+      "alternate_citations": 419,
+      "supporting_citations": 0,
+      "reference_pages": 18,
+      "fully_split_pages": 18,
+      "formal_source_commit": "82f89e0b2a574167abff9833ea4d0fde4b1fd674",
+      "at": "2026-12-08T12:48:40+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
