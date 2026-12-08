@@ -57,6 +57,14 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     const [value] = measurements;
     return value >= Number(preloadRange[1]) && value <= Number(preloadRange[2]);
   }
+  const batteryVoltageRange = /^蓄电池电压范围(\d+\.\d+)–(\d+\.\d+)v$/i.exec(term);
+  if (batteryVoltageRange) {
+    const readings = new Set([...query.matchAll(/(?<![\d.])(\d+(?:[.,]\d+)?)\s*(?:v(?:olts?)?(?![a-z0-9])|伏)/gi)]
+      .map(match => Number(match[1].replace(',', '.'))));
+    if (readings.size !== 1) return false;
+    const [reading] = readings;
+    return reading >= Number(batteryVoltageRange[1]) && reading <= Number(batteryVoltageRange[2]);
+  }
   const temperature = /^(\d+)(°[CF]|摄氏度|华氏度)$/i.exec(term);
   if (temperature) {
     const celsius = /°C|摄氏度/i.test(temperature[2]);
@@ -87,6 +95,16 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   if (wiringLabel) {
     const n = wiringLabel[1];
     return new RegExp(`(?:图例(?:编号|标号)?|编号|标号|序号)\\s*${n}(?![a-z0-9.])|(?<![a-z0-9.])${n}\\s*号`, 'i').test(query);
+  }
+  const connectorPin = /^插头针(\d{1,2})$/.exec(term);
+  if (connectorPin) {
+    const pin = connectorPin[1];
+    return new RegExp(`(?:针脚|引脚|端子)\\s*0?${pin}(?!\\d)|第\\s*0?${pin}\\s*(?:号\\s*)?(?:针|脚)|(?<!\\d)0?${pin}\\s*号\\s*(?:针|脚|端子)`).test(query);
+  }
+  const warningLamp = /^灯位([A-M])$/i.exec(term);
+  if (warningLamp) {
+    const letter = warningLamp[1];
+    return new RegExp(`(?:灯位|标号|编号|标记)\\s*${letter}(?![a-z0-9])|(?<![a-z0-9])${letter}\\s*(?:位|灯)`, 'i').test(query);
   }
   const figureLetter = /^图([a-h])$/i.exec(term);
   if (figureLetter) {
@@ -158,7 +176,7 @@ export function isMasseyLiftMechanismLookup(question: string): boolean {
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:只|个|种|支|颗|片|面|(?:整)?圈|升|毫升|毫米|厘米|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
+    /多少|几(?:只|个|种|支|颗|片|面|段|(?:整)?圈|升|毫升|毫米|厘米|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
@@ -169,8 +187,9 @@ export function isManualValueLookup(question: string): boolean {
   const normalized = question.normalize('NFKC');
   const manualFigure = /\bTL\d{3,4}\b/i.test(normalized) &&
     /图|编号|标号|序号|部件|零件|(?<![a-z0-9.])\d{1,2}[a-z]?\s*号|(?:两个|两处|重复)\s*\d{1,2}[a-z]?(?![a-z0-9.])/i.test(normalized);
-  const instrumentTestReference = /手册|说明书/.test(question) && /\b14A-01\b/i.test(normalized) &&
-    /仪表台/.test(question) && /怎么查|要整块取下吗/.test(question);
+  const instrumentTestReference = /手册|说明书/.test(question) && /仪表台/.test(question) && (
+    /\b14A-01\b/i.test(normalized) && /怎么查|要整块取下吗/.test(question) ||
+    /\b14A-02\b/i.test(normalized) && /带磁工具|磁化工具/.test(question) && /可以吗|能用吗/.test(question));
   const clutchSpecification = /离合器?|分离指/.test(question) &&
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
