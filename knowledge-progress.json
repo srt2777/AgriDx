@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T18:06:27+08:00",
+  "observedAt": "2026-12-08T18:09:39+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 297,
+    "reviewedDrafts": 121,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T18:06:27+08:00",
+        "observedAt": "2026-12-08T18:09:39+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19929,
-        "pagesWithDraftCitations": 19
+        "pagesWithFormalCitations": 19942,
+        "pagesWithDraftCitations": 8
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-87da50bb39513b7d427247fc6a8218aa3f117fe616947a5003b392fa64220181.json",
+  "indexAsset": "assets/manual-page-ledger-7427835c20bd7f9eaa2a2a94a828ac1150b36b3561536789d4e6b55a04865c6d.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -1012,6 +1012,30 @@
       "fully_split_pages": 4,
       "formal_source_commit": "c4c62d8668779f657d4a6971c86cb94365c815a2",
       "at": "2026-12-08T18:06:27+08:00"
+    },
+    "mf300-electrical-14a-connectors-service-48-auto-20261208": {
+      "approved_entries": 48,
+      "alternate_citations": 8,
+      "reference_pages": 5,
+      "fully_split_pages": 5,
+      "formal_source_commit": "173b8400b9f96e06f02c32d80cc92d73a25bd43d",
+      "at": "2026-12-08T18:09:39+08:00"
+    },
+    "mf300-electrical-14a-battery-starter-53-auto-20261208": {
+      "approved_entries": 53,
+      "alternate_citations": 5,
+      "reference_pages": 4,
+      "fully_split_pages": 4,
+      "formal_source_commit": "173b8400b9f96e06f02c32d80cc92d73a25bd43d",
+      "at": "2026-12-08T18:09:39+08:00"
+    },
+    "deere-9x30t-8x30-acu-first-grid-75-auto-20261208": {
+      "approved_entries": 75,
+      "alternate_citations": 90,
+      "reference_pages": 4,
+      "fully_split_pages": 4,
+      "formal_source_commit": "173b8400b9f96e06f02c32d80cc92d73a25bd43d",
+      "at": "2026-12-08T18:09:39+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
