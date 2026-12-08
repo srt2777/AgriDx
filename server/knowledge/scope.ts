@@ -1204,6 +1204,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfFourCylinder = installedElectricalEngine(fourCylinderElectricalEngine);
   const mfSixCylinder = installedElectricalEngine(sixCylinderElectricalEngine);
   const mfLateElectrical = Boolean(mfElectricalSerial && mfElectricalSerial >= 'V52268');
+  const explicitEarlyLegend = /(?:早期|改型前)(?:的)?(?:配线图例|线路图例|电路图例|图例|线色|线码)|(?:图|Figure)\s*[6-8](?![0-9])|\bTL72[7-9]\b/i.test(documentQuery);
+  const explicitLateLegend = /(?:后期|改型后)(?:的)?(?:配线图例|线路图例|电路图例|图例|线色|线码)|(?:图|Figure)\s*(?:9|1[0-2])(?![0-9])|\bTL11(?:17|18|19|20)\b/i.test(documentQuery);
+  const mfEarlyWiringLegend = brand === '麦赛福格森' && (mfElectricalSerial ? mfEarlyElectrical : explicitEarlyLegend && !explicitLateLegend);
+  const mfLateWiringLegend = brand === '麦赛福格森' && (mfElectricalSerial ? mfLateElectrical : explicitLateLegend && !explicitEarlyLegend);
   const mfInlineElectrical = globalElectrical || northAmericanElectrical && mfCab;
   const batteryCab = {
     black: /黑色(?:型)?驾驶室|\bblack cab\b/i,
@@ -1336,6 +1340,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_battery_low_temperate', mfLowBatteryCab && mfTemperateClimate],
     ['mf300_battery_low_temperate_or_cold', mfLowBatteryCab && (mfTemperateClimate || mfColdClimate)],
     ['mf300_battery_hiline_temperate_or_cold', mfHilineBatteryCab && (mfTemperateClimate || mfColdClimate)],
+    ['mf300_fuse_early_na_cab', mfEarlyElectrical && northAmericanElectrical && mfCab],
+    ['mf300_wiring_legend_early', mfEarlyWiringLegend],
+    ['mf300_wiring_legend_late', mfLateWiringLegend],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],
