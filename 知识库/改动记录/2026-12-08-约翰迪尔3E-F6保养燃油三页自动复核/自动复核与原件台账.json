@@ -1,0 +1,1918 @@
+{
+  "independent_new": 3,
+  "alternate_citations": 54,
+  "page_citations": 55,
+  "resulting_formal": 85117,
+  "page_proof": {
+    "86": {
+      "source_id": "SRC-JD-OMTR153655-F6-NA",
+      "manual_sha256": "146892e6e791bdbec8f11d3c0288828a78bc41c0cc809ef238c554b82c12393d",
+      "physical_page": 86,
+      "printed_page": "200-3",
+      "compared_source": "SRC-JD-OMTR158915-27OCT2026-NA",
+      "compared_physical_page": 86,
+      "full_page_visual_sha256": "efeb2d59a06620f38aba0e3b610b1be4ee07df3173723d98c9a1295cd44a10af",
+      "original_signature": "1224:1584:0:1ed494d06803dc441c7150d655da8023e3a0487f2c57b1462e32fc10329fbc0d",
+      "native_sha256": "68f0d0fb657661a77248427419a8b19c20fc1d052049df5e54766795cf8fd4aa",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-004",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-007",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+        "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011"
+      ],
+      "reviewed_topic_groups": [
+        "塑料件清洗干燥和手工上蜡",
+        "喷漆金属件保养",
+        "浅划痕警示和修复",
+        "见底漆或金属的深划痕原厂修复"
+      ],
+      "fully_split": true
+    },
+    "88": {
+      "source_id": "SRC-JD-OMTR153655-F6-NA",
+      "manual_sha256": "146892e6e791bdbec8f11d3c0288828a78bc41c0cc809ef238c554b82c12393d",
+      "physical_page": 88,
+      "printed_page": "200A-2",
+      "compared_source": "SRC-JD-OMTR158915-27OCT2026-NA",
+      "compared_physical_page": 88,
+      "full_page_visual_sha256": "5ea3acd70159fab27a9de863fb238413b5066d1591a6ab124a1a4815828eb550",
+      "original_signature": "1224:1584:0:bc3d5819e349f18811c5586265ece821e02a26d9efc37bf05cd1cc7acc888b42",
+      "native_sha256": "553de7c378da6b500b0caa1f884a447a21dbb72d0a6ff02cac1d592711404699",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-003",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-006",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032"
+      ],
+      "reviewed_topic_groups": [
+        "3025E 储油条款续页",
+        "3032E 和 3038E 柴油等级及各项指标",
+        "润滑性不足或未知的添加剂使用",
+        "硫含量和区域法规",
+        "生物柴油掺混及标准",
+        "同页两段安全加油与储油条款"
+      ],
+      "fully_split": true
+    },
+    "90": {
+      "source_id": "SRC-JD-OMTR153655-F6-NA",
+      "manual_sha256": "146892e6e791bdbec8f11d3c0288828a78bc41c0cc809ef238c554b82c12393d",
+      "physical_page": 90,
+      "printed_page": "200A-4",
+      "compared_source": "SRC-JD-OMTR158915-27OCT2026-NA",
+      "compared_physical_page": 90,
+      "full_page_visual_sha256": "f90fbeb2bbfe09568e5ce68c48144c4712c84b7f792fccdf954519933cfc5078",
+      "original_signature": "1224:1584:0:e3a44a696fbb23a7e8020c9966d260fd053efd2e7a7013e2a84fa6091cf597cb",
+      "native_sha256": "e81c6c2360f7d8c873edc965b2c7defb3344ecae322b014e9cde3bfe8cce00c3",
+      "independent_entries": [
+        "KB-JD-3E-OMTR153655-F6-P090-001",
+        "KB-JD-3E-OMTR153655-F6-P090-002",
+        "KB-JD-3E-OMTR153655-F6-P090-003"
+      ],
+      "alternate_citations": [
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-003",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-007",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-009",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-010",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-016",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-017",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+        "KB-JD-OMTR158915-27OCT2026-FUELS-P089-032"
+      ],
+      "reviewed_topic_groups": [
+        "−10°C 冬用柴油续行",
+        "冬季封挡温度和风扇负担",
+        "温控及中冷百叶条件",
+        "替代和合成润滑剂",
+        "3025E 五档机油黏度图和油品规格",
+        "3025E 正文末的柴油辖区规定"
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "exact": 867,
+    "entries": 57,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。塑料外壳，擦干，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书清洗步骤干燥塑料外壳，避免水点留下斑痕。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-001｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-001｜塑料件清洗后应彻底擦干避免水斑\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。塑料外壳，汽车蜡，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书选明示不含磨料的液体汽车蜡。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-002｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-002｜塑料件用原厂建议的无磨料液体汽车蜡\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。塑料外壳，能否，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书避免损伤说明禁止用电动抛光机除蜡。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-003｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-003｜塑料件去蜡时原书禁止电动抛光工具\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-004",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。塑料外壳，手抛，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书最后一步用洁净柔软的布手工抛光已涂蜡表面。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-004",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-004",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-004｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-004｜塑料件上蜡后用洁净柔软布手抛\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。喷漆金属，汽车蜡，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书按车辆涂装护理的办法维护机器喷漆金属表面，定期用高质量汽车蜡。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-005｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-005｜喷漆金属件可定期用高质量汽车蜡护理\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.30）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。浅划痕，先清洁，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书浅划痕修复先彻底洗净待修处。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-006｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-006｜金属表面的浅划痕应先彻底清洁\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.20）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-007",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。喷漆表面，rubbing compound，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书浅划痕警示不得用 rubbing compound 擦研膏于喷漆表面。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-007",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-007",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-007｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-007｜金属喷漆表面原书禁止使用研磨强的擦研膏\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.17）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。浅划痕，汽车抛光剂，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书用汽车抛光剂去除表面划伤，然后给整个区域上蜡。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-008｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-008｜金属喷漆表面浅划痕原书使用汽车抛光剂并上蜡\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.33）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。深划痕，清洁溶剂，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书清洁未盖住的基体或底漆处，列外用酒精或矿物溶剂。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-009｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-009｜见金属基体或底漆的深划痕原书先用外用酒精或矿物溶剂清理\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.13）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。深划痕，补漆笔，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书用授权经销处供应的原厂匹配色补漆笔填划痕，按笔的说明使用和干燥。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-010｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-010｜金属深划痕使用与原车漆色匹配的补漆笔\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.28）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。深划痕，上蜡，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书用汽车抛光剂修平，禁止用电动抛光机，随后上蜡。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第86页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-011",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-MAINT-P086-011｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-MAINT-P086-011｜金属深划痕修完的手工抛光和封蜡\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-保养与联锁.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第86页，印刷第200-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.15）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。生物柴油，最新建议，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册提示向John Deere经销商核对本发动机生物柴油建议的最新变化。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-001｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-001｜生物柴油最新使用建议向原厂经销商核对\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.16）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。超低硫柴油，最高，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，北美册3032E与3038E段要求只用超低硫柴油ULSD，硫含量最高0.0015%（15 mg/kg）。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-002｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-002｜北美3032E与3038E须只用最高0.0015%硫的超低硫柴油\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.29）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-003",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。生物柴油，特殊程序，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，北美册3032E和3038E段注明使用B6至B20时，燃油处置和机器封存均需执行专门程序。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-003",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-003｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-003｜北美3032E与3038E使用B6至B20需专门的操作和封存程序\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-006",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。镀锌容器，能否使用，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书柴油接触镀锌层会产生锌片，含水时还会生成锌胶。锌片和凝胶会堵燃油滤芯并损伤喷油器和泵。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-006",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-006｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-006｜柴油不得储存在镀锌容器\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.25）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。冬季封挡，纸板，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册不建议用布、纸板或实心挡板遮挡前格栅，原文涉及冷却液、机油及增压空气过热，并可能增加风扇和传动件负荷。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-3E-OMTR153655-F6-P090-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-001｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-001｜原书不建议布料纸板或实心冬季封挡\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.29）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。冬季封挡，开口面积，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书不得封闭整个前格栅，采用冬季挡板时中部约25%应维持敞开。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-3E-OMTR153655-F6-P090-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-002｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-002｜使用冬季封挡时格栅中部须始终保留约25%开口\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.28）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-003",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。冬季封挡，散热器芯体，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，冬季封挡章节规定遮挡件任何时候均不能直接置于散热器芯体。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-003",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-003｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-003｜原厂禁止遮挡件直接敷在散热器芯体上\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.18）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。散热器百叶窗，93摄氏度，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，如安装温控散热器百叶，原书规定冷却液至93°C（200°F）时应已完全开启。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-004｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-004｜温控散热器百叶窗到93摄氏度前须全开\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.40）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。散热器百叶窗，手动，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，Radiator Shutters 段不建议布置手动控制的百叶系统。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-005｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-005｜原书不建议手动控制散热器百叶窗\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.32）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。散热器百叶窗，进气温度，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，采用空对空中冷时，原书要求进气歧管进气温度达到允许最大值前百叶完全开启。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-006｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-006｜空对空中冷的百叶须在进气歧管温度到上限前全开\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-007",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。替代润滑油，地区，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂说明不同地区环境与供应可能要求替代冷却液或润滑油，相关建议由当地约翰迪尔经销商提供。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-007",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-007",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P005-043",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-007｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-007｜替代油品需按地区与实际供应咨询原厂\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。合成润滑油，能否，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书允许达到手册性能要求的合成润滑油。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P005-043",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-008｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-008｜达到手册性能要求可使用合成润滑油\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.19）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-009",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。替代润滑油，温度限值，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册的温度限制与保养间隔用于约翰迪尔自有品牌或经过测试及获准的油液。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-009",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-009",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P005-043",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-009｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-009｜温度限值和保养间隔适用于原牌或已测试批准的油液\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.12）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-010",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。再精制基础油，能否，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书允许再精制基料产品，条件是成品润滑剂达到性能要求。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-010",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-010",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-010｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-010｜再精制基础油的成品达到规格可用\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.44）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。15W-40，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 15W-40粘度的预期外温范围为−15至50°C。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-011｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-011｜原印机油粘度图SAE 15W-40对应−15至50摄氏度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。10W-40，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 10W-40粘度的预期外温范围为−25至50°C。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-012｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-012｜原印机油粘度图SAE 10W-40对应−25至50摄氏度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。10W-30，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 10W-30粘度的预期外温范围为−25至40°C。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-013｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-013｜原印机油粘度图SAE 10W-30对应−25至40摄氏度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。0W-40，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 0W-40粘度的预期外温范围为−40至50°C。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-014｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-014｜原印机油粘度图SAE 0W-40对应−40至50摄氏度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。5W-30，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 5W-30粘度的预期外温范围为−30至40°C。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-015｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-015｜原印机油粘度图SAE 5W-30对应−30至40摄氏度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-016",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。plus-50 ii，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册发动机油列 Plus-50 II 为首选之一。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-016",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-016",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-016｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-016｜约翰迪尔首选发动机油原印为Plus-50 II\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-017",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。torq-gard supreme，机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册发动机油列 Torq-Gard Supreme 为首选之一。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-017",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-017",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-017｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-017｜约翰迪尔首选发动机油原印为Torq-Gard Supreme\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。替代机油，api等级，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，所列原厂油缺货时，API栏给出CD、CF、CF-4、CI-4、CJ-4、CK-4这些类别。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-018｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-018｜替代发动机油原书列API CD、CF、CF-4、CI-4、CJ-4及CK-4\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。替代机油，acea标准，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，所列原厂油缺货时，ACEA栏原印E-3、E-4、E-5或E-6。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-019｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-019｜替代发动机油原书列ACEA E-3、E-4、E-5或E-6\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。替代机油，jaso，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，所列原厂油缺货时，JASO栏原印DH-1或DH-2。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-020",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P090-020｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P090-020｜替代发动机油原书列JASO DH-1或DH-2\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油品质，发动机保修，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册指出使用适当柴油帮助避免发动机性能下降与排放上升，未遵守所列燃油要求可能失去发动机保修。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-018｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-018｜不合柴油要求会影响性能排放和发动机保修\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：资料核验\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.12）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。当地柴油，供应商，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册建议向当地燃油供应商核实所售柴油性能。柴油通常依销售地区的低温需求调配。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-019｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-019｜柴油性能应向当地燃油供应商了解\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油标准，ISO EN 590，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，燃油章节推荐符合 ISO EN 590 或 ASTM D975 的柴油。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-020｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-020｜原厂推荐符合ISO EN 590或ASTM D975的柴油\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.13）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油十六烷值，最低，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂列柴油十六烷值最低45。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-021｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-021｜柴油十六烷值最低45\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.49）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油十六烷值，优选，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂优选十六烷值高于50，尤其环境低于−20°C（−4°F）或海拔高于1500 m（5000 ft）时。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-022｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-022｜原厂优选十六烷值高于50，尤其低于负20度或海拔高于1500米\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.18）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油冷滤点，低多少，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，燃油要求列CFPP至少比预计最低温低5°C（9°F），或燃油浊点低于最低环境温度。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-023｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-023｜柴油冷滤点至少低于预计最低温度5摄氏度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.27）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油润滑性，符合，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册柴油润滑性规格采用 ISO EN 590 或 ASTM D975。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-024｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-024｜原册规定柴油润滑性符合ISO EN 590或ASTM D975\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.25）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油添加剂，误用，手册是怎么说的？",
+      "pass": true,
+      "answer": "手册提示柴油添加剂误用会损坏燃油喷射设备。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-025｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-025｜原册警告添加剂误用会损坏柴油喷射系统\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.13）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。润滑性不足，柴油调理剂，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，燃油润滑性偏低或不明时，原厂建议使用指定浓度的John Deere Premium Diesel Fuel Conditioner。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-026｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-026｜润滑性偏低或未知时手册列原厂优质柴油调理剂\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.24）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油硫含量，当地规定，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书指出所用柴油质量和硫含量必须符合发动机运行地区的排放规定。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。第88物理页为3032E及3038E，第90物理页为3025E。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88、90页，印刷第200A-2、200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-027｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-027｜柴油品质与硫含量还需满足当地排放规定\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88、90页，印刷第200A-2、200A-4页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。第88物理页为3032E及3038E，第90物理页为3025E。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油，混机油，手册是怎么说的？",
+      "pass": true,
+      "answer": "手册明确禁止将发动机油或其他润滑油混入柴油。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-028｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-028｜柴油不得与发动机油或其他润滑油混用\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。生物柴油，标准，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册规定生物柴油性能应符合最新版 ASTM D6751、ASTM D7467、EN14214 或同等标准。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-029｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-029｜生物柴油需满足D6751、D7467、EN14214或同等标准\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.16）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油加注，停机，手册是怎么说的？",
+      "pass": true,
+      "answer": "Handling and Storing Diesel Fuel 警示处理燃油要谨慎，发动机运转时禁止加油。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-004｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-004｜加柴油前须关闭发动机\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。加油，吸烟，手册是怎么说的？",
+      "pass": true,
+      "answer": "原文禁止在油箱加油时或维修保养燃油系统时吸烟。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-005｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-005｜加油与燃油系统保养时禁止吸烟\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：安全操作\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。日终加油，为什么，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，燃油储存章节建议每日工作完将油箱加满，帮助减少水分冷凝和寒冷天气结冰。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-007｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-007｜每天工作结束加满油有助于防冷凝和低温结冰\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。柴油长期储存，调理剂，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书对久存或周转慢的燃油建议添加燃油调理剂以稳定燃油；原书也提及抑制水分冷凝并请咨询供应商。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P088-008",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P088-008｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P088-008｜久存或周转慢的柴油原书建议加燃油调理剂\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。生物柴油，最大掺混，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书 3032E 和 3038E 生物柴油掺混的上限为 B20，即石油柴油中掺混不超过 20%。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第88页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P087-032｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P087-032｜北美两段柴油条款生物柴油掺混上限B20\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第88页，印刷第200A-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.21）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+      "model": "3025E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。季节粘度，环境气温，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，按两次换油之间预期的环境温度范围选发动机机油黏度。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-P004-005",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P089-025｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P089-025｜发动机油选择与两次换油之间预期气温有关\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-OMTR158915-27OCT2026-FUELS-P089-032",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。生物柴油，负10，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，生物柴油冷季节末规定低于−10°C（14°F）只用冬季级石油柴油。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页 KB-JD-OMTR158915-27OCT2026-FUELS-P089-032",
+      "retrieved": [
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-OMTR158915-27OCT2026-FUELS-P089-032｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-OMTR158915-27OCT2026-FUELS-P089-032｜低于负10摄氏度原书只使用冬季石油柴油\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261207-目录/JohnDeere-两册3E-27OCT2026-燃油润滑冷却.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。限所引原册中 3025E、3032E、3038E 的相应段落与确实配装。"
+    },
+    {
+      "id": "KB-JD-3E-OMTR153655-F6-P090-001",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。冬季封挡，发动机寿命，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书说明，封挡导致冷却液、机油和增压空气过热时，可能缩短发动机寿命。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页，Winterfronts 原文。 KB-JD-3E-OMTR153655-F6-P090-001",
+      "retrieved": [
+        [
+          "KB-JD-3E-OMTR153655-F6-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-3E-OMTR153655-F6-P090-001｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-3E-OMTR153655-F6-P090-001｜挡住冬季进风可能缩短发动机寿命\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-3E-OMTR153655-F6-冬季运行.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页，Winterfronts 原文。\n核验状态：自动复核通过。已目视核对证据页原件及适用范围。｜资料类别：操作/维护知识\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.27）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。"
+    },
+    {
+      "id": "KB-JD-3E-OMTR153655-F6-P090-002",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。冬季封挡，功率，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书说明，布料、纸板或实心封挡造成发动机过热时，可能导致功率损失与燃油经济性变差。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页，Winterfronts 原文。 KB-JD-3E-OMTR153655-F6-P090-002",
+      "retrieved": [
+        [
+          "KB-JD-3E-OMTR153655-F6-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-3E-OMTR153655-F6-P090-002｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-3E-OMTR153655-F6-P090-002｜冬季挡板过热可能导致功率损失和油耗表现变差\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-3E-OMTR153655-F6-冬季运行.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页，Winterfronts 原文。\n核验状态：自动复核通过。已目视核对证据页原件及适用范围。｜资料类别：操作/维护知识\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.15）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。"
+    },
+    {
+      "id": "KB-JD-3E-OMTR153655-F6-P090-003",
+      "model": "3038E",
+      "question": "北美版，随车手册 OMTR153655 F6，整机序列号 RS000001。冬季封挡，风扇传动，手册是怎么说的？",
+      "pass": true,
+      "answer": "原书说明，冬季封挡可能使风扇和风扇传动件承受异常负荷，造成部件提前失效。",
+      "source": "限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6 PDF物理第90页，印刷第200A-4页，Winterfronts 原文。 KB-JD-3E-OMTR153655-F6-P090-003",
+      "retrieved": [
+        [
+          "KB-JD-3E-OMTR153655-F6-P090-003",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR153655-F6-DIR-INFO-P001-006",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "SRC-JD-OMTR153655-F6-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-3E-OMTR153655-F6-P090-003｜来源编号：SRC-JD-OMTR153655-F6-NA｜章节：KB-JD-3E-OMTR153655-F6-P090-003｜冬季封挡给风扇及传动件异常负荷时可能造成早期故障\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-3E-OMTR153655-F6-冬季运行.md\n品牌／型号：约翰迪尔／3025E / 3032E / 3038E｜资料版本：OMTR153655 F6 北美版\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR153655-F6/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3025E&page=1\n资料标题：John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR153655 F6\n原文定位：PDF物理第90页，印刷第200A-4页，Winterfronts 原文。\n核验状态：自动复核通过。已目视核对证据页原件及适用范围。｜资料类别：操作/维护知识\n检索层级：series；来源明确列出的车型范围覆盖当前选择；未通过前缀推断；向量语义亦支持（余弦 0.30）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。\n限约翰迪尔 3025E、3032E、3038E 的 北美版操作手册 OMTR153655 F6。封面标整机序列号从 RS000001 起。"
+    }
+  ],
+  "index_checks": {
+    "entries": 85117,
+    "sources": 495,
+    "errors": 0
+  },
+  "review": "按授权自动复核，F6 和对照册 3 页原件全文及图像一致，分册范围与检索核验通过。",
+  "regression_checks": {
+    "passed": 56,
+    "failed": 0
+  }
+}

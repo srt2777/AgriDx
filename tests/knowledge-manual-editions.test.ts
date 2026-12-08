@@ -10,6 +10,52 @@ import { parseDiagnosticRequest } from '../server/diagnosis/request';
 
 before(() => { loadKnowledgeBase(); });
 
+test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {
+  const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
+  const header = '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (question: string, context = header) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: context + question }],
+  }))).diagnosticReply;
+  const torque = '公制 M6 六角头螺栓性能等级 4.8 的通用紧固扭矩是多少？';
+  for (const [question, answer, page] of [
+    [torque, /3\.6 N·m/, '143'],
+    ['图 LX1048547 图中的牵引接点轴距和后悬距离分别怎么量？', /轴距.*后轴中心至牵引点中心/, '141'],
+    ['TS1671 原图的英制螺栓六角头要查哪一列？', /SAE Grade/, '142'],
+  ] as const) {
+    assert.equal(resolveScope(header + question, machine).identityConflict, false);
+    const reply = await ask(question);
+    assert.match(reply.understanding, answer);
+    assert.match(reply.sourceNote ?? '', new RegExp(`OMTR135773.*PDF物理第${page}页`));
+  }
+  const wrongIssue = await ask(torque, header.replace(' E3', ' E4'));
+  assert.doesNotMatch(wrongIssue.sourceNote ?? '', /OMTR135773 E3.*PDF物理第143页/);
+});
+
+test('3E I0 specification lookups cite the supplied edition and retain the original unit discrepancy', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (edition: string, question = '手册上的牵引杆最大垂直载荷单位是什么？') => (await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '3038E', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: edition + '。' + question }],
+  }))).diagnosticReply;
+  const european = await ask('欧洲版随车手册 OMTR111942 I0');
+  assert.match(european.understanding, /daN.*400 kg/);
+  assert.match(european.sourceNote ?? '', /OMTR111942.*PDF物理第137页/);
+  const explicitEuropeanExport = await ask('欧洲英文出口版随车手册 OMTR111942 I0');
+  assert.match(explicitEuropeanExport.sourceNote ?? '', /OMTR111942.*PDF物理第137页/);
+  const exported = await ask('英文出口版随车手册 OMTR111962 I0');
+  assert.match(exported.sourceNote ?? '', /OMTR111962.*PDF物理第129页/);
+  const torque = await ask('欧洲版随车手册 OMTR111942 I0', '公制 M6 普通六角头螺栓 4.8 级，通用紧固扭矩是多少？');
+  assert.match(torque.understanding, /3\.6 N·m/);
+  assert.match(torque.sourceNote ?? '', /OMTR111942.*PDF物理第141页/);
+  const mismatched = await ask('英文出口版随车手册 OMTR111942 I0');
+  assert.doesNotMatch(mismatched.sourceNote ?? '', /OMTR111942.*PDF物理第137页/);
+});
+
 test('the battery feed in PLB-B and the ignition feed in PLB-C-3 do not substitute for each other', async () => {
   const diagnose = createDiagnosticService({hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); }});
   const ask = async (query: string) => (await diagnose(parseDiagnosticRequest({machineType: '拖拉机', brand: '约翰迪尔',

@@ -161,6 +161,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Diesel Fuel 段首。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Diesel Fuel 段首
 - 分册图表边界：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油品质、柴油不合规＋发动机保修、排放、性能｜原册指出使用适当柴油帮助避免发动机性能下降与排放上升，未遵守所列燃油要求可能失去发动机保修。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表边界：SRC-JD-OMTR153655-F6-NA｜柴油品质、柴油不合规＋发动机保修、排放、性能｜原册指出使用适当柴油帮助避免发动机性能下降与排放上升，未遵守所列燃油要求可能失去发动机保修。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-019｜柴油性能应向当地燃油供应商了解
 
@@ -170,6 +172,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Diesel Fuel 当地柴油段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Diesel Fuel 当地柴油段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜当地柴油、柴油性能＋供应商、低温调配、咨询｜原册建议向当地燃油供应商核实所售柴油性能。柴油通常依销售地区的低温需求调配。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜当地柴油、柴油性能＋供应商、低温调配、咨询｜原册建议向当地燃油供应商核实所售柴油性能。柴油通常依销售地区的低温需求调配。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-020｜原厂推荐符合ISO EN 590或ASTM D975的柴油
 
@@ -179,6 +183,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Diesel Fuel 推荐标准。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Diesel Fuel 推荐标准
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油标准、柴油标号、柴油规格＋ISO EN 590、ASTM D975、哪个标准｜燃油章节推荐符合 ISO EN 590 或 ASTM D975 的柴油。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油标准、柴油标号、柴油规格＋ISO EN 590、ASTM D975、哪个标准｜燃油章节推荐符合 ISO EN 590 或 ASTM D975 的柴油。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-021｜柴油十六烷值最低45
 
@@ -188,6 +194,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Required fuel properties 十六烷值行。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Required fuel properties 十六烷值行
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油十六烷值、柴油cetane＋最低、下限、至少｜原厂列柴油十六烷值最低45。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油十六烷值、柴油cetane＋最低、下限、至少｜原厂列柴油十六烷值最低45。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-022｜原厂优选十六烷值高于50，尤其低于负20度或海拔高于1500米
 
@@ -197,6 +205,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Required fuel properties 十六烷值优选行。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Required fuel properties 十六烷值优选行
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油十六烷值、柴油cetane＋优选、最佳、高海拔、寒冷｜原厂优选十六烷值高于50，尤其环境低于−20°C（−4°F）或海拔高于1500 m（5000 ft）时。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油十六烷值、柴油cetane＋优选、最佳、高海拔、寒冷｜原厂优选十六烷值高于50，尤其环境低于−20°C（−4°F）或海拔高于1500 m（5000 ft）时。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-023｜柴油冷滤点至少低于预计最低温度5摄氏度
 
@@ -206,6 +216,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Required fuel properties 冷滤点和浊点。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Required fuel properties 冷滤点和浊点
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油冷滤点、冷滤点、cfpp＋低多少、最低温、要求｜燃油要求列CFPP至少比预计最低温低5°C（9°F），或燃油浊点低于最低环境温度。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油冷滤点、冷滤点、cfpp＋低多少、最低温、要求｜燃油要求列CFPP至少比预计最低温低5°C（9°F），或燃油浊点低于最低环境温度。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-024｜原册规定柴油润滑性符合ISO EN 590或ASTM D975
 
@@ -215,6 +227,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Required fuel properties Fuel lubricity。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Required fuel properties Fuel lubricity
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油润滑性、燃油润滑性＋符合、标准、规格｜原册柴油润滑性规格采用 ISO EN 590 或 ASTM D975。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油润滑性、燃油润滑性＋符合、标准、规格｜原册柴油润滑性规格采用 ISO EN 590 或 ASTM D975。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-025｜原册警告添加剂误用会损坏柴油喷射系统
 
@@ -224,6 +238,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Diesel Fuel 添加剂警示。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Diesel Fuel 添加剂警示
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油添加剂、燃油添加剂＋误用、损坏、警告｜手册提示柴油添加剂误用会损坏燃油喷射设备。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油添加剂、燃油添加剂＋误用、损坏、警告｜手册提示柴油添加剂误用会损坏燃油喷射设备。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-026｜润滑性偏低或未知时手册列原厂优质柴油调理剂
 
@@ -233,6 +249,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Diesel Fuel 添加剂建议。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Diesel Fuel 添加剂建议
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜润滑性不足、润滑性未知＋柴油调理剂、燃油调理剂、推荐｜燃油润滑性偏低或不明时，原厂建议使用指定浓度的John Deere Premium Diesel Fuel Conditioner。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜润滑性不足、润滑性未知＋柴油调理剂、燃油调理剂、推荐｜燃油润滑性偏低或不明时，原厂建议使用指定浓度的John Deere Premium Diesel Fuel Conditioner。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-027｜柴油品质与硫含量还需满足当地排放规定
 
@@ -242,6 +260,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88、90页，印刷第200A-1、200A-2、200A-4页，Diesel Fuel Sulfur content 以及机油页再载。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78、81页，印刷第200A-1、200A-4页｜Diesel Fuel Sulfur content 以及机油页再载
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油硫含量、柴油品质＋当地规定、排放规定、法规｜原书指出所用柴油质量和硫含量必须符合发动机运行地区的排放规定。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88、90页，印刷第200A-2、200A-4页｜3032E、3038E 柴油燃料小节；3025E 机油小节末的柴油质量及硫含量条款。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油硫含量、柴油品质＋当地规定、排放规定、法规｜原书指出所用柴油质量和硫含量必须符合发动机运行地区的排放规定。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-028｜柴油不得与发动机油或其他润滑油混用
 
@@ -251,6 +271,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Diesel Fuel 柴油油品混用警示。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Diesel Fuel 柴油油品混用警示
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油、柴油燃油＋混机油、混润滑油、能否混｜手册明确禁止将发动机油或其他润滑油混入柴油。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油、柴油燃油＋混机油、混润滑油、能否混｜手册明确禁止将发动机油或其他润滑油混入柴油。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-029｜生物柴油需满足D6751、D7467、EN14214或同等标准
 
@@ -260,6 +282,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，Using Biodiesel Fuel 质量标准。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第78页，印刷第200A-1页｜Using Biodiesel Fuel 质量标准
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜生物柴油、biodiesel＋标准、d6751、d7467、en14214｜原册规定生物柴油性能应符合最新版 ASTM D6751、ASTM D7467、EN14214 或同等标准。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 柴油燃料小节。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜生物柴油、biodiesel＋标准、d6751、d7467、en14214｜原册规定生物柴油性能应符合最新版 ASTM D6751、ASTM D7467、EN14214 或同等标准。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P088-001｜生物柴油最新使用建议向原厂经销商核对
 
@@ -269,6 +293,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88页，印刷第200A-2页，Using Biodiesel Fuel 跨页结句。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第79页，印刷第200A-2页｜Using Biodiesel Fuel 跨页结句
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜生物柴油、biodiesel＋最新建议、咨询、找谁｜两册提示向John Deere经销商核对本发动机生物柴油建议的最新变化。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜生物柴油、biodiesel＋最新建议、咨询、找谁｜原册提示向John Deere经销商核对本发动机生物柴油建议的最新变化。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P087-030｜3025E柴油常规硫量原册要求低于0.1%
 
@@ -292,6 +318,8 @@
 - 图表查值：超低硫柴油、ulsd、柴油硫含量、燃油含硫＋最高、上限、多少、须用、什么｜北美册3032E与3038E段要求只用超低硫柴油ULSD，硫含量最高0.0015%（15 mg/kg）。
 - 适用范围：限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3032E, 3038E的原册段落。
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88页，印刷第200A-2页，200A-2 Diesel Fuel (3032E and 3038E) 硫项。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜超低硫柴油、ulsd、柴油硫含量、燃油含硫＋最高、上限、多少、须用、什么｜北美册3032E与3038E段要求只用超低硫柴油ULSD，硫含量最高0.0015%（15 mg/kg）。
 
 ## KB-JD-OMTR158922-27OCT2026-FUELS-P078-001｜出口3038E柴油硫含量须低于0.5%
 
@@ -306,6 +334,8 @@
 - 图表查值：生物柴油、biodiesel＋最大掺混、上限、多少、b20、最高｜北美册按3025E和3032E/3038E分别列出掺混上限，两个段落均为B20，即石油柴油中最多掺20%生物柴油。
 - 适用范围：限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3032E, 3038E的原册段落。
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第87、88页，印刷第200A-1、200A-2页，200A-1及200A-2 Using Biodiesel Fuel 掺混上限。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜3032E、3038E 生物柴油段。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜生物柴油、biodiesel＋最大掺混、上限、多少、b20、最高｜原书 3032E 和 3038E 生物柴油掺混的上限为 B20，即石油柴油中掺混不超过 20%。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P088-003｜北美3032E与3038E使用B6至B20需专门的操作和封存程序
 
@@ -313,6 +343,8 @@
 - 图表查值：生物柴油、b6、b20＋特殊程序、专门程序、封存、储存｜北美册3032E和3038E段注明使用B6至B20时，燃油处置和机器封存均需执行专门程序。
 - 适用范围：限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3032E, 3038E的原册段落。
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88页，印刷第200A-2页，200A-2 Diesel Fuel (3032E and 3038E) 生物柴油段。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜生物柴油、b6、b20＋特殊程序、专门程序、封存、储存｜北美册3032E和3038E段注明使用B6至B20时，燃油处置和机器封存均需执行专门程序。
 
 ## KB-JD-OMTR158922-27OCT2026-FUELS-P078-002｜出口册生物柴油掺混上限B8
 
@@ -329,6 +361,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88、89页，印刷第200A-2、200A-3页，Handling and Storing Diesel Fuel 或标注章节 加油警示。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第79页，印刷第200A-2页｜Handling and Storing Diesel Fuel 或标注章节 加油警示
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油加注、柴油加油＋停机、运转、能加吗｜Handling and Storing Diesel Fuel 警示处理燃油要谨慎，发动机运转时禁止加油。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜同页两处 Handling and Storing Diesel Fuel。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油加注、柴油加油＋停机、运转、能加吗｜Handling and Storing Diesel Fuel 警示处理燃油要谨慎，发动机运转时禁止加油。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P088-005｜加油与燃油系统保养时禁止吸烟
 
@@ -338,6 +372,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88、89页，印刷第200A-2、200A-3页，Handling and Storing Diesel Fuel 或标注章节 燃油火灾警示。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第79页，印刷第200A-2页｜Handling and Storing Diesel Fuel 或标注章节 燃油火灾警示
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜加油、燃油系统＋吸烟、抽烟、禁烟｜原文禁止在油箱加油时或维修保养燃油系统时吸烟。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜同页两处 Handling and Storing Diesel Fuel。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜加油、燃油系统＋吸烟、抽烟、禁烟｜原文禁止在油箱加油时或维修保养燃油系统时吸烟。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P088-006｜柴油不得储存在镀锌容器
 
@@ -347,6 +383,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88页，印刷第200A-2页，Handling and Storing Diesel Fuel 或标注章节 镀锌容器警示。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第79页，印刷第200A-2页｜Handling and Storing Diesel Fuel 或标注章节 镀锌容器警示
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜镀锌容器、镀锌油桶、柴油储存＋能否使用、锌片、乳胶、锌胶｜原书柴油接触镀锌层会产生锌片，含水时还会生成锌胶。锌片和凝胶会堵燃油滤芯并损伤喷油器和泵。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜镀锌容器、镀锌油桶、柴油储存＋能否使用、锌片、乳胶、锌胶｜原书柴油接触镀锌层会产生锌片，含水时还会生成锌胶。锌片和凝胶会堵燃油滤芯并损伤喷油器和泵。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P088-007｜每天工作结束加满油有助于防冷凝和低温结冰
 
@@ -356,6 +394,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88、89页，印刷第200A-2、200A-3页，Handling and Storing Diesel Fuel 或标注章节 燃油油箱充填。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第79页，印刷第200A-2页｜Handling and Storing Diesel Fuel 或标注章节 燃油油箱充填
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜日终加油、加满油箱、燃油冷凝＋为什么、下班后、冰冻｜燃油储存章节建议每日工作完将油箱加满，帮助减少水分冷凝和寒冷天气结冰。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜同页两处 Handling and Storing Diesel Fuel。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜日终加油、加满油箱、燃油冷凝＋为什么、下班后、冰冻｜燃油储存章节建议每日工作完将油箱加满，帮助减少水分冷凝和寒冷天气结冰。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P089-001｜储油罐尽量装满可减少冷凝
 
@@ -410,6 +450,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第88、89页，印刷第200A-2、200A-3页，Handling and Storing Diesel Fuel 或标注章节 长期保存与燃油调理剂。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第79页，印刷第200A-2页｜Handling and Storing Diesel Fuel 或标注章节 长期保存与燃油调理剂
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜柴油长期储存、燃油周转慢＋调理剂、稳定、长时间｜原书对久存或周转慢的燃油建议添加燃油调理剂以稳定燃油；较早段落还提及抑制水分冷凝并请咨询供应商。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第88页，印刷第200A-2页｜同页两处 Handling and Storing Diesel Fuel。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜柴油长期储存、燃油周转慢＋调理剂、稳定、长时间｜原书对久存或周转慢的燃油建议添加燃油调理剂以稳定燃油；原书也提及抑制水分冷凝并请咨询供应商。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P089-006｜原书储油罐防微生物需排游离水与按季度维护
 
@@ -590,6 +632,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第89页，印刷第200A-3页，Seasonal Viscosity Oil。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Seasonal Viscosity Oil
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜季节粘度、机油粘度、机油黏度＋环境气温、怎么选、两次换油｜原书使用按预期环境气温范围选择的季节粘度发动机油。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜3025E 机油图及图下文字。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜季节粘度、机油粘度、机油黏度＋环境气温、怎么选、两次换油｜按两次换油之间预期的环境温度范围选发动机机油黏度。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P089-026｜低硅防冻液须使用原书推荐浓度
 
@@ -653,6 +697,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第89、90页，印刷第200A-3、200A-4页，Biodiesel 结句。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Biodiesel 结句
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜生物柴油、石油柴油、冬季柴油＋负10、零下10、-10°C｜生物柴油冷季节末规定低于−10°C（14°F）只用冬季级石油柴油。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜左栏开头延续生物柴油冷季说明。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜生物柴油、石油柴油、冬季柴油＋负10、零下10、-10°C｜生物柴油冷季节末规定低于−10°C（14°F）只用冬季级石油柴油。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-001｜原书不建议布料纸板或实心冬季封挡
 
@@ -662,6 +708,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Winterfronts 第1段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Winterfronts 第1段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜冬季封挡、前格栅挡板、冬季遮挡＋纸板、风险、布料｜手册不建议用布、纸板或实心挡板遮挡前格栅，原文涉及冷却液、机油及增压空气过热，并可能增加风扇和传动件负荷。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜冬季封挡、前格栅挡板、冬季遮挡＋纸板、风险、布料｜手册不建议用布、纸板或实心挡板遮挡前格栅，原文涉及冷却液、机油及增压空气过热，并可能增加风扇和传动件负荷。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-002｜使用冬季封挡时格栅中部须始终保留约25%开口
 
@@ -671,6 +719,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Winterfronts 第2段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Winterfronts 第2段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜冬季封挡、前格栅挡板＋开口面积、25%、敞开｜原书不得封闭整个前格栅，采用冬季挡板时中部约25%应维持敞开。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜冬季封挡、前格栅挡板＋开口面积、25%、敞开｜原书不得封闭整个前格栅，采用冬季挡板时中部约25%应维持敞开。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-003｜原厂禁止遮挡件直接敷在散热器芯体上
 
@@ -680,6 +730,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Winterfronts 末句。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Winterfronts 末句
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜冬季封挡、前格栅挡板＋散热器芯体、直接、禁止｜冬季封挡章节规定遮挡件任何时候均不能直接置于散热器芯体。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜冬季封挡、前格栅挡板＋散热器芯体、直接、禁止｜冬季封挡章节规定遮挡件任何时候均不能直接置于散热器芯体。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-004｜温控散热器百叶窗到93摄氏度前须全开
 
@@ -689,6 +741,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Radiator Shutters 温控段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Radiator Shutters 温控段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜散热器百叶窗、散热器百叶＋93摄氏度、全开、温度｜如安装温控散热器百叶，原书规定冷却液至93°C（200°F）时应已完全开启。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜散热器百叶窗、散热器百叶＋93摄氏度、全开、温度｜如安装温控散热器百叶，原书规定冷却液至93°C（200°F）时应已完全开启。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-005｜原书不建议手动控制散热器百叶窗
 
@@ -698,6 +752,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Radiator Shutters 手动段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Radiator Shutters 手动段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜散热器百叶窗、散热器百叶＋手动、建议、能否｜Radiator Shutters 段不建议布置手动控制的百叶系统。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜散热器百叶窗、散热器百叶＋手动、建议、能否｜Radiator Shutters 段不建议布置手动控制的百叶系统。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-006｜空对空中冷的百叶须在进气歧管温度到上限前全开
 
@@ -707,6 +763,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Radiator Shutters 空对空中冷段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Radiator Shutters 空对空中冷段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜散热器百叶窗、空对空中冷＋进气温度、歧管、全开｜采用空对空中冷时，原书要求进气歧管进气温度达到允许最大值前百叶完全开启。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜散热器百叶窗、空对空中冷＋进气温度、歧管、全开｜采用空对空中冷时，原书要求进气歧管进气温度达到允许最大值前百叶完全开启。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-007｜替代油品需按地区与实际供应咨询原厂
 
@@ -716,6 +774,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Alternative and Synthetic Lubricants 前段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Alternative and Synthetic Lubricants 前段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜替代润滑油、替代冷却液＋地区、供应、经销商｜原厂说明不同地区环境与供应可能要求替代冷却液或润滑油，相关建议由当地约翰迪尔经销商提供。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜替代润滑油、替代冷却液＋地区、供应、经销商｜原厂说明不同地区环境与供应可能要求替代冷却液或润滑油，相关建议由当地约翰迪尔经销商提供。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-008｜达到手册性能要求可使用合成润滑油
 
@@ -725,6 +785,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Alternative and Synthetic Lubricants 合成油。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Alternative and Synthetic Lubricants 合成油
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜合成润滑油、合成油＋能否、条件、性能要求｜原书允许达到手册性能要求的合成润滑油。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜合成润滑油、合成油＋能否、条件、性能要求｜原书允许达到手册性能要求的合成润滑油。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-009｜温度限值和保养间隔适用于原牌或已测试批准的油液
 
@@ -734,6 +796,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Alternative and Synthetic Lubricants 温度与间隔。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Alternative and Synthetic Lubricants 温度与间隔
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜替代润滑油、原厂油液＋温度限值、保养间隔、适用｜手册的温度限制与保养间隔用于约翰迪尔自有品牌或经过测试及获准的油液。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜替代润滑油、原厂油液＋温度限值、保养间隔、适用｜手册的温度限制与保养间隔用于约翰迪尔自有品牌或经过测试及获准的油液。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-010｜再精制基础油的成品达到规格可用
 
@@ -743,6 +807,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Alternative and Synthetic Lubricants 末段。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Alternative and Synthetic Lubricants 末段
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜再精制基础油、再精制油、再炼油＋能否、成品、性能｜原书允许再精制基料产品，条件是成品润滑剂达到性能要求。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜再精制基础油、再精制油、再炼油＋能否、成品、性能｜原书允许再精制基料产品，条件是成品润滑剂达到性能要求。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-011｜原印机油粘度图SAE 15W-40对应−15至50摄氏度
 
@@ -752,6 +818,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil 图TS1691粘度箭头 15W-40。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil 图TS1691粘度箭头 15W-40
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜15W-40、15W40＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 15W-40粘度的预期外温范围为−15至50°C。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜15W-40、15W40＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 15W-40粘度的预期外温范围为−15至50°C。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-012｜原印机油粘度图SAE 10W-40对应−25至50摄氏度
 
@@ -761,6 +829,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil 图TS1691粘度箭头 10W-40。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil 图TS1691粘度箭头 10W-40
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜10W-40、10W40＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 10W-40粘度的预期外温范围为−25至50°C。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜10W-40、10W40＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 10W-40粘度的预期外温范围为−25至50°C。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-013｜原印机油粘度图SAE 10W-30对应−25至40摄氏度
 
@@ -770,6 +840,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil 图TS1691粘度箭头 10W-30。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil 图TS1691粘度箭头 10W-30
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜10W-30、10W30＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 10W-30粘度的预期外温范围为−25至40°C。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜10W-30、10W30＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 10W-30粘度的预期外温范围为−25至40°C。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-014｜原印机油粘度图SAE 0W-40对应−40至50摄氏度
 
@@ -779,6 +851,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil 图TS1691粘度箭头 0W-40。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil 图TS1691粘度箭头 0W-40
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜0W-40、0W40＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 0W-40粘度的预期外温范围为−40至50°C。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜0W-40、0W40＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 0W-40粘度的预期外温范围为−40至50°C。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-015｜原印机油粘度图SAE 5W-30对应−30至40摄氏度
 
@@ -788,6 +862,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil 图TS1691粘度箭头 5W-30。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil 图TS1691粘度箭头 5W-30
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜5W-30、5W30＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 5W-30粘度的预期外温范围为−30至40°C。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜5W-30、5W30＋机油、粘度、黏度、温度范围｜原厂图TS1691中，SAE 5W-30粘度的预期外温范围为−30至40°C。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-016｜约翰迪尔首选发动机油原印为Plus-50 II
 
@@ -797,6 +873,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil Preferred 第1项。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil Preferred 第1项
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜plus-50 ii、plus50 ii＋机油、首选｜原册发动机油列 Plus-50 II 为首选之一。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜plus-50 ii、plus50 ii＋机油、首选｜原册发动机油列 Plus-50 II 为首选之一。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-017｜约翰迪尔首选发动机油原印为Torq-Gard Supreme
 
@@ -806,6 +884,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil Preferred 第2项。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第80页，印刷第200A-3页｜Engine Oil Preferred 第2项
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜torq-gard supreme、torq gard supreme＋机油、首选｜原册发动机油列 Torq-Gard Supreme 为首选之一。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜torq-gard supreme、torq gard supreme＋机油、首选｜原册发动机油列 Torq-Gard Supreme 为首选之一。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-018｜替代发动机油原书列API CD、CF、CF-4、CI-4、CJ-4及CK-4
 
@@ -815,6 +895,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil Other oils API。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第81页，印刷第200A-4页｜Engine Oil Other oils API
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜替代机油、发动机机油＋api等级、api分类、ck-4、cj-4｜所列原厂油缺货时，API栏给出CD、CF、CF-4、CI-4、CJ-4、CK-4这些类别。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜替代机油、发动机机油＋api等级、api分类、ck-4、cj-4｜所列原厂油缺货时，API栏给出CD、CF、CF-4、CI-4、CJ-4、CK-4这些类别。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-019｜替代发动机油原书列ACEA E-3、E-4、E-5或E-6
 
@@ -824,6 +906,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil Other oils ACEA。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第81页，印刷第200A-4页｜Engine Oil Other oils ACEA
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜替代机油、发动机机油＋acea标准、acea等级、acea｜所列原厂油缺货时，ACEA栏原印E-3、E-4、E-5或E-6。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜替代机油、发动机机油＋acea标准、acea等级、acea｜所列原厂油缺货时，ACEA栏原印E-3、E-4、E-5或E-6。
 
 ## KB-JD-OMTR158915-27OCT2026-FUELS-P090-020｜替代发动机油原书列JASO DH-1或DH-2
 
@@ -833,6 +917,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第90页，印刷第200A-4页，Engine Oil Other oils JASO。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第81页，印刷第200A-4页｜Engine Oil Other oils JASO
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜替代机油、发动机机油＋jaso、dh-1、dh-2｜所列原厂油缺货时，JASO栏原印DH-1或DH-2。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第90页，印刷第200A-4页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜替代机油、发动机机油＋jaso、dh-1、dh-2｜所列原厂油缺货时，JASO栏原印DH-1或DH-2。
 
 ## KB-JD-OMTR158922-27OCT2026-FUELS-P081-001｜出口册首选预混冷却液Cool-Gard II
 
