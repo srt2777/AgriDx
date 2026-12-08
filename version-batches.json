@@ -3017,6 +3017,13 @@
       "base": "4.1.284",
       "version": "4.1.285",
       "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-wheel-implements-91-eight-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.285",
+      "version": "4.1.286",
+      "date": "2026-12-08"
     }
   ]
 }
