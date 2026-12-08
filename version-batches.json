@@ -2975,6 +2975,13 @@
       "base": "4.1.278",
       "version": "4.1.279",
       "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-general-electrical-98-seven-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.279",
+      "version": "4.1.280",
+      "date": "2026-12-08"
     }
   ]
 }
