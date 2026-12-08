@@ -13,6 +13,7 @@ const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAt
   front_hitch: '已装前置三点悬挂',
   front_pto: '已装前置动力输出轴',
   front_axle_suspension: '已装前桥悬架',
+  air_conditioning: '已装驾驶室空调',
 };
 
 // Keep the exhaustive archive check in its own early test file so it starts

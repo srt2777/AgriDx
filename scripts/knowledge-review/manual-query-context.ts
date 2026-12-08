@@ -36,6 +36,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   rear_hitch: '后部悬挂',
   premium_front_hitch: '增强型前悬挂',
   e19_powershift: 'e19 PowerShift',
+  deere_ivt: '实车配备 IVT 无级变速箱',
+  deere_active_seat: '实车配备 ActiveSeat 主动座椅',
   kubota_wsm_gear: '机械变速',
   kubota_wsm_hst: 'HST',
   open_platform: '踏板平台型',
