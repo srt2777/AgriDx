@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import { parseDiagnosticRequest } from '../server/diagnosis/request';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { loadKnowledgeBase } from '../server/knowledge/retriever';
+import { resolveScope } from '../server/knowledge/scope';
 
 test('MF300 lift control lookups cite the original page and respect Intermix model coverage', async () => {
   loadKnowledgeBase();
@@ -31,4 +32,20 @@ test('MF300 lift control lookups cite the original page and respect Intermix mod
   const linkage = await answer('MF399', '连续泵送选择阀的右侧盖连杆怎么动作？');
   assert.match(linkage.understanding, /右侧盖.*吸油位/s);
   assert.match(linkage.sourceNote ?? '', /PDF物理第358页.*P358-007/s);
+});
+
+test('MF300 footstep configurations require a confirmed equipment statement', () => {
+  const identity = { brand: '麦赛福格森', machineType: '拖拉机', model: 'MF399' };
+  const options = (description: string) => resolveScope(
+    `维修手册 1856 559 M1。${description}，提升盖工序。`, identity,
+  ).serviceOptions;
+  assert.ok(options('踏板平台型').includes('open_platform'));
+  assert.ok(options('没有驾驶室').includes('open_platform'));
+  for (const description of [
+    '不确定是否踏板平台型', '未确认是否是脚踏平台型',
+    '不确定是否没有驾驶室', '踏板平台型、驾驶室型',
+  ]) {
+    assert.ok(!options(description).includes('open_platform'), description);
+    assert.ok(!options(description).includes('mf300_cab'), description);
+  }
 });
