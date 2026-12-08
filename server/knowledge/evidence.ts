@@ -57,6 +57,14 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     const [value] = measurements;
     return value >= Number(preloadRange[1]) && value <= Number(preloadRange[2]);
   }
+  const batteryVoltageRange = /^蓄电池电压范围(\d+\.\d+)–(\d+\.\d+)v$/i.exec(term);
+  if (batteryVoltageRange) {
+    const readings = new Set([...query.matchAll(/(?<![\d.])(\d+(?:[.,]\d+)?)\s*(?:v(?:olts?)?(?![a-z0-9])|伏)/gi)]
+      .map(match => Number(match[1].replace(',', '.'))));
+    if (readings.size !== 1) return false;
+    const [reading] = readings;
+    return reading >= Number(batteryVoltageRange[1]) && reading <= Number(batteryVoltageRange[2]);
+  }
   const temperature = /^(\d+)(°[CF]|摄氏度|华氏度)$/i.exec(term);
   if (temperature) {
     const celsius = /°C|摄氏度/i.test(temperature[2]);
@@ -168,7 +176,7 @@ export function isMasseyLiftMechanismLookup(question: string): boolean {
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:只|个|种|支|颗|片|面|(?:整)?圈|升|毫升|毫米|厘米|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
+    /多少|几(?:只|个|种|支|颗|片|面|段|(?:整)?圈|升|毫升|毫米|厘米|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&

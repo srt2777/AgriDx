@@ -1,0 +1,316 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 53,
+  "resulting_formal": 84608,
+  "originals": {
+    "468": {
+      "physical_page": 468,
+      "printed_page": "14A-32",
+      "edition": "Émission 2",
+      "render_sha256": "35122e4ecd19135871ca9c1510a2317327ebd94c3c4f26ec0729fded04b1c691"
+    },
+    "469": {
+      "physical_page": 469,
+      "printed_page": "14A-33",
+      "edition": "Émission 2",
+      "render_sha256": "2edcf23ba0b649306cada3a5a6aea068203ee12a7f5ae18d191b1f49a1f0d685"
+    },
+    "470": {
+      "physical_page": 470,
+      "printed_page": "14A-34",
+      "edition": "Émission 2",
+      "render_sha256": "e80c0739c360d5ec771a20e27fc6bbe803ff1380911b6387d5342de640c06890"
+    },
+    "471": {
+      "physical_page": 471,
+      "printed_page": "14A-35",
+      "edition": "Émission 2",
+      "render_sha256": "3c3e68e23426636a4be6bea9710521b03ddb3a76924585acbcbd62fb69713f89"
+    }
+  },
+  "pages": {
+    "468": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P468-001",
+        "KB-MF-300-1856559M1-FR-P468-002",
+        "KB-MF-300-1856559M1-FR-P468-003",
+        "KB-MF-300-1856559M1-FR-P468-004",
+        "KB-MF-300-1856559M1-FR-P468-005",
+        "KB-MF-300-1856559M1-FR-P468-006",
+        "KB-MF-300-1856559M1-FR-P468-007",
+        "KB-MF-300-1856559M1-FR-P468-008",
+        "KB-MF-300-1856559M1-FR-P468-009",
+        "KB-MF-300-1856559M1-FR-P468-010",
+        "KB-MF-300-1856559M1-FR-P468-011",
+        "KB-MF-300-1856559M1-FR-P468-012",
+        "KB-MF-300-1856559M1-FR-P468-013",
+        "KB-MF-300-1856559M1-FR-P468-014",
+        "KB-MF-300-1856559M1-FR-P468-015",
+        "KB-MF-300-1856559M1-FR-P468-016",
+        "KB-MF-300-1856559M1-FR-P468-017",
+        "KB-MF-300-1856559M1-FR-P468-018",
+        "KB-MF-300-1856559M1-FR-P468-019"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P458-002",
+        "KB-MF-300-1856559M1-FR-P458-005",
+        "KB-MF-300-1856559M1-FR-P458-006",
+        "KB-MF-300-1856559M1-FR-P440-018",
+        "KB-MF-300-1856559M1-FR-P440-020"
+      ],
+      "fully_split": true
+    },
+    "469": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P469-001",
+        "KB-MF-300-1856559M1-FR-P469-002",
+        "KB-MF-300-1856559M1-FR-P469-003",
+        "KB-MF-300-1856559M1-FR-P469-004",
+        "KB-MF-300-1856559M1-FR-P469-005",
+        "KB-MF-300-1856559M1-FR-P469-006",
+        "KB-MF-300-1856559M1-FR-P469-007",
+        "KB-MF-300-1856559M1-FR-P469-008",
+        "KB-MF-300-1856559M1-FR-P469-009",
+        "KB-MF-300-1856559M1-FR-P469-010",
+        "KB-MF-300-1856559M1-FR-P469-011",
+        "KB-MF-300-1856559M1-FR-P469-012",
+        "KB-MF-300-1856559M1-FR-P469-013"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "470": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P470-001",
+        "KB-MF-300-1856559M1-FR-P470-002",
+        "KB-MF-300-1856559M1-FR-P470-003",
+        "KB-MF-300-1856559M1-FR-P470-004",
+        "KB-MF-300-1856559M1-FR-P470-005",
+        "KB-MF-300-1856559M1-FR-P470-006",
+        "KB-MF-300-1856559M1-FR-P470-007",
+        "KB-MF-300-1856559M1-FR-P470-008",
+        "KB-MF-300-1856559M1-FR-P470-009",
+        "KB-MF-300-1856559M1-FR-P470-010",
+        "KB-MF-300-1856559M1-FR-P470-011",
+        "KB-MF-300-1856559M1-FR-P470-012",
+        "KB-MF-300-1856559M1-FR-P470-013",
+        "KB-MF-300-1856559M1-FR-P470-014"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "471": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P471-001",
+        "KB-MF-300-1856559M1-FR-P471-002",
+        "KB-MF-300-1856559M1-FR-P471-003",
+        "KB-MF-300-1856559M1-FR-P471-004",
+        "KB-MF-300-1856559M1-FR-P471-005",
+        "KB-MF-300-1856559M1-FR-P471-006",
+        "KB-MF-300-1856559M1-FR-P471-007"
+      ],
+      "citations": [],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 5,
+  "agent_checks": {
+    "rows": 53,
+    "modelTests": 477,
+    "counts": {
+      "exact": 477,
+      "wrongPublication": 477,
+      "wrongModel": 53
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "14A-02后密封带先揭开多少背纸？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-32重装步骤8至9，先揭起并剪下新后密封带三分之一背纸，保留其余三分之二背纸。用塑壳小定位凸榫定位带背纸的部分，先把裸露胶部保持离开仪表台。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第468页，印刷第14A-32页，Émission 2，14A-02 / Remontage 8 et 9。 KB-MF-300-1856559M1-FR-P468-003"
+    },
+    {
+      "model": "MF375",
+      "question": "后期仪表台密封带是几段？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-32末注说，为便于装配，后期拖拉机的仪表台后密封带改用三段。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第468页，印刷第14A-32页，Émission 2，14A-02 / Remontage / Nota véhicules ultérieurs。 KB-MF-300-1856559M1-FR-P468-006"
+    },
+    {
+      "model": "MF360",
+      "question": "14A-03原厂蓄电池冷启动能力按什么温度、几分钟？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-03以国际电工委员会规范说明当时的蓄电池冷起动能力，持续起动条件下在 −18 °C 提供规定电流达1分钟。历史原册定义按该册读取，选用替换品须核对所用评级制式。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第468页，印刷第14A-32页，Émission 2，14A-03 / Introduction / Capacité de démarrage à froid。 KB-MF-300-1856559M1-FR-P468-008"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL748写蓄电池酸是加水还是加酸？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-03原厂安全图TL748警告，稀释作业应缓慢把酸加入水中，严禁把水倒入酸中。遵照蓄电池和现场的化学品操作要求。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第468页，印刷第14A-32页，Émission 2，14A-03 / Précautions 2 / TL748。 KB-MF-300-1856559M1-FR-P468-011"
+    },
+    {
+      "model": "MF360",
+      "question": "蓄电池充电有何明火或通风要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-03安全第3及7项说，充电会产生有爆炸风险的气体，须良好通风并远离明火和火花，处理与检查蓄电池时禁止吸烟。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第468页，印刷第14A-32页，Émission 2，14A-03 / Précautions 3 et 7 / Ventilation。 KB-MF-300-1856559M1-FR-P468-012"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-03蓄电池端子涂什么防腐？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-03第3项将端子涂凡士林列入例行保养，用于防止端子腐蚀。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第468页，印刷第14A-32页，Émission 2，14A-03 / Entretien de routine 3。 KB-MF-300-1856559M1-FR-P468-018"
+    },
+    {
+      "model": "MF375",
+      "question": "电解液通常低于32°C的较凉气候首次加注比重多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-33表只适用于这款可加液原册蓄电池。环境温度通常低于32 °C 时，新单格首次加注的电解液比重校正到25 °C 后应为1.260。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第469页，印刷第14A-33页，Émission 2，14A-03 / Table poids spécifiques / Inférieure à 32°C / Cellules neuves。 KB-MF-300-1856559M1-FR-P469-001"
+    },
+    {
+      "model": "MF398",
+      "question": "电解液经常高于32°C较热气候充完电的比重多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-33原厂充电表说，环境温度经常高于32 °C 的低比重蓄电池充电结束时，校正到25 °C 的比重在1.220至1.240之间。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第469页，印刷第14A-33页，Émission 2，14A-03 / Table poids spécifiques / Supérieure à 32°C / En fin de charge。 KB-MF-300-1856559M1-FR-P469-004"
+    },
+    {
+      "model": "MF360",
+      "question": "14A-33蓄电池电解液充电温度上限多高？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-33原表列充电中电解液最高允许温度52 °C，括号内原印125 °F。按实际蓄电池制造商温度限制核对替换品。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第469页，印刷第14A-33页，Émission 2，14A-03 / Table poids spécifiques / Température maximale。 KB-MF-300-1856559M1-FR-P469-005"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-33的比重计温度校正示例15℃是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-33温度校正以25 °C 为参考，实测温度每高10 °C 在读数上加0.007。较低温度的示例把15 °C 读到1.267校为25 °C 的1.260。低温文字原印同时出现“低于10 °C”，与示例措辞不一，应核对厂方适用比重计规范。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第469页，印刷第14A-33页，Émission 2，14A-03 / Note de correction de température。 KB-MF-300-1856559M1-FR-P469-006"
+    },
+    {
+      "model": "MF398",
+      "question": "干荷电蓄电池首次加注液位高出隔板几毫米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-33原册干荷电池每格初装液面高出内部隔板6 mm（1/4英寸），几分钟后液面若初降，复核上述水平。该尺度只适用所述可开盖原电池。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第469页，印刷第14A-33页，Émission 2，14A-03 / Remplissage 1–2 / 6 mm。 KB-MF-300-1856559M1-FR-P469-011"
+    },
+    {
+      "model": "MF398",
+      "question": "干荷电蓄电池总电解液容量几升？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-33给原册可加液蓄电池总电解液容量4.5至4.7 L，原印1至1.03英制加仑或1.19至1.24美制加仑。查表时结合对应用料、液面和替换电池规格。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第469页，印刷第14A-33页，Émission 2，14A-03 / Remplissage 1 / Capacité totale。 KB-MF-300-1856559M1-FR-P469-012"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL749比重表在通常低于25℃地区，70%电量对应多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34比重计判读表按通常低于25 °C 的环境分类，70%电量对应1.230至1.250。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 1 / TL749 / Table <25°C / Chargée à 70%。 KB-MF-300-1856559M1-FR-P470-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL749比重表在通常高于25℃地区，70%电量对应多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34比重计判读表按通常高于25 °C 的环境分类，70%电量对应1.170至1.190。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 1 / TL749 / Table >25°C / Chargée à 70%。 KB-MF-300-1856559M1-FR-P470-007"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL749刚补液后多久能用比重计？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34不在刚补液时立即用比重计。原册要求给这类可加液蓄电池充电1至2小时，再读电解液比重。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 1 / Nota / TL749。 KB-MF-300-1856559M1-FR-P470-009"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL750做大负荷放电，测得12.75伏应加多少安测试负荷？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34大负荷放电试验表，在所测电池电压12.6至12.90 V时的原厂测试负荷为400 A。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 2 / TL750 / 12,6–12,90 V。 KB-MF-300-1856559M1-FR-P470-011"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL750做大负荷放电，测得12.45 V应加多少安测试负荷？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34大负荷放电试验表，在所测电池电压12.4至12.55 V时的原厂测试负荷为300 A。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 2 / TL750 / 12,4–12,55 V。 KB-MF-300-1856559M1-FR-P470-012"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL750做大负荷放电，测得12.27V应加多少安测试负荷？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34大负荷放电试验表，在所测电池电压12.2至12.30 V时的原厂测试负荷为180 A。相邻行之间的未列电压不按近似行套用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 2 / TL750 / 12,2–12,30 V。 KB-MF-300-1856559M1-FR-P470-013"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL750做大负荷放电最低带载电压是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-34图TL750规定，施加该表匹配负荷并读取电压后，电压不应低于9 V。此值是本册蓄电池试验阈值，区分第14A-35起动线路逐项测试。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第470页，印刷第14A-34页，Émission 2，14A-03 / Essai 2 / TL750 / Tension sous charge。 KB-MF-300-1856559M1-FR-P470-014"
+    },
+    {
+      "model": "MF360",
+      "question": "14A-04预啮合起动机靠什么防超速？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-04描述电瓶给起动机供电并转换为机械功。原系列使用带继电器的预啮合起动机，小齿轮先与飞轮齿圈啮合再起动。发动机起动后，对应内置离合器防止飞轮将电枢拖到过高转速。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第471页，印刷第14A-35页，Émission 2，14A-04 / Démarreur / Introduction。 KB-MF-300-1856559M1-FR-P471-001"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-35起动机试验1比重低于1.230时原表什么要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-35启动系统试验1从各格电解液比重判读。低于1.230时原表要求对蓄电池充电或更换后重新试验。此表用于该原装蓄电池的起动系统流程。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第471页，印刷第14A-35页，Émission 2，14A-04 / Essai 1 / Figure 1 / TL749 / <1,230。 KB-MF-300-1856559M1-FR-P471-002"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-35起动机试验2要检查哪些连接？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-35试验2查蓄电池、搭铁、起动机及起动电磁开关各连接处有无松脱和污物。原表松动或脏污分支先处理连接，合格分支进入试验3。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第471页，印刷第14A-35页，Émission 2，14A-04 / Essai 2 / Connexions。 KB-MF-300-1856559M1-FR-P471-004"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL751起动系统试验3的停机拉索要在什么条件下？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-35的图TL751是起动系统蓄电池带载电压试验。手册记录的测试条件是停机拉索保持拉出，使用起动开关和图示电压表位置获取读数。引用用于核对受训维修人员的测试条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第471页，印刷第14A-35页，Émission 2，14A-04 / Essai 3 / Figure 2 / TL751 / Tirette d’arrêt。 KB-MF-300-1856559M1-FR-P471-005"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL751起动系统试验3等于9伏时对应原表哪项？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-35图TL751原表在该带负荷试验读值9.0 V或以上时转入原册第4项测试。九伏整归此分支。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第471页，印刷第14A-35页，Émission 2，14A-04 / Essai 3 / Figure 2 / TL751 / >=9,0 V。 KB-MF-300-1856559M1-FR-P471-007"
+    },
+    {
+      "question": "查维修手册 1856 559 M1。图TL750蓄电池大负荷放电电压是12.35V，测试负荷多少安？",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF375。你描述的是“查维修手册            。图TL750蓄电池大负荷放电电压是12.35V，测试负荷多少安？”。目前还不能只凭这一现象确定具体故障。",
+      "kind": "outside_voltage_rows"
+    },
+    {
+      "question": "查维修手册 1856 559 M1。图TL750蓄电池大负荷放电电压是12.56V，测试负荷多少安？",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF375。你描述的是“查维修手册            。图TL750蓄电池大负荷放电电压是12.56V，测试负荷多少安？”。目前还不能只凭这一现象确定具体故障。",
+      "kind": "outside_voltage_rows"
+    },
+    {
+      "question": "查维修手册 1856 559 M1。图TL750蓄电池大负荷放电电压是12.27V或12.75V，测试负荷多少安？",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF375。你描述的是“查维修手册            。图TL750蓄电池大负荷放电电压是12.27V或12.75V，测试负荷多少安？”。目前还不能只凭这一现象确定具体故障。",
+      "kind": "outside_voltage_rows"
+    }
+  ]
+}
