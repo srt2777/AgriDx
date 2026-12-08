@@ -957,7 +957,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const unitedStatesEdition = equipmentMentioned(queryIdentity, unitedStatesMarket) &&
     !uncertainUnitedStatesMarket.test(queryIdentity) && !conflictingUnitedStatesMarket.test(queryIdentity) && !nonEnglishManual;
   const northAmericanMarket = /(?:北美(?:出口)?|美国|加拿大)(?:版|市场|规格)|美版|\b(?:North American|US|American|Canadian)\s+(?:edition|market|export)\b/i;
-  const incompatibleNorthAmericanMarket = nonEnglishManual ||
+  const genericEnglishExportEdition = /(?<!北美)英文(?:通用)?出口版|\bEnglish\s+(?:general\s+)?export\s+edition\b/i.test(queryIdentity);
+  const incompatibleNorthAmericanMarket = nonEnglishManual || genericEnglishExportEdition ||
     /(?:中国|国内|欧洲|欧盟|日本|澳洲|澳大利亚|新西兰|俄罗斯)(?:版|市场|交付)|国行|日版|欧版|澳版|\b(?:Chinese|European|Japanese|Australian|New Zealand|Russian)\s+(?:edition|market|export)\b/i.test(queryIdentity) ||
     /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?(?:(?:北美(?:出口)?|美国|加拿大)(?:版|市场|规格)|美版)|\b(?:not|possibly)\s+(?:an?\s+)?(?:North American|US|American|Canadian)\s+(?:edition|market|export)\b/i.test(queryIdentity);
   const northAmericanEdition = equipmentMentioned(queryIdentity, northAmericanMarket);

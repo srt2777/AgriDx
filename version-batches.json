@@ -2779,6 +2779,13 @@
       "base": "4.1.250",
       "version": "4.1.251",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-9x30t-8x30-acu-first-grid-75-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.251",
+      "version": "4.1.252",
+      "date": "2026-12-08"
     }
   ]
 }
