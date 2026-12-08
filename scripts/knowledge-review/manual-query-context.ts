@@ -38,6 +38,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   e19_powershift: 'e19 PowerShift',
   deere_ivt: '实车配备 IVT 无级变速箱',
   deere_active_seat: '实车配备 ActiveSeat 主动座椅',
+  deere_jdlink: '实车配备 JDLink 远程信息系统',
   kubota_wsm_gear: '机械变速',
   kubota_wsm_hst: 'HST',
   open_platform: '踏板平台型',
