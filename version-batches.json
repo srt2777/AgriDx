@@ -2940,6 +2940,13 @@
       "base": "4.1.273",
       "version": "4.1.274",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-coolant-battery-36-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.274",
+      "version": "4.1.275",
+      "date": "2026-12-08"
     }
   ]
 }
