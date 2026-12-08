@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T09:24:23+08:00",
+  "observedAt": "2026-12-08T09:26:25+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 408,
+    "reviewedDrafts": 278,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T09:24:23+08:00",
+        "observedAt": "2026-12-08T09:26:25+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
         "pagesWithFormalCitations": 19400,
-        "pagesWithDraftCitations": 39
+        "pagesWithDraftCitations": 14
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-ce17c6baaec9d60259655ca1ef065d118e88d9713f7688410b5e9dfb242a5d13.json",
+  "indexAsset": "assets/manual-page-ledger-1ed08bf2b20b19b1f8c45412afcc9c818197f05037f053409a4aa7094a1007ab.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -700,6 +700,14 @@
       "fully_split_pages": 8,
       "formal_source_commit": "23e79d643df99a17f03e03f17c9b0f4c6b5ca321",
       "at": "2026-12-08T09:24:23+08:00"
+    },
+    "deere-eight-directory-closure-130-auto-20261207": {
+      "approved_entries": 130,
+      "alternate_citations": 0,
+      "reference_pages": 25,
+      "fully_split_pages": 15,
+      "formal_source_commit": "378128132fcbd81669e718bbc2ad847e3a56e575",
+      "at": "2026-12-08T09:26:25+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
