@@ -1,0 +1,1209 @@
+{
+  "independent_new": 81,
+  "resulting_formal": 82877,
+  "original_occurrences": 243,
+  "physical_pages": {
+    "OMRE560402:514": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 514,
+      "printed_page": "180-3",
+      "original_render_sha256": "5d20c23dbd0c0d03f7f7a79c53e222f07b64a9386df673de5772fc51e7b25eed",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P514-001",
+        "KB-JD-7R-OMRE560402-L3-P514-002",
+        "KB-JD-7R-OMRE560402-L3-P514-003",
+        "KB-JD-7R-OMRE560402-L3-P514-004",
+        "KB-JD-7R-OMRE560402-L3-P514-005",
+        "KB-JD-7R-OMRE560402-L3-P514-006",
+        "KB-JD-7R-OMRE560402-L3-P514-007",
+        "KB-JD-7R-OMRE560402-L3-P514-008",
+        "KB-JD-7R-OMRE560402-L3-P514-009",
+        "KB-JD-7R-OMRE560402-L3-P514-010",
+        "KB-JD-7R-OMRE560402-L3-P514-011",
+        "KB-JD-7R-OMRE560402-L3-P514-012",
+        "KB-JD-7R-OMRE560402-L3-P514-013",
+        "KB-JD-7R-OMRE560402-L3-P514-014",
+        "KB-JD-7R-OMRE560402-L3-P514-015",
+        "KB-JD-7R-OMRE560402-L3-P514-016",
+        "KB-JD-7R-OMRE560402-L3-P514-017",
+        "KB-JD-7R-OMRE560402-L3-P514-018",
+        "KB-JD-7R-OMRE560402-L3-P514-019",
+        "KB-JD-7R-OMRE560402-L3-P514-020",
+        "KB-JD-7R-OMRE560402-L3-P514-021",
+        "KB-JD-7R-OMRE560402-L3-P514-022",
+        "KB-JD-7R-OMRE560402-L3-P514-023",
+        "KB-JD-7R-OMRE560402-L3-P514-024",
+        "KB-JD-7R-OMRE560402-L3-P514-025",
+        "KB-JD-7R-OMRE560402-L3-P514-026",
+        "KB-JD-7R-OMRE560402-L3-P514-027",
+        "KB-JD-7R-OMRE560402-L3-P514-028",
+        "KB-JD-7R-OMRE560402-L3-P514-029",
+        "KB-JD-7R-OMRE560402-L3-P514-030",
+        "KB-JD-7R-OMRE560402-L3-P514-031",
+        "KB-JD-7R-OMRE560402-L3-P514-032",
+        "KB-JD-7R-OMRE560402-L3-P514-033",
+        "KB-JD-7R-OMRE560402-L3-P514-034",
+        "KB-JD-7R-OMRE560402-L3-P514-035",
+        "KB-JD-7R-OMRE560402-L3-P514-036",
+        "KB-JD-7R-OMRE560402-L3-P514-037",
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "AIC 000158.04": [
+          "4e06bbe3cfdb883fb93ce7f0de0162ebb6c6da44dd2bee6bf7051f2c3701f358"
+        ],
+        "AIC 000628.02": [
+          "d77c975514595fafc0771de73850982c9bf7ae03f2b850a053ca5bd3c7827386"
+        ],
+        "AIC 000628.12": [
+          "f4ec6cca8420ec8deaea13b63e02909000626d0369f71d841c47185ebcac9d47"
+        ],
+        "AIC 520257.02": [
+          "1bdc3be38f6d07074884cff6ee03429acd126a3e94694089fb8a0b9ddd4efd2c"
+        ],
+        "AIC 520285.02": [
+          "95cf44855f03acde80f164f430501c11e1972462147a8059568b032ca6a3ab48"
+        ],
+        "AIC 520285.03": [
+          "a5240627de32811871752ebc46e4e19a5acecb5b418960fe75ab2277dcc7f0ec"
+        ],
+        "AIC 520285.11": [
+          "c291c9ede7bd2d1b5f4572aedc84c32084019192fed6a4a951876a6c2585f493"
+        ],
+        "AIC 520286.02": [
+          "1174419362d0e955619aaed5ea5631d0024b9d4b5529330260933b6dc532c9a8"
+        ],
+        "AIC 520286.04": [
+          "f5e532cf8167d750721cc04317a7208660d1d8aac47934ce2428a554049a5a31"
+        ],
+        "AIC 520286.11": [
+          "abeca204d821ca6b6716da4c275d69194411de1a9533005c3d92ce82023247be"
+        ],
+        "AIC 520870.02": [
+          "fab877a8e4dfaa26322612927582362b17cd64b4ee2a7bf901b0ca7de908518d"
+        ],
+        "AIC 520871.02": [
+          "136466baa04fcf03718a28df29b3b34fadccf6730113f76ba32fa68ba6757a8b"
+        ],
+        "AIC 520872.02": [
+          "5b676b15d2f8ea461d2db2b74dff090a0fddf42e1520bc6d6ac7e17aef7244d8"
+        ],
+        "AIC 521128.02": [
+          "39d4e9ed3bdbfbab101853647b79de1fdc9ea18c56382477d6f5bf4571e805e2"
+        ],
+        "AIC 521128.08": [
+          "e207e90af0cd9262ebc6cf59a5bb50ae9235e17ea3fa5ca9a44559771e52fab7"
+        ],
+        "AIC 521132.02": [
+          "0f5ad24f257c100a6a20697c51e408c4fabafc30fc415c76785808f84022db83"
+        ],
+        "AIC 521132.08": [
+          "e6a14540018b4b597a5841822b70eb5d0799cd2bc4b92c5f0ab087108eb24b6a"
+        ],
+        "AIC 521133.02": [
+          "b8c3f641dc0490e8e4817d52a4ca0e7eab3178054f4f8e7accc904007abc8621"
+        ],
+        "AIC 521133.08": [
+          "516c2fc9db523ce0cd5c4a06b90b3b80325acd795346eb514865ceb0218c959a"
+        ],
+        "AIC 521136.02": [
+          "13225adc307a36f1d2091c618d4247298497f990e82cf7daf9912c54261522ed"
+        ],
+        "AIC 521136.08": [
+          "efc813c7a2348fda56fdd8bce2a84ec6b5be688568baa5ceac5461701e34c8aa"
+        ],
+        "AIC 522189.02": [
+          "3151bb91e22fc40fe07bdc5390652711a1df95ee9cfabb6f1bc02a2808605a91"
+        ],
+        "AIC 522189.11": [
+          "5642171645f0559e419c562bf90a203776e834092f0523536fce47c412721895"
+        ],
+        "AIC 522546.02": [
+          "b40f09c0911bdbbd430ead8ceb02f38ec6e10dbae7b2f7ecd279be067108d9bf"
+        ],
+        "AIC 522549.02": [
+          "12374a769203cb3eac2ea9edaf496d7becdd6fc70bb9bc6fcabda1658da96502"
+        ],
+        "AIC 523349.02": [
+          "e951bab0cd3e1aba08b01710c8678ce6e1f68324771d3fef4b4bc3dffe8fc1aa"
+        ],
+        "AIC 523349.03": [
+          "98bee77ce947b30c67cb34a31298c0dd9d012fdfce966b8ce85e87bf17a635c2"
+        ],
+        "AIC 523349.04": [
+          "3090d5fa388281ba29843653f58200a8e1d03b91f0c3285f26198480e2381acc"
+        ],
+        "AIC 523349.11": [
+          "352918cc8d940e06759f2d434d50b5ba535173aeb5680349ee34bcd0b7e43ac7"
+        ],
+        "AIC 523670.02": [
+          "7bd6fef3c0ebf700bdbda83798d0d76f93c697f21be34b8a9695477ef0e0d719"
+        ],
+        "AIC 523670.11": [
+          "910d023a980f2fca6be2fb9b9fcb035be827814ff7a98934691f42fb4d79ffaf"
+        ],
+        "AIC 523745.02": [
+          "7cce58c9cce620b186d31e9495c476b6fb5b95d9f2e1a325d409cf0e175c2b7e"
+        ],
+        "AIC 523745.03": [
+          "b0a17b3a4f7964505c8ddee8d72362b1dac303766396e37d5a9fcd79469c9c7a"
+        ],
+        "AIC 523745.04": [
+          "7c954ac499a78e1f14e52d9eece21b6e5fae2bf328d0a717236a4b0bef2e2c2f"
+        ],
+        "AIC 523745.11": [
+          "4fa5e1f7eb25ff39f8f2147a6415188884d3081b1e74f05065ebadf100504c9d"
+        ],
+        "AIC 523776.11": [
+          "3378dd9c5ca8425c23cb2af8a80bd2276b7534cefb98e01022ddff3e736a2306"
+        ],
+        "AIC 523923.02": [
+          "213b3046b9c4126a2f71a2699c9f504e0c0f6011ca7e5e4b92b04dc97fa4e1f3"
+        ]
+      }
+    },
+    "OMRE560402:515": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 515,
+      "printed_page": "180-4",
+      "original_render_sha256": "074fce1bdf1f7683d66cb50119b05e737604bc52983188fb0c1318b62747d911",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P515-001",
+        "KB-JD-7R-OMRE560402-L3-P515-002",
+        "KB-JD-7R-OMRE560402-L3-P515-003",
+        "KB-JD-7R-OMRE560402-L3-P515-004",
+        "KB-JD-7R-OMRE560402-L3-P515-005",
+        "KB-JD-7R-OMRE560402-L3-P515-006",
+        "KB-JD-7R-OMRE560402-L3-P515-007",
+        "KB-JD-7R-OMRE560402-L3-P515-008",
+        "KB-JD-7R-OMRE560402-L3-P515-009",
+        "KB-JD-7R-OMRE560402-L3-P515-010",
+        "KB-JD-7R-OMRE560402-L3-P515-011",
+        "KB-JD-7R-OMRE560402-L3-P515-012",
+        "KB-JD-7R-OMRE560402-L3-P515-013",
+        "KB-JD-7R-OMRE560402-L3-P515-014",
+        "KB-JD-7R-OMRE560402-L3-P515-015",
+        "KB-JD-7R-OMRE560402-L3-P515-016",
+        "KB-JD-7R-OMRE560402-L3-P515-017",
+        "KB-JD-7R-OMRE560402-L3-P515-018",
+        "KB-JD-7R-OMRE560402-L3-P515-019",
+        "KB-JD-7R-OMRE560402-L3-P515-020",
+        "KB-JD-7R-OMRE560402-L3-P515-021",
+        "KB-JD-7R-OMRE560402-L3-P515-022",
+        "KB-JD-7R-OMRE560402-L3-P515-023",
+        "KB-JD-7R-OMRE560402-L3-P515-024",
+        "KB-JD-7R-OMRE560402-L3-P515-025",
+        "KB-JD-7R-OMRE560402-L3-P515-026",
+        "KB-JD-7R-OMRE560402-L3-P515-027",
+        "KB-JD-7R-OMRE560402-L3-P515-028",
+        "KB-JD-7R-OMRE560402-L3-P515-029",
+        "KB-JD-7R-OMRE560402-L3-P515-030",
+        "KB-JD-7R-OMRE560402-L3-P515-031"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "AIC 523923.04": [
+          "1c72065f4b09db032ed8209be1a709734bfefe563c506207c03a2c86ca8ba74f"
+        ],
+        "AIC 523953.02": [
+          "1ab3c16f7e36c4b0682825a28d9caca7a1a949cee6bf03da8b5b0b6d84e55a41"
+        ],
+        "AIC 523953.03": [
+          "b5231d7bcaccee7b103e6c3c4f74207e6870fc222ebc32a1e030cc494819c6cb"
+        ],
+        "AIC 523953.04": [
+          "1f2a46b234b464ff505a7fc6d1bd64e8b5aea2827887e2fcc910a96dd516c777"
+        ],
+        "AIC 523954.11": [
+          "9bcd01a22827cfc1c2f02fc8331b70ddc1ad1a49c9360f5d59f487daa873d073"
+        ],
+        "AIC 523971.03": [
+          "15d52574ad134a45e13152071ea1b4914fb3bb3d74089fbda7348a5780077ade"
+        ],
+        "AIC 523971.04": [
+          "e88fd64851863c7757eb168dcb475c20a9304dab3874e27473cde6e405ca976d"
+        ],
+        "AIC 524019.31": [
+          "84dcf121e258ca276109d5d2940043893d864c6f17dde381ce06ad141a2a80d3"
+        ],
+        "AIC 524021.31": [
+          "57e1d91eb061185a0531bc59c77d865b84a8889e738126e32b9ab2d64a06e49d"
+        ],
+        "AIC 524096.02": [
+          "0e66bbf0f32b751b144b6e4ba3eead483c254650a5c759229d5a7ef2738c26f0"
+        ],
+        "AIC 524096.03": [
+          "54e4af563a0c58152e8b755bdddb8014463e74d007710d5871dac568f075a385"
+        ],
+        "AIC 524096.04": [
+          "8f841abfc68296b6c28547a008a7f91b0b281504991fd38351886f3c94ad8d7c"
+        ],
+        "AIC 524102.02": [
+          "c73a6e58931c7d40a9b022a039665ce784d6f765fbfe3738982c407e3149f17b"
+        ],
+        "AIC 524102.03": [
+          "36a9714d885ba9a3865b75b9fc0715625043dc0143070792814de264d0a4fca5"
+        ],
+        "AIC 524102.04": [
+          "bd264fef3522af4e0e45f6d4e3db64d8bd73bb7fe4555210493edba928456719"
+        ],
+        "AIC 524103.02": [
+          "6147b3b56107d5a93eaed92c0368c8cd15f0cbe61bee5614d341863bcec41c84"
+        ],
+        "AIC 524103.03": [
+          "ee432500b4cab560fc025c6ebf0ae893379e1d5005273e0cca4c838f56d2709d"
+        ],
+        "AIC 524103.04": [
+          "dede56aca560007963025d16c7b7283218c3bc944376ea532bfb2b85e83f8afe"
+        ],
+        "AIC 524104.02": [
+          "c3cbbb834d206428a9b26de15a08a26824f4504d5571afd4349800511f2ab328"
+        ],
+        "AIC 524104.03": [
+          "4d624b9b4421e098c65e6d5be51c1877befe93fafe63e0a1fd90ed60d4a608cf"
+        ],
+        "AIC 524104.04": [
+          "10f9ecc598929c4c2161f2d03120f49d7c93c69c30260d1c6ebdc5ce1bd69c7f"
+        ],
+        "AIC 524105.02": [
+          "80371c20fed4da3247fb4589a72d1af5b7363c0ba675ef6793e20e2aa866352c"
+        ],
+        "AIC 524105.03": [
+          "ba36c7b8d071cf177f44a3a9dc00026ae2c22efc86efee50eedd498e5e72e903"
+        ],
+        "AIC 524105.04": [
+          "79cdb91471c1fac12fa0b2d268d19c2fb417fd85b89490685ece28fe6d76f01f"
+        ],
+        "AIC 524212.11": [
+          "a540622b854b112dbdfd2ad6c1eb7dbd4ae896b077126b6fe3021e1c56ecdade"
+        ],
+        "AIC 524216.02": [
+          "9cdb35e55524e6bb043bdedc38e9f4aaf1b5057563d3dec26a15dd3d73b826d5"
+        ],
+        "AIC 524222.02": [
+          "ebde02619c3d30eb93d6d3e2e93a6ea6c6dbad695013ae69f04690b2071d09a4"
+        ],
+        "AIC 524222.03": [
+          "cdd525f894ff66438b21b3fd99f0ed2ab84e686784a087a7acf3ed068b264e14"
+        ],
+        "AIC 524222.04": [
+          "44a3b07111f183f1b0bb2d8e8b3b75a74dd5d563ae18ac50687ee538340cc634"
+        ],
+        "AIC 524222.11": [
+          "5a6f0373ba63f22d1246a35ddee718408b4245cad9b56bf51a436f80af7d4a78"
+        ],
+        "AIC 524224.02": [
+          "bc83dda7c0b9fee5b49743ce637c581329dfb96c1b6df10425f9d5f0f7bfcb2b"
+        ]
+      }
+    },
+    "OMRE560402:516": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 516,
+      "printed_page": "180-5",
+      "original_render_sha256": "3d8fa52d91817205231c6a969139aa5356b2b01b274bedf409c2f11a3e65302e",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P516-001",
+        "KB-JD-7R-OMRE560402-L3-P516-002",
+        "KB-JD-7R-OMRE560402-L3-P516-003",
+        "KB-JD-7R-OMRE560402-L3-P516-004",
+        "KB-JD-7R-OMRE560402-L3-P516-005",
+        "KB-JD-7R-OMRE560402-L3-P516-006",
+        "KB-JD-7R-OMRE560402-L3-P516-007",
+        "KB-JD-7R-OMRE560402-L3-P516-008",
+        "KB-JD-7R-OMRE560402-L3-P516-009"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "ASU 000628.12": [
+          "eb0ae426f6fed36a79b41410bff7f8318808f58a9015eec6ce87d85b5b1ac17c",
+          "d6b628552f8608b7bff2ca8137d7f25afb70f527a7378479d8ac702b7e97238e"
+        ],
+        "ATC 520870.02": [
+          "4739b7ffe548e81230d4ee75b01b1c20b0925eea08587e3484cde094c11709a4"
+        ],
+        "ATC 520871.02": [
+          "2f4b9131388bad79c7e91ee1a47250ecd217ee3cf577b145830624ab2510873b"
+        ],
+        "ATC 520872.02": [
+          "1f3b485099e2643ce05c8dc32b292be45a411df700a953c7a983d376b29b0549"
+        ],
+        "BRC 000158.04": [
+          "8a5ada8c820bdd145378ec09b4aef75160ed6ed7dad6e8614403c5b061a5ebd6"
+        ],
+        "BRC 000628.12": [
+          "3ac829d7f96d939b67f64901d7b92df6f767618f0207b5e88724da6e1e621821"
+        ],
+        "BRC 002602.18": [
+          "0b540460b1c883de58e078f533fe9aa8f1a3a7b64f3ad4c96568e5ed54a9beb5"
+        ],
+        "BRC 523841.31": [
+          "b5f1b7e111d4ea47e382f2ffdd7751506b3181a9607091868be63b1a5138f881"
+        ],
+        "BRC 524088.31": [
+          "952393a1cdbc83fbf9c1305ccd7a927eb1ec71d00c1e0c8c4a48c92a121baeac"
+        ]
+      }
+    },
+    "OMRE346524:523": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 523,
+      "printed_page": "180-3",
+      "original_render_sha256": "d65977fec5962af07ecc4c2ddbeb1b7ad21f13d485eda385d1d55e7c6e11ddfe",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-001",
+        "KB-JD-7R-OMRE560402-L3-P514-002",
+        "KB-JD-7R-OMRE560402-L3-P514-003",
+        "KB-JD-7R-OMRE560402-L3-P514-004",
+        "KB-JD-7R-OMRE560402-L3-P514-005",
+        "KB-JD-7R-OMRE560402-L3-P514-006",
+        "KB-JD-7R-OMRE560402-L3-P514-007",
+        "KB-JD-7R-OMRE560402-L3-P514-008",
+        "KB-JD-7R-OMRE560402-L3-P514-009",
+        "KB-JD-7R-OMRE560402-L3-P514-010",
+        "KB-JD-7R-OMRE560402-L3-P514-011",
+        "KB-JD-7R-OMRE560402-L3-P514-012",
+        "KB-JD-7R-OMRE560402-L3-P514-013",
+        "KB-JD-7R-OMRE560402-L3-P514-014",
+        "KB-JD-7R-OMRE560402-L3-P514-015",
+        "KB-JD-7R-OMRE560402-L3-P514-016",
+        "KB-JD-7R-OMRE560402-L3-P514-017",
+        "KB-JD-7R-OMRE560402-L3-P514-018",
+        "KB-JD-7R-OMRE560402-L3-P514-019",
+        "KB-JD-7R-OMRE560402-L3-P514-020",
+        "KB-JD-7R-OMRE560402-L3-P514-021",
+        "KB-JD-7R-OMRE560402-L3-P514-022",
+        "KB-JD-7R-OMRE560402-L3-P514-023",
+        "KB-JD-7R-OMRE560402-L3-P514-024",
+        "KB-JD-7R-OMRE560402-L3-P514-025",
+        "KB-JD-7R-OMRE560402-L3-P514-026",
+        "KB-JD-7R-OMRE560402-L3-P514-027",
+        "KB-JD-7R-OMRE560402-L3-P514-028",
+        "KB-JD-7R-OMRE560402-L3-P514-029",
+        "KB-JD-7R-OMRE560402-L3-P514-030",
+        "KB-JD-7R-OMRE560402-L3-P514-031",
+        "KB-JD-7R-OMRE560402-L3-P514-032",
+        "KB-JD-7R-OMRE560402-L3-P514-033",
+        "KB-JD-7R-OMRE560402-L3-P514-034",
+        "KB-JD-7R-OMRE560402-L3-P514-035",
+        "KB-JD-7R-OMRE560402-L3-P514-036",
+        "KB-JD-7R-OMRE560402-L3-P514-037",
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "AIC 000158.04": [
+          "292ca4fda229575e54e5d3494d513a2ff28fa365bf02ea8f2194fefa90b0cd6f"
+        ],
+        "AIC 000628.02": [
+          "abf38dd8f8fd49730ec6680c69ba6748950c25466c8466bf4ab4d6ff089c026e"
+        ],
+        "AIC 000628.12": [
+          "ed93acc6083191d1866d2c40b3697ca6993cfc55904280d1c092c1b1a268c397"
+        ],
+        "AIC 520257.02": [
+          "09976d265eb2a75dbca84f6e2031e9faa9f0b2f383cfc27338619195d08a0b36"
+        ],
+        "AIC 520285.02": [
+          "c10e16f17c5d6797443d06cf597de6115d2a55cc75cebabd3e87dc78d091361a"
+        ],
+        "AIC 520285.03": [
+          "0ae7a39adcbd6ea2d037b69408d029f01bdd8ee3d83ae209c4c4ea4439a72789"
+        ],
+        "AIC 520285.11": [
+          "8b98f27b7d2f361ffcd870e6d2d7d17de9766d5724187c8818464c01a149d589"
+        ],
+        "AIC 520286.02": [
+          "2513b340ee5cc87027d649ddcb92419ea066191c15336b31f303a3a9c587c5a7"
+        ],
+        "AIC 520286.04": [
+          "0ba980c51c3381c0bba21a92b162acf1024c6664ef1a880a148a8a3a4d6996d0"
+        ],
+        "AIC 520286.11": [
+          "c5486a0e0465420f27bbbd911c2c41f707bc87eaa0516a6c1115c76be4b102d0"
+        ],
+        "AIC 520870.02": [
+          "34f21f2a29960d805ec7a7b28b1328cf0a50eeb7e2238209a9c687ebac1272e7"
+        ],
+        "AIC 520871.02": [
+          "f7f125d9041b613946d74e58a1d749708b2fbc2b17020ac11d99691cefc8681f"
+        ],
+        "AIC 520872.02": [
+          "895d2255164231ec5e41d3c3dcf175166d7966b128b5fd9743579b2538d0932b"
+        ],
+        "AIC 521128.02": [
+          "0562bcfe3a8171c07b177e4abe3f8bd41bc8238f48326b38f1c02121517f1813"
+        ],
+        "AIC 521128.08": [
+          "0ae1253a40bb54f80167a4e2555a36410d9662a9fd161fd940d20b0ae6ff4b39"
+        ],
+        "AIC 521132.02": [
+          "dfdee3885f1c368e566983cf8c7d3984f853aa513d10a1ead85eeef17bcd9cc9"
+        ],
+        "AIC 521132.08": [
+          "0cd482e80b515a74022f966db93ff9edd11a688ce74e1ced03f2669a693e6160"
+        ],
+        "AIC 521133.02": [
+          "a15f327f0da04ee1d02896035b3c0d8492232bbbe93fe726b7af384fdb47c9eb"
+        ],
+        "AIC 521133.08": [
+          "411809cafb917ec855bac437d65936ad91eb7198289ddbd4f0640e33a1176aaa"
+        ],
+        "AIC 521136.02": [
+          "e49fbdda2ecb711ab44a420abac3b913fbde4b3f2ce0b11f8954bd8292a1680b"
+        ],
+        "AIC 521136.08": [
+          "3f09bf805f346893fd49a726bafa3321fd07fbcb6e515aa265c2f7d69ec7f0b0"
+        ],
+        "AIC 522189.02": [
+          "b611c45f2766b03e7df1f1879e38b551f8472d92b7fcfd980abe9d132a94b632"
+        ],
+        "AIC 522189.11": [
+          "f949e3e4e9d568d675691068a54307cbe28d8faff6c2ce0e4ea1ce58c37b1266"
+        ],
+        "AIC 522546.02": [
+          "dcd0ba244d401aeb02d029dfc85cf342912a647d7b68f007b29dad58b3915dbe"
+        ],
+        "AIC 522549.02": [
+          "30bde4e8e3981a071a454d61a0fc54258aaf2170193f08b14dd72511abf067ff"
+        ],
+        "AIC 523349.02": [
+          "187ed0005953b7d720b839b8a873f58df7a19e3906dbf6d0e1d1279d924c5232"
+        ],
+        "AIC 523349.03": [
+          "d3f15dca541048f71d796431b36c89ce29c7f465f74fd0476292b1f913e6ee58"
+        ],
+        "AIC 523349.04": [
+          "32eb090e50d7d19f545258c0fa06b779b015b10ad81a9df0bdd6ce0c71604892"
+        ],
+        "AIC 523349.11": [
+          "218f98f1d14f9f5528cf533e1b1860582d1f60ed55868adb097af9f2d79360fe"
+        ],
+        "AIC 523670.02": [
+          "a3206835899648e2d0b63187178eb76660203a571689be0ecc313ac446c56bb1"
+        ],
+        "AIC 523670.11": [
+          "7a7d23394fb2615ffcee0a3706330cc1b6b08d87705540d40374501491c97d7c"
+        ],
+        "AIC 523745.02": [
+          "adc3fd49dcd4231921df5c8b6edc027db80baeafb68b0597c571c5bf6c3317e0"
+        ],
+        "AIC 523745.03": [
+          "2f6561b52a7c79ff6cecfbb1142214b5fede5ff373a773a507fba50b7da32cd0"
+        ],
+        "AIC 523745.04": [
+          "dc1a10591c80669ab61e8ced70ae3d4386582311ba308a5a0d14b5790bf02abc"
+        ],
+        "AIC 523745.11": [
+          "b58e907be91edb3a3ebffd727a4ef0bb241ada0d63c6d43d68ae18f3be559e60"
+        ],
+        "AIC 523776.11": [
+          "506e371c7765b52ebe42f450687079723a419ee767424b2c09c40da4ce9571b9"
+        ],
+        "AIC 523923.02": [
+          "ac72d431e2b89f3fb6b08e477b244a9f722ddd57e410dca0546939a2579d158b"
+        ]
+      }
+    },
+    "OMRE346524:524": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 524,
+      "printed_page": "180-4",
+      "original_render_sha256": "efaa0c37e9bf60c68bd069b7cd519ac3f259735908824e51b40b8b7a8698f07c",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P515-001",
+        "KB-JD-7R-OMRE560402-L3-P515-002",
+        "KB-JD-7R-OMRE560402-L3-P515-003",
+        "KB-JD-7R-OMRE560402-L3-P515-004",
+        "KB-JD-7R-OMRE560402-L3-P515-005",
+        "KB-JD-7R-OMRE560402-L3-P515-006",
+        "KB-JD-7R-OMRE560402-L3-P515-007",
+        "KB-JD-7R-OMRE560402-L3-P515-008",
+        "KB-JD-7R-OMRE560402-L3-P515-009",
+        "KB-JD-7R-OMRE560402-L3-P515-010",
+        "KB-JD-7R-OMRE560402-L3-P515-011",
+        "KB-JD-7R-OMRE560402-L3-P515-012",
+        "KB-JD-7R-OMRE560402-L3-P515-013",
+        "KB-JD-7R-OMRE560402-L3-P515-014",
+        "KB-JD-7R-OMRE560402-L3-P515-015",
+        "KB-JD-7R-OMRE560402-L3-P515-016",
+        "KB-JD-7R-OMRE560402-L3-P515-017",
+        "KB-JD-7R-OMRE560402-L3-P515-018",
+        "KB-JD-7R-OMRE560402-L3-P515-019",
+        "KB-JD-7R-OMRE560402-L3-P515-020",
+        "KB-JD-7R-OMRE560402-L3-P515-021",
+        "KB-JD-7R-OMRE560402-L3-P515-022",
+        "KB-JD-7R-OMRE560402-L3-P515-023",
+        "KB-JD-7R-OMRE560402-L3-P515-024",
+        "KB-JD-7R-OMRE560402-L3-P515-025",
+        "KB-JD-7R-OMRE560402-L3-P515-026",
+        "KB-JD-7R-OMRE560402-L3-P515-027",
+        "KB-JD-7R-OMRE560402-L3-P515-028",
+        "KB-JD-7R-OMRE560402-L3-P515-029",
+        "KB-JD-7R-OMRE560402-L3-P515-030",
+        "KB-JD-7R-OMRE560402-L3-P515-031"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "AIC 523923.04": [
+          "ae2ff8366115564e29886809af874ea5441bdb28a024820ee8ae1b7800fedf55"
+        ],
+        "AIC 523953.02": [
+          "eeda8d1ceda178fb4f65a2d34e18153f2767f288133be19a586a01e37c57b348"
+        ],
+        "AIC 523953.03": [
+          "d905c7be0fbdda7bdcd3606c33b90005057441bee98047862b70a322d063cad9"
+        ],
+        "AIC 523953.04": [
+          "11ef8858ce37d489e2099f92aee598e9092adfc9f5527621739db5464fa7dcaa"
+        ],
+        "AIC 523954.11": [
+          "9165141799999803310f83e9909a03a47e7ab5fd53ac50a7baf795501838ec69"
+        ],
+        "AIC 523971.03": [
+          "937ca56ada31e793729a7bff14ba618f89f67a3270dafda2296d2547c1b54e3a"
+        ],
+        "AIC 523971.04": [
+          "26c00ec6e0fad5032dac5129742f22ecab0797c3e4bcb7e5ea319331eb50b581"
+        ],
+        "AIC 524019.31": [
+          "e00fa47b2185b11b15e83be048264b853cf51784b991dbbe1e826cf4f4c067ed"
+        ],
+        "AIC 524021.31": [
+          "b2c973a87d0dc44dbaed77a4709431ea590d65c842d0856d07aa58d192cde4b4"
+        ],
+        "AIC 524096.02": [
+          "c4893ccda0a4f9cc9e76ffa77af32d568966516715dc33dd63eae4ee61f4ef26"
+        ],
+        "AIC 524096.03": [
+          "a52fdd14f1bc03f52ff33640aed40f74f01297df366b2f4ba5c8568c2255e706"
+        ],
+        "AIC 524096.04": [
+          "5d8a0fd14f52ebcd2db3531dc87ef391487a0c56b0829fd2c8715247e3811cd0"
+        ],
+        "AIC 524102.02": [
+          "e1dd8878d1dde19e928ae4009a80a9fa70454ef5ec721f97c0697f3271e3dbd4"
+        ],
+        "AIC 524102.03": [
+          "8f5d005c8ed03c705026be6d1aa56adbd1008fcc14f086d087df3dfc58d6a2c0"
+        ],
+        "AIC 524102.04": [
+          "d82a967379f5e3d6d087255357aca7ddc8ef7ee1b66ac0d3a739e5f2f531e7df"
+        ],
+        "AIC 524103.02": [
+          "8a1414ae56e7ae7c72328cf2ce587e21843eb448175ff35c6ee77806f49f5713"
+        ],
+        "AIC 524103.03": [
+          "387a29a0732748c8d8c642bd489b6d823374eac1e6a49045a817b08e645d67cb"
+        ],
+        "AIC 524103.04": [
+          "2b729b80b3b18e5508677a0ec52060041b11c0918078dd1c05fdb184592e29c1"
+        ],
+        "AIC 524104.02": [
+          "a88cec2436d86721b08985d3422cf24902b0ca8ba7537d2e3c7e3d7003f3bd6c"
+        ],
+        "AIC 524104.03": [
+          "e14640b6fdd01cdc2b0f877984a2a084b3ebc16507925c6c94229e77f0ca43e6"
+        ],
+        "AIC 524104.04": [
+          "d8cd8c927312326cd69be74b964838229b5ee1b60fc56f56f7a86fd4ee261d93"
+        ],
+        "AIC 524105.02": [
+          "cc57c97295544ca1ea374836322743193a421a03696b0329626cce9b9d0dfb98"
+        ],
+        "AIC 524105.03": [
+          "9b6e949687175ca27407b9e10bcd9e5ec856dbd0bcd159b789be4f61307b76db"
+        ],
+        "AIC 524105.04": [
+          "3503e111acfca673c57089bb12283a0967c21a833d69e39f75971e6219f245a6"
+        ],
+        "AIC 524212.11": [
+          "409d41255d5baddb5572d881bfed6f631636fe7178e345461034797d267a080f"
+        ],
+        "AIC 524216.02": [
+          "5c12ea44277dfbabd99bb39f5227a52fce917c5499f53230810939d7c1ab64e6"
+        ],
+        "AIC 524222.02": [
+          "48f3ce2570bfe3b175bdcb478e8fb0d33ff95ae1b5ccabd39102222d5f704c4a"
+        ],
+        "AIC 524222.03": [
+          "7d434875030e0926967faa261b60c91522212985f5fa96fe4f7b5de54ae87846"
+        ],
+        "AIC 524222.04": [
+          "4ba0c6c6f32fcc5fa9a16b7a3b52ff9abd308e748d09d688ae2118eb320cd238"
+        ],
+        "AIC 524222.11": [
+          "90e25681f9cc695c51be2cd068837dc103c962569179d1ece65499d7259c890f"
+        ],
+        "AIC 524224.02": [
+          "e9ca1a2bb8c33fad58e54debcfbd0fca975b8ddf0fc572d266547e9e6f61653d"
+        ]
+      }
+    },
+    "OMRE346524:525": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 525,
+      "printed_page": "180-5",
+      "original_render_sha256": "db177d704552358b530b0a29d605ea189b74c27bc817ca8a91659fbaae6091e1",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P516-001",
+        "KB-JD-7R-OMRE560402-L3-P516-002",
+        "KB-JD-7R-OMRE560402-L3-P516-003",
+        "KB-JD-7R-OMRE560402-L3-P516-004",
+        "KB-JD-7R-OMRE560402-L3-P516-005",
+        "KB-JD-7R-OMRE560402-L3-P516-006",
+        "KB-JD-7R-OMRE560402-L3-P516-007",
+        "KB-JD-7R-OMRE560402-L3-P516-008",
+        "KB-JD-7R-OMRE560402-L3-P516-009"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "ASU 000628.12": [
+          "b27f03440b214b71f007781e926aacaf961bb4584fc64c502624b11eec5950c0",
+          "75d70dc550b64c19d2e1ec08f22f7090cb6bca2e14f0c0c738e501b62b684104"
+        ],
+        "ATC 520870.02": [
+          "d8741a0bd8d23a27a5cf5f4fdcb094ed27fa453060be6118267a5030ef6dc397"
+        ],
+        "ATC 520871.02": [
+          "d14e204a4d1d133f2ee23f1dab1f78f8598729737977ceae42a0f9307b41777c"
+        ],
+        "ATC 520872.02": [
+          "9160d83ee66a3a555cbf8156374748e9c6cb9df8ce5cb92996b909368dd9868a"
+        ],
+        "BRC 000158.04": [
+          "631988cfbed0e7c6942881f7c07e83a51e5b1f83b518b00a7d7c541caedd8806"
+        ],
+        "BRC 000628.12": [
+          "e701c5e83874daae1551f894c3a7f1d6a6999e93258c785318619303943ef6a9"
+        ],
+        "BRC 002602.18": [
+          "71d798237c20963ec25801b0eb87f78f3739ab254667b33f86376cf3fd5e4e55"
+        ],
+        "BRC 523841.31": [
+          "cd1daaa1f814b3e5af625e6edbe8f3397c8218310b9f818730779c2929468c9e"
+        ],
+        "BRC 524088.31": [
+          "102b2b1348379e67dd3d6ec4d569e96ab64fb56cc4e00b6868d77536e50fcfdf"
+        ]
+      }
+    },
+    "OMRE346563:521": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 521,
+      "printed_page": "180-3",
+      "original_render_sha256": "d848f519a9c3d55f78967da544e6086d7cfe4929abb8fd36c206ada854b796f9",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-001",
+        "KB-JD-7R-OMRE560402-L3-P514-002",
+        "KB-JD-7R-OMRE560402-L3-P514-003",
+        "KB-JD-7R-OMRE560402-L3-P514-004",
+        "KB-JD-7R-OMRE560402-L3-P514-005",
+        "KB-JD-7R-OMRE560402-L3-P514-006",
+        "KB-JD-7R-OMRE560402-L3-P514-007",
+        "KB-JD-7R-OMRE560402-L3-P514-008",
+        "KB-JD-7R-OMRE560402-L3-P514-009",
+        "KB-JD-7R-OMRE560402-L3-P514-010",
+        "KB-JD-7R-OMRE560402-L3-P514-011",
+        "KB-JD-7R-OMRE560402-L3-P514-012",
+        "KB-JD-7R-OMRE560402-L3-P514-013",
+        "KB-JD-7R-OMRE560402-L3-P514-014",
+        "KB-JD-7R-OMRE560402-L3-P514-015",
+        "KB-JD-7R-OMRE560402-L3-P514-016",
+        "KB-JD-7R-OMRE560402-L3-P514-017",
+        "KB-JD-7R-OMRE560402-L3-P514-018",
+        "KB-JD-7R-OMRE560402-L3-P514-019",
+        "KB-JD-7R-OMRE560402-L3-P514-020",
+        "KB-JD-7R-OMRE560402-L3-P514-021",
+        "KB-JD-7R-OMRE560402-L3-P514-022",
+        "KB-JD-7R-OMRE560402-L3-P514-023",
+        "KB-JD-7R-OMRE560402-L3-P514-024",
+        "KB-JD-7R-OMRE560402-L3-P514-025",
+        "KB-JD-7R-OMRE560402-L3-P514-026",
+        "KB-JD-7R-OMRE560402-L3-P514-027",
+        "KB-JD-7R-OMRE560402-L3-P514-028",
+        "KB-JD-7R-OMRE560402-L3-P514-029",
+        "KB-JD-7R-OMRE560402-L3-P514-030",
+        "KB-JD-7R-OMRE560402-L3-P514-031",
+        "KB-JD-7R-OMRE560402-L3-P514-032",
+        "KB-JD-7R-OMRE560402-L3-P514-033",
+        "KB-JD-7R-OMRE560402-L3-P514-034",
+        "KB-JD-7R-OMRE560402-L3-P514-035",
+        "KB-JD-7R-OMRE560402-L3-P514-036",
+        "KB-JD-7R-OMRE560402-L3-P514-037",
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "AIC 000158.04": [
+          "292ca4fda229575e54e5d3494d513a2ff28fa365bf02ea8f2194fefa90b0cd6f"
+        ],
+        "AIC 000628.02": [
+          "abf38dd8f8fd49730ec6680c69ba6748950c25466c8466bf4ab4d6ff089c026e"
+        ],
+        "AIC 000628.12": [
+          "ed93acc6083191d1866d2c40b3697ca6993cfc55904280d1c092c1b1a268c397"
+        ],
+        "AIC 520257.02": [
+          "09976d265eb2a75dbca84f6e2031e9faa9f0b2f383cfc27338619195d08a0b36"
+        ],
+        "AIC 520285.02": [
+          "c10e16f17c5d6797443d06cf597de6115d2a55cc75cebabd3e87dc78d091361a"
+        ],
+        "AIC 520285.03": [
+          "0ae7a39adcbd6ea2d037b69408d029f01bdd8ee3d83ae209c4c4ea4439a72789"
+        ],
+        "AIC 520285.11": [
+          "8b98f27b7d2f361ffcd870e6d2d7d17de9766d5724187c8818464c01a149d589"
+        ],
+        "AIC 520286.02": [
+          "2513b340ee5cc87027d649ddcb92419ea066191c15336b31f303a3a9c587c5a7"
+        ],
+        "AIC 520286.04": [
+          "0ba980c51c3381c0bba21a92b162acf1024c6664ef1a880a148a8a3a4d6996d0"
+        ],
+        "AIC 520286.11": [
+          "c5486a0e0465420f27bbbd911c2c41f707bc87eaa0516a6c1115c76be4b102d0"
+        ],
+        "AIC 520870.02": [
+          "34f21f2a29960d805ec7a7b28b1328cf0a50eeb7e2238209a9c687ebac1272e7"
+        ],
+        "AIC 520871.02": [
+          "f7f125d9041b613946d74e58a1d749708b2fbc2b17020ac11d99691cefc8681f"
+        ],
+        "AIC 520872.02": [
+          "895d2255164231ec5e41d3c3dcf175166d7966b128b5fd9743579b2538d0932b"
+        ],
+        "AIC 521128.02": [
+          "0562bcfe3a8171c07b177e4abe3f8bd41bc8238f48326b38f1c02121517f1813"
+        ],
+        "AIC 521128.08": [
+          "0ae1253a40bb54f80167a4e2555a36410d9662a9fd161fd940d20b0ae6ff4b39"
+        ],
+        "AIC 521132.02": [
+          "dfdee3885f1c368e566983cf8c7d3984f853aa513d10a1ead85eeef17bcd9cc9"
+        ],
+        "AIC 521132.08": [
+          "0cd482e80b515a74022f966db93ff9edd11a688ce74e1ced03f2669a693e6160"
+        ],
+        "AIC 521133.02": [
+          "a15f327f0da04ee1d02896035b3c0d8492232bbbe93fe726b7af384fdb47c9eb"
+        ],
+        "AIC 521133.08": [
+          "411809cafb917ec855bac437d65936ad91eb7198289ddbd4f0640e33a1176aaa"
+        ],
+        "AIC 521136.02": [
+          "e49fbdda2ecb711ab44a420abac3b913fbde4b3f2ce0b11f8954bd8292a1680b"
+        ],
+        "AIC 521136.08": [
+          "3f09bf805f346893fd49a726bafa3321fd07fbcb6e515aa265c2f7d69ec7f0b0"
+        ],
+        "AIC 522189.02": [
+          "b611c45f2766b03e7df1f1879e38b551f8472d92b7fcfd980abe9d132a94b632"
+        ],
+        "AIC 522189.11": [
+          "f949e3e4e9d568d675691068a54307cbe28d8faff6c2ce0e4ea1ce58c37b1266"
+        ],
+        "AIC 522546.02": [
+          "dcd0ba244d401aeb02d029dfc85cf342912a647d7b68f007b29dad58b3915dbe"
+        ],
+        "AIC 522549.02": [
+          "30bde4e8e3981a071a454d61a0fc54258aaf2170193f08b14dd72511abf067ff"
+        ],
+        "AIC 523349.02": [
+          "187ed0005953b7d720b839b8a873f58df7a19e3906dbf6d0e1d1279d924c5232"
+        ],
+        "AIC 523349.03": [
+          "d3f15dca541048f71d796431b36c89ce29c7f465f74fd0476292b1f913e6ee58"
+        ],
+        "AIC 523349.04": [
+          "32eb090e50d7d19f545258c0fa06b779b015b10ad81a9df0bdd6ce0c71604892"
+        ],
+        "AIC 523349.11": [
+          "218f98f1d14f9f5528cf533e1b1860582d1f60ed55868adb097af9f2d79360fe"
+        ],
+        "AIC 523670.02": [
+          "a3206835899648e2d0b63187178eb76660203a571689be0ecc313ac446c56bb1"
+        ],
+        "AIC 523670.11": [
+          "7a7d23394fb2615ffcee0a3706330cc1b6b08d87705540d40374501491c97d7c"
+        ],
+        "AIC 523745.02": [
+          "adc3fd49dcd4231921df5c8b6edc027db80baeafb68b0597c571c5bf6c3317e0"
+        ],
+        "AIC 523745.03": [
+          "2f6561b52a7c79ff6cecfbb1142214b5fede5ff373a773a507fba50b7da32cd0"
+        ],
+        "AIC 523745.04": [
+          "dc1a10591c80669ab61e8ced70ae3d4386582311ba308a5a0d14b5790bf02abc"
+        ],
+        "AIC 523745.11": [
+          "b58e907be91edb3a3ebffd727a4ef0bb241ada0d63c6d43d68ae18f3be559e60"
+        ],
+        "AIC 523776.11": [
+          "506e371c7765b52ebe42f450687079723a419ee767424b2c09c40da4ce9571b9"
+        ],
+        "AIC 523923.02": [
+          "ac72d431e2b89f3fb6b08e477b244a9f722ddd57e410dca0546939a2579d158b"
+        ]
+      }
+    },
+    "OMRE346563:522": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 522,
+      "printed_page": "180-4",
+      "original_render_sha256": "bbab42a43139a8eb2cb983f6988c74b2b2f85549ce7057528a2c2d9b0861550d",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P515-001",
+        "KB-JD-7R-OMRE560402-L3-P515-002",
+        "KB-JD-7R-OMRE560402-L3-P515-003",
+        "KB-JD-7R-OMRE560402-L3-P515-004",
+        "KB-JD-7R-OMRE560402-L3-P515-005",
+        "KB-JD-7R-OMRE560402-L3-P515-006",
+        "KB-JD-7R-OMRE560402-L3-P515-007",
+        "KB-JD-7R-OMRE560402-L3-P515-008",
+        "KB-JD-7R-OMRE560402-L3-P515-009",
+        "KB-JD-7R-OMRE560402-L3-P515-010",
+        "KB-JD-7R-OMRE560402-L3-P515-011",
+        "KB-JD-7R-OMRE560402-L3-P515-012",
+        "KB-JD-7R-OMRE560402-L3-P515-013",
+        "KB-JD-7R-OMRE560402-L3-P515-014",
+        "KB-JD-7R-OMRE560402-L3-P515-015",
+        "KB-JD-7R-OMRE560402-L3-P515-016",
+        "KB-JD-7R-OMRE560402-L3-P515-017",
+        "KB-JD-7R-OMRE560402-L3-P515-018",
+        "KB-JD-7R-OMRE560402-L3-P515-019",
+        "KB-JD-7R-OMRE560402-L3-P515-020",
+        "KB-JD-7R-OMRE560402-L3-P515-021",
+        "KB-JD-7R-OMRE560402-L3-P515-022",
+        "KB-JD-7R-OMRE560402-L3-P515-023",
+        "KB-JD-7R-OMRE560402-L3-P515-024",
+        "KB-JD-7R-OMRE560402-L3-P515-025",
+        "KB-JD-7R-OMRE560402-L3-P515-026",
+        "KB-JD-7R-OMRE560402-L3-P515-027",
+        "KB-JD-7R-OMRE560402-L3-P515-028",
+        "KB-JD-7R-OMRE560402-L3-P515-029",
+        "KB-JD-7R-OMRE560402-L3-P515-030",
+        "KB-JD-7R-OMRE560402-L3-P515-031"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "AIC 523923.04": [
+          "ae2ff8366115564e29886809af874ea5441bdb28a024820ee8ae1b7800fedf55"
+        ],
+        "AIC 523953.02": [
+          "eeda8d1ceda178fb4f65a2d34e18153f2767f288133be19a586a01e37c57b348"
+        ],
+        "AIC 523953.03": [
+          "d905c7be0fbdda7bdcd3606c33b90005057441bee98047862b70a322d063cad9"
+        ],
+        "AIC 523953.04": [
+          "11ef8858ce37d489e2099f92aee598e9092adfc9f5527621739db5464fa7dcaa"
+        ],
+        "AIC 523954.11": [
+          "9165141799999803310f83e9909a03a47e7ab5fd53ac50a7baf795501838ec69"
+        ],
+        "AIC 523971.03": [
+          "937ca56ada31e793729a7bff14ba618f89f67a3270dafda2296d2547c1b54e3a"
+        ],
+        "AIC 523971.04": [
+          "26c00ec6e0fad5032dac5129742f22ecab0797c3e4bcb7e5ea319331eb50b581"
+        ],
+        "AIC 524019.31": [
+          "e00fa47b2185b11b15e83be048264b853cf51784b991dbbe1e826cf4f4c067ed"
+        ],
+        "AIC 524021.31": [
+          "b2c973a87d0dc44dbaed77a4709431ea590d65c842d0856d07aa58d192cde4b4"
+        ],
+        "AIC 524096.02": [
+          "c4893ccda0a4f9cc9e76ffa77af32d568966516715dc33dd63eae4ee61f4ef26"
+        ],
+        "AIC 524096.03": [
+          "a52fdd14f1bc03f52ff33640aed40f74f01297df366b2f4ba5c8568c2255e706"
+        ],
+        "AIC 524096.04": [
+          "5d8a0fd14f52ebcd2db3531dc87ef391487a0c56b0829fd2c8715247e3811cd0"
+        ],
+        "AIC 524102.02": [
+          "e1dd8878d1dde19e928ae4009a80a9fa70454ef5ec721f97c0697f3271e3dbd4"
+        ],
+        "AIC 524102.03": [
+          "8f5d005c8ed03c705026be6d1aa56adbd1008fcc14f086d087df3dfc58d6a2c0"
+        ],
+        "AIC 524102.04": [
+          "d82a967379f5e3d6d087255357aca7ddc8ef7ee1b66ac0d3a739e5f2f531e7df"
+        ],
+        "AIC 524103.02": [
+          "8a1414ae56e7ae7c72328cf2ce587e21843eb448175ff35c6ee77806f49f5713"
+        ],
+        "AIC 524103.03": [
+          "387a29a0732748c8d8c642bd489b6d823374eac1e6a49045a817b08e645d67cb"
+        ],
+        "AIC 524103.04": [
+          "2b729b80b3b18e5508677a0ec52060041b11c0918078dd1c05fdb184592e29c1"
+        ],
+        "AIC 524104.02": [
+          "a88cec2436d86721b08985d3422cf24902b0ca8ba7537d2e3c7e3d7003f3bd6c"
+        ],
+        "AIC 524104.03": [
+          "e14640b6fdd01cdc2b0f877984a2a084b3ebc16507925c6c94229e77f0ca43e6"
+        ],
+        "AIC 524104.04": [
+          "d8cd8c927312326cd69be74b964838229b5ee1b60fc56f56f7a86fd4ee261d93"
+        ],
+        "AIC 524105.02": [
+          "cc57c97295544ca1ea374836322743193a421a03696b0329626cce9b9d0dfb98"
+        ],
+        "AIC 524105.03": [
+          "9b6e949687175ca27407b9e10bcd9e5ec856dbd0bcd159b789be4f61307b76db"
+        ],
+        "AIC 524105.04": [
+          "3503e111acfca673c57089bb12283a0967c21a833d69e39f75971e6219f245a6"
+        ],
+        "AIC 524212.11": [
+          "409d41255d5baddb5572d881bfed6f631636fe7178e345461034797d267a080f"
+        ],
+        "AIC 524216.02": [
+          "5c12ea44277dfbabd99bb39f5227a52fce917c5499f53230810939d7c1ab64e6"
+        ],
+        "AIC 524222.02": [
+          "48f3ce2570bfe3b175bdcb478e8fb0d33ff95ae1b5ccabd39102222d5f704c4a"
+        ],
+        "AIC 524222.03": [
+          "7d434875030e0926967faa261b60c91522212985f5fa96fe4f7b5de54ae87846"
+        ],
+        "AIC 524222.04": [
+          "4ba0c6c6f32fcc5fa9a16b7a3b52ff9abd308e748d09d688ae2118eb320cd238"
+        ],
+        "AIC 524222.11": [
+          "90e25681f9cc695c51be2cd068837dc103c962569179d1ece65499d7259c890f"
+        ],
+        "AIC 524224.02": [
+          "e9ca1a2bb8c33fad58e54debcfbd0fca975b8ddf0fc572d266547e9e6f61653d"
+        ]
+      }
+    },
+    "OMRE346563:523": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 523,
+      "printed_page": "180-5",
+      "original_render_sha256": "fded696f60cd6d738a693a3559692a2a2a72890d1b5c8cd3f7bc456df3c0661f",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P516-001",
+        "KB-JD-7R-OMRE560402-L3-P516-002",
+        "KB-JD-7R-OMRE560402-L3-P516-003",
+        "KB-JD-7R-OMRE560402-L3-P516-004",
+        "KB-JD-7R-OMRE560402-L3-P516-005",
+        "KB-JD-7R-OMRE560402-L3-P516-006",
+        "KB-JD-7R-OMRE560402-L3-P516-007",
+        "KB-JD-7R-OMRE560402-L3-P516-008",
+        "KB-JD-7R-OMRE560402-L3-P516-009"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "ASU 000628.12": [
+          "b27f03440b214b71f007781e926aacaf961bb4584fc64c502624b11eec5950c0",
+          "75d70dc550b64c19d2e1ec08f22f7090cb6bca2e14f0c0c738e501b62b684104"
+        ],
+        "ATC 520870.02": [
+          "d8741a0bd8d23a27a5cf5f4fdcb094ed27fa453060be6118267a5030ef6dc397"
+        ],
+        "ATC 520871.02": [
+          "d14e204a4d1d133f2ee23f1dab1f78f8598729737977ceae42a0f9307b41777c"
+        ],
+        "ATC 520872.02": [
+          "9160d83ee66a3a555cbf8156374748e9c6cb9df8ce5cb92996b909368dd9868a"
+        ],
+        "BRC 000158.04": [
+          "631988cfbed0e7c6942881f7c07e83a51e5b1f83b518b00a7d7c541caedd8806"
+        ],
+        "BRC 000628.12": [
+          "e701c5e83874daae1551f894c3a7f1d6a6999e93258c785318619303943ef6a9"
+        ],
+        "BRC 002602.18": [
+          "71d798237c20963ec25801b0eb87f78f3739ab254667b33f86376cf3fd5e4e55"
+        ],
+        "BRC 523841.31": [
+          "cd1daaa1f814b3e5af625e6edbe8f3397c8218310b9f818730779c2929468c9e"
+        ],
+        "BRC 524088.31": [
+          "102b2b1348379e67dd3d6ec4d569e96ab64fb56cc4e00b6868d77536e50fcfdf"
+        ]
+      }
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "entries": 243,
+    "counts": {
+      "scope": 1215,
+      "exact": 243,
+      "wrongIssue": 1215,
+      "wrongBook": 1215,
+      "wrongMarket": 1215,
+      "wrongModel": 243,
+      "wrongController": 231,
+      "missingOption": 315,
+      "deniedOption": 165
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMRE560402",
+      "model": "7200R",
+      "key": "AIC 000158.04",
+      "pass": true,
+      "answer": "AIC 000158.04。系统栏为电气系统。扶手开关控制电源电压偏低。原表列减小电气负载或提高发动机转速以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第514页，印刷第180-3页，AIC 原表 AIC 000158.04。 KB-JD-7R-OMRE560402-L3-P514-001"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7215R",
+      "key": "AIC 520285.11",
+      "pass": true,
+      "answer": "AIC 520285.11。系统栏为操作者控制。后悬挂锁定开关卡滞。原表列将开关置于中位以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限实装相符后悬挂。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第523页，印刷第180-3页 KB-JD-7R-OMRE560402-L3-P514-007"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7230R",
+      "key": "AIC 521128.08",
+      "pass": true,
+      "answer": "AIC 521128.08。系统栏为操作者控制。CDE 挡域开关卡滞。原表列将开关恢复至未按下位置以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第521页，印刷第180-3页 KB-JD-7R-OMRE560402-L3-P514-015"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7280R",
+      "key": "AIC 522189.02",
+      "pass": true,
+      "answer": "AIC 522189.02。系统栏为操作者控制。iTEC 3／4 序列开关电路故障。该开关被停用。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第514页，印刷第180-3页，AIC 原表 AIC 522189.02。 KB-JD-7R-OMRE560402-L3-P514-022"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7260R",
+      "key": "AIC 523349.11",
+      "pass": true,
+      "answer": "AIC 523349.11。系统栏为操作者控制。AutoTrac 恢复开关卡滞。原表列将开关恢复至未按下位置以尝试恢复。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限实装 AutoTrac 自动转向。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第523页，印刷第180-3页 KB-JD-7R-OMRE560402-L3-P514-029"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7280R",
+      "key": "AIC 523953.04",
+      "pass": true,
+      "answer": "AIC 523953.04。系统栏为操作者控制。IVT 速度操纵杆传感器电路电压偏低。原表列返回驻车位以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限实装 IVT／AutoPowr 无级变速。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第522页，印刷第180-4页 KB-JD-7R-OMRE560402-L3-P515-004"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7230R",
+      "key": "AIC 524104.03",
+      "pass": true,
+      "answer": "AIC 524104.03。系统栏为操作者控制。第三组选择性控制阀操纵杆传感器电压故障。原表列将操纵杆置于中位以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第515页，印刷第180-4页，AIC 原表 AIC 524104.03。 KB-JD-7R-OMRE560402-L3-P515-020"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7280R",
+      "key": "ASU 000628.12",
+      "pass": true,
+      "answer": "ASU 000628.12。系统栏为电气系统。原表写驾驶室控制单元处于编程模式。原页主动座椅表与自动温控表各印一次这个相同报码及说明。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限实装主动座椅（ActiveSeat）。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第525页，印刷第180-5页 KB-JD-7R-OMRE560402-L3-P516-001"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7260R",
+      "key": "ATC 520871.02",
+      "pass": true,
+      "answer": "ATC 520871.02。系统栏为暖通与空调系统。配置数据故障并恢复出厂默认设置。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限实装自动温控空调。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第523页，印刷第180-5页 KB-JD-7R-OMRE560402-L3-P516-003"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7230R",
+      "key": "BRC 524088.31",
+      "pass": true,
+      "answer": "BRC 524088.31。系统栏为制动系统。制动冷却循环故障。原表列重启发动机并操作制动踏板以尝试恢复。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限实装制动控制单元和本行所列制动设备。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第516页，印刷第180-5页，BRC 原表 BRC 524088.31。 KB-JD-7R-OMRE560402-L3-P516-009"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7215R",
+      "key": "CommandCenter 页可先提供原厂处置说明",
+      "pass": true,
+      "answer": "原表前言列，可按 CommandCenter 页的处置说明操作，再按同册规定重新操作钥匙开关。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 原册诊断表前的操作说明。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第523、525页，印刷第180-3、180-5页 KB-JD-7R-OMRE560402-L3-P514-040"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7215R",
+      "key": "重新上电后无法处置报码时联系约翰迪尔经销商",
+      "pass": true,
+      "answer": "原表前言列，若重新通电后无法进行相应处置，或还有问题，联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 原册诊断表前的操作说明。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第521、523页，印刷第180-3、180-5页 KB-JD-7R-OMRE560402-L3-P514-041"
+    },
+    {
+      "key": "wrong-export-region",
+      "pass": true
+    },
+    {
+      "key": "missing-export-publication",
+      "pass": true
+    }
+  ]
+}

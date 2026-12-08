@@ -231,7 +231,7 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
       source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
     throw new Error('条目指定版次与来源不符：' + id);
   }
-  if (entry.required_market !== undefined && (!['AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA'].includes(entry.required_market) ||
+  if (entry.required_market !== undefined && (!['AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA', 'EXPORT'].includes(entry.required_market) ||
       !entry.models?.length || !entry.required_manual_number || source.required_market && source.required_market !== entry.required_market)) {
     throw new Error(`条目市场限定须注明精确机型、手册编号并符合来源范围：${id}`);
   }
@@ -438,7 +438,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.required_manual_issue !== undefined && (!/^[A-Z][0-9]{1,2}$/.test(source.required_manual_issue) || !source.version.includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
     if (source.required_market !== undefined) {
       const market = source.required_market;
-      const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : undefined;
+      const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : market === 'EXPORT' ? '英文出口版' : undefined;
       const identifiable = regionalLabel ? source.version.includes(regionalLabel) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'AU' ? /澳大利亚版/.test(source.version) :
         market === 'NA' ? /北美(?:出口)?版/.test(source.version) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :

@@ -1,0 +1,3048 @@
+{
+  "resulting_formal": 83584,
+  "independent_new": 264,
+  "original_occurrences": 792,
+  "physical_pages": {
+    "OMRE560402:517": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 517,
+      "printed_page": "180-6",
+      "original_render_sha256": "db97eb65edbe992c178bb893c7cc3e589ea94d3bad6d9a8cd09a05ba95f43e51",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P517-001",
+        "KB-JD-7R-OMRE560402-L3-P517-002",
+        "KB-JD-7R-OMRE560402-L3-P517-003",
+        "KB-JD-7R-OMRE560402-L3-P517-004",
+        "KB-JD-7R-OMRE560402-L3-P517-005",
+        "KB-JD-7R-OMRE560402-L3-P517-006",
+        "KB-JD-7R-OMRE560402-L3-P517-007",
+        "KB-JD-7R-OMRE560402-L3-P517-008",
+        "KB-JD-7R-OMRE560402-L3-P517-009",
+        "KB-JD-7R-OMRE560402-L3-P517-010",
+        "KB-JD-7R-OMRE560402-L3-P517-011",
+        "KB-JD-7R-OMRE560402-L3-P517-012",
+        "KB-JD-7R-OMRE560402-L3-P517-013",
+        "KB-JD-7R-OMRE560402-L3-P517-014",
+        "KB-JD-7R-OMRE560402-L3-P517-015",
+        "KB-JD-7R-OMRE560402-L3-P517-016",
+        "KB-JD-7R-OMRE560402-L3-P517-017",
+        "KB-JD-7R-OMRE560402-L3-P517-018",
+        "KB-JD-7R-OMRE560402-L3-P517-019",
+        "KB-JD-7R-OMRE560402-L3-P517-020"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "CCU 000096.17": "cef5301f13519dd81e2e034cc337593d2277494646643fa9b4940631b49f0e99",
+        "CCU 000127.01": "d192096e8aece74f7e59895b17d0a1100911159612eef3db7eb20f336b77b173",
+        "CCU 000158.04": "00486451396bae0ee6c161f0926e47f4427e297873ed4b157f7747ff25250430",
+        "CCU 000168.04": "30c9f106f6b81ce8e8886191a28f5d7a074ac09c31e7c7bd44a9559792735661",
+        "CCU 000237.02": "bc654d1a3cb9986da6ce987db22d4acf2d64276a4fffb6d028918962a1e6adc5",
+        "CCU 000628.12": "c068ad7eb4bbd6ec6cc386ba5526f7a9639f15e5d9c63fc739c4639452948e17",
+        "CCU 001086.16": "781b8a914fb13b652830b52d3119284ee1a952b3cf2b99946560a24fa8468d33",
+        "CCU 001086.18": "399e7fabfdb8de35d789f444a6ae7f7f5e187cad289be1e245440317319921b1",
+        "CCU 001638.00": "a25c4509715285e8d8b01f7451d4939ded7dd28bb1938762edce164b58a46ad9",
+        "CCU 001638.16": "da9f2b52a480b56bebbd4a794d2f4fc119c450a6bba7500514857a9af3d1e0f8",
+        "CCU 001713.00": "6ac0aedca51f08b187bad4aaa83b2e9f6ba77ad7d6128697df3abca2dba8427d",
+        "CCU 002613.01": "d522757a4eb7030ed0e299dd45b5c327f04d174146b3e430931c1f925501432e",
+        "CCU 002613.16": "8865f43771bf2032b1769657c04ca0c7b12788d6dcef9f315edeeece882f6429",
+        "CCU 002613.18": "7373c4301ac00e25e2c73c5f6a25f2a849b0f802018dc1d1038b755a3c994906",
+        "CCU 523916.00": "92389847e407eda0f40b4d2f683e31f880b9fb7e24856d010b4730539bcc921d",
+        "CCU 523916.15": "ee3113c249a46e07b319daf0b17703177b212603552e16de4eb0586788b93650",
+        "CCU 523916.16": "16ce3473e390c6a8b39d2c1c0bcded5eb879fd0a6cd68615a3e5d06af275c30a",
+        "CCU 524191.03": "0db29dc0893367547f43faaed04eabda3f3b4018685b23f2ddf66a9ec489a142",
+        "CCU 524191.05": "4b97326d572c038185ed6e8846656b9d5ed8a124460b056020d32ac253e51def",
+        "CCU 524191.06": "bb31dff6760b1deef01817d890f16c1217a1f853054157ef4d39b37ebcf8c712"
+      },
+      "ligature_recovery": [
+        {
+          "code": "CCU 000237.02",
+          "grid_before": [
+            "CCU 000237.02",
+            "Identification System",
+            "Vehicle identifci ation numbers do not match between control units. Tractor with restricted function. Restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "CCU 000237.02",
+            "Identification System",
+            "Vehicle identification numbers do not match between control units. Tractor with restricted function. Restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE560402:521": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 521,
+      "printed_page": "180-10",
+      "original_render_sha256": "0ea7956bf782db76d77063e3423d373c8308c16c22f0f74179058555d45e6c37",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P521-001",
+        "KB-JD-7R-OMRE560402-L3-P521-002",
+        "KB-JD-7R-OMRE560402-L3-P521-003",
+        "KB-JD-7R-OMRE560402-L3-P521-004",
+        "KB-JD-7R-OMRE560402-L3-P521-005",
+        "KB-JD-7R-OMRE560402-L3-P521-006",
+        "KB-JD-7R-OMRE560402-L3-P521-007",
+        "KB-JD-7R-OMRE560402-L3-P521-008",
+        "KB-JD-7R-OMRE560402-L3-P521-009",
+        "KB-JD-7R-OMRE560402-L3-P521-010",
+        "KB-JD-7R-OMRE560402-L3-P521-011",
+        "KB-JD-7R-OMRE560402-L3-P521-012",
+        "KB-JD-7R-OMRE560402-L3-P521-013",
+        "KB-JD-7R-OMRE560402-L3-P521-014",
+        "KB-JD-7R-OMRE560402-L3-P521-015",
+        "KB-JD-7R-OMRE560402-L3-P521-016",
+        "KB-JD-7R-OMRE560402-L3-P521-017",
+        "KB-JD-7R-OMRE560402-L3-P521-018",
+        "KB-JD-7R-OMRE560402-L3-P521-019",
+        "KB-JD-7R-OMRE560402-L3-P521-020",
+        "KB-JD-7R-OMRE560402-L3-P521-021",
+        "KB-JD-7R-OMRE560402-L3-P521-022",
+        "KB-JD-7R-OMRE560402-L3-P521-023",
+        "KB-JD-7R-OMRE560402-L3-P521-024",
+        "KB-JD-7R-OMRE560402-L3-P521-025",
+        "KB-JD-7R-OMRE560402-L3-P521-026",
+        "KB-JD-7R-OMRE560402-L3-P521-027",
+        "KB-JD-7R-OMRE560402-L3-P521-028",
+        "KB-JD-7R-OMRE560402-L3-P521-029",
+        "KB-JD-7R-OMRE560402-L3-P521-030",
+        "KB-JD-7R-OMRE560402-L3-P521-031",
+        "KB-JD-7R-OMRE560402-L3-P521-032",
+        "KB-JD-7R-OMRE560402-L3-P521-033",
+        "KB-JD-7R-OMRE560402-L3-P521-034",
+        "KB-JD-7R-OMRE560402-L3-P521-035",
+        "KB-JD-7R-OMRE560402-L3-P521-036",
+        "KB-JD-7R-OMRE560402-L3-P521-037",
+        "KB-JD-7R-OMRE560402-L3-P521-038",
+        "KB-JD-7R-OMRE560402-L3-P521-039",
+        "KB-JD-7R-OMRE560402-L3-P521-040",
+        "KB-JD-7R-OMRE560402-L3-P521-041",
+        "KB-JD-7R-OMRE560402-L3-P521-042"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "ECU 000110.16": "6cea39db6b64737b3435b4c2b13b21babafea1845869c71c65723f9078db7e07",
+        "ECU 000110.17": "b2c837b32b76df3e4f1bb58af914c48d78fb538b5fe78d2ced1b402baf202970",
+        "ECU 000111.01": "e28e3040f07d43865316106e8e95d7e43516260a81aa6908f84f9598c75140d5",
+        "ECU 000111.07": "ae257fc446ec40a3fc11d9038ca273d1c5c53f1daadcf8d9e971e4df36d819b9",
+        "ECU 000111.17": "f5c41e88c005fc0a6433cba97149a8b72413b2689e91c74e231fb402cac733a8",
+        "ECU 000111.18": "34e2cdd7303452937520e896dcede493c630e54bcf3018c609a39a8cf5ddb2e2",
+        "ECU 000157.01": "684bf6725e4d76dce71e480a88375cab8188b243516a3819fb06235df5685a9b",
+        "ECU 000157.03": "69edd7a8966f56892ceffeb4dbf14860f037194487fb584349572d756f1543b7",
+        "ECU 000157.04": "31c2fc03f369ade6f9975f5f5c891abd208f71c6665708e39f4192566b505adf",
+        "ECU 000157.17": "1f0500957889c31464281d01dcda4ce79e626cf6fae857cfe7196de5d1c9661f",
+        "ECU 000168.01": "cedd3ec6f2238279a4c3c0311afb626c72866b23d2b50f83287694380d6fa4ff",
+        "ECU 000174.00": "75427d5efae45925106de1541a46326c89cd2b4b96e46e6e08174188f8864cc5",
+        "ECU 000174.16": "6b2026870cf9e9fceb94a3ff8f3c561b3d55f41d92e32d3b07f1763a196cc733",
+        "ECU 000189.31": "f4cb6565f246b1d7f4a122decc4f031a2b9f75484b4176abff617a8ff281e2f3",
+        "ECU 000190.00": "ba592839948a1ed20f3b21adb8413353429342ee4af589f4a55517a5bb663548",
+        "ECU 000237.02": "972b2e777d0a85ba0945ef8f5f1a2088bfcadf9629f116d46cad256e5dc4230c",
+        "ECU 000237.13": "cbdb0d02c4d4b282d7dba7be97f04f50b01811c80b19c965c6e81cda7fd8b2fa",
+        "ECU 000237.31": "a1d023a6ab102d79d029c20bc45a102ae207247ec615ce151cd98db3b7011791",
+        "ECU 000412.00": "4978f12b7fb6ed6165e72ae93612ffab9337dd1a3946273f2ef86eafd89d864b",
+        "ECU 000412.15": "cbe911e7904f69d361d1e1db5e3e332a4dd31d7ccff2014e663a09f3499cacca",
+        "ECU 000412.16": "5933f8d4aea5fb31a00fc6eb15e0841b101d4360ffabaa9a9fefed3d8710f384",
+        "ECU 000628.12": "d058747f96b5433ec50ca1c55ca565063a30b25c97d29098a33c87b6b8fa3cbc",
+        "ECU 000641.07": "884ef8d2e99bca7ebaa41ea4f50ab91ba38ae0de6e51763faf8f70d7c3e6a5bd",
+        "ECU 000641.13": "d1b7113310d80b557605c69ab37be13209216216b494c587754650cb5df54a76",
+        "ECU 000641.14": "5fb04475e345486d1d4ece2f057eeebd1f385a820224c726ef8f35102b050329",
+        "ECU 000641.16": "14e0c35873e3657de3341e84a4bedda7ed7cd917334e602ad523987dbe110ef2",
+        "ECU 000676.05": "2213787f3ba94ffd31830fb2fe177fb8b3668f3cb663f70c77a2a2b9f4e4a0a0",
+        "ECU 000676.06": "6480b512fe2b4cd0590ba9843a7ffe08e3e473a228aeb711bd303bf5466d7e85",
+        "ECU 000676.14": "24c2b417f99af6f5b50ea9ab0802eed0b33c04f82626c01c6ffbb3c8ccb2f821",
+        "ECU 000676.31": "7c841241764b97d31c942b342ad4f1c638819996f0d79c4b36b1d8862270b7e1",
+        "ECU 000970.31": "6c119bfbc702e37ebe7769ad6cdf747f12a68249aed47e856e4fb971c696e702",
+        "ECU 001110.31": "5444c5fe13999f742020f30c6117820c6ef7214cedbad3b26643dced5bec5c3a",
+        "ECU 001136.00": "35ac87881e9ac96f036cf9b23ee224693fad1f5a870093ab9867e778333650e9",
+        "ECU 001180.00": "6e65b0a6518d7440431815368fb13ed0bd53d4a80e0915ecdb719cb4ae5d5f39",
+        "ECU 001180.16": "1723c3fc87a8ac19d7523e4d9a51cee5ab3892dbbea6f76f57fb2f387299c48d",
+        "ECU 001209.03": "26ee778ac6d65d77d66bac4bfc2e3af1c73b13847fe217e17d1563ec431fbf11",
+        "ECU 001209.04": "08e22ac962b965310f0a9f8bd05c175e4bc538b013ac8cf4faa6e9b7eed9ca8f",
+        "ECU 001209.07": "37606cb1e427061054e18f3d9a5a909ba81e78658e930b03a08508b3d6cb1a9b",
+        "ECU 001347.01": "40b7e22bdf82d18dc50a305c2ae1a8591e8917cc33352b959557c08fe75e1f8e",
+        "ECU 001569.31": "1329119ebdf5c0037879ae19f6a0bfbfee8d09fe39bb20575d48394795ce8f68",
+        "ECU 001639.01": "49cae6a0ea8c5d2690e24e96f1fc22e3164fe91a33dd639e798701b89da3590b",
+        "ECU 001639.18": "1e9691e2fa96e1dcf39e9002168796cbd0512ebaa2126122febc4e6acfd53336"
+      },
+      "ligature_recovery": [
+        {
+          "code": "ECU 000237.31",
+          "grid_before": [
+            "ECU 000237.31",
+            "Identification System",
+            "Vehicle identifci ation fault. Engine speed limited."
+          ],
+          "clipped_text": [
+            "ECU 000237.31",
+            "Identification System",
+            "Vehicle identification fault. Engine speed limited."
+          ],
+          "occurrences": 1
+        },
+        {
+          "code": "ECU 000970.31",
+          "grid_before": [
+            "ECU 000970.31",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutof.f Check for the correct vehicle key. Restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "ECU 000970.31",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutoff. Check for the correct vehicle key. Restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE560402:523": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 523,
+      "printed_page": "180-12",
+      "original_render_sha256": "b8c98525086905fd74a8f0031c320648573b3ae99096634b0bf34f6689be141c",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P523-001",
+        "KB-JD-7R-OMRE560402-L3-P523-002",
+        "KB-JD-7R-OMRE560402-L3-P523-003",
+        "KB-JD-7R-OMRE560402-L3-P523-004",
+        "KB-JD-7R-OMRE560402-L3-P523-005",
+        "KB-JD-7R-OMRE560402-L3-P523-006",
+        "KB-JD-7R-OMRE560402-L3-P523-007",
+        "KB-JD-7R-OMRE560402-L3-P523-008",
+        "KB-JD-7R-OMRE560402-L3-P523-009",
+        "KB-JD-7R-OMRE560402-L3-P523-010",
+        "KB-JD-7R-OMRE560402-L3-P523-011",
+        "KB-JD-7R-OMRE560402-L3-P523-012",
+        "KB-JD-7R-OMRE560402-L3-P523-013",
+        "KB-JD-7R-OMRE560402-L3-P523-014",
+        "KB-JD-7R-OMRE560402-L3-P523-015",
+        "KB-JD-7R-OMRE560402-L3-P523-016",
+        "KB-JD-7R-OMRE560402-L3-P523-017",
+        "KB-JD-7R-OMRE560402-L3-P523-018",
+        "KB-JD-7R-OMRE560402-L3-P523-019",
+        "KB-JD-7R-OMRE560402-L3-P523-020",
+        "KB-JD-7R-OMRE560402-L3-P523-021",
+        "KB-JD-7R-OMRE560402-L3-P523-022",
+        "KB-JD-7R-OMRE560402-L3-P523-023",
+        "KB-JD-7R-OMRE560402-L3-P523-024",
+        "KB-JD-7R-OMRE560402-L3-P523-025",
+        "KB-JD-7R-OMRE560402-L3-P523-026",
+        "KB-JD-7R-OMRE560402-L3-P523-027",
+        "KB-JD-7R-OMRE560402-L3-P523-028",
+        "KB-JD-7R-OMRE560402-L3-P523-029",
+        "KB-JD-7R-OMRE560402-L3-P523-030",
+        "KB-JD-7R-OMRE560402-L3-P523-031",
+        "KB-JD-7R-OMRE560402-L3-P523-032",
+        "KB-JD-7R-OMRE560402-L3-P523-033"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "ECU 003556.18": "bd2659499c51d5ba20c76b73cfa6e3167621165c7202fb1ff65aea808a246261",
+        "ECU 003597.01": "dd7803ab1c344609509c459ce784aa619adbebb1684c380efd8f82828712c719",
+        "ECU 003711.14": "d57a4599b71da6db30310e6b4378db980c28c2e9ae437c5911e10573066bb46d",
+        "ECU 003711.31": "e784355bdb4fd642f6a8cff40eafcba847a6934908468ccbfffc6c6da485dae0",
+        "ECU 003719.00": "d865b7cf2873f2545aa9bbdfb94a15dcc41ab990863ad94ce824f1960a8214ba",
+        "ECU 003719.10": "62463d87daec020e44bb4d37393d5b8b3ef50de0d6a03d91a50d6a3ec59a0711",
+        "ECU 003719.13": "35ca71c130cbd784034e91744334bbbc0cfe7cf09fe3de048a7392a2bc77d80b",
+        "ECU 003719.14": "4e599d410f6195de06643c568889123dcb32ca65ad4ce314080be8e0cb324116",
+        "ECU 003719.16": "4ffcf2675ca39d732ea387494463659376d2b57a8b4952ed7efab0c6bfd58c5b",
+        "ECU 003720.15": "f32363b9693d522a3f75349f0a99e02be03d28308d38bd8a323a2d7cc909cc68",
+        "ECU 003720.16": "d3dbd34c92f17aaf3465914ee36dc64db46d7615174bd03348652b2de5a65eb1",
+        "ECU 003936.00": "d6e97d01acab397354ede0a32e8dce9db27ee53e61f489752a496b9afc9bd1ae",
+        "ECU 003936.15": "fc618c2a6a7812dcd27e30986d0313435314949ba190862893c2f179f506c1d9",
+        "ECU 003936.16": "39e4ad63e936f4ae34d2b4265e79953e5331f84fc7ba43dbf8a632e02c6bf16b",
+        "ECU 004077.07": "154629e7f95e91750f4b8947a5043f7ae7050779ad0435ac7bcdc5379bae2b79",
+        "ECU 004765.12": "fcc38a4f91894b3bfba61dcf4d6aafe04232c5d6de95f38667c98db7be3b400c",
+        "ECU 004766.12": "274288050a5b60ebf602203a7f4857d7ea28a06f499a595a474164ef9e4fbbeb",
+        "ECU 004766.15": "7e1e331e5d156973e7b83e2c358056e691cc1b91f5b78e30a81ebbfabc77b270",
+        "ECU 004766.16": "984df82510aeea31610c2a19f55ba859c8665035164de291ff318c1ffd2e377a",
+        "ECU 004766.17": "2ace7be07f162f1ce8cb52d3099c4fa29ea3ab28b0cbc363ed54c7d9a7a64400",
+        "ECU 004766.18": "adc332bf50ccf1a4929b5a20cc99efdeff49b46f2e690f350e01231c9cdede3d",
+        "ECU 004795.13": "5218153281c5a98b9cde2cb42715309c1ee3e1f92df2acdd55edc0432d3958ad",
+        "ECU 004795.31": "079ac3b430b0484597c8e82c3a81e148d1ebc4ee8c7ae3f925ca62045e3353f6",
+        "ECU 005018.00": "11201f8713733e8dbc488e0af45a95046e4b81949548cb0569e21f033d036dce",
+        "ECU 005018.15": "026e95040fef3992114b84c4ed547b5c9a198cb99c98dff9f20a2a8a4e5448cd",
+        "ECU 005018.16": "22ec608aa61f14dcbbc89bc882e22bcf08b0b6977f98884085733e519555963b",
+        "ECU 005298.01": "11204f687792f542c383e566167e05688f5e155b2ff16d84158bb3247426fef5",
+        "ECU 005298.18": "8926a14cb3a1b28f083165714a06448f298b74830de94426b281d135b326a717",
+        "ECU 005456.00": "e6e66d6576146ebf799241f053ab69e83239ce612ffbdc0724492111c1f68dc4",
+        "ECU 005456.01": "f00cf0fb71117379330c73846d6b0e0fc0928c78cc494d162d0802ed44de6064",
+        "ECU 521192.11": "976cd882a1799141da8c3b499b5794c2c25c3b24b5a493a762fdc2a739a95ff1",
+        "ECU 521214.09": "bb5d42a6a25a3f24715f96d6aad56101c35b26222795a028954d03e9145705fe",
+        "ECU 521214.14": "08e610eef429dea55b5230b38c730ac7fc48b452d71402c68b304718db7bb8f4"
+      },
+      "ligature_recovery": [
+        {
+          "code": "ECU 521214.09",
+          "grid_before": [
+            "ECU 521214.09",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutof.f"
+          ],
+          "clipped_text": [
+            "ECU 521214.09",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutoff."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE560402:524": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 524,
+      "printed_page": "180-13",
+      "original_render_sha256": "33c046dea59f727c2fd2b3b15d49ae7401b7a8cd97a21122d49881cbfb698228",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P524-001",
+        "KB-JD-7R-OMRE560402-L3-P524-002",
+        "KB-JD-7R-OMRE560402-L3-P524-003",
+        "KB-JD-7R-OMRE560402-L3-P524-004",
+        "KB-JD-7R-OMRE560402-L3-P524-005",
+        "KB-JD-7R-OMRE560402-L3-P524-006",
+        "KB-JD-7R-OMRE560402-L3-P524-007",
+        "KB-JD-7R-OMRE560402-L3-P524-008",
+        "KB-JD-7R-OMRE560402-L3-P524-009",
+        "KB-JD-7R-OMRE560402-L3-P524-010",
+        "KB-JD-7R-OMRE560402-L3-P524-011",
+        "KB-JD-7R-OMRE560402-L3-P524-012",
+        "KB-JD-7R-OMRE560402-L3-P524-013",
+        "KB-JD-7R-OMRE560402-L3-P524-014"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "EIC 000628.12": "74d2a64b90d5b1d5c6abbb25ca1a8aa78a2e103f3599988b64d8a845c6b60cb6",
+        "EIC 001237.31": "fa242f21b0b9c67b40188f6f3121db51bb46546f66969e15bdf6b32d603a136d",
+        "EIC 003695.14": "a3746c726b8ff8d5e4369c04c79c46a28b7b55cf5f4bf96a2f68221881a2a8d7",
+        "EIC 003719.15": "8f80f0ba7879bb408b01c80329df6fdd366c4f82b5c5ac91c61474168dfb5f9f",
+        "EIC 521214.11": "5f53257b5abff6404608d0a940e462d7c9a43de1bd7da852c4906534664ee749",
+        "EIC 521321.12": "156adac2fe843b4c12c89abd18a38003aadab22c427e34b762cbc408e1239f45",
+        "EIC 521322.31": "347a0e4003c7ab48753bd8fa08bdbbdd37c0c547bcef0d745a2e3a8e8eeb33bd",
+        "FCC 000628.02": "e6791351cf4c345e94bac3e74f1bdbea2702cde91198fed986d1cf39758b1776",
+        "FCC 000628.12": "bbaccdd1a5f7fe7419791fa9cc83fd2dfce799418402198de626a62bace85844",
+        "FCC 002825.31": "219d99ced8ade8729631c58917b7189c63cde103aa2eb07451a32298b0feb304",
+        "FCC 002826.31": "8aafe3dcc4fb0f4b9b7df9d56af32da4e7dc22b2bc17b1c0eb4f859677493345",
+        "FCC 002828.31": "49982db4a12132e24bfd7e9164b62ca06c299c09526cd3e4aff57adbaaeacd09",
+        "FCC 002829.31": "6fe6cb67ae56d474ed7190adbce35ecadb68d46f78296511596983570bbeb230",
+        "FCC 524264.02": "bc1cac6dd97777302089b5ad6bd838b9f7a1f0e9b7b1a35b5869d0198ee0c875"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE560402:533": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 533,
+      "printed_page": "180-22",
+      "original_render_sha256": "39f8f01bcaf99bf96b66cfe63cd3df7eb34c5f1c49a45cdfaac8df3cfe9415b4",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P533-001",
+        "KB-JD-7R-OMRE560402-L3-P533-002",
+        "KB-JD-7R-OMRE560402-L3-P533-003",
+        "KB-JD-7R-OMRE560402-L3-P533-004",
+        "KB-JD-7R-OMRE560402-L3-P533-005",
+        "KB-JD-7R-OMRE560402-L3-P533-006",
+        "KB-JD-7R-OMRE560402-L3-P533-007",
+        "KB-JD-7R-OMRE560402-L3-P533-008",
+        "KB-JD-7R-OMRE560402-L3-P533-009",
+        "KB-JD-7R-OMRE560402-L3-P533-010",
+        "KB-JD-7R-OMRE560402-L3-P533-011",
+        "KB-JD-7R-OMRE560402-L3-P533-012",
+        "KB-JD-7R-OMRE560402-L3-P533-013",
+        "KB-JD-7R-OMRE560402-L3-P533-014",
+        "KB-JD-7R-OMRE560402-L3-P533-015",
+        "KB-JD-7R-OMRE560402-L3-P533-016",
+        "KB-JD-7R-OMRE560402-L3-P533-017",
+        "KB-JD-7R-OMRE560402-L3-P533-018",
+        "KB-JD-7R-OMRE560402-L3-P533-019",
+        "KB-JD-7R-OMRE560402-L3-P533-020",
+        "KB-JD-7R-OMRE560402-L3-P533-021",
+        "KB-JD-7R-OMRE560402-L3-P533-022",
+        "KB-JD-7R-OMRE560402-L3-P533-023",
+        "KB-JD-7R-OMRE560402-L3-P533-024"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SCC 000158.04": "0cc4b257917041d15d1688907323456b8d87a9b52f60939325448991fa5edbf5",
+        "SCC 000168.04": "dbecf55077eac85af1071b1f67185cdc9ec0c086644df6665379a4a5f6d5a0a5",
+        "SCC 000628.12": "54c2018e74786b4b2f1cb2312673de9f02823e1fded4fcfb06ed0a44a819d8cb",
+        "SCC 002602.01": "227e70031e048401af792de815f80f8fbc7f3c7b935edfbfcdc647632a74f7a3",
+        "SCC 002602.18": "0262b468705012d2578530a7e86c9000ed47c212b2a677d9fde2b609169c1bc9",
+        "SCC 522164.31": "d486cf26ca1f13a97485ba81b0640901e197862669c8b74d9bc2f47042b52a61",
+        "SCC 522165.31": "8d51b07e19578f9e5187a254e4daa6c1a0fdec1229cc01dc55d9c795fbfa54db",
+        "SCC 522166.31": "d4e5cef830f7cdab8060b0f8a3b3963a9e46bbad6eec5b6dea5e9ae40d27e2c1",
+        "SCC 522167.31": "8b07bc7c6ef1227acd233a86aecd04d835d563e4c2d6dd5188a1de8b82adb460",
+        "SCC 522390.11": "c258814f5eb58d575b9b97d7ca0ca0eb541f60aaea44694e4089523c61fac7bd",
+        "SCC 523783.07": "50691f6980ff18c66a5f8d810b209a183a65aa52a6403c4ff6083f196aa7eec7",
+        "SCC 523784.07": "a54762285cc4ad17389ab81225ae25e894dc47702b8c00d7d1fbd01a1d4faad1",
+        "SCC 523785.07": "422f11d3525d6308121303c75852b658ed7378e7492a165205d25f18f336822a",
+        "SCC 523786.07": "12592ae26b3d54c1493dad9d91152892e96b9a579bc406a8ab3be3a07b0bfac5",
+        "SCC 523788.02": "2515451f22c095a19422056a254950f2c57581f6ed9f3ffc9edcbd4e85b6cd55",
+        "SCC 523788.14": "f32fccddf0a26990bb45c009c94daa3cd556ae08896dbe7125eaaa63bda11ccc",
+        "SCC 523788.31": "b8fdd6e257f47ee6b752aab8d1447a5748b25e76feaa41510cdb6470960cae5b",
+        "SCC 523942.31": "969817e057e5fc048fbaec7d83a0ede907f48baa94d1bdcebd4f7a1565d19bb9",
+        "SCC 523943.31": "b37106fa43a623e04e9800cb5b9391b1bbfa4c4336c9c3d7a7f12b4d0abbfb5b",
+        "SCC 523944.31": "6b40591729cec7d016b47fc268cdbbee3100b76af66cf7db59494d4f0db11f54",
+        "SCC 523945.31": "c9374922bc7d0d93e884eb42dce54ef6143e4a6d000f8924b32ec6c56bea4f18",
+        "SCC 523946.31": "78133295ad355251228867ceb106814ad10b83a22955a0e0c504172eadbcb415",
+        "SCC 523947.31": "40018dbc2f33268142d7ed443c8d9aaf04b41cd03256a3b86f2f21185f31c79d",
+        "SCC 524185.07": "ff7a61dad124ef5ed97609a74d614495adbe5e2415272bb2b2354300a20d7360"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE560402:534": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 534,
+      "printed_page": "180-23",
+      "original_render_sha256": "068f627ec7787b8ef721f94d0c0aefe5463d4482777552b10c33e6f692fb9c0d",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P534-001",
+        "KB-JD-7R-OMRE560402-L3-P534-002",
+        "KB-JD-7R-OMRE560402-L3-P534-003",
+        "KB-JD-7R-OMRE560402-L3-P534-004",
+        "KB-JD-7R-OMRE560402-L3-P534-005",
+        "KB-JD-7R-OMRE560402-L3-P534-006",
+        "KB-JD-7R-OMRE560402-L3-P534-007",
+        "KB-JD-7R-OMRE560402-L3-P534-008",
+        "KB-JD-7R-OMRE560402-L3-P534-009",
+        "KB-JD-7R-OMRE560402-L3-P534-010",
+        "KB-JD-7R-OMRE560402-L3-P534-011",
+        "KB-JD-7R-OMRE560402-L3-P534-012",
+        "KB-JD-7R-OMRE560402-L3-P534-013",
+        "KB-JD-7R-OMRE560402-L3-P534-014",
+        "KB-JD-7R-OMRE560402-L3-P534-015",
+        "KB-JD-7R-OMRE560402-L3-P534-016",
+        "KB-JD-7R-OMRE560402-L3-P534-017",
+        "KB-JD-7R-OMRE560402-L3-P534-018",
+        "KB-JD-7R-OMRE560402-L3-P534-019",
+        "KB-JD-7R-OMRE560402-L3-P534-020",
+        "KB-JD-7R-OMRE560402-L3-P534-021"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SCO 000158.04": "8185069b00c5e28cd2a2a247fad668aa4fb89e56661906536e077a46bc34bc79",
+        "SCO 000168.03": "860a9a60ddf7ad3a04bf9bb94a2a60d77abdb4427280a2c16b2f4bde98916b81",
+        "SCO 000168.04": "24eb24fd534be01d4a66ebcdd6bbadbee4486d9f7a0e8d104526d845568c84eb",
+        "SCO 000628.12": "cbad12c8d12321d5a24dc479d95f39a913a332d6d97b2e591f39afd5d8dae87b",
+        "SCO 002602.18": "6152c10413c33a1ad4a52e03fb172d8459c8e749980461cd0460e0deda9a25b0",
+        "SCO 522161.31": "e09363b6204c819f0a12ff249b72f2ddbd88340cba24bf70372e5707bf0cc727",
+        "SCO 522162.31": "b8aba14823dc2b773c337ed360c4d9a7a154ee438149641f9f332bbb067ae91e",
+        "SCO 522163.31": "92d52ac3a9160b215aaff6aca033c653e786122a32b527ea35f5c607f57e91bb",
+        "SCO 522164.31": "f6ffefb254420cd0e7537bce57de051b76bfc2bcd71f215d4925a810462c0e92",
+        "SCO 522390.11": "aac9c587af8e2625df6a7ddf16d0e92806e1ec7584383a702b5c8007fff5b312",
+        "SCO 523783.07": "41a3634760eed855da4a2ab1de9025791fc28982b49f976e91141d7bc08f7bd9",
+        "SCO 523784.07": "0e2a173b3a842833e879ac865d723987f75a84839e8d92ff29b32afae0b16105",
+        "SCO 523785.07": "057058963aba761140e3ba35d0f3fcf3dbc4255b69faa84c33c127436792d267",
+        "SCO 523786.07": "d225220fb5cca7ed55665f4c0ce8fd9c04f87a94b55a2ccbd18f439b501a7da2",
+        "SCO 523788.02": "55d16bedd8a3d949e81320a1cea33b01056d0c0d02d9f6d87aecba8198d7be0f",
+        "SCO 523788.14": "41cf27d9c345f602411e0c036df9e60a3ff83c89a7ab594faa58f49a5b60c6c5",
+        "SCO 523788.31": "eaf39f2317acde51c8276cbdec9045f16891da5e2daf1152bef2234d84e7bdac",
+        "SCO 524185.07": "20be9afcd6f5efc3ad058167e072d073c6fd236857789941568670b1542e92e4",
+        "SFA 000158.04": "b5114c88fec9212c20e02569cba5e7d97aed516c101eee84f74ba2dbf7c221cc",
+        "SFA 000168.04": "2e7510a67c997f5ca1474594b9f734d8953a4f895f7f0eeca8123e6acac5c7d7",
+        "SFA 000628.12": "6cf50c5b1e63d085c18c7b7dc82242b3e35fd4e1b1b43873c0171e38df855b27"
+      },
+      "ligature_recovery": [
+        {
+          "code": "SCO 523788.02",
+          "grid_before": [
+            "SCO 523788.02",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Confgi uration procedure in Operator's Manual."
+          ],
+          "clipped_text": [
+            "SCO 523788.02",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Configuration procedure in Operator's Manual."
+          ],
+          "occurrences": 1
+        },
+        {
+          "code": "SCO 523788.14",
+          "grid_before": [
+            "SCO 523788.14",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Confgi uration procedure in Operator's Manual."
+          ],
+          "clipped_text": [
+            "SCO 523788.14",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Configuration procedure in Operator's Manual."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE560402:536": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 536,
+      "printed_page": "180-25",
+      "original_render_sha256": "daba48fb1ba92143fa418e8c60bd705c30c707bca88b542de401dbcd9e6e4e17",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P536-001",
+        "KB-JD-7R-OMRE560402-L3-P536-002",
+        "KB-JD-7R-OMRE560402-L3-P536-003",
+        "KB-JD-7R-OMRE560402-L3-P536-004",
+        "KB-JD-7R-OMRE560402-L3-P536-005",
+        "KB-JD-7R-OMRE560402-L3-P536-006",
+        "KB-JD-7R-OMRE560402-L3-P536-007",
+        "KB-JD-7R-OMRE560402-L3-P536-008",
+        "KB-JD-7R-OMRE560402-L3-P536-009",
+        "KB-JD-7R-OMRE560402-L3-P536-010",
+        "KB-JD-7R-OMRE560402-L3-P536-011",
+        "KB-JD-7R-OMRE560402-L3-P536-012",
+        "KB-JD-7R-OMRE560402-L3-P536-013",
+        "KB-JD-7R-OMRE560402-L3-P536-014",
+        "KB-JD-7R-OMRE560402-L3-P536-015",
+        "KB-JD-7R-OMRE560402-L3-P536-016",
+        "KB-JD-7R-OMRE560402-L3-P536-017",
+        "KB-JD-7R-OMRE560402-L3-P536-018",
+        "KB-JD-7R-OMRE560402-L3-P536-019",
+        "KB-JD-7R-OMRE560402-L3-P536-020",
+        "KB-JD-7R-OMRE560402-L3-P536-021",
+        "KB-JD-7R-OMRE560402-L3-P536-022",
+        "KB-JD-7R-OMRE560402-L3-P536-023",
+        "KB-JD-7R-OMRE560402-L3-P536-024",
+        "KB-JD-7R-OMRE560402-L3-P536-025",
+        "KB-JD-7R-OMRE560402-L3-P536-026"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SV1 000158.04": "05ef98a5273c9564abd71d2a57d354a4caacac11372f92cad7a585d178b0e984",
+        "SV1 004084.07": "0efb4d1da700fd4a3cc7eaea5d85eb537dec54598cbb130b5e5a4ebf2639f174",
+        "SV1 004084.16": "ef38999719705875b652c1e0bf45541077cc33153e953c6c8665cc350de330ca",
+        "SV1 004084.18": "575db62f820bb546bd2dca2622815b69a1ad04522ba9e8c2718a4339f67f2ca5",
+        "SV1 004085.07": "2bc01d7faef21ed49831bded8e2c05f029af787518c93dc663e534bdc4a95b99",
+        "SV2 000158.04": "11ed59c58492176a0388fbcb366c6b4fbb21f8286806b3e08cb22540ccf87df1",
+        "SV2 004084.07": "209baf04ea838ca31241727f5f2cb643a2e08029b80a3e2ffddb3043b21bb1f5",
+        "SV2 004084.16": "1e6f16a4043dd8ce7a97240dad43cd69ac2f0c3334697b3ef0302a9626cf737a",
+        "SV2 004084.18": "952ddfca22476adc92f4f3af8b5dae940c7b3e4e8ace88c499cb588602a1f751",
+        "SV2 004085.07": "e76dfb2bdd75d9fff88fa331d9a2a62055afe53f65d568252f0882be1a656eea",
+        "SV3 000158.04": "9b890a51db6c2511ba33d189e220aefe110bf2c7130346d148afd8b260d1d7bc",
+        "SV3 004084.07": "e4772f9c48e58776b9ae61ea736baa5a89d82a82ee6784ad197206b899fe7966",
+        "SV3 004084.16": "6beb7b018fb0c2c1f6802a7a7c9d7e27e084a5bb0da9cf0c633b78741ab19432",
+        "SV3 004084.18": "9c8f4031a8363ecda5f8c681324a4d16558db433c28b5b17ed66be5dbdb0b65e",
+        "SV3 004085.07": "08272f0992cfa78541c5ac9f485ed2f3f2f71b19557d35b0724f9afb50f7b5ab",
+        "SV4 000158.04": "b7030da0e083870fb23a23549cfc66816458ac30ed23a9ed9a67ee58e2d70dc5",
+        "SV4 004084.07": "456bec9c9c2a2b6caeb73d2ce38d8e307b83d8d089f9ee9cb0d764248d30b84a",
+        "SV4 004084.16": "a28656f1c24d0739ef0a989f71dcb96302bbe789773456f42bf00703d83a3a32",
+        "SV4 004084.18": "4d3bce24a5942d19fe8defb1a9a5c0f878375ed3cd5ed3f9ffad64decde40deb",
+        "SV4 004085.07": "574cfa63f74ae4e982fb19af6c716658e3a14d1ba33ed57509608320d540f64b",
+        "SV5 000158.04": "0cafe6a0d1db015286f7f9ec73e2cc545ccaade82527df2cb9123a89bd378fc3",
+        "SV5 004084.07": "9b84d5717ebd8be92faeb014f8b540fe61ab8d597f33b0f8bf025dad0b058835",
+        "SV5 004084.16": "12467079aabac3c3f30b13bbd1418baba64df384f68f2eda4d05afe56945a145",
+        "SV5 004084.18": "2e1e911dd929539f435b473b41ea355282b173abc69d66de742d76c4aa0b7f43"
+      },
+      "ligature_recovery": [],
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P536-025": [
+          "Although specific SCV number is listed in table",
+          "following trouble codes may be true of any SCV on tractor"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P536-026": [
+          "make sure you note exactly which SCV it is",
+          "solution column for trouble code"
+        ]
+      }
+    },
+    "OMRE560402:537": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 537,
+      "printed_page": "180-26",
+      "original_render_sha256": "2429b2b945b96698aa425c70f6838c9699fcc2235995bb1a502ca427a816d5ff",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P537-001",
+        "KB-JD-7R-OMRE560402-L3-P537-002",
+        "KB-JD-7R-OMRE560402-L3-P537-003",
+        "KB-JD-7R-OMRE560402-L3-P537-004",
+        "KB-JD-7R-OMRE560402-L3-P537-005",
+        "KB-JD-7R-OMRE560402-L3-P537-006",
+        "KB-JD-7R-OMRE560402-L3-P537-007",
+        "KB-JD-7R-OMRE560402-L3-P537-008",
+        "KB-JD-7R-OMRE560402-L3-P537-009",
+        "KB-JD-7R-OMRE560402-L3-P537-010",
+        "KB-JD-7R-OMRE560402-L3-P537-011",
+        "KB-JD-7R-OMRE560402-L3-P537-012",
+        "KB-JD-7R-OMRE560402-L3-P537-013",
+        "KB-JD-7R-OMRE560402-L3-P537-014",
+        "KB-JD-7R-OMRE560402-L3-P537-015",
+        "KB-JD-7R-OMRE560402-L3-P537-016",
+        "KB-JD-7R-OMRE560402-L3-P537-017",
+        "KB-JD-7R-OMRE560402-L3-P537-018",
+        "KB-JD-7R-OMRE560402-L3-P537-019",
+        "KB-JD-7R-OMRE560402-L3-P537-020",
+        "KB-JD-7R-OMRE560402-L3-P537-021",
+        "KB-JD-7R-OMRE560402-L3-P537-022",
+        "KB-JD-7R-OMRE560402-L3-P537-023",
+        "KB-JD-7R-OMRE560402-L3-P537-024",
+        "KB-JD-7R-OMRE560402-L3-P537-025",
+        "KB-JD-7R-OMRE560402-L3-P537-026"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "SV5 004085.07": "f4714a9b104b9e4c5c5d631862e1af05df89b2313833d0fc58f9af5dd49514df",
+        "SV6 000158.04": "1777444e6a93c7ac64823e2229e3fc64218aecbc8563c81d58d342f665568040",
+        "SV6 004084.07": "f76f7e9c469299c2dd7a4139a73d1c0acf9560616985152746b346d8b6e2b740",
+        "SV6 004084.16": "6f7ff4710e0c5ea0d2cfa0c2dd9f26f897e63dc6bba2d16c49d7009fd36d2a30",
+        "SV6 004084.18": "8ecbec0e6cdf9a3bf82419491981df62dd8c1627e4a9e7aa66faa6a548211956",
+        "SV6 004085.07": "3d8dd1762403b5151da3075225afb753e016a0e5043a8454b973c1945830d638",
+        "SVJ 000158.04": "6e14117a1790bb2f368febc5eb9635a4fb471deb57ec432785a0c4a4c88fd932",
+        "SVJ 004084.07": "95650c0d60c2dad12262915fdc1bd2e68e053203fe649f2316a7aacbcb02b230",
+        "SVJ 004084.16": "d5a5925e8ed69c4a2afded476ca63d74fa9902b5e13fdd45f4aa82da64d1ddd6",
+        "SVJ 004084.18": "54129fa84e12b3a07336d45286bf7a8c5e5e7a30779bbf84ac560dfa28e2aa86",
+        "SVJ 004085.07": "2ef68e08955fbd4873c9fb9ebcba3e841ce2467f7b789c0a3538ee2834caf08b",
+        "SVK 000158.04": "64648a0220b6ff163927056ec5773f0c12687cb1286e6dfc5d483ba9f19302ad",
+        "SVK 004084.07": "42e1cc57b9eee7365cf9dc091b8e6f0ce3c5f42b5f65a0067199d7c5db2d9510",
+        "SVK 004084.16": "740d52686ce81a1ebdd8f6daa692c4cd7ac076ed1bbb5915fd367e33ca402d70",
+        "SVK 004084.18": "67375a2b38a125c27c6e3260d7dfed7e340e301bed9ff423ffc64554fcca43d3",
+        "SVK 004085.07": "2910809b49f185fe974a45762635f28734db6651121b0f9d73739eba948e2d9e",
+        "SVL 000158.04": "15a125a188e42b92d9fe9c22c96350a1e9483f87d1c103bd957b039b80985bf0",
+        "SVL 004084.07": "ff6aab309891520f435aa6707ed96f7c918ccfcb2c9624521168f782fec31a14",
+        "SVL 004084.16": "6321f03074400e85abd14c6711708ac9cc796cd21aec81cfe391aef8a4a437a6",
+        "SVL 004084.18": "f813f077c79db4fa6df74a59af9be2820ef87cf174113c4e9bd6717f504fd3be",
+        "SVL 004085.07": "37dd669aaca60f7789ba4af98a8e1060ce773b92e63ce04f670665e454664cef",
+        "SVM 000158.04": "b8191aa233bdd1d14d475d903947cef4f0701ed99fcbd591b94f85854fe09844",
+        "SVM 004084.07": "829cc2cbc2d798e0e476a366c15ace14ad46632682ca9c3bf1a03b2acea19f97",
+        "SVM 004084.16": "cf87c2080f11841b13cc830a05eabc17370371835e624a489f08a3968c3a4f84",
+        "SVM 004084.18": "98e8a9a8ee8a4e22fba061c8fef70ef9059e54d502b56e7f8f3064e0de390481",
+        "SVM 004085.07": "4f0123a63916c547c0caa1315318b431a5094d2097ca647bc9e189a34d35f32e"
+      },
+      "ligature_recovery": [
+        {
+          "code": "SVJ 004084.07",
+          "grid_before": [
+            "SVJ 004084.07",
+            "Hydraulic System",
+            "Front Hitch fol at position not reached. Cycle external control lever or restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "SVJ 004084.07",
+            "Hydraulic System",
+            "Front Hitch float position not reached. Cycle external control lever or restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE560402:540": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 540,
+      "printed_page": "180-29",
+      "original_render_sha256": "da0718d0c11bc5792b9084ba8b74b71baa8efb7ec6ac3067ecbc7de48fc1e3fb",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P540-001",
+        "KB-JD-7R-OMRE560402-L3-P540-002",
+        "KB-JD-7R-OMRE560402-L3-P540-003",
+        "KB-JD-7R-OMRE560402-L3-P540-004",
+        "KB-JD-7R-OMRE560402-L3-P540-005",
+        "KB-JD-7R-OMRE560402-L3-P540-006",
+        "KB-JD-7R-OMRE560402-L3-P540-007",
+        "KB-JD-7R-OMRE560402-L3-P540-008",
+        "KB-JD-7R-OMRE560402-L3-P540-009",
+        "KB-JD-7R-OMRE560402-L3-P540-010",
+        "KB-JD-7R-OMRE560402-L3-P540-011",
+        "KB-JD-7R-OMRE560402-L3-P540-012",
+        "KB-JD-7R-OMRE560402-L3-P540-013",
+        "KB-JD-7R-OMRE560402-L3-P540-014",
+        "KB-JD-7R-OMRE560402-L3-P540-015",
+        "KB-JD-7R-OMRE560402-L3-P540-016",
+        "KB-JD-7R-OMRE560402-L3-P540-017",
+        "KB-JD-7R-OMRE560402-L3-P540-018",
+        "KB-JD-7R-OMRE560402-L3-P540-019",
+        "KB-JD-7R-OMRE560402-L3-P540-020",
+        "KB-JD-7R-OMRE560402-L3-P540-021",
+        "KB-JD-7R-OMRE560402-L3-P540-022",
+        "KB-JD-7R-OMRE560402-L3-P540-023",
+        "KB-JD-7R-OMRE560402-L3-P540-024"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "TIQ 000190.01": "ab704330a933d906a78d6530f03f73f417e25c89b320d67430af61ceb791d81b",
+        "TIQ 000525.07": "9df0855f579744380077263dba41fecceeebe8c671499ffa4d36d5c1171ec7ef",
+        "TIQ 000628.12": "167ded2e2a1fe6bcb5eeef25a5529dedd239b0004d4eb5db9729376ed775a714",
+        "TIQ 001745.14": "fda3aac45344ad76f2f1214013def7955af00af19d087fd847ce691e1c3fe584",
+        "TIQ 002820.31": "0810d8a4251099d3ab5d4862f144d1f5525e26b06352cb1ee9613101cc2de2d1",
+        "TIQ 520959.14": "57e448ab515fec229f440961c0618861af0dabaea0305b1d1c632d59d653f933",
+        "TIQ 522149.31": "725ff8e9ccc2ea5e27dd4abbf1df8091f15c48bfa489da5e0f899b8cc4d0690a",
+        "TIQ 522390.09": "dea882c4d0e5343eb640186096f71c0fdac7394a19c99041d69c82b5945dd5a7",
+        "TIQ 522390.11": "a1ff18b48557771c85dc82704054a5c67223bc0fc1dfae942818941466ac0332",
+        "TIQ 523922.31": "aa7f6594233e666d5683a935551954929f3ed5d72156c44b7ade14091a4329fb",
+        "TIQ 523961.07": "d14bd9920048175a0f28bc66b03ef36f5c7cd4fd31f5b1a0ffef59fef788eb69",
+        "TIQ 523966.31": "3cb3eccdd2d6518cc0fc0e2a0e269bcccface25137b1833f40ae782a982a7f45",
+        "TIQ 524020.31": "30170cd9930f96d50b93c881ff96c1a90ac63a291fee8126481c6338d1b0a92d",
+        "TIQ 524277.00": "5c7d10e18cd1c70073d5ad42559e66a14500b8689472cb4cccb36abc73f4fac0",
+        "TIQ 524279.31": "e0d96d930e339208ac1d8ccde31bbbc1cea11cfb7024ef59d059d7df9f221674",
+        "VLC 000444.06": "7a10e58dc3251fd4e0042f67e8a463b86548860258cfe420e109bce5c7e982f8",
+        "VLC 000628.12": "b6f1bc03952be8fc89d257644ad31f2c4b4b6622551574d5149fb206039af23f",
+        "VLC 002348.05": "a10e40576d078d82a9e72fb9126608de6be6a6f4a547db2cd3aae2c49d5a5374",
+        "VLC 002350.05": "713d9f3a8d921a2a91fb45f6c7836f873e6ece5642fdef878441b6cf42f57921",
+        "VLC 002354.05": "b2f3a7dfdae414c8479a25f64cab10b31e0f7c8d5ddb1feab8ee126854fe47d7",
+        "VLC 002356.05": "cc314ed958307647a1dad3a734e093baf0f051e401f7a949d94c6f79f6e69d45",
+        "VLC 002372.05": "59a80ff852188e208a5ab606476c8a9755a2dcbc00832d1439645e96ba39d2a5",
+        "VLC 524259.00": "c7c1770370d606f7aa0f77acfa65c05f187c6bc33539af62d5deac8cbd34e2a6",
+        "VLC 524259.16": "c06de489c9588f248463a8032954ead102c04162a975106033c13a9e5df8c37e"
+      },
+      "ligature_recovery": [
+        {
+          "code": "TIQ 524277.00",
+          "grid_before": [
+            "TIQ 524277.00",
+            "Transmission System",
+            "Engine braking insufcfi ient to slow tractor for downshift. Assist by braking or reducing engine speed to slow vehicle."
+          ],
+          "clipped_text": [
+            "TIQ 524277.00",
+            "Transmission System",
+            "Engine braking insufficient to slow tractor for downshift. Assist by braking or reducing engine speed to slow vehicle."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346524:526": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 526,
+      "printed_page": "180-6",
+      "original_render_sha256": "4060ffb979897f65d3adbc2b6cc8404a27646aeae9159e76f9112e7dcc9a8e82",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P517-001",
+        "KB-JD-7R-OMRE560402-L3-P517-002",
+        "KB-JD-7R-OMRE560402-L3-P517-003",
+        "KB-JD-7R-OMRE560402-L3-P517-004",
+        "KB-JD-7R-OMRE560402-L3-P517-005",
+        "KB-JD-7R-OMRE560402-L3-P517-006",
+        "KB-JD-7R-OMRE560402-L3-P517-007",
+        "KB-JD-7R-OMRE560402-L3-P517-008",
+        "KB-JD-7R-OMRE560402-L3-P517-009",
+        "KB-JD-7R-OMRE560402-L3-P517-010",
+        "KB-JD-7R-OMRE560402-L3-P517-011",
+        "KB-JD-7R-OMRE560402-L3-P517-012",
+        "KB-JD-7R-OMRE560402-L3-P517-013",
+        "KB-JD-7R-OMRE560402-L3-P517-014",
+        "KB-JD-7R-OMRE560402-L3-P517-015",
+        "KB-JD-7R-OMRE560402-L3-P517-016",
+        "KB-JD-7R-OMRE560402-L3-P517-017",
+        "KB-JD-7R-OMRE560402-L3-P517-018",
+        "KB-JD-7R-OMRE560402-L3-P517-019",
+        "KB-JD-7R-OMRE560402-L3-P517-020"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "CCU 000096.17": "d45448dd5b102590277d010fbada2092dd0391920d51dd6f18c0e1570b69500f",
+        "CCU 000127.01": "034686c7a29913be5ecaaeaa5093b72310a7eefe906e3732ef84cd75b25b98c5",
+        "CCU 000158.04": "c1c10fa1a34922ec9a5666f28fe1cbe9af05019f89403f9a2c74c09be9c45c2a",
+        "CCU 000168.04": "f18e9b9bf6ccff18f6676a748ba37608e473a654101ba1bf3973c01253aad2f3",
+        "CCU 000237.02": "8e86df5336a8774a75fc152dbfe7f9c7a2381d7827be9ca40926fe8a16bcad42",
+        "CCU 000628.12": "0b25063162c5ed05762a63b49fe2372610100c1bb9f2e2a2809a749e584a9f3f",
+        "CCU 001086.16": "28fb331ea0b4e11a78453e0dfff666fd19d173cfd7927e9214711f8f1975abc7",
+        "CCU 001086.18": "58665279be4ba976e3027f75096cf58112909a81cc0c9ceaa39e098e4c559712",
+        "CCU 001638.00": "7632371462598de2d1a7c5031bba37031efe89b1ab5e219705b9b51bc4fbbbec",
+        "CCU 001638.16": "c0230270c97acd2c5d9ab7a7585ecf3e134f2c1c286de54e2dd418b232adf7c7",
+        "CCU 001713.00": "778e5bd9bf864db717fd44ae146e08d2b1d91cf2604bd97bcfefa13002d86b16",
+        "CCU 002613.01": "ae3bc98a56111b9d75323a70eaeca5c5947beac80c6abfb138116d331eeebaba",
+        "CCU 002613.16": "0536cb3994454dabb646c192f32611a923f38dfcb4a90f05cfa625b50d3485fc",
+        "CCU 002613.18": "09ca2b84a4a3f0a43da745253f35f5e589e72f2aea95f070b2b954b2a7ffa239",
+        "CCU 523916.00": "b088c807c71a1b5e23b27c98a727905e1b7fe98864d250ff1b7def82f2a431de",
+        "CCU 523916.15": "9a1027c86089c7915e66c5e1e7d9143616a0147a7c3e512c39fe9ec27cc881e7",
+        "CCU 523916.16": "f3c08333c6d27efe3a5dd9fe921f630a9dd3fbc9a590567a60ae3bb59a6c5881",
+        "CCU 524191.03": "91a6f26e6848186d81931657391504b521cce79ad517bd6aad394a95e668d393",
+        "CCU 524191.05": "efbd79fc7a9c6a59004095e826d0bee1c6fff9398ce13c38980d47be8a432b04",
+        "CCU 524191.06": "41c151bd89075cd4fe18e5cc2e5c78e41a6193fd9d09958cd8f2990038fe130a"
+      },
+      "ligature_recovery": [
+        {
+          "code": "CCU 000237.02",
+          "grid_before": [
+            "CCU 000237.02",
+            "Identifci ation System",
+            "Vehicle identification numbers do not match between control units. Tractor with restricted function. Restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "CCU 000237.02",
+            "Identification System",
+            "Vehicle identification numbers do not match between control units. Tractor with restricted function. Restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346524:530": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 530,
+      "printed_page": "180-10",
+      "original_render_sha256": "9a7657ce1e448dc8489f1b2849c841de8e9c7cbf948f619ec220afa7ea748424",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P521-001",
+        "KB-JD-7R-OMRE560402-L3-P521-002",
+        "KB-JD-7R-OMRE560402-L3-P521-003",
+        "KB-JD-7R-OMRE560402-L3-P521-004",
+        "KB-JD-7R-OMRE560402-L3-P521-005",
+        "KB-JD-7R-OMRE560402-L3-P521-006",
+        "KB-JD-7R-OMRE560402-L3-P521-007",
+        "KB-JD-7R-OMRE560402-L3-P521-008",
+        "KB-JD-7R-OMRE560402-L3-P521-009",
+        "KB-JD-7R-OMRE560402-L3-P521-010",
+        "KB-JD-7R-OMRE560402-L3-P521-011",
+        "KB-JD-7R-OMRE560402-L3-P521-012",
+        "KB-JD-7R-OMRE560402-L3-P521-013",
+        "KB-JD-7R-OMRE560402-L3-P521-014",
+        "KB-JD-7R-OMRE560402-L3-P521-015",
+        "KB-JD-7R-OMRE560402-L3-P521-016",
+        "KB-JD-7R-OMRE560402-L3-P521-017",
+        "KB-JD-7R-OMRE560402-L3-P521-018",
+        "KB-JD-7R-OMRE560402-L3-P521-019",
+        "KB-JD-7R-OMRE560402-L3-P521-020",
+        "KB-JD-7R-OMRE560402-L3-P521-021",
+        "KB-JD-7R-OMRE560402-L3-P521-022",
+        "KB-JD-7R-OMRE560402-L3-P521-023",
+        "KB-JD-7R-OMRE560402-L3-P521-024",
+        "KB-JD-7R-OMRE560402-L3-P521-025",
+        "KB-JD-7R-OMRE560402-L3-P521-026",
+        "KB-JD-7R-OMRE560402-L3-P521-027",
+        "KB-JD-7R-OMRE560402-L3-P521-028",
+        "KB-JD-7R-OMRE560402-L3-P521-029",
+        "KB-JD-7R-OMRE560402-L3-P521-030",
+        "KB-JD-7R-OMRE560402-L3-P521-031",
+        "KB-JD-7R-OMRE560402-L3-P521-032",
+        "KB-JD-7R-OMRE560402-L3-P521-033",
+        "KB-JD-7R-OMRE560402-L3-P521-034",
+        "KB-JD-7R-OMRE560402-L3-P521-035",
+        "KB-JD-7R-OMRE560402-L3-P521-036",
+        "KB-JD-7R-OMRE560402-L3-P521-037",
+        "KB-JD-7R-OMRE560402-L3-P521-038",
+        "KB-JD-7R-OMRE560402-L3-P521-039",
+        "KB-JD-7R-OMRE560402-L3-P521-040",
+        "KB-JD-7R-OMRE560402-L3-P521-041",
+        "KB-JD-7R-OMRE560402-L3-P521-042"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "ECU 000110.16": "fa1caceb1c0185e9cfe5cec822e2fc6b225c5b7d43da8ee21295c104e4d57784",
+        "ECU 000110.17": "74fd512c9af3b1536e631e95a471d2d7978089c5b54e8b08d2f0ff3aa9bfd304",
+        "ECU 000111.01": "47d43caba6d620768577001703dbadc6af221aefecb9bc6355fa5151f7bca3d5",
+        "ECU 000111.07": "95743040b976e69f6ec8ca3008ed07bbe815168d9e15cd7f04c24a6b7da44808",
+        "ECU 000111.17": "58aba9ac82caaccf6a1288e28544fc26020f3ca7c98979197ebd1e959eafbfbd",
+        "ECU 000111.18": "e65cb1c443b9b98a99291bbb22bb1522b984178bc2c6ec43e07c5846ca13ebe4",
+        "ECU 000157.01": "14e79995a96606f39910fdd747646fdc856f44b11f7d0638be6250ad41d5da9a",
+        "ECU 000157.03": "b6ffd62a851a1bbbaa8ca9d41979cc1abf3a7f79190cd5d912f5703fe0a0dc35",
+        "ECU 000157.04": "569928b90e98e749912cd77714d5f989ccc53a2193bbb6d02d50d8709c84c770",
+        "ECU 000157.17": "4ce9c27efdf6b267d02ae6ad6aeda819e162ab6cec789c632a31ea7d608f1169",
+        "ECU 000168.01": "27f146a9e1bb34e11b0f6f3a575e351c4402f7cf4a04b0013f30755f37ad059d",
+        "ECU 000174.00": "7b0d243e6ddc196cbbe9d8a714a3491a088a1908002129c62ccd566c9ca052b0",
+        "ECU 000174.16": "76ac10d7fbd503203c5133526a319a3e190f32e2157d0550c0cbead61b3c2c56",
+        "ECU 000189.31": "944bc9d5df79657b008051e130afeaf77bd0225e33a1b86b38723cdb9de543ca",
+        "ECU 000190.00": "0505e78591244ac0b4920da5e70d647f9aae42fbe0c7e34b852659273a7a744e",
+        "ECU 000237.02": "d8395b56ae6a3d6cff9f4e7c493ad01ee3b4d852d7253fb08cff13117e4df83c",
+        "ECU 000237.13": "20316f162c9f1c0b69756e819308449ecd07cd49cbec0d8b2194843e59592e7b",
+        "ECU 000237.31": "5d42a2c4cccbb85050e4423cbe2d8f8795a61e494196a00f15e5d799b24a0bbe",
+        "ECU 000412.00": "335e4c68eb64a320af68a0f384dd1e8623e6d33d80e1a525ea5089c35b29d9bf",
+        "ECU 000412.15": "5f86a870685d4a83b9ea3f3c3d0035ecdf1983590e78aedf49797901db4a2d59",
+        "ECU 000412.16": "c53630971319461d95ad2b5352560252f505f0e9515bc7f1c1172fe4af4d1cf7",
+        "ECU 000628.12": "6eacd2f86fb200114a203975a2e10014cb79007229ed341aa7d940475e030369",
+        "ECU 000641.07": "18f4a85bf467f7f9db6ec1e7390ddbe372286a39ff1fb20dcf160cdcb0730826",
+        "ECU 000641.13": "fe52bbb51af746bc4313ca7820e9e697c36477f347c0d3d217d1eedbd441e5ca",
+        "ECU 000641.14": "f200c21fce6ddf2536f0f93211f6dc02239c1057e804bbefadbd5dd801fb47e1",
+        "ECU 000641.16": "a666650f1c11a367890d19664dce4d43ec261691fce13743f5176f4e8b2b34cc",
+        "ECU 000676.05": "e972af3fc0e9ba90fd38be373f3cda4f605accc404c71da7506efc0a10cf3995",
+        "ECU 000676.06": "ee08775297835e98a42c92c0f448889d1758f728ed6ce67858e72b9a2782af0f",
+        "ECU 000676.14": "0d1d5dd0d11685b8e8062baa3635ed343e46ca15fe64a8d2aaf5ab29d0899458",
+        "ECU 000676.31": "70646038931a61273c6aa0e4eb2f470d142c4ae12ec723f09e83187aa332b891",
+        "ECU 000970.31": "9e0e160e42faae032d70e81d741b3e17f54013bfd9f0372c464ce91d3ac36303",
+        "ECU 001110.31": "23f0255998d3af210b5e20ddacc3b1cfeba7e49c8099484c5ca276d417133d8d",
+        "ECU 001136.00": "0486d32776b64abd39627dcc63b0cdb01f73560a33e6db4cb7d0a2226a134a6d",
+        "ECU 001180.00": "c84e82045d25d0c4007ab0e6a73b546ed27ab110b02ed0e14050919b9a11a421",
+        "ECU 001180.16": "a7dfaa2c6acf0b62a5eebbdaf573cd81c1f9779f672ef08975223c0a12fa9c86",
+        "ECU 001209.03": "ab0155d9bb88529472730a40e36ac910d9db14f958472217741fbda6442f1674",
+        "ECU 001209.04": "db84bd5d8a37fac07b71780811b9b9295d66775a85dbd0973b78e77ad2e07bc0",
+        "ECU 001209.07": "9125b8d20d3fa75e4037ce452956f3d274b836d446bc9798b4acee43a4832a3a",
+        "ECU 001347.01": "bcee95ff1e109aa0c4619933071f70e903bb0f8897d9c69f53de1ba929c6d86d",
+        "ECU 001569.31": "16ede4399bf38feeddae60eed661a00a338dec191382ca95e44b440c6ffcc86e",
+        "ECU 001639.01": "12d3cbe28562630a833f19d2f7879f625a2aee03e0080c833041d82bd151705b",
+        "ECU 001639.18": "e574cb38542ce87801be32757a5e075596f5d4b753a0a1af5df60acc5d976214"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346524:532": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 532,
+      "printed_page": "180-12",
+      "original_render_sha256": "d5682ffc2ffc8b06af2d21c3ab3f97bab7ce087d1f9d4ab7c2e4364939d57680",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P523-001",
+        "KB-JD-7R-OMRE560402-L3-P523-002",
+        "KB-JD-7R-OMRE560402-L3-P523-003",
+        "KB-JD-7R-OMRE560402-L3-P523-004",
+        "KB-JD-7R-OMRE560402-L3-P523-005",
+        "KB-JD-7R-OMRE560402-L3-P523-006",
+        "KB-JD-7R-OMRE560402-L3-P523-007",
+        "KB-JD-7R-OMRE560402-L3-P523-008",
+        "KB-JD-7R-OMRE560402-L3-P523-009",
+        "KB-JD-7R-OMRE560402-L3-P523-010",
+        "KB-JD-7R-OMRE560402-L3-P523-011",
+        "KB-JD-7R-OMRE560402-L3-P523-012",
+        "KB-JD-7R-OMRE560402-L3-P523-013",
+        "KB-JD-7R-OMRE560402-L3-P523-014",
+        "KB-JD-7R-OMRE560402-L3-P523-015",
+        "KB-JD-7R-OMRE560402-L3-P523-016",
+        "KB-JD-7R-OMRE560402-L3-P523-017",
+        "KB-JD-7R-OMRE560402-L3-P523-018",
+        "KB-JD-7R-OMRE560402-L3-P523-019",
+        "KB-JD-7R-OMRE560402-L3-P523-020",
+        "KB-JD-7R-OMRE560402-L3-P523-021",
+        "KB-JD-7R-OMRE560402-L3-P523-022",
+        "KB-JD-7R-OMRE560402-L3-P523-023",
+        "KB-JD-7R-OMRE560402-L3-P523-024",
+        "KB-JD-7R-OMRE560402-L3-P523-025",
+        "KB-JD-7R-OMRE560402-L3-P523-026",
+        "KB-JD-7R-OMRE560402-L3-P523-027",
+        "KB-JD-7R-OMRE560402-L3-P523-028",
+        "KB-JD-7R-OMRE560402-L3-P523-029",
+        "KB-JD-7R-OMRE560402-L3-P523-030",
+        "KB-JD-7R-OMRE560402-L3-P523-031",
+        "KB-JD-7R-OMRE560402-L3-P523-032",
+        "KB-JD-7R-OMRE560402-L3-P523-033"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "ECU 003556.18": "6688a38c55f3f9ccd04ab2f2303cc3ceb1697bfda8e3283c543e28938ea2d9b5",
+        "ECU 003597.01": "30776df87d8da4cffa59b5932442b5b3ba584afb5ad1ceed0bbb02de229e7302",
+        "ECU 003711.14": "bba82162017f3a68c1d420a3173a73fb29809ee333299e29325fd38801c71339",
+        "ECU 003711.31": "49e44bd13018bf1e50e5ce90ad47ccc548b7c6d155ca260ca3f1621a42562783",
+        "ECU 003719.00": "ff19cd37ee1874015547dc2702b707af878e6a04b9477a4f7dfc8024eec19e74",
+        "ECU 003719.10": "0790b923dad4b2338f3677a33341f94fa9b1c96b2a5432e10a64ba1ac136cf10",
+        "ECU 003719.13": "53a8e693a3183a02879c4ab332e986e63da09e5d05a55c89fdbf91184a27a73f",
+        "ECU 003719.14": "e2ca059834d565a2cfee2a73e163135891311ddfcc60b457600cb93b2bf7a47a",
+        "ECU 003719.16": "6b965860102337a35d1abc9c8d969774658b28f4f4de0d90ac311fb0f9edfd72",
+        "ECU 003720.15": "6c5d1ddd088cbaeb2b0e7e9208379f8f7f25487f8234dbc5ad9bc01a74e8d1d3",
+        "ECU 003720.16": "96034bcb96002647dd37b8e368070e2b6bbefffa02f5442183253cbfdebad30a",
+        "ECU 003936.00": "11a98e8d019be683545307ce14035d33bee51c285491b74d03b25d928ed45165",
+        "ECU 003936.15": "82b846d2b2ea9a383fd83ebe213b259b125681a4f892e44ccebbdebeb6ea481a",
+        "ECU 003936.16": "20a7506a735d211e3d456b1898586976cbc2a57cb90c191d08c90a5ee4fe4a7f",
+        "ECU 004077.07": "9aa254645ef006322a78903ef3c6e0e54b077cf489a226d13cf93b64d6875f56",
+        "ECU 004765.12": "afb38aa5b3c12a2dc4677f7178437292aa05423be63e6353c5100313166a8fd9",
+        "ECU 004766.12": "f587201d5795c0c79b3dfd58f4c6d7c1109c3cb72398d9b4253f8abf07c5bc55",
+        "ECU 004766.15": "4875fa29d6cb1456ba4dab712364b10c0618633186b83bcc9d30349f6d266a56",
+        "ECU 004766.16": "8038c5c3170f4eeeac38131d4a27bb9daa85c4d5e03be99a46efe73ef1c15149",
+        "ECU 004766.17": "356402585174774d7a5dfb9c9adcca88b14c4997a7b8e86750acf4846d673067",
+        "ECU 004766.18": "953690ac3adb78fe02878e8d0eb5f611296a5e632a6d21d202fc00e2460207b8",
+        "ECU 004795.13": "de2aa9f0da71de739bdb27515627320bed4a59b4c9189e4576a1b80f1ac17945",
+        "ECU 004795.31": "c9241f034fc452efc960e230ebbc0c4a0de905ef199d2ce3bf38bbb627642eb4",
+        "ECU 005018.00": "e93650a17f8cdbf5767ca4935232ebc33706004691a91b0587bfe8d694e27e81",
+        "ECU 005018.15": "2c70644f0b0f4592e4b65a920acef946f9be9511c9e462abbf393a6a95f09ee0",
+        "ECU 005018.16": "bf71aaa4078b2a211d91fc914e33710dc21381503fc2a9f09b9a979933630617",
+        "ECU 005298.01": "c3a40798a723ddaab606dccde37a3d23e6714a366a730495c5605a64666b5b64",
+        "ECU 005298.18": "fc4863b367cef104de411b037dc920497acf3a98f43351dded717a8ff7488e28",
+        "ECU 005456.00": "d3c9f149efc5f20c7e01dd86a4acb3996e2e8d691cc7f308afd6db8abd5e2b3d",
+        "ECU 005456.01": "762ff4648149431af7541eff03800f621591f0fabdb596b3d7c7536fa9906a4f",
+        "ECU 521192.11": "6ef3b210622e377d073814a04702e355dc191dbe4fed065eafc1ddf456f8d127",
+        "ECU 521214.09": "642e8ad6c0ce06564244bffc71113f287a0763f82adf89231780b5b037705e56",
+        "ECU 521214.14": "b444e12139318373f6f91e2f7c465e63d9a64b9267fc86728973df7e9fbc9506"
+      },
+      "ligature_recovery": [
+        {
+          "code": "ECU 521192.11",
+          "grid_before": [
+            "ECU 521192.11",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutof.f"
+          ],
+          "clipped_text": [
+            "ECU 521192.11",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutoff."
+          ],
+          "occurrences": 1
+        },
+        {
+          "code": "ECU 521214.09",
+          "grid_before": [
+            "ECU 521214.09",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutof.f"
+          ],
+          "clipped_text": [
+            "ECU 521214.09",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutoff."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346524:533": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 533,
+      "printed_page": "180-13",
+      "original_render_sha256": "8d1c690cd4282e9779f28ae60731dd2e890ac34b1cd73931804bc352772ba898",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P524-001",
+        "KB-JD-7R-OMRE560402-L3-P524-002",
+        "KB-JD-7R-OMRE560402-L3-P524-003",
+        "KB-JD-7R-OMRE560402-L3-P524-004",
+        "KB-JD-7R-OMRE560402-L3-P524-005",
+        "KB-JD-7R-OMRE560402-L3-P524-006",
+        "KB-JD-7R-OMRE560402-L3-P524-007",
+        "KB-JD-7R-OMRE560402-L3-P524-008",
+        "KB-JD-7R-OMRE560402-L3-P524-009",
+        "KB-JD-7R-OMRE560402-L3-P524-010",
+        "KB-JD-7R-OMRE560402-L3-P524-011",
+        "KB-JD-7R-OMRE560402-L3-P524-012",
+        "KB-JD-7R-OMRE560402-L3-P524-013",
+        "KB-JD-7R-OMRE560402-L3-P524-014"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "EIC 000628.12": "0dfd1a6ff56c817dee3a6c0874c5a7a8cef43690672d43e0b30ebb4aaf641cdf",
+        "EIC 001237.31": "65e7dbc4aa73a242461fbf0271de9594b340713b07ad5d0fe027c1fca6b2be40",
+        "EIC 003695.14": "23aafe5870457d1d5eba42280e2f35813baf36605b9056bd4aad5c7181a58cd6",
+        "EIC 003719.15": "49c427832b7e1959b7858f13fffddffc02d80d2ca87687f5fa8b6c7b3bdbcf68",
+        "EIC 521214.11": "82c335467c843b6c64a8602603ad3537033bc543a45b44f9e21a11c988bbf5bf",
+        "EIC 521321.12": "9fbbb933dc1ce78761ee77c3619b8fd436be5f2dedb150ec35a32a77378855b5",
+        "EIC 521322.31": "d68923ddea1b0e90b7801bfa57b5c5f1ef2b01aed49b4c5dc7f3e0f9682ea754",
+        "FCC 000628.02": "36a6a32f5396d7bb8622c4290d0b5d466042d88162fcd358dfb4cf944337090f",
+        "FCC 000628.12": "07fbef13815b17662dc2692a44fe55e6882a6b574fab56b236510c1866585c4f",
+        "FCC 002825.31": "5f5a035c8817de2615eb73b8dd83d131edec511bc388e982c0c42b5a074c922f",
+        "FCC 002826.31": "4d56cd232bee12499760c19e6f6768eb125848baf2917f984f955bc75f5a235f",
+        "FCC 002828.31": "50611057441503879ccf3155aa775fede6ee64fb011c17418b7404e596925b5c",
+        "FCC 002829.31": "ff5c39367462e8ffe8e4145ff3b56e120b4d67a62ea90b74e0a997f219cf704c",
+        "FCC 524264.02": "07e38d328f1adb05bf3a3d8884ebe5b7383bfdc8b14b12a5d180cefb74f7e9c6"
+      },
+      "ligature_recovery": [
+        {
+          "code": "EIC 003719.15",
+          "grid_before": [
+            "EIC 003719.15",
+            "Exhaust Filter System",
+            "Exhaust Filter restricted. Assist AUTO cleaning by setting engine speed above 1200 rpm or start a parked fliter cleaning per Operators Manual."
+          ],
+          "clipped_text": [
+            "EIC 003719.15",
+            "Exhaust Filter System",
+            "Exhaust Filter restricted. Assist AUTO cleaning by setting engine speed above 1200 rpm or start a parked filter cleaning per Operators Manual."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346524:542": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 542,
+      "printed_page": "180-22",
+      "original_render_sha256": "20c84972b5d3d51ffca66656c58177eca37521d8ea0059524b9680cb936e516f",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P533-001",
+        "KB-JD-7R-OMRE560402-L3-P533-002",
+        "KB-JD-7R-OMRE560402-L3-P533-003",
+        "KB-JD-7R-OMRE560402-L3-P533-004",
+        "KB-JD-7R-OMRE560402-L3-P533-005",
+        "KB-JD-7R-OMRE560402-L3-P533-006",
+        "KB-JD-7R-OMRE560402-L3-P533-007",
+        "KB-JD-7R-OMRE560402-L3-P533-008",
+        "KB-JD-7R-OMRE560402-L3-P533-009",
+        "KB-JD-7R-OMRE560402-L3-P533-010",
+        "KB-JD-7R-OMRE560402-L3-P533-011",
+        "KB-JD-7R-OMRE560402-L3-P533-012",
+        "KB-JD-7R-OMRE560402-L3-P533-013",
+        "KB-JD-7R-OMRE560402-L3-P533-014",
+        "KB-JD-7R-OMRE560402-L3-P533-015",
+        "KB-JD-7R-OMRE560402-L3-P533-016",
+        "KB-JD-7R-OMRE560402-L3-P533-017",
+        "KB-JD-7R-OMRE560402-L3-P533-018",
+        "KB-JD-7R-OMRE560402-L3-P533-019",
+        "KB-JD-7R-OMRE560402-L3-P533-020",
+        "KB-JD-7R-OMRE560402-L3-P533-021",
+        "KB-JD-7R-OMRE560402-L3-P533-022",
+        "KB-JD-7R-OMRE560402-L3-P533-023",
+        "KB-JD-7R-OMRE560402-L3-P533-024"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SCC 000158.04": "933d99b121f2335f99c01d929417214d4142e7d6c4fbf84f7ac71dfa9943d47a",
+        "SCC 000168.04": "6e5191541a4441a41604f7a4207380d58ee1f3697d0060fca8bf8edbb5bb3d62",
+        "SCC 000628.12": "e0934607c9d6f2d9c06652a6ac5d7a275607f5c3dd3e96c9dc17eeaae52a5312",
+        "SCC 002602.01": "3c6a3df70de16fe0a4ebb23112a771ff090d01c8035c88e18a97e9a34291291d",
+        "SCC 002602.18": "69aedffcfc9fa25830eeb874a68093dc8362a227f39b540df54eec9fd1a1e209",
+        "SCC 522164.31": "838033e9015cdd352c4b7a528da6d0cba1d6b00aa6e0beb674cbaa2e05d5739b",
+        "SCC 522165.31": "b226fe4b9ba64ad532aec9ba747e120f618ba9c061469b964bec774d12d839ce",
+        "SCC 522166.31": "4159416c621fbf2236ac836b3bf7fed41a66587bbd3d330f06d5b17f205d0d00",
+        "SCC 522167.31": "cab63e9a1d8175ca2f6423534a8a79dd6e33c76b70cd595473b9635891d6129f",
+        "SCC 522390.11": "f3d013a738aee2aa6f5ce238ea00bfa2ececa8f5e57b76823e8aeb3e2f879720",
+        "SCC 523783.07": "7e1e53271a68eebd74fa609f7242e3a6773fc72a05118ad1fba07116cd0d36a3",
+        "SCC 523784.07": "428fc94c44dfbdbaf3c9e3fc51ba1b23910afc732454e687883767b6570bff57",
+        "SCC 523785.07": "9c1c76dc08508b17a423bb926b97b5ec609155a265291713b589ad3553efef2b",
+        "SCC 523786.07": "58d7a219f000d82d5a5b3df5d30c65c5ae074227a4df963d68f580712073f9bb",
+        "SCC 523788.02": "fa441b6e07317ad667c3987f235501c316535ba9c437459eebcf644aab8606d7",
+        "SCC 523788.14": "6ff6cfc56ca0e23ac84d044e1b7aab176ed53fef1d1890310770f4a659bd8308",
+        "SCC 523788.31": "31f510508db69db10feb2b25576cc4f9b02b3d4e57021cbfa6404eb2e78c9d6b",
+        "SCC 523942.31": "f58f84ffb6bc2f571135ee2cb359d98d3870ef25a8d8458e6fc8d127847d7e24",
+        "SCC 523943.31": "2f894f470207c8de020ef871ae60cb61058ab05db22c3914a8362446b287c28b",
+        "SCC 523944.31": "948c66814fc5a033c9027ab4a477888fcaf0907897d8ea0841adc1e1bfd143e7",
+        "SCC 523945.31": "ae1ad9fdb38148ac0857b3e5d34783cc8aa9915c4e648ed6009fd69344bc1fb2",
+        "SCC 523946.31": "f742d1ea98028ff4998c592fa58d8e9f567a80c3effb27ef3e04ed053c0c3db4",
+        "SCC 523947.31": "3dcf9e04800054ba688204f4fcefbe596cd09a6d88d90905697a5cfb18734f06",
+        "SCC 524185.07": "d4ee25822db3ab0dfbd9629dd5f5599bc667a234231d47ff13331c383e2ed6b8"
+      },
+      "ligature_recovery": [
+        {
+          "code": "SCC 523788.02",
+          "grid_before": [
+            "SCC 523788.02",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Confgi uration procedure in Operator's Manual."
+          ],
+          "clipped_text": [
+            "SCC 523788.02",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Configuration procedure in Operator's Manual."
+          ],
+          "occurrences": 1
+        },
+        {
+          "code": "SCC 523788.14",
+          "grid_before": [
+            "SCC 523788.14",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Confgi uration procedure in Operator's Manual."
+          ],
+          "clipped_text": [
+            "SCC 523788.14",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Configuration procedure in Operator's Manual."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346524:543": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 543,
+      "printed_page": "180-23",
+      "original_render_sha256": "0169dbf55955e8af9f47c566760e350e843a6ed59b6540195485a610391ad235",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P534-001",
+        "KB-JD-7R-OMRE560402-L3-P534-002",
+        "KB-JD-7R-OMRE560402-L3-P534-003",
+        "KB-JD-7R-OMRE560402-L3-P534-004",
+        "KB-JD-7R-OMRE560402-L3-P534-005",
+        "KB-JD-7R-OMRE560402-L3-P534-006",
+        "KB-JD-7R-OMRE560402-L3-P534-007",
+        "KB-JD-7R-OMRE560402-L3-P534-008",
+        "KB-JD-7R-OMRE560402-L3-P534-009",
+        "KB-JD-7R-OMRE560402-L3-P534-010",
+        "KB-JD-7R-OMRE560402-L3-P534-011",
+        "KB-JD-7R-OMRE560402-L3-P534-012",
+        "KB-JD-7R-OMRE560402-L3-P534-013",
+        "KB-JD-7R-OMRE560402-L3-P534-014",
+        "KB-JD-7R-OMRE560402-L3-P534-015",
+        "KB-JD-7R-OMRE560402-L3-P534-016",
+        "KB-JD-7R-OMRE560402-L3-P534-017",
+        "KB-JD-7R-OMRE560402-L3-P534-018",
+        "KB-JD-7R-OMRE560402-L3-P534-019",
+        "KB-JD-7R-OMRE560402-L3-P534-020",
+        "KB-JD-7R-OMRE560402-L3-P534-021"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SCO 000158.04": "7e0eb531d1b4fb3b58b7a4e9c028b552c4b68bb583c0901514cb9ca0f783ad95",
+        "SCO 000168.03": "04bdcca8c344b96ccb0c416d2779d59025056b126644d978869cb91a79c66b56",
+        "SCO 000168.04": "d5e36b32a9cc5ab3643238ad3de8c2be14a9a816e30dad05f7da66ecdde920ce",
+        "SCO 000628.12": "d2aec914bee0280b3cc35d309e72bbd7b16e65b53cb204078af576cc0f5b56ab",
+        "SCO 002602.18": "b6992e06326a563777b20869e388384df64bb0e508c537273dd9d5dbf603d7df",
+        "SCO 522161.31": "3eeed048b5ba19a181b281b5040157b769658715b4e1394ecf45fa0324954fd2",
+        "SCO 522162.31": "f144f2205346ae660c82e663efce3fe5c310a99799e3bfef1e41f90acedd3b14",
+        "SCO 522163.31": "e0c99ab035634817506813f4eaecf66b4c78af5665347617c37568ebc6f72ef5",
+        "SCO 522164.31": "fd59febffea8207de56ee69e795488735acef0846922682424017704938f40ad",
+        "SCO 522390.11": "d48a0a5b2f3140ae419a628678b1fd216143048e86a435582c00f52d382d1582",
+        "SCO 523783.07": "0241e61436302261a8a856a0e228101a327eb94e8bd9b5138a44e1816ac38845",
+        "SCO 523784.07": "9396c30861c34bad98f56d29c6915037093d694aa8a51f6cf995705aef44307a",
+        "SCO 523785.07": "f69f1963c533aa13c7ad39dddd325bacc74b0249243b8cd9e6ee55dcff6cbd5d",
+        "SCO 523786.07": "f265ecb398cd2f2c24484e6cc7459c91ab351798a411c93af5b1f037f4bf3b78",
+        "SCO 523788.02": "fb4265ee85929866a0c0701c78a87805c9f02f1c69353f2dc2921613a0d9e526",
+        "SCO 523788.14": "f23fa313857acc11baedfee715dc2d73340ecc9fbfa5b2dd33ce984add7c8019",
+        "SCO 523788.31": "d3ac80fb93f482fc1e599f7eef1b7eda8d79ff6112a49259f9680b75a9204ec7",
+        "SCO 524185.07": "54087fc96de8b59c6b2b00459210c83781f662edf7d53b08e34d732a8eb9fddf",
+        "SFA 000158.04": "e96152dd9cca7fed89a5d9a11af99c0909ac3d8d30d0deb8213c9e5c824066b6",
+        "SFA 000168.04": "c37478a2ffd28b1a50eaff7861e93e2c2478a2cc49e6235144f0e16a28f5e496",
+        "SFA 000628.12": "83587e8fb1bf86b1612d838afa9800526ad4d0df608baa47c291d7581599107e"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346524:545": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 545,
+      "printed_page": "180-25",
+      "original_render_sha256": "e3256b5576f0863dac2ea5ff45979159567d865724143642c9d8654e4ff43200",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P536-001",
+        "KB-JD-7R-OMRE560402-L3-P536-002",
+        "KB-JD-7R-OMRE560402-L3-P536-003",
+        "KB-JD-7R-OMRE560402-L3-P536-004",
+        "KB-JD-7R-OMRE560402-L3-P536-005",
+        "KB-JD-7R-OMRE560402-L3-P536-006",
+        "KB-JD-7R-OMRE560402-L3-P536-007",
+        "KB-JD-7R-OMRE560402-L3-P536-008",
+        "KB-JD-7R-OMRE560402-L3-P536-009",
+        "KB-JD-7R-OMRE560402-L3-P536-010",
+        "KB-JD-7R-OMRE560402-L3-P536-011",
+        "KB-JD-7R-OMRE560402-L3-P536-012",
+        "KB-JD-7R-OMRE560402-L3-P536-013",
+        "KB-JD-7R-OMRE560402-L3-P536-014",
+        "KB-JD-7R-OMRE560402-L3-P536-015",
+        "KB-JD-7R-OMRE560402-L3-P536-016",
+        "KB-JD-7R-OMRE560402-L3-P536-017",
+        "KB-JD-7R-OMRE560402-L3-P536-018",
+        "KB-JD-7R-OMRE560402-L3-P536-019",
+        "KB-JD-7R-OMRE560402-L3-P536-020",
+        "KB-JD-7R-OMRE560402-L3-P536-021",
+        "KB-JD-7R-OMRE560402-L3-P536-022",
+        "KB-JD-7R-OMRE560402-L3-P536-023",
+        "KB-JD-7R-OMRE560402-L3-P536-024",
+        "KB-JD-7R-OMRE560402-L3-P536-025",
+        "KB-JD-7R-OMRE560402-L3-P536-026"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SV1 000158.04": "6ad648141acc7586c0393ac9e80be455f99365f8cb9a0b9ceadbb03c331e2c28",
+        "SV1 004084.07": "67e2dd8ce8df1ad20a8cc31d319b529fa7834d8a4095a03ea86429a39790e46e",
+        "SV1 004084.16": "ec35b9ab7cd81016d53797eedacd1d778bb61014702405f7229b3e2e647315fb",
+        "SV1 004084.18": "7e29966f6d44adf8c36c6270af1583f31e44a083e51ed9c6c0a56cef158a8f12",
+        "SV1 004085.07": "f67657c49f2df37e54f5e0a8e2b397105252e5305e2261ebaf5d29a361423df4",
+        "SV2 000158.04": "038418d0077617c8bc2bdc590612ec96704cdc2426fbd1e78ced8b564314ea4f",
+        "SV2 004084.07": "6347dbb80a6cc0a6af05299da354a11bbef2cb7a8bc7fc6023009afdebf10e8e",
+        "SV2 004084.16": "b0c6fc71ccdcb691885e34f560864560b79e7ebc952487e8aa22faf7b5d443f8",
+        "SV2 004084.18": "4293ce3fc294f4bcd3d0553f386039c37c9e208beb9d9e336509b2f593f823ed",
+        "SV2 004085.07": "0ec08e806afd8153d65d1ebc659ad5753448b4c8534c4c04b46c2a0699aec107",
+        "SV3 000158.04": "53e442686d031e94583c828024511a4baa4b8628d6f692fa69fc04ebf49cf24c",
+        "SV3 004084.07": "71e33bb8405ff530f1ce3422bf26668cdc10b4a22b3113692e1b8ea302f64782",
+        "SV3 004084.16": "a80475107f6ece68eb06ad78107fb64b9ad021fe974b92c54934070c2db2d775",
+        "SV3 004084.18": "16a6647072990adb650bb620d9673affb4fd97f535d3011f937a8126aedf77d8",
+        "SV3 004085.07": "9761b9aa8728a67308314531a368bbe884de38809fddd7e98b4271080f55a201",
+        "SV4 000158.04": "4ecd8b081a066a8c6db976e42956ccddd98d459bc31b7183882e76234e4c6243",
+        "SV4 004084.07": "85102776a5885a9d27b1daf1e39fd2e15336b0a833e4d3bb8b109971998fd8fe",
+        "SV4 004084.16": "a2fd8af6b5eed6f576ba2540678244dfcae1d4b0c67056f71edb438994be85b1",
+        "SV4 004084.18": "eddd106315700f94d724957a8b4ea484593a50bc874be3d9f2cffb2bac480772",
+        "SV4 004085.07": "48e977049ed9df5955ac380ef6a44bb77d2b3a5fce72e5a61011ab07fdf10d9c",
+        "SV5 000158.04": "0486576e849a5c9a7da76820ecd046bb6e90560658246d08d2fc4478bbe1f1e9",
+        "SV5 004084.07": "bab13e801b12fc862f32ddb57be553735f626a223546d5bd36cda3e58bdeb711",
+        "SV5 004084.16": "3af4cc4ec284958caf2e1b1e9cae6b76b216160dcc99971f58f7d97c42838dbe",
+        "SV5 004084.18": "1624807d7bf27778c7d36c1271d2d554038c94cd6d2f2b1f519daf832b8d18a7"
+      },
+      "ligature_recovery": [
+        {
+          "code": "SV4 004084.07",
+          "grid_before": [
+            "SV4 004084.07",
+            "Hydraulic System",
+            "SCV IV fol at position not reached. Cycle external control lever or restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "SV4 004084.07",
+            "Hydraulic System",
+            "SCV IV float position not reached. Cycle external control lever or restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ],
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P536-025": [
+          "Although specific SCV number is listed in table",
+          "following trouble codes may be true of any SCV on tractor"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P536-026": [
+          "make sure you note exactly which SCV it is",
+          "solution column for trouble code"
+        ]
+      }
+    },
+    "OMRE346524:546": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 546,
+      "printed_page": "180-26",
+      "original_render_sha256": "1ba23543b2954fb970993e4a1c417ae21edde705d7f988f38035dff013286536",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P537-001",
+        "KB-JD-7R-OMRE560402-L3-P537-002",
+        "KB-JD-7R-OMRE560402-L3-P537-003",
+        "KB-JD-7R-OMRE560402-L3-P537-004",
+        "KB-JD-7R-OMRE560402-L3-P537-005",
+        "KB-JD-7R-OMRE560402-L3-P537-006",
+        "KB-JD-7R-OMRE560402-L3-P537-007",
+        "KB-JD-7R-OMRE560402-L3-P537-008",
+        "KB-JD-7R-OMRE560402-L3-P537-009",
+        "KB-JD-7R-OMRE560402-L3-P537-010",
+        "KB-JD-7R-OMRE560402-L3-P537-011",
+        "KB-JD-7R-OMRE560402-L3-P537-012",
+        "KB-JD-7R-OMRE560402-L3-P537-013",
+        "KB-JD-7R-OMRE560402-L3-P537-014",
+        "KB-JD-7R-OMRE560402-L3-P537-015",
+        "KB-JD-7R-OMRE560402-L3-P537-016",
+        "KB-JD-7R-OMRE560402-L3-P537-017",
+        "KB-JD-7R-OMRE560402-L3-P537-018",
+        "KB-JD-7R-OMRE560402-L3-P537-019",
+        "KB-JD-7R-OMRE560402-L3-P537-020",
+        "KB-JD-7R-OMRE560402-L3-P537-021",
+        "KB-JD-7R-OMRE560402-L3-P537-022",
+        "KB-JD-7R-OMRE560402-L3-P537-023",
+        "KB-JD-7R-OMRE560402-L3-P537-024",
+        "KB-JD-7R-OMRE560402-L3-P537-025",
+        "KB-JD-7R-OMRE560402-L3-P537-026"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "SV5 004085.07": "0b1d780dd45e140ae4a2821cfc2c5e9d88cd754e36c0df94995f7af382974a8c",
+        "SV6 000158.04": "9c4cbe12ef4f720609e77b8f7fd78c87738ccde016231ff1dc3829d63026e0d1",
+        "SV6 004084.07": "99877ae456c586ff5030fafec7a2a0dca016dff5f54c342f69b954a7469c88f3",
+        "SV6 004084.16": "9fe9709f22e8b64462ae4c436e0af61322f24b7df1fffc725b5d7f0d334b4306",
+        "SV6 004084.18": "c5cccc10c9110178f0bb47627812f3a20bcb164362010a4bac06301eff219d12",
+        "SV6 004085.07": "32d1e96f986034c39963a973790e3d4eb0bdb0aaca7dec26969d32b506a62299",
+        "SVJ 000158.04": "c3b3566b55fcec33f7a4c22f5e4a0dddc7bb129dfc2ec867f647dfdeb4c47d9e",
+        "SVJ 004084.07": "e1e748c62000bfd211502ed3b38756356723a6ee9fef4e09d7fe170acdb5ff8e",
+        "SVJ 004084.16": "453b1fdf8bfd96afc1450424ff8429b242df624f8638ab9d1450c6c5e2b8cbec",
+        "SVJ 004084.18": "dd062a03d7b99a7258c39110d88908e7478f39144106e2e6e3407019a19c52b2",
+        "SVJ 004085.07": "e8b274cb04fcb020a0467d48b194080e9a3aa1a05fd6dd1fd32b5c21b0c0b6a2",
+        "SVK 000158.04": "32fe1950c682d5c8c59fc851c7a0dbf70f203084033ee69ea42e7ceacad96746",
+        "SVK 004084.07": "cbacdb66df15454c189306f7a35bce32dc99c308034f81378605f614f0a4e449",
+        "SVK 004084.16": "97750fa16c911253640c578e61cdaf08befea2523b43d7e6591e33fc70378540",
+        "SVK 004084.18": "b4384fca20386e2210e3e048520acb679601ae8904a786e6ec18d0c16af7fbb1",
+        "SVK 004085.07": "1d29b52dfe7698b8812f1d9966dae5c683aa5e9252a56aec1a653cd95397423a",
+        "SVL 000158.04": "4a14e02acaa0f521c8124739783fceae36d89cc7e1c578a1d21cee2bafa20d76",
+        "SVL 004084.07": "eee1901547157a7e584d5e642ecd7951337c9bcc653877e86f3a0a9a620b6303",
+        "SVL 004084.16": "af53abd1ed2b24b7a5556ccd3200a234f6ba405a13373b31991d258be4099926",
+        "SVL 004084.18": "13a577661844ea9d0c5ccdcaed25773560f2db87bb624be8ba1ad6d8ae83d06d",
+        "SVL 004085.07": "80979b5335ef4d0ab429f044f1f7bc76134cbae19ac86395104abbb5c80f9d57",
+        "SVM 000158.04": "1a103a54e64f352e1533b08d9404e29f6a14c08c2189d63033523c67488fb398",
+        "SVM 004084.07": "461800755f61a8bb63f3cd55b2dba15454df7f59d5f7a829a3df7ed8ff281f34",
+        "SVM 004084.16": "69f8370bd79ca46bcf39fd9e5a64d0563926f4bae89333001525d9c779f85d7c",
+        "SVM 004084.18": "451d19326a62661cc04dba503444305df6c9e109bf64619ec7e8d68f2cc06871",
+        "SVM 004085.07": "18ed6595ec42cf767185703905e6c6da4974186f774cad6cb7c80306609e0632"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346524:549": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 549,
+      "printed_page": "180-29",
+      "original_render_sha256": "375a18f756d2dda5fad66157436a9ea7c4318ca952b3db8c9838159f839392f7",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P540-001",
+        "KB-JD-7R-OMRE560402-L3-P540-002",
+        "KB-JD-7R-OMRE560402-L3-P540-003",
+        "KB-JD-7R-OMRE560402-L3-P540-004",
+        "KB-JD-7R-OMRE560402-L3-P540-005",
+        "KB-JD-7R-OMRE560402-L3-P540-006",
+        "KB-JD-7R-OMRE560402-L3-P540-007",
+        "KB-JD-7R-OMRE560402-L3-P540-008",
+        "KB-JD-7R-OMRE560402-L3-P540-009",
+        "KB-JD-7R-OMRE560402-L3-P540-010",
+        "KB-JD-7R-OMRE560402-L3-P540-011",
+        "KB-JD-7R-OMRE560402-L3-P540-012",
+        "KB-JD-7R-OMRE560402-L3-P540-013",
+        "KB-JD-7R-OMRE560402-L3-P540-014",
+        "KB-JD-7R-OMRE560402-L3-P540-015",
+        "KB-JD-7R-OMRE560402-L3-P540-016",
+        "KB-JD-7R-OMRE560402-L3-P540-017",
+        "KB-JD-7R-OMRE560402-L3-P540-018",
+        "KB-JD-7R-OMRE560402-L3-P540-019",
+        "KB-JD-7R-OMRE560402-L3-P540-020",
+        "KB-JD-7R-OMRE560402-L3-P540-021",
+        "KB-JD-7R-OMRE560402-L3-P540-022",
+        "KB-JD-7R-OMRE560402-L3-P540-023",
+        "KB-JD-7R-OMRE560402-L3-P540-024"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "TIQ 000190.01": "d58ee5b77c04e1416a8f453bef2c29d04b3eab30bf3d51e96bd43286afc23e1f",
+        "TIQ 000525.07": "88bc653f263aee9edbb7301fbc419dbefd91a96d0315bc0cbe78508499ff507f",
+        "TIQ 000628.12": "42a692eaf54548090e412fafdecc05d4fa984a81843166e0d682eefd94a4946d",
+        "TIQ 001745.14": "64cee33a47965df407735bd94d208aa9e89eeff4bdece1e5f79878c2366f7232",
+        "TIQ 002820.31": "8ded651b5a0c1a93e98fb2f8a6025e564bbcdf18f02a55e89ce5b4d7f004b595",
+        "TIQ 520959.14": "31d69180f9a887e5ccad6f0b539a4adb901626123bc60b135ef8461fe630b675",
+        "TIQ 522149.31": "f02c784acc00be97ec43cf1312271236744191f7bcd118fc1fb6e080268b2d84",
+        "TIQ 522390.09": "24091722c05cf683bfda55a84e36494d5d4b193c997c501cd665f5bc0e2bab37",
+        "TIQ 522390.11": "74d1063d3aae60ca91234002ae25e8499bde4d743a35dfd9c47bb969b6667f6c",
+        "TIQ 523922.31": "449900f96a54346eedbcb7974ed62d20908090859a5133d1378a70ac4165105f",
+        "TIQ 523961.07": "457c513d2b9d7f2dd9be9f819214bbe47140020ae4902709a302281e1d94afae",
+        "TIQ 523966.31": "62d7d45420004ad6356e4a59b5ba92e928f5fbfbe54aa95e22e02f92c924379d",
+        "TIQ 524020.31": "3373e9d692f3b831ae6f4dfe65c8b8fcc7e18d46881aec6c66b6859c5fcfcf1f",
+        "TIQ 524277.00": "61e66544d1fc69c8ede2bffeebc974284600f44aff654ec8d0e24f9ea419cb48",
+        "TIQ 524279.31": "65688560235db5bec0ce5ff59db9268afa3c6840cbffe0186f8e769ddf86cdbf",
+        "VLC 000444.06": "cfa1377bcde8afbe992113d72100aef19bac9209bb56c1b54390faf9e8a7149d",
+        "VLC 000628.12": "a6c114d491e7d4f5058276c7bccc1e43a02707475b03e7888ab22b569678430b",
+        "VLC 002348.05": "24abe7959dd1184d0968bb3b4d7bfd630d28658864fa7c7f3ebc09cc2350bc27",
+        "VLC 002350.05": "38c95d645f16a43ec79a4764d971298837c985cba9537b7f02c5e2a02ef91f15",
+        "VLC 002354.05": "cacf594538ab6480c4eaf695706480b26a64589a87305794771d2db7c52a9f05",
+        "VLC 002356.05": "85e9405024dce0f89ebceec75782f30796db146d31f81939d34db667f4017196",
+        "VLC 002372.05": "a4f079d44830655e9533f4e4ba450b08fe771293e5b66ebf75e9ee684fe23f53",
+        "VLC 524259.00": "488b92e4e2b8476aad4776841d228447848430246a5bca50bc456c5b128e8f5e",
+        "VLC 524259.16": "269a5bc77ebf01fa18704c6669b62dc3698a7f97397619612d462125710f8168"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346563:524": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 524,
+      "printed_page": "180-6",
+      "original_render_sha256": "3802b7960c1a4f6b70ea00529fa89d2421ce8f76a463e8fe7344b2ebd625f359",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P517-001",
+        "KB-JD-7R-OMRE560402-L3-P517-002",
+        "KB-JD-7R-OMRE560402-L3-P517-003",
+        "KB-JD-7R-OMRE560402-L3-P517-004",
+        "KB-JD-7R-OMRE560402-L3-P517-005",
+        "KB-JD-7R-OMRE560402-L3-P517-006",
+        "KB-JD-7R-OMRE560402-L3-P517-007",
+        "KB-JD-7R-OMRE560402-L3-P517-008",
+        "KB-JD-7R-OMRE560402-L3-P517-009",
+        "KB-JD-7R-OMRE560402-L3-P517-010",
+        "KB-JD-7R-OMRE560402-L3-P517-011",
+        "KB-JD-7R-OMRE560402-L3-P517-012",
+        "KB-JD-7R-OMRE560402-L3-P517-013",
+        "KB-JD-7R-OMRE560402-L3-P517-014",
+        "KB-JD-7R-OMRE560402-L3-P517-015",
+        "KB-JD-7R-OMRE560402-L3-P517-016",
+        "KB-JD-7R-OMRE560402-L3-P517-017",
+        "KB-JD-7R-OMRE560402-L3-P517-018",
+        "KB-JD-7R-OMRE560402-L3-P517-019",
+        "KB-JD-7R-OMRE560402-L3-P517-020"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "CCU 000096.17": "d45448dd5b102590277d010fbada2092dd0391920d51dd6f18c0e1570b69500f",
+        "CCU 000127.01": "034686c7a29913be5ecaaeaa5093b72310a7eefe906e3732ef84cd75b25b98c5",
+        "CCU 000158.04": "c1c10fa1a34922ec9a5666f28fe1cbe9af05019f89403f9a2c74c09be9c45c2a",
+        "CCU 000168.04": "f18e9b9bf6ccff18f6676a748ba37608e473a654101ba1bf3973c01253aad2f3",
+        "CCU 000237.02": "8e86df5336a8774a75fc152dbfe7f9c7a2381d7827be9ca40926fe8a16bcad42",
+        "CCU 000628.12": "0b25063162c5ed05762a63b49fe2372610100c1bb9f2e2a2809a749e584a9f3f",
+        "CCU 001086.16": "28fb331ea0b4e11a78453e0dfff666fd19d173cfd7927e9214711f8f1975abc7",
+        "CCU 001086.18": "58665279be4ba976e3027f75096cf58112909a81cc0c9ceaa39e098e4c559712",
+        "CCU 001638.00": "7632371462598de2d1a7c5031bba37031efe89b1ab5e219705b9b51bc4fbbbec",
+        "CCU 001638.16": "c0230270c97acd2c5d9ab7a7585ecf3e134f2c1c286de54e2dd418b232adf7c7",
+        "CCU 001713.00": "778e5bd9bf864db717fd44ae146e08d2b1d91cf2604bd97bcfefa13002d86b16",
+        "CCU 002613.01": "ae3bc98a56111b9d75323a70eaeca5c5947beac80c6abfb138116d331eeebaba",
+        "CCU 002613.16": "0536cb3994454dabb646c192f32611a923f38dfcb4a90f05cfa625b50d3485fc",
+        "CCU 002613.18": "09ca2b84a4a3f0a43da745253f35f5e589e72f2aea95f070b2b954b2a7ffa239",
+        "CCU 523916.00": "b088c807c71a1b5e23b27c98a727905e1b7fe98864d250ff1b7def82f2a431de",
+        "CCU 523916.15": "9a1027c86089c7915e66c5e1e7d9143616a0147a7c3e512c39fe9ec27cc881e7",
+        "CCU 523916.16": "f3c08333c6d27efe3a5dd9fe921f630a9dd3fbc9a590567a60ae3bb59a6c5881",
+        "CCU 524191.03": "91a6f26e6848186d81931657391504b521cce79ad517bd6aad394a95e668d393",
+        "CCU 524191.05": "efbd79fc7a9c6a59004095e826d0bee1c6fff9398ce13c38980d47be8a432b04",
+        "CCU 524191.06": "41c151bd89075cd4fe18e5cc2e5c78e41a6193fd9d09958cd8f2990038fe130a"
+      },
+      "ligature_recovery": [
+        {
+          "code": "CCU 000237.02",
+          "grid_before": [
+            "CCU 000237.02",
+            "Identifci ation System",
+            "Vehicle identification numbers do not match between control units. Tractor with restricted function. Restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "CCU 000237.02",
+            "Identification System",
+            "Vehicle identification numbers do not match between control units. Tractor with restricted function. Restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346563:528": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 528,
+      "printed_page": "180-10",
+      "original_render_sha256": "cfb1b6743025b74575e2396146188e9dfb2c1afe9b305ef21db54f9eb7362642",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P521-001",
+        "KB-JD-7R-OMRE560402-L3-P521-002",
+        "KB-JD-7R-OMRE560402-L3-P521-003",
+        "KB-JD-7R-OMRE560402-L3-P521-004",
+        "KB-JD-7R-OMRE560402-L3-P521-005",
+        "KB-JD-7R-OMRE560402-L3-P521-006",
+        "KB-JD-7R-OMRE560402-L3-P521-007",
+        "KB-JD-7R-OMRE560402-L3-P521-008",
+        "KB-JD-7R-OMRE560402-L3-P521-009",
+        "KB-JD-7R-OMRE560402-L3-P521-010",
+        "KB-JD-7R-OMRE560402-L3-P521-011",
+        "KB-JD-7R-OMRE560402-L3-P521-012",
+        "KB-JD-7R-OMRE560402-L3-P521-013",
+        "KB-JD-7R-OMRE560402-L3-P521-014",
+        "KB-JD-7R-OMRE560402-L3-P521-015",
+        "KB-JD-7R-OMRE560402-L3-P521-016",
+        "KB-JD-7R-OMRE560402-L3-P521-017",
+        "KB-JD-7R-OMRE560402-L3-P521-018",
+        "KB-JD-7R-OMRE560402-L3-P521-019",
+        "KB-JD-7R-OMRE560402-L3-P521-020",
+        "KB-JD-7R-OMRE560402-L3-P521-021",
+        "KB-JD-7R-OMRE560402-L3-P521-022",
+        "KB-JD-7R-OMRE560402-L3-P521-023",
+        "KB-JD-7R-OMRE560402-L3-P521-024",
+        "KB-JD-7R-OMRE560402-L3-P521-025",
+        "KB-JD-7R-OMRE560402-L3-P521-026",
+        "KB-JD-7R-OMRE560402-L3-P521-027",
+        "KB-JD-7R-OMRE560402-L3-P521-028",
+        "KB-JD-7R-OMRE560402-L3-P521-029",
+        "KB-JD-7R-OMRE560402-L3-P521-030",
+        "KB-JD-7R-OMRE560402-L3-P521-031",
+        "KB-JD-7R-OMRE560402-L3-P521-032",
+        "KB-JD-7R-OMRE560402-L3-P521-033",
+        "KB-JD-7R-OMRE560402-L3-P521-034",
+        "KB-JD-7R-OMRE560402-L3-P521-035",
+        "KB-JD-7R-OMRE560402-L3-P521-036",
+        "KB-JD-7R-OMRE560402-L3-P521-037",
+        "KB-JD-7R-OMRE560402-L3-P521-038",
+        "KB-JD-7R-OMRE560402-L3-P521-039",
+        "KB-JD-7R-OMRE560402-L3-P521-040",
+        "KB-JD-7R-OMRE560402-L3-P521-041",
+        "KB-JD-7R-OMRE560402-L3-P521-042"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "ECU 000110.16": "fa1caceb1c0185e9cfe5cec822e2fc6b225c5b7d43da8ee21295c104e4d57784",
+        "ECU 000110.17": "74fd512c9af3b1536e631e95a471d2d7978089c5b54e8b08d2f0ff3aa9bfd304",
+        "ECU 000111.01": "47d43caba6d620768577001703dbadc6af221aefecb9bc6355fa5151f7bca3d5",
+        "ECU 000111.07": "95743040b976e69f6ec8ca3008ed07bbe815168d9e15cd7f04c24a6b7da44808",
+        "ECU 000111.17": "58aba9ac82caaccf6a1288e28544fc26020f3ca7c98979197ebd1e959eafbfbd",
+        "ECU 000111.18": "e65cb1c443b9b98a99291bbb22bb1522b984178bc2c6ec43e07c5846ca13ebe4",
+        "ECU 000157.01": "14e79995a96606f39910fdd747646fdc856f44b11f7d0638be6250ad41d5da9a",
+        "ECU 000157.03": "b6ffd62a851a1bbbaa8ca9d41979cc1abf3a7f79190cd5d912f5703fe0a0dc35",
+        "ECU 000157.04": "569928b90e98e749912cd77714d5f989ccc53a2193bbb6d02d50d8709c84c770",
+        "ECU 000157.17": "4ce9c27efdf6b267d02ae6ad6aeda819e162ab6cec789c632a31ea7d608f1169",
+        "ECU 000168.01": "27f146a9e1bb34e11b0f6f3a575e351c4402f7cf4a04b0013f30755f37ad059d",
+        "ECU 000174.00": "7b0d243e6ddc196cbbe9d8a714a3491a088a1908002129c62ccd566c9ca052b0",
+        "ECU 000174.16": "76ac10d7fbd503203c5133526a319a3e190f32e2157d0550c0cbead61b3c2c56",
+        "ECU 000189.31": "944bc9d5df79657b008051e130afeaf77bd0225e33a1b86b38723cdb9de543ca",
+        "ECU 000190.00": "0505e78591244ac0b4920da5e70d647f9aae42fbe0c7e34b852659273a7a744e",
+        "ECU 000237.02": "d8395b56ae6a3d6cff9f4e7c493ad01ee3b4d852d7253fb08cff13117e4df83c",
+        "ECU 000237.13": "20316f162c9f1c0b69756e819308449ecd07cd49cbec0d8b2194843e59592e7b",
+        "ECU 000237.31": "5d42a2c4cccbb85050e4423cbe2d8f8795a61e494196a00f15e5d799b24a0bbe",
+        "ECU 000412.00": "335e4c68eb64a320af68a0f384dd1e8623e6d33d80e1a525ea5089c35b29d9bf",
+        "ECU 000412.15": "5f86a870685d4a83b9ea3f3c3d0035ecdf1983590e78aedf49797901db4a2d59",
+        "ECU 000412.16": "c53630971319461d95ad2b5352560252f505f0e9515bc7f1c1172fe4af4d1cf7",
+        "ECU 000628.12": "6eacd2f86fb200114a203975a2e10014cb79007229ed341aa7d940475e030369",
+        "ECU 000641.07": "18f4a85bf467f7f9db6ec1e7390ddbe372286a39ff1fb20dcf160cdcb0730826",
+        "ECU 000641.13": "fe52bbb51af746bc4313ca7820e9e697c36477f347c0d3d217d1eedbd441e5ca",
+        "ECU 000641.14": "f200c21fce6ddf2536f0f93211f6dc02239c1057e804bbefadbd5dd801fb47e1",
+        "ECU 000641.16": "a666650f1c11a367890d19664dce4d43ec261691fce13743f5176f4e8b2b34cc",
+        "ECU 000676.05": "e972af3fc0e9ba90fd38be373f3cda4f605accc404c71da7506efc0a10cf3995",
+        "ECU 000676.06": "ee08775297835e98a42c92c0f448889d1758f728ed6ce67858e72b9a2782af0f",
+        "ECU 000676.14": "0d1d5dd0d11685b8e8062baa3635ed343e46ca15fe64a8d2aaf5ab29d0899458",
+        "ECU 000676.31": "70646038931a61273c6aa0e4eb2f470d142c4ae12ec723f09e83187aa332b891",
+        "ECU 000970.31": "9e0e160e42faae032d70e81d741b3e17f54013bfd9f0372c464ce91d3ac36303",
+        "ECU 001110.31": "23f0255998d3af210b5e20ddacc3b1cfeba7e49c8099484c5ca276d417133d8d",
+        "ECU 001136.00": "0486d32776b64abd39627dcc63b0cdb01f73560a33e6db4cb7d0a2226a134a6d",
+        "ECU 001180.00": "c84e82045d25d0c4007ab0e6a73b546ed27ab110b02ed0e14050919b9a11a421",
+        "ECU 001180.16": "a7dfaa2c6acf0b62a5eebbdaf573cd81c1f9779f672ef08975223c0a12fa9c86",
+        "ECU 001209.03": "ab0155d9bb88529472730a40e36ac910d9db14f958472217741fbda6442f1674",
+        "ECU 001209.04": "db84bd5d8a37fac07b71780811b9b9295d66775a85dbd0973b78e77ad2e07bc0",
+        "ECU 001209.07": "9125b8d20d3fa75e4037ce452956f3d274b836d446bc9798b4acee43a4832a3a",
+        "ECU 001347.01": "bcee95ff1e109aa0c4619933071f70e903bb0f8897d9c69f53de1ba929c6d86d",
+        "ECU 001569.31": "16ede4399bf38feeddae60eed661a00a338dec191382ca95e44b440c6ffcc86e",
+        "ECU 001639.01": "12d3cbe28562630a833f19d2f7879f625a2aee03e0080c833041d82bd151705b",
+        "ECU 001639.18": "e574cb38542ce87801be32757a5e075596f5d4b753a0a1af5df60acc5d976214"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346563:530": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 530,
+      "printed_page": "180-12",
+      "original_render_sha256": "6c297c51e9ab06eaf95e4967b03da127d4739ab71832f093cbbcdcdde4e86eb5",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P523-001",
+        "KB-JD-7R-OMRE560402-L3-P523-002",
+        "KB-JD-7R-OMRE560402-L3-P523-003",
+        "KB-JD-7R-OMRE560402-L3-P523-004",
+        "KB-JD-7R-OMRE560402-L3-P523-005",
+        "KB-JD-7R-OMRE560402-L3-P523-006",
+        "KB-JD-7R-OMRE560402-L3-P523-007",
+        "KB-JD-7R-OMRE560402-L3-P523-008",
+        "KB-JD-7R-OMRE560402-L3-P523-009",
+        "KB-JD-7R-OMRE560402-L3-P523-010",
+        "KB-JD-7R-OMRE560402-L3-P523-011",
+        "KB-JD-7R-OMRE560402-L3-P523-012",
+        "KB-JD-7R-OMRE560402-L3-P523-013",
+        "KB-JD-7R-OMRE560402-L3-P523-014",
+        "KB-JD-7R-OMRE560402-L3-P523-015",
+        "KB-JD-7R-OMRE560402-L3-P523-016",
+        "KB-JD-7R-OMRE560402-L3-P523-017",
+        "KB-JD-7R-OMRE560402-L3-P523-018",
+        "KB-JD-7R-OMRE560402-L3-P523-019",
+        "KB-JD-7R-OMRE560402-L3-P523-020",
+        "KB-JD-7R-OMRE560402-L3-P523-021",
+        "KB-JD-7R-OMRE560402-L3-P523-022",
+        "KB-JD-7R-OMRE560402-L3-P523-023",
+        "KB-JD-7R-OMRE560402-L3-P523-024",
+        "KB-JD-7R-OMRE560402-L3-P523-025",
+        "KB-JD-7R-OMRE560402-L3-P523-026",
+        "KB-JD-7R-OMRE560402-L3-P523-027",
+        "KB-JD-7R-OMRE560402-L3-P523-028",
+        "KB-JD-7R-OMRE560402-L3-P523-029",
+        "KB-JD-7R-OMRE560402-L3-P523-030",
+        "KB-JD-7R-OMRE560402-L3-P523-031",
+        "KB-JD-7R-OMRE560402-L3-P523-032",
+        "KB-JD-7R-OMRE560402-L3-P523-033"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "ECU 003556.18": "6688a38c55f3f9ccd04ab2f2303cc3ceb1697bfda8e3283c543e28938ea2d9b5",
+        "ECU 003597.01": "30776df87d8da4cffa59b5932442b5b3ba584afb5ad1ceed0bbb02de229e7302",
+        "ECU 003711.14": "bba82162017f3a68c1d420a3173a73fb29809ee333299e29325fd38801c71339",
+        "ECU 003711.31": "49e44bd13018bf1e50e5ce90ad47ccc548b7c6d155ca260ca3f1621a42562783",
+        "ECU 003719.00": "ff19cd37ee1874015547dc2702b707af878e6a04b9477a4f7dfc8024eec19e74",
+        "ECU 003719.10": "0790b923dad4b2338f3677a33341f94fa9b1c96b2a5432e10a64ba1ac136cf10",
+        "ECU 003719.13": "53a8e693a3183a02879c4ab332e986e63da09e5d05a55c89fdbf91184a27a73f",
+        "ECU 003719.14": "e2ca059834d565a2cfee2a73e163135891311ddfcc60b457600cb93b2bf7a47a",
+        "ECU 003719.16": "6b965860102337a35d1abc9c8d969774658b28f4f4de0d90ac311fb0f9edfd72",
+        "ECU 003720.15": "6c5d1ddd088cbaeb2b0e7e9208379f8f7f25487f8234dbc5ad9bc01a74e8d1d3",
+        "ECU 003720.16": "96034bcb96002647dd37b8e368070e2b6bbefffa02f5442183253cbfdebad30a",
+        "ECU 003936.00": "11a98e8d019be683545307ce14035d33bee51c285491b74d03b25d928ed45165",
+        "ECU 003936.15": "82b846d2b2ea9a383fd83ebe213b259b125681a4f892e44ccebbdebeb6ea481a",
+        "ECU 003936.16": "20a7506a735d211e3d456b1898586976cbc2a57cb90c191d08c90a5ee4fe4a7f",
+        "ECU 004077.07": "9aa254645ef006322a78903ef3c6e0e54b077cf489a226d13cf93b64d6875f56",
+        "ECU 004765.12": "afb38aa5b3c12a2dc4677f7178437292aa05423be63e6353c5100313166a8fd9",
+        "ECU 004766.12": "f587201d5795c0c79b3dfd58f4c6d7c1109c3cb72398d9b4253f8abf07c5bc55",
+        "ECU 004766.15": "4875fa29d6cb1456ba4dab712364b10c0618633186b83bcc9d30349f6d266a56",
+        "ECU 004766.16": "8038c5c3170f4eeeac38131d4a27bb9daa85c4d5e03be99a46efe73ef1c15149",
+        "ECU 004766.17": "356402585174774d7a5dfb9c9adcca88b14c4997a7b8e86750acf4846d673067",
+        "ECU 004766.18": "953690ac3adb78fe02878e8d0eb5f611296a5e632a6d21d202fc00e2460207b8",
+        "ECU 004795.13": "de2aa9f0da71de739bdb27515627320bed4a59b4c9189e4576a1b80f1ac17945",
+        "ECU 004795.31": "c9241f034fc452efc960e230ebbc0c4a0de905ef199d2ce3bf38bbb627642eb4",
+        "ECU 005018.00": "e93650a17f8cdbf5767ca4935232ebc33706004691a91b0587bfe8d694e27e81",
+        "ECU 005018.15": "2c70644f0b0f4592e4b65a920acef946f9be9511c9e462abbf393a6a95f09ee0",
+        "ECU 005018.16": "bf71aaa4078b2a211d91fc914e33710dc21381503fc2a9f09b9a979933630617",
+        "ECU 005298.01": "c3a40798a723ddaab606dccde37a3d23e6714a366a730495c5605a64666b5b64",
+        "ECU 005298.18": "fc4863b367cef104de411b037dc920497acf3a98f43351dded717a8ff7488e28",
+        "ECU 005456.00": "d3c9f149efc5f20c7e01dd86a4acb3996e2e8d691cc7f308afd6db8abd5e2b3d",
+        "ECU 005456.01": "762ff4648149431af7541eff03800f621591f0fabdb596b3d7c7536fa9906a4f",
+        "ECU 521192.11": "6ef3b210622e377d073814a04702e355dc191dbe4fed065eafc1ddf456f8d127",
+        "ECU 521214.09": "642e8ad6c0ce06564244bffc71113f287a0763f82adf89231780b5b037705e56",
+        "ECU 521214.14": "b444e12139318373f6f91e2f7c465e63d9a64b9267fc86728973df7e9fbc9506"
+      },
+      "ligature_recovery": [
+        {
+          "code": "ECU 521192.11",
+          "grid_before": [
+            "ECU 521192.11",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutof.f"
+          ],
+          "clipped_text": [
+            "ECU 521192.11",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutoff."
+          ],
+          "occurrences": 1
+        },
+        {
+          "code": "ECU 521214.09",
+          "grid_before": [
+            "ECU 521214.09",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutof.f"
+          ],
+          "clipped_text": [
+            "ECU 521214.09",
+            "Immobilizer System",
+            "Key authentication or control unit authentication failed. Engine control unit commanded engine shutoff."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346563:531": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 531,
+      "printed_page": "180-13",
+      "original_render_sha256": "72e45b6446cedc35208a630c599450409f27f5157dae5d745ce3896a5c161b36",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P524-001",
+        "KB-JD-7R-OMRE560402-L3-P524-002",
+        "KB-JD-7R-OMRE560402-L3-P524-003",
+        "KB-JD-7R-OMRE560402-L3-P524-004",
+        "KB-JD-7R-OMRE560402-L3-P524-005",
+        "KB-JD-7R-OMRE560402-L3-P524-006",
+        "KB-JD-7R-OMRE560402-L3-P524-007",
+        "KB-JD-7R-OMRE560402-L3-P524-008",
+        "KB-JD-7R-OMRE560402-L3-P524-009",
+        "KB-JD-7R-OMRE560402-L3-P524-010",
+        "KB-JD-7R-OMRE560402-L3-P524-011",
+        "KB-JD-7R-OMRE560402-L3-P524-012",
+        "KB-JD-7R-OMRE560402-L3-P524-013",
+        "KB-JD-7R-OMRE560402-L3-P524-014"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "EIC 000628.12": "0dfd1a6ff56c817dee3a6c0874c5a7a8cef43690672d43e0b30ebb4aaf641cdf",
+        "EIC 001237.31": "65e7dbc4aa73a242461fbf0271de9594b340713b07ad5d0fe027c1fca6b2be40",
+        "EIC 003695.14": "23aafe5870457d1d5eba42280e2f35813baf36605b9056bd4aad5c7181a58cd6",
+        "EIC 003719.15": "49c427832b7e1959b7858f13fffddffc02d80d2ca87687f5fa8b6c7b3bdbcf68",
+        "EIC 521214.11": "82c335467c843b6c64a8602603ad3537033bc543a45b44f9e21a11c988bbf5bf",
+        "EIC 521321.12": "9fbbb933dc1ce78761ee77c3619b8fd436be5f2dedb150ec35a32a77378855b5",
+        "EIC 521322.31": "d68923ddea1b0e90b7801bfa57b5c5f1ef2b01aed49b4c5dc7f3e0f9682ea754",
+        "FCC 000628.02": "36a6a32f5396d7bb8622c4290d0b5d466042d88162fcd358dfb4cf944337090f",
+        "FCC 000628.12": "07fbef13815b17662dc2692a44fe55e6882a6b574fab56b236510c1866585c4f",
+        "FCC 002825.31": "5f5a035c8817de2615eb73b8dd83d131edec511bc388e982c0c42b5a074c922f",
+        "FCC 002826.31": "4d56cd232bee12499760c19e6f6768eb125848baf2917f984f955bc75f5a235f",
+        "FCC 002828.31": "50611057441503879ccf3155aa775fede6ee64fb011c17418b7404e596925b5c",
+        "FCC 002829.31": "ff5c39367462e8ffe8e4145ff3b56e120b4d67a62ea90b74e0a997f219cf704c",
+        "FCC 524264.02": "07e38d328f1adb05bf3a3d8884ebe5b7383bfdc8b14b12a5d180cefb74f7e9c6"
+      },
+      "ligature_recovery": [
+        {
+          "code": "EIC 003719.15",
+          "grid_before": [
+            "EIC 003719.15",
+            "Exhaust Filter System",
+            "Exhaust Filter restricted. Assist AUTO cleaning by setting engine speed above 1200 rpm or start a parked fliter cleaning per Operators Manual."
+          ],
+          "clipped_text": [
+            "EIC 003719.15",
+            "Exhaust Filter System",
+            "Exhaust Filter restricted. Assist AUTO cleaning by setting engine speed above 1200 rpm or start a parked filter cleaning per Operators Manual."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346563:540": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 540,
+      "printed_page": "180-22",
+      "original_render_sha256": "a1ea82fd835f4a310a58c74c4d447c90f52f5ad2390aa4f97d6e1520f27dab2f",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P533-001",
+        "KB-JD-7R-OMRE560402-L3-P533-002",
+        "KB-JD-7R-OMRE560402-L3-P533-003",
+        "KB-JD-7R-OMRE560402-L3-P533-004",
+        "KB-JD-7R-OMRE560402-L3-P533-005",
+        "KB-JD-7R-OMRE560402-L3-P533-006",
+        "KB-JD-7R-OMRE560402-L3-P533-007",
+        "KB-JD-7R-OMRE560402-L3-P533-008",
+        "KB-JD-7R-OMRE560402-L3-P533-009",
+        "KB-JD-7R-OMRE560402-L3-P533-010",
+        "KB-JD-7R-OMRE560402-L3-P533-011",
+        "KB-JD-7R-OMRE560402-L3-P533-012",
+        "KB-JD-7R-OMRE560402-L3-P533-013",
+        "KB-JD-7R-OMRE560402-L3-P533-014",
+        "KB-JD-7R-OMRE560402-L3-P533-015",
+        "KB-JD-7R-OMRE560402-L3-P533-016",
+        "KB-JD-7R-OMRE560402-L3-P533-017",
+        "KB-JD-7R-OMRE560402-L3-P533-018",
+        "KB-JD-7R-OMRE560402-L3-P533-019",
+        "KB-JD-7R-OMRE560402-L3-P533-020",
+        "KB-JD-7R-OMRE560402-L3-P533-021",
+        "KB-JD-7R-OMRE560402-L3-P533-022",
+        "KB-JD-7R-OMRE560402-L3-P533-023",
+        "KB-JD-7R-OMRE560402-L3-P533-024"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SCC 000158.04": "933d99b121f2335f99c01d929417214d4142e7d6c4fbf84f7ac71dfa9943d47a",
+        "SCC 000168.04": "6e5191541a4441a41604f7a4207380d58ee1f3697d0060fca8bf8edbb5bb3d62",
+        "SCC 000628.12": "e0934607c9d6f2d9c06652a6ac5d7a275607f5c3dd3e96c9dc17eeaae52a5312",
+        "SCC 002602.01": "3c6a3df70de16fe0a4ebb23112a771ff090d01c8035c88e18a97e9a34291291d",
+        "SCC 002602.18": "69aedffcfc9fa25830eeb874a68093dc8362a227f39b540df54eec9fd1a1e209",
+        "SCC 522164.31": "838033e9015cdd352c4b7a528da6d0cba1d6b00aa6e0beb674cbaa2e05d5739b",
+        "SCC 522165.31": "b226fe4b9ba64ad532aec9ba747e120f618ba9c061469b964bec774d12d839ce",
+        "SCC 522166.31": "4159416c621fbf2236ac836b3bf7fed41a66587bbd3d330f06d5b17f205d0d00",
+        "SCC 522167.31": "cab63e9a1d8175ca2f6423534a8a79dd6e33c76b70cd595473b9635891d6129f",
+        "SCC 522390.11": "f3d013a738aee2aa6f5ce238ea00bfa2ececa8f5e57b76823e8aeb3e2f879720",
+        "SCC 523783.07": "7e1e53271a68eebd74fa609f7242e3a6773fc72a05118ad1fba07116cd0d36a3",
+        "SCC 523784.07": "428fc94c44dfbdbaf3c9e3fc51ba1b23910afc732454e687883767b6570bff57",
+        "SCC 523785.07": "9c1c76dc08508b17a423bb926b97b5ec609155a265291713b589ad3553efef2b",
+        "SCC 523786.07": "58d7a219f000d82d5a5b3df5d30c65c5ae074227a4df963d68f580712073f9bb",
+        "SCC 523788.02": "fa441b6e07317ad667c3987f235501c316535ba9c437459eebcf644aab8606d7",
+        "SCC 523788.14": "6ff6cfc56ca0e23ac84d044e1b7aab176ed53fef1d1890310770f4a659bd8308",
+        "SCC 523788.31": "31f510508db69db10feb2b25576cc4f9b02b3d4e57021cbfa6404eb2e78c9d6b",
+        "SCC 523942.31": "f58f84ffb6bc2f571135ee2cb359d98d3870ef25a8d8458e6fc8d127847d7e24",
+        "SCC 523943.31": "2f894f470207c8de020ef871ae60cb61058ab05db22c3914a8362446b287c28b",
+        "SCC 523944.31": "948c66814fc5a033c9027ab4a477888fcaf0907897d8ea0841adc1e1bfd143e7",
+        "SCC 523945.31": "ae1ad9fdb38148ac0857b3e5d34783cc8aa9915c4e648ed6009fd69344bc1fb2",
+        "SCC 523946.31": "f742d1ea98028ff4998c592fa58d8e9f567a80c3effb27ef3e04ed053c0c3db4",
+        "SCC 523947.31": "3dcf9e04800054ba688204f4fcefbe596cd09a6d88d90905697a5cfb18734f06",
+        "SCC 524185.07": "d4ee25822db3ab0dfbd9629dd5f5599bc667a234231d47ff13331c383e2ed6b8"
+      },
+      "ligature_recovery": [
+        {
+          "code": "SCC 523788.02",
+          "grid_before": [
+            "SCC 523788.02",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Confgi uration procedure in Operator's Manual."
+          ],
+          "clipped_text": [
+            "SCC 523788.02",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Configuration procedure in Operator's Manual."
+          ],
+          "occurrences": 1
+        },
+        {
+          "code": "SCC 523788.14",
+          "grid_before": [
+            "SCC 523788.14",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Confgi uration procedure in Operator's Manual."
+          ],
+          "clipped_text": [
+            "SCC 523788.14",
+            "Hydraulic System",
+            "Hydraulic option connector changed from startup. Reference Hydraulic Option Configuration procedure in Operator's Manual."
+          ],
+          "occurrences": 1
+        }
+      ]
+    },
+    "OMRE346563:541": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 541,
+      "printed_page": "180-23",
+      "original_render_sha256": "acbdf6730e4cb7f80f8a72d65611fab63376132bdedfdbf4338e912aa94728a9",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P534-001",
+        "KB-JD-7R-OMRE560402-L3-P534-002",
+        "KB-JD-7R-OMRE560402-L3-P534-003",
+        "KB-JD-7R-OMRE560402-L3-P534-004",
+        "KB-JD-7R-OMRE560402-L3-P534-005",
+        "KB-JD-7R-OMRE560402-L3-P534-006",
+        "KB-JD-7R-OMRE560402-L3-P534-007",
+        "KB-JD-7R-OMRE560402-L3-P534-008",
+        "KB-JD-7R-OMRE560402-L3-P534-009",
+        "KB-JD-7R-OMRE560402-L3-P534-010",
+        "KB-JD-7R-OMRE560402-L3-P534-011",
+        "KB-JD-7R-OMRE560402-L3-P534-012",
+        "KB-JD-7R-OMRE560402-L3-P534-013",
+        "KB-JD-7R-OMRE560402-L3-P534-014",
+        "KB-JD-7R-OMRE560402-L3-P534-015",
+        "KB-JD-7R-OMRE560402-L3-P534-016",
+        "KB-JD-7R-OMRE560402-L3-P534-017",
+        "KB-JD-7R-OMRE560402-L3-P534-018",
+        "KB-JD-7R-OMRE560402-L3-P534-019",
+        "KB-JD-7R-OMRE560402-L3-P534-020",
+        "KB-JD-7R-OMRE560402-L3-P534-021"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SCO 000158.04": "7e0eb531d1b4fb3b58b7a4e9c028b552c4b68bb583c0901514cb9ca0f783ad95",
+        "SCO 000168.03": "04bdcca8c344b96ccb0c416d2779d59025056b126644d978869cb91a79c66b56",
+        "SCO 000168.04": "d5e36b32a9cc5ab3643238ad3de8c2be14a9a816e30dad05f7da66ecdde920ce",
+        "SCO 000628.12": "d2aec914bee0280b3cc35d309e72bbd7b16e65b53cb204078af576cc0f5b56ab",
+        "SCO 002602.18": "b6992e06326a563777b20869e388384df64bb0e508c537273dd9d5dbf603d7df",
+        "SCO 522161.31": "3eeed048b5ba19a181b281b5040157b769658715b4e1394ecf45fa0324954fd2",
+        "SCO 522162.31": "f144f2205346ae660c82e663efce3fe5c310a99799e3bfef1e41f90acedd3b14",
+        "SCO 522163.31": "e0c99ab035634817506813f4eaecf66b4c78af5665347617c37568ebc6f72ef5",
+        "SCO 522164.31": "fd59febffea8207de56ee69e795488735acef0846922682424017704938f40ad",
+        "SCO 522390.11": "d48a0a5b2f3140ae419a628678b1fd216143048e86a435582c00f52d382d1582",
+        "SCO 523783.07": "0241e61436302261a8a856a0e228101a327eb94e8bd9b5138a44e1816ac38845",
+        "SCO 523784.07": "9396c30861c34bad98f56d29c6915037093d694aa8a51f6cf995705aef44307a",
+        "SCO 523785.07": "f69f1963c533aa13c7ad39dddd325bacc74b0249243b8cd9e6ee55dcff6cbd5d",
+        "SCO 523786.07": "f265ecb398cd2f2c24484e6cc7459c91ab351798a411c93af5b1f037f4bf3b78",
+        "SCO 523788.02": "fb4265ee85929866a0c0701c78a87805c9f02f1c69353f2dc2921613a0d9e526",
+        "SCO 523788.14": "f23fa313857acc11baedfee715dc2d73340ecc9fbfa5b2dd33ce984add7c8019",
+        "SCO 523788.31": "d3ac80fb93f482fc1e599f7eef1b7eda8d79ff6112a49259f9680b75a9204ec7",
+        "SCO 524185.07": "54087fc96de8b59c6b2b00459210c83781f662edf7d53b08e34d732a8eb9fddf",
+        "SFA 000158.04": "e96152dd9cca7fed89a5d9a11af99c0909ac3d8d30d0deb8213c9e5c824066b6",
+        "SFA 000168.04": "c37478a2ffd28b1a50eaff7861e93e2c2478a2cc49e6235144f0e16a28f5e496",
+        "SFA 000628.12": "83587e8fb1bf86b1612d838afa9800526ad4d0df608baa47c291d7581599107e"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346563:543": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 543,
+      "printed_page": "180-25",
+      "original_render_sha256": "3e36d00fb8a5ee49c0a5422f6f8cc61ac0ab8cfad7ea821dbc4d84a01818a162",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P536-001",
+        "KB-JD-7R-OMRE560402-L3-P536-002",
+        "KB-JD-7R-OMRE560402-L3-P536-003",
+        "KB-JD-7R-OMRE560402-L3-P536-004",
+        "KB-JD-7R-OMRE560402-L3-P536-005",
+        "KB-JD-7R-OMRE560402-L3-P536-006",
+        "KB-JD-7R-OMRE560402-L3-P536-007",
+        "KB-JD-7R-OMRE560402-L3-P536-008",
+        "KB-JD-7R-OMRE560402-L3-P536-009",
+        "KB-JD-7R-OMRE560402-L3-P536-010",
+        "KB-JD-7R-OMRE560402-L3-P536-011",
+        "KB-JD-7R-OMRE560402-L3-P536-012",
+        "KB-JD-7R-OMRE560402-L3-P536-013",
+        "KB-JD-7R-OMRE560402-L3-P536-014",
+        "KB-JD-7R-OMRE560402-L3-P536-015",
+        "KB-JD-7R-OMRE560402-L3-P536-016",
+        "KB-JD-7R-OMRE560402-L3-P536-017",
+        "KB-JD-7R-OMRE560402-L3-P536-018",
+        "KB-JD-7R-OMRE560402-L3-P536-019",
+        "KB-JD-7R-OMRE560402-L3-P536-020",
+        "KB-JD-7R-OMRE560402-L3-P536-021",
+        "KB-JD-7R-OMRE560402-L3-P536-022",
+        "KB-JD-7R-OMRE560402-L3-P536-023",
+        "KB-JD-7R-OMRE560402-L3-P536-024",
+        "KB-JD-7R-OMRE560402-L3-P536-025",
+        "KB-JD-7R-OMRE560402-L3-P536-026"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "SV1 000158.04": "6ad648141acc7586c0393ac9e80be455f99365f8cb9a0b9ceadbb03c331e2c28",
+        "SV1 004084.07": "67e2dd8ce8df1ad20a8cc31d319b529fa7834d8a4095a03ea86429a39790e46e",
+        "SV1 004084.16": "ec35b9ab7cd81016d53797eedacd1d778bb61014702405f7229b3e2e647315fb",
+        "SV1 004084.18": "7e29966f6d44adf8c36c6270af1583f31e44a083e51ed9c6c0a56cef158a8f12",
+        "SV1 004085.07": "f67657c49f2df37e54f5e0a8e2b397105252e5305e2261ebaf5d29a361423df4",
+        "SV2 000158.04": "038418d0077617c8bc2bdc590612ec96704cdc2426fbd1e78ced8b564314ea4f",
+        "SV2 004084.07": "6347dbb80a6cc0a6af05299da354a11bbef2cb7a8bc7fc6023009afdebf10e8e",
+        "SV2 004084.16": "b0c6fc71ccdcb691885e34f560864560b79e7ebc952487e8aa22faf7b5d443f8",
+        "SV2 004084.18": "4293ce3fc294f4bcd3d0553f386039c37c9e208beb9d9e336509b2f593f823ed",
+        "SV2 004085.07": "0ec08e806afd8153d65d1ebc659ad5753448b4c8534c4c04b46c2a0699aec107",
+        "SV3 000158.04": "53e442686d031e94583c828024511a4baa4b8628d6f692fa69fc04ebf49cf24c",
+        "SV3 004084.07": "71e33bb8405ff530f1ce3422bf26668cdc10b4a22b3113692e1b8ea302f64782",
+        "SV3 004084.16": "a80475107f6ece68eb06ad78107fb64b9ad021fe974b92c54934070c2db2d775",
+        "SV3 004084.18": "16a6647072990adb650bb620d9673affb4fd97f535d3011f937a8126aedf77d8",
+        "SV3 004085.07": "9761b9aa8728a67308314531a368bbe884de38809fddd7e98b4271080f55a201",
+        "SV4 000158.04": "4ecd8b081a066a8c6db976e42956ccddd98d459bc31b7183882e76234e4c6243",
+        "SV4 004084.07": "85102776a5885a9d27b1daf1e39fd2e15336b0a833e4d3bb8b109971998fd8fe",
+        "SV4 004084.16": "a2fd8af6b5eed6f576ba2540678244dfcae1d4b0c67056f71edb438994be85b1",
+        "SV4 004084.18": "eddd106315700f94d724957a8b4ea484593a50bc874be3d9f2cffb2bac480772",
+        "SV4 004085.07": "48e977049ed9df5955ac380ef6a44bb77d2b3a5fce72e5a61011ab07fdf10d9c",
+        "SV5 000158.04": "0486576e849a5c9a7da76820ecd046bb6e90560658246d08d2fc4478bbe1f1e9",
+        "SV5 004084.07": "bab13e801b12fc862f32ddb57be553735f626a223546d5bd36cda3e58bdeb711",
+        "SV5 004084.16": "3af4cc4ec284958caf2e1b1e9cae6b76b216160dcc99971f58f7d97c42838dbe",
+        "SV5 004084.18": "1624807d7bf27778c7d36c1271d2d554038c94cd6d2f2b1f519daf832b8d18a7"
+      },
+      "ligature_recovery": [
+        {
+          "code": "SV4 004084.07",
+          "grid_before": [
+            "SV4 004084.07",
+            "Hydraulic System",
+            "SCV IV fol at position not reached. Cycle external control lever or restart engine to attempt vehicle recovery."
+          ],
+          "clipped_text": [
+            "SV4 004084.07",
+            "Hydraulic System",
+            "SCV IV float position not reached. Cycle external control lever or restart engine to attempt vehicle recovery."
+          ],
+          "occurrences": 1
+        }
+      ],
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P536-025": [
+          "Although specific SCV number is listed in table",
+          "following trouble codes may be true of any SCV on tractor"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P536-026": [
+          "make sure you note exactly which SCV it is",
+          "solution column for trouble code"
+        ]
+      }
+    },
+    "OMRE346563:544": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 544,
+      "printed_page": "180-26",
+      "original_render_sha256": "7fc980067aecbd41b2605edc82fe5d21548934ddcdaf40de8e88c29b062959ee",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P537-001",
+        "KB-JD-7R-OMRE560402-L3-P537-002",
+        "KB-JD-7R-OMRE560402-L3-P537-003",
+        "KB-JD-7R-OMRE560402-L3-P537-004",
+        "KB-JD-7R-OMRE560402-L3-P537-005",
+        "KB-JD-7R-OMRE560402-L3-P537-006",
+        "KB-JD-7R-OMRE560402-L3-P537-007",
+        "KB-JD-7R-OMRE560402-L3-P537-008",
+        "KB-JD-7R-OMRE560402-L3-P537-009",
+        "KB-JD-7R-OMRE560402-L3-P537-010",
+        "KB-JD-7R-OMRE560402-L3-P537-011",
+        "KB-JD-7R-OMRE560402-L3-P537-012",
+        "KB-JD-7R-OMRE560402-L3-P537-013",
+        "KB-JD-7R-OMRE560402-L3-P537-014",
+        "KB-JD-7R-OMRE560402-L3-P537-015",
+        "KB-JD-7R-OMRE560402-L3-P537-016",
+        "KB-JD-7R-OMRE560402-L3-P537-017",
+        "KB-JD-7R-OMRE560402-L3-P537-018",
+        "KB-JD-7R-OMRE560402-L3-P537-019",
+        "KB-JD-7R-OMRE560402-L3-P537-020",
+        "KB-JD-7R-OMRE560402-L3-P537-021",
+        "KB-JD-7R-OMRE560402-L3-P537-022",
+        "KB-JD-7R-OMRE560402-L3-P537-023",
+        "KB-JD-7R-OMRE560402-L3-P537-024",
+        "KB-JD-7R-OMRE560402-L3-P537-025",
+        "KB-JD-7R-OMRE560402-L3-P537-026"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "row_hashes": {
+        "SV5 004085.07": "0b1d780dd45e140ae4a2821cfc2c5e9d88cd754e36c0df94995f7af382974a8c",
+        "SV6 000158.04": "9c4cbe12ef4f720609e77b8f7fd78c87738ccde016231ff1dc3829d63026e0d1",
+        "SV6 004084.07": "99877ae456c586ff5030fafec7a2a0dca016dff5f54c342f69b954a7469c88f3",
+        "SV6 004084.16": "9fe9709f22e8b64462ae4c436e0af61322f24b7df1fffc725b5d7f0d334b4306",
+        "SV6 004084.18": "c5cccc10c9110178f0bb47627812f3a20bcb164362010a4bac06301eff219d12",
+        "SV6 004085.07": "32d1e96f986034c39963a973790e3d4eb0bdb0aaca7dec26969d32b506a62299",
+        "SVJ 000158.04": "c3b3566b55fcec33f7a4c22f5e4a0dddc7bb129dfc2ec867f647dfdeb4c47d9e",
+        "SVJ 004084.07": "e1e748c62000bfd211502ed3b38756356723a6ee9fef4e09d7fe170acdb5ff8e",
+        "SVJ 004084.16": "453b1fdf8bfd96afc1450424ff8429b242df624f8638ab9d1450c6c5e2b8cbec",
+        "SVJ 004084.18": "dd062a03d7b99a7258c39110d88908e7478f39144106e2e6e3407019a19c52b2",
+        "SVJ 004085.07": "e8b274cb04fcb020a0467d48b194080e9a3aa1a05fd6dd1fd32b5c21b0c0b6a2",
+        "SVK 000158.04": "32fe1950c682d5c8c59fc851c7a0dbf70f203084033ee69ea42e7ceacad96746",
+        "SVK 004084.07": "cbacdb66df15454c189306f7a35bce32dc99c308034f81378605f614f0a4e449",
+        "SVK 004084.16": "97750fa16c911253640c578e61cdaf08befea2523b43d7e6591e33fc70378540",
+        "SVK 004084.18": "b4384fca20386e2210e3e048520acb679601ae8904a786e6ec18d0c16af7fbb1",
+        "SVK 004085.07": "1d29b52dfe7698b8812f1d9966dae5c683aa5e9252a56aec1a653cd95397423a",
+        "SVL 000158.04": "4a14e02acaa0f521c8124739783fceae36d89cc7e1c578a1d21cee2bafa20d76",
+        "SVL 004084.07": "eee1901547157a7e584d5e642ecd7951337c9bcc653877e86f3a0a9a620b6303",
+        "SVL 004084.16": "af53abd1ed2b24b7a5556ccd3200a234f6ba405a13373b31991d258be4099926",
+        "SVL 004084.18": "13a577661844ea9d0c5ccdcaed25773560f2db87bb624be8ba1ad6d8ae83d06d",
+        "SVL 004085.07": "80979b5335ef4d0ab429f044f1f7bc76134cbae19ac86395104abbb5c80f9d57",
+        "SVM 000158.04": "1a103a54e64f352e1533b08d9404e29f6a14c08c2189d63033523c67488fb398",
+        "SVM 004084.07": "461800755f61a8bb63f3cd55b2dba15454df7f59d5f7a829a3df7ed8ff281f34",
+        "SVM 004084.16": "69f8370bd79ca46bcf39fd9e5a64d0563926f4bae89333001525d9c779f85d7c",
+        "SVM 004084.18": "451d19326a62661cc04dba503444305df6c9e109bf64619ec7e8d68f2cc06871",
+        "SVM 004085.07": "18ed6595ec42cf767185703905e6c6da4974186f774cad6cb7c80306609e0632"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE346563:547": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 547,
+      "printed_page": "180-29",
+      "original_render_sha256": "85363403381d7baa096478c36d4b42d6fa1ee5ac907fdacb9c0fb5bba1a073d9",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P540-001",
+        "KB-JD-7R-OMRE560402-L3-P540-002",
+        "KB-JD-7R-OMRE560402-L3-P540-003",
+        "KB-JD-7R-OMRE560402-L3-P540-004",
+        "KB-JD-7R-OMRE560402-L3-P540-005",
+        "KB-JD-7R-OMRE560402-L3-P540-006",
+        "KB-JD-7R-OMRE560402-L3-P540-007",
+        "KB-JD-7R-OMRE560402-L3-P540-008",
+        "KB-JD-7R-OMRE560402-L3-P540-009",
+        "KB-JD-7R-OMRE560402-L3-P540-010",
+        "KB-JD-7R-OMRE560402-L3-P540-011",
+        "KB-JD-7R-OMRE560402-L3-P540-012",
+        "KB-JD-7R-OMRE560402-L3-P540-013",
+        "KB-JD-7R-OMRE560402-L3-P540-014",
+        "KB-JD-7R-OMRE560402-L3-P540-015",
+        "KB-JD-7R-OMRE560402-L3-P540-016",
+        "KB-JD-7R-OMRE560402-L3-P540-017",
+        "KB-JD-7R-OMRE560402-L3-P540-018",
+        "KB-JD-7R-OMRE560402-L3-P540-019",
+        "KB-JD-7R-OMRE560402-L3-P540-020",
+        "KB-JD-7R-OMRE560402-L3-P540-021",
+        "KB-JD-7R-OMRE560402-L3-P540-022",
+        "KB-JD-7R-OMRE560402-L3-P540-023",
+        "KB-JD-7R-OMRE560402-L3-P540-024"
+      ],
+      "supporting_citations": [
+        "KB-JD-7R-OMRE560402-L3-P514-038",
+        "KB-JD-7R-OMRE560402-L3-P514-039",
+        "KB-JD-7R-OMRE560402-L3-P514-040",
+        "KB-JD-7R-OMRE560402-L3-P514-041"
+      ],
+      "fully_split": true,
+      "row_hashes": {
+        "TIQ 000190.01": "d58ee5b77c04e1416a8f453bef2c29d04b3eab30bf3d51e96bd43286afc23e1f",
+        "TIQ 000525.07": "88bc653f263aee9edbb7301fbc419dbefd91a96d0315bc0cbe78508499ff507f",
+        "TIQ 000628.12": "42a692eaf54548090e412fafdecc05d4fa984a81843166e0d682eefd94a4946d",
+        "TIQ 001745.14": "64cee33a47965df407735bd94d208aa9e89eeff4bdece1e5f79878c2366f7232",
+        "TIQ 002820.31": "8ded651b5a0c1a93e98fb2f8a6025e564bbcdf18f02a55e89ce5b4d7f004b595",
+        "TIQ 520959.14": "31d69180f9a887e5ccad6f0b539a4adb901626123bc60b135ef8461fe630b675",
+        "TIQ 522149.31": "f02c784acc00be97ec43cf1312271236744191f7bcd118fc1fb6e080268b2d84",
+        "TIQ 522390.09": "24091722c05cf683bfda55a84e36494d5d4b193c997c501cd665f5bc0e2bab37",
+        "TIQ 522390.11": "74d1063d3aae60ca91234002ae25e8499bde4d743a35dfd9c47bb969b6667f6c",
+        "TIQ 523922.31": "449900f96a54346eedbcb7974ed62d20908090859a5133d1378a70ac4165105f",
+        "TIQ 523961.07": "457c513d2b9d7f2dd9be9f819214bbe47140020ae4902709a302281e1d94afae",
+        "TIQ 523966.31": "62d7d45420004ad6356e4a59b5ba92e928f5fbfbe54aa95e22e02f92c924379d",
+        "TIQ 524020.31": "3373e9d692f3b831ae6f4dfe65c8b8fcc7e18d46881aec6c66b6859c5fcfcf1f",
+        "TIQ 524277.00": "61e66544d1fc69c8ede2bffeebc974284600f44aff654ec8d0e24f9ea419cb48",
+        "TIQ 524279.31": "65688560235db5bec0ce5ff59db9268afa3c6840cbffe0186f8e769ddf86cdbf",
+        "VLC 000444.06": "cfa1377bcde8afbe992113d72100aef19bac9209bb56c1b54390faf9e8a7149d",
+        "VLC 000628.12": "a6c114d491e7d4f5058276c7bccc1e43a02707475b03e7888ab22b569678430b",
+        "VLC 002348.05": "24abe7959dd1184d0968bb3b4d7bfd630d28658864fa7c7f3ebc09cc2350bc27",
+        "VLC 002350.05": "38c95d645f16a43ec79a4764d971298837c985cba9537b7f02c5e2a02ef91f15",
+        "VLC 002354.05": "cacf594538ab6480c4eaf695706480b26a64589a87305794771d2db7c52a9f05",
+        "VLC 002356.05": "85e9405024dce0f89ebceec75782f30796db146d31f81939d34db667f4017196",
+        "VLC 002372.05": "a4f079d44830655e9533f4e4ba450b08fe771293e5b66ebf75e9ee684fe23f53",
+        "VLC 524259.00": "488b92e4e2b8476aad4776841d228447848430246a5bca50bc456c5b128e8f5e",
+        "VLC 524259.16": "269a5bc77ebf01fa18704c6669b62dc3698a7f97397619612d462125710f8168"
+      },
+      "ligature_recovery": []
+    },
+    "OMRE560402:512": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 512,
+      "printed_page": "180-1",
+      "original_render_sha256": "e08c490f2bb7c66f8fe1138f04b0025f3b8122ae23681be05b6cc80eeeb0cbaf",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P512-001",
+        "KB-JD-7R-OMRE560402-L3-P512-002",
+        "KB-JD-7R-OMRE560402-L3-P512-003",
+        "KB-JD-7R-OMRE560402-L3-P512-004",
+        "KB-JD-7R-OMRE560402-L3-P512-005",
+        "KB-JD-7R-OMRE560402-L3-P512-006",
+        "KB-JD-7R-OMRE560402-L3-P512-007",
+        "KB-JD-7R-OMRE560402-L3-P512-008",
+        "KB-JD-7R-OMRE560402-L3-P512-009",
+        "KB-JD-7R-OMRE560402-L3-P512-010",
+        "KB-JD-7R-OMRE560402-L3-P512-011",
+        "KB-JD-7R-OMRE560402-L3-P512-012",
+        "KB-JD-7R-OMRE560402-L3-P512-013",
+        "KB-JD-7R-OMRE560402-L3-P512-014",
+        "KB-JD-7R-OMRE560402-L3-P512-015",
+        "KB-JD-7R-OMRE560402-L3-P512-016",
+        "KB-JD-7R-OMRE560402-L3-P512-017",
+        "KB-JD-7R-OMRE560402-L3-P512-018",
+        "KB-JD-7R-OMRE560402-L3-P512-019",
+        "KB-JD-7R-OMRE560402-L3-P512-020",
+        "KB-JD-7R-OMRE560402-L3-P512-021",
+        "KB-JD-7R-OMRE560402-L3-P512-022",
+        "KB-JD-7R-OMRE560402-L3-P512-023",
+        "KB-JD-7R-OMRE560402-L3-P512-024",
+        "KB-JD-7R-OMRE560402-L3-P512-025",
+        "KB-JD-7R-OMRE560402-L3-P512-026",
+        "KB-JD-7R-OMRE560402-L3-P512-027"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P512-001": [
+          "RXA0106794",
+          "A—STOP Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-002": [
+          "B—Control Unit"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-003": [
+          "C—Diagnostic Trouble Code"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-004": [
+          "D—System"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-005": [
+          "E—Solution"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-006": [
+          "F—Service Alert Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-007": [
+          "G—Information Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-008": [
+          "All STOP, Service Alert, and Information Indicators",
+          "and/or fault description shown"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-009": [
+          "Light flashes and alarm sounds continuously",
+          "A serious malfunction has occurred"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-010": [
+          "followed by an industry standard number",
+          "Numbers to the left of the decimal indicate the malfunction"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-011": [
+          "numbers to the right of decimal indicate the condition"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-012": [
+          "Engine will shut down automatically if",
+          "seat for longer than 3 seconds",
+          "transmission control is in PARK"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-013": [
+          "Immediately stop operations, reduce engine speed to idle, then shut down engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-014": [
+          "turn key ”ON” to observe",
+          "display for problem identification and solution"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-015": [
+          "Correct problem before restarting",
+          "dealer"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-016": [
+          "When either a Service Alert or Information Indicator is displayed, place tractor in park and shut off engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-017": [
+          "sounds five times indicating a performance or operational"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-018": [
+          "Service Alert to escalate into a STOP indicator",
+          "reduction in performance"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-019": [
+          "alarm sounds for 2 seconds",
+          "performance of some functions may be degraded"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-020": [
+          "”acknowledged” and cleared",
+          "Controls Confirm button"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-021": [
+          "If condition still exists, diagnostic trouble code may reappear later"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-022": [
+          "verify active diagnostic trouble code still exists before contacting",
+          "Correct problem before restarting"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-023": [
+          "control unit detects a malfunction or condition",
+          "followed by an industry standard number"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-024": [
+          "display can be reset by cycling key switch"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-025": [
+          "It may be necessary to access the stored codes",
+          "see Using Diagnostics, Stored Codes and CAN Statistics"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-026": [
+          "Tractor operations can continue without damage",
+          "performance of some functions may be degraded",
+          "place tractor in park and shut off engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-027": [
+          "Operating in a different manner may correct and clear out of range condition"
+        ]
+      }
+    },
+    "OMRE560402:513": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 513,
+      "printed_page": "180-2",
+      "original_render_sha256": "a1cf04251dff2c85373226ae6c3e9ee5d85224c7901bd192ed98fd7497665b26",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P513-001",
+        "KB-JD-7R-OMRE560402-L3-P513-002",
+        "KB-JD-7R-OMRE560402-L3-P513-003"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P513-001": [
+          "Select Menu button",
+          "Select Information softkey",
+          "Select Trouble Codes softkey",
+          "Select control unit (A) desired",
+          "Select code (B)"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P513-002": [
+          "A—Control Unit",
+          "Select control unit (A) desired"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P513-003": [
+          "B—Code",
+          "Select code (B)"
+        ]
+      }
+    },
+    "OMRE560402:541": {
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "manual_sha256": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "physical_page": 541,
+      "printed_page": "180-30",
+      "original_render_sha256": "ae2de960af25c64c37a1859c749552f90c55d265d9ad55511377b3668289be76",
+      "entries": [
+        "KB-JD-7R-OMRE560402-L3-P541-001",
+        "KB-JD-7R-OMRE560402-L3-P541-002",
+        "KB-JD-7R-OMRE560402-L3-P541-003",
+        "KB-JD-7R-OMRE560402-L3-P541-004"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P541-001": [
+          "Virtual Terminal Implement Control Unit (VTI)",
+          "Although no diagnostic codes are listed below"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-002": [
+          "only codes which are observed and can be corrected by operator are listed"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-003": [
+          "cycling key switch or by following solution on",
+          "page, then cycling key switch"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-004": [
+          "If corrective action cannot be taken after cycling power to",
+          "dealer"
+        ]
+      }
+    },
+    "OMRE346524:521": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 521,
+      "printed_page": "180-1",
+      "original_render_sha256": "6c9d94e6c60198b205e33840538c969504b50f3cb0706527410d5f24b4604498",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P512-001",
+        "KB-JD-7R-OMRE560402-L3-P512-002",
+        "KB-JD-7R-OMRE560402-L3-P512-003",
+        "KB-JD-7R-OMRE560402-L3-P512-004",
+        "KB-JD-7R-OMRE560402-L3-P512-005",
+        "KB-JD-7R-OMRE560402-L3-P512-006",
+        "KB-JD-7R-OMRE560402-L3-P512-007",
+        "KB-JD-7R-OMRE560402-L3-P512-008",
+        "KB-JD-7R-OMRE560402-L3-P512-009",
+        "KB-JD-7R-OMRE560402-L3-P512-010",
+        "KB-JD-7R-OMRE560402-L3-P512-011",
+        "KB-JD-7R-OMRE560402-L3-P512-012",
+        "KB-JD-7R-OMRE560402-L3-P512-013",
+        "KB-JD-7R-OMRE560402-L3-P512-014",
+        "KB-JD-7R-OMRE560402-L3-P512-015",
+        "KB-JD-7R-OMRE560402-L3-P512-016",
+        "KB-JD-7R-OMRE560402-L3-P512-017",
+        "KB-JD-7R-OMRE560402-L3-P512-018",
+        "KB-JD-7R-OMRE560402-L3-P512-019",
+        "KB-JD-7R-OMRE560402-L3-P512-020",
+        "KB-JD-7R-OMRE560402-L3-P512-021",
+        "KB-JD-7R-OMRE560402-L3-P512-022",
+        "KB-JD-7R-OMRE560402-L3-P512-023",
+        "KB-JD-7R-OMRE560402-L3-P512-024",
+        "KB-JD-7R-OMRE560402-L3-P512-025",
+        "KB-JD-7R-OMRE560402-L3-P512-026",
+        "KB-JD-7R-OMRE560402-L3-P512-027"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P512-001": [
+          "RXA0106794",
+          "A—STOP Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-002": [
+          "B—Control Unit"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-003": [
+          "C—Diagnostic Trouble Code"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-004": [
+          "D—System"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-005": [
+          "E—Solution"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-006": [
+          "F—Service Alert Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-007": [
+          "G—Information Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-008": [
+          "All STOP, Service Alert, and Information Indicators",
+          "and/or fault description shown"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-009": [
+          "Light flashes and alarm sounds continuously",
+          "A serious malfunction has occurred"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-010": [
+          "followed by an industry standard number",
+          "Numbers to the left of the decimal indicate the malfunction"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-011": [
+          "numbers to the right of decimal indicate the condition"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-012": [
+          "Engine will shut down automatically if",
+          "seat for longer than 3 seconds",
+          "transmission control is in PARK"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-013": [
+          "Immediately stop operations, reduce engine speed to idle, then shut down engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-014": [
+          "turn key ”ON” to observe",
+          "display for problem identification and solution"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-015": [
+          "Correct problem before restarting",
+          "dealer"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-016": [
+          "When either a Service Alert or Information Indicator is displayed, place tractor in park and shut off engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-017": [
+          "sounds five times indicating a performance or operational"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-018": [
+          "Service Alert to escalate into a STOP indicator",
+          "reduction in performance"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-019": [
+          "alarm sounds for 2 seconds",
+          "performance of some functions may be degraded"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-020": [
+          "”acknowledged” and cleared",
+          "Controls Confirm button"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-021": [
+          "If condition still exists, diagnostic trouble code may reappear later"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-022": [
+          "verify active diagnostic trouble code still exists before contacting",
+          "Correct problem before restarting"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-023": [
+          "control unit detects a malfunction or condition",
+          "followed by an industry standard number"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-024": [
+          "display can be reset by cycling key switch"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-025": [
+          "It may be necessary to access the stored codes",
+          "see Using Diagnostics, Stored Codes and CAN Statistics"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-026": [
+          "Tractor operations can continue without damage",
+          "performance of some functions may be degraded",
+          "place tractor in park and shut off engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-027": [
+          "Operating in a different manner may correct and clear out of range condition"
+        ]
+      }
+    },
+    "OMRE346524:522": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 522,
+      "printed_page": "180-2",
+      "original_render_sha256": "e2279913992b2644ef03898ad90448625e249d2c5a48df0a9caacda32d603a36",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P513-001",
+        "KB-JD-7R-OMRE560402-L3-P513-002",
+        "KB-JD-7R-OMRE560402-L3-P513-003"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P513-001": [
+          "Select Menu button",
+          "Select Information softkey",
+          "Select Trouble Codes softkey",
+          "Select control unit (A) desired",
+          "Select code (B)"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P513-002": [
+          "A—Control Unit",
+          "Select control unit (A) desired"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P513-003": [
+          "B—Code",
+          "Select code (B)"
+        ]
+      }
+    },
+    "OMRE346524:550": {
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "manual_sha256": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "physical_page": 550,
+      "printed_page": "180-30",
+      "original_render_sha256": "998f92b6f8d30c9ca200e88a6925505165930eacf2cc4f53b9d34e2926fd19db",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P541-001",
+        "KB-JD-7R-OMRE560402-L3-P541-002",
+        "KB-JD-7R-OMRE560402-L3-P541-003",
+        "KB-JD-7R-OMRE560402-L3-P541-004"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P541-001": [
+          "Virtual Terminal Implement Control Unit (VTI)",
+          "Although no diagnostic codes are listed below"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-002": [
+          "only codes which are observed and can be corrected by operator are listed"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-003": [
+          "cycling key switch or by following solution on",
+          "page, then cycling key switch"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-004": [
+          "If corrective action cannot be taken after cycling power to",
+          "dealer"
+        ]
+      }
+    },
+    "OMRE346563:519": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 519,
+      "printed_page": "180-1",
+      "original_render_sha256": "a1c6e957f8cef129379d0bb0460c3e4bfdd686a2143998db3146277ac8a4731a",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P512-001",
+        "KB-JD-7R-OMRE560402-L3-P512-002",
+        "KB-JD-7R-OMRE560402-L3-P512-003",
+        "KB-JD-7R-OMRE560402-L3-P512-004",
+        "KB-JD-7R-OMRE560402-L3-P512-005",
+        "KB-JD-7R-OMRE560402-L3-P512-006",
+        "KB-JD-7R-OMRE560402-L3-P512-007",
+        "KB-JD-7R-OMRE560402-L3-P512-008",
+        "KB-JD-7R-OMRE560402-L3-P512-009",
+        "KB-JD-7R-OMRE560402-L3-P512-010",
+        "KB-JD-7R-OMRE560402-L3-P512-011",
+        "KB-JD-7R-OMRE560402-L3-P512-012",
+        "KB-JD-7R-OMRE560402-L3-P512-013",
+        "KB-JD-7R-OMRE560402-L3-P512-014",
+        "KB-JD-7R-OMRE560402-L3-P512-015",
+        "KB-JD-7R-OMRE560402-L3-P512-016",
+        "KB-JD-7R-OMRE560402-L3-P512-017",
+        "KB-JD-7R-OMRE560402-L3-P512-018",
+        "KB-JD-7R-OMRE560402-L3-P512-019",
+        "KB-JD-7R-OMRE560402-L3-P512-020",
+        "KB-JD-7R-OMRE560402-L3-P512-021",
+        "KB-JD-7R-OMRE560402-L3-P512-022",
+        "KB-JD-7R-OMRE560402-L3-P512-023",
+        "KB-JD-7R-OMRE560402-L3-P512-024",
+        "KB-JD-7R-OMRE560402-L3-P512-025",
+        "KB-JD-7R-OMRE560402-L3-P512-026",
+        "KB-JD-7R-OMRE560402-L3-P512-027"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P512-001": [
+          "RXA0106794",
+          "A—STOP Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-002": [
+          "B—Control Unit"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-003": [
+          "C—Diagnostic Trouble Code"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-004": [
+          "D—System"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-005": [
+          "E—Solution"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-006": [
+          "F—Service Alert Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-007": [
+          "G—Information Indicator"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-008": [
+          "All STOP, Service Alert, and Information Indicators",
+          "and/or fault description shown"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-009": [
+          "Light flashes and alarm sounds continuously",
+          "A serious malfunction has occurred"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-010": [
+          "followed by an industry standard number",
+          "Numbers to the left of the decimal indicate the malfunction"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-011": [
+          "numbers to the right of decimal indicate the condition"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-012": [
+          "Engine will shut down automatically if",
+          "seat for longer than 3 seconds",
+          "transmission control is in PARK"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-013": [
+          "Immediately stop operations, reduce engine speed to idle, then shut down engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-014": [
+          "turn key ”ON” to observe",
+          "display for problem identification and solution"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-015": [
+          "Correct problem before restarting",
+          "dealer"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-016": [
+          "When either a Service Alert or Information Indicator is displayed, place tractor in park and shut off engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-017": [
+          "sounds five times indicating a performance or operational"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-018": [
+          "Service Alert to escalate into a STOP indicator",
+          "reduction in performance"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-019": [
+          "alarm sounds for 2 seconds",
+          "performance of some functions may be degraded"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-020": [
+          "”acknowledged” and cleared",
+          "Controls Confirm button"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-021": [
+          "If condition still exists, diagnostic trouble code may reappear later"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-022": [
+          "verify active diagnostic trouble code still exists before contacting",
+          "Correct problem before restarting"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-023": [
+          "control unit detects a malfunction or condition",
+          "followed by an industry standard number"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-024": [
+          "display can be reset by cycling key switch"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-025": [
+          "It may be necessary to access the stored codes",
+          "see Using Diagnostics, Stored Codes and CAN Statistics"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-026": [
+          "Tractor operations can continue without damage",
+          "performance of some functions may be degraded",
+          "place tractor in park and shut off engine"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P512-027": [
+          "Operating in a different manner may correct and clear out of range condition"
+        ]
+      }
+    },
+    "OMRE346563:520": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 520,
+      "printed_page": "180-2",
+      "original_render_sha256": "c6da535a34e4e619fbdc1fecfda8ee6354c5bcac58cd58761245ba2f190668f2",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P513-001",
+        "KB-JD-7R-OMRE560402-L3-P513-002",
+        "KB-JD-7R-OMRE560402-L3-P513-003"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P513-001": [
+          "Select Menu button",
+          "Select Information softkey",
+          "Select Trouble Codes softkey",
+          "Select control unit (A) desired",
+          "Select code (B)"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P513-002": [
+          "A—Control Unit",
+          "Select control unit (A) desired"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P513-003": [
+          "B—Code",
+          "Select code (B)"
+        ]
+      }
+    },
+    "OMRE346563:548": {
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "manual_sha256": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "physical_page": 548,
+      "printed_page": "180-30",
+      "original_render_sha256": "07a7f87293abf1a481472e40a2ffd1d8b6290ff61d87be29bd1e0d91b25693f1",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-7R-OMRE560402-L3-P541-001",
+        "KB-JD-7R-OMRE560402-L3-P541-002",
+        "KB-JD-7R-OMRE560402-L3-P541-003",
+        "KB-JD-7R-OMRE560402-L3-P541-004"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "text_witnesses": {
+        "KB-JD-7R-OMRE560402-L3-P541-001": [
+          "Virtual Terminal Implement Control Unit (VTI)",
+          "Although no diagnostic codes are listed below"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-002": [
+          "only codes which are observed and can be corrected by operator are listed"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-003": [
+          "cycling key switch or by following solution on",
+          "page, then cycling key switch"
+        ],
+        "KB-JD-7R-OMRE560402-L3-P541-004": [
+          "If corrective action cannot be taken after cycling power to",
+          "dealer"
+        ]
+      }
+    }
+  },
+  "all_three_l3_chapters": {
+    "physical_pages": 105,
+    "independent_new": 788,
+    "original_books": {
+      "OMRE560402": {
+        "first": 512,
+        "last": 546,
+        "physical_pages": 35,
+        "printed_start": "180-1",
+        "printed_end": "180-35"
+      },
+      "OMRE346524": {
+        "first": 521,
+        "last": 555,
+        "physical_pages": 35,
+        "printed_start": "180-1",
+        "printed_end": "180-35"
+      },
+      "OMRE346563": {
+        "first": 519,
+        "last": 553,
+        "physical_pages": 35,
+        "printed_start": "180-1",
+        "printed_end": "180-35"
+      }
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "entries": 792,
+    "counts": {
+      "scope": 3960,
+      "exact": 792,
+      "wrongIssue": 3960,
+      "wrongBook": 3960,
+      "wrongMarket": 3960,
+      "wrongModel": 792,
+      "wrongController": 684,
+      "missingOption": 525,
+      "deniedOption": 525
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMRE560402",
+      "model": "7200R",
+      "key": "CCU 000237.02",
+      "pass": true,
+      "answer": "CCU 000237.02。系统栏为整机识别系统。各控制器中的整机识别号不一致。拖拉机功能受限。原表列重启发动机以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第517页，印刷第180-6页，CCU 原表 CCU 000237.02。 KB-JD-7R-OMRE560402-L3-P517-005"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7215R",
+      "key": "CCU 001086.16",
+      "pass": true,
+      "answer": "CCU 001086.16。系统栏为挂车制动系统。气制动压力过高。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限实装相符的气制动挂车。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第526页，印刷第180-6页 KB-JD-7R-OMRE560402-L3-P517-007"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7230R",
+      "key": "ECU 000110.17",
+      "pass": true,
+      "answer": "ECU 000110.17。系统栏为发动机系统。发动机冷却液温度偏低。原表列检查冷却系统。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限本册所列发动机及相符设备配置。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第528页，印刷第180-10页 KB-JD-7R-OMRE560402-L3-P521-002"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7260R",
+      "key": "EIC 003719.15",
+      "pass": true,
+      "answer": "EIC 003719.15。系统栏为排气滤清器系统。排气滤清器气流受阻。原表列按操作手册将发动机转速调到 1200 rpm 以上以辅助自动清洁，或启动驻车滤清器清洁。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限本册所列发动机及相符设备配置。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第524页，印刷第180-13页，EIC 原表 EIC 003719.15。 KB-JD-7R-OMRE560402-L3-P524-004"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7280R",
+      "key": "FCC 002825.31",
+      "pass": true,
+      "answer": "FCC 002825.31。系统栏为操作者控制。倒车行驶操纵杆电路故障。变速系统已被停用。原表列将操纵杆置于空挡或驻车位以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第533页，印刷第180-13页 KB-JD-7R-OMRE560402-L3-P524-010"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7200R",
+      "key": "SCO 523788.02",
+      "pass": true,
+      "answer": "SCO 523788.02。系统栏为液压系统。液压选装设备接头状态与启动时不一致。原表列查阅操作手册的液压选装配置流程。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限实装相符选择性控制阀及原表所列阀组。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第541页，印刷第180-23页 KB-JD-7R-OMRE560402-L3-P534-015"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7280R",
+      "key": "SFA 000158.04",
+      "pass": true,
+      "answer": "SFA 000158.04。系统栏为电气系统。前桥悬架控制单元供电电压偏低。原表列减小电气负载或提高发动机转速以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限实装悬浮前桥。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第534页，印刷第180-23页，SFA 原表 SFA 000158.04。 KB-JD-7R-OMRE560402-L3-P534-019"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7200R",
+      "key": "SV4 004084.07",
+      "pass": true,
+      "answer": "SV4 004084.07。系统栏为液压系统。第四组选择性控制阀未达到浮动位置。原表列重新操作外部操纵杆或重启发动机以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限实装相符选择性控制阀及原表所列阀组。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第545页，印刷第180-25页 KB-JD-7R-OMRE560402-L3-P536-017"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7215R",
+      "key": "SVJ 004084.07",
+      "pass": true,
+      "answer": "SVJ 004084.07。系统栏为液压系统。前悬挂阀未达到浮动位置。原表列重新操作外部操纵杆或重启发动机以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限实装相符选择性控制阀及原表所列阀组。 核对实装前悬挂。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第544页，印刷第180-26页 KB-JD-7R-OMRE560402-L3-P537-008"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7230R",
+      "key": "TIQ 000525.07",
+      "pass": true,
+      "answer": "TIQ 000525.07。系统栏为变速系统。轮速信号无效导致挡位受限。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限实装 PowrQuad Plus、CommandQuad 或 AutoQuad Plus 变速箱。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第540页，印刷第180-29页，TIQ 原表 TIQ 000525.07。 KB-JD-7R-OMRE560402-L3-P540-002"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7260R",
+      "key": "VLC 002348.05",
+      "pass": true,
+      "answer": "VLC 002348.05。系统栏为照明系统。道路行驶灯远光电路故障。原表列核对灯泡。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第549页，印刷第180-29页 KB-JD-7R-OMRE560402-L3-P540-018"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7280R",
+      "key": "SVM 004084.07",
+      "pass": true,
+      "answer": "SVM 004084.07。系统栏为液压系统。第十三组选择性控制阀未达到浮动位置。原表列重新操作外部操纵杆或重启发动机以尝试恢复。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限实装相符选择性控制阀及原表所列阀组。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第544页，印刷第180-26页 KB-JD-7R-OMRE560402-L3-P537-023"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7280R",
+      "key": "监控图 B 标示控制单元",
+      "pass": true,
+      "answer": "PDF 图 RXA0106794 中，B 对应控制单元。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册仪表立柱显示和 CommandCenter 警示指示原页。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第512页，印刷第180-1页，仪表立柱显示和 CommandCenter 警示指示原页。 KB-JD-7R-OMRE560402-L3-P512-002"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7230R",
+      "key": "Service Alert 灯闪并鸣响五次",
+      "pass": true,
+      "answer": "Service Alert 指示灯闪烁，报警器鸣响 5 次，表示侦测到性能或操作问题，需要尽快处理。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册仪表立柱显示和 CommandCenter 警示指示原页。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第521页，印刷第180-1页 KB-JD-7R-OMRE560402-L3-P512-017"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7215R",
+      "key": "驻车且离座超过三秒时 STOP 可触发自动熄火",
+      "pass": true,
+      "answer": "原册的自动关闭发动机条件同时包括收到 STOP 信号、操作者离座超过 3 秒及变速控制处于驻车位。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册仪表立柱显示和 CommandCenter 警示指示原页。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第519页，印刷第180-1页 KB-JD-7R-OMRE560402-L3-P512-012"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7260R",
+      "key": "故障码小数点右侧数字标示故障状态",
+      "pass": true,
+      "answer": "原册说明，完整诊断报码中小数点右侧的数字表示状态。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册仪表立柱显示和 CommandCenter 警示指示原页。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第512页，印刷第180-1页，仪表立柱显示和 CommandCenter 警示指示原页。 KB-JD-7R-OMRE560402-L3-P512-011"
+    },
+    {
+      "manual": "OMRE346524",
+      "model": "7200R",
+      "key": "原厂诊断故障码菜单为菜单至信息至故障码",
+      "pass": true,
+      "answer": "按下 CommandARM 菜单键，再选 Information 信息软键及 Trouble Codes 故障码软键，随后选择所需控制单元和报码。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 欧洲版原厂英文操作手册 OMRE346524 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册诊断菜单原件图及操作步骤。 John Deere 7200R–7280R Operator’s Manual OMRE346524 L3 PDF物理第522页，印刷第180-2页 KB-JD-7R-OMRE560402-L3-P513-001"
+    },
+    {
+      "manual": "OMRE346563",
+      "model": "7280R",
+      "key": "7R L3 的 VTI 段落没有列出具体报码",
+      "pass": true,
+      "answer": "原册 Virtual Terminal Implement Control Unit 段落写明，本段没有列出具体 VTI 报码。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 英文出口版原厂英文操作手册 OMRE346563 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册VTI 虚拟终端机具控制单元原页。 John Deere 7200R–7280R Operator’s Manual OMRE346563 L3 PDF物理第548页，印刷第180-30页 KB-JD-7R-OMRE560402-L3-P541-001"
+    },
+    {
+      "manual": "OMRE560402",
+      "model": "7230R",
+      "key": "显示 SV 报码时先确认实际阀组再查原表处置栏",
+      "pass": true,
+      "answer": "原件说明，出现 SV 报码时，先记下实际出现报码的选择性控制阀，再按该阀组对应故障码的处置栏核对。",
+      "source": "限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限封面所列约翰迪尔 7200R、7215R、7230R、7260R、7280R 的 北美版原厂英文操作手册 OMRE560402 L3。按相符随车分册、整机及实际配置查阅。 限该 L3 分册选择性控制阀故障码表前的适用说明。 John Deere 7200R–7280R Operator’s Manual OMRE560402 L3 PDF物理第536页，印刷第180-25页，选择性控制阀故障码表前的适用说明。 KB-JD-7R-OMRE560402-L3-P536-026"
+    },
+    {
+      "key": "front-hitch-absent",
+      "pass": true
+    },
+    {
+      "key": "air-brakes-absent",
+      "pass": true
+    },
+    {
+      "key": "wrong-transmission-family",
+      "pass": true
+    }
+  ]
+}
