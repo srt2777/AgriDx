@@ -2562,6 +2562,13 @@
       "base": "4.1.219",
       "version": "4.1.220",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-six-r-first-three-fault-tables-39-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.220",
+      "version": "4.1.221",
+      "date": "2026-12-08"
     }
   ]
 }
