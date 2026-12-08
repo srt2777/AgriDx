@@ -2541,6 +2541,13 @@
       "base": "4.1.216",
       "version": "4.1.217",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-four-manuals-six-capacity-pages-145-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.217",
+      "version": "4.1.218",
+      "date": "2026-12-08"
     }
   ]
 }

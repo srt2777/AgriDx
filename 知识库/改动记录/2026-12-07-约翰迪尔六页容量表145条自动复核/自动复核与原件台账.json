@@ -1,0 +1,436 @@
+{
+  "physical_pages": {
+    "OMAL217682:807": {
+      "source_id": "SRC-JD-OMAL217682-D7-EU",
+      "manual_sha256": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+      "original": {
+        "sha": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+        "physical": 807,
+        "titles": [
+          [
+            "Capacities - 6145R and 6155R",
+            "145-12"
+          ]
+        ],
+        "render": "2ef5bf79c9747f331bd960808ca8ffdec5fde708c29975f195a1e65b8f16a592",
+        "text": "511fd3a902031a64163b054bdc44815225505ac06d10ee701b6259bdba55dc6d"
+      },
+      "entries": [
+        "KB-JD-OMAL217682-D7-CAP-P807-001",
+        "KB-JD-OMAL217682-D7-CAP-P807-002",
+        "KB-JD-OMAL217682-D7-CAP-P807-003",
+        "KB-JD-OMAL217682-D7-CAP-P807-004",
+        "KB-JD-OMAL217682-D7-CAP-P807-005",
+        "KB-JD-OMAL217682-D7-CAP-P807-006",
+        "KB-JD-OMAL217682-D7-CAP-P807-007",
+        "KB-JD-OMAL217682-D7-CAP-P807-008",
+        "KB-JD-OMAL217682-D7-CAP-P807-009",
+        "KB-JD-OMAL217682-D7-CAP-P807-010",
+        "KB-JD-OMAL217682-D7-CAP-P807-011",
+        "KB-JD-OMAL217682-D7-CAP-P807-012",
+        "KB-JD-OMAL217682-D7-CAP-P807-013",
+        "KB-JD-OMAL217682-D7-CAP-P807-014",
+        "KB-JD-OMAL217682-D7-CAP-P807-015",
+        "KB-JD-OMAL217682-D7-CAP-P807-016",
+        "KB-JD-OMAL217682-D7-CAP-P807-017",
+        "KB-JD-OMAL217682-D7-CAP-P807-018",
+        "KB-JD-OMAL217682-D7-CAP-P807-019",
+        "KB-JD-OMAL217682-D7-CAP-P807-020",
+        "KB-JD-OMAL217682-D7-CAP-P807-021",
+        "KB-JD-OMAL217682-D7-CAP-P807-022",
+        "KB-JD-OMAL217682-D7-CAP-P807-023",
+        "KB-JD-OMAL217682-D7-CAP-P807-024",
+        "KB-JD-OMAL217682-D7-CAP-P807-025",
+        "KB-JD-OMAL217682-D7-CAP-P807-026",
+        "KB-JD-OMAL217682-D7-CAP-P807-027",
+        "KB-JD-OMAL217682-D7-CAP-P807-028"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAL217682:808": {
+      "source_id": "SRC-JD-OMAL217682-D7-EU",
+      "manual_sha256": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+      "original": {
+        "sha": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+        "physical": 808,
+        "titles": [
+          [
+            "Capacities - 6175R to 6215R",
+            "145-13"
+          ]
+        ],
+        "render": "de363d17239ff4e2a4b9f4ce00496acf713bf257e885613f5e818b24ec352d5b",
+        "text": "8cfb3e25aa6cccb61703cc748a0dbff81c383f5d5a03220e0cf7b9b74ddd2930"
+      },
+      "entries": [
+        "KB-JD-OMAL217682-D7-CAP-P808-001",
+        "KB-JD-OMAL217682-D7-CAP-P808-002",
+        "KB-JD-OMAL217682-D7-CAP-P808-003",
+        "KB-JD-OMAL217682-D7-CAP-P808-004",
+        "KB-JD-OMAL217682-D7-CAP-P808-005",
+        "KB-JD-OMAL217682-D7-CAP-P808-006",
+        "KB-JD-OMAL217682-D7-CAP-P808-007",
+        "KB-JD-OMAL217682-D7-CAP-P808-008",
+        "KB-JD-OMAL217682-D7-CAP-P808-009",
+        "KB-JD-OMAL217682-D7-CAP-P808-010",
+        "KB-JD-OMAL217682-D7-CAP-P808-011",
+        "KB-JD-OMAL217682-D7-CAP-P808-012",
+        "KB-JD-OMAL217682-D7-CAP-P808-013",
+        "KB-JD-OMAL217682-D7-CAP-P808-014",
+        "KB-JD-OMAL217682-D7-CAP-P808-015",
+        "KB-JD-OMAL217682-D7-CAP-P808-016",
+        "KB-JD-OMAL217682-D7-CAP-P808-017",
+        "KB-JD-OMAL217682-D7-CAP-P808-018",
+        "KB-JD-OMAL217682-D7-CAP-P808-019",
+        "KB-JD-OMAL217682-D7-CAP-P808-020",
+        "KB-JD-OMAL217682-D7-CAP-P808-021",
+        "KB-JD-OMAL217682-D7-CAP-P808-022",
+        "KB-JD-OMAL217682-D7-CAP-P808-023",
+        "KB-JD-OMAL217682-D7-CAP-P808-024",
+        "KB-JD-OMAL217682-D7-CAP-P808-025",
+        "KB-JD-OMAL217682-D7-CAP-P808-026",
+        "KB-JD-OMAL217682-D7-CAP-P808-027",
+        "KB-JD-OMAL217682-D7-CAP-P808-028"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAL218252:693": {
+      "source_id": "SRC-JD-OMAL218252-L4-NA",
+      "manual_sha256": "04ecedfacba7d3598ca73b2d7f307e966afc89517560b3f6f9e50573d1ea93b5",
+      "original": {
+        "sha": "04ecedfacba7d3598ca73b2d7f307e966afc89517560b3f6f9e50573d1ea93b5",
+        "physical": 693,
+        "titles": [
+          [
+            "Capacities - 6145R and 6155R",
+            "145-15"
+          ]
+        ],
+        "render": "e674a5db9f9ebece98afb7a06f0cc59071bdaddab3846fb616838968dfc6351b",
+        "text": "51c58b5b12e4ec0102d314d072533bb206e41d1140cdb05034366bbd55c4c25a"
+      },
+      "entries": [
+        "KB-JD-OMAL218252-L4-CAP-P693-001",
+        "KB-JD-OMAL218252-L4-CAP-P693-010",
+        "KB-JD-OMAL218252-L4-CAP-P693-011",
+        "KB-JD-OMAL218252-L4-CAP-P693-012",
+        "KB-JD-OMAL218252-L4-CAP-P693-013",
+        "KB-JD-OMAL218252-L4-CAP-P693-016",
+        "KB-JD-OMAL218252-L4-CAP-P693-017",
+        "KB-JD-OMAL218252-L4-CAP-P693-018",
+        "KB-JD-OMAL218252-L4-CAP-P693-019",
+        "KB-JD-OMAL218252-L4-CAP-P693-020",
+        "KB-JD-OMAL218252-L4-CAP-P693-021",
+        "KB-JD-OMAL218252-L4-CAP-P693-022",
+        "KB-JD-OMAL218252-L4-CAP-P693-023"
+      ],
+      "alternate_citations": [
+        "KB-JD-OMAL217682-D7-CAP-P807-003",
+        "KB-JD-OMAL217682-D7-CAP-P807-004",
+        "KB-JD-OMAL217682-D7-CAP-P807-005",
+        "KB-JD-OMAL217682-D7-CAP-P807-006",
+        "KB-JD-OMAL217682-D7-CAP-P807-007",
+        "KB-JD-OMAL217682-D7-CAP-P807-008",
+        "KB-JD-OMAL217682-D7-CAP-P807-009",
+        "KB-JD-OMAL217682-D7-CAP-P807-013",
+        "KB-JD-OMAL217682-D7-CAP-P807-018",
+        "KB-JD-OMAL217682-D7-CAP-P807-019"
+      ],
+      "fully_split": true
+    },
+    "OMAL218252:694": {
+      "source_id": "SRC-JD-OMAL218252-L4-NA",
+      "manual_sha256": "04ecedfacba7d3598ca73b2d7f307e966afc89517560b3f6f9e50573d1ea93b5",
+      "original": {
+        "sha": "04ecedfacba7d3598ca73b2d7f307e966afc89517560b3f6f9e50573d1ea93b5",
+        "physical": 694,
+        "titles": [
+          [
+            "Capacities - 6175R to 6215R",
+            "145-16"
+          ]
+        ],
+        "render": "e6e6605cb8c3cede1efcfe4fb2583841109bf181baa511420a734738bd2b2240",
+        "text": "5f24ae9920c2a748871cc371b4ebaa5dd9f98e278ac26c6b43d1099af1acaa0d"
+      },
+      "entries": [
+        "KB-JD-OMAL218252-L4-CAP-P694-001",
+        "KB-JD-OMAL218252-L4-CAP-P694-005",
+        "KB-JD-OMAL218252-L4-CAP-P694-008",
+        "KB-JD-OMAL218252-L4-CAP-P694-021",
+        "KB-JD-OMAL218252-L4-CAP-P694-023",
+        "KB-JD-OMAL218252-L4-CAP-P694-025"
+      ],
+      "alternate_citations": [
+        "KB-JD-OMAL217682-D7-CAP-P808-003",
+        "KB-JD-OMAL217682-D7-CAP-P808-004",
+        "KB-JD-OMAL217682-D7-CAP-P808-005",
+        "KB-JD-OMAL217682-D7-CAP-P808-007",
+        "KB-JD-OMAL217682-D7-CAP-P808-008",
+        "KB-JD-OMAL217682-D7-CAP-P808-012",
+        "KB-JD-OMAL217682-D7-CAP-P808-013",
+        "KB-JD-OMAL217682-D7-CAP-P808-014",
+        "KB-JD-OMAL217682-D7-CAP-P808-016",
+        "KB-JD-OMAL217682-D7-CAP-P808-015",
+        "KB-JD-OMAL217682-D7-CAP-P808-017",
+        "KB-JD-OMAL217682-D7-CAP-P808-018",
+        "KB-JD-OMAL217682-D7-CAP-P808-019",
+        "KB-JD-OMAL217682-D7-CAP-P808-020",
+        "KB-JD-OMAL217682-D7-CAP-P808-021",
+        "KB-JD-OMAL217682-D7-CAP-P808-022",
+        "KB-JD-OMAL217682-D7-CAP-P808-023",
+        "KB-JD-OMAL217682-D7-CAP-P808-025",
+        "KB-JD-OMAL217682-D7-CAP-P808-027"
+      ],
+      "fully_split": true
+    },
+    "OMRE579745:661": {
+      "source_id": "SRC-JD-OMRE579745-J5-EU",
+      "manual_sha256": "e78da716b5d3ae93aea0da3fedc2378cd4f36f8ddf831f973a918b6855e865cd",
+      "original": {
+        "sha": "e78da716b5d3ae93aea0da3fedc2378cd4f36f8ddf831f973a918b6855e865cd",
+        "physical": 661,
+        "titles": [
+          [
+            "Capacities",
+            "180-3"
+          ]
+        ],
+        "render": "ca69b41f8be1b470fe83d94b0f11359d4c9ebfc208f4b60e28283cd3daa2903c",
+        "text": "c102d83b04ffadd2018b1be5b27bb55f1fa9ccc1ad8a051780504175833b52c4"
+      },
+      "entries": [
+        "KB-JD-OMRE579745-J5-CAP-P661-001",
+        "KB-JD-OMRE579745-J5-CAP-P661-002",
+        "KB-JD-OMRE579745-J5-CAP-P661-003",
+        "KB-JD-OMRE579745-J5-CAP-P661-004",
+        "KB-JD-OMRE579745-J5-CAP-P661-005",
+        "KB-JD-OMRE579745-J5-CAP-P661-006",
+        "KB-JD-OMRE579745-J5-CAP-P661-007",
+        "KB-JD-OMRE579745-J5-CAP-P661-008",
+        "KB-JD-OMRE579745-J5-CAP-P661-009",
+        "KB-JD-OMRE579745-J5-CAP-P661-010",
+        "KB-JD-OMRE579745-J5-CAP-P661-011",
+        "KB-JD-OMRE579745-J5-CAP-P661-012",
+        "KB-JD-OMRE579745-J5-CAP-P661-013",
+        "KB-JD-OMRE579745-J5-CAP-P661-014",
+        "KB-JD-OMRE579745-J5-CAP-P661-015",
+        "KB-JD-OMRE579745-J5-CAP-P661-016",
+        "KB-JD-OMRE579745-J5-CAP-P661-017",
+        "KB-JD-OMRE579745-J5-CAP-P661-018",
+        "KB-JD-OMRE579745-J5-CAP-P661-019",
+        "KB-JD-OMRE579745-J5-CAP-P661-020",
+        "KB-JD-OMRE579745-J5-CAP-P661-021",
+        "KB-JD-OMRE579745-J5-CAP-P661-022",
+        "KB-JD-OMRE579745-J5-CAP-P661-023",
+        "KB-JD-OMRE579745-J5-CAP-P661-024",
+        "KB-JD-OMRE579745-J5-CAP-P661-025",
+        "KB-JD-OMRE579745-J5-CAP-P661-026",
+        "KB-JD-OMRE579745-J5-CAP-P661-027",
+        "KB-JD-OMRE579745-J5-CAP-P661-028",
+        "KB-JD-OMRE579745-J5-CAP-P661-029",
+        "KB-JD-OMRE579745-J5-CAP-P661-030",
+        "KB-JD-OMRE579745-J5-CAP-P661-031",
+        "KB-JD-OMRE579745-J5-CAP-P661-032",
+        "KB-JD-OMRE579745-J5-CAP-P661-033",
+        "KB-JD-OMRE579745-J5-CAP-P661-034",
+        "KB-JD-OMRE579745-J5-CAP-P661-035"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMRE579782:650": {
+      "source_id": "SRC-JD-OMRE579782-H5-NA",
+      "manual_sha256": "ea4d3d7d3bdc82441bcc1f1f7a57687c93483d75192d1a01efb369fe6f363bfa",
+      "original": {
+        "sha": "ea4d3d7d3bdc82441bcc1f1f7a57687c93483d75192d1a01efb369fe6f363bfa",
+        "physical": 650,
+        "titles": [
+          [
+            "Capacities",
+            "180-2"
+          ]
+        ],
+        "render": "1c008550f6dc6c7ac19da2ff1e006082845d10e034fe8aa4301b37006810be53",
+        "text": "0739e035e984922eb58ee00252b7ff38d9e2c20fca2c497fc26ae32f462a63fc"
+      },
+      "entries": [
+        "KB-JD-OMRE579782-H5-CAP-P650-001",
+        "KB-JD-OMRE579782-H5-CAP-P650-002",
+        "KB-JD-OMRE579782-H5-CAP-P650-003",
+        "KB-JD-OMRE579782-H5-CAP-P650-004",
+        "KB-JD-OMRE579782-H5-CAP-P650-005",
+        "KB-JD-OMRE579782-H5-CAP-P650-006",
+        "KB-JD-OMRE579782-H5-CAP-P650-007",
+        "KB-JD-OMRE579782-H5-CAP-P650-008",
+        "KB-JD-OMRE579782-H5-CAP-P650-009",
+        "KB-JD-OMRE579782-H5-CAP-P650-010",
+        "KB-JD-OMRE579782-H5-CAP-P650-011",
+        "KB-JD-OMRE579782-H5-CAP-P650-012",
+        "KB-JD-OMRE579782-H5-CAP-P650-013",
+        "KB-JD-OMRE579782-H5-CAP-P650-014",
+        "KB-JD-OMRE579782-H5-CAP-P650-015",
+        "KB-JD-OMRE579782-H5-CAP-P650-016",
+        "KB-JD-OMRE579782-H5-CAP-P650-017",
+        "KB-JD-OMRE579782-H5-CAP-P650-018",
+        "KB-JD-OMRE579782-H5-CAP-P650-019",
+        "KB-JD-OMRE579782-H5-CAP-P650-020",
+        "KB-JD-OMRE579782-H5-CAP-P650-021",
+        "KB-JD-OMRE579782-H5-CAP-P650-022",
+        "KB-JD-OMRE579782-H5-CAP-P650-023",
+        "KB-JD-OMRE579782-H5-CAP-P650-024",
+        "KB-JD-OMRE579782-H5-CAP-P650-025",
+        "KB-JD-OMRE579782-H5-CAP-P650-026",
+        "KB-JD-OMRE579782-H5-CAP-P650-027",
+        "KB-JD-OMRE579782-H5-CAP-P650-028",
+        "KB-JD-OMRE579782-H5-CAP-P650-029",
+        "KB-JD-OMRE579782-H5-CAP-P650-030",
+        "KB-JD-OMRE579782-H5-CAP-P650-031",
+        "KB-JD-OMRE579782-H5-CAP-P650-032",
+        "KB-JD-OMRE579782-H5-CAP-P650-033",
+        "KB-JD-OMRE579782-H5-CAP-P650-034",
+        "KB-JD-OMRE579782-H5-CAP-P650-035"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    }
+  },
+  "independent_new": 145,
+  "original_facts": 174,
+  "resulting_formal": 81039,
+  "index_entries": 81039,
+  "index_errors": 0,
+  "agent_checks": {
+    "entries": 174,
+    "counts": {
+      "exact": 497,
+      "wrongEdition": 497,
+      "wrongMarket": 497,
+      "wrongModel": 174,
+      "earlierSerial": 270
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMAL217682",
+      "model": "6145R",
+      "question": "标准燃油箱容量多少升？",
+      "page": 807,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 D7 第145-12页容量表中，6145R、6155R 的原配标准燃油箱容量为 270 L (71.3 US gal)。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 条目适用 6145R、6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第807页，印刷第145-12页，容量表 / Fuel tank (standard)。 KB-JD-OMAL217682-D7-CAP-P807-001"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6145R",
+      "question": "选装燃油箱容量多少升？",
+      "page": 807,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 D7 第145-12页容量表中，6145R、6155R 的选装燃油箱容量为 312 L (82.4 US gal)。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 条目适用 6145R、6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第807页，印刷第145-12页，容量表 / Fuel tank (optional)。 KB-JD-OMAL217682-D7-CAP-P807-002"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6195R",
+      "question": "标准燃油箱容量多少升？",
+      "page": 808,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 D7 第145-13页容量表中，6175R、6195R、6215R 的原配标准燃油箱容量为 325 L (85.9 US gal)。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 条目适用 6175R、6195R、6215R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第808页，印刷第145-13页，容量表 / Fuel tank (standard)。 KB-JD-OMAL217682-D7-CAP-P808-001"
+    },
+    {
+      "manual": "OMAL218252",
+      "model": "6195R",
+      "question": "燃油箱容量多少升？",
+      "page": 694,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L4 第145-16页容量表中，6175R、6195R、6215R 的燃油箱容量为 330 L (87.2 US gal)。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL218252 L4。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL218252 L4。封面列 6 缸 6068U。 条目适用 6175R、6195R、6215R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL218252 L4 PDF物理第694页，印刷第145-16页，容量表 / Fuel tank。 KB-JD-OMAL218252-L4-CAP-P694-001"
+    },
+    {
+      "manual": "OMAL218252",
+      "model": "6155R",
+      "question": "三段式带悬架前桥桥壳容量多少升？",
+      "page": 693,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L4 第145-15页容量表中，6145R、6155R 的三段式带悬架前驱动桥桥壳油容量为 10.0 L (2.64 US gal)。限原表所列三段式前驱动桥和对应悬架、制动配置。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL218252 L4。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL218252 L4。封面列 6 缸 6068U。 条目适用 6145R、6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL218252 L4 PDF物理第693页，印刷第145-15页，容量表 / Axle housing (suspended axle)。 KB-JD-OMAL218252-L4-CAP-P693-017"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6155R",
+      "question": "三段式带悬架前桥桥壳容量多少升？",
+      "page": 807,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 D7 第145-12页容量表中，6155R 的三段式带悬架前驱动桥桥壳油容量为 8.5 L (2.25 US gal)。限本表所列三段式 750前驱动桥及对应悬架与制动配置。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 条目适用 6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第807页，印刷第145-12页，容量表 / Axle housing (suspended axle)。 KB-JD-OMAL217682-D7-CAP-P807-023"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6155R",
+      "question": "三段式带悬架和带制动器，前桥桥壳容量多少升？",
+      "page": 807,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 D7 第145-12页容量表中，6145R、6155R 的三段式带悬架及制动的前桥桥壳油容量为 8.5 L (2.25 US gal)。限本表所列三段式 750前驱动桥及对应悬架与制动配置。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 条目适用 6145R、6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第807页，印刷第145-12页，容量表 / Axle housing (suspended axle with brake)。 KB-JD-OMAL217682-D7-CAP-P807-024"
+    },
+    {
+      "manual": "OMRE579745",
+      "model": "7230R",
+      "question": "Stage IIIB，e23，G47轮胎，燃油箱容量几升？",
+      "page": 661,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 J5 第180-3页在 Stage IIIB（原印并列 US EPA Interim Tier 4） 的行组中，7210R、7230R、7250R、7270R、7290R、7310R 的e23 与 G47/G48 轮胎的燃油箱容量原印为 533 L (141 gal.)。",
+      "source": "限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 欧洲版操作手册 OMRE579745 J5。封面整机序列号从 080001 起。 限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 欧洲版操作手册 OMRE579745 J5。封面整机序列号从 080001 起。 条目适用 7210R、7230R、7250R、7270R、7290R、7310R，按对应原件容量行及实际配置查阅。 John Deere 7210R, 7230R, 7250R, 7270R, 7290R, 7310R Operator’s Manual, OMRE579745 J5 PDF物理第661页，印刷第180-3页，容量表 / Fuel Tank, e23™, G47/G48 Tires。 KB-JD-OMRE579745-J5-CAP-P661-003"
+    },
+    {
+      "manual": "OMRE579782",
+      "model": "7230R",
+      "question": "Tier 2，e23，G47轮胎，燃油箱容量几升？",
+      "page": 650,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 H5 第180-2页原表，条件为 US EPA Tier 2／EU Stage II，7210R、7230R 的e23 与 G47／G48 轮胎的燃油箱容量原印为 537 L (142 gal.)。",
+      "source": "限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 北美版操作手册 OMRE579782 H5。封面整机序列号从 089001 起。 限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 北美版操作手册 OMRE579782 H5。封面整机序列号从 089001 起。 条目适用 7210R、7230R，按对应原件容量行及实际配置查阅。 原表该行注有 US EPA Tier 2／EU Stage II。 John Deere 7210R, 7230R, 7250R, 7270R, 7290R, 7310R Operator’s Manual, OMRE579782 H5 PDF物理第650页，印刷第180-2页，容量表 / Fuel Tank, e23™, G47/48 Tiresb。 KB-JD-OMRE579782-H5-CAP-P650-006"
+    },
+    {
+      "manual": "OMRE579782",
+      "model": "7250R",
+      "question": "包含滤清器的发动机曲轴箱容量多少升？",
+      "page": 650,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 H5 第180-2页原表，7210R、7230R、7250R、7270R 的带滤清器的曲轴箱机油容量原印为 26 L (27.4 qt.)。原表脚注 c 说明为公布的加注量。",
+      "source": "限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 北美版操作手册 OMRE579782 H5。封面整机序列号从 089001 起。 限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 北美版操作手册 OMRE579782 H5。封面整机序列号从 089001 起。 条目适用 7210R、7230R、7250R、7270R，按对应原件容量行及实际配置查阅。 John Deere 7210R, 7230R, 7250R, 7270R, 7290R, 7310R Operator’s Manual, OMRE579782 H5 PDF物理第650页，印刷第180-2页，容量表 / Crankcase, including Filter e。 KB-JD-OMRE579782-H5-CAP-P650-018"
+    },
+    {
+      "manual": "OMRE579745",
+      "model": "7250R",
+      "question": "Stage IV 包含滤清器的发动机曲轴箱容量多少升？",
+      "page": 661,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 J5 第180-3页在 Stage IV（原印并列 US Final Tier 4） 的行组中，7250R、7270R、7290R、7310R 的带滤清器的曲轴箱机油容量原印为 23 L (24.3 qt.)。原表脚注 c 说明为公布的加注量。",
+      "source": "限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 欧洲版操作手册 OMRE579745 J5。封面整机序列号从 080001 起。 限约翰迪尔 7210R、7230R、7250R、7270R、7290R、7310R 的 欧洲版操作手册 OMRE579745 J5。封面整机序列号从 080001 起。 条目适用 7250R、7270R、7290R、7310R，按对应原件容量行及实际配置查阅。 John Deere 7210R, 7230R, 7250R, 7270R, 7290R, 7310R Operator’s Manual, OMRE579745 J5 PDF物理第661页，印刷第180-3页，容量表 / Crankcase, including Filter c。 KB-JD-OMRE579745-J5-CAP-P661-021"
+    },
+    {
+      "manual": "OMAL218252",
+      "model": "6155R",
+      "question": "R134a 空调制冷剂充注量多少？",
+      "page": 693,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L4 第145-15页容量表面向 6145R 和 6155R。R134a 行只在 6145R 栏印充注量，6155R 对应表格位置留空。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL218252 L4。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL218252 L4。封面列 6 缸 6068U。 条目适用 6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL218252 L4 PDF物理第693页，印刷第145-15页，容量表 / R134a refrigerant / 6155R blank cell。 KB-JD-OMAL218252-L4-CAP-P693-023"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6155R",
+      "question": "R134a 空调制冷剂充注量多少？",
+      "page": 807,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 D7 第145-12页容量表中，6145R、6155R 的空调 R134a 制冷剂充注量为 1225–1275 g（2.70–2.81 lb）。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 条目适用 6145R、6155R，按对应原件容量行及实际配置查阅。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第807页，印刷第145-12页，容量表 / R134a refrigerant。 KB-JD-OMAL217682-D7-CAP-P807-027"
+    }
+  ],
+  "base_head": "288aeca4a3fd4827b83b8b759a161526cabf94a3"
+}
