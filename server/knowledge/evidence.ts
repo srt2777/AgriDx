@@ -78,6 +78,11 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   if (wiringColour && /线色|线码|线束|线缆|电线|图例|导线|线路图|电路图|配线图/.test(query)) {
     return new RegExp(`(?<![a-z0-9-])${wiringColour[1]}(?![a-z0-9-])`, 'i').test(query);
   }
+  const trailerTerminal = /^拖车端子([A-Z]|\d{2}[A-Z]?)$/i.exec(term);
+  if (trailerTerminal && /拖车|挂车/.test(query)) {
+    const terminal = trailerTerminal[1].replace(/^(\d+)([A-Z])$/i, '$1\\s*$2');
+    return new RegExp(`(?<![a-z0-9-])${terminal}(?![a-z0-9-])`, 'i').test(query);
+  }
   const wiringLabel = /^图例标号(\d{1,2}[a-z]?)$/i.exec(term);
   if (wiringLabel) {
     const n = wiringLabel[1];

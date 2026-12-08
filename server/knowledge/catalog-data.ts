@@ -173,8 +173,11 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
   return links;
 }
 
-/** Pure catalog construction: consumes the archive already validated by the loader. */
-export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: ArchiveSource[], hierarchy: unknown, commonData: unknown, learning: LearningEntry[] = []): (filters?: CatalogFilters) => KnowledgeCatalog {
+type CatalogSelector = (filters?: CatalogFilters) => KnowledgeCatalog;
+
+/** Validate the archive catalog before building its navigation and search state. */
+export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: ArchiveSource[], hierarchy: unknown,
+  commonData: unknown, learning: LearningEntry[] = [], options: { lazy?: boolean } = {}): CatalogSelector {
   if (!hierarchy || typeof hierarchy !== 'object') throw new Error('分层导航索引格式无效');
   const index = hierarchy as HierarchyIndex;
   const links = validateHierarchy(index, chunks);
@@ -186,6 +189,15 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
     }
     sources.set(source.source_id, { source_id: source.source_id, model: source.model, document_type: source.document_type });
   }
+  const assemble = () => assembleKnowledgeCatalog(chunks, sources, index, links, commonDefinition, learning);
+  if (!options.lazy) return assemble();
+  // Validate the input immediately and build navigation and library search on demand.
+  let selector: CatalogSelector | undefined;
+  return filters => (selector ??= assemble())(filters);
+}
+
+function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string, SourceMetadata>, index: HierarchyIndex,
+  links: Map<string, HierarchyRecord>, commonDefinition: CommonFrameworkDefinition, learning: LearningEntry[]): CatalogSelector {
   // Populate the exact-model lists in original archive order. Brand and model
   // strings remain independent so names shared across manufacturers cannot mix.
   const chunksByBrand = new Map<string, KnowledgeChunk[]>();
