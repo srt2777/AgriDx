@@ -2954,6 +2954,20 @@
       "base": "4.1.275",
       "version": "4.1.276",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-3e-drive-service-editions-21-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.276",
+      "version": "4.1.277",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-9x30t-ecu-ptp-116-nine-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.277",
+      "version": "4.1.278",
+      "date": "2026-12-08"
     }
   ]
 }
