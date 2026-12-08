@@ -2471,6 +2471,13 @@
       "base": "4.1.206",
       "version": "4.1.207",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hydraulic-12a-opening-95-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.207",
+      "version": "4.1.208",
+      "date": "2026-12-08"
     }
   ]
 }
