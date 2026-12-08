@@ -1032,8 +1032,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const multiPower = /\bMulti[ \-‐‑–]?Power\b|多级动力换挡/i;
   const uncertainMultiPower = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不配)[^，。！？]{0,12}(?:\bMulti[ \-‐‑–]?Power\b|多级动力换挡)/i;
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
-  const standardRearAxle = /普通(?:型)?后桥|标准(?:型)?后桥|后桥(?:是|为)(?:普通|标准)(?:型)?|\bstandard[ -]rear[ -]axle\b/i;
-  const heavyRearAxle = /加(?:强|重)(?:型)?后桥|重载(?:型)?后桥|后桥(?:是|为)(?:加强|加重|重载)(?:型)?|\bheavy[ -]duty[ -]rear[ -]axle\b/i;
+  const standardRearAxle = /\bA\s*型后桥|后桥(?:是|为)\s*A\s*型|普通(?:型)?后桥|标准(?:型)?后桥|后桥(?:是|为)(?:普通|标准)(?:型)?|\bstandard[ -]rear[ -]axle\b/i;
+  const heavyRearAxle = /\bB\s*型后桥|后桥(?:是|为)\s*B\s*型|加(?:强|重)(?:型)?后桥|重载(?:型)?后桥|后桥(?:是|为)(?:加强|加重|重载)(?:型)?|\bheavy[ -]duty[ -]rear[ -]axle\b/i;
   const uncertainRearAxle = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,14}(?:后桥|\brear[ -]axle\b)/i;
   const rearAxleOption = (option: RegExp, other: RegExp, catalogModels: RegExp) =>
     brand === '麦赛福格森' && !uncertainRearAxle.test(configurationText) && !other.test(configurationText) &&
