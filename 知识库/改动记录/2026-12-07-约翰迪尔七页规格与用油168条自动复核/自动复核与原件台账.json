@@ -1,0 +1,550 @@
+{
+  "physical_pages": {
+    "OMAL219392:657": {
+      "source_id": "SRC-JD-OMAL219392-L4-NA",
+      "manual_sha256": "87e1a6d11f081da36fa3aec5655dc1c2eb22ec8b432be5e17de66925108e4da1",
+      "original": {
+        "sha": "87e1a6d11f081da36fa3aec5655dc1c2eb22ec8b432be5e17de66925108e4da1",
+        "physical": 657,
+        "titles": [
+          [
+            "Capacities - 6110R to 6130R",
+            "145-9"
+          ]
+        ],
+        "render": "f3c33250ceede7f3c278bbb0c9c18e7aa27622ca062d3ba9d00542f83f7bf358",
+        "text": "6c49505117847da8d2ad754f25fc1cfb7ba1c2b110d3b1bb00b3a482a052a5ec"
+      },
+      "entries": [
+        "KB-JD-OMAL219392-L4-CAP-P657-001",
+        "KB-JD-OMAL219392-L4-CAP-P657-002",
+        "KB-JD-OMAL219392-L4-CAP-P657-003",
+        "KB-JD-OMAL219392-L4-CAP-P657-004",
+        "KB-JD-OMAL219392-L4-CAP-P657-005",
+        "KB-JD-OMAL219392-L4-CAP-P657-006",
+        "KB-JD-OMAL219392-L4-CAP-P657-007",
+        "KB-JD-OMAL219392-L4-CAP-P657-008",
+        "KB-JD-OMAL219392-L4-CAP-P657-009",
+        "KB-JD-OMAL219392-L4-CAP-P657-010",
+        "KB-JD-OMAL219392-L4-CAP-P657-011",
+        "KB-JD-OMAL219392-L4-CAP-P657-012",
+        "KB-JD-OMAL219392-L4-CAP-P657-013",
+        "KB-JD-OMAL219392-L4-CAP-P657-014",
+        "KB-JD-OMAL219392-L4-CAP-P657-015",
+        "KB-JD-OMAL219392-L4-CAP-P657-016",
+        "KB-JD-OMAL219392-L4-CAP-P657-017",
+        "KB-JD-OMAL219392-L4-CAP-P657-018",
+        "KB-JD-OMAL219392-L4-CAP-P657-019",
+        "KB-JD-OMAL219392-L4-CAP-P657-020",
+        "KB-JD-OMAL219392-L4-CAP-P657-021",
+        "KB-JD-OMAL219392-L4-CAP-P657-022",
+        "KB-JD-OMAL219392-L4-CAP-P657-023",
+        "KB-JD-OMAL219392-L4-CAP-P657-024",
+        "KB-JD-OMAL219392-L4-CAP-P657-025",
+        "KB-JD-OMAL219392-L4-CAP-P657-026",
+        "KB-JD-OMAL219392-L4-CAP-P657-027",
+        "KB-JD-OMAL219392-L4-CAP-P657-028"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAL219396:736": {
+      "source_id": "SRC-JD-OMAL219396-L6-EU",
+      "manual_sha256": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+      "original": {
+        "sha": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+        "physical": 736,
+        "titles": [
+          [
+            "Capacities - 6110R to 6130R",
+            "145-11"
+          ]
+        ],
+        "render": "eb521b4e373576a94ce01f0609cc3248e6621550f46a762c018b7aeac3c205ec",
+        "text": "2c6ac41bc323c42ab32a2fc86f1f6d15bb10f2a5c02593071c58bb78ddce9861"
+      },
+      "entries": [
+        "KB-JD-OMAL219396-L6-CAP-P736-002",
+        "KB-JD-OMAL219396-L6-CAP-P736-009",
+        "KB-JD-OMAL219396-L6-CAP-P736-010",
+        "KB-JD-OMAL219396-L6-CAP-P736-011",
+        "KB-JD-OMAL219396-L6-CAP-P736-017",
+        "KB-JD-OMAL219396-L6-CAP-P736-019",
+        "KB-JD-OMAL219396-L6-CAP-P736-020",
+        "KB-JD-OMAL219396-L6-CAP-P736-021",
+        "KB-JD-OMAL219396-L6-CAP-P736-022",
+        "KB-JD-OMAL219396-L6-CAP-P736-026"
+      ],
+      "alternate_citations": [
+        "KB-JD-OMAL219392-L4-CAP-P657-001",
+        "KB-JD-OMAL219392-L4-CAP-P657-002",
+        "KB-JD-OMAL219392-L4-CAP-P657-003",
+        "KB-JD-OMAL219392-L4-CAP-P657-004",
+        "KB-JD-OMAL219392-L4-CAP-P657-005",
+        "KB-JD-OMAL219392-L4-CAP-P657-006",
+        "KB-JD-OMAL219392-L4-CAP-P657-007",
+        "KB-JD-OMAL219392-L4-CAP-P657-013",
+        "KB-JD-OMAL219392-L4-CAP-P657-014",
+        "KB-JD-OMAL219392-L4-CAP-P657-015",
+        "KB-JD-OMAL219392-L4-CAP-P657-016",
+        "KB-JD-OMAL219392-L4-CAP-P657-017",
+        "KB-JD-OMAL219392-L4-CAP-P657-019",
+        "KB-JD-OMAL219392-L4-CAP-P657-024",
+        "KB-JD-OMAL219392-L4-CAP-P657-025",
+        "KB-JD-OMAL219392-L4-CAP-P657-026"
+      ],
+      "fully_split": true
+    },
+    "OMAL219396:737": {
+      "source_id": "SRC-JD-OMAL219396-L6-EU",
+      "manual_sha256": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+      "original": {
+        "sha": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+        "physical": 737,
+        "titles": [
+          [
+            "Capacities - 6135R",
+            "145-12"
+          ]
+        ],
+        "render": "806bb110c503e624f4671dafde476f9f0489d65a29d7c25c4cd7ae3709045515",
+        "text": "4f2fd41a881af550c3816ba863902d240566315d5cea83f60835fa7ad4013304"
+      },
+      "entries": [
+        "KB-JD-OMAL219396-L6-CAP-P737-001",
+        "KB-JD-OMAL219396-L6-CAP-P737-002",
+        "KB-JD-OMAL219396-L6-CAP-P737-003",
+        "KB-JD-OMAL219396-L6-CAP-P737-004",
+        "KB-JD-OMAL219396-L6-CAP-P737-005",
+        "KB-JD-OMAL219396-L6-CAP-P737-006",
+        "KB-JD-OMAL219396-L6-CAP-P737-007",
+        "KB-JD-OMAL219396-L6-CAP-P737-008",
+        "KB-JD-OMAL219396-L6-CAP-P737-009",
+        "KB-JD-OMAL219396-L6-CAP-P737-010",
+        "KB-JD-OMAL219396-L6-CAP-P737-011",
+        "KB-JD-OMAL219396-L6-CAP-P737-012",
+        "KB-JD-OMAL219396-L6-CAP-P737-013",
+        "KB-JD-OMAL219396-L6-CAP-P737-014",
+        "KB-JD-OMAL219396-L6-CAP-P737-015",
+        "KB-JD-OMAL219396-L6-CAP-P737-016",
+        "KB-JD-OMAL219396-L6-CAP-P737-017",
+        "KB-JD-OMAL219396-L6-CAP-P737-018",
+        "KB-JD-OMAL219396-L6-CAP-P737-019",
+        "KB-JD-OMAL219396-L6-CAP-P737-020"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAL229766:571": {
+      "source_id": "SRC-JD-OMAL229766-K5-NA",
+      "manual_sha256": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+      "original": {
+        "sha": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+        "physical": 571,
+        "titles": [
+          [
+            "Capacities (6155M)",
+            "500A-15"
+          ]
+        ],
+        "render": "1af0d3b88e5d25280ff3b66d79b0681f083d4a6056b6249a0c40e2e6abc9bc85",
+        "text": "a39cf542eb458aad8082a7280c9e365954ad2b414a8121af7c32c07769d865a8"
+      },
+      "entries": [
+        "KB-JD-OMAL229766-K5-CAP-P571-001",
+        "KB-JD-OMAL229766-K5-CAP-P571-002",
+        "KB-JD-OMAL229766-K5-CAP-P571-003",
+        "KB-JD-OMAL229766-K5-CAP-P571-004",
+        "KB-JD-OMAL229766-K5-CAP-P571-005",
+        "KB-JD-OMAL229766-K5-CAP-P571-006",
+        "KB-JD-OMAL229766-K5-CAP-P571-007",
+        "KB-JD-OMAL229766-K5-CAP-P571-008",
+        "KB-JD-OMAL229766-K5-CAP-P571-009",
+        "KB-JD-OMAL229766-K5-CAP-P571-010",
+        "KB-JD-OMAL229766-K5-CAP-P571-011",
+        "KB-JD-OMAL229766-K5-CAP-P571-012",
+        "KB-JD-OMAL229766-K5-CAP-P571-013",
+        "KB-JD-OMAL229766-K5-CAP-P571-014",
+        "KB-JD-OMAL229766-K5-CAP-P571-015",
+        "KB-JD-OMAL229766-K5-CAP-P571-016",
+        "KB-JD-OMAL229766-K5-CAP-P571-017",
+        "KB-JD-OMAL229766-K5-CAP-P571-018",
+        "KB-JD-OMAL229766-K5-CAP-P571-019",
+        "KB-JD-OMAL229766-K5-CAP-P571-020",
+        "KB-JD-OMAL229766-K5-CAP-P571-021",
+        "KB-JD-OMAL229766-K5-CAP-P571-022",
+        "KB-JD-OMAL229766-K5-CAP-P571-023",
+        "KB-JD-OMAL229766-K5-CAP-P571-024",
+        "KB-JD-OMAL229766-K5-CAP-P571-025",
+        "KB-JD-OMAL229766-K5-CAP-P571-026",
+        "KB-JD-OMAL229766-K5-CAP-P571-027",
+        "KB-JD-OMAL229766-K5-CAP-P571-028",
+        "KB-JD-OMAL229766-K5-CAP-P571-029"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAL229766:572": {
+      "source_id": "SRC-JD-OMAL229766-K5-NA",
+      "manual_sha256": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+      "original": {
+        "sha": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+        "physical": 572,
+        "titles": [
+          [
+            "Capacities (6155MH)",
+            "500A-16"
+          ],
+          [
+            "Capacities (6175M and 6195M)",
+            "500A-16"
+          ]
+        ],
+        "render": "077932cc8e97d4bc648e46d883aafbbb7abd53517634ea018aaf424a7362a645",
+        "text": "53a9ea31cbf667904e1936e223d8fcbf2edd6dda9663ae7579eb4a0c81fbd92e"
+      },
+      "entries": [
+        "KB-JD-OMAL229766-K5-CAP-P572-001",
+        "KB-JD-OMAL229766-K5-CAP-P572-002",
+        "KB-JD-OMAL229766-K5-CAP-P572-003",
+        "KB-JD-OMAL229766-K5-CAP-P572-004",
+        "KB-JD-OMAL229766-K5-CAP-P572-005",
+        "KB-JD-OMAL229766-K5-CAP-P572-006",
+        "KB-JD-OMAL229766-K5-CAP-P572-007",
+        "KB-JD-OMAL229766-K5-CAP-P572-008",
+        "KB-JD-OMAL229766-K5-CAP-P572-009",
+        "KB-JD-OMAL229766-K5-CAP-P572-010",
+        "KB-JD-OMAL229766-K5-CAP-P572-011",
+        "KB-JD-OMAL229766-K5-CAP-P572-012",
+        "KB-JD-OMAL229766-K5-CAP-P572-013",
+        "KB-JD-OMAL229766-K5-CAP-P572-014",
+        "KB-JD-OMAL229766-K5-CAP-P572-015",
+        "KB-JD-OMAL229766-K5-CAP-P572-016",
+        "KB-JD-OMAL229766-K5-CAP-P572-017",
+        "KB-JD-OMAL229766-K5-CAP-P572-018",
+        "KB-JD-OMAL229766-K5-CAP-P572-019",
+        "KB-JD-OMAL229766-K5-CAP-P572-020",
+        "KB-JD-OMAL229766-K5-CAP-P572-021",
+        "KB-JD-OMAL229766-K5-CAP-P572-022",
+        "KB-JD-OMAL229766-K5-CAP-P572-023",
+        "KB-JD-OMAL229766-K5-CAP-P572-024",
+        "KB-JD-OMAL229766-K5-CAP-P572-025",
+        "KB-JD-OMAL229766-K5-CAP-P572-026",
+        "KB-JD-OMAL229766-K5-CAP-P572-027"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAL229766:573": {
+      "source_id": "SRC-JD-OMAL229766-K5-NA",
+      "manual_sha256": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+      "original": {
+        "sha": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+        "text": "6dda163c892c6d6ee0fce24547be87f4adedeeb883b0895a40bf622b442cbcd9",
+        "render": "14c79361a786e53251e5de6bec37eb22b8f3b8aec82833025731d38b5a7d4b3e",
+        "titles": [
+          [
+            "Specifications",
+            "500A-17"
+          ]
+        ]
+      },
+      "entries": [
+        "KB-JD-OMAL229766-K5-CAP-P573-001",
+        "KB-JD-OMAL229766-K5-CAP-P573-002",
+        "KB-JD-OMAL229766-K5-CAP-P573-003",
+        "KB-JD-OMAL229766-K5-CAP-P573-004",
+        "KB-JD-OMAL229766-K5-CAP-P573-005",
+        "KB-JD-OMAL229766-K5-CAP-P573-006",
+        "KB-JD-OMAL229766-K5-CAP-P573-007",
+        "KB-JD-OMAL229766-K5-CAP-P573-008",
+        "KB-JD-OMAL229766-K5-CAP-P573-009",
+        "KB-JD-OMAL229766-K5-CAP-P573-010",
+        "KB-JD-OMAL229766-K5-CAP-P573-011",
+        "KB-JD-OMAL229766-K5-CAP-P573-012",
+        "KB-JD-OMAL229766-K5-CAP-P573-013",
+        "KB-JD-OMAL229766-K5-CAP-P573-014",
+        "KB-JD-OMAL229766-K5-CAP-P573-015",
+        "KB-JD-OMAL229766-K5-CAP-P573-016",
+        "KB-JD-OMAL229766-K5-CAP-P573-017",
+        "KB-JD-OMAL229766-K5-CAP-P573-018",
+        "KB-JD-OMAL229766-K5-CAP-P573-019",
+        "KB-JD-OMAL229766-K5-CAP-P573-020",
+        "KB-JD-OMAL229766-K5-CAP-P573-021",
+        "KB-JD-OMAL229766-K5-CAP-P573-022"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMRE573841:637": {
+      "source_id": "SRC-JD-OMRE573841-L3-NA",
+      "manual_sha256": "023af6bb863b3f0dba1d2de3a4f2a1672b031531a6c4d3aefabd54c8efc83bcd",
+      "original": {
+        "sha": "023af6bb863b3f0dba1d2de3a4f2a1672b031531a6c4d3aefabd54c8efc83bcd",
+        "physical": 637,
+        "titles": [
+          [
+            "Capacities",
+            "180-2"
+          ]
+        ],
+        "render": "3e0dc714f9242a6a75dc6dc983a7cb37249bf55b9eee16c46af3dbd2fdee98aa",
+        "text": "f4ae574b82247eb525cab2c72972d8e56b1940197286322f7c011d9cc47734ab"
+      },
+      "entries": [
+        "KB-JD-OMRE573841-L3-CAP-P637-001",
+        "KB-JD-OMRE573841-L3-CAP-P637-002",
+        "KB-JD-OMRE573841-L3-CAP-P637-003",
+        "KB-JD-OMRE573841-L3-CAP-P637-004",
+        "KB-JD-OMRE573841-L3-CAP-P637-005",
+        "KB-JD-OMRE573841-L3-CAP-P637-006",
+        "KB-JD-OMRE573841-L3-CAP-P637-007",
+        "KB-JD-OMRE573841-L3-CAP-P637-008",
+        "KB-JD-OMRE573841-L3-CAP-P637-009",
+        "KB-JD-OMRE573841-L3-CAP-P637-010",
+        "KB-JD-OMRE573841-L3-CAP-P637-011",
+        "KB-JD-OMRE573841-L3-CAP-P637-012",
+        "KB-JD-OMRE573841-L3-CAP-P637-013",
+        "KB-JD-OMRE573841-L3-CAP-P637-014",
+        "KB-JD-OMRE573841-L3-CAP-P637-015",
+        "KB-JD-OMRE573841-L3-CAP-P637-016",
+        "KB-JD-OMRE573841-L3-CAP-P637-017",
+        "KB-JD-OMRE573841-L3-CAP-P637-018",
+        "KB-JD-OMRE573841-L3-CAP-P637-019",
+        "KB-JD-OMRE573841-L3-CAP-P637-020",
+        "KB-JD-OMRE573841-L3-CAP-P637-021",
+        "KB-JD-OMRE573841-L3-CAP-P637-022",
+        "KB-JD-OMRE573841-L3-CAP-P637-023",
+        "KB-JD-OMRE573841-L3-CAP-P637-024",
+        "KB-JD-OMRE573841-L3-CAP-P637-025",
+        "KB-JD-OMRE573841-L3-CAP-P637-026",
+        "KB-JD-OMRE573841-L3-CAP-P637-027",
+        "KB-JD-OMRE573841-L3-CAP-P637-028",
+        "KB-JD-OMRE573841-L3-CAP-P637-029",
+        "KB-JD-OMRE573841-L3-CAP-P637-030",
+        "KB-JD-OMRE573841-L3-CAP-P637-031",
+        "KB-JD-OMRE573841-L3-CAP-P637-032"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    }
+  },
+  "independent_new": 168,
+  "original_facts": 184,
+  "resulting_formal": 81207,
+  "index_entries": 81207,
+  "index_errors": 0,
+  "agent_checks": {
+    "entries": 184,
+    "counts": {
+      "exact": 456,
+      "wrongEdition": 456,
+      "wrongMarket": 456,
+      "wrongModel": 184,
+      "earlierSerial": 161
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMAL219396",
+      "model": "6110R",
+      "question": "选装燃油箱容量多少升？",
+      "page": 736,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 L6 第145-11页，6110R、6120R、6130R的选装燃油箱容量为 225 L (59.4 US gal)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 条目适用 6110R、6120R、6130R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第736页，印刷第145-11页，Fuel tank (optional)。 KB-JD-OMAL219396-L6-CAP-P736-002"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6135R",
+      "question": "原配标准油箱容量多少升？",
+      "page": 737,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 L6 第145-12页，6135R的原配标准燃油箱容量为 265 L (70 US gal)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 条目适用 6135R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第737页，印刷第145-12页，Fuel tank (standard)。 KB-JD-OMAL219396-L6-CAP-P737-001"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6135R",
+      "question": "选装燃油箱容量多少升？",
+      "page": 737,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 L6 第145-12页，6135R的选装燃油箱容量为 305 L (80.6 US gal)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 条目适用 6135R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第737页，印刷第145-12页，Fuel tank (optional)。 KB-JD-OMAL219396-L6-CAP-P737-002"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6130R",
+      "question": "三段式前桥带悬架，轮边减速器的容量多少？",
+      "page": 736,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 L6 第145-11页，6130R的三段式带悬架前桥轮边终传动单侧容量为 0.7 L (0.19 US gal)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 条目适用 6130R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第736页，印刷第145-11页，Final drive per side (axle with suspension)。 KB-JD-OMAL219396-L6-CAP-P736-021"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6120R",
+      "question": "三段式前桥带悬架，轮边减速器的容量多少？",
+      "page": 736,
+      "pass": true,
+      "answer": "这本手册的图表记载，欧洲版 L6 第145-11页，6110R、6120R的三段式带悬架前桥轮边终传动单侧容量为 0.8 L (0.21 US gal)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 条目适用 6110R、6120R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第736页，印刷第145-11页，Final drive per side (axle with suspension)。 KB-JD-OMAL219396-L6-CAP-P736-020"
+    },
+    {
+      "manual": "OMAL219392",
+      "model": "6130R",
+      "question": "空调 PAG 油容量多少？",
+      "page": 657,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L4 第145-9页，6110R、6120R、6130R的空调 PAG 润滑油容量为 220 ml (7.44 fl. oz.)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL219392 L4。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL219392 L4。封面列 4 缸 4045U。 条目适用 6110R、6120R、6130R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R Operator’s Manual, OMAL219392 L4 PDF物理第657页，印刷第145-9页，Oil volume (PAG oil)。 KB-JD-OMAL219392-L4-CAP-P657-027"
+    },
+    {
+      "manual": "OMAL219392",
+      "model": "6110R",
+      "question": "三段式带悬架和带制动器的桥壳容量多少？",
+      "page": 657,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L4 第145-9页的 6110R 栏在三段式带悬架和制动的前桥桥壳容量一行印为“—”，没有给出容量。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL219392 L4。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL219392 L4。封面列 4 缸 4045U。 条目适用 6110R，按所引原件表格或正文及实际配置查阅。 John Deere 6110R, 6120R, 6130R Operator’s Manual, OMAL219392 L4 PDF物理第657页，印刷第145-9页，Axle housing (suspended axle with brake)。 KB-JD-OMAL219392-L4-CAP-P657-018"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6155M",
+      "question": "配爬行挡的额外换油量多少？",
+      "page": 571,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-15页，6155M 的带爬行挡的传动液压系统额外换油量一行原印为 2.0 L（0.7 US gal），两列不一致。实际加注量需另查厂家更正资料。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6155M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第571页，印刷第500A-15页，Extra with creeper。 KB-JD-OMAL229766-K5-CAP-P571-008"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6155MH",
+      "question": "配爬行挡的额外换油量多少？",
+      "page": 572,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-16页，6155MH 的带爬行挡的传动液压系统额外换油量原印为 2.0 L（0.5 US gal）。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6155MH，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第572页，印刷第500A-16页，Extra with creeper。 KB-JD-OMAL229766-K5-CAP-P572-008"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6155MH",
+      "question": "后下沉轴单侧额外换油量多少？",
+      "page": 572,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-16页，6155MH 的后部下沉式车桥单侧额外换油量原印为 6.3 L（1.7 US gal）。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6155MH，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第572页，印刷第500A-16页，with rear drop axle per side。 KB-JD-OMAL229766-K5-CAP-P572-011"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6175M",
+      "question": "液压最高压力是多少？",
+      "page": 571,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-15页，6175M、6195M 的最大系统压力原印为 20,500 kPa／205 bar／2,970 psi。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6175M、6195M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第571页，印刷第500A-15页，Maximum: 20500 205 2970。 KB-JD-OMAL229766-K5-CAP-P571-026"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6195M",
+      "question": "45立方厘米泵在额定转速时的流量是多少？",
+      "page": 571,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-15页，6175M、6195M 的 45 cm³ 泵在额定转速下每分钟供油 114 L（30.1 US gal）。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6175M、6195M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第571页，印刷第500A-15页，45 cm³ pump 114 30.1。 KB-JD-OMAL229766-K5-CAP-P571-023"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6195M",
+      "question": "三段式前桥带悬架，前桥桥壳容量多少？",
+      "page": 573,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-17页，6175M、6195M 的三段式带悬架前驱动桥桥壳容量一行原印为 114 L 和 3.0 US gal，两列不一致。实际加注量需另查厂家更正资料。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6175M、6195M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第573页，印刷第500A-17页，Axle housing (suspended axle)。 KB-JD-OMAL229766-K5-CAP-P573-004"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6195M",
+      "question": "液压翻斗挂车举升时发动机转速多少转？",
+      "page": 573,
+      "pass": true,
+      "answer": "北美版 K5 第500A-17页，按本册液压翻斗挂车说明，翻斗时应保持发动机 1800–2100 rpm。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6155M、6155MH、6175M、6195M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第573页，印刷第500A-17页，When tipping a trailer maintain an engine speed of 1800-2100 rpm.。 KB-JD-OMAL229766-K5-CAP-P573-019"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6155M",
+      "question": "水平停车，液位 MAX，有附加储油箱，最大取油量多少？",
+      "page": 573,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-17页，水平停放、视窗液位为 MAX时，配置选装附加储油箱的表列最大取油量为 27 L（7.1 US gal）。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6155M、6155MH、6175M、6195M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第573页，印刷第500A-17页，Maximum oil withdrawal, tractor parked in horizontal position:。 KB-JD-OMAL229766-K5-CAP-P573-012"
+    },
+    {
+      "manual": "OMAL229766",
+      "model": "6155M",
+      "question": "水平停车，液位高于MAX，超加 15 L，有附加储油箱，最大取油量多少？",
+      "page": 573,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 K5 第500A-17页，水平停放且高于 MAX 15 L、视窗为 MAX 加 15 L（4.0 US gal）时，配置选装附加储油箱的表列最大取油量为 42 L（11.1 US gal）。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M 的 北美版操作手册 OMAL229766 K5。MY20 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY20-。 条目适用 6155M、6155MH、6175M、6195M，按所引原件表格或正文及实际配置查阅。 John Deere 6155M, 6155MH, 6175M, 6195M Operator’s Manual, OMAL229766 K5 PDF物理第573页，印刷第500A-17页，Maximum oil withdrawal, tractor parked in horizontal position with an overfilling** of:。 KB-JD-OMAL229766-K5-CAP-P573-014"
+    },
+    {
+      "manual": "OMRE573841",
+      "model": "8370R",
+      "question": "发电机电流多少？",
+      "page": 637,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L3 第180-2页，8370R 出现在本页容量表，电气系统表头未列 8370R。该电气表的 200 A／12 V 和 1,850 A 不能作为 8370R 的本页规格引用。",
+      "source": "限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 条目适用 8370R，按所引原件表格或正文及实际配置查阅。 John Deere 8245R, 8270R, 8295R, 8320R, 8335R, 8345R, 8370R Operator’s Manual, OMRE573841 L3 PDF物理第637页，印刷第180-2页，Electrical System / model headers; Capacities / model headers。 KB-JD-OMRE573841-L3-CAP-P637-031"
+    },
+    {
+      "manual": "OMRE573841",
+      "model": "8345R",
+      "question": "Group 48 的燃油箱容量多少？",
+      "page": 637,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L3 第180-2页，8245R、8270R、8295R、8320R、8345R、8370R 的47 或 48 组轮胎燃油箱容量为 645 L (170.4 gal)。",
+      "source": "限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 条目适用 8245R、8270R、8295R、8320R、8345R、8370R，按所引原件表格或正文及实际配置查阅。 John Deere 8245R, 8270R, 8295R, 8320R, 8335R, 8345R, 8370R Operator’s Manual, OMRE573841 L3 PDF物理第637页，印刷第180-2页，FUEL TANK / Group 47/48 Tires。 KB-JD-OMRE573841-L3-CAP-P637-003"
+    },
+    {
+      "manual": "OMRE573841",
+      "model": "8345R",
+      "question": "Tier 2 Group 48 的燃油箱容量多少？",
+      "page": 637,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L3 第180-2页，8245R、8270R、8295R、8320R、8335R、8345R、8370R 的Tier 2／Stage II 的 47／48／49 组轮胎燃油箱容量为 719 L (190 gal)。原表脚注 b 限 US EPA Tier 2／EU Stage II。原印脚注 a 将 8335Rᵃ 限于 US EPA Tier 2／EU Stage II 发动机。",
+      "source": "限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 条目适用 8245R、8270R、8295R、8320R、8335R、8345R、8370R，按所引原件表格或正文及实际配置查阅。 John Deere 8245R, 8270R, 8295R, 8320R, 8335R, 8345R, 8370R Operator’s Manual, OMRE573841 L3 PDF物理第637页，印刷第180-2页，FUEL TANK / Group 47/48/49 Tiresb。 KB-JD-OMRE573841-L3-CAP-P637-007"
+    },
+    {
+      "manual": "OMRE573841",
+      "model": "8245R",
+      "question": "配 1300 MFWD 的发动机曲轴箱机油容量多少？",
+      "page": 637,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L3 第180-2页，8245R、8270R、8295R 的配 1300 MFWD 的曲轴箱油量为 25.0 L (6.6 gal)。",
+      "source": "限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 条目适用 8245R、8270R、8295R，按所引原件表格或正文及实际配置查阅。 John Deere 8245R, 8270R, 8295R, 8320R, 8335R, 8345R, 8370R Operator’s Manual, OMRE573841 L3 PDF物理第637页，印刷第180-2页，ENGINE CRANKCASE OIL VOLUME / 1300 MFWD。 KB-JD-OMRE573841-L3-CAP-P637-013"
+    },
+    {
+      "manual": "OMRE573841",
+      "model": "8370R",
+      "question": "ILS 单个轮毂容量多少？",
+      "page": 637,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L3 第180-2页，8335R、8345R、8370R 的配置 ILS 时单个轮毂容量为 5.6 L (5.9 qt)。原印脚注 a 将 8335Rᵃ 限于 US EPA Tier 2／EU Stage II 发动机。",
+      "source": "限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 条目适用 8335R、8345R、8370R，按所引原件表格或正文及实际配置查阅。 John Deere 8245R, 8270R, 8295R, 8320R, 8335R, 8345R, 8370R Operator’s Manual, OMRE573841 L3 PDF物理第637页，印刷第180-2页，WHEEL HUBS (Each) / ILS™。 KB-JD-OMRE573841-L3-CAP-P637-024"
+    },
+    {
+      "manual": "OMRE573841",
+      "model": "8320R",
+      "question": "选装右侧辅助储油箱可取油量是多少？",
+      "page": 637,
+      "pass": true,
+      "answer": "这本手册的图表记载，北美版 L3 第180-2页，8245R、8270R、8295R、8320R、8335R、8345R、8370R 的选装右侧辅助储油箱可取油量为 32 L (33.5 qt)。原印脚注 a 将 8335Rᵃ 限于 US EPA Tier 2／EU Stage II 发动机。",
+      "source": "限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 限约翰迪尔 8245R、8270R、8295R、8320R、8335R、8345R、8370R 的 北美版操作手册 OMRE573841 L3。封面整机序列号从 100001 起。 条目适用 8245R、8270R、8295R、8320R、8335R、8345R、8370R，按所引原件表格或正文及实际配置查阅。 John Deere 8245R, 8270R, 8295R, 8320R, 8335R, 8345R, 8370R Operator’s Manual, OMRE573841 L3 PDF物理第637页，印刷第180-2页，Usable Take-out Oil (If Equipped) / Right-Hand Tank。 KB-JD-OMRE573841-L3-CAP-P637-028"
+    }
+  ],
+  "base_head": "46fcfc94e43b0b5d01fbe1b5df01d7471534e548",
+  "graph_tests_passed": 3
+}
