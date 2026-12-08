@@ -191,6 +191,14 @@ export function isMasseyLiftMechanismLookup(question: string): boolean {
   );
 }
 
+export function isMasseyLightingLookup(question: string): boolean {
+  const normalized = question.normalize('NFKC');
+  return /(?:手册|说明书|\b14A-08\b)/i.test(normalized) &&
+      /卤素灯泡/.test(question) && /(?:怎么|怎样|如何)(?:拿|拿持)/.test(question) ||
+    /\bTL220\b/i.test(normalized) && /编号|标号|标记/.test(question) && /(?:怎么|怎样|如何)定/.test(question) ||
+    /\bTL1054\b/i.test(normalized) && /空灯座|备用灯座/.test(question) && /(?:怎么|怎样|如何)封/.test(question);
+}
+
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
@@ -216,7 +224,7 @@ export function isManualValueLookup(question: string): boolean {
     /(?:同步环|联接套|接合套).*(?:间隙|最小)|(?:倒挡|前进挡).*(?:多少|几个)|(?:多少|几个).{0,5}(?:倒挡|前进挡)|(?:低挡|低范围|行星).*(?:减速比|速比)|变速箱.*发动机.*(?:扭矩|力矩)|滚针.*(?:多少|几根|几支)|(?:多少|几根|几支).{0,5}滚针|\b(?:M-?F\s*414\/[1-3]|(?:M-?F\s*255B|KM-F1004)\/[12])(?![a-z0-9/-])/i.test(normalized);
   return (tableValue || fittingGender || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
     manualFigure || instrumentTestReference || clutchSpecification || workshopTool || synchronizedTransmissionValue || isMasseyTransmissionLookup(question) ||
-    isMasseyLiftMechanismLookup(question)) &&
+    isMasseyLiftMechanismLookup(question) || isMasseyLightingLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
 }
 

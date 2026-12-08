@@ -128,7 +128,7 @@ def require(condition, rule, message, field=''):
 def check_conditions(record):
     if 'required_service_option' in record:
         require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_rear_pto', 'deere_starfire', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
-                'mf300_dry_air_filter', 'mf300_oil_bath_air_filter',
+                'mf300_dry_air_filter', 'mf300_oil_bath_air_filter', 'mf300_heated_cab',
                 'mf300_single_clutch', 'mf300_dual_clutch', 'mf300_clutch_305', 'mf300_clutch_330', 'mf300_12_speed',
                 'mf300_single_clutch_305', 'mf300_mki_8_speed', 'mf300_mki_8_speed_dual_clutch',
                 'mf300_zf_mki_8_speed', 'mf300_mki_8_speed_either', 'mf300_6_speed_mechanical_shuttle',

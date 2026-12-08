@@ -48,6 +48,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   kubota_wsm_hst: 'HST',
   open_platform: '踏板平台型',
   mf300_cab: '驾驶室型',
+  mf300_heated_cab: '实车装有封闭式驾驶室，实车装有暖风系统',
   mf300_dry_air_filter: '干式空气滤清器',
   mf300_oil_bath_air_filter: '油浴式空气滤清器',
   mf300_single_clutch: '单级离合器',

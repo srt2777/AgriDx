@@ -2807,6 +2807,13 @@
       "base": "4.1.254",
       "version": "4.1.255",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-lamps-final-47-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.255",
+      "version": "4.1.256",
+      "date": "2026-12-08"
     }
   ]
 }
