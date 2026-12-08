@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T09:22:49+08:00",
+  "observedAt": "2026-12-08T09:24:23+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 497,
+    "reviewedDrafts": 408,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T09:22:49+08:00",
+        "observedAt": "2026-12-08T09:24:23+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19393,
-        "pagesWithDraftCitations": 47
+        "pagesWithFormalCitations": 19400,
+        "pagesWithDraftCitations": 39
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-b6174a43b8837b1630cb820af209e8fe785de418873d6881eb0fc3d08937a752.json",
+  "indexAsset": "assets/manual-page-ledger-ce17c6baaec9d60259655ca1ef065d118e88d9713f7688410b5e9dfb242a5d13.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -692,6 +692,14 @@
       "fully_split_pages": 5,
       "formal_source_commit": "e20adba32e1c89fe809c04092c6c766b02386daf",
       "at": "2026-12-08T09:22:49+08:00"
+    },
+    "mf300-hydraulic-12a-adjustment-89-auto-20261207": {
+      "approved_entries": 89,
+      "alternate_citations": 30,
+      "reference_pages": 8,
+      "fully_split_pages": 8,
+      "formal_source_commit": "23e79d643df99a17f03e03f17c9b0f4c6b5ca321",
+      "at": "2026-12-08T09:24:23+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
