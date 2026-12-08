@@ -2765,6 +2765,13 @@
       "base": "4.1.248",
       "version": "4.1.249",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-connectors-service-48-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.249",
+      "version": "4.1.250",
+      "date": "2026-12-08"
     }
   ]
 }

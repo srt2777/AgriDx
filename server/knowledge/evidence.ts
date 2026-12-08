@@ -88,6 +88,16 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     const n = wiringLabel[1];
     return new RegExp(`(?:图例(?:编号|标号)?|编号|标号|序号)\\s*${n}(?![a-z0-9.])|(?<![a-z0-9.])${n}\\s*号`, 'i').test(query);
   }
+  const connectorPin = /^插头针(\d{1,2})$/.exec(term);
+  if (connectorPin) {
+    const pin = connectorPin[1];
+    return new RegExp(`(?:针脚|引脚|端子)\\s*0?${pin}(?!\\d)|第\\s*0?${pin}\\s*(?:号\\s*)?(?:针|脚)|(?<!\\d)0?${pin}\\s*号\\s*(?:针|脚|端子)`).test(query);
+  }
+  const warningLamp = /^灯位([A-M])$/i.exec(term);
+  if (warningLamp) {
+    const letter = warningLamp[1];
+    return new RegExp(`(?:灯位|标号|编号|标记)\\s*${letter}(?![a-z0-9])|(?<![a-z0-9])${letter}\\s*(?:位|灯)`, 'i').test(query);
+  }
   const figureLetter = /^图([a-h])$/i.exec(term);
   if (figureLetter) {
     const label = figureLetter[1];
@@ -169,8 +179,9 @@ export function isManualValueLookup(question: string): boolean {
   const normalized = question.normalize('NFKC');
   const manualFigure = /\bTL\d{3,4}\b/i.test(normalized) &&
     /图|编号|标号|序号|部件|零件|(?<![a-z0-9.])\d{1,2}[a-z]?\s*号|(?:两个|两处|重复)\s*\d{1,2}[a-z]?(?![a-z0-9.])/i.test(normalized);
-  const instrumentTestReference = /手册|说明书/.test(question) && /\b14A-01\b/i.test(normalized) &&
-    /仪表台/.test(question) && /怎么查|要整块取下吗/.test(question);
+  const instrumentTestReference = /手册|说明书/.test(question) && /仪表台/.test(question) && (
+    /\b14A-01\b/i.test(normalized) && /怎么查|要整块取下吗/.test(question) ||
+    /\b14A-02\b/i.test(normalized) && /带磁工具|磁化工具/.test(question) && /可以吗|能用吗/.test(question));
   const clutchSpecification = /离合器?|分离指/.test(question) &&
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
