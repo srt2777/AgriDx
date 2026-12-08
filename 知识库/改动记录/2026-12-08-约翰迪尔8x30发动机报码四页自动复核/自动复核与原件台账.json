@@ -1,0 +1,3667 @@
+{
+  "independent_new": 109,
+  "alternate_citations": 0,
+  "resulting_formal": 85465,
+  "page_proof": {
+    "432": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 432,
+      "printed_page": "130-15",
+      "printed_pn": 426,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "raster_sha256": "f66b466019a2daa7fd60b78659257d9cc4a6b57fcd212cfca680a64347f66b84",
+      "native_sha256": "732c1932797d43352378c625ce187c84d2bfa9ac22179d956fe9665c3a31f90b",
+      "original_codes": [
+        "ECU 94.03",
+        "ECU 94.04",
+        "ECU 94.17",
+        "ECU 97.03",
+        "ECU 97.04",
+        "ECU 97.16",
+        "ECU 100.01",
+        "ECU 100.03",
+        "ECU 100.04",
+        "ECU 100.18",
+        "ECU 100.31",
+        "ECU 102.02",
+        "ECU 102.03",
+        "ECU 102.04",
+        "ECU 103.00",
+        "ECU 103.02",
+        "ECU 103.05",
+        "ECU 103.06",
+        "ECU 103.08",
+        "ECU 103.31",
+        "ECU 105.00",
+        "ECU 105.15",
+        "ECU 105.16",
+        "ECU 105.03",
+        "ECU 105.04",
+        "ECU 107.00",
+        "ECU 108.02",
+        "ECU 110.00",
+        "ECU 110.03",
+        "ECU 110.04"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU001",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU002",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU003",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU004",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU005",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU006",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU007",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU008",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU009",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU010",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU011",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU012",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU013",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU014",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU015",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU016",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU017",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU018",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU019",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU020",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU021",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU022",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU023",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU024",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU025",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU026",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU027",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU028",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU029",
+        "KB-JD-8X30-OMAR259985-A8-P432-ECU030"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU001",
+          "code": "ECU 94.03",
+          "printed_code": "ECU 000094.03",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Pressure Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "05cea3c82557eaee16620fa938253cfa7df13245b476d8fe310eef5547213992"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU002",
+          "code": "ECU 94.04",
+          "printed_code": "ECU 000094.04",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Pressure Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "05cea3c82557eaee16620fa938253cfa7df13245b476d8fe310eef5547213992"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU003",
+          "code": "ECU 94.17",
+          "printed_code": "ECU 000094.17",
+          "original_label": "Engine System",
+          "original_wording": "Low Fuel Pressure Out of Lift Pump. Change fuel filters. If problem continues, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            167.61077880859375,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "1d17add8539268eabb4090b1d2520f96101e091f0f9f248f4271783f368e06f6"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU004",
+          "code": "ECU 97.03",
+          "printed_code": "ECU 000097.03",
+          "original_label": "Engine System",
+          "original_wording": "Water in Fuel Signal Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            190.33233642578125,
+            532.9319458007812,
+            213.05291748046875
+          ],
+          "row_raster_sha256": "9961d5d09f02c5b96cbb5d88a3c80f39eb4892fa8606413405d123580aa10faf"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU005",
+          "code": "ECU 97.04",
+          "printed_code": "ECU 000097.04",
+          "original_label": "Engine System",
+          "original_wording": "Water in Fuel Signal Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            190.33233642578125,
+            532.9319458007812,
+            213.05291748046875
+          ],
+          "row_raster_sha256": "9961d5d09f02c5b96cbb5d88a3c80f39eb4892fa8606413405d123580aa10faf"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU006",
+          "code": "ECU 97.16",
+          "printed_code": "ECU 000097.16",
+          "original_label": "Engine Water Separator Full",
+          "original_wording": "Water In Fuel Detected. Drain both filters. If code returns, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            213.05291748046875,
+            532.9319458007812,
+            235.77447509765625
+          ],
+          "row_raster_sha256": "eb522161f9be42743292a1b61fbc24999336b9e0cf8b7668747869f34571384a"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU007",
+          "code": "ECU 100.01",
+          "printed_code": "ECU 000100.01",
+          "original_label": "Engine Oil Pressure Very Low",
+          "original_wording": "Engine Oil Pressure Extremely Low. If code returns, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            235.77447509765625,
+            532.9319458007812,
+            258.49609375
+          ],
+          "row_raster_sha256": "b2f9d6dbcaa37a4678284eb7ef7cff2b03eb6c1c6d0c99ab8e2f4b79b30b060a"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU008",
+          "code": "ECU 100.03",
+          "printed_code": "ECU 000100.03",
+          "original_label": "Engine System",
+          "original_wording": "Engine Oil Pressure Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            258.49609375,
+            532.9319458007812,
+            281.2166748046875
+          ],
+          "row_raster_sha256": "b58219bc8f3ba16ac5745440a4b4bd7d433a5723939fe1c0d79c1817e98ddeea"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU009",
+          "code": "ECU 100.04",
+          "printed_code": "ECU 000100.04",
+          "original_label": "Engine System",
+          "original_wording": "Engine Oil Pressure Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            258.49609375,
+            532.9319458007812,
+            281.2166748046875
+          ],
+          "row_raster_sha256": "b58219bc8f3ba16ac5745440a4b4bd7d433a5723939fe1c0d79c1817e98ddeea"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU010",
+          "code": "ECU 100.18",
+          "printed_code": "ECU 000100.18",
+          "original_label": "Engine Oil Pressure Low",
+          "original_wording": "Engine Oil Pressure Moderately Low. Check engine oil level. If code returns, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            281.2166748046875,
+            532.9319458007812,
+            303.938232421875
+          ],
+          "row_raster_sha256": "2675305dbdd282f33f34301f9f6a6e7f96817c21dd764543a38874434e1f8de9"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU011",
+          "code": "ECU 100.31",
+          "printed_code": "ECU 000100.31",
+          "original_label": "Engine Oil Pressure",
+          "original_wording": "Sensor Indicates Oil Pressure When Engine Is OFF. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            303.938232421875,
+            532.9319458007812,
+            326.65887451171875
+          ],
+          "row_raster_sha256": "8944c632bd94af3ddf2f56d736d36ef8851574fd3d876298f7acf5bc78614e95"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU012",
+          "code": "ECU 102.02",
+          "printed_code": "ECU 000102.02",
+          "original_label": "Engine System",
+          "original_wording": "Manifold Air Pressure Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            326.65887451171875,
+            532.9319458007812,
+            349.38043212890625
+          ],
+          "row_raster_sha256": "fd444f5a50790b57718fca11e75098879482d7ae55f924778244941e0ae35fac"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU013",
+          "code": "ECU 102.03",
+          "printed_code": "ECU 000102.03",
+          "original_label": "Engine System",
+          "original_wording": "Manifold Air Pressure Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            349.38043212890625,
+            532.9319458007812,
+            372.10198974609375
+          ],
+          "row_raster_sha256": "4ef196337c6cc2b7b4cd51f94da515d69487c70ddb98926dcdd97a902d6ad2d2"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU014",
+          "code": "ECU 102.04",
+          "printed_code": "ECU 000102.04",
+          "original_label": "Engine System",
+          "original_wording": "Manifold Air Pressure Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            349.38043212890625,
+            532.9319458007812,
+            372.10198974609375
+          ],
+          "row_raster_sha256": "4ef196337c6cc2b7b4cd51f94da515d69487c70ddb98926dcdd97a902d6ad2d2"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU015",
+          "code": "ECU 103.00",
+          "printed_code": "ECU 000103.00",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Speed Overspeed. If operating at high altitude, reduce load on engine. If problem continues, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            372.10198974609375,
+            532.9319458007812,
+            394.8226013183594
+          ],
+          "row_raster_sha256": "db56f1fce184033a1c88275329e7e25153f0e36c1fdef723dd8a9debeedf03a5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU016",
+          "code": "ECU 103.02",
+          "printed_code": "ECU 000103.02",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Speed Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            394.8226013183594,
+            532.9319458007812,
+            445.9451904296875
+          ],
+          "row_raster_sha256": "2853ff84ef86ddc286f9b5daa0cf40f154713ea7f145dc947f32d1293bd1af55"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU017",
+          "code": "ECU 103.05",
+          "printed_code": "ECU 000103.05",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Speed Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            394.8226013183594,
+            532.9319458007812,
+            445.9451904296875
+          ],
+          "row_raster_sha256": "2853ff84ef86ddc286f9b5daa0cf40f154713ea7f145dc947f32d1293bd1af55"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU018",
+          "code": "ECU 103.06",
+          "printed_code": "ECU 000103.06",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Speed Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            394.8226013183594,
+            532.9319458007812,
+            445.9451904296875
+          ],
+          "row_raster_sha256": "2853ff84ef86ddc286f9b5daa0cf40f154713ea7f145dc947f32d1293bd1af55"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU019",
+          "code": "ECU 103.08",
+          "printed_code": "ECU 000103.08",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Speed Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            394.8226013183594,
+            532.9319458007812,
+            445.9451904296875
+          ],
+          "row_raster_sha256": "2853ff84ef86ddc286f9b5daa0cf40f154713ea7f145dc947f32d1293bd1af55"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU020",
+          "code": "ECU 103.31",
+          "printed_code": "ECU 000103.31",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Speed Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            394.8226013183594,
+            532.9319458007812,
+            445.9451904296875
+          ],
+          "row_raster_sha256": "2853ff84ef86ddc286f9b5daa0cf40f154713ea7f145dc947f32d1293bd1af55"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU021",
+          "code": "ECU 105.00",
+          "printed_code": "ECU 000105.00",
+          "original_label": "Engine Air Intake Temperature High",
+          "original_wording": "Intake Air Temperature High. Check coolant level. Inspect and clean radiator. If code returns, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            445.9451904296875,
+            532.9319458007812,
+            478.1334228515625
+          ],
+          "row_raster_sha256": "911904e261e8aff129fcee2d00a93f778e32a09dc56dd88ef9cd507f72623917"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU022",
+          "code": "ECU 105.15",
+          "printed_code": "ECU 000105.15",
+          "original_label": "Engine Air Intake Temperature High",
+          "original_wording": "Intake Air Temperature High. Check coolant level. Inspect and clean radiator. If code returns, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            445.9451904296875,
+            532.9319458007812,
+            478.1334228515625
+          ],
+          "row_raster_sha256": "911904e261e8aff129fcee2d00a93f778e32a09dc56dd88ef9cd507f72623917"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU023",
+          "code": "ECU 105.16",
+          "printed_code": "ECU 000105.16",
+          "original_label": "Engine Air Intake Temperature High",
+          "original_wording": "Intake Air Temperature High. Check coolant level. Inspect and clean radiator. If code returns, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            445.9451904296875,
+            532.9319458007812,
+            478.1334228515625
+          ],
+          "row_raster_sha256": "911904e261e8aff129fcee2d00a93f778e32a09dc56dd88ef9cd507f72623917"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU024",
+          "code": "ECU 105.03",
+          "printed_code": "ECU 000105.03",
+          "original_label": "Engine System",
+          "original_wording": "Intake Air Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            478.1334228515625,
+            532.9319458007812,
+            500.85498046875
+          ],
+          "row_raster_sha256": "bec697a1db63a81c31747d6196bee3fe7b42973044d45d28646081ccb053c6cf"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU025",
+          "code": "ECU 105.04",
+          "printed_code": "ECU 000105.04",
+          "original_label": "Engine System",
+          "original_wording": "Intake Air Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            478.1334228515625,
+            532.9319458007812,
+            500.85498046875
+          ],
+          "row_raster_sha256": "bec697a1db63a81c31747d6196bee3fe7b42973044d45d28646081ccb053c6cf"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU026",
+          "code": "ECU 107.00",
+          "printed_code": "ECU 000107.00",
+          "original_label": "Engine Air Filter Restricted",
+          "original_wording": "Air Filter Restriction High. Inspect and clean engine air filter. Check to see if code returns. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            500.85498046875,
+            532.9319458007812,
+            523.5765380859375
+          ],
+          "row_raster_sha256": "1a6ef1c9a742df2f5980f7bf85e7d93df8b47f29999525d41cdaa20acfa95bcf"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU027",
+          "code": "ECU 108.02",
+          "printed_code": "ECU 000108.02",
+          "original_label": "Engine System",
+          "original_wording": "Barometric Pressure Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            523.5765380859375,
+            532.9319458007812,
+            546.2971801757812
+          ],
+          "row_raster_sha256": "c18362a80fb59697992fe272623d0faddf128f0318d9366feaabf44c5873b5ad"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU028",
+          "code": "ECU 110.00",
+          "printed_code": "ECU 000110.00",
+          "original_label": "Engine Coolant Temperature High",
+          "original_wording": "Engine Coolant Temperature Extremely High. Check coolant level. Inspect and clean radiator. If code returns, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            559.5510864257812,
+            532.9319458007812,
+            582.2726440429688
+          ],
+          "row_raster_sha256": "b75fd366013aab5457abbd22096fc9db8bb61fc041e1b4ec38f63c4cd807ed0b"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU029",
+          "code": "ECU 110.03",
+          "printed_code": "ECU 000110.03",
+          "original_label": "Engine System",
+          "original_wording": "Engine Coolant Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            582.2726440429688,
+            532.9319458007812,
+            604.9932861328125
+          ],
+          "row_raster_sha256": "7fa9ee8a8dde8f6b40f400cff8ee0505778a3f63425840355b8abc8143d19312"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P432-ECU030",
+          "code": "ECU 110.04",
+          "printed_code": "ECU 000110.04",
+          "original_label": "Engine System",
+          "original_wording": "Engine Coolant Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            582.2726440429688,
+            532.9319458007812,
+            604.9932861328125
+          ],
+          "row_raster_sha256": "7fa9ee8a8dde8f6b40f400cff8ee0505778a3f63425840355b8abc8143d19312"
+        }
+      ],
+      "fully_split": true
+    },
+    "433": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 433,
+      "printed_page": "130-16",
+      "printed_pn": 427,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "raster_sha256": "58618623188bedb0a926a9408e6867af315ea6d8c8654df27949cb4481c41500",
+      "native_sha256": "1bd9cb550993c462988c27f1e184236b2b439515553c1990c47dfed9ff63dcf0",
+      "original_codes": [
+        "ECU 110.15",
+        "ECU 110.16",
+        "ECU 110.17",
+        "ECU 157.03",
+        "ECU 157.04",
+        "ECU 157.10",
+        "ECU 157.17",
+        "ECU 158.17",
+        "ECU 174.00",
+        "ECU 174.03",
+        "ECU 174.04",
+        "ECU 174.16",
+        "ECU 189.00",
+        "ECU 190.00",
+        "ECU 237.02",
+        "ECU 237.13",
+        "ECU 237.31",
+        "ECU 412.03",
+        "ECU 412.04",
+        "ECU 412.16",
+        "ECU 412.18",
+        "ECU 611.03",
+        "ECU 611.04",
+        "ECU 620.03",
+        "ECU 620.04",
+        "ECU 627.01",
+        "ECU 629.12",
+        "ECU 629.13",
+        "ECU 636.02",
+        "ECU 636.05",
+        "ECU 636.06"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU001",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU002",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU003",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU004",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU005",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU006",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU007",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU008",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU009",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU010",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU011",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU012",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU013",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU014",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU015",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU016",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU017",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU018",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU019",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU020",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU021",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU022",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU023",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU024",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU025",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU026",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU027",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU028",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU029",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU030",
+        "KB-JD-8X30-OMAR259985-A8-P433-ECU031"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU001",
+          "code": "ECU 110.15",
+          "printed_code": "ECU 000110.15",
+          "original_label": "Engine Coolant Temperature High",
+          "original_wording": "Engine Coolant Temperature Moderately High. Check coolant level. Inspect and clean radiator. Check to see if code returns. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            108.91466522216797,
+            566.74951171875,
+            141.1029052734375
+          ],
+          "row_raster_sha256": "1b937938e7125f2294532517028225846d302a4a7eadeb2ad0c57503e1037d72"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU002",
+          "code": "ECU 110.16",
+          "printed_code": "ECU 000110.16",
+          "original_label": "Engine Coolant Temperature High",
+          "original_wording": "Engine Coolant Temperature Moderately High. Check coolant level. Inspect and clean radiator. Check to see if code returns. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            108.91466522216797,
+            566.74951171875,
+            141.1029052734375
+          ],
+          "row_raster_sha256": "1b937938e7125f2294532517028225846d302a4a7eadeb2ad0c57503e1037d72"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU003",
+          "code": "ECU 110.17",
+          "printed_code": "ECU 000110.17",
+          "original_label": "Engine Coolant Temperature Low",
+          "original_wording": "Engine Coolant Temperature Low. Warm up engine. If problem continues, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            141.1029052734375,
+            566.74951171875,
+            163.824462890625
+          ],
+          "row_raster_sha256": "fd90f879bf3a8c42258efda5e256dd13e5a4fb794950588b818adb574adf58ad"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU004",
+          "code": "ECU 157.03",
+          "printed_code": "ECU 000157.03",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Input Voltage Problem. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            163.824462890625,
+            566.74951171875,
+            186.54510498046875
+          ],
+          "row_raster_sha256": "7022261cc742f60a5697e9e1a5d979400e59a5d3f19f1f3bfcb9487f6f242577"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU005",
+          "code": "ECU 157.04",
+          "printed_code": "ECU 000157.04",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Input Voltage Problem. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            163.824462890625,
+            566.74951171875,
+            186.54510498046875
+          ],
+          "row_raster_sha256": "7022261cc742f60a5697e9e1a5d979400e59a5d3f19f1f3bfcb9487f6f242577"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU006",
+          "code": "ECU 157.10",
+          "printed_code": "ECU 000157.10",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Loss Detected. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            186.54510498046875,
+            566.74951171875,
+            209.26666259765625
+          ],
+          "row_raster_sha256": "a7abaefb930ac0ca6ec1fe9f767296e2387bd4d1d36cf611ef4106fd08d7ebd8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU007",
+          "code": "ECU 157.17",
+          "printed_code": "ECU 000157.17",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Not Developed. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            209.26666259765625,
+            566.74951171875,
+            231.98724365234375
+          ],
+          "row_raster_sha256": "7f4c53c3c9294954033ad9e2da3bce61170c4a098ac168c174ffcd8291b58a58"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU008",
+          "code": "ECU 158.17",
+          "printed_code": "ECU 000158.17",
+          "original_label": "Engine System",
+          "original_wording": "ECU Power Down Error. Could result in poor battery performance. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            231.98724365234375,
+            566.74951171875,
+            254.7088623046875
+          ],
+          "row_raster_sha256": "ef4b2ba1738c598d8f18397be726673b94edcac0d5b22744858f20f76ec77265"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU009",
+          "code": "ECU 174.00",
+          "printed_code": "ECU 000174.00",
+          "original_label": "Fuel Temperature High",
+          "original_wording": "Fuel Temperature High. Check coolant level. Inspect and clean radiator. Check to see if code returns. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            254.7088623046875,
+            566.74951171875,
+            277.430419921875
+          ],
+          "row_raster_sha256": "56903549a8ac5b9e848c820cfff87d5ace195e5171fb6d6cd9b42f3364cd3c1c"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU010",
+          "code": "ECU 174.03",
+          "printed_code": "ECU 000174.03",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            277.430419921875,
+            566.74951171875,
+            300.1510009765625
+          ],
+          "row_raster_sha256": "f8168c79c3587983071df1321b71c3a33d80eff0da03ee081e814af5b526deee"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU011",
+          "code": "ECU 174.04",
+          "printed_code": "ECU 000174.04",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            277.430419921875,
+            566.74951171875,
+            300.1510009765625
+          ],
+          "row_raster_sha256": "f8168c79c3587983071df1321b71c3a33d80eff0da03ee081e814af5b526deee"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU012",
+          "code": "ECU 174.16",
+          "printed_code": "ECU 000174.16",
+          "original_label": "Fuel Temperature High",
+          "original_wording": "Fuel Temperature High - Moderately severe. Check coolant level. Inspect and clean radiator. Check to see if code returns. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            300.1510009765625,
+            566.74951171875,
+            332.3392333984375
+          ],
+          "row_raster_sha256": "66ba512a074e6e0b67b0717bc70ea47933290de293ff16c47b1da4d156585ef8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU013",
+          "code": "ECU 189.00",
+          "printed_code": "ECU 000189.00",
+          "original_label": "No text",
+          "original_wording": "Engine Speed Derate.",
+          "grid_cell": [
+            75.81504821777344,
+            332.3392333984375,
+            566.74951171875,
+            345.5931701660156
+          ],
+          "row_raster_sha256": "5b26f2a80548f42bcdb6a16adc80c376ac856f8816fafc1224f1c80ed4f27183"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU014",
+          "code": "ECU 190.00",
+          "printed_code": "ECU 000190.00",
+          "original_label": "Engine Speed High",
+          "original_wording": "Engine Overspeed Extreme. Result of downshifting. Throttle back.",
+          "grid_cell": [
+            75.81504821777344,
+            345.5931701660156,
+            566.74951171875,
+            358.84710693359375
+          ],
+          "row_raster_sha256": "fdad5a64b03dc81b71d86f014210df4e3625a9f63accf82ffe708fbb30dbd4b9"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU015",
+          "code": "ECU 237.02",
+          "printed_code": "ECU 000237.02",
+          "original_label": "Identification System",
+          "original_wording": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            358.84710693359375,
+            566.74951171875,
+            391.03631591796875
+          ],
+          "row_raster_sha256": "b5b80d14ce9f94bd1f8284c77246e4bc5853a3dc460b424e6a3864d3cf2a2cdd"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU016",
+          "code": "ECU 237.13",
+          "printed_code": "ECU 000237.13",
+          "original_label": "Identification System",
+          "original_wording": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            358.84710693359375,
+            566.74951171875,
+            391.03631591796875
+          ],
+          "row_raster_sha256": "b5b80d14ce9f94bd1f8284c77246e4bc5853a3dc460b424e6a3864d3cf2a2cdd"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU017",
+          "code": "ECU 237.31",
+          "printed_code": "ECU 000237.31",
+          "original_label": "Identification System",
+          "original_wording": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            358.84710693359375,
+            566.74951171875,
+            391.03631591796875
+          ],
+          "row_raster_sha256": "b5b80d14ce9f94bd1f8284c77246e4bc5853a3dc460b424e6a3864d3cf2a2cdd"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU018",
+          "code": "ECU 412.03",
+          "printed_code": "ECU 000412.03",
+          "original_label": "Engine System",
+          "original_wording": "EGR Temperature Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            391.03631591796875,
+            566.74951171875,
+            413.7569274902344
+          ],
+          "row_raster_sha256": "8f1b21833dd8b03f7dfa5cb1cb63648c67a2e5c3cff912324b526826ac472467"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU019",
+          "code": "ECU 412.04",
+          "printed_code": "ECU 000412.04",
+          "original_label": "Engine System",
+          "original_wording": "EGR Temperature Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            391.03631591796875,
+            566.74951171875,
+            413.7569274902344
+          ],
+          "row_raster_sha256": "8f1b21833dd8b03f7dfa5cb1cb63648c67a2e5c3cff912324b526826ac472467"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU020",
+          "code": "ECU 412.16",
+          "printed_code": "ECU 000412.16",
+          "original_label": "Engine System",
+          "original_wording": "EGR Temperature Higher than Expected. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            413.7569274902344,
+            566.74951171875,
+            436.4784851074219
+          ],
+          "row_raster_sha256": "62688686083e816af9825ff8ec3ace6923699c916a82cb26dfa5b64dbb5be10f"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU021",
+          "code": "ECU 412.18",
+          "printed_code": "ECU 000412.18",
+          "original_label": "Engine System",
+          "original_wording": "EGR Temperature Lower than Expected. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            436.4784851074219,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "90f69134d00d5ec0d0303f2c412a0b003d3d7d04f7a5be83e26f97ed30ec80d5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU022",
+          "code": "ECU 611.03",
+          "printed_code": "ECU 000611.03",
+          "original_label": "Engine System",
+          "original_wording": "Injector Wiring Shorted to Power Source. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            459.1990966796875,
+            566.74951171875,
+            481.9206848144531
+          ],
+          "row_raster_sha256": "5c3820ebdcbe95eb76184e4ef952d8ac2a35f3e47634de427367c776e7ac2afe"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU023",
+          "code": "ECU 611.04",
+          "printed_code": "ECU 000611.04",
+          "original_label": "Engine System",
+          "original_wording": "Injector Wiring Shorted to Ground. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            481.9206848144531,
+            566.74951171875,
+            504.6422424316406
+          ],
+          "row_raster_sha256": "43fa5a3c9d2361b979e5a4088b0c2cc6d66d87f9c3005480656783395f91701c"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU024",
+          "code": "ECU 620.03",
+          "printed_code": "ECU 000620.03",
+          "original_label": "Engine System",
+          "original_wording": "Sensor Supply 1 Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            504.6422424316406,
+            566.74951171875,
+            527.3628540039062
+          ],
+          "row_raster_sha256": "4ed269b1a652c9d2f31a2fd96ffe3122c0623b421b3e1e77988c94cad8856c47"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU025",
+          "code": "ECU 620.04",
+          "printed_code": "ECU 000620.04",
+          "original_label": "Engine System",
+          "original_wording": "Sensor Supply 1 Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            504.6422424316406,
+            566.74951171875,
+            527.3628540039062
+          ],
+          "row_raster_sha256": "4ed269b1a652c9d2f31a2fd96ffe3122c0623b421b3e1e77988c94cad8856c47"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU026",
+          "code": "ECU 627.01",
+          "printed_code": "ECU 000627.01",
+          "original_label": "Engine System",
+          "original_wording": "Injector Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            527.3628540039062,
+            566.74951171875,
+            550.0844116210938
+          ],
+          "row_raster_sha256": "1f6b22a7a248b9984d0487b586a7246cf1d85c91d61b7e7fd661155a56b00075"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU027",
+          "code": "ECU 629.12",
+          "printed_code": "ECU 000629.12",
+          "original_label": "Engine System",
+          "original_wording": "ECU Memory Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            550.0844116210938,
+            566.74951171875,
+            563.3383178710938
+          ],
+          "row_raster_sha256": "467c513672c72c468d78d432b249b0d6a0378a120884955871f780ab4639efb9"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU028",
+          "code": "ECU 629.13",
+          "printed_code": "ECU 000629.13",
+          "original_label": "Engine System",
+          "original_wording": "ECU Programming Error. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            563.3383178710938,
+            566.74951171875,
+            576.59228515625
+          ],
+          "row_raster_sha256": "82d562f7f2218872acb318e767945826087543102eda074289548654993bf93e"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU029",
+          "code": "ECU 636.02",
+          "printed_code": "ECU 000636.02",
+          "original_label": "Engine System",
+          "original_wording": "Cam Position Sensor Input Noise. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            576.59228515625,
+            566.74951171875,
+            599.3128662109375
+          ],
+          "row_raster_sha256": "70ec473793822d4e5742cc387197b25126d37c14d10fce43fefb80f2503193a5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU030",
+          "code": "ECU 636.05",
+          "printed_code": "ECU 000636.05",
+          "original_label": "Engine System",
+          "original_wording": "Cam Sensor Open. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            599.3128662109375,
+            566.74951171875,
+            612.5677490234375
+          ],
+          "row_raster_sha256": "be46668d04f4642858cf4f10a33ed5ec80545b7f01c6a696691e8ee3726f9d70"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P433-ECU031",
+          "code": "ECU 636.06",
+          "printed_code": "ECU 000636.06",
+          "original_label": "Engine System",
+          "original_wording": "Cam Sensor Shorted. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            612.5677490234375,
+            566.74951171875,
+            625.8217163085938
+          ],
+          "row_raster_sha256": "51e3c7465a499e6a74f109f4a6806daa222b40745d995b4d1280a70fb000aed4"
+        }
+      ],
+      "fully_split": true
+    },
+    "434": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 434,
+      "printed_page": "130-17",
+      "printed_pn": 428,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "raster_sha256": "b5c2884dd3b55e451addcb737eed5a355422ccc771046dedacfd5c3154a037a3",
+      "native_sha256": "5e00e5a35dea88428ce3f44c77da234f1689c702605b1aefac011f493b9cd2f6",
+      "original_codes": [
+        "ECU 636.08",
+        "ECU 636.10",
+        "ECU 637.02",
+        "ECU 637.05",
+        "ECU 637.06",
+        "ECU 637.08",
+        "ECU 637.10",
+        "ECU 637.07",
+        "ECU 641.05",
+        "ECU 641.13",
+        "ECU 641.04",
+        "ECU 641.12",
+        "ECU 641.16",
+        "ECU 647.05",
+        "ECU 647.07",
+        "ECU 651.02",
+        "ECU 656.13",
+        "ECU 1075.05",
+        "ECU 1075.12",
+        "ECU 1079.03",
+        "ECU 1079.04",
+        "ECU 1080.03",
+        "ECU 1080.04",
+        "ECU 1110.31",
+        "ECU 1136.00",
+        "ECU 1172.03",
+        "ECU 1172.04",
+        "ECU 1180.00",
+        "ECU 1209.02",
+        "ECU 1180.16",
+        "ECU 1209.03",
+        "ECU 1209.04"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU001",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU002",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU003",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU004",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU005",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU006",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU007",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU008",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU009",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU010",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU011",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU012",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU013",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU014",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU015",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU016",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU017",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU018",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU019",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU020",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU021",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU022",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU023",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU024",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU025",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU026",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU027",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU028",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU029",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU030",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU031",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU032"
+      ],
+      "alternate_citations": [],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU001",
+          "code": "ECU 636.08",
+          "printed_code": "ECU 000636.08",
+          "original_label": "Engine System",
+          "original_wording": "Cam Position Sensor Input Missing. Could result in excessive cranking. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            108.91466522216797,
+            532.9319458007812,
+            131.63619995117188
+          ],
+          "row_raster_sha256": "95ebf6ac17e56fcbfbf6fd30f346c7a7590e1047d585a58e23ec2b8245ea66c7"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU002",
+          "code": "ECU 636.10",
+          "printed_code": "ECU 000636.10",
+          "original_label": "Engine System",
+          "original_wording": "Cam Position Input Pattern Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            131.63619995117188,
+            532.9319458007812,
+            154.3568115234375
+          ],
+          "row_raster_sha256": "aaa9883a875b10f09225466a2e5b7e54cad96930086d21db8b4cf33459d8879c"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU003",
+          "code": "ECU 637.02",
+          "printed_code": "ECU 000637.02",
+          "original_label": "Engine System",
+          "original_wording": "Crank Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            154.3568115234375,
+            532.9319458007812,
+            205.4793701171875
+          ],
+          "row_raster_sha256": "9ff822706452b9b7b3013a7148d3e570a816096a189e08f8aa704961e8736eb0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU004",
+          "code": "ECU 637.05",
+          "printed_code": "ECU 000637.05",
+          "original_label": "Engine System",
+          "original_wording": "Crank Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            154.3568115234375,
+            532.9319458007812,
+            205.4793701171875
+          ],
+          "row_raster_sha256": "9ff822706452b9b7b3013a7148d3e570a816096a189e08f8aa704961e8736eb0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU005",
+          "code": "ECU 637.06",
+          "printed_code": "ECU 000637.06",
+          "original_label": "Engine System",
+          "original_wording": "Crank Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            154.3568115234375,
+            532.9319458007812,
+            205.4793701171875
+          ],
+          "row_raster_sha256": "9ff822706452b9b7b3013a7148d3e570a816096a189e08f8aa704961e8736eb0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU006",
+          "code": "ECU 637.08",
+          "printed_code": "ECU 000637.08",
+          "original_label": "Engine System",
+          "original_wording": "Crank Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            154.3568115234375,
+            532.9319458007812,
+            205.4793701171875
+          ],
+          "row_raster_sha256": "9ff822706452b9b7b3013a7148d3e570a816096a189e08f8aa704961e8736eb0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU007",
+          "code": "ECU 637.10",
+          "printed_code": "ECU 000637.10",
+          "original_label": "Engine System",
+          "original_wording": "Crank Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            154.3568115234375,
+            532.9319458007812,
+            205.4793701171875
+          ],
+          "row_raster_sha256": "9ff822706452b9b7b3013a7148d3e570a816096a189e08f8aa704961e8736eb0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU008",
+          "code": "ECU 637.07",
+          "printed_code": "ECU 000637.07",
+          "original_label": "Engine System",
+          "original_wording": "ECU/Pump Timing Moderately Out Of Sync. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            205.4793701171875,
+            532.9319458007812,
+            228.20098876953125
+          ],
+          "row_raster_sha256": "6fad8bf6cd10565590e2f7ca25804be2d4c94d4022f0dbe2530586cac23c15f6"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU009",
+          "code": "ECU 641.05",
+          "printed_code": "ECU 000641.05",
+          "original_label": "Engine System",
+          "original_wording": "Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            228.20098876953125,
+            532.9319458007812,
+            250.92156982421875
+          ],
+          "row_raster_sha256": "e5269133bfb13fc6624ee1834aeb779ac449e898d526eab9ebf44f70e6c9046c"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU010",
+          "code": "ECU 641.13",
+          "printed_code": "ECU 000641.13",
+          "original_label": "Engine System",
+          "original_wording": "Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            228.20098876953125,
+            532.9319458007812,
+            250.92156982421875
+          ],
+          "row_raster_sha256": "e5269133bfb13fc6624ee1834aeb779ac449e898d526eab9ebf44f70e6c9046c"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU011",
+          "code": "ECU 641.04",
+          "printed_code": "ECU 000641.04",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Actuator Supply Voltage Low or Intermittent. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            250.92156982421875,
+            532.9319458007812,
+            273.64312744140625
+          ],
+          "row_raster_sha256": "7c553a36e062f2921e09472b86ec8af17bd02daf7dcf9698aa121af02b7d07b3"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU012",
+          "code": "ECU 641.12",
+          "printed_code": "ECU 000641.12",
+          "original_label": "Engine System",
+          "original_wording": "Communication on Error to Turbo. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            273.64312744140625,
+            532.9319458007812,
+            296.3647155761719
+          ],
+          "row_raster_sha256": "7288db16ab854b0befa399c46486416024a4df821f7430797b6dc0d825a85b23"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU013",
+          "code": "ECU 641.16",
+          "printed_code": "ECU 000641.16",
+          "original_label": "Engine System",
+          "original_wording": "Turbo Actuator Over Temperature. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            296.3647155761719,
+            532.9319458007812,
+            319.0853271484375
+          ],
+          "row_raster_sha256": "9bd15b1653326a85143ca3fd72afc0c60a9a0bb81d3214f08a064d67dad1c318"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU014",
+          "code": "ECU 647.05",
+          "printed_code": "ECU 000647.05",
+          "original_label": "Fan System",
+          "original_wording": "Upper Fan Drive Output 1 Shorted or Open. Inspect wiring leads on solenoid coil above fan drive piston housing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            319.0853271484375,
+            532.9319458007812,
+            351.2735900878906
+          ],
+          "row_raster_sha256": "d535682ecc2efb6b90ecc524d023f720b094c1a9694a9be362e0bbf9820b8447"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU015",
+          "code": "ECU 647.07",
+          "printed_code": "ECU 000647.07",
+          "original_label": "Fan System",
+          "original_wording": "Lower Fan Drive Output 2 short or open. Inspect wiring leads on solenoid coil above fan drive piston housing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            351.2735900878906,
+            532.9319458007812,
+            373.9951477050781
+          ],
+          "row_raster_sha256": "a86c5b08f87031f6d7bd2cabda4c297b949a4a1ba1581e3b3f072c37b46f7d51"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU016",
+          "code": "ECU 651.02",
+          "printed_code": "ECU 000651.02",
+          "original_label": "Engine System",
+          "original_wording": "Electronic Fuel Injector Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            373.9951477050781,
+            532.9319458007812,
+            396.71575927734375
+          ],
+          "row_raster_sha256": "885ae545398e535b6cedaf35de072139077fdd6b0c7af0a7a1e0cd450cb99dd0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU017",
+          "code": "ECU 656.13",
+          "printed_code": "ECU 000656.13",
+          "original_label": "Engine System",
+          "original_wording": "Electronic Fuel Injector Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            373.9951477050781,
+            532.9319458007812,
+            396.71575927734375
+          ],
+          "row_raster_sha256": "885ae545398e535b6cedaf35de072139077fdd6b0c7af0a7a1e0cd450cb99dd0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU018",
+          "code": "ECU 1075.05",
+          "printed_code": "ECU 001075.05",
+          "original_label": "Fuel Supply System",
+          "original_wording": "Electric Lift Pump in Fuel Filter Base Short/Open. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            396.71575927734375,
+            532.9319458007812,
+            419.43731689453125
+          ],
+          "row_raster_sha256": "b567406e15840178b9b33f1c02da61c2e51fb85061b7c2373cff2ce44e5898b9"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU019",
+          "code": "ECU 1075.12",
+          "printed_code": "ECU 001075.12",
+          "original_label": "Fuel Supply System",
+          "original_wording": "Electric Lift Pump Signal Indicates Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            419.43731689453125,
+            532.9319458007812,
+            442.15887451171875
+          ],
+          "row_raster_sha256": "27c41cdd963a5837da60627c367a5c176432a5a7fd53f0cc67422e037b3063c9"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU020",
+          "code": "ECU 1079.03",
+          "printed_code": "ECU 001079.03",
+          "original_label": "Engine System",
+          "original_wording": "Engine Oil Pressure Sensor Out of Range. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            442.15887451171875,
+            532.9319458007812,
+            464.8794860839844
+          ],
+          "row_raster_sha256": "aa487ac210e79ea495d594df8abab1e12fe6f34403eaba63466134f4e5076aa5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU021",
+          "code": "ECU 1079.04",
+          "printed_code": "ECU 001079.04",
+          "original_label": "Engine System",
+          "original_wording": "Engine Oil Pressure Sensor Out of Range. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            442.15887451171875,
+            532.9319458007812,
+            464.8794860839844
+          ],
+          "row_raster_sha256": "aa487ac210e79ea495d594df8abab1e12fe6f34403eaba63466134f4e5076aa5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU022",
+          "code": "ECU 1080.03",
+          "printed_code": "ECU 001080.03",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Sensor Supply Voltage Problem. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            464.8794860839844,
+            532.9319458007812,
+            487.6010437011719
+          ],
+          "row_raster_sha256": "01a84bf609666f6dedfcdbd4c1f87bb501ad57eb2377d48b7426a8d852613a30"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU023",
+          "code": "ECU 1080.04",
+          "printed_code": "ECU 001080.04",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Sensor Supply Voltage Problem. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            464.8794860839844,
+            532.9319458007812,
+            487.6010437011719
+          ],
+          "row_raster_sha256": "01a84bf609666f6dedfcdbd4c1f87bb501ad57eb2377d48b7426a8d852613a30"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU024",
+          "code": "ECU 1110.31",
+          "printed_code": "ECU 001110.31",
+          "original_label": "Engine System",
+          "original_wording": "Engine Protection Shutdown. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            487.6010437011719,
+            532.9319458007812,
+            510.3216857910156
+          ],
+          "row_raster_sha256": "2b4b5e9d2f721b6c65867a51b279b14ce14b6150ddd79c815bb245854136f180"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU025",
+          "code": "ECU 1136.00",
+          "printed_code": "ECU 001136.00",
+          "original_label": "Engine System",
+          "original_wording": "ECU Temperature High. Check area around ECU for adequate air flow. If problem continues, have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            41.99745178222656,
+            510.3216857910156,
+            532.9319458007812,
+            533.0432739257812
+          ],
+          "row_raster_sha256": "3396b32bfc2f0e9bfbc3899de17ee825a64aea0c0291f46e321dd3adea73ccda"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU026",
+          "code": "ECU 1172.03",
+          "printed_code": "ECU 001172.03",
+          "original_label": "Engine System",
+          "original_wording": "Compressor Inlet Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            533.0432739257812,
+            532.9319458007812,
+            555.7648315429688
+          ],
+          "row_raster_sha256": "c29f3c442fe539fe30099e8f2ee03daa3f3df2759407a0157d831ad4dc15b275"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU027",
+          "code": "ECU 1172.04",
+          "printed_code": "ECU 001172.04",
+          "original_label": "Engine System",
+          "original_wording": "Compressor Inlet Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            533.0432739257812,
+            532.9319458007812,
+            555.7648315429688
+          ],
+          "row_raster_sha256": "c29f3c442fe539fe30099e8f2ee03daa3f3df2759407a0157d831ad4dc15b275"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU028",
+          "code": "ECU 1180.00",
+          "printed_code": "ECU 001180.00",
+          "original_label": "Engine System",
+          "original_wording": "Exhaust Pressure Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            555.7648315429688,
+            532.9319458007812,
+            578.4854125976562
+          ],
+          "row_raster_sha256": "57f077e0f3bd1feeeeeb266161b14ec9d1948aec74f96b11191cd37417e95681"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU029",
+          "code": "ECU 1209.02",
+          "printed_code": "ECU 001209.02",
+          "original_label": "Engine System",
+          "original_wording": "Exhaust Pressure Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            555.7648315429688,
+            532.9319458007812,
+            578.4854125976562
+          ],
+          "row_raster_sha256": "57f077e0f3bd1feeeeeb266161b14ec9d1948aec74f96b11191cd37417e95681"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU030",
+          "code": "ECU 1180.16",
+          "printed_code": "ECU 001180.16",
+          "original_label": "Engine System",
+          "original_wording": "Exhaust Temperature High. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            578.4854125976562,
+            532.9319458007812,
+            591.7393188476562
+          ],
+          "row_raster_sha256": "3fcab121603c83189fcca7215b0edf8e7a729e6dc20454503e12c5471463caac"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU031",
+          "code": "ECU 1209.03",
+          "printed_code": "ECU 001209.03",
+          "original_label": "Engine System",
+          "original_wording": "Exhaust Pressure Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            591.7393188476562,
+            532.9319458007812,
+            614.4608764648438
+          ],
+          "row_raster_sha256": "7eb69ec83cb566c2454d1cc1231dd0a8622496a1efb62a5fd71edd10a4eb27d5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU032",
+          "code": "ECU 1209.04",
+          "printed_code": "ECU 001209.04",
+          "original_label": "Engine System",
+          "original_wording": "Exhaust Pressure Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            591.7393188476562,
+            532.9319458007812,
+            614.4608764648438
+          ],
+          "row_raster_sha256": "7eb69ec83cb566c2454d1cc1231dd0a8622496a1efb62a5fd71edd10a4eb27d5"
+        }
+      ],
+      "fully_split": true
+    },
+    "435": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 435,
+      "printed_page": "130-18",
+      "printed_pn": 429,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "raster_sha256": "86e88a9dbaf0556620f34ab9b4c7a7bf7334fc3eb0c2d8eb07d948baec512634",
+      "native_sha256": "1ec48f15afcf4d0c9dcce688d00332aa8f5bd1cb7b73af0f76d95f1a89159b05",
+      "original_codes": [
+        "ECU 1347.03",
+        "ECU 1347.05",
+        "ECU 1347.07",
+        "ECU 1568.02",
+        "ECU 1569.31",
+        "ECU 1639.01",
+        "ECU 1639.16",
+        "ECU 1639.18",
+        "ECU 2005.09",
+        "ECU 2030.09",
+        "ECU 2071.09",
+        "ECU 2630.00",
+        "ECU 2630.15",
+        "ECU 2630.16",
+        "ECU 2630.03",
+        "ECU 2630.04",
+        "ECU 2790.16",
+        "ECU 2791.02",
+        "ECU 2791.03",
+        "ECU 2791.04",
+        "ECU 2791.07",
+        "ECU 2791.13",
+        "ECU 2791.14",
+        "ECU 2791.31",
+        "ECU 2795.07"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU001",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU002",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU003",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU004",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU005",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU006",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU007",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU008",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU009",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU010",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU011",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU012",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU013",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU014",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU015",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU016"
+      ],
+      "alternate_citations": [],
+      "retained_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P435-001",
+        "KB-JD-8X30-OMAR259985-A8-P435-002",
+        "KB-JD-8X30-OMAR259985-A8-P435-003",
+        "KB-JD-8X30-OMAR259985-A8-P435-004",
+        "KB-JD-8X30-OMAR259985-A8-P435-005",
+        "KB-JD-8X30-OMAR259985-A8-P435-006",
+        "KB-JD-8X30-OMAR259985-A8-P435-007",
+        "KB-JD-8X30-OMAR259985-A8-P435-008",
+        "KB-JD-8X30-OMAR259985-A8-P435-009"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-001",
+          "code": "ECU 1347.03",
+          "printed_code": "ECU 001347.03",
+          "original_label": "Engine System",
+          "original_wording": "Pump Return Shorted High. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            108.91466522216797,
+            566.74951171875,
+            122.16857147216797
+          ],
+          "row_raster_sha256": "eb1b1e19847bab94efe257d70e8d0bdf7240658706d14a8c23e83c89a421e03e",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-002",
+          "code": "ECU 1347.05",
+          "printed_code": "ECU 001347.05",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Pump Control Valve 1 Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster_sha256": "05b78a57d9687f7106782f9a397fbb1c7e587f5ce89df5515a59a30561d96a7d",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-003",
+          "code": "ECU 1347.07",
+          "printed_code": "ECU 001347.07",
+          "original_label": "Engine System",
+          "original_wording": "Fuel Rail Pressure Control Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "5833cfe874537f28d2df01783c64916881565a01d3ded7557f92dea13c73b7dd",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-004",
+          "code": "ECU 1568.02",
+          "printed_code": "ECU 001568.02",
+          "original_label": "Engine System",
+          "original_wording": "Torque Curve Selection Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            167.61077880859375,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "f3634b075bab3ed74db87462f1578e2ba29006949235306ca9657a4d2350289e",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-005",
+          "code": "ECU 1569.31",
+          "printed_code": "ECU 001569.31",
+          "original_label": "Engine Power Derated",
+          "original_wording": "Fuel Derate. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            190.33233642578125,
+            566.74951171875,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "71e9f81e623c499b4f4b3652248889b6547a40ce860bb0c32297510a9223349a",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-006",
+          "code": "ECU 1639.01",
+          "printed_code": "ECU 001639.01",
+          "original_label": "Fan System",
+          "original_wording": "Fan Speed Signal Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            203.58624267578125,
+            566.74951171875,
+            216.8402099609375
+          ],
+          "row_raster_sha256": "2938969f7eea96acd5d45f56537d399a8b2963c1833449e97dcc6e76025083ed",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-007",
+          "code": "ECU 1639.16",
+          "printed_code": "ECU 001639.16",
+          "original_label": "Fan Speed High",
+          "original_wording": "Fan Speed Higher Than Expected. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            216.8402099609375,
+            566.74951171875,
+            239.561767578125
+          ],
+          "row_raster_sha256": "ab81120116a6cab867d7083d27e2e2e3b9b120f3a78bd7445fba997a673300bd",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-008",
+          "code": "ECU 1639.18",
+          "printed_code": "ECU 001639.18",
+          "original_label": "Fan Speed Low",
+          "original_wording": "Fan Speed Lower Than Expected. Make sure bleed screw under fan drive is fully closed. See General Maintenance and Inspection section. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            239.561767578125,
+            566.74951171875,
+            271.75
+          ],
+          "row_raster_sha256": "6f6c9af6e19f0d08dbfd9964265e38719de861415a42ff16cc349abc2319d9d6",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU001",
+          "code": "ECU 2005.09",
+          "printed_code": "ECU 002005.09",
+          "original_label": "Communication System",
+          "original_wording": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            271.75,
+            566.74951171875,
+            285.0039367675781
+          ],
+          "row_raster_sha256": "b06d01bc53a05c19496cdad53316f50ed83778265bc0e614b1e8809dac4455a3"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU002",
+          "code": "ECU 2030.09",
+          "printed_code": "ECU 002030.09",
+          "original_label": "Communication System",
+          "original_wording": "CAB Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            285.0039367675781,
+            566.74951171875,
+            298.25787353515625
+          ],
+          "row_raster_sha256": "0c427390fcbc9d1fac3d2ca8cdab8caf12bbc86b70e0df4889fcf957b7d9843a"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU003",
+          "code": "ECU 2071.09",
+          "printed_code": "ECU 002071.09",
+          "original_label": "Communication System",
+          "original_wording": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            298.25787353515625,
+            566.74951171875,
+            311.51177978515625
+          ],
+          "row_raster_sha256": "a3dfeb5a6b1421f8ce4460d328911ac5b641d510af77fa52f1eb4013c1a02679"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU004",
+          "code": "ECU 2630.00",
+          "printed_code": "ECU 002630.00",
+          "original_label": "Engine System",
+          "original_wording": "Charge Air Outlet Temperature Higher than Expected. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            311.51177978515625,
+            566.74951171875,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "def86de50157148122f7d2db2062bb446d74560b80c106307d33ea3c89592d81"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU005",
+          "code": "ECU 2630.15",
+          "printed_code": "ECU 002630.15",
+          "original_label": "Engine System",
+          "original_wording": "Charge Air Outlet Temperature Higher than Expected. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            311.51177978515625,
+            566.74951171875,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "def86de50157148122f7d2db2062bb446d74560b80c106307d33ea3c89592d81"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU006",
+          "code": "ECU 2630.16",
+          "printed_code": "ECU 002630.16",
+          "original_label": "Engine System",
+          "original_wording": "Charge Air Outlet Temperature Higher than Expected. Have your John Deere dealer repair immediately.",
+          "grid_cell": [
+            75.81504821777344,
+            311.51177978515625,
+            566.74951171875,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "def86de50157148122f7d2db2062bb446d74560b80c106307d33ea3c89592d81"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU007",
+          "code": "ECU 2630.03",
+          "printed_code": "ECU 002630.03",
+          "original_label": "Engine System",
+          "original_wording": "Charge Air Outlet Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            343.7000427246094,
+            566.74951171875,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "845cb7e04f1478e7c1700cbe28b097f1e966d279a4cb7249b19baa0522a80191"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU008",
+          "code": "ECU 2630.04",
+          "printed_code": "ECU 002630.04",
+          "original_label": "Engine System",
+          "original_wording": "Charge Air Outlet Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            343.7000427246094,
+            566.74951171875,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "845cb7e04f1478e7c1700cbe28b097f1e966d279a4cb7249b19baa0522a80191"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU009",
+          "code": "ECU 2790.16",
+          "printed_code": "ECU 002790.16",
+          "original_label": "Engine System",
+          "original_wording": "Compressor Outlet Temperature High. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            366.4216003417969,
+            566.74951171875,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "92756038892e2318e8e4da391997b214c346e3182ec67a89ce310aa4af664b8e"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU010",
+          "code": "ECU 2791.02",
+          "printed_code": "ECU 002791.02",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU011",
+          "code": "ECU 2791.03",
+          "printed_code": "ECU 002791.03",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU012",
+          "code": "ECU 2791.04",
+          "printed_code": "ECU 002791.04",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU013",
+          "code": "ECU 2791.07",
+          "printed_code": "ECU 002791.07",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU014",
+          "code": "ECU 2791.13",
+          "printed_code": "ECU 002791.13",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-009",
+          "code": "ECU 2791.14",
+          "printed_code": "ECU 002791.14",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce",
+          "existing_decision": "keep"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU015",
+          "code": "ECU 2791.31",
+          "printed_code": "ECU 002791.31",
+          "original_label": "Engine System",
+          "original_wording": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            459.1990966796875
+          ],
+          "row_raster_sha256": "859b122e5b9851fe069523138fc4e558bc71dbee1fefc96293781d5066a450ce"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU016",
+          "code": "ECU 2795.07",
+          "printed_code": "ECU 002795.07",
+          "original_label": "Engine System",
+          "original_wording": "Variable Geometry Turbo Control Error. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            459.1990966796875,
+            566.74951171875,
+            481.9206848144531
+          ],
+          "row_raster_sha256": "a9233bf8eb431189b12163de464e60c97c18f0233e28467b00ca0ea315655610"
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "dedup_comparisons": {
+    "ECU 94.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU001"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 94.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU002"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 94.17": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-003",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU003"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 97.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU004"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 97.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU005"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 97.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-006",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU006"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 100.01": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU007"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 100.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU008"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 100.18": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-008",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU009"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 100.31": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-019",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU010"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 102.02": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU011"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 102.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU012"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 102.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU013"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 103.00": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU014"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 103.05": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU015"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 103.08": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU016"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 103.31": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-021",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU017"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 105.00": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU018"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 105.15": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-022",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU019"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 105.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-018",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU020"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 105.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU021"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 105.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU022"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 108.02": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU023"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 110.00": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU024"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 110.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU025"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 110.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU026"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 110.15": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-025",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU027"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 110.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-028",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU028"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 110.17": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-029",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU029"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 157.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU031"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 157.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU032"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 157.10": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-006"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 157.17": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-035"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 158.17": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P428-036",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU035"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 174.00": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU036"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 174.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU037"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 174.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU038"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 174.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-008",
+        "KB-JD-9X30T-OMAR291047-A9-P311-ECU039"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 237.13": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-010"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 237.31": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-011"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 412.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-014"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 629.12": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-018"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 636.10": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-029"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 637.10": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-030"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 641.13": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-029"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 641.12": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-028"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 641.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-030"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 656.13": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-042"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 1075.12": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-044"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 1110.31": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P429-051"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 1180.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-001"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2005.09": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-001"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2030.09": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-003"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2071.09": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-004"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2630.00": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-005"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2630.15": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P431-005",
+        "KB-JD-9X30T-OMAR291047-A9-P313-006"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2630.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-007",
+        "KB-JD-9X30T-OMAR291047-A9-P313-007"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2630.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-008"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2630.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-009"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2790.16": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-011",
+        "KB-JD-9X30T-OMAR291047-A9-P313-013"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2791.02": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-014"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2791.03": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-015"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2791.04": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-016"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2791.07": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-017"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2791.13": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P430-015",
+        "KB-JD-9X30T-OMAR291047-A9-P313-018"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2791.31": {
+      "related_knowledge_ids": [
+        "KB-JD-8R-C1-P431-007",
+        "KB-JD-9X30T-OMAR291047-A9-P313-019"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    },
+    "ECU 2795.07": {
+      "related_knowledge_ids": [
+        "KB-JD-9X30T-OMAR291047-A9-P313-020"
+      ],
+      "decision": "keep",
+      "reason": "其他机型或版次的原表证据与适用范围不同。"
+    }
+  },
+  "agent_checks": {
+    "independent": 118,
+    "locatedRows": 118,
+    "counts": {
+      "matchingEdition": 590,
+      "wrongBook": 590,
+      "wrongIssue": 590,
+      "wrongMarket": 590,
+      "wrongModel": 118,
+      "retrieved": 118,
+      "wrongController": 118
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU001",
+      "code": "ECU 94.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000094.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 94.03。原表显示栏为发动机系统。燃油压力传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000094.03，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU002",
+      "code": "ECU 94.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000094.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 94.04。原表显示栏为发动机系统。燃油压力传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000094.04，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU003",
+      "code": "ECU 94.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000094.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 94.17。原表显示栏为发动机系统。输油泵出口燃油压力低。原表列更换燃油滤芯。如问题持续，应尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000094.17，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU004",
+      "code": "ECU 97.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000097.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 97.03。原表显示栏为发动机系统。燃油含水信号电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000097.03，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU005",
+      "code": "ECU 97.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000097.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 97.04。原表显示栏为发动机系统。燃油含水信号电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000097.04，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU006",
+      "code": "ECU 97.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000097.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 97.16。原表显示栏为发动机油水分离器已满。检测到燃油中有水。原表列对两只滤器放水。报码再次出现时要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000097.16，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU007",
+      "code": "ECU 100.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000100.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 100.01。原表显示栏为发动机机油压力极低。发动机机油压力极低。原表要求报码再次出现时立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000100.01，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU008",
+      "code": "ECU 100.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000100.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 100.03。原表显示栏为发动机系统。发动机机油压力输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000100.03，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU009",
+      "code": "ECU 100.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000100.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 100.04。原表显示栏为发动机系统。发动机机油压力输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000100.04，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU010",
+      "code": "ECU 100.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000100.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 100.18。原表显示栏为发动机机油压力低。发动机机油压力中度偏低。原表列检查发动机机油油位。报码再次出现时要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000100.18，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU011",
+      "code": "ECU 100.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000100.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 100.31。原表显示栏为发动机机油压力。发动机关闭时传感器仍指示机油压力。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000100.31，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU012",
+      "code": "ECU 102.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000102.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 102.02。原表显示栏为发动机系统。进气歧管空气压力传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000102.02，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU013",
+      "code": "ECU 102.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000102.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 102.03。原表显示栏为发动机系统。进气歧管空气压力输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000102.03，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU014",
+      "code": "ECU 102.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000102.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 102.04。原表显示栏为发动机系统。进气歧管空气压力输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000102.04，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU015",
+      "code": "ECU 103.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000103.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 103.00。原表显示栏为发动机系统。涡轮增压器转速过高。原表在高海拔作业这一条件下列减轻发动机负荷。如问题持续，应立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000103.00，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU016",
+      "code": "ECU 103.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000103.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 103.02。原表显示栏为发动机系统。涡轮增压器转速异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000103.02，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU017",
+      "code": "ECU 103.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000103.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 103.05。原表显示栏为发动机系统。涡轮增压器转速异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000103.05，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU018",
+      "code": "ECU 103.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000103.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 103.06。原表显示栏为发动机系统。涡轮增压器转速异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000103.06，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU019",
+      "code": "ECU 103.08",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000103.08，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 103.08。原表显示栏为发动机系统。涡轮增压器转速异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000103.08，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU020",
+      "code": "ECU 103.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000103.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 103.31。原表显示栏为发动机系统。涡轮增压器转速异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000103.31，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU021",
+      "code": "ECU 105.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000105.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 105.00。原表显示栏为发动机进气温度高。进气温度高。原表列检查冷却液液位、检查并清洁散热器。报码再次出现时要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000105.00，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU022",
+      "code": "ECU 105.15",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000105.15，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 105.15。原表显示栏为发动机进气温度高。进气温度高。原表列检查冷却液液位、检查并清洁散热器。报码再次出现时要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000105.15，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU023",
+      "code": "ECU 105.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000105.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 105.16。原表显示栏为发动机进气温度高。进气温度高。原表列检查冷却液液位、检查并清洁散热器。报码再次出现时要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000105.16，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU024",
+      "code": "ECU 105.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000105.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 105.03。原表显示栏为发动机系统。进气温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000105.03，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU025",
+      "code": "ECU 105.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000105.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 105.04。原表显示栏为发动机系统。进气温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000105.04，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU026",
+      "code": "ECU 107.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000107.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 107.00。原表显示栏为空气滤清器受限。发动机空气滤清器阻力大。原表列检查并清洁空气滤清器、查看报码是否再次出现，并要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000107.00，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU027",
+      "code": "ECU 108.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000108.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 108.02。原表显示栏为发动机系统。大气压力传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000108.02，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU028",
+      "code": "ECU 110.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000110.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 110.00。原表显示栏为发动机冷却液温度高。发动机冷却液温度极高。原表列检查冷却液液位、检查并清洁散热器。报码再次出现时要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000110.00，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU029",
+      "code": "ECU 110.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000110.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 110.03。原表显示栏为发动机系统。发动机冷却液温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000110.03，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P432-ECU030",
+      "code": "ECU 110.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000110.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 110.04。原表显示栏为发动机系统。发动机冷却液温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第432页，印刷第130-15页，原印报码 ECU 000110.04，页脚 PN=426。 KB-JD-8X30-OMAR259985-A8-P432-ECU030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU001",
+      "code": "ECU 110.15",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000110.15，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 110.15。原表显示栏为发动机冷却液温度高。发动机冷却液温度中度偏高。原表列检查冷却液液位、检查并清洁散热器及查看报码是否再次出现，并要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000110.15，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU002",
+      "code": "ECU 110.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000110.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 110.16。原表显示栏为发动机冷却液温度高。发动机冷却液温度中度偏高。原表列检查冷却液液位、检查并清洁散热器及查看报码是否再次出现，并要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000110.16，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU003",
+      "code": "ECU 110.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000110.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 110.17。原表显示栏为发动机冷却液温度低。发动机冷却液温度低。原表列发动机暖机。问题持续时要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000110.17，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU004",
+      "code": "ECU 157.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000157.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 157.03。原表显示栏为发动机系统。燃油轨压力输入电压异常。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000157.03，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU005",
+      "code": "ECU 157.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000157.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 157.04。原表显示栏为发动机系统。燃油轨压力输入电压异常。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000157.04，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU006",
+      "code": "ECU 157.10",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000157.10，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 157.10。原表显示栏为发动机系统。检测到燃油轨压力丢失。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000157.10，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU007",
+      "code": "ECU 157.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000157.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 157.17。原表显示栏为发动机系统。燃油轨压力未建立。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000157.17，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU008",
+      "code": "ECU 158.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000158.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 158.17。原表显示栏为发动机系统。ECU 断电关机错误，可能使电池性能不佳。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000158.17，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU009",
+      "code": "ECU 174.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000174.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 174.00。原表显示栏为燃油温度高。燃油温度高。原表列检查冷却液液位、检查并清洁散热器及查看报码是否再次出现，并要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000174.00，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU010",
+      "code": "ECU 174.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000174.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 174.03。原表显示栏为发动机系统。燃油温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000174.03，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU011",
+      "code": "ECU 174.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000174.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 174.04。原表显示栏为发动机系统。燃油温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000174.04，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU012",
+      "code": "ECU 174.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000174.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 174.16。原表显示栏为燃油温度高。燃油温度中度偏高。原表列检查冷却液液位、检查并清洁散热器及查看报码是否再次出现，并要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000174.16，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU013",
+      "code": "ECU 189.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000189.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 189.00。原表显示栏为No text。原印显示栏写 No text，解决方法列写发动机转速降额。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000189.00，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU014",
+      "code": "ECU 190.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000190.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 190.00。原表显示栏为发动机转速高。因降挡引起发动机严重超速。原表列减小油门。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000190.00，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU015",
+      "code": "ECU 237.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000237.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 237.02。原表显示栏为识别系统。VIN 识别安全问题。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000237.02，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU016",
+      "code": "ECU 237.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000237.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 237.13。原表显示栏为识别系统。VIN 识别安全问题。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000237.13，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU017",
+      "code": "ECU 237.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000237.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 237.31。原表显示栏为识别系统。VIN 识别安全问题。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000237.31，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU018",
+      "code": "ECU 412.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000412.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 412.03。原表显示栏为发动机系统。废气再循环（EGR）温度传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000412.03，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU019",
+      "code": "ECU 412.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000412.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 412.04。原表显示栏为发动机系统。废气再循环（EGR）温度传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000412.04，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU020",
+      "code": "ECU 412.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000412.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 412.16。原表显示栏为发动机系统。废气再循环（EGR）温度高于预期。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000412.16，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU021",
+      "code": "ECU 412.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000412.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 412.18。原表显示栏为发动机系统。废气再循环（EGR）温度低于预期。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000412.18，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU022",
+      "code": "ECU 611.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000611.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 611.03。原表显示栏为发动机系统。喷油器线路对电源短路。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000611.03，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU023",
+      "code": "ECU 611.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000611.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 611.04。原表显示栏为发动机系统。喷油器线路对地短路。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000611.04，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU024",
+      "code": "ECU 620.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000620.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 620.03。原表显示栏为发动机系统。1 号传感器供电电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000620.03，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU025",
+      "code": "ECU 620.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000620.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 620.04。原表显示栏为发动机系统。1 号传感器供电电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000620.04，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU026",
+      "code": "ECU 627.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000627.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 627.01。原表显示栏为发动机系统。喷油器供电电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000627.01，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU027",
+      "code": "ECU 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 629.12。原表显示栏为发动机系统。ECU 存储器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000629.12，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU028",
+      "code": "ECU 629.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000629.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 629.13。原表显示栏为发动机系统。ECU 编程错误。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000629.13，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU029",
+      "code": "ECU 636.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000636.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 636.02。原表显示栏为发动机系统。凸轮轴位置传感器输入有噪声。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000636.02，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU030",
+      "code": "ECU 636.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000636.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 636.05。原表显示栏为发动机系统。凸轮轴位置传感器开路。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000636.05，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P433-ECU031",
+      "code": "ECU 636.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000636.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 636.06。原表显示栏为发动机系统。凸轮轴位置传感器短路。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第433页，印刷第130-16页，原印报码 ECU 000636.06，页脚 PN=427。 KB-JD-8X30-OMAR259985-A8-P433-ECU031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU001",
+      "code": "ECU 636.08",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000636.08，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 636.08。原表显示栏为发动机系统。凸轮轴位置传感器输入缺失，可能导致起动机拖转时间过长。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000636.08，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU002",
+      "code": "ECU 636.10",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000636.10，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 636.10。原表显示栏为发动机系统。凸轮轴位置输入信号模式错误。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000636.10，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU003",
+      "code": "ECU 637.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000637.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 637.02。原表显示栏为发动机系统。曲轴位置传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000637.02，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU004",
+      "code": "ECU 637.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000637.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 637.05。原表显示栏为发动机系统。曲轴位置传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000637.05，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU005",
+      "code": "ECU 637.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000637.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 637.06。原表显示栏为发动机系统。曲轴位置传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000637.06，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU006",
+      "code": "ECU 637.08",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000637.08，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 637.08。原表显示栏为发动机系统。曲轴位置传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000637.08，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU007",
+      "code": "ECU 637.10",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000637.10，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 637.10。原表显示栏为发动机系统。曲轴位置传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000637.10，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU008",
+      "code": "ECU 637.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000637.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 637.07。原表显示栏为发动机系统。ECU 与燃油泵正时中度失步。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000637.07，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU009",
+      "code": "ECU 641.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000641.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 641.05。原表显示栏为发动机系统。原表该行只要求尽快由约翰迪尔经销商检修。该页未具体说明原因。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000641.05，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU010",
+      "code": "ECU 641.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000641.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 641.13。原表显示栏为发动机系统。原表该行只要求尽快由约翰迪尔经销商检修。该页未具体说明原因。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000641.13，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU011",
+      "code": "ECU 641.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000641.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 641.04。原表显示栏为发动机系统。涡轮增压器执行器的供电电压偏低或间歇中断。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000641.04，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU012",
+      "code": "ECU 641.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000641.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 641.12。原表显示栏为发动机系统。与涡轮增压器通信异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000641.12，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU013",
+      "code": "ECU 641.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000641.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 641.16。原表显示栏为发动机系统。涡轮增压器执行器温度过高。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000641.16，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU014",
+      "code": "ECU 647.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000647.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 647.05。原表显示栏为风扇系统。上侧风扇驱动输出 1 短路或开路。原表列检查风扇驱动活塞壳体上方的电磁阀线圈引线，要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000647.05，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU015",
+      "code": "ECU 647.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000647.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 647.07。原表显示栏为风扇系统。下侧风扇驱动输出 2 短路或开路。原表列检查风扇驱动活塞壳体上方的电磁阀线圈引线，要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000647.07，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU016",
+      "code": "ECU 651.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000651.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 651.02。原表显示栏为发动机系统。电子喷油器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000651.02，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU017",
+      "code": "ECU 656.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 000656.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 656.13。原表显示栏为发动机系统。电子喷油器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 000656.13，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU018",
+      "code": "ECU 1075.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001075.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1075.05。原表显示栏为燃油供给系统。燃油滤清器底座内的电动输油泵短路或开路。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001075.05，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU019",
+      "code": "ECU 1075.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001075.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1075.12。原表显示栏为燃油供给系统。电动输油泵信号表明有故障。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001075.12，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU020",
+      "code": "ECU 1079.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001079.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1079.03。原表显示栏为发动机系统。发动机机油压力传感器超出范围。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001079.03，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU021",
+      "code": "ECU 1079.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001079.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1079.04。原表显示栏为发动机系统。发动机机油压力传感器超出范围。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001079.04，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU022",
+      "code": "ECU 1080.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001080.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1080.03。原表显示栏为发动机系统。燃油轨压力传感器供电电压异常。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001080.03，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU023",
+      "code": "ECU 1080.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001080.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1080.04。原表显示栏为发动机系统。燃油轨压力传感器供电电压异常。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001080.04，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU024",
+      "code": "ECU 1110.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001110.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1110.31。原表显示栏为发动机系统。发动机保护停机。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001110.31，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU025",
+      "code": "ECU 1136.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001136.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1136.00。原表显示栏为发动机系统。ECU 温度高。原表列检查 ECU 周围是否有足够的空气流通。问题持续时要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001136.00，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU026",
+      "code": "ECU 1172.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001172.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1172.03。原表显示栏为发动机系统。压气机入口温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001172.03，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU027",
+      "code": "ECU 1172.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001172.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1172.04。原表显示栏为发动机系统。压气机入口温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001172.04，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU028",
+      "code": "ECU 1180.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001180.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1180.00。原表显示栏为发动机系统。排气压力传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001180.00，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU029",
+      "code": "ECU 1209.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001209.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1209.02。原表显示栏为发动机系统。排气压力传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001209.02，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU030",
+      "code": "ECU 1180.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001180.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1180.16。原表显示栏为发动机系统。排气温度高。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001180.16，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU031",
+      "code": "ECU 1209.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001209.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1209.03。原表显示栏为发动机系统。排气压力传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001209.03，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU032",
+      "code": "ECU 1209.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001209.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1209.04。原表显示栏为发动机系统。排气压力传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第434页，印刷第130-17页，原印报码 ECU 001209.04，页脚 PN=428。 KB-JD-8X30-OMAR259985-A8-P434-ECU032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-001",
+      "code": "ECU 1347.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001347.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1347.03。原表显示栏为发动机系统。泵回路的返回线对高电位短路，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001347.03，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-002",
+      "code": "ECU 1347.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001347.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1347.05。原表显示栏为发动机系统。供油泵控制阀 1 异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001347.05，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-003",
+      "code": "ECU 1347.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001347.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1347.07。原表显示栏为发动机系统。燃油共轨压力控制异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001347.07，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-004",
+      "code": "ECU 1568.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001568.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1568.02。原表显示栏为发动机系统。扭矩曲线选择异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001568.02，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-005",
+      "code": "ECU 1569.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001569.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1569.31。原表显示栏为发动机功率降额。原表列燃油降额，并要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001569.31，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-006",
+      "code": "ECU 1639.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001639.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1639.01。原表显示栏为风扇系统。风扇转速信号缺失，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001639.01，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-007",
+      "code": "ECU 1639.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001639.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1639.16。原表显示栏为风扇转速高。风扇转速高于预期，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001639.16，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-008",
+      "code": "ECU 1639.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 001639.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 1639.18。原表显示栏为风扇转速低。风扇转速低于预期。原表列风扇驱动下方排气螺钉完全关闭作为核对项，指向一般保养与检查章节，并要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 001639.18，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU001",
+      "code": "ECU 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002005.09 见本册 PDF 物理第435页。ECU 2005.09。原表显示栏为通信系统。未收到 ACU 报文。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002005.09，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU002",
+      "code": "ECU 2030.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002030.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002030.09 见本册 PDF 物理第435页。ECU 2030.09。原表显示栏为通信系统。未收到 CAB 报文。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002030.09，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU003",
+      "code": "ECU 2071.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002071.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002071.09 见本册 PDF 物理第435页。ECU 2071.09。原表显示栏为通信系统。未收到 CCU 报文。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002071.09，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU004",
+      "code": "ECU 2630.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002630.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002630.00 见本册 PDF 物理第435页。ECU 2630.00。原表显示栏为发动机系统。增压空气出口温度高于预期。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002630.00，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU005",
+      "code": "ECU 2630.15",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002630.15，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002630.15 见本册 PDF 物理第435页。ECU 2630.15。原表显示栏为发动机系统。增压空气出口温度高于预期。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002630.15，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU006",
+      "code": "ECU 2630.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002630.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002630.16 见本册 PDF 物理第435页。ECU 2630.16。原表显示栏为发动机系统。增压空气出口温度高于预期。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002630.16，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU007",
+      "code": "ECU 2630.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002630.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002630.03 见本册 PDF 物理第435页。ECU 2630.03。原表显示栏为发动机系统。增压空气出口温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002630.03，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU008",
+      "code": "ECU 2630.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002630.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002630.04 见本册 PDF 物理第435页。ECU 2630.04。原表显示栏为发动机系统。增压空气出口温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002630.04，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU009",
+      "code": "ECU 2790.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002790.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002790.16 见本册 PDF 物理第435页。ECU 2790.16。原表显示栏为发动机系统。压气机出口温度高。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002790.16，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU010",
+      "code": "ECU 2791.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002791.02 见本册 PDF 物理第435页。ECU 2791.02。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.02，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU011",
+      "code": "ECU 2791.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002791.03 见本册 PDF 物理第435页。ECU 2791.03。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.03，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU012",
+      "code": "ECU 2791.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002791.04 见本册 PDF 物理第435页。ECU 2791.04。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.04，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU013",
+      "code": "ECU 2791.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002791.07 见本册 PDF 物理第435页。ECU 2791.07。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.07，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU014",
+      "code": "ECU 2791.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002791.13 见本册 PDF 物理第435页。ECU 2791.13。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.13，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-009",
+      "code": "ECU 2791.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.14。原表显示栏为发动机系统。废气再循环 EGR 阀异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.14，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU015",
+      "code": "ECU 2791.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002791.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002791.31 见本册 PDF 物理第435页。ECU 2791.31。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002791.31，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU016",
+      "code": "ECU 2795.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ECU 002795.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "报码 ECU 002795.07 见本册 PDF 物理第435页。ECU 2795.07。原表显示栏为发动机系统。可变截面涡轮增压器控制异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第435页，印刷第130-18页，原印报码 ECU 002795.07，页脚 PN=429。 KB-JD-8X30-OMAR259985-A8-P435-ECU016"
+    }
+  ],
+  "index_errors": 0,
+  "regression_checks": 48,
+  "retained_existing_entries": 9,
+  "dedup": "第435页9条已有逐项对照相同，保留来源及编号并计入完整页验收。相同报码在9x30T等机型的原表记录仍以各自适用范围保留。"
+}
