@@ -2737,6 +2737,13 @@
       "base": "4.1.244",
       "version": "4.1.245",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-early-diagrams-148-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.245",
+      "version": "4.1.246",
+      "date": "2026-12-08"
     }
   ]
 }

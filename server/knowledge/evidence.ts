@@ -74,6 +74,15 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     return new RegExp(`(?:编号|标号|序号|图(?:中|上)?)\\s*0?${label}(?![a-z0-9.'])|(?<![a-z0-9.'])0?${label}\\s*号`, 'i')
       .test(normalizeMasseyCallouts(query));
   }
+  const wiringColour = /^线色码([A-Z]{1,4})$/i.exec(term);
+  if (wiringColour && /线色|线码|线束|线缆|电线|图例|导线|线路图|电路图|配线图/.test(query)) {
+    return new RegExp(`(?<![a-z0-9-])${wiringColour[1]}(?![a-z0-9-])`, 'i').test(query);
+  }
+  const wiringLabel = /^图例标号(\d{1,2}[a-z]?)$/i.exec(term);
+  if (wiringLabel) {
+    const n = wiringLabel[1];
+    return new RegExp(`(?:图例(?:编号|标号)?|编号|标号|序号)\\s*${n}(?![a-z0-9.])|(?<![a-z0-9.])${n}\\s*号`, 'i').test(query);
+  }
   const figureLetter = /^图([a-h])$/i.exec(term);
   if (figureLetter) {
     const label = figureLetter[1];
