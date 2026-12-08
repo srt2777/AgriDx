@@ -1,0 +1,2699 @@
+{
+  "independent_new": 76,
+  "resulting_formal": 81578,
+  "original_facts": 152,
+  "physical_pages": {
+    "OMAL217682:788": {
+      "source_id": "SRC-JD-OMAL217682-D7-EU",
+      "manual_sha256": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+      "physical_page": 788,
+      "printed_page": "130-4",
+      "original_render_sha256": "73e6fdb356d1aeaed7bd4be12fdff6a3590b23d28faa580d7451eb9183905b4f",
+      "entries": [
+        "KB-JD-OMAL217682-D7-FAULT-P788-001",
+        "KB-JD-OMAL217682-D7-FAULT-P788-002",
+        "KB-JD-OMAL217682-D7-FAULT-P788-003",
+        "KB-JD-OMAL217682-D7-FAULT-P788-004",
+        "KB-JD-OMAL217682-D7-FAULT-P788-005",
+        "KB-JD-OMAL217682-D7-FAULT-P788-006",
+        "KB-JD-OMAL217682-D7-FAULT-P788-007",
+        "KB-JD-OMAL217682-D7-FAULT-P788-008",
+        "KB-JD-OMAL217682-D7-FAULT-P788-009",
+        "KB-JD-OMAL217682-D7-FAULT-P788-010",
+        "KB-JD-OMAL217682-D7-FAULT-P788-011",
+        "KB-JD-OMAL217682-D7-FAULT-P788-012",
+        "KB-JD-OMAL217682-D7-FAULT-P788-013",
+        "KB-JD-OMAL217682-D7-FAULT-P788-014",
+        "KB-JD-OMAL217682-D7-FAULT-P788-015",
+        "KB-JD-OMAL217682-D7-FAULT-P788-016",
+        "KB-JD-OMAL217682-D7-FAULT-P788-017",
+        "KB-JD-OMAL217682-D7-FAULT-P788-018",
+        "KB-JD-OMAL217682-D7-FAULT-P788-019",
+        "KB-JD-OMAL217682-D7-FAULT-P788-020",
+        "KB-JD-OMAL217682-D7-FAULT-P788-021",
+        "KB-JD-OMAL217682-D7-FAULT-P788-022"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [
+        "KB-JD-OMAL217682-D7-FAULT-P789-001"
+      ],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-001",
+          "title": "发动机难启动或无法启动时核对油箱无燃油",
+          "rectangle": [
+            43.3,
+            116.72999572753906,
+            412.606689453125,
+            128.2890625
+          ],
+          "raster_sha256": "903c2611de5230854638cd5ff033c4637071592635c0e5da24c5b4aad91a87f7",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "No fuel in the tank",
+          "original_action": "Fill tank.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-002",
+          "title": "发动机难启动或无法启动时核对燃油系统内有空气",
+          "rectangle": [
+            43.3,
+            140.67494201660156,
+            487.04132080078125,
+            152.13934326171875
+          ],
+          "raster_sha256": "d48099540d049b37e850b12c29473af24e3a72210994d64f2cae8931af6dadb1",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Air in fuel system",
+          "original_action": "Bleed air from fuel system",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-003",
+          "title": "发动机难启动或无法启动时核对燃油泵不工作",
+          "rectangle": [
+            43.3,
+            164.5252227783203,
+            516.9214477539062,
+            196.90594482421875
+          ],
+          "raster_sha256": "387136aa2e47e1adaf77228fe49ae22b353162ae5c7737c0829697218902e533",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Fuel pump does not work",
+          "original_action": "Turn key switch on and listen for pumping noise to make sure fuel pump is working",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-004",
+          "title": "发动机难启动或无法启动时核对环境天气太冷",
+          "rectangle": [
+            43.3,
+            209.2918243408203,
+            499.8741760253906,
+            220.7562255859375
+          ],
+          "raster_sha256": "9a86da4db82b73e9efe04d49d214235d6768db00be4cd7b4b8f13b6f23072db3",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Weather too cold",
+          "original_action": "Use cold-weather starting aid",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-005",
+          "title": "发动机难启动或无法启动时核对燃油滤清器污染",
+          "rectangle": [
+            43.3,
+            233.2367706298828,
+            443.5174255371094,
+            244.701171875
+          ],
+          "raster_sha256": "77911b426b8fd1a69691f08f01a18315e6475b467205e8d86360a561450fbc37",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Fuel filter contaminated",
+          "original_action": "Replace filter(s)",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-006",
+          "title": "发动机难启动或无法启动时核对发动机机油黏度过高",
+          "rectangle": [
+            43.3,
+            257.0870361328125,
+            476.4422302246094,
+            268.55145263671875
+          ],
+          "raster_sha256": "6a07c0d350ae340142eeb2d073dc6a2df83fdab7cd6eaa95a1122b050996542a",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Engine oil too viscous",
+          "original_action": "Use correct viscosity oil",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-007",
+          "title": "发动机难启动或无法启动时核对预热塞故障",
+          "rectangle": [
+            43.3,
+            280.93731689453125,
+            525.4745483398438,
+            292.4017333984375
+          ],
+          "raster_sha256": "cbac640e1c80ec9502d9bf60605c23d23b2f1248232d33c26a8c9d48e2b60c8d",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Faulty glow plugs",
+          "original_action": "Have them checked by your dealer.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-008",
+          "title": "发动机敲击时核对发动机机油不足",
+          "rectangle": [
+            43.3,
+            304.78759765625,
+            408.9477233886719,
+            316.3466491699219
+          ],
+          "raster_sha256": "ac66d43dfffcb033420dde7a3f77ec27904f3caab60474e7b25a2c4912d0dcd2",
+          "symptom": "Engine knocks",
+          "original_problem": "Insufficient oil in engine",
+          "original_action": "Add oil.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-009",
+          "title": "发动机过热时核对冷却液液位不足",
+          "rectangle": [
+            43.3,
+            328.63787841796875,
+            536.1871337890625,
+            350.6077575683594
+          ],
+          "raster_sha256": "684515a07c83f326c8fa69e41bd849657f359a5dd0ec7b708244e53aa51971fe",
+          "symptom": "Engine overheating",
+          "original_problem": "Insufficient coolant level",
+          "original_action": "Fill radiator to prescribed level. Check cooling system for leaks.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-010",
+          "title": "发动机过热时核对风扇皮带松弛或损坏",
+          "rectangle": [
+            43.3,
+            363.08831787109375,
+            521.8675537109375,
+            374.5527038574219
+          ],
+          "raster_sha256": "3ec575b98dfbd11f2b1f463fe6526ffaf7c2da8d4746483b451cc3ad81dc8c00",
+          "symptom": "Engine overheating",
+          "original_problem": "Loose or defective fan belt",
+          "original_action": "Inspect and replace belt if needed.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-011",
+          "title": "发动机过热时核对黏性风扇积污",
+          "rectangle": [
+            43.3,
+            387.03326416015625,
+            510.7563781738281,
+            408.9084777832031
+          ],
+          "raster_sha256": "2ec47362c50a8b26daa3ce8bcafcf8ebf0b33d906a9542d2427c032fa554a997",
+          "symptom": "Engine overheating",
+          "original_problem": "Viscous fan is dirty",
+          "original_action": "Clean the bimetallic spring with compressed air.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-012",
+          "title": "发动机过热时核对黏性风扇故障",
+          "rectangle": [
+            43.3,
+            421.3890380859375,
+            529.7646484375,
+            443.2642517089844
+          ],
+          "raster_sha256": "1b1821ebbc0380df43c2b433ac65583dc7f9821fa70668d46fd0f28502b9010b",
+          "symptom": "Engine overheating",
+          "original_problem": "Viscous fan defective",
+          "original_action": "Have the viscous fan checked by an authorized dealer.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-013",
+          "title": "发动机过热时核对冷却系统需要冲洗",
+          "rectangle": [
+            43.3,
+            455.74481201171875,
+            531.1304321289062,
+            467.2091979980469
+          ],
+          "raster_sha256": "9be03d7d8c01479ffba768ecb85cbce78a662cd545b55dfe8b27906000308fd8",
+          "symptom": "Engine overheating",
+          "original_problem": "Cooling system needs flushing",
+          "original_action": "Drain, flush and refill cooling system.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-014",
+          "title": "发动机过热时核对油冷却器或防护栅积污",
+          "rectangle": [
+            43.3,
+            479.68975830078125,
+            486.52838134765625,
+            501.5649719238281
+          ],
+          "raster_sha256": "ac93eeef93a7c8aeff4bd089335042d3c5db39674882049a907e1a0e04d77ff1",
+          "symptom": "Engine overheating",
+          "original_problem": "Oil cooler or protective grille contaminated",
+          "original_action": "Clean oil cooler and grille.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-015",
+          "title": "发动机过热时核对节温器故障",
+          "rectangle": [
+            43.3,
+            503.5400390625,
+            505.6029968261719,
+            515.0990600585938
+          ],
+          "raster_sha256": "954500a39d75e0ffc3c08b27e3510b8bcb9af200bb86d6d8b5a2425d50adbe04",
+          "symptom": "Engine overheating",
+          "original_problem": "Defective thermostat",
+          "original_action": "Remove and check thermostat",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-016",
+          "title": "发动机机油压力低时核对发动机机油液位过低",
+          "rectangle": [
+            43.3,
+            527.3903198242188,
+            408.9477233886719,
+            538.854736328125
+          ],
+          "raster_sha256": "a98c4af4a6460c637653304d1cc99f2180d5fa5e62bfcf410acbf6ecb1cdc370",
+          "symptom": "Low engine oil pressure",
+          "original_problem": "Engine oil level too low",
+          "original_action": "Add oil.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-017",
+          "title": "发动机机油消耗过多时核对机油黏度偏低",
+          "rectangle": [
+            43.3,
+            551.2406005859375,
+            523.5247802734375,
+            573.2105102539062
+          ],
+          "raster_sha256": "1e1e244909b67a35b1eadf2924b5f678cbe7fc3d51df9268bdfa200761ef5932",
+          "symptom": "Excessive oil consumption",
+          "original_problem": "Oil of too low viscosity",
+          "original_action": "Drain and top up with oil of correct viscosity.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-018",
+          "title": "发动机机油消耗过多时核对机油存在泄漏",
+          "rectangle": [
+            43.3,
+            585.5963745117188,
+            494.82965087890625,
+            597.1554565429688
+          ],
+          "raster_sha256": "0c8ea40d6855a99be3b27c65d686638a76050dbaaeb26184f28018df6a74c95b",
+          "symptom": "Excessive oil consumption",
+          "original_problem": "Leaking",
+          "original_action": "Check oil lines and gaskets.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-019",
+          "title": "耗油量高时核对燃油不适用",
+          "rectangle": [
+            43.3,
+            609.6359252929688,
+            444.9172058105469,
+            621.100341796875
+          ],
+          "raster_sha256": "8640f7afa10b7dac32536d8a77f1679e1e6181a13d5d3009f34888678925b6fd",
+          "symptom": "High fuel consumption",
+          "original_problem": "Unsuitable fuel",
+          "original_action": "Use proper fuel.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-020",
+          "title": "耗油量高时核对气门间隙不正确",
+          "rectangle": [
+            43.3,
+            633.4862670898438,
+            525.4745483398438,
+            644.95068359375
+          ],
+          "raster_sha256": "ea6fdb5a6430ecbeb3cfd22d971e49ee1a78244fcc3b3380314d9ab20739d6b5",
+          "symptom": "High fuel consumption",
+          "original_problem": "Incorrect valve clearance",
+          "original_action": "Have them checked by your dealer.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-021",
+          "title": "耗油量高时核对喷油器积污或损坏",
+          "rectangle": [
+            43.3,
+            657.3365478515625,
+            525.4745483398438,
+            668.8009643554688
+          ],
+          "raster_sha256": "441d6812b10a4fbcd512f54bebe3ec69ff80c5ddefd80ffa3b1ebd58d21101c1",
+          "symptom": "High fuel consumption",
+          "original_problem": "Injectors dirty or damaged",
+          "original_action": "Have them checked by your dealer.",
+          "page": 788
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-022",
+          "title": "耗油量高时核对喷油正时设置不正确",
+          "rectangle": [
+            43.3,
+            681.1868286132812,
+            525.4745483398438,
+            692.6512451171875
+          ],
+          "raster_sha256": "531392df8146c66ff9e7b2cb807b7cbc54412d1efcced0a0535e51953bcbc972",
+          "symptom": "High fuel consumption",
+          "original_problem": "Injection time incorrectly set",
+          "original_action": "Have them checked by your dealer.",
+          "page": 788
+        }
+      ]
+    },
+    "OMAL217682:789": {
+      "source_id": "SRC-JD-OMAL217682-D7-EU",
+      "manual_sha256": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+      "physical_page": 789,
+      "printed_page": "130-5",
+      "original_render_sha256": "c66d4046fbe46ea8eb11815f3c55ffc8432cc999d4d1defc407f819fb273d650",
+      "entries": [
+        "KB-JD-OMAL217682-D7-FAULT-P789-001",
+        "KB-JD-OMAL217682-D7-FAULT-P789-002",
+        "KB-JD-OMAL217682-D7-FAULT-P789-003",
+        "KB-JD-OMAL217682-D7-FAULT-P789-004",
+        "KB-JD-OMAL217682-D7-FAULT-P789-005",
+        "KB-JD-OMAL217682-D7-FAULT-P789-006",
+        "KB-JD-OMAL217682-D7-FAULT-P789-007",
+        "KB-JD-OMAL217682-D7-FAULT-P789-008",
+        "KB-JD-OMAL217682-D7-FAULT-P789-009",
+        "KB-JD-OMAL217682-D7-FAULT-P789-010",
+        "KB-JD-OMAL217682-D7-FAULT-P789-011",
+        "KB-JD-OMAL217682-D7-FAULT-P789-012",
+        "KB-JD-OMAL217682-D7-FAULT-P789-013",
+        "KB-JD-OMAL217682-D7-FAULT-P789-014",
+        "KB-JD-OMAL217682-D7-FAULT-P789-015",
+        "KB-JD-OMAL217682-D7-FAULT-P789-016",
+        "KB-JD-OMAL217682-D7-FAULT-P789-017",
+        "KB-JD-OMAL217682-D7-FAULT-P789-018",
+        "KB-JD-OMAL217682-D7-FAULT-P789-019",
+        "KB-JD-OMAL217682-D7-FAULT-P789-020"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-001",
+          "title": "耗油量高时核对空气滤清器堵塞或积污",
+          "rectangle": [
+            76.5,
+            93.16340637207031,
+            498.1883239746094,
+            104.6278076171875
+          ],
+          "raster_sha256": "b2147cd926cd50247cc9011ded84b30f1fea62d8e145497a0b21bc292b87c1e0",
+          "symptom": "High fuel consumption",
+          "original_problem": "Clogged or dirty air cleaner",
+          "original_action": "Clean the air cleaner",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-002",
+          "title": "发动机排黑烟或灰烟时核对燃油不适用",
+          "rectangle": [
+            76.5,
+            117.01368713378906,
+            478.0840148925781,
+            138.888916015625
+          ],
+          "raster_sha256": "76c861ef1f19c7b6d2ed02ed3559e3911ccfeed3bf58a6f8ad4f401edc0a418a",
+          "symptom": "Engine emits black or gray exhaust smoke",
+          "original_problem": "Unsuitable fuel",
+          "original_action": "Use proper fuel.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-003",
+          "title": "发动机排黑烟或灰烟时核对空气滤清器堵塞",
+          "rectangle": [
+            76.5,
+            141.05323791503906,
+            498.1883239746094,
+            152.51763916015625
+          ],
+          "raster_sha256": "8035c04dea1b38da2b098393f40c1b5991e1615aa419ca0cdf7043be71d9b1d7",
+          "symptom": "Engine emits black or gray exhaust smoke",
+          "original_problem": "Clogged air cleaner",
+          "original_action": "Clean the air cleaner",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-004",
+          "title": "发动机排黑烟或灰烟时核对喷油器积污或损坏",
+          "rectangle": [
+            76.5,
+            164.9035186767578,
+            558.641357421875,
+            176.367919921875
+          ],
+          "raster_sha256": "abe184eb6c631f0fd8ff737a68f2b21cd1f0fd68a8d29a00beaefa10eccfb38f",
+          "symptom": "Engine emits black or gray exhaust smoke",
+          "original_problem": "Injectors dirty or damaged",
+          "original_action": "Have them checked by your dealer.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-005",
+          "title": "发动机排白烟时核对燃油不适用",
+          "rectangle": [
+            76.5,
+            188.75379943847656,
+            478.0840148925781,
+            200.3128662109375
+          ],
+          "raster_sha256": "654773e00c81e385f759247502bfd3a6f95bfdc603473eae6c7cf76a5602d558",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Unsuitable fuel",
+          "original_action": "Use proper fuel.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-006",
+          "title": "发动机排白烟时核对发动机温度过低",
+          "rectangle": [
+            76.5,
+            212.69874572753906,
+            554.16552734375,
+            234.573974609375
+          ],
+          "raster_sha256": "4862903f15378d8df1da4c5b4c031f17cccb849ab0404d6163b63377e8b3c1bb",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Engine too cold",
+          "original_action": "Run engine until normal operating temperature is reached.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-007",
+          "title": "发动机排白烟时核对节温器故障",
+          "rectangle": [
+            76.5,
+            246.95985412597656,
+            495.0442199707031,
+            258.5189208984375
+          ],
+          "raster_sha256": "43441b8a7b8863e0796a0463cf467c458d695ceaeba8ded37d0662ebbf114332",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Defective thermostat",
+          "original_action": "Replace thermostat.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-008",
+          "title": "发动机排白烟时核对喷油正时设置不正确",
+          "rectangle": [
+            76.5,
+            270.81011962890625,
+            558.641357421875,
+            282.2745361328125
+          ],
+          "raster_sha256": "3174e51cdc14a6b664a56a3b1dbcae6ec74a05685cdb24e743e4337620d856db",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Injection time incorrectly set",
+          "original_action": "Have them checked by your dealer.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-009",
+          "title": "发动机排白烟时核对预热塞故障",
+          "rectangle": [
+            76.5,
+            294.660400390625,
+            558.641357421875,
+            306.12481689453125
+          ],
+          "raster_sha256": "dab4682df8f696e78fdffab877176fce18fba3a6350a8226d71ed1e2dbb9ad25",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Faulty glow plugs",
+          "original_action": "Have them checked by your dealer.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-010",
+          "title": "蓄电池不充电时核对线缆连接松动或氧化",
+          "rectangle": [
+            76.5,
+            392.65740966796875,
+            480.17889404296875,
+            404.2164306640625
+          ],
+          "raster_sha256": "3fca35e4903972bb34378a0a667c6f647edb15b716bfa9adb20e1a74103d0493",
+          "symptom": "Battery will not charge",
+          "original_problem": "Cable connections loose or oxidized",
+          "original_action": "Clean or tighten.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-011",
+          "title": "蓄电池不充电时核对交流发电机故障",
+          "rectangle": [
+            76.5,
+            416.69696044921875,
+            518.5107421875,
+            428.161376953125
+          ],
+          "raster_sha256": "7a4c4d3c4b2e8178382c7c8a81277ba812a67d440c0b8ea518189f5a43950851",
+          "symptom": "Battery will not charge",
+          "original_problem": "Alternator fault",
+          "original_action": "See an authorized dealer.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-012",
+          "title": "蓄电池不充电时核对蓄电池硫酸盐化",
+          "rectangle": [
+            76.5,
+            440.64190673828125,
+            566.2301635742188,
+            462.51715087890625
+          ],
+          "raster_sha256": "95d877a7dd5bd39aa9535a87897c9091c94ec7af70b884e3b2846c198a34942f",
+          "symptom": "Battery will not charge",
+          "original_problem": "Sulfated battery",
+          "original_action": "Check specific gravity and electrolyte level of battery.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-013",
+          "title": "蓄电池不充电时核对V 形皮带松弛或损坏",
+          "rectangle": [
+            76.5,
+            474.903076171875,
+            552.9515380859375,
+            486.46209716796875
+          ],
+          "raster_sha256": "1763fb5e50f495f2d9da65ca701a3dfc0f4b619832a5e14fbed42742d06714fc",
+          "symptom": "Battery will not charge",
+          "original_problem": "Loose or defective V-belt",
+          "original_action": "Adjust belt tension or replace belt.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-014",
+          "title": "起动电机不工作时核对线缆连接松动或氧化",
+          "rectangle": [
+            76.5,
+            498.8480224609375,
+            480.17889404296875,
+            510.3124084472656
+          ],
+          "raster_sha256": "7e00e17b8acb8d77bb156555c391bfd8bda9cf8f66c383f2ea6416ef91480b6a",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Cable connections loose or oxidized",
+          "original_action": "Clean or tighten.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-015",
+          "title": "起动电机不工作时核对蓄电池电量不足",
+          "rectangle": [
+            76.5,
+            522.6983032226562,
+            529.2479858398438,
+            534.25732421875
+          ],
+          "raster_sha256": "42564103580607c35163866f7e929c507c3fa4e9e50f69fa422adfe1a627f7ef",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Weak battery",
+          "original_action": "Check and recharge battery.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-016",
+          "title": "起动电机不工作时核对熔断器熔断",
+          "rectangle": [
+            76.5,
+            546.7378540039062,
+            468.3190612792969,
+            558.2022705078125
+          ],
+          "raster_sha256": "2715f3006f77a65c753b3be52db9c9761bc1f32a2a8a7ec89a5b79812fbb67f2",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Blown fuse",
+          "original_action": "Replace fuse.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-017",
+          "title": "起动电机不工作时核对起动电机故障",
+          "rectangle": [
+            76.5,
+            570.6828002929688,
+            518.5107421875,
+            582.147216796875
+          ],
+          "raster_sha256": "5e1a15a0ae275c4639f737710ff312fb538ad9e9a30752c9a6dda71ada3fb0a0",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Defect in starter motor",
+          "original_action": "See an authorized dealer.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-018",
+          "title": "起动电机带转慢时核对蓄电池电量不足",
+          "rectangle": [
+            76.5,
+            594.5330200195312,
+            529.2479858398438,
+            606.0921020507812
+          ],
+          "raster_sha256": "9048c019d534501c62da14561a5c88912d8c181c6924c07af773aeb3a8e34f22",
+          "symptom": "Starter motor cranks slowly",
+          "original_problem": "Weak battery",
+          "original_action": "Check and recharge battery.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-019",
+          "title": "起动电机带转慢时核对线缆连接松动或氧化",
+          "rectangle": [
+            76.5,
+            618.5726318359375,
+            480.17889404296875,
+            630.0370483398438
+          ],
+          "raster_sha256": "89cb6f932a2fb0a8200197da5e2c1e4ebcc7c4ec17bcab628332560e89cf6d0d",
+          "symptom": "Starter motor cranks slowly",
+          "original_problem": "Cable connections loose or oxidized",
+          "original_action": "Clean or tighten.",
+          "page": 789
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-020",
+          "title": "起动电机带转慢时核对起动电机故障",
+          "rectangle": [
+            76.5,
+            642.517578125,
+            518.5107421875,
+            653.9819946289062
+          ],
+          "raster_sha256": "2e39aa9ab7554a82858fe84dcba4fc52fa51fe2b4dc047c76a3989075ff024aa",
+          "symptom": "Starter motor cranks slowly",
+          "original_problem": "Defect in starter motor",
+          "original_action": "See an authorized dealer.",
+          "page": 789
+        }
+      ]
+    },
+    "OMAL217682:790": {
+      "source_id": "SRC-JD-OMAL217682-D7-EU",
+      "manual_sha256": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+      "physical_page": 790,
+      "printed_page": "130-6",
+      "original_render_sha256": "ec5f8a11de79b439de1f6c1d5fa041db241667f4131b133128a5252803e112e2",
+      "entries": [
+        "KB-JD-OMAL217682-D7-FAULT-P790-001",
+        "KB-JD-OMAL217682-D7-FAULT-P790-002",
+        "KB-JD-OMAL217682-D7-FAULT-P790-003",
+        "KB-JD-OMAL217682-D7-FAULT-P790-004",
+        "KB-JD-OMAL217682-D7-FAULT-P790-005",
+        "KB-JD-OMAL217682-D7-FAULT-P790-006",
+        "KB-JD-OMAL217682-D7-FAULT-P790-007",
+        "KB-JD-OMAL217682-D7-FAULT-P790-008",
+        "KB-JD-OMAL217682-D7-FAULT-P790-009",
+        "KB-JD-OMAL217682-D7-FAULT-P790-010",
+        "KB-JD-OMAL217682-D7-FAULT-P790-011",
+        "KB-JD-OMAL217682-D7-FAULT-P790-012",
+        "KB-JD-OMAL217682-D7-FAULT-P790-013",
+        "KB-JD-OMAL217682-D7-FAULT-P790-014",
+        "KB-JD-OMAL217682-D7-FAULT-P790-015",
+        "KB-JD-OMAL217682-D7-FAULT-P790-016",
+        "KB-JD-OMAL217682-D7-FAULT-P790-017",
+        "KB-JD-OMAL217682-D7-FAULT-P790-018",
+        "KB-JD-OMAL217682-D7-FAULT-P790-019",
+        "KB-JD-OMAL217682-D7-FAULT-P790-020",
+        "KB-JD-OMAL217682-D7-FAULT-P790-021"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-001",
+          "title": "鼓风时驾驶室仍进灰时核对滤芯周围的密封损坏",
+          "rectangle": [
+            43.3,
+            111.14601135253906,
+            464.7622985839844,
+            122.61041259765625
+          ],
+          "raster_sha256": "c91e10c25cbbf249d5180362a4b99beca64f16eb499927a89696cfb6155c3643",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Defective seal around filter element",
+          "original_action": "Check seal condition",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-002",
+          "title": "鼓风时驾驶室仍进灰时核对滤清器损坏",
+          "rectangle": [
+            43.3,
+            159.03590393066406,
+            432.5226135253906,
+            170.50030517578125
+          ],
+          "raster_sha256": "3eb22eb2dad2b7844db1508e4d18253369f5d303fc72439f3ded0239f7a1b406",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Defective filter",
+          "original_action": "Replace filter",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-003",
+          "title": "鼓风时驾驶室仍进灰时核对进风系统漏风过多",
+          "rectangle": [
+            43.3,
+            182.8861846923828,
+            434.4694519042969,
+            194.44525146484375
+          ],
+          "raster_sha256": "382412cad5192f710b6bd61984cd80d21d1c4febf35a543624a956678531956e",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Excessive air leakage",
+          "original_action": "Seal air leaks",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-004",
+          "title": "鼓风时驾驶室仍进灰时核对鼓风机出风量偏小",
+          "rectangle": [
+            43.3,
+            206.92579650878906,
+            507.25726318359375,
+            218.39019775390625
+          ],
+          "raster_sha256": "a5b63d120841dc384ebb6c6bf4780cc5d7178fd658076e1eae328e6edfbbeb0e",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Blower air flow too low",
+          "original_action": "See \"Blower Air Flow Too Low\"",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-005",
+          "title": "鼓风机出风量偏小时核对滤清器或进气滤网堵塞",
+          "rectangle": [
+            43.3,
+            230.87074279785156,
+            467.3734436035156,
+            242.33514404296875
+          ],
+          "raster_sha256": "5c2031b6aee9dc652e40f6f8145a83de6f7c7f0713e2db4ea7195fb58db13db8",
+          "symptom": "Blower air flow too low",
+          "original_problem": "Clogged filter or air intake screen",
+          "original_action": "Check and/or replace",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-006",
+          "title": "鼓风机出风量偏小时核对暖风芯或蒸发器芯堵塞",
+          "rectangle": [
+            43.3,
+            254.7210235595703,
+            401.6374206542969,
+            276.59625244140625
+          ],
+          "raster_sha256": "a927db0c6c20b34e140e45c77427c16547381da528859d877aeffea4ba344bea",
+          "symptom": "Blower air flow too low",
+          "original_problem": "Heater core or evaporator core clogged",
+          "original_action": "Clean",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-007",
+          "title": "暖风无法关闭时核对暖风软管接法不正确",
+          "rectangle": [
+            43.3,
+            278.66595458984375,
+            508.7488708496094,
+            290.2249755859375
+          ],
+          "raster_sha256": "0c6df9e1bd7973908c10fb03aa7aa6ae329933ded4ee39764d2f9ff2c0f44bf5",
+          "symptom": "Heater will not shut off",
+          "original_problem": "Heater hoses connected incorrectly",
+          "original_action": "Contact your authorized dealer.",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-008",
+          "title": "暖风无法关闭时核对暖风拉索或水阀调整不当",
+          "rectangle": [
+            43.3,
+            302.70550537109375,
+            508.7488708496094,
+            324.58074951171875
+          ],
+          "raster_sha256": "de0eba4e06cffb48cdd93adccaa6c8e43efb0b70b6cd7a6d134716f7dafd8903",
+          "symptom": "Heater will not shut off",
+          "original_problem": "Bowden cable/water valve not adjusted properly",
+          "original_action": "Contact your authorized dealer.",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-009",
+          "title": "空调不制冷时核对供电电压过低",
+          "rectangle": [
+            43.3,
+            326.5557861328125,
+            508.7488708496094,
+            338.1148376464844
+          ],
+          "raster_sha256": "5d8737e540de7dea145add4146cf17ae7400c12ff563d16938ba4d0dc6a5e783",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Voltage too low",
+          "original_action": "Contact your authorized dealer.",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-010",
+          "title": "空调不制冷时核对制冷剂不足",
+          "rectangle": [
+            43.3,
+            350.59539794921875,
+            508.7488708496094,
+            362.0597839355469
+          ],
+          "raster_sha256": "b8fa33a84f475cdbb1e01cea90229353af4f2fe9ba5a3d5239bf0e011a77b641",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Insufficient refrigerant",
+          "original_action": "Contact your authorized dealer.",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-011",
+          "title": "空调不制冷时核对驱动皮带打滑",
+          "rectangle": [
+            43.3,
+            374.4456787109375,
+            455.36590576171875,
+            386.00469970703125
+          ],
+          "raster_sha256": "19be887cf24e7b6c513b72ef365c1e61efd2a571f542baf0d7947fc0c7b2547f",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Drive belt slippage",
+          "original_action": "Check belt tension",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-012",
+          "title": "空调不制冷时核对压缩机开关未接通",
+          "rectangle": [
+            43.3,
+            398.4852294921875,
+            494.31390380859375,
+            409.94964599609375
+          ],
+          "raster_sha256": "19ca7be7eb2732ff66ac0c590107437db69dc5c109747366d098123805f491bc",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Compressor switch not turned on",
+          "original_action": "Turn compressor switch ON",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-013",
+          "title": "空调间歇制冷时核对前角处进风受阻",
+          "rectangle": [
+            43.3,
+            422.33551025390625,
+            514.3737182617188,
+            444.3053894042969
+          ],
+          "raster_sha256": "d278f85e94878b8223fdd4925d7a895e8acd115a40b6ab868e1f80286537079f",
+          "symptom": "Intermittent cooling",
+          "original_problem": "Air supply restricted in front corners",
+          "original_action": "Clean radiator, oil cooler and air conditioner condenser",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-014",
+          "title": "座椅悬挂不工作时核对熔断器熔断",
+          "rectangle": [
+            43.3,
+            456.6912841796875,
+            437.2463073730469,
+            468.2503356933594
+          ],
+          "raster_sha256": "9213413db820e7358688ca7a63b2ff22f06450e6384628e7eca6b590654b3e85",
+          "symptom": "Seat suspension not working",
+          "original_problem": "Fuses blown",
+          "original_action": "Replace fuses",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-015",
+          "title": "收音机不工作时核对熔断器熔断",
+          "rectangle": [
+            43.3,
+            480.63623046875,
+            432.5320739746094,
+            492.19525146484375
+          ],
+          "raster_sha256": "c3ddb7087be7d360234f5be0cc940a9ceb3c19c3d3a956f0b3ae78e856bca816",
+          "symptom": "Radio does not work",
+          "original_problem": "Blown fuse",
+          "original_action": "Replace fuse",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-016",
+          "title": "拖拉机颠簸和跳动时核对动力跳跃或车轮跳动",
+          "rectangle": [
+            43.3,
+            504.58111572265625,
+            473.1135559082031,
+            516.14013671875
+          ],
+          "raster_sha256": "d13e771a8a68532197474abaede18cee136cfdaecc60ba3d5ebad02a79a2a28e",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Check load distribution",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-017",
+          "title": "拖拉机颠簸和跳动时核对车轮紧固件松动",
+          "rectangle": [
+            43.3,
+            600.36083984375,
+            533.9033813476562,
+            611.8252563476562
+          ],
+          "raster_sha256": "f508e7a151d863ffd961ae2237a45c94906a9d002aa78b2c0342b4234e94ba83",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Loose wheel hardware",
+          "original_action": "Tighten all hardware to correct torque",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-018",
+          "title": "驾驶室进灰时检查滤芯安装是否正确",
+          "rectangle": [
+            373.9164123535156,
+            135.09095764160156,
+            516.1041259765625,
+            146.55535888671875
+          ],
+          "raster_sha256": "74619f7f835e39e0bb1f581782246e966f486ddb5da099e028796c773bcf4a45",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Defective seal around filter element",
+          "original_action": "Check filter for correct installation",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-019",
+          "title": "拖拉机跳动时核对现有配重",
+          "rectangle": [
+            373.9164123535156,
+            528.6206665039062,
+            437.8117370605469,
+            540.0850830078125
+          ],
+          "raster_sha256": "3373ab8b1d8640bc5f2894109072c510b51e393b4ed5b7172bd45a3b406afeaa",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Check ballasts",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-020",
+          "title": "拖拉机跳动时核对轮胎压力",
+          "rectangle": [
+            373.9164123535156,
+            552.5656127929688,
+            458.52740478515625,
+            564.030029296875
+          ],
+          "raster_sha256": "5800a1e97c19d614415c3a9de5cb8333c355c1088b29cf50877c91ecee3ed245",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Check tire pressure",
+          "page": 790
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-021",
+          "title": "拖拉机跳动时按工况选配重",
+          "rectangle": [
+            373.9164123535156,
+            576.5105590820312,
+            464.27801513671875,
+            587.9749755859375
+          ],
+          "raster_sha256": "c8e6e0b79d2b42208346617b9a6303b32c08bc8aa70a6e7f73607ca274542b85",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Select correct ballast",
+          "page": 790
+        }
+      ]
+    },
+    "OMAL217682:791": {
+      "source_id": "SRC-JD-OMAL217682-D7-EU",
+      "manual_sha256": "9b6e6b347d42b9ebffe385b0952be819f00a2a4c047625ce3bd5b137cb50d038",
+      "physical_page": 791,
+      "printed_page": "130-7",
+      "original_render_sha256": "6c634b8147adc69c45dedcbe192ecc01f0cf18d6f16f37841d9f8c6d74849c86",
+      "entries": [
+        "KB-JD-OMAL217682-D7-FAULT-P791-001",
+        "KB-JD-OMAL217682-D7-FAULT-P791-002",
+        "KB-JD-OMAL217682-D7-FAULT-P791-003",
+        "KB-JD-OMAL217682-D7-FAULT-P791-004",
+        "KB-JD-OMAL217682-D7-FAULT-P791-005",
+        "KB-JD-OMAL217682-D7-FAULT-P791-006",
+        "KB-JD-OMAL217682-D7-FAULT-P791-007",
+        "KB-JD-OMAL217682-D7-FAULT-P791-008",
+        "KB-JD-OMAL217682-D7-FAULT-P791-009",
+        "KB-JD-OMAL217682-D7-FAULT-P791-010",
+        "KB-JD-OMAL217682-D7-FAULT-P791-011",
+        "KB-JD-OMAL217682-D7-FAULT-P791-012",
+        "KB-JD-OMAL217682-D7-FAULT-P791-013"
+      ],
+      "alternate_citations": [],
+      "supporting_citations": [],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-001",
+          "title": "收音机显示 NO CD时核对CD 无法播放",
+          "rectangle": [
+            76.5,
+            111.14601135253906,
+            502.59527587890625,
+            122.61041259765625
+          ],
+          "raster_sha256": "dab7204ceb36324cc56cb7861ea1c451d4211a80c48d78533dc2607c71d23ad5",
+          "symptom": "”NO CD” displayed",
+          "original_problem": "CD does not play",
+          "original_action": "Load CD in the player",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-002",
+          "title": "收音机显示 NO PLAYABLE DISC时核对介质上没有可播放的文件",
+          "rectangle": [
+            76.5,
+            135.09095764160156,
+            471.98651123046875,
+            146.55535888671875
+          ],
+          "raster_sha256": "2dc073b874e1ad352eba00c60dfeb42774c1988a903218c50855744169ac3751",
+          "symptom": "”NO PLAYABLE DISC” displayed",
+          "original_problem": "No playable files on media",
+          "original_action": "Change media",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-003",
+          "title": "收音机显示 NO MUSIC FILES时核对介质上没有可播放的文件",
+          "rectangle": [
+            76.5,
+            165.6609649658203,
+            526.9500732421875,
+            177.1253662109375
+          ],
+          "raster_sha256": "66445b8fb8d261e2e21ecf0154971ef9177d911f0b23efb5a0bb0d94d72e274f",
+          "symptom": "”NO MUSIC FILES” displayed",
+          "original_problem": "No playable files on media",
+          "original_action": "Include music files to media",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-004",
+          "title": "收音机显示 Front AUX UNPLUGGED时核对已接 iPod，前置 AUX 音频线未接",
+          "rectangle": [
+            76.5,
+            196.23097229003906,
+            510.6845703125,
+            218.106201171875
+          ],
+          "raster_sha256": "9f0a61480076f2b2a5aa477b5fddeaaeb8a30735e6446b4575d5a64300be4539",
+          "symptom": "”Front AUX UNPLUGGED” displayed",
+          "original_problem": "No front aux cable connected, iPod connected",
+          "original_action": "Connect front aux cable",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-005",
+          "title": "收音机显示 iPod NOT SUPPORTED时核对所接 iPod 不受支持",
+          "rectangle": [
+            76.5,
+            237.1171417236328,
+            478.79620361328125,
+            248.67620849609375
+          ],
+          "raster_sha256": "364bc361709f486be49af30368598933a9b3991759976c3c2fbd9fb2a56cc6fd",
+          "symptom": "”iPod NOT SUPPORTED” displayed",
+          "original_problem": "iPod connected not supported",
+          "original_action": "Disconnect iPod",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-006",
+          "title": "收音机显示 USB NOT SUPPORTED时核对所接 USB 介质不受支持",
+          "rectangle": [
+            76.5,
+            267.78179931640625,
+            479.3138427734375,
+            289.65704345703125
+          ],
+          "raster_sha256": "0439811c6780fbdcc3e543a12892594bbe34f172bbfd8fe2f5979cd78c3f18f2",
+          "symptom": "”USB NOT SUPPORTED” displayed",
+          "original_problem": "Connected USB medium not supported",
+          "original_action": "Disconnect USB",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-007",
+          "title": "CD-R 介质质量会影响收音机播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "quality",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-008",
+          "title": "录制方式会影响 CD-R 播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "the method of recording",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-009",
+          "title": "录入音源质量会影响 CD-R 播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "the quality of the music that has been recorded",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-010",
+          "title": "CD-R 保管及使用方式会影响播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "the way the CD-R has been handled",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-011",
+          "title": "读盘故障用已确认正常的 CD 对照",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "Play CD you know is good to see if error persists.",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-012",
+          "title": "读盘问题反复或无法纠正时联系经销商",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "If an error occurs repeatedly or if an error cannot be corrected, contact your dealer.",
+          "page": 791
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-013",
+          "title": "收音机显示错误讯息时记录并转告经销商",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "If the radio shows an error message, write it down and inform the dealer.",
+          "page": 791
+        }
+      ]
+    },
+    "OMAL219396:718": {
+      "source_id": "SRC-JD-OMAL219396-L6-EU",
+      "manual_sha256": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+      "physical_page": 718,
+      "printed_page": "130-4",
+      "original_render_sha256": "b064bbe949aed4ad2a15aefd40a4ca9f86c46c1eac9bce389ec713271d3f4ed3",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-OMAL217682-D7-FAULT-P788-001",
+        "KB-JD-OMAL217682-D7-FAULT-P788-002",
+        "KB-JD-OMAL217682-D7-FAULT-P788-003",
+        "KB-JD-OMAL217682-D7-FAULT-P788-004",
+        "KB-JD-OMAL217682-D7-FAULT-P788-005",
+        "KB-JD-OMAL217682-D7-FAULT-P788-006",
+        "KB-JD-OMAL217682-D7-FAULT-P788-007",
+        "KB-JD-OMAL217682-D7-FAULT-P788-008",
+        "KB-JD-OMAL217682-D7-FAULT-P788-009",
+        "KB-JD-OMAL217682-D7-FAULT-P788-010",
+        "KB-JD-OMAL217682-D7-FAULT-P788-011",
+        "KB-JD-OMAL217682-D7-FAULT-P788-012",
+        "KB-JD-OMAL217682-D7-FAULT-P788-013",
+        "KB-JD-OMAL217682-D7-FAULT-P788-014",
+        "KB-JD-OMAL217682-D7-FAULT-P788-015",
+        "KB-JD-OMAL217682-D7-FAULT-P788-016",
+        "KB-JD-OMAL217682-D7-FAULT-P788-017",
+        "KB-JD-OMAL217682-D7-FAULT-P788-018",
+        "KB-JD-OMAL217682-D7-FAULT-P788-019",
+        "KB-JD-OMAL217682-D7-FAULT-P788-020",
+        "KB-JD-OMAL217682-D7-FAULT-P788-021",
+        "KB-JD-OMAL217682-D7-FAULT-P788-022"
+      ],
+      "supporting_citations": [
+        "KB-JD-OMAL217682-D7-FAULT-P789-001"
+      ],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-001",
+          "title": "发动机难启动或无法启动时核对油箱无燃油",
+          "rectangle": [
+            43.3,
+            116.72999572753906,
+            412.606689453125,
+            128.2890625
+          ],
+          "raster_sha256": "903c2611de5230854638cd5ff033c4637071592635c0e5da24c5b4aad91a87f7",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "No fuel in the tank",
+          "original_action": "Fill tank.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-002",
+          "title": "发动机难启动或无法启动时核对燃油系统内有空气",
+          "rectangle": [
+            43.3,
+            140.67494201660156,
+            487.04132080078125,
+            152.13934326171875
+          ],
+          "raster_sha256": "d48099540d049b37e850b12c29473af24e3a72210994d64f2cae8931af6dadb1",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Air in fuel system",
+          "original_action": "Bleed air from fuel system",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-003",
+          "title": "发动机难启动或无法启动时核对燃油泵不工作",
+          "rectangle": [
+            43.3,
+            164.5252227783203,
+            516.9214477539062,
+            196.90594482421875
+          ],
+          "raster_sha256": "387136aa2e47e1adaf77228fe49ae22b353162ae5c7737c0829697218902e533",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Fuel pump does not work",
+          "original_action": "Turn key switch on and listen for pumping noise to make sure fuel pump is working",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-004",
+          "title": "发动机难启动或无法启动时核对环境天气太冷",
+          "rectangle": [
+            43.3,
+            209.2918243408203,
+            499.8741760253906,
+            220.7562255859375
+          ],
+          "raster_sha256": "9a86da4db82b73e9efe04d49d214235d6768db00be4cd7b4b8f13b6f23072db3",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Weather too cold",
+          "original_action": "Use cold-weather starting aid",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-005",
+          "title": "发动机难启动或无法启动时核对燃油滤清器污染",
+          "rectangle": [
+            43.3,
+            233.2367706298828,
+            443.5174255371094,
+            244.701171875
+          ],
+          "raster_sha256": "77911b426b8fd1a69691f08f01a18315e6475b467205e8d86360a561450fbc37",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Fuel filter contaminated",
+          "original_action": "Replace filter(s)",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-006",
+          "title": "发动机难启动或无法启动时核对发动机机油黏度过高",
+          "rectangle": [
+            43.3,
+            257.0870361328125,
+            476.4422302246094,
+            268.55145263671875
+          ],
+          "raster_sha256": "6a07c0d350ae340142eeb2d073dc6a2df83fdab7cd6eaa95a1122b050996542a",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Engine oil too viscous",
+          "original_action": "Use correct viscosity oil",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-007",
+          "title": "发动机难启动或无法启动时核对预热塞故障",
+          "rectangle": [
+            43.3,
+            280.93731689453125,
+            525.4745483398438,
+            292.4017333984375
+          ],
+          "raster_sha256": "cbac640e1c80ec9502d9bf60605c23d23b2f1248232d33c26a8c9d48e2b60c8d",
+          "symptom": "Engine hard to start or will not start",
+          "original_problem": "Faulty glow plugs",
+          "original_action": "Have them checked by your dealer.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-008",
+          "title": "发动机敲击时核对发动机机油不足",
+          "rectangle": [
+            43.3,
+            304.78759765625,
+            408.9477233886719,
+            316.3466491699219
+          ],
+          "raster_sha256": "ac66d43dfffcb033420dde7a3f77ec27904f3caab60474e7b25a2c4912d0dcd2",
+          "symptom": "Engine knocks",
+          "original_problem": "Insufficient oil in engine",
+          "original_action": "Add oil.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-009",
+          "title": "发动机过热时核对冷却液液位不足",
+          "rectangle": [
+            43.3,
+            328.63787841796875,
+            536.1871337890625,
+            350.6077575683594
+          ],
+          "raster_sha256": "684515a07c83f326c8fa69e41bd849657f359a5dd0ec7b708244e53aa51971fe",
+          "symptom": "Engine overheating",
+          "original_problem": "Insufficient coolant level",
+          "original_action": "Fill radiator to prescribed level. Check cooling system for leaks.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-010",
+          "title": "发动机过热时核对风扇皮带松弛或损坏",
+          "rectangle": [
+            43.3,
+            363.08831787109375,
+            521.8675537109375,
+            374.5527038574219
+          ],
+          "raster_sha256": "3ec575b98dfbd11f2b1f463fe6526ffaf7c2da8d4746483b451cc3ad81dc8c00",
+          "symptom": "Engine overheating",
+          "original_problem": "Loose or defective fan belt",
+          "original_action": "Inspect and replace belt if needed.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-011",
+          "title": "发动机过热时核对黏性风扇积污",
+          "rectangle": [
+            43.3,
+            387.03326416015625,
+            510.7563781738281,
+            408.9084777832031
+          ],
+          "raster_sha256": "2ec47362c50a8b26daa3ce8bcafcf8ebf0b33d906a9542d2427c032fa554a997",
+          "symptom": "Engine overheating",
+          "original_problem": "Viscous fan is dirty",
+          "original_action": "Clean the bimetallic spring with compressed air.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-012",
+          "title": "发动机过热时核对黏性风扇故障",
+          "rectangle": [
+            43.3,
+            421.3890380859375,
+            529.7646484375,
+            443.2642517089844
+          ],
+          "raster_sha256": "1b1821ebbc0380df43c2b433ac65583dc7f9821fa70668d46fd0f28502b9010b",
+          "symptom": "Engine overheating",
+          "original_problem": "Viscous fan defective",
+          "original_action": "Have the viscous fan checked by an authorized dealer.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-013",
+          "title": "发动机过热时核对冷却系统需要冲洗",
+          "rectangle": [
+            43.3,
+            455.74481201171875,
+            531.1304321289062,
+            467.2091979980469
+          ],
+          "raster_sha256": "9be03d7d8c01479ffba768ecb85cbce78a662cd545b55dfe8b27906000308fd8",
+          "symptom": "Engine overheating",
+          "original_problem": "Cooling system needs flushing",
+          "original_action": "Drain, flush and refill cooling system.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-014",
+          "title": "发动机过热时核对油冷却器或防护栅积污",
+          "rectangle": [
+            43.3,
+            479.68975830078125,
+            486.52838134765625,
+            501.5649719238281
+          ],
+          "raster_sha256": "ac93eeef93a7c8aeff4bd089335042d3c5db39674882049a907e1a0e04d77ff1",
+          "symptom": "Engine overheating",
+          "original_problem": "Oil cooler or protective grille contaminated",
+          "original_action": "Clean oil cooler and grille.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-015",
+          "title": "发动机过热时核对节温器故障",
+          "rectangle": [
+            43.3,
+            503.5400390625,
+            505.6029968261719,
+            515.0990600585938
+          ],
+          "raster_sha256": "954500a39d75e0ffc3c08b27e3510b8bcb9af200bb86d6d8b5a2425d50adbe04",
+          "symptom": "Engine overheating",
+          "original_problem": "Defective thermostat",
+          "original_action": "Remove and check thermostat",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-016",
+          "title": "发动机机油压力低时核对发动机机油液位过低",
+          "rectangle": [
+            43.3,
+            527.3903198242188,
+            408.9477233886719,
+            538.854736328125
+          ],
+          "raster_sha256": "a98c4af4a6460c637653304d1cc99f2180d5fa5e62bfcf410acbf6ecb1cdc370",
+          "symptom": "Low engine oil pressure",
+          "original_problem": "Engine oil level too low",
+          "original_action": "Add oil.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-017",
+          "title": "发动机机油消耗过多时核对机油黏度偏低",
+          "rectangle": [
+            43.3,
+            551.2406005859375,
+            523.5247802734375,
+            573.2105102539062
+          ],
+          "raster_sha256": "1e1e244909b67a35b1eadf2924b5f678cbe7fc3d51df9268bdfa200761ef5932",
+          "symptom": "Excessive oil consumption",
+          "original_problem": "Oil of too low viscosity",
+          "original_action": "Drain and top up with oil of correct viscosity.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-018",
+          "title": "发动机机油消耗过多时核对机油存在泄漏",
+          "rectangle": [
+            43.3,
+            585.5963745117188,
+            494.82965087890625,
+            597.1554565429688
+          ],
+          "raster_sha256": "0c8ea40d6855a99be3b27c65d686638a76050dbaaeb26184f28018df6a74c95b",
+          "symptom": "Excessive oil consumption",
+          "original_problem": "Leaking",
+          "original_action": "Check oil lines and gaskets.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-019",
+          "title": "耗油量高时核对燃油不适用",
+          "rectangle": [
+            43.3,
+            609.6359252929688,
+            444.9172058105469,
+            621.100341796875
+          ],
+          "raster_sha256": "8640f7afa10b7dac32536d8a77f1679e1e6181a13d5d3009f34888678925b6fd",
+          "symptom": "High fuel consumption",
+          "original_problem": "Unsuitable fuel",
+          "original_action": "Use proper fuel.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-020",
+          "title": "耗油量高时核对气门间隙不正确",
+          "rectangle": [
+            43.3,
+            633.4862670898438,
+            525.4745483398438,
+            644.95068359375
+          ],
+          "raster_sha256": "ea6fdb5a6430ecbeb3cfd22d971e49ee1a78244fcc3b3380314d9ab20739d6b5",
+          "symptom": "High fuel consumption",
+          "original_problem": "Incorrect valve clearance",
+          "original_action": "Have them checked by your dealer.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-021",
+          "title": "耗油量高时核对喷油器积污或损坏",
+          "rectangle": [
+            43.3,
+            657.3365478515625,
+            525.4745483398438,
+            668.8009643554688
+          ],
+          "raster_sha256": "441d6812b10a4fbcd512f54bebe3ec69ff80c5ddefd80ffa3b1ebd58d21101c1",
+          "symptom": "High fuel consumption",
+          "original_problem": "Injectors dirty or damaged",
+          "original_action": "Have them checked by your dealer.",
+          "page": 718
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P788-022",
+          "title": "耗油量高时核对喷油正时设置不正确",
+          "rectangle": [
+            43.3,
+            681.1868286132812,
+            525.4745483398438,
+            692.6512451171875
+          ],
+          "raster_sha256": "531392df8146c66ff9e7b2cb807b7cbc54412d1efcced0a0535e51953bcbc972",
+          "symptom": "High fuel consumption",
+          "original_problem": "Injection time incorrectly set",
+          "original_action": "Have them checked by your dealer.",
+          "page": 718
+        }
+      ]
+    },
+    "OMAL219396:719": {
+      "source_id": "SRC-JD-OMAL219396-L6-EU",
+      "manual_sha256": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+      "physical_page": 719,
+      "printed_page": "130-5",
+      "original_render_sha256": "cd1fcacd1ec9b23415025b3581cf1d518a7badbd8fe20cbd8bd6829d8afdb259",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-OMAL217682-D7-FAULT-P789-001",
+        "KB-JD-OMAL217682-D7-FAULT-P789-002",
+        "KB-JD-OMAL217682-D7-FAULT-P789-003",
+        "KB-JD-OMAL217682-D7-FAULT-P789-004",
+        "KB-JD-OMAL217682-D7-FAULT-P789-005",
+        "KB-JD-OMAL217682-D7-FAULT-P789-006",
+        "KB-JD-OMAL217682-D7-FAULT-P789-007",
+        "KB-JD-OMAL217682-D7-FAULT-P789-008",
+        "KB-JD-OMAL217682-D7-FAULT-P789-009",
+        "KB-JD-OMAL217682-D7-FAULT-P789-010",
+        "KB-JD-OMAL217682-D7-FAULT-P789-011",
+        "KB-JD-OMAL217682-D7-FAULT-P789-012",
+        "KB-JD-OMAL217682-D7-FAULT-P789-013",
+        "KB-JD-OMAL217682-D7-FAULT-P789-014",
+        "KB-JD-OMAL217682-D7-FAULT-P789-015",
+        "KB-JD-OMAL217682-D7-FAULT-P789-016",
+        "KB-JD-OMAL217682-D7-FAULT-P789-017",
+        "KB-JD-OMAL217682-D7-FAULT-P789-018",
+        "KB-JD-OMAL217682-D7-FAULT-P789-019",
+        "KB-JD-OMAL217682-D7-FAULT-P789-020"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-001",
+          "title": "耗油量高时核对空气滤清器堵塞或积污",
+          "rectangle": [
+            76.5,
+            93.16340637207031,
+            498.1883239746094,
+            104.6278076171875
+          ],
+          "raster_sha256": "b2147cd926cd50247cc9011ded84b30f1fea62d8e145497a0b21bc292b87c1e0",
+          "symptom": "High fuel consumption",
+          "original_problem": "Clogged or dirty air cleaner",
+          "original_action": "Clean the air cleaner",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-002",
+          "title": "发动机排黑烟或灰烟时核对燃油不适用",
+          "rectangle": [
+            76.5,
+            117.01368713378906,
+            478.0840148925781,
+            138.888916015625
+          ],
+          "raster_sha256": "76c861ef1f19c7b6d2ed02ed3559e3911ccfeed3bf58a6f8ad4f401edc0a418a",
+          "symptom": "Engine emits black or gray exhaust smoke",
+          "original_problem": "Unsuitable fuel",
+          "original_action": "Use proper fuel.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-003",
+          "title": "发动机排黑烟或灰烟时核对空气滤清器堵塞",
+          "rectangle": [
+            76.5,
+            141.05323791503906,
+            498.1883239746094,
+            152.51763916015625
+          ],
+          "raster_sha256": "8035c04dea1b38da2b098393f40c1b5991e1615aa419ca0cdf7043be71d9b1d7",
+          "symptom": "Engine emits black or gray exhaust smoke",
+          "original_problem": "Clogged air cleaner",
+          "original_action": "Clean the air cleaner",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-004",
+          "title": "发动机排黑烟或灰烟时核对喷油器积污或损坏",
+          "rectangle": [
+            76.5,
+            164.9035186767578,
+            558.641357421875,
+            176.367919921875
+          ],
+          "raster_sha256": "abe184eb6c631f0fd8ff737a68f2b21cd1f0fd68a8d29a00beaefa10eccfb38f",
+          "symptom": "Engine emits black or gray exhaust smoke",
+          "original_problem": "Injectors dirty or damaged",
+          "original_action": "Have them checked by your dealer.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-005",
+          "title": "发动机排白烟时核对燃油不适用",
+          "rectangle": [
+            76.5,
+            188.75379943847656,
+            478.0840148925781,
+            200.3128662109375
+          ],
+          "raster_sha256": "654773e00c81e385f759247502bfd3a6f95bfdc603473eae6c7cf76a5602d558",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Unsuitable fuel",
+          "original_action": "Use proper fuel.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-006",
+          "title": "发动机排白烟时核对发动机温度过低",
+          "rectangle": [
+            76.5,
+            212.69874572753906,
+            554.16552734375,
+            234.573974609375
+          ],
+          "raster_sha256": "4862903f15378d8df1da4c5b4c031f17cccb849ab0404d6163b63377e8b3c1bb",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Engine too cold",
+          "original_action": "Run engine until normal operating temperature is reached.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-007",
+          "title": "发动机排白烟时核对节温器故障",
+          "rectangle": [
+            76.5,
+            246.95985412597656,
+            495.0442199707031,
+            258.5189208984375
+          ],
+          "raster_sha256": "43441b8a7b8863e0796a0463cf467c458d695ceaeba8ded37d0662ebbf114332",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Defective thermostat",
+          "original_action": "Replace thermostat.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-008",
+          "title": "发动机排白烟时核对喷油正时设置不正确",
+          "rectangle": [
+            76.5,
+            270.81011962890625,
+            558.641357421875,
+            282.2745361328125
+          ],
+          "raster_sha256": "3174e51cdc14a6b664a56a3b1dbcae6ec74a05685cdb24e743e4337620d856db",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Injection time incorrectly set",
+          "original_action": "Have them checked by your dealer.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-009",
+          "title": "发动机排白烟时核对预热塞故障",
+          "rectangle": [
+            76.5,
+            294.660400390625,
+            558.641357421875,
+            306.12481689453125
+          ],
+          "raster_sha256": "dab4682df8f696e78fdffab877176fce18fba3a6350a8226d71ed1e2dbb9ad25",
+          "symptom": "Engine emits white smoke",
+          "original_problem": "Faulty glow plugs",
+          "original_action": "Have them checked by your dealer.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-010",
+          "title": "蓄电池不充电时核对线缆连接松动或氧化",
+          "rectangle": [
+            76.5,
+            392.65740966796875,
+            480.17889404296875,
+            404.2164306640625
+          ],
+          "raster_sha256": "3fca35e4903972bb34378a0a667c6f647edb15b716bfa9adb20e1a74103d0493",
+          "symptom": "Battery will not charge",
+          "original_problem": "Cable connections loose or oxidized",
+          "original_action": "Clean or tighten.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-011",
+          "title": "蓄电池不充电时核对交流发电机故障",
+          "rectangle": [
+            76.5,
+            416.69696044921875,
+            518.5107421875,
+            428.161376953125
+          ],
+          "raster_sha256": "7a4c4d3c4b2e8178382c7c8a81277ba812a67d440c0b8ea518189f5a43950851",
+          "symptom": "Battery will not charge",
+          "original_problem": "Alternator fault",
+          "original_action": "See an authorized dealer.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-012",
+          "title": "蓄电池不充电时核对蓄电池硫酸盐化",
+          "rectangle": [
+            76.5,
+            440.64190673828125,
+            566.2301635742188,
+            462.51715087890625
+          ],
+          "raster_sha256": "95d877a7dd5bd39aa9535a87897c9091c94ec7af70b884e3b2846c198a34942f",
+          "symptom": "Battery will not charge",
+          "original_problem": "Sulfated battery",
+          "original_action": "Check specific gravity and electrolyte level of battery.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-013",
+          "title": "蓄电池不充电时核对V 形皮带松弛或损坏",
+          "rectangle": [
+            76.5,
+            474.903076171875,
+            552.9515380859375,
+            486.46209716796875
+          ],
+          "raster_sha256": "1763fb5e50f495f2d9da65ca701a3dfc0f4b619832a5e14fbed42742d06714fc",
+          "symptom": "Battery will not charge",
+          "original_problem": "Loose or defective V-belt",
+          "original_action": "Adjust belt tension or replace belt.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-014",
+          "title": "起动电机不工作时核对线缆连接松动或氧化",
+          "rectangle": [
+            76.5,
+            498.8480224609375,
+            480.17889404296875,
+            510.3124084472656
+          ],
+          "raster_sha256": "7e00e17b8acb8d77bb156555c391bfd8bda9cf8f66c383f2ea6416ef91480b6a",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Cable connections loose or oxidized",
+          "original_action": "Clean or tighten.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-015",
+          "title": "起动电机不工作时核对蓄电池电量不足",
+          "rectangle": [
+            76.5,
+            522.6983032226562,
+            529.2479858398438,
+            534.25732421875
+          ],
+          "raster_sha256": "42564103580607c35163866f7e929c507c3fa4e9e50f69fa422adfe1a627f7ef",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Weak battery",
+          "original_action": "Check and recharge battery.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-016",
+          "title": "起动电机不工作时核对熔断器熔断",
+          "rectangle": [
+            76.5,
+            546.7378540039062,
+            468.3190612792969,
+            558.2022705078125
+          ],
+          "raster_sha256": "2715f3006f77a65c753b3be52db9c9761bc1f32a2a8a7ec89a5b79812fbb67f2",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Blown fuse",
+          "original_action": "Replace fuse.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-017",
+          "title": "起动电机不工作时核对起动电机故障",
+          "rectangle": [
+            76.5,
+            570.6828002929688,
+            518.5107421875,
+            582.147216796875
+          ],
+          "raster_sha256": "5e1a15a0ae275c4639f737710ff312fb538ad9e9a30752c9a6dda71ada3fb0a0",
+          "symptom": "Starter motor inoperative",
+          "original_problem": "Defect in starter motor",
+          "original_action": "See an authorized dealer.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-018",
+          "title": "起动电机带转慢时核对蓄电池电量不足",
+          "rectangle": [
+            76.5,
+            594.5330200195312,
+            529.2479858398438,
+            606.0921020507812
+          ],
+          "raster_sha256": "9048c019d534501c62da14561a5c88912d8c181c6924c07af773aeb3a8e34f22",
+          "symptom": "Starter motor cranks slowly",
+          "original_problem": "Weak battery",
+          "original_action": "Check and recharge battery.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-019",
+          "title": "起动电机带转慢时核对线缆连接松动或氧化",
+          "rectangle": [
+            76.5,
+            618.5726318359375,
+            480.17889404296875,
+            630.0370483398438
+          ],
+          "raster_sha256": "89cb6f932a2fb0a8200197da5e2c1e4ebcc7c4ec17bcab628332560e89cf6d0d",
+          "symptom": "Starter motor cranks slowly",
+          "original_problem": "Cable connections loose or oxidized",
+          "original_action": "Clean or tighten.",
+          "page": 719
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P789-020",
+          "title": "起动电机带转慢时核对起动电机故障",
+          "rectangle": [
+            76.5,
+            642.517578125,
+            518.5107421875,
+            653.9819946289062
+          ],
+          "raster_sha256": "2e39aa9ab7554a82858fe84dcba4fc52fa51fe2b4dc047c76a3989075ff024aa",
+          "symptom": "Starter motor cranks slowly",
+          "original_problem": "Defect in starter motor",
+          "original_action": "See an authorized dealer.",
+          "page": 719
+        }
+      ]
+    },
+    "OMAL219396:720": {
+      "source_id": "SRC-JD-OMAL219396-L6-EU",
+      "manual_sha256": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+      "physical_page": 720,
+      "printed_page": "130-6",
+      "original_render_sha256": "6cc204e6216abfc362e8ca16eab457ced6ec9ca13c36902d2132f14d3198dc43",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-OMAL217682-D7-FAULT-P790-001",
+        "KB-JD-OMAL217682-D7-FAULT-P790-002",
+        "KB-JD-OMAL217682-D7-FAULT-P790-003",
+        "KB-JD-OMAL217682-D7-FAULT-P790-004",
+        "KB-JD-OMAL217682-D7-FAULT-P790-005",
+        "KB-JD-OMAL217682-D7-FAULT-P790-006",
+        "KB-JD-OMAL217682-D7-FAULT-P790-007",
+        "KB-JD-OMAL217682-D7-FAULT-P790-008",
+        "KB-JD-OMAL217682-D7-FAULT-P790-009",
+        "KB-JD-OMAL217682-D7-FAULT-P790-010",
+        "KB-JD-OMAL217682-D7-FAULT-P790-011",
+        "KB-JD-OMAL217682-D7-FAULT-P790-012",
+        "KB-JD-OMAL217682-D7-FAULT-P790-013",
+        "KB-JD-OMAL217682-D7-FAULT-P790-014",
+        "KB-JD-OMAL217682-D7-FAULT-P790-015",
+        "KB-JD-OMAL217682-D7-FAULT-P790-016",
+        "KB-JD-OMAL217682-D7-FAULT-P790-017",
+        "KB-JD-OMAL217682-D7-FAULT-P790-018",
+        "KB-JD-OMAL217682-D7-FAULT-P790-019",
+        "KB-JD-OMAL217682-D7-FAULT-P790-020",
+        "KB-JD-OMAL217682-D7-FAULT-P790-021"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-001",
+          "title": "鼓风时驾驶室仍进灰时核对滤芯周围的密封损坏",
+          "rectangle": [
+            43.3,
+            111.14601135253906,
+            464.7622985839844,
+            122.61041259765625
+          ],
+          "raster_sha256": "c91e10c25cbbf249d5180362a4b99beca64f16eb499927a89696cfb6155c3643",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Defective seal around filter element",
+          "original_action": "Check seal condition",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-002",
+          "title": "鼓风时驾驶室仍进灰时核对滤清器损坏",
+          "rectangle": [
+            43.3,
+            159.03590393066406,
+            432.5226135253906,
+            170.50030517578125
+          ],
+          "raster_sha256": "3eb22eb2dad2b7844db1508e4d18253369f5d303fc72439f3ded0239f7a1b406",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Defective filter",
+          "original_action": "Replace filter",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-003",
+          "title": "鼓风时驾驶室仍进灰时核对进风系统漏风过多",
+          "rectangle": [
+            43.3,
+            182.8861846923828,
+            434.4694519042969,
+            194.44525146484375
+          ],
+          "raster_sha256": "382412cad5192f710b6bd61984cd80d21d1c4febf35a543624a956678531956e",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Excessive air leakage",
+          "original_action": "Seal air leaks",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-004",
+          "title": "鼓风时驾驶室仍进灰时核对鼓风机出风量偏小",
+          "rectangle": [
+            43.3,
+            206.92579650878906,
+            507.25726318359375,
+            218.39019775390625
+          ],
+          "raster_sha256": "a5b63d120841dc384ebb6c6bf4780cc5d7178fd658076e1eae328e6edfbbeb0e",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Blower air flow too low",
+          "original_action": "See \"Blower Air Flow Too Low\"",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-005",
+          "title": "鼓风机出风量偏小时核对滤清器或进气滤网堵塞",
+          "rectangle": [
+            43.3,
+            230.87074279785156,
+            467.3734436035156,
+            242.33514404296875
+          ],
+          "raster_sha256": "5c2031b6aee9dc652e40f6f8145a83de6f7c7f0713e2db4ea7195fb58db13db8",
+          "symptom": "Blower air flow too low",
+          "original_problem": "Clogged filter or air intake screen",
+          "original_action": "Check and/or replace",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-006",
+          "title": "鼓风机出风量偏小时核对暖风芯或蒸发器芯堵塞",
+          "rectangle": [
+            43.3,
+            254.7210235595703,
+            401.6374206542969,
+            276.59625244140625
+          ],
+          "raster_sha256": "a927db0c6c20b34e140e45c77427c16547381da528859d877aeffea4ba344bea",
+          "symptom": "Blower air flow too low",
+          "original_problem": "Heater core or evaporator core clogged",
+          "original_action": "Clean",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-007",
+          "title": "暖风无法关闭时核对暖风软管接法不正确",
+          "rectangle": [
+            43.3,
+            278.66595458984375,
+            508.7488708496094,
+            290.2249755859375
+          ],
+          "raster_sha256": "0c6df9e1bd7973908c10fb03aa7aa6ae329933ded4ee39764d2f9ff2c0f44bf5",
+          "symptom": "Heater will not shut off",
+          "original_problem": "Heater hoses connected incorrectly",
+          "original_action": "Contact your authorized dealer.",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-008",
+          "title": "暖风无法关闭时核对暖风拉索或水阀调整不当",
+          "rectangle": [
+            43.3,
+            302.70550537109375,
+            508.7488708496094,
+            324.58074951171875
+          ],
+          "raster_sha256": "de0eba4e06cffb48cdd93adccaa6c8e43efb0b70b6cd7a6d134716f7dafd8903",
+          "symptom": "Heater will not shut off",
+          "original_problem": "Bowden cable/water valve not adjusted properly",
+          "original_action": "Contact your authorized dealer.",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-009",
+          "title": "空调不制冷时核对供电电压过低",
+          "rectangle": [
+            43.3,
+            326.5557861328125,
+            508.7488708496094,
+            338.1148376464844
+          ],
+          "raster_sha256": "5d8737e540de7dea145add4146cf17ae7400c12ff563d16938ba4d0dc6a5e783",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Voltage too low",
+          "original_action": "Contact your authorized dealer.",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-010",
+          "title": "空调不制冷时核对制冷剂不足",
+          "rectangle": [
+            43.3,
+            350.59539794921875,
+            508.7488708496094,
+            362.0597839355469
+          ],
+          "raster_sha256": "b8fa33a84f475cdbb1e01cea90229353af4f2fe9ba5a3d5239bf0e011a77b641",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Insufficient refrigerant",
+          "original_action": "Contact your authorized dealer.",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-011",
+          "title": "空调不制冷时核对驱动皮带打滑",
+          "rectangle": [
+            43.3,
+            374.4456787109375,
+            455.36590576171875,
+            386.00469970703125
+          ],
+          "raster_sha256": "19be887cf24e7b6c513b72ef365c1e61efd2a571f542baf0d7947fc0c7b2547f",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Drive belt slippage",
+          "original_action": "Check belt tension",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-012",
+          "title": "空调不制冷时核对压缩机开关未接通",
+          "rectangle": [
+            43.3,
+            398.4852294921875,
+            494.31390380859375,
+            409.94964599609375
+          ],
+          "raster_sha256": "19ca7be7eb2732ff66ac0c590107437db69dc5c109747366d098123805f491bc",
+          "symptom": "Air conditioner not cooling",
+          "original_problem": "Compressor switch not turned on",
+          "original_action": "Turn compressor switch ON",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-013",
+          "title": "空调间歇制冷时核对前角处进风受阻",
+          "rectangle": [
+            43.3,
+            422.33551025390625,
+            514.3737182617188,
+            444.3053894042969
+          ],
+          "raster_sha256": "d278f85e94878b8223fdd4925d7a895e8acd115a40b6ab868e1f80286537079f",
+          "symptom": "Intermittent cooling",
+          "original_problem": "Air supply restricted in front corners",
+          "original_action": "Clean radiator, oil cooler and air conditioner condenser",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-014",
+          "title": "座椅悬挂不工作时核对熔断器熔断",
+          "rectangle": [
+            43.3,
+            456.6912841796875,
+            437.2463073730469,
+            468.2503356933594
+          ],
+          "raster_sha256": "9213413db820e7358688ca7a63b2ff22f06450e6384628e7eca6b590654b3e85",
+          "symptom": "Seat suspension not working",
+          "original_problem": "Fuses blown",
+          "original_action": "Replace fuses",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-015",
+          "title": "收音机不工作时核对熔断器熔断",
+          "rectangle": [
+            43.3,
+            480.63623046875,
+            432.5320739746094,
+            492.19525146484375
+          ],
+          "raster_sha256": "c3ddb7087be7d360234f5be0cc940a9ceb3c19c3d3a956f0b3ae78e856bca816",
+          "symptom": "Radio does not work",
+          "original_problem": "Blown fuse",
+          "original_action": "Replace fuse",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-016",
+          "title": "拖拉机颠簸和跳动时核对动力跳跃或车轮跳动",
+          "rectangle": [
+            43.3,
+            504.58111572265625,
+            473.1135559082031,
+            516.14013671875
+          ],
+          "raster_sha256": "d13e771a8a68532197474abaede18cee136cfdaecc60ba3d5ebad02a79a2a28e",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Check load distribution",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-017",
+          "title": "拖拉机颠簸和跳动时核对车轮紧固件松动",
+          "rectangle": [
+            43.3,
+            600.36083984375,
+            533.9033813476562,
+            611.8252563476562
+          ],
+          "raster_sha256": "f508e7a151d863ffd961ae2237a45c94906a9d002aa78b2c0342b4234e94ba83",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Loose wheel hardware",
+          "original_action": "Tighten all hardware to correct torque",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-018",
+          "title": "驾驶室进灰时检查滤芯安装是否正确",
+          "rectangle": [
+            373.9164123535156,
+            135.09095764160156,
+            516.1041259765625,
+            146.55535888671875
+          ],
+          "raster_sha256": "74619f7f835e39e0bb1f581782246e966f486ddb5da099e028796c773bcf4a45",
+          "symptom": "Blower not keeping dust out of cab",
+          "original_problem": "Defective seal around filter element",
+          "original_action": "Check filter for correct installation",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-019",
+          "title": "拖拉机跳动时核对现有配重",
+          "rectangle": [
+            373.9164123535156,
+            528.6206665039062,
+            437.8117370605469,
+            540.0850830078125
+          ],
+          "raster_sha256": "3373ab8b1d8640bc5f2894109072c510b51e393b4ed5b7172bd45a3b406afeaa",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Check ballasts",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-020",
+          "title": "拖拉机跳动时核对轮胎压力",
+          "rectangle": [
+            373.9164123535156,
+            552.5656127929688,
+            458.52740478515625,
+            564.030029296875
+          ],
+          "raster_sha256": "5800a1e97c19d614415c3a9de5cb8333c355c1088b29cf50877c91ecee3ed245",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Check tire pressure",
+          "page": 720
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P790-021",
+          "title": "拖拉机跳动时按工况选配重",
+          "rectangle": [
+            373.9164123535156,
+            576.5105590820312,
+            464.27801513671875,
+            587.9749755859375
+          ],
+          "raster_sha256": "c8e6e0b79d2b42208346617b9a6303b32c08bc8aa70a6e7f73607ca274542b85",
+          "symptom": "Tractor bouncing and jumping",
+          "original_problem": "Power hop/wheel hop",
+          "original_action": "Select correct ballast",
+          "page": 720
+        }
+      ]
+    },
+    "OMAL219396:721": {
+      "source_id": "SRC-JD-OMAL219396-L6-EU",
+      "manual_sha256": "206cd57e1cd48efe012a379ccb5cca52e22b6ec23c16fac4a489721869b1c6a3",
+      "physical_page": 721,
+      "printed_page": "130-7",
+      "original_render_sha256": "6f08642d7bd28dbf605afb11ca6f0927d76434ac43c2711a165a1f6e54972a80",
+      "entries": [],
+      "alternate_citations": [
+        "KB-JD-OMAL217682-D7-FAULT-P791-001",
+        "KB-JD-OMAL217682-D7-FAULT-P791-002",
+        "KB-JD-OMAL217682-D7-FAULT-P791-003",
+        "KB-JD-OMAL217682-D7-FAULT-P791-004",
+        "KB-JD-OMAL217682-D7-FAULT-P791-005",
+        "KB-JD-OMAL217682-D7-FAULT-P791-006",
+        "KB-JD-OMAL217682-D7-FAULT-P791-007",
+        "KB-JD-OMAL217682-D7-FAULT-P791-008",
+        "KB-JD-OMAL217682-D7-FAULT-P791-009",
+        "KB-JD-OMAL217682-D7-FAULT-P791-010",
+        "KB-JD-OMAL217682-D7-FAULT-P791-011",
+        "KB-JD-OMAL217682-D7-FAULT-P791-012",
+        "KB-JD-OMAL217682-D7-FAULT-P791-013"
+      ],
+      "supporting_citations": [],
+      "fully_split": true,
+      "witnesses": [
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-001",
+          "title": "收音机显示 NO CD时核对CD 无法播放",
+          "rectangle": [
+            76.5,
+            111.14601135253906,
+            502.59527587890625,
+            122.61041259765625
+          ],
+          "raster_sha256": "dab7204ceb36324cc56cb7861ea1c451d4211a80c48d78533dc2607c71d23ad5",
+          "symptom": "”NO CD” displayed",
+          "original_problem": "CD does not play",
+          "original_action": "Load CD in the player",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-002",
+          "title": "收音机显示 NO PLAYABLE DISC时核对介质上没有可播放的文件",
+          "rectangle": [
+            76.5,
+            135.09095764160156,
+            471.98651123046875,
+            146.55535888671875
+          ],
+          "raster_sha256": "2dc073b874e1ad352eba00c60dfeb42774c1988a903218c50855744169ac3751",
+          "symptom": "”NO PLAYABLE DISC” displayed",
+          "original_problem": "No playable files on media",
+          "original_action": "Change media",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-003",
+          "title": "收音机显示 NO MUSIC FILES时核对介质上没有可播放的文件",
+          "rectangle": [
+            76.5,
+            165.6609649658203,
+            526.9500732421875,
+            177.1253662109375
+          ],
+          "raster_sha256": "66445b8fb8d261e2e21ecf0154971ef9177d911f0b23efb5a0bb0d94d72e274f",
+          "symptom": "”NO MUSIC FILES” displayed",
+          "original_problem": "No playable files on media",
+          "original_action": "Include music files to media",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-004",
+          "title": "收音机显示 Front AUX UNPLUGGED时核对已接 iPod，前置 AUX 音频线未接",
+          "rectangle": [
+            76.5,
+            196.23097229003906,
+            510.6845703125,
+            218.106201171875
+          ],
+          "raster_sha256": "9f0a61480076f2b2a5aa477b5fddeaaeb8a30735e6446b4575d5a64300be4539",
+          "symptom": "”Front AUX UNPLUGGED” displayed",
+          "original_problem": "No front aux cable connected, iPod connected",
+          "original_action": "Connect front aux cable",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-005",
+          "title": "收音机显示 iPod NOT SUPPORTED时核对所接 iPod 不受支持",
+          "rectangle": [
+            76.5,
+            237.1171417236328,
+            478.79620361328125,
+            248.67620849609375
+          ],
+          "raster_sha256": "364bc361709f486be49af30368598933a9b3991759976c3c2fbd9fb2a56cc6fd",
+          "symptom": "”iPod NOT SUPPORTED” displayed",
+          "original_problem": "iPod connected not supported",
+          "original_action": "Disconnect iPod",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-006",
+          "title": "收音机显示 USB NOT SUPPORTED时核对所接 USB 介质不受支持",
+          "rectangle": [
+            76.5,
+            267.78179931640625,
+            479.3138427734375,
+            289.65704345703125
+          ],
+          "raster_sha256": "0439811c6780fbdcc3e543a12892594bbe34f172bbfd8fe2f5979cd78c3f18f2",
+          "symptom": "”USB NOT SUPPORTED” displayed",
+          "original_problem": "Connected USB medium not supported",
+          "original_action": "Disconnect USB",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-007",
+          "title": "CD-R 介质质量会影响收音机播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "quality",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-008",
+          "title": "录制方式会影响 CD-R 播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "the method of recording",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-009",
+          "title": "录入音源质量会影响 CD-R 播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "the quality of the music that has been recorded",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-010",
+          "title": "CD-R 保管及使用方式会影响播放",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "the way the CD-R has been handled",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-011",
+          "title": "读盘故障用已确认正常的 CD 对照",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "Play CD you know is good to see if error persists.",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-012",
+          "title": "读盘问题反复或无法纠正时联系经销商",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "If an error occurs repeatedly or if an error cannot be corrected, contact your dealer.",
+          "page": 721
+        },
+        {
+          "entry_id": "KB-JD-OMAL217682-D7-FAULT-P791-013",
+          "title": "收音机显示错误讯息时记录并转告经销商",
+          "rectangle": [
+            77.4713134765625,
+            299.2572021484375,
+            567.708251953125,
+            360.8702697753906
+          ],
+          "raster_sha256": "e0495d98f3db20c8ae2c3e0b162965b437a9e9957d669c223aef676f5cd64ab9",
+          "symptom": "Poor sound quality, skipping, difficulty in finding tracks and/or difficulty in loading or ejecting",
+          "original_problem": "CD-R may be affected by a CD-R’s quality, the method of recording, the quality of the music that has been recorded or the way the CD-R has been handled.",
+          "original_action": "If the radio shows an error message, write it down and inform the dealer.",
+          "page": 721
+        }
+      ]
+    }
+  },
+  "index_entries": 81578,
+  "index_errors": 0,
+  "agent_checks": {
+    "entries": 152,
+    "counts": {
+      "exact": 684,
+      "wrongEdition": 684,
+      "wrongMarket": 684,
+      "wrongModel": 152,
+      "earlierSerial": 0,
+      "wrongCab": 261
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMAL217682",
+      "model": "6145R",
+      "question": "发动机无法启动，原表用什么办法确认燃油泵工作？",
+      "page": 788,
+      "pass": true,
+      "answer": "当原表所列现象为“发动机难启动或无法启动”时，表列原因或条件为“燃油泵不工作”。原表用钥匙开关接通后能否听见燃油泵的工作声音核对泵是否运行。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第788页，印刷第130-4页，Engine / Engine hard to start or will not start。 KB-JD-OMAL217682-D7-FAULT-P788-003"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6135R",
+      "question": "发动机过热原表列冷却液偏少有关吗？",
+      "page": 718,
+      "pass": true,
+      "answer": "当原表所列现象为“发动机过热”时，表列原因或条件为“冷却液液位不足”。原表列核对规定的冷却液液位和冷却系统泄漏。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第718页，印刷第130-4页 KB-JD-OMAL217682-D7-FAULT-P788-009"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6195R",
+      "question": "发动机启动困难，机油过稠在原表的哪个原因？",
+      "page": 788,
+      "pass": true,
+      "answer": "当原表所列现象为“发动机难启动或无法启动”时，表列原因或条件为“发动机机油黏度过高”。原表要求核对适用的机油黏度规格。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第788页，印刷第130-4页，Engine / Engine hard to start or will not start。 KB-JD-OMAL217682-D7-FAULT-P788-006"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6135R",
+      "question": "油耗高原表说空气滤清器有什么关系？",
+      "page": 719,
+      "pass": true,
+      "answer": "当原表所列现象为“耗油量高”时，表列原因或条件为“空气滤清器堵塞或积污”。原表列检查并清洁空气滤清器。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第718、719页，印刷第130-4、130-5页 KB-JD-OMAL217682-D7-FAULT-P789-001"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6120R",
+      "question": "发动机冒黑烟是空气滤清器哪方面异常？",
+      "page": 719,
+      "pass": true,
+      "answer": "当原表所列现象为“发动机排黑烟或灰烟”时，表列原因或条件为“空气滤清器堵塞”。原表列检查并清洁空气滤清器。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第719页，印刷第130-5页 KB-JD-OMAL217682-D7-FAULT-P789-003"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6215R",
+      "question": "发动机冒白烟，原表涉及哪个节温器原因？",
+      "page": 789,
+      "pass": true,
+      "answer": "当原表所列现象为“发动机排白烟”时，表列原因或条件为“节温器故障”。原表将节温器故障列为候选原因，处理栏列更换节温器。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第789页，印刷第130-5页，Engine / Engine emits white smoke。 KB-JD-OMAL217682-D7-FAULT-P789-007"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6175R",
+      "question": "蓄电池充不进电，原表的电瓶硫化检查什么？",
+      "page": 789,
+      "pass": true,
+      "answer": "当原表所列现象为“蓄电池不充电”时，表列原因或条件为“蓄电池硫酸盐化”。原表列电解液比重和液位两个检查点，限相应可检查的电池类型。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第789页，印刷第130-5页，Electrical System / Battery will not charge。 KB-JD-OMAL217682-D7-FAULT-P789-012"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6130R",
+      "question": "起动机转得慢，原表列蓄电池亏电有关吗？",
+      "page": 719,
+      "pass": true,
+      "answer": "当原表所列现象为“起动电机带转慢”时，表列原因或条件为“蓄电池电量不足”。原表列检查并给蓄电池充电。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第719页，印刷第130-5页 KB-JD-OMAL217682-D7-FAULT-P789-018"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6195R",
+      "question": "驾驶室进灰，原厂表如何核对滤芯安装？",
+      "page": 790,
+      "pass": true,
+      "answer": "当原表所列现象为“鼓风时驾驶室仍进灰”时，表列原因或条件为“滤芯周围的密封损坏”。原表在滤芯周围密封问题下还单列核对滤芯安装。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限实装所述装置的驾驶室车辆。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第790页，印刷第130-6页，Operator's Cab / Blower not keeping dust out of cab。 KB-JD-OMAL217682-D7-FAULT-P790-018"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6120R",
+      "question": "空调不制冷的原厂表列制冷剂什么情况？",
+      "page": 720,
+      "pass": true,
+      "answer": "当原表所列现象为“空调不制冷”时，表列原因或条件为“制冷剂不足”。原表建议联系授权经销商。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限实装所述装置的驾驶室车辆。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第720页，印刷第130-6页 KB-JD-OMAL217682-D7-FAULT-P790-010"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6130R",
+      "question": "拖拉机跳动时原表列查看什么胎压情况？",
+      "page": 720,
+      "pass": true,
+      "answer": "当原表所列现象为“拖拉机颠簸和跳动”时，表列原因或条件为“动力跳跃或车轮跳动”。原表将检查轮胎压力列为动力跳跃或车轮跳动的检查之一。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第720页，印刷第130-6页 KB-JD-OMAL217682-D7-FAULT-P790-020"
+    },
+    {
+      "manual": "OMAL217682",
+      "model": "6145R",
+      "question": "收音机 NO MUSIC FILES 什么意思？",
+      "page": 791,
+      "pass": true,
+      "answer": "当原表所列现象为“收音机显示 NO MUSIC FILES”时，表列原因或条件为“介质上没有可播放的文件”。原表列确认介质中有可播放的音乐文件。",
+      "source": "限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限约翰迪尔 6145R、6155R、6175R、6195R、6215R 的 欧洲版操作手册 OMAL217682 D7。封面列 6 缸 6068U。 限实装所述装置的驾驶室车辆。 John Deere 6145R, 6155R, 6175R, 6195R, 6215R Operator’s Manual, OMAL217682 D7 PDF物理第791页，印刷第130-7页，Premium Radio / ”NO MUSIC FILES” displayed。 KB-JD-OMAL217682-D7-FAULT-P791-003"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6135R",
+      "question": "CD-R 播放不稳，原厂表怎么核对刻录方法？",
+      "page": 721,
+      "pass": true,
+      "answer": "对于原表所述“收音机播放音质差、跳音，或查曲、装入或退出光盘困难”，原表把 CD-R 的录制方式列为出现这类播放问题时的影响因素。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限实装所述装置的驾驶室车辆。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第721页，印刷第130-7页 KB-JD-OMAL217682-D7-FAULT-P791-008"
+    },
+    {
+      "manual": "OMAL219396",
+      "model": "6135R",
+      "question": "光盘播放反复报错或无法纠正要找谁？",
+      "page": 721,
+      "pass": true,
+      "answer": "对于原表所述“收音机播放音质差、跳音，或查曲、装入或退出光盘困难”，原表建议反复出错或故障无法纠正时联系经销商。",
+      "source": "限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限约翰迪尔 6110R、6120R、6130R、6135R 的 欧洲版操作手册 OMAL219396 L6。封面列 4 缸 4045U。 限实装所述装置的驾驶室车辆。 John Deere 6110R, 6120R, 6130R, 6135R Operator’s Manual, OMAL219396 L6 PDF物理第721页，印刷第130-7页 KB-JD-OMAL217682-D7-FAULT-P791-012"
+    }
+  ],
+  "base_head": "b306312f6c05a1b9b21c63906e20ff72dd7334f0",
+  "graph_tests_passed": 3
+}

@@ -25542,7 +25542,11 @@
       "808": "已核对印刷第145-13页容量表、分栏、机型范围与原件脚注。",
       "785": "Reviewed the original Transmission table on printed page 130-1, retaining layout, repeated symptoms, cause and action columns.",
       "786": "Reviewed the original Hydraulic System table on printed page 130-2, retaining layout, repeated symptoms, cause and action columns.",
-      "787": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns."
+      "787": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns.",
+      "788": "已核原印第130-4页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。",
+      "789": "已核原印第130-5页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。",
+      "790": "已核原印第130-6页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。",
+      "791": "已核原印第130-7页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。"
     },
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
@@ -25716,7 +25720,11 @@
       "737": "已核对印刷第145-12页全部正文、表格分栏、机型和配置范围以及原件脚注。",
       "715": "Reviewed the original Transmission table on printed page 130-1, retaining layout, repeated symptoms, cause and action columns.",
       "716": "Reviewed the original Hydraulic System table on printed page 130-2, retaining layout, repeated symptoms, cause and action columns.",
-      "717": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns."
+      "717": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns.",
+      "718": "已核原印第130-4页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。",
+      "719": "已核原印第130-5页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。",
+      "720": "已核原印第130-6页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。",
+      "721": "已核原印第130-7页的发动机、电气、驾驶室或收音机故障表，保留行标签、条件和跨页位置。"
     },
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
