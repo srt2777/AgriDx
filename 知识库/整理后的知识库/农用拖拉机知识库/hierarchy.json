@@ -714125,6 +714125,1168 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P352-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-006",
+      "components": [
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-016",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P353-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control",
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-control",
+            "hitch-linkage",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-control",
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-016",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P354-019",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-004",
+      "components": [
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P355-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-009",
+      "components": [
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-016",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P356-019",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P357-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P358-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P359-007",
+      "components": [
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

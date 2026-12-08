@@ -2478,6 +2478,13 @@
       "base": "4.1.207",
       "version": "4.1.208",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hydraulic-12a-control-115-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.208",
+      "version": "4.1.209",
+      "date": "2026-12-08"
     }
   ]
 }
