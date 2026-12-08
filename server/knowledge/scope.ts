@@ -973,6 +973,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const autoQuad = /\bAutoQuad\s*(?:Plus\b|\+)/i;
   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
   const deereIvt = /\b(?:AutoPowr|IVT)\b|无级变速(?:箱|器)?/i;
+  const deerePtq = /\b(?:PowrQuad|AutoQuad)\s*(?:Plus\b|\+)|\bCommandQuad\b/i;
+  const deereRearPto = /后(?:部|置)?(?:动力输出(?:轴)?|PTO)|\brear\s+PTO\b/i;
+  const deereStarFire = /\bStarFire\b/i;
   const deerePowerShift = /\bPowerShift\b|全动力换挡变速箱/i;
   const deereActiveSeat = /\bActive[ -]?Seat\b|主动座椅/i;
   const deereJdLink = /\bJD\s*Link\b|JDLink远程信息系统/i;
@@ -1202,7 +1205,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_powershift', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePowerShift) &&
       !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
     ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
-      !deniedOption(deereIvt) && !deerePowerShift.test(configurationText)],
+      !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
+    ['deere_ptq', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
+      !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
+    ['deere_rear_pto', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereRearPto) &&
+      !deniedOption(deereRearPto)],
+    ['deere_starfire', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereStarFire) &&
+      !deniedOption(deereStarFire)],
     ['deere_active_seat', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereActiveSeat) &&
       !deniedOption(deereActiveSeat)],
     ['deere_autotrac', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereAutoTrac) &&
