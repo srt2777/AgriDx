@@ -2821,6 +2821,13 @@
       "base": "4.1.256",
       "version": "4.1.257",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf399-electrical-capacities-and-dimensions-35-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.257",
+      "version": "4.1.258",
+      "date": "2026-12-08"
     }
   ]
 }

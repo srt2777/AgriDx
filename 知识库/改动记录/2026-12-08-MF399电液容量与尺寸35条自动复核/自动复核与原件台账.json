@@ -1,0 +1,294 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 35,
+  "resulting_formal": 84940,
+  "originals": {
+    "19": {
+      "physical_page": 19,
+      "printed_page": "1A-16",
+      "edition": "Émission 2",
+      "subject": "MF399 电气、液压和悬挂",
+      "render_sha256": "b4761cd8d8016b1a159c85ed99e0fbba318bb4a3cbf8158b425fa27d8b873af1"
+    },
+    "20": {
+      "physical_page": 20,
+      "printed_page": "1A-17",
+      "edition": "Émission 2",
+      "subject": "MF399 容量、转向半径与动力输出",
+      "render_sha256": "8e9f637dd777025b13d25895d0dd3266e3f1f1ed6f813c5ad7cfe903bb6ab374"
+    },
+    "21": {
+      "physical_page": 21,
+      "printed_page": "1A-18",
+      "edition": "Émission 2",
+      "subject": "MF399 TL230 尺寸图",
+      "render_sha256": "32faf86fde927fa5239c803ac65e1869d74b64393d066a5a7d1e35e7462530ee"
+    }
+  },
+  "pages": {
+    "19": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P019-007",
+        "KB-MF-300-1856559M1-FR-P019-008",
+        "KB-MF-300-1856559M1-FR-P019-009",
+        "KB-MF-300-1856559M1-FR-P019-010",
+        "KB-MF-300-1856559M1-FR-P019-011",
+        "KB-MF-300-1856559M1-FR-P019-012",
+        "KB-MF-300-1856559M1-FR-P019-013",
+        "KB-MF-300-1856559M1-FR-P019-014",
+        "KB-MF-300-1856559M1-FR-P019-015",
+        "KB-MF-300-1856559M1-FR-P019-016",
+        "KB-MF-300-1856559M1-FR-P019-017",
+        "KB-MF-300-1856559M1-FR-P019-018",
+        "KB-MF-300-1856559M1-FR-P019-019",
+        "KB-MF-300-1856559M1-FR-P019-020",
+        "KB-MF-300-1856559M1-FR-P019-021",
+        "KB-MF-300-1856559M1-FR-P019-022",
+        "KB-MF-300-1856559M1-FR-P019-023"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P440-001",
+        "KB-MF-300-1856559M1-FR-P440-021",
+        "KB-MF-300-1856559M1-FR-P439-023",
+        "KB-MF-300-1856559M1-FR-P439-024",
+        "KB-MF-300-1856559M1-FR-P439-027",
+        "KB-MF-300-1856559M1-FR-P439-031",
+        "KB-MF-300-1856559M1-FR-P439-032",
+        "KB-MF-300-1856559M1-FR-P439-033",
+        "KB-MF-300-1856559M1-FR-P439-037",
+        "KB-MF-300-1856559M1-FR-P350-002",
+        "KB-MF-300-1856559M1-FR-P350-004",
+        "KB-MF-300-1856559M1-FR-P350-005",
+        "KB-MF-300-1856559M1-FR-P384-016",
+        "KB-MF-300-1856559M1-FR-P384-011",
+        "KB-MF-300-1856559M1-FR-P385-025",
+        "KB-MF-300-1856559M1-FR-P423-005",
+        "KB-MF-300-1856559M1-FR-P423-010",
+        "KB-MF-300-1856559M1-FR-P423-012"
+      ],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P019-001",
+        "KB-MF-300-1856559M1-FR-P019-002",
+        "KB-MF-300-1856559M1-FR-P019-003",
+        "KB-MF-300-1856559M1-FR-P019-004",
+        "KB-MF-300-1856559M1-FR-P019-005",
+        "KB-MF-300-1856559M1-FR-P019-006"
+      ],
+      "fully_split": true
+    },
+    "20": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P020-005",
+        "KB-MF-300-1856559M1-FR-P020-006",
+        "KB-MF-300-1856559M1-FR-P020-007",
+        "KB-MF-300-1856559M1-FR-P020-008",
+        "KB-MF-300-1856559M1-FR-P020-009",
+        "KB-MF-300-1856559M1-FR-P020-010",
+        "KB-MF-300-1856559M1-FR-P020-011"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P073-040",
+        "KB-MF-300-1856559M1-FR-P294-025",
+        "KB-MF-300-1856559M1-FR-P294-026",
+        "KB-MF-300-1856559M1-FR-P255-012",
+        "KB-MF-300-1856559M1-FR-P255-001",
+        "KB-MF-300-1856559M1-FR-P255-002"
+      ],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P020-001",
+        "KB-MF-300-1856559M1-FR-P020-002",
+        "KB-MF-300-1856559M1-FR-P020-003",
+        "KB-MF-300-1856559M1-FR-P020-004"
+      ],
+      "fully_split": true
+    },
+    "21": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P021-007",
+        "KB-MF-300-1856559M1-FR-P021-008",
+        "KB-MF-300-1856559M1-FR-P021-009",
+        "KB-MF-300-1856559M1-FR-P021-010",
+        "KB-MF-300-1856559M1-FR-P021-011",
+        "KB-MF-300-1856559M1-FR-P021-012",
+        "KB-MF-300-1856559M1-FR-P021-013",
+        "KB-MF-300-1856559M1-FR-P021-014",
+        "KB-MF-300-1856559M1-FR-P021-015",
+        "KB-MF-300-1856559M1-FR-P021-016",
+        "KB-MF-300-1856559M1-FR-P021-017"
+      ],
+      "citations": [],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P021-001",
+        "KB-MF-300-1856559M1-FR-P021-002",
+        "KB-MF-300-1856559M1-FR-P021-003",
+        "KB-MF-300-1856559M1-FR-P021-004",
+        "KB-MF-300-1856559M1-FR-P021-005",
+        "KB-MF-300-1856559M1-FR-P021-006"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 24,
+  "agent_checks": {
+    "rows": 35,
+    "modelTests": 35,
+    "counts": {
+      "exact": 35,
+      "wrongPublication": 35,
+      "wrongModel": 35,
+      "wrongDrive": 2,
+      "unknownDrive": 2
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF399",
+      "question": "起动机的功率是多少千瓦？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 起动机栏列 2.2 kW，电磁开关使小齿轮啮合。电气章节还按气候及版本列起动机变体，实车应核对铭牌。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Circuit électrique / Démarreur / Solénoïde。 KB-MF-300-1856559M1-FR-P019-007"
+    },
+    {
+      "model": "MF399",
+      "question": "发电机原印45Ah是什么单位？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 MF399 整机表发电机栏印 45 Ah，电气章第14A-2页的 Lucas A127-45 输出栏则印 45 A。资料单位保留差异，核对铭牌确认额定电流。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Circuit électrique / Alternateur / 45 Ah。 同册对照 PDF物理第438页，印刷第14A-2页，Émission 2，Caractéristiques / Alternateur / Puissance de sortie maxi。 KB-MF-300-1856559M1-FR-P019-008"
+    },
+    {
+      "model": "MF399",
+      "question": "前示宽灯灯泡功率多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 的前位置灯（Feux de position AV）灯泡栏为 5 W。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Ampoules / Feux de position AV。 KB-MF-300-1856559M1-FR-P019-009"
+    },
+    {
+      "model": "MF399",
+      "question": "制动灯灯泡功率多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 的制动灯（Feux stop）灯泡栏为 21 W。后位置灯另列 5 W。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Ampoules / Feux stop。 KB-MF-300-1856559M1-FR-P019-010"
+    },
+    {
+      "model": "MF399",
+      "question": "仪表照明灯原印2CP，是多少瓦？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 仪表盘照明灯原印 2 CP。第14A-3页较早灯泡表使用 2.6 W，保留两张表各自单位和印次。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Ampoules / Éclaireurs de cadrans / 2 CP。 同册对照 PDF物理第439页，印刷第14A-3页，Émission 2，Ampoules / Éclairage des cadrans。 KB-MF-300-1856559M1-FR-P019-011"
+    },
+    {
+      "model": "MF399",
+      "question": "电瓶指示灯泡是多少瓦？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 把蓄电池指示灯灯泡单列为 3 W。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Ampoules / Lampe-témoin batterie。 KB-MF-300-1856559M1-FR-P019-012"
+    },
+    {
+      "model": "MF399",
+      "question": "拖车插座有几根针脚？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 的拖车插座规格为 7 针。具体端子定义见对应接线原图。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Prise de remorque / Broches。 KB-MF-300-1856559M1-FR-P019-014"
+    },
+    {
+      "model": "MF399",
+      "question": "举升泵滤网多少微米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 的提升泵过滤栏为可清洗的 140 μm 滤网。辅助泵的吸油端和出油端另有规格。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Pompe de relevage / Filtration。 KB-MF-300-1856559M1-FR-P019-017"
+    },
+    {
+      "model": "MF399",
+      "question": "联合泵高流量可用功率多少千瓦？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-16 联合泵原印高流量可用功率 21.5 cv（16.03 kW）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Pompes combinées / Puissance disponible。 KB-MF-300-1856559M1-FR-P019-022"
+    },
+    {
+      "model": "MF399",
+      "question": "燃油箱容量多少升？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-17 MF399 燃油箱容量栏原印 126 L，括号另印 24 gal 和 28.5 US gal，换算与升值不一致。以对应版本原册核对容量。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第20页，印刷第1A-17页，Émission 2，1A-03 / Contenances / Réservoir à combustible。 KB-MF-300-1856559M1-FR-P020-005"
+    },
+    {
+      "model": "MF399",
+      "question": "冷却液容量多少升？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-17 冷却回路栏印 20.1 L，括号原印 28 gal 和 33 US gal，与升值不一致，保留原印单位用作辨识。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第20页，印刷第1A-17页，Émission 2，1A-03 / Contenances / Circuit de refroidissement。 KB-MF-300-1856559M1-FR-P020-006"
+    },
+    {
+      "model": "MF399",
+      "question": "实际带间隔件，传动液压油容量多少升？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-17 的传动、液压、转向和终传动油栏列带 entretoise 间隔件时 47.4 L。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第20页，印刷第1A-17页，Émission 2，1A-03 / Contenances / Transmission / Avec entretoise。 KB-MF-300-1856559M1-FR-P020-007"
+    },
+    {
+      "model": "MF399",
+      "question": "后轮毂油量多少升？是每侧吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-17 后轮毂栏“桥内”的油容量为 2.9 L，原表未写每侧。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第20页，印刷第1A-17页，Émission 2，1A-03 / Contenances / Moyeu arrière。 KB-MF-300-1856559M1-FR-P020-008"
+    },
+    {
+      "model": "MF399",
+      "question": "独立PTO接合手柄在哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-17 独立动力输出说明写接合杆位于驾驶座左侧，轴转速与发动机转速成比例。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第20页，印刷第1A-17页，Émission 2，1A-03 / Prise de force / Levier à gauche。 KB-MF-300-1856559M1-FR-P020-009"
+    },
+    {
+      "model": "MF399",
+      "question": "图TL230规定的轮胎尺寸是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-18 图 TL230 的尺寸以 7.50×16 前胎、14.9-28 后胎及最小轮距为条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / Nota / Conditions。 KB-MF-300-1856559M1-FR-P021-007"
+    },
+    {
+      "model": "MF399",
+      "question": "图TL230的HiLine排气管有多高？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 A 项的 HiLine 排气口处总高度表列 2.630 m。对应图注指定轮胎和最小轮距。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / A / Echappement HiLine。 KB-MF-300-1856559M1-FR-P021-008"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有HiLine驾驶室。图TL230的车顶有多高？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 C 项 HiLine 驾驶室车顶总高度表列 2.610 m，按图注轮胎和最小轮距。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。适用驾驶室配置。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / C / Toit de cabine HiLine。 KB-MF-300-1856559M1-FR-P021-011"
+    },
+    {
+      "model": "MF399",
+      "question": "图TL230四柱防翻架多高？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 C 项四柱安全架处总高度为 2.588 m，适用图注轮胎和最小轮距。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / C / Arceau 4 montants。 KB-MF-300-1856559M1-FR-P021-010"
+    },
+    {
+      "model": "MF399",
+      "question": "图TL230在最小轮距时车宽多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 D 项给定最小轮距下整机宽度为 1.973 m，适用图注轮胎。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / D / Largeur hors tout。 KB-MF-300-1856559M1-FR-P021-012"
+    },
+    {
+      "model": "MF399",
+      "question": "实车是四驱。图TL230标号H离地间隙多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 H 项给四驱分动箱下离地间隙 485 mm，适用图注轮胎和最小轮距。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用四驱配置。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / H / Sous boîte de transfert 4RM。 KB-MF-300-1856559M1-FR-P021-014"
+    },
+    {
+      "model": "MF399",
+      "question": "实车是两驱。图TL230标号J离地间隙是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 J 项给两驱前桥下离地间隙 705 mm，适用图注轮胎和最小轮距。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用两驱配置。对应图注 7.50×16 前胎、14.9-28 后胎与最小轮距。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第21页，印刷第1A-18页，Émission 2，1A-03 / TL230 / J / Sous essieu avant 2RM。 KB-MF-300-1856559M1-FR-P021-016"
+    }
+  ]
+}
