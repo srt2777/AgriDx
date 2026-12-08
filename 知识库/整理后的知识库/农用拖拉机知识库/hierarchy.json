@@ -798450,6 +798450,42 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P125-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P125-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P126-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P126-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }
