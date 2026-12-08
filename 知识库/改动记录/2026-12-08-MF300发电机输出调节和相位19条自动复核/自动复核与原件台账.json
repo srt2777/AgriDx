@@ -1,0 +1,175 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 19,
+  "resulting_formal": 84741,
+  "originals": {
+    "476": {
+      "physical_page": 476,
+      "printed_page": "14A-40",
+      "edition": "Émission 2",
+      "render_sha256": "891c82945906294288371a13663a9a64d73dd67e377ace417e367ea2951ad654"
+    },
+    "477": {
+      "physical_page": 477,
+      "printed_page": "14A-41",
+      "edition": "Émission 2",
+      "render_sha256": "337c79bcba442c4c3a815c4c699b76821a3318082b7e5bc72a40e515f0ac1ebb"
+    }
+  },
+  "pages": {
+    "476": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P476-001",
+        "KB-MF-300-1856559M1-FR-P476-002",
+        "KB-MF-300-1856559M1-FR-P476-003",
+        "KB-MF-300-1856559M1-FR-P476-004",
+        "KB-MF-300-1856559M1-FR-P476-005",
+        "KB-MF-300-1856559M1-FR-P476-006",
+        "KB-MF-300-1856559M1-FR-P476-007",
+        "KB-MF-300-1856559M1-FR-P476-008",
+        "KB-MF-300-1856559M1-FR-P476-009"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P458-004"
+      ],
+      "fully_split": true
+    },
+    "477": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P477-001",
+        "KB-MF-300-1856559M1-FR-P477-002",
+        "KB-MF-300-1856559M1-FR-P477-003",
+        "KB-MF-300-1856559M1-FR-P477-004",
+        "KB-MF-300-1856559M1-FR-P477-005",
+        "KB-MF-300-1856559M1-FR-P477-006",
+        "KB-MF-300-1856559M1-FR-P477-007",
+        "KB-MF-300-1856559M1-FR-P477-008",
+        "KB-MF-300-1856559M1-FR-P477-009",
+        "KB-MF-300-1856559M1-FR-P477-010"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P460-007"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 2,
+  "agent_checks": {
+    "rows": 19,
+    "modelTests": 162,
+    "counts": {
+      "exact": 162,
+      "wrongPublication": 162,
+      "wrongModel": 19
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "图TL760发电机最大输出试验前怎样确认工作温度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40图TL760的试验4先运行发电机数分钟，使试验在正常工作温度进行，随后将发动机停机后布置设备。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 4 / Figure 5 / TL760 / Température normale。 KB-MF-300-1856559M1-FR-P476-001"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL760发电机最大输出试验的预放电要多久？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40试验4在预放电阶段打开所有灯，装有驾驶室风扇的同时打开风扇，雨刮关闭。原厂列保持该预负载1分钟。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 4 / Figure 5 / TL760 / Charge pendant 1 minute。 KB-MF-300-1856559M1-FR-P476-002"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL760发电机最大输出试验时探头有什么外壳限制？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40试验4警示，电流表试验夹和探头在试验前及试验中不得碰到交流发电机壳，防止损坏发电机。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 4 / TL760 / Nota pinces isolées。 KB-MF-300-1856559M1-FR-P476-004"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL760发电机最大输出电流多少安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40图TL760试验4在原册指定最大转速和预负载条件下，电流读数应达到原装机型发电机的额定最大输出，原表列40至45 A。40至45 A 分支转试验5，偏低分支列修理或更换发电机。此处为试验表范围，原件铭牌规格另核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 4 / TL760 / Sortie 40–45 ampères。 KB-MF-300-1856559M1-FR-P476-005"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL760发电机最大输出为什么要快读数？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40试验4解释，蓄电池荷电越高，发电机输出电流会下降，因此额定最大输出须及时读数。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 4 / TL760 / Nota charge de batterie。 KB-MF-300-1856559M1-FR-P476-006"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL761发电机充电回路正极压降多少伏？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40图TL761试验5测蓄电池正极至发电机主输出端。打开全部灯形成负载并达到额定最高转速时，原册列正极回路读数不超过0.5 V。正极读数超过0.5 V 时原表列查接线松动。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 5 / Figure 6 / TL761 / Batterie (+) / 0,5 V。 KB-MF-300-1856559M1-FR-P476-007"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL761发电机充电回路搭铁压降多少伏？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40图TL761试验5的搭铁测点是蓄电池负极至发电机外壳。步骤4原印不超过0.25 V，下方诊断表却把大于0.35 V列为查线束松动。原件没有为两数之间给出一致结论，按车型有效手册核实统一判定值。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 5 / Figure 6 / TL761 / Masse / 0,25 et 0,35 V。 KB-MF-300-1856559M1-FR-P476-008"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL761充电回路压降诊断表的通用栏合格后进哪项？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-40试验5下方原印诊断表把低于0.5 V记为满意并进入试验6。该行和负极支路两处限值必须分开阅读，不能把0.5 V套作搭铁侧上限。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第476页，印刷第14A-40页，Émission 2，14A-05 / Essai 5 / TL761 / Tableau général <0,5 V。 KB-MF-300-1856559M1-FR-P476-009"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL762的发电机试验6要装什么电瓶？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41试验6开头要求在车上安装已完全充足的相符蓄电池。书中第一步要求布置仪器前断开负极搭铁。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 6 / Figure 7 / TL762 / Batterie chargée。 KB-MF-300-1856559M1-FR-P477-001"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL762发电机试验6电流门限是多少安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41图TL762要求在电流表示数小于10 A时检查蓄电池两极的调节电压，合格原值为13.6至14.4 V。小于10 A是此项调节器试验的读数条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 6 / TL762 / Courant inférieur à 10 A。 KB-MF-300-1856559M1-FR-P477-003"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL762电压调节器的合格范围多少伏？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41试验6的原厂诊断表将不稳或超出规定电压范围列为电压调节器故障分支；电压稳定在13.6至14.4 V时列状况满意。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 6 / TL762 / Indication instable。 KB-MF-300-1856559M1-FR-P477-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL996发电机试验7原文叫车速表还是转速表？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41试验7文字把后盖信号端称为车速表端，而此前第14A-38图TL756把单独的后盖端标为 Tachymètre（发动机转速表）。图TL996显示相位测量用的后盖端位置，不能把此用词差异套用到其他接插件针脚。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 7 / Figure 8 / TL996 / Vocabulaire。 KB-MF-300-1856559M1-FR-P477-005"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL996发电机相位交流电压多少伏？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41图TL996采用交流电压量程，测发电机相位信号端至搭铁。在发动机2000 r/min时原表记录约16 V交流读数。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 7 / Figure 8 / TL996 / 2000 tr/min / 16 V CA。 KB-MF-300-1856559M1-FR-P477-006"
+    },
+    {
+      "model": "MF350",
+      "question": "图TL996发电机相位频率是多少赫兹？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41附加频率检查值，MF350、MF355及MF360三款机在发动机2000±50 r/min时为444 Hz。测量点按图TL996所示发电机相位端至搭铁。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 7 / TL996 / Fréquence 444 Hz / MF350–360。 KB-MF-300-1856559M1-FR-P477-009"
+    },
+    {
+      "model": "MF399",
+      "question": "图TL996发电机相位频率是多少赫兹？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-41附加频率检查值，MF365至MF399的本册所列机型在发动机2000±50 r/min时为554 Hz。测量点按图TL996所示发电机相位端至搭铁。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第477页，印刷第14A-41页，Émission 2，14A-05 / Essai 7 / TL996 / Fréquence 554 Hz / MF365–399。 KB-MF-300-1856559M1-FR-P477-010"
+    }
+  ]
+}
