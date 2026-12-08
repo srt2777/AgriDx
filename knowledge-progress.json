@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T12:24:18+08:00",
+  "observedAt": "2026-12-08T12:27:12+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 1004,
+    "reviewedDrafts": 928,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T12:24:18+08:00",
+        "observedAt": "2026-12-08T12:27:12+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19549,
-        "pagesWithDraftCitations": 32
+        "pagesWithFormalCitations": 19557,
+        "pagesWithDraftCitations": 28
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-4ddc3e9650289a37949267c52ab70dfccdbba51ee65001f2d64448f977aafc4a.json",
+  "indexAsset": "assets/manual-page-ledger-480d1b02c9a53b98e53571177a0a2f2cfe93b850f6a8e9223fc63e2769d2ca3f.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -788,6 +788,15 @@
       "fully_split_pages": 6,
       "formal_source_commit": "b0a8126a49e9fe0f8edb06dfd111aecc22d765f1",
       "at": "2026-12-08T12:24:18+08:00"
+    },
+    "deere-two-eu6r-last-four-fault-tables-76-auto-20261207": {
+      "approved_entries": 76,
+      "alternate_citations": 76,
+      "supporting_citations": 2,
+      "reference_pages": 8,
+      "fully_split_pages": 8,
+      "formal_source_commit": "4fb1acf4b691ae83d3248bb144d117ce1acafcd0",
+      "at": "2026-12-08T12:27:12+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
