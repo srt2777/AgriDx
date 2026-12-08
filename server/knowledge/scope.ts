@@ -459,7 +459,7 @@ function modelMentions(text: string): ModelMention[] {
       const tool = /制动|刹车|独立动力输出|\bIPTO\b|\b(?:8B|9C)-\d+/i.test(query) && /工具|工装|压力试验|密封保护|护具|护套|\bTL1084\b|\b8B-(?:12|13)\b/i.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
-      const panelTester = /^M-?F[ \t]*3004$/i.test(number) && /仪表台|组合仪表|\bTL730\b|\b14A-22\b/i.test(query) &&
+      const panelTester = /^M-?F[ \t]*3004$/i.test(number) && /仪表台|组合仪表|\bTL73[056]\b|\b14A-2[23]\b/i.test(query) &&
         /工具|测试|试验|工装|什么|用途/i.test(query);
       return (tool || panelTester) && !namedModel ? ' '.repeat(number.length) : number;
     })

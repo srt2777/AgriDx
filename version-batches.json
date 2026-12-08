@@ -2758,6 +2758,13 @@
       "base": "4.1.247",
       "version": "4.1.248",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-instrument-bench-55-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.248",
+      "version": "4.1.249",
+      "date": "2026-12-08"
     }
   ]
 }

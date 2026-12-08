@@ -1,0 +1,308 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 55,
+  "resulting_formal": 84507,
+  "originals": {
+    "459": {
+      "physical_page": 459,
+      "printed_page": "14A-23",
+      "edition": "Émission 2",
+      "render_sha256": "eabbd4780197f89d4ff5627e6f9c5efcfe3e68ffac4d81243d2947b42648fd6f"
+    },
+    "460": {
+      "physical_page": 460,
+      "printed_page": "14A-24",
+      "edition": "Émission 2",
+      "render_sha256": "a3c5396901f84a161b97df3145e7b1aab5285f8d3802b5db585fafa8e1763ac1"
+    },
+    "461": {
+      "physical_page": 461,
+      "printed_page": "14A-25",
+      "edition": "Émission 2",
+      "render_sha256": "f04a08f3dabe08f0a730b5c51f047be6d6d71eeede5df2d9175f49f7232913fb"
+    },
+    "462": {
+      "physical_page": 462,
+      "printed_page": "14A-26",
+      "edition": "Émission 2",
+      "render_sha256": "daf3e7dbacc39e5b7e8eec6a5178f7dd21acbd4830e6c2d7f925f2ee2b4df327"
+    }
+  },
+  "pages": {
+    "459": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P459-001",
+        "KB-MF-300-1856559M1-FR-P459-002",
+        "KB-MF-300-1856559M1-FR-P459-003",
+        "KB-MF-300-1856559M1-FR-P459-004",
+        "KB-MF-300-1856559M1-FR-P459-005",
+        "KB-MF-300-1856559M1-FR-P459-006",
+        "KB-MF-300-1856559M1-FR-P459-007",
+        "KB-MF-300-1856559M1-FR-P459-008",
+        "KB-MF-300-1856559M1-FR-P459-009",
+        "KB-MF-300-1856559M1-FR-P459-010",
+        "KB-MF-300-1856559M1-FR-P459-011",
+        "KB-MF-300-1856559M1-FR-P459-012",
+        "KB-MF-300-1856559M1-FR-P459-013",
+        "KB-MF-300-1856559M1-FR-P459-014",
+        "KB-MF-300-1856559M1-FR-P459-015"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P460-001",
+        "KB-MF-300-1856559M1-FR-P460-002",
+        "KB-MF-300-1856559M1-FR-P460-003",
+        "KB-MF-300-1856559M1-FR-P460-004",
+        "KB-MF-300-1856559M1-FR-P460-011",
+        "KB-MF-300-1856559M1-FR-P460-012",
+        "KB-MF-300-1856559M1-FR-P460-013",
+        "KB-MF-300-1856559M1-FR-P460-014",
+        "KB-MF-300-1856559M1-FR-P460-015",
+        "KB-MF-300-1856559M1-FR-P460-016",
+        "KB-MF-300-1856559M1-FR-P460-017",
+        "KB-MF-300-1856559M1-FR-P461-001",
+        "KB-MF-300-1856559M1-FR-P461-002",
+        "KB-MF-300-1856559M1-FR-P461-003",
+        "KB-MF-300-1856559M1-FR-P461-004",
+        "KB-MF-300-1856559M1-FR-P461-005",
+        "KB-MF-300-1856559M1-FR-P461-006",
+        "KB-MF-300-1856559M1-FR-P461-007",
+        "KB-MF-300-1856559M1-FR-P461-008",
+        "KB-MF-300-1856559M1-FR-P461-009",
+        "KB-MF-300-1856559M1-FR-P461-010",
+        "KB-MF-300-1856559M1-FR-P461-011",
+        "KB-MF-300-1856559M1-FR-P461-012",
+        "KB-MF-300-1856559M1-FR-P462-001",
+        "KB-MF-300-1856559M1-FR-P462-002",
+        "KB-MF-300-1856559M1-FR-P462-003",
+        "KB-MF-300-1856559M1-FR-P462-004",
+        "KB-MF-300-1856559M1-FR-P462-005",
+        "KB-MF-300-1856559M1-FR-P462-006",
+        "KB-MF-300-1856559M1-FR-P462-007",
+        "KB-MF-300-1856559M1-FR-P462-008",
+        "KB-MF-300-1856559M1-FR-P462-009",
+        "KB-MF-300-1856559M1-FR-P462-010",
+        "KB-MF-300-1856559M1-FR-P462-011",
+        "KB-MF-300-1856559M1-FR-P458-002"
+      ],
+      "fully_split": true
+    },
+    "460": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P460-001",
+        "KB-MF-300-1856559M1-FR-P460-002",
+        "KB-MF-300-1856559M1-FR-P460-003",
+        "KB-MF-300-1856559M1-FR-P460-004",
+        "KB-MF-300-1856559M1-FR-P460-005",
+        "KB-MF-300-1856559M1-FR-P460-006",
+        "KB-MF-300-1856559M1-FR-P460-007",
+        "KB-MF-300-1856559M1-FR-P460-008",
+        "KB-MF-300-1856559M1-FR-P460-009",
+        "KB-MF-300-1856559M1-FR-P460-010",
+        "KB-MF-300-1856559M1-FR-P460-011",
+        "KB-MF-300-1856559M1-FR-P460-012",
+        "KB-MF-300-1856559M1-FR-P460-013",
+        "KB-MF-300-1856559M1-FR-P460-014",
+        "KB-MF-300-1856559M1-FR-P460-015",
+        "KB-MF-300-1856559M1-FR-P460-016",
+        "KB-MF-300-1856559M1-FR-P460-017"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "461": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P461-001",
+        "KB-MF-300-1856559M1-FR-P461-002",
+        "KB-MF-300-1856559M1-FR-P461-003",
+        "KB-MF-300-1856559M1-FR-P461-004",
+        "KB-MF-300-1856559M1-FR-P461-005",
+        "KB-MF-300-1856559M1-FR-P461-006",
+        "KB-MF-300-1856559M1-FR-P461-007",
+        "KB-MF-300-1856559M1-FR-P461-008",
+        "KB-MF-300-1856559M1-FR-P461-009",
+        "KB-MF-300-1856559M1-FR-P461-010",
+        "KB-MF-300-1856559M1-FR-P461-011",
+        "KB-MF-300-1856559M1-FR-P461-012"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "462": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P462-001",
+        "KB-MF-300-1856559M1-FR-P462-002",
+        "KB-MF-300-1856559M1-FR-P462-003",
+        "KB-MF-300-1856559M1-FR-P462-004",
+        "KB-MF-300-1856559M1-FR-P462-005",
+        "KB-MF-300-1856559M1-FR-P462-006",
+        "KB-MF-300-1856559M1-FR-P462-007",
+        "KB-MF-300-1856559M1-FR-P462-008",
+        "KB-MF-300-1856559M1-FR-P462-009",
+        "KB-MF-300-1856559M1-FR-P462-010",
+        "KB-MF-300-1856559M1-FR-P462-011"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P443-005"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 36,
+  "agent_checks": {
+    "rows": 55,
+    "modelTests": 495,
+    "counts": {
+      "exact": 495,
+      "wrongPublication": 495,
+      "wrongModel": 55,
+      "wrongOption": 54,
+      "unknownOption": 54,
+      "uncertainOption": 54,
+      "contradictoryOption": 54
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室。14A-01仪表台上方暖风风道和控制件该怎么查？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01步骤2针对驾驶室，将仪表台上方暖风风道及暖风控制件移开后才接近仪表。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Procédure 2。 KB-MF-300-1856559M1-FR-P459-002"
+    },
+    {
+      "model": "MF375",
+      "question": "台阶式平台，没有驾驶室。14A-01仪表台要整块取下吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01注释说台阶型可把仪表台留在拖拉机上进行检查。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认台阶式开放平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Note marchepieds。 KB-MF-300-1856559M1-FR-P459-005"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-01里每个仪表台插头有几个卡扣？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01步骤5说明每个仪表插头用两个固定搭扣，拆下接头前同时捏住这两个搭扣。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Procédure 5。 KB-MF-300-1856559M1-FR-P459-006"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL736编号2的红灯是什么含义？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01图TL736的标号2为红色灯。它表示试验装置收到电源。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Procédure 9 / TL736 / 编号2。 KB-MF-300-1856559M1-FR-P459-010"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL736编号3的绿灯是什么含义？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01的绿灯3表示蓄电池电力足以运行试验装置。绿灯没有亮时，原册要求核对可用蓄电池。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Procédure 10 / TL736 / 编号3。 KB-MF-300-1856559M1-FR-P459-011"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有三缸发动机。图TL736编号5发动机类型开关拨哪边？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01图TL736试验1用5号选择发动机类型。实装三缸发动机的试验拨向上位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装三缸发动机。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Essai 1 / TL736 / 编号5。 KB-MF-300-1856559M1-FR-P459-013"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有四缸发动机。图TL736编号5发动机类型开关拨哪边？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01图TL736试验1用5号选择发动机类型。实装四或六缸发动机的试验拨向下位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装四或六缸发动机。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Essai 1 / TL736 / 编号5。 KB-MF-300-1856559M1-FR-P459-014"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL736转速表台架1100转时指针在哪个刻度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-01试验1把量程选择器6设1100 r/min，指针应到表盘11位置之间的两个小点内。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Essai 1 / TL736 / 1100 tr/min。 KB-MF-300-1856559M1-FR-P459-015"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL737转速表台架1800转指针在哪个刻度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-24续试验1把量程旋钮6设1800 r/min，指针应到表盘18位。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第460页，印刷第14A-24页，Émission 2，14A-01 / Essai 1 / TL737 / 1800 tr/min。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P460-001"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL737转速表台架2000转指针在哪个刻度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-24续试验1把量程旋钮6设2000 r/min，针尖应到刻度20的两个外侧小点之间。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第460页，印刷第14A-24页，Émission 2，14A-01 / Essai 1 / TL737 / 2000 tr/min。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P460-002"
+    },
+    {
+      "model": "MF398",
+      "question": "14A-24附加检查的发电机调节输出电压多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-24附加检查8将发电机调节输出列13.6至14.4 V，另指第14A-41试验6。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第460页，印刷第14A-24页，Émission 2，14A-24 / Checks 8 / Alternateur。 KB-MF-300-1856559M1-FR-P460-007"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL723的车速表20km/h台架旋钮原印差异是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-24试验2把20 km/h的指针预期写为20刻度的两小点之间。该步原印量程选择器4；图TL736及10 km/h步骤将量程旋钮标6、功能旋钮标4。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第460页，印刷第14A-24页，Émission 2，14A-01 / Essai 2 / TL723 / 20 km/h。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P460-013"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL739半箱燃油量表的指针在哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-25试验3把量程旋钮6设半满，指针应在两个橙色区域与刻度下两个点所列范围。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第461页，印刷第14A-25页，Émission 2，14A-01 / Essai 3 / TL739 / Demi。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P461-003"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL739四分之一燃油量表的指针在哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-25试验3把量程旋钮6设四分之一满，指针应移动至红色区上方位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第461页，印刷第14A-25页，Émission 2，14A-01 / Essai 3 / TL739 / Quart。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P461-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL740水温表85℃台架读数指在哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-25试验4把量程旋钮6置85 °C，指针应在两个绿色区域所示、刻度下两个外点之间。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第461页，印刷第14A-25页，Émission 2，14A-01 / Essai 4 / TL740 / 85 °C。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P461-008"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL740水温表100℃台架读数指在哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-25试验4把量程旋钮6置100 °C，指针应到上方绿色区的小V标记附近。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第461页，印刷第14A-25页，Émission 2，14A-01 / Essai 4 / TL740 / 100 °C。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P461-009"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL740水温表110℃台架读数指在哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-25试验4把量程旋钮6置110 °C，指针应在红色区域下的两个外点之间。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第461页，印刷第14A-25页，Émission 2，14A-01 / Essai 4 / TL740 / 110 °C。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P461-010"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL736怠速灯试验5中开关7向上时灯会怎样？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-26试验5第4步把怠速开关7向上，灯应熄灭或变暗。该检查用于确认转速表给出的怠速调节信号。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第462页，印刷第14A-26页，Émission 2，14A-01 / Essai 5 / TL736 / Commutateur 7 haut。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P462-003"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-01图TL736仪表警示灯台架试验自动点亮顺序是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-26试验6的自动序列为每盏警示灯轮流点亮、全部同时点亮，然后重复上述序列。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第462页，印刷第14A-26页，Émission 2，14A-01 / Essai 6 / TL736 / Séquence。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P462-007"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-01仪表警示灯备用灯泡在哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-26试验6的原注说明备用灯泡在右下排。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第462页，印刷第14A-26页，Émission 2，14A-01 / Essai 6 / Note a / Rechange。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 KB-MF-300-1856559M1-FR-P462-008"
+    }
+  ]
+}
