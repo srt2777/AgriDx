@@ -1364,3 +1364,31 @@
 - 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第210-9页（PDF物理第185页）。目录章节 Service — General Information。
 - 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMER525754-J9-NA。PDF物理第6页，印刷第iv页，原厂目录 Metric Bolt and Screw Torque Values。
+
+## KB-JD-OMER525754-J9-DIR-C-P004-001｜OMER525754 J9 目录：动力输出轴操作说明
+
+- 手册要点：原厂目录的「Operating Instructions」（动力输出轴操作说明）指向印刷第60C-1页（PDF物理第100页）。目录章节 Rear PTO。
+- 图表查值：动力输出轴操作说明、Operating Instructions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operating Instructions」（动力输出轴操作说明）指向印刷第60C-1页（PDF物理第100页）。目录章节 Rear PTO。
+- 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMER525754-J9-NA。PDF物理第4页，印刷第ii页，原厂目录 Operating Instructions。
+
+## KB-JD-OMER525754-J9-DIR-C-P008-001｜OMER525754 J9 目录：FPT 加州空气资源委员会非道路压燃发动机排放控制保修声明
+
+- 手册要点：原厂目录的「FPT — CARB Non-road Emissions Control Warranty Statement—Compression Ignition」（FPT 加州空气资源委员会非道路压燃发动机排放控制保修声明）指向印刷第500A-21页（PDF物理第317页）。目录章节 Specifications。
+- 图表查值：FPT 加州空气资源委员会非道路压燃发动机排放控制保修声明、FPT — CARB Non-road Emissions Control Warranty Statement—Compression Ignition＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「FPT — CARB Non-road Emissions Control Warranty Statement—Compression Ignition」（FPT 加州空气资源委员会非道路压燃发动机排放控制保修声明）指向印刷第500A-21页（PDF物理第317页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMER525754-J9-NA。PDF物理第8页，印刷第vi页，原厂目录 FPT — CARB Non-road Emissions Control Warranty Statement—Compression Ignition。
+
+## KB-JD-OMER525754-J9-DIR-C-P008-002｜OMER525754 J9 目录：识别铭牌
+
+- 手册要点：原厂目录的「Identification Plates」（识别铭牌）指向印刷第500B-1页（PDF物理第321页）。目录章节 Serial Numbers。
+- 图表查值：识别铭牌、Identification Plates＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Identification Plates」（识别铭牌）指向印刷第500B-1页（PDF物理第321页）。目录章节 Serial Numbers。
+- 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMER525754-J9-NA。PDF物理第8页，印刷第vi页，原厂目录 Identification Plates。
+
+## KB-JD-OMER525754-J9-DIR-C-P008-003｜OMER525754 J9 目录：历任所有人记录
+
+- 手册要点：原厂目录的「List of Owners」（历任所有人记录）指向印刷第600-1页（PDF物理第323页）。目录章节 Change of Ownership。
+- 图表查值：历任所有人记录、List of Owners＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「List of Owners」（历任所有人记录）指向印刷第600-1页（PDF物理第323页）。目录章节 Change of Ownership。
+- 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMER525754-J9-NA。PDF物理第8页，印刷第vi页，原厂目录 List of Owners。

@@ -2498,3 +2498,136 @@
 - 图表查值：发动机规格、Engine Specifications＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Specifications」（发动机规格）指向印刷第400-5页（PDF物理第300页）。目录章节 Specifications。
 - 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Engine Specifications。
+
+## KB-JD-OMSU63500-B3-DIR-C-P003-001｜OMSU63500 B3 目录：敞开式驾驶台型乘员安全标识
+
+- 手册要点：原厂目录的「Riders—OOS」（敞开式驾驶台型乘员安全标识）指向印刷第00B-2页（PDF物理第34页）。目录章节 Safety Signs。
+- 图表查值：敞开式驾驶台型乘员安全标识、Riders—OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Riders—OOS」（敞开式驾驶台型乘员安全标识）指向印刷第00B-2页（PDF物理第34页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第3页，印刷第i页，原厂目录 Riders—OOS。
+
+## KB-JD-OMSU63500-B3-DIR-C-P003-002｜OMSU63500 B3 目录：拾取式牵引装置安全标识
+
+- 手册要点：原厂目录的「Pick-Up Hitch」（拾取式牵引装置安全标识）指向印刷第00B-3页（PDF物理第35页）。目录章节 Safety Signs。
+- 图表查值：拾取式牵引装置安全标识、Pick-Up Hitch＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Pick-Up Hitch」（拾取式牵引装置安全标识）指向印刷第00B-3页（PDF物理第35页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第3页，印刷第i页，原厂目录 Pick-Up Hitch。
+
+## KB-JD-OMSU63500-B3-DIR-C-P003-003｜OMSU63500 B3 目录：噪声标识（仅澳大利亚和新西兰）
+
+- 手册要点：原厂目录的「Noise—Australia and New Zealand Only」（噪声标识（仅澳大利亚和新西兰））指向印刷第00B-3页（PDF物理第35页）。目录章节 Safety Signs。
+- 图表查值：噪声标识（仅澳大利亚和新西兰）、Noise—Australia and New Zealand Only＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Noise—Australia and New Zealand Only」（噪声标识（仅澳大利亚和新西兰））指向印刷第00B-3页（PDF物理第35页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第3页，印刷第i页，原厂目录 Noise—Australia and New Zealand Only。
+
+## KB-JD-OMSU63500-B3-DIR-C-P003-004｜OMSU63500 B3 目录：驾驶室型控制台操控件
+
+- 手册要点：原厂目录的「Console Controls—Cab」（驾驶室型控制台操控件）指向印刷第10-2页（PDF物理第37页）。目录章节 Controls and Instruments (CAB)。
+- 图表查值：驾驶室型控制台操控件、Console Controls—Cab＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Console Controls—Cab」（驾驶室型控制台操控件）指向印刷第10-2页（PDF物理第37页）。目录章节 Controls and Instruments (CAB)。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第3页，印刷第i页，原厂目录 Console Controls—Cab。
+
+## KB-JD-OMSU63500-B3-DIR-C-P003-005｜OMSU63500 B3 目录：多功能操纵杆／中置多路液压控制阀操控件（Controls and Instruments (CAB) 10-6）
+
+- 手册要点：原厂目录的「Multi-Function Lever/Mid-SCV Controls」（多功能操纵杆／中置多路液压控制阀操控件）指向印刷第10-6页（PDF物理第41页）。目录章节 Controls and Instruments (CAB)。
+- 图表查值：多功能操纵杆／中置多路液压控制阀操控件、Multi-Function Lever/Mid-SCV Controls＋目录、索引、页码、在哪、哪一页、哪页＋10-6｜原厂目录的「Multi-Function Lever/Mid-SCV Controls」（多功能操纵杆／中置多路液压控制阀操控件）指向印刷第10-6页（PDF物理第41页）。目录章节 Controls and Instruments (CAB)。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第3页，印刷第i页，原厂目录 Multi-Function Lever/Mid-SCV Controls。
+
+## KB-JD-OMSU63500-B3-DIR-C-P003-006｜OMSU63500 B3 目录：多功能操纵杆／中置多路液压控制阀操控件（Controls and Instruments (IOOS) 10B-4）
+
+- 手册要点：原厂目录的「Multi-Function Lever/Mid-SCV Controls」（多功能操纵杆／中置多路液压控制阀操控件）指向印刷第10B-4页（PDF物理第47页）。目录章节 Controls and Instruments (IOOS)。
+- 图表查值：多功能操纵杆／中置多路液压控制阀操控件、Multi-Function Lever/Mid-SCV Controls＋目录、索引、页码、在哪、哪一页、哪页＋10B-4｜原厂目录的「Multi-Function Lever/Mid-SCV Controls」（多功能操纵杆／中置多路液压控制阀操控件）指向印刷第10B-4页（PDF物理第47页）。目录章节 Controls and Instruments (IOOS)。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第3页，印刷第i页，原厂目录 Multi-Function Lever/Mid-SCV Controls。
+
+## KB-JD-OMSU63500-B3-DIR-C-P007-001｜OMSU63500 B3 目录：调整并检查间隙
+
+- 手册要点：原厂目录的「Adjust and Check Clearance」（调整并检查间隙）指向印刷第280-1页（PDF物理第249页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：调整并检查间隙、Adjust and Check Clearance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust and Check Clearance」（调整并检查间隙）指向印刷第280-1页（PDF物理第249页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Adjust and Check Clearance。
+
+## KB-JD-OMSU63500-B3-DIR-C-P007-002｜OMSU63500 B3 目录：两位置后轮轮距设定
+
+- 手册要点：原厂目录的「Set Tread—Two-Position Rear Wheels」（两位置后轮轮距设定）指向印刷第280-10页（PDF物理第258页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：两位置后轮轮距设定、Set Tread—Two-Position Rear Wheels＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Set Tread—Two-Position Rear Wheels」（两位置后轮轮距设定）指向印刷第280-10页（PDF物理第258页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Set Tread—Two-Position Rear Wheels。
+
+## KB-JD-OMSU63500-B3-DIR-C-P007-003｜OMSU63500 B3 目录：动力输出轴对应的发动机转速
+
+- 手册要点：原厂目录的「PTO Engine Speeds」（动力输出轴对应的发动机转速）指向印刷第400-6页（PDF物理第301页）。目录章节 Specifications。
+- 图表查值：动力输出轴对应的发动机转速、PTO Engine Speeds＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Engine Speeds」（动力输出轴对应的发动机转速）指向印刷第400-6页（PDF物理第301页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 PTO Engine Speeds。
+
+## KB-JD-OMSU63500-B3-DIR-C-P007-004｜OMSU63500 B3 目录：记录 2.9 L 三缸发动机序列号
+
+- 手册要点：原厂目录的「Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)」（记录 2.9 L 三缸发动机序列号）指向印刷第400A-2页（PDF物理第308页）。目录章节 Identification Numbers。
+- 图表查值：记录 2.9 L 三缸发动机序列号、Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)」（记录 2.9 L 三缸发动机序列号）指向印刷第400A-2页（PDF物理第308页）。目录章节 Identification Numbers。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-001｜OMSU63500 B3 目录：驾驶室防翻滚保护结构证书
+
+- 手册要点：原厂目录的「Cab ROPS Certificate」（驾驶室防翻滚保护结构证书）指向印刷第400B-1页（PDF物理第310页）。目录章节 Certification and Warranty。
+- 图表查值：驾驶室防翻滚保护结构证书、Cab ROPS Certificate＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Cab ROPS Certificate」（驾驶室防翻滚保护结构证书）指向印刷第400B-1页（PDF物理第310页）。目录章节 Certification and Warranty。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Cab ROPS Certificate。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-002｜OMSU63500 B3 目录：敞开式驾驶台的防翻滚保护结构证书
+
+- 手册要点：原厂目录的「OOS ROPS Certificate」（敞开式驾驶台的防翻滚保护结构证书）指向印刷第400B-1页（PDF物理第310页）。目录章节 Certification and Warranty。
+- 图表查值：敞开式驾驶台的防翻滚保护结构证书、OOS ROPS Certificate＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「OOS ROPS Certificate」（敞开式驾驶台的防翻滚保护结构证书）指向印刷第400B-1页（PDF物理第310页）。目录章节 Certification and Warranty。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 OOS ROPS Certificate。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-003｜OMSU63500 B3 目录：每日或 10 小时保养记录
+
+- 手册要点：原厂目录的「Daily or 10 Hours」（每日或 10 小时保养记录）指向印刷第500-1页（PDF物理第313页）。目录章节 Maintenance Records。
+- 图表查值：每日或 10 小时保养记录、Daily or 10 Hours＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Daily or 10 Hours」（每日或 10 小时保养记录）指向印刷第500-1页（PDF物理第313页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Daily or 10 Hours。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-004｜OMSU63500 B3 目录：每周或 50 小时保养记录
+
+- 手册要点：原厂目录的「Weekly or 50 Hours」（每周或 50 小时保养记录）指向印刷第500-1页（PDF物理第313页）。目录章节 Maintenance Records。
+- 图表查值：每周或 50 小时保养记录、Weekly or 50 Hours＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Weekly or 50 Hours」（每周或 50 小时保养记录）指向印刷第500-1页（PDF物理第313页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Weekly or 50 Hours。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-005｜OMSU63500 B3 目录：每 300 小时保养记录
+
+- 手册要点：原厂目录的「Every 300 Hours」（每 300 小时保养记录）指向印刷第500-3页（PDF物理第315页）。目录章节 Maintenance Records。
+- 图表查值：每 300 小时保养记录、Every 300 Hours＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every 300 Hours」（每 300 小时保养记录）指向印刷第500-3页（PDF物理第315页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Every 300 Hours。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-006｜OMSU63500 B3 目录：每 600 小时保养记录
+
+- 手册要点：原厂目录的「Every 600 Hours」（每 600 小时保养记录）指向印刷第500-7页（PDF物理第319页）。目录章节 Maintenance Records。
+- 图表查值：每 600 小时保养记录、Every 600 Hours＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every 600 Hours」（每 600 小时保养记录）指向印刷第500-7页（PDF物理第319页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Every 600 Hours。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-007｜OMSU63500 B3 目录：每 1200 小时保养记录
+
+- 手册要点：原厂目录的「Every 1200 Hours」（每 1200 小时保养记录）指向印刷第500-8页（PDF物理第320页）。目录章节 Maintenance Records。
+- 图表查值：每 1200 小时保养记录、Every 1200 Hours＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every 1200 Hours」（每 1200 小时保养记录）指向印刷第500-8页（PDF物理第320页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Every 1200 Hours。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-008｜OMSU63500 B3 目录：年度保养记录
+
+- 手册要点：原厂目录的「Annual Maintenance」（年度保养记录）指向印刷第500-9页（PDF物理第321页）。目录章节 Maintenance Records。
+- 图表查值：年度保养记录、Annual Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Annual Maintenance」（年度保养记录）指向印刷第500-9页（PDF物理第321页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Annual Maintenance。
+
+## KB-JD-OMSU63500-B3-DIR-C-P008-009｜OMSU63500 B3 目录：每 4500 小时保养记录
+
+- 手册要点：原厂目录的「Every 4500 Hours」（每 4500 小时保养记录）指向印刷第500-10页（PDF物理第322页）。目录章节 Maintenance Records。
+- 图表查值：每 4500 小时保养记录、Every 4500 Hours＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every 4500 Hours」（每 4500 小时保养记录）指向印刷第500-10页（PDF物理第322页）。目录章节 Maintenance Records。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Every 4500 Hours。

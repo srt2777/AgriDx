@@ -1581,3 +1581,45 @@
 - 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第410-8页（PDF物理第303页）。目录章节 Specifications。
 - 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Metric Bolt and Screw Torque Values。
+
+## KB-JD-OMTR133472-E6-DIR-C-P004-001｜OMTR133472 E6 目录：敞开式驾驶台拖拉机
+
+- 手册要点：原厂目录的「Open Operator’s Station Tractors」（敞开式驾驶台拖拉机）指向印刷第00-1页（PDF物理第11页）。目录章节 General View。
+- 图表查值：敞开式驾驶台拖拉机、Open Operator’s Station Tractors＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Open Operator’s Station Tractors」（敞开式驾驶台拖拉机）指向印刷第00-1页（PDF物理第11页）。目录章节 General View。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第4页，印刷第i页，原厂目录 Open Operator’s Station Tractors。
+
+## KB-JD-OMTR133472-E6-DIR-C-P004-002｜OMTR133472 E6 目录：乘员安全标识
+
+- 手册要点：原厂目录的「Riders」（乘员安全标识）指向印刷第10-2页（PDF物理第32页）。目录章节 Safety Signs。
+- 图表查值：乘员安全标识、Riders＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Riders」（乘员安全标识）指向印刷第10-2页（PDF物理第32页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第4页，印刷第i页，原厂目录 Riders。
+
+## KB-JD-OMTR133472-E6-DIR-C-P004-003｜OMTR133472 E6 目录：灯光开关
+
+- 手册要点：原厂目录的「Light Switches」（灯光开关）指向印刷第25-2页（PDF物理第47页）。目录章节 Lights。
+- 图表查值：灯光开关、Light Switches＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Light Switches」（灯光开关）指向印刷第25-2页（PDF物理第47页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第4页，印刷第i页，原厂目录 Light Switches。
+
+## KB-JD-OMTR133472-E6-DIR-C-P004-004｜OMTR133472 E6 目录：转向信号操纵杆
+
+- 手册要点：原厂目录的「Turn-Signal Lever」（转向信号操纵杆）指向印刷第25-2页（PDF物理第47页）。目录章节 Lights。
+- 图表查值：转向信号操纵杆、Turn-Signal Lever＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Turn-Signal Lever」（转向信号操纵杆）指向印刷第25-2页（PDF物理第47页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第4页，印刷第i页，原厂目录 Turn-Signal Lever。
+
+## KB-JD-OMTR133472-E6-DIR-C-P004-005｜OMTR133472 E6 目录：危险警告灯
+
+- 手册要点：原厂目录的「Hazard Warning Lights」（危险警告灯）指向印刷第25-2页（PDF物理第47页）。目录章节 Lights。
+- 图表查值：危险警告灯、Hazard Warning Lights＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Hazard Warning Lights」（危险警告灯）指向印刷第25-2页（PDF物理第47页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第4页，印刷第i页，原厂目录 Hazard Warning Lights。
+
+## KB-JD-OMTR133472-E6-DIR-C-P007-001｜OMTR133472 E6 目录：柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机
+
+- 手册要点：原厂目录的「Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III」（柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机）指向印刷第205-9页（PDF物理第166页）。目录章节 Fuels, Lubricants, and Coolants。
+- 图表查值：柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机、Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III」（柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机）指向印刷第205-9页（PDF物理第166页）。目录章节 Fuels, Lubricants, and Coolants。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第7页，印刷第iv页，原厂目录 Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III。

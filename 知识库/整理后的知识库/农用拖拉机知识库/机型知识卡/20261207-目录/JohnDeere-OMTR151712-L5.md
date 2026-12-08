@@ -2736,3 +2736,227 @@
 - 图表查值：发动机规格、Engine Specifications＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Specifications」（发动机规格）指向印刷第400-6页（PDF物理第367页）。目录章节 Specifications。
 - 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Engine Specifications。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-001｜OMTR151712 L5 目录：敞开式驾驶台型乘员安全标识
+
+- 手册要点：原厂目录的「Riders - OOS」（敞开式驾驶台型乘员安全标识）指向印刷第00B-2页（PDF物理第35页）。目录章节 Safety Signs。
+- 图表查值：敞开式驾驶台型乘员安全标识、Riders - OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Riders - OOS」（敞开式驾驶台型乘员安全标识）指向印刷第00B-2页（PDF物理第35页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Riders - OOS。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-002｜OMTR151712 L5 目录：敞开式驾驶台噪声标识（仅澳大利亚和新西兰）
+
+- 手册要点：原厂目录的「Noise—Australia and New Zealand Only (OOS)」（敞开式驾驶台噪声标识（仅澳大利亚和新西兰））指向印刷第00B-3页（PDF物理第36页）。目录章节 Safety Signs。
+- 图表查值：敞开式驾驶台噪声标识（仅澳大利亚和新西兰）、Noise—Australia and New Zealand Only (OOS)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Noise—Australia and New Zealand Only (OOS)」（敞开式驾驶台噪声标识（仅澳大利亚和新西兰））指向印刷第00B-3页（PDF物理第36页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Noise—Australia and New Zealand Only (OOS)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-003｜OMTR151712 L5 目录：PowrQuad／Powr8 前控制台操控件
+
+- 手册要点：原厂目录的「Front Console Controls—PowrQuad™/ Powr8™」（PowrQuad／Powr8 前控制台操控件）指向印刷第10-1页（PDF物理第38页）。目录章节 Controls and Instruments。
+- 图表查值：PowrQuad／Powr8 前控制台操控件、Front Console Controls—PowrQuad™/ Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front Console Controls—PowrQuad™/ Powr8™」（PowrQuad／Powr8 前控制台操控件）指向印刷第10-1页（PDF物理第38页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Front Console Controls—PowrQuad™/ Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-004｜OMTR151712 L5 目录：PowrReverser 前控制台操控件
+
+- 手册要点：原厂目录的「Front Console Controls—PowrReverser™」（PowrReverser 前控制台操控件）指向印刷第10-2页（PDF物理第39页）。目录章节 Controls and Instruments。
+- 图表查值：PowrReverser 前控制台操控件、Front Console Controls—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front Console Controls—PowrReverser™」（PowrReverser 前控制台操控件）指向印刷第10-2页（PDF物理第39页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Front Console Controls—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-005｜OMTR151712 L5 目录：PowrQuad／Powr8 控制台操控件
+
+- 手册要点：原厂目录的「Console Controls—PowrQuad™/Powr8™」（PowrQuad／Powr8 控制台操控件）指向印刷第10-4页（PDF物理第41页）。目录章节 Controls and Instruments。
+- 图表查值：PowrQuad／Powr8 控制台操控件、Console Controls—PowrQuad™/Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Console Controls—PowrQuad™/Powr8™」（PowrQuad／Powr8 控制台操控件）指向印刷第10-4页（PDF物理第41页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Console Controls—PowrQuad™/Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-006｜OMTR151712 L5 目录：驾驶室型 PowrReverser 控制台操控件
+
+- 手册要点：原厂目录的「Console Controls (Cab)—PowrReverser™」（驾驶室型 PowrReverser 控制台操控件）指向印刷第10-5页（PDF物理第42页）。目录章节 Controls and Instruments。
+- 图表查值：驾驶室型 PowrReverser 控制台操控件、Console Controls (Cab)—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Console Controls (Cab)—PowrReverser™」（驾驶室型 PowrReverser 控制台操控件）指向印刷第10-5页（PDF物理第42页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Console Controls (Cab)—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-007｜OMTR151712 L5 目录：敞开式驾驶台型 PowrReverser 控制台操控件
+
+- 手册要点：原厂目录的「Console Controls (OOS)—PowrReverser™」（敞开式驾驶台型 PowrReverser 控制台操控件）指向印刷第10-7页（PDF物理第44页）。目录章节 Controls and Instruments。
+- 图表查值：敞开式驾驶台型 PowrReverser 控制台操控件、Console Controls (OOS)—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Console Controls (OOS)—PowrReverser™」（敞开式驾驶台型 PowrReverser 控制台操控件）指向印刷第10-7页（PDF物理第44页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Console Controls (OOS)—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-008｜OMTR151712 L5 目录：PowrQuad／Powr8 变速箱操控件
+
+- 手册要点：原厂目录的「Transmission Controls—PowrQuad™/ Powr8™」（PowrQuad／Powr8 变速箱操控件）指向印刷第10-9页（PDF物理第46页）。目录章节 Controls and Instruments。
+- 图表查值：PowrQuad／Powr8 变速箱操控件、Transmission Controls—PowrQuad™/ Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Transmission Controls—PowrQuad™/ Powr8™」（PowrQuad／Powr8 变速箱操控件）指向印刷第10-9页（PDF物理第46页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Transmission Controls—PowrQuad™/ Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-009｜OMTR151712 L5 目录：PowrReverser 变速箱操控件
+
+- 手册要点：原厂目录的「Transmission Controls—PowrReverser™」（PowrReverser 变速箱操控件）指向印刷第10-10页（PDF物理第47页）。目录章节 Controls and Instruments。
+- 图表查值：PowrReverser 变速箱操控件、Transmission Controls—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Transmission Controls—PowrReverser™」（PowrReverser 变速箱操控件）指向印刷第10-10页（PDF物理第47页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Transmission Controls—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-010｜OMTR151712 L5 目录：PowrQuad／Powr8 中置多路液压控制阀操纵杆
+
+- 手册要点：原厂目录的「Mid-Mount SCV Joystick Controls— PowrQuad™/Powr8™」（PowrQuad／Powr8 中置多路液压控制阀操纵杆）指向印刷第10-11页（PDF物理第48页）。目录章节 Controls and Instruments。
+- 图表查值：PowrQuad／Powr8 中置多路液压控制阀操纵杆、Mid-Mount SCV Joystick Controls— PowrQuad™/Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Mid-Mount SCV Joystick Controls— PowrQuad™/Powr8™」（PowrQuad／Powr8 中置多路液压控制阀操纵杆）指向印刷第10-11页（PDF物理第48页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Mid-Mount SCV Joystick Controls— PowrQuad™/Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-011｜OMTR151712 L5 目录：PowrReverser 中置多路液压控制阀操纵杆
+
+- 手册要点：原厂目录的「Mid-Mount SCV Joystick Controls— PowrReverser™」（PowrReverser 中置多路液压控制阀操纵杆）指向印刷第10-12页（PDF物理第49页）。目录章节 Controls and Instruments。
+- 图表查值：PowrReverser 中置多路液压控制阀操纵杆、Mid-Mount SCV Joystick Controls— PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Mid-Mount SCV Joystick Controls— PowrReverser™」（PowrReverser 中置多路液压控制阀操纵杆）指向印刷第10-12页（PDF物理第49页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Mid-Mount SCV Joystick Controls— PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-012｜OMTR151712 L5 目录：PowrQuad／Powr8 后动力输出轴操控件
+
+- 手册要点：原厂目录的「Rear PTO Controls—PowrQuad™/Powr8™」（PowrQuad／Powr8 后动力输出轴操控件）指向印刷第10-13页（PDF物理第50页）。目录章节 Controls and Instruments。
+- 图表查值：PowrQuad／Powr8 后动力输出轴操控件、Rear PTO Controls—PowrQuad™/Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Rear PTO Controls—PowrQuad™/Powr8™」（PowrQuad／Powr8 后动力输出轴操控件）指向印刷第10-13页（PDF物理第50页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Rear PTO Controls—PowrQuad™/Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-013｜OMTR151712 L5 目录：PowrReverser 后动力输出轴操控件
+
+- 手册要点：原厂目录的「Rear PTO Controls—PowrReverser™」（PowrReverser 后动力输出轴操控件）指向印刷第10-13页（PDF物理第50页）。目录章节 Controls and Instruments。
+- 图表查值：PowrReverser 后动力输出轴操控件、Rear PTO Controls—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Rear PTO Controls—PowrReverser™」（PowrReverser 后动力输出轴操控件）指向印刷第10-13页（PDF物理第50页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Rear PTO Controls—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P003-014｜OMTR151712 L5 目录：PowrQuad／Powr8 的发动机指示灯和仪表检查
+
+- 手册要点：原厂目录的「Check Engine Indicators and Gauges— PowrQuad™/Powr8™」（PowrQuad／Powr8 的发动机指示灯和仪表检查）指向印刷第20-2页（PDF物理第53页）。目录章节 Engine Operation。
+- 图表查值：PowrQuad／Powr8 的发动机指示灯和仪表检查、Check Engine Indicators and Gauges— PowrQuad™/Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Engine Indicators and Gauges— PowrQuad™/Powr8™」（PowrQuad／Powr8 的发动机指示灯和仪表检查）指向印刷第20-2页（PDF物理第53页）。目录章节 Engine Operation。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第3页，印刷第i页，原厂目录 Check Engine Indicators and Gauges— PowrQuad™/Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-001｜OMTR151712 L5 目录：调整并检查间隙
+
+- 手册要点：原厂目录的「Adjust and Check Clearance」（调整并检查间隙）指向印刷第280-1页（PDF物理第307页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：调整并检查间隙、Adjust and Check Clearance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust and Check Clearance」（调整并检查间隙）指向印刷第280-1页（PDF物理第307页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Adjust and Check Clearance。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-002｜OMTR151712 L5 目录：两位置后轮轮距设定
+
+- 手册要点：原厂目录的「Set Tread—Two-Position Rear Wheels」（两位置后轮轮距设定）指向印刷第280-8页（PDF物理第314页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：两位置后轮轮距设定、Set Tread—Two-Position Rear Wheels＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Set Tread—Two-Position Rear Wheels」（两位置后轮轮距设定）指向印刷第280-8页（PDF物理第314页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Set Tread—Two-Position Rear Wheels。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-003｜OMTR151712 L5 目录：高地隙拖拉机多位置后轮轮距设定
+
+- 手册要点：原厂目录的「Set Tread—Multi-Position Rear Wheels (High Crop Tractor)」（高地隙拖拉机多位置后轮轮距设定）指向印刷第280-11页（PDF物理第317页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：高地隙拖拉机多位置后轮轮距设定、Set Tread—Multi-Position Rear Wheels (High Crop Tractor)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Set Tread—Multi-Position Rear Wheels (High Crop Tractor)」（高地隙拖拉机多位置后轮轮距设定）指向印刷第280-11页（PDF物理第317页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Set Tread—Multi-Position Rear Wheels (High Crop Tractor)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-004｜OMTR151712 L5 目录：前挡泥板调节（如配备）
+
+- 手册要点：原厂目录的「Adjust Front Fender (If Equipped)」（前挡泥板调节（如配备））指向印刷第280B-2页（PDF物理第335页）。目录章节 Additional Equipment Maintenance。
+- 图表查值：前挡泥板调节（如配备）、Adjust Front Fender (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust Front Fender (If Equipped)」（前挡泥板调节（如配备））指向印刷第280B-2页（PDF物理第335页）。目录章节 Additional Equipment Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Adjust Front Fender (If Equipped)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-005｜OMTR151712 L5 目录：摆动式挡泥板支架设定（如配备）
+
+- 手册要点：原厂目录的「Set Pivoting Fender Brackets (If Equipped)」（摆动式挡泥板支架设定（如配备））指向印刷第280B-2页（PDF物理第335页）。目录章节 Additional Equipment Maintenance。
+- 图表查值：摆动式挡泥板支架设定（如配备）、Set Pivoting Fender Brackets (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Set Pivoting Fender Brackets (If Equipped)」（摆动式挡泥板支架设定（如配备））指向印刷第280B-2页（PDF物理第335页）。目录章节 Additional Equipment Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Set Pivoting Fender Brackets (If Equipped)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-006｜OMTR151712 L5 目录：挡泥板位置设定（如配备）
+
+- 手册要点：原厂目录的「Set Fender Position (If Equipped)」（挡泥板位置设定（如配备））指向印刷第280B-3页（PDF物理第336页）。目录章节 Additional Equipment Maintenance。
+- 图表查值：挡泥板位置设定（如配备）、Set Fender Position (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Set Fender Position (If Equipped)」（挡泥板位置设定（如配备））指向印刷第280B-3页（PDF物理第336页）。目录章节 Additional Equipment Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Set Fender Position (If Equipped)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-007｜OMTR151712 L5 目录：StarFire 接收机支架（如配备）
+
+- 手册要点：原厂目录的「StarFire Receiver Mount (If Equipped)」（StarFire 接收机支架（如配备））指向印刷第290-3页（PDF物理第339页）。目录章节 Operator’s Station Maintenance。
+- 图表查值：StarFire 接收机支架（如配备）、StarFire Receiver Mount (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「StarFire Receiver Mount (If Equipped)」（StarFire 接收机支架（如配备））指向印刷第290-3页（PDF物理第339页）。目录章节 Operator’s Station Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 StarFire Receiver Mount (If Equipped)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-008｜OMTR151712 L5 目录：敞开式驾驶台后挡泥板调节
+
+- 手册要点：原厂目录的「Adjust Rear Fender—Open Operator’s Station」（敞开式驾驶台后挡泥板调节）指向印刷第290-3页（PDF物理第339页）。目录章节 Operator’s Station Maintenance。
+- 图表查值：敞开式驾驶台后挡泥板调节、Adjust Rear Fender—Open Operator’s Station＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust Rear Fender—Open Operator’s Station」（敞开式驾驶台后挡泥板调节）指向印刷第290-3页（PDF物理第339页）。目录章节 Operator’s Station Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Adjust Rear Fender—Open Operator’s Station。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-009｜OMTR151712 L5 目录：PowrReverser 换向变速箱显示
+
+- 手册要点：原厂目录的「Display—PowrReverser™」（PowrReverser 换向变速箱显示）指向印刷第300-10页（PDF物理第350页）。目录章节 Troubleshooting。
+- 图表查值：PowrReverser 换向变速箱显示、Display—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Display—PowrReverser™」（PowrReverser 换向变速箱显示）指向印刷第300-10页（PDF物理第350页）。目录章节 Troubleshooting。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Display—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-010｜OMTR151712 L5 目录：PowrReverser 换向变速箱车载诊断工具
+
+- 手册要点：原厂目录的「On-Board Diagnostic Tool—PowrReverser™」（PowrReverser 换向变速箱车载诊断工具）指向印刷第300A-2页（PDF物理第357页）。目录章节 On-Board Diagnostics。
+- 图表查值：PowrReverser 换向变速箱车载诊断工具、On-Board Diagnostic Tool—PowrReverser™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「On-Board Diagnostic Tool—PowrReverser™」（PowrReverser 换向变速箱车载诊断工具）指向印刷第300A-2页（PDF物理第357页）。目录章节 On-Board Diagnostics。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 On-Board Diagnostic Tool—PowrReverser™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-011｜OMTR151712 L5 目录：PowrQuad／Powr8 诊断菜单
+
+- 手册要点：原厂目录的「Diagnostics Menu—PowrQuad™/Powr8™」（PowrQuad／Powr8 诊断菜单）指向印刷第300A-3页（PDF物理第358页）。目录章节 On-Board Diagnostics。
+- 图表查值：PowrQuad／Powr8 诊断菜单、Diagnostics Menu—PowrQuad™/Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Diagnostics Menu—PowrQuad™/Powr8™」（PowrQuad／Powr8 诊断菜单）指向印刷第300A-3页（PDF物理第358页）。目录章节 On-Board Diagnostics。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Diagnostics Menu—PowrQuad™/Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-012｜OMTR151712 L5 目录：PowrQuad／Powr8 诊断故障码
+
+- 手册要点：原厂目录的「Diagnostic Trouble Codes—PowrQuad™/ Powr8™」（PowrQuad／Powr8 诊断故障码）指向印刷第300A-4页（PDF物理第359页）。目录章节 On-Board Diagnostics。
+- 图表查值：PowrQuad／Powr8 诊断故障码、Diagnostic Trouble Codes—PowrQuad™/ Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Diagnostic Trouble Codes—PowrQuad™/ Powr8™」（PowrQuad／Powr8 诊断故障码）指向印刷第300A-4页（PDF物理第359页）。目录章节 On-Board Diagnostics。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Diagnostic Trouble Codes—PowrQuad™/ Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-013｜OMTR151712 L5 目录：PowrQuad／Powr8 诊断地址
+
+- 手册要点：原厂目录的「Addresses—PowrQuad™/Powr8™」（PowrQuad／Powr8 诊断地址）指向印刷第300A-4页（PDF物理第359页）。目录章节 On-Board Diagnostics。
+- 图表查值：PowrQuad／Powr8 诊断地址、Addresses—PowrQuad™/Powr8™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Addresses—PowrQuad™/Powr8™」（PowrQuad／Powr8 诊断地址）指向印刷第300A-4页（PDF物理第359页）。目录章节 On-Board Diagnostics。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Addresses—PowrQuad™/Powr8™。
+
+## KB-JD-OMTR151712-L5-DIR-C-P008-014｜OMTR151712 L5 目录：动力输出轴对应的发动机转速
+
+- 手册要点：原厂目录的「PTO Engine Speeds」（动力输出轴对应的发动机转速）指向印刷第400-7页（PDF物理第368页）。目录章节 Specifications。
+- 图表查值：动力输出轴对应的发动机转速、PTO Engine Speeds＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Engine Speeds」（动力输出轴对应的发动机转速）指向印刷第400-7页（PDF物理第368页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 PTO Engine Speeds。
+
+## KB-JD-OMTR151712-L5-DIR-C-P009-001｜OMTR151712 L5 目录：记录 2.9 L 三缸发动机序列号
+
+- 手册要点：原厂目录的「Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)」（记录 2.9 L 三缸发动机序列号）指向印刷第400A-2页（PDF物理第372页）。目录章节 Identification Numbers。
+- 图表查值：记录 2.9 L 三缸发动机序列号、Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)」（记录 2.9 L 三缸发动机序列号）指向印刷第400A-2页（PDF物理第372页）。目录章节 Identification Numbers。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第9页，印刷第vii页，原厂目录 Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)。
+
+## KB-JD-OMTR151712-L5-DIR-C-P009-002｜OMTR151712 L5 目录：记录防翻滚保护结构序列号
+
+- 手册要点：原厂目录的「Record ROPS Serial Number」（记录防翻滚保护结构序列号）指向印刷第400A-3页（PDF物理第373页）。目录章节 Identification Numbers。
+- 图表查值：记录防翻滚保护结构序列号、Record ROPS Serial Number＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Record ROPS Serial Number」（记录防翻滚保护结构序列号）指向印刷第400A-3页（PDF物理第373页）。目录章节 Identification Numbers。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第9页，印刷第vii页，原厂目录 Record ROPS Serial Number。
+
+## KB-JD-OMTR151712-L5-DIR-C-P009-003｜OMTR151712 L5 目录：驾驶室防翻滚保护结构证书 R4
+
+- 手册要点：原厂目录的「Cab ROPS Certificate R4」（驾驶室防翻滚保护结构证书 R4）指向印刷第400B-1页（PDF物理第374页）。目录章节 Certification and Warranty。
+- 图表查值：驾驶室防翻滚保护结构证书 R4、Cab ROPS Certificate R4＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Cab ROPS Certificate R4」（驾驶室防翻滚保护结构证书 R4）指向印刷第400B-1页（PDF物理第374页）。目录章节 Certification and Warranty。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第9页，印刷第vii页，原厂目录 Cab ROPS Certificate R4。
+
+## KB-JD-OMTR151712-L5-DIR-C-P009-004｜OMTR151712 L5 目录：敞开式驾驶台的防翻滚保护结构证书
+
+- 手册要点：原厂目录的「OOS ROPS Certificate」（敞开式驾驶台的防翻滚保护结构证书）指向印刷第400B-2页（PDF物理第375页）。目录章节 Certification and Warranty。
+- 图表查值：敞开式驾驶台的防翻滚保护结构证书、OOS ROPS Certificate＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「OOS ROPS Certificate」（敞开式驾驶台的防翻滚保护结构证书）指向印刷第400B-2页（PDF物理第375页）。目录章节 Certification and Warranty。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第9页，印刷第vii页，原厂目录 OOS ROPS Certificate。

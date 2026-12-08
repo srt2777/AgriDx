@@ -1,0 +1,2165 @@
+{
+  "independent_new": 130,
+  "resulting_formal": 77262,
+  "fully_split_pages": 15,
+  "suppressed_count": 0,
+  "enumeration": {
+    "superscript_corrected": 21
+  },
+  "proof": {
+    "SRC-JD-OMSU71401-D6-NA": {
+      "manual": "OMSU71401",
+      "manual_sha256": "8f052549914a7c5f248735556ccae21a2b3c54f51bb1f7a1128f987be1ef3691",
+      "pages": {
+        "7": {
+          "entries": [
+            "KB-JD-OMSU71401-D6-DIR-C-P007-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMSU71401-D6-DIR-C-P007-001",
+              "title_en": "Identification Plates",
+              "raw_title": "Identification Plates",
+              "chapter": "Identification Numbers",
+              "physical_target": 175,
+              "printed_target": "160-2",
+              "clips": [
+                "4b020e730ed931adbf78aeac0f36afaa5dfbdecb6ba78d8fd4372a496ca6442a",
+                "2b07d2687f1e43b4568733c0c21991c731f517f96fa059bfb64fec999923750f"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 51,
+          "archived_rows": 19
+        }
+      }
+    },
+    "SRC-JD-OMAL225932-L4-NA": {
+      "manual": "OMAL225932",
+      "manual_sha256": "2b8d05e7143193e31ca08cbeb46a87abd29b2730e43e82ddaea4781e8bc429bb",
+      "pages": {
+        "5": {
+          "entries": [
+            "KB-JD-OMAL225932-L4-DIR-C-P005-001",
+            "KB-JD-OMAL225932-L4-DIR-C-P005-002",
+            "KB-JD-OMAL225932-L4-DIR-C-P005-003",
+            "KB-JD-OMAL225932-L4-DIR-C-P005-004",
+            "KB-JD-OMAL225932-L4-DIR-C-P005-005"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P005-001",
+              "title_en": "iTEC™Controls and Functions (with CommandARM™)",
+              "raw_title": "iTEC™Controls and Functions (with CommandARM™)",
+              "chapter": "Intelligent Total Equipment Control (iTEC™)",
+              "physical_target": 133,
+              "printed_target": "40A-1",
+              "clips": [
+                "62ec209ce3877ea9cfcddf0115468f9aabee8961bef94ae5d3a690f33956ae8c",
+                "8d0e4101ed8859550c152ce76d0bfeec451458871ba044d76fa4132ccb9afdf7",
+                "51300589b1529b6d25b8fb06c63ce177c7c36016adf62455e0a9b6ad90fa2b8c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P005-002",
+              "title_en": "TIM and TIA™ - Tractor Implement Management, General",
+              "raw_title": "TIA™) TIM and TIA™- Tractor Implement Management, General",
+              "chapter": "Tractor Implement Management (TIM and TIA™)",
+              "physical_target": 143,
+              "printed_target": "40B-1",
+              "clips": [
+                "2698e013bfd37146e5f464be800ea8e206e4f0a8e24918ae016a17893ba28a86",
+                "7b94cd2246b57016ab588eddf0d541a6d1eca9139d5569a8ff2e9134342ad82e",
+                "65c9f1fa123368534cfd97c3102b01217676646e37bb5e573f6fd0c2edd1be44",
+                "9e545dfc41d92f44f128d6f8203a9c99bd20059ad1a78a3136e371d422e120da"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P005-003",
+              "title_en": "Select Correct Ground Speed",
+              "raw_title": "Select Correct Ground Speedf",
+              "chapter": "Transmission - General Information",
+              "physical_target": 160,
+              "printed_target": "50D-2",
+              "clips": [
+                "8c532d0f7dc1176ff6cab5ade322a7eaf13c4fa43a355de162977d27dc27e5d4",
+                "d7fa8a262d7e52c63f989e957e24f3869f80086d39095fab51016ae8481c580c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P005-004",
+              "title_en": "Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 700 and 725)",
+              "raw_title": "Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 700 and 725)",
+              "chapter": "Transmission - General Information",
+              "physical_target": 162,
+              "printed_target": "50D-4",
+              "clips": [
+                "d62e9491fb142af7aa6f776d4bcfddcde7308b2494257f34a7aa9f56c670d253",
+                "f16c509fb51b164249096329786ed18daa74bbc998c05f2449c1cbb0cb7a0d08",
+                "ef9e5516072b66f1cfdac6f3709a9d5d6e84cbc58248428903cb085b54f1d938",
+                "1f6bdb67ab225592d8a365994beec5aeaba386670861026939632fcc8415e12b"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P005-005",
+              "title_en": "Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 750 and 800)",
+              "raw_title": "Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 750 and 800)",
+              "chapter": "Transmission - General Information",
+              "physical_target": 162,
+              "printed_target": "50D-4",
+              "clips": [
+                "a0f7384cd5ff78a50b019580eb4275bb5fbbde9e2da1115bbd4f7bf80833a682",
+                "8fa1f475d41ccc8c0fce642038c78247a431596867088a043aeb828379f1d4f6",
+                "7560c537681ac9f1c92cdf20903c3c49027baf285abc98930a6282076dadf99b",
+                "9687ef7bd29fdbeaa5ad615c0a7b5a8fcde5f6adc726ce2a1de73fdef415ef16"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 72,
+          "archived_rows": 72
+        },
+        "6": {
+          "entries": [
+            "KB-JD-OMAL225932-L4-DIR-C-P006-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P006-001",
+              "title_en": "CommandPRO™ Joystick - Basic Functions",
+              "raw_title": "CommandPRO™Joystick CommandPRO™Joystick - Basic Functions",
+              "chapter": "AutoPowr™-IVT™Transmission with CommandPRO™Joystick",
+              "physical_target": 208,
+              "printed_target": "50K-1",
+              "clips": [
+                "a6a5c74180d96990a4301113ba320751b642de0686b854cb166d2cca1e310194",
+                "8b6cf735107a0ad8a98d83479ce0d67052dc34dc3287ee8b9b846855c37ae495",
+                "88bb5f2cf1b9087f7f441409106dc09f49b9f1390f45e8c3c6db2c160514010f"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 56,
+          "archived_rows": 41
+        },
+        "7": {
+          "entries": [
+            "KB-JD-OMAL225932-L4-DIR-C-P007-001",
+            "KB-JD-OMAL225932-L4-DIR-C-P007-002",
+            "KB-JD-OMAL225932-L4-DIR-C-P007-003",
+            "KB-JD-OMAL225932-L4-DIR-C-P007-004"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P007-001",
+              "title_en": "PTO Shaft – Options",
+              "raw_title": "PTO Shaft – Options",
+              "chapter": "PTO Shaft – General Information",
+              "physical_target": 236,
+              "printed_target": "60A-2",
+              "clips": [
+                "7764feaff8c6ce8d69dcc22b043ac0cfb690b22f7cc07e0cc3a9e09c9778a3ae",
+                "98f861dfa197d35a7c25ed1f05781f5882c4e8bbb90209932fd6c1a1815da35c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P007-002",
+              "title_en": "Front PTO – PTO Automatic Shut-Off Function (If Available)",
+              "raw_title": "Front PTO – PTO Automatic Shut-Of Function (If Available)",
+              "chapter": "Front PTO",
+              "physical_target": 240,
+              "printed_target": "60B-3",
+              "clips": [
+                "0b0527e9f9571e524407bf87afdd9142574451e33115abe9e96f32bdeab3a3fc",
+                "ead0fe149cf4db5e182b4057f03d17e9b54a873579c2c6a6b401704794ac81cf",
+                "64977c85c6a4f98e3de6b245bba5b20d72765d54093a9ae8f9ded244fb5c2180"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P007-003",
+              "title_en": "Rear PTO – PTO Automatic Shut-Off Function (if available)",
+              "raw_title": "Rear PTO – PTO Automatic Shut-Of Function (if available)",
+              "chapter": "Rear Power Take-Off (PTO)",
+              "physical_target": 245,
+              "printed_target": "60C-5",
+              "clips": [
+                "f886d4d893690b990d2223b47821b558d304cf0b32f84d2244e4101c6634bd6d",
+                "a59e0f5227f450e6fd848d31abe89e28ef21ba90994dc486fc697a94593b89d4",
+                "fa1bd7219d3ae3815b04879e840db1728ee5ff6a1da339355a0825f9b6953769"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P007-004",
+              "title_en": "Three-Point Hitch with Telescopic Draft Link",
+              "raw_title": "Three-Point Hitch with Telescopic Draft Link",
+              "chapter": "Rear Hitch",
+              "physical_target": 280,
+              "printed_target": "60E-18",
+              "clips": [
+                "9e90a6346ca319d60bc3ab50b36ffd2ed117314d542df0ff0d0703311b7b4881",
+                "9c5644fe0b8ca2075cca320b7adc8c19dac3525bfade169287806e2bf41e0b6b"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 75,
+          "archived_rows": 75
+        },
+        "8": {
+          "entries": [
+            "KB-JD-OMAL225932-L4-DIR-C-P008-001",
+            "KB-JD-OMAL225932-L4-DIR-C-P008-002",
+            "KB-JD-OMAL225932-L4-DIR-C-P008-003",
+            "KB-JD-OMAL225932-L4-DIR-C-P008-004"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P008-001",
+              "title_en": "Sway Blocks, Category 2 (if Equipped)",
+              "raw_title": "Sway Blocks, Category 2 (if Equipped)",
+              "chapter": "Rear Hitch",
+              "physical_target": 287,
+              "printed_target": "60E-25",
+              "clips": [
+                "9a97f1e6670bcc4f921798a4cf1638ef994c3e076afc94cd8cc35aaff3cbd334",
+                "572b6b377710213723fc4cf3219ffd36989cc08d57afbd7b54c61735561f4b94"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P008-002",
+              "title_en": "Selective Control Valves - Maximum Permissible Oil Withdrawal",
+              "raw_title": "Selective Control Valves - Maximum Permissible Oil Withdrawal",
+              "chapter": "Hydraulic System",
+              "physical_target": 298,
+              "printed_target": "70-1",
+              "clips": [
+                "0dee4c88e926ee7081f8f468cd555e597f14f71ec3dde0ea41938d5d900832c2",
+                "54f8290418dbf75a54e7d4bcc049a3d7c8b76ee8991e09c7695bc8e21327295f",
+                "14a5ba4e0b34e1b2a1c0bcef30e255d39f7662b9a4c4a14808c821aec8178ac4"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P008-003",
+              "title_en": "Front Loader Mounting Frames for Loaders 620R/623R",
+              "raw_title": "Front Loader Mounting Frames for Loaders 620R/623R",
+              "chapter": "Front-End Loader",
+              "physical_target": 319,
+              "printed_target": "70D-1",
+              "clips": [
+                "69b60b16b2a725c53faa5817d4eccfe9b47b9947d83e5c7400ff263885be6c70",
+                "4fbe4a03e43c873c125ca1f3ac884a000d5b97cdf4214c2a01ef341630689adb",
+                "858303c4f6273712681e3bcdc82dad6a531f35abe0d2d9fcd1e511a844440661"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P008-004",
+              "title_en": "RTP - Front Loader with Return-to-Position Function",
+              "raw_title": "Function RTP - Front Loader with Return-to-Position Function",
+              "chapter": "Front Loader RTP - Return-to-Position Function",
+              "physical_target": 329,
+              "printed_target": "70E-1",
+              "clips": [
+                "a4493a2439d916794856e9d47e47a815b7066af7cc44735c75d557ef306128d3",
+                "ea73071ff06f7caf9c377d7caea8d86e655ed66430b8ff6719dea83404d72fc5",
+                "08417857c1baf6eba2664f03cac38055d97a69c1f32cc0140947912e3fcb89cb",
+                "ab5cd947b2fb3ddd16151848f98c5ccfa206622e9598562cca367a6bf993cc00"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 72,
+          "archived_rows": 72
+        },
+        "10": {
+          "entries": [
+            "KB-JD-OMAL225932-L4-DIR-C-P010-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225932-L4-DIR-C-P010-001",
+              "title_en": "Heating and Ventilation",
+              "raw_title": "(HVAC) Heating and Ventilation",
+              "chapter": "Heating, Ventilating, and Air Conditioning (HVAC)",
+              "physical_target": 510,
+              "printed_target": "90F-1",
+              "clips": [
+                "d8404e4e2f68964668fd7dd7bd4140fbf7422199862c1d9d5ef3dcc27a53e2c9",
+                "b5db565d8c24262d38250615f41cb1d2b94df9e81a90d1ac68283edf68922854",
+                "f4e72fd55d97f22b2e693f61d67e27a9294e5d2dd967bd9019966b1ab2ce3e0e"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 71,
+          "archived_rows": 56
+        }
+      }
+    },
+    "SRC-JD-OMER525754-J9-NA": {
+      "manual": "OMER525754",
+      "manual_sha256": "5c615b94898fedc31d8d77439c83375512f6da4ab38c5d99e533dd89e70ad878",
+      "pages": {
+        "4": {
+          "entries": [
+            "KB-JD-OMER525754-J9-DIR-C-P004-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMER525754-J9-DIR-C-P004-001",
+              "title_en": "Operating Instructions",
+              "raw_title": "Operating Instructions",
+              "chapter": "Rear PTO",
+              "physical_target": 100,
+              "printed_target": "60C-1",
+              "clips": [
+                "c504006e6b80a1af81ddd0654296a485da05d7bca44870c25373c8ae7feda4db",
+                "6c2a2de11fdc5d0387dcd830a8a218dec4bdc9103943f7ac36450ad272d80147"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 78,
+          "archived_rows": 19
+        },
+        "8": {
+          "entries": [
+            "KB-JD-OMER525754-J9-DIR-C-P008-001",
+            "KB-JD-OMER525754-J9-DIR-C-P008-002",
+            "KB-JD-OMER525754-J9-DIR-C-P008-003"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMER525754-J9-DIR-C-P008-001",
+              "title_en": "FPT — CARB Non-road Emissions Control Warranty Statement—Compression Ignition",
+              "raw_title": "FPT — CARB Non-road Emissions Control Warranty Statement—Compression Ignition",
+              "chapter": "Specifications",
+              "physical_target": 317,
+              "printed_target": "500A-21",
+              "clips": [
+                "7944215e3e2427e4795027935392bd3fb7c3a92ce8539dba1ec670bf2f34e3ae",
+                "accadf1e37673dff36833344aac5a8bc98d6487efee22e08f84b74ae147aeb10",
+                "869ce47f6d6e27196656f546b3d50ed41192dd7f8fdadeb773e3a47dd4064ba0",
+                "1af3121ffc39e09e0baf893f9bae82b9ad2a9d795f4664357f97f77349318e12"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMER525754-J9-DIR-C-P008-002",
+              "title_en": "Identification Plates",
+              "raw_title": "Identification Plates",
+              "chapter": "Serial Numbers",
+              "physical_target": 321,
+              "printed_target": "500B-1",
+              "clips": [
+                "4d4e9516283fea67c869a81367412cf049b898201f8bf02eee35294da28b9cf3",
+                "c237fd8924239af3b690d00727c8400d989c435b112c6d8f65e209cf087e1de0"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMER525754-J9-DIR-C-P008-003",
+              "title_en": "List of Owners",
+              "raw_title": "List of Owners",
+              "chapter": "Change of Ownership",
+              "physical_target": 323,
+              "printed_target": "600-1",
+              "clips": [
+                "95b7b6eb3b0174ce389b48f0748d8fa9bd571726d205982d4f9e8c0fad60ba76",
+                "7c854e179f454d89ef4184cbf99bc76e4910ed23d676b73a977849080e6dd976"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 11,
+          "archived_rows": 11
+        }
+      }
+    },
+    "SRC-JD-OMSU63500-B3-EU": {
+      "manual": "OMSU63500",
+      "manual_sha256": "38570eeaad02bdf1b60e62bb67e329e3ff3ec6eb720950feda3556e0a320c426",
+      "pages": {
+        "3": {
+          "entries": [
+            "KB-JD-OMSU63500-B3-DIR-C-P003-001",
+            "KB-JD-OMSU63500-B3-DIR-C-P003-002",
+            "KB-JD-OMSU63500-B3-DIR-C-P003-003",
+            "KB-JD-OMSU63500-B3-DIR-C-P003-004",
+            "KB-JD-OMSU63500-B3-DIR-C-P003-005",
+            "KB-JD-OMSU63500-B3-DIR-C-P003-006"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P003-001",
+              "title_en": "Riders—OOS",
+              "raw_title": "Riders—OOS",
+              "chapter": "Safety Signs",
+              "physical_target": 34,
+              "printed_target": "00B-2",
+              "clips": [
+                "d384795900911504e0c0fea43aaed274c0e61e88e2d37c51aa617ed16840eaac",
+                "94ed91810b07afaf332ff91a4de5785d38125876cb1282e86ce0fbacc073b7b7"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P003-002",
+              "title_en": "Pick-Up Hitch",
+              "raw_title": "Pick-Up Hitch",
+              "chapter": "Safety Signs",
+              "physical_target": 35,
+              "printed_target": "00B-3",
+              "clips": [
+                "9ba1e08e560b56c4c59a408bb32942e54702d23fca67dd7b13ffb6ab44b98d37",
+                "2921bf436cfcbeed3fb1c8be131d885f13444e4385fcad8661b33d101499e82f"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P003-003",
+              "title_en": "Noise—Australia and New Zealand Only",
+              "raw_title": "Noise—Australia and New Zealand Only",
+              "chapter": "Safety Signs",
+              "physical_target": 35,
+              "printed_target": "00B-3",
+              "clips": [
+                "c58f29ee4b6c7786828f2a6ccf4fefa2ae4c8231c2775b1fb1385de7c1806e74",
+                "2fb5ac27da17a61acdfb046d304f75adc1f6b0831cc4c1fe417176b640583ff2"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P003-004",
+              "title_en": "Console Controls—Cab",
+              "raw_title": "Console Controls—Cab",
+              "chapter": "Controls and Instruments (CAB)",
+              "physical_target": 37,
+              "printed_target": "10-2",
+              "clips": [
+                "367b52960c0259443e01d4a29f0c8003d2ff096cd9ff3369cde409c067d6c5e5",
+                "70dff2878f20e64690db33d08561c9dd33c867a4b809445a54b5895805078a4f"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P003-005",
+              "title_en": "Multi-Function Lever/Mid-SCV Controls",
+              "raw_title": "Multi-Function Lever/Mid-SCV Controls",
+              "chapter": "Controls and Instruments (CAB)",
+              "physical_target": 41,
+              "printed_target": "10-6",
+              "clips": [
+                "ea6e91dae1b4dfb143cbe08936bf7a9104dfdfd6cf1475574c2a866a569c53be",
+                "a34387ac6a461b58bc1c223d948927452c844cb61dc25f588b3e30f7eabf4528"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P003-006",
+              "title_en": "Multi-Function Lever/Mid-SCV Controls",
+              "raw_title": "Multi-Function Lever/Mid-SCV Controls",
+              "chapter": "Controls and Instruments (IOOS)",
+              "physical_target": 47,
+              "printed_target": "10B-4",
+              "clips": [
+                "bf341a9d29d59e5a0c8eb570f9c40e0e1ef3232a2fd87b8092c15534d0816626",
+                "be8d4c8e630e83338102971a6dc9fe5d478d0a89e64eaee26c6d67c417f746e1"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 89,
+          "archived_rows": 89
+        },
+        "7": {
+          "entries": [
+            "KB-JD-OMSU63500-B3-DIR-C-P007-001",
+            "KB-JD-OMSU63500-B3-DIR-C-P007-002",
+            "KB-JD-OMSU63500-B3-DIR-C-P007-003",
+            "KB-JD-OMSU63500-B3-DIR-C-P007-004"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P007-001",
+              "title_en": "Adjust and Check Clearance",
+              "raw_title": "Adjust and Check Clearancel",
+              "chapter": "Wheels and Tires Maintenance",
+              "physical_target": 249,
+              "printed_target": "280-1",
+              "clips": [
+                "55f65aff4e803e94ad39e4c28972c6a6d03162dd10bc05e62e7fd4708aefff7f",
+                "19eee535c41136cdf30a83cba0b4e7412b0c7e1581a50e40daa7010b9cfb3dd1"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P007-002",
+              "title_en": "Set Tread—Two-Position Rear Wheels",
+              "raw_title": "Set Tread—Two-Position Rear Wheels",
+              "chapter": "Wheels and Tires Maintenance",
+              "physical_target": 258,
+              "printed_target": "280-10",
+              "clips": [
+                "05480b31ae5eb0909fe854b4a15c218eccc1c31883b675c3114781c1ab25539c",
+                "8576da21c82603b4f51773b29e59651c189c3b79a598f863d2740d429a7dc877"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P007-003",
+              "title_en": "PTO Engine Speeds",
+              "raw_title": "PTO Engine Speedsi",
+              "chapter": "Specifications",
+              "physical_target": 301,
+              "printed_target": "400-6",
+              "clips": [
+                "90243336432e35350130457ba141a84823b9a4c98277d40e9c9041beeb307d59",
+                "87c47ea876e26beb359af8a662d23e09e25ccceaddb869abac28ac9230024a2c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P007-004",
+              "title_en": "Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)",
+              "raw_title": "Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)",
+              "chapter": "Identification Numbers",
+              "physical_target": 308,
+              "printed_target": "400A-2",
+              "clips": [
+                "e148613b120663590c3c0b34845f9d37ff4a3a9fcf8a261e1608bec6896f8181",
+                "08aab64afeabeec5ad2f869bc31ed55f19fb0170f3d3f99aed5f92e5c5f50894",
+                "2db08dfb09a2e1e9c3bde631f0f97576204f3a68337de6d62dd1ea3bda51d551"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 96,
+          "archived_rows": 79
+        },
+        "8": {
+          "entries": [
+            "KB-JD-OMSU63500-B3-DIR-C-P008-001",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-002",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-003",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-004",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-005",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-006",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-007",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-008",
+            "KB-JD-OMSU63500-B3-DIR-C-P008-009"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-001",
+              "title_en": "Cab ROPS Certificate",
+              "raw_title": "Cab ROPS Certificatei",
+              "chapter": "Certification and Warranty",
+              "physical_target": 310,
+              "printed_target": "400B-1",
+              "clips": [
+                "4c5fda1635d096312949e71bfb6e3767f22b20a1e9f6c13dc081c324facd5469",
+                "e3b8910b1da78173104e2d7a08086b1a268beb96282871acca491b1b10757d1d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-002",
+              "title_en": "OOS ROPS Certificate",
+              "raw_title": "OOS ROPS Certificate",
+              "chapter": "Certification and Warranty",
+              "physical_target": 310,
+              "printed_target": "400B-1",
+              "clips": [
+                "66a46ee276207f8dc1bd157239f723bb4106c1c5d8bc801840ea4ec3f674e3de",
+                "fd63bcef7b1ddaee72a82230c457a4514bb2b85472f69e0c798f2c3da74fd9bb"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-003",
+              "title_en": "Daily or 10 Hours",
+              "raw_title": "Daily or 10 Hours",
+              "chapter": "Maintenance Records",
+              "physical_target": 313,
+              "printed_target": "500-1",
+              "clips": [
+                "0f497cf8adf48665e4d0cfd1c852c35e5dd5e95a389af5984128859fe630135a",
+                "15b95297e60036803c4f3c536218661ef1b6fea56899f0e0c7f9d124514197f0"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-004",
+              "title_en": "Weekly or 50 Hours",
+              "raw_title": "Weekly or 50 Hours",
+              "chapter": "Maintenance Records",
+              "physical_target": 313,
+              "printed_target": "500-1",
+              "clips": [
+                "4a5d3ab329c87aaaec38f8e5b182aff095dfc535ba17c08a00af0b6d5e62091e",
+                "a5550321dc5fedae8f61c81b27e03559ea36f2a2a45efacb95dd8ab8163108fb"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-005",
+              "title_en": "Every 300 Hours",
+              "raw_title": "Every 300 Hours",
+              "chapter": "Maintenance Records",
+              "physical_target": 315,
+              "printed_target": "500-3",
+              "clips": [
+                "04582f302663992901e96d2e849512ce64157657708794f287d5983e13e8395b",
+                "c352e640c172520a45d6599d27a769b9387b97523c54bf70eb6bf826eeecbb71"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-006",
+              "title_en": "Every 600 Hours",
+              "raw_title": "Every 600 Hours",
+              "chapter": "Maintenance Records",
+              "physical_target": 319,
+              "printed_target": "500-7",
+              "clips": [
+                "8adc58641c1b9c0f55e02ffe3a207f7d3564e17e8a8b7bab60be4615ff8dd6dd",
+                "29b7dec0c657686567eec939db9a3aef1d76358ade84424ff8a2195f2464acf4"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-007",
+              "title_en": "Every 1200 Hours",
+              "raw_title": "Every 1200 Hours",
+              "chapter": "Maintenance Records",
+              "physical_target": 320,
+              "printed_target": "500-8",
+              "clips": [
+                "47b52bc1d22c0ec8eebdd37c4725e378266ea88a806fabd7e7ee39876d1f0456",
+                "671c0d6af80f1d3d5f94ef0d3fc2d682922097b527fd408bc7f200cf01b2d7cf"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-008",
+              "title_en": "Annual Maintenance",
+              "raw_title": "Annual Maintenance",
+              "chapter": "Maintenance Records",
+              "physical_target": 321,
+              "printed_target": "500-9",
+              "clips": [
+                "536c32e9c75500b4016994c46ac651043b644128411564625a7eeb8994dfa302",
+                "80d9119967fbb6099d71f887cef3658c21545f52d25ec9a805c87b30eb32a90f"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMSU63500-B3-DIR-C-P008-009",
+              "title_en": "Every 4500 Hours",
+              "raw_title": "Every 4500 Hours",
+              "chapter": "Maintenance Records",
+              "physical_target": 322,
+              "printed_target": "500-10",
+              "clips": [
+                "11d1492c94cad67f057b6fa0f35b5ac1917a2379c98b45dcb0cef190f54fb726",
+                "ef964884c64415bea21a0dc19a410fd5b290869af7272c3c398e0a4a12057492"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 18,
+          "archived_rows": 18
+        }
+      }
+    },
+    "SRC-JD-OMAL225960-L4-EU": {
+      "manual": "OMAL225960",
+      "manual_sha256": "7d0b7cb6a9bc7c91c100d942613a4d355342de88ae1ae2bde55dfa24d28f99e1",
+      "pages": {
+        "4": {
+          "entries": [
+            "KB-JD-OMAL225960-L4-DIR-C-P004-001",
+            "KB-JD-OMAL225960-L4-DIR-C-P004-002",
+            "KB-JD-OMAL225960-L4-DIR-C-P004-003"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P004-001",
+              "title_en": "Vehicle Controls of Tractors with DirectDrive Transmission",
+              "raw_title": "Vehicle Controls of Tractors with DirectDrive Transmission",
+              "chapter": "Controls",
+              "physical_target": 64,
+              "printed_target": "30-2",
+              "clips": [
+                "801caf9181b894bd2a82bc8e804d89a71aaad89191b5e8eb0a0c30a1d404c673",
+                "2326b558604e72990c8d8b3edc4a55f4eb40937b4732d9400dd5ca5a4608d2c0",
+                "b1ae2fab08354c90e58557f08cc0a2e5c6b82bb14d0f3d28299e65d58d81d53e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P004-002",
+              "title_en": "Emergency Brake System",
+              "raw_title": "Emergency Brake System",
+              "chapter": "Controls",
+              "physical_target": 68,
+              "printed_target": "30-6",
+              "clips": [
+                "6831708615714ae3f914e67dd9b3e84040414d206758f7fe4e29f1aa4b9fa4a8",
+                "b65cffb663e838b96f58e6b016bd0b83056ad98f87e85acd65b4e3afabed3714"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P004-003",
+              "title_en": "Instrument Panel and Indicator Lights — DirectDrive Transmission",
+              "raw_title": "Instrument Panel and Indicator Lights — DirectDrive Transmission",
+              "chapter": "Instrument Panel",
+              "physical_target": 80,
+              "printed_target": "30A-3",
+              "clips": [
+                "ffba74dae357b00183c4b12520b99e2288d41202754a4a7d19154a88c20ce7bd",
+                "bf1f45e2f0cf0100b3187a73261781cb54657a7559ccf195a7506f07267a8a1a",
+                "334f83cbbb1f89eaf1d1a4acb53de8b24454ba51b0e44684a15278a67e0d1707"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 87,
+          "archived_rows": 87
+        },
+        "5": {
+          "entries": [
+            "KB-JD-OMAL225960-L4-DIR-C-P005-001",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-002",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-003",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-004",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-005",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-006",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-007",
+            "KB-JD-OMAL225960-L4-DIR-C-P005-008"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-001",
+              "title_en": "iTEC™- Controls with CommandARM™",
+              "raw_title": "iTEC™- Controls with CommandARM™",
+              "chapter": "Intelligent Total Equipment Control (iTEC™)",
+              "physical_target": 132,
+              "printed_target": "40A-2",
+              "clips": [
+                "4a27ef6b5296f74e8a5c74828ec35bd576d74e65bce66e19618b55af69a4aa04",
+                "e58b7672457bcc7dc07b1bfe9e716c5b753817310b7704ed5d93c870d8412a29"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-002",
+              "title_en": "TIM and TIA™ - Tractor Implement Management, General",
+              "raw_title": "TIA™) TIM and TIA™- Tractor Implement Management, General",
+              "chapter": "Tractor Implement Management (TIM and TIA™)",
+              "physical_target": 141,
+              "printed_target": "40B-1",
+              "clips": [
+                "2698e013bfd37146e5f464be800ea8e206e4f0a8e24918ae016a17893ba28a86",
+                "fc7fe5c84003c182a7394dcdb3c84ef162b177d40e700f3f1afbb2a67715cde9",
+                "fa1bcda4d6a9be0e95a14c774b01ade0510fef79bd2af29964fa27ebad304c09",
+                "9e545dfc41d92f44f128d6f8203a9c99bd20059ad1a78a3136e371d422e120da"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-003",
+              "title_en": "Emergency Brake System",
+              "raw_title": "Emergency Brake System",
+              "chapter": "Brakes",
+              "physical_target": 155,
+              "printed_target": "50C-2",
+              "clips": [
+                "5747478bf471fc748197bf6d4b83e54fc783080ac40c07e05432f200d500e3c9",
+                "21deca058ac507e282a756de74d76eb7af87ee85ef16b6811cf288bd0f6877ab"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-004",
+              "title_en": "Dual-line hydraulic trailer brake* (if available)",
+              "raw_title": "Dual-line hydraulic trailer brake* (if available)",
+              "chapter": "Brakes",
+              "physical_target": 156,
+              "printed_target": "50C-3",
+              "clips": [
+                "f8d4a54dec96607028201abf231ca1f6bc14fb2889c40d06bd44bed344cb17d1",
+                "0450f05a0d4a9dd7f2d12364bf2f81d8557ba1e7c6f58fb48f77eee5fcca4e17"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-005",
+              "title_en": "Air Brake System",
+              "raw_title": "Air Brake System",
+              "chapter": "Brakes",
+              "physical_target": 156,
+              "printed_target": "50C-3",
+              "clips": [
+                "5f2de6cfb5a4dc8d50fdcbf5e976e367f18c948049d16bc92b0a49d47d6227e6",
+                "0450f05a0d4a9dd7f2d12364bf2f81d8557ba1e7c6f58fb48f77eee5fcca4e17"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-006",
+              "title_en": "Socket for the Anti-Blocking System (ABS) of Trailer",
+              "raw_title": "Socket for the Anti-Blocking System (ABS) of Trailer",
+              "chapter": "Brakes",
+              "physical_target": 158,
+              "printed_target": "50C-5",
+              "clips": [
+                "ebe98bc23dee4c9d87a2e46e0e24419d18f145d141ebff1c62a0e04576b5731b",
+                "5153f29a21a30f342538e831a5ff47093e102047704f85c6c1e63f388f7bf9e7",
+                "f7778e9a0b8dcfa8083a12fec383120b7a606d57e098bc71d3c15f34274e9784"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-007",
+              "title_en": "Parking the Tractor with DirectDrive",
+              "raw_title": "Parking the Tractor with DirectDrive",
+              "chapter": "Brakes",
+              "physical_target": 159,
+              "printed_target": "50C-6",
+              "clips": [
+                "e158d05836e037202203e19ee615d2a139a35d3ca1d3b30bd4f4ca63e246e750",
+                "7da54ccec1fb3cb68bd6efff4ce35b887fe836e391bb9370c6e7df0c923623be"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P005-008",
+              "title_en": "Selecting Correct Travel Speed",
+              "raw_title": "Selecting Correct Travel Speedf",
+              "chapter": "Transmission - General Information",
+              "physical_target": 162,
+              "printed_target": "50D-2",
+              "clips": [
+                "734f23ac1c846d1e5e1d9aad88402d5dd1c2b0000260a2f96b1902e5c8a008c9",
+                "c8c427007d867776405f72d4f77044155e45e01273ada5a790e1e6cb09573993"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 76,
+          "archived_rows": 76
+        },
+        "7": {
+          "entries": [
+            "KB-JD-OMAL225960-L4-DIR-C-P007-001",
+            "KB-JD-OMAL225960-L4-DIR-C-P007-002",
+            "KB-JD-OMAL225960-L4-DIR-C-P007-003",
+            "KB-JD-OMAL225960-L4-DIR-C-P007-004",
+            "KB-JD-OMAL225960-L4-DIR-C-P007-005",
+            "KB-JD-OMAL225960-L4-DIR-C-P007-006"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P007-001",
+              "title_en": "CommandPRO™ Joystick - Basic Functions",
+              "raw_title": "CommandPRO™Joystick CommandPRO™Joystick - Basic Functions",
+              "chapter": "AutoPowr™-IVT™Transmission with CommandPRO™Joystick",
+              "physical_target": 222,
+              "printed_target": "50K-1",
+              "clips": [
+                "4d629b1cb94f2c2eaca69c4221e9f6b99c1f4cb5ef48efc9f919ec9366903ef1",
+                "86caf92a350f943d1353d0808d414504b75f4bbe11fad9e2bcd61f81dcda6de5",
+                "2bd16cabb90a42db7e00617e9cddb9052f728cb4e5f79e6b07bb07ba49647d94"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P007-002",
+              "title_en": "PTO Options - 6145R and 6155R",
+              "raw_title": "PTO Options - 6145R and 6155R",
+              "chapter": "PTO Shaft – General Information",
+              "physical_target": 250,
+              "printed_target": "60A-2",
+              "clips": [
+                "3424a3ea880ac7ec525934f1e5812e23981054984b142a129af9aa858a3b5d37",
+                "42c763e76cb4f40405f660c162dd63ad5e6b6b3ac73d24ecfe906f302e14c79a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P007-003",
+              "title_en": "PTO Options - 6175R to 6215R",
+              "raw_title": "PTO Options - 6175R to 6215R",
+              "chapter": "PTO Shaft – General Information",
+              "physical_target": 251,
+              "printed_target": "60A-3",
+              "clips": [
+                "df3c65c10e293b5c2ffb855ae30b421b66fda30c6ab1d3ad2590bba037ec1696",
+                "1eec4c7f158a170a6d68d2df5c1d60122e25fa9838db9bbc0fd80ffa2fad8d29"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P007-004",
+              "title_en": "Front PTO – PTO Automatic Shut-Off Function (If Available)",
+              "raw_title": "Front PTO – PTO Automatic Shut-Off Function (If Available)",
+              "chapter": "Front PTO",
+              "physical_target": 254,
+              "printed_target": "60B-3",
+              "clips": [
+                "6fc9efb203f86db1da41467f5701d4cf6210778cdc74b5e11f1f256463d3005d",
+                "e2c47ab1d94bff16de004124583dea927e93dbe124af42924b47dcd10f246726",
+                "fe3abdb344bd36281201b992ba12988d25f502602620926904cae08c4627c841"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P007-005",
+              "title_en": "Rear Power Take-Of",
+              "raw_title": "Rear Power Take-Of",
+              "chapter": "Rear Power Take-Off (PTO)",
+              "physical_target": 255,
+              "printed_target": "60C-1",
+              "clips": [
+                "cb7ef2a207a8ea0ee07f95eb19c777be9414bddd95ee98f97a1f4f2cf6a80be2",
+                "e263ae5df2f9e2267b6216e229da71adb49810b321afb321c861dabb4dde92d3"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P007-006",
+              "title_en": "Rear PTO – PTO Automatic Shut-Off Function (if available)",
+              "raw_title": "Rear PTO – PTO Automatic Shut-Of Function (if available)",
+              "chapter": "Rear Power Take-Off (PTO)",
+              "physical_target": 259,
+              "printed_target": "60C-5",
+              "clips": [
+                "3b85cb828d84dcb0940f6c49aa5f2de7445a5265908c01354090e1c467a78084",
+                "da52e512fbc92488880f3795e05fb5ec6301e95858b15c82901a2e88e542e4b4",
+                "6ffd8ee36aa3d9eeff22c50f69e67d2453f6d7bcf54bba6dff40ce599396ca37"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 69,
+          "archived_rows": 69
+        },
+        "8": {
+          "entries": [
+            "KB-JD-OMAL225960-L4-DIR-C-P008-001",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-002",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-003",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-004",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-005",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-006",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-007",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-008",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-009",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-010",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-011",
+            "KB-JD-OMAL225960-L4-DIR-C-P008-012"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-001",
+              "title_en": "Sway Blocks, Category 3/3N (if Equipped)",
+              "raw_title": "Sway Blocks, Category 3/3N (if Equipped)",
+              "chapter": "Rear Hitch",
+              "physical_target": 300,
+              "printed_target": "60E-24",
+              "clips": [
+                "8448ef4590380a061ce3b2486134d54fc65993da184381356a52124434c0585f",
+                "fdc728c0e9fda2938e5bf91cd99257d5ed890bf85ed82608af1fb1c4a2f7d312"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-002",
+              "title_en": "Adjust Draft Links for Category 3 or 3N (if available)",
+              "raw_title": "Adjust Draft Links for Category 3 or 3N (if available)",
+              "chapter": "Rear Hitch",
+              "physical_target": 302,
+              "printed_target": "60E-26",
+              "clips": [
+                "94b8503e492917369cf068423628dbc8f4605db023f885b96aea9464aeecafe6",
+                "036b104bcf01022d04695d9b5e3ec0c8c134dc570f4357e774313d5ddcc5bb83",
+                "6176e9951bf9a77ccab68bfe00f82e56f17ea67aa69940d90b44261308e99770"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-003",
+              "title_en": "Telescopic Draft Links - Convert Category 3 and 3N",
+              "raw_title": "Telescopic Draft Links - Convert Category 3 and 3N",
+              "chapter": "Rear Hitch",
+              "physical_target": 303,
+              "printed_target": "60E-27",
+              "clips": [
+                "1a4ed3daa1ebcebc737a28eb045a7ad7ad00526783c4f6f37e8daf2f1e010ef9",
+                "a25a38fbd5f58cc598a98cab0075a76b789020efa7275769a260800dc5b9ee06",
+                "7bc223004cfc15ad86d2f8cd09aaddd6c936417ae1557990363867f1acba8bf3"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-004",
+              "title_en": "Quick Coupler - Setting Category 3 and 3N",
+              "raw_title": "Quick Coupler - Setting Category 3 and 3N",
+              "chapter": "Rear Hitch",
+              "physical_target": 303,
+              "printed_target": "60E-27",
+              "clips": [
+                "c41111f8aea880d25efadf683ef6baa0d17542fa43c7eb75e0afb9a5edf3ec0d",
+                "7ebb89e4d1e37e58da8b2ed52efa2bad5dee614c7c5cdaeaef725a0ee1e0e4b7"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-005",
+              "title_en": "CAT III Drawbar",
+              "raw_title": "CAT III Drawbar",
+              "chapter": "Coupling Devices",
+              "physical_target": 306,
+              "printed_target": "60F-1",
+              "clips": [
+                "163d2dd18f66fa4a93202c303cc7f652206cb795db4a00b394b614cb9f33e45d",
+                "10d8112d52c5cbecfbfaa865e63aaddbc82a5d126fe7a7209b8605f25a67b388"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-006",
+              "title_en": "Ball-Type Hitch, Extendable (only 6175R to 6250R)",
+              "raw_title": "Ball-Type Hitch, Extendable (only 6175R to 6250R)",
+              "chapter": "Coupling Devices",
+              "physical_target": 312,
+              "printed_target": "60F-7",
+              "clips": [
+                "684fde8a683c635dbaacb48a9a1cbf9b0891922e5de1839c88f22de63504b5cd",
+                "8bf56e33f72ce9c2f4f11889754e78f20fc7c8ebae9ef0c933bc4b05384d97fb",
+                "207c20842e32200fa507cb8234533d10b0bfa837985d3f6581c93d2f2e69a76b"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-007",
+              "title_en": "Hydraulic Pick-Up Hitch (Mechanically Actuated)",
+              "raw_title": "Hydraulic Pick-Up Hitch (Mechanically Actuated)",
+              "chapter": "Coupling Devices",
+              "physical_target": 314,
+              "printed_target": "60F-9",
+              "clips": [
+                "08c05ffd275dec4ea670dc2280fb54a6421ef785a6db43070dcc57fae289ec27",
+                "253274d65608c2ab67bffb441a448dbbcfed33c45fd19b02926e7c582ca98914",
+                "5a46381e2284894e350167d61a1a84eac9f02a8d28b627fac30b8881aff00c55"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-008",
+              "title_en": "Hydraulic Pick-Up Hitch (Electrically Actuated)",
+              "raw_title": "Hydraulic Pick-Up Hitch (Electrically Actuated)",
+              "chapter": "Coupling Devices",
+              "physical_target": 315,
+              "printed_target": "60F-10",
+              "clips": [
+                "847732ff6cb25c1cee358f9a16a63690b9fa68de91dba7e021bcc433801d0bdd",
+                "6e2c12ba03c9444f378729602fc1b30a821d42b7f88a73632fdb0b8b4a05d55e",
+                "3e2e2ea9f8619beeab9c071f6e36747a98796058c5632563549016a95bf658de"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-009",
+              "title_en": "Selective Control Valves - Maximum Permissible Oil Withdrawal - 6145R and 6155R",
+              "raw_title": "Selective Control Valves - Maximum Permissible Oil Withdrawal - 6145R and 6155R",
+              "chapter": "Hydraulic System",
+              "physical_target": 317,
+              "printed_target": "70-1",
+              "clips": [
+                "5bd0572e2642b3c7eb9a91227e0d8529db9d4ca917fbaa69474fb26009c0dda8",
+                "099526c38225be2801e0f4aab37ec18143ca64b88f4d77598930b802e6588e12",
+                "1a726a5038822c8a20accd992e0b3114949c8e3c0dc0041b858c5ab8cb91ee61",
+                "132641eff571085b5d5261496aa555763c603d48f59fb2ed5ffa9695e7c04e91"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-010",
+              "title_en": "Selective Control Valves - Maximum Permissible Oil Withdrawal - 6175R to 6215R",
+              "raw_title": "Selective Control Valves - Maximum Permissible Oil Withdrawal - 6175R to 6215R",
+              "chapter": "Hydraulic System",
+              "physical_target": 317,
+              "printed_target": "70-1",
+              "clips": [
+                "94e5617b22c8e7aa2653a2f6a82814163e9241912ae0bfe7a72ec711a465b61c",
+                "3de11bb1080df3f7b803bb586451e2daed028728ba9b50d62f7684d20867013d",
+                "1c2879429f6f0ff2c84be5c3e766119873e6cebd15bae55246019c6b1f2ed27e",
+                "84f84a2024769fc4788b74c12d83137adabdfb277f69cdda049d81816547f19d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-011",
+              "title_en": "Additional Oil Reservoir - 6145R and 6155R",
+              "raw_title": "Additional Oil Reservoir - 6145R and 6155R",
+              "chapter": "Hydraulic System",
+              "physical_target": 318,
+              "printed_target": "70-2",
+              "clips": [
+                "e7f5bf4d8a02684d9c0f19e06061f2598b10e051978a41c9474049a9cc5f07a8",
+                "81440bbe3b5ccf1e61972a76720a77c91b89a70300efb91868319cd114a8e1b5"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P008-012",
+              "title_en": "Additional Oil Reservoir - 6175R to 6215R",
+              "raw_title": "Additional Oil Reservoir - 6175R to 6215R",
+              "chapter": "Hydraulic System",
+              "physical_target": 318,
+              "printed_target": "70-2",
+              "clips": [
+                "4a26276b133549ad5298e38f6e639d69f920135a459223fc6b27f77d6bc05c38",
+                "1c020a2800fad0917c7403806ed7174ee21fa327011c6ed0fbe5accb635e4703"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 78,
+          "archived_rows": 78
+        },
+        "9": {
+          "entries": [
+            "KB-JD-OMAL225960-L4-DIR-C-P009-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P009-001",
+              "title_en": "RTP - Front Loader with Return-to-Position Function",
+              "raw_title": "Function RTP - Front Loader with Return-to-Position Function",
+              "chapter": "Front Loader RTP - Return-to-Position Function",
+              "physical_target": 349,
+              "printed_target": "70E-1",
+              "clips": [
+                "5c1481e0cbb5b1e926338e38f9ebfab0dff979c56ec24d6b4ae24fc49bd941bd",
+                "167cb509371b4d70225272e19a1a881f631607d944cd53d8de0ea6f7a1e0a20b",
+                "9a32b5b8cddf796b90db9923168f195ae52e3624e3b277edabe5f13392de0d43",
+                "2d32c818ecd8a2b225da6d7579386e3702fc8ab2d3d4b597fe81c27699718f6e"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 75,
+          "archived_rows": 47
+        },
+        "11": {
+          "entries": [
+            "KB-JD-OMAL225960-L4-DIR-C-P011-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMAL225960-L4-DIR-C-P011-001",
+              "title_en": "Heating and Ventilation",
+              "raw_title": "(HVAC) Heating and Ventilation",
+              "chapter": "Heating, Ventilating, and Air Conditioning (HVAC)",
+              "physical_target": 554,
+              "printed_target": "90F-1",
+              "clips": [
+                "a565695de06e9a20d52cc98a203eddd817d765d847e2e382b0b1b61e176a8f31",
+                "2f58db31acdc72a4756942bb0e099845bba75e8571ad1e4c01bcd8b70f25e3bf",
+                "bc5710b46c09abf60fa4e930ab4c98e29686b19a7cb9ae3336fcfaa35293ac56"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 67,
+          "archived_rows": 50
+        }
+      }
+    },
+    "SRC-JD-OMTR151712-L5-AU": {
+      "manual": "OMTR151712",
+      "manual_sha256": "8adbc2b15baefc0c8a4ddbc4379289022015acf84c97d59d63677867cc71d5cf",
+      "pages": {
+        "3": {
+          "entries": [
+            "KB-JD-OMTR151712-L5-DIR-C-P003-001",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-002",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-003",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-004",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-005",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-006",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-007",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-008",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-009",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-010",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-011",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-012",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-013",
+            "KB-JD-OMTR151712-L5-DIR-C-P003-014"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-001",
+              "title_en": "Riders - OOS",
+              "raw_title": "Riders - OOS",
+              "chapter": "Safety Signs",
+              "physical_target": 35,
+              "printed_target": "00B-2",
+              "clips": [
+                "988d6664ba49c5f931a7541a5c6aa54e77b6aef440f323c104f00be676a94058",
+                "302930f091199fa964fc46bcc4fe5a29c1049a94683a313f8b1b499cb6db52ca"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-002",
+              "title_en": "Noise—Australia and New Zealand Only (OOS)",
+              "raw_title": "Noise—Australia and New Zealand Only (OOS)",
+              "chapter": "Safety Signs",
+              "physical_target": 36,
+              "printed_target": "00B-3",
+              "clips": [
+                "cea9d62cdda2eea28ddaf0602a46a1e706d97cfaae55ded3beac3f481dc84e88",
+                "1e421495d19bc2900ac9b99f7eb12a72e41b850af83f838c70512ad699b1cc48",
+                "2fb5ac27da17a61acdfb046d304f75adc1f6b0831cc4c1fe417176b640583ff2"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-003",
+              "title_en": "Front Console Controls—PowrQuad™/ Powr8™",
+              "raw_title": "Front Console Controls—PowrQuad™/ Powr8™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 38,
+              "printed_target": "10-1",
+              "clips": [
+                "1f2ad718ce18251fd76f43d1603d7716be3fe1c31df1e9539574dfd7ad4fa7b4",
+                "4fd8ecb794d200f9870153f887573fc326d085fbf7f0fabbf4153cb9ff1128c2",
+                "ebb09465a348e7a96c1c7d31a3794b3fb979995550f31e28ee4ed2fdfb41753d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-004",
+              "title_en": "Front Console Controls—PowrReverser™",
+              "raw_title": "Front Console Controls—PowrReverser™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 39,
+              "printed_target": "10-2",
+              "clips": [
+                "7b370a213d17d76a4f9d9f8976853116c6beb3f34e8ee08b3511721f07a6d326",
+                "47865466d4870d38dbf6d33cdbc762a00aa4a2bd75f5a837e3aab4e6cab2cc9e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-005",
+              "title_en": "Console Controls—PowrQuad™/Powr8™",
+              "raw_title": "Console Controls—PowrQuad™/Powr8™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 41,
+              "printed_target": "10-4",
+              "clips": [
+                "e697227528546db1bc08444043b0b32b13345f9785035931225447436dac2038",
+                "50673e25e0e841d8e4e9ce82886d480b4748695df8be9b5d8a6127ba6828ef39"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-006",
+              "title_en": "Console Controls (Cab)—PowrReverser™",
+              "raw_title": "Console Controls (Cab)—PowrReverser™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 42,
+              "printed_target": "10-5",
+              "clips": [
+                "01ba0e8879e13a86d6fb41c9f487fa1b4b16b5136897917b01b9c6e0cf8595ac",
+                "57dfac4337a604dee823c712b4472103c3964575f647098061f63eb9920ff10c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-007",
+              "title_en": "Console Controls (OOS)—PowrReverser™",
+              "raw_title": "Console Controls (OOS)—PowrReverser™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 44,
+              "printed_target": "10-7",
+              "clips": [
+                "72c59d00bf8e38607d45f284f559be63b7aeb60f164d6158dcc7387bd422ab15",
+                "5838fddf7b75ff950caab4f8d48d5a0fe30b610c20728d99e56ccc7e946beb16"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-008",
+              "title_en": "Transmission Controls—PowrQuad™/ Powr8™",
+              "raw_title": "Transmission Controls—PowrQuad™/ Powr8™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 46,
+              "printed_target": "10-9",
+              "clips": [
+                "c3adfaccad16846d752b0130c9c02bd4c8393069840ecc12875a4c86cb66c2d1",
+                "edac90eb00a4908d5ae2f460554e36d1d24527fe5c880306ce06dedf5cb569ff",
+                "1a406dd24ca13001b938510672485d425f825783aab3d8f5b6e8da26fc7ff028"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-009",
+              "title_en": "Transmission Controls—PowrReverser™",
+              "raw_title": "Transmission Controls—PowrReverser™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 47,
+              "printed_target": "10-10",
+              "clips": [
+                "d2d5a9de9bf1bd6e01c502d6a606d17b11ca27282cbc6f54c5fe6494c992838a",
+                "904b4cc46c92629a9bf8c4c5d63df6b9e80755fa9e2fbea92d0ee261ffc2fe80"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-010",
+              "title_en": "Mid-Mount SCV Joystick Controls— PowrQuad™/Powr8™",
+              "raw_title": "Mid-Mount SCV Joystick Controls— PowrQuad™/Powr8™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 48,
+              "printed_target": "10-11",
+              "clips": [
+                "6951cdd8d583c0878e21a4429db8f29bff7423be48bb96f33c6c7cd4b661119a",
+                "f1b2ed171783b54cea16028aca17f3e3ec581b6d2375a4215afe82b3454d30c0",
+                "86eadccb8ff93a50a53559af7145415a1c764d86aab9b00a77de343045daf937"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-011",
+              "title_en": "Mid-Mount SCV Joystick Controls— PowrReverser™",
+              "raw_title": "Mid-Mount SCV Joystick Controls— PowrReverser™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 49,
+              "printed_target": "10-12",
+              "clips": [
+                "319d1f26e1f727cad50549a166cc16083159c9840057913bde6f1014d46337b8",
+                "188e844d4e75a5863880af474cc1fd7b0dda4c63276afc743cd67126d6b78d22",
+                "60713f7845057410c3d503c1393e5f5c5f2edc1dd9bf1ca7e9a954ffdca4f977"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-012",
+              "title_en": "Rear PTO Controls—PowrQuad™/Powr8™",
+              "raw_title": "Rear PTO Controls—PowrQuad™/Powr8™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 50,
+              "printed_target": "10-13",
+              "clips": [
+                "254d17ed7c01d021329b32157d75a3d07e136fb6725e89b826d266839f2ee380",
+                "cb6699dfaf58b0e36e262933acbe3cd284dee1830f8310f4204c3f2f4728e899"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-013",
+              "title_en": "Rear PTO Controls—PowrReverser™",
+              "raw_title": "Rear PTO Controls—PowrReverser™",
+              "chapter": "Controls and Instruments",
+              "physical_target": 50,
+              "printed_target": "10-13",
+              "clips": [
+                "624ae80be3c92be6965ee27993314b94adfbc61c7eb617b0ebb20015bd0cb205",
+                "026639cf5a2a4b8601df7c7e91e4dc3b9fc9842b14da939ec4544a07f108b46d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P003-014",
+              "title_en": "Check Engine Indicators and Gauges— PowrQuad™/Powr8™",
+              "raw_title": "Check Engine Indicators and Gauges— PowrQuad™/Powr8™",
+              "chapter": "Engine Operation",
+              "physical_target": 53,
+              "printed_target": "20-2",
+              "clips": [
+                "0ee7f3e6e08fc527c4d6c5af5af4d591ce1a7a63221d695077ae41f2c05dc220",
+                "1ec16fbdb8b350bc8708f791b832c3b6bdde3337d5a71bf88ad6fd1f69f3dd9e",
+                "e5fd2b588cf2a3f3b2018ce6754b3313465741a6625100fd893123f38bc927e4"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 84,
+          "archived_rows": 84
+        },
+        "8": {
+          "entries": [
+            "KB-JD-OMTR151712-L5-DIR-C-P008-001",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-002",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-003",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-004",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-005",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-006",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-007",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-008",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-009",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-010",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-011",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-012",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-013",
+            "KB-JD-OMTR151712-L5-DIR-C-P008-014"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-001",
+              "title_en": "Adjust and Check Clearance",
+              "raw_title": "Adjust and Check Clearancel",
+              "chapter": "Wheels and Tires Maintenance",
+              "physical_target": 307,
+              "printed_target": "280-1",
+              "clips": [
+                "d787eefffd3d458e9f2508a143d1cde83bb90dc4d43c51bc29640f2b8551a7ca",
+                "f55280dd6ca119d8dd73ed17d1ee78e37632ba1739c92f26fc873b3a22aa118d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-002",
+              "title_en": "Set Tread—Two-Position Rear Wheels",
+              "raw_title": "Set Tread—Two-Position Rear Wheels",
+              "chapter": "Wheels and Tires Maintenance",
+              "physical_target": 314,
+              "printed_target": "280-8",
+              "clips": [
+                "454b12cb2166b3f7a2b332b6dd79cde08227290b0a0727e2247bd75fe8a62b15",
+                "6d49ac5a79d5cefe7f96813b9e6f1c164deab6fd520abda67cc0207b1411ecf7"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-003",
+              "title_en": "Set Tread—Multi-Position Rear Wheels (High Crop Tractor)",
+              "raw_title": "Set Tread—Multi-Position Rear Wheels (High Crop Tractor)",
+              "chapter": "Wheels and Tires Maintenance",
+              "physical_target": 317,
+              "printed_target": "280-11",
+              "clips": [
+                "2dfcc8aa3e05775c8a634ac3b769b596984078f466501ce230d8c82e34788036",
+                "cc2b6a245cc032d3b4d5a8662654244b4db8113890ddc34d88c8ffa924e95543",
+                "ac0481c6b5f0f747a898c0b1d9843e65b112d2596fccaa788e56c28c10870e38"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-004",
+              "title_en": "Adjust Front Fender (If Equipped)",
+              "raw_title": "Adjust Front Fender (If Equipped)",
+              "chapter": "Additional Equipment Maintenance",
+              "physical_target": 335,
+              "printed_target": "280B-2",
+              "clips": [
+                "b29093a46cdee27493bbddaad01cb394d211bcfdb8bcbc38a0acf980711db69c",
+                "a86270aba70a0c5b1694d708db7e2cbafce82956521d409e407ef2a26417d42d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-005",
+              "title_en": "Set Pivoting Fender Brackets (If Equipped)",
+              "raw_title": "Set Pivoting Fender Brackets (If Equipped)",
+              "chapter": "Additional Equipment Maintenance",
+              "physical_target": 335,
+              "printed_target": "280B-2",
+              "clips": [
+                "942dd122ffecdf459ddfb12a2d243b9d10b247c95645de2673d0760756c978ce",
+                "09bf129b8ffd74168e85966e9f0cc01c6ade411d0b97985934889786476a8a8c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-006",
+              "title_en": "Set Fender Position (If Equipped)",
+              "raw_title": "Set Fender Position (If Equipped)",
+              "chapter": "Additional Equipment Maintenance",
+              "physical_target": 336,
+              "printed_target": "280B-3",
+              "clips": [
+                "bc9d6cb4defcfdfd76033d8dff531f26a062e3341b74e92311209997b6ed7a94",
+                "6eae3aa6358d1f90e4d052c52fbd072f268623d114267489c8f6be2eee485303"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-007",
+              "title_en": "StarFire Receiver Mount (If Equipped)",
+              "raw_title": "StarFire Receiver Mount (If Equipped)",
+              "chapter": "Operator’s Station Maintenance",
+              "physical_target": 339,
+              "printed_target": "290-3",
+              "clips": [
+                "fd1903a3ac0350f0998064638305e79d5a5ba6e007dba095324f3a83bb4e465e",
+                "af749ef8bfc9b618c96a60ac64f9d9b9b6ba53bb923d932eb6bc299c4fe87e3e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-008",
+              "title_en": "Adjust Rear Fender—Open Operator’s Station",
+              "raw_title": "Adjust Rear Fender—Open Operator’s Station",
+              "chapter": "Operator’s Station Maintenance",
+              "physical_target": 339,
+              "printed_target": "290-3",
+              "clips": [
+                "9a240d33fc8e7eb5a119ee03477da3a37ac5f4d5cbbcc1e38662217466a7756c",
+                "7c9b8162f24d7c3fd68d306b0c91254e56b5c32edb86ed1b74b837f333daf7ef",
+                "681ba1edb0abc032c59c5204c4d23d7df705746b3f5f5a4784f3a80fc9f309df"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-009",
+              "title_en": "Display—PowrReverser™",
+              "raw_title": "Display—PowrReverser™",
+              "chapter": "Troubleshooting",
+              "physical_target": 350,
+              "printed_target": "300-10",
+              "clips": [
+                "6569f9d94f3909308508b526b914f13a76f61df01092386da8237bb9e37d74a7",
+                "d4a003d1a940b018bca3ed4bc0578fa9df12b90b6d47313b317b01ec72b6dba2"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-010",
+              "title_en": "On-Board Diagnostic Tool—PowrReverser™",
+              "raw_title": "On-Board Diagnostic Tool—PowrReverser™",
+              "chapter": "On-Board Diagnostics",
+              "physical_target": 357,
+              "printed_target": "300A-2",
+              "clips": [
+                "3171e6b4b5da2a2bb25c34e29a6b2ef1fee747b3acfe723fd4fed7d68baed927",
+                "9200b7a71b53496951d0072466ac8759ad158bea3d89c73edc19327c7f5c0794"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-011",
+              "title_en": "Diagnostics Menu—PowrQuad™/Powr8™",
+              "raw_title": "Diagnostics Menu—PowrQuad™/Powr8™",
+              "chapter": "On-Board Diagnostics",
+              "physical_target": 358,
+              "printed_target": "300A-3",
+              "clips": [
+                "52e74a9c1d15d63f7ef343e8de2eafc500b042ce15b7898622b2ee6dac0bc1f1",
+                "928ccbdcbdcd503ed6ee82ce4eb38516d72ce1dd310930a6ac4090432ba92b2a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-012",
+              "title_en": "Diagnostic Trouble Codes—PowrQuad™/ Powr8™",
+              "raw_title": "Diagnostic Trouble Codes—PowrQuad™/ Powr8™",
+              "chapter": "On-Board Diagnostics",
+              "physical_target": 359,
+              "printed_target": "300A-4",
+              "clips": [
+                "a32ca7f89cefa58bd65a614cd23ed0a9b20fcee5d6d03c7bb947ba6a9e10a24a",
+                "27d61e23eb88b7885e7285c80cfb400ed0c560ed3730781f93dc2cfc0f68c1de",
+                "27097cf5f1451471cd8cf96a3bbbb391ceaca8c8f675ab0919e81569d0a76983"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-013",
+              "title_en": "Addresses—PowrQuad™/Powr8™",
+              "raw_title": "Addresses—PowrQuad™/Powr8™",
+              "chapter": "On-Board Diagnostics",
+              "physical_target": 359,
+              "printed_target": "300A-4",
+              "clips": [
+                "8456a30892e8bc0c4306e8a1e889f1c037614ddcc1b93cdb4476acde8dbae432",
+                "f11b98fb190a61eca1014e5403a4c47a6ac73c9522cebda235bccbde507488bb"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P008-014",
+              "title_en": "PTO Engine Speeds",
+              "raw_title": "PTO Engine Speedsi",
+              "chapter": "Specifications",
+              "physical_target": 368,
+              "printed_target": "400-7",
+              "clips": [
+                "ed341b9292a3f912ae66db34943169bc22c7c261df0050adfe95a9d95e2c4280",
+                "b8d68833fa79f397d69e8ae174524753307c1ed42740a420a80816adfc3ffa83"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 92,
+          "archived_rows": 92
+        },
+        "9": {
+          "entries": [
+            "KB-JD-OMTR151712-L5-DIR-C-P009-001",
+            "KB-JD-OMTR151712-L5-DIR-C-P009-002",
+            "KB-JD-OMTR151712-L5-DIR-C-P009-003",
+            "KB-JD-OMTR151712-L5-DIR-C-P009-004"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P009-001",
+              "title_en": "Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)",
+              "raw_title": "Record Engine Serial Number (2.9 Liter 3 Cylinder Engine)",
+              "chapter": "Identification Numbers",
+              "physical_target": 372,
+              "printed_target": "400A-2",
+              "clips": [
+                "49bf7c398d7d1f750687bc2fe1e92719dbb59f22029528daf9207c913dfa8aa4",
+                "f3d5e9dc0d65eda64c77a1d790025ad03d6e7721a2ce39fa3ce7381c3b7b9466",
+                "9f7b06284a817a9e17abacb5c43e8ff22c1e3b783fd1424fb3416ac5008860f9"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P009-002",
+              "title_en": "Record ROPS Serial Number",
+              "raw_title": "Record ROPS Serial Number",
+              "chapter": "Identification Numbers",
+              "physical_target": 373,
+              "printed_target": "400A-3",
+              "clips": [
+                "2541d8cd400b54c36c0da5ed8e7b768711c6847decefba8671bcfc04673c7ec2",
+                "eab50edceb647cf9b891e5a7047e9742652e1bf0ed442da9d7db5812eaf6cd37"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P009-003",
+              "title_en": "Cab ROPS Certificate R4",
+              "raw_title": "Cab ROPS Certificate R4i",
+              "chapter": "Certification and Warranty",
+              "physical_target": 374,
+              "printed_target": "400B-1",
+              "clips": [
+                "832a91cf494cd4073e9e97ceee0cdeca1c1e6653ece6662abca9e74af8110550",
+                "feb48b38eb0106015237c0b6a9c1a8448c862f639802cb42c9470ec7e55fc24d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR151712-L5-DIR-C-P009-004",
+              "title_en": "OOS ROPS Certificate",
+              "raw_title": "OOS ROPS Certificate",
+              "chapter": "Certification and Warranty",
+              "physical_target": 375,
+              "printed_target": "400B-2",
+              "clips": [
+                "5b3813606bfe4fb346417e56e18e874cacbd0ae6c213d7630251475a3d691625",
+                "6b81d00a4b422e0169f5acabc48917f5a7411db3b8a0de2da4e61a7a81011a37"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 25,
+          "archived_rows": 25
+        }
+      }
+    },
+    "SRC-JD-OMTR133472-E6-SA": {
+      "manual": "OMTR133472",
+      "manual_sha256": "060bc9309369aa9ab279d29943dff8064fa86e0bf05759a58f3a363cc46b1f26",
+      "pages": {
+        "4": {
+          "entries": [
+            "KB-JD-OMTR133472-E6-DIR-C-P004-001",
+            "KB-JD-OMTR133472-E6-DIR-C-P004-002",
+            "KB-JD-OMTR133472-E6-DIR-C-P004-003",
+            "KB-JD-OMTR133472-E6-DIR-C-P004-004",
+            "KB-JD-OMTR133472-E6-DIR-C-P004-005"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133472-E6-DIR-C-P004-001",
+              "title_en": "Open Operator’s Station Tractors",
+              "raw_title": "Open Operator’s Station Tractors",
+              "chapter": "General View",
+              "physical_target": 11,
+              "printed_target": "00-1",
+              "clips": [
+                "54ce29572cc5ecbd9a5936f6599f7143bb63f996f157c93a256527d8fca5d872",
+                "b5de0a94b400ffd525f3c252bb624cf2fe37155c2aae62fc20092ac316569417"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133472-E6-DIR-C-P004-002",
+              "title_en": "Riders",
+              "raw_title": "Riders",
+              "chapter": "Safety Signs",
+              "physical_target": 32,
+              "printed_target": "10-2",
+              "clips": [
+                "92a494dd7c52b0a258aa1faaa54f0cfc0340179749f32126a5942c600bf11139",
+                "ae3dc8d315ce7c62fd70eb4bfc32f5d89f21f7f91d0a3afe6878116627c4cf8e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133472-E6-DIR-C-P004-003",
+              "title_en": "Light Switches",
+              "raw_title": "Light Switches",
+              "chapter": "Lights",
+              "physical_target": 47,
+              "printed_target": "25-2",
+              "clips": [
+                "33820a25e251035464ebcec4de896024df8996c836b2f42071bc68f7743b7e6f",
+                "ba0f6fb5b8f5e1742c24d649f7fcba948370431cd078e7ed808919bb0acf9722"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133472-E6-DIR-C-P004-004",
+              "title_en": "Turn-Signal Lever",
+              "raw_title": "Turn-Signal Lever",
+              "chapter": "Lights",
+              "physical_target": 47,
+              "printed_target": "25-2",
+              "clips": [
+                "65d1a39bc2079957e73b1356e603dca578324521df739486632283142aa846d1",
+                "ba0f6fb5b8f5e1742c24d649f7fcba948370431cd078e7ed808919bb0acf9722"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133472-E6-DIR-C-P004-005",
+              "title_en": "Hazard Warning Lights",
+              "raw_title": "Hazard Warning Lights",
+              "chapter": "Lights",
+              "physical_target": 47,
+              "printed_target": "25-2",
+              "clips": [
+                "71eb8d60d61099858a608e1c783b577aa50577dbcd8b2fc73dc1ba72b60c371b",
+                "4cd328e712561a8744709c3f1419ccc529a8aad845484b6f3d7e31f95f5517c8"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 80,
+          "archived_rows": 64
+        },
+        "7": {
+          "entries": [
+            "KB-JD-OMTR133472-E6-DIR-C-P007-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133472-E6-DIR-C-P007-001",
+              "title_en": "Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III",
+              "raw_title": "Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III",
+              "chapter": "Fuels, Lubricants, and Coolants",
+              "physical_target": 166,
+              "printed_target": "205-9",
+              "clips": [
+                "a70ba6215fbd71c39dfaf74b3bab9a6a6608324c7fa316f2b92cf405410fdc5f",
+                "704fd3bcb9b80dce97b5acf2eff55d28acee4cca7b00c4f952939f3c182c5de5",
+                "9146b89d3ea622c6d4ba8bff6b124c27e74fcecffe8d2e4d610c52f0373f7559",
+                "9ec934e0a40d62c692fad14a23fb9893415a5cec4a4d14b1e5c5d9bd00a9ae88"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 92,
+          "archived_rows": 59
+        }
+      }
+    },
+    "SRC-JD-OMTR132546-E4-SA": {
+      "manual": "OMTR132546",
+      "manual_sha256": "2f63d3ed5df90c5d18c4e40daccb89fcabd10437054c751cd9f35d6d7b692fd0",
+      "pages": {
+        "4": {
+          "entries": [
+            "KB-JD-OMTR132546-E4-DIR-C-P004-001",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-002",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-003",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-004",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-005",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-006",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-007",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-008",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-009",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-010",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-011",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-012",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-013",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-014",
+            "KB-JD-OMTR132546-E4-DIR-C-P004-015"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-001",
+              "title_en": "Open Operator’s Station Tractors",
+              "raw_title": "Open Operator’s Station Tractors",
+              "chapter": "General View",
+              "physical_target": 9,
+              "printed_target": "00-1",
+              "clips": [
+                "54ce29572cc5ecbd9a5936f6599f7143bb63f996f157c93a256527d8fca5d872",
+                "b5de0a94b400ffd525f3c252bb624cf2fe37155c2aae62fc20092ac316569417"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-002",
+              "title_en": "Riders",
+              "raw_title": "Riders",
+              "chapter": "Safety Signs",
+              "physical_target": 29,
+              "printed_target": "10-1",
+              "clips": [
+                "d3a2a771adb4c5de6cbe1ec18352d0ae17aa6bce19c8108115e5ac9656fd9248",
+                "87da0bbee64421ff741404b175165ecb385742fb8ca80bca28abd13530586297"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-003",
+              "title_en": "Front Controls",
+              "raw_title": "Front Controls",
+              "chapter": "Operator Controls",
+              "physical_target": 31,
+              "printed_target": "15-1",
+              "clips": [
+                "674bed3fa8dbcb014d1bc8c06bcae438c7f8db0502662b6bebfb403c812ce378",
+                "c4a72cf3dc9b78351c4fcf789f306e64d935930fd9a2697084b602e10b6de6ec"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-004",
+              "title_en": "Central Controls",
+              "raw_title": "Central Controls",
+              "chapter": "Operator Controls",
+              "physical_target": 31,
+              "printed_target": "15-1",
+              "clips": [
+                "7afe14b54fa1aa914bff0dbc063ec349cbdd68260581f4a1deb0288bbbc773c2",
+                "86b4b0fb14608218bbcb56f87c3d0bc6eece3832bd83e328d71b514dd26f3635"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-005",
+              "title_en": "Information Indicators",
+              "raw_title": "Information Indicators",
+              "chapter": "Operator Controls",
+              "physical_target": 36,
+              "printed_target": "15-6",
+              "clips": [
+                "2b236ca3bc2a9abb680b146951a0a6ee82051ebcf384c67282fe0b961923c15a",
+                "3853f5f613d020e63a87756a1d969839a38688074df92137b277d58b00da37e9"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-006",
+              "title_en": "Light Switches",
+              "raw_title": "Light Switches",
+              "chapter": "Lights",
+              "physical_target": 37,
+              "printed_target": "25-1",
+              "clips": [
+                "d6e9f95019d73f29caf1935ecba7bcd74cee0bf4bc5871c584e1262002c88d08",
+                "ce0324b38b2b168e7f11bbea34741ac2831274003ffc5b7e7a9d2956b47d0e16"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-007",
+              "title_en": "Worklight Adjustment",
+              "raw_title": "Worklight Adjustment",
+              "chapter": "Lights",
+              "physical_target": 38,
+              "printed_target": "25-2",
+              "clips": [
+                "f319569fc66b1adf21ee58a630e113e41a583f61f02a903e0b7c72874b4f1d47",
+                "ba0f6fb5b8f5e1742c24d649f7fcba948370431cd078e7ed808919bb0acf9722"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-008",
+              "title_en": "Hazard Warning Lights",
+              "raw_title": "Hazard Warning Lights",
+              "chapter": "Lights",
+              "physical_target": 38,
+              "printed_target": "25-2",
+              "clips": [
+                "c43133596bdf13ddd4817750540ff6a4002b18f16f5464ed62dd1fd497b164de",
+                "ba0f6fb5b8f5e1742c24d649f7fcba948370431cd078e7ed808919bb0acf9722"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-009",
+              "title_en": "Turn-Signal Lever",
+              "raw_title": "Turn-Signal Lever",
+              "chapter": "Lights",
+              "physical_target": 38,
+              "printed_target": "25-2",
+              "clips": [
+                "173672f5306e8af0932b35af526f5e33a38419e933d774e5cbc640ed24b54860",
+                "028e46f7be09684f391e320b5468af010eed839b55e19d33b763d5dccaf83400"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-010",
+              "title_en": "Trailer Connector (If Equipped)",
+              "raw_title": "Trailer Connector (If Equipped)",
+              "chapter": "Lights",
+              "physical_target": 39,
+              "printed_target": "25-3",
+              "clips": [
+                "d44b54cf7a6738163bc996efb7ba02a4277eb419073443fe4f5f4fe709dedd43",
+                "ebf35170c5451e778e5ab6a72037a5e2a090094d986e4dcb7bac4bd8b053bb9a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-011",
+              "title_en": "Operator’s Seat",
+              "raw_title": "Operator’s Seat",
+              "chapter": "Operator’s Station",
+              "physical_target": 42,
+              "printed_target": "30-2",
+              "clips": [
+                "179f77c50e7607d92bf354a07418a3948bb49e9aa7744afd2d3e7f0be00a3d9c",
+                "aee7e635a8fc0ef889581d4ec63418354605126114b86b17850c2f011f3016a9"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-012",
+              "title_en": "Rearview Mirror",
+              "raw_title": "Rearview Mirror",
+              "chapter": "Operator’s Station",
+              "physical_target": 42,
+              "printed_target": "30-2",
+              "clips": [
+                "b977c7ace343361cfbad204d2aea6bee2588241f652d3c8e7498a4165205791f",
+                "42eeb859f8c7184e1ee5185208fb63b521e630524c751cc71f9f10ed802dfabf"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-013",
+              "title_en": "Check the Tires Condition",
+              "raw_title": "Check the Tires Condition",
+              "chapter": "Prestarting Checks",
+              "physical_target": 43,
+              "printed_target": "35-1",
+              "clips": [
+                "5a20b7e7c17972e02879f2ea0042736906b4dd4c2872c0b45d75eed10554be13",
+                "39b01682199987d80e867bddb05802652f0e507050b77f03e2e3c81c429a7bef"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-014",
+              "title_en": "Clean the Front Grille, Radiator, and Coolers",
+              "raw_title": "Clean the Front Grille, Radiator, and Coolers",
+              "chapter": "Prestarting Checks",
+              "physical_target": 44,
+              "printed_target": "35-2",
+              "clips": [
+                "f57c29226099a7ec14875d7dc7528fac5b703ffb5fb02dee64e2a650dc3ce2f9",
+                "78663b0eef76702fa4ce08a3d01a112030c49e916befd6145753c0db2bcce9e3"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P004-015",
+              "title_en": "Drain Water and Sediments from the Fuel Filter",
+              "raw_title": "Drain Water and Sediments from the Fuel Filter",
+              "chapter": "Prestarting Checks",
+              "physical_target": 45,
+              "printed_target": "35-3",
+              "clips": [
+                "1ba071469ce46fcea8d40bc5f1f3254797b77112996e422f068e30215e11ffaf",
+                "5456edd3a39268641d1f94def0bb2434789531806e2d4522d7fd788efaf788a7",
+                "899066d7f7e2491010609a159e320d4df8e5cd95c40c76848b4c49e3a7aea080"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 82,
+          "archived_rows": 82
+        },
+        "6": {
+          "entries": [
+            "KB-JD-OMTR132546-E4-DIR-C-P006-001"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P006-001",
+              "title_en": "Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III",
+              "raw_title": "Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III",
+              "chapter": "Fuels, Lubricants, and Coolant",
+              "physical_target": 115,
+              "printed_target": "205-9",
+              "clips": [
+                "1144def564a29cc5cd8d893833b93f5e4f61c802e053b69e502c2b3f8ea26b07",
+                "c797ee3e42d85891d858e1b1b4d5189d779cc9795e9b6c9c385072b12752f29a",
+                "4b6c81f9db82466c5fe96ac5eae7300e010e5d915b456b95471853352fa01682",
+                "9fba1baab6af6e61b769917e64e178760216fc29817a950fb5ec8ebc3a144bb7"
+              ]
+            }
+          ],
+          "fully_split": false,
+          "original_rows": 98,
+          "archived_rows": 56
+        },
+        "8": {
+          "entries": [
+            "KB-JD-OMTR132546-E4-DIR-C-P008-001",
+            "KB-JD-OMTR132546-E4-DIR-C-P008-002",
+            "KB-JD-OMTR132546-E4-DIR-C-P008-003",
+            "KB-JD-OMTR132546-E4-DIR-C-P008-004",
+            "KB-JD-OMTR132546-E4-DIR-C-P008-005",
+            "KB-JD-OMTR132546-E4-DIR-C-P008-006"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P008-001",
+              "title_en": "How to Use the Service Records",
+              "raw_title": "How to Use the Service Records",
+              "chapter": "Lubrications and Service Records",
+              "physical_target": 203,
+              "printed_target": "420-1",
+              "clips": [
+                "c8db9d186f9a3aff687d6763fb739d461300868c65e2ff1300ec93ef7ca79694",
+                "8c26307298eb547f3b5777fe748f62db6b7cf5f0af1146b8b6675b3edde5d329"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P008-002",
+              "title_en": "Daily or Every 10 Hours Service Record",
+              "raw_title": "Daily or Every 10 Hours Service Record",
+              "chapter": "Lubrications and Service Records",
+              "physical_target": 203,
+              "printed_target": "420-1",
+              "clips": [
+                "f759b5574b004f03cc9aea2c6d7b1281ad92ca20a60636b97af321eeb4ad3113",
+                "6d38607f20a43ddb95d5e66d28c824a09b147412daf89002e949704914aa7d11"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P008-003",
+              "title_en": "Monthly or Every 200 Hours Service Record",
+              "raw_title": "Monthly or Every 200 Hours Service Record",
+              "chapter": "Lubrications and Service Records",
+              "physical_target": 207,
+              "printed_target": "420-5",
+              "clips": [
+                "af9c432742370f479c082c357be2f7078c9a44c5cc8b9862f524c754682b7094",
+                "22b1d203e7afd7a75ada941182a1bcc054179ac3d6e02f80516116879d8a1694"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P008-004",
+              "title_en": "Every 400 Hours Service Record",
+              "raw_title": "Every 400 Hours Service Record",
+              "chapter": "Lubrications and Service Records",
+              "physical_target": 210,
+              "printed_target": "420-8",
+              "clips": [
+                "9d63aac40d206b90c50ed9690cb515e6b3e581baf78b853767db0cf6e32282d5",
+                "bebf0e728c709ec3a54bf33fc5af630a8b30878d7e3f17d7d62b53fd078e1951"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P008-005",
+              "title_en": "Every Year Service Record",
+              "raw_title": "Every Year Service Record",
+              "chapter": "Lubrications and Service Records",
+              "physical_target": 212,
+              "printed_target": "420-10",
+              "clips": [
+                "e86efcbce1dfa983e76b20c5dbce1b237ccfc074228ac36e74108da440730552",
+                "2c90570758f9ba9dfc2b32d673461d70ee830c2dcdb32aa1fa886c5b4eeaed0e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR132546-E4-DIR-C-P008-006",
+              "title_en": "Every 750 Hours Service Record",
+              "raw_title": "Every 750 Hours Service Record",
+              "chapter": "Lubrications and Service Records",
+              "physical_target": 213,
+              "printed_target": "420-11",
+              "clips": [
+                "17ea320fe54358cb07696d1c1be192474aefecac2e5b0ffb1c9b504f49ea0a84",
+                "05c2f16b659b47d2de5545b685769c5a507ebf464bd2553cffbf92e06aa38b3b"
+              ]
+            }
+          ],
+          "fully_split": true,
+          "original_rows": 15,
+          "archived_rows": 15
+        }
+      }
+    }
+  },
+  "agent_checks": [
+    {
+      "entries": 130,
+      "tests": 292,
+      "marketCases": 292,
+      "serialCases": 0,
+      "negativeRuntimeScopes": 27,
+      "sameBookExclusions": 7,
+      "counts": {
+        "natural": 292,
+        "exact": 292,
+        "wrongBook": 292,
+        "wrongModel": 292,
+        "wrongEdition": 292,
+        "wrongMarket": 292,
+        "tooEarlySerial": 0
+      },
+      "failures": 0
+    },
+    {
+      "entries": 130,
+      "tests": 291,
+      "marketCases": 291,
+      "serialCases": 0,
+      "negativeRuntimeScopes": 27,
+      "sameBookExclusions": 10,
+      "counts": {
+        "natural": 291,
+        "exact": 291,
+        "wrongBook": 291,
+        "wrongModel": 291,
+        "wrongEdition": 291,
+        "wrongMarket": 291,
+        "tooEarlySerial": 0
+      },
+      "failures": 0
+    }
+  ],
+  "agent_answers": [
+    {
+      "manual": "OMSU71401",
+      "matched": true,
+      "question": "识别铭牌在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Identification Plates」（识别铭牌）指向印刷第160-2页（PDF物理第175页）。目录章节 Identification Numbers。",
+      "source": "限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 3025D, 3035D Operator’s Manual, OMSU71401 D6 PDF物理第7页，印刷第iv页，原厂目录 Identification Plates。 KB-JD-OMSU71401-D6-DIR-C-P007-001"
+    },
+    {
+      "manual": "OMAL225932",
+      "matched": true,
+      "question": "带 CommandARM 扶手的 iTEC 操作件和功能在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「iTEC™Controls and Functions (with CommandARM™)」（带 CommandARM 扶手的 iTEC 操作件和功能）指向印刷第40A-1页（PDF物理第133页）。目录章节 Intelligent Total Equipment Control (iTEC™)。",
+      "source": "限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 6110R, 6120R, 6130R Operator’s Manual, OMAL225932 L4 PDF物理第5页，印刷第iii页，原厂目录 iTEC™Controls and Functions (with CommandARM™)。 KB-JD-OMAL225932-L4-DIR-C-P005-001"
+    },
+    {
+      "manual": "OMER525754",
+      "matched": true,
+      "question": "动力输出轴操作说明在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Operating Instructions」（动力输出轴操作说明）指向印刷第60C-1页（PDF物理第100页）。目录章节 Rear PTO。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 5075GV, 5090GV, 5075GN, 5090GN, 5100GN, 5075GL Operator’s Manual, OMER525754 J9 PDF物理第4页，印刷第ii页，原厂目录 Operating Instructions。 KB-JD-OMER525754-J9-DIR-C-P004-001"
+    },
+    {
+      "manual": "OMSU63500",
+      "matched": true,
+      "question": "敞开式驾驶台型乘员安全标识在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Riders—OOS」（敞开式驾驶台型乘员安全标识）指向印刷第00B-2页（PDF物理第34页）。目录章节 Safety Signs。",
+      "source": "限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 5075M, 5090M, 5100M, 5115M Operator’s Manual, OMSU63500 B3 PDF物理第3页，印刷第i页，原厂目录 Riders—OOS。 KB-JD-OMSU63500-B3-DIR-C-P003-001"
+    },
+    {
+      "manual": "OMAL225960",
+      "matched": true,
+      "question": "DirectDrive 变速箱拖拉机的操控件在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Vehicle Controls of Tractors with DirectDrive Transmission」（DirectDrive 变速箱拖拉机的操控件）指向印刷第30-2页（PDF物理第64页）。目录章节 Controls。",
+      "source": "限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 6215R, 6145R, 6155R, 6175R, 6195R Operator’s Manual, OMAL225960 L4 PDF物理第4页，印刷第ii页，原厂目录 Vehicle Controls of Tractors with DirectDrive Transmission。 KB-JD-OMAL225960-L4-DIR-C-P004-001"
+    },
+    {
+      "manual": "OMTR151712",
+      "matched": true,
+      "question": "敞开式驾驶台型乘员安全标识在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Riders - OOS」（敞开式驾驶台型乘员安全标识）指向印刷第00B-2页（PDF物理第35页）。目录章节 Safety Signs。",
+      "source": "限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 5075M, 5085M, 5095M, 5105M, 5105MH, 5120M, 5130M Operator’s Manual, OMTR151712 L5 PDF物理第3页，印刷第i页，原厂目录 Riders - OOS。 KB-JD-OMTR151712-L5-DIR-C-P003-001"
+    },
+    {
+      "manual": "OMTR133472",
+      "matched": true,
+      "question": "敞开式驾驶台拖拉机在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Open Operator’s Station Tractors」（敞开式驾驶台拖拉机）指向印刷第00-1页（PDF物理第11页）。目录章节 General View。",
+      "source": "限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 5060E, 5070E, 5078E, 5080E, 5090E Operator’s Manual, OMTR133472 E6 PDF物理第4页，印刷第i页，原厂目录 Open Operator’s Station Tractors。 KB-JD-OMTR133472-E6-DIR-C-P004-001"
+    },
+    {
+      "manual": "OMTR132546",
+      "matched": true,
+      "question": "敞开式驾驶台拖拉机在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Open Operator’s Station Tractors」（敞开式驾驶台拖拉机）指向印刷第00-1页（PDF物理第9页）。目录章节 General View。",
+      "source": "限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。 John Deere 5060EN, 5080EN Operator’s Manual, OMTR132546 E4 PDF物理第4页，印刷第i页，原厂目录 Open Operator’s Station Tractors。 KB-JD-OMTR132546-E4-DIR-C-P004-001"
+    }
+  ],
+  "agent_scoped_answers": [
+    {
+      "model": "6155R",
+      "topic": "动力输出轴选项",
+      "folio": "60A-2",
+      "id": "P007-002",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「PTO Options - 6145R and 6155R」（6145R 和 6155R 的动力输出轴选项）指向印刷第60A-2页（PDF物理第250页）。目录章节 PTO Shaft – General Information。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6145R、6155R。 John Deere 6215R, 6145R, 6155R, 6175R, 6195R Operator’s Manual, OMAL225960 L4 PDF物理第7页，印刷第v页，原厂目录 PTO Options - 6145R and 6155R。 KB-JD-OMAL225960-L4-DIR-C-P007-002"
+    },
+    {
+      "model": "6175R",
+      "topic": "动力输出轴选项",
+      "folio": "60A-3",
+      "id": "P007-003",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「PTO Options - 6175R to 6215R」（6175R 至 6215R 的动力输出轴选项）指向印刷第60A-3页（PDF物理第251页）。目录章节 PTO Shaft – General Information。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6215R、6175R、6195R。 John Deere 6215R, 6145R, 6155R, 6175R, 6195R Operator’s Manual, OMAL225960 L4 PDF物理第7页，印刷第v页，原厂目录 PTO Options - 6175R to 6215R。 KB-JD-OMAL225960-L4-DIR-C-P007-003"
+    },
+    {
+      "model": "6175R",
+      "topic": "伸缩式球头牵引装置",
+      "folio": "60F-7",
+      "id": "P008-006",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Ball-Type Hitch, Extendable (only 6175R to 6250R)」（伸缩式球头牵引装置（原印标题限 6175R 至 6250R））指向印刷第60F-7页（PDF物理第312页）。目录章节 Coupling Devices。",
+      "source": "限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6215R、6175R、6195R。 John Deere 6215R, 6145R, 6155R, 6175R, 6195R Operator’s Manual, OMAL225960 L4 PDF物理第8页，印刷第vi页，原厂目录 Ball-Type Hitch, Extendable (only 6175R to 6250R)。 KB-JD-OMAL225960-L4-DIR-C-P008-006"
+    },
+    {
+      "model": "6145R",
+      "topic": "伸缩式球头牵引装置",
+      "folio": null,
+      "id": "P008-006",
+      "pass": true,
+      "answer": "你咨询的是约翰迪尔 6145R。你描述的是“欧洲版英文原厂操作手册              。伸缩式球头牵引装置在原厂目录哪一页？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "本次参考TK-2741（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。"
+    }
+  ],
+  "archive_index": {
+    "entries": 77262,
+    "errors": 0
+  }
+}
