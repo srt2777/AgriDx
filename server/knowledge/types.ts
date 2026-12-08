@@ -64,7 +64,7 @@ export interface KnowledgeChunk {
   requiredServiceOption?: ServiceOption;
   requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
   requiredManualNumber?: string;
-  requiredMarket?: 'EU' | 'JP' | 'AU' | 'US' | 'NA' | 'AR' | 'MX' | 'SA';
+  requiredMarket?: 'EU' | 'JP' | 'AU' | 'US' | 'NA' | 'AR' | 'MX' | 'SA' | 'EXPORT';
   requiredManualIssue?: string;
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;

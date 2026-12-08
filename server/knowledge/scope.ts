@@ -1234,6 +1234,8 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if ((market === 'AR' || market === 'MX' || market === 'SA') &&
       (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
         scope.regionalManualMarket && scope.regionalManualMarket !== market)) return undefined;
+  if (market === 'EXPORT' && (!chunk.requiredManualNumber ||
+      !scope.manualNumbers?.includes(chunk.requiredManualNumber) || scope.regionalManualMarket)) return undefined;
   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (market === 'AU' && !scope.australianEdition &&
       !(scope.australianNewZealandEdition && chunk.requiredManualNumber && scope.manualNumbers?.includes(chunk.requiredManualNumber) &&

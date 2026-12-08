@@ -6,7 +6,7 @@ import { faultCodeKey, requestedFaultCodes } from '../../server/knowledge/fault-
 export function marketContext(source?: { required_market?: string; required_manual_issue?: string }): string {
   if (!source?.required_market) return '';
   const markets: Record<string, string> = { EU: '欧洲版', JP: '日本版', AU: '澳大利亚版', US: '美国版', NA: '北美版', CN: '中国版',
-    AR: '阿根廷版', MX: '墨西哥及出口版', SA: '南美洲版' };
+    AR: '阿根廷版', MX: '墨西哥及出口版', SA: '南美洲版', EXPORT: '英文出口版' };
   const region = markets[source.required_market];
   assert.ok(region, '未登记检索核验地区：' + source.required_market);
   return region + '，' + (source.required_manual_issue ? '版次 ' + source.required_manual_issue + '，' : '');
