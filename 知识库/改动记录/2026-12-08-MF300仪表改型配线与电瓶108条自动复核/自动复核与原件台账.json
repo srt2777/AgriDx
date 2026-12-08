@@ -1,0 +1,422 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 108,
+  "resulting_formal": 84201,
+  "originals": {
+    "438": {
+      "physical_page": 438,
+      "printed_page": "14A-2",
+      "edition": "Émission 2",
+      "render_sha256": "8d36b3297c092b8ee5131b0aa66e60ee9a7fa1d72b1c0bfb2203ea55afe36b52"
+    },
+    "440": {
+      "physical_page": 440,
+      "printed_page": "14A-4",
+      "edition": "Émission 1",
+      "render_sha256": "cebace21b204f7cce79e5a1a0305f467ca1018b5bda71e3b43e673240e1bc92a"
+    },
+    "441": {
+      "physical_page": 441,
+      "printed_page": "14A-5",
+      "edition": "Émission 2",
+      "render_sha256": "5f6281f1707b9e5ca33be6a07fbbf1261d0579b0dbef65de66836c71d712b917"
+    },
+    "442": {
+      "physical_page": 442,
+      "printed_page": "14A-6",
+      "edition": "Émission 2",
+      "render_sha256": "41326f35d58c1d0ae7219b7fd7672a579c249f89816c05ff78d3360ac11c9fad"
+    },
+    "443": {
+      "physical_page": 443,
+      "printed_page": "14A-7",
+      "edition": "Émission 2",
+      "render_sha256": "3ed80d9ca1782443e187c59517be9845f39989ca0a85a0b44c3ed904e7425a22"
+    }
+  },
+  "pages": {
+    "438": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P440-002"
+      ],
+      "fully_split": false
+    },
+    "440": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P440-001",
+        "KB-MF-300-1856559M1-FR-P440-002",
+        "KB-MF-300-1856559M1-FR-P440-003",
+        "KB-MF-300-1856559M1-FR-P440-004",
+        "KB-MF-300-1856559M1-FR-P440-005",
+        "KB-MF-300-1856559M1-FR-P440-006",
+        "KB-MF-300-1856559M1-FR-P440-007",
+        "KB-MF-300-1856559M1-FR-P440-008",
+        "KB-MF-300-1856559M1-FR-P440-009",
+        "KB-MF-300-1856559M1-FR-P440-010",
+        "KB-MF-300-1856559M1-FR-P440-011",
+        "KB-MF-300-1856559M1-FR-P440-012",
+        "KB-MF-300-1856559M1-FR-P440-013",
+        "KB-MF-300-1856559M1-FR-P440-014",
+        "KB-MF-300-1856559M1-FR-P440-015",
+        "KB-MF-300-1856559M1-FR-P440-016",
+        "KB-MF-300-1856559M1-FR-P440-017",
+        "KB-MF-300-1856559M1-FR-P440-018",
+        "KB-MF-300-1856559M1-FR-P440-019",
+        "KB-MF-300-1856559M1-FR-P440-020",
+        "KB-MF-300-1856559M1-FR-P440-021",
+        "KB-MF-300-1856559M1-FR-P440-022",
+        "KB-MF-300-1856559M1-FR-P440-023",
+        "KB-MF-300-1856559M1-FR-P440-024",
+        "KB-MF-300-1856559M1-FR-P440-025",
+        "KB-MF-300-1856559M1-FR-P440-026",
+        "KB-MF-300-1856559M1-FR-P440-027",
+        "KB-MF-300-1856559M1-FR-P440-028",
+        "KB-MF-300-1856559M1-FR-P440-029",
+        "KB-MF-300-1856559M1-FR-P440-030",
+        "KB-MF-300-1856559M1-FR-P440-031"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P441-001",
+        "KB-MF-300-1856559M1-FR-P441-002",
+        "KB-MF-300-1856559M1-FR-P441-003",
+        "KB-MF-300-1856559M1-FR-P441-004",
+        "KB-MF-300-1856559M1-FR-P441-005"
+      ],
+      "fully_split": true
+    },
+    "441": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P441-001",
+        "KB-MF-300-1856559M1-FR-P441-002",
+        "KB-MF-300-1856559M1-FR-P441-003",
+        "KB-MF-300-1856559M1-FR-P441-004",
+        "KB-MF-300-1856559M1-FR-P441-005",
+        "KB-MF-300-1856559M1-FR-P441-006",
+        "KB-MF-300-1856559M1-FR-P441-007",
+        "KB-MF-300-1856559M1-FR-P441-008",
+        "KB-MF-300-1856559M1-FR-P441-009",
+        "KB-MF-300-1856559M1-FR-P441-010",
+        "KB-MF-300-1856559M1-FR-P441-011",
+        "KB-MF-300-1856559M1-FR-P441-012",
+        "KB-MF-300-1856559M1-FR-P441-013",
+        "KB-MF-300-1856559M1-FR-P441-014",
+        "KB-MF-300-1856559M1-FR-P441-015",
+        "KB-MF-300-1856559M1-FR-P441-016",
+        "KB-MF-300-1856559M1-FR-P441-017",
+        "KB-MF-300-1856559M1-FR-P441-018",
+        "KB-MF-300-1856559M1-FR-P441-019",
+        "KB-MF-300-1856559M1-FR-P441-020",
+        "KB-MF-300-1856559M1-FR-P441-021",
+        "KB-MF-300-1856559M1-FR-P441-022",
+        "KB-MF-300-1856559M1-FR-P441-023",
+        "KB-MF-300-1856559M1-FR-P441-024",
+        "KB-MF-300-1856559M1-FR-P441-025"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "442": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P442-001",
+        "KB-MF-300-1856559M1-FR-P442-002",
+        "KB-MF-300-1856559M1-FR-P442-003",
+        "KB-MF-300-1856559M1-FR-P442-004",
+        "KB-MF-300-1856559M1-FR-P442-005",
+        "KB-MF-300-1856559M1-FR-P442-006",
+        "KB-MF-300-1856559M1-FR-P442-007",
+        "KB-MF-300-1856559M1-FR-P442-008",
+        "KB-MF-300-1856559M1-FR-P442-009",
+        "KB-MF-300-1856559M1-FR-P442-010",
+        "KB-MF-300-1856559M1-FR-P442-011",
+        "KB-MF-300-1856559M1-FR-P442-012",
+        "KB-MF-300-1856559M1-FR-P442-013",
+        "KB-MF-300-1856559M1-FR-P442-014",
+        "KB-MF-300-1856559M1-FR-P442-015",
+        "KB-MF-300-1856559M1-FR-P442-016",
+        "KB-MF-300-1856559M1-FR-P442-017",
+        "KB-MF-300-1856559M1-FR-P442-018",
+        "KB-MF-300-1856559M1-FR-P442-019",
+        "KB-MF-300-1856559M1-FR-P442-020",
+        "KB-MF-300-1856559M1-FR-P442-021",
+        "KB-MF-300-1856559M1-FR-P442-022",
+        "KB-MF-300-1856559M1-FR-P442-023",
+        "KB-MF-300-1856559M1-FR-P442-024",
+        "KB-MF-300-1856559M1-FR-P442-025",
+        "KB-MF-300-1856559M1-FR-P442-026",
+        "KB-MF-300-1856559M1-FR-P442-027",
+        "KB-MF-300-1856559M1-FR-P442-028",
+        "KB-MF-300-1856559M1-FR-P442-029",
+        "KB-MF-300-1856559M1-FR-P442-030",
+        "KB-MF-300-1856559M1-FR-P442-031",
+        "KB-MF-300-1856559M1-FR-P442-032"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "443": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P443-001",
+        "KB-MF-300-1856559M1-FR-P443-002",
+        "KB-MF-300-1856559M1-FR-P443-003",
+        "KB-MF-300-1856559M1-FR-P443-004",
+        "KB-MF-300-1856559M1-FR-P443-005",
+        "KB-MF-300-1856559M1-FR-P443-006",
+        "KB-MF-300-1856559M1-FR-P443-007",
+        "KB-MF-300-1856559M1-FR-P443-008",
+        "KB-MF-300-1856559M1-FR-P443-009",
+        "KB-MF-300-1856559M1-FR-P443-010",
+        "KB-MF-300-1856559M1-FR-P443-011",
+        "KB-MF-300-1856559M1-FR-P443-012",
+        "KB-MF-300-1856559M1-FR-P443-013",
+        "KB-MF-300-1856559M1-FR-P443-014",
+        "KB-MF-300-1856559M1-FR-P443-015",
+        "KB-MF-300-1856559M1-FR-P443-016",
+        "KB-MF-300-1856559M1-FR-P443-017",
+        "KB-MF-300-1856559M1-FR-P443-018",
+        "KB-MF-300-1856559M1-FR-P443-019",
+        "KB-MF-300-1856559M1-FR-P443-020"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P440-018",
+        "KB-MF-300-1856559M1-FR-P440-020"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 8,
+  "batch": "mf300-electrical-14a-instruments-wire-battery-108-auto-20261208",
+  "archive_base": "644729144a6b69422e3bf65639d3db407077618b",
+  "review": "按项目方授权自动复核通过",
+  "index_errors": 0,
+  "agent_checks": {
+    "rows": 108,
+    "modelTests": 902,
+    "counts": {
+      "exact": 902,
+      "wrongPublication": 902,
+      "wrongModel": 108,
+      "wrongOption": 494,
+      "unknownOption": 494,
+      "contradictoryOption": 494,
+      "serialBeforeBoundary": 234,
+      "serialRange": 234,
+      "missingSerial": 234,
+      "uncertainClimate": 11
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "这册的电气系统是负极还是正极搭铁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-4把整机定为12 V负极搭铁。部分设备采用经黑色导线返回蓄电池的隔离回路，判断配线还须核对14A-7。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第440页，印刷第14A-4页，Émission 1，Généralités / Système 12 volts。 KB-MF-300-1856559M1-FR-P440-001"
+    },
+    {
+      "model": "MF375",
+      "question": "发电机背面的附加端子向电子转速表发出什么信号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-4说明发电机背面另有端子供电子转速表使用。转速表检测交流侧频率，频率随发动机转速变化。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第440页，印刷第14A-4页，Émission 1，Généralités / Alternateur / borne supplémentaire。 KB-MF-300-1856559M1-FR-P440-003"
+    },
+    {
+      "model": "MF360",
+      "question": "实车装有三缸发动机。起动机安装在哪一侧？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-4把三缸发动机的预啮合起动机装在发动机右侧。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装三缸发动机。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第440页，印刷第14A-4页，Émission 1，Généralités / Démarreur / 三缸。 KB-MF-300-1856559M1-FR-P440-017"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有四缸发动机。起动机安装在哪一侧？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-4把四缸或六缸发动机的预啮合起动机装在发动机左侧。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装四缸或六缸发动机。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第440页，印刷第14A-4页，Émission 1，Généralités / Démarreur / 四缸或六缸。 KB-MF-300-1856559M1-FR-P440-019"
+    },
+    {
+      "model": "MF375",
+      "question": "怠速指示灯微亮对应哪一个转速范围？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-4把怠速灯微亮（luit）状态对应到750±25 r/min。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第440页，印刷第14A-4页，Émission 1，Généralités / Témoin de ralenti / seuil 750。 KB-MF-300-1856559M1-FR-P440-012"
+    },
+    {
+      "model": "MF398",
+      "question": "仪表图 TL722 标号2是什么表？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表说明编号2是冷却水温度表，显示发动机冷却水温度。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第440页，印刷第14A-4页，Émission 1，Tableau de bord / TL722 / 编号2。 KB-MF-300-1856559M1-FR-P440-023"
+    },
+    {
+      "model": "MF375",
+      "question": "仪表图 TL722 标号14指什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表说明编号14是柴油燃油量表，显示柴油箱液位。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第441页，印刷第14A-5页，Émission 2，Tableau de bord / TL722 / 编号14。 同册补证 PDF物理第440页，印刷第14A-4页，Émission 1，Tableau de bord / TL722 / 编号14。 KB-MF-300-1856559M1-FR-P441-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL723的车速表记录什么距离单位？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表说明编号16是选装车速表，显示前进速度与累计距离（千米），见图TL723。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第441页，印刷第14A-5页，Émission 2，Tableau de bord / TL723 / 编号16。 KB-MF-300-1856559M1-FR-P441-006"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有全球版配线。图TL724编号4是什么开关？",
+      "pass": true,
+      "answer": "这本手册的图表记载，14A-5图TL724的全球配线说明把标号4列为后工作灯开关。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装全球配线。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第441页，印刷第14A-5页，Émission 2，Figure 3 / TL724 / 全球 / 编号4。 KB-MF-300-1856559M1-FR-P441-010"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有北美版配线。图TL724编号4是什么开关？",
+      "pass": true,
+      "answer": "这本手册的图表记载，14A-5图TL724的北美配线说明把标号4列为标注转向灯关闭并开启后工作灯的开关位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装北美配线。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第441页，印刷第14A-5页，Émission 2，Figure 3 / TL724 / 北美 / 编号4。 KB-MF-300-1856559M1-FR-P441-021"
+    },
+    {
+      "model": "MF398",
+      "question": "图 TL724 标号12的名称在原册是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-5图TL724确实画出标号12。全球版原印清单从11跳到13，北美补充清单也未释明12。引用图中位置时不得把11号名称移给12号。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第441页，印刷第14A-5页，Émission 2，Figure 3 / TL724 / 编号12。 KB-MF-300-1856559M1-FR-P441-024"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有封闭式驾驶室。图TL726的驾驶室保险丝盒在哪，上盒和下盒各管什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6图TL726说明，驾驶室两只保险丝盒位于仪表台下方、变速杆后面。上盒为整机电器，下盒为驾驶室电器。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Fusibles / Figure 5 / TL726。 KB-MF-300-1856559M1-FR-P442-005"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有全球版配线。主保险丝盒第5槽为喇叭用几安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期表把共用主保险丝盒5号列为喇叭，红色 10 A。原表该栏适用于全球配线的驾驶室及台阶型，以及北美配线驾驶室型。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，全球配线或北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Boîte à fusibles principale / mondiale et cabine NA / No. 5。 KB-MF-300-1856559M1-FR-P442-011"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，台阶式平台，没有驾驶室。北美台阶型主保险丝盒第1槽多少安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期表把北美台阶型主保险丝盒1号列为主电路、喇叭和照明开关，透明 25 A。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线台阶式平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Boîte à fusibles principale / Amérique du Nord / Marchepieds / No. 1。 KB-MF-300-1856559M1-FR-P442-016"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。主保险丝盒第1槽多少安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期表把共用主保险丝盒1号列为前后位置灯、号牌灯、开关和仪表台，红色 10 A。原表该栏适用于全球配线的驾驶室及台阶型，以及北美配线驾驶室型。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，全球配线或北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Boîte à fusibles principale / mondiale et cabine NA / No. 1。 KB-MF-300-1856559M1-FR-P442-007"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有全球版配线，实车装有封闭式驾驶室。驾驶室保险丝盒旋转警示灯保险丝用几安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期表把全球驾驶室保险丝盒4号列为旋转警示灯，棕色 5 A。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，全球配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Fusibles de cabine / distribution mondiale / No. 4。 KB-MF-300-1856559M1-FR-P442-024"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。北美驾驶室保险丝盒第6槽保险丝多少安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期表把北美驾驶室保险丝盒6号列为Multi-Power，原表列红色，未印安培额定值。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Fusibles de cabine / Amérique du Nord / No. 6。 KB-MF-300-1856559M1-FR-P442-032"
+    },
+    {
+      "model": "MF398",
+      "question": "按原册负极回线用什么颜色的导线？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7说明通常用独立负极线返回蓄电池，黑色线是负极回线。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Câblage électrique / Retour à la masse isolé。 KB-MF-300-1856559M1-FR-P443-001"
+    },
+    {
+      "model": "MF398",
+      "question": "改型新线束的线路图是哪几页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7把1988年2月开始的改型列为V52268起配新线束，相关线路图在第14A-14至14A-21页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Câblage électrique / Modifications / V52268。 KB-MF-300-1856559M1-FR-P443-007"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有低矮驾驶室，实车用于温和气候。低矮驾驶室配置的蓄电池应该有几只，两个原表什么差异？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7原册同时列MF375／MF390温和气候低矮驾驶室配1只665型570 CCA，以及配2只372型420 CCA。结合银色车身、实际序列号、原件装配及零件资料判断，原表两条均保留。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF375、MF390。以实车确认温和气候低矮驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Batteries / Climat tempéré / Bas profil / MF375 et MF390。 KB-MF-300-1856559M1-FR-P443-020"
+    },
+    {
+      "model": "MF365",
+      "question": "整机序列号 N12070，实车装有银色低矮驾驶室，实车用于温和气候。本机电瓶配哪种，几只？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7为MF365的温和气候的银色低矮驾驶室，自 N12070 起列1只665型蓄电池，每只570 CCA。核对本机的地区、驾驶室型式和原表条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF365。以实车确认N12070起温和气候银色低矮驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Batteries / Climat tempéré / Bas profil / N12070。 KB-MF-300-1856559M1-FR-P443-011"
+    },
+    {
+      "model": "MF375",
+      "question": "整机序列号 N11006，实车装有HiLine驾驶室，实车用于温和气候。本机电瓶配哪种，几只？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7为MF375、MF390的温和气候 HiLine 驾驶室，自 N11006 起列1只665型蓄电池，每只570 CCA。核对本机的地区、驾驶室型式和原表条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF375、MF390。以实车确认N11006起温和气候HiLine驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Batteries / Climat tempéré / Hiline / N11006。 KB-MF-300-1856559M1-FR-P443-012"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有低矮驾驶室，实车用于寒冷气候。本机电瓶配哪种，几只？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7为MF398的温和或寒冷气候的低矮驾驶室列2只372型蓄电池，每只420 CCA。核对本机的地区、驾驶室型式和原表条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF398。以实车确认温和或寒冷气候低矮驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Batteries / MF398 / Bas profil。 KB-MF-300-1856559M1-FR-P443-013"
+    },
+    {
+      "model": "MF360",
+      "question": "实车装有北美版配线。北美市场电瓶配哪种，几只？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-7为MF360的北美市场台阶型或驾驶室型列1只372型蓄电池，每只420 CCA。核对本机的地区、驾驶室型式和原表条件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF360。以实车确认实装北美配线。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第443页，印刷第14A-7页，Émission 2，Batteries / Marché nord-américain / MF360。 KB-MF-300-1856559M1-FR-P443-015"
+    }
+  ],
+  "agent_excluded_cases": [
+    {
+      "model": "MF365",
+      "question": "整机序列号 N12069，实车装有银色低矮驾驶室，实车用于温和气候。电瓶配哪种，几只？",
+      "unwanted": "P443-011",
+      "route": "local",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF365。你描述的是“请查维修手册            。整机序列号 N12069，实车装有银色低矮 ，实车用于温和气候。电瓶配哪种，几只？”。目前还不能只凭这一现象确定具体故障。"
+    },
+    {
+      "model": "MF365",
+      "question": "实车装有银色低矮驾驶室，实车用于温和气候。电瓶配哪种，几只？",
+      "unwanted": "P443-011",
+      "route": "local",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF365。你描述的是“请查维修手册            。实车装有银色低矮 ，实车用于温和气候。电瓶配哪种，几只？”。目前还不能只凭这一现象确定具体故障。"
+    },
+    {
+      "model": "MF375",
+      "question": "整机序列号 N11005，实车装有HiLine驾驶室，实车用于温和气候。电瓶配哪种，几只？",
+      "unwanted": "P443-012",
+      "route": "local",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF375。你描述的是“请查维修手册            。整机序列号 N11005，实车装有HiLine ，实车用于温和气候。电瓶配哪种，几只？”。目前还不能只凭这一现象确定具体故障。"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线。主保险丝盒第1槽多少安？",
+      "unwanted": "P442-007",
+      "route": "local",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF398。你描述的是“请查维修手册            。整机序列号 V52268，实车装有北美版配线。主保险丝盒第1槽多少安？”。目前还不能只凭这一现象确定具体故障。"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52267，实车装有全球版配线。主保险丝盒第5槽为喇叭用几安？",
+      "unwanted": "PDF物理第442页",
+      "route": "local",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-3早期配线分表把全球配线主保险丝盒5号列为喇叭和工作灯，红色 10 A。表列上限为 V52267。"
+    }
+  ]
+}

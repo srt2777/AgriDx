@@ -988,12 +988,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     new RegExp('(?:已确认(?:配备|装有)?|已(?:经)?(?:安装|装有|配备|选装)|实机(?:带有|装有|配有)|\\bequipped with)\\s*(?:' + option.source + ')', 'i').test(configurationText);
   const kubotaMechanical = /机械(?:换挡|换档|传动|变速(?:器|箱)?|档|挡|两驱|四驱)|\bgear[ -](?:drive|transmission)\b/i;
   const kubotaHydrostatic = /静液压(?:变速|传动)|\bHST\b|\bhydrostatic(?: transmission)?\b/i;
-  const openPlatform = /(?:有脚踏板的)?踏板平台|脚踏平台|敞开平台|\bopen[ -]platform\b/i;
+  const openPlatform = /(?:有脚踏板的)?踏板平台|脚踏平台|台阶式(?:开放)?平台|(?:开放|敞开)平台|\bopen[ -]platform\b/i;
   const uncertainOpenPlatform = new RegExp(
     '(?:不确定|不清楚|未确认|待确认|无法确认|未核对|尚未核实|可能|假设|是否|有无)[^，,。！？?；;]{0,12}(?:' +
     openPlatform.source + '|(?:没有|没装|未装|不带|无)(?:封闭式)?驾驶室)', 'i');
   const cabStructure = /(?:带|配有|装有|有)\s*(?:封闭式)?驾驶室|驾驶室(?:型|版|款)|\bcab(?:[ -]equipped|[ -]model)\b/i;
-  const uncertainCab = /(?:不确定|不清楚|未确认|待确认|无法确认|未核对|尚未核实)\s*(?:是否|是不是|有无)?\s*(?:是|带|配有|装有|有)?\s*(?:封闭式)?驾驶室/i;
+  const uncertainCab = /(?:不确定|不清楚|未确认|待确认|无法确认|未核对|尚未核实)\s*(?:是否|是不是|有无)?\s*(?:实车|实机)?\s*(?:是|带|配有|装有|有)?\s*(?:封闭式)?驾驶室/i;
   const dryAirFilter = /干式(?:的)?(?:空气滤清器|空气滤芯|空滤|滤芯|主滤芯)|\bdry(?:-type)? air filter\b/i;
   const oilBathAirFilter = /油浴(?:式)?(?:的)?(?:空气滤清器|空气滤芯|空滤|滤芯)|\boil[ -]bath air filter\b/i;
   const uncertainAirFilter = /(?:未确认|没有确认|未核对|不确定|不清楚|假设|可能|需要确认)\s*(?:是否是|是不是|是否|是)?\s*(?:干式|油浴)|\b(?:possibly|uncertain if|not sure if)\b.{0,25}\b(?:dry|oil[ -]bath) air filter/i;
@@ -1126,10 +1126,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const singleHitchAssist = mfAuxiliaryEquipment(oneLiftAssist) && !twoLiftAssist.test(configurationText) && !missingLiftAssist.test(configurationText);
   const doubleHitchAssist = mfAuxiliaryEquipment(twoLiftAssist) && !oneLiftAssist.test(configurationText) && !missingLiftAssist.test(configurationText);
   const drawbar = {
-    swinging: /摆动牵引杆|\bswinging drawbar\b/i,
+    swinging: /(?:(?:普通|加强|重载)型)?摆动牵引杆|\b(?:(?:heavy|standard)[ -]duty )?swinging drawbar\b/i,
     hook: /伸缩牵引杆(?:的)?挂钩|\btelescopic drawbar hook\b/i,
     clevis: /伸缩牵引杆(?:的)?叉耳|\btelescopic drawbar clevis\b/i,
-    automatic: /自动(?:牵引)?挂钩|\bautomatic pick[ -]up hitch\b/i,
+    automatic: /(?:(?:普通|加强|重载)(?:作业)?型)?自动(?:牵引)?挂钩|\b(?:(?:heavy|standard)[ -]duty )?automatic pick[ -]up hitch\b/i,
   };
   const installedDrawbar = (part: RegExp) => mfAuxiliaryEquipment(part) &&
     !Object.values(drawbar).some(other => other !== part && other.test(configurationText));
@@ -1179,6 +1179,51 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfFrontDifferential = (selected: RegExp, other: RegExp) => mfFourWheelDrive &&
     !uncertainFrontDifferential.test(configurationText) && !standardFrontDifferential.test(configurationText) &&
     !other.test(configurationText) && equipmentMentioned(configurationText, selected) && !deniedOption(selected);
+  const mfCab = brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
+    equipmentMentioned(configurationText, cabStructure) && !deniedOption(cabStructure) &&
+    !uncertainCab.test(configurationText) && !openPlatform.test(configurationText);
+  const mfOpenPlatform = brand === '麦赛福格森' && !configurations.includes('CAB') &&
+    !uncertainOpenPlatform.test(configurationText) &&
+    !/(?:装有|带有|配有|实装)\s*(?:封闭式)?驾驶室/i.test(configurationText) &&
+    (cabExcluded || equipmentMentioned(configurationText, openPlatform) && !deniedOption(openPlatform));
+  // The fuse tables have their own harness serial break. A regional manual
+  // or a document's printed serial range cannot establish the installed loom.
+  const mfElectricalSerial = brand === '麦赛福格森' ? explicitMachineSerial(documentQuery, 'V\\d{5}') : undefined;
+  const mfEarlyElectrical = Boolean(mfElectricalSerial && mfElectricalSerial <= 'V52267');
+  const globalElectricalLoom = /(?:全球|国际)(?:版)?(?:配线|线束)|\b(?:worldwide|global) (?:wiring|loom|harness)\b/i;
+  const northAmericanElectricalLoom = /北美(?:版)?(?:配线|线束)|\bNorth American (?:wiring|loom|harness)\b/i;
+  const globalElectrical = mfAuxiliaryEquipment(globalElectricalLoom) && !northAmericanElectricalLoom.test(configurationText);
+  const northAmericanElectrical = mfAuxiliaryEquipment(northAmericanElectricalLoom) && !globalElectricalLoom.test(configurationText);
+  const threeCylinderElectricalEngine = /(?:三|3)\s*缸发动机|\b3[ -]cylinder engine\b/i;
+  const fourCylinderElectricalEngine = /(?:四|4)\s*缸发动机|\b4[ -]cylinder engine\b/i;
+  const sixCylinderElectricalEngine = /(?:六|6)\s*缸发动机|\b6[ -]cylinder engine\b/i;
+  const electricalEngineVariants = [threeCylinderElectricalEngine, fourCylinderElectricalEngine, sixCylinderElectricalEngine];
+  const installedElectricalEngine = (engine: RegExp) => mfAuxiliaryEquipment(engine) &&
+    !electricalEngineVariants.some(other => other !== engine && other.test(configurationText));
+  const mfThreeCylinder = installedElectricalEngine(threeCylinderElectricalEngine);
+  const mfFourCylinder = installedElectricalEngine(fourCylinderElectricalEngine);
+  const mfSixCylinder = installedElectricalEngine(sixCylinderElectricalEngine);
+  const mfLateElectrical = Boolean(mfElectricalSerial && mfElectricalSerial >= 'V52268');
+  const mfInlineElectrical = globalElectrical || northAmericanElectrical && mfCab;
+  const batteryCab = {
+    black: /黑色(?:型)?驾驶室|\bblack cab\b/i,
+    low: /(?:银色)?(?:低矮|低轮廓)(?:式|型)?驾驶室|\blow[ -]profile cab\b/i,
+    hiline: /(?:高视野|HiLine)\s*驾驶室|\bhi[ -]?line cab\b/i,
+  };
+  const installedBatteryCab = (cab: RegExp) => !cabExcluded && !openPlatform.test(configurationText) &&
+    mfAuxiliaryEquipment(cab) && !Object.values(batteryCab).some(other => other !== cab && other.test(configurationText));
+  const mfBlackBatteryCab = installedBatteryCab(batteryCab.black);
+  const mfLowBatteryCab = installedBatteryCab(batteryCab.low) && !northAmericanElectrical;
+  const mfHilineBatteryCab = installedBatteryCab(batteryCab.hiline) && !northAmericanElectrical;
+  const batteryCabSerial = brand === '麦赛福格森' ? explicitMachineSerial(documentQuery, 'N\\d{5}') : undefined;
+  const climateUse = '(?:实车|实机|本机)(?:实际)?(?:用于|在|使用于|作业于)\\s*';
+  const coldClimate = '(?:寒冷|低温)(?:气候|地区)';
+  const temperateClimate = '(?:温和|温带)(?:气候|地区)';
+  const actualClimate = (climate: string, incompatible: string) =>
+    new RegExp('(?:^|[，,。；;])\\s*' + climateUse + climate).test(configurationText) &&
+    !new RegExp(incompatible).test(configurationText);
+  const mfColdClimate = actualClimate(coldClimate, temperateClimate);
+  const mfTemperateClimate = actualClimate(temperateClimate, coldClimate);
   const optionSignals: [ServiceOption, boolean][] = [
     ['deere_1_family_beacon', deereInstalledAccessory(/旋转警示灯|旋转警灯|beacon light/i)],
     ['deere_1_family_cruise', deereInstalledAccessory(/巡航(?:控制)?|cruise control/i)],
@@ -1260,6 +1305,37 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_drawbar_telescopic_hook', installedDrawbar(drawbar.hook)],
     ['mf300_drawbar_telescopic_clevis', installedDrawbar(drawbar.clevis)],
     ['mf300_drawbar_auto_hook', installedDrawbar(drawbar.automatic)],
+    ['mf300_open_drawbar_auto_hook', mfOpenPlatform && installedDrawbar(drawbar.automatic)],
+    ['mf300_cab_tow_hook', mfCab && mfAuxiliaryEquipment(/牵引挂钩|\bdrawbar hook\b/i)],
+    ['mf300_drawbar_swinging_heavy', mfAuxiliaryEquipment(/(?:加强|重载)型摆动牵引杆|\bheavy[ -]duty swinging drawbar\b/i) && !/普通(?:型)?摆动牵引杆/i.test(configurationText)],
+    ['mf300_drawbar_auto_hook_normal', mfAuxiliaryEquipment(/普通(?:作业)?型自动(?:牵引)?挂钩|\bstandard[ -]duty automatic pick[ -]up hitch\b/i) && !/加强(?:作业)?型自动(?:牵引)?挂钩|重载(?:作业)?型自动(?:牵引)?挂钩/i.test(configurationText)],
+    ['mf300_electrical_3_4_cylinder', mfThreeCylinder || mfFourCylinder],
+    ['mf300_electrical_6_cylinder', mfSixCylinder],
+    ['mf300_electrical_early', mfEarlyElectrical],
+    ['mf300_electrical_early_cab', mfEarlyElectrical && mfCab],
+    ['mf300_electrical_early_platform', mfEarlyElectrical && mfOpenPlatform],
+    ['mf300_fuse_early_global', mfEarlyElectrical && globalElectrical],
+    ['mf300_fuse_early_global_cab', mfEarlyElectrical && globalElectrical && mfCab],
+    ['mf300_fuse_early_na', mfEarlyElectrical && northAmericanElectrical],
+    ['mf300_electrical_3_cylinder', mfThreeCylinder],
+    ['mf300_electrical_4_6_cylinder', mfFourCylinder || mfSixCylinder],
+    ['mf300_electrical_global', globalElectrical],
+    ['mf300_electrical_na', northAmericanElectrical],
+    ['mf300_electrical_inline', mfInlineElectrical],
+    ['mf300_fuse_late_main_common', mfLateElectrical && mfInlineElectrical],
+    ['mf300_fuse_late_na_platform', mfLateElectrical && northAmericanElectrical && mfOpenPlatform],
+    ['mf300_fuse_late_global_cab', mfLateElectrical && globalElectrical && mfCab],
+    ['mf300_fuse_late_na_cab', mfLateElectrical && northAmericanElectrical && mfCab],
+    ['mf300_battery_original_platform_or_black_cab', !northAmericanElectrical && (mfOpenPlatform ||
+      Boolean(mfBlackBatteryCab && batteryCabSerial && batteryCabSerial <= 'N12069'))],
+    ['mf300_battery_low_cold', mfLowBatteryCab && mfColdClimate],
+    ['mf300_battery_low_silver_temperate', mfLowBatteryCab && mfTemperateClimate &&
+      mfAuxiliaryEquipment(/银色(?:型)?(?:低矮|低轮廓)(?:式|型)?驾驶室|\bsilver low[ -]profile cab\b/i) &&
+      Boolean(batteryCabSerial && batteryCabSerial >= 'N12070')],
+    ['mf300_battery_hiline_temperate', mfHilineBatteryCab && mfTemperateClimate && Boolean(batteryCabSerial && batteryCabSerial >= 'N11006')],
+    ['mf300_battery_low_temperate', mfLowBatteryCab && mfTemperateClimate],
+    ['mf300_battery_low_temperate_or_cold', mfLowBatteryCab && (mfTemperateClimate || mfColdClimate)],
+    ['mf300_battery_hiline_temperate_or_cold', mfHilineBatteryCab && (mfTemperateClimate || mfColdClimate)],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],
@@ -1270,12 +1346,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_mechanical_pto_cover', mfMechanicalCover],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
-    ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
-      equipmentMentioned(configurationText, cabStructure) && !deniedOption(cabStructure) &&
-      !uncertainCab.test(configurationText) && !openPlatform.test(configurationText)],
-    ['open_platform', brand === '麦赛福格森' && !configurations.includes('CAB') &&
-      !uncertainOpenPlatform.test(configurationText) &&
-      (cabExcluded || equipmentMentioned(configurationText, openPlatform) && !deniedOption(openPlatform))],
+    ['mf300_cab', mfCab],
+    ['open_platform', mfOpenPlatform],
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
