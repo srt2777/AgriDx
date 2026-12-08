@@ -2667,6 +2667,13 @@
       "base": "4.1.234",
       "version": "4.1.235",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-7r-l3-chapter-close-264-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.235",
+      "version": "4.1.236",
+      "date": "2026-12-08"
     }
   ]
 }
