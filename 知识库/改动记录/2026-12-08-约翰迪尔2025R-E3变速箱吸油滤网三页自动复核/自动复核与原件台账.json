@@ -1,0 +1,1373 @@
+{
+  "independent_new": 5,
+  "alternate_citations": 37,
+  "resulting_formal": 85218,
+  "page_proof": {
+    "114": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 114,
+      "printed_page": "250A-2",
+      "native_sha256": "4c6ab9251703bd75d189cfd175823020270a7485701414703efc7590b77f99b4",
+      "full_page_visual_sha256": "c09e81da21c9fa4492d2df5b73558bee02002d60959b63d52193a35991648673",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P121-001",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-004",
+        "KB-JD-2025R-OMTR153282-K5-P121-005",
+        "KB-JD-2025R-OMTR153282-K5-P121-006",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P121-009",
+        "KB-JD-2025R-OMTR153282-K5-P121-010",
+        "KB-JD-2025R-OMTR153282-K5-P121-011",
+        "KB-JD-2025R-OMTR153282-K5-P121-012",
+        "KB-JD-2025R-OMTR153282-K5-P121-013",
+        "KB-JD-2025R-OMTR153282-K5-P120-008",
+        "KB-JD-2025R-OMTR153282-K5-P120-010"
+      ],
+      "fully_split": true
+    },
+    "115": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 115,
+      "printed_page": "250A-3",
+      "native_sha256": "9a24517827d1edc0c4a99b020fe5fe436f21d68794d8e51c9de60f58a8ed0662",
+      "full_page_visual_sha256": "6f0f48f199f53a673b7174d04a04750b3de27e93e7ff1c7b247ef3df946d792c",
+      "independent_entries": [
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR135773-E3-P115-002",
+        "KB-JD-2025R-OMTR135773-E3-P115-003",
+        "KB-JD-2025R-OMTR135773-E3-P115-004"
+      ],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-004",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-006",
+        "KB-JD-2025R-OMTR153282-K5-P122-007",
+        "KB-JD-2025R-OMTR153282-K5-P122-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-009",
+        "KB-JD-2025R-OMTR153282-K5-P122-010",
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-2025R-OMTR153282-K5-P122-012",
+        "KB-JD-2025R-OMTR153282-K5-P122-013",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ],
+      "fully_split": true
+    },
+    "116": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 116,
+      "printed_page": "250A-4",
+      "native_sha256": "2e0e9158c8040a1d7adcd6340df5ace04fd269a00a9073d2a528aa8e85bba023",
+      "full_page_visual_sha256": "c7554bda61930ae5bf75e93052fe58549e5dafd95e31963e7a75a46209c17102",
+      "independent_entries": [
+        "KB-JD-2025R-OMTR135773-E3-P116-001"
+      ],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P123-001",
+        "KB-JD-2025R-OMTR153282-K5-P123-002",
+        "KB-JD-2025R-OMTR153282-K5-P123-003",
+        "KB-JD-2025R-OMTR153282-K5-P123-004",
+        "KB-JD-2025R-OMTR153282-K5-P123-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-006",
+        "KB-JD-2025R-OMTR153282-K5-P123-007",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "exact": 378,
+    "entries": 42,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-001",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动液，污染，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂警告污染会造成变速箱损坏或失效。除维护或加油确有需要外，不应打开加注口。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-007",
+        "KB-JD-2025R-OMTR153282-K5-P150-114"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-007",
+        "KB-JD-2025R-OMTR153282-K5-P150-114"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-002",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动油，恶劣，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂说明严苛或不寻常工况可要求更密的维护；本段未给新的固定时数。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P121-009"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P121-009"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-003",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动油，换油前，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "开始换油前原厂先运行发动机几分钟以温热传动油，再安全停车。继续维护前按本册上页防烫条件处理。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P121-009"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P121-009"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-004",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27006，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27006 中 A 为变速箱放油塞。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-004",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-004",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-005",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动油，放油，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "按手册把接油盘放在本页图 A 变速箱放油塞下，取下塞后让油排净。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-005",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-005",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-006",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27007，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27007 图 B 标记内置传动桥对应的油滤芯。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-007",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。变速箱油滤，拆旧，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "先在传动桥油滤 B 下放接油盘，拆除并弃置旧滤芯，剩余的油全部排净。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-008",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。变速箱油滤，密封圈，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂在安装前要求给新传动油滤的密封圈涂一层清洁传动油。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-008",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-009",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。变速箱油滤，预加，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "本页原厂规定先把洁净传动油加到滤芯容积约三分之一至二分之一。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-009",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-009",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-010",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。变速箱油滤，多少圈，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂顺时针转动新传动油滤至密封垫触及安装面，再多紧 1/2 至 3/4 圈。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P143-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-011",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配有防翻架。开放操作台，图C，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27008 以 C 明示开放操作台型变速箱加注盖。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-011",
+        "KB-JD-2025R-OMTR153282-K5-P147-005",
+        "KB-JD-2025R-OMTR135773-E3-P140-002",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P147-015"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-011",
+        "KB-JD-2025R-OMTR153282-K5-P137-012",
+        "KB-JD-2025R-OMTR153282-K5-P147-005",
+        "KB-JD-2025R-OMTR135773-E3-P140-002",
+        "KB-JD-2025R-OMTR153282-K5-P147-015"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-012",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配有驾驶室。驾驶室 LV30574 图 C 指什么部件？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV30574 的 C 对应驾驶室型变速箱加注盖。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-012",
+        "KB-JD-2025R-OMTR153282-K5-P136-008",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P136-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-012",
+        "KB-JD-2025R-OMTR153282-K5-P136-008",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-OMTR135773-E3-DIR-P003-054"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P121-013",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。换传动油，换完，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "按原厂次序装紧放油塞，从图 C 处加油复盖。之后按原厂步骤起动查漏，再停机查油位，根据规定补充。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P121-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-013",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P121-013",
+        "KB-JD-2025R-OMTR153282-K5-P121-002",
+        "KB-JD-2025R-OMTR153282-K5-P121-003",
+        "KB-JD-2025R-OMTR153282-K5-P121-007",
+        "KB-JD-2025R-OMTR153282-K5-P121-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-001",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，挖掘臂，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂步骤要求安全停车。已装后置挖掘机具时，需先按其原厂规程取下。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-002",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，举升，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂警告不安全的举升或支撑会使机器滑落。举升器具要适合载荷，检修前机器由稳定支架支撑并挡住车轮。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-003",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LVAL38341，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LVAL38341 的 A 是左后轮。原厂该段在安全举升和支撑条件下安排拆左后轮。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-003",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-003",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-004",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LVAL38341，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LVAL38341 图 B 标出变速箱左侧的支架位置。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-004",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-004",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-005",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，放油，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "本页要求支稳后把接油盘放在变速箱左侧并排放变速箱油。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-006",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27014，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27014 中 A 是到液压泵的吸油软管。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-007",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27014，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27014 图 B 是吸油管拆装的固定螺栓。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-007",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-007",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-008",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。液压泵，拆前，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "按停车、稳定支撑及卸油准备后，按 LV27014 先取吸油管螺栓 B，再从液压泵处拆软管 A。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-008",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-024",
+        "KB-JD-2025R-OMTR153282-K5-P146-025",
+        "KB-JD-2025R-OMTR153282-K5-P146-029"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-008",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-024",
+        "KB-JD-2025R-OMTR153282-K5-P146-025",
+        "KB-JD-2025R-OMTR153282-K5-P146-029"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-009",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27026，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27026 的 A 标识歧管处的软管。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-009",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-009",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-010",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27026，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27026 的 B 标识接有软管的歧管。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-010",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-010",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-011",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27013，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27013 中 A 指固定吸油滤网总成的螺栓，适用扭矩在第 123 物理页。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-012",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27013，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27013 中 B 对应变速箱吸油滤网总成。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-012",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-012",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-013",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27011，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27011 将拆下可清洁的吸油滤网单件标为 A。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-013",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-013",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P122-014",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，怎样清理，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "按本章设备及油路安全条件，从歧管取下软管，再取固定螺栓及滤网总成，最后清洁滤网。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页 KB-JD-2025R-OMTR153282-K5-P122-014",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-001",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27012，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27012 的 A 指装入下部歧管的长形滤网。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-002",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27012，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，LV27012 的 B 是安装滤网的下部歧管。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-002",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-002",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-003",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，润滑，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂规定润滑滤网并沿正直方向装入下部歧管弯头。这样才能对准变速箱对侧盖。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-004",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，自由端，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "对中并装入变速箱右侧盖内的座孔；装歪可能压坏滤网，进一步造成液压泵故障。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-004",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-004",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P123-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-005",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。滤网总成，扭矩，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，图 LV27013 的 A 为总成固定螺栓，原表规格是 28 N·m（21 lb·ft）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-2025R-OMTR153282-K5-P122-012",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR135773-E3-P115-002"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-2025R-OMTR153282-K5-P122-012",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR135773-E3-P115-002"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-006",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。吸油软管，复接，液压泵，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂要求先把软管复接液压泵并锁紧卡箍，再把软管复接歧管并锁紧另一侧卡箍。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-006",
+        "KB-JD-2025R-OMTR153282-K5-P122-006",
+        "KB-JD-2025R-OMTR153282-K5-P122-008",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-024"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-006",
+        "KB-JD-2025R-OMTR153282-K5-P122-006",
+        "KB-JD-2025R-OMTR153282-K5-P122-008",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-024"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-007",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。吸油管固定螺栓，扭矩，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，图 LV27014 的 B 为吸油管固定螺栓，原表是 11 N·m（97 lb·in）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-007",
+        "KB-JD-2025R-OMTR153282-K5-P122-007",
+        "KB-JD-2025R-OMTR153282-K5-P123-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-OMTR135773-E3-DIR-P003-048"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-007",
+        "KB-JD-2025R-OMTR153282-K5-P122-007",
+        "KB-JD-2025R-OMTR153282-K5-P123-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-011",
+        "KB-JD-OMTR135773-E3-DIR-P003-048"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P123-008",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。传动吸油滤网，装完，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "管路、卡箍和螺栓装好后按原厂要求加注变速箱油，再复查达到适当油位。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页 KB-JD-2025R-OMTR153282-K5-P123-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P123-008",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-002",
+        "KB-JD-2025R-OMTR153282-K5-P122-005",
+        "KB-JD-2025R-OMTR153282-K5-P122-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P120-008",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。取下变速箱加油盖前要先清理周边吗？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原册在加油段提醒取下加注盖前清理周边，防止污物进入变速箱。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P120-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P120-008",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P143-002",
+        "KB-JD-2025R-OMTR135773-E3-P115-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P120-008",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P143-002",
+        "KB-JD-2025R-OMTR135773-E3-P115-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P120-010",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。为什么变速箱油不能加太满？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原册传动油加注段警告勿过量。运行时油液膨胀，可能溢出。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第114页，印刷第250A-2页 KB-JD-2025R-OMTR153282-K5-P120-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P143-003",
+        "KB-JD-2025R-OMTR153282-K5-P143-004"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P120-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-016",
+        "KB-JD-2025R-OMTR153282-K5-P143-001",
+        "KB-JD-2025R-OMTR153282-K5-P143-003",
+        "KB-JD-2025R-OMTR153282-K5-P143-004"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P115-001",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。下部歧管取下后吸油滤网没有一起出来，原厂注意项怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，E3 的说明指出，吸油滤网可能没有随下部歧管一同取出。此时原厂步骤要求核实滤网是否仍在变速箱中，再按本章安全条件取出。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页，步骤 8 后注意项。 KB-JD-2025R-OMTR135773-E3-P115-001",
+      "ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR153282-K5-P123-002",
+        "KB-JD-2025R-OMTR153282-K5-P123-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P123-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR153282-K5-P123-002",
+        "KB-JD-2025R-OMTR153282-K5-P123-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P123-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P115-002",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。取下吸油滤网时，O形圈该留在哪里？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，E3 原书要求确保所有 O 形圈都留在相关总成上。检查时按本册对应配装及安全条件核对。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页，步骤 8 后密封圈警示。 KB-JD-2025R-OMTR135773-E3-P115-002",
+      "ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-002",
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P122-002"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-002",
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-001",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P122-002"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P115-003",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。这本手册列吸油滤网可能装几枚磁铁？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，E3 说明本册覆盖的机器吸油滤网内可有 1、2 或 4 枚磁铁。实际数量按实机原装配置核对。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页，步骤 9 后的磁铁数量备注。 KB-JD-2025R-OMTR135773-E3-P115-003",
+      "ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-003",
+        "KB-JD-2025R-OMTR135773-E3-P116-001",
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR153282-K5-P123-004",
+        "KB-JD-2025R-OMTR153282-K5-P122-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-003",
+        "KB-JD-2025R-OMTR135773-E3-P116-001",
+        "KB-JD-2025R-OMTR135773-E3-P115-001",
+        "KB-JD-2025R-OMTR153282-K5-P123-004",
+        "KB-JD-2025R-OMTR153282-K5-P122-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P115-004",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。E3 的 LV27011 图中字母 B 是什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，E3 的 08DEC16 版 LV27011 图例把 B 标注为磁铁（Magnet）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页，LV27011 图 B。 KB-JD-2025R-OMTR135773-E3-P115-004",
+      "ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-004",
+        "KB-JD-2025R-OMTR153282-K5-P124-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P149-091",
+        "KB-JD-2025R-OMTR153282-K5-P149-096"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR135773-E3-P115-004",
+        "KB-JD-2025R-OMTR153282-K5-P124-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P149-091",
+        "KB-JD-2025R-OMTR153282-K5-P149-096"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P116-001",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。手册怎么说吸油滤网的磁铁清洁和复装？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，E3 的步骤 10 先清洁吸油滤网，再将原有磁铁取出清洁并装回滤网。步骤从原印 250A-3 续至 250A-4。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第116页，印刷第250A-4页，步骤 10 跨页续行。 KB-JD-2025R-OMTR135773-E3-P116-001",
+      "ids": [
+        "KB-JD-2025R-OMTR135773-E3-P116-001",
+        "KB-JD-2025R-OMTR135773-E3-P115-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-013",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P123-002"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR135773-E3-P116-001",
+        "KB-JD-2025R-OMTR135773-E3-P115-003",
+        "KB-JD-2025R-OMTR153282-K5-P122-013",
+        "KB-JD-2025R-OMTR153282-K5-P122-014",
+        "KB-JD-2025R-OMTR153282-K5-P123-002"
+      ]
+    }
+  ],
+  "edition_comparisons": [
+    {
+      "manual": "OMTR135773",
+      "issue": "E3",
+      "shouldHave": true,
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 说明本册覆盖的机器吸油滤网内可有 1、2 或 4 枚磁铁。实际数量按实机原装配置核对。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第115页，印刷第250A-3页，步骤 9 后的磁铁数量备注。 KB-JD-2025R-OMTR135773-E3-P115-003"
+    },
+    {
+      "manual": "OMTR153282",
+      "issue": "K5",
+      "shouldHave": false,
+      "pass": true,
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 RS000001。这本手册列吸油滤网可能装几枚磁铁？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "本次可参考匹配且已核对的资料：KB-JD-2025R-OMTR153282-K5-P123-004、KB-JD-2025R-OMTR153282-K5-P122-001、KB-JD-2025R-OMTR153282-K5-P122-002。文献核对不代表本机已经确诊或实车验证。"
+    }
+  ],
+  "index_errors": 0
+}
