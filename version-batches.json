@@ -2527,6 +2527,13 @@
       "base": "4.1.214",
       "version": "4.1.215",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hydraulic-12b-specifications-92-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.215",
+      "version": "4.1.216",
+      "date": "2026-12-08"
     }
   ]
 }

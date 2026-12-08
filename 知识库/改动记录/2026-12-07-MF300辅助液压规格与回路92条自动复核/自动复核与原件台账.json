@@ -1,0 +1,353 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 92,
+  "resulting_formal": 77540,
+  "originals": {
+    "383": {
+      "physical_page": 383,
+      "printed_page": "12B-1",
+      "edition": "Émission 1",
+      "render_sha256": "259ba15ed2e9678c50bb38ce9a0be66552f8872430e4b935c49481d178a465ba"
+    },
+    "384": {
+      "physical_page": 384,
+      "printed_page": "12B-2",
+      "edition": "Émission 1",
+      "render_sha256": "9314ffb2225bcc2af5f2868314a8f50a3530f503fd0ee28fb42698cc8acadd0d"
+    },
+    "385": {
+      "physical_page": 385,
+      "printed_page": "12B-3",
+      "edition": "Émission 1",
+      "render_sha256": "44846468a337f7bc95de735424ef6978ff17866dec58d7e60f237fce1a90fa00"
+    },
+    "386": {
+      "physical_page": 386,
+      "printed_page": "12B-4",
+      "edition": "Émission 1",
+      "render_sha256": "0d4736d56dc424e8aeff0f5b677ef90111dbc3f361cdf51df1ea0a13ca4587cc"
+    },
+    "402": {
+      "physical_page": 402,
+      "printed_page": "12B-20",
+      "edition": "Émission 1",
+      "render_sha256": "bbb76c2ac71089024459bfe2e3ed8df55f424fc7845d48fad2727d5ea99efc1b"
+    },
+    "404": {
+      "physical_page": 404,
+      "printed_page": "12B-22",
+      "edition": "Émission 1",
+      "render_sha256": "34c8b3685ff452277b5c4d4dc75478bb592604a96b5cc2394b1b5b859de0b4c6"
+    }
+  },
+  "pages": {
+    "383": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P383-001",
+        "KB-MF-300-1856559M1-FR-P383-002",
+        "KB-MF-300-1856559M1-FR-P383-003",
+        "KB-MF-300-1856559M1-FR-P383-004",
+        "KB-MF-300-1856559M1-FR-P383-005",
+        "KB-MF-300-1856559M1-FR-P383-006",
+        "KB-MF-300-1856559M1-FR-P383-007",
+        "KB-MF-300-1856559M1-FR-P383-008",
+        "KB-MF-300-1856559M1-FR-P383-009",
+        "KB-MF-300-1856559M1-FR-P383-010",
+        "KB-MF-300-1856559M1-FR-P383-011",
+        "KB-MF-300-1856559M1-FR-P383-012",
+        "KB-MF-300-1856559M1-FR-P383-013",
+        "KB-MF-300-1856559M1-FR-P383-014",
+        "KB-MF-300-1856559M1-FR-P383-015",
+        "KB-MF-300-1856559M1-FR-P383-016",
+        "KB-MF-300-1856559M1-FR-P383-017",
+        "KB-MF-300-1856559M1-FR-P383-018",
+        "KB-MF-300-1856559M1-FR-P383-019"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "384": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P384-001",
+        "KB-MF-300-1856559M1-FR-P384-002",
+        "KB-MF-300-1856559M1-FR-P384-003",
+        "KB-MF-300-1856559M1-FR-P384-004",
+        "KB-MF-300-1856559M1-FR-P384-005",
+        "KB-MF-300-1856559M1-FR-P384-006",
+        "KB-MF-300-1856559M1-FR-P384-007",
+        "KB-MF-300-1856559M1-FR-P384-008",
+        "KB-MF-300-1856559M1-FR-P384-009",
+        "KB-MF-300-1856559M1-FR-P384-010",
+        "KB-MF-300-1856559M1-FR-P384-011",
+        "KB-MF-300-1856559M1-FR-P384-012",
+        "KB-MF-300-1856559M1-FR-P384-013",
+        "KB-MF-300-1856559M1-FR-P384-014",
+        "KB-MF-300-1856559M1-FR-P384-015",
+        "KB-MF-300-1856559M1-FR-P384-016",
+        "KB-MF-300-1856559M1-FR-P384-017"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P319-001",
+        "KB-MF-300-1856559M1-FR-P319-002",
+        "KB-MF-300-1856559M1-FR-P319-003",
+        "KB-MF-300-1856559M1-FR-P319-004",
+        "KB-MF-300-1856559M1-FR-P319-005",
+        "KB-MF-300-1856559M1-FR-P319-006",
+        "KB-MF-300-1856559M1-FR-P319-007",
+        "KB-MF-300-1856559M1-FR-P319-008",
+        "KB-MF-300-1856559M1-FR-P263-015",
+        "KB-MF-300-1856559M1-FR-P263-016",
+        "KB-MF-300-1856559M1-FR-P263-017"
+      ],
+      "fully_split": true
+    },
+    "385": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P385-001",
+        "KB-MF-300-1856559M1-FR-P385-002",
+        "KB-MF-300-1856559M1-FR-P385-003",
+        "KB-MF-300-1856559M1-FR-P385-004",
+        "KB-MF-300-1856559M1-FR-P385-005",
+        "KB-MF-300-1856559M1-FR-P385-006",
+        "KB-MF-300-1856559M1-FR-P385-007",
+        "KB-MF-300-1856559M1-FR-P385-008",
+        "KB-MF-300-1856559M1-FR-P385-009",
+        "KB-MF-300-1856559M1-FR-P385-010",
+        "KB-MF-300-1856559M1-FR-P385-011",
+        "KB-MF-300-1856559M1-FR-P385-012",
+        "KB-MF-300-1856559M1-FR-P385-013",
+        "KB-MF-300-1856559M1-FR-P385-014",
+        "KB-MF-300-1856559M1-FR-P385-015",
+        "KB-MF-300-1856559M1-FR-P385-016",
+        "KB-MF-300-1856559M1-FR-P385-017",
+        "KB-MF-300-1856559M1-FR-P385-018",
+        "KB-MF-300-1856559M1-FR-P385-019",
+        "KB-MF-300-1856559M1-FR-P385-020",
+        "KB-MF-300-1856559M1-FR-P385-021",
+        "KB-MF-300-1856559M1-FR-P385-022",
+        "KB-MF-300-1856559M1-FR-P385-023",
+        "KB-MF-300-1856559M1-FR-P385-024",
+        "KB-MF-300-1856559M1-FR-P385-025",
+        "KB-MF-300-1856559M1-FR-P385-026",
+        "KB-MF-300-1856559M1-FR-P385-027",
+        "KB-MF-300-1856559M1-FR-P385-028",
+        "KB-MF-300-1856559M1-FR-P385-029",
+        "KB-MF-300-1856559M1-FR-P385-030",
+        "KB-MF-300-1856559M1-FR-P385-031"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P319-010",
+        "KB-MF-300-1856559M1-FR-P319-011"
+      ],
+      "fully_split": true
+    },
+    "386": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P386-001",
+        "KB-MF-300-1856559M1-FR-P386-002",
+        "KB-MF-300-1856559M1-FR-P386-003",
+        "KB-MF-300-1856559M1-FR-P386-004",
+        "KB-MF-300-1856559M1-FR-P386-005",
+        "KB-MF-300-1856559M1-FR-P386-006",
+        "KB-MF-300-1856559M1-FR-P386-007",
+        "KB-MF-300-1856559M1-FR-P386-008",
+        "KB-MF-300-1856559M1-FR-P386-009",
+        "KB-MF-300-1856559M1-FR-P386-010",
+        "KB-MF-300-1856559M1-FR-P386-011",
+        "KB-MF-300-1856559M1-FR-P386-012",
+        "KB-MF-300-1856559M1-FR-P386-013",
+        "KB-MF-300-1856559M1-FR-P386-014",
+        "KB-MF-300-1856559M1-FR-P386-015",
+        "KB-MF-300-1856559M1-FR-P386-016",
+        "KB-MF-300-1856559M1-FR-P386-017",
+        "KB-MF-300-1856559M1-FR-P386-018",
+        "KB-MF-300-1856559M1-FR-P386-019",
+        "KB-MF-300-1856559M1-FR-P386-020",
+        "KB-MF-300-1856559M1-FR-P386-021",
+        "KB-MF-300-1856559M1-FR-P386-022",
+        "KB-MF-300-1856559M1-FR-P386-023",
+        "KB-MF-300-1856559M1-FR-P386-024",
+        "KB-MF-300-1856559M1-FR-P386-025"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "402": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P383-011"
+      ],
+      "fully_split": false
+    },
+    "404": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P383-011"
+      ],
+      "fully_split": false
+    }
+  },
+  "alternate_citations": 15,
+  "agent_rechecks": {
+    "rows": 92,
+    "modelTests": 753,
+    "counts": {
+      "exact": 753,
+      "wrongPublication": 753,
+      "wrongModel": 92,
+      "wrongOption": 81,
+      "unknownOption": 81,
+      "uncertainOption": 81,
+      "contradictoryOption": 81
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF390",
+      "question": "辅助液压回路流量试验原厂目录在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-1页原厂目录将「辅助回路流量试验核对」指向印刷第12B-18页（PDF物理第400页）。 原印工序 12B-06。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第383页，印刷第12B-1页，Émission 1，12B-1 / Table des Matières / 12B-06。 KB-MF-300-1856559M1-FR-P383-008"
+    },
+    {
+      "model": "MF350",
+      "question": "辅助液压泵12B-09目录和正文的缸数有什么差异？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-1页目录将12B-09写成三缸及四缸液压泵。印刷第12B-20页（PDF物理第402页）正文标题限定三缸液压泵。四缸液压泵拆装正文标题见12B-10、印刷第12B-22页（PDF物理第404页）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第383页，印刷第12B-1页，Émission 1，12B-1 / Table des Matières / 12B-09。 同册补证 PDF物理第402页，印刷第12B-20页，Émission 1，12B-09 / Pompe Hydraulique Moteurs à 3 Cylindres。 同册补证 PDF物理第404页，印刷第12B-22页，Émission 1，12B-10 / Pompe Hydraulique Moteurs à 4 Cylindres。 KB-MF-300-1856559M1-FR-P383-011"
+    },
+    {
+      "model": "MF375",
+      "question": "四缸发动机辅助液压泵拆卸对应哪道工序？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-1页原厂目录将「四缸发动机液压泵拆卸」指向印刷第12B-22页（PDF物理第404页）。 原印工序 12B-10。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第383页，印刷第12B-1页，Émission 1，12B-1 / Table des Matières / 12B-10。 KB-MF-300-1856559M1-FR-P383-012"
+    },
+    {
+      "model": "MF399",
+      "question": "辅助液压技术参数目录指到哪页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-1页原厂目录将「辅助液压系统技术规格」指向印刷第12B-2页（PDF物理第384页）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第383页，印刷第12B-1页，Émission 1，12B-1 / Table des Matières / 辅助液压系统技术规格。 KB-MF-300-1856559M1-FR-P383-001"
+    },
+    {
+      "model": "MF390",
+      "question": "辅助液压转向泵新泵流量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，辅助液压原表转向泵以发动机 2000 r/min、试验压力 138 bar 为条件，新泵列 22 L/min（4.8 英制加仑/分钟，5.8 美制加仑/分钟）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第384页，印刷第12B-2页，Émission 1，12B-2 / Circuit de Pompe de Direction / Débit / Pompe Neuve。 KB-MF-300-1856559M1-FR-P384-002"
+    },
+    {
+      "model": "MF355",
+      "question": "三缸转向回路压力范围多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-2页原表在转向回路压力的三缸行列 130–150 bar（1900–2200 lbf/in²）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第384页，印刷第12B-2页，Émission 1，12B-2 / Circuit de Pompe de Direction / Pression de Direction / 3 cylindres。 KB-MF-300-1856559M1-FR-P384-004"
+    },
+    {
+      "model": "MF375",
+      "question": "四缸转向回路压力范围多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-2页原表在转向回路压力的四缸及六缸行列 160–180 bar（2300–2600 lbf/in²）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第384页，印刷第12B-2页，Émission 1，12B-2 / Circuit de Pompe de Direction / Pression de Direction / 4 et 6 cylindres。 KB-MF-300-1856559M1-FR-P384-005"
+    },
+    {
+      "model": "MF399",
+      "question": "液压油冷却器旁通阀压力多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-2页油冷却器旁通阀写 10 bar（145 lbf/in²），原表明确限定四缸和六缸发动机。\n高温或冷却异常需要先排除烫伤与继续运行的风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第384页，印刷第12B-2页，Émission 1，12B-2 / Radiateur d’Huile / Soupape de dérivation。 KB-MF-300-1856559M1-FR-P384-010"
+    },
+    {
+      "model": "MF390",
+      "question": "辅助液压吸油滤网多少微米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-2页列吸油滤网 140 μm，类型为清洗后可用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第384页，印刷第12B-2页，Émission 1，12B-2 / Crépine d’Aspiration / Type。 KB-MF-300-1856559M1-FR-P384-016"
+    },
+    {
+      "model": "MF399",
+      "question": "辅助液压油滤清器多少微米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-2页所列液压油滤清器为螺纹旋装、可更换的 20 μm 滤清器。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第384页，印刷第12B-2页，Émission 1，12B-2 / Filtre à Huile / Type。 KB-MF-300-1856559M1-FR-P384-011"
+    },
+    {
+      "model": "MF355",
+      "question": "三缸辅助泵最小流量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，相同条件下第12B-3页列三缸辅助泵最低流量 27 L/min（6 英制加仑/分钟，7.1 美制加仑/分钟）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Circuit de Pompe Auxiliaire / Débit / 3 cylindres / Minimum。 KB-MF-300-1856559M1-FR-P385-002"
+    },
+    {
+      "model": "MF398",
+      "question": "四缸辅助泵新泵流量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，发动机 2000 r/min、测压 138 bar 时，原印四缸和六缸辅助新泵流量 32 L/min（7 英制加仑/分钟，8.4 美制加仑/分钟）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Circuit de Pompe Auxiliaire / Débit / 4 et 6 cylindres / Neuve。 KB-MF-300-1856559M1-FR-P385-003"
+    },
+    {
+      "model": "MF390",
+      "question": "装有液压拖车制动分配阀，原厂活塞直径几毫米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-3页拖车液压制动分配阀活塞直径原印 12 mm。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。仅限实装拖车液压制动分配阀。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Distributeur de Frein de Remorque / Diamètre。 KB-MF-300-1856559M1-FR-P385-008"
+    },
+    {
+      "model": "MF350",
+      "question": "三缸辅助快接标准流量原印单位差异是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-3页的三缸标准流量，2000 r/min 原印并列 3,0 L/min、7.7 英制加仑/分钟、9.24 美制加仑/分钟。三种数值的单位换算不相符。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Débit au raccord rapide / Standard / 3 cylindres。 KB-MF-300-1856559M1-FR-P385-020"
+    },
+    {
+      "model": "MF355",
+      "question": "标准流量泵，单速动力输出轴，合流模式，辅助快接合流流量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，按第12B-3页表，发动机 2000 r/min、三缸、标准流量泵和单速动力输出的快接合流为 52 L/min（11.4 英制加仑/分钟，13.7 美制加仑/分钟）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360。按原印辅助液压回路及相符实装引用。限标准流量泵、单速动力输出及合流配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Débit au raccord rapide / Combiné / Pompe standard / 3 cylindres。 KB-MF-300-1856559M1-FR-P385-022"
+    },
+    {
+      "model": "MF399",
+      "question": "大流量泵，双速动力输出轴，合流模式，辅助快接合流流量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，按第12B-3页表，发动机 2000 r/min、四或六缸、大流量泵和双速动力输出的快接合流为 63.6 L/min（13.99 英制加仑/分钟，16.8 美制加仑/分钟）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。限大流量泵、双速动力输出及合流配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Débit au raccord rapide / Combiné / Pompe à débit élevé / 4 et 6 cylindres。 KB-MF-300-1856559M1-FR-P385-025"
+    },
+    {
+      "model": "MF390",
+      "question": "辅助液压专用工具 M-F3003 用途是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-3页专用工具表中 M-F3003 为流量计。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第385页，印刷第12B-3页，Émission 1，12B-3 / Outils Spéciaux / M-F3003。 KB-MF-300-1856559M1-FR-P385-028"
+    },
+    {
+      "model": "MF390",
+      "question": "图 TL630 标号11是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-4页原厂辅助液压回路示意图 TL630 的标号 11 指保压阀。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第386页，印刷第12B-4页，Émission 1，12B-4 / TL630 / Figure 1 / Repère 11。 KB-MF-300-1856559M1-FR-P386-011"
+    },
+    {
+      "model": "MF399",
+      "question": "图 TL630 编号24是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-4页原厂辅助液压回路示意图 TL630 的标号 24 指变速箱油。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第386页，印刷第12B-4页，Émission 1，12B-4 / TL630 / Figure 1 / Repère 24。 KB-MF-300-1856559M1-FR-P386-024"
+    },
+    {
+      "model": "MF350",
+      "question": "图 TL630 标号25是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-4页原厂辅助液压回路示意图 TL630 的标号 25 指液压吸油滤网。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第386页，印刷第12B-4页，Émission 1，12B-4 / TL630 / Figure 1 / Repère 25。 KB-MF-300-1856559M1-FR-P386-025"
+    }
+  ],
+  "index": {
+    "entries": 77540,
+    "errors": 0,
+    "warnings": 917
+  }
+}

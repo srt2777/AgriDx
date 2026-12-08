@@ -93,3 +93,24 @@ test('MF300 lift-assist repair uses the original equipment scope', () => {
     assert.ok(!options(description).includes(option), description);
   }
 });
+
+test('MF300 auxiliary combined flow requires the documented pump and PTO together', () => {
+  const identity = { brand: '麦赛福格森', machineType: '拖拉机', model: 'MF399' };
+  const standard = 'mf300_auxiliary_standard_pump_combined_flow';
+  const high = 'mf300_auxiliary_high_pump_combined_flow';
+  const options = (description: string) => resolveScope(
+    `维修手册 1856 559 M1。${description}，辅助液压快接的流量。`, identity,
+  ).serviceOptions;
+
+  assert.ok(options('标准流量泵，单速动力输出轴，合流模式').includes(standard));
+  assert.ok(options('大流量泵，双速动力输出轴，合流模式').includes(high));
+  for (const description of [
+    '标准流量泵，双速动力输出轴，合流模式', '大流量泵，单速动力输出轴，合流模式',
+    '双速动力输出轴，合流模式', '大流量泵，双速动力输出轴',
+    '大流量泵，双速动力输出轴，没有合流', '不确定是否有大流量泵，双速动力输出轴，合流模式',
+    '标准流量泵或大流量泵，双速动力输出轴，合流模式',
+  ]) {
+    assert.ok(!options(description).includes(standard), description);
+    assert.ok(!options(description).includes(high), description);
+  }
+});

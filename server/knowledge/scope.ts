@@ -1064,6 +1064,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfIndependentPto = brand === '麦赛福格森' && !uncertainPtoMechanism.test(configurationText) &&
     !mechanicalPto.test(configurationText) && equipmentMentioned(configurationText, independentPto) &&
     !deniedOption(independentPto);
+  const standardFlowPump = /标准流量(?:液压)?泵|\bstandard[ -]flow(?: hydraulic)? pump\b/i;
+  const highFlowPump = /(?:大|高)流量(?:液压)?泵|\bhigh[ -]flow(?: hydraulic)? pump\b/i;
+  const combinedFlow = /合流|合并流量|组合流量|\bcombined flow\b/i;
+  const uncertainAuxiliaryFlow = /(?:未确认|没确认|没有确认|无法确认|不确定|不清楚|可能|假设|是否)[^，,。！？?；;]{0,18}(?:(?:标准|大|高)流量(?:液压)?泵|合流|合并流量|组合流量)|\b(?:possibly|uncertain if|not sure if)\b[^,.!?;]{0,36}(?:standard[ -]flow|high[ -]flow|combined flow)/i;
+  const matchingCombinedFlow = (pump: RegExp, other: RegExp) =>
+    brand === '麦赛福格森' && equipmentMentioned(configurationText, combinedFlow) &&
+    equipmentMentioned(configurationText, pump) && !other.test(configurationText) &&
+    !uncertainAuxiliaryFlow.test(configurationText) && !deniedOption(pump);
   const mfGroundSpeed540Pto = mfSingleSpeedPto && !uncertainPtoMechanism.test(configurationText) &&
     !independentPto.test(configurationText) && !deniedOption(groundSpeedPto) &&
     equipmentMentioned(configurationText, groundSpeedPto);
@@ -1164,6 +1172,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_tangential_brakes', mfBrakeOption(tangentialBrake, concentricBrake, (mfBrakeSerial ?? '') >= 'V39466')],
     ['mf300_single_speed_pto', mfSingleSpeedPto],
     ['mf300_ground_speed_540_pto', mfGroundSpeed540Pto],
+    ['mf300_auxiliary_standard_pump_combined_flow', mfSingleSpeedPto && matchingCombinedFlow(standardFlowPump, highFlowPump)],
+    ['mf300_auxiliary_high_pump_combined_flow', mfTwoSpeedPto && matchingCombinedFlow(highFlowPump, standardFlowPump)],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],
