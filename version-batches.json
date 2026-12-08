@@ -2842,6 +2842,13 @@
       "base": "4.1.259",
       "version": "4.1.260",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-mounting-and-separation-three-pages-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.260",
+      "version": "4.1.261",
+      "date": "2026-12-08"
     }
   ]
 }
