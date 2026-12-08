@@ -3052,6 +3052,13 @@
       "base": "4.1.289",
       "version": "4.1.290",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8x30-brc-cab-ccu-clc-138-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.290",
+      "version": "4.1.291",
+      "date": "2026-12-08"
     }
   ]
 }
