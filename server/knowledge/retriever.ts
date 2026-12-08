@@ -731,7 +731,6 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   if (cached) retrievalCache.delete(cacheKey!);
   const { tokens: qTokens, groups } = symptomTokens(query);
   const scope = resolveScope(query, context);
-  rememberManualAvailability(query, context, scope);
   const namedScope = Boolean(scope.brand || scope.models.some(model => !['国三', '国四'].includes(model)));
   const organization = snapshot.retrievalOrganization;
   const symptomText = queryWithoutIdentity(query);

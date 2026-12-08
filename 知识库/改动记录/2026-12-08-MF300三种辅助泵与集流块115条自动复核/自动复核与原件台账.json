@@ -1,0 +1,508 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 115,
+  "resulting_formal": 83785,
+  "originals": {
+    "402": {
+      "physical_page": 402,
+      "printed_page": "12B-20",
+      "edition": "Émission 1",
+      "render_sha256": "bbb76c2ac71089024459bfe2e3ed8df55f424fc7845d48fad2727d5ea99efc1b"
+    },
+    "404": {
+      "physical_page": 404,
+      "printed_page": "12B-22",
+      "edition": "Émission 1",
+      "render_sha256": "34c8b3685ff452277b5c4d4dc75478bb592604a96b5cc2394b1b5b859de0b4c6"
+    },
+    "405": {
+      "physical_page": 405,
+      "printed_page": "12B-23",
+      "edition": "Émission 1",
+      "render_sha256": "200ac3b12a4b68ceac9a83b3687a35c472c37d3b75be46df69ef8c55a4fe6ea0"
+    },
+    "409": {
+      "physical_page": 409,
+      "printed_page": "12B-27",
+      "edition": "Émission 1",
+      "render_sha256": "f289b9761fbe7f7d9b1aad5e0048ae83d3bbeb467965dfd5e437dc7e7a9ae49c"
+    },
+    "410": {
+      "physical_page": 410,
+      "printed_page": "12B-28",
+      "edition": "Émission 2",
+      "render_sha256": "a0be6bc56fb61aaabe1266ba8480a7a0c44ffddae2ef6156d79d0700652df6c2"
+    },
+    "411": {
+      "physical_page": 411,
+      "printed_page": "12B-29",
+      "edition": "Émission 2",
+      "render_sha256": "6df012d3211f262b8d62d17e81f28ace3de573e368925a23618fc003a9a43217"
+    },
+    "412": {
+      "physical_page": 412,
+      "printed_page": "12B-30",
+      "edition": "Émission 2",
+      "render_sha256": "ba4fc36884a5e9290cd29f1551a0f1cab33d6353f157a281d0241e2c7916977a"
+    },
+    "413": {
+      "physical_page": 413,
+      "printed_page": "12B-31",
+      "edition": "Émission 2",
+      "render_sha256": "07a64499c2724a8385d9c0ff50b7c0b8bf188accc70b8306af696b014b45a058"
+    },
+    "414": {
+      "physical_page": 414,
+      "printed_page": "12B-32",
+      "edition": "Émission 2",
+      "render_sha256": "434b52a5ddbeeb1c65b31b149756ebc1130fe07af6807ffdc9523861496d480e"
+    },
+    "415": {
+      "physical_page": 415,
+      "printed_page": "12B-33",
+      "edition": "Émission 2",
+      "render_sha256": "9449e54bfc41220e3b7e9fa2e0a9cf3f25227bf8895573b28ac761610bbd30a2"
+    },
+    "416": {
+      "physical_page": 416,
+      "printed_page": "12B-34",
+      "edition": "Émission 2",
+      "render_sha256": "0781afb475b03d318383cbce3497549eb767c1d1b9b92a5260b5d19e48c8d9f7"
+    },
+    "418": {
+      "physical_page": 418,
+      "printed_page": "12B-36",
+      "edition": "Émission 2",
+      "render_sha256": "5638669a7280b471c16fd1c52346cc470cf4d1021332d1e5583707a5f7392e29"
+    }
+  },
+  "pages": {
+    "402": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P410-002",
+        "KB-MF-300-1856559M1-FR-P411-024"
+      ],
+      "fully_split": false
+    },
+    "404": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P412-002",
+        "KB-MF-300-1856559M1-FR-P413-016",
+        "KB-MF-300-1856559M1-FR-P414-002"
+      ],
+      "fully_split": false
+    },
+    "405": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P414-002"
+      ],
+      "fully_split": false
+    },
+    "409": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P416-005",
+        "KB-MF-300-1856559M1-FR-P416-006"
+      ],
+      "fully_split": false
+    },
+    "410": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P410-001",
+        "KB-MF-300-1856559M1-FR-P410-002",
+        "KB-MF-300-1856559M1-FR-P410-003",
+        "KB-MF-300-1856559M1-FR-P410-004",
+        "KB-MF-300-1856559M1-FR-P410-005",
+        "KB-MF-300-1856559M1-FR-P410-006",
+        "KB-MF-300-1856559M1-FR-P410-007",
+        "KB-MF-300-1856559M1-FR-P410-008",
+        "KB-MF-300-1856559M1-FR-P410-009",
+        "KB-MF-300-1856559M1-FR-P410-010",
+        "KB-MF-300-1856559M1-FR-P410-011"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P411-001",
+        "KB-MF-300-1856559M1-FR-P411-002"
+      ],
+      "fully_split": true
+    },
+    "411": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P411-001",
+        "KB-MF-300-1856559M1-FR-P411-002",
+        "KB-MF-300-1856559M1-FR-P411-003",
+        "KB-MF-300-1856559M1-FR-P411-004",
+        "KB-MF-300-1856559M1-FR-P411-005",
+        "KB-MF-300-1856559M1-FR-P411-006",
+        "KB-MF-300-1856559M1-FR-P411-007",
+        "KB-MF-300-1856559M1-FR-P411-008",
+        "KB-MF-300-1856559M1-FR-P411-009",
+        "KB-MF-300-1856559M1-FR-P411-010",
+        "KB-MF-300-1856559M1-FR-P411-011",
+        "KB-MF-300-1856559M1-FR-P411-012",
+        "KB-MF-300-1856559M1-FR-P411-013",
+        "KB-MF-300-1856559M1-FR-P411-014",
+        "KB-MF-300-1856559M1-FR-P411-015",
+        "KB-MF-300-1856559M1-FR-P411-016",
+        "KB-MF-300-1856559M1-FR-P411-017",
+        "KB-MF-300-1856559M1-FR-P411-018",
+        "KB-MF-300-1856559M1-FR-P411-019",
+        "KB-MF-300-1856559M1-FR-P411-020",
+        "KB-MF-300-1856559M1-FR-P411-021",
+        "KB-MF-300-1856559M1-FR-P411-022",
+        "KB-MF-300-1856559M1-FR-P411-023",
+        "KB-MF-300-1856559M1-FR-P411-024",
+        "KB-MF-300-1856559M1-FR-P411-025"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "412": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P412-001",
+        "KB-MF-300-1856559M1-FR-P412-002",
+        "KB-MF-300-1856559M1-FR-P412-003",
+        "KB-MF-300-1856559M1-FR-P412-004",
+        "KB-MF-300-1856559M1-FR-P412-005",
+        "KB-MF-300-1856559M1-FR-P412-006",
+        "KB-MF-300-1856559M1-FR-P412-007",
+        "KB-MF-300-1856559M1-FR-P412-008",
+        "KB-MF-300-1856559M1-FR-P412-009",
+        "KB-MF-300-1856559M1-FR-P412-010",
+        "KB-MF-300-1856559M1-FR-P412-011",
+        "KB-MF-300-1856559M1-FR-P412-012",
+        "KB-MF-300-1856559M1-FR-P412-013",
+        "KB-MF-300-1856559M1-FR-P412-014",
+        "KB-MF-300-1856559M1-FR-P412-015"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P413-001",
+        "KB-MF-300-1856559M1-FR-P413-006"
+      ],
+      "fully_split": true
+    },
+    "413": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P413-001",
+        "KB-MF-300-1856559M1-FR-P413-002",
+        "KB-MF-300-1856559M1-FR-P413-003",
+        "KB-MF-300-1856559M1-FR-P413-004",
+        "KB-MF-300-1856559M1-FR-P413-005",
+        "KB-MF-300-1856559M1-FR-P413-006",
+        "KB-MF-300-1856559M1-FR-P413-007",
+        "KB-MF-300-1856559M1-FR-P413-008",
+        "KB-MF-300-1856559M1-FR-P413-009",
+        "KB-MF-300-1856559M1-FR-P413-010",
+        "KB-MF-300-1856559M1-FR-P413-011",
+        "KB-MF-300-1856559M1-FR-P413-012",
+        "KB-MF-300-1856559M1-FR-P413-013",
+        "KB-MF-300-1856559M1-FR-P413-014",
+        "KB-MF-300-1856559M1-FR-P413-015",
+        "KB-MF-300-1856559M1-FR-P413-016"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "414": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P414-001",
+        "KB-MF-300-1856559M1-FR-P414-002",
+        "KB-MF-300-1856559M1-FR-P414-003",
+        "KB-MF-300-1856559M1-FR-P414-004",
+        "KB-MF-300-1856559M1-FR-P414-005",
+        "KB-MF-300-1856559M1-FR-P414-006",
+        "KB-MF-300-1856559M1-FR-P414-007",
+        "KB-MF-300-1856559M1-FR-P414-008",
+        "KB-MF-300-1856559M1-FR-P414-009",
+        "KB-MF-300-1856559M1-FR-P414-010",
+        "KB-MF-300-1856559M1-FR-P414-011"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P415-001",
+        "KB-MF-300-1856559M1-FR-P415-005",
+        "KB-MF-300-1856559M1-FR-P415-006",
+        "KB-MF-300-1856559M1-FR-P415-007",
+        "KB-MF-300-1856559M1-FR-P415-008",
+        "KB-MF-300-1856559M1-FR-P415-009",
+        "KB-MF-300-1856559M1-FR-P415-010",
+        "KB-MF-300-1856559M1-FR-P415-011",
+        "KB-MF-300-1856559M1-FR-P415-012",
+        "KB-MF-300-1856559M1-FR-P415-013",
+        "KB-MF-300-1856559M1-FR-P415-014",
+        "KB-MF-300-1856559M1-FR-P415-015"
+      ],
+      "fully_split": true
+    },
+    "415": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P415-001",
+        "KB-MF-300-1856559M1-FR-P415-002",
+        "KB-MF-300-1856559M1-FR-P415-003",
+        "KB-MF-300-1856559M1-FR-P415-004",
+        "KB-MF-300-1856559M1-FR-P415-005",
+        "KB-MF-300-1856559M1-FR-P415-006",
+        "KB-MF-300-1856559M1-FR-P415-007",
+        "KB-MF-300-1856559M1-FR-P415-008",
+        "KB-MF-300-1856559M1-FR-P415-009",
+        "KB-MF-300-1856559M1-FR-P415-010",
+        "KB-MF-300-1856559M1-FR-P415-011",
+        "KB-MF-300-1856559M1-FR-P415-012",
+        "KB-MF-300-1856559M1-FR-P415-013",
+        "KB-MF-300-1856559M1-FR-P415-014",
+        "KB-MF-300-1856559M1-FR-P415-015",
+        "KB-MF-300-1856559M1-FR-P415-016",
+        "KB-MF-300-1856559M1-FR-P415-017",
+        "KB-MF-300-1856559M1-FR-P415-018",
+        "KB-MF-300-1856559M1-FR-P415-019",
+        "KB-MF-300-1856559M1-FR-P415-020"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P411-025",
+        "KB-MF-300-1856559M1-FR-P413-016"
+      ],
+      "fully_split": true
+    },
+    "416": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P416-001",
+        "KB-MF-300-1856559M1-FR-P416-002",
+        "KB-MF-300-1856559M1-FR-P416-003",
+        "KB-MF-300-1856559M1-FR-P416-004",
+        "KB-MF-300-1856559M1-FR-P416-005",
+        "KB-MF-300-1856559M1-FR-P416-006",
+        "KB-MF-300-1856559M1-FR-P416-007",
+        "KB-MF-300-1856559M1-FR-P416-008",
+        "KB-MF-300-1856559M1-FR-P416-009",
+        "KB-MF-300-1856559M1-FR-P416-010",
+        "KB-MF-300-1856559M1-FR-P416-011",
+        "KB-MF-300-1856559M1-FR-P416-012",
+        "KB-MF-300-1856559M1-FR-P416-013",
+        "KB-MF-300-1856559M1-FR-P416-014",
+        "KB-MF-300-1856559M1-FR-P416-015",
+        "KB-MF-300-1856559M1-FR-P416-016",
+        "KB-MF-300-1856559M1-FR-P416-017"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P399-001",
+        "KB-MF-300-1856559M1-FR-P404-002",
+        "KB-MF-300-1856559M1-FR-P405-002",
+        "KB-MF-300-1856559M1-FR-P409-005",
+        "KB-MF-300-1856559M1-FR-P409-006",
+        "KB-MF-300-1856559M1-FR-P409-007",
+        "KB-MF-300-1856559M1-FR-P409-008",
+        "KB-MF-300-1856559M1-FR-P409-009",
+        "KB-MF-300-1856559M1-FR-P409-010",
+        "KB-MF-300-1856559M1-FR-P409-011",
+        "KB-MF-300-1856559M1-FR-P409-012"
+      ],
+      "fully_split": true
+    },
+    "418": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P399-001"
+      ],
+      "fully_split": false
+    }
+  },
+  "alternate_citations": 38,
+  "adjusted_ids": [
+    "KB-MF-300-1856559M1-FR-P399-001",
+    "KB-MF-300-1856559M1-FR-P404-002",
+    "KB-MF-300-1856559M1-FR-P405-002",
+    "KB-MF-300-1856559M1-FR-P409-005",
+    "KB-MF-300-1856559M1-FR-P409-006",
+    "KB-MF-300-1856559M1-FR-P409-007",
+    "KB-MF-300-1856559M1-FR-P409-008",
+    "KB-MF-300-1856559M1-FR-P409-009",
+    "KB-MF-300-1856559M1-FR-P409-010",
+    "KB-MF-300-1856559M1-FR-P409-011",
+    "KB-MF-300-1856559M1-FR-P409-012"
+  ],
+  "batch": "mf300-hydraulic-12b-pump-rebuild-115-auto-20261208",
+  "archive_base": "40753c35cc9f30736cee5946877aef9b4ea64189",
+  "review": "按项目方授权自动复核通过",
+  "index_errors": 0,
+  "agent_checks": {
+    "rows": 115,
+    "modelTests": 598,
+    "counts": {
+      "exact": 598,
+      "wrongPublication": 598,
+      "wrongOption": 457,
+      "unknownOption": 457,
+      "uncertainOption": 457,
+      "contradictoryOption": 457,
+      "wrongModel": 115
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF355",
+      "question": "实车装有 Cessna 辅助液压泵，原厂检修工序是哪个编号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，修理手册 Émission 2 在12B-18列三缸发动机 Cessna 牌液压泵检修，零件分解图为TL1152。先确认泵的铭牌。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360。限实车装有 Cessna 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第410页，印刷第12B-28页，Émission 2，12B-18 / TL1152 / Fabricant。 KB-MF-300-1856559M1-FR-P410-001"
+    },
+    {
+      "model": "MF355",
+      "question": "实车装有 Cessna 辅助液压泵，原图 TL1152 标6和标8是什么齿轮？",
+      "pass": true,
+      "answer": "第12B-18在拆泵前部和拆后板后的步骤分别列取出中间齿轮，图TL1152标6与标8对应两只。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360。限实车装有 Cessna 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第410页，印刷第12B-28页，Émission 2，12B-18 / TL1152 / Démontage 6 et 8 / Repères 6 et 8。 KB-MF-300-1856559M1-FR-P410-007"
+    },
+    {
+      "model": "MF350",
+      "question": "实车装有 Cessna 辅助液压泵。12B-18辅助液压前段最小齿宽是多少？",
+      "pass": true,
+      "answer": "第12B-18步骤21给辅助液压前段齿轮最小宽度12.95 mm（0.510 in），低于此值更换。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360。限实车装有 Cessna 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第411页，印刷第12B-29页，Émission 2，12B-18 / Inspection 21 / Partie avant。 KB-MF-300-1856559M1-FR-P411-005"
+    },
+    {
+      "model": "MF355",
+      "question": "实车装有 Cessna 辅助液压泵。12B-18原厂组装螺钉扭矩多少？",
+      "pass": true,
+      "answer": "第12B-18步骤38给泵体组装螺钉逐步紧固值37–40 N·m（27–30 lbf·ft）。限Cessna泵组装螺钉。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360。限实车装有 Cessna 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第411页，印刷第12B-29页，Émission 2，12B-18 / Remontage 38 / Repère 38。 KB-MF-300-1856559M1-FR-P411-021"
+    },
+    {
+      "model": "MF365",
+      "question": "实车装有 Bosch 辅助液压泵。图TL1153的支撑带原图斜角多少度？",
+      "pass": true,
+      "answer": "第12B-19图TL1153标号23/24的支撑带（bande d’appui）局部原图标斜角30°。同图标支撑带高度2.1 mm，上偏差+0.05、下偏差−0.15。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。限实车装有 Bosch 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第412页，印刷第12B-30页，Émission 2，12B-19 / TL1153 / Détail 23–24 / Bande d’appui。 KB-MF-300-1856559M1-FR-P412-013"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有 Bosch 辅助液压泵。12B-19原印吸油侧磨槽允许深度多少？",
+      "pass": true,
+      "answer": "第12B-19步骤21把允许条件限在大进油口的吸油侧，壳体磨槽在一个齿宽的范围内深度可至0.3 mm（0.012 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。限实车装有 Bosch 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第413页，印刷第12B-31页，Émission 2，12B-19 / Inspection 21 / Côté aspiration。 KB-MF-300-1856559M1-FR-P413-004"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有 Bosch 辅助液压泵。12B-19支撑带高度公英制容差有什么差异？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-19步骤23用千分尺量支撑带高度，避免压变形。原图及正文公制为2.1 mm，上偏差+0.05、下偏差−0.15。原印英制为0.083 in，上偏差+0.006、下偏差−0.002。两栏偏差数值与方向换算有差异，保留原印供核对厂家更正。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。限实车装有 Bosch 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第413页，印刷第12B-31页，Émission 2，12B-19 / Remontage 23 / Micromètre / Tolérances imprimées。 同册补证 PDF物理第412页，印刷第12B-30页，Émission 2，12B-19 / TL1153 / Détail 23–24 / Bande d’appui。 KB-MF-300-1856559M1-FR-P413-006"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有 Bosch 辅助液压泵。原印 M8 组装螺钉的扭矩多少？",
+      "pass": true,
+      "answer": "第12B-19步骤31相符泵段的 M8 组装螺钉原印17–23 N·m（13–17 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。限实车装有 Bosch 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第413页，印刷第12B-31页，Émission 2，12B-19 / Remontage 31 / Vis M8。 KB-MF-300-1856559M1-FR-P413-013"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有 Bosch 辅助液压泵。原印 M10 组装螺钉的扭矩多少？",
+      "pass": true,
+      "answer": "第12B-19步骤31相符泵段的 M10 组装螺钉原印35–46 N·m（26–34 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。限实车装有 Bosch 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第413页，印刷第12B-31页，Émission 2，12B-19 / Remontage 31 / Vis M10。 KB-MF-300-1856559M1-FR-P413-014"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有 Sundstrand 辅助液压泵。图 TL1154 中管形定位销装在哪里？",
+      "pass": true,
+      "answer": "第12B-20原注写除后盖以外，各接合处用两只管形定位销定位，定位销套在贯穿螺栓上。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398、MF399。限实车装有 Sundstrand 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第414页，印刷第12B-32页，Émission 2，12B-20 / TL1154 / Nota / Pions tubulaires。 KB-MF-300-1856559M1-FR-P414-007"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有 Sundstrand 辅助液压泵。四缸的贯穿螺栓扭矩多少？",
+      "pass": true,
+      "answer": "第12B-20第34步要求装螺栓及垫圈、螺纹轻润滑后均匀紧固。四缸Sundstrand用54–61 N·m（40–45 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。限实车装有 Sundstrand 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第415页，印刷第12B-33页，Émission 2，12B-20 / Remontage 34 / Quatre cylindres。 同册补证 PDF物理第414页，印刷第12B-32页，Émission 2，12B-20 / TL1154。 KB-MF-300-1856559M1-FR-P415-012"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有 Sundstrand 辅助液压泵。六缸的贯穿螺栓扭矩多少？",
+      "pass": true,
+      "answer": "第12B-20第34步要求螺纹轻润滑并均匀拧紧。六缸Sundstrand用61–68 N·m（45–50 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。限实车装有 Sundstrand 辅助液压泵。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第415页，印刷第12B-33页，Émission 2，12B-20 / Remontage 34 / Six cylindres。 同册补证 PDF物理第414页，印刷第12B-32页，Émission 2，12B-20 / TL1154。 KB-MF-300-1856559M1-FR-P415-013"
+    },
+    {
+      "model": "MF399",
+      "question": "辅助液压泵磨合初始原印规定多少转、持续几分钟？",
+      "pass": true,
+      "answer": "第12B-21步骤4给辅助泵定置磨合初段为1200 r/min、液压压力为零、持续3分钟。限手册所列检修完成后磨合工序。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。限原厂定置、检修后磨合工序。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第415页，印刷第12B-33页，Émission 2，12B-21 / Rodage 4。 KB-MF-300-1856559M1-FR-P415-017"
+    },
+    {
+      "model": "MF390",
+      "question": "辅助溢流集流块新版从哪一个整机序列起？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册Émission 2物理第416页载新式辅助溢流集流块自1987年12月V47353引入。根据实车和拖车制动阀选用相应布置图。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。集流块自整机序列 V47353 引入，按实车确认改型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第416页，印刷第12B-34页，Émission 2，Modifications / Collecteur / Décembre 1987 / V47353。 KB-MF-300-1856559M1-FR-P416-001"
+    },
+    {
+      "model": "MF375",
+      "question": "手册写内置辅助泵冷启动阀从哪一个序列号开始？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册Émission 2第12B-34页写MF365至MF398自1988年2月整机序列N04148引入冷启动阀在泵体内部的新泵。此前外置阀在辅助液压泵下面，见12B-17。以实车为准。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390、MF398。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第416页，印刷第12B-34页，Émission 2，Modifications / Soupape de démarrage à froid / M-F 365 à 398。 同册补证 PDF物理第409页，印刷第12B-27页，Émission 1，12B-17 / TL658 / Soupape de Démarrage à Froid。 KB-MF-300-1856559M1-FR-P416-005"
+    },
+    {
+      "model": "MF399",
+      "question": "手册写内置辅助泵冷启动阀从哪一个序列号开始？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册Émission 2第12B-34页写MF399自1988年2月整机序列N02146引入冷启动阀在泵体内部的新泵。此前外置阀在辅助液压泵下面，见12B-17。以实车为准。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第416页，印刷第12B-34页，Émission 2，Modifications / Soupape de démarrage à froid / M-F 399。 同册补证 PDF物理第409页，印刷第12B-27页，Émission 1，12B-17 / TL658 / Soupape de Démarrage à Froid。 KB-MF-300-1856559M1-FR-P416-006"
+    },
+    {
+      "model": "MF375",
+      "question": "新版辅助集流块的试压口在哪个快接？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第12B-05写试验口位于左后半轴壳之前的辅助集流块，采用 M14 阳式快速接头。第12B-15的辅助溢流阀检修同样经诊断快接连接该试验口。 新版集流块从整机序列 V47353 起取消集流块上的试压口，压力表按12B-23接后方辅助分配阀的左上快接。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 和 Émission 2 第12B节，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按集流块换型和实车接口位置区分。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第399页，印刷第12B-17页，Émission 1，12B-05 / TL643 / Procédure 1。 同册补证 PDF物理第407页，印刷第12B-25页，Émission 1，12B-15 / TL654 / Réglage 8。 同册补证 PDF物理第416页，印刷第12B-34页，Émission 2，Modifications / Collecteur / Prise d’essai / V47353。 同册补证 PDF物理第418页，印刷第12B-36页，Émission 2，12B-23 / Procédure 1–3 / Raccord supérieur gauche。 KB-MF-300-1856559M1-FR-P399-001"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有外置辅助泵冷启动阀。12B-17发现冷启动阀损坏需换什么？",
+      "pass": true,
+      "answer": "第12B-17第9步列冷启动阀部件有损伤时，更换冷启动阀总成。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1 第12B节，适用 MF365、MF375、MF383、MF390、MF398、MF399。按原印辅助液压回路及相符实装引用。限实车装有泵体下方的外置辅助泵冷启动阀。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第409页，印刷第12B-27页，Émission 1，12B-17 / TL658 / Inspection 9 / Dommages。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，Figure 3 / TL632 / Dérivation à froid / Moteurs 4 et 6 cylindres。 同册补证 PDF物理第416页，印刷第12B-34页，Émission 2，Modifications / Soupape de démarrage à froid / Pompe à soupape intégrée。 KB-MF-300-1856559M1-FR-P409-010"
+    }
+  ],
+  "agent_scope_boundaries": [
+    {
+      "question": "实车装有辅助泵冷启动阀",
+      "pass": true,
+      "expected": "旧版外置阀检修不适用"
+    },
+    {
+      "question": "实车装有内置辅助泵冷启动阀",
+      "pass": true,
+      "expected": "旧版外置阀检修不适用"
+    },
+    {
+      "question": "未确认是否装有外置辅助泵冷启动阀",
+      "pass": true,
+      "expected": "旧版外置阀检修不适用"
+    },
+    {
+      "question": "实车装有外置辅助泵冷启动阀，后确认实际配有内置冷启动阀",
+      "pass": true,
+      "expected": "旧版外置阀检修不适用"
+    }
+  ],
+  "id_lookup_benchmark": {
+    "before": {
+      "cases": 1791,
+      "ms": 25492.232598000002,
+      "matched": 1791,
+      "availability": 30
+    },
+    "after": {
+      "cases": 1791,
+      "ms": 8224.556356000001,
+      "matched": 1791,
+      "availability": 30
+    }
+  }
+}
