@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T17:28:18+08:00",
+  "observedAt": "2026-12-08T17:30:31+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 206,
+    "reviewedDrafts": 103,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T17:28:18+08:00",
+        "observedAt": "2026-12-08T17:30:31+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19916,
-        "pagesWithDraftCitations": 16
+        "pagesWithFormalCitations": 19925,
+        "pagesWithDraftCitations": 9
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-a4ab920d0002db8db13873ed1bcb5974492da1a5f1ef8cfcd2c4644ee74267d2.json",
+  "indexAsset": "assets/manual-page-ledger-6f0520dc642620e96c820dad545a8aef6c7f06b48a8e7d0e8a061a50533ce5cd.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -988,6 +988,22 @@
       "fully_split_pages": 5,
       "formal_source_commit": "8c47c33a39d1dce36469ba688c6048cec7a18490",
       "at": "2026-12-08T17:28:18+08:00"
+    },
+    "mf300-electrical-14a-late-loom-74-auto-20261208": {
+      "approved_entries": 74,
+      "alternate_citations": 436,
+      "reference_pages": 8,
+      "fully_split_pages": 6,
+      "formal_source_commit": "6111fb696f880b078835a8e684c8f8238d79ff1a",
+      "at": "2026-12-08T17:30:31+08:00"
+    },
+    "mf300-electrical-14a-na-diagrams-and-test-tools-29-auto-20261208": {
+      "approved_entries": 29,
+      "alternate_citations": 175,
+      "reference_pages": 5,
+      "fully_split_pages": 4,
+      "formal_source_commit": "6111fb696f880b078835a8e684c8f8238d79ff1a",
+      "at": "2026-12-08T17:30:31+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
