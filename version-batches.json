@@ -2674,6 +2674,27 @@
       "base": "4.1.235",
       "version": "4.1.236",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-rt-export-chapter-close-2-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.236",
+      "version": "4.1.237",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-eu-d1-chapter-36-pages-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.237",
+      "version": "4.1.238",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hydraulic-12b-auxiliary-service-84-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.238",
+      "version": "4.1.239",
+      "date": "2026-12-08"
     }
   ]
 }

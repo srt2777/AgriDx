@@ -93,6 +93,9 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_steering_bendix: '转向泵配备 Bendix Hydraquip 泵',
   mf300_auxiliary_standard_pump_combined_flow: '标准流量泵，单速动力输出轴，合流模式',
   mf300_auxiliary_high_pump_combined_flow: '大流量泵，双速动力输出轴，合流模式',
+  mf300_multi_power_solenoid: '实车装有 Multi-Power 电磁阀',
+  mf300_auxiliary_distributor_detent: '实车装有带定位锁止的分配阀',
+  mf300_auxiliary_cold_start_valve: '实车装有辅助泵冷启动阀',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

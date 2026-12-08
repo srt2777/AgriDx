@@ -1080,6 +1080,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     brand === '麦赛福格森' && equipmentMentioned(configurationText, combinedFlow) &&
     equipmentMentioned(configurationText, pump) && !other.test(configurationText) &&
     !uncertainAuxiliaryFlow.test(configurationText) && !deniedOption(pump);
+  const mfAuxiliaryEquipment = (option: RegExp) => {
+    if (brand !== '麦赛福格森' || !equipmentMentioned(configurationText, option) || deniedOption(option)) return false;
+    const confirmed = new RegExp('(?:装有|实装|安装了|配有|配备了?|确有)\\s*(?:' + option.source +
+      ')|\\bequipped with\\s+(?:a |the )?(?:' + option.source + ')', 'i');
+    const uncertain = new RegExp('(?:不确定|未确认|没有确认|没确认|无法确认|尚未核实|不清楚|是否|有无|可能|假设|并非|不是|计划|想装|没|无|未装)[^，,。！？?；;]{0,24}(?:' +
+      option.source + ')|\\b(?:unknown|unsure|whether|possibly|not|without|no)\\b[^,.!?;]{0,35}(?:' + option.source + ')', 'i');
+    return confirmed.test(configurationText) && !uncertain.test(configurationText);
+  };
   const mfGroundSpeed540Pto = mfSingleSpeedPto && !uncertainPtoMechanism.test(configurationText) &&
     !independentPto.test(configurationText) && !deniedOption(groundSpeedPto) &&
     equipmentMentioned(configurationText, groundSpeedPto);
@@ -1182,6 +1190,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_ground_speed_540_pto', mfGroundSpeed540Pto],
     ['mf300_auxiliary_standard_pump_combined_flow', mfSingleSpeedPto && matchingCombinedFlow(standardFlowPump, highFlowPump)],
     ['mf300_auxiliary_high_pump_combined_flow', mfTwoSpeedPto && matchingCombinedFlow(highFlowPump, standardFlowPump)],
+    ['mf300_multi_power_solenoid', mfAuxiliaryEquipment(/(?:Multi[- ]?Power\s*电磁阀|\bMulti[- ]?Power solenoid\b)/i)],
+    ['mf300_auxiliary_distributor_detent', mfAuxiliaryEquipment(/(?:带(?:定位)?锁止的?(?:辅助液压)?分配阀|\b(?:auxiliary )?distributor with detent\b)/i)],
+    ['mf300_auxiliary_cold_start_valve', mfAuxiliaryEquipment(/(?:辅助(?:液压)?泵?冷[启起]动阀|\bauxiliary (?:pump )?cold[ -]start valve\b)/i)],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],
