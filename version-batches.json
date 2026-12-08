@@ -2709,6 +2709,13 @@
       "base": "4.1.240",
       "version": "4.1.241",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hitch-13a-opening-83-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.241",
+      "version": "4.1.242",
+      "date": "2026-12-08"
     }
   ]
 }

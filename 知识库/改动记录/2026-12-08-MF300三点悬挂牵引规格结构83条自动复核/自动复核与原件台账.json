@@ -1,0 +1,479 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 83,
+  "resulting_formal": 83927,
+  "originals": {
+    "421": {
+      "physical_page": 421,
+      "printed_page": "CHAPITRE 13",
+      "edition": "Émission 1",
+      "render_sha256": "222227efd58651342d8dff59219eed92ea33d5de4f47bdce7f512647b4ac3474"
+    },
+    "422": {
+      "physical_page": 422,
+      "printed_page": "13A-1",
+      "edition": "Émission 1",
+      "render_sha256": "20b408b6c5f50ba36b8ec05ee114bb742facb18eb66b627fbebb5e3a27e21a44"
+    },
+    "423": {
+      "physical_page": 423,
+      "printed_page": "13A-2",
+      "edition": "Émission 1",
+      "render_sha256": "349ef0454d701363c337c3d22395b9e53eb9187557ca6b518d6a3159625e422e"
+    },
+    "424": {
+      "physical_page": 424,
+      "printed_page": "13A-3",
+      "edition": "Émission 1",
+      "render_sha256": "764324f1a1b6b61680aa61c4032300e2a4531e027b6427220d44ef41bd40761f"
+    },
+    "425": {
+      "physical_page": 425,
+      "printed_page": "13A-4",
+      "edition": "Émission 1",
+      "render_sha256": "6eb9fc71015e8df389d8a3af094f4bf8272dbd77728bf8e909b0aca0bb5a7df5"
+    },
+    "426": {
+      "physical_page": 426,
+      "printed_page": "13A-5",
+      "edition": "Émission 1",
+      "render_sha256": "5433fd2ca11beb5707664d26cbd52d30bd2e3ca61b01cfce704dbc12370c4063"
+    },
+    "427": {
+      "physical_page": 427,
+      "printed_page": "13A-6",
+      "edition": "Émission 1",
+      "render_sha256": "6d1c814117970f38fd9d9463c9f132457bbda40dbf9b6f5781672f988cfa9b8f"
+    },
+    "428": {
+      "physical_page": 428,
+      "printed_page": "13A-7",
+      "edition": "Émission 1",
+      "render_sha256": "7551552f8dbb7492128b883bbbc26925a6285e0e7a93ceedb6d9630cd74f0216"
+    },
+    "429": {
+      "physical_page": 429,
+      "printed_page": "13A-8",
+      "edition": "Émission 1",
+      "render_sha256": "2dc0dca929821b2a27d294fbc6fd8e50889cd9156b838507e3560ca8bd813e78"
+    },
+    "430": {
+      "physical_page": 430,
+      "printed_page": "13A-9",
+      "edition": "Émission 1",
+      "render_sha256": "8a31f6350e2971cff190b0e2a4e85bf969742b532ea2f23550b51d90b1e58c4d"
+    },
+    "431": {
+      "physical_page": 431,
+      "printed_page": "13A-10",
+      "edition": "Émission 1",
+      "render_sha256": "5038ca61d15abb4fbf5d6f45ab21c0118ffb7dc71fce143367898ea1099dcb10"
+    },
+    "432": {
+      "physical_page": 432,
+      "printed_page": "13A-11",
+      "edition": "Émission 1",
+      "render_sha256": "6711d974c2b027aff6ff1022c05d2f8e7898ef537cb813319bd409340dfbb8a4"
+    },
+    "433": {
+      "physical_page": 433,
+      "printed_page": "13A-12",
+      "edition": "Émission 1",
+      "render_sha256": "b3b53f2a57c3ecc3e4cbc4f01b2540265db4dfbb182cf6c1935b44b47a2eaa09"
+    }
+  },
+  "pages": {
+    "421": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P421-001"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "422": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P422-001",
+        "KB-MF-300-1856559M1-FR-P422-002",
+        "KB-MF-300-1856559M1-FR-P422-003",
+        "KB-MF-300-1856559M1-FR-P422-004",
+        "KB-MF-300-1856559M1-FR-P422-005",
+        "KB-MF-300-1856559M1-FR-P422-006",
+        "KB-MF-300-1856559M1-FR-P422-007",
+        "KB-MF-300-1856559M1-FR-P422-008",
+        "KB-MF-300-1856559M1-FR-P422-009",
+        "KB-MF-300-1856559M1-FR-P422-010"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P421-001"
+      ],
+      "fully_split": true
+    },
+    "423": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P423-001",
+        "KB-MF-300-1856559M1-FR-P423-002",
+        "KB-MF-300-1856559M1-FR-P423-003",
+        "KB-MF-300-1856559M1-FR-P423-004",
+        "KB-MF-300-1856559M1-FR-P423-005",
+        "KB-MF-300-1856559M1-FR-P423-006",
+        "KB-MF-300-1856559M1-FR-P423-007",
+        "KB-MF-300-1856559M1-FR-P423-008",
+        "KB-MF-300-1856559M1-FR-P423-009",
+        "KB-MF-300-1856559M1-FR-P423-010",
+        "KB-MF-300-1856559M1-FR-P423-011",
+        "KB-MF-300-1856559M1-FR-P423-012",
+        "KB-MF-300-1856559M1-FR-P423-013",
+        "KB-MF-300-1856559M1-FR-P423-014",
+        "KB-MF-300-1856559M1-FR-P423-015",
+        "KB-MF-300-1856559M1-FR-P423-016",
+        "KB-MF-300-1856559M1-FR-P423-017",
+        "KB-MF-300-1856559M1-FR-P423-018",
+        "KB-MF-300-1856559M1-FR-P423-019",
+        "KB-MF-300-1856559M1-FR-P423-020",
+        "KB-MF-300-1856559M1-FR-P423-021",
+        "KB-MF-300-1856559M1-FR-P423-022",
+        "KB-MF-300-1856559M1-FR-P423-023",
+        "KB-MF-300-1856559M1-FR-P423-024",
+        "KB-MF-300-1856559M1-FR-P423-025",
+        "KB-MF-300-1856559M1-FR-P423-026",
+        "KB-MF-300-1856559M1-FR-P423-027",
+        "KB-MF-300-1856559M1-FR-P423-028",
+        "KB-MF-300-1856559M1-FR-P423-029",
+        "KB-MF-300-1856559M1-FR-P423-030",
+        "KB-MF-300-1856559M1-FR-P423-031",
+        "KB-MF-300-1856559M1-FR-P423-032",
+        "KB-MF-300-1856559M1-FR-P423-033"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-001",
+        "KB-MF-300-1856559M1-FR-P427-001",
+        "KB-MF-300-1856559M1-FR-P427-002",
+        "KB-MF-300-1856559M1-FR-P427-003",
+        "KB-MF-300-1856559M1-FR-P427-004",
+        "KB-MF-300-1856559M1-FR-P427-005",
+        "KB-MF-300-1856559M1-FR-P427-006",
+        "KB-MF-300-1856559M1-FR-P427-007",
+        "KB-MF-300-1856559M1-FR-P427-008",
+        "KB-MF-300-1856559M1-FR-P427-009",
+        "KB-MF-300-1856559M1-FR-P427-010",
+        "KB-MF-300-1856559M1-FR-P427-011"
+      ],
+      "fully_split": true
+    },
+    "424": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P424-001",
+        "KB-MF-300-1856559M1-FR-P424-002",
+        "KB-MF-300-1856559M1-FR-P424-003",
+        "KB-MF-300-1856559M1-FR-P424-004",
+        "KB-MF-300-1856559M1-FR-P424-005",
+        "KB-MF-300-1856559M1-FR-P424-006",
+        "KB-MF-300-1856559M1-FR-P424-007",
+        "KB-MF-300-1856559M1-FR-P424-008",
+        "KB-MF-300-1856559M1-FR-P424-009",
+        "KB-MF-300-1856559M1-FR-P424-010",
+        "KB-MF-300-1856559M1-FR-P424-011",
+        "KB-MF-300-1856559M1-FR-P424-012"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-002",
+        "KB-MF-300-1856559M1-FR-P426-001",
+        "KB-MF-300-1856559M1-FR-P426-002",
+        "KB-MF-300-1856559M1-FR-P426-003",
+        "KB-MF-300-1856559M1-FR-P426-004",
+        "KB-MF-300-1856559M1-FR-P426-005",
+        "KB-MF-300-1856559M1-FR-P426-006",
+        "KB-MF-300-1856559M1-FR-P426-007",
+        "KB-MF-300-1856559M1-FR-P426-008"
+      ],
+      "fully_split": true
+    },
+    "425": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P425-001",
+        "KB-MF-300-1856559M1-FR-P425-002",
+        "KB-MF-300-1856559M1-FR-P425-003",
+        "KB-MF-300-1856559M1-FR-P425-004",
+        "KB-MF-300-1856559M1-FR-P425-005",
+        "KB-MF-300-1856559M1-FR-P425-006",
+        "KB-MF-300-1856559M1-FR-P425-007",
+        "KB-MF-300-1856559M1-FR-P425-008"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "426": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P426-001",
+        "KB-MF-300-1856559M1-FR-P426-002",
+        "KB-MF-300-1856559M1-FR-P426-003",
+        "KB-MF-300-1856559M1-FR-P426-004",
+        "KB-MF-300-1856559M1-FR-P426-005",
+        "KB-MF-300-1856559M1-FR-P426-006",
+        "KB-MF-300-1856559M1-FR-P426-007",
+        "KB-MF-300-1856559M1-FR-P426-008"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P424-001",
+        "KB-MF-300-1856559M1-FR-P424-002",
+        "KB-MF-300-1856559M1-FR-P424-003",
+        "KB-MF-300-1856559M1-FR-P424-004",
+        "KB-MF-300-1856559M1-FR-P424-005",
+        "KB-MF-300-1856559M1-FR-P424-006",
+        "KB-MF-300-1856559M1-FR-P424-007",
+        "KB-MF-300-1856559M1-FR-P424-008",
+        "KB-MF-300-1856559M1-FR-P424-009",
+        "KB-MF-300-1856559M1-FR-P424-010",
+        "KB-MF-300-1856559M1-FR-P424-011",
+        "KB-MF-300-1856559M1-FR-P424-012",
+        "KB-MF-300-1856559M1-FR-P425-001",
+        "KB-MF-300-1856559M1-FR-P425-002",
+        "KB-MF-300-1856559M1-FR-P425-003",
+        "KB-MF-300-1856559M1-FR-P425-004",
+        "KB-MF-300-1856559M1-FR-P425-005",
+        "KB-MF-300-1856559M1-FR-P425-006",
+        "KB-MF-300-1856559M1-FR-P425-007",
+        "KB-MF-300-1856559M1-FR-P425-008"
+      ],
+      "fully_split": true
+    },
+    "427": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P427-001",
+        "KB-MF-300-1856559M1-FR-P427-002",
+        "KB-MF-300-1856559M1-FR-P427-003",
+        "KB-MF-300-1856559M1-FR-P427-004",
+        "KB-MF-300-1856559M1-FR-P427-005",
+        "KB-MF-300-1856559M1-FR-P427-006",
+        "KB-MF-300-1856559M1-FR-P427-007",
+        "KB-MF-300-1856559M1-FR-P427-008",
+        "KB-MF-300-1856559M1-FR-P427-009",
+        "KB-MF-300-1856559M1-FR-P427-010",
+        "KB-MF-300-1856559M1-FR-P427-011"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P424-007"
+      ],
+      "fully_split": true
+    },
+    "428": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-003",
+        "KB-MF-300-1856559M1-FR-P422-004",
+        "KB-MF-300-1856559M1-FR-P424-007",
+        "KB-MF-300-1856559M1-FR-P427-001",
+        "KB-MF-300-1856559M1-FR-P427-002",
+        "KB-MF-300-1856559M1-FR-P427-003",
+        "KB-MF-300-1856559M1-FR-P427-004",
+        "KB-MF-300-1856559M1-FR-P427-005",
+        "KB-MF-300-1856559M1-FR-P427-006",
+        "KB-MF-300-1856559M1-FR-P427-007",
+        "KB-MF-300-1856559M1-FR-P427-008",
+        "KB-MF-300-1856559M1-FR-P427-009",
+        "KB-MF-300-1856559M1-FR-P427-010",
+        "KB-MF-300-1856559M1-FR-P427-011"
+      ],
+      "fully_split": false
+    },
+    "429": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-005",
+        "KB-MF-300-1856559M1-FR-P422-006"
+      ],
+      "fully_split": false
+    },
+    "430": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-007"
+      ],
+      "fully_split": false
+    },
+    "431": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-008",
+        "KB-MF-300-1856559M1-FR-P423-032"
+      ],
+      "fully_split": false
+    },
+    "432": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-009"
+      ],
+      "fully_split": false
+    },
+    "433": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P422-010"
+      ],
+      "fully_split": false
+    }
+  },
+  "alternate_citations": 64,
+  "batch": "mf300-hitch-13a-opening-83-auto-20261208",
+  "archive_base": "354f09018ebacdd76bba240c4a135920ca6faaa7",
+  "review": "按项目方授权自动复核通过",
+  "index_errors": 0,
+  "agent_checks": {
+    "rows": 83,
+    "modelTests": 576,
+    "counts": {
+      "exact": 576,
+      "wrongPublication": 576,
+      "wrongModel": 83,
+      "wrongOption": 220,
+      "unknownOption": 220,
+      "uncertainOption": 220,
+      "contradictoryOption": 220
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "三点悬挂的原厂维修目录在哪一章？",
+      "pass": true,
+      "answer": "这本手册的图表记载，维修手册1856 559 M1第13章分隔页将牵引杆和三点悬挂归入13A。详细目录在随后物理第422页、印刷13A-1。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第421页，印刷第13章索引页，Émission 1，Chapitre 13 / INDEX 13A。 同册补证 PDF物理第422页，印刷第13A-1页，Émission 1，13A-1 / Table des Matières。 KB-MF-300-1856559M1-FR-P421-001"
+    },
+    {
+      "model": "MF399",
+      "question": "牵引杆和三点悬挂规格表是哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-1目录列牵引杆和三点悬挂规格在印刷13A-2、物理第423页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第422页，印刷第13A-1页，Émission 1，Table des Matières / Caractéristiques。 同册补证 PDF物理第423页，印刷第13A-2页，Émission 1，13A-2 / Caractéristiques。 KB-MF-300-1856559M1-FR-P422-001"
+    },
+    {
+      "model": "MF375",
+      "question": "台阶式平台，没有驾驶室。右提升拉杆调平箱检修在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-1把台阶式平台调平箱检修列为13A-03，印刷13A-8、物理第429页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按实车确认台阶式开放平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第422页，印刷第13A-1页，Émission 1，Table des Matières / 13A-03。 同册补证 PDF物理第429页，印刷第13A-8页，Émission 1，13A-03 / Titre de la procédure。 KB-MF-300-1856559M1-FR-P422-005"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室。右提升拉杆调平箱检修在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-1列驾驶室型的调平箱检修为13A-05，印刷13A-9、物理第430页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按实车确认驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第422页，印刷第13A-1页，Émission 1，Table des Matières / 13A-05。 同册补证 PDF物理第430页，印刷第13A-9页，Émission 1，13A-05 / Titre de la procédure。 KB-MF-300-1856559M1-FR-P422-007"
+    },
+    {
+      "model": "MF355",
+      "question": "实车装有可换球头下拉杆，没有辅助提升油缸。原表水平杆端提升能力多少公斤？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2以水平下拉杆的末端计量，可换球头类别1或2的标准规格2145 kg（4729 lb）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375。按实车确认可换球头及不配辅助提升缸。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Capacité / Rotules interchangeables 1 et 2。 KB-MF-300-1856559M1-FR-P423-006"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有可换球头下拉杆，实车装有一支辅助提升油缸。原表杆端提升能力是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2把可换球头并有一支辅助提升油缸的水平杆端起升列2529 kg（5575 lb）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF365、MF375。按实车确认可换球头和一支辅助提升缸。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Capacité / Rotules interchangeables / Un vérin。 KB-MF-300-1856559M1-FR-P423-007"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有固定球头下拉杆，实车装有一支辅助提升油缸。原表杆端提升能力是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2配一支辅助提升油缸的固定球头及挂钩组合，水平下拉杆末端起升列3059 kg（6744 lb）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF375、MF390、MF398。按实车确认固定球头或挂钩端且配一支辅助提升缸。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Capacité / Rotules fixes et crochets / Un vérin。 KB-MF-300-1856559M1-FR-P423-009"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有挂钩端下拉杆，实车装有高载悬挂，实车装有两支辅助提升油缸。原表杆端提升能力是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2把高额定挂钩和两支辅助提升缸的相符配置列3678 kg（8108 lb），在下拉杆水平的杆端计量。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF398、MF399。按实车确认高载悬挂及挂钩端下拉杆并装两支辅助提升缸。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Capacité / Crochets / Deux vérins。 KB-MF-300-1856559M1-FR-P423-010"
+    },
+    {
+      "model": "MF390",
+      "question": "实车装有摆动牵引杆。13A-2外侧位置的静载是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2摆动牵引杆外侧位置原印静载1179 kg（2599 lb），限表中相符装配。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按实车确认摆动牵引杆。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Barre de Traction / Charge statique / Extérieure。 KB-MF-300-1856559M1-FR-P423-017"
+    },
+    {
+      "model": "MF390",
+      "question": "实车装有摆动牵引杆。外位到PTO的距离两种单位是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2外位到动力输出轴距离原印256 mm（14 in），两值换算不同，待厂方确认准确图示值再用。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按实车确认摆动牵引杆。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Barre de Traction / Distance PDF / Extérieure。 KB-MF-300-1856559M1-FR-P423-019"
+    },
+    {
+      "model": "MF398",
+      "question": "实车装有伸缩牵引杆叉耳。13A-2叉耳型伸出位是否推荐？",
+      "pass": true,
+      "answer": "13A-2在伸缩牵引杆叉耳列的静载和距PTO两张表都把伸出位置标为原厂不建议。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按实车确认伸缩牵引杆叉耳端。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Charge et Distance PDF / Chape / Position sortie。 KB-MF-300-1856559M1-FR-P423-024"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有伸缩牵引杆挂钩。13A-2缩回位最大静载多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2表中伸缩牵引杆挂钩型缩回位静载2718 kg（5992 lb）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。按实车确认伸缩牵引杆挂钩端。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Charge statique / Barre télescopique / Crochet / Rentrée。 KB-MF-300-1856559M1-FR-P423-021"
+    },
+    {
+      "model": "MF398",
+      "question": "摆动牵引杆3/4英寸紧固件两个章节的扭矩差异是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2把固定牵引杆支架至驱动桥壳的对应3/4 in螺母列271 N·m（200 lbf·ft）。 物理第431页13A-06复装条款另将托板锁母3/4 UNC列305 N·m（225 lbf·ft）。确认紧固件具体位置、螺纹及厂方适用工序后再采用紧固值。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Couples de Serrage / Écrou de support / 3/4 in。 同册补证 PDF物理第431页，印刷第13A-10页，Émission 1，13A-06 / TL667 / Repose 10b / Écrous 3/4 UNC。 KB-MF-300-1856559M1-FR-P423-032"
+    },
+    {
+      "model": "MF398",
+      "question": "牵引杆侧支架在后半轴壳的螺栓扭矩多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，13A-2把牵引杆侧支架连接后半轴壳的螺栓列110 N·m（80 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第423页，印刷第13A-2页，Émission 1，Couples de Serrage / Supports latéraux / Trompette。 KB-MF-300-1856559M1-FR-P423-033"
+    },
+    {
+      "model": "MF375",
+      "question": "三点悬挂上拉杆的正常长度标记是哪道槽？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第13A-3说明各球头端柄有七道槽，中央槽较宽，表示原册所示正常工作长度。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第424页，印刷第13A-3页，Émission 1，Barre de Poussée / Sept gorges。 同册补证 PDF物理第426页，印刷第13A-5页，Émission 1，13A-5 / Figure 1 / TL659。 KB-MF-300-1856559M1-FR-P424-004"
+    },
+    {
+      "model": "MF375",
+      "question": "13A-4限摆链的作用是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第13A-4说明两根限摆链控制下拉杆横移，避免杆或所挂机具触碰后胎内侧。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第425页，印刷第13A-4页，Émission 1，Chaînes de Débattement / Limite latérale。 同册补证 PDF物理第426页，印刷第13A-5页，Émission 1，13A-5 / Figure 1 / TL659。 KB-MF-300-1856559M1-FR-P425-001"
+    },
+    {
+      "model": "MF399",
+      "question": "三点悬挂图TL659标号7是哪个部件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂印刷第13A-5页图TL659，编号7指调平箱。原册结构列表记为一件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第426页，印刷第13A-5页，Émission 1，13A-5 / TL659 / Figure 1 / Repère 7 / 编号7。 同册补证 PDF物理第424页，印刷第13A-3页，Émission 1，13A-3 / Description Générale / Boîtier de nivellement。 KB-MF-300-1856559M1-FR-P426-007"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有摆动端下拉杆，低矮车身。13A-6提升拉杆长度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第13A-6低矮车身摆动端只在MF375、MF383和MF390列635 mm（25 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF375、MF383、MF390。按实车确认低矮车身配摆动式下拉杆端。限原表所列提升拉杆长度，不作为其他端型或改装依据。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第427页，印刷第13A-6页，Émission 1，Longueurs / Pivotantes / Tracteur à Bas Profil。 同册补证 PDF物理第423页，印刷第13A-2页，Émission 1，13A-2 / Types d’attelages。 同册补证 PDF物理第428页，印刷第13A-7页，Émission 1，13A-01 / Repose / Nota / Longueur de la partie A。 KB-MF-300-1856559M1-FR-P427-006"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有摆动端下拉杆，标准车身。13A-6提升拉杆长度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第13A-6标准车身的摆动端行在MF375、MF383和MF390列666 mm（26.25 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF375、MF383、MF390。按实车确认标准车身配摆动式下拉杆端。限原表所列提升拉杆长度，不作为其他端型或改装依据。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第427页，印刷第13A-6页，Émission 1，Longueurs / Pivotantes / Tracteur Standard。 同册补证 PDF物理第423页，印刷第13A-2页，Émission 1，13A-2 / Types d’attelages。 同册补证 PDF物理第428页，印刷第13A-7页，Émission 1，13A-01 / Repose / Nota / Longueur de la partie A。 KB-MF-300-1856559M1-FR-P427-005"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有固定球头下拉杆，实车装有高载悬挂。13A-6提升拉杆长度多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第13A-6高载固定端行给这两款441 mm（17.4 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF398、MF399。按实车确认高载悬挂及固定下拉杆端。限原表所列提升拉杆长度，不作为其他端型或改装依据。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第427页，印刷第13A-6页，Émission 1，Longueurs / Fixes / Attelage à capacité élevée。 同册补证 PDF物理第423页，印刷第13A-2页，Émission 1，13A-2 / Types d’attelages。 同册补证 PDF物理第428页，印刷第13A-7页，Émission 1，13A-01 / Repose / Nota / Longueur de la partie A。 KB-MF-300-1856559M1-FR-P427-009"
+    }
+  ]
+}

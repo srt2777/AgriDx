@@ -1095,6 +1095,44 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const auxiliaryPumpMakes = [cessnaAuxiliaryPump, boschAuxiliaryPump, sundstrandAuxiliaryPump];
   const mfAuxiliaryPump = (selected: RegExp) => mfAuxiliaryEquipment(selected) &&
     !auxiliaryPumpMakes.some(maker => maker !== selected && maker.test(configurationText));
+  const hitchEnd = {
+    interchangeable: /(?:可换|可更换|互换)(?:式)?球头(?:下拉杆|下端)?|\binterchangeable hitch balls?\b/i,
+    fixed: /固定(?:式)?(?:球头|下端)(?:下拉杆)?|\bfixed hitch ends?\b/i,
+    hook: /(?:挂钩端|钩式)下拉杆|\bhook[ -]end lower links?\b/i,
+    pivot: /(?:摆动|枢转|回转)端下拉杆|\bpivoting lower link ends?\b/i,
+    telescopic: /伸缩端下拉杆|\btelescopic lower link ends?\b/i,
+  };
+  const installedHitchEnd = (part: RegExp) => mfAuxiliaryEquipment(part) &&
+    !Object.values(hitchEnd).some(other => other !== part && other.test(configurationText));
+  const mfHitchInterchangeable = installedHitchEnd(hitchEnd.interchangeable);
+  const mfHitchFixed = installedHitchEnd(hitchEnd.fixed);
+  const mfHitchHook = installedHitchEnd(hitchEnd.hook);
+  const mfHitchPivot = installedHitchEnd(hitchEnd.pivot);
+  const mfHitchTelescopic = installedHitchEnd(hitchEnd.telescopic);
+  const mfHitchLowProfile = /低矮车身|低轮廓车身|\blow[ -]profile tractor\b/i;
+  const mfHitchStandardBody = /标准车身|标准型整机|\bstandard[ -]profile tractor\b/i;
+  const mfHitchStandard = /标准悬挂|\bstandard hitch\b/i;
+  const mfHitchHigh = /高载悬挂|高提升能力悬挂|\bhigh[ -]capacity hitch\b/i;
+  const uncertainHitchType = /(?:未确认|不是|并非|不确定|是否|不清楚|可能|假设)[^，,。！？?；;]{0,16}(?:标准悬挂|高载悬挂|标准车身|低矮车身|低轮廓车身|辅助提升(?:油)?缸)|\b(?:unknown|unsure|whether|possibly)\b[^,.!?;]{0,26}(?:standard hitch|high[ -]capacity hitch|standard[ -]profile tractor|low[ -]profile tractor|lift[ -]assist cylinder)/i;
+  const hitchTypeConfirmed = !uncertainHitchType.test(configurationText);
+  const standardHitch = hitchTypeConfirmed && mfHitchStandard.test(configurationText) && !mfHitchHigh.test(configurationText);
+  const highHitch = hitchTypeConfirmed && mfAuxiliaryEquipment(mfHitchHigh) && !mfHitchStandard.test(configurationText);
+  const standardProfile = hitchTypeConfirmed && mfHitchStandardBody.test(configurationText) && !mfHitchLowProfile.test(configurationText);
+  const lowProfile = hitchTypeConfirmed && mfHitchLowProfile.test(configurationText) && !mfHitchStandardBody.test(configurationText);
+  const missingLiftAssist = new RegExp('(?:没有|无|未装|没装|不带)\\s*(?:' + liftAssistCylinder.source + ')', 'i');
+  const oneLiftAssist = /一(?:个|支|只|根)(?:液压)?(?:辅助提升|提升助力)(?:油)?缸|\bsingle lift[ -]assist cylinder\b/i;
+  const twoLiftAssist = /(?:两|二|2)(?:个|支|只|根)(?:液压)?(?:辅助提升|提升助力)(?:油)?缸|双辅助提升(?:油)?缸|\btwo lift[ -]assist cylinders\b/i;
+  const noHitchAssist = hitchTypeConfirmed && missingLiftAssist.test(configurationText) && !oneLiftAssist.test(configurationText) && !twoLiftAssist.test(configurationText);
+  const singleHitchAssist = mfAuxiliaryEquipment(oneLiftAssist) && !twoLiftAssist.test(configurationText) && !missingLiftAssist.test(configurationText);
+  const doubleHitchAssist = mfAuxiliaryEquipment(twoLiftAssist) && !oneLiftAssist.test(configurationText) && !missingLiftAssist.test(configurationText);
+  const drawbar = {
+    swinging: /摆动牵引杆|\bswinging drawbar\b/i,
+    hook: /伸缩牵引杆(?:的)?挂钩|\btelescopic drawbar hook\b/i,
+    clevis: /伸缩牵引杆(?:的)?叉耳|\btelescopic drawbar clevis\b/i,
+    automatic: /自动(?:牵引)?挂钩|\bautomatic pick[ -]up hitch\b/i,
+  };
+  const installedDrawbar = (part: RegExp) => mfAuxiliaryEquipment(part) &&
+    !Object.values(drawbar).some(other => other !== part && other.test(configurationText));
   const mfGroundSpeed540Pto = mfSingleSpeedPto && !uncertainPtoMechanism.test(configurationText) &&
     !independentPto.test(configurationText) && !deniedOption(groundSpeedPto) &&
     equipmentMentioned(configurationText, groundSpeedPto);
@@ -1204,6 +1242,24 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_auxiliary_bosch_pump', mfAuxiliaryPump(boschAuxiliaryPump)],
     ['mf300_auxiliary_sundstrand_pump', mfAuxiliaryPump(sundstrandAuxiliaryPump)],
     ['mf300_auxiliary_combined_flow', mfAuxiliaryEquipment(/(?:(?:辅助(?:液压)?)?合流(?:回路|液压回路|配置|系统)|\bauxiliary combined flow system\b)/i)],
+    ['mf300_hitch_interchangeable_no_assist', mfHitchInterchangeable && noHitchAssist],
+    ['mf300_hitch_interchangeable_one_assist', mfHitchInterchangeable && singleHitchAssist],
+    ['mf300_hitch_fixed_or_hook_no_assist', (mfHitchFixed || mfHitchHook) && noHitchAssist],
+    ['mf300_hitch_fixed_or_hook_one_assist', (mfHitchFixed || mfHitchHook) && singleHitchAssist],
+    ['mf300_hitch_hook_two_assist', mfHitchHook && highHitch && doubleHitchAssist],
+    ['mf300_hitch_interchangeable_standard', mfHitchInterchangeable && standardProfile && standardHitch],
+    ['mf300_hitch_fixed_standard', mfHitchFixed && standardProfile && standardHitch],
+    ['mf300_hitch_hook_standard', mfHitchHook && standardProfile && standardHitch],
+    ['mf300_hitch_pivot_end', mfHitchPivot],
+    ['mf300_hitch_pivot_standard', mfHitchPivot && standardProfile],
+    ['mf300_hitch_pivot_low', mfHitchPivot && lowProfile],
+    ['mf300_hitch_telescopic_end', mfHitchTelescopic && standardProfile],
+    ['mf300_hitch_fixed_high', mfHitchFixed && highHitch],
+    ['mf300_hitch_hook_high', mfHitchHook && highHitch],
+    ['mf300_drawbar_swinging', installedDrawbar(drawbar.swinging)],
+    ['mf300_drawbar_telescopic_hook', installedDrawbar(drawbar.hook)],
+    ['mf300_drawbar_telescopic_clevis', installedDrawbar(drawbar.clevis)],
+    ['mf300_drawbar_auto_hook', installedDrawbar(drawbar.automatic)],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],

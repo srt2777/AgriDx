@@ -19,7 +19,26 @@ export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh',
   'mf300_auxiliary_standard_pump_combined_flow', 'mf300_auxiliary_high_pump_combined_flow',
   'mf300_multi_power_solenoid', 'mf300_auxiliary_distributor_detent', 'mf300_auxiliary_cold_start_valve',
   'mf300_auxiliary_cessna_pump', 'mf300_auxiliary_bosch_pump', 'mf300_auxiliary_sundstrand_pump',
-  'mf300_auxiliary_combined_flow'] as const;
+  'mf300_auxiliary_combined_flow',
+  'mf300_hitch_interchangeable_no_assist',
+  'mf300_hitch_interchangeable_one_assist',
+  'mf300_hitch_fixed_or_hook_no_assist',
+  'mf300_hitch_fixed_or_hook_one_assist',
+  'mf300_hitch_hook_two_assist',
+  'mf300_hitch_interchangeable_standard',
+  'mf300_hitch_fixed_standard',
+  'mf300_hitch_hook_standard',
+  'mf300_hitch_pivot_end',
+  'mf300_hitch_pivot_standard',
+  'mf300_hitch_pivot_low',
+  'mf300_hitch_telescopic_end',
+  'mf300_hitch_fixed_high',
+  'mf300_hitch_hook_high',
+  'mf300_drawbar_swinging',
+  'mf300_drawbar_telescopic_hook',
+  'mf300_drawbar_telescopic_clevis',
+  'mf300_drawbar_auto_hook',
+] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
 export type EngineSerialRange = Readonly<{ first?: string; last?: string }>;
