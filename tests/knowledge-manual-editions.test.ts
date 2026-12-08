@@ -973,3 +973,24 @@ test('L2501 special torque rows treat M12 and M16 as fastener sizes', async () =
   }
   assert.equal(resolveScope(manual + '查专用扭矩表，机型 M12。', machine).identityConflict, true);
 });
+
+test('ClimaTrak display codes keep their suffixes and cite the named tractor manual', async () => {
+  const machine = { brand: '约翰迪尔', model: '8530', machineType: '拖拉机' };
+  const manual = '英文出口版，随车手册 OMAR259985 A8。';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (content: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+
+  const active = await ask(manual + 'ClimaTrak 显示了 01.3a，原表怎么解释这个空调显示码？');
+  assert.match(active.understanding, /驾驶室温度传感器电路电压高/);
+  assert.match(active.sourceNote ?? '', /OMAR259985.*PDF物理第423页，印刷第130-6页/);
+  const stored = await ask(manual + 'ClimaTrak 显示了 17.4S，原表怎么解释这个空调显示码？');
+  assert.match(stored.understanding, /增压鼓风机电机电路电压低/);
+  assert.match(stored.sourceNote ?? '', /OMAR259985.*PDF物理第424页，印刷第130-7页/);
+
+  const other = await ask(manual.replace('OMAR259985', 'OMAR259982') + 'ClimaTrak 01.3a 原表怎么解释？');
+  assert.doesNotMatch(other.sourceNote ?? '', /P423-T001/);
+});
