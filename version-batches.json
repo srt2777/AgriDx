@@ -2611,6 +2611,13 @@
       "base": "4.1.226",
       "version": "4.1.227",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-rt-ptp-pti-sfa-162-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.227",
+      "version": "4.1.228",
+      "date": "2026-12-08"
     }
   ]
 }

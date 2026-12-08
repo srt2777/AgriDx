@@ -39,6 +39,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_ivt: '实车配备 IVT 无级变速箱',
   deere_active_seat: '实车配备 ActiveSeat 主动座椅',
   deere_jdlink: '实车配备 JDLink 远程信息系统',
+  deere_powershift: '实车配备 PowerShift 全动力换挡变速箱',
   kubota_wsm_gear: '机械变速',
   kubota_wsm_hst: 'HST',
   open_platform: '踏板平台型',
