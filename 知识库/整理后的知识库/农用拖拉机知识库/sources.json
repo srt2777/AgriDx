@@ -25528,7 +25528,10 @@
       "14": "目录印刷第 xii 页，已核对纸面目录、对应正文页脚及原文标题。",
       "15": "目录印刷第 xiii 页，已核对纸面目录、对应正文页脚及原文标题。",
       "807": "已核对印刷第145-12页容量表、分栏、机型范围与原件脚注。",
-      "808": "已核对印刷第145-13页容量表、分栏、机型范围与原件脚注。"
+      "808": "已核对印刷第145-13页容量表、分栏、机型范围与原件脚注。",
+      "785": "Reviewed the original Transmission table on printed page 130-1, retaining layout, repeated symptoms, cause and action columns.",
+      "786": "Reviewed the original Hydraulic System table on printed page 130-2, retaining layout, repeated symptoms, cause and action columns.",
+      "787": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns."
     },
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
@@ -25587,7 +25590,10 @@
       "13": "目录印刷第 xi 页，已核对纸面目录、对应正文页脚及原文标题。",
       "14": "目录印刷第 xii 页，已核对纸面目录、对应正文页脚及原文标题。",
       "693": "已核对印刷第145-15页容量表、分栏、机型范围与原件脚注。",
-      "694": "已核对印刷第145-16页容量表、分栏、机型范围与原件脚注。"
+      "694": "已核对印刷第145-16页容量表、分栏、机型范围与原件脚注。",
+      "667": "Reviewed the original Transmission table on printed page 130-1, retaining layout, repeated symptoms, cause and action columns.",
+      "668": "Reviewed the original Hydraulic System table on printed page 130-2, retaining layout, repeated symptoms, cause and action columns.",
+      "669": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns."
     },
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
@@ -25638,7 +25644,10 @@
       "11": "目录印刷第 ix 页，已核对纸面目录、对应正文页脚及原文标题。",
       "12": "目录印刷第 x 页，已核对纸面目录、对应正文页脚及原文标题。",
       "13": "目录印刷第 xi 页，已核对纸面目录、对应正文页脚及原文标题。",
-      "657": "已核对印刷第145-9页全部正文、表格分栏、机型和配置范围以及原件脚注。"
+      "657": "已核对印刷第145-9页全部正文、表格分栏、机型和配置范围以及原件脚注。",
+      "637": "Reviewed the original Transmission table on printed page 130-1, retaining layout, repeated symptoms, cause and action columns.",
+      "638": "Reviewed the original Hydraulic System table on printed page 130-2, retaining layout, repeated symptoms, cause and action columns.",
+      "639": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns."
     },
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
@@ -25693,7 +25702,10 @@
       "13": "目录印刷第 xi 页，已核对纸面目录、对应正文页脚及原文标题。",
       "14": "目录印刷第 xii 页，已核对纸面目录、对应正文页脚及原文标题。",
       "736": "已核对印刷第145-11页全部正文、表格分栏、机型和配置范围以及原件脚注。",
-      "737": "已核对印刷第145-12页全部正文、表格分栏、机型和配置范围以及原件脚注。"
+      "737": "已核对印刷第145-12页全部正文、表格分栏、机型和配置范围以及原件脚注。",
+      "715": "Reviewed the original Transmission table on printed page 130-1, retaining layout, repeated symptoms, cause and action columns.",
+      "716": "Reviewed the original Hydraulic System table on printed page 130-2, retaining layout, repeated symptoms, cause and action columns.",
+      "717": "Reviewed the original Selective Control Valves (SCVs) table on printed page 130-3, retaining layout, repeated symptoms, cause and action columns."
     },
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
