@@ -2996,6 +2996,13 @@
       "base": "4.1.281",
       "version": "4.1.282",
       "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-fluids-electrical-57-nine-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.282",
+      "version": "4.1.283",
+      "date": "2026-12-08"
     }
   ]
 }
