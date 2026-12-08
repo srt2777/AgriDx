@@ -10,6 +10,10 @@ const partialThreeFieldCode = '(?:\\d[ \\t]*[/／][ \\t]*\\d{1,3}[ \\t]*[/／][ 
 const compactDotted = /(?<![a-z0-9_.-])([a-z]{2,8})(\d{1,7}\.\d{1,2})(?![a-z0-9_.-])/gi;
 let knownCompactDotted = new Set<string>();
 
+export function asksForPrintedFaultCodeComparison(question: string): boolean {
+  return /原印|原表|印刷/.test(question) && /两行|两处|写法|哪一行|行有何不同|区别/.test(question);
+}
+
 export function configureCompactControllerCodes(codes: string[], modelNames: ReadonlySet<string>) {
   knownCompactDotted = new Set(codes.filter(code => /^[A-Z]{2,8} \d+\.\d+$/.test(code) &&
     !modelNames.has(code.toLowerCase().replace(' ', ''))).map(faultCodeKey));

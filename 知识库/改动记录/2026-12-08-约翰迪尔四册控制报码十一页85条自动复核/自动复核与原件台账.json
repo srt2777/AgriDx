@@ -1,0 +1,2966 @@
+{
+  "independent_new": 85,
+  "alternate_citations": 8,
+  "resulting_formal": 85202,
+  "page_proof": {
+    "OMAR259985:422": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 422,
+      "printed_page": "130-5",
+      "printed_pn": 416,
+      "full_page_visual_sha256": "ad2e6f22e5276d9b9b292f0a9443d97217bbd0b4c2e9986223851fe8fe622217",
+      "original_codes": [
+        "ASU 524002.31",
+        "ASU 524003.02",
+        "ASU 524004.02",
+        "ASU 524006.30",
+        "ASU 524007.30",
+        "ASU 524008.13",
+        "ASU 524010.31",
+        "ASU 524011.03",
+        "ASU 524011.04",
+        "ASU 524011.08",
+        "ASU 524012.03",
+        "ASU 524012.04"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P422-001",
+        "KB-JD-8X30-OMAR259985-A8-P422-002",
+        "KB-JD-8X30-OMAR259985-A8-P422-003",
+        "KB-JD-8X30-OMAR259985-A8-P422-004",
+        "KB-JD-8X30-OMAR259985-A8-P422-005",
+        "KB-JD-8X30-OMAR259985-A8-P422-006",
+        "KB-JD-8X30-OMAR259985-A8-P422-007",
+        "KB-JD-8X30-OMAR259985-A8-P422-008",
+        "KB-JD-8X30-OMAR259985-A8-P422-009",
+        "KB-JD-8X30-OMAR259985-A8-P422-010",
+        "KB-JD-8X30-OMAR259985-A8-P422-011",
+        "KB-JD-8X30-OMAR259985-A8-P422-012"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "ASU 524002.31",
+          "spelling": "ASU 524002.31",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Pressure Control Solenoid Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            180.86468505859375
+          ],
+          "row_raster": "bc79b9e64a84bb36b77f4704b790407160ef4741847add32073a2779fa6a7c57",
+          "printed_group": [
+            "ASU 524002.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-001"
+        },
+        {
+          "code": "ASU 524003.02",
+          "spelling": "ASU 524003.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Active Seat Firmness Control Switch Circuit Fault. Cycle the seat firmness switch. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            180.86468505859375,
+            532.9319458007812,
+            203.58624267578125
+          ],
+          "row_raster": "ab10f420cffc0c3503eb211d4120df02cd4d49b3f68ab87328bb420426feb427",
+          "printed_group": [
+            "ASU 524003.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-002"
+        },
+        {
+          "code": "ASU 524004.02",
+          "spelling": "ASU 524004.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Active Seat Height Control Switch Circuit Fault. Cycle the seat height switch. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            226.30783081054688
+          ],
+          "row_raster": "5a0ad32554f4c3a0e534b8b5ab5fdd83c7188ac02ae7b15b7792d8fabe66901b",
+          "printed_group": [
+            "ASU 524004.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-003"
+        },
+        {
+          "code": "ASU 524006.30",
+          "spelling": "ASU 524006.30",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Vent On Too Long. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            226.30783081054688,
+            532.9319458007812,
+            249.0284423828125
+          ],
+          "row_raster": "ef5111da44cf2eae97fad091e51edb1f7785caecbcd7f5fb4356aef728f60854",
+          "printed_group": [
+            "ASU 524006.30"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-004"
+        },
+        {
+          "code": "ASU 524007.30",
+          "spelling": "ASU 524007.30",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Compressor On Too Long. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            249.0284423828125,
+            532.9319458007812,
+            271.75
+          ],
+          "row_raster": "3980f6c6c4e061edd225733fb7d1aba1daaa14993984115db5fedffdff314060",
+          "printed_group": [
+            "ASU 524007.30"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-005"
+        },
+        {
+          "code": "ASU 524008.13",
+          "spelling": "ASU 524008.13",
+          "original_display": "Active Seat System",
+          "original_wording": "ASU Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            271.75,
+            532.9319458007812,
+            285.0039367675781
+          ],
+          "row_raster": "f4877c59b0e092ba797a2899a9774983a5d228c0f4730aae3b386e9ac8edbd74",
+          "printed_group": [
+            "ASU 524008.13"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-006"
+        },
+        {
+          "code": "ASU 524010.31",
+          "spelling": "ASU 524010.31",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Raise/Lower Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            285.0039367675781,
+            532.9319458007812,
+            307.72454833984375
+          ],
+          "row_raster": "84f998c525ce79d34e8d85323f87f426583192273af7829cc1ab1f2d144242f0",
+          "printed_group": [
+            "ASU 524010.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-007"
+        },
+        {
+          "code": "ASU 524011.03",
+          "spelling": "ASU 524011.03",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Accelerometer Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            307.72454833984375,
+            532.9319458007812,
+            330.44610595703125
+          ],
+          "row_raster": "dc46af07ecc91c5736a73893d31229db09c573b747736c76f4fa0c4a1f08289a",
+          "printed_group": [
+            "ASU 524011.03",
+            "ASU 524011.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-008"
+        },
+        {
+          "code": "ASU 524011.04",
+          "spelling": "ASU 524011.04",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Accelerometer Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            307.72454833984375,
+            532.9319458007812,
+            330.44610595703125
+          ],
+          "row_raster": "dc46af07ecc91c5736a73893d31229db09c573b747736c76f4fa0c4a1f08289a",
+          "printed_group": [
+            "ASU 524011.03",
+            "ASU 524011.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-009"
+        },
+        {
+          "code": "ASU 524011.08",
+          "spelling": "ASU 524011.08",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Accelerometer Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            330.44610595703125,
+            532.9319458007812,
+            353.16766357421875
+          ],
+          "row_raster": "efc5506a9f7152e1c628663926dcaf3537237485beb4e140bb4086ba537feae0",
+          "printed_group": [
+            "ASU 524011.08"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-010"
+        },
+        {
+          "code": "ASU 524012.03",
+          "spelling": "ASU 524012.03",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            353.16766357421875,
+            532.9319458007812,
+            375.8882751464844
+          ],
+          "row_raster": "1505e5edfd0472ebb9a67f1df32e6ab97fa8739e5f52bb711119f1c39234e2e7",
+          "printed_group": [
+            "ASU 524012.03",
+            "ASU 524012.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-011"
+        },
+        {
+          "code": "ASU 524012.04",
+          "spelling": "ASU 524012.04",
+          "original_display": "Active Seat System",
+          "original_wording": "Active Seat Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            353.16766357421875,
+            532.9319458007812,
+            375.8882751464844
+          ],
+          "row_raster": "1505e5edfd0472ebb9a67f1df32e6ab97fa8739e5f52bb711119f1c39234e2e7",
+          "printed_group": [
+            "ASU 524012.03",
+            "ASU 524012.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P422-012"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR259985:427": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 427,
+      "printed_page": "130-10",
+      "printed_pn": 421,
+      "full_page_visual_sha256": "ad4b1990f1533b0cc7b0fffccf2c864ab13ca6ec8158385a00c82a4dafdda342",
+      "original_codes": [
+        "CAB 524166.30",
+        "CAB 524169.02",
+        "CAB 524169.03",
+        "CAB 524169.04"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P427-001",
+        "KB-JD-8X30-OMAR259985-A8-P427-002",
+        "KB-JD-8X30-OMAR259985-A8-P427-003",
+        "KB-JD-8X30-OMAR259985-A8-P427-004"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "CAB 524166.30",
+          "spelling": "CAB 524166.30",
+          "original_display": "Operator Controls",
+          "original_wording": "Right Brake Pedal Sensor Adjustment Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster": "3dda5ac3a920b6d3680cbfc6df4ef9aabfa952b7d0e85d1101540bcaaeed5668",
+          "printed_group": [
+            "CAB 524166.30"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-001"
+        },
+        {
+          "code": "CAB 524169.02",
+          "spelling": "CAB 524169.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Left Brake Pedal Switch/Sensor Circuit Conflict. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster": "340b860fa8d46cb0aafac88896d2ccb3edefda7c10bd33ddee46ad6ebe20a010",
+          "printed_group": [
+            "CAB 524169.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-002"
+        },
+        {
+          "code": "CAB 524169.03",
+          "spelling": "CAB 524169.03",
+          "original_display": "Operator Controls",
+          "original_wording": "Left Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            167.61077880859375,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster": "1178c3ecf3dcc28fb4f737815b3de42888c62bc20e35505dd9c1c45092011c86",
+          "printed_group": [
+            "CAB 524169.03",
+            "CAB 524169.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-003"
+        },
+        {
+          "code": "CAB 524169.04",
+          "spelling": "CAB 524169.04",
+          "original_display": "Operator Controls",
+          "original_wording": "Left Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            167.61077880859375,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster": "1178c3ecf3dcc28fb4f737815b3de42888c62bc20e35505dd9c1c45092011c86",
+          "printed_group": [
+            "CAB 524169.03",
+            "CAB 524169.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-004"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR259985:430": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 430,
+      "printed_page": "130-13",
+      "printed_pn": 424,
+      "full_page_visual_sha256": "ad7931b7c8db11577af6302dc3bfe9147d9779827766636b3d140bc863e3684f",
+      "original_codes": [
+        "CLC 158.00",
+        "CLC 158.01",
+        "CLC 158.17",
+        "CLC 158.18",
+        "CLC 628.02",
+        "CLC 628.12",
+        "CLC 629.11",
+        "CLC 629.12",
+        "CLC 2050.06",
+        "CLC 2360.05",
+        "CLC 2360.06",
+        "CLC 2362.05",
+        "CLC 2362.06",
+        "CLC 2364.05",
+        "CLC 2364.06",
+        "CLC 2366.05",
+        "CLC 2366.06",
+        "CLC 2368.05",
+        "CLC 2368.06",
+        "CLC 2370.05",
+        "CLC 2370.06",
+        "CLC 2372.06",
+        "CLC 2378.05",
+        "CLC 2378.06",
+        "CLC 2386.06",
+        "CLC 2394.06",
+        "CLC 2863.02",
+        "CLC 2865.02",
+        "CLC 2872.02",
+        "CLC 522310.06",
+        "CLC 522433.05",
+        "CLC 522433.06",
+        "CLC 523907.02"
+      ],
+      "independent_entries": [],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "CLC 523907.02",
+          "spelling": "CLC 523907.2",
+          "original_display": "PTO Remote Enable Fault",
+          "original_wording": "Have your John Deere dealer repair.",
+          "grid_cell": [
+            41.99745178222656,
+            612.5677490234375,
+            532.9319458007812,
+            625.8217163085938
+          ],
+          "row_raster": "100187f8eb7e671ee5770d039c89f1f9aa2e9818a0a4f8ca922bc503e62885de",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-P431-CLC"
+        }
+      ],
+      "fully_split": false,
+      "same_entry_page_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P430-P431-CLC"
+      ]
+    },
+    "OMAR259985:431": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 431,
+      "printed_page": "130-14",
+      "printed_pn": 425,
+      "full_page_visual_sha256": "0d8574b48eef597ae94e2616c52c0dfc507e0e6aa41d71e66f0a13ec3a384c55",
+      "original_codes": [
+        "CLC 522434.05",
+        "CLC 522434.06",
+        "CLC 522435.05",
+        "CLC 522435.06",
+        "CLC 523907.02",
+        "CLC 524016.06",
+        "CLC 524035.02",
+        "CLC 524037.02"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P431-001",
+        "KB-JD-8X30-OMAR259985-A8-P431-002",
+        "KB-JD-8X30-OMAR259985-A8-P431-003",
+        "KB-JD-8X30-OMAR259985-A8-P431-004",
+        "KB-JD-8X30-OMAR259985-A8-P431-005",
+        "KB-JD-8X30-OMAR259985-A8-P431-006",
+        "KB-JD-8X30-OMAR259985-A8-P431-007",
+        "KB-JD-8X30-OMAR259985-A8-P430-P431-CLC"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "CLC 522434.05",
+          "spelling": "CLC 522434.05",
+          "original_display": "Wiper System",
+          "original_wording": "Front Wiper Motor Low Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster": "f5ef681ccb11c5d3d855ec570a8e476f4db97860bf7d060730afffbe9398a021",
+          "printed_group": [
+            "CLC 522434.05",
+            "CLC 522434.06"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-001"
+        },
+        {
+          "code": "CLC 522434.06",
+          "spelling": "CLC 522434.06",
+          "original_display": "Wiper System",
+          "original_wording": "Front Wiper Motor Low Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster": "f5ef681ccb11c5d3d855ec570a8e476f4db97860bf7d060730afffbe9398a021",
+          "printed_group": [
+            "CLC 522434.05",
+            "CLC 522434.06"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-002"
+        },
+        {
+          "code": "CLC 522435.05",
+          "spelling": "CLC 522435.05",
+          "original_display": "Wiper System",
+          "original_wording": "Front Wiper Motor High Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster": "c56daa17e14c20782237329e8cc124f715d7a6d9e0198bd2b731bf9636c2d0b0",
+          "printed_group": [
+            "CLC 522435.05",
+            "CLC 522435.06"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-003"
+        },
+        {
+          "code": "CLC 522435.06",
+          "spelling": "CLC 522435.06",
+          "original_display": "Wiper System",
+          "original_wording": "Front Wiper Motor High Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster": "c56daa17e14c20782237329e8cc124f715d7a6d9e0198bd2b731bf9636c2d0b0",
+          "printed_group": [
+            "CLC 522435.05",
+            "CLC 522435.06"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-004"
+        },
+        {
+          "code": "CLC 524016.06",
+          "spelling": "CLC 524016.06",
+          "original_display": "Electrical System",
+          "original_wording": "Communication Bus or Vehicle Load Center Wakeup Circuit Current High. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            190.33233642578125,
+            566.74951171875,
+            213.05291748046875
+          ],
+          "row_raster": "0dc024d36f8e764ea23c0ab33fb67faeab5ec26b178dc73d8a5e1e36799c85c5",
+          "printed_group": [
+            "CLC 524016.06"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-005"
+        },
+        {
+          "code": "CLC 524035.02",
+          "spelling": "CLC 524035.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Transmission Selector Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            213.05291748046875,
+            566.74951171875,
+            235.77447509765625
+          ],
+          "row_raster": "3d0ab3d69f66d90ec0f6c7becec03f368a29635b373eb413ee4cf4ffffaab4e5",
+          "printed_group": [
+            "CLC 524035.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-006"
+        },
+        {
+          "code": "CLC 524037.02",
+          "spelling": "CLC 524037.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Auto Mode and Brake Assist Mode High. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            235.77447509765625,
+            566.74951171875,
+            258.49609375
+          ],
+          "row_raster": "1030067664dcf23b06e393173b3c1473761f3390b888f0905d7f87563f99acf4",
+          "printed_group": [
+            "CLC 524037.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-007"
+        },
+        {
+          "code": "CLC 523907.02",
+          "spelling": "CLC 523907.2",
+          "original_display": "PTO Remote Enable Switch Conflict",
+          "original_wording": "PTO Remote Enable Switch. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            167.61077880859375,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster": "0043f9019ca582d3a42a5e5b6cab514d821e54731b63b2aa6425543f6c63de47",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-P431-CLC"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR259985:439": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 439,
+      "printed_page": "130-22",
+      "printed_pn": 433,
+      "full_page_visual_sha256": "312bfb877ab90fd19c06aa2508f0b7c8f16a16e48d7f2de41d722ccbd45fa7a1",
+      "original_codes": [
+        "ICU 2255.09",
+        "ICU 524013.03"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P439-001",
+        "KB-JD-8X30-OMAR259985-A8-P439-002"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "ICU 2255.09",
+          "spelling": "ICU 002255.09",
+          "original_display": "Communication System",
+          "original_wording": "CAN Bus Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            99.44701385498047,
+            566.74951171875,
+            112.70187377929688
+          ],
+          "row_raster": "d3d798ccbc357b0dbc1cfd58b45375ae02d0dee6dcc0820360067faa4547315b",
+          "printed_group": [
+            "ICU 002255.09"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P439-001"
+        },
+        {
+          "code": "ICU 524013.03",
+          "spelling": "ICU 524013.03",
+          "original_display": "Electrical System",
+          "original_wording": "ICU Switch Fault. Verify CommandCenter is clear of all equipment and personal items. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            112.70187377929688,
+            566.74951171875,
+            135.4224853515625
+          ],
+          "row_raster": "36806e4b79f6d2e9f410b5c03ee8bc3ec3734805536a26134046ad9816cc3ef5",
+          "printed_group": [
+            "ICU 524013.03"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P439-002"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR259985:445": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 445,
+      "printed_page": "130-28",
+      "printed_pn": 439,
+      "full_page_visual_sha256": "28328fdcf7829e02c58c4590c014e588501c17fee42a4d1230ee152dca2d56d7",
+      "original_codes": [
+        "PTP 524279.31",
+        "PTP 524280.31"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P445-001",
+        "KB-JD-8X30-OMAR259985-A8-P445-002"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "PTP 524279.31",
+          "spelling": "PTP 524279.31",
+          "original_display": "Transmission in neutral",
+          "original_wording": "Operator Not Seated With Transmission In Neutral. Be sure operator is firmly seated in the seat. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster": "e656ee58023484f8742cb3fa2f015f597049cacd4de900cbcd6733e9196ca4ff",
+          "printed_group": [
+            "PTP 524279.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P445-001"
+        },
+        {
+          "code": "PTP 524280.31",
+          "spelling": "PTP 524280.31",
+          "original_display": "Park Delayed",
+          "original_wording": "Vehicle Motion While Shifting to Park. Lever has been placed in PARK and is coming ON when vehicle speed is less than 4 km/h (2.5 mph).",
+          "grid_cell": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster": "249a314e3e65cc4c45887e6dd5e36bfc339b3db34ca3faaf6279bd1db9ffbadd",
+          "printed_group": [
+            "PTP 524280.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P445-002"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR259985:450": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 450,
+      "printed_page": "130-33",
+      "printed_pn": 444,
+      "full_page_visual_sha256": "5c82b1969dcc3d479531668ca0a1ceb7e713fd12927694e23778556d0ddfb8ff",
+      "original_codes": [
+        "SCU 523947.31",
+        "SCU 524015.02",
+        "SCU 524015.09",
+        "SCU 524015.19",
+        "SCU 524016.03",
+        "SCU 524016.04",
+        "SCU 524038.02",
+        "SCU 524038.09",
+        "SCU 524038.19",
+        "SCU 524103.31",
+        "SCU 524104.31",
+        "SCU 524105.31"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P450-001",
+        "KB-JD-8X30-OMAR259985-A8-P450-002",
+        "KB-JD-8X30-OMAR259985-A8-P450-003",
+        "KB-JD-8X30-OMAR259985-A8-P450-004",
+        "KB-JD-8X30-OMAR259985-A8-P450-005",
+        "KB-JD-8X30-OMAR259985-A8-P450-006",
+        "KB-JD-8X30-OMAR259985-A8-P450-007",
+        "KB-JD-8X30-OMAR259985-A8-P450-008",
+        "KB-JD-8X30-OMAR259985-A8-P450-009",
+        "KB-JD-8X30-OMAR259985-A8-P450-010",
+        "KB-JD-8X30-OMAR259985-A8-P450-011",
+        "KB-JD-8X30-OMAR259985-A8-P450-012"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "SCU 523947.31",
+          "spelling": "SCU 523947.31",
+          "original_display": "SCV I On",
+          "original_wording": "Operator Out Of Seat With SCV I On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "grid_cell": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            144.89013671875
+          ],
+          "row_raster": "93eb2af7f9cf335eb579082c62673e954780fc7cb95b670a4ba89171bfe31383",
+          "printed_group": [
+            "SCU 523947.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-001"
+        },
+        {
+          "code": "SCU 524015.02",
+          "spelling": "SCU 524015.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing SCV III External Control Message for 10 Seconds. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            177.078369140625
+          ],
+          "row_raster": "107703a5696a6772cf4d261ac58c01255c5dc0a8e07ef296200c1f366010a258",
+          "printed_group": [
+            "SCU 524015.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-002"
+        },
+        {
+          "code": "SCU 524015.09",
+          "spelling": "SCU 524015.09",
+          "original_display": "Communication System",
+          "original_wording": "Missing SCV III External Control Message for 1 Second. Refer to implement documentation.",
+          "grid_cell": [
+            41.99745178222656,
+            177.078369140625,
+            532.9319458007812,
+            199.79901123046875
+          ],
+          "row_raster": "95504499df560a2eb1cbfc9fb3a101e8850b113548fb9f6c2407204496f9324c",
+          "printed_group": [
+            "SCU 524015.09"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-003"
+        },
+        {
+          "code": "SCU 524015.19",
+          "spelling": "SCU 524015.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III External Control Fault Message Received. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            199.79901123046875,
+            532.9319458007812,
+            222.52056884765625
+          ],
+          "row_raster": "2df64dc7ed2fe3f4d587388a67d3d816a786ab1dacb8d92068cd1a3b46254712",
+          "printed_group": [
+            "SCU 524015.19"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-004"
+        },
+        {
+          "code": "SCU 524016.03",
+          "spelling": "SCU 524016.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Switched Supply Voltage Problem/SCVs I and II Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            222.52056884765625,
+            532.9319458007812,
+            254.7088623046875
+          ],
+          "row_raster": "a224954ab4976d7bec932249be94bafbb0d99372150d26dc40a60cea6170d5c0",
+          "printed_group": [
+            "SCU 524016.03",
+            "SCU 524016.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-005"
+        },
+        {
+          "code": "SCU 524016.04",
+          "spelling": "SCU 524016.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Switched Supply Voltage Problem/SCVs I and II Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            222.52056884765625,
+            532.9319458007812,
+            254.7088623046875
+          ],
+          "row_raster": "a224954ab4976d7bec932249be94bafbb0d99372150d26dc40a60cea6170d5c0",
+          "printed_group": [
+            "SCU 524016.03",
+            "SCU 524016.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-006"
+        },
+        {
+          "code": "SCU 524038.02",
+          "spelling": "SCU 524038.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing SCV IV External Control Message for 10 Seconds. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            254.7088623046875,
+            532.9319458007812,
+            286.8970947265625
+          ],
+          "row_raster": "417505f99ecd131c75746cca5b71bee02fae492884589b66ac8b772f42ff968d",
+          "printed_group": [
+            "SCU 524038.02"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-007"
+        },
+        {
+          "code": "SCU 524038.09",
+          "spelling": "SCU 524038.09",
+          "original_display": "Communication System",
+          "original_wording": "Missing SCV IV External Control Message for 1 Second. Refer to implement documentation.",
+          "grid_cell": [
+            41.99745178222656,
+            286.8970947265625,
+            532.9319458007812,
+            309.61865234375
+          ],
+          "row_raster": "23864552fcae35d43637ade68f660ba63da2ebad011c9fcdfa5fdf266d6f187f",
+          "printed_group": [
+            "SCU 524038.09"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-008"
+        },
+        {
+          "code": "SCU 524038.19",
+          "spelling": "SCU 524038.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV External Control Lever Fault Message Received. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            309.61865234375,
+            532.9319458007812,
+            341.806884765625
+          ],
+          "row_raster": "cee394f7f845bf32c229154f27c1d3957a9e6e590cdccd66481ebf6d017500fd",
+          "printed_group": [
+            "SCU 524038.19"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-009"
+        },
+        {
+          "code": "SCU 524103.31",
+          "spelling": "SCU 524103.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            341.806884765625,
+            532.9319458007812,
+            364.5274963378906
+          ],
+          "row_raster": "68b780668da64da3e75bcd630a7d95b23ccbca35c6910c9b054ba01d2ec3d8b4",
+          "printed_group": [
+            "SCU 524103.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-010"
+        },
+        {
+          "code": "SCU 524104.31",
+          "spelling": "SCU 524104.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            364.5274963378906,
+            532.9319458007812,
+            387.24908447265625
+          ],
+          "row_raster": "24b6e6be6088f85ef3ac6313c1acdc7c1f6e321425b9ee38eb6c25ebe65eec5f",
+          "printed_group": [
+            "SCU 524104.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-011"
+        },
+        {
+          "code": "SCU 524105.31",
+          "spelling": "SCU 524105.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            387.24908447265625,
+            532.9319458007812,
+            409.97064208984375
+          ],
+          "row_raster": "97edb4cf2ccee69643a1d623a98a4ef62f20a842f8961900d9355c7f4d1def55",
+          "printed_group": [
+            "SCU 524105.31"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-012"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR259985:452": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "physical_page": 452,
+      "printed_page": "130-35",
+      "printed_pn": 446,
+      "full_page_visual_sha256": "fb2408b2aae1abeebe7662af8cafea6f6a2f40b86e6f099167ace25dce65383f",
+      "original_codes": [
+        "SFA 523950.13",
+        "SFA 524016.04"
+      ],
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P452-001",
+        "KB-JD-8X30-OMAR259985-A8-P452-002"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "SFA 523950.13",
+          "spelling": "SFA 523950.13",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Calibration Fault/Front Axle Position Sensor Circuit Voltage. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            144.89013671875
+          ],
+          "row_raster": "1be3e25d1018b321bcdb6e0ebeeed4d4a2a1afa146c183ec1de39c46fa880448",
+          "printed_group": [
+            "SFA 523950.13"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P452-001"
+        },
+        {
+          "code": "SFA 524016.04",
+          "spelling": "SFA 524016.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Switched Supply Voltage Low/Front Axle Direction Solenoid. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code returns, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            186.54510498046875
+          ],
+          "row_raster": "91e76406403999b28f548f2a07c5059966e1c37de67999664cf68e65c2a0510e",
+          "printed_group": [
+            "SFA 524016.04"
+          ],
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P452-002"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR291047:307": {
+      "source_id": "SRC-JD-OMAR291047-A9-NA",
+      "book": "OMAR291047",
+      "manual_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+      "physical_page": 307,
+      "printed_page": "155-5",
+      "printed_pn": 307,
+      "full_page_visual_sha256": "93b1d23e7fa0f2b075fb8e3875e269f196fec5333d45271ee572a5a4a9818f98",
+      "original_codes": [
+        "CAB 524169.30",
+        "CAB 524173.02",
+        "CAB 524173.03",
+        "CAB 524173.04"
+      ],
+      "independent_entries": [
+        "KB-JD-9X30T-OMAR291047-A9-P307-001",
+        "KB-JD-9X30T-OMAR291047-A9-P307-002",
+        "KB-JD-9X30T-OMAR291047-A9-P307-003",
+        "KB-JD-9X30T-OMAR291047-A9-P307-004"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "CAB 524169.30",
+          "spelling": "CAB 524169.30",
+          "original_display": "Operator Controls",
+          "original_wording": "Brake Pedal Sensor Adjustment Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            103.83743286132812,
+            570.5422973632812,
+            124.50746154785156
+          ],
+          "row_raster": "a30176bfb21aba7c6e9dd05ffa87f4c3efa57b9173b25f53997e965a1d2678c3",
+          "printed_group": [
+            "CAB 524169.30"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-001"
+        },
+        {
+          "code": "CAB 524173.02",
+          "spelling": "CAB 524173.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            124.50746154785156,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "row_raster": "b8f85489987af9da0a4a0b8d90f061583bcc7eb6a5d18871cd59217a24aeae9f",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-002"
+        },
+        {
+          "code": "CAB 524173.03",
+          "spelling": "CAB 524173.03",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            124.50746154785156,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "row_raster": "b8f85489987af9da0a4a0b8d90f061583bcc7eb6a5d18871cd59217a24aeae9f",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-003"
+        },
+        {
+          "code": "CAB 524173.04",
+          "spelling": "CAB 524173.04",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            124.50746154785156,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "row_raster": "b8f85489987af9da0a4a0b8d90f061583bcc7eb6a5d18871cd59217a24aeae9f",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-004"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMAR291050:306": {
+      "source_id": "SRC-JD-OMAR291050-A9-EXPORT",
+      "book": "OMAR291050",
+      "manual_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+      "physical_page": 306,
+      "printed_page": "155-5",
+      "printed_pn": 306,
+      "full_page_visual_sha256": "848a2b47842f4cdfd1f852e70ca418a46306d999f4ea6005cce6a88e1d6bf7f0",
+      "original_codes": [
+        "CAB 524169.30",
+        "CAB 524173.02",
+        "CAB 524173.03",
+        "CAB 524173.04"
+      ],
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-9X30T-OMAR291047-A9-P307-001",
+        "KB-JD-9X30T-OMAR291047-A9-P307-002",
+        "KB-JD-9X30T-OMAR291047-A9-P307-003",
+        "KB-JD-9X30T-OMAR291047-A9-P307-004"
+      ],
+      "source_rows": [
+        {
+          "code": "CAB 524169.30",
+          "spelling": "CAB 524169.30",
+          "original_display": "Operator Controls",
+          "original_wording": "Brake Pedal Sensor Adjustment Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            103.83743286132812,
+            537.376953125,
+            124.50746154785156
+          ],
+          "row_raster": "a0174e0efaec9689b3d0222aca0073d9b83425691987a140e0f9b178fd047404",
+          "printed_group": [
+            "CAB 524169.30"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-001"
+        },
+        {
+          "code": "CAB 524173.02",
+          "spelling": "CAB 524173.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            124.50746154785156,
+            537.376953125,
+            153.6961212158203
+          ],
+          "row_raster": "5d07c584b810b54a03a3964c645b110e07158918c8b472621841a0b31da611c3",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-002"
+        },
+        {
+          "code": "CAB 524173.03",
+          "spelling": "CAB 524173.03",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            124.50746154785156,
+            537.376953125,
+            153.6961212158203
+          ],
+          "row_raster": "5d07c584b810b54a03a3964c645b110e07158918c8b472621841a0b31da611c3",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-003"
+        },
+        {
+          "code": "CAB 524173.04",
+          "spelling": "CAB 524173.04",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            124.50746154785156,
+            537.376953125,
+            153.6961212158203
+          ],
+          "row_raster": "5d07c584b810b54a03a3964c645b110e07158918c8b472621841a0b31da611c3",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-004"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMRE312218:311": {
+      "source_id": "SRC-JD-OMRE312218-K9-NA",
+      "book": "OMRE312218",
+      "manual_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+      "physical_page": 311,
+      "printed_page": "155-5",
+      "printed_pn": 311,
+      "full_page_visual_sha256": "9ef4f9b5f439ed498bf39d95067e643c83753d1d193f2f57869cb6b0070e3ec5",
+      "original_codes": [
+        "CAB 524169.30",
+        "CAB 524173.02",
+        "CAB 524173.03",
+        "CAB 524173.04"
+      ],
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-9X30T-OMAR291047-A9-P307-001",
+        "KB-JD-9X30T-OMAR291047-A9-P307-002",
+        "KB-JD-9X30T-OMAR291047-A9-P307-003",
+        "KB-JD-9X30T-OMAR291047-A9-P307-004"
+      ],
+      "source_rows": [
+        {
+          "code": "CAB 524169.30",
+          "spelling": "CAB 524169.30",
+          "original_display": "Operator Controls",
+          "original_wording": "Brake Pedal Sensor Adjustment Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            103.83743286132812,
+            570.5422973632812,
+            124.50746154785156
+          ],
+          "row_raster": "a30176bfb21aba7c6e9dd05ffa87f4c3efa57b9173b25f53997e965a1d2678c3",
+          "printed_group": [
+            "CAB 524169.30"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-001"
+        },
+        {
+          "code": "CAB 524173.02",
+          "spelling": "CAB 524173.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            124.50746154785156,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "row_raster": "b8f85489987af9da0a4a0b8d90f061583bcc7eb6a5d18871cd59217a24aeae9f",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-002"
+        },
+        {
+          "code": "CAB 524173.03",
+          "spelling": "CAB 524173.03",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            124.50746154785156,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "row_raster": "b8f85489987af9da0a4a0b8d90f061583bcc7eb6a5d18871cd59217a24aeae9f",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-003"
+        },
+        {
+          "code": "CAB 524173.04",
+          "spelling": "CAB 524173.04",
+          "original_display": "Operator Controls",
+          "original_wording": "Clutch Pedal Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            74.63157653808594,
+            124.50746154785156,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "row_raster": "b8f85489987af9da0a4a0b8d90f061583bcc7eb6a5d18871cd59217a24aeae9f",
+          "printed_group": [
+            "CAB 524173.02",
+            "CAB 524173.03",
+            "CAB 524173.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMAR291047-A9-P307-004"
+        }
+      ],
+      "fully_split": true
+    },
+    "OMRE312218:318": {
+      "source_id": "SRC-JD-OMRE312218-K9-NA",
+      "book": "OMRE312218",
+      "manual_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+      "physical_page": 318,
+      "printed_page": "155-12",
+      "printed_pn": 318,
+      "full_page_visual_sha256": "20cdab789c0cee9e77f135e0fa75f4447c515e9e00bd3781fcea3dd4ab526dad",
+      "original_codes": [
+        "HCC 158.04",
+        "HCC 168.04",
+        "HCC 190.02",
+        "HCC 629.12",
+        "HCC 630.13",
+        "HCC 1079.03",
+        "HCC 1079.04",
+        "HCC 1638.02",
+        "HCC 1873.02",
+        "HCC 1873.03",
+        "HCC 1873.04",
+        "HCC 1873.13",
+        "HCC 1881.03",
+        "HCC 1881.04",
+        "HCC 1881.13",
+        "HCC 2003.09",
+        "HCC 2005.09",
+        "HCC 2071.09",
+        "HCC 2152.09",
+        "HCC 2602.18",
+        "HCC 4084.18",
+        "HCC 521000.02",
+        "HCC 521000.31",
+        "HCC 521001.02",
+        "HCC 521001.05",
+        "HCC 521001.06",
+        "HCC 521001.07",
+        "HCC 521001.11",
+        "HCC 521001.13",
+        "HCC 521002.05",
+        "HCC 521002.06",
+        "HCC 521002.07",
+        "HCC 521002.11",
+        "HCC 521002.13",
+        "HCC 523652.02",
+        "HCC 523788.02",
+        "HCC 523788.14",
+        "HCC 523910.02",
+        "HCC 523952.31"
+      ],
+      "independent_entries": [
+        "KB-JD-9X30T-OMRE312218-K9-P318-001",
+        "KB-JD-9X30T-OMRE312218-K9-P318-002",
+        "KB-JD-9X30T-OMRE312218-K9-P318-003",
+        "KB-JD-9X30T-OMRE312218-K9-P318-004",
+        "KB-JD-9X30T-OMRE312218-K9-P318-005",
+        "KB-JD-9X30T-OMRE312218-K9-P318-006",
+        "KB-JD-9X30T-OMRE312218-K9-P318-007",
+        "KB-JD-9X30T-OMRE312218-K9-P318-008",
+        "KB-JD-9X30T-OMRE312218-K9-P318-009",
+        "KB-JD-9X30T-OMRE312218-K9-P318-010",
+        "KB-JD-9X30T-OMRE312218-K9-P318-011",
+        "KB-JD-9X30T-OMRE312218-K9-P318-012",
+        "KB-JD-9X30T-OMRE312218-K9-P318-013",
+        "KB-JD-9X30T-OMRE312218-K9-P318-014",
+        "KB-JD-9X30T-OMRE312218-K9-P318-015",
+        "KB-JD-9X30T-OMRE312218-K9-P318-016",
+        "KB-JD-9X30T-OMRE312218-K9-P318-017",
+        "KB-JD-9X30T-OMRE312218-K9-P318-018",
+        "KB-JD-9X30T-OMRE312218-K9-P318-019",
+        "KB-JD-9X30T-OMRE312218-K9-P318-020",
+        "KB-JD-9X30T-OMRE312218-K9-P318-021",
+        "KB-JD-9X30T-OMRE312218-K9-P318-022",
+        "KB-JD-9X30T-OMRE312218-K9-P318-023",
+        "KB-JD-9X30T-OMRE312218-K9-P318-024",
+        "KB-JD-9X30T-OMRE312218-K9-P318-025",
+        "KB-JD-9X30T-OMRE312218-K9-P318-026",
+        "KB-JD-9X30T-OMRE312218-K9-P318-027",
+        "KB-JD-9X30T-OMRE312218-K9-P318-028",
+        "KB-JD-9X30T-OMRE312218-K9-P318-029",
+        "KB-JD-9X30T-OMRE312218-K9-P318-030",
+        "KB-JD-9X30T-OMRE312218-K9-P318-031",
+        "KB-JD-9X30T-OMRE312218-K9-P318-032",
+        "KB-JD-9X30T-OMRE312218-K9-P318-033",
+        "KB-JD-9X30T-OMRE312218-K9-P318-034",
+        "KB-JD-9X30T-OMRE312218-K9-P318-035",
+        "KB-JD-9X30T-OMRE312218-K9-P318-036",
+        "KB-JD-9X30T-OMRE312218-K9-P318-037",
+        "KB-JD-9X30T-OMRE312218-K9-P318-038",
+        "KB-JD-9X30T-OMRE312218-K9-P318-039"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "code": "HCC 158.04",
+          "spelling": "HCC 000158.04",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Switched Supply Voltage Low. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            134.1233367919922,
+            537.376953125,
+            163.31198120117188
+          ],
+          "row_raster": "acb895622cf215b89877ae0122f093ceea251004a10447f651591278d23c2123",
+          "printed_group": [
+            "HCC 000158.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-001"
+        },
+        {
+          "code": "HCC 168.04",
+          "spelling": "HCC 000168.04",
+          "original_display": "Electrical System",
+          "original_wording": "HCC Unswitched Supply Voltage Low. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            163.31198120117188,
+            537.376953125,
+            192.50064086914062
+          ],
+          "row_raster": "93e4ee7f26be8a97835d293dce40eb35c6ce4329d9f147b31c5e6d2035a86cf2",
+          "printed_group": [
+            "HCC 000168.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-002"
+        },
+        {
+          "code": "HCC 190.02",
+          "spelling": "HCC 000190.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Calibration Fault/Engine Speed Low. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            192.50064086914062,
+            537.376953125,
+            213.17066955566406
+          ],
+          "row_raster": "49dce676423dc22884ca08ee3a5f9bce582c75d8ccd899161dbc05868aac6295",
+          "printed_group": [
+            "HCC 000190.02"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-003"
+        },
+        {
+          "code": "HCC 629.12",
+          "spelling": "HCC 000629.12",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            213.17066955566406,
+            537.376953125,
+            225.3230438232422
+          ],
+          "row_raster": "cf2cc17bc64a7d4541170aed3f32b4bb0ddd135b89f40fdf38f89e92810e2956",
+          "printed_group": [
+            "HCC 000629.12"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-004"
+        },
+        {
+          "code": "HCC 630.13",
+          "spelling": "HCC 000630.13",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            225.3230438232422,
+            537.376953125,
+            237.47634887695312
+          ],
+          "row_raster": "ded08fc4c594310c033389f71189c20bf04e35100b9347386659426015c19e24",
+          "printed_group": [
+            "HCC 000630.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-005"
+        },
+        {
+          "code": "HCC 1079.03",
+          "spelling": "HCC 001079.03",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            237.47634887695312,
+            537.376953125,
+            258.1463623046875
+          ],
+          "row_raster": "b6e835e8140e4c8f6616f3dd1b1e211d64caa69cfc08623e1aa206374c43be7d",
+          "printed_group": [
+            "HCC 001079.03",
+            "HCC 001079.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-006"
+        },
+        {
+          "code": "HCC 1079.04",
+          "spelling": "HCC 001079.04",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            237.47634887695312,
+            537.376953125,
+            258.1463623046875
+          ],
+          "row_raster": "b6e835e8140e4c8f6616f3dd1b1e211d64caa69cfc08623e1aa206374c43be7d",
+          "printed_group": [
+            "HCC 001079.03",
+            "HCC 001079.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-007"
+        },
+        {
+          "code": "HCC 1638.02",
+          "spelling": "HCC 001638.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Calibration Fault/Hydraulic Oil Temperature Low. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            258.1463623046875,
+            537.376953125,
+            278.81640625
+          ],
+          "row_raster": "19ad6a3aa2af09bea9e79dce91addc940887769934b71852a53d644d33aae0c5",
+          "printed_group": [
+            "HCC 001638.02"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-008"
+        },
+        {
+          "code": "HCC 1873.02",
+          "spelling": "HCC 001873.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            278.81640625,
+            537.376953125,
+            308.00506591796875
+          ],
+          "row_raster": "33deee181ee4e09665c99ac9f6e31d578b482b98018a78d05a966934ade268b8",
+          "printed_group": [
+            "HCC 001873.02",
+            "HCC 001873.03",
+            "HCC 001873.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-009"
+        },
+        {
+          "code": "HCC 1873.03",
+          "spelling": "HCC 001873.03",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            278.81640625,
+            537.376953125,
+            308.00506591796875
+          ],
+          "row_raster": "33deee181ee4e09665c99ac9f6e31d578b482b98018a78d05a966934ade268b8",
+          "printed_group": [
+            "HCC 001873.02",
+            "HCC 001873.03",
+            "HCC 001873.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-010"
+        },
+        {
+          "code": "HCC 1873.04",
+          "spelling": "HCC 001873.04",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            278.81640625,
+            537.376953125,
+            308.00506591796875
+          ],
+          "row_raster": "33deee181ee4e09665c99ac9f6e31d578b482b98018a78d05a966934ade268b8",
+          "printed_group": [
+            "HCC 001873.02",
+            "HCC 001873.03",
+            "HCC 001873.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-011"
+        },
+        {
+          "code": "HCC 1873.13",
+          "spelling": "HCC 001873.13",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Calibration Fault/Rear Hitch Position Sensor Circuit. Have your John Deere dealer calibrate hitch as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            308.00506591796875,
+            537.376953125,
+            328.6760559082031
+          ],
+          "row_raster": "d4aa859555a36bbb4020f24a8eeb2e6e626eee0a615a77e9bc5ff27cd01d5d3f",
+          "printed_group": [
+            "HCC 001873.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-012"
+        },
+        {
+          "code": "HCC 1881.03",
+          "spelling": "HCC 001881.03",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Draft Sensor Circuit Voltage Problem. May have manual switch control. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            328.6760559082031,
+            537.376953125,
+            349.3460693359375
+          ],
+          "row_raster": "8fdfcf8613e821264dc3732a316d2af4170a4ab5b0a82e5ffcf546dd82eb67d4",
+          "printed_group": [
+            "HCC 001881.03",
+            "HCC 001881.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-013"
+        },
+        {
+          "code": "HCC 1881.04",
+          "spelling": "HCC 001881.04",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Draft Sensor Circuit Voltage Problem. May have manual switch control. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            328.6760559082031,
+            537.376953125,
+            349.3460693359375
+          ],
+          "row_raster": "8fdfcf8613e821264dc3732a316d2af4170a4ab5b0a82e5ffcf546dd82eb67d4",
+          "printed_group": [
+            "HCC 001881.03",
+            "HCC 001881.04"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-014"
+        },
+        {
+          "code": "HCC 1881.13",
+          "spelling": "HCC 001881.13",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Calibration Fault/Rear Hitch Draft Sensor Circuit. May still have manual switch control. Have your John Deere dealer calibrate hitch as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            349.3460693359375,
+            537.376953125,
+            370.01708984375
+          ],
+          "row_raster": "32748d581d66db29e2fc30ca251552ec9be934bb56be39c32d19fd29e38a5758",
+          "printed_group": [
+            "HCC 001881.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-015"
+        },
+        {
+          "code": "HCC 2003.09",
+          "spelling": "HCC 002003.09",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Vehicle Speed Update Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            370.01708984375,
+            537.376953125,
+            382.16845703125
+          ],
+          "row_raster": "860932b3b76fd3dea8280b7b7a044d94d00ad96b53d7f6e5087deef855793fec",
+          "printed_group": [
+            "HCC 002003.09"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-016"
+        },
+        {
+          "code": "HCC 2005.09",
+          "spelling": "HCC 002005.09",
+          "original_display": "Communication System",
+          "original_wording": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            382.16845703125,
+            537.376953125,
+            394.32177734375
+          ],
+          "row_raster": "2184d2b83fa961b59e5a9be9563244917582b6f081eb030df1d92ef51d4717fd",
+          "printed_group": [
+            "HCC 002005.09"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-017"
+        },
+        {
+          "code": "HCC 2071.09",
+          "spelling": "HCC 002071.9",
+          "original_display": "Communication System",
+          "original_wording": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            394.32177734375,
+            537.376953125,
+            406.47412109375
+          ],
+          "row_raster": "5afd5a66fa3aeb6171a672769b4ce09c4315b330956da0a95eb6f03ad530495f",
+          "printed_group": [
+            "HCC 002071.9"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-018"
+        },
+        {
+          "code": "HCC 2152.09",
+          "spelling": "HCC 002152.9",
+          "original_display": "Communication System",
+          "original_wording": "HV1 Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            406.47412109375,
+            537.376953125,
+            418.62652587890625
+          ],
+          "row_raster": "b224f5834f53f12a41f65937a694f6e4dd1b40e10001e2b6a9a6eb6108b777b7",
+          "printed_group": [
+            "HCC 002152.9"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-019"
+        },
+        {
+          "code": "HCC 2602.18",
+          "spelling": "HCC 002602.18",
+          "original_display": "Hydraulic System",
+          "original_wording": "Hydraulic Oil Level Low. Check hydraulic oil level. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            418.62652587890625,
+            537.376953125,
+            439.2965087890625
+          ],
+          "row_raster": "070d9f49e2b23c53d7d45ad693211617ebbade31e6948b5435423f2856043283",
+          "printed_group": [
+            "HCC 002602.18"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-020"
+        },
+        {
+          "code": "HCC 4084.18",
+          "spelling": "HCC 004084.18",
+          "original_display": "Spool Deflection Too Short",
+          "original_wording": "Stored Code. Displayed when hitch lever is manipulated, key is on, but tractor is off. Clear codes and if this code returns, contact you John Deere dealer.",
+          "grid_cell": [
+            41.46622848510742,
+            439.2965087890625,
+            537.376953125,
+            459.966552734375
+          ],
+          "row_raster": "59ce5ea3be608b5328a8ec466fbe1b571086658adac113353f0c4ded2747e6d4",
+          "printed_group": [
+            "HCC 004084.18"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-021"
+        },
+        {
+          "code": "HCC 521000.02",
+          "spelling": "HCC 521000.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch External Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            459.966552734375,
+            537.376953125,
+            480.6375732421875
+          ],
+          "row_raster": "8975ae1cbc9c8f9b7ac9793cc0efa1d592a2ed9715fa0ee0f07d936db28f5b83",
+          "printed_group": [
+            "HCC 521000.02",
+            "HCC 521000.31"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-022"
+        },
+        {
+          "code": "HCC 521000.31",
+          "spelling": "HCC 521000.31",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch External Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            459.966552734375,
+            537.376953125,
+            480.6375732421875
+          ],
+          "row_raster": "8975ae1cbc9c8f9b7ac9793cc0efa1d592a2ed9715fa0ee0f07d936db28f5b83",
+          "printed_group": [
+            "HCC 521000.02",
+            "HCC 521000.31"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-023"
+        },
+        {
+          "code": "HCC 521001.02",
+          "spelling": "HCC 521001.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Calibration Fault/Rear Hitch Pressure Valve Gain. Have your John Deere dealer calibrate hitch as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            480.6375732421875,
+            537.376953125,
+            501.30755615234375
+          ],
+          "row_raster": "0b4c7d4e2834b742817d8aeea5340f1b51c39ed102707057ee23808945c00597",
+          "printed_group": [
+            "HCC 521001.02"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-024"
+        },
+        {
+          "code": "HCC 521001.05",
+          "spelling": "HCC 521001.05",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Raise Valve Fault. Hitch will not raise. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            501.30755615234375,
+            537.376953125,
+            521.9785766601562
+          ],
+          "row_raster": "bfc85f7d21b27cc050f7335404edf6728d849ee0499c22750e51a74c562615e0",
+          "printed_group": [
+            "HCC 521001.05",
+            "HCC 521001.06"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-025"
+        },
+        {
+          "code": "HCC 521001.06",
+          "spelling": "HCC 521001.06",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Raise Valve Fault. Hitch will not raise. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            501.30755615234375,
+            537.376953125,
+            521.9785766601562
+          ],
+          "row_raster": "bfc85f7d21b27cc050f7335404edf6728d849ee0499c22750e51a74c562615e0",
+          "printed_group": [
+            "HCC 521001.05",
+            "HCC 521001.06"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-026"
+        },
+        {
+          "code": "HCC 521001.07",
+          "spelling": "HCC 521001.07",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Hitch Raise Valve Fault. Raise valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            521.9785766601562,
+            537.376953125,
+            551.166259765625
+          ],
+          "row_raster": "3c00174d40ab0023b65d09be323f6ceee82af8a33bc9edbe96903bf2574c9c90",
+          "printed_group": [
+            "HCC 521001.07",
+            "HCC 521001.11",
+            "HCC 521001.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-027"
+        },
+        {
+          "code": "HCC 521001.11",
+          "spelling": "HCC 521001.11",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Hitch Raise Valve Fault. Raise valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            521.9785766601562,
+            537.376953125,
+            551.166259765625
+          ],
+          "row_raster": "3c00174d40ab0023b65d09be323f6ceee82af8a33bc9edbe96903bf2574c9c90",
+          "printed_group": [
+            "HCC 521001.07",
+            "HCC 521001.11",
+            "HCC 521001.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-028"
+        },
+        {
+          "code": "HCC 521001.13",
+          "spelling": "HCC 521001.13",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Hitch Raise Valve Fault. Raise valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            521.9785766601562,
+            537.376953125,
+            551.166259765625
+          ],
+          "row_raster": "3c00174d40ab0023b65d09be323f6ceee82af8a33bc9edbe96903bf2574c9c90",
+          "printed_group": [
+            "HCC 521001.07",
+            "HCC 521001.11",
+            "HCC 521001.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-029"
+        },
+        {
+          "code": "HCC 521002.05",
+          "spelling": "HCC 521002.05",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Lower Valve Fault. Hitch will not lower. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            551.166259765625,
+            537.376953125,
+            571.8372192382812
+          ],
+          "row_raster": "88d940f264b05f03ec34a528d5786a7a871940ef91f9f1016e0383b43f6fdbfe",
+          "printed_group": [
+            "HCC 521002.05",
+            "HCC 521002.06"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-030"
+        },
+        {
+          "code": "HCC 521002.06",
+          "spelling": "HCC 521002.06",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Lower Valve Fault. Hitch will not lower. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            551.166259765625,
+            537.376953125,
+            571.8372192382812
+          ],
+          "row_raster": "88d940f264b05f03ec34a528d5786a7a871940ef91f9f1016e0383b43f6fdbfe",
+          "printed_group": [
+            "HCC 521002.05",
+            "HCC 521002.06"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-031"
+        },
+        {
+          "code": "HCC 521002.07",
+          "spelling": "HCC 521002.07",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Return Valve Fault. Return valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            571.8372192382812,
+            537.376953125,
+            601.02587890625
+          ],
+          "row_raster": "c7fc2403e2fc6cff206aa3b2b2720ec53e16ddb1a6d73ada02afd62018803973",
+          "printed_group": [
+            "HCC 521002.07",
+            "HCC 521002.11",
+            "HCC 521002.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-032"
+        },
+        {
+          "code": "HCC 521002.11",
+          "spelling": "HCC 521002.11",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Return Valve Fault. Return valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            571.8372192382812,
+            537.376953125,
+            601.02587890625
+          ],
+          "row_raster": "c7fc2403e2fc6cff206aa3b2b2720ec53e16ddb1a6d73ada02afd62018803973",
+          "printed_group": [
+            "HCC 521002.07",
+            "HCC 521002.11",
+            "HCC 521002.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-033"
+        },
+        {
+          "code": "HCC 521002.13",
+          "spelling": "HCC 521002.13",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Rear Hitch Return Valve Fault. Return valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            571.8372192382812,
+            537.376953125,
+            601.02587890625
+          ],
+          "row_raster": "c7fc2403e2fc6cff206aa3b2b2720ec53e16ddb1a6d73ada02afd62018803973",
+          "printed_group": [
+            "HCC 521002.07",
+            "HCC 521002.11",
+            "HCC 521002.13"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-034"
+        },
+        {
+          "code": "HCC 523652.02",
+          "spelling": "HCC 523652.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Wire Connector Fault. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            601.02587890625,
+            537.376953125,
+            613.1783447265625
+          ],
+          "row_raster": "5a85492691f5aaed8df8329d9287d8ea8e9bed9918b89664775e5df1a8e75ccd",
+          "printed_group": [
+            "HCC 523652.02"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-035"
+        },
+        {
+          "code": "HCC 523788.02",
+          "spelling": "HCC 523788.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Hydraulic Option Configuration Problem. Hook up last used implement and cycle key switch ON and OFF to reset.",
+          "grid_cell": [
+            41.46622848510742,
+            613.1783447265625,
+            537.376953125,
+            633.848388671875
+          ],
+          "row_raster": "b5f1b3afd5b1d5a50decd99c25ec1409532e5aaf0be405d222774242e618ec16",
+          "printed_group": [
+            "HCC 523788.02",
+            "HCC 523788.14"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-036"
+        },
+        {
+          "code": "HCC 523788.14",
+          "spelling": "HCC 523788.14",
+          "original_display": "Rear Hitch System",
+          "original_wording": "Hydraulic Option Configuration Problem. Hook up last used implement and cycle key switch ON and OFF to reset.",
+          "grid_cell": [
+            41.46622848510742,
+            613.1783447265625,
+            537.376953125,
+            633.848388671875
+          ],
+          "row_raster": "b5f1b3afd5b1d5a50decd99c25ec1409532e5aaf0be405d222774242e618ec16",
+          "printed_group": [
+            "HCC 523788.02",
+            "HCC 523788.14"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-037"
+        },
+        {
+          "code": "HCC 523910.02",
+          "spelling": "HCC 523910.02",
+          "original_display": "Rear Hitch System",
+          "original_wording": "HCC Control Unit Fault. May not have all hitch features. Have your John Deere dealer calibrate as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            633.848388671875,
+            537.376953125,
+            654.519287109375
+          ],
+          "row_raster": "ee7498eb8ac6f5384a19a92da3879749c0a2409c042defd1d7f2f517627dc232",
+          "printed_group": [
+            "HCC 523910.02"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-038"
+        },
+        {
+          "code": "HCC 523952.31",
+          "spelling": "HCC 523952.31",
+          "original_display": "Rear Hitch Disabled",
+          "original_wording": "Rear Hitch Disabled/HCC Configuration. Have your John Deere dealer repair as soon as possible.",
+          "grid_cell": [
+            41.46622848510742,
+            654.519287109375,
+            537.376953125,
+            675.1893310546875
+          ],
+          "row_raster": "61e6d6231b3d3d8966073eda31c2404df2c9fa0acb86d6eef56942270945b339",
+          "printed_group": [
+            "HCC 523952.31"
+          ],
+          "entry_id": "KB-JD-9X30T-OMRE312218-K9-P318-039"
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "edition_count": 92,
+  "document_boundary_entry": "KB-JD-8X30-OMAR259985-A8-P430-P431-CLC",
+  "agent_checks": {
+    "independent": 84,
+    "locatedRows": 92,
+    "counts": {
+      "matchedScope": 358,
+      "wrongBook": 358,
+      "wrongIssue": 358,
+      "wrongMarket": 358,
+      "wrongModel": 92,
+      "exactPrintedCode": 92,
+      "wrongController": 92,
+      "wrongSerial": 129,
+      "serialOmitted": 129,
+      "equipmentOmitted": 197,
+      "incompatibleEquipment": 197
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表显示 CAB524169.30，原厂表什么意思？",
+      "code": "CAB 524169.30",
+      "pass": true,
+      "answer": "CAB 524169.30。原表显示栏为驾驶员操纵件。制动踏板传感器调整故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第307页，印刷第155-5页，原印报码 CAB 524169.30，页脚 PN=307。 KB-JD-9X30T-OMAR291047-A9-P307-001"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表显示 CAB524169.30，原厂表什么意思？",
+      "code": "CAB 524169.30",
+      "pass": true,
+      "answer": "CAB 524169.30。原表显示栏为驾驶员操纵件。制动踏板传感器调整故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第306页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-001"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表显示 CAB524169.30，原厂表什么意思？",
+      "code": "CAB 524169.30",
+      "pass": true,
+      "answer": "CAB 524169.30。原表显示栏为驾驶员操纵件。制动踏板传感器调整故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第311页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-001"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表显示 CAB524173.2，原厂表什么意思？",
+      "code": "CAB 524173.02",
+      "pass": true,
+      "answer": "CAB 524173.02。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第307页，印刷第155-5页，原印报码 CAB 524173.02，页脚 PN=307。 KB-JD-9X30T-OMAR291047-A9-P307-002"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表显示 CAB524173.2，原厂表什么意思？",
+      "code": "CAB 524173.02",
+      "pass": true,
+      "answer": "CAB 524173.02。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第306页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-002"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表显示 CAB524173.2，原厂表什么意思？",
+      "code": "CAB 524173.02",
+      "pass": true,
+      "answer": "CAB 524173.02。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第311页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-002"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表显示 CAB524173.3，原厂表什么意思？",
+      "code": "CAB 524173.03",
+      "pass": true,
+      "answer": "CAB 524173.03。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第307页，印刷第155-5页，原印报码 CAB 524173.03，页脚 PN=307。 KB-JD-9X30T-OMAR291047-A9-P307-003"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表显示 CAB524173.3，原厂表什么意思？",
+      "code": "CAB 524173.03",
+      "pass": true,
+      "answer": "CAB 524173.03。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第306页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-003"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表显示 CAB524173.3，原厂表什么意思？",
+      "code": "CAB 524173.03",
+      "pass": true,
+      "answer": "CAB 524173.03。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第311页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-003"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表显示 CAB524173.4，原厂表什么意思？",
+      "code": "CAB 524173.04",
+      "pass": true,
+      "answer": "CAB 524173.04。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第307页，印刷第155-5页，原印报码 CAB 524173.04，页脚 PN=307。 KB-JD-9X30T-OMAR291047-A9-P307-004"
+    },
+    {
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表显示 CAB524173.4，原厂表什么意思？",
+      "code": "CAB 524173.04",
+      "pass": true,
+      "answer": "CAB 524173.04。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第306页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-004"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表显示 CAB524173.4，原厂表什么意思？",
+      "code": "CAB 524173.04",
+      "pass": true,
+      "answer": "CAB 524173.04。原表显示栏为驾驶员操纵件。离合器踏板传感器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第311页，印刷第155-5页 KB-JD-9X30T-OMAR291047-A9-P307-004"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC158.4，原厂表什么意思？",
+      "code": "HCC 158.04",
+      "pass": true,
+      "answer": "HCC 158.04。原表显示栏为后悬挂系统。HCC 经开关控制的供电电压低。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 000158.04，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-001"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC168.4，原厂表什么意思？",
+      "code": "HCC 168.04",
+      "pass": true,
+      "answer": "HCC 168.04。原表显示栏为电气系统。HCC 常电供电电压低。原表列目视检查蓄电池、交流发电机周围是否有损伤或堆积杂物，并核对保险丝 F30。报码持续时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 000168.04，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-002"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC190.2，原厂表什么意思？",
+      "code": "HCC 190.02",
+      "pass": true,
+      "answer": "HCC 190.02。原表显示栏为后悬挂系统。后悬挂标定异常，原表注明发动机转速偏低，要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 000190.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-003"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC629.12，原厂表什么意思？",
+      "code": "HCC 629.12",
+      "pass": true,
+      "answer": "HCC 629.12。原表显示栏为后悬挂系统。HCC 控制单元故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 000629.12，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-004"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC630.13，原厂表什么意思？",
+      "code": "HCC 630.13",
+      "pass": true,
+      "answer": "HCC 630.13。原表显示栏为后悬挂系统。后悬挂未标定，原表列由约翰迪尔经销商尽快标定悬挂。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 000630.13，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-005"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1079.3，原厂表什么意思？",
+      "code": "HCC 1079.03",
+      "pass": true,
+      "answer": "HCC 1079.03。原表显示栏为后悬挂系统。HCC 传感器供电电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001079.03，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-006"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1079.4，原厂表什么意思？",
+      "code": "HCC 1079.04",
+      "pass": true,
+      "answer": "HCC 1079.04。原表显示栏为后悬挂系统。HCC 传感器供电电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001079.04，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-007"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1638.2，原厂表什么意思？",
+      "code": "HCC 1638.02",
+      "pass": true,
+      "answer": "HCC 1638.02。原表显示栏为后悬挂系统。HCC 校准故障，液压油温偏低。原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001638.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-008"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1873.2，原厂表什么意思？",
+      "code": "HCC 1873.02",
+      "pass": true,
+      "answer": "HCC 1873.02。原表显示栏为后悬挂系统。后悬挂位置传感器的电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001873.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-009"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1873.3，原厂表什么意思？",
+      "code": "HCC 1873.03",
+      "pass": true,
+      "answer": "HCC 1873.03。原表显示栏为后悬挂系统。后悬挂位置传感器的电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001873.03，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-010"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1873.4，原厂表什么意思？",
+      "code": "HCC 1873.04",
+      "pass": true,
+      "answer": "HCC 1873.04。原表显示栏为后悬挂系统。后悬挂位置传感器的电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001873.04，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-011"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1873.13，原厂表什么意思？",
+      "code": "HCC 1873.13",
+      "pass": true,
+      "answer": "HCC 1873.13。原表显示栏为后悬挂系统。HCC 校准故障涉及后悬挂位置传感器电路，原表列由约翰迪尔经销商尽快校准悬挂。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001873.13，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-012"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1881.3，原厂表什么意思？",
+      "code": "HCC 1881.03",
+      "pass": true,
+      "answer": "HCC 1881.03。原表显示栏为后悬挂系统。后悬挂牵引力传感器电路电压异常，原表说明可能保留手动开关控制，并列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001881.03，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-013"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1881.4，原厂表什么意思？",
+      "code": "HCC 1881.04",
+      "pass": true,
+      "answer": "HCC 1881.04。原表显示栏为后悬挂系统。后悬挂牵引力传感器电路电压异常，原表说明可能保留手动开关控制，并列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001881.04，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-014"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC1881.13，原厂表什么意思？",
+      "code": "HCC 1881.13",
+      "pass": true,
+      "answer": "HCC 1881.13。原表显示栏为后悬挂系统。HCC 校准故障涉及后悬挂牵引力传感器电路。原表写手动开关控制可能仍可用，并列由约翰迪尔经销商尽快校准悬挂。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 001881.13，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-015"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC2003.9，原厂表什么意思？",
+      "code": "HCC 2003.09",
+      "pass": true,
+      "answer": "HCC 2003.09。原表显示栏为后悬挂系统。车辆速度数据更新异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 002003.09，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-016"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC2005.9，原厂表什么意思？",
+      "code": "HCC 2005.09",
+      "pass": true,
+      "answer": "HCC 2005.09。原表显示栏为通信系统。扶手控制器 ACU 报文缺失，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 002005.09，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-017"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC2071.9，原厂表什么意思？",
+      "code": "HCC 2071.09",
+      "pass": true,
+      "answer": "HCC 2071.09。原表显示栏为通信系统。CCU 控制单元报文缺失，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 002071.9，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-018"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC2152.9，原厂表什么意思？",
+      "code": "HCC 2152.09",
+      "pass": true,
+      "answer": "HCC 2152.09。原表显示栏为通信系统。缺失 HV1 报文，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 002152.9，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-019"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC2602.18，原厂表什么意思？",
+      "code": "HCC 2602.18",
+      "pass": true,
+      "answer": "HCC 2602.18。原表显示栏为液压系统。液压油位偏低。原表要求核对液压油位，报码持续时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 002602.18，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-020"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC4084.18，原厂表什么意思？",
+      "code": "HCC 4084.18",
+      "pass": true,
+      "answer": "HCC 4084.18。原表显示栏为阀芯偏移不足。原表标为存储报码，点火钥匙打开、拖拉机停机时操作悬挂操纵杆可能显示。原表列清除报码后再确认，重现时联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 004084.18，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-021"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521000.2，原厂表什么意思？",
+      "code": "HCC 521000.02",
+      "pass": true,
+      "answer": "HCC 521000.02。原表显示栏为后悬挂系统。后悬挂外部开关的回路故障，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521000.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-022"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521000.31，原厂表什么意思？",
+      "code": "HCC 521000.31",
+      "pass": true,
+      "answer": "HCC 521000.31。原表显示栏为后悬挂系统。后悬挂外部开关的回路故障，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521000.31，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-023"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521001.2，原厂表什么意思？",
+      "code": "HCC 521001.02",
+      "pass": true,
+      "answer": "HCC 521001.02。原表显示栏为后悬挂系统。HCC 校准故障涉及后悬挂压力阀增益，原表列由约翰迪尔经销商尽快校准悬挂。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521001.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-024"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521001.5，原厂表什么意思？",
+      "code": "HCC 521001.05",
+      "pass": true,
+      "answer": "HCC 521001.05。原表显示栏为后悬挂系统。后悬挂提升阀故障，原表列后悬挂失去提升功能，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521001.05，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-025"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521001.6，原厂表什么意思？",
+      "code": "HCC 521001.06",
+      "pass": true,
+      "answer": "HCC 521001.06。原表显示栏为后悬挂系统。后悬挂提升阀故障，原表列后悬挂失去提升功能，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521001.06，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-026"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521001.7，原厂表什么意思？",
+      "code": "HCC 521001.07",
+      "pass": true,
+      "answer": "HCC 521001.07。原表显示栏为后悬挂系统。悬挂提升阀故障，原表说明提升阀标定缺失、悬挂进入手动模式，并列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521001.07，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-027"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521001.11，原厂表什么意思？",
+      "code": "HCC 521001.11",
+      "pass": true,
+      "answer": "HCC 521001.11。原表显示栏为后悬挂系统。悬挂提升阀故障，原表说明提升阀标定缺失、悬挂进入手动模式，并列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521001.11，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-028"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521001.13，原厂表什么意思？",
+      "code": "HCC 521001.13",
+      "pass": true,
+      "answer": "HCC 521001.13。原表显示栏为后悬挂系统。悬挂提升阀故障，原表说明提升阀标定缺失、悬挂进入手动模式，并列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521001.13，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-029"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521002.5，原厂表什么意思？",
+      "code": "HCC 521002.05",
+      "pass": true,
+      "answer": "HCC 521002.05。原表显示栏为后悬挂系统。后悬挂下降阀故障，原表列后悬挂失去下降功能，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521002.05，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-030"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521002.6，原厂表什么意思？",
+      "code": "HCC 521002.06",
+      "pass": true,
+      "answer": "HCC 521002.06。原表显示栏为后悬挂系统。后悬挂下降阀故障，原表列后悬挂失去下降功能，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521002.06，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-031"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521002.7，原厂表什么意思？",
+      "code": "HCC 521002.07",
+      "pass": true,
+      "answer": "HCC 521002.07。原表显示栏为后悬挂系统。后悬挂回油阀故障，原表说明回油阀标定缺失、悬挂进入手动模式，并列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521002.07，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-032"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521002.11，原厂表什么意思？",
+      "code": "HCC 521002.11",
+      "pass": true,
+      "answer": "HCC 521002.11。原表显示栏为后悬挂系统。后悬挂回油阀故障，原表说明回油阀标定缺失、悬挂进入手动模式，并列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521002.11，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-033"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC521002.13，原厂表什么意思？",
+      "code": "HCC 521002.13",
+      "pass": true,
+      "answer": "HCC 521002.13。原表显示栏为后悬挂系统。后悬挂回油阀故障，原表说明回油阀标定缺失、悬挂进入手动模式，并列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 521002.13，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-034"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC523652.2，原厂表什么意思？",
+      "code": "HCC 523652.02",
+      "pass": true,
+      "answer": "HCC 523652.02。原表显示栏为液压系统。线束插接器故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 523652.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-035"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC523788.2，原厂表什么意思？",
+      "code": "HCC 523788.02",
+      "pass": true,
+      "answer": "HCC 523788.02。原表显示栏为后悬挂系统。液压选件配置异常。原表将最近一次使用的机具和钥匙开关的复位条件列在同一行，按实际机具及本机手册核对。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 523788.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-036"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC523788.14，原厂表什么意思？",
+      "code": "HCC 523788.14",
+      "pass": true,
+      "answer": "HCC 523788.14。原表显示栏为后悬挂系统。液压选件配置异常。原表将最近一次使用的机具和钥匙开关的复位条件列在同一行，按实际机具及本机手册核对。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 523788.14，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-037"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC523910.2，原厂表什么意思？",
+      "code": "HCC 523910.02",
+      "pass": true,
+      "answer": "HCC 523910.02。原表显示栏为后悬挂系统。HCC 控制单元故障，原表写悬挂功能可能不全，列由约翰迪尔经销商尽快校准。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 523910.02，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-038"
+    },
+    {
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。仪表显示 HCC523952.31，原厂表什么意思？",
+      "code": "HCC 523952.31",
+      "pass": true,
+      "answer": "HCC 523952.31。原表显示栏为后悬挂被禁用。后悬挂被禁用，原表关联 HCC 配置，列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。限实车装有 HCC 控制的后悬挂。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第318页，印刷第155-12页，原印报码 HCC 523952.31，页脚 PN=318。 KB-JD-9X30T-OMRE312218-K9-P318-039"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524002.31，原厂表什么意思？",
+      "code": "ASU 524002.31",
+      "pass": true,
+      "answer": "ASU 524002.31。原表显示栏为主动式座椅系统。主动式座椅压力控制电磁阀故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524002.31，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524003.2，原厂表什么意思？",
+      "code": "ASU 524003.02",
+      "pass": true,
+      "answer": "ASU 524003.02。原表显示栏为驾驶员操纵件。主动式座椅软硬度控制开关电路故障。原表列重新切换软硬度开关，持续报码时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524003.02，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-002"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524004.2，原厂表什么意思？",
+      "code": "ASU 524004.02",
+      "pass": true,
+      "answer": "ASU 524004.02。原表显示栏为驾驶员操纵件。主动式座椅高度控制开关电路故障。原表列重新切换高度开关，持续报码时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524004.02，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-003"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524006.30，原厂表什么意思？",
+      "code": "ASU 524006.30",
+      "pass": true,
+      "answer": "ASU 524006.30。原表显示栏为主动式座椅系统。主动式座椅排气持续时间过长，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524006.30，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-004"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524007.30，原厂表什么意思？",
+      "code": "ASU 524007.30",
+      "pass": true,
+      "answer": "ASU 524007.30。原表显示栏为主动式座椅系统。主动式座椅压缩机运行过久，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524007.30，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-005"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524008.13，原厂表什么意思？",
+      "code": "ASU 524008.13",
+      "pass": true,
+      "answer": "ASU 524008.13。原表显示栏为主动式座椅系统。主动式座椅控制单元 ASU 未校准，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524008.13，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-006"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524010.31，原厂表什么意思？",
+      "code": "ASU 524010.31",
+      "pass": true,
+      "answer": "ASU 524010.31。原表显示栏为主动式座椅系统。主动式座椅升降电磁阀电路故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524010.31，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-007"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524011.3，原厂表什么意思？",
+      "code": "ASU 524011.03",
+      "pass": true,
+      "answer": "ASU 524011.03。原表显示栏为主动式座椅系统。主动式座椅加速度计电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524011.03，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-008"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524011.4，原厂表什么意思？",
+      "code": "ASU 524011.04",
+      "pass": true,
+      "answer": "ASU 524011.04。原表显示栏为主动式座椅系统。主动式座椅加速度计电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524011.04，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-009"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524011.8，原厂表什么意思？",
+      "code": "ASU 524011.08",
+      "pass": true,
+      "answer": "ASU 524011.08。原表显示栏为主动式座椅系统。主动式座椅加速度计电路故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524011.08，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-010"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524012.3，原厂表什么意思？",
+      "code": "ASU 524012.03",
+      "pass": true,
+      "answer": "ASU 524012.03。原表显示栏为主动式座椅系统。主动式座椅位置传感器电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524012.03，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-011"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 Active Seat 主动座椅。仪表显示 ASU524012.4，原厂表什么意思？",
+      "code": "ASU 524012.04",
+      "pass": true,
+      "answer": "ASU 524012.04。原表显示栏为主动式座椅系统。主动式座椅位置传感器电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有 Active Seat 主动式座椅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第422页，印刷第130-5页，原印报码 ASU 524012.04，页脚 PN=416。 KB-JD-8X30-OMAR259985-A8-P422-012"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CAB524166.30，原厂表什么意思？",
+      "code": "CAB 524166.30",
+      "pass": true,
+      "answer": "CAB 524166.30。原表显示栏为驾驶员操纵件。右制动踏板传感器调整故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第427页，印刷第130-10页，原印报码 CAB 524166.30，页脚 PN=421。 KB-JD-8X30-OMAR259985-A8-P427-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CAB524169.2，原厂表什么意思？",
+      "code": "CAB 524169.02",
+      "pass": true,
+      "answer": "CAB 524169.02。原表显示栏为驾驶员操纵件。左制动踏板开关和传感器电路信号冲突，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第427页，印刷第130-10页，原印报码 CAB 524169.02，页脚 PN=421。 KB-JD-8X30-OMAR259985-A8-P427-002"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CAB524169.3，原厂表什么意思？",
+      "code": "CAB 524169.03",
+      "pass": true,
+      "answer": "CAB 524169.03。原表显示栏为驾驶员操纵件。左制动踏板传感器电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第427页，印刷第130-10页，原印报码 CAB 524169.03，页脚 PN=421。 KB-JD-8X30-OMAR259985-A8-P427-003"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CAB524169.4，原厂表什么意思？",
+      "code": "CAB 524169.04",
+      "pass": true,
+      "answer": "CAB 524169.04。原表显示栏为驾驶员操纵件。左制动踏板传感器电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第427页，印刷第130-10页，原印报码 CAB 524169.04，页脚 PN=421。 KB-JD-8X30-OMAR259985-A8-P427-004"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC522434.5，原厂表什么意思？",
+      "code": "CLC 522434.05",
+      "pass": true,
+      "answer": "CLC 522434.05。原表显示栏为雨刷系统。前挡风玻璃雨刷电机低速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 522434.05，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC522434.6，原厂表什么意思？",
+      "code": "CLC 522434.06",
+      "pass": true,
+      "answer": "CLC 522434.06。原表显示栏为雨刷系统。前挡风玻璃雨刷电机低速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 522434.06，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-002"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC522435.5，原厂表什么意思？",
+      "code": "CLC 522435.05",
+      "pass": true,
+      "answer": "CLC 522435.05。原表显示栏为雨刷系统。前挡风玻璃雨刷电机高速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 522435.05，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-003"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC522435.6，原厂表什么意思？",
+      "code": "CLC 522435.06",
+      "pass": true,
+      "answer": "CLC 522435.06。原表显示栏为雨刷系统。前挡风玻璃雨刷电机高速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 522435.06，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-004"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC524016.6，原厂表什么意思？",
+      "code": "CLC 524016.06",
+      "pass": true,
+      "answer": "CLC 524016.06。原表显示栏为电气系统。通信总线或整车电源分配中心唤醒电路电流过高，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 524016.06，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-005"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC524035.2，原厂表什么意思？",
+      "code": "CLC 524035.02",
+      "pass": true,
+      "answer": "CLC 524035.02。原表显示栏为驾驶员操纵件。变速箱选择器电路故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 524035.02，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-006"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 CLC524037.2，原厂表什么意思？",
+      "code": "CLC 524037.02",
+      "pass": true,
+      "answer": "CLC 524037.02。原表显示栏为驾驶员操纵件。自动模式和制动辅助模式信号偏高，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第431页，印刷第130-14页，原印报码 CLC 524037.02，页脚 PN=425。 KB-JD-8X30-OMAR259985-A8-P431-007"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 ICU2255.9，原厂表什么意思？",
+      "code": "ICU 2255.09",
+      "pass": true,
+      "answer": "ICU 2255.09。原表显示栏为通信系统。CAN 总线故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第439页，印刷第130-22页，原印报码 ICU 002255.09，页脚 PN=433。 KB-JD-8X30-OMAR259985-A8-P439-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 ICU524013.3，原厂表什么意思？",
+      "code": "ICU 524013.03",
+      "pass": true,
+      "answer": "ICU 524013.03。原表显示栏为电气系统。ICU 开关故障。原表列核对 CommandCenter 上无设备或个人物品，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第439页，印刷第130-22页，原印报码 ICU 524013.03，页脚 PN=433。 KB-JD-8X30-OMAR259985-A8-P439-002"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表显示 PTP524279.31，原厂表什么意思？",
+      "code": "PTP 524279.31",
+      "pass": true,
+      "answer": "PTP 524279.31。原表显示栏为变速箱在空挡。变速箱在空挡时驾驶员未入座。原表列确认驾驶员稳坐在座椅，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车 PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第445页，印刷第130-28页，原印报码 PTP 524279.31，页脚 PN=439。 KB-JD-8X30-OMAR259985-A8-P445-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表显示 PTP524280.31，原厂表什么意思？",
+      "code": "PTP 524280.31",
+      "pass": true,
+      "answer": "PTP 524280.31。原表显示栏为驻车接合延迟。换入驻车位时车辆仍在移动。原表说操纵杆已置 PARK，并列车速低于 4 km/h（2.5 mph）时为进入启用状态的条件。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车 PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第445页，印刷第130-28页，原印报码 PTP 524280.31，页脚 PN=439。 KB-JD-8X30-OMAR259985-A8-P445-002"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU523947.31，原厂表什么意思？",
+      "code": "SCU 523947.31",
+      "pass": true,
+      "answer": "SCU 523947.31。原表显示栏为第 I 路选择控制阀已启用。第 I 路选择控制阀 SCV 启用时驾驶员离开座椅，原表指向液压和选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 523947.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524015.2，原厂表什么意思？",
+      "code": "SCU 524015.02",
+      "pass": true,
+      "answer": "SCU 524015.02。原表显示栏为液压系统。第 III 路 SCV 外部控制报文缺失 10 秒。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524015.02，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-002"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524015.9，原厂表什么意思？",
+      "code": "SCU 524015.09",
+      "pass": true,
+      "answer": "SCU 524015.09。原表显示栏为通信系统。第 III 路 SCV 外部控制报文缺失 1 秒。原表指向所用机具的资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524015.09，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-003"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524015.19，原厂表什么意思？",
+      "code": "SCU 524015.19",
+      "pass": true,
+      "answer": "SCU 524015.19。原表显示栏为液压系统。收到第 III 路 SCV 外部控制故障报文。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524015.19，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-004"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524016.3，原厂表什么意思？",
+      "code": "SCU 524016.03",
+      "pass": true,
+      "answer": "SCU 524016.03。原表显示栏为液压系统。SCU 经开关控制的供电电压异常，关联第 I、II 路 SCV 电磁阀。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物、核对保险丝 F30，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524016.03，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-005"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524016.4，原厂表什么意思？",
+      "code": "SCU 524016.04",
+      "pass": true,
+      "answer": "SCU 524016.04。原表显示栏为液压系统。SCU 经开关控制的供电电压异常，关联第 I、II 路 SCV 电磁阀。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物、核对保险丝 F30，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524016.04，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-006"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524038.2，原厂表什么意思？",
+      "code": "SCU 524038.02",
+      "pass": true,
+      "answer": "SCU 524038.02。原表显示栏为液压系统。第 IV 路 SCV 外部控制报文缺失 10 秒。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524038.02，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-007"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524038.9，原厂表什么意思？",
+      "code": "SCU 524038.09",
+      "pass": true,
+      "answer": "SCU 524038.09。原表显示栏为通信系统。第 IV 路 SCV 外部控制报文缺失 1 秒。原表指向所用机具的资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524038.09，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-008"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524038.19，原厂表什么意思？",
+      "code": "SCU 524038.19",
+      "pass": true,
+      "answer": "SCU 524038.19。原表显示栏为液压系统。收到第 IV 路 SCV 外部操纵杆故障报文。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524038.19，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-009"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524103.31，原厂表什么意思？",
+      "code": "SCU 524103.31",
+      "pass": true,
+      "answer": "SCU 524103.31。原表显示栏为液压系统。缺少第 IV 路 SCV 操纵杆指令，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524103.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-010"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524104.31，原厂表什么意思？",
+      "code": "SCU 524104.31",
+      "pass": true,
+      "answer": "SCU 524104.31。原表显示栏为液压系统。缺少第 III 路 SCV 操纵杆指令，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524104.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-011"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表显示 SCU524105.31，原厂表什么意思？",
+      "code": "SCU 524105.31",
+      "pass": true,
+      "answer": "SCU 524105.31。原表显示栏为液压系统。缺少第 II 路 SCV 操纵杆指令，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524105.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-012"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有悬浮前桥。仪表显示 SFA523950.13，原厂表什么意思？",
+      "code": "SFA 523950.13",
+      "pass": true,
+      "answer": "SFA 523950.13。原表显示栏为前悬挂系统。SFA 校准故障涉及前桥位置传感器电路电压，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第452页，印刷第130-35页，原印报码 SFA 523950.13，页脚 PN=446。 KB-JD-8X30-OMAR259985-A8-P452-001"
+    },
+    {
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有悬浮前桥。仪表显示 SFA524016.4，原厂表什么意思？",
+      "code": "SFA 524016.04",
+      "pass": true,
+      "answer": "SFA 524016.04。原表显示栏为前悬挂系统。SFA 经开关控制的供电电压低，关联前桥方向电磁阀。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物、核对保险丝 F30。报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第452页，印刷第130-35页，原印报码 SFA 524016.04，页脚 PN=446。 KB-JD-8X30-OMAR259985-A8-P452-002"
+    },
+    {
+      "label": "matched-printed-rows",
+      "question": "原厂手册原印 CLC 523907.2 有两行，显示与处置有何区别？",
+      "pass": true,
+      "answer": "这本手册的图表记载，OMAR259985 A8 两页均原印 CLC 523907.2。印刷第130-13页显示 PTO Remote Enable Fault（动力输出远程启用故障），处置栏列由约翰迪尔经销商检修。印刷第130-14页显示 PTO Remote Enable Switch Conflict（动力输出远程启用开关信号冲突），处置栏列开关及尽快由经销商检修。两行的显示文字和处置详略有别，引用时保留对应页。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第430、431页，印刷第130-13、130-14页，CLC 原印两行。 KB-JD-8X30-OMAR259985-A8-P430-P431-CLC"
+    },
+    {
+      "label": "wrong-market",
+      "question": "原厂手册原印 CLC 523907.2 有两行，显示与处置有何区别？",
+      "pass": true,
+      "answer": "你咨询的是约翰迪尔 8530。你描述的是“北美版，随车手册              。原厂手册原印 CLC 523907.2 有两行，显示与处置有何区别？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "目前已登记来源中没有匹配本次车型的手册范围；不能据此确定部件故障或专用参数。"
+    },
+    {
+      "label": "missing-manual",
+      "question": "原厂手册原印 CLC 523907.2 有两行，显示与处置有何区别？",
+      "pass": true,
+      "answer": "你咨询的是约翰迪尔 8530。你描述的是“英文出口版。原厂手册原印 CLC 523907.2 有两行，显示与处置有何区别？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "目前已登记来源中没有匹配本次车型的手册范围；不能据此确定部件故障或专用参数。"
+    }
+  ],
+  "index_checks": {
+    "entries": 85202,
+    "sources": 495,
+    "errors": 0
+  },
+  "regression_checks": {
+    "passed": 59,
+    "failed": 0
+  },
+  "typecheck": "passed",
+  "review": "自动复核通过。四册原件逐页目视核对，同义分册去重，适用范围和原印边界通过索引及实际 Agent 问答。"
+}

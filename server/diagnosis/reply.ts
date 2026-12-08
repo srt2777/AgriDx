@@ -4,7 +4,7 @@ import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyLiftMechanismLookup, isMasseyLightingLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyPtoProcedureMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
-import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
+import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, asksForPrintedFaultCodeComparison, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
 
@@ -453,6 +453,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const trialDocuments = trialSources ? chunks.filter(chunk => chunk.trialSample && chunk.sourceId && trialSources.includes(chunk.sourceId) &&
     hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified') : [];
   const namedManuals = manualNumbersIn(question);
+  const printedCodeComparison = requested.length > 0 && namedManuals.length === 1 && asksForPrintedFaultCodeComparison(question);
   const matchingDocumentEngine = (chunk: KnowledgeChunk) => !scope.engineModel ||
     namedManuals.length === 1 && scope.engineModel.trim().toUpperCase() === chunk.engineModel?.trim().toUpperCase();
   // A reader can look up a specific manual's table before confirming a cab or driven axle.
@@ -496,7 +497,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0])) &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
     : [];
-  const documentaryBoundaries = scope.model && !scope.faultCodes?.length
+  const documentaryBoundaries = scope.model && (!scope.faultCodes?.length || printedCodeComparison)
     ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
@@ -516,7 +517,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
     (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0]))) : [];
   const pageReference = documentPageLookup && !requested.length ? diagramReference(question, manualIndexReferences) : undefined;
-  const diagram = pageReference || ((scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
+  const printedCodeReference = printedCodeComparison ? diagramReference(question, documentaryBoundaries) : undefined;
+  const diagram = pageReference || printedCodeReference || ((scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
       namedSpecifications.includes(chunk) || manualIndexReferences.includes(chunk) || publishedSpecifications.includes(chunk) ||
       documentaryBoundaries.includes(chunk) || wiringReferences.includes(chunk) ||
