@@ -2905,6 +2905,13 @@
       "base": "4.1.268",
       "version": "4.1.269",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-engine-electrical-98-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.269",
+      "version": "4.1.270",
+      "date": "2026-12-08"
     }
   ]
 }
