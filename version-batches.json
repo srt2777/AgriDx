@@ -2548,6 +2548,13 @@
       "base": "4.1.217",
       "version": "4.1.218",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-seven-body-spec-pages-168-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.218",
+      "version": "4.1.219",
+      "date": "2026-12-08"
     }
   ]
 }
