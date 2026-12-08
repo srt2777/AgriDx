@@ -2947,6 +2947,13 @@
       "base": "4.1.274",
       "version": "4.1.275",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-9x30t-icu-hcc-hv1-22-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.275",
+      "version": "4.1.276",
+      "date": "2026-12-08"
     }
   ]
 }

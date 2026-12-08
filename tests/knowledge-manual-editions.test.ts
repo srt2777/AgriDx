@@ -103,6 +103,35 @@ test('A8 accepts a read-only comparison of two printed code rows within the name
   assert.doesNotMatch(diagnosis.sourceNote ?? '', /PDF物理第430、431页/);
 });
 
+test('9x30T resolves an in-range ICU code in the named edition and retains blank HV I dispositions', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const lookup = async (question: string) => (await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '9530T', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  const a9 = '英文出口版，随车手册 OMAR291050 A9。';
+  const first = await lookup(a9 + '仪表报码 ICU 002010.09，原厂表是什么意思？');
+  assert.match(first.understanding, /002000\.09 至 ICU 002019\.09.*指定来源地址/);
+  assert.match(first.sourceNote ?? '', /OMAR291050.*PDF物理第314页.*ICU009/);
+  const second = await lookup(a9 + '仪表报码 ICU 002220.09，原厂表是什么意思？');
+  assert.match(second.understanding, /002020\.09 至 ICU 002254\.09.*指定来源地址/);
+  assert.match(second.sourceNote ?? '', /OMAR291050.*PDF物理第314页.*ICU010/);
+  const outside = await lookup(a9 + '仪表报码 ICU 002255.09，原厂表是什么意思？');
+  assert.match(outside.understanding, /未收到任何来源/);
+  assert.doesNotMatch(outside.sourceNote ?? '', /ICU0(?:09|10)/);
+  const differentFmi = await lookup(a9 + '仪表报码 ICU 002010.12，原厂表是什么意思？');
+  assert.doesNotMatch(differentFmi.sourceNote ?? '', /PDF物理第314页.*ICU0(?:09|10)/);
+  const wrongMarket = await lookup(a9.replace('英文出口版', '欧洲版') + '仪表报码 ICU 002010.09，原厂表是什么意思？');
+  assert.doesNotMatch(wrongMarket.sourceNote ?? '', /OMAR291050.*PDF物理第314页/);
+
+  const k9 = '北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。';
+  const hydraulic = await lookup(k9 + '仪表报码 HV I 004085.12，原厂表是什么意思？');
+  assert.match(hydraulic.understanding, /HV I 控制单元故障.*解决方法栏为空/);
+  assert.match(hydraulic.sourceNote ?? '', /OMRE312218.*PDF物理第319页.*ICU011/);
+});
+
 test('the battery feed in PLB-B and the ignition feed in PLB-C-3 do not substitute for each other', async () => {
   const diagnose = createDiagnosticService({hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); }});
   const ask = async (query: string) => (await diagnose(parseDiagnosticRequest({machineType: '拖拉机', brand: '约翰迪尔',

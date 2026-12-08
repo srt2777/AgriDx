@@ -67,6 +67,15 @@ export function documentedSpnFmiRows(body: string) {
   return rows;
 }
 
+/** A printed interval describes one fact shared by all codes in that interval. */
+export function documentedFaultCodeRange(body: string) {
+  const range = /^- 手册要点：原印 ([A-Z][A-Z0-9]{1,7}) (\d{1,7})\.(\d{1,2}) 至 \1 (\d{1,7})\.\3 的条目含义是[^\r\n]+$/m.exec(body);
+  if (!range) return;
+  const [, controller, start, fmi, end] = range;
+  const first = Number(start), last = Number(end);
+  if (last > first) return { controller, first, last, fmi };
+}
+
 export interface FaultCodeQuery {
   number: string;
   controller?: string;
@@ -159,8 +168,10 @@ export function controllerTableMatches(query: string, version: string, body: str
 }
 
 export function requestedFaultCodes(query: string, reported: readonly string[]): FaultCodeQuery[] {
-  const normalizeReport = (value: string) => readCompactControllerCodes(value).replace(
-    /\b([A-Z][A-Z0-9]{1,7})\s*(?:报(?:出|了)?|显示)\s*[:：]?\s*(?=\d{1,7}\.\d{1,2})/gi, '$1 ');
+  const normalizeReport = (value: string) => readCompactControllerCodes(value)
+    // The 9x30T handbook prints the hydraulic controller label with a spaced letter I.
+    .replace(/(?<![a-z0-9_.-])HV[ \t]+I[ \t]+(?=\d{1,7}\.\d{1,2}(?![a-z0-9_.-]))/gi, 'HV1 ')
+    .replace(/\b([A-Z][A-Z0-9]{1,7})\s*(?:报(?:出|了)?|显示)\s*[:：]?\s*(?=\d{1,7}\.\d{1,2})/gi, '$1 ');
   query = normalizeReport(query);
   const requests = new Map<string, FaultCodeQuery>();
   const label = /(?:故障代码|错误代码|故障码|报码|报警码|错误码|\b(?:dtc|fault code|error code)\b)\s*[：:=]?\s*/gi;
