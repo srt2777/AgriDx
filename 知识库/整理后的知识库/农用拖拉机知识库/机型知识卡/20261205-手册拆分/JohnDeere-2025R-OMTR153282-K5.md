@@ -8088,6 +8088,8 @@
 - 图表查值：发动机制造商、发动机厂家、生产商、谁生产、Engine Manufacturer｜K5 原厂规格表列 发动机制造商 为 洋马 Yanmar。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Engine Manufacturer。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Engine Manufacturer，值 Yanmar。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机制造商、发动机厂家、生产商、谁生产、Engine Manufacturer｜E3 原厂规格表列 发动机制造商 为 洋马 Yanmar。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-002｜2025R K5 发动机型号
 
@@ -8095,6 +8097,8 @@
 - 图表查值：发动机型号、发动机型号、引擎代码、柴油机型号、Engine Model｜K5 原厂规格表列 发动机型号 为 3TNV80F-NCJT。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Engine Model。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Engine Model，值 3TNV80F-NCJT。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机型号、发动机型号、引擎代码、柴油机型号、Engine Model｜E3 原厂规格表列 发动机型号 为 3TNV80F-NCJT。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-003｜2025R K5 发动机燃料类型
 
@@ -8102,6 +8106,8 @@
 - 图表查值：发动机燃料类型、燃料、发动机类型、柴油还是汽油、Type｜K5 原厂规格表列 发动机燃料类型 为 柴油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Type。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Type，值 Diesel。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机燃料类型、燃料、发动机类型、柴油还是汽油、Type｜E3 原厂规格表列 发动机燃料类型 为 柴油。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-004｜2025R K5 发动机总功率
 
@@ -8109,6 +8115,8 @@
 - 图表查值：发动机总功率、总马力、额定功率、整机配用发动机功率、Gross Horsepower｜K5 原厂规格表列 发动机总功率 为 17.8 kW (23.9 hp)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Gross Horsepower。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Gross Horsepower，值 17.8 kW (23.9 hp)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机总功率、总马力、额定功率、整机配用发动机功率、Gross Horsepower｜E3 原厂规格表列 发动机总功率 为 17.8 kW (23.9 hp)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-005｜2025R K5 厂家估算的PTO输出功率
 
@@ -8123,6 +8131,8 @@
 - 图表查值：发动机低怠速、低怠速、最低怠速、空转低速、Low Idle Speed｜K5 原厂规格表列 发动机低怠速 为 1575 rpm。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Low Idle Speed。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Low Idle Speed，值 1575 rpm。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机低怠速、低怠速、最低怠速、空转低速、Low Idle Speed｜E3 原厂规格表列 发动机低怠速 为 1575 rpm。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-007｜2025R K5 发动机额定转速
 
@@ -8130,6 +8140,8 @@
 - 图表查值：发动机额定转速、额定转速、额定转数、额定发动机速度、Rated Engine Speed｜K5 原厂规格表列 发动机额定转速 为 3200 rpm。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Rated Engine Speed。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Rated Engine Speed，值 3200 rpm。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机额定转速、额定转速、额定转数、额定发动机速度、Rated Engine Speed｜E3 原厂规格表列 发动机额定转速 为 3200 rpm。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-008｜2025R K5 发动机高怠速
 
@@ -8137,6 +8149,8 @@
 - 图表查值：发动机高怠速、高怠速、高空转转速、High Idle Speed｜K5 原厂规格表列 发动机高怠速 为 3370 rpm。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 High Idle Speed。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 High Idle Speed，值 3370 rpm。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机高怠速、高怠速、高空转转速、High Idle Speed｜E3 原厂规格表列 发动机高怠速 为 3370 rpm。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-009｜2025R K5 发动机工作转速范围
 
@@ -8144,6 +8158,8 @@
 - 图表查值：发动机工作转速范围、工作转速、工作转数范围、转速上下限、Operating Range｜K5 原厂规格表列 发动机工作转速范围 为 1575—3370 rpm。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Operating Range。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Operating Range，值 1575—3370 rpm。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机工作转速范围、工作转速、工作转数范围、转速上下限、Operating Range｜E3 原厂规格表列 发动机工作转速范围 为 1575—3370 rpm。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-010｜2025R K5 发动机在额定转速下的扭矩
 
@@ -8151,6 +8167,8 @@
 - 图表边界：发动机在额定转速下的扭矩、额定扭矩、额定转速输出力矩、Engine Torque @ Rated Speed｜K5 原厂规格表列 发动机在额定转速下的扭矩 为 53.1（39.2 lb·ft）。53.1 旁原表未单独打印公制单位，数值引用需保留这一原件缺项。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Engine Torque @ Rated Speed。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Engine Torque @ Rated Speed，值 53.1 (39.2 lb·ft)。
+- 分册图表边界：SRC-JD-OMTR135773-E3-NA｜发动机在额定转速下的扭矩、额定扭矩、额定转速输出力矩、Engine Torque @ Rated Speed｜E3 原厂规格表列 发动机在额定转速下的扭矩 为 53.1（39.2 lb·ft）。53.1 旁原表未单独打印公制单位，数值引用需保留这一原件缺项。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-011｜2025R K5 发动机在1625转时的最大扭矩
 
@@ -8158,6 +8176,8 @@
 - 图表查值：发动机在1625转时的最大扭矩、最大扭矩、峰值扭矩、1625转、Maximum Torque @ 1625 rpm｜K5 原厂规格表列 发动机在1625转时的最大扭矩 为 62 N·m (45.7 lb·ft)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Maximum Torque @ 1625 rpm。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Maximum Torque @ 1625 rpm，值 62 N·m (45.7 lb·ft)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机在1625转时的最大扭矩、最大扭矩、峰值扭矩、1625转、Maximum Torque @ 1625 rpm｜E3 原厂规格表列 发动机在1625转时的最大扭矩 为 62 N·m (45.7 lb·ft)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-012｜2025R K5 发动机排量
 
@@ -8165,6 +8185,8 @@
 - 图表查值：发动机排量、排量、发动机体积、整机配用机排量、Displacement｜K5 原厂规格表列 发动机排量 为 1.267 L。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Displacement。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Displacement，值 1.267 L。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机排量、排量、发动机体积、整机配用机排量、Displacement｜E3 原厂规格表列 发动机排量 为 1.267 L。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-013｜2025R K5 发动机气缸数量
 
@@ -8172,6 +8194,8 @@
 - 图表查值：发动机气缸数量、气缸数、几缸、汽缸、Cylinders｜K5 原厂规格表列 发动机气缸数量 为 3。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Cylinders。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Cylinders，值 3。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机气缸数量、气缸数、几缸、汽缸、Cylinders｜E3 原厂规格表列 发动机气缸数量 为 3。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-014｜2025R K5 发动机冷却系统形式
 
@@ -8179,6 +8203,8 @@
 - 图表查值：发动机冷却系统形式、冷却形式、冷却循环、水泵、Cooling System｜K5 原厂规格表列 发动机冷却系统形式 为 水泵。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Cooling System。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Cooling System，值 Water Pump。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机冷却系统形式、冷却形式、冷却循环、水泵、Cooling System｜E3 原厂规格表列 发动机冷却系统形式 为 水泵。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-015｜2025R K5 发动机机油滤清器形式
 
@@ -8186,6 +8212,8 @@
 - 图表查值：发动机机油滤清器形式、机滤、润滑滤清器、滤芯形式、Oil Filter｜K5 原厂规格表列 发动机机油滤清器形式 为 单滤芯。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Oil Filter。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Oil Filter，值 Single Element。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机机油滤清器形式、机滤、润滑滤清器、滤芯形式、Oil Filter｜E3 原厂规格表列 发动机机油滤清器形式 为 单滤芯。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-016｜2025R K5 发动机空气滤清器形式
 
@@ -8193,6 +8221,8 @@
 - 图表查值：发动机空气滤清器形式、空气滤清器、空滤、安全滤芯、Air Cleaner｜K5 原厂规格表列 发动机空气滤清器形式 为 干式，带安全滤芯。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Air Cleaner。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Air Cleaner，值 Dry with Safety Element。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机空气滤清器形式、空气滤清器、空滤、安全滤芯、Air Cleaner｜E3 原厂规格表列 发动机空气滤清器形式 为 干式，带安全滤芯。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-017｜2025R K5 发动机起动辅助形式
 
@@ -8200,6 +8230,8 @@
 - 图表查值：发动机起动辅助形式、起动辅助、冷天助起动、预热塞、Starting Aid｜K5 原厂规格表列 发动机起动辅助形式 为 预热塞。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Starting Aid。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Starting Aid，值 Glow Plug。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机起动辅助形式、起动辅助、冷天助起动、预热塞、Starting Aid｜E3 原厂规格表列 发动机起动辅助形式 为 预热塞。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-018｜2025R K5 整机传动类型
 
@@ -8207,6 +8239,8 @@
 - 图表查值：整机传动类型、传动类别、变速类型、静液压、四轮驱动、Transmission Type｜K5 原厂规格表列 整机传动类型 为 静液压传动，四轮驱动。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Drivetrain Specifications 原表 Transmission Type。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Transmission Type，值 Hydrostatic / 4-Wheel Drive。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜整机传动类型、传动类别、变速类型、静液压、四轮驱动、Transmission Type｜E3 原厂规格表列 整机传动类型 为 静液压传动，四轮驱动。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-019｜2025R K5 静液压传动速度范围档数
 
@@ -8214,6 +8248,8 @@
 - 图表查值：静液压传动速度范围档数、行驶范围、档位、速度范围几档、Speeds｜K5 原厂规格表列 静液压传动速度范围档数 为 两个速度范围。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Drivetrain Specifications 原表 Speeds。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Speeds，值 2 Range。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜静液压传动速度范围档数、行驶范围、档位、速度范围几档、Speeds｜E3 原厂规格表列 静液压传动速度范围档数 为 两个速度范围。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-020｜2025R K5 机械前驱标准配装
 
@@ -8221,6 +8257,8 @@
 - 图表查值：机械前驱标准配装、机械前驱、标配、MFWD、Mechanical Front-Wheel Drive｜K5 原厂规格表列 机械前驱标准配装 为 标准配置。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Drivetrain Specifications 原表 Mechanical Front-Wheel Drive。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Mechanical Front-Wheel Drive，值 Standard。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜机械前驱标准配装、机械前驱、标配、MFWD、Mechanical Front-Wheel Drive｜E3 原厂规格表列 机械前驱标准配装 为 标准配置。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-021｜2025R K5 最终传动机构形式
 
@@ -8228,6 +8266,8 @@
 - 图表查值：最终传动机构形式、终传动、最终减速机构、直齿、Final Drive｜K5 原厂规格表列 最终传动机构形式 为 直齿圆柱齿轮。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Drivetrain Specifications 原表 Final Drive。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Final Drive，值 Spur Gear。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜最终传动机构形式、终传动、最终减速机构、直齿、Final Drive｜E3 原厂规格表列 最终传动机构形式 为 直齿圆柱齿轮。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-022｜2025R K5 后桥连续承载能力
 
@@ -8235,6 +8275,8 @@
 - 图表查值：后桥连续承载能力、后轴连续承载、后桥允许连续负载、后桥重量能力、Rear Axle Weight Capacity (Continuous)｜K5 原厂规格表列 后桥连续承载能力 为 1100 kg (2425 lb)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Drivetrain Specifications 原表 Rear Axle Weight Capacity (Continuous)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Rear Axle Weight Capacity (Continuous)，值 1100 kg (2425 lb)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜后桥连续承载能力、后轴连续承载、后桥允许连续负载、后桥重量能力、Rear Axle Weight Capacity (Continuous)｜E3 原厂规格表列 后桥连续承载能力 为 1100 kg (2425 lb)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-023｜2025R K5 前桥连续承载能力
 
@@ -8242,6 +8284,8 @@
 - 图表查值：前桥连续承载能力、前轴连续承载、前桥允许连续负载、前桥重量能力、Front Axle Weight Capacity (Continuous)｜K5 原厂规格表列 前桥连续承载能力 为 612 kg (1349 lb)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Drivetrain Specifications 原表 Front Axle Weight Capacity (Continuous)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Front Axle Weight Capacity (Continuous)，值 612 kg (1349 lb)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜前桥连续承载能力、前轴连续承载、前桥允许连续负载、前桥重量能力、Front Axle Weight Capacity (Continuous)｜E3 原厂规格表列 前桥连续承载能力 为 612 kg (1349 lb)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-024｜2025R K5 液压泵型式
 
@@ -8249,6 +8293,8 @@
 - 图表查值：液压泵型式、液压泵、齿轮泵、油泵形式、Pump Type｜K5 原厂规格表列 液压泵型式 为 齿轮泵。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 Pump Type。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Pump Type，值 Gear。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜液压泵型式、液压泵、齿轮泵、油泵形式、Pump Type｜E3 原厂规格表列 液压泵型式 为 齿轮泵。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-025｜2025R K5 静液压泵原表型式
 
@@ -8256,6 +8302,8 @@
 - 图表查值：静液压泵原表型式、静液压泵、开放中心、开中心、Hydrostatic Pump Type｜K5 原厂规格表列 静液压泵原表型式 为 Open Center（原表标记为开式中心）。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 Hydrostatic Pump Type。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Hydrostatic Pump Type，值 Open Center。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜静液压泵原表型式、静液压泵、开放中心、开中心、Hydrostatic Pump Type｜E3 原厂规格表列 静液压泵原表型式 为 Open Center（原表标记为开式中心）。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-026｜2025R K5 液压系统名义溢流压力
 
@@ -8263,6 +8311,8 @@
 - 图表查值：液压系统名义溢流压力、系统溢流压力、泄压设定、卸荷压力、System Relief Pressure｜K5 原厂规格表列 液压系统名义溢流压力 为 13700 kPa（1987 psi）。这是名义溢流压力，最大工作压力及公差另有一行。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 System Relief Pressure。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 System Relief Pressure，值 13700 kPa (1987 psi)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜液压系统名义溢流压力、系统溢流压力、泄压设定、卸荷压力、System Relief Pressure｜E3 原厂规格表列 液压系统名义溢流压力 为 13700 kPa（1987 psi）。这是名义溢流压力，最大工作压力及公差另有一行。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-027｜2025R K5 发动机3200转时机具液压流量
 
@@ -8270,6 +8320,8 @@
 - 图表查值：发动机3200转时机具液压流量、机具流量、工作液压流量、3200转、Implement Flow @ 3200 RPM｜K5 原厂规格表列 发动机3200转时机具液压流量 为 13.4 L/min (3.5 gpm)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 Implement Flow @ 3200 RPM。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Implement Flow @ 3200 RPM，值 13.4 L/min (3.5 gpm)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机3200转时机具液压流量、机具流量、工作液压流量、3200转、Implement Flow @ 3200 RPM｜E3 原厂规格表列 发动机3200转时机具液压流量 为 13.4 L/min (3.5 gpm)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-028｜2025R K5 发动机3200转时转向液压流量
 
@@ -8277,6 +8329,8 @@
 - 图表查值：发动机3200转时转向液压流量、转向流量、转向液压、3200转、Steering Flow @ 3200 RPM｜K5 原厂规格表列 发动机3200转时转向液压流量 为 13.4 L/min (3.5 gpm)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 Steering Flow @ 3200 RPM。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Steering Flow @ 3200 RPM，值 13.4 L/min (3.5 gpm)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机3200转时转向液压流量、转向流量、转向液压、3200转、Steering Flow @ 3200 RPM｜E3 原厂规格表列 发动机3200转时转向液压流量 为 13.4 L/min (3.5 gpm)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-029｜2025R K5 液压泵总流量
 
@@ -8284,6 +8338,8 @@
 - 图表查值：液压泵总流量、总流量、液压泵流量、合计流量、Total Pump Flow｜K5 原厂规格表列 液压泵总流量 为 26.8 L/min (7.1 gpm)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 Total Pump Flow。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Total Pump Flow，值 26.8 L/min (7.1 gpm)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜液压泵总流量、总流量、液压泵流量、合计流量、Total Pump Flow｜E3 原厂规格表列 液压泵总流量 为 26.8 L/min (7.1 gpm)。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-030｜2025R K5 液压系统最大工作压力及公差
 
@@ -8291,6 +8347,8 @@
 - 图表查值：液压系统最大工作压力及公差、最高工作压力、最大工作压力、容许公差、Maximum Operating Pressure｜K5 原厂规格表列 液压系统最大工作压力及公差 为 2000 +/- 150 PSI。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Hydraulic System Specifications 原表 Maximum Operating Pressure。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 Maximum Operating Pressure，值 2000 +/- 150 PSI。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜液压系统最大工作压力及公差、最高工作压力、最大工作压力、容许公差、Maximum Operating Pressure｜E3 原厂规格表列 液压系统最大工作压力及公差 为 2000 +/- 150 PSI。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-031｜2025R K5 发动机功率测定标准
 
@@ -8298,6 +8356,8 @@
 - 图表查值：发动机功率、功率标准、SAE J1995、总马力｜原册发动机表注写明发动机功率按 SAE J1995 评定。表中的 PTO 功率另标为厂家估值。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第146页，印刷第400-1页，Engine Specifications 表下注。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第138页，印刷第400-1页｜原印项 发动机功率评定脚注，值 Engine Power rated according to SAE J1995.。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜发动机功率、功率标准、SAE J1995、总马力｜原册发动机表注写明发动机功率按 SAE J1995 评定。表中的 PTO 功率另标为厂家估值。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-001｜2025R K5 蓄电池标称电压
 
@@ -8305,6 +8365,8 @@
 - 图表查值：蓄电池标称电压、蓄电池电压、整机电池多少伏、Battery Voltage｜K5 原厂规格表列 蓄电池标称电压 为 12 V。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Electrical System Specifications 原表 Battery Voltage。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Battery Voltage，值 12 V。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜蓄电池标称电压、蓄电池电压、整机电池多少伏、Battery Voltage｜E3 原厂规格表列 蓄电池标称电压 为 12 V。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-002｜2025R K5 蓄电池零下18摄氏度冷起动电流
 
@@ -8312,6 +8374,8 @@
 - 图表查值：蓄电池零下18摄氏度冷起动电流、蓄电池冷起动、起动电流、CCA、-18度、Battery Cold Cranking Amps @ -18 °C (0 °F)｜K5 原厂规格表列 蓄电池零下18摄氏度冷起动电流 为 500 A。表头单位为 A，工况 −18 °C（0 °F）。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Electrical System Specifications 原表 Battery Cold Cranking Amps @ -18 °C (0 °F)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Battery Cold Cranking Amps @ -18 °C (0 °F)，值 500。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜蓄电池零下18摄氏度冷起动电流、蓄电池冷起动、起动电流、CCA、-18度、Battery Cold Cranking Amps @ -18 °C (0 °F)｜E3 原厂规格表列 蓄电池零下18摄氏度冷起动电流 为 500 A。表头单位为 A，工况 −18 °C（0 °F）。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-003｜2025R K5 交流发电机容量
 
@@ -8319,6 +8383,8 @@
 - 图表查值：交流发电机容量、发电机容量、交流发电、充电电流、Alternator Capacity｜K5 原厂规格表列 交流发电机容量 为 40 A。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Electrical System Specifications 原表 Alternator Capacity。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Alternator Capacity，值 40 A。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜交流发电机容量、发电机容量、交流发电、充电电流、Alternator Capacity｜E3 原厂规格表列 交流发电机容量 为 40 A。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-004｜2025R K5 油箱额定容积
 
@@ -8326,6 +8392,8 @@
 - 图表查值：油箱额定容积、油箱容量、柴油箱容积、油箱加注、Fuel Tank｜K5 原厂规格表列 油箱额定容积 为 20.4 L (5.3 gal)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Fluid Capacities 原表 Fuel Tank。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Fuel Tank，值 20.4 L (5.3 gal)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜油箱额定容积、油箱容量、柴油箱容积、油箱加注、Fuel Tank｜E3 原厂规格表列 油箱额定容积 为 20.4 L (5.3 gal)。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-005｜2025R K5 开放操作台版本冷却系统容量
 
@@ -8333,6 +8401,8 @@
 - 图表查值：开放操作台版本冷却系统容量、OOS、开放驾驶、无驾驶室、冷却液容积、Cooling System OOS｜K5 原厂规格表列 开放操作台版本冷却系统容量 为 3.7 L（3.9 qt）。限开放式操作台 OOS，驾驶室版需查单独原厂容量。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Fluid Capacities 原表 Cooling System OOS。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Cooling System OOS，值 3.7 L (3.9 qt)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜开放操作台版本冷却系统容量、OOS、开放驾驶、无驾驶室、冷却液容积、Cooling System OOS｜E3 原厂规格表列 开放操作台版本冷却系统容量 为 3.7 L（3.9 qt）。限开放式操作台 OOS，驾驶室版需查单独原厂容量。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-006｜2025R K5 更换机滤时曲轴箱油液容量
 
@@ -8340,6 +8410,8 @@
 - 图表查值：更换机滤时曲轴箱油液容量、发动机机油量、曲轴箱容量、含机滤容量、带滤芯、Crankcase with Filter｜K5 原厂规格表列 更换机滤时曲轴箱油液容量 为 2.7 L（2.9 qt）。限带机油滤清器的曲轴箱容量。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Fluid Capacities 原表 Crankcase with Filter。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Crankcase with Filter，值 2.7 L (2.9 qt)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜更换机滤时曲轴箱油液容量、发动机机油量、曲轴箱容量、含机滤容量、带滤芯、Crankcase with Filter｜E3 原厂规格表列 更换机滤时曲轴箱油液容量 为 2.7 L（2.9 qt）。限带机油滤清器的曲轴箱容量。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-007｜2025R K5 传动和液压系统油液容量
 
@@ -8347,6 +8419,8 @@
 - 图表查值：传动和液压系统油液容量、传动液压总容量、HST油、液压油箱、传动油、Transmission and Hydraulic System｜K5 原厂规格表列 传动和液压系统油液容量 为 14.4 L (3.8 gal)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Fluid Capacities 原表 Transmission and Hydraulic System。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Transmission and Hydraulic System，值 14.4 L (3.8 gal)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜传动和液压系统油液容量、传动液压总容量、HST油、液压油箱、传动油、Transmission and Hydraulic System｜E3 原厂规格表列 传动和液压系统油液容量 为 14.4 L (3.8 gal)。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-008｜2025R K5 前桥油液容量
 
@@ -8354,6 +8428,8 @@
 - 图表查值：前桥油液容量、前轴油量、前桥油、前桥加注量、Front Axle｜K5 原厂规格表列 前桥油液容量 为 2.8 L (3.0 qt)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Fluid Capacities 原表 Front Axle。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Front Axle，值 2.8 L (3.0 qt)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜前桥油液容量、前轴油量、前桥油、前桥加注量、Front Axle｜E3 原厂规格表列 前桥油液容量 为 2.8 L (3.0 qt)。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-009｜2025R K5 低速范围前进和倒车车速
 
@@ -8361,6 +8437,8 @@
 - 图表查值：低速范围前进和倒车车速、低档最高时速、低速档车速、前进倒车、R4、Forward and Reverse Low Range｜K5 原厂规格表列 低速范围前进和倒车车速 为 9.0 km/h (5.6 mph)。原厂此表以 R4 轮胎和发动机 3200 r/min 计算。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Ground Speeds 原表 Forward and Reverse Low Range。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Forward and Reverse Low Range，值 9.0 km/h (5.6 mph)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜低速范围前进和倒车车速、低档最高时速、低速档车速、前进倒车、R4、Forward and Reverse Low Range｜E3 原厂规格表列 低速范围前进和倒车车速 为 9.0 km/h (5.6 mph)。原厂此表以 R4 轮胎和发动机 3200 r/min 计算。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-010｜2025R K5 高速范围前进和倒车车速
 
@@ -8368,6 +8446,8 @@
 - 图表查值：高速范围前进和倒车车速、高速档车速、高档最高时速、前进倒车、R4、Forward and Reverse High Range｜K5 原厂规格表列 高速范围前进和倒车车速 为 19.8 km/h (12.3 mph)。原厂此表以 R4 轮胎和发动机 3200 r/min 计算。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Ground Speeds 原表 Forward and Reverse High Range。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Forward and Reverse High Range，值 19.8 km/h (12.3 mph)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜高速范围前进和倒车车速、高速档车速、高档最高时速、前进倒车、R4、Forward and Reverse High Range｜E3 原厂规格表列 高速范围前进和倒车车速 为 19.8 km/h (12.3 mph)。原厂此表以 R4 轮胎和发动机 3200 r/min 计算。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-011｜2025R K5 R4配置的整机轴距
 
@@ -8375,6 +8455,8 @@
 - 图表查值：R4配置的整机轴距、R4轴距、前后轴中心距离、Wheelbase｜K5 原厂规格表列 R4配置的整机轴距 为 1600 mm (63 in)。原厂此表用于配装 R4 轮胎的整机尺寸。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Dimensions 原表 Wheelbase。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Wheelbase，值 1600 mm (63 in)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜R4配置的整机轴距、R4轴距、前后轴中心距离、Wheelbase｜E3 原厂规格表列 R4配置的整机轴距 为 1600 mm (63 in)。原厂此表用于配装 R4 轮胎的整机尺寸。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-012｜2025R K5 R4标准基础整机的全长
 
@@ -8382,6 +8464,8 @@
 - 图表查值：R4标准基础整机的全长、全长、车长、基础整车尺寸、Overall Length—Base Tractor｜K5 原厂规格表列 R4标准基础整机的全长 为 2808 mm (111 in)。原厂此表用于配装 R4 轮胎的整机尺寸。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Dimensions 原表 Overall Length—Base Tractor。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Overall Length—Base Tractor，值 2808 mm (111 in)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜R4标准基础整机的全长、全长、车长、基础整车尺寸、Overall Length—Base Tractor｜E3 原厂规格表列 R4标准基础整机的全长 为 2808 mm (111 in)。原厂此表用于配装 R4 轮胎的整机尺寸。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-013｜2025R K5 R4配置整机宽度
 
@@ -8389,6 +8473,8 @@
 - 图表查值：R4配置整机宽度、车宽、整机宽度、全宽、Overall Width｜K5 原厂规格表列 R4配置整机宽度 为 1255 mm (49 in)。原厂此表用于配装 R4 轮胎的整机尺寸。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Dimensions 原表 Overall Width。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第139页，印刷第400-2页｜原印项 Overall Width，值 1255 mm (49 in)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜R4配置整机宽度、车宽、整机宽度、全宽、Overall Width｜E3 原厂规格表列 R4配置整机宽度 为 1255 mm (49 in)。原厂此表用于配装 R4 轮胎的整机尺寸。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-014｜2025R K5 R4配置的整机原表总高度
 
@@ -8396,6 +8482,8 @@
 - 图表查值：R4配置的整机原表总高度、车高、总高、整机高度、防滚架高度、Overall Height (R4 Tires)｜K5 原厂规格表列 R4配置的整机原表总高度 为 2383 mm (94 in)。原厂此表用于 R4 轮胎，按列出的防翻架和驾驶室状态选择。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Height from Ground 原表 Overall Height (R4 Tires)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 Overall Height (R4 Tires)，值 2383 mm (94 in)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜R4配置的整机原表总高度、车高、总高、整机高度、防滚架高度、Overall Height (R4 Tires)｜E3 的标准 R4 轮胎配装整机总高为 2383 mm（94 in）。按第 139 物理页末至第 140 物理页的车高表使用。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-015｜2025R K5 R4轮胎且防翻架折叠时的车高
 
@@ -8403,6 +8491,8 @@
 - 图表查值：R4轮胎且防翻架折叠时的车高、折叠防翻架、进门高度、折架顶、Height to top of ROPS folded (R4 Tires)｜K5 原厂规格表列 R4轮胎且防翻架折叠时的车高 为 1809 mm（72 in）。原厂此表用于 R4 轮胎，按列出的防翻架和驾驶室状态选择。原表指定折叠防翻架，引用车高时按原件安全章节检查防翻架作业要求。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第147页，印刷第400-2页，Height from Ground 原表 Height to top of ROPS folded (R4 Tires)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 Height to top of ROPS folded (R4 Tires)，值 1809 mm (72 in)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜R4轮胎且防翻架折叠时的车高、折叠防翻架、进门高度、折架顶、Height to top of ROPS folded (R4 Tires)｜E3 表列 R4 轮胎且防翻架折叠时至顶部为 1809 mm（72 in）。使用前按原册核对防翻架要求。
 
 ## KB-JD-2025R-OMTR153282-K5-P147-016｜2025R K5 R4轮胎的驾驶室顶部高度
 
@@ -8417,11 +8507,13 @@
 - 图表查值：前桥离地间隙、离地间隙、前轴离地、前桥下方、Front Axle Clearance｜K5 原厂规格表列 前桥离地间隙 为 316 mm (12.5 in.)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，Ground Clearance 原表 Front Axle Clearance。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 Front Axle Clearance，值 316 mm (12.5 in.)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜前桥离地间隙、离地间隙、前轴离地、前桥下方、Front Axle Clearance｜E3 原厂规格表列 前桥离地间隙 为 316 mm (12.5 in.)。
 
 ## KB-JD-2025R-OMTR153282-K5-P148-002｜2025R K5 原厂规格表转弯半径
 
 - 手册要点：K5 原厂规格表列 原厂规格表转弯半径 为 2.51 m (8.2 ft)。
-- 图表查值：原厂规格表转弯半径、转弯半径、掉头半径、转向规格、Turning Radius｜K5 原厂规格表列 原厂规格表转弯半径 为 2.51 m (8.2 ft)。
+- 图表查值：原册转弯半径、原厂规格表转弯半径、转弯半径、掉头半径、转向规格、Turning Radius＋多少、多大、什么、怎么说、数值、规格、原册、原表｜K5 原厂规格表列 原厂规格表转弯半径 为 2.51 m (8.2 ft)。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，Turning Radius 原表 Turning Radius。
 
@@ -8454,6 +8546,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，3-Point Hitch Specification 原表 3-Point Hitch Type。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜三点悬挂的原厂类别、三点悬挂类别、三点挂接、限用一类、3-Point Hitch Type｜这本 2025R I0 手册在三点挂接使用段把三点悬挂归入限用一类（Limited Category 1）。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 3-Point Hitch Type，值 Limited Category 1。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜三点悬挂的原厂类别、三点悬挂类别、三点挂接、限用一类、3-Point Hitch Type｜E3 原厂规格表列 三点悬挂的原厂类别 为 限用一类（Limited Category 1）。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。
 
 ## KB-JD-2025R-OMTR153282-K5-P148-007｜2025R K5 提升臂后61厘米处举升能力
 
@@ -8461,6 +8555,8 @@
 - 图表查值：提升臂后61厘米处举升能力、提升能力、61厘米、24英寸、悬挂后方、3-Point Hitch Lift Capacity—61 cm (24 in.) behind arms｜K5 原厂规格表列 提升臂后61厘米处举升能力 为 415 kg (914 lb)。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，3-Point Hitch Specification 原表 3-Point Hitch Lift Capacity—61 cm (24 in.) behind arms。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 3-Point Hitch Lift Capacity—61 cm (24 in.) behind arms，值 415 kg (914 lb)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜提升臂后61厘米处举升能力、提升能力、61厘米、24英寸、悬挂后方、3-Point Hitch Lift Capacity—61 cm (24 in.) behind arms｜E3 原厂规格表列 提升臂后61厘米处举升能力 为 415 kg (914 lb)。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。
 
 ## KB-JD-2025R-OMTR153282-K5-P148-008｜2025R K5 提升连杆端的举升能力
 
@@ -8468,6 +8564,8 @@
 - 图表查值：提升连杆端的举升能力、举升能力、悬挂、提升杆末端、连杆端、3-Point Hitch Lift Capacity—at lift link ends｜K5 原厂规格表列 提升连杆端的举升能力 为 574 kg (1265 lb)。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，3-Point Hitch Specification 原表 3-Point Hitch Lift Capacity—at lift link ends。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 3-Point Hitch Lift Capacity—at lift link ends，值 574 kg (1265 lb)。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜提升连杆端的举升能力、举升能力、悬挂、提升杆末端、连杆端、3-Point Hitch Lift Capacity—at lift link ends｜E3 原厂规格表列 提升连杆端的举升能力 为 574 kg (1265 lb)。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。
 
 ## KB-JD-2025R-OMTR153282-K5-P148-009｜2025R K5 牵引联接装置型式
 
@@ -8475,6 +8573,8 @@
 - 图表查值：牵引联接装置型式、牵引联接、挂点、牵引板、Hitch Plate、Coupling Devices｜K5 原厂规格表列 牵引联接装置型式 为 牵引联接板（Hitch Plate）。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，Coupling Devices 原表 Coupling Devices。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 Coupling Devices，值 Hitch Plate。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜牵引联接装置型式、牵引联接、挂点、牵引板、Hitch Plate、Coupling Devices｜E3 原厂规格表列 牵引联接装置型式 为 牵引联接板（Hitch Plate）。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P148-010｜2025R K5 牵引联接板允许最大垂直载荷
 
@@ -8482,6 +8582,8 @@
 - 图表查值：牵引联接板允许最大垂直载荷、牵引板、水平垂直、竖向载荷、垂直极限、Maximum Vertical Load (kg)｜K5 原厂规格表列 牵引联接板允许最大垂直载荷 为 296 kg。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。表列牵引板的竖向载荷上限。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，Coupling Devices 原表 Maximum Vertical Load (kg)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 Maximum Vertical Load (kg)，值 296。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜牵引联接板允许最大垂直载荷、牵引板、水平垂直、竖向载荷、垂直极限、Maximum Vertical Load (kg)｜E3 原厂规格表列 牵引联接板允许最大垂直载荷 为 296 kg。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。表列牵引板的竖向载荷上限。
 
 ## KB-JD-2025R-OMTR153282-K5-P148-011｜2025R K5 牵引联接板允许最大水平载荷
 
@@ -8489,6 +8591,8 @@
 - 图表查值：牵引联接板允许最大水平载荷、牵引板、水平载荷、纵向拉力极限、Maximum Horizontal Load (kg)｜K5 原厂规格表列 牵引联接板允许最大水平载荷 为 1370 kg。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。表列牵引板的水平方向载荷为 Horizontal Load，保留手册用语和原表 kg 单位。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第148页，印刷第400-3页，Coupling Devices 原表 Maximum Horizontal Load (kg)。
+- 分册依据：SRC-JD-OMTR135773-E3-NA｜PDF物理第140页，印刷第400-3页｜原印项 Maximum Horizontal Load (kg)，值 1370。
+- 分册图表查值：SRC-JD-OMTR135773-E3-NA｜牵引联接板允许最大水平载荷、牵引板、水平载荷、纵向拉力极限、Maximum Horizontal Load (kg)｜E3 原厂规格表列 牵引联接板允许最大水平载荷 为 1370 kg。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。表列牵引板的水平方向载荷为 Horizontal Load，保留手册用语和原表 kg 单位。
 
 ## KB-JD-2025R-OMTR153282-K5-P149-001｜2025R K5 轮胎负荷指数LI90的原表承载值
 

@@ -1,0 +1,3122 @@
+{
+  "independent_new": 4,
+  "alternate_citations": 52,
+  "resulting_formal": 85206,
+  "page_proof": {
+    "138": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 138,
+      "printed_page": "400-1",
+      "full_page_visual_sha256": "d11f86885ed1c69a811e01ba7d36b73c1151352642f548e75d5147fa7d910dcd",
+      "source_rows": [
+        {
+          "key": "Engine Manufacturer",
+          "value": "Yanmar",
+          "bbox": [
+            30.16593360900879,
+            93.12101236979167,
+            545.8340047200521,
+            105.65798950195312
+          ],
+          "raster_sha256": "003c8f84c0910fb0d00f1827f88a24d4ca049829bf37808fd6964e1c7041e4c0",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-001",
+            "bbox": [
+              30.16593360900879,
+              93.12101236979167,
+              545.8340047200521,
+              105.65798950195312
+            ],
+            "raster_sha256": "003c8f84c0910fb0d00f1827f88a24d4ca049829bf37808fd6964e1c7041e4c0"
+          }
+        },
+        {
+          "key": "Engine Model",
+          "value": "3TNV80F-NCJT",
+          "bbox": [
+            30.16593360900879,
+            105.65798950195312,
+            545.8340047200521,
+            118.11099243164062
+          ],
+          "raster_sha256": "ce29978a270dcff6025ffaeeea41dff61332e99fb275ff6036b223ce2d2640dd",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-002",
+            "bbox": [
+              30.16593360900879,
+              105.65798950195312,
+              545.8340047200521,
+              118.11099243164062
+            ],
+            "raster_sha256": "ce29978a270dcff6025ffaeeea41dff61332e99fb275ff6036b223ce2d2640dd"
+          }
+        },
+        {
+          "key": "Type",
+          "value": "Diesel",
+          "bbox": [
+            30.16593360900879,
+            118.11099243164062,
+            545.8340047200521,
+            130.56399536132812
+          ],
+          "raster_sha256": "83c234e793e620c9d41889ee9af79636de654cb8282d6b886ead6a9bfcdb9fab",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-003",
+            "bbox": [
+              30.16593360900879,
+              118.11099243164062,
+              545.8340047200521,
+              130.56399536132812
+            ],
+            "raster_sha256": "83c234e793e620c9d41889ee9af79636de654cb8282d6b886ead6a9bfcdb9fab"
+          }
+        },
+        {
+          "key": "Gross Horsepower",
+          "value": "17.8 kW (23.9 hp)",
+          "bbox": [
+            30.16593360900879,
+            130.56399536132812,
+            545.8340047200521,
+            143.01699829101562
+          ],
+          "raster_sha256": "e71e8b83f350b19ab35d06b892b17d5c4b1010b9609b32ecb99b242546b6c3ea",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-004",
+            "bbox": [
+              30.16593360900879,
+              130.56399536132812,
+              545.8340047200521,
+              143.01699829101562
+            ],
+            "raster_sha256": "e71e8b83f350b19ab35d06b892b17d5c4b1010b9609b32ecb99b242546b6c3ea"
+          }
+        },
+        {
+          "key": "Manufacturer’s Estimated PTO Horsepower",
+          "value": "12.8 kW (17.2 hp)",
+          "bbox": [
+            30.16593360900879,
+            143.01699829101562,
+            545.8340047200521,
+            155.47000122070312
+          ],
+          "raster_sha256": "15bae7bf4b75bb9d32cd24ea26ca14b0823b11ccea12b738dd5950ee980c63dc",
+          "entry_id": "KB-JD-2025R-OMTR135773-E3-P138-001"
+        },
+        {
+          "key": "Low Idle Speed",
+          "value": "1575 rpm",
+          "bbox": [
+            30.16593360900879,
+            155.47000122070312,
+            545.8340047200521,
+            167.92300415039062
+          ],
+          "raster_sha256": "3b3c927d0398be1adc7363c7256dc48803e512d902d96dba9cdbe770e53ff491",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-006",
+            "bbox": [
+              30.16593360900879,
+              155.47000122070312,
+              545.8340047200521,
+              167.92300415039062
+            ],
+            "raster_sha256": "3b3c927d0398be1adc7363c7256dc48803e512d902d96dba9cdbe770e53ff491"
+          }
+        },
+        {
+          "key": "Rated Engine Speed",
+          "value": "3200 rpm",
+          "bbox": [
+            30.16593360900879,
+            167.92300415039062,
+            545.8340047200521,
+            180.37698364257812
+          ],
+          "raster_sha256": "0107e86a3f8c4037ba3d80726e258f92650bce0aeb382bc2889abfa7d50b0069",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-007",
+            "bbox": [
+              30.16593360900879,
+              167.92300415039062,
+              545.8340047200521,
+              180.37698364257812
+            ],
+            "raster_sha256": "0107e86a3f8c4037ba3d80726e258f92650bce0aeb382bc2889abfa7d50b0069"
+          }
+        },
+        {
+          "key": "High Idle Speed",
+          "value": "3370 rpm",
+          "bbox": [
+            30.16593360900879,
+            180.37698364257812,
+            545.8340047200521,
+            192.82998657226562
+          ],
+          "raster_sha256": "e5f214430b26a10967a5d05803b90dd13ae6f9ef4d67a07f8a33abaa2a7d9bc2",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-008",
+            "bbox": [
+              30.16593360900879,
+              180.37698364257812,
+              545.8340047200521,
+              192.82998657226562
+            ],
+            "raster_sha256": "e5f214430b26a10967a5d05803b90dd13ae6f9ef4d67a07f8a33abaa2a7d9bc2"
+          }
+        },
+        {
+          "key": "Operating Range",
+          "value": "1575—3370 rpm",
+          "bbox": [
+            30.16593360900879,
+            192.82998657226562,
+            545.8340047200521,
+            205.28298950195312
+          ],
+          "raster_sha256": "77a02326dfedd9b6fd9d2c7ad7f0037027147b767308054534e8bab305a1ed60",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-009",
+            "bbox": [
+              30.16593360900879,
+              192.82998657226562,
+              545.8340047200521,
+              205.28298950195312
+            ],
+            "raster_sha256": "77a02326dfedd9b6fd9d2c7ad7f0037027147b767308054534e8bab305a1ed60"
+          }
+        },
+        {
+          "key": "Engine Torque @ Rated Speed",
+          "value": "53.1 (39.2 lb·ft)",
+          "bbox": [
+            30.16593360900879,
+            205.28298950195312,
+            545.8340047200521,
+            217.73599243164062
+          ],
+          "raster_sha256": "c4f9063472655497a7ad2005f575f9a15012a44c90d41a4cf3e1ba2abb9a3542",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-010",
+            "bbox": [
+              30.16593360900879,
+              205.28298950195312,
+              545.8340047200521,
+              217.73599243164062
+            ],
+            "raster_sha256": "c4f9063472655497a7ad2005f575f9a15012a44c90d41a4cf3e1ba2abb9a3542"
+          }
+        },
+        {
+          "key": "Maximum Torque @ 1625 rpm",
+          "value": "62 N·m (45.7 lb·ft)",
+          "bbox": [
+            30.16593360900879,
+            217.73599243164062,
+            545.8340047200521,
+            230.18899536132812
+          ],
+          "raster_sha256": "9e8faa69a534c82e9e6973c4256be56252fb791cd37edca41d0af921df44da9f",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-011",
+            "bbox": [
+              30.16593360900879,
+              217.73599243164062,
+              545.8340047200521,
+              230.18899536132812
+            ],
+            "raster_sha256": "9e8faa69a534c82e9e6973c4256be56252fb791cd37edca41d0af921df44da9f"
+          }
+        },
+        {
+          "key": "Displacement",
+          "value": "1.267 L",
+          "bbox": [
+            30.16593360900879,
+            230.18899536132812,
+            545.8340047200521,
+            242.64199829101562
+          ],
+          "raster_sha256": "4cfef6b6fd4d47c52dff5b4bc46171b7cf433a7eed14e48a5808a08b73f8590e",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-012",
+            "bbox": [
+              30.16593360900879,
+              230.18899536132812,
+              545.8340047200521,
+              242.64199829101562
+            ],
+            "raster_sha256": "4cfef6b6fd4d47c52dff5b4bc46171b7cf433a7eed14e48a5808a08b73f8590e"
+          }
+        },
+        {
+          "key": "Cylinders",
+          "value": "3",
+          "bbox": [
+            30.16593360900879,
+            242.64199829101562,
+            545.8340047200521,
+            255.09597778320312
+          ],
+          "raster_sha256": "94b21e15781600788a162b7c27e114a6c3b3d894f1336f72a23164aadf256f36",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-013",
+            "bbox": [
+              30.16593360900879,
+              242.64199829101562,
+              545.8340047200521,
+              255.09597778320312
+            ],
+            "raster_sha256": "94b21e15781600788a162b7c27e114a6c3b3d894f1336f72a23164aadf256f36"
+          }
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Pump",
+          "bbox": [
+            30.16593360900879,
+            255.09597778320312,
+            545.8340047200521,
+            267.5489807128906
+          ],
+          "raster_sha256": "faf5dc6d91d20b7d8db6d019305274238fcf1c2887eb98ae7dfe3d3680a5beaa",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-014",
+            "bbox": [
+              30.16593360900879,
+              255.09597778320312,
+              545.8340047200521,
+              267.5489807128906
+            ],
+            "raster_sha256": "faf5dc6d91d20b7d8db6d019305274238fcf1c2887eb98ae7dfe3d3680a5beaa"
+          }
+        },
+        {
+          "key": "Oil Filter",
+          "value": "Single Element",
+          "bbox": [
+            30.16593360900879,
+            267.5489807128906,
+            545.8340047200521,
+            280.0019989013672
+          ],
+          "raster_sha256": "1fc51e221cf9b85fc8f95dd8ebc1fac582334dbd55fde0ae248b9020575779f3",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-015",
+            "bbox": [
+              30.16593360900879,
+              267.5489807128906,
+              545.8340047200521,
+              280.0019989013672
+            ],
+            "raster_sha256": "1fc51e221cf9b85fc8f95dd8ebc1fac582334dbd55fde0ae248b9020575779f3"
+          }
+        },
+        {
+          "key": "Air Cleaner",
+          "value": "Dry with Safety Element",
+          "bbox": [
+            30.16593360900879,
+            280.0019989013672,
+            545.8340047200521,
+            292.4550018310547
+          ],
+          "raster_sha256": "78d5203eef5d7270e45658d208a3e24f5d5fb19bb92fff4aba2382ae506874bc",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-016",
+            "bbox": [
+              30.16593360900879,
+              280.0019989013672,
+              545.8340047200521,
+              292.4550018310547
+            ],
+            "raster_sha256": "78d5203eef5d7270e45658d208a3e24f5d5fb19bb92fff4aba2382ae506874bc"
+          }
+        },
+        {
+          "key": "Starting Aid",
+          "value": "Glow Plug",
+          "bbox": [
+            30.16593360900879,
+            292.4550018310547,
+            545.8340047200521,
+            304.9910074869792
+          ],
+          "raster_sha256": "2c62e7fbcb574b3cc779a9fc334589f8bc00fd7843df29b0e223670f70eccc22",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-017",
+            "bbox": [
+              30.16593360900879,
+              292.4550018310547,
+              545.8340047200521,
+              304.9910074869792
+            ],
+            "raster_sha256": "2c62e7fbcb574b3cc779a9fc334589f8bc00fd7843df29b0e223670f70eccc22"
+          }
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Hydrostatic / 4-Wheel Drive",
+          "bbox": [
+            30.16593360900879,
+            403.6499938964844,
+            545.8340047200521,
+            416.1029968261719
+          ],
+          "raster_sha256": "61108c78cd03599733a2631d73ec345809e332f567670ca2bf131bf9dfd9719e",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-018",
+            "bbox": [
+              30.16593360900879,
+              403.6499938964844,
+              545.8340047200521,
+              416.1029968261719
+            ],
+            "raster_sha256": "61108c78cd03599733a2631d73ec345809e332f567670ca2bf131bf9dfd9719e"
+          }
+        },
+        {
+          "key": "Speeds",
+          "value": "2 Range",
+          "bbox": [
+            30.16593360900879,
+            416.1029968261719,
+            545.8340047200521,
+            428.5570068359375
+          ],
+          "raster_sha256": "a0f7ac22e809eb743c31d5ed47a423433d877194156d2a815d88f5b069edfa83",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-019",
+            "bbox": [
+              30.16593360900879,
+              416.1029968261719,
+              545.8340047200521,
+              428.5570068359375
+            ],
+            "raster_sha256": "a0f7ac22e809eb743c31d5ed47a423433d877194156d2a815d88f5b069edfa83"
+          }
+        },
+        {
+          "key": "Mechanical Front-Wheel Drive",
+          "value": "Standard",
+          "bbox": [
+            30.16593360900879,
+            428.5570068359375,
+            545.8340047200521,
+            441.00999450683594
+          ],
+          "raster_sha256": "8a777830215736e6ca54569e18260aa1500444e9d1069459bdd79fd4741a7803",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-020",
+            "bbox": [
+              30.16593360900879,
+              428.5570068359375,
+              545.8340047200521,
+              441.00999450683594
+            ],
+            "raster_sha256": "8a777830215736e6ca54569e18260aa1500444e9d1069459bdd79fd4741a7803"
+          }
+        },
+        {
+          "key": "Final Drive",
+          "value": "Spur Gear",
+          "bbox": [
+            30.16593360900879,
+            441.00999450683594,
+            545.8340047200521,
+            453.46299743652344
+          ],
+          "raster_sha256": "7ac84891ad30177075ec24fd067fedb68d59bdf06cc610868a29b4fbbb870761",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-021",
+            "bbox": [
+              30.16593360900879,
+              441.00999450683594,
+              545.8340047200521,
+              453.46299743652344
+            ],
+            "raster_sha256": "7ac84891ad30177075ec24fd067fedb68d59bdf06cc610868a29b4fbbb870761"
+          }
+        },
+        {
+          "key": "Rear Axle Weight Capacity (Continuous)",
+          "value": "1100 kg (2425 lb)",
+          "bbox": [
+            30.16593360900879,
+            453.46299743652344,
+            545.8340047200521,
+            465.91600036621094
+          ],
+          "raster_sha256": "2fede3b68059cf3895b3a00f9b8d4967eb15b121aea20f58730053169ecd4eb5",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-022",
+            "bbox": [
+              30.16593360900879,
+              453.46299743652344,
+              545.8340047200521,
+              465.91600036621094
+            ],
+            "raster_sha256": "2fede3b68059cf3895b3a00f9b8d4967eb15b121aea20f58730053169ecd4eb5"
+          }
+        },
+        {
+          "key": "Front Axle Weight Capacity (Continuous)",
+          "value": "612 kg (1349 lb)",
+          "bbox": [
+            30.16593360900879,
+            465.91600036621094,
+            545.8340047200521,
+            478.45200602213544
+          ],
+          "raster_sha256": "7f83824a28d5b007079e22dfc244ce8b9625b3e89fccc797f3a6b0e8166c7b01",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-023",
+            "bbox": [
+              30.16593360900879,
+              465.91600036621094,
+              545.8340047200521,
+              478.45200602213544
+            ],
+            "raster_sha256": "7f83824a28d5b007079e22dfc244ce8b9625b3e89fccc797f3a6b0e8166c7b01"
+          }
+        },
+        {
+          "key": "Pump Type",
+          "value": "Gear",
+          "bbox": [
+            30.16593360900879,
+            567.1490173339844,
+            545.8340047200521,
+            579.6020202636719
+          ],
+          "raster_sha256": "f694f6e285eed14809adbd6d9cef1bb55f9cff72218bc0e4cd0e08ef32329e6b",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-024",
+            "bbox": [
+              30.16593360900879,
+              567.1490173339844,
+              545.8340047200521,
+              579.6020202636719
+            ],
+            "raster_sha256": "f694f6e285eed14809adbd6d9cef1bb55f9cff72218bc0e4cd0e08ef32329e6b"
+          }
+        },
+        {
+          "key": "Hydrostatic Pump Type",
+          "value": "Open Center",
+          "bbox": [
+            30.16593360900879,
+            579.6020202636719,
+            545.8340047200521,
+            592.0550231933594
+          ],
+          "raster_sha256": "ef21dcfebaeba8f65cd871bafb061b76561fff64991e913d6690f02aa072389c",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-025",
+            "bbox": [
+              30.16593360900879,
+              579.6020202636719,
+              545.8340047200521,
+              592.0550231933594
+            ],
+            "raster_sha256": "ef21dcfebaeba8f65cd871bafb061b76561fff64991e913d6690f02aa072389c"
+          }
+        },
+        {
+          "key": "System Relief Pressure",
+          "value": "13700 kPa (1987 psi)",
+          "bbox": [
+            30.16593360900879,
+            592.0550231933594,
+            545.8340047200521,
+            604.5080261230469
+          ],
+          "raster_sha256": "02cf370f55e71971ea6c81eb7aea4b645a5d3484714129b8b2d68c2f1d73d4ee",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-026",
+            "bbox": [
+              30.16593360900879,
+              592.0550231933594,
+              545.8340047200521,
+              604.5080261230469
+            ],
+            "raster_sha256": "02cf370f55e71971ea6c81eb7aea4b645a5d3484714129b8b2d68c2f1d73d4ee"
+          }
+        },
+        {
+          "key": "Implement Flow @ 3200 RPM",
+          "value": "13.4 L/min (3.5 gpm)",
+          "bbox": [
+            30.16593360900879,
+            604.5080261230469,
+            545.8340047200521,
+            616.9610290527344
+          ],
+          "raster_sha256": "4f6807ed583796163e2d942aa9f74d2fe9257083c303e54b98f0f58e9ac01a2e",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-027",
+            "bbox": [
+              30.16593360900879,
+              604.5080261230469,
+              545.8340047200521,
+              616.9610290527344
+            ],
+            "raster_sha256": "4f6807ed583796163e2d942aa9f74d2fe9257083c303e54b98f0f58e9ac01a2e"
+          }
+        },
+        {
+          "key": "Steering Flow @ 3200 RPM",
+          "value": "13.4 L/min (3.5 gpm)",
+          "bbox": [
+            30.16593360900879,
+            616.9610290527344,
+            545.8340047200521,
+            629.4144897460938
+          ],
+          "raster_sha256": "1b6892042fbd0b05b3bca62b771d2cd9042757b7f4b8736be4db804ce4e38e91",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-028",
+            "bbox": [
+              30.16593360900879,
+              616.9610290527344,
+              545.8340047200521,
+              629.4144897460938
+            ],
+            "raster_sha256": "1b6892042fbd0b05b3bca62b771d2cd9042757b7f4b8736be4db804ce4e38e91"
+          }
+        },
+        {
+          "key": "Total Pump Flow",
+          "value": "26.8 L/min (7.1 gpm)",
+          "bbox": [
+            30.16593360900879,
+            629.4144897460938,
+            545.8340047200521,
+            641.8680114746094
+          ],
+          "raster_sha256": "a4609531f037829ca40406011c31424df844c6387bd6cb54161395c974ff1c4f",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-029",
+            "bbox": [
+              30.16593360900879,
+              629.4144897460938,
+              545.8340047200521,
+              641.8680114746094
+            ],
+            "raster_sha256": "a4609531f037829ca40406011c31424df844c6387bd6cb54161395c974ff1c4f"
+          }
+        },
+        {
+          "key": "Maximum Operating Pressure",
+          "value": "2000 +/- 150 PSI",
+          "bbox": [
+            30.16593360900879,
+            641.8680114746094,
+            545.8340047200521,
+            654.4040120442709
+          ],
+          "raster_sha256": "98f71b01cb1102161d4ad78ea59529c811d7694ce30ef78889d8a8303243fb3c",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 146,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-030",
+            "bbox": [
+              30.16593360900879,
+              641.8680114746094,
+              545.8340047200521,
+              654.4040120442709
+            ],
+            "raster_sha256": "98f71b01cb1102161d4ad78ea59529c811d7694ce30ef78889d8a8303243fb3c"
+          }
+        }
+      ],
+      "independent_entries": [
+        "KB-JD-2025R-OMTR135773-E3-P138-001"
+      ],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P146-001",
+        "KB-JD-2025R-OMTR153282-K5-P146-002",
+        "KB-JD-2025R-OMTR153282-K5-P146-003",
+        "KB-JD-2025R-OMTR153282-K5-P146-004",
+        "KB-JD-2025R-OMTR153282-K5-P146-006",
+        "KB-JD-2025R-OMTR153282-K5-P146-007",
+        "KB-JD-2025R-OMTR153282-K5-P146-008",
+        "KB-JD-2025R-OMTR153282-K5-P146-009",
+        "KB-JD-2025R-OMTR153282-K5-P146-010",
+        "KB-JD-2025R-OMTR153282-K5-P146-011",
+        "KB-JD-2025R-OMTR153282-K5-P146-012",
+        "KB-JD-2025R-OMTR153282-K5-P146-013",
+        "KB-JD-2025R-OMTR153282-K5-P146-014",
+        "KB-JD-2025R-OMTR153282-K5-P146-015",
+        "KB-JD-2025R-OMTR153282-K5-P146-016",
+        "KB-JD-2025R-OMTR153282-K5-P146-017",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P146-019",
+        "KB-JD-2025R-OMTR153282-K5-P146-020",
+        "KB-JD-2025R-OMTR153282-K5-P146-021",
+        "KB-JD-2025R-OMTR153282-K5-P146-022",
+        "KB-JD-2025R-OMTR153282-K5-P146-023",
+        "KB-JD-2025R-OMTR153282-K5-P146-024",
+        "KB-JD-2025R-OMTR153282-K5-P146-025",
+        "KB-JD-2025R-OMTR153282-K5-P146-026",
+        "KB-JD-2025R-OMTR153282-K5-P146-027",
+        "KB-JD-2025R-OMTR153282-K5-P146-028",
+        "KB-JD-2025R-OMTR153282-K5-P146-029",
+        "KB-JD-2025R-OMTR153282-K5-P146-030",
+        "KB-JD-2025R-OMTR153282-K5-P146-031"
+      ],
+      "original_context": [
+        "Engine Power rated according to SAE J1995."
+      ],
+      "fully_split": true
+    },
+    "139": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 139,
+      "printed_page": "400-2",
+      "full_page_visual_sha256": "af88340203d062733cb559da26b186bfa8eac84fb70f030d37b2bdfd60449d68",
+      "source_rows": [
+        {
+          "key": "Battery Voltage",
+          "value": "12 V",
+          "bbox": [
+            66.16593424479167,
+            102.66900634765625,
+            581.8340047200521,
+            115.12197875976562
+          ],
+          "raster_sha256": "a444b0c97444012813e05daa85780358ac331301f9fa2fd3de93879e434def9b",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-001",
+            "bbox": [
+              66.16593424479167,
+              102.66900634765625,
+              581.8340047200521,
+              115.12197875976562
+            ],
+            "raster_sha256": "a444b0c97444012813e05daa85780358ac331301f9fa2fd3de93879e434def9b"
+          }
+        },
+        {
+          "key": "Battery Cold Cranking Amps @ -18 °C (0 °F)",
+          "value": "500",
+          "bbox": [
+            66.16593424479167,
+            115.12197875976562,
+            581.8340047200521,
+            127.57498168945312
+          ],
+          "raster_sha256": "302f8e55db190637aca1c7a14d2f62a89974c024186b7dc99375e02c5750ca8c",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-002",
+            "bbox": [
+              66.16593424479167,
+              115.12197875976562,
+              581.8340047200521,
+              127.57498168945312
+            ],
+            "raster_sha256": "302f8e55db190637aca1c7a14d2f62a89974c024186b7dc99375e02c5750ca8c"
+          }
+        },
+        {
+          "key": "Alternator Capacity",
+          "value": "40 A",
+          "bbox": [
+            66.16593424479167,
+            127.57498168945312,
+            581.8340047200521,
+            140.1109822591146
+          ],
+          "raster_sha256": "946e711ef0e45d58e4480de093bc9e297982ebe5b7969dcbcd6fc50b7ca1a483",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-003",
+            "bbox": [
+              66.16593424479167,
+              127.57498168945312,
+              581.8340047200521,
+              140.1109822591146
+            ],
+            "raster_sha256": "946e711ef0e45d58e4480de093bc9e297982ebe5b7969dcbcd6fc50b7ca1a483"
+          }
+        },
+        {
+          "key": "Fuel Tank",
+          "value": "20.4 L (5.3 gal)",
+          "bbox": [
+            66.16593424479167,
+            219.2599894205729,
+            581.8340047200521,
+            231.7965087890625
+          ],
+          "raster_sha256": "afb38b490b2fb06b71aaf1407bbeca4d4d83490fe07eed8336f1e626d3af7414",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-004",
+            "bbox": [
+              66.16593424479167,
+              219.2599894205729,
+              581.8340047200521,
+              231.7965087890625
+            ],
+            "raster_sha256": "afb38b490b2fb06b71aaf1407bbeca4d4d83490fe07eed8336f1e626d3af7414"
+          }
+        },
+        {
+          "key": "Cooling System OOS",
+          "value": "3.7 L (3.9 qt)",
+          "bbox": [
+            66.16593424479167,
+            231.7965087890625,
+            581.8340047200521,
+            244.25
+          ],
+          "raster_sha256": "0d86eb24d67a82986e10fe0684886ab31600a28ac5ebb4d56e6e8a3c06955b51",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-005",
+            "bbox": [
+              66.16593424479167,
+              231.7965087890625,
+              581.8340047200521,
+              244.25
+            ],
+            "raster_sha256": "0d86eb24d67a82986e10fe0684886ab31600a28ac5ebb4d56e6e8a3c06955b51"
+          }
+        },
+        {
+          "key": "Cooling System Cab",
+          "value": "4.6 L (4.9 qt)",
+          "bbox": [
+            66.16593424479167,
+            244.25,
+            581.8340047200521,
+            256.7030029296875
+          ],
+          "raster_sha256": "badd5c31b3bba46e82f6517b5458c48e4519e1b41fe7a8bbbc9a77fb777cedb8",
+          "entry_id": "KB-JD-2025R-OMTR135773-E3-P139-001"
+        },
+        {
+          "key": "Crankcase with Filter",
+          "value": "2.7 L (2.9 qt)",
+          "bbox": [
+            66.16593424479167,
+            256.7030029296875,
+            581.8340047200521,
+            269.156005859375
+          ],
+          "raster_sha256": "0d68c1504dfc5db9e8f324e9289d8432736b5c8c8be7125a4f81d4e85d696c47",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-006",
+            "bbox": [
+              66.16593424479167,
+              244.25,
+              581.8340047200521,
+              256.7030029296875
+            ],
+            "raster_sha256": "32336f7ea7ddf2ab2fd9307de1ea1e7ae494661f4cc8487891486a0db0077f20"
+          }
+        },
+        {
+          "key": "Transmission and Hydraulic System",
+          "value": "14.4 L (3.8 gal)",
+          "bbox": [
+            66.16593424479167,
+            269.156005859375,
+            581.8340047200521,
+            281.60899353027344
+          ],
+          "raster_sha256": "aa488705f7114f982c7256dbd52c97bf7b27560419502365b5ce326dca550a19",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-007",
+            "bbox": [
+              66.16593424479167,
+              256.7030029296875,
+              581.8340047200521,
+              269.156005859375
+            ],
+            "raster_sha256": "d721263fce003ae98c8892a68f180004dbb8d8a3b5fe70808c90c6d054764b66"
+          }
+        },
+        {
+          "key": "Front Axle",
+          "value": "2.8 L (3.0 qt)",
+          "bbox": [
+            66.16593424479167,
+            281.60899353027344,
+            581.8340047200521,
+            294.14499918619794
+          ],
+          "raster_sha256": "6ed64444428152ce5ccf5eff81ae2d4b5a0aaaccade66ebf90f2ccf3e9a3d3f0",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-008",
+            "bbox": [
+              66.16593424479167,
+              269.156005859375,
+              581.8340047200521,
+              281.69199625651044
+            ],
+            "raster_sha256": "64f0aab7ec18e0697c2596a73987865b14e02b45f3fde63c7a03321935f8cb45"
+          }
+        },
+        {
+          "key": "Forward and Reverse Low Range",
+          "value": "9.0 km/h (5.6 mph)",
+          "bbox": [
+            66.16593424479167,
+            427.6280059814453,
+            581.8340047200521,
+            440.08099365234375
+          ],
+          "raster_sha256": "a77c5884e8267f8755970ab418ba6b51bafca459d361b16143bd92138a6ebc7e",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-009",
+            "bbox": [
+              66.16593424479167,
+              415.1750030517578,
+              581.8340047200521,
+              427.6280059814453
+            ],
+            "raster_sha256": "b98bd3ecbe38801068df1d0550ae0f04d9d38adcc46911ee96fe07cb26a010ed"
+          }
+        },
+        {
+          "key": "Forward and Reverse High Range",
+          "value": "19.8 km/h (12.3 mph)",
+          "bbox": [
+            66.16593424479167,
+            440.08099365234375,
+            581.8340047200521,
+            452.6169942220052
+          ],
+          "raster_sha256": "6dd91f85e8e7b61cf95c5ce8a83fe519b037a20565f9cec0c2a44e324028ab70",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-010",
+            "bbox": [
+              66.16593424479167,
+              427.6280059814453,
+              581.8340047200521,
+              440.1639912923177
+            ],
+            "raster_sha256": "618bdf5578693c6db3e69b49b8f6df95de3975abbf6feffde74bcc6929484dd4"
+          }
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1600 mm (63 in)",
+          "bbox": [
+            66.16593424479167,
+            564.1000061035156,
+            581.8340047200521,
+            576.5530090332031
+          ],
+          "raster_sha256": "463d9c67059ed7a90c2dd9336f8f78842df5debe4a72506f39dcdc230e8a3349",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-011",
+            "bbox": [
+              66.16593424479167,
+              551.6470031738281,
+              581.8340047200521,
+              564.1000061035156
+            ],
+            "raster_sha256": "f2885058bf34e6d8d84c55aa9df99c104c890b94d0120b7833fe3e238c453fbd"
+          }
+        },
+        {
+          "key": "Overall Length—Base Tractor",
+          "value": "2808 mm (111 in)",
+          "bbox": [
+            66.16593424479167,
+            576.5530090332031,
+            581.8340047200521,
+            589.0060119628906
+          ],
+          "raster_sha256": "9eda722ef4782396ca9f600d09232fd474dc8ca4a37d131084da842b07631d98",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-012",
+            "bbox": [
+              66.16593424479167,
+              564.1000061035156,
+              581.8340047200521,
+              576.5530090332031
+            ],
+            "raster_sha256": "d0790e8d4d21df6c469eda5190f58a5ecc6b44158c7b95fcecbaa2a8100f691a"
+          }
+        },
+        {
+          "key": "Overall Width",
+          "value": "1255 mm (49 in)",
+          "bbox": [
+            66.16593424479167,
+            589.0060119628906,
+            581.8340047200521,
+            601.5420125325521
+          ],
+          "raster_sha256": "e6753a7c0cbc2078ec53b453b66d81b02a9ffe4c51b412bf8f8fbe2ccb3a1410",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-013",
+            "bbox": [
+              66.16593424479167,
+              576.5530090332031,
+              581.8340047200521,
+              589.0890096028646
+            ],
+            "raster_sha256": "407f427235b33b449a1b7c1270b6fe811b5d441a9cf15ee4b27d55954ff3579e"
+          }
+        }
+      ],
+      "independent_entries": [
+        "KB-JD-2025R-OMTR135773-E3-P139-001"
+      ],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P147-001",
+        "KB-JD-2025R-OMTR153282-K5-P147-002",
+        "KB-JD-2025R-OMTR153282-K5-P147-003",
+        "KB-JD-2025R-OMTR153282-K5-P147-004",
+        "KB-JD-2025R-OMTR153282-K5-P147-005",
+        "KB-JD-2025R-OMTR153282-K5-P147-006",
+        "KB-JD-2025R-OMTR153282-K5-P147-007",
+        "KB-JD-2025R-OMTR153282-K5-P147-008",
+        "KB-JD-2025R-OMTR153282-K5-P147-009",
+        "KB-JD-2025R-OMTR153282-K5-P147-010",
+        "KB-JD-2025R-OMTR153282-K5-P147-011",
+        "KB-JD-2025R-OMTR153282-K5-P147-012",
+        "KB-JD-2025R-OMTR153282-K5-P147-013"
+      ],
+      "original_context": [
+        "Ground Speeds: Machine equipped with R4 tires and operated at 3200 engine rpm.",
+        "Dimensions and Height from Ground: Machine equipped with R4 tires."
+      ],
+      "fully_split": true
+    },
+    "140": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 140,
+      "printed_page": "400-3",
+      "full_page_visual_sha256": "52aab8517a9b4f96a7216f8c873e776a5c17182da2dbe12e60fe24495f625a5c",
+      "source_rows": [
+        {
+          "key": "Overall Height (R4 Tires)",
+          "value": "2383 mm (94 in)",
+          "bbox": [
+            30.16593360900879,
+            78.71298217773438,
+            545.8340047200521,
+            91.16702270507812
+          ],
+          "raster_sha256": "ae25164fa7b97eee5108dd876d818587f6115652e0d0759f931973b0cdbb708e",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-014",
+            "bbox": [
+              66.16593424479167,
+              700.5715026855469,
+              581.8340047200521,
+              713.0246276855469
+            ],
+            "raster_sha256": "47a565044d130aa58f4307cdd3224894ae0339d4cce62aac9bdef8dfc50aec84"
+          }
+        },
+        {
+          "key": "Height to top of ROPS folded (R4 Tires)",
+          "value": "1809 mm (72 in)",
+          "bbox": [
+            30.16593360900879,
+            91.16702270507812,
+            545.8340047200521,
+            103.7030029296875
+          ],
+          "raster_sha256": "d968cce702c927ffb1c10b84395465d7af8356c27788c844a73914d101d00562",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 147,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-015",
+            "bbox": [
+              66.16593424479167,
+              713.0246276855469,
+              581.8340047200521,
+              725.4778137207031
+            ],
+            "raster_sha256": "8bc9e4aa4255cca6da089f13194b11ec0d7641164b886b681f11dae54e0e24ff"
+          }
+        },
+        {
+          "key": "Front Axle Clearance",
+          "value": "316 mm (12.5 in.)",
+          "bbox": [
+            30.16593360900879,
+            192.39901733398438,
+            545.8340047200521,
+            204.93501790364584
+          ],
+          "raster_sha256": "35e2085d94f0e2c2783047e6a5e6c67c7cc20a49538b0f0f03c0911b4667224a",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-001",
+            "bbox": [
+              30.16593360900879,
+              145.57498168945312,
+              545.8340047200521,
+              158.1116739908854
+            ],
+            "raster_sha256": "1d1f9f1d27e7b293a07f98cdd4dca380a8f4e4f239b1343a9bac554d0fdd8c9c"
+          }
+        },
+        {
+          "key": "Turning Radius",
+          "value": "2.65 m (8.7 ft)",
+          "bbox": [
+            30.16593360900879,
+            293.6320037841797,
+            545.8340047200521,
+            306.1680094401042
+          ],
+          "raster_sha256": "4d14522a902854f075f7ec9d667f3b7f76c6baa292c626d2a11bfb398048ff36",
+          "entry_id": "KB-JD-2025R-OMTR135773-E3-P140-001"
+        },
+        {
+          "key": "Base Tractor Weight",
+          "value": "851 kg (1876 lb)",
+          "bbox": [
+            30.16593360900879,
+            428.6499938964844,
+            545.8340047200521,
+            441.18700154622394
+          ],
+          "raster_sha256": "9f25f6888972f5b1f424af0cd2240be57157cf2f561367443f49f6872552274c",
+          "entry_id": "KB-JD-2025R-OMTR135773-E3-P140-002"
+        },
+        {
+          "key": "3-Point Hitch Type",
+          "value": "Limited Category 1",
+          "bbox": [
+            30.16593360900879,
+            529.8829956054688,
+            545.8340047200521,
+            542.3360290527344
+          ],
+          "raster_sha256": "5a4b97979098b9c50e875d95506649a228624d6485b36f9c7c74831653989f88",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-006",
+            "bbox": [
+              30.16593360900879,
+              498.5010070800781,
+              545.8340047200521,
+              510.95399475097656
+            ],
+            "raster_sha256": "4f2b0eb78d97db8522098aa46c8f0ee26255efdf76e1abc4d3fc993507eec50f"
+          }
+        },
+        {
+          "key": "3-Point Hitch Lift Capacity—61 cm (24 in.) behind arms",
+          "value": "415 kg (914 lb)",
+          "bbox": [
+            30.16593360900879,
+            542.3360290527344,
+            545.8340047200521,
+            554.7889709472656
+          ],
+          "raster_sha256": "5e388329d3b3efb591b6bd1a4cc34d755bd5619148e4627138d2c284d35439af",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-007",
+            "bbox": [
+              30.16593360900879,
+              510.95399475097656,
+              545.8340047200521,
+              523.4079895019531
+            ],
+            "raster_sha256": "8713165014a6a34ef2e552565a3dbebef82353c402c6f6d3adfe421c44208bbc"
+          }
+        },
+        {
+          "key": "3-Point Hitch Lift Capacity—at lift link ends",
+          "value": "574 kg (1265 lb)",
+          "bbox": [
+            30.16593360900879,
+            554.7889709472656,
+            545.8340047200521,
+            567.3256632486979
+          ],
+          "raster_sha256": "5fcfb185e6c511face396e44f38bd86a3ccffc4e36a9d097802bcac8b09d10da",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-008",
+            "bbox": [
+              30.16593360900879,
+              523.4079895019531,
+              545.8340047200521,
+              535.9439900716146
+            ],
+            "raster_sha256": "0e9499eaa4efa949e7df1f6b3baed888f42c7d9c9e533d510b8fe62206f61436"
+          }
+        },
+        {
+          "key": "Coupling Devices",
+          "value": "Hitch Plate",
+          "bbox": [
+            30.16593360900879,
+            646.4750162760416,
+            545.8340047200521,
+            659.010986328125
+          ],
+          "raster_sha256": "59979b03b752d78af3916b78537b210d18837e1cff07394589d933f087a3fdeb",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-009",
+            "bbox": [
+              30.16593360900879,
+              615.0929972330729,
+              545.8340047200521,
+              627.6289978027344
+            ],
+            "raster_sha256": "4f09fd35edc317488009e118d8735610543cb1a59c4baf107e56eb893ebe093a"
+          }
+        },
+        {
+          "key": "Maximum Vertical Load (kg)",
+          "value": "296",
+          "bbox": [
+            30.16593360900879,
+            659.010986328125,
+            545.8340047200521,
+            671.4639892578125
+          ],
+          "raster_sha256": "5075fee26bc8ee5058b549ed915d4f6fdc8c1714f607dd3e011fc8d2405b5920",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-010",
+            "bbox": [
+              30.16593360900879,
+              627.6289978027344,
+              545.8340047200521,
+              640.0820007324219
+            ],
+            "raster_sha256": "5018703227479bd726d09c99c7b4806ab9b69388fea0e0f701fc18aa600a1e79"
+          }
+        },
+        {
+          "key": "Maximum Horizontal Load (kg)",
+          "value": "1370",
+          "bbox": [
+            30.16593360900879,
+            671.4639892578125,
+            545.8340047200521,
+            684.0
+          ],
+          "raster_sha256": "ef59e0fae7686b740cdf55dc46217257f2c72985241678088b6eadc12731b465",
+          "matching_edition": {
+            "source_id": "SRC-JD-2025R-OMTR153282-K5",
+            "physical_page": 148,
+            "entry_id": "KB-JD-2025R-OMTR153282-K5-P148-011",
+            "bbox": [
+              30.16593360900879,
+              640.0820007324219,
+              545.8340047200521,
+              652.6180013020834
+            ],
+            "raster_sha256": "e0d29a502e35d16d0d90671d237d6c14023eabf336bd6db441337508ba2fd78e"
+          }
+        }
+      ],
+      "independent_entries": [
+        "KB-JD-2025R-OMTR135773-E3-P140-001",
+        "KB-JD-2025R-OMTR135773-E3-P140-002"
+      ],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P147-014",
+        "KB-JD-2025R-OMTR153282-K5-P147-015",
+        "KB-JD-2025R-OMTR153282-K5-P148-001",
+        "KB-JD-2025R-OMTR153282-K5-P148-006",
+        "KB-JD-2025R-OMTR153282-K5-P148-007",
+        "KB-JD-2025R-OMTR153282-K5-P148-008",
+        "KB-JD-2025R-OMTR153282-K5-P148-009",
+        "KB-JD-2025R-OMTR153282-K5-P148-010",
+        "KB-JD-2025R-OMTR153282-K5-P148-011"
+      ],
+      "original_context": [
+        "Machine Weight: ROPS, 3-point hitch, standard R4 tires and all fluids."
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "exact": 392,
+    "entries": 56,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-001",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机制造商，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机制造商 为 洋马 Yanmar。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-001",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-001｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-001｜2025R K5 发动机制造商\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.44）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-002",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机型号，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机型号 为 3TNV80F-NCJT。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-002",
+      "retrieved": [
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-002｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-002｜2025R K5 发动机型号\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.33）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-003",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机燃料类型，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机燃料类型 为 柴油。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-003",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-003",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-003｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-003｜2025R K5 发动机燃料类型\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.57）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-004",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机总功率，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机总功率 为 17.8 kW (23.9 hp)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-004",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-031",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-004｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-004｜2025R K5 发动机总功率\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.50）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-006",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机低怠速，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机低怠速 为 1575 rpm。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-006",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-008",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-073",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-006｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-006｜2025R K5 发动机低怠速\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.44）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-007",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机额定转速，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机额定转速 为 3200 rpm。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-007",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-007｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-007｜2025R K5 发动机额定转速\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.48）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-008",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机高怠速，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机高怠速 为 3370 rpm。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-008",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-008",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-073",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-008｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-008｜2025R K5 发动机高怠速\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.48）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-009",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机工作转速范围，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机工作转速范围 为 1575—3370 rpm。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-009",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-009｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-009｜2025R K5 发动机工作转速范围\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.56）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-010",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机在额定转速下的扭矩，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机在额定转速下的扭矩 为 53.1（39.2 lb·ft）。53.1 旁原表未单独打印公制单位，数值引用需保留这一原件缺项。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-010",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-010｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-010｜2025R K5 发动机在额定转速下的扭矩\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：资料核验\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.67）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-011",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机在1625转时的最大扭矩，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机在1625转时的最大扭矩 为 62 N·m (45.7 lb·ft)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-011",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-027",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-028",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-011｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-011｜2025R K5 发动机在1625转时的最大扭矩\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.61）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-012",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机排量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机排量 为 1.267 L。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-012",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-012｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-012｜2025R K5 发动机排量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.39）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-013",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机气缸数量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机气缸数量 为 3。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-013",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-013",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-013｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-013｜2025R K5 发动机气缸数量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.54）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-014",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机冷却系统形式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机冷却系统形式 为 水泵。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-014",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-015",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-016",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-017",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-014｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-014｜2025R K5 发动机冷却系统形式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.40）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-015",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油滤清器形式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机机油滤清器形式 为 单滤芯。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-015",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-015",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-016",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-070",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-015｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-015｜2025R K5 发动机机油滤清器形式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.57）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-016",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机空气滤清器形式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机空气滤清器形式 为 干式，带安全滤芯。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-016",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-016",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-015",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-017",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-020",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-016｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-016｜2025R K5 发动机空气滤清器形式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.60）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-017",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机起动辅助形式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机起动辅助形式 为 预热塞。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-017",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-017",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-071",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-072",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-074",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-017｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-017｜2025R K5 发动机起动辅助形式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.52）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-018",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。整机传动类型，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 整机传动类型 为 静液压传动，四轮驱动。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-018",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-018",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P150-114",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-003",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-018｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-018｜2025R K5 整机传动类型\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.57）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-019",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。静液压传动速度范围档数，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 静液压传动速度范围档数 为 两个速度范围。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-019",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-019",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-018",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-025",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-019｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-019｜2025R K5 静液压传动速度范围档数\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.68）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-020",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。机械前驱标准配装，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 机械前驱标准配装 为 标准配置。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-020",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-020",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-044",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-020｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-020｜2025R K5 机械前驱标准配装\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.58）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-021",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。最终传动机构形式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 最终传动机构形式 为 直齿圆柱齿轮。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-021",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-021",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-015",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-021｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-021｜2025R K5 最终传动机构形式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.63）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-022",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。后桥连续承载能力，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 后桥连续承载能力 为 1100 kg (2425 lb)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-022",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-022",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-023",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-037",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-022｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-022｜2025R K5 后桥连续承载能力\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.64）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-023",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。前桥连续承载能力，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 前桥连续承载能力 为 612 kg (1349 lb)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-023",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-023",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-022",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-037",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-023｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-023｜2025R K5 前桥连续承载能力\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.66）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-024",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。液压泵型式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 液压泵型式 为 齿轮泵。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-024",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-024",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-025",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-029",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-024｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-024｜2025R K5 液压泵型式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.50）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-025",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。静液压泵原表型式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 静液压泵原表型式 为 Open Center（原表标记为开式中心）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-025",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-025",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-024",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-019",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-025｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-025｜2025R K5 静液压泵原表型式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.64）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-026",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。液压系统名义溢流压力，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 液压系统名义溢流压力 为 13700 kPa（1987 psi）。这是名义溢流压力，最大工作压力及公差另有一行。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-026",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-026",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-030",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-020",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-026｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-026｜2025R K5 液压系统名义溢流压力\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.61）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-027",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机3200转时机具液压流量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机3200转时机具液压流量 为 13.4 L/min (3.5 gpm)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-027",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-027",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-028",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-033",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-027｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-027｜2025R K5 发动机3200转时机具液压流量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.62）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-028",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机3200转时转向液压流量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 发动机3200转时转向液压流量 为 13.4 L/min (3.5 gpm)。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-028",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-028",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-027",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-028｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-028｜2025R K5 发动机3200转时转向液压流量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.64）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-029",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。液压泵总流量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 液压泵总流量 为 26.8 L/min (7.1 gpm)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-029",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-029",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-024",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-025",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-029｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-029｜2025R K5 液压泵总流量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.55）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-030",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。液压系统最大工作压力及公差，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 液压系统最大工作压力及公差 为 2000 +/- 150 PSI。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-030",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-030",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-026",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-020",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-030｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-030｜2025R K5 液压系统最大工作压力及公差\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.72）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-001",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池标称电压，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 蓄电池标称电压 为 12 V。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-001",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-033",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-001｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-001｜2025R K5 蓄电池标称电压\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.60）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-002",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池零下18摄氏度冷起动电流，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 蓄电池零下18摄氏度冷起动电流 为 500 A。表头单位为 A，工况 −18 °C（0 °F）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-002",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-034",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-017",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-013",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-002｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-002｜2025R K5 蓄电池零下18摄氏度冷起动电流\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.70）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-003",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。交流发电机容量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 交流发电机容量 为 40 A。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-003",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-003",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P150-114",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-003｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-003｜2025R K5 交流发电机容量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.54）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-004",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。油箱额定容积，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 油箱额定容积 为 20.4 L (5.3 gal)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-004",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P150-114",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-004｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-004｜2025R K5 油箱额定容积\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.59）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-005",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。开放操作台版本冷却系统容量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 开放操作台版本冷却系统容量 为 3.7 L（3.9 qt）。限开放式操作台 OOS，驾驶室版需查单独原厂容量。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-005",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-005",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR135773-E3-P139-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-044",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-005｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-005｜2025R K5 开放操作台版本冷却系统容量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.67）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-006",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。更换机滤时曲轴箱油液容量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 更换机滤时曲轴箱油液容量 为 2.7 L（2.9 qt）。限带机油滤清器的曲轴箱容量。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-006",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-008",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-006｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-006｜2025R K5 更换机滤时曲轴箱油液容量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.70）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-007",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。传动和液压系统油液容量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 传动和液压系统油液容量 为 14.4 L (3.8 gal)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-007",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P005-003",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-026",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-030",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-007｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-007｜2025R K5 传动和液压系统油液容量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.64）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-008",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。前桥油液容量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 前桥油液容量 为 2.8 L (3.0 qt)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-008",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-008",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-008｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-008｜2025R K5 前桥油液容量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.49）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-009",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。低速范围前进和倒车车速，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 低速范围前进和倒车车速 为 9.0 km/h (5.6 mph)。原厂此表以 R4 轮胎和发动机 3200 r/min 计算。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-009",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-009｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-009｜2025R K5 低速范围前进和倒车车速\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.74）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-010",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。高速范围前进和倒车车速，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 高速范围前进和倒车车速 为 19.8 km/h (12.3 mph)。原厂此表以 R4 轮胎和发动机 3200 r/min 计算。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-010",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-010｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-010｜2025R K5 高速范围前进和倒车车速\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.74）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-011",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。R4配置的整机轴距，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 R4配置的整机轴距 为 1600 mm (63 in)。原厂此表用于配装 R4 轮胎的整机尺寸。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-011",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-013",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-011｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-011｜2025R K5 R4配置的整机轴距\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.60）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-012",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。R4标准基础整机的全长，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 R4标准基础整机的全长 为 2808 mm (111 in)。原厂此表用于配装 R4 轮胎的整机尺寸。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-012",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR135773-E3-P140-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-012｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-012｜2025R K5 R4标准基础整机的全长\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.73）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-013",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。R4配置整机宽度，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 R4配置整机宽度 为 1255 mm (49 in)。原厂此表用于配装 R4 轮胎的整机尺寸。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页 KB-JD-2025R-OMTR153282-K5-P147-013",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-013",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-013｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-013｜2025R K5 R4配置整机宽度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.63）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-014",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。R4配置的整机原表总高度，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 的标准 R4 轮胎配装整机总高为 2383 mm（94 in）。按第 139 物理页末至第 140 物理页的车高表使用。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P147-014",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-013",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-014｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-014｜2025R K5 R4配置的整机原表总高度\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.68）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P147-015",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。R4轮胎且防翻架折叠时的车高，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 表列 R4 轮胎且防翻架折叠时至顶部为 1809 mm（72 in）。使用前按原册核对防翻架要求。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P147-015",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-015",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR135773-E3-P140-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-017",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P147-015｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P147-015｜2025R K5 R4轮胎且防翻架折叠时的车高\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.73）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-001",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。前桥离地间隙，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 前桥离地间隙 为 316 mm (12.5 in.)。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-001",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P006-003",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P150-114",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-001｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-001｜2025R K5 前桥离地间隙\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.53）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-006",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。三点悬挂的原厂类别，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 三点悬挂的原厂类别 为 限用一类（Limited Category 1）。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-006",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR135773-E3-P140-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-022",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P004-029",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-006｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-006｜2025R 三点悬挂的原厂类别\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.62）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-007",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。提升臂后61厘米处举升能力，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 提升臂后61厘米处举升能力 为 415 kg (914 lb)。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-007",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-008",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-023",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-007｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-007｜2025R K5 提升臂后61厘米处举升能力\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.70）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-008",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。提升连杆端的举升能力，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 提升连杆端的举升能力 为 574 kg (1265 lb)。按原厂注明的测点或悬挂类别使用，随实际配装及载荷限制核对。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-008",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-008",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P150-114",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-008｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-008｜2025R K5 提升连杆端的举升能力\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.66）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-009",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。牵引联接装置型式，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 牵引联接装置型式 为 牵引联接板（Hitch Plate）。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-009",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P006-007",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-009｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-009｜2025R K5 牵引联接装置型式\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.61）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-010",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。牵引联接板允许最大垂直载荷，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 牵引联接板允许最大垂直载荷 为 296 kg。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。表列牵引板的竖向载荷上限。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-010",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P149-093",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P149-091",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-010｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-010｜2025R K5 牵引联接板允许最大垂直载荷\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.77）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P148-011",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。牵引联接板允许最大水平载荷，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂规格表列 牵引联接板允许最大水平载荷 为 1370 kg。按原厂牵引联接板和本整机装配使用，额外核对轮胎、车辆配重和交通规定。表列牵引板的水平方向载荷为 Horizontal Load，保留手册用语和原表 kg 单位。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页 KB-JD-2025R-OMTR153282-K5-P148-011",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-011",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-010",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-009",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P149-093",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P148-011｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P148-011｜2025R K5 牵引联接板允许最大水平载荷\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.76）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P146-031",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。发动机功率，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册发动机表注写明发动机功率按 SAE J1995 评定。表中的 PTO 功率另标为厂家估值。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-031",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-031",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR153282-K5-P146-031｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR153282-K5-P146-031｜2025R K5 发动机功率测定标准\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/JohnDeere-2025R-OMTR153282-K5.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页\n核验状态：引用选页已核对。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.18）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P138-001",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。厂家估算的PTO输出功率，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 厂家估算动力输出功率为 12.8 kW（17.2 hp）。原表为厂家 PTO 功率估值。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页，原印项 Manufacturer’s Estimated PTO Horsepower。 KB-JD-2025R-OMTR135773-E3-P138-001",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR135773-E3-P138-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-031",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR135773-E3-P138-001｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR135773-E3-P138-001｜2025R E3 厂家估算的动力输出功率\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-2025R-E3发动机与整机规格.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第138页，印刷第400-1页，原印项 Manufacturer’s Estimated PTO Horsepower。\n核验状态：自动复核通过。已目视核对证据页原表的值、单位及适用范围。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.50）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P139-001",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001，实车配有驾驶室。冷却系统，驾驶室，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂容量表的驾驶室版冷却系统为 4.6 L（4.9 qt）。按实际配有驾驶室的配置使用。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第139页，印刷第400-2页，原印项 Cooling System Cab。 KB-JD-2025R-OMTR135773-E3-P139-001",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR135773-E3-P139-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-005",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P146-014",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P003-044",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR135773-E3-P139-001｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR135773-E3-P139-001｜2025R E3 驾驶室版冷却系统容量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-2025R-E3发动机与整机规格.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第139页，印刷第400-2页，原印项 Cooling System Cab。\n核验状态：自动复核通过。已目视核对证据页原表的值、单位及适用范围。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.25）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P140-001",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001。转弯半径，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂的转弯半径为 2.65 m（8.7 ft）。这是本册原印规格。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页，原印项 Turning Radius。 KB-JD-2025R-OMTR135773-E3-P140-001",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR135773-E3-P140-001",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-P006-004",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P150-114",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR135773-E3-P140-001｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR135773-E3-P140-001｜2025R E3 原厂规格表转弯半径\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-2025R-E3发动机与整机规格.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页，原印项 Turning Radius。\n核验状态：自动复核通过。已目视核对证据页原表的值、单位及适用范围。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.23）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR135773-E3-P140-002",
+      "model": "2025R",
+      "question": "北美版，随车手册 OMTR135773 E3，整机序列号 NP000001，实车配防翻架、三点悬挂和标准 R4 轮胎。基础整机重量，手册是怎么说的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂表列基础整机 851 kg（1876 lb）。表注条件为防翻架、三点悬挂、标准 R4 轮胎和全部油液。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页，原印项 Base Tractor Weight。 KB-JD-2025R-OMTR135773-E3-P140-002",
+      "retrieved": [
+        [
+          "KB-JD-2025R-OMTR135773-E3-P140-002",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-012",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P147-015",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ],
+        [
+          "KB-JD-2025R-OMTR153282-K5-P148-006",
+          "SRC-JD-OMTR135773-E3-NA",
+          "matched"
+        ]
+      ],
+      "expected": "条目：KB-JD-2025R-OMTR135773-E3-P140-002｜来源编号：SRC-JD-OMTR135773-E3-NA｜章节：KB-JD-2025R-OMTR135773-E3-P140-002｜2025R E3 带防翻架三点悬挂及标准 R4 轮胎的基础整机重量\n知识文档：知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261208-维修手册拆分/约翰迪尔-2025R-E3发动机与整机规格.md\n品牌／型号：约翰迪尔／2025R｜资料版本：OMTR135773 E3 北美版英文\n原始资料：知识库/原始农机说明书/约翰迪尔/OMTR135773-E3/来源记录.md｜来源网址：https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1\n资料标题：John Deere 2025R Operator’s Manual, OMTR135773 E3\n原文定位：PDF物理第140页，印刷第400-3页，原印项 Base Tractor Weight。\n核验状态：自动复核通过。已目视核对证据页原表的值、单位及适用范围。｜资料类别：机型资料\n检索层级：exact；归档品牌与明确型号适用性筛选；向量语义亦支持（余弦 0.36）。\n适用性：品牌／型号匹配，市场、配置及手册版本仍需核对\n适用限制：限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。\n限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。"
+    },
+    {
+      "book": "OMTR135773",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配防翻架、三点悬挂、标准 R4 轮胎。厂家估算的PTO输出功率是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 厂家估算动力输出功率为 12.8 kW（17.2 hp）。原表为厂家 PTO 功率估值。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第138页，印刷第400-1页，原印项 Manufacturer’s Estimated PTO Horsepower。 KB-JD-2025R-OMTR135773-E3-P138-001"
+    },
+    {
+      "book": "OMTR153282",
+      "question": "北美版随车手册 OMTR153282 K5，整机序列号 RS000001，实车配防翻架、三点悬挂、标准 R4 轮胎。厂家估算的PTO输出功率是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，K5 原厂规格表列 厂家估算的PTO输出功率 为 13.6 kW (18.2 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第146页，印刷第400-1页，Engine Specifications 原表 Manufacturer’s Estimated PTO Horsepower。 KB-JD-2025R-OMTR153282-K5-P146-005"
+    },
+    {
+      "book": "OMTR135773",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配防翻架、三点悬挂、标准 R4 轮胎。原册转弯半径是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂的转弯半径为 2.65 m（8.7 ft）。这是本册原印规格。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页，原印项 Turning Radius。 KB-JD-2025R-OMTR135773-E3-P140-001"
+    },
+    {
+      "book": "OMTR153282",
+      "question": "北美版随车手册 OMTR153282 K5，整机序列号 RS000001，实车配防翻架、三点悬挂、标准 R4 轮胎。原册转弯半径是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，K5 原厂规格表列 原厂规格表转弯半径 为 2.51 m (8.2 ft)。",
+      "source": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第148页，印刷第400-3页，Turning Radius 原表 Turning Radius。 KB-JD-2025R-OMTR153282-K5-P148-002"
+    },
+    {
+      "book": "OMTR135773",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配防翻架、三点悬挂、标准 R4 轮胎。基础整机重量是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，E3 原厂表列基础整机 851 kg（1876 lb）。表注条件为防翻架、三点悬挂、标准 R4 轮胎和全部油液。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第140页，印刷第400-3页，原印项 Base Tractor Weight。 KB-JD-2025R-OMTR135773-E3-P140-002"
+    },
+    {
+      "book": "OMTR153282",
+      "question": "北美版随车手册 OMTR153282 K5，整机序列号 RS000001，实车配防翻架、三点悬挂、标准 R4 轮胎。基础整机重量是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，K5 原厂规格表列 标准R4和半箱油时基础整机重量 为 1327 kg (2925 lb)。该空载分布仅对应带防翻架、三点悬挂、标准 R4 轮胎、全部规定油液且半箱燃油的整机。",
+      "source": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第148页，印刷第400-3页，Machine Weight 原表 Base Tractor Weight。 KB-JD-2025R-OMTR153282-K5-P148-003"
+    }
+  ],
+  "index_errors": 0
+}
