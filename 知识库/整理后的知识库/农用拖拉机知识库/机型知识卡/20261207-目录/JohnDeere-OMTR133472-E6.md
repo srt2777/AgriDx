@@ -1490,3 +1490,94 @@
 - 图表查值：术语缩写表、Glossary of Terms＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Glossary of Terms」（术语缩写表）指向印刷第425-1页（PDF物理第323页）。目录章节 Glossary.
 - 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第10页，印刷第vii页，原厂目录 Glossary of Terms。
+
+## KB-JD-OMTR133472-E6-DIR-R-P005-001｜OMTR133472 E6 目录：发动机转速（Operating the Engine—Open Operator’s Station Tractors 40A-7）
+
+- 手册要点：原厂目录的「Engine Speeds」（发动机转速）指向印刷第40A-7页（PDF物理第72页）。目录章节 Operating the Engine—Open Operator’s Station Tractors。
+- 图表查值：发动机转速、Engine Speeds＋目录、索引、页码、在哪、哪一页、哪页＋40A-7｜原厂目录的「Engine Speeds」（发动机转速）指向印刷第40A-7页（PDF物理第72页）。目录章节 Operating the Engine—Open Operator’s Station Tractors。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第5页，印刷第ii页，原厂目录 Engine Speeds。
+
+## KB-JD-OMTR133472-E6-DIR-R-P005-002｜OMTR133472 E6 目录：发动机停机（Operating the Engine—Open Operator’s Station Tractors 40A-7）
+
+- 手册要点：原厂目录的「Engine Shutof」（发动机停机）指向印刷第40A-7页（PDF物理第72页）。目录章节 Operating the Engine—Open Operator’s Station Tractors。
+- 图表查值：发动机停机、Engine Shutof＋目录、索引、页码、在哪、哪一页、哪页＋40A-7｜原厂目录的「Engine Shutof」（发动机停机）指向印刷第40A-7页（PDF物理第72页）。目录章节 Operating the Engine—Open Operator’s Station Tractors。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第5页，印刷第ii页，原厂目录 Engine Shutof。
+
+## KB-JD-OMTR133472-E6-DIR-R-P005-003｜OMTR133472 E6 目录：发动机转速（Operating the Engine—Cab Tractor 40B-7）
+
+- 手册要点：原厂目录的「Engine Speeds」（发动机转速）指向印刷第40B-7页（PDF物理第85页）。目录章节 Operating the Engine—Cab Tractor。
+- 图表查值：发动机转速、Engine Speeds＋目录、索引、页码、在哪、哪一页、哪页＋40B-7｜原厂目录的「Engine Speeds」（发动机转速）指向印刷第40B-7页（PDF物理第85页）。目录章节 Operating the Engine—Cab Tractor。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第5页，印刷第ii页，原厂目录 Engine Speeds。
+
+## KB-JD-OMTR133472-E6-DIR-R-P005-004｜OMTR133472 E6 目录：发动机停机（Operating the Engine—Cab Tractor 40B-7）
+
+- 手册要点：原厂目录的「Engine Shutof」（发动机停机）指向印刷第40B-7页（PDF物理第85页）。目录章节 Operating the Engine—Cab Tractor。
+- 图表查值：发动机停机、Engine Shutof＋目录、索引、页码、在哪、哪一页、哪页＋40B-7｜原厂目录的「Engine Shutof」（发动机停机）指向印刷第40B-7页（PDF物理第85页）。目录章节 Operating the Engine—Cab Tractor。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第5页，印刷第ii页，原厂目录 Engine Shutof。
+
+## KB-JD-OMTR133472-E6-DIR-R-P007-001｜OMTR133472 E6 目录：柴油燃料测试
+
+- 手册要点：原厂目录的「Testing Diesel Fuel」（柴油燃料测试）指向印刷第205-4页（PDF物理第161页）。目录章节 Fuels, Lubricants, and Coolants。
+- 图表查值：柴油燃料测试、Testing Diesel Fuel＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Testing Diesel Fuel」（柴油燃料测试）指向印刷第205-4页（PDF物理第161页）。目录章节 Fuels, Lubricants, and Coolants。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第7页，印刷第iv页，原厂目录 Testing Diesel Fuel。
+
+## KB-JD-OMTR133472-E6-DIR-R-P008-001｜OMTR133472 E6 目录：更换发动机机油与机油滤清器（Service—Break-In Period 215-3）
+
+- 手册要点：原厂目录的「Change the Engine Oil and Replace the Engine Oil Filter」（更换发动机机油与机油滤清器）指向印刷第215-3页（PDF物理第224页）。目录章节 Service—Break-In Period。
+- 图表查值：更换发动机机油与机油滤清器、Change the Engine Oil and Replace the Engine Oil Filter＋目录、索引、页码、在哪、哪一页、哪页＋215-3｜原厂目录的「Change the Engine Oil and Replace the Engine Oil Filter」（更换发动机机油与机油滤清器）指向印刷第215-3页（PDF物理第224页）。目录章节 Service—Break-In Period。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第8页，印刷第v页，原厂目录 Change the Engine Oil and Replace the Engine Oil Filter。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-001｜OMTR133472 E6 目录：更换发动机机油与机油滤清器（Service—Every 250 Hours 245-2）
+
+- 手册要点：原厂目录的「Change the Engine Oil and Replace the Engine Oil Filter」（更换发动机机油与机油滤清器）指向印刷第245-2页（PDF物理第252页）。目录章节 Service—Every 250 Hours。
+- 图表查值：更换发动机机油与机油滤清器、Change the Engine Oil and Replace the Engine Oil Filter＋目录、索引、页码、在哪、哪一页、哪页＋245-2｜原厂目录的「Change the Engine Oil and Replace the Engine Oil Filter」（更换发动机机油与机油滤清器）指向印刷第245-2页（PDF物理第252页）。目录章节 Service—Every 250 Hours。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Change the Engine Oil and Replace the Engine Oil Filter。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-002｜OMTR133472 E6 目录：更换发动机机油与机油滤清器（Service—Every 500 Hours 255-1）
+
+- 手册要点：原厂目录的「Change the Engine Oil and Replace the Engine Oil Filter」（更换发动机机油与机油滤清器）指向印刷第255-1页（PDF物理第262页）。目录章节 Service—Every 500 Hours。
+- 图表查值：更换发动机机油与机油滤清器、Change the Engine Oil and Replace the Engine Oil Filter＋目录、索引、页码、在哪、哪一页、哪页＋255-1｜原厂目录的「Change the Engine Oil and Replace the Engine Oil Filter」（更换发动机机油与机油滤清器）指向印刷第255-1页（PDF物理第262页）。目录章节 Service—Every 500 Hours。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Change the Engine Oil and Replace the Engine Oil Filter。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-003｜OMTR133472 E6 目录：更换发动机冷却液（Service—Every 2000 Hours or 2 Years 295-1）
+
+- 手册要点：原厂目录的「Change the Engine Coolant」（更换发动机冷却液）指向印刷第295-1页（PDF物理第273页）。目录章节 Service—Every 2000 Hours or 2 Years。
+- 图表查值：更换发动机冷却液、Change the Engine Coolant＋目录、索引、页码、在哪、哪一页、哪页＋295-1｜原厂目录的「Change the Engine Coolant」（更换发动机冷却液）指向印刷第295-1页（PDF物理第273页）。目录章节 Service—Every 2000 Hours or 2 Years。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Change the Engine Coolant。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-004｜OMTR133472 E6 目录：更换发动机冷却液（Service—Every 6000 Hours or 6 Years 310-1）
+
+- 手册要点：原厂目录的「Change the Engine Coolant」（更换发动机冷却液）指向印刷第310-1页（PDF物理第278页）。目录章节 Service—Every 6000 Hours or 6 Years。
+- 图表查值：更换发动机冷却液、Change the Engine Coolant＋目录、索引、页码、在哪、哪一页、哪页＋310-1｜原厂目录的「Change the Engine Coolant」（更换发动机冷却液）指向印刷第310-1页（PDF物理第278页）。目录章节 Service—Every 6000 Hours or 6 Years。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Change the Engine Coolant。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-005｜OMTR133472 E6 目录：更换发动机冷却液（Service—Every 6000 Hours or 6 Years 310-3）
+
+- 手册要点：原厂目录的「Change the Engine Coolant」（更换发动机冷却液）指向印刷第310-3页（PDF物理第280页）。目录章节 Service—Every 6000 Hours or 6 Years。
+- 图表查值：更换发动机冷却液、Change the Engine Coolant＋目录、索引、页码、在哪、哪一页、哪页＋310-3｜原厂目录的「Change the Engine Coolant」（更换发动机冷却液）指向印刷第310-3页（PDF物理第280页）。目录章节 Service—Every 6000 Hours or 6 Years。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Change the Engine Coolant。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-006｜OMTR133472 E6 目录：发动机规格
+
+- 手册要点：原厂目录的「Engine Specifications」（发动机规格）指向印刷第410-1页（PDF物理第296页）。目录章节 Specifications。
+- 图表查值：发动机规格、Engine Specifications＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Specifications」（发动机规格）指向印刷第410-1页（PDF物理第296页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Engine Specifications。
+
+## KB-JD-OMTR133472-E6-DIR-R-P009-007｜OMTR133472 E6 目录：公制螺栓和螺钉扭矩值
+
+- 手册要点：原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第410-8页（PDF物理第303页）。目录章节 Specifications。
+- 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第410-8页（PDF物理第303页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5060E、5070E、5078E、5080E、5090E 的 南美洲版操作手册 OMTR133472 E6。5060E、5070E、5080E 序列 000101–199999。5078E 序列 018723–199999。5090E 序列 003439–199999。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR133472-E6-SA。PDF物理第9页，印刷第vi页，原厂目录 Metric Bolt and Screw Torque Values。

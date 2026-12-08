@@ -2715,3 +2715,24 @@
 - 图表查值：转让所有权记录、Change of Ownership＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change of Ownership」（转让所有权记录）指向印刷第500-7页（PDF物理第389页）。目录章节 Maintenance Records.
 - 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第9页，印刷第vii页，原厂目录 Change of Ownership。
+
+## KB-JD-OMTR151712-L5-DIR-R-P008-001｜OMTR151712 L5 目录：轮胎充气压力
+
+- 手册要点：原厂目录的「Tire Pressuresl」（轮胎充气压力）指向印刷第280-1页（PDF物理第307页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：轮胎充气压力、Tire Pressuresl＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tire Pressuresl」（轮胎充气压力）指向印刷第280-1页（PDF物理第307页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Tire Pressuresl。
+
+## KB-JD-OMTR151712-L5-DIR-R-P008-002｜OMTR151712 L5 目录：公制螺栓和螺钉扭矩值
+
+- 手册要点：原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第400-1页（PDF物理第362页）。目录章节 Specifications。
+- 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第400-1页（PDF物理第362页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Metric Bolt and Screw Torque Values。
+
+## KB-JD-OMTR151712-L5-DIR-R-P008-003｜OMTR151712 L5 目录：发动机规格
+
+- 手册要点：原厂目录的「Engine Specifications」（发动机规格）指向印刷第400-6页（PDF物理第367页）。目录章节 Specifications。
+- 图表查值：发动机规格、Engine Specifications＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Specifications」（发动机规格）指向印刷第400-6页（PDF物理第367页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075M、5085M、5095M、5105M、5105MH、5120M、5130M 的 澳大利亚及新西兰版操作手册 OMTR151712 L5。原印封面标注 FT4。封面原文标注 FT4。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR151712-L5-AU。PDF物理第8页，印刷第vi页，原厂目录 Engine Specifications。

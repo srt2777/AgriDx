@@ -1329,3 +1329,24 @@
 - 图表查值：术语缩写表、Glossary of Terms＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Glossary of Terms」（术语缩写表）指向印刷第425-1页（PDF物理第218页）。目录章节 Glossary.
 - 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 Glossary of Terms。
+
+## KB-JD-OMTR132546-E4-DIR-R-P006-001｜OMTR132546 E4 目录：柴油燃料测试
+
+- 手册要点：原厂目录的「Testing Diesel Fuel」（柴油燃料测试）指向印刷第205-4页（PDF物理第110页）。目录章节 Fuels, Lubricants, and Coolant。
+- 图表查值：柴油燃料测试、Testing Diesel Fuel＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Testing Diesel Fuel」（柴油燃料测试）指向印刷第205-4页（PDF物理第110页）。目录章节 Fuels, Lubricants, and Coolant。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第6页，印刷第iii页，原厂目录 Testing Diesel Fuel。
+
+## KB-JD-OMTR132546-E4-DIR-R-P007-001｜OMTR132546 E4 目录：发动机规格
+
+- 手册要点：原厂目录的「Engine Specifications」（发动机规格）指向印刷第410-1页（PDF物理第190页）。目录章节 Specifications。
+- 图表查值：发动机规格、Engine Specifications＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Specifications」（发动机规格）指向印刷第410-1页（PDF物理第190页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第7页，印刷第iv页，原厂目录 Engine Specifications。
+
+## KB-JD-OMTR132546-E4-DIR-R-P007-002｜OMTR132546 E4 目录：公制螺栓和螺钉扭矩值
+
+- 手册要点：原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第410-5页（PDF物理第194页）。目录章节 Specifications。
+- 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第410-5页（PDF物理第194页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第7页，印刷第iv页，原厂目录 Metric Bolt and Screw Torque Values。

@@ -1350,3 +1350,17 @@
 - 图表查值：机主留存联、Copy for Owner＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Copy for Owner」（机主留存联）指向印刷第700-5页（PDF物理第329页）。目录章节 Service — Predelivery Inspection.
 - 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525754-J9-NA。PDF物理第8页，印刷第vi页，原厂目录 Copy for Owner。
+
+## KB-JD-OMER525754-J9-DIR-R-P003-001｜OMER525754 J9 目录：操作后动力输出轴时的警示
+
+- 手册要点：原厂目录的「Caution When Operating Rear PTO」（操作后动力输出轴时的警示）指向印刷第05A-8页（PDF物理第37页）。目录章节 Safety Decals。
+- 图表查值：操作后动力输出轴时的警示、Caution When Operating Rear PTO＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Caution When Operating Rear PTO」（操作后动力输出轴时的警示）指向印刷第05A-8页（PDF物理第37页）。目录章节 Safety Decals。
+- 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMER525754-J9-NA。PDF物理第3页，印刷第i页，原厂目录 Caution When Operating Rear PTO。
+
+## KB-JD-OMER525754-J9-DIR-R-P006-001｜OMER525754 J9 目录：公制螺栓和螺钉扭矩值
+
+- 手册要点：原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第210-9页（PDF物理第185页）。目录章节 Service — General Information。
+- 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第210-9页（PDF物理第185页）。目录章节 Service — General Information。
+- 适用范围：限约翰迪尔 5075GV、5090GV、5075GN、5090GN、5100GN、5075GL 的 北美版操作手册 OMER525754 J9。MY20 起。原厂封面机型年份标注 MY20-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMER525754-J9-NA。PDF物理第6页，印刷第iv页，原厂目录 Metric Bolt and Screw Torque Values。
