@@ -2625,6 +2625,13 @@
       "base": "4.1.228",
       "version": "4.1.229",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-rt-sv-dtc-close-32-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.229",
+      "version": "4.1.230",
+      "date": "2026-12-08"
     }
   ]
 }
