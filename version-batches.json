@@ -3003,6 +3003,13 @@
       "base": "4.1.282",
       "version": "4.1.283",
       "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-engine-tools-187-eight-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.283",
+      "version": "4.1.284",
+      "date": "2026-12-08"
     }
   ]
 }
