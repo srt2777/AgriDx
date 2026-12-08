@@ -951,3 +951,25 @@ test('L2501 nozzle diagrams retain printed pressure and axis labels in manual lo
   assert.equal(resolveScope('机型 P1。喷油嘴开度图的压力代号是什么？', machine).identityConflict, true);
   assert.equal(resolveScope('久保田 L2502。喷油嘴开度图的 P1 压力代号是什么？', machine).identityConflict, true);
 });
+
+test('L2501 special torque rows treat M12 and M16 as fastener sizes', async () => {
+  const machine = { brand: '久保田', model: 'L2501', machineType: '拖拉机' };
+  const manual = '维修手册 9Y111-11210，KiSC 2014-09 A。';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+
+  for (const [question, value] of [
+    ['查发动机专用扭矩表，M16 供油管接头螺钉的专用扭矩是多少？', '49–68 N·m'],
+    ['查发动机专用扭矩表，M12 前桥车架装配螺钉的专用扭矩是多少？', '103–117 N·m'],
+  ]) {
+    const content = manual + question;
+    assert.equal(resolveScope(content, machine).identityConflict, false);
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.ok(diagnosticReply.understanding.includes(value));
+    assert.match(diagnosticReply.sourceNote ?? '', /9Y111-11210.*PDF物理第97页，印刷第1-S9页/);
+  }
+  assert.equal(resolveScope(manual + '查专用扭矩表，机型 M12。', machine).identityConflict, true);
+});

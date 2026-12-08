@@ -322,8 +322,8 @@ function withoutFastenerSizes(text: string): string {
   return text.replace(metricThread, (size: string, start: number) => {
     const before = text.slice(0, start);
     const after = text.slice(start + size.length);
-    if (/(?:机型|型号|拖拉机)[ \t:：]*(?:为|是)?[ \t]*$/u.test(before) ||
-        /^[ \t]*(?:型)?(?:拖拉机|机型|型号)/u.test(after)) return size;
+    if (/(?:机型|型号|拖拉机|\bmodel)[ \t:：]*(?:为|是)?[ \t]*$/iu.test(before) ||
+        /^[ \t]*(?:型)?(?:拖拉机|机型|型号|tractors?\b)/iu.test(after)) return size;
     const sentenceBefore = before.split(/[。；;！？?!\n]/u).at(-1) ?? '';
     const sentenceAfter = after.split(/[。；;！？?!\n]/u)[0];
     const torqueContext = /(?:紧固|拧紧|复紧|上紧|壳体.{0,8}(?:长度|规格))/.test(sentenceBefore) &&
@@ -343,10 +343,13 @@ function withoutFastenerSizes(text: string): string {
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
+    const namedTorqueRow = /专用(?:紧固)?(?:扭矩|力矩)表/.test(sentenceBefore) &&
+      /^\s*(?:供油管接头|前桥车架(?:装配|安装|固定)?)螺(?:钉|栓)/.test(sentenceAfter);
     // An independently printed pressure-test fitting uses the same notation as a short tractor model.
     const testFitting = /压力试验|测压|压力测试|9C-01/i.test(sentenceBefore + sentenceAfter) &&
       /快接|公头|母头|[阳阴]接头|\bquick coupling\b/i.test(sentenceBefore + sentenceAfter);
-    return part || tableCell || torqueTable || torqueContext || assemblyTorque || testFitting ? ' '.repeat(size.length) : size;
+    return part || tableCell || torqueTable || torqueContext || assemblyTorque || namedTorqueRow || testFitting ?
+      ' '.repeat(size.length) : size;
   });
 }
 
