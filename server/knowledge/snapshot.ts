@@ -142,7 +142,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   const commonData: unknown = JSON.parse(fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8'));
   const learning = loadLearningEntries();
   freezeData(learning);
-  const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning);
+  const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
   // without additional disk reads or an independent hierarchy/alias registry.
   const hierarchyEntries = (hierarchy as { entries: HierarchyRecord[] }).entries;
@@ -158,7 +158,8 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   for (const chunk of chunks) {
     if (chunk.entryId && !entriesById.has(chunk.entryId)) entriesById.set(chunk.entryId, chunk);
   }
-  const baseCatalog = freezeData(selectCatalog());
+  let baseCatalog: KnowledgeCatalog | undefined;
+  let catalog: KnowledgeCatalog | undefined;
   const kbVersion = readVersionMetadata();
   const manualCollection = freezeData(readManualCollection());
   // 快照 SHA 用加载时已读入内存的三份索引原文算，不再重读文件。
@@ -168,7 +169,6 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     'sources.json': archive.indexTexts['sources.json'],
   });
   const catalogMetadata = { kbVersion, snapshotSha256, manualCollection };
-  const catalog = freezeData({ ...baseCatalog, ...catalogMetadata });
   const semanticAfter = readSemanticReport(process.cwd());
   const semantic = JSON.stringify(semanticBefore) === JSON.stringify(semanticAfter) ? semanticAfter : { reason: '载入知识快照期间语义审核报告或来源发生变化。' };
   const entryNodes = new Map<string, string[]>();
@@ -202,8 +202,10 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     learningEntries: learning.length,
     retrievalOrganization, manualSourceIds, semantic: { ...semantic, entryNodes },
     getCatalog: (filters: CatalogFilters = {}) => {
+      baseCatalog ??= freezeData(selectCatalog());
       const selected = selectCatalog(filters);
-      return selected === baseCatalog ? catalog : freezeData({ ...selected, ...catalogMetadata });
+      if (selected === baseCatalog) return catalog ??= freezeData({ ...selected, ...catalogMetadata });
+      return freezeData({ ...selected, ...catalogMetadata });
     },
   });
   // The archive loader's standalone API still configures models by default. Here it

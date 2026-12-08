@@ -455,11 +455,13 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/\bTellus[ \t]*T(?:15|37)\b/gi, (name, offset: number, query: string) =>
       /制动液|刹车油|制动用油|\b8B-2\b/i.test(query) && !/^\s*(?:拖拉机|车型|机型)/.test(query.slice(offset + name.length))
         ? ' '.repeat(name.length) : name)
-    .replace(/\bM-?F[ \t]*(?:3001|467(?:\/[12])?)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
+    .replace(/\bM-?F[ \t]*(?:3001|3004|467(?:\/[12])?)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const tool = /制动|刹车|独立动力输出|\bIPTO\b|\b(?:8B|9C)-\d+/i.test(query) && /工具|工装|压力试验|密封保护|护具|护套|\bTL1084\b|\b8B-(?:12|13)\b/i.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
-      return tool && !namedModel ? ' '.repeat(number.length) : number;
+      const panelTester = /^M-?F[ \t]*3004$/i.test(number) && /仪表台|组合仪表|\bTL730\b|\b14A-22\b/i.test(query) &&
+        /工具|测试|试验|工装|什么|用途/i.test(query);
+      return (tool || panelTester) && !namedModel ? ' '.repeat(number.length) : number;
     })
     .replace(/(?<![a-z0-9])(?:1694[ \t-]*259[ \t-]*M1|3405[ \t-]*396[ \t-]*M1|1852[ \t-]*913[ \t-]*M91)(?![a-z0-9])/gi,
       (number, _offset: number, query: string) => /制动|排气|Loctite|差速器|环氧|\b8[BC]-\d+/i.test(query) ? ' '.repeat(number.length) : number)
@@ -1204,8 +1206,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfFourCylinder = installedElectricalEngine(fourCylinderElectricalEngine);
   const mfSixCylinder = installedElectricalEngine(sixCylinderElectricalEngine);
   const mfLateElectrical = Boolean(mfElectricalSerial && mfElectricalSerial >= 'V52268');
-  const explicitEarlyLegend = /(?:早期|改型前)(?:的)?(?:配线图例|线路图例|电路图例|图例|线色|线码)|(?:图|Figure)\s*[6-8](?![0-9])|\bTL72[7-9]\b/i.test(documentQuery);
-  const explicitLateLegend = /(?:后期|改型后)(?:的)?(?:配线图例|线路图例|电路图例|图例|线色|线码)|(?:图|Figure)\s*(?:9|1[0-2])(?![0-9])|\bTL11(?:17|18|19|20)\b/i.test(documentQuery);
+  const explicitEarlyLegend = /(?:早期|改型前)(?:的)?(?:(?:配线|线路|电路)图(?:图)?例|图例|线色|线码)|(?:图|Figure)\s*[6-8](?![0-9])|\bTL72[7-9]\b/i.test(documentQuery);
+  const explicitLateLegend = /(?:后期|改型后)(?:的)?(?:(?:配线|线路|电路)图(?:图)?例|图例|线色|线码)|(?:图|Figure)\s*(?:9|1[0-2])(?![0-9])|\bTL11(?:17|18|19|20)\b/i.test(documentQuery);
   const mfEarlyWiringLegend = brand === '麦赛福格森' && (mfElectricalSerial ? mfEarlyElectrical : explicitEarlyLegend && !explicitLateLegend);
   const mfLateWiringLegend = brand === '麦赛福格森' && (mfElectricalSerial ? mfLateElectrical : explicitLateLegend && !explicitEarlyLegend);
   const mfInlineElectrical = globalElectrical || northAmericanElectrical && mfCab;

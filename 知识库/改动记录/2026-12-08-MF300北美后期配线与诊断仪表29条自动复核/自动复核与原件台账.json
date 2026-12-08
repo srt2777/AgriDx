@@ -1,0 +1,431 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 29,
+  "resulting_formal": 84452,
+  "originals": {
+    "442": {
+      "physical_page": 442,
+      "printed_page": "14A-6",
+      "edition": "Émission 2",
+      "render_sha256": "41326f35d58c1d0ae7219b7fd7672a579c249f89816c05ff78d3360ac11c9fad"
+    },
+    "455": {
+      "physical_page": 455,
+      "printed_page": "14A-19",
+      "edition": "Émission 2",
+      "render_sha256": "bcd433afcf664029988a532eb937da7bf8ad9cfdce1764fa9cadd9e637e9eed2"
+    },
+    "456": {
+      "physical_page": 456,
+      "printed_page": "14A-20",
+      "edition": "Émission 2",
+      "render_sha256": "d10bc6f61a52f1501b91e13db318465f9dfe53b204113545a52d195d1d1780f0"
+    },
+    "457": {
+      "physical_page": 457,
+      "printed_page": "14A-21",
+      "edition": "Émission 2",
+      "render_sha256": "bfa8edd45db0af6597e16365955456f5c681e3dbaaba9ae7884ee80c89b1b6fa"
+    },
+    "458": {
+      "physical_page": 458,
+      "printed_page": "14A-22",
+      "edition": "Émission 2",
+      "render_sha256": "e30faa979344ad6a10908faae1914b2ae5197578bfc0a273f9776f18f3da54d3"
+    }
+  },
+  "pages": {
+    "442": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P455-005",
+        "KB-MF-300-1856559M1-FR-P457-005"
+      ],
+      "fully_split": false
+    },
+    "455": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P455-001",
+        "KB-MF-300-1856559M1-FR-P455-002",
+        "KB-MF-300-1856559M1-FR-P455-003",
+        "KB-MF-300-1856559M1-FR-P455-004",
+        "KB-MF-300-1856559M1-FR-P455-005",
+        "KB-MF-300-1856559M1-FR-P455-006",
+        "KB-MF-300-1856559M1-FR-P455-007",
+        "KB-MF-300-1856559M1-FR-P455-008",
+        "KB-MF-300-1856559M1-FR-P455-009",
+        "KB-MF-300-1856559M1-FR-P455-010",
+        "KB-MF-300-1856559M1-FR-P455-011",
+        "KB-MF-300-1856559M1-FR-P455-012"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P442-016",
+        "KB-MF-300-1856559M1-FR-P442-017",
+        "KB-MF-300-1856559M1-FR-P442-018",
+        "KB-MF-300-1856559M1-FR-P442-019",
+        "KB-MF-300-1856559M1-FR-P442-020"
+      ],
+      "fully_split": true
+    },
+    "456": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P455-001",
+        "KB-MF-300-1856559M1-FR-P450-001",
+        "KB-MF-300-1856559M1-FR-P450-002",
+        "KB-MF-300-1856559M1-FR-P450-003",
+        "KB-MF-300-1856559M1-FR-P450-004",
+        "KB-MF-300-1856559M1-FR-P450-005",
+        "KB-MF-300-1856559M1-FR-P450-006",
+        "KB-MF-300-1856559M1-FR-P450-007",
+        "KB-MF-300-1856559M1-FR-P450-008",
+        "KB-MF-300-1856559M1-FR-P450-009",
+        "KB-MF-300-1856559M1-FR-P450-010",
+        "KB-MF-300-1856559M1-FR-P450-011",
+        "KB-MF-300-1856559M1-FR-P450-012",
+        "KB-MF-300-1856559M1-FR-P450-013",
+        "KB-MF-300-1856559M1-FR-P450-014",
+        "KB-MF-300-1856559M1-FR-P450-015",
+        "KB-MF-300-1856559M1-FR-P450-016",
+        "KB-MF-300-1856559M1-FR-P450-017",
+        "KB-MF-300-1856559M1-FR-P450-018",
+        "KB-MF-300-1856559M1-FR-P450-019",
+        "KB-MF-300-1856559M1-FR-P450-020",
+        "KB-MF-300-1856559M1-FR-P450-021",
+        "KB-MF-300-1856559M1-FR-P450-022",
+        "KB-MF-300-1856559M1-FR-P450-023",
+        "KB-MF-300-1856559M1-FR-P450-024",
+        "KB-MF-300-1856559M1-FR-P450-025",
+        "KB-MF-300-1856559M1-FR-P450-026",
+        "KB-MF-300-1856559M1-FR-P450-027",
+        "KB-MF-300-1856559M1-FR-P450-028",
+        "KB-MF-300-1856559M1-FR-P450-029",
+        "KB-MF-300-1856559M1-FR-P450-030",
+        "KB-MF-300-1856559M1-FR-P450-031",
+        "KB-MF-300-1856559M1-FR-P450-032",
+        "KB-MF-300-1856559M1-FR-P450-033",
+        "KB-MF-300-1856559M1-FR-P450-034",
+        "KB-MF-300-1856559M1-FR-P450-035",
+        "KB-MF-300-1856559M1-FR-P450-036",
+        "KB-MF-300-1856559M1-FR-P450-037",
+        "KB-MF-300-1856559M1-FR-P450-038",
+        "KB-MF-300-1856559M1-FR-P450-039",
+        "KB-MF-300-1856559M1-FR-P450-040",
+        "KB-MF-300-1856559M1-FR-P450-041",
+        "KB-MF-300-1856559M1-FR-P450-042",
+        "KB-MF-300-1856559M1-FR-P450-043",
+        "KB-MF-300-1856559M1-FR-P450-044",
+        "KB-MF-300-1856559M1-FR-P446-001",
+        "KB-MF-300-1856559M1-FR-P446-002",
+        "KB-MF-300-1856559M1-FR-P446-003",
+        "KB-MF-300-1856559M1-FR-P446-004",
+        "KB-MF-300-1856559M1-FR-P446-005",
+        "KB-MF-300-1856559M1-FR-P446-006",
+        "KB-MF-300-1856559M1-FR-P446-007",
+        "KB-MF-300-1856559M1-FR-P446-008",
+        "KB-MF-300-1856559M1-FR-P446-009",
+        "KB-MF-300-1856559M1-FR-P446-010",
+        "KB-MF-300-1856559M1-FR-P446-011",
+        "KB-MF-300-1856559M1-FR-P446-012",
+        "KB-MF-300-1856559M1-FR-P446-013",
+        "KB-MF-300-1856559M1-FR-P446-014",
+        "KB-MF-300-1856559M1-FR-P446-015",
+        "KB-MF-300-1856559M1-FR-P446-016",
+        "KB-MF-300-1856559M1-FR-P446-017",
+        "KB-MF-300-1856559M1-FR-P446-018",
+        "KB-MF-300-1856559M1-FR-P446-019",
+        "KB-MF-300-1856559M1-FR-P446-020",
+        "KB-MF-300-1856559M1-FR-P446-021",
+        "KB-MF-300-1856559M1-FR-P446-022",
+        "KB-MF-300-1856559M1-FR-P446-023",
+        "KB-MF-300-1856559M1-FR-P446-024",
+        "KB-MF-300-1856559M1-FR-P446-025",
+        "KB-MF-300-1856559M1-FR-P446-026",
+        "KB-MF-300-1856559M1-FR-P446-027",
+        "KB-MF-300-1856559M1-FR-P446-028",
+        "KB-MF-300-1856559M1-FR-P446-029",
+        "KB-MF-300-1856559M1-FR-P446-030",
+        "KB-MF-300-1856559M1-FR-P446-031",
+        "KB-MF-300-1856559M1-FR-P446-032",
+        "KB-MF-300-1856559M1-FR-P446-033",
+        "KB-MF-300-1856559M1-FR-P446-034",
+        "KB-MF-300-1856559M1-FR-P446-035",
+        "KB-MF-300-1856559M1-FR-P446-036",
+        "KB-MF-300-1856559M1-FR-P446-037",
+        "KB-MF-300-1856559M1-FR-P446-038",
+        "KB-MF-300-1856559M1-FR-P446-039",
+        "KB-MF-300-1856559M1-FR-P446-040",
+        "KB-MF-300-1856559M1-FR-P446-041",
+        "KB-MF-300-1856559M1-FR-P446-042",
+        "KB-MF-300-1856559M1-FR-P446-043",
+        "KB-MF-300-1856559M1-FR-P446-044",
+        "KB-MF-300-1856559M1-FR-P446-045",
+        "KB-MF-300-1856559M1-FR-P446-046",
+        "KB-MF-300-1856559M1-FR-P446-047",
+        "KB-MF-300-1856559M1-FR-P446-048",
+        "KB-MF-300-1856559M1-FR-P446-049",
+        "KB-MF-300-1856559M1-FR-P446-050",
+        "KB-MF-300-1856559M1-FR-P446-059",
+        "KB-MF-300-1856559M1-FR-P446-060",
+        "KB-MF-300-1856559M1-FR-P446-061",
+        "KB-MF-300-1856559M1-FR-P446-062",
+        "KB-MF-300-1856559M1-FR-P446-063",
+        "KB-MF-300-1856559M1-FR-P446-064",
+        "KB-MF-300-1856559M1-FR-P446-065",
+        "KB-MF-300-1856559M1-FR-P446-066",
+        "KB-MF-300-1856559M1-FR-P446-067",
+        "KB-MF-300-1856559M1-FR-P446-068",
+        "KB-MF-300-1856559M1-FR-P446-069",
+        "KB-MF-300-1856559M1-FR-P446-070",
+        "KB-MF-300-1856559M1-FR-P446-071",
+        "KB-MF-300-1856559M1-FR-P446-072",
+        "KB-MF-300-1856559M1-FR-P446-074",
+        "KB-MF-300-1856559M1-FR-P446-075",
+        "KB-MF-300-1856559M1-FR-P446-076",
+        "KB-MF-300-1856559M1-FR-P446-079",
+        "KB-MF-300-1856559M1-FR-P446-081",
+        "KB-MF-300-1856559M1-FR-P446-082",
+        "KB-MF-300-1856559M1-FR-P446-083",
+        "KB-MF-300-1856559M1-FR-P446-084",
+        "KB-MF-300-1856559M1-FR-P446-085",
+        "KB-MF-300-1856559M1-FR-P446-087",
+        "KB-MF-300-1856559M1-FR-P446-088",
+        "KB-MF-300-1856559M1-FR-P446-089",
+        "KB-MF-300-1856559M1-FR-P446-090",
+        "KB-MF-300-1856559M1-FR-P446-091",
+        "KB-MF-300-1856559M1-FR-P446-092",
+        "KB-MF-300-1856559M1-FR-P446-093",
+        "KB-MF-300-1856559M1-FR-P446-094",
+        "KB-MF-300-1856559M1-FR-P446-095",
+        "KB-MF-300-1856559M1-FR-P446-096",
+        "KB-MF-300-1856559M1-FR-P446-097",
+        "KB-MF-300-1856559M1-FR-P446-098",
+        "KB-MF-300-1856559M1-FR-P446-099",
+        "KB-MF-300-1856559M1-FR-P446-100",
+        "KB-MF-300-1856559M1-FR-P446-101",
+        "KB-MF-300-1856559M1-FR-P446-102",
+        "KB-MF-300-1856559M1-FR-P446-103",
+        "KB-MF-300-1856559M1-FR-P446-104",
+        "KB-MF-300-1856559M1-FR-P446-105",
+        "KB-MF-300-1856559M1-FR-P446-106",
+        "KB-MF-300-1856559M1-FR-P446-107",
+        "KB-MF-300-1856559M1-FR-P446-108",
+        "KB-MF-300-1856559M1-FR-P446-109",
+        "KB-MF-300-1856559M1-FR-P446-110",
+        "KB-MF-300-1856559M1-FR-P446-111",
+        "KB-MF-300-1856559M1-FR-P446-112",
+        "KB-MF-300-1856559M1-FR-P446-113",
+        "KB-MF-300-1856559M1-FR-P446-115",
+        "KB-MF-300-1856559M1-FR-P446-116",
+        "KB-MF-300-1856559M1-FR-P446-117",
+        "KB-MF-300-1856559M1-FR-P446-118",
+        "KB-MF-300-1856559M1-FR-P446-119",
+        "KB-MF-300-1856559M1-FR-P446-120",
+        "KB-MF-300-1856559M1-FR-P446-121"
+      ],
+      "fully_split": true
+    },
+    "457": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P457-001",
+        "KB-MF-300-1856559M1-FR-P457-002",
+        "KB-MF-300-1856559M1-FR-P457-003",
+        "KB-MF-300-1856559M1-FR-P457-004",
+        "KB-MF-300-1856559M1-FR-P457-005",
+        "KB-MF-300-1856559M1-FR-P457-006",
+        "KB-MF-300-1856559M1-FR-P457-007",
+        "KB-MF-300-1856559M1-FR-P457-008",
+        "KB-MF-300-1856559M1-FR-P457-009",
+        "KB-MF-300-1856559M1-FR-P457-010"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P442-007",
+        "KB-MF-300-1856559M1-FR-P442-008",
+        "KB-MF-300-1856559M1-FR-P442-009",
+        "KB-MF-300-1856559M1-FR-P442-010",
+        "KB-MF-300-1856559M1-FR-P442-011",
+        "KB-MF-300-1856559M1-FR-P442-012",
+        "KB-MF-300-1856559M1-FR-P442-013",
+        "KB-MF-300-1856559M1-FR-P442-014",
+        "KB-MF-300-1856559M1-FR-P442-015",
+        "KB-MF-300-1856559M1-FR-P442-027",
+        "KB-MF-300-1856559M1-FR-P442-028",
+        "KB-MF-300-1856559M1-FR-P442-029",
+        "KB-MF-300-1856559M1-FR-P442-030",
+        "KB-MF-300-1856559M1-FR-P442-031",
+        "KB-MF-300-1856559M1-FR-P442-032"
+      ],
+      "fully_split": true
+    },
+    "458": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P458-001",
+        "KB-MF-300-1856559M1-FR-P458-002",
+        "KB-MF-300-1856559M1-FR-P458-003",
+        "KB-MF-300-1856559M1-FR-P458-004",
+        "KB-MF-300-1856559M1-FR-P458-005",
+        "KB-MF-300-1856559M1-FR-P458-006",
+        "KB-MF-300-1856559M1-FR-P458-007"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P457-001"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 175,
+  "batch": "mf300-electrical-14a-na-diagrams-and-test-tools-29-auto-20261208",
+  "archive_base": "e6b66eb9147050ae76dda2657d659981aafc8331",
+  "review": "按项目方授权自动复核通过",
+  "index_errors": 0,
+  "agent_checks": {
+    "rows": 29,
+    "modelTests": 261,
+    "counts": {
+      "exact": 261,
+      "wrongPublication": 261,
+      "wrongOption": 198,
+      "unknownOption": 198,
+      "contradictoryOption": 198,
+      "serialOtherRevision": 198,
+      "serialRange": 198,
+      "missingSerial": 198,
+      "uncertainOption": 198,
+      "wrongModel": 29
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，台阶式平台，没有驾驶室。图TL1119的适用范围是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-19图11 TL1119的页下题注和下一页独立题签均写北美配线、台阶式、V52268起，原册列本节全系列机型。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线台阶式平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第455页，印刷第14A-19页，Émission 2，Figure 11 / TL1119 / Caption。 同册补证 PDF物理第456页，印刷第14A-20页，Émission 2，Schéma / Titre et n° de série。 KB-MF-300-1856559M1-FR-P455-001"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，台阶式平台，没有驾驶室。图TL1119第6位主保险丝盒原图是什么额定值？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图TL1119把21号主保险盒画六位，1至5位有额定值，6位没有画额定值。第14A-6的北美台阶型后期分表也只列1至5位。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线台阶式平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第455页，印刷第14A-19页，Émission 2，Figure 11 / TL1119 / 编号21 / position 6。 同册补证 PDF物理第442页，印刷第14A-6页，Émission 2，14A-6 / Boîte principale, marchepieds NA。 KB-MF-300-1856559M1-FR-P455-005"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，台阶式平台，没有驾驶室。图TL1119编号39a是哪个虚线符号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图TL1119右侧拖车接线区域可见虚线符号，原图标号39a。查端子用途时按伴随图例的拖车接线表和实际插座核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线台阶式平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第455页，印刷第14A-19页，Émission 2，Figure 11 / TL1119 / 编号39a。 KB-MF-300-1856559M1-FR-P455-008"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，台阶式平台，没有驾驶室。图TL1119编号55和编号56位于哪一侧？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图TL1119右半的座椅平台插接件标55和56。第14A-20改型图例列55为平台右侧、56为左侧。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线台阶式平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第455页，印刷第14A-19页，Émission 2，Figure 11 / TL1119 / 编号55、编号56。 KB-MF-300-1856559M1-FR-P455-007"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。图TL1120前段线束参照哪个图？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图TL1120左侧原印SEE FOOTSTEP FOR FRONT HARNESS，所配的北美后期台阶式线路图为图11 TL1119。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第457页，印刷第14A-21页，Émission 2，Figure 12 / TL1120 / FRONT HARNESS。 KB-MF-300-1856559M1-FR-P457-002"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。图TL1120道路示警灯编号85和编号87分别是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图TL1120四角附近画编号85道路示警指示灯，驾驶室保险盒附近画独立的编号87道路示警灯闪光器。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第457页，印刷第14A-21页，Émission 2，Figure 12 / TL1120 / 编号85、编号87。 KB-MF-300-1856559M1-FR-P457-003"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。图TL1120的编号21、编号32和编号80各是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图TL1120底部编号21为主盒，邻近编号32为独立串联保险组。左上编号80为驾驶室保险丝盒。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第457页，印刷第14A-21页，Émission 2，Figure 12 / TL1120 / 编号21、编号32、编号80。 KB-MF-300-1856559M1-FR-P457-004"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。北美驾驶室保险丝盒第4槽各份原表多少安？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期北美驾驶室保险丝分表的4号列道路喇叭，原印10 A。第14A-21图TL1120的80号盒同位画5 A。保留两处原印，按实车盒盖和线束核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Fusibles de cabine / Amérique du Nord / No. 4。 同册补证 PDF物理第457页，印刷第14A-21页，Émission 2，Figure 12 / TL1120 / 编号80 / Fusible 4。 KB-MF-300-1856559M1-FR-P442-030"
+    },
+    {
+      "model": "MF398",
+      "question": "整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室。北美驾驶室保险丝盒第6槽额定值差异是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-6后期北美驾驶室保险丝分表的6号列红色Multi-Power回路，额定值栏为空。第14A-21图TL1120的80号盒同位画10 A。保留两处原印，按实车盒盖和线束核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268及以后，北美配线驾驶室型。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第442页，印刷第14A-6页，Émission 2，Fusibles de cabine / Amérique du Nord / No. 6。 同册补证 PDF物理第457页，印刷第14A-21页，Émission 2，Figure 12 / TL1120 / 编号80 / Fusible 6。 KB-MF-300-1856559M1-FR-P442-032"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL730的M-F 3004是什么工具？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-22最少工具表第1项是M-F 3004仪表台试验装置，见图TL730。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第458页，印刷第14A-22页，Émission 2，Diagnostic / Figure 1 / TL730。 KB-MF-300-1856559M1-FR-P458-002"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL731动圈直流电压表量程多少伏？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-22第2项是动圈式直流电压表，原册量程为0至50 V，与电流表同在图TL731。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第458页，印刷第14A-22页，Émission 2，Diagnostic / Figure 2 / TL731 / Voltmètre。 KB-MF-300-1856559M1-FR-P458-003"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL731直流电流表量程刻度是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-22第3项是动圈式直流电流表，原印刻度10-0-100 A，见图TL731。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第458页，印刷第14A-22页，Émission 2，Diagnostic / Figure 2 / TL731 / Ampèremètre。 KB-MF-300-1856559M1-FR-P458-004"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL732是什么工具，用来测电解液比重的吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-22第4项为Pèse-acide，即蓄电池电解液比重计，见图TL732。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第458页，印刷第14A-22页，Émission 2，Diagnostic / Figure 3 / TL732。 KB-MF-300-1856559M1-FR-P458-005"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL733是蓄电池测试的什么工具？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-22第5项是蓄电池大负荷放电检测器，见图TL733。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第458页，印刷第14A-22页，Émission 2，Diagnostic / Figure 4 / TL733。 KB-MF-300-1856559M1-FR-P458-006"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL734的欧姆表量程多少欧？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-22第6项为欧姆表，原册量程0至50,000 Ω，见图TL734。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第458页，印刷第14A-22页，Émission 2，Diagnostic / Figure 5 / TL734。 KB-MF-300-1856559M1-FR-P458-007"
+    },
+    {
+      "model": "MF398",
+      "question": "后期电路图图例的线色 UR 什么颜色？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-14及14A-16、14A-18后期配线图例将线色代码 UR 列为 Bleu/rose，即蓝／粉。同张后期表的UK也印蓝／粉。早期第14A-10和14A-12的UR为蓝／红，核对原图页和实际线束。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认V52268起改型图9至12图例。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第450页，印刷第14A-14页，Émission 2，Codes de couleurs / UR / Bleu/rose。 同册补证 PDF物理第452页，印刷第14A-16页，Émission 2，Codes de couleurs / UR / Bleu/rose。 同册补证 PDF物理第454页，印刷第14A-18页，Émission 2，Codes de couleurs / UR / Bleu/rose。 同册补证 PDF物理第446页，印刷第14A-10页，Émission 2，Codes de couleurs / UR / Bleu/rouge。 同册补证 PDF物理第456页，印刷第14A-20页，Émission 2，Codes de couleurs / UR / Bleu/rose。 KB-MF-300-1856559M1-FR-P450-032"
+    }
+  ],
+  "local_catalog_load_sample": {
+    "before": {
+      "loadMs": 12452,
+      "catalogMs": 0,
+      "rssMb": 1222,
+      "indexed": 91336,
+      "formal": 84452
+    },
+    "after": {
+      "loadMs": 9285,
+      "catalogMs": 1722,
+      "loadMemoryMb": 1083,
+      "rssMb": 1237,
+      "indexed": 91336,
+      "formal": 84452,
+      "sameCatalog": true
+    }
+  }
+}

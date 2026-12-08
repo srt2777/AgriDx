@@ -2751,6 +2751,13 @@
       "base": "4.1.246",
       "version": "4.1.247",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-na-diagrams-and-test-tools-29-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.247",
+      "version": "4.1.248",
+      "date": "2026-12-08"
     }
   ]
 }
