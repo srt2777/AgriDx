@@ -331,7 +331,7 @@ function withoutFastenerSizes(text: string): string {
       (/(?:[两二三四五几多]种)?(?:不同)?长度(?:的)?\s*$/.test(sentenceBefore) ||
         /[mｍ]\s*[0-9０-９]{1,2}\s*[、和与及]\s*[mｍ]\s*[0-9０-９]{1,2}/iu.test(sentenceBefore + size + sentenceAfter));
     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺柱|螺丝|紧固件)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
-      /^[ \t]*(?:的)?(?:ISO[ \t]+)?(?:通用|细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|(?:内|外)?螺纹|螺杆|螺柱|螺丝|紧固件)/iu.test(after);
+      /^[ \t]*(?:的)?(?:ISO[ \t]+)?(?:通用|细牙|粗牙|公制|(?:内|外)?六角头?|法兰头?|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|(?:内|外)?螺纹|螺杆|螺柱|螺丝|紧固件)/iu.test(after);
     // A table query can put the strength class and head shape before the part name.
     const fastenerClass = /^[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
     const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
@@ -535,7 +535,8 @@ function modelMentions(text: string): ModelMention[] {
     // Keep a named handbook illustration number out of machine identity resolution.
     .replace(/((?:图(?:号)?\s*|\bfig(?:ure)?\.?\s+))([RTX]\s*\d{4,6})(?![a-z0-9])/gi,
       (_match, label: string, number: string) => label + ' '.repeat(number.length))
-    .replace(/\bTS17(?:41|42)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
+    .replace(/\bLX1048547\b(?=\s*(?:图|的?\s*(?:轴距|后悬)))/gi, label => ' '.repeat(label.length))
+    .replace(/\bTS(?:1671|1741|1742)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
       label => ' '.repeat(label.length))
     // The label between a tire size and its ply rating describes the tread pattern.
     .replace(/(?<![a-z0-9_.-])(\d{1,2}(?:\.\d{1,2})?L?[-‐‑–]\d{1,2}(?:\.\d)?[ \t、，,]+(?:胎型[ \t]*)?)(F-?[123])(?=[ \t]*\d{1,2}[ \t]*(?:PR(?![a-z0-9])|层级|层))/gi,
