@@ -42,6 +42,14 @@ export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh',
   'mf300_cab_tow_hook',
   'mf300_drawbar_swinging_heavy',
   'mf300_drawbar_auto_hook_normal',
+  'mf300_electrical_3_4_cylinder',
+  'mf300_electrical_6_cylinder',
+  'mf300_electrical_early',
+  'mf300_electrical_early_cab',
+  'mf300_electrical_early_platform',
+  'mf300_fuse_early_global',
+  'mf300_fuse_early_global_cab',
+  'mf300_fuse_early_na',
 ] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 

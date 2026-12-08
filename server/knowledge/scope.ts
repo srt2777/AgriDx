@@ -1186,6 +1186,16 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     !uncertainOpenPlatform.test(configurationText) &&
     !/(?:装有|带有|配有|实装)\s*(?:封闭式)?驾驶室/i.test(configurationText) &&
     (cabExcluded || equipmentMentioned(configurationText, openPlatform) && !deniedOption(openPlatform));
+  // The fuse tables have their own harness serial break. A regional manual
+  // or a document's printed serial range cannot establish the installed loom.
+  const mfElectricalSerial = brand === '麦赛福格森' ? explicitMachineSerial(documentQuery, 'V\\d{5}') : undefined;
+  const mfEarlyElectrical = Boolean(mfElectricalSerial && mfElectricalSerial <= 'V52267');
+  const globalElectricalLoom = /(?:全球|国际)(?:版)?(?:配线|线束)|\b(?:worldwide|global) (?:wiring|loom|harness)\b/i;
+  const northAmericanElectricalLoom = /北美(?:版)?(?:配线|线束)|\bNorth American (?:wiring|loom|harness)\b/i;
+  const globalElectrical = mfAuxiliaryEquipment(globalElectricalLoom) && !northAmericanElectricalLoom.test(configurationText);
+  const northAmericanElectrical = mfAuxiliaryEquipment(northAmericanElectricalLoom) && !globalElectricalLoom.test(configurationText);
+  const smallElectricalEngine = /(?:三|四|3|4)\s*缸发动机|\b[34][ -]cylinder engine\b/i;
+  const sixCylinderElectricalEngine = /(?:六|6)\s*缸发动机|\b6[ -]cylinder engine\b/i;
   const optionSignals: [ServiceOption, boolean][] = [
     ['deere_1_family_beacon', deereInstalledAccessory(/旋转警示灯|旋转警灯|beacon light/i)],
     ['deere_1_family_cruise', deereInstalledAccessory(/巡航(?:控制)?|cruise control/i)],
@@ -1271,6 +1281,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_cab_tow_hook', mfCab && mfAuxiliaryEquipment(/牵引挂钩|\bdrawbar hook\b/i)],
     ['mf300_drawbar_swinging_heavy', mfAuxiliaryEquipment(/(?:加强|重载)型摆动牵引杆|\bheavy[ -]duty swinging drawbar\b/i) && !/普通(?:型)?摆动牵引杆/i.test(configurationText)],
     ['mf300_drawbar_auto_hook_normal', mfAuxiliaryEquipment(/普通(?:作业)?型自动(?:牵引)?挂钩|\bstandard[ -]duty automatic pick[ -]up hitch\b/i) && !/加强(?:作业)?型自动(?:牵引)?挂钩|重载(?:作业)?型自动(?:牵引)?挂钩/i.test(configurationText)],
+    ['mf300_electrical_3_4_cylinder', mfAuxiliaryEquipment(smallElectricalEngine) && !sixCylinderElectricalEngine.test(configurationText)],
+    ['mf300_electrical_6_cylinder', mfAuxiliaryEquipment(sixCylinderElectricalEngine) && !smallElectricalEngine.test(configurationText)],
+    ['mf300_electrical_early', mfEarlyElectrical],
+    ['mf300_electrical_early_cab', mfEarlyElectrical && mfCab],
+    ['mf300_electrical_early_platform', mfEarlyElectrical && mfOpenPlatform],
+    ['mf300_fuse_early_global', mfEarlyElectrical && globalElectrical],
+    ['mf300_fuse_early_global_cab', mfEarlyElectrical && globalElectrical && mfCab],
+    ['mf300_fuse_early_na', mfEarlyElectrical && northAmericanElectrical],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],

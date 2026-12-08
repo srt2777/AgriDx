@@ -122,6 +122,14 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_cab_tow_hook: '实车装有封闭式驾驶室，实车装有牵引挂钩',
   mf300_drawbar_swinging_heavy: '实车装有加强型摆动牵引杆',
   mf300_drawbar_auto_hook_normal: '实车装有普通作业型自动牵引挂钩',
+  mf300_electrical_3_4_cylinder: '实车装有三缸发动机',
+  mf300_electrical_6_cylinder: '实车装有六缸发动机',
+  mf300_electrical_early: '整机序列号 V52267',
+  mf300_electrical_early_cab: '整机序列号 V52267，实车装有封闭式驾驶室',
+  mf300_electrical_early_platform: '整机序列号 V52267，台阶式平台，没有驾驶室',
+  mf300_fuse_early_global: '整机序列号 V52267，实车装有全球版配线',
+  mf300_fuse_early_global_cab: '整机序列号 V52267，实车装有全球版配线，实车装有封闭式驾驶室',
+  mf300_fuse_early_na: '整机序列号 V52267，实车装有北美版配线',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

@@ -2723,6 +2723,13 @@
       "base": "4.1.242",
       "version": "4.1.243",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-opening-96-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.243",
+      "version": "4.1.244",
+      "date": "2026-12-08"
     }
   ]
 }
