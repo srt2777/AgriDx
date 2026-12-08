@@ -1038,12 +1038,16 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     !deniedOption(name) && (mfBrakeSerial ? serialMatches : equipmentMentioned(configurationText, name));
   const singleSpeedPto = /单(?:速|转速)\s*(?:(?:机械|独立)式?\s*)?(?:动力输出(?:轴)?|PTO)|\b(?:TL421|TL505|9A-\d+)\b|\bsingle[- ]speed PTO\b/i;
   const twoSpeedPto = /(?:双|两)(?:速|转速)\s*(?:(?:机械|独立)式?\s*)?(?:动力输出(?:轴)?|PTO)|\b(?:TL422|TL511|TL512|TL513|TL514|TL515|TL516|TL517|TL518|TL520|9B-\d+)\b|\btwo[- ]speed PTO\b/i;
+  const groundSpeedPto = /(?:地速(?:式|型)?|随(?:行驶速度|车速)(?:成比例)?)(?:的)?\s*(?:动力输出|PTO)|\bground[- ]speed (?:PTO|power take[- ]off)\b/i;
+  const singleGroundSpeedPto = new RegExp('单(?:速|转速)(?:\\s*540\\s*(?:r/min|rpm|转/分)?)?\\s*(?:' +
+    groundSpeedPto.source + ')', 'i');
   const uncertainPtoSpeed = /(?:不确定|未确认|没确认|不清楚|可能|假设)[^，。！？]{0,14}(?:动力输出|PTO|单速|双速|两速)/i;
   const mfPtoScope = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
     !uncertainPtoSpeed.test(configurationText) && !other.test(configurationText) &&
     equipmentMentioned(configurationText, selected) && !deniedOption(selected);
-  const mfSingleSpeedPto = mfPtoScope(singleSpeedPto, twoSpeedPto);
-  const mfTwoSpeedPto = mfPtoScope(twoSpeedPto, singleSpeedPto);
+  const mfSingleSpeedPto = mfPtoScope(singleSpeedPto, twoSpeedPto) ||
+    mfPtoScope(singleGroundSpeedPto, twoSpeedPto);
+  const mfTwoSpeedPto = mfPtoScope(twoSpeedPto, singleSpeedPto) && !singleGroundSpeedPto.test(configurationText);
   const mechanicalPto = /机械式?\s*(?:动力输出|PTO)|\bTL511\b|\b9B-06\b/i;
   const independentPto = /(?<!非)独立式?\s*(?:动力输出|PTO)|\bIPTO\b|\bTL52[0-8]\b|\b9B-07\b|\b9C-\d+\b/i;
   const uncertainPtoMechanism = /(?:不确定|未确认|没确认|不清楚|可能|假设)[^，。！？]{0,14}(?:机械式?|独立式?|IPTO|传动形式)/i;
@@ -1053,6 +1057,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfIndependentPto = brand === '麦赛福格森' && !uncertainPtoMechanism.test(configurationText) &&
     !mechanicalPto.test(configurationText) && equipmentMentioned(configurationText, independentPto) &&
     !deniedOption(independentPto);
+  const mfGroundSpeed540Pto = mfSingleSpeedPto && !uncertainPtoMechanism.test(configurationText) &&
+    !independentPto.test(configurationText) && !deniedOption(groundSpeedPto) &&
+    equipmentMentioned(configurationText, groundSpeedPto);
   const mfMechanicalCover = !independentPto.test(configurationText) && (mfSingleSpeedPto ||
     mfTwoSpeedMechanism(mechanicalPto, independentPto) ||
     brand === '麦赛福格森' && /\bTL510\b/i.test(configurationText) && !uncertainPtoMechanism.test(configurationText));
@@ -1146,6 +1153,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_concentric_brakes', mfBrakeOption(concentricBrake, tangentialBrake, (mfBrakeSerial ?? '') <= 'V39465')],
     ['mf300_tangential_brakes', mfBrakeOption(tangentialBrake, concentricBrake, (mfBrakeSerial ?? '') >= 'V39466')],
     ['mf300_single_speed_pto', mfSingleSpeedPto],
+    ['mf300_ground_speed_540_pto', mfGroundSpeed540Pto],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],

@@ -56,3 +56,22 @@ test('MF300 footstep configurations require a confirmed equipment statement', ()
     assert.ok(!options(description).includes('mf300_cab'), description);
   }
 });
+
+test('MF300 lift pump procedures distinguish ground-speed from independent PTO', () => {
+  const identity = { brand: '麦赛福格森', machineType: '拖拉机', model: 'MF399' };
+  const groundSpeed = 'mf300_ground_speed_540_pto';
+  const independent = 'mf300_two_speed_independent_pto';
+  const options = (description: string) => resolveScope(
+    `维修手册 1856 559 M1。${description}，提升泵工序。`, identity,
+  ).serviceOptions;
+
+  assert.ok(options('单速540地速式动力输出轴').includes(groundSpeed));
+  assert.ok(options('双速独立动力输出').includes(independent));
+  for (const description of [
+    '单速独立动力输出', '未确认是否为单速540地速式动力输出轴',
+    '单速540地速式动力输出轴、双速独立动力输出',
+  ]) {
+    assert.ok(!options(description).includes(groundSpeed), description);
+    assert.ok(!options(description).includes(independent), description);
+  }
+});
