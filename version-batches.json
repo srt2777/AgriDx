@@ -2583,6 +2583,13 @@
       "base": "4.1.222",
       "version": "4.1.223",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-two-eu6r-last-four-fault-tables-76-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.223",
+      "version": "4.1.224",
+      "date": "2026-12-08"
     }
   ]
 }
