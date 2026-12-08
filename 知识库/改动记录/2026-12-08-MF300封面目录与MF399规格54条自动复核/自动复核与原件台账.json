@@ -1,0 +1,343 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 54,
+  "resulting_formal": 84905,
+  "originals": {
+    "1": {
+      "physical_page": 1,
+      "printed_page": null,
+      "edition": null,
+      "subject": "封面",
+      "render_sha256": "6e6e2095367b71b04fff61dd0774e2bcc61f933b45dac979ea3cc1a98d9d6ca4"
+    },
+    "2": {
+      "physical_page": 2,
+      "printed_page": null,
+      "edition": "Émission 1",
+      "subject": "总目录",
+      "render_sha256": "175bb038d8b906cc7ac1bf1f10bfc8553e0a78687e372f5ef139e05e9cb3984e"
+    },
+    "3": {
+      "physical_page": 3,
+      "printed_page": null,
+      "edition": "Émission 1",
+      "subject": "第1章分节目录",
+      "render_sha256": "eb6cbe923ca334a22f2b53b8442d8abc993241ea8dc51035e6047e8211b7c4b7"
+    },
+    "4": {
+      "physical_page": 4,
+      "printed_page": "1A-1",
+      "edition": "Émission 1",
+      "subject": "技术规格型号目录",
+      "render_sha256": "49c426970b6a85c1b5bca15fc2b829b8563dbd46369ab241285073cb7035326b"
+    },
+    "17": {
+      "physical_page": 17,
+      "printed_page": "1A-14",
+      "edition": "Émission 2",
+      "subject": "MF399 发动机、冷却、供油与制动",
+      "render_sha256": "62787a761cf025fc3da186968834137882f50258879074d4011bb6f9de07e39d"
+    },
+    "18": {
+      "physical_page": 18,
+      "printed_page": "1A-15",
+      "edition": "Émission 2",
+      "subject": "MF399 离合、传动、车桥、转向与轮距",
+      "render_sha256": "4b1406fb4f0abd3ddbad7cf655212790aa0370febacdea39e0b17e4b4d8c1a4e"
+    }
+  },
+  "pages": {
+    "1": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P001-001"
+      ],
+      "citations": [],
+      "existing_page_entries": [],
+      "fully_split": true
+    },
+    "2": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P002-001",
+        "KB-MF-300-1856559M1-FR-P002-002",
+        "KB-MF-300-1856559M1-FR-P002-003",
+        "KB-MF-300-1856559M1-FR-P002-004",
+        "KB-MF-300-1856559M1-FR-P002-005",
+        "KB-MF-300-1856559M1-FR-P002-006",
+        "KB-MF-300-1856559M1-FR-P002-007",
+        "KB-MF-300-1856559M1-FR-P002-008",
+        "KB-MF-300-1856559M1-FR-P002-009",
+        "KB-MF-300-1856559M1-FR-P002-010",
+        "KB-MF-300-1856559M1-FR-P002-011",
+        "KB-MF-300-1856559M1-FR-P002-012",
+        "KB-MF-300-1856559M1-FR-P002-013"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P076-001",
+        "KB-MF-300-1856559M1-FR-P421-001",
+        "KB-MF-300-1856559M1-FR-P436-001"
+      ],
+      "existing_page_entries": [],
+      "fully_split": true
+    },
+    "3": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P003-001",
+        "KB-MF-300-1856559M1-FR-P003-002"
+      ],
+      "citations": [],
+      "existing_page_entries": [],
+      "fully_split": true
+    },
+    "4": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P004-001",
+        "KB-MF-300-1856559M1-FR-P004-002",
+        "KB-MF-300-1856559M1-FR-P004-003"
+      ],
+      "citations": [],
+      "existing_page_entries": [],
+      "fully_split": true
+    },
+    "17": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P017-004",
+        "KB-MF-300-1856559M1-FR-P017-005",
+        "KB-MF-300-1856559M1-FR-P017-006",
+        "KB-MF-300-1856559M1-FR-P017-007",
+        "KB-MF-300-1856559M1-FR-P017-008",
+        "KB-MF-300-1856559M1-FR-P017-009",
+        "KB-MF-300-1856559M1-FR-P017-010",
+        "KB-MF-300-1856559M1-FR-P017-011",
+        "KB-MF-300-1856559M1-FR-P017-012",
+        "KB-MF-300-1856559M1-FR-P017-013",
+        "KB-MF-300-1856559M1-FR-P017-014",
+        "KB-MF-300-1856559M1-FR-P017-015",
+        "KB-MF-300-1856559M1-FR-P017-016",
+        "KB-MF-300-1856559M1-FR-P017-017",
+        "KB-MF-300-1856559M1-FR-P017-018"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P072-002",
+        "KB-MF-300-1856559M1-FR-P072-003",
+        "KB-MF-300-1856559M1-FR-P072-017",
+        "KB-MF-300-1856559M1-FR-P072-018",
+        "KB-MF-300-1856559M1-FR-P079-003",
+        "KB-MF-300-1856559M1-FR-P212-008",
+        "KB-MF-300-1856559M1-FR-P215-010"
+      ],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P017-001",
+        "KB-MF-300-1856559M1-FR-P017-002",
+        "KB-MF-300-1856559M1-FR-P017-003"
+      ],
+      "fully_split": true
+    },
+    "18": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P018-006",
+        "KB-MF-300-1856559M1-FR-P018-007",
+        "KB-MF-300-1856559M1-FR-P018-008",
+        "KB-MF-300-1856559M1-FR-P018-009",
+        "KB-MF-300-1856559M1-FR-P018-010",
+        "KB-MF-300-1856559M1-FR-P018-011",
+        "KB-MF-300-1856559M1-FR-P018-012",
+        "KB-MF-300-1856559M1-FR-P018-013",
+        "KB-MF-300-1856559M1-FR-P018-014",
+        "KB-MF-300-1856559M1-FR-P018-015",
+        "KB-MF-300-1856559M1-FR-P018-016",
+        "KB-MF-300-1856559M1-FR-P018-017",
+        "KB-MF-300-1856559M1-FR-P018-018",
+        "KB-MF-300-1856559M1-FR-P018-019",
+        "KB-MF-300-1856559M1-FR-P018-020",
+        "KB-MF-300-1856559M1-FR-P018-021",
+        "KB-MF-300-1856559M1-FR-P018-022",
+        "KB-MF-300-1856559M1-FR-P018-023",
+        "KB-MF-300-1856559M1-FR-P018-024",
+        "KB-MF-300-1856559M1-FR-P018-025"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P100-083",
+        "KB-MF-300-1856559M1-FR-P284-003",
+        "KB-MF-300-1856559M1-FR-P284-004"
+      ],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P018-001",
+        "KB-MF-300-1856559M1-FR-P018-002",
+        "KB-MF-300-1856559M1-FR-P018-003",
+        "KB-MF-300-1856559M1-FR-P018-004",
+        "KB-MF-300-1856559M1-FR-P018-005"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 13,
+  "agent_checks": {
+    "rows": 54,
+    "modelTests": 188,
+    "counts": {
+      "exact": 188,
+      "wrongPublication": 188,
+      "wrongModel": 54,
+      "wrongDrive": 10,
+      "unknownDrive": 10
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "手册总目录的出版编号是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，总目录页在标题下印有出版编号 1856 559 M1，页脚印 Émission 1。各规格正文页另保留自己的印次。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第2页，总目录无印刷页码，Émission 1，Table des matières / Publication No.。 KB-MF-300-1856559M1-FR-P002-001"
+    },
+    {
+      "model": "MF375",
+      "question": "在维修手册里，离合器在哪章？",
+      "pass": true,
+      "answer": "这本手册的图表记载，法语总目录把 EMBRAYAGE（离合器）列为第6章。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第2页，总目录无印刷页码，Émission 1，Table des matières / Chapitre 6。 KB-MF-300-1856559M1-FR-P002-007"
+    },
+    {
+      "model": "MF375",
+      "question": "手册目录中的差速器和后桥是哪章？",
+      "pass": true,
+      "answer": "这本手册的图表记载，法语总目录第8章为 DIFFÉRENTIEL, FREINS ET PONT ARRIÈRE，即差速器、制动器和后桥。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第2页，总目录无印刷页码，Émission 1，Table des matières / Chapitre 8。 KB-MF-300-1856559M1-FR-P002-009"
+    },
+    {
+      "model": "MF375",
+      "question": "第1章目录的一般资料是哪节？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第1章目录将 1B 标为 GÉNÉRALITÉS（一般资料）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第3页，第1章分节目录无印刷页码，Émission 1，Chapitre 1 / Index / 1B。 KB-MF-300-1856559M1-FR-P003-002"
+    },
+    {
+      "model": "MF355",
+      "question": "第1章里的整机规格从哪页开始？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A 目录把 MF350、MF355、MF360 三款归在 1A-01，起始印刷页 1A-2。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF350、MF355、MF360。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第4页，印刷第1A-1页，Émission 1，1A / Table des matières / 1A-01。 KB-MF-300-1856559M1-FR-P004-001"
+    },
+    {
+      "model": "MF390",
+      "question": "整机规格原始目录从哪页开始？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A 目录把 MF365、MF375、MF383、MF390、MF398 归在 1A-02，起始印刷页 1A-7。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF365、MF375、MF383、MF390、MF398。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第4页，印刷第1A-1页，Émission 1，1A / Table des matières / 1A-02。 KB-MF-300-1856559M1-FR-P004-002"
+    },
+    {
+      "model": "MF399",
+      "question": "在整机规格目录里，1A-03 是哪页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A 目录将 MF399 单列为 1A-03，起始印刷页 1A-14。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 1，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第4页，印刷第1A-1页，Émission 1，1A / Table des matières / 1A-03。 KB-MF-300-1856559M1-FR-P004-003"
+    },
+    {
+      "model": "MF399",
+      "question": "发动机是哪种型式？四冲程吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-14 整机规格的发动机类型栏列四冲程、直接喷射和水冷。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第17页，印刷第1A-14页，Émission 2，1A-03 / Moteur / Type。 KB-MF-300-1856559M1-FR-P017-004"
+    },
+    {
+      "model": "MF399",
+      "question": "原表的冷却风扇有几片叶子？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-14 冷却栏给的是四叶或六叶风扇两种原印配置，需核对实车。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第17页，印刷第1A-14页，Émission 2，1A-03 / Refroidissement / Ventilateur。 KB-MF-300-1856559M1-FR-P017-007"
+    },
+    {
+      "model": "MF399",
+      "question": "燃油滤清器的沉淀杯是什么类型？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-14 燃油供给栏列 CAV 滤清器和透明沉淀杯。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第17页，印刷第1A-14页，Émission 2，1A-03 / Alimentation / Filtre à combustible。 KB-MF-300-1856559M1-FR-P017-011"
+    },
+    {
+      "model": "MF399",
+      "question": "进气预滤器装在哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-14 预滤器栏列杯式结构，安装在机罩上。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第17页，印刷第1A-14页，Émission 2，1A-03 / Alimentation / Pré-filtre。 KB-MF-300-1856559M1-FR-P017-017"
+    },
+    {
+      "model": "MF399",
+      "question": "行车制动盘有几片？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-14 行车制动栏列四片油浴式制动盘，由液压操纵，可同步或独立动作。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第17页，印刷第1A-14页，Émission 2，1A-03 / Freins / De route。 KB-MF-300-1856559M1-FR-P017-018"
+    },
+    {
+      "model": "MF399",
+      "question": "单级离合器的离合片是什么材料？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 离合器栏注明单级 330 mm（13 in），摩擦衬片为烧结材料。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Embrayage / Garnitures frittées。 KB-MF-300-1856559M1-FR-P018-006"
+    },
+    {
+      "model": "MF399",
+      "question": "12挡变速箱有几个前进挡和几个倒挡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 的 12 速变速箱栏将同步组合后的挡数列为 12 前进和 4 倒挡。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Transmission / Boîte à 12 vitesses。 KB-MF-300-1856559M1-FR-P018-007"
+    },
+    {
+      "model": "MF399",
+      "question": "实际是两驱。方向盘从止点到止点转几圈？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 的两驱转向规格列方向盘从一侧止点到另一侧止点为 3.6 圈。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用两驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Direction / Tours de volant / 2RM。 KB-MF-300-1856559M1-FR-P018-011"
+    },
+    {
+      "model": "MF399",
+      "question": "实际是四驱。方向盘从止点到止点转几圈？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 的四驱转向规格列方向盘从一侧止点到另一侧止点为 4.3 圈。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用四驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Direction / Tours de volant / 4RM。 KB-MF-300-1856559M1-FR-P018-012"
+    },
+    {
+      "model": "MF399",
+      "question": "实车为四驱，焊接轮辐板有几个前轮距位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 四驱前轮距栏规定焊接轮辐板（Voiles soudés）有两个调整位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用四驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Réglages de voie / Voiles soudés。 KB-MF-300-1856559M1-FR-P018-019"
+    },
+    {
+      "model": "MF399",
+      "question": "实车为四驱，可拆轮辐板有几个前轮距位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 四驱前轮距栏规定可分离轮辐板（Voiles séparés）有八个调整位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用四驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Réglages de voie / Voiles séparés。 KB-MF-300-1856559M1-FR-P018-018"
+    },
+    {
+      "model": "MF399",
+      "question": "铸铁后轮轮距多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 铸铁后轮栏印 1410–2120 mm，同时印 60–82 in，与按毫米换算的范围不符。引用时保留原印两栏。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Réglages de voie / Roues en fonte。 KB-MF-300-1856559M1-FR-P018-021"
+    },
+    {
+      "model": "MF399",
+      "question": "两驱前轮距范围多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 的两驱前轮距原列 1365–1975 mm。第10B-2页同一范围列在加强型前桥，标准型另列 1247–1857 mm。设定前按实车前桥核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用两驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Réglages de voie / Voie avant 2RM。 同册补证 PDF物理第284页，印刷第10B-2页，Émission 1，Voies / Standard et renforcé。 KB-MF-300-1856559M1-FR-P018-024"
+    },
+    {
+      "model": "MF399",
+      "question": "两驱前轮转向角最大几度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 的两驱前桥栏给出最大转向角 52°。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用两驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Essieu avant / 52°。 KB-MF-300-1856559M1-FR-P018-014"
+    },
+    {
+      "model": "MF399",
+      "question": "本机四驱，前轮转向角最大几度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-15 四驱栏最大打角为 50°，原厂可调止点对应 40° 和 50°。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF399。仅适用四驱配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第18页，印刷第1A-15页，Émission 2，1A-03 / Équipement 4RM / Braquage。 KB-MF-300-1856559M1-FR-P018-017"
+    }
+  ]
+}
