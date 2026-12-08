@@ -1350,3 +1350,157 @@
 - 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第410-5页（PDF物理第194页）。目录章节 Specifications。
 - 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第7页，印刷第iv页，原厂目录 Metric Bolt and Screw Torque Values。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-001｜OMTR132546 E4 目录：敞开式驾驶台拖拉机
+
+- 手册要点：原厂目录的「Open Operator’s Station Tractors」（敞开式驾驶台拖拉机）指向印刷第00-1页（PDF物理第9页）。目录章节 General View。
+- 图表查值：敞开式驾驶台拖拉机、Open Operator’s Station Tractors＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Open Operator’s Station Tractors」（敞开式驾驶台拖拉机）指向印刷第00-1页（PDF物理第9页）。目录章节 General View。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Open Operator’s Station Tractors。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-002｜OMTR132546 E4 目录：乘员安全标识
+
+- 手册要点：原厂目录的「Riders」（乘员安全标识）指向印刷第10-1页（PDF物理第29页）。目录章节 Safety Signs。
+- 图表查值：乘员安全标识、Riders＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Riders」（乘员安全标识）指向印刷第10-1页（PDF物理第29页）。目录章节 Safety Signs。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Riders。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-003｜OMTR132546 E4 目录：前方操控件
+
+- 手册要点：原厂目录的「Front Controls」（前方操控件）指向印刷第15-1页（PDF物理第31页）。目录章节 Operator Controls。
+- 图表查值：前方操控件、Front Controls＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front Controls」（前方操控件）指向印刷第15-1页（PDF物理第31页）。目录章节 Operator Controls。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Front Controls。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-004｜OMTR132546 E4 目录：中央操控件
+
+- 手册要点：原厂目录的「Central Controls」（中央操控件）指向印刷第15-1页（PDF物理第31页）。目录章节 Operator Controls。
+- 图表查值：中央操控件、Central Controls＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Central Controls」（中央操控件）指向印刷第15-1页（PDF物理第31页）。目录章节 Operator Controls。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Central Controls。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-005｜OMTR132546 E4 目录：信息指示器
+
+- 手册要点：原厂目录的「Information Indicators」（信息指示器）指向印刷第15-6页（PDF物理第36页）。目录章节 Operator Controls。
+- 图表查值：信息指示器、Information Indicators＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Information Indicators」（信息指示器）指向印刷第15-6页（PDF物理第36页）。目录章节 Operator Controls。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Information Indicators。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-006｜OMTR132546 E4 目录：灯光开关
+
+- 手册要点：原厂目录的「Light Switches」（灯光开关）指向印刷第25-1页（PDF物理第37页）。目录章节 Lights。
+- 图表查值：灯光开关、Light Switches＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Light Switches」（灯光开关）指向印刷第25-1页（PDF物理第37页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Light Switches。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-007｜OMTR132546 E4 目录：工作灯调节
+
+- 手册要点：原厂目录的「Worklight Adjustment」（工作灯调节）指向印刷第25-2页（PDF物理第38页）。目录章节 Lights。
+- 图表查值：工作灯调节、Worklight Adjustment＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Worklight Adjustment」（工作灯调节）指向印刷第25-2页（PDF物理第38页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Worklight Adjustment。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-008｜OMTR132546 E4 目录：危险警告灯
+
+- 手册要点：原厂目录的「Hazard Warning Lights」（危险警告灯）指向印刷第25-2页（PDF物理第38页）。目录章节 Lights。
+- 图表查值：危险警告灯、Hazard Warning Lights＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Hazard Warning Lights」（危险警告灯）指向印刷第25-2页（PDF物理第38页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Hazard Warning Lights。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-009｜OMTR132546 E4 目录：转向信号操纵杆
+
+- 手册要点：原厂目录的「Turn-Signal Lever」（转向信号操纵杆）指向印刷第25-2页（PDF物理第38页）。目录章节 Lights。
+- 图表查值：转向信号操纵杆、Turn-Signal Lever＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Turn-Signal Lever」（转向信号操纵杆）指向印刷第25-2页（PDF物理第38页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Turn-Signal Lever。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-010｜OMTR132546 E4 目录：拖车电气接头（如配备）
+
+- 手册要点：原厂目录的「Trailer Connector (If Equipped)」（拖车电气接头（如配备））指向印刷第25-3页（PDF物理第39页）。目录章节 Lights。
+- 图表查值：拖车电气接头（如配备）、Trailer Connector (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Trailer Connector (If Equipped)」（拖车电气接头（如配备））指向印刷第25-3页（PDF物理第39页）。目录章节 Lights。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Trailer Connector (If Equipped)。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-011｜OMTR132546 E4 目录：驾驶员座椅
+
+- 手册要点：原厂目录的「Operator’s Seat」（驾驶员座椅）指向印刷第30-2页（PDF物理第42页）。目录章节 Operator’s Station。
+- 图表查值：驾驶员座椅、Operator’s Seat＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operator’s Seat」（驾驶员座椅）指向印刷第30-2页（PDF物理第42页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Operator’s Seat。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-012｜OMTR132546 E4 目录：后视镜
+
+- 手册要点：原厂目录的「Rearview Mirror」（后视镜）指向印刷第30-2页（PDF物理第42页）。目录章节 Operator’s Station。
+- 图表查值：后视镜、Rearview Mirror＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Rearview Mirror」（后视镜）指向印刷第30-2页（PDF物理第42页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Rearview Mirror。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-013｜OMTR132546 E4 目录：检查轮胎状况
+
+- 手册要点：原厂目录的「Check the Tires Condition」（检查轮胎状况）指向印刷第35-1页（PDF物理第43页）。目录章节 Prestarting Checks。
+- 图表查值：检查轮胎状况、Check the Tires Condition＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check the Tires Condition」（检查轮胎状况）指向印刷第35-1页（PDF物理第43页）。目录章节 Prestarting Checks。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Check the Tires Condition。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-014｜OMTR132546 E4 目录：清洁前格栅、散热器与冷却器
+
+- 手册要点：原厂目录的「Clean the Front Grille, Radiator, and Coolers」（清洁前格栅、散热器与冷却器）指向印刷第35-2页（PDF物理第44页）。目录章节 Prestarting Checks。
+- 图表查值：清洁前格栅、散热器与冷却器、Clean the Front Grille, Radiator, and Coolers＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean the Front Grille, Radiator, and Coolers」（清洁前格栅、散热器与冷却器）指向印刷第35-2页（PDF物理第44页）。目录章节 Prestarting Checks。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Clean the Front Grille, Radiator, and Coolers。
+
+## KB-JD-OMTR132546-E4-DIR-C-P004-015｜OMTR132546 E4 目录：排出燃油滤清器内的水和沉积物
+
+- 手册要点：原厂目录的「Drain Water and Sediments from the Fuel Filter」（排出燃油滤清器内的水和沉积物）指向印刷第35-3页（PDF物理第45页）。目录章节 Prestarting Checks。
+- 图表查值：排出燃油滤清器内的水和沉积物、Drain Water and Sediments from the Fuel Filter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Drain Water and Sediments from the Fuel Filter」（排出燃油滤清器内的水和沉积物）指向印刷第35-3页（PDF物理第45页）。目录章节 Prestarting Checks。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第4页，印刷第i页，原厂目录 Drain Water and Sediments from the Fuel Filter。
+
+## KB-JD-OMTR132546-E4-DIR-C-P006-001｜OMTR132546 E4 目录：柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机
+
+- 手册要点：原厂目录的「Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III」（柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机）指向印刷第205-9页（PDF物理第115页）。目录章节 Fuels, Lubricants, and Coolant。
+- 图表查值：柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机、Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III」（柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机）指向印刷第205-9页（PDF物理第115页）。目录章节 Fuels, Lubricants, and Coolant。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第6页，印刷第iii页，原厂目录 Diesel Engine Break-In Oil — Non-Emissions Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III。
+
+## KB-JD-OMTR132546-E4-DIR-C-P008-001｜OMTR132546 E4 目录：保养记录的使用方法
+
+- 手册要点：原厂目录的「How to Use the Service Records」（保养记录的使用方法）指向印刷第420-1页（PDF物理第203页）。目录章节 Lubrications and Service Records。
+- 图表查值：保养记录的使用方法、How to Use the Service Records＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「How to Use the Service Records」（保养记录的使用方法）指向印刷第420-1页（PDF物理第203页）。目录章节 Lubrications and Service Records。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 How to Use the Service Records。
+
+## KB-JD-OMTR132546-E4-DIR-C-P008-002｜OMTR132546 E4 目录：每日或每 10 小时保养记录
+
+- 手册要点：原厂目录的「Daily or Every 10 Hours Service Record」（每日或每 10 小时保养记录）指向印刷第420-1页（PDF物理第203页）。目录章节 Lubrications and Service Records。
+- 图表查值：每日或每 10 小时保养记录、Daily or Every 10 Hours Service Record＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Daily or Every 10 Hours Service Record」（每日或每 10 小时保养记录）指向印刷第420-1页（PDF物理第203页）。目录章节 Lubrications and Service Records。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 Daily or Every 10 Hours Service Record。
+
+## KB-JD-OMTR132546-E4-DIR-C-P008-003｜OMTR132546 E4 目录：每月或每 200 小时保养记录
+
+- 手册要点：原厂目录的「Monthly or Every 200 Hours Service Record」（每月或每 200 小时保养记录）指向印刷第420-5页（PDF物理第207页）。目录章节 Lubrications and Service Records。
+- 图表查值：每月或每 200 小时保养记录、Monthly or Every 200 Hours Service Record＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Monthly or Every 200 Hours Service Record」（每月或每 200 小时保养记录）指向印刷第420-5页（PDF物理第207页）。目录章节 Lubrications and Service Records。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 Monthly or Every 200 Hours Service Record。
+
+## KB-JD-OMTR132546-E4-DIR-C-P008-004｜OMTR132546 E4 目录：每 400 小时保养记录
+
+- 手册要点：原厂目录的「Every 400 Hours Service Record」（每 400 小时保养记录）指向印刷第420-8页（PDF物理第210页）。目录章节 Lubrications and Service Records。
+- 图表查值：每 400 小时保养记录、Every 400 Hours Service Record＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every 400 Hours Service Record」（每 400 小时保养记录）指向印刷第420-8页（PDF物理第210页）。目录章节 Lubrications and Service Records。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 Every 400 Hours Service Record。
+
+## KB-JD-OMTR132546-E4-DIR-C-P008-005｜OMTR132546 E4 目录：每年保养记录
+
+- 手册要点：原厂目录的「Every Year Service Record」（每年保养记录）指向印刷第420-10页（PDF物理第212页）。目录章节 Lubrications and Service Records。
+- 图表查值：每年保养记录、Every Year Service Record＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every Year Service Record」（每年保养记录）指向印刷第420-10页（PDF物理第212页）。目录章节 Lubrications and Service Records。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 Every Year Service Record。
+
+## KB-JD-OMTR132546-E4-DIR-C-P008-006｜OMTR132546 E4 目录：每 750 小时保养记录
+
+- 手册要点：原厂目录的「Every 750 Hours Service Record」（每 750 小时保养记录）指向印刷第420-11页（PDF物理第213页）。目录章节 Lubrications and Service Records。
+- 图表查值：每 750 小时保养记录、Every 750 Hours Service Record＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Every 750 Hours Service Record」（每 750 小时保养记录）指向印刷第420-11页（PDF物理第213页）。目录章节 Lubrications and Service Records。
+- 适用范围：限约翰迪尔 5060EN、5080EN 的 南美洲版操作手册 OMTR132546 E4。5060EN、5080EN 自 200000 起。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMTR132546-E4-SA。PDF物理第8页，印刷第v页，原厂目录 Every 750 Hours Service Record。

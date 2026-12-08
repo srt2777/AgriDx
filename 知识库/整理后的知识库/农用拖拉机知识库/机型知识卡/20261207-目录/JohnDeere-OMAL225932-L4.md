@@ -4059,3 +4059,108 @@
 - 图表查值：检查发动机机油位、Check the engine oil level＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check the engine oil level」（检查发动机机油位）指向印刷第220D-1页（PDF物理第662页）。目录章节 Service - Check。
 - 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第12页，印刷第x页，原厂目录 Check the engine oil level。
+
+## KB-JD-OMAL225932-L4-DIR-C-P005-001｜OMAL225932 L4 目录：带 CommandARM 扶手的 iTEC 操作件和功能
+
+- 手册要点：原厂目录的「iTEC™Controls and Functions (with CommandARM™)」（带 CommandARM 扶手的 iTEC 操作件和功能）指向印刷第40A-1页（PDF物理第133页）。目录章节 Intelligent Total Equipment Control (iTEC™)。
+- 图表查值：带 CommandARM 扶手的 iTEC 操作件和功能、iTEC™Controls and Functions (with CommandARM™)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「iTEC™Controls and Functions (with CommandARM™)」（带 CommandARM 扶手的 iTEC 操作件和功能）指向印刷第40A-1页（PDF物理第133页）。目录章节 Intelligent Total Equipment Control (iTEC™)。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第5页，印刷第iii页，原厂目录 iTEC™Controls and Functions (with CommandARM™)。
+
+## KB-JD-OMAL225932-L4-DIR-C-P005-002｜OMAL225932 L4 目录：拖拉机机具管理 TIM 与 TIA 概述
+
+- 手册要点：原厂目录的「TIM and TIA™ - Tractor Implement Management, General」（拖拉机机具管理 TIM 与 TIA 概述）指向印刷第40B-1页（PDF物理第143页）。目录章节 Tractor Implement Management (TIM and TIA™)。
+- 图表查值：拖拉机机具管理 TIM 与 TIA 概述、TIM and TIA™ - Tractor Implement Management, General＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「TIM and TIA™ - Tractor Implement Management, General」（拖拉机机具管理 TIM 与 TIA 概述）指向印刷第40B-1页（PDF物理第143页）。目录章节 Tractor Implement Management (TIM and TIA™)。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第5页，印刷第iii页，原厂目录 TIM and TIA™ - Tractor Implement Management, General。
+
+## KB-JD-OMAL225932-L4-DIR-C-P005-003｜OMAL225932 L4 目录：选择适当的对地车速
+
+- 手册要点：原厂目录的「Select Correct Ground Speed」（选择适当的对地车速）指向印刷第50D-2页（PDF物理第160页）。目录章节 Transmission - General Information。
+- 图表查值：选择适当的对地车速、Select Correct Ground Speed＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Select Correct Ground Speed」（选择适当的对地车速）指向印刷第50D-2页（PDF物理第160页）。目录章节 Transmission - General Information。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第5页，印刷第iii页，原厂目录 Select Correct Ground Speed。
+
+## KB-JD-OMAL225932-L4-DIR-C-P005-004｜OMAL225932 L4 目录：PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 700、725 轮胎配置下的各挡车速
+
+- 手册要点：原厂目录的「Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 700 and 725)」（PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 700、725 轮胎配置下的各挡车速）指向印刷第50D-4页（PDF物理第162页）。目录章节 Transmission - General Information。
+- 图表查值：PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 700、725 轮胎配置下的各挡车速、Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 700 and 725)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 700 and 725)」（PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 700、725 轮胎配置下的各挡车速）指向印刷第50D-4页（PDF物理第162页）。目录章节 Transmission - General Information。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第5页，印刷第iii页，原厂目录 Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 700 and 725)。
+
+## KB-JD-OMAL225932-L4-DIR-C-P005-005｜OMAL225932 L4 目录：PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 750、800 轮胎配置下的各挡车速
+
+- 手册要点：原厂目录的「Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 750 and 800)」（PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 750、800 轮胎配置下的各挡车速）指向印刷第50D-4页（PDF物理第162页）。目录章节 Transmission - General Information。
+- 图表查值：PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 750、800 轮胎配置下的各挡车速、Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 750 and 800)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 750 and 800)」（PowrQuad PLUS 30 km/h 16 前进／16 后退挡在 SRI 750、800 轮胎配置下的各挡车速）指向印刷第50D-4页（PDF物理第162页）。目录章节 Transmission - General Information。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第5页，印刷第iii页，原厂目录 Ground Speeds, PowrQuad™PLUS Transmission 30 km/h (16/16) - Tires (SRI 750 and 800)。
+
+## KB-JD-OMAL225932-L4-DIR-C-P006-001｜OMAL225932 L4 目录：CommandPRO 操纵杆基本功能
+
+- 手册要点：原厂目录的「CommandPRO™ Joystick - Basic Functions」（CommandPRO 操纵杆基本功能）指向印刷第50K-1页（PDF物理第208页）。目录章节 AutoPowr™-IVT™Transmission with CommandPRO™Joystick。
+- 图表查值：CommandPRO 操纵杆基本功能、CommandPRO™ Joystick - Basic Functions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「CommandPRO™ Joystick - Basic Functions」（CommandPRO 操纵杆基本功能）指向印刷第50K-1页（PDF物理第208页）。目录章节 AutoPowr™-IVT™Transmission with CommandPRO™Joystick。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第6页，印刷第iv页，原厂目录 CommandPRO™ Joystick - Basic Functions。
+
+## KB-JD-OMAL225932-L4-DIR-C-P007-001｜OMAL225932 L4 目录：动力输出轴配置选项
+
+- 手册要点：原厂目录的「PTO Shaft – Options」（动力输出轴配置选项）指向印刷第60A-2页（PDF物理第236页）。目录章节 PTO Shaft – General Information。
+- 图表查值：动力输出轴配置选项、PTO Shaft – Options＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Shaft – Options」（动力输出轴配置选项）指向印刷第60A-2页（PDF物理第236页）。目录章节 PTO Shaft – General Information。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第7页，印刷第v页，原厂目录 PTO Shaft – Options。
+
+## KB-JD-OMAL225932-L4-DIR-C-P007-002｜OMAL225932 L4 目录：前动力输出轴自动关闭功能（如配备）
+
+- 手册要点：原厂目录的「Front PTO – PTO Automatic Shut-Off Function (If Available)」（前动力输出轴自动关闭功能（如配备））指向印刷第60B-3页（PDF物理第240页）。目录章节 Front PTO。
+- 图表查值：前动力输出轴自动关闭功能（如配备）、Front PTO – PTO Automatic Shut-Off Function (If Available)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front PTO – PTO Automatic Shut-Off Function (If Available)」（前动力输出轴自动关闭功能（如配备））指向印刷第60B-3页（PDF物理第240页）。目录章节 Front PTO。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第7页，印刷第v页，原厂目录 Front PTO – PTO Automatic Shut-Off Function (If Available)。
+
+## KB-JD-OMAL225932-L4-DIR-C-P007-003｜OMAL225932 L4 目录：后动力输出轴自动关闭功能（如配备）
+
+- 手册要点：原厂目录的「Rear PTO – PTO Automatic Shut-Off Function (if available)」（后动力输出轴自动关闭功能（如配备））指向印刷第60C-5页（PDF物理第245页）。目录章节 Rear Power Take-Off (PTO)。
+- 图表查值：后动力输出轴自动关闭功能（如配备）、Rear PTO – PTO Automatic Shut-Off Function (if available)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Rear PTO – PTO Automatic Shut-Off Function (if available)」（后动力输出轴自动关闭功能（如配备））指向印刷第60C-5页（PDF物理第245页）。目录章节 Rear Power Take-Off (PTO)。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第7页，印刷第v页，原厂目录 Rear PTO – PTO Automatic Shut-Off Function (if available)。
+
+## KB-JD-OMAL225932-L4-DIR-C-P007-004｜OMAL225932 L4 目录：带伸缩式下拉杆的三点悬挂
+
+- 手册要点：原厂目录的「Three-Point Hitch with Telescopic Draft Link」（带伸缩式下拉杆的三点悬挂）指向印刷第60E-18页（PDF物理第280页）。目录章节 Rear Hitch。
+- 图表查值：带伸缩式下拉杆的三点悬挂、Three-Point Hitch with Telescopic Draft Link＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Three-Point Hitch with Telescopic Draft Link」（带伸缩式下拉杆的三点悬挂）指向印刷第60E-18页（PDF物理第280页）。目录章节 Rear Hitch。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第7页，印刷第v页，原厂目录 Three-Point Hitch with Telescopic Draft Link。
+
+## KB-JD-OMAL225932-L4-DIR-C-P008-001｜OMAL225932 L4 目录：II 类防摆块（如配备）
+
+- 手册要点：原厂目录的「Sway Blocks, Category 2 (if Equipped)」（II 类防摆块（如配备））指向印刷第60E-25页（PDF物理第287页）。目录章节 Rear Hitch。
+- 图表查值：II 类防摆块（如配备）、Sway Blocks, Category 2 (if Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Sway Blocks, Category 2 (if Equipped)」（II 类防摆块（如配备））指向印刷第60E-25页（PDF物理第287页）。目录章节 Rear Hitch。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第8页，印刷第vi页，原厂目录 Sway Blocks, Category 2 (if Equipped)。
+
+## KB-JD-OMAL225932-L4-DIR-C-P008-002｜OMAL225932 L4 目录：多路液压控制阀允许的最大外取油量
+
+- 手册要点：原厂目录的「Selective Control Valves - Maximum Permissible Oil Withdrawal」（多路液压控制阀允许的最大外取油量）指向印刷第70-1页（PDF物理第298页）。目录章节 Hydraulic System。
+- 图表查值：多路液压控制阀允许的最大外取油量、Selective Control Valves - Maximum Permissible Oil Withdrawal＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Selective Control Valves - Maximum Permissible Oil Withdrawal」（多路液压控制阀允许的最大外取油量）指向印刷第70-1页（PDF物理第298页）。目录章节 Hydraulic System。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第8页，印刷第vi页，原厂目录 Selective Control Valves - Maximum Permissible Oil Withdrawal。
+
+## KB-JD-OMAL225932-L4-DIR-C-P008-003｜OMAL225932 L4 目录：适用 620R／623R 装载机的前装载机安装架
+
+- 手册要点：原厂目录的「Front Loader Mounting Frames for Loaders 620R/623R」（适用 620R／623R 装载机的前装载机安装架）指向印刷第70D-1页（PDF物理第319页）。目录章节 Front-End Loader。
+- 图表查值：适用 620R／623R 装载机的前装载机安装架、Front Loader Mounting Frames for Loaders 620R/623R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front Loader Mounting Frames for Loaders 620R/623R」（适用 620R／623R 装载机的前装载机安装架）指向印刷第70D-1页（PDF物理第319页）。目录章节 Front-End Loader。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第8页，印刷第vi页，原厂目录 Front Loader Mounting Frames for Loaders 620R/623R。
+
+## KB-JD-OMAL225932-L4-DIR-C-P008-004｜OMAL225932 L4 目录：带自动回位功能的前装载机 RTP
+
+- 手册要点：原厂目录的「RTP - Front Loader with Return-to-Position Function」（带自动回位功能的前装载机 RTP）指向印刷第70E-1页（PDF物理第329页）。目录章节 Front Loader RTP - Return-to-Position Function。
+- 图表查值：带自动回位功能的前装载机 RTP、RTP - Front Loader with Return-to-Position Function＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「RTP - Front Loader with Return-to-Position Function」（带自动回位功能的前装载机 RTP）指向印刷第70E-1页（PDF物理第329页）。目录章节 Front Loader RTP - Return-to-Position Function。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第8页，印刷第vi页，原厂目录 RTP - Front Loader with Return-to-Position Function。
+
+## KB-JD-OMAL225932-L4-DIR-C-P010-001｜OMAL225932 L4 目录：暖通空调系统的加热与通风
+
+- 手册要点：原厂目录的「Heating and Ventilation」（暖通空调系统的加热与通风）指向印刷第90F-1页（PDF物理第510页）。目录章节 Heating, Ventilating, and Air Conditioning (HVAC)。
+- 图表查值：暖通空调系统的加热与通风、Heating and Ventilation＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Heating and Ventilation」（暖通空调系统的加热与通风）指向印刷第90F-1页（PDF物理第510页）。目录章节 Heating, Ventilating, and Air Conditioning (HVAC)。
+- 适用范围：限约翰迪尔 6110R、6120R、6130R 的 北美版操作手册 OMAL225932 L4。MY18 起，封面列 4 缸 4045U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225932-L4-NA。PDF物理第10页，印刷第viii页，原厂目录 Heating and Ventilation。

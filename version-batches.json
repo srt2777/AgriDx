@@ -2506,6 +2506,13 @@
       "base": "4.1.211",
       "version": "4.1.212",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-eight-directory-closure-130-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.212",
+      "version": "4.1.213",
+      "date": "2026-12-08"
     }
   ]
 }

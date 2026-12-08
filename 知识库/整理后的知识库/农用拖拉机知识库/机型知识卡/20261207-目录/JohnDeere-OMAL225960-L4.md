@@ -4052,3 +4052,220 @@
 - 图表查值：检查发动机机油位、Check the engine oil level＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check the engine oil level」（检查发动机机油位）指向印刷第220D-1页（PDF物理第707页）。目录章节 Service - Check。
 - 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第14页，印刷第xii页，原厂目录 Check the engine oil level。
+
+## KB-JD-OMAL225960-L4-DIR-C-P004-001｜OMAL225960 L4 目录：DirectDrive 变速箱拖拉机的操控件
+
+- 手册要点：原厂目录的「Vehicle Controls of Tractors with DirectDrive Transmission」（DirectDrive 变速箱拖拉机的操控件）指向印刷第30-2页（PDF物理第64页）。目录章节 Controls。
+- 图表查值：DirectDrive 变速箱拖拉机的操控件、Vehicle Controls of Tractors with DirectDrive Transmission＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Vehicle Controls of Tractors with DirectDrive Transmission」（DirectDrive 变速箱拖拉机的操控件）指向印刷第30-2页（PDF物理第64页）。目录章节 Controls。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第4页，印刷第ii页，原厂目录 Vehicle Controls of Tractors with DirectDrive Transmission。
+
+## KB-JD-OMAL225960-L4-DIR-C-P004-002｜OMAL225960 L4 目录：紧急制动系统（Controls 30-6）
+
+- 手册要点：原厂目录的「Emergency Brake System」（紧急制动系统）指向印刷第30-6页（PDF物理第68页）。目录章节 Controls。
+- 图表查值：紧急制动系统、Emergency Brake System＋目录、索引、页码、在哪、哪一页、哪页＋30-6｜原厂目录的「Emergency Brake System」（紧急制动系统）指向印刷第30-6页（PDF物理第68页）。目录章节 Controls。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第4页，印刷第ii页，原厂目录 Emergency Brake System。
+
+## KB-JD-OMAL225960-L4-DIR-C-P004-003｜OMAL225960 L4 目录：DirectDrive 变速箱配置的仪表板与指示灯
+
+- 手册要点：原厂目录的「Instrument Panel and Indicator Lights — DirectDrive Transmission」（DirectDrive 变速箱配置的仪表板与指示灯）指向印刷第30A-3页（PDF物理第80页）。目录章节 Instrument Panel。
+- 图表查值：DirectDrive 变速箱配置的仪表板与指示灯、Instrument Panel and Indicator Lights — DirectDrive Transmission＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Instrument Panel and Indicator Lights — DirectDrive Transmission」（DirectDrive 变速箱配置的仪表板与指示灯）指向印刷第30A-3页（PDF物理第80页）。目录章节 Instrument Panel。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第4页，印刷第ii页，原厂目录 Instrument Panel and Indicator Lights — DirectDrive Transmission。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-001｜OMAL225960 L4 目录：带 CommandARM 扶手的 iTEC 操控件
+
+- 手册要点：原厂目录的「iTEC™- Controls with CommandARM™」（带 CommandARM 扶手的 iTEC 操控件）指向印刷第40A-2页（PDF物理第132页）。目录章节 Intelligent Total Equipment Control (iTEC™)。
+- 图表查值：带 CommandARM 扶手的 iTEC 操控件、iTEC™- Controls with CommandARM™＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「iTEC™- Controls with CommandARM™」（带 CommandARM 扶手的 iTEC 操控件）指向印刷第40A-2页（PDF物理第132页）。目录章节 Intelligent Total Equipment Control (iTEC™)。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 iTEC™- Controls with CommandARM™。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-002｜OMAL225960 L4 目录：拖拉机机具管理 TIM 与 TIA 概述
+
+- 手册要点：原厂目录的「TIM and TIA™ - Tractor Implement Management, General」（拖拉机机具管理 TIM 与 TIA 概述）指向印刷第40B-1页（PDF物理第141页）。目录章节 Tractor Implement Management (TIM and TIA™)。
+- 图表查值：拖拉机机具管理 TIM 与 TIA 概述、TIM and TIA™ - Tractor Implement Management, General＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「TIM and TIA™ - Tractor Implement Management, General」（拖拉机机具管理 TIM 与 TIA 概述）指向印刷第40B-1页（PDF物理第141页）。目录章节 Tractor Implement Management (TIM and TIA™)。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 TIM and TIA™ - Tractor Implement Management, General。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-003｜OMAL225960 L4 目录：紧急制动系统（Brakes 50C-2）
+
+- 手册要点：原厂目录的「Emergency Brake System」（紧急制动系统）指向印刷第50C-2页（PDF物理第155页）。目录章节 Brakes。
+- 图表查值：紧急制动系统、Emergency Brake System＋目录、索引、页码、在哪、哪一页、哪页＋50C-2｜原厂目录的「Emergency Brake System」（紧急制动系统）指向印刷第50C-2页（PDF物理第155页）。目录章节 Brakes。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 Emergency Brake System。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-004｜OMAL225960 L4 目录：双管路液压拖车制动器（如配备）
+
+- 手册要点：原厂目录的「Dual-line hydraulic trailer brake* (if available)」（双管路液压拖车制动器（如配备））指向印刷第50C-3页（PDF物理第156页）。目录章节 Brakes。
+- 图表查值：双管路液压拖车制动器（如配备）、Dual-line hydraulic trailer brake* (if available)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Dual-line hydraulic trailer brake* (if available)」（双管路液压拖车制动器（如配备））指向印刷第50C-3页（PDF物理第156页）。目录章节 Brakes。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 Dual-line hydraulic trailer brake* (if available)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-005｜OMAL225960 L4 目录：气压制动系统
+
+- 手册要点：原厂目录的「Air Brake System」（气压制动系统）指向印刷第50C-3页（PDF物理第156页）。目录章节 Brakes。
+- 图表查值：气压制动系统、Air Brake System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Air Brake System」（气压制动系统）指向印刷第50C-3页（PDF物理第156页）。目录章节 Brakes。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 Air Brake System。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-006｜OMAL225960 L4 目录：拖车防抱死制动系统插座
+
+- 手册要点：原厂目录的「Socket for the Anti-Blocking System (ABS) of Trailer」（拖车防抱死制动系统插座）指向印刷第50C-5页（PDF物理第158页）。目录章节 Brakes。
+- 图表查值：拖车防抱死制动系统插座、Socket for the Anti-Blocking System (ABS) of Trailer＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Socket for the Anti-Blocking System (ABS) of Trailer」（拖车防抱死制动系统插座）指向印刷第50C-5页（PDF物理第158页）。目录章节 Brakes。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 Socket for the Anti-Blocking System (ABS) of Trailer。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-007｜OMAL225960 L4 目录：DirectDrive 变速箱拖拉机的驻车
+
+- 手册要点：原厂目录的「Parking the Tractor with DirectDrive」（DirectDrive 变速箱拖拉机的驻车）指向印刷第50C-6页（PDF物理第159页）。目录章节 Brakes。
+- 图表查值：DirectDrive 变速箱拖拉机的驻车、Parking the Tractor with DirectDrive＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Parking the Tractor with DirectDrive」（DirectDrive 变速箱拖拉机的驻车）指向印刷第50C-6页（PDF物理第159页）。目录章节 Brakes。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 Parking the Tractor with DirectDrive。
+
+## KB-JD-OMAL225960-L4-DIR-C-P005-008｜OMAL225960 L4 目录：选择适当的行驶速度
+
+- 手册要点：原厂目录的「Selecting Correct Travel Speed」（选择适当的行驶速度）指向印刷第50D-2页（PDF物理第162页）。目录章节 Transmission - General Information。
+- 图表查值：选择适当的行驶速度、Selecting Correct Travel Speed＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Selecting Correct Travel Speed」（选择适当的行驶速度）指向印刷第50D-2页（PDF物理第162页）。目录章节 Transmission - General Information。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第5页，印刷第iii页，原厂目录 Selecting Correct Travel Speed。
+
+## KB-JD-OMAL225960-L4-DIR-C-P007-001｜OMAL225960 L4 目录：CommandPRO 操纵杆基本功能
+
+- 手册要点：原厂目录的「CommandPRO™ Joystick - Basic Functions」（CommandPRO 操纵杆基本功能）指向印刷第50K-1页（PDF物理第222页）。目录章节 AutoPowr™-IVT™Transmission with CommandPRO™Joystick。
+- 图表查值：CommandPRO 操纵杆基本功能、CommandPRO™ Joystick - Basic Functions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「CommandPRO™ Joystick - Basic Functions」（CommandPRO 操纵杆基本功能）指向印刷第50K-1页（PDF物理第222页）。目录章节 AutoPowr™-IVT™Transmission with CommandPRO™Joystick。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第7页，印刷第v页，原厂目录 CommandPRO™ Joystick - Basic Functions。
+
+## KB-JD-OMAL225960-L4-DIR-C-P007-002｜OMAL225960 L4 目录：6145R 和 6155R 的动力输出轴选项
+
+- 手册要点：原厂目录的「PTO Options - 6145R and 6155R」（6145R 和 6155R 的动力输出轴选项）指向印刷第60A-2页（PDF物理第250页）。目录章节 PTO Shaft – General Information。
+- 图表查值：动力输出轴选项、6145R 和 6155R 的动力输出轴选项、PTO Options - 6145R and 6155R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Options - 6145R and 6155R」（6145R 和 6155R 的动力输出轴选项）指向印刷第60A-2页（PDF物理第250页）。目录章节 PTO Shaft – General Information。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6145R、6155R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第7页，印刷第v页，原厂目录 PTO Options - 6145R and 6155R。
+
+## KB-JD-OMAL225960-L4-DIR-C-P007-003｜OMAL225960 L4 目录：6175R 至 6215R 的动力输出轴选项
+
+- 手册要点：原厂目录的「PTO Options - 6175R to 6215R」（6175R 至 6215R 的动力输出轴选项）指向印刷第60A-3页（PDF物理第251页）。目录章节 PTO Shaft – General Information。
+- 图表查值：动力输出轴选项、6175R 至 6215R 的动力输出轴选项、PTO Options - 6175R to 6215R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Options - 6175R to 6215R」（6175R 至 6215R 的动力输出轴选项）指向印刷第60A-3页（PDF物理第251页）。目录章节 PTO Shaft – General Information。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6215R、6175R、6195R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第7页，印刷第v页，原厂目录 PTO Options - 6175R to 6215R。
+
+## KB-JD-OMAL225960-L4-DIR-C-P007-004｜OMAL225960 L4 目录：前动力输出轴自动关闭功能（如配备）
+
+- 手册要点：原厂目录的「Front PTO – PTO Automatic Shut-Off Function (If Available)」（前动力输出轴自动关闭功能（如配备））指向印刷第60B-3页（PDF物理第254页）。目录章节 Front PTO。
+- 图表查值：前动力输出轴自动关闭功能（如配备）、Front PTO – PTO Automatic Shut-Off Function (If Available)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front PTO – PTO Automatic Shut-Off Function (If Available)」（前动力输出轴自动关闭功能（如配备））指向印刷第60B-3页（PDF物理第254页）。目录章节 Front PTO。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第7页，印刷第v页，原厂目录 Front PTO – PTO Automatic Shut-Off Function (If Available)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P007-005｜OMAL225960 L4 目录：后动力输出轴
+
+- 手册要点：原厂目录的「Rear Power Take-Of」（后动力输出轴）指向印刷第60C-1页（PDF物理第255页）。目录章节 Rear Power Take-Off (PTO)。
+- 图表查值：后动力输出轴、Rear Power Take-Of＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Rear Power Take-Of」（后动力输出轴）指向印刷第60C-1页（PDF物理第255页）。目录章节 Rear Power Take-Off (PTO)。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第7页，印刷第v页，原厂目录 Rear Power Take-Of。
+
+## KB-JD-OMAL225960-L4-DIR-C-P007-006｜OMAL225960 L4 目录：后动力输出轴自动关闭功能（如配备）
+
+- 手册要点：原厂目录的「Rear PTO – PTO Automatic Shut-Off Function (if available)」（后动力输出轴自动关闭功能（如配备））指向印刷第60C-5页（PDF物理第259页）。目录章节 Rear Power Take-Off (PTO)。
+- 图表查值：后动力输出轴自动关闭功能（如配备）、Rear PTO – PTO Automatic Shut-Off Function (if available)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Rear PTO – PTO Automatic Shut-Off Function (if available)」（后动力输出轴自动关闭功能（如配备））指向印刷第60C-5页（PDF物理第259页）。目录章节 Rear Power Take-Off (PTO)。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第7页，印刷第v页，原厂目录 Rear PTO – PTO Automatic Shut-Off Function (if available)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-001｜OMAL225960 L4 目录：III 类或 IIIN 类防摆块（如配备）
+
+- 手册要点：原厂目录的「Sway Blocks, Category 3/3N (if Equipped)」（III 类或 IIIN 类防摆块（如配备））指向印刷第60E-24页（PDF物理第300页）。目录章节 Rear Hitch。
+- 图表查值：III 类或 IIIN 类防摆块（如配备）、Sway Blocks, Category 3/3N (if Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Sway Blocks, Category 3/3N (if Equipped)」（III 类或 IIIN 类防摆块（如配备））指向印刷第60E-24页（PDF物理第300页）。目录章节 Rear Hitch。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Sway Blocks, Category 3/3N (if Equipped)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-002｜OMAL225960 L4 目录：III 类或 IIIN 类下拉杆调节（如配备）
+
+- 手册要点：原厂目录的「Adjust Draft Links for Category 3 or 3N (if available)」（III 类或 IIIN 类下拉杆调节（如配备））指向印刷第60E-26页（PDF物理第302页）。目录章节 Rear Hitch。
+- 图表查值：III 类或 IIIN 类下拉杆调节（如配备）、Adjust Draft Links for Category 3 or 3N (if available)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust Draft Links for Category 3 or 3N (if available)」（III 类或 IIIN 类下拉杆调节（如配备））指向印刷第60E-26页（PDF物理第302页）。目录章节 Rear Hitch。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Adjust Draft Links for Category 3 or 3N (if available)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-003｜OMAL225960 L4 目录：伸缩式下拉杆在 III 类与 IIIN 类间转换
+
+- 手册要点：原厂目录的「Telescopic Draft Links - Convert Category 3 and 3N」（伸缩式下拉杆在 III 类与 IIIN 类间转换）指向印刷第60E-27页（PDF物理第303页）。目录章节 Rear Hitch。
+- 图表查值：伸缩式下拉杆在 III 类与 IIIN 类间转换、Telescopic Draft Links - Convert Category 3 and 3N＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Telescopic Draft Links - Convert Category 3 and 3N」（伸缩式下拉杆在 III 类与 IIIN 类间转换）指向印刷第60E-27页（PDF物理第303页）。目录章节 Rear Hitch。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Telescopic Draft Links - Convert Category 3 and 3N。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-004｜OMAL225960 L4 目录：快换挂接器的 III 类与 IIIN 类设置
+
+- 手册要点：原厂目录的「Quick Coupler - Setting Category 3 and 3N」（快换挂接器的 III 类与 IIIN 类设置）指向印刷第60E-27页（PDF物理第303页）。目录章节 Rear Hitch。
+- 图表查值：快换挂接器的 III 类与 IIIN 类设置、Quick Coupler - Setting Category 3 and 3N＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Quick Coupler - Setting Category 3 and 3N」（快换挂接器的 III 类与 IIIN 类设置）指向印刷第60E-27页（PDF物理第303页）。目录章节 Rear Hitch。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Quick Coupler - Setting Category 3 and 3N。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-005｜OMAL225960 L4 目录：III 类牵引杆
+
+- 手册要点：原厂目录的「CAT III Drawbar」（III 类牵引杆）指向印刷第60F-1页（PDF物理第306页）。目录章节 Coupling Devices。
+- 图表查值：III 类牵引杆、CAT III Drawbar＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「CAT III Drawbar」（III 类牵引杆）指向印刷第60F-1页（PDF物理第306页）。目录章节 Coupling Devices。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 CAT III Drawbar。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-006｜OMAL225960 L4 目录：伸缩式球头牵引装置（原印标题限 6175R 至 6250R）
+
+- 手册要点：原厂目录的「Ball-Type Hitch, Extendable (only 6175R to 6250R)」（伸缩式球头牵引装置（原印标题限 6175R 至 6250R））指向印刷第60F-7页（PDF物理第312页）。目录章节 Coupling Devices。
+- 图表查值：伸缩式球头牵引装置、伸缩式球头牵引装置（原印标题限 6175R 至 6250R）、Ball-Type Hitch, Extendable (only 6175R to 6250R)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Ball-Type Hitch, Extendable (only 6175R to 6250R)」（伸缩式球头牵引装置（原印标题限 6175R 至 6250R））指向印刷第60F-7页（PDF物理第312页）。目录章节 Coupling Devices。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6215R、6175R、6195R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Ball-Type Hitch, Extendable (only 6175R to 6250R)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-007｜OMAL225960 L4 目录：机械操纵式液压拾取牵引装置
+
+- 手册要点：原厂目录的「Hydraulic Pick-Up Hitch (Mechanically Actuated)」（机械操纵式液压拾取牵引装置）指向印刷第60F-9页（PDF物理第314页）。目录章节 Coupling Devices。
+- 图表查值：机械操纵式液压拾取牵引装置、Hydraulic Pick-Up Hitch (Mechanically Actuated)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Hydraulic Pick-Up Hitch (Mechanically Actuated)」（机械操纵式液压拾取牵引装置）指向印刷第60F-9页（PDF物理第314页）。目录章节 Coupling Devices。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Hydraulic Pick-Up Hitch (Mechanically Actuated)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-008｜OMAL225960 L4 目录：电控式液压拾取牵引装置
+
+- 手册要点：原厂目录的「Hydraulic Pick-Up Hitch (Electrically Actuated)」（电控式液压拾取牵引装置）指向印刷第60F-10页（PDF物理第315页）。目录章节 Coupling Devices。
+- 图表查值：电控式液压拾取牵引装置、Hydraulic Pick-Up Hitch (Electrically Actuated)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Hydraulic Pick-Up Hitch (Electrically Actuated)」（电控式液压拾取牵引装置）指向印刷第60F-10页（PDF物理第315页）。目录章节 Coupling Devices。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Hydraulic Pick-Up Hitch (Electrically Actuated)。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-009｜OMAL225960 L4 目录：6145R 和 6155R 多路液压控制阀允许的最大外取油量
+
+- 手册要点：原厂目录的「Selective Control Valves - Maximum Permissible Oil Withdrawal - 6145R and 6155R」（6145R 和 6155R 多路液压控制阀允许的最大外取油量）指向印刷第70-1页（PDF物理第317页）。目录章节 Hydraulic System。
+- 图表查值：多路液压控制阀允许的最大外取油量、6145R 和 6155R 多路液压控制阀允许的最大外取油量、Selective Control Valves - Maximum Permissible Oil Withdrawal - 6145R and 6155R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Selective Control Valves - Maximum Permissible Oil Withdrawal - 6145R and 6155R」（6145R 和 6155R 多路液压控制阀允许的最大外取油量）指向印刷第70-1页（PDF物理第317页）。目录章节 Hydraulic System。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6145R、6155R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Selective Control Valves - Maximum Permissible Oil Withdrawal - 6145R and 6155R。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-010｜OMAL225960 L4 目录：6175R 至 6215R 多路液压控制阀允许的最大外取油量
+
+- 手册要点：原厂目录的「Selective Control Valves - Maximum Permissible Oil Withdrawal - 6175R to 6215R」（6175R 至 6215R 多路液压控制阀允许的最大外取油量）指向印刷第70-1页（PDF物理第317页）。目录章节 Hydraulic System。
+- 图表查值：多路液压控制阀允许的最大外取油量、6175R 至 6215R 多路液压控制阀允许的最大外取油量、Selective Control Valves - Maximum Permissible Oil Withdrawal - 6175R to 6215R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Selective Control Valves - Maximum Permissible Oil Withdrawal - 6175R to 6215R」（6175R 至 6215R 多路液压控制阀允许的最大外取油量）指向印刷第70-1页（PDF物理第317页）。目录章节 Hydraulic System。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6215R、6175R、6195R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Selective Control Valves - Maximum Permissible Oil Withdrawal - 6175R to 6215R。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-011｜OMAL225960 L4 目录：6145R 和 6155R 的附加储油箱
+
+- 手册要点：原厂目录的「Additional Oil Reservoir - 6145R and 6155R」（6145R 和 6155R 的附加储油箱）指向印刷第70-2页（PDF物理第318页）。目录章节 Hydraulic System。
+- 图表查值：附加储油箱、6145R 和 6155R 的附加储油箱、Additional Oil Reservoir - 6145R and 6155R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Additional Oil Reservoir - 6145R and 6155R」（6145R 和 6155R 的附加储油箱）指向印刷第70-2页（PDF物理第318页）。目录章节 Hydraulic System。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6145R、6155R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Additional Oil Reservoir - 6145R and 6155R。
+
+## KB-JD-OMAL225960-L4-DIR-C-P008-012｜OMAL225960 L4 目录：6175R 至 6215R 的附加储油箱
+
+- 手册要点：原厂目录的「Additional Oil Reservoir - 6175R to 6215R」（6175R 至 6215R 的附加储油箱）指向印刷第70-2页（PDF物理第318页）。目录章节 Hydraulic System。
+- 图表查值：附加储油箱、6175R 至 6215R 的附加储油箱、Additional Oil Reservoir - 6175R to 6215R＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Additional Oil Reservoir - 6175R to 6215R」（6175R 至 6215R 的附加储油箱）指向印刷第70-2页（PDF物理第318页）。目录章节 Hydraulic System。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。该页题名限定到本册中的 6215R、6175R、6195R。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第8页，印刷第vi页，原厂目录 Additional Oil Reservoir - 6175R to 6215R。
+
+## KB-JD-OMAL225960-L4-DIR-C-P009-001｜OMAL225960 L4 目录：带自动回位功能的前装载机 RTP
+
+- 手册要点：原厂目录的「RTP - Front Loader with Return-to-Position Function」（带自动回位功能的前装载机 RTP）指向印刷第70E-1页（PDF物理第349页）。目录章节 Front Loader RTP - Return-to-Position Function。
+- 图表查值：带自动回位功能的前装载机 RTP、RTP - Front Loader with Return-to-Position Function＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「RTP - Front Loader with Return-to-Position Function」（带自动回位功能的前装载机 RTP）指向印刷第70E-1页（PDF物理第349页）。目录章节 Front Loader RTP - Return-to-Position Function。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第9页，印刷第vii页，原厂目录 RTP - Front Loader with Return-to-Position Function。
+
+## KB-JD-OMAL225960-L4-DIR-C-P011-001｜OMAL225960 L4 目录：暖通空调系统的加热与通风
+
+- 手册要点：原厂目录的「Heating and Ventilation」（暖通空调系统的加热与通风）指向印刷第90F-1页（PDF物理第554页）。目录章节 Heating, Ventilating, and Air Conditioning (HVAC)。
+- 图表查值：暖通空调系统的加热与通风、Heating and Ventilation＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Heating and Ventilation」（暖通空调系统的加热与通风）指向印刷第90F-1页（PDF物理第554页）。目录章节 Heating, Ventilating, and Air Conditioning (HVAC)。
+- 适用范围：限约翰迪尔 6215R、6145R、6155R、6175R、6195R 的 欧洲／出口版操作手册 OMAL225960 L4。MY18 起，封面列 6 缸 6068U。原厂封面机型年份标注 MY18-。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMAL225960-L4-EU。PDF物理第11页，印刷第ix页，原厂目录 Heating and Ventilation。

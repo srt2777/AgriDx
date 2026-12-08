@@ -1371,3 +1371,10 @@
 - 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第155-7页（PDF物理第171页）。目录章节 Specification。
 - 适用范围：限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 按原目录标题、版次及对应实装配置查阅正文。
 - 证据：SRC-JD-OMSU71401-D6-NA。PDF物理第7页，印刷第iv页，原厂目录 Metric Bolt and Screw Torque Values。
+
+## KB-JD-OMSU71401-D6-DIR-C-P007-001｜OMSU71401 D6 目录：识别铭牌
+
+- 手册要点：原厂目录的「Identification Plates」（识别铭牌）指向印刷第160-2页（PDF物理第175页）。目录章节 Identification Numbers。
+- 图表查值：识别铭牌、Identification Plates＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Identification Plates」（识别铭牌）指向印刷第160-2页（PDF物理第175页）。目录章节 Identification Numbers。
+- 适用范围：限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU71401-D6-NA。PDF物理第7页，印刷第iv页，原厂目录 Identification Plates。
