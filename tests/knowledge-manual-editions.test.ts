@@ -34,6 +34,34 @@ test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine id
   assert.doesNotMatch(wrongIssue.sourceNote ?? '', /OMTR135773 E3.*PDF物理第143页/);
 });
 
+test('2025R troubleshooting uses the cited edition’s cause and repair fields', () => {
+  const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
+  const symptom = '整机操作迟缓，原厂故障表里漏油这一项怎么检查？';
+  const id = 'KB-JD-2025R-OMTR153282-K5-P142-010';
+  const find = (edition: string) => retrieve(edition + '。' + symptom, 8, machine).find(chunk => chunk.entryId === id);
+  const e3 = find('北美版随车手册 OMTR135773 E3，整机序列号 NP000001');
+  assert.equal(e3?.sourceId, 'SRC-JD-OMTR135773-E3-NA');
+  assert.match(e3?.locator ?? '', /PDF物理第135页/);
+  assert.match(e3?.text ?? '', /原表可能原因：漏油/);
+  assert.equal(e3?.diagnosticMetadata?.coverage.symptom, true);
+  assert.doesNotMatch(e3?.text ?? '', /其他适格服务方/);
+  const k5 = find('北美版随车手册 OMTR153282 K5，整机序列号 RS000001');
+  assert.equal(k5?.sourceId, 'SRC-JD-2025R-OMTR153282-K5');
+  assert.match(k5?.text ?? '', /其他适格服务方/);
+  assert.equal(find('北美版随车手册 OMTR135773 E4，整机序列号 NP000001'), undefined);
+});
+
+test('a fault table question about oil type does not match the serial number on the cover', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const reply = (await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '2025R', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。整机操作迟缓，手册里的液压油型号不符要核对什么？' }],
+  }))).diagnosticReply;
+  assert.match(reply.sourceNote ?? '', /OMTR135773.*PDF物理第135页.*P142-009/);
+});
+
 test('3E I0 specification lookups cite the supplied edition and retain the original unit discrepancy', async () => {
   const diagnose = createDiagnosticService({
     hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
@@ -73,6 +101,35 @@ test('A8 accepts a read-only comparison of two printed code rows within the name
   assert.doesNotMatch(wrongMarket.sourceNote ?? '', /PDF物理第430、431页/);
   const diagnosis = await ask(header + '仪表报码 CLC 523907.2，是哪里坏了？');
   assert.doesNotMatch(diagnosis.sourceNote ?? '', /PDF物理第430、431页/);
+});
+
+test('9x30T resolves an in-range ICU code in the named edition and retains blank HV I dispositions', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const lookup = async (question: string) => (await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '9530T', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  const a9 = '英文出口版，随车手册 OMAR291050 A9。';
+  const first = await lookup(a9 + '仪表报码 ICU 002010.09，原厂表是什么意思？');
+  assert.match(first.understanding, /002000\.09 至 ICU 002019\.09.*指定来源地址/);
+  assert.match(first.sourceNote ?? '', /OMAR291050.*PDF物理第314页.*ICU009/);
+  const second = await lookup(a9 + '仪表报码 ICU 002220.09，原厂表是什么意思？');
+  assert.match(second.understanding, /002020\.09 至 ICU 002254\.09.*指定来源地址/);
+  assert.match(second.sourceNote ?? '', /OMAR291050.*PDF物理第314页.*ICU010/);
+  const outside = await lookup(a9 + '仪表报码 ICU 002255.09，原厂表是什么意思？');
+  assert.match(outside.understanding, /未收到任何来源/);
+  assert.doesNotMatch(outside.sourceNote ?? '', /ICU0(?:09|10)/);
+  const differentFmi = await lookup(a9 + '仪表报码 ICU 002010.12，原厂表是什么意思？');
+  assert.doesNotMatch(differentFmi.sourceNote ?? '', /PDF物理第314页.*ICU0(?:09|10)/);
+  const wrongMarket = await lookup(a9.replace('英文出口版', '欧洲版') + '仪表报码 ICU 002010.09，原厂表是什么意思？');
+  assert.doesNotMatch(wrongMarket.sourceNote ?? '', /OMAR291050.*PDF物理第314页/);
+
+  const k9 = '北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂。';
+  const hydraulic = await lookup(k9 + '仪表报码 HV I 004085.12，原厂表是什么意思？');
+  assert.match(hydraulic.understanding, /HV I 控制单元故障.*解决方法栏为空/);
+  assert.match(hydraulic.sourceNote ?? '', /OMRE312218.*PDF物理第319页.*ICU011/);
 });
 
 test('the battery feed in PLB-B and the ignition feed in PLB-C-3 do not substitute for each other', async () => {

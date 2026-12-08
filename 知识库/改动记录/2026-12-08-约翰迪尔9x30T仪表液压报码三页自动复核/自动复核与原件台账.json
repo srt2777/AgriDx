@@ -1,0 +1,1477 @@
+{
+  "independent_new": 22,
+  "alternate_citations": 22,
+  "resulting_formal": 85240,
+  "page_proof": {
+    "OMAR291047": {
+      "physical_page": 315,
+      "printed_page": "155-13",
+      "manual_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+      "page_image_sha256": "03d8c89b4988abcfc0644e0dfa37d6d9c3db469fc3766106aedcb8f3c54bcffc",
+      "exceptions": [
+        [
+          "irregular row",
+          "IMPORTANT: Contact your John Deere dealer for ICU codes not listed below.",
+          "",
+          ""
+        ],
+        [
+          "irregular row",
+          "ICU 002000.09 — ICU 002019.09",
+          "Communication System",
+          "No CAN message received from source address within time out period. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "irregular row",
+          "ICU 002020.09 — ICU 002254.09",
+          "Communication System",
+          "No CAN message received from source address within time out period. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "native code outside accepted rows",
+          [
+            "ICU 002000.09",
+            "ICU 002020.09"
+          ]
+        ]
+      ],
+      "source_id": "SRC-JD-OMAR291047-A9-NA",
+      "book": "OMAR291047",
+      "independent_entries": [
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU001",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU002",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU003",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU004",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU005",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU006",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU007",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU008",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU009",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU010",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU011"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "OMAR291050": {
+      "physical_page": 314,
+      "printed_page": "155-13",
+      "manual_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+      "page_image_sha256": "59d7e8255f042655870505f930ae3795afa91a402a6c83a808bffaf8ae4ad532",
+      "exceptions": [
+        [
+          "irregular row",
+          "IMPORTANT: Contact your John Deere dealer for ICU codes not listed below.",
+          "",
+          ""
+        ],
+        [
+          "irregular row",
+          "ICU 002000.09 — ICU 002019.09",
+          "Communication System",
+          "No CAN message received from source address within time out period. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "irregular row",
+          "ICU 002020.09 — ICU 002254.09",
+          "Communication System",
+          "No CAN message received from source address within time out period. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "native code outside accepted rows",
+          [
+            "ICU 002000.09",
+            "ICU 002020.09"
+          ]
+        ]
+      ],
+      "source_id": "SRC-JD-OMAR291050-A9-EXPORT",
+      "book": "OMAR291050",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU001",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU002",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU003",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU004",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU005",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU006",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU007",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU008",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU009",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU010",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU011"
+      ],
+      "fully_split": true
+    },
+    "OMRE312218": {
+      "physical_page": 319,
+      "printed_page": "155-13",
+      "manual_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+      "page_image_sha256": "3d5d7933f02780badd22962efa7bec0a760b0c93fc851431e407e4464178fb0b",
+      "exceptions": [
+        [
+          "irregular row",
+          "HV I 000158.03",
+          "Electrical System",
+          "HV I Switched Supply Voltage High. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "irregular row",
+          "HV I 000158.04",
+          "Electrical System",
+          "HV I Switched Supply Voltage Low. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "irregular row",
+          "HV I 002035.09",
+          "Communications System",
+          "HCC Message Missing. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "irregular row",
+          "HV I 004084.07",
+          "HV I Not in FLOAT Position",
+          ""
+        ],
+        [
+          "irregular row",
+          "HV I 004084.16",
+          "HV I Overshot Commanded Position",
+          ""
+        ],
+        [
+          "irregular row",
+          "HV I 004084.18",
+          "HV I Failed to Reach Commanded Position",
+          ""
+        ],
+        [
+          "irregular row",
+          "HV I 004085.07",
+          "HV I Not in Neutral Position",
+          ""
+        ],
+        [
+          "irregular row",
+          "HV I 004085.12",
+          "HV I Control Unit Fault",
+          ""
+        ],
+        [
+          "irregular row",
+          "IMPORTANT: Contact your John Deere dealer for ICU codes not listed below.",
+          "",
+          ""
+        ],
+        [
+          "irregular row",
+          "ICU 002000.09 — ICU 002019.09",
+          "Communication System",
+          "No CAN message received from source address within time out period. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "irregular row",
+          "ICU 002020.09 — ICU 002254.09",
+          "Communication System",
+          "No CAN message received from source address within time out period. Have your John Deere dealer repair as soon as possible."
+        ],
+        [
+          "native code outside accepted rows",
+          [
+            "ICU 002000.09",
+            "ICU 002020.09"
+          ]
+        ]
+      ],
+      "source_id": "SRC-JD-OMRE312218-K9-NA",
+      "book": "OMRE312218",
+      "independent_entries": [
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU001",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU002",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU003",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU004",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU005",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU006",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU007",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU008",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU009",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU010",
+        "KB-JD-9X30T-OMRE312218-K9-P319-ICU011"
+      ],
+      "alternate_citations": [
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU001",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU002",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU003",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU004",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU005",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU006",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU007",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU008",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU009",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU010",
+        "KB-JD-9X30T-OMAR291047-A9-P315-ICU011"
+      ],
+      "fully_split": true
+    }
+  },
+  "source_rows": [
+    {
+      "code": "ICU 237.02",
+      "original_display": "Identification System",
+      "original_wording": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "识别系统",
+      "meaning": "仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 000237.02",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            74.63157653808594,
+            125.68165588378906,
+            570.5422973632812,
+            154.8703155517578
+          ],
+          "render_sha256": "5e315798ffbbd732f62df7aa354da715c8bc51e072f511a80137e9b7111f4086"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 000237.02",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            41.46622848510742,
+            125.68165588378906,
+            537.376953125,
+            154.8703155517578
+          ],
+          "render_sha256": "8028bb850156c9c18c97be78804c40b05af47d46da0449256c1d0cc0b8943105"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 000237.02",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            74.63157653808594,
+            441.3409423828125,
+            570.5422973632812,
+            470.52960205078125
+          ],
+          "render_sha256": "8ef722e09ad5e116f62f3fb0517b75ad9d8296691357e56f4973d9b5db8bb1bf"
+        }
+      ]
+    },
+    {
+      "code": "ICU 237.14",
+      "original_display": "Identification System",
+      "original_wording": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "识别系统",
+      "meaning": "仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 000237.14",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            74.63157653808594,
+            125.68165588378906,
+            570.5422973632812,
+            154.8703155517578
+          ],
+          "render_sha256": "5e315798ffbbd732f62df7aa354da715c8bc51e072f511a80137e9b7111f4086"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 000237.14",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            41.46622848510742,
+            125.68165588378906,
+            537.376953125,
+            154.8703155517578
+          ],
+          "render_sha256": "8028bb850156c9c18c97be78804c40b05af47d46da0449256c1d0cc0b8943105"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 000237.14",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            74.63157653808594,
+            441.3409423828125,
+            570.5422973632812,
+            470.52960205078125
+          ],
+          "render_sha256": "8ef722e09ad5e116f62f3fb0517b75ad9d8296691357e56f4973d9b5db8bb1bf"
+        }
+      ]
+    },
+    {
+      "code": "ICU 237.31",
+      "original_display": "Identification System",
+      "original_wording": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "识别系统",
+      "meaning": "仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 000237.31",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            74.63157653808594,
+            125.68165588378906,
+            570.5422973632812,
+            154.8703155517578
+          ],
+          "render_sha256": "5e315798ffbbd732f62df7aa354da715c8bc51e072f511a80137e9b7111f4086"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 000237.31",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            41.46622848510742,
+            125.68165588378906,
+            537.376953125,
+            154.8703155517578
+          ],
+          "render_sha256": "8028bb850156c9c18c97be78804c40b05af47d46da0449256c1d0cc0b8943105"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 000237.31",
+          "printed_group": [
+            "ICU 000237.02",
+            "ICU 000237.14",
+            "ICU 000237.31"
+          ],
+          "printed_display": "Identification System",
+          "row_bbox": [
+            74.63157653808594,
+            441.3409423828125,
+            570.5422973632812,
+            470.52960205078125
+          ],
+          "render_sha256": "8ef722e09ad5e116f62f3fb0517b75ad9d8296691357e56f4973d9b5db8bb1bf"
+        }
+      ]
+    },
+    {
+      "code": "ICU 628.12",
+      "original_display": "Programming",
+      "original_wording": "ICU Programming. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "编程",
+      "meaning": "仪表控制单元编程问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 000628.12",
+          "printed_group": [
+            "ICU 000628.12"
+          ],
+          "printed_display": "Programming",
+          "row_bbox": [
+            74.63157653808594,
+            154.8703155517578,
+            570.5422973632812,
+            167.02267456054688
+          ],
+          "render_sha256": "cf98100d727a74901ff3e8955f4cce8c1a8298a7fe5e9aac35f744f9558d9995"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 000628.12",
+          "printed_group": [
+            "ICU 000628.12"
+          ],
+          "printed_display": "Programming",
+          "row_bbox": [
+            41.46622848510742,
+            154.8703155517578,
+            537.376953125,
+            167.02267456054688
+          ],
+          "render_sha256": "b87140c83faafc0957cea0bd79078808513c838446684e91c18cfb946c33716d"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 000628.12",
+          "printed_group": [
+            "ICU 000628.12"
+          ],
+          "printed_display": "Programming",
+          "row_bbox": [
+            74.63157653808594,
+            470.52960205078125,
+            570.5422973632812,
+            482.68194580078125
+          ],
+          "render_sha256": "9c3bf3f6efe8ff2120c5a1df1c8b71b9dde4fa414eb6d57f4ca1c406da2be6d5"
+        }
+      ]
+    },
+    {
+      "code": "ICU 630.02",
+      "original_display": "Electrical System",
+      "original_wording": "ICU Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "电气系统",
+      "meaning": "仪表控制单元校准故障或数据无效。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 000630.02",
+          "printed_group": [
+            "ICU 000630.02"
+          ],
+          "printed_display": "Electrical System",
+          "row_bbox": [
+            74.63157653808594,
+            167.02267456054688,
+            570.5422973632812,
+            179.17503356933594
+          ],
+          "render_sha256": "554bfdc941b41c1ea131e4b6a77aca637361d9c63eec249d0a34d0398c5a3ccf"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 000630.02",
+          "printed_group": [
+            "ICU 000630.02"
+          ],
+          "printed_display": "Electrical System",
+          "row_bbox": [
+            41.46622848510742,
+            167.02267456054688,
+            537.376953125,
+            179.17503356933594
+          ],
+          "render_sha256": "99ed779d066570f60230c37f5c3a3c75cc23d4b9dac33093206ac88920a22d3d"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 000630.02",
+          "printed_group": [
+            "ICU 000630.02"
+          ],
+          "printed_display": "Electrical System",
+          "row_bbox": [
+            74.63157653808594,
+            482.68194580078125,
+            570.5422973632812,
+            494.83428955078125
+          ],
+          "render_sha256": "9edac28eee1ca68a0d508cb0a203fcb5168a831d89bc0e7046abf8299a15440a"
+        }
+      ]
+    },
+    {
+      "code": "ICU 2019.12",
+      "original_display": "Steering System",
+      "original_wording": "SST Message Missing. Have your John Deere dealer repair immediately.",
+      "translated_label": "转向系统",
+      "meaning": "缺少 SST 报文。原表要求立即联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 002019.12",
+          "printed_group": [
+            "ICU 002019.12"
+          ],
+          "printed_display": "Steering System",
+          "row_bbox": [
+            74.63157653808594,
+            208.3627471923828,
+            570.5422973632812,
+            220.5160369873047
+          ],
+          "render_sha256": "513b634d9b1350a3c711760b7e440ec6643e48b742dfa10b82686e211cf5e04f"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 002019.12",
+          "printed_group": [
+            "ICU 002019.12"
+          ],
+          "printed_display": "Steering System",
+          "row_bbox": [
+            41.46622848510742,
+            208.3627471923828,
+            537.376953125,
+            220.5160369873047
+          ],
+          "render_sha256": "8decf8e799acfc9c2fa5ea7f3f43329df72c94e7be021e4b73ca7bcd759df104"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 002019.12",
+          "printed_group": [
+            "ICU 002019.12"
+          ],
+          "printed_display": "Steering System",
+          "row_bbox": [
+            74.63157653808594,
+            524.02294921875,
+            570.5422973632812,
+            536.17529296875
+          ],
+          "render_sha256": "513b634d9b1350a3c711760b7e440ec6643e48b742dfa10b82686e211cf5e04f"
+        }
+      ]
+    },
+    {
+      "code": "ICU 2255.09",
+      "original_display": "Communication System",
+      "original_wording": "No CAN message received from any source within time out period. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "通信系统",
+      "meaning": "超时期间未收到任何来源的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 002255.09",
+          "printed_group": [
+            "ICU 002255.09"
+          ],
+          "printed_display": "Communication System",
+          "row_bbox": [
+            74.63157653808594,
+            249.70375061035156,
+            570.5422973632812,
+            270.3747253417969
+          ],
+          "render_sha256": "9fec7abb30edf8f4d4d1bef768c76d0a15d09a6a7d6cea27bb8b0c363cd4d6cc"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 002255.09",
+          "printed_group": [
+            "ICU 002255.09"
+          ],
+          "printed_display": "Communication System",
+          "row_bbox": [
+            41.46622848510742,
+            249.70375061035156,
+            537.376953125,
+            270.3747253417969
+          ],
+          "render_sha256": "4546df7d3a98e7f0008b12547014f759c3f7b7b1c0e1eea67b7f89b9b844317b"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 002255.09",
+          "printed_group": [
+            "ICU 002255.09"
+          ],
+          "printed_display": "Communication System",
+          "row_bbox": [
+            74.63157653808594,
+            565.363037109375,
+            570.5422973632812,
+            586.0340576171875
+          ],
+          "render_sha256": "a6d45e24d4eac3e32d07bd62621846298a56b058124f47f208a644b32da15daa"
+        }
+      ]
+    },
+    {
+      "code": "ICU 523791.14",
+      "original_display": "Starting Aid Time",
+      "original_wording": "Engine Starting Aid Countdown.",
+      "translated_label": "启动辅助时间",
+      "meaning": "发动机启动辅助倒计时。该表行只给出倒计时含义。",
+      "citations": [
+        {
+          "book": "OMAR291047",
+          "issue": "A9",
+          "market": "NA",
+          "minimum_serial": null,
+          "source_sha256": "77e98dd906ada03bfb5c9c4f8ed801b386c73bd162cf50abe94540512c981786",
+          "physical_page": 315,
+          "printed_page": "155-13",
+          "source_printed_pn": 315,
+          "printed_code": "ICU 523791.14",
+          "printed_group": [
+            "ICU 523791.14"
+          ],
+          "printed_display": "Starting Aid Time",
+          "row_bbox": [
+            74.63157653808594,
+            270.3747253417969,
+            570.5422973632812,
+            282.527099609375
+          ],
+          "render_sha256": "05bd12068235a5db4074ce2d4fe3983808d681d518429743a18cbc8e41f5def3"
+        },
+        {
+          "book": "OMAR291050",
+          "issue": "A9",
+          "market": "EXPORT",
+          "minimum_serial": null,
+          "source_sha256": "ab3527478201a100d0e77a5e4922b7dd67eeba202d58ff7c3878e29afa1964a2",
+          "physical_page": 314,
+          "printed_page": "155-13",
+          "source_printed_pn": 314,
+          "printed_code": "ICU 523791.14",
+          "printed_group": [
+            "ICU 523791.14"
+          ],
+          "printed_display": "Starting Aid Time",
+          "row_bbox": [
+            41.46622848510742,
+            270.3747253417969,
+            537.376953125,
+            282.527099609375
+          ],
+          "render_sha256": "b85d557dac454fa2b751057ec60f4946a6d9d89e7a96e795235fa08dae371961"
+        },
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "ICU 523791.14",
+          "printed_group": [
+            "ICU 523791.14"
+          ],
+          "printed_display": "Starting Aid Time",
+          "row_bbox": [
+            74.63157653808594,
+            586.0340576171875,
+            570.5422973632812,
+            598.1864013671875
+          ],
+          "render_sha256": "fbd3ae02fd794ddb847567a84b2dc5c5f47081d9bf973284db28f3d9ec5e0738"
+        }
+      ]
+    },
+    {
+      "code": "HCC 524016.04",
+      "original_display": "Rear Hitch System",
+      "original_wording": "HCC Valve Supply Voltage Low/Rear Hitch Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "后悬挂系统",
+      "meaning": "HCC 阀供电电压偏低，表行指向后悬挂电磁阀。原表列外观检查电池和交流发电机周围的损坏及杂物、检查 F30 熔断器，并尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "HCC 524016.04",
+          "printed_group": [
+            "HCC 524016.04"
+          ],
+          "printed_display": "Rear Hitch System",
+          "row_bbox": [
+            74.63157653808594,
+            103.83743286132812,
+            570.5422973632812,
+            133.02609252929688
+          ],
+          "render_sha256": "a62e2fe56e23155fc3e4a2e369116f386b904b076705b70a27b610bbb0a607fc"
+        }
+      ]
+    },
+    {
+      "code": "HCC 524212.19",
+      "original_display": "Hydraulic System",
+      "original_wording": "Rear Hitch Control Lever Fault Message Received. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "液压系统",
+      "meaning": "收到后悬挂控制手柄故障报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "HCC 524212.19",
+          "printed_group": [
+            "HCC 524212.19",
+            "HCC 524212.31"
+          ],
+          "printed_display": "Hydraulic System",
+          "row_bbox": [
+            74.63157653808594,
+            133.02609252929688,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "render_sha256": "9a59d4620d196f446a45825cf6b552f0de50ba5fab02d3051c22e1fe81ffa926"
+        }
+      ]
+    },
+    {
+      "code": "HCC 524212.31",
+      "original_display": "Hydraulic System",
+      "original_wording": "Rear Hitch Control Lever Fault Message Received. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "液压系统",
+      "meaning": "收到后悬挂控制手柄故障报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "citations": [
+        {
+          "book": "OMRE312218",
+          "issue": "K9",
+          "market": "NA",
+          "minimum_serial": "912000",
+          "source_sha256": "2cd84f1370e53330f9959c531b7aebd11017749f1b45a8ca08d4a5ad9cc2b7ad",
+          "physical_page": 319,
+          "printed_page": "155-13",
+          "source_printed_pn": 319,
+          "printed_code": "HCC 524212.31",
+          "printed_group": [
+            "HCC 524212.19",
+            "HCC 524212.31"
+          ],
+          "printed_display": "Hydraulic System",
+          "row_bbox": [
+            74.63157653808594,
+            133.02609252929688,
+            570.5422973632812,
+            153.6961212158203
+          ],
+          "render_sha256": "9a59d4620d196f446a45825cf6b552f0de50ba5fab02d3051c22e1fe81ffa926"
+        }
+      ]
+    }
+  ],
+  "original_hv_rows": [
+    {
+      "code": "HV1 158.03",
+      "printed_code": "HV I 000158.03",
+      "original_display": "Electrical System",
+      "original_wording": "HV I Switched Supply Voltage High. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "电气系统",
+      "meaning": "HV I 开关供电电压偏高，原表列由约翰迪尔经销商尽快检修。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 158.04",
+      "printed_code": "HV I 000158.04",
+      "original_display": "Electrical System",
+      "original_wording": "HV I Switched Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "电气系统",
+      "meaning": "HV I 开关供电电压偏低，原表列由约翰迪尔经销商尽快检修。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 2035.09",
+      "printed_code": "HV I 002035.09",
+      "original_display": "Communications System",
+      "original_wording": "HCC Message Missing. Have your John Deere dealer repair as soon as possible.",
+      "translated_label": "通信系统",
+      "meaning": "缺少 HCC 报文。原表列由约翰迪尔经销商尽快检修。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 4084.07",
+      "printed_code": "HV I 004084.07",
+      "original_display": "HV I Not in FLOAT Position",
+      "original_wording": "",
+      "translated_label": "HV I 未处于浮动位",
+      "meaning": "原表只列显示内容，解决方法栏为空。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 4084.16",
+      "printed_code": "HV I 004084.16",
+      "original_display": "HV I Overshot Commanded Position",
+      "original_wording": "",
+      "translated_label": "HV I 超过指令位置",
+      "meaning": "原表只列显示内容，解决方法栏为空。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 4084.18",
+      "printed_code": "HV I 004084.18",
+      "original_display": "HV I Failed to Reach Commanded Position",
+      "original_wording": "",
+      "translated_label": "HV I 未达到指令位置",
+      "meaning": "原表只列显示内容，解决方法栏为空。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 4085.07",
+      "printed_code": "HV I 004085.07",
+      "original_display": "HV I Not in Neutral Position",
+      "original_wording": "",
+      "translated_label": "HV I 不在中位",
+      "meaning": "原表只列显示内容，解决方法栏为空。",
+      "book": "OMRE312218",
+      "page": 319
+    },
+    {
+      "code": "HV1 4085.12",
+      "printed_code": "HV I 004085.12",
+      "original_display": "HV I Control Unit Fault",
+      "original_wording": "",
+      "translated_label": "HV I 控制单元故障",
+      "meaning": "原表只列显示内容，解决方法栏为空。",
+      "book": "OMRE312218",
+      "page": 319
+    }
+  ],
+  "agent_checks": {
+    "independent": 22,
+    "locatedRows": 44,
+    "counts": {
+      "matchingEdition": 132,
+      "wrongBook": 132,
+      "wrongIssue": 132,
+      "wrongMarket": 132,
+      "wrongModel": 44,
+      "retrieved": 44,
+      "wrongController": 35,
+      "wrongSerial": 66,
+      "missingSerial": 66,
+      "withoutRearHitch": 33,
+      "missingRearHitch": 33
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU001",
+      "code": "ICU 237.02",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 000237.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.02。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 000237.02。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU001"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU001",
+      "code": "ICU 237.02",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 000237.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.02。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU001"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU001",
+      "code": "ICU 237.02",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 000237.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.02。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU001"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU002",
+      "code": "ICU 237.14",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 000237.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.14。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 000237.14。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU002"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU002",
+      "code": "ICU 237.14",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 000237.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.14。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU002"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU002",
+      "code": "ICU 237.14",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 000237.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.14。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU002"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU003",
+      "code": "ICU 237.31",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 000237.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.31。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 000237.31。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU003"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU003",
+      "code": "ICU 237.31",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 000237.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.31。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU003"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU003",
+      "code": "ICU 237.31",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 000237.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.31。原表显示栏为识别系统。仪表控制单元记录 VIN 识别安全问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU003"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU004",
+      "code": "ICU 628.12",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 628.12。原表显示栏为编程。仪表控制单元编程问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 000628.12。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU004"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU004",
+      "code": "ICU 628.12",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 628.12。原表显示栏为编程。仪表控制单元编程问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU004"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU004",
+      "code": "ICU 628.12",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 628.12。原表显示栏为编程。仪表控制单元编程问题。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU004"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU005",
+      "code": "ICU 630.02",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 630.02。原表显示栏为电气系统。仪表控制单元校准故障或数据无效。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 000630.02。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU005"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU005",
+      "code": "ICU 630.02",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 630.02。原表显示栏为电气系统。仪表控制单元校准故障或数据无效。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU005"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU005",
+      "code": "ICU 630.02",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 630.02。原表显示栏为电气系统。仪表控制单元校准故障或数据无效。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU005"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU006",
+      "code": "ICU 2019.12",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 002019.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2019.12。原表显示栏为转向系统。缺少 SST 报文。原表要求立即联系约翰迪尔经销商检修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 002019.12。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU006"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU006",
+      "code": "ICU 2019.12",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 002019.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2019.12。原表显示栏为转向系统。缺少 SST 报文。原表要求立即联系约翰迪尔经销商检修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU006"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU006",
+      "code": "ICU 2019.12",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 002019.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2019.12。原表显示栏为转向系统。缺少 SST 报文。原表要求立即联系约翰迪尔经销商检修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU006"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU007",
+      "code": "ICU 2255.09",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 002255.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2255.09。原表显示栏为通信系统。超时期间未收到任何来源的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 002255.09。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU007"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU007",
+      "code": "ICU 2255.09",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 002255.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2255.09。原表显示栏为通信系统。超时期间未收到任何来源的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU007"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU007",
+      "code": "ICU 2255.09",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 002255.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2255.09。原表显示栏为通信系统。超时期间未收到任何来源的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU007"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU008",
+      "code": "ICU 523791.14",
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。仪表报码 ICU 523791.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 523791.14。原表显示栏为启动辅助时间。发动机启动辅助倒计时。该表行只给出倒计时含义。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，原印报码 ICU 523791.14。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU008"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU008",
+      "code": "ICU 523791.14",
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。仪表报码 ICU 523791.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 523791.14。原表显示栏为启动辅助时间。发动机启动辅助倒计时。该表行只给出倒计时含义。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU008"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU008",
+      "code": "ICU 523791.14",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。仪表报码 ICU 523791.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 523791.14。原表显示栏为启动辅助时间。发动机启动辅助倒计时。该表行只给出倒计时含义。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU008"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU001",
+      "code": "HCC 524016.04",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HCC 524016.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HCC 524016.04。原表显示栏为后悬挂系统。HCC 阀供电电压偏低，表行指向后悬挂电磁阀。原表列外观检查电池和交流发电机周围的损坏及杂物、检查 F30 熔断器，并尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限随车手册范围内实装后悬挂及相应 HCC 控制系统的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HCC 524016.04。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU001"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU002",
+      "code": "HCC 524212.19",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HCC 524212.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HCC 524212.19。原表显示栏为液压系统。收到后悬挂控制手柄故障报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限随车手册范围内实装后悬挂及相应 HCC 控制系统的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HCC 524212.19。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU002"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU003",
+      "code": "HCC 524212.31",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HCC 524212.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HCC 524212.31。原表显示栏为液压系统。收到后悬挂控制手柄故障报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限随车手册范围内实装后悬挂及相应 HCC 控制系统的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HCC 524212.31。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU003"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU004",
+      "code": "HV1 158.03",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 000158.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 158.03。原印控制器为 HV I，原表显示栏为电气系统。HV I 开关供电电压偏高，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 000158.03。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU004"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU005",
+      "code": "HV1 158.04",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 000158.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 158.04。原印控制器为 HV I，原表显示栏为电气系统。HV I 开关供电电压偏低，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 000158.04。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU005"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU006",
+      "code": "HV1 2035.09",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 002035.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 2035.09。原印控制器为 HV I，原表显示栏为通信系统。缺少 HCC 报文。原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 002035.09。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU006"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU007",
+      "code": "HV1 4084.07",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 004084.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4084.07。原印控制器为 HV I，原表显示栏为HV I 未处于浮动位。原表只列显示内容，解决方法栏为空。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 004084.07。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU007"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU008",
+      "code": "HV1 4084.16",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 004084.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4084.16。原印控制器为 HV I，原表显示栏为HV I 超过指令位置。原表只列显示内容，解决方法栏为空。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 004084.16。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU008"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU009",
+      "code": "HV1 4084.18",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 004084.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4084.18。原印控制器为 HV I，原表显示栏为HV I 未达到指令位置。原表只列显示内容，解决方法栏为空。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 004084.18。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU009"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU010",
+      "code": "HV1 4085.07",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 004085.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4085.07。原印控制器为 HV I，原表显示栏为HV I 不在中位。原表只列显示内容，解决方法栏为空。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 004085.07。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU010"
+    },
+    {
+      "id": "KB-JD-9X30T-OMRE312218-K9-P319-ICU011",
+      "code": "HV1 4085.12",
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000，实车装有后悬挂及其控制系统。仪表报码 HV I 004085.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4085.12。原印控制器为 HV I，原表显示栏为HV I 控制单元故障。原表只列显示内容，解决方法栏为空。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 限实车配备原册所述后悬挂及对应液压控制装置的配置。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页，原印报码 HV I 004085.12。页脚 PN=319。 KB-JD-9X30T-OMRE312218-K9-P319-ICU011"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU009",
+      "code": null,
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。ICU 通信表第一段的编号范围和含义是什么？",
+      "pass": true,
+      "answer": "原印 ICU 002000.09 至 ICU 002019.09 的条目含义是超时期间未收到指定来源地址的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，ICU 表原印范围及告警说明。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU009"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU009",
+      "code": null,
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。ICU 通信表第一段的编号范围和含义是什么？",
+      "pass": true,
+      "answer": "原印 ICU 002000.09 至 ICU 002019.09 的条目含义是超时期间未收到指定来源地址的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU009"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU009",
+      "code": null,
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。ICU 通信表第一段的编号范围和含义是什么？",
+      "pass": true,
+      "answer": "原印 ICU 002000.09 至 ICU 002019.09 的条目含义是超时期间未收到指定来源地址的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU009"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU010",
+      "code": null,
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。ICU 通信表第二段的编号范围和含义是什么？",
+      "pass": true,
+      "answer": "原印 ICU 002020.09 至 ICU 002254.09 的条目含义是超时期间未收到指定来源地址的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，ICU 表原印范围及告警说明。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU010"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU010",
+      "code": null,
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。ICU 通信表第二段的编号范围和含义是什么？",
+      "pass": true,
+      "answer": "原印 ICU 002020.09 至 ICU 002254.09 的条目含义是超时期间未收到指定来源地址的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU010"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU010",
+      "code": null,
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。ICU 通信表第二段的编号范围和含义是什么？",
+      "pass": true,
+      "answer": "原印 ICU 002020.09 至 ICU 002254.09 的条目含义是超时期间未收到指定来源地址的 CAN 报文。原表要求尽快联系约翰迪尔经销商检修。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU010"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU011",
+      "code": null,
+      "model": "9630T",
+      "book": "OMAR291047",
+      "question": "北美版，随车手册 OMAR291047 A9。原册未列出的 ICU 报码应该联系谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表控制单元 ICU 表首警示要求，遇到此表未列的 ICU 报码时，联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMAR291047 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291047 A9 PDF物理第315页，印刷第155-13页，ICU 表原印范围及告警说明。页脚 PN=315。 KB-JD-9X30T-OMAR291047-A9-P315-ICU011"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU011",
+      "code": null,
+      "model": "9630T",
+      "book": "OMAR291050",
+      "question": "英文出口版，随车手册 OMAR291050 A9。原册未列出的 ICU 报码应该联系谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表控制单元 ICU 表首警示要求，遇到此表未列的 ICU 报码时，联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的英文出口版原厂操作手册 OMAR291050 A9。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMAR291050 A9 PDF物理第314页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU011"
+    },
+    {
+      "id": "KB-JD-9X30T-OMAR291047-A9-P315-ICU011",
+      "code": null,
+      "model": "9630T",
+      "book": "OMRE312218",
+      "question": "北美版，随车手册 OMRE312218 K9，整机序列号 912000。原册未列出的 ICU 报码应该联系谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表控制单元 ICU 表首警示要求，遇到此表未列的 ICU 报码时，联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 9430T、9530T、9630T 的北美版原厂操作手册 OMRE312218 K9。封面要求整机序列号 912000 起。报码释义按本印次原表及实际配置查阅。 John Deere 9430T, 9530T, 9630T Operator’s Manual OMRE312218 K9 PDF物理第319页，印刷第155-13页 KB-JD-9X30T-OMAR291047-A9-P315-ICU011"
+    }
+  ],
+  "index_errors": 0,
+  "shared_ranges": "原册两段区间各是一条知识。检索在一致的控制器、FMI、机型和随车手册范围内使用原印区间。",
+  "dedup": "同一技术事实在三册中共用编号，分册保留各自印次、物理页、市场和设备门槛。8x30 与 8R 旧版本即使报码相同也保留原有机型条件。"
+}

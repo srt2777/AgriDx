@@ -23,12 +23,18 @@ function verifyLibraryRecords() {
   const collections = { archive: 0, learning: 0 };
   const documents = new Map<string, string>();
   const first = getKnowledgeCatalog({ collection: 'all' });
+  assert.equal(parseKnowledgeCatalog(first), first);
   assert.equal(first.totals.entries, totalCount);
   assert.equal(first.library!.total, first.totals.entries);
   assert.deepEqual(new Set(first.library!.entries.map(entry => entry.collection)), new Set(['archive', 'learning']));
   for (let page = 1; page <= Math.ceil(first.library!.total / first.library!.pageSize); page++) {
     const catalog = getKnowledgeCatalog({ collection: 'all', page: String(page) });
-    assert.equal(parseKnowledgeCatalog(catalog), catalog);
+    // Every page shares the already validated snapshot tree and common framework.
+    // Check their identity, then validate the changing page data independently.
+    assert.equal(catalog.brands, first.brands);
+    assert.equal(catalog.common, first.common);
+    const pageCatalog = { ...catalog, brands: [], common: undefined };
+    assert.equal(parseKnowledgeCatalog(pageCatalog), pageCatalog);
     const library = catalog.library!;
     assert.equal(library.page, page);
     for (const entry of library.entries) {
@@ -58,7 +64,16 @@ function verifyLibraryRecords() {
           const [sourceId, , answer] = line.replace(/^- 分册图表(?:查值|边界)：/, '').split('｜');
           assert.ok(index.edition_evidence.some((view: {source_id: string; summary: string}) => view.source_id === sourceId && answer && view.summary.includes(answer)), line);
         }
-        assert.equal(body, section.split('\n').filter(line => !citations.includes(line) && !otherFigures.includes(line)).join('\n').trim(), entry.entryId);
+        const otherFaultRows = section.split('\n').filter(line => line.startsWith('- 分册故障表：'));
+        for (const row of otherFaultRows) {
+          const [sourceId, ...fields] = row.slice('- 分册故障表：'.length).split('｜');
+          assert.ok(index.edition_evidence.some((view: { source_id: string }) => view.source_id === sourceId), row);
+          assert.equal(fields.length, 5, row);
+          assert.ok(fields.every(text => text.trim()), row);
+        }
+        const editionLines = new Set([...citations, ...otherFigures, ...otherFaultRows]);
+        const primary = section.split('\n').filter(line => !editionLines.has(line)).join('\n').trim();
+        assert.equal(body, primary, entry.entryId);
       } else {
         assert.ok(document.includes(body), `sole Markdown body: ${entry.entryId}`);
       }

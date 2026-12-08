@@ -15,7 +15,7 @@ import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } 
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
-import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
+import { requestedFaultCodes, documentedFaultCodeRange, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
 import { componentsForEvidence } from './common';
 
@@ -51,6 +51,7 @@ let generation = 0;
 let preparedSnapshot: KnowledgeSnapshot | undefined;
 let manualScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
+let faultRangeViews: { range: NonNullable<ReturnType<typeof documentedFaultCodeRange>>; chunk: KnowledgeChunk }[] = [];
 let singleRowViews: KnowledgeChunk[] = [];
 let spnFmiTables: KnowledgeChunk[] = [];
 let threeFieldCodeScopes: KnowledgeChunk[] = [];
@@ -191,6 +192,7 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
     .map(item => [item.applicabilityKey, item.chunk])).values()];
   chunksByFaultNumber = new Map();
+  faultRangeViews = [];
   spnFmiTables = [];
   positionsByEntryId = new Map();
   positionsByBrand = new Map();
@@ -232,6 +234,10 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   }
   for (const { chunk, applicabilityKey } of allViews) {
     if (referenceVerification(chunk.status) === 'failed') continue;
+    if (chunk.entryType === '维护/故障知识' && chunk.requiredManualNumber && referenceVerification(chunk.status) === 'verified') {
+      const range = documentedFaultCodeRange(chunk.text);
+      if (range) faultRangeViews.push({ range, chunk });
+    }
     if (chunk.spnFmiTable) {
       if (referenceVerification(chunk.status) !== 'verified') continue;
       spnFmiTables.push(chunk);
@@ -414,6 +420,21 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       const applicability = archiveApplicability(chunk, scope);
       return applicability ? [{ controller, chunk, applicability }] : [];
     });
+    // Use a printed interval only for an explicitly identified manual and when
+    // it supplies the requested code without competing with an individual row.
+    if (!eligible.length && requests.length === 1 && isDotted && request.controller && !request.incomplete &&
+        scope.manualNumbers?.length === 1 && !scope.identityConflict && !scope.ambiguous) {
+      const [number, fmi] = request.number.split('.').map(Number);
+      const ranges = faultRangeViews.filter(({ range, chunk }) => range.controller === request.controller &&
+        Number(range.fmi) === fmi && number >= range.first && number <= range.last &&
+        archiveApplicability(chunk, scope) === 'matched');
+      if (ranges.length === 1) {
+        recognized = true;
+        const { chunk } = ranges[0];
+        resolved.set({ ...chunk, singleFaultRow: true, faultCodes: [`${request.controller} ${request.number}`] }, 'matched');
+        continue;
+      }
+    }
     if (integerDisplayCode.test(request.number)) {
       if (!request.explicit || !integerCodeScopes.some(chunk => archiveApplicability(chunk, scope) === 'matched')) continue;
       recognized = true;

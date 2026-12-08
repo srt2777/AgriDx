@@ -2891,6 +2891,69 @@
       "base": "4.1.266",
       "version": "4.1.267",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-spec-capacities-4-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.267",
+      "version": "4.1.268",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-trouble-3-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.268",
+      "version": "4.1.269",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-engine-electrical-98-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.269",
+      "version": "4.1.270",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-maintenance-65-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.270",
+      "version": "4.1.271",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-wheel-tire-4-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.271",
+      "version": "4.1.272",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-screen-5-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.272",
+      "version": "4.1.273",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-engine-maintenance-nine-101-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.273",
+      "version": "4.1.274",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-2025r-e3-coolant-battery-36-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.274",
+      "version": "4.1.275",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-9x30t-icu-hcc-hv1-22-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.275",
+      "version": "4.1.276",
+      "date": "2026-12-08"
     }
   ]
 }

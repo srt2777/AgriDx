@@ -318,7 +318,7 @@ const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'sc
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
-  heading: string, citations: string[], figureRows: string[]): KnowledgeChunk[] {
+  heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[]): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
   const primaryModels = entry.models ?? primary.models;
   if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
@@ -338,6 +338,17 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     if (rows.includes(lookup)) throw new Error(`分册图表查值重复：${entry.entry_id}/${sid}`);
     rows.push(lookup);
     figures.set(sid, rows);
+  }
+  const troubleshooting = new Map<string, string[]>();
+  for (const line of troubleshootingRows) {
+    const [sid, ...values] = line.slice('- 分册故障表：'.length).split('｜');
+    if (entry.entry_type !== '维护/故障知识' || troubleshooting.has(sid) ||
+        !editions.some(edition => edition.source_id === sid) || values.length !== 5 ||
+        values.some(value => !value.trim())) {
+      throw new Error(`分册故障表须注明已核分册、现象、问法、原表原因、检查及处理：${entry.entry_id}/${sid}`);
+    }
+    const labels = ['故障现象', '检索同义问法', '原表可能原因', '检查步骤', '原文处理方向'];
+    troubleshooting.set(sid, labels.map((label, index) => `- ${label}：${values[index]}`));
   }
   const sourceIds = new Set([entry.source_id]);
   const modelEditions = new Map(primaryModels.map(model => [archiveModelKey(model), new Set(manualNumbersIn(primary.version))]));
@@ -399,7 +410,8 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
       model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: source.verified_html_chapters ? '已对照网页正文。' : '引用选页已核对。' };
-    const text = [`- 手册要点：${edition.summary}`, ...(figures.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
+    const text = [`- 手册要点：${edition.summary}`, ...(figures.get(edition.source_id) ?? []),
+      ...(troubleshooting.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       citation.replace('- 分册依据：', '- 依据 ')].join('\n');
     const view = evidenceChunk(projection, source, heading, text);
     if (webSupplement) view.corroboratesWebSource = true;
@@ -536,11 +548,13 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
     const citations = section.text.split('\n').filter(line => line.startsWith('- 分册依据：'));
     const figures = section.text.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
-    const primaryText = citations.length || figures.length ? section.text.split('\n').filter(line => !/^- 分册(?:依据|图表查值|图表边界)：/.test(line)).join('\n').trim() : section.text;
+    const troubleshooting = section.text.split('\n').filter(line => line.startsWith('- 分册故障表：'));
+    const primaryText = citations.length || figures.length || troubleshooting.length ? section.text.split('\n')
+      .filter(line => !/^- 分册(?:依据|图表查值|图表边界|故障表)：/.test(line)).join('\n').trim() : section.text;
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
     const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
-    if (entry.edition_evidence !== undefined || citations.length || figures.length) {
-      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures);
+    if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
+      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting);
     }
     chunks.push(primary);
   }

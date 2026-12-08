@@ -1,0 +1,4650 @@
+{
+  "independent_new": 0,
+  "alternate_citations": 98,
+  "resulting_formal": 85209,
+  "page_proof": {
+    "131": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 131,
+      "printed_page": "300-1",
+      "full_page_visual_sha256": "385d0ad2adb9773e329494123220a6b450e2b1953d906b6bbe6933f8295731c5",
+      "native_sha256": "8365133bcf5248497cf74f79743c56c63a5efebe5e49c33b9183f59b0f6cf369",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-015",
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-002"
+      ],
+      "fully_split": true
+    },
+    "132": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 132,
+      "printed_page": "300-2",
+      "full_page_visual_sha256": "eeec13b49149109a4afe8d2e3f6bc965ceedc34f9362d8a648eafbc287574700",
+      "native_sha256": "55ce2d30601468aa782acdf0afe78e3158e03bca2afdec886f8e1787ff4ceae6",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P139-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-013",
+        "KB-JD-2025R-OMTR153282-K5-P139-014",
+        "KB-JD-2025R-OMTR153282-K5-P139-015",
+        "KB-JD-2025R-OMTR153282-K5-P139-016",
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P140-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-003"
+      ],
+      "fully_split": true
+    },
+    "133": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 133,
+      "printed_page": "300-3",
+      "full_page_visual_sha256": "486d391c94d101b6a881f324259473dd70efbc9d1cfaa727eba4a213783b9038",
+      "native_sha256": "9bfa2eb88016fc54e2ae7feadf7a05ab2fa3b391da07496fc2229e7b6fe0af44",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P140-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-012",
+        "KB-JD-2025R-OMTR153282-K5-P140-013",
+        "KB-JD-2025R-OMTR153282-K5-P140-014",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-007"
+      ],
+      "fully_split": true
+    },
+    "134": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 134,
+      "printed_page": "300-4",
+      "full_page_visual_sha256": "d268a7dbe4833fbb91508f4bedde1c93c680e6f6f99ff9ba1fd3ba11bd1b4475",
+      "native_sha256": "f86139dc022a7a8d912d8ac275385c2465fbb134631947641d111835b77a0380",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P141-008",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-018",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P142-007"
+      ],
+      "fully_split": true
+    },
+    "130": {
+      "source_id": "SRC-JD-OMTR135773-E3-NA",
+      "manual_sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+      "physical_page": 130,
+      "printed_page": "290-2",
+      "full_page_visual_sha256": "3aaba89d1f3a03572ac0cfb9109c019828cdcddad63526095ed5728dd83a10b4",
+      "native_sha256": "842ee6ad7cffdf4309a7774e31ad1a2a9524b8bf08b0177ac600176f0cf1c3f2",
+      "compared_source": "SRC-JD-2025R-OMTR153282-K5",
+      "compared_page": 137,
+      "shared_images": [
+        "fe55bd480216c6642734f8e97eab9ada",
+        "755967053306bf0c51f2c8d8c4b3302d"
+      ],
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-007",
+        "KB-JD-2025R-OMTR153282-K5-P137-008",
+        "KB-JD-2025R-OMTR153282-K5-P137-009",
+        "KB-JD-2025R-OMTR153282-K5-P137-010",
+        "KB-JD-2025R-OMTR153282-K5-P137-011",
+        "KB-JD-2025R-OMTR153282-K5-P137-012",
+        "KB-JD-2025R-OMTR153282-K5-P137-013",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-015",
+        "KB-JD-2025R-OMTR153282-K5-P137-016",
+        "KB-JD-2025R-OMTR153282-K5-P137-017"
+      ],
+      "fully_split": true
+    }
+  },
+  "original_pairs": [
+    {
+      "physical_page": 131,
+      "row": 1,
+      "original": {
+        "top": 110.2,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Transmission gearshift lever is not in neutral position",
+        "action": "Place range shift lever to Neutral"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 1,
+      "compared_original": {
+        "top": 110.2,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Transmission gearshift lever is not in neutral position",
+        "action": "Place range shift lever to Neutral"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-001"
+    },
+    {
+      "physical_page": 131,
+      "row": 2,
+      "original": {
+        "top": 146.1,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Engine throttle lever not pushed forward",
+        "action": "Move throttle to half throttle"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 2,
+      "compared_original": {
+        "top": 146.1,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Engine throttle lever not pushed forward",
+        "action": "Move throttle to half throttle"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-002"
+    },
+    {
+      "physical_page": 131,
+      "row": 3,
+      "original": {
+        "top": 182.0,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Fuel shutoff valve CLOSED (OFF)",
+        "action": "Open fuel shutoff valve at the water separator"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 3,
+      "compared_original": {
+        "top": 182.0,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Fuel shutoff valve CLOSED (OFF)",
+        "action": "Open fuel shutoff valve at the water separator"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-003"
+    },
+    {
+      "physical_page": 131,
+      "row": 4,
+      "original": {
+        "top": 218.0,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Stale fuel/improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 4,
+      "compared_original": {
+        "top": 218.0,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Stale fuel/improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-004"
+    },
+    {
+      "physical_page": 131,
+      "row": 5,
+      "original": {
+        "top": 254.0,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Wrong engine oil viscosity",
+        "action": "Change engine oil and fill with correct viscosity oil for conditions"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 5,
+      "compared_original": {
+        "top": 254.0,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Wrong engine oil viscosity",
+        "action": "Change engine oil and fill with correct viscosity oil for conditions"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-005"
+    },
+    {
+      "physical_page": 131,
+      "row": 6,
+      "original": {
+        "top": 289.9,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Cold start system not being used, or malfunctioning",
+        "action": "Verify that cold start system is utilized during required temperatures or see your John Deere dealer"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 6,
+      "compared_original": {
+        "top": 289.9,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Cold start system not being used, or malfunctioning",
+        "action": "Verify that cold start system is utilized during required temperatures or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-006"
+    },
+    {
+      "physical_page": 131,
+      "row": 7,
+      "original": {
+        "top": 336.9,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Plugged fuel filter",
+        "action": "Replace fuel filter"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 7,
+      "compared_original": {
+        "top": 347.9,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Plugged fuel filter",
+        "action": "Replace fuel filter"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-007"
+    },
+    {
+      "physical_page": 131,
+      "row": 8,
+      "original": {
+        "top": 361.9,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Plugged air intake filter",
+        "action": "Clean or replace air filter elements"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 8,
+      "compared_original": {
+        "top": 372.9,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Plugged air intake filter",
+        "action": "Clean or replace air filter elements"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-008"
+    },
+    {
+      "physical_page": 131,
+      "row": 9,
+      "original": {
+        "top": 386.8,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 9,
+      "compared_original": {
+        "top": 397.8,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-009"
+    },
+    {
+      "physical_page": 131,
+      "row": 10,
+      "original": {
+        "top": 411.8,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Blown fuse",
+        "action": "Check and replace and faulty fuses"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 10,
+      "compared_original": {
+        "top": 433.8,
+        "symptom": "Engine Will Not Start Or Is Hard To Start",
+        "cause": "Blown fuse",
+        "action": "Check and replace and faulty fuses"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-010"
+    },
+    {
+      "physical_page": 131,
+      "row": 11,
+      "original": {
+        "top": 436.7,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Fuel shutoff valve partially closed",
+        "action": "Open fuel shutoff valve at the water separator"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 11,
+      "compared_original": {
+        "top": 458.7,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Fuel shutoff valve partially closed",
+        "action": "Open fuel shutoff valve at the water separator"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-011"
+    },
+    {
+      "physical_page": 131,
+      "row": 12,
+      "original": {
+        "top": 472.7,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Plugged fuel filter",
+        "action": "Replace fuel filter"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 12,
+      "compared_original": {
+        "top": 494.7,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Plugged fuel filter",
+        "action": "Replace fuel filter"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-012"
+    },
+    {
+      "physical_page": 131,
+      "row": 13,
+      "original": {
+        "top": 497.7,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Plugged air intake system",
+        "action": "Clean or replace air filter elements"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 13,
+      "compared_original": {
+        "top": 519.6,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Plugged air intake system",
+        "action": "Clean or replace air filter elements"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-013"
+    },
+    {
+      "physical_page": 131,
+      "row": 14,
+      "original": {
+        "top": 522.6,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 14,
+      "compared_original": {
+        "top": 544.6,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-014"
+    },
+    {
+      "physical_page": 131,
+      "row": 15,
+      "original": {
+        "top": 558.5,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 15,
+      "compared_original": {
+        "top": 580.6,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-015"
+    },
+    {
+      "physical_page": 131,
+      "row": 16,
+      "original": {
+        "top": 583.5,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Low coolant temperature",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 16,
+      "compared_original": {
+        "top": 616.5,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Low coolant temperature",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-016"
+    },
+    {
+      "physical_page": 131,
+      "row": 17,
+      "original": {
+        "top": 608.5,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 17,
+      "compared_original": {
+        "top": 652.5,
+        "symptom": "Engine Runs Rough Or Stalls",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-017"
+    },
+    {
+      "physical_page": 131,
+      "row": 18,
+      "original": {
+        "top": 633.4,
+        "symptom": "Engine Overheats",
+        "cause": "Dirt or debris accumulation on hood screen or radiator fins",
+        "action": "Clean debris and dirt from the front screen and radiator fins"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 18,
+      "compared_original": {
+        "top": 688.4,
+        "symptom": "Engine Overheats",
+        "cause": "Dirt or debris accumulation on hood screen or radiator fins",
+        "action": "Clean debris and dirt from the front screen and radiator fins"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-018"
+    },
+    {
+      "physical_page": 131,
+      "row": 19,
+      "original": {
+        "top": 669.4,
+        "symptom": "Engine Overheats",
+        "cause": "Coolant level is below specification",
+        "action": "Add coolant as specified"
+      },
+      "compared_physical_page": 138,
+      "compared_row": 19,
+      "compared_original": {
+        "top": 724.4,
+        "symptom": "Engine Overheats",
+        "cause": "Coolant level is below specification",
+        "action": "Add coolant as specified"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P138-019"
+    },
+    {
+      "physical_page": 131,
+      "row": 20,
+      "original": {
+        "top": 694.4,
+        "symptom": "Engine Overheats",
+        "cause": "Leak in the coolant system",
+        "action": "Check for leaks and repair or see your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 1,
+      "compared_original": {
+        "top": 89.2,
+        "symptom": "Engine Overheats",
+        "cause": "Leak in the coolant system",
+        "action": "Check for leaks and repair or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-001"
+    },
+    {
+      "physical_page": 131,
+      "row": 21,
+      "original": {
+        "top": 730.3,
+        "symptom": "Engine Overheats",
+        "cause": "Improperly adjusted or broken fan belt",
+        "action": "Tighten or replace fan belt"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 2,
+      "compared_original": {
+        "top": 136.1,
+        "symptom": "Engine Overheats",
+        "cause": "Improperly adjusted or broken fan belt",
+        "action": "Tighten or replace fan belt"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-002"
+    },
+    {
+      "physical_page": 132,
+      "row": 1,
+      "original": {
+        "top": 89.2,
+        "symptom": "Engine Overheats",
+        "cause": "Cooling system needs flushing",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 3,
+      "compared_original": {
+        "top": 161.1,
+        "symptom": "Engine Overheats",
+        "cause": "Cooling system needs flushing",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-003"
+    },
+    {
+      "physical_page": 132,
+      "row": 2,
+      "original": {
+        "top": 114.1,
+        "symptom": "Engine Overheats",
+        "cause": "Defective radiator cap",
+        "action": "Replace radiator cap"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 4,
+      "compared_original": {
+        "top": 197.0,
+        "symptom": "Engine Overheats",
+        "cause": "Defective radiator cap",
+        "action": "Replace radiator cap"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-004"
+    },
+    {
+      "physical_page": 132,
+      "row": 3,
+      "original": {
+        "top": 139.1,
+        "symptom": "Engine Overheats",
+        "cause": "Defective thermostat",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 5,
+      "compared_original": {
+        "top": 222.0,
+        "symptom": "Engine Overheats",
+        "cause": "Defective thermostat",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-005"
+    },
+    {
+      "physical_page": 132,
+      "row": 4,
+      "original": {
+        "top": 164.0,
+        "symptom": "Engine Overheats",
+        "cause": "Defective water temperature indicator or sensor.",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 6,
+      "compared_original": {
+        "top": 258.0,
+        "symptom": "Engine Overheats",
+        "cause": "Defective water temperature indicator or sensor.",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-006"
+    },
+    {
+      "physical_page": 132,
+      "row": 5,
+      "original": {
+        "top": 200.0,
+        "symptom": "Engine Overheats",
+        "cause": "Loose or defective alternator belt",
+        "action": "Tighten or replace belt"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 7,
+      "compared_original": {
+        "top": 293.9,
+        "symptom": "Engine Overheats",
+        "cause": "Loose or defective alternator belt",
+        "action": "Tighten or replace belt"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-007"
+    },
+    {
+      "physical_page": 132,
+      "row": 6,
+      "original": {
+        "top": 225.0,
+        "symptom": "Engine Overheats",
+        "cause": "Engine speed too low for load. Do not operate at low idle",
+        "action": "Raise engine speed to match load requirements"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 8,
+      "compared_original": {
+        "top": 318.9,
+        "symptom": "Engine Overheats",
+        "cause": "Engine speed too low for load. Do not operate at low idle",
+        "action": "Raise engine speed to match load requirements"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-008"
+    },
+    {
+      "physical_page": 132,
+      "row": 7,
+      "original": {
+        "top": 260.9,
+        "symptom": "Engine Overheats",
+        "cause": "Operating at too fast ground speed for conditions",
+        "action": "Reduce speed to match operating conditions"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 9,
+      "compared_original": {
+        "top": 354.8,
+        "symptom": "Engine Overheats",
+        "cause": "Operating at too fast ground speed for conditions",
+        "action": "Reduce speed to match operating conditions"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-009"
+    },
+    {
+      "physical_page": 132,
+      "row": 8,
+      "original": {
+        "top": 296.8,
+        "symptom": "Engine Knocks",
+        "cause": "Fuel shutoff valve partially closed",
+        "action": "Open fuel shutoff valve at the water separator"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 10,
+      "compared_original": {
+        "top": 390.8,
+        "symptom": "Engine Knocks",
+        "cause": "Fuel shutoff valve partially closed",
+        "action": "Open fuel shutoff valve at the water separator"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-010"
+    },
+    {
+      "physical_page": 132,
+      "row": 9,
+      "original": {
+        "top": 332.8,
+        "symptom": "Engine Knocks",
+        "cause": "Plugged fuel filter",
+        "action": "Replace fuel filter"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 11,
+      "compared_original": {
+        "top": 426.7,
+        "symptom": "Engine Knocks",
+        "cause": "Plugged fuel filter",
+        "action": "Replace fuel filter"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-011"
+    },
+    {
+      "physical_page": 132,
+      "row": 10,
+      "original": {
+        "top": 357.8,
+        "symptom": "Engine Knocks",
+        "cause": "Plugged air intake system",
+        "action": "Clean or replace air filter elements"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 12,
+      "compared_original": {
+        "top": 451.7,
+        "symptom": "Engine Knocks",
+        "cause": "Plugged air intake system",
+        "action": "Clean or replace air filter elements"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-012"
+    },
+    {
+      "physical_page": 132,
+      "row": 11,
+      "original": {
+        "top": 382.7,
+        "symptom": "Engine Knocks",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 13,
+      "compared_original": {
+        "top": 476.7,
+        "symptom": "Engine Knocks",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-013"
+    },
+    {
+      "physical_page": 132,
+      "row": 12,
+      "original": {
+        "top": 418.7,
+        "symptom": "Engine Knocks",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 14,
+      "compared_original": {
+        "top": 512.6,
+        "symptom": "Engine Knocks",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-014"
+    },
+    {
+      "physical_page": 132,
+      "row": 13,
+      "original": {
+        "top": 443.7,
+        "symptom": "Engine Knocks",
+        "cause": "Low coolant temperature See your John Deere Dealer",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 15,
+      "compared_original": {
+        "top": 548.6,
+        "symptom": "Engine Knocks",
+        "cause": "Low coolant temperature See your John Deere Dealer",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-015"
+    },
+    {
+      "physical_page": 132,
+      "row": 14,
+      "original": {
+        "top": 479.6,
+        "symptom": "Engine Knocks",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 16,
+      "compared_original": {
+        "top": 584.6,
+        "symptom": "Engine Knocks",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-016"
+    },
+    {
+      "physical_page": 132,
+      "row": 15,
+      "original": {
+        "top": 504.6,
+        "symptom": "Low Oil Pressure",
+        "cause": "Engine oil level low",
+        "action": "Add oil to specification"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 17,
+      "compared_original": {
+        "top": 620.5,
+        "symptom": "Low Oil Pressure",
+        "cause": "Engine oil level low",
+        "action": "Add oil to specification"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-017"
+    },
+    {
+      "physical_page": 132,
+      "row": 16,
+      "original": {
+        "top": 529.6,
+        "symptom": "Low Oil Pressure",
+        "cause": "Plugged engine oil filter",
+        "action": "Replace oil filter"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 18,
+      "compared_original": {
+        "top": 645.5,
+        "symptom": "Low Oil Pressure",
+        "cause": "Plugged engine oil filter",
+        "action": "Replace oil filter"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-018"
+    },
+    {
+      "physical_page": 132,
+      "row": 17,
+      "original": {
+        "top": 554.5,
+        "symptom": "Low Oil Pressure",
+        "cause": "Improper type of engine oil",
+        "action": "Verify correct engine oil. Drain system and fill with the correct oil type"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 19,
+      "compared_original": {
+        "top": 670.5,
+        "symptom": "Low Oil Pressure",
+        "cause": "Improper type of engine oil",
+        "action": "Verify correct engine oil. Drain system and fill with the correct oil type"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-019"
+    },
+    {
+      "physical_page": 132,
+      "row": 18,
+      "original": {
+        "top": 590.5,
+        "symptom": "Low Oil Pressure",
+        "cause": "Oil leaks",
+        "action": "Check for leaks and repair or see your John Deere dealer"
+      },
+      "compared_physical_page": 139,
+      "compared_row": 20,
+      "compared_original": {
+        "top": 706.4,
+        "symptom": "Low Oil Pressure",
+        "cause": "Oil leaks",
+        "action": "Check for leaks and repair or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P139-020"
+    },
+    {
+      "physical_page": 132,
+      "row": 19,
+      "original": {
+        "top": 626.4,
+        "symptom": "Engine Uses Too Much Oil",
+        "cause": "Oil leaks",
+        "action": "Check for leaks and repair or see your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 1,
+      "compared_original": {
+        "top": 89.2,
+        "symptom": "Engine Uses Too Much Oil",
+        "cause": "Oil leaks",
+        "action": "Check for leaks and repair or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-001"
+    },
+    {
+      "physical_page": 132,
+      "row": 20,
+      "original": {
+        "top": 662.4,
+        "symptom": "Engine Uses Too Much Oil",
+        "cause": "Improper type of engine oil",
+        "action": "Verify correct engine oil. Drain system and fill with the correct oil type"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 2,
+      "compared_original": {
+        "top": 136.1,
+        "symptom": "Engine Uses Too Much Oil",
+        "cause": "Improper type of engine oil",
+        "action": "Verify correct engine oil. Drain system and fill with the correct oil type"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-002"
+    },
+    {
+      "physical_page": 132,
+      "row": 21,
+      "original": {
+        "top": 698.3,
+        "symptom": "Engine Emits White Smoke",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 3,
+      "compared_original": {
+        "top": 172.1,
+        "symptom": "Engine Emits White Smoke",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-003"
+    },
+    {
+      "physical_page": 133,
+      "row": 1,
+      "original": {
+        "top": 89.2,
+        "symptom": "Engine Emits White Smoke",
+        "cause": "Internal coolant leak",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 4,
+      "compared_original": {
+        "top": 208.1,
+        "symptom": "Engine Emits White Smoke",
+        "cause": "Internal coolant leak",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-004"
+    },
+    {
+      "physical_page": 133,
+      "row": 2,
+      "original": {
+        "top": 114.1,
+        "symptom": "Engine Emits Black or Gray Exhaust Smoke",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 5,
+      "compared_original": {
+        "top": 244.0,
+        "symptom": "Engine Emits Black or Gray Exhaust Smoke",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-005"
+    },
+    {
+      "physical_page": 133,
+      "row": 3,
+      "original": {
+        "top": 150.1,
+        "symptom": "Engine Emits Black or Gray Exhaust Smoke",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 6,
+      "compared_original": {
+        "top": 280.0,
+        "symptom": "Engine Emits Black or Gray Exhaust Smoke",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-006"
+    },
+    {
+      "physical_page": 133,
+      "row": 4,
+      "original": {
+        "top": 175.0,
+        "symptom": "Engine Emits Black or Gray Exhaust Smoke",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 7,
+      "compared_original": {
+        "top": 315.9,
+        "symptom": "Engine Emits Black or Gray Exhaust Smoke",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-007"
+    },
+    {
+      "physical_page": 133,
+      "row": 5,
+      "original": {
+        "top": 200.0,
+        "symptom": "High Fuel Consumption",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 8,
+      "compared_original": {
+        "top": 351.9,
+        "symptom": "High Fuel Consumption",
+        "cause": "Stale or improper fuel/fuel level",
+        "action": "Drain stale or improper fuel and fill to capacity"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-008"
+    },
+    {
+      "physical_page": 133,
+      "row": 6,
+      "original": {
+        "top": 236.0,
+        "symptom": "High Fuel Consumption",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 9,
+      "compared_original": {
+        "top": 387.8,
+        "symptom": "High Fuel Consumption",
+        "cause": "Dirty or faulty fuel injectors",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-009"
+    },
+    {
+      "physical_page": 133,
+      "row": 7,
+      "original": {
+        "top": 260.9,
+        "symptom": "High Fuel Consumption",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 10,
+      "compared_original": {
+        "top": 423.8,
+        "symptom": "High Fuel Consumption",
+        "cause": "Fuel pump not functioning properly",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-010"
+    },
+    {
+      "physical_page": 133,
+      "row": 8,
+      "original": {
+        "top": 285.8,
+        "symptom": "High Fuel Consumption",
+        "cause": "Failed fuel solenoid",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 11,
+      "compared_original": {
+        "top": 459.7,
+        "symptom": "High Fuel Consumption",
+        "cause": "Failed fuel solenoid",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-011"
+    },
+    {
+      "physical_page": 133,
+      "row": 9,
+      "original": {
+        "top": 310.9,
+        "symptom": "High Fuel Consumption",
+        "cause": "Operating at too fast ground speed for conditions",
+        "action": "Reduce speed to match operating conditions"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 12,
+      "compared_original": {
+        "top": 495.7,
+        "symptom": "High Fuel Consumption",
+        "cause": "Operating at too fast ground speed for conditions",
+        "action": "Reduce speed to match operating conditions"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-012"
+    },
+    {
+      "physical_page": 133,
+      "row": 10,
+      "original": {
+        "top": 346.8,
+        "symptom": "High Fuel Consumption",
+        "cause": "Improper valve clearance",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 13,
+      "compared_original": {
+        "top": 531.7,
+        "symptom": "High Fuel Consumption",
+        "cause": "Improper valve clearance",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-013"
+    },
+    {
+      "physical_page": 133,
+      "row": 11,
+      "original": {
+        "top": 371.7,
+        "symptom": "High Fuel Consumption",
+        "cause": "Plugged air intake system",
+        "action": "Clean or replace air filter elements"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 14,
+      "compared_original": {
+        "top": 567.6,
+        "symptom": "High Fuel Consumption",
+        "cause": "Plugged air intake system",
+        "action": "Clean or replace air filter elements"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-014"
+    },
+    {
+      "physical_page": 133,
+      "row": 12,
+      "original": {
+        "top": 463.6,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Poor electrical connection at alternator",
+        "action": "Check for proper electrical connections at alternator"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 15,
+      "compared_original": {
+        "top": 659.5,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Poor electrical connection at alternator",
+        "action": "Check for proper electrical connections at alternator"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-015"
+    },
+    {
+      "physical_page": 133,
+      "row": 13,
+      "original": {
+        "top": 499.5,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "compared_physical_page": 140,
+      "compared_row": 16,
+      "compared_original": {
+        "top": 695.4,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P140-016"
+    },
+    {
+      "physical_page": 133,
+      "row": 14,
+      "original": {
+        "top": 535.5,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Check for a blown fuse",
+        "action": "Check starting circuit fuses and replace if necessary"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 1,
+      "compared_original": {
+        "top": 89.2,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Check for a blown fuse",
+        "action": "Check starting circuit fuses and replace if necessary"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-001"
+    },
+    {
+      "physical_page": 133,
+      "row": 15,
+      "original": {
+        "top": 571.5,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Loose or defective alternator belt",
+        "action": "Tighten or replace belt"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 2,
+      "compared_original": {
+        "top": 125.1,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Loose or defective alternator belt",
+        "action": "Tighten or replace belt"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-002"
+    },
+    {
+      "physical_page": 133,
+      "row": 16,
+      "original": {
+        "top": 596.4,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 3,
+      "compared_original": {
+        "top": 150.1,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-003"
+    },
+    {
+      "physical_page": 133,
+      "row": 17,
+      "original": {
+        "top": 632.4,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Defective alternator",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 4,
+      "compared_original": {
+        "top": 186.0,
+        "symptom": "Battery Will Not Charge",
+        "cause": "Defective alternator",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-004"
+    },
+    {
+      "physical_page": 133,
+      "row": 18,
+      "original": {
+        "top": 657.4,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Poor electrical connection at alternator",
+        "action": "Check for proper electrical connections at alternator"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 5,
+      "compared_original": {
+        "top": 222.0,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Poor electrical connection at alternator",
+        "action": "Check for proper electrical connections at alternator"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-005"
+    },
+    {
+      "physical_page": 133,
+      "row": 19,
+      "original": {
+        "top": 693.3,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 6,
+      "compared_original": {
+        "top": 258.0,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-006"
+    },
+    {
+      "physical_page": 133,
+      "row": 20,
+      "original": {
+        "top": 729.2,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Loose or defective alternator belt",
+        "action": "Tighten or replace belt"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 7,
+      "compared_original": {
+        "top": 293.9,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Loose or defective alternator belt",
+        "action": "Tighten or replace belt"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-007"
+    },
+    {
+      "physical_page": 134,
+      "row": 1,
+      "original": {
+        "top": 89.2,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 8,
+      "compared_original": {
+        "top": 318.9,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-008"
+    },
+    {
+      "physical_page": 134,
+      "row": 2,
+      "original": {
+        "top": 125.1,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Defective alternator",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 9,
+      "compared_original": {
+        "top": 354.8,
+        "symptom": "Battery Discharge Indicator Stays On With Engine Running",
+        "cause": "Defective alternator",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-009"
+    },
+    {
+      "physical_page": 134,
+      "row": 3,
+      "original": {
+        "top": 150.1,
+        "symptom": "Starter Will Not Work",
+        "cause": "Poor electrical connection at battery or starter motor",
+        "action": "Check for proper electrical connections"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 10,
+      "compared_original": {
+        "top": 390.8,
+        "symptom": "Starter Will Not Work",
+        "cause": "Poor electrical connection at battery or starter motor",
+        "action": "Check for proper electrical connections"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-010"
+    },
+    {
+      "physical_page": 134,
+      "row": 4,
+      "original": {
+        "top": 186.0,
+        "symptom": "Starter Will Not Work",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 11,
+      "compared_original": {
+        "top": 426.7,
+        "symptom": "Starter Will Not Work",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-011"
+    },
+    {
+      "physical_page": 134,
+      "row": 5,
+      "original": {
+        "top": 222.0,
+        "symptom": "Starter Will Not Work",
+        "cause": "Low battery charge",
+        "action": "Charge battery to proper specification"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 12,
+      "compared_original": {
+        "top": 462.7,
+        "symptom": "Starter Will Not Work",
+        "cause": "Low battery charge",
+        "action": "Charge battery to proper specification"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-012"
+    },
+    {
+      "physical_page": 134,
+      "row": 6,
+      "original": {
+        "top": 247.0,
+        "symptom": "Starter Will Not Work",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 13,
+      "compared_original": {
+        "top": 487.7,
+        "symptom": "Starter Will Not Work",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-013"
+    },
+    {
+      "physical_page": 134,
+      "row": 7,
+      "original": {
+        "top": 282.9,
+        "symptom": "Starter Will Not Work",
+        "cause": "Defective starter motor",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 14,
+      "compared_original": {
+        "top": 523.6,
+        "symptom": "Starter Will Not Work",
+        "cause": "Defective starter motor",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-014"
+    },
+    {
+      "physical_page": 134,
+      "row": 8,
+      "original": {
+        "top": 307.9,
+        "symptom": "Starter Will Not Work",
+        "cause": "Check for a blown fuse",
+        "action": "Check starting circuit fuses and replace if necessary"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 15,
+      "compared_original": {
+        "top": 559.6,
+        "symptom": "Starter Will Not Work",
+        "cause": "Check for a blown fuse",
+        "action": "Check starting circuit fuses and replace if necessary"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-015"
+    },
+    {
+      "physical_page": 134,
+      "row": 9,
+      "original": {
+        "top": 343.8,
+        "symptom": "Starter Will Not Work",
+        "cause": "Neutral start switch faulty or not adjusted properly",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 16,
+      "compared_original": {
+        "top": 595.6,
+        "symptom": "Starter Will Not Work",
+        "cause": "Neutral start switch faulty or not adjusted properly",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-016"
+    },
+    {
+      "physical_page": 134,
+      "row": 10,
+      "original": {
+        "top": 379.8,
+        "symptom": "Starter Will Not Work",
+        "cause": "Key switch or starter faulty",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 17,
+      "compared_original": {
+        "top": 631.5,
+        "symptom": "Starter Will Not Work",
+        "cause": "Key switch or starter faulty",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-017"
+    },
+    {
+      "physical_page": 134,
+      "row": 11,
+      "original": {
+        "top": 404.7,
+        "symptom": "Starter Will Not Work",
+        "cause": "Range transmission lever not in neutral position",
+        "action": "Place range transmission lever in neutral"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 18,
+      "compared_original": {
+        "top": 667.4,
+        "symptom": "Starter Will Not Work",
+        "cause": "Range transmission lever not in neutral position",
+        "action": "Place range transmission lever in neutral"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-018"
+    },
+    {
+      "physical_page": 134,
+      "row": 12,
+      "original": {
+        "top": 440.7,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "compared_physical_page": 141,
+      "compared_row": 19,
+      "compared_original": {
+        "top": 703.4,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Loose or corroded connections",
+        "action": "Clean connections at alternator and battery terminals"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P141-019"
+    },
+    {
+      "physical_page": 134,
+      "row": 13,
+      "original": {
+        "top": 476.7,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Low battery charge",
+        "action": "Charge battery to proper specification"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 1,
+      "compared_original": {
+        "top": 89.2,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Low battery charge",
+        "action": "Charge battery to proper specification"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-001"
+    },
+    {
+      "physical_page": 134,
+      "row": 14,
+      "original": {
+        "top": 501.6,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 2,
+      "compared_original": {
+        "top": 114.1,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Defective battery",
+        "action": "Replace battery or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-002"
+    },
+    {
+      "physical_page": 134,
+      "row": 15,
+      "original": {
+        "top": 537.6,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Defective starter motor",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 3,
+      "compared_original": {
+        "top": 150.1,
+        "symptom": "Starter Turns Slowly",
+        "cause": "Defective starter motor",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-003"
+    },
+    {
+      "physical_page": 134,
+      "row": 16,
+      "original": {
+        "top": 562.6,
+        "symptom": "Light Circuit Not Working",
+        "cause": "Defective bulb",
+        "action": "Check and replace faulty bulbs"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 4,
+      "compared_original": {
+        "top": 186.0,
+        "symptom": "Light Circuit Not Working",
+        "cause": "Defective bulb",
+        "action": "Check and replace faulty bulbs"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-004"
+    },
+    {
+      "physical_page": 134,
+      "row": 17,
+      "original": {
+        "top": 587.5,
+        "symptom": "Light Circuit Not Working",
+        "cause": "Check for a blown fuse",
+        "action": "Check light circuit fuses and replace if necessary"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 5,
+      "compared_original": {
+        "top": 211.0,
+        "symptom": "Light Circuit Not Working",
+        "cause": "Check for a blown fuse",
+        "action": "Check light circuit fuses and replace if necessary"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-005"
+    },
+    {
+      "physical_page": 134,
+      "row": 18,
+      "original": {
+        "top": 623.5,
+        "symptom": "Light Circuit Not Working",
+        "cause": "Faulty switch",
+        "action": "See your John Deere dealer"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 6,
+      "compared_original": {
+        "top": 247.0,
+        "symptom": "Light Circuit Not Working",
+        "cause": "Faulty switch",
+        "action": "See your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-006"
+    },
+    {
+      "physical_page": 134,
+      "row": 19,
+      "original": {
+        "top": 715.3,
+        "symptom": "Operation Sluggish, Slow",
+        "cause": "Water in hydraulic oil",
+        "action": "Replace hydraulic oil with correct oil type or see your John Deere dealer"
+      },
+      "compared_physical_page": 142,
+      "compared_row": 7,
+      "compared_original": {
+        "top": 349.8,
+        "symptom": "Operation Sluggish, Slow",
+        "cause": "Water in hydraulic oil",
+        "action": "Replace hydraulic oil with correct oil type or see your John Deere dealer or other service provider"
+      },
+      "matching_entry": "KB-JD-2025R-OMTR153282-K5-P142-007"
+    }
+  ],
+  "agent_checks": {
+    "exact": 1125,
+    "entries": 98,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-001",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“范围换档杆未处于空档”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“范围换档杆未处于空档”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-004"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-004"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-002",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“发动机油门杆未向前推”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“发动机油门杆未向前推”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-003",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“油水分离器燃油截止阀关闭”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“油水分离器燃油截止阀关闭”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-004",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-005",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“发动机机油粘度不适用”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“发动机机油粘度不适用”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-004"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-002",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-004"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-006",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“低温起动系统未按条件使用或有故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“低温起动系统未按条件使用或有故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-007"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-007"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-007",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“燃油滤清器堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“燃油滤清器堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-005"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-005"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-008",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“进气滤芯堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“进气滤芯堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-009",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“喷油器积污或故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“喷油器积污或故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-010",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“熔断器熔断”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机不起动或起动困难，我在查手册里“熔断器熔断”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-002"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-002"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-011",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油截止阀部分关闭”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油截止阀部分关闭”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-012",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油滤清器堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油滤清器堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-017"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-017"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-013",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“进气系统堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“进气系统堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-015"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-015"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-014",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-014",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-015",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“喷油器积污或故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“喷油器积污或故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-015",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-015",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-015",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-016",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“冷却液温度偏低”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“冷却液温度偏低”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-016",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-017",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油泵工作不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行不稳或熄火，我在查手册里“燃油泵工作不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-017",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-018",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“机罩进风网或散热器翅片积污”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“机罩进风网或散热器翅片积污”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-018",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P138-019",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“冷却液液位低于规定”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“冷却液液位低于规定”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P138-019",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-001",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“冷却系统泄漏”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“冷却系统泄漏”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P139-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-002",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“风扇皮带调整不当或断裂”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“风扇皮带调整不当或断裂”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第131页，印刷第300-1页 KB-JD-2025R-OMTR153282-K5-P139-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-002",
+        "KB-JD-2025R-OMTR153282-K5-P139-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-002",
+        "KB-JD-2025R-OMTR153282-K5-P139-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-003",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“冷却系统需要冲洗”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“冷却系统需要冲洗”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-001",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P139-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-004",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“散热器盖故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“散热器盖故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-005",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“节温器故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“节温器故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-006",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“水温表或水温传感器故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“水温表或水温传感器故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-005",
+        "KB-JD-2025R-OMTR153282-K5-P139-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-007",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“交流发电机皮带松弛或损坏”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“交流发电机皮带松弛或损坏”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-002",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-002",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-008",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“发动机转速低于当前负载所需”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“发动机转速低于当前负载所需”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-009",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机过热，我在查手册里“对当前工况而言行驶过快”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机过热，我在查手册里“对当前工况而言行驶过快”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P139-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-006",
+        "KB-JD-2025R-OMTR153282-K5-P138-018",
+        "KB-JD-2025R-OMTR153282-K5-P138-019"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-010",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“燃油截止阀部分关闭”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“燃油截止阀部分关闭”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P139-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-003",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P139-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-011",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“燃油滤清器堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“燃油滤清器堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-012"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-007",
+        "KB-JD-2025R-OMTR153282-K5-P138-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-012"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-012",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“进气系统堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“进气系统堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P138-013",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-013",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P140-003",
+        "KB-JD-2025R-OMTR153282-K5-P140-005"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-013",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P140-003",
+        "KB-JD-2025R-OMTR153282-K5-P140-005"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-014",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“喷油器积污或故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“喷油器积污或故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-014",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-010"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-014",
+        "KB-JD-2025R-OMTR153282-K5-P138-009",
+        "KB-JD-2025R-OMTR153282-K5-P138-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-2025R-OMTR153282-K5-P139-010"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-015",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“冷却液温度偏低”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“冷却液温度偏低”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-015",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-015",
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P139-012"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-015",
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-011",
+        "KB-JD-2025R-OMTR153282-K5-P139-012"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-016",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机敲击，我在查手册里“燃油泵工作不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机敲击，我在查手册里“燃油泵工作不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-016",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-017",
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P139-010",
+        "KB-JD-2025R-OMTR153282-K5-P139-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-017",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“发动机机油量不足”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“发动机机油量不足”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-017",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-018",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“机油滤清器堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“机油滤清器堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-018",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P138-007"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P138-007"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-019",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“机油型号不符”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“机油型号不符”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-019",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-002"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-017",
+        "KB-JD-2025R-OMTR153282-K5-P139-018",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-002"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P139-020",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油压力偏低，我在查手册里“漏油”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": false,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册对这一现象列出的可能原因：漏油",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P139-020",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-014",
+        "TK-4424"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-014",
+        "TK-4424"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-001",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油消耗过大，我在查手册里“漏油”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": false,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册对这一现象列出的可能原因：漏油",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P140-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P142-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-014",
+        "TK-4424"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-020",
+        "KB-JD-2025R-OMTR153282-K5-P142-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-014",
+        "TK-4424"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-002",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机机油消耗过大，我在查手册里“机油型号不符”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机机油消耗过大，我在查手册里“机油型号不符”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P140-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-017"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-001",
+        "KB-JD-2025R-OMTR153282-K5-P139-019",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P139-017"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-003",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机排白烟，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机排白烟，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第132页，印刷第300-2页 KB-JD-2025R-OMTR153282-K5-P140-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-003",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P139-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-003",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P139-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-004",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机排白烟，我在查手册里“内部冷却液泄漏”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机排白烟，我在查手册里“内部冷却液泄漏”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-003",
+        "KB-JD-2025R-OMTR153282-K5-P138-016",
+        "KB-JD-2025R-OMTR153282-K5-P138-019",
+        "KB-JD-2025R-OMTR153282-K5-P139-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-005",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机排黑烟或灰烟，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机排黑烟或灰烟，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-006",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机排黑烟或灰烟，我在查手册里“喷油器积污或故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机排黑烟或灰烟，我在查手册里“喷油器积污或故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-007"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-007"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-007",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机排黑烟或灰烟，我在查手册里“燃油泵工作不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机排黑烟或灰烟，我在查手册里“燃油泵工作不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-005",
+        "KB-JD-2025R-OMTR153282-K5-P140-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-008",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“燃油陈旧、型号不符或存在油量问题”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P139-013",
+        "KB-JD-2025R-OMTR153282-K5-P140-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P138-004",
+        "KB-JD-2025R-OMTR153282-K5-P138-014",
+        "KB-JD-2025R-OMTR153282-K5-P139-013",
+        "KB-JD-2025R-OMTR153282-K5-P140-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-009",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“喷油器积污或故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“喷油器积污或故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-012"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-012"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-010",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“燃油泵工作不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“燃油泵工作不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-012"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-012"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-011",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“燃油电磁阀故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“燃油电磁阀故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-012"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-011",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-012"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-012",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“对当前工况而言行驶过快”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“对当前工况而言行驶过快”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-012",
+        "KB-JD-2025R-OMTR153282-K5-P139-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-013",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“气门间隙不合要求”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“气门间隙不合要求”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-013",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-013",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-014",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。燃油消耗过高，我在查手册里“进气系统堵塞”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。燃油消耗过高，我在查手册里“进气系统堵塞”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-014",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-014",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-014",
+        "KB-JD-2025R-OMTR153282-K5-P140-008",
+        "KB-JD-2025R-OMTR153282-K5-P140-009",
+        "KB-JD-2025R-OMTR153282-K5-P140-010",
+        "KB-JD-2025R-OMTR153282-K5-P140-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-015",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池充不上电，我在查手册里“发电机电气连接不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。蓄电池充不上电，我在查手册里“发电机电气连接不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-015",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P140-016",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池充不上电，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。蓄电池充不上电，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P140-016",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-001",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池充不上电，我在查手册里“熔断器可能熔断”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。蓄电池充不上电，我在查手册里“熔断器可能熔断”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-001",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-001",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-002",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池充不上电，我在查手册里“交流发电机皮带松弛或损坏”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。蓄电池充不上电，我在查手册里“交流发电机皮带松弛或损坏”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-004"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-004"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-003",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池充不上电，我在查手册里“蓄电池故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。蓄电池充不上电，我在查手册里“蓄电池故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-004",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。蓄电池充不上电，我在查手册里“发电机故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。蓄电池充不上电，我在查手册里“发电机故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-004",
+        "KB-JD-2025R-OMTR153282-K5-P140-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-002",
+        "KB-JD-2025R-OMTR153282-K5-P140-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-005",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“发电机电气连接不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“发电机电气连接不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-006",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-008",
+        "KB-JD-2025R-OMTR153282-K5-P141-009"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-008",
+        "KB-JD-2025R-OMTR153282-K5-P141-009"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-007",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“交流发电机皮带松弛或损坏”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“交流发电机皮带松弛或损坏”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第133页，印刷第300-3页 KB-JD-2025R-OMTR153282-K5-P141-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-008",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“蓄电池故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“蓄电池故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-008",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-007"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-008",
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-007"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-009",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“发电机故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。发动机运行时蓄电池放电灯常亮，我在查手册里“发电机故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-008"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-009",
+        "KB-JD-2025R-OMTR153282-K5-P141-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-007",
+        "KB-JD-2025R-OMTR153282-K5-P141-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-008"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-010",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“蓄电池或起动电机的电气连接不良”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“蓄电池或起动电机的电气连接不良”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-011",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-012",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“蓄电池电量低”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“蓄电池电量低”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-013",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“蓄电池故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“蓄电池故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-014",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“起动电机故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“起动电机故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-014",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-013",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-015",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“熔断器可能熔断”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“熔断器可能熔断”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-015",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P141-012",
+        "KB-JD-2025R-OMTR153282-K5-P141-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-016",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“空档起动开关失效或调整不当”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“空档起动开关失效或调整不当”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-016",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-018",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-018",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-017",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“钥匙开关或起动机故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“钥匙开关或起动机故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-017",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-014",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-018",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机不工作，我在查手册里“范围档操纵杆未处于空档”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机不工作，我在查手册里“范围档操纵杆未处于空档”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-018",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-018",
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-018",
+        "KB-JD-2025R-OMTR153282-K5-P141-016",
+        "KB-JD-2025R-OMTR153282-K5-P141-010",
+        "KB-JD-2025R-OMTR153282-K5-P138-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P141-019",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机转速慢，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机转速慢，我在查手册里“接头松弛或腐蚀”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P141-019",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P142-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P141-011",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P142-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-001",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机转速慢，我在查手册里“蓄电池电量低”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": false
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机转速慢，我在查手册里“蓄电池电量低”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-012"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-012"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-002",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机转速慢，我在查手册里“蓄电池故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机转速慢，我在查手册里“蓄电池故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-013"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P141-013"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-003",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。起动机转速慢，我在查手册里“起动电机故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。起动机转速慢，我在查手册里“起动电机故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-003",
+        "KB-JD-2025R-OMTR153282-K5-P142-002",
+        "KB-JD-2025R-OMTR153282-K5-P141-019",
+        "KB-JD-2025R-OMTR153282-K5-P142-001",
+        "KB-JD-2025R-OMTR153282-K5-P141-014"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-004",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。照明电路不工作，我在查手册里“灯泡损坏”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。照明电路不工作，我在查手册里“灯泡损坏”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-010"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-010"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-005",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。照明电路不工作，我在查手册里“熔断器可能熔断”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。照明电路不工作，我在查手册里“熔断器可能熔断”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-001"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P141-015",
+        "KB-JD-2025R-OMTR153282-K5-P141-001"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-006",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。照明电路不工作，我在查手册里“开关故障”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。照明电路不工作，我在查手册里“开关故障”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-016"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-006",
+        "KB-JD-2025R-OMTR153282-K5-P142-004",
+        "KB-JD-2025R-OMTR153282-K5-P142-005",
+        "KB-JD-2025R-OMTR153282-K5-P141-017",
+        "KB-JD-2025R-OMTR153282-K5-P141-016"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P142-007",
+      "kind": "fault",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。整机操作迟缓，我在查手册里“液压油含水”这一项，要核对什么？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": true,
+        "causes": true,
+        "checks": true,
+        "repair": true
+      },
+      "answer": "你咨询的是约翰迪尔 2025R。你描述的是“北美版随车手册              ，整机序列号 NP000001。整机操作迟缓，我在查手册里“液压油含水”这一项，要核对什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 原表列出可能原因，适用性和实车状态须单独核实。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第134页，印刷第300-4页 KB-JD-2025R-OMTR153282-K5-P142-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-007",
+        "KB-JD-2025R-OMTR153282-K5-P142-008",
+        "KB-JD-2025R-OMTR153282-K5-P142-009",
+        "KB-JD-2025R-OMTR153282-K5-P142-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P142-007",
+        "KB-JD-2025R-OMTR153282-K5-P142-008",
+        "KB-JD-2025R-OMTR153282-K5-P142-009",
+        "KB-JD-2025R-OMTR153282-K5-P142-010",
+        "KB-JD-2025R-OMTR153282-K5-P142-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-001",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。安装侧板，卡舌，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂侧板装回顺序先把侧板卡舌对准机身配对的槽口。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-001",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-002",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。安装侧板，向前，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "拉起锁销后将侧板向前滑入，再转锁销 1/4 圈锁定。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-002",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-003",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配有驾驶室。装回驾驶室侧板后，封板怎么放？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂此步骤仅适用于驾驶室车辆。装回侧板后使封板滑回靠在侧板上的位置。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-003",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-004",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配有驾驶室。驾驶室侧板装回后要紧几颗手拧螺钉？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂要求封板回位后紧固三颗手拧螺钉。此步骤限驾驶室车辆。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-004",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-005",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001，实车配有驾驶室。装好驾驶室侧板后，前部泡棉衬垫怎么处理？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂要求紧好螺钉后将前部泡棉衬垫装回并固定。此步骤限驾驶室车辆。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-005",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-005",
+        "KB-JD-2025R-OMTR153282-K5-P137-003",
+        "KB-JD-2025R-OMTR153282-K5-P137-004",
+        "KB-JD-2025R-OMTR135773-E3-P139-001",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-006",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。装侧板，最后，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂拆装流程最后一项是合下机罩。合罩之前按上页核对侧板锁销已回位。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-006",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-003"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-006",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-001",
+        "KB-JD-2025R-OMTR153282-K5-P137-002",
+        "KB-JD-2025R-OMTR153282-K5-P137-003"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-007",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，拆下，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "翻滚防护结构 ROPS 若曾松动或拆卸，原厂要求正确装回全部零部件，并用原表规定扭矩紧固安装件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-007",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-007",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-007",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-008",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，损坏，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "原厂指出结构损伤、发生翻车或擅自焊接、弯曲、钻孔、切割都会影响防护能力。损坏的翻滚防护架应更换。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-008",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-008",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-008",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-009",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，紧固件，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "检查翻滚防护结构的全部安装件是否紧固，松动时请按本页原厂对应紧固件的规格处理。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-009",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-009",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-OMTR135773-E3-DIR-P005-063",
+        "KB-JD-2025R-OMTR153282-K5-P151-117",
+        "KB-JD-2025R-OMTR153282-K5-P151-118"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-009",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-OMTR135773-E3-DIR-P005-063",
+        "KB-JD-2025R-OMTR153282-K5-P151-117",
+        "KB-JD-2025R-OMTR153282-K5-P151-118"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-010",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27657，图A，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，原厂图 LV27657 的 A 标示每侧各三颗防翻结构用螺母。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-010",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-010",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-010",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-011",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27657，图B，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，原厂图中 B 的图例为螺母，使用同页标号 B 的规格列。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-011",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-012",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27657，图C，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，原厂图 LV27657 的 C 标示该位置每侧各两颗螺栓。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-012",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-012",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-012",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-013",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。LV27657，图D，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，原厂图 LV27657 的 D 标示另一组每侧各两颗螺栓，按 D 位置认件。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-013",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-013",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-013",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P150-114",
+        "KB-JD-2025R-OMTR153282-K5-P146-018",
+        "KB-JD-2025R-OMTR153282-K5-P147-011"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-014",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，A位，扭矩，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，仅限图 LV27657 的 A 位螺母，同页原表为 120 N·m（89 lb·ft）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-014",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-010",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-015",
+        "KB-JD-2025R-OMTR153282-K5-P137-016"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-010",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-015",
+        "KB-JD-2025R-OMTR153282-K5-P137-016"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-015",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，B位，扭矩，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，仅限图 LV27657 的 B 位螺母，同页原表为 485 ± 49 N·m（358 ± 36 lb·ft）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-015",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-015",
+        "KB-JD-2025R-OMTR153282-K5-P137-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-016"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-015",
+        "KB-JD-2025R-OMTR153282-K5-P137-011",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-016"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-016",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，C位，扭矩，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，仅限图 LV27657 的 C 位安装螺栓，同页原表为 120 N·m（89 lb·ft）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-016",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-016",
+        "KB-JD-2025R-OMTR153282-K5-P137-012",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-015"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-016",
+        "KB-JD-2025R-OMTR153282-K5-P137-012",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-015"
+      ]
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P137-017",
+      "kind": "spec",
+      "question": "北美版随车手册 OMTR135773 E3，整机序列号 NP000001。ROPS，D位，扭矩，手册怎么说？",
+      "pass": true,
+      "cited": true,
+      "actual": true,
+      "coverage": {
+        "symptom": false,
+        "causes": false,
+        "checks": false,
+        "repair": false
+      },
+      "answer": "这本手册的图表记载，仅限图 LV27657 的 D 位安装螺栓，同页原表为 490 ± 98 N·m（362 ± 72 lb·ft）。",
+      "source": "限约翰迪尔 2025R 的 北美版英文操作手册 OMTR135773 E3。原厂封面列 NP000001 起。 John Deere 2025R Operator’s Manual, OMTR135773 E3 PDF物理第130页，印刷第290-2页 KB-JD-2025R-OMTR153282-K5-P137-017",
+      "ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-017",
+        "KB-JD-2025R-OMTR153282-K5-P137-013",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-015"
+      ],
+      "actual_ids": [
+        "KB-JD-2025R-OMTR153282-K5-P137-017",
+        "KB-JD-2025R-OMTR153282-K5-P137-013",
+        "KB-JD-OMTR135773-E3-DIR-INFO-P001-006",
+        "KB-JD-2025R-OMTR153282-K5-P137-014",
+        "KB-JD-2025R-OMTR153282-K5-P137-015"
+      ]
+    }
+  ],
+  "index_errors": 0
+}
