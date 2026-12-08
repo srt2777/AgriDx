@@ -303,6 +303,10 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜服务警报、信息指示、维修提醒＋停机、驻车、熄火｜原件故障码章节前言写，出现 Service Alert 服务警报或 Information 信息指示时，将拖拉机置于驻车位并关闭发动机。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜服务警报、信息指示、维修提醒＋停机、驻车、熄火｜原件故障码章节前言写，出现 Service Alert 服务警报或 Information 信息指示时，将拖拉机置于驻车位并关闭发动机。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜服务警报、信息指示、维修提醒＋停机、驻车、熄火｜原件故障码章节前言写，出现 Service Alert 服务警报或 Information 信息指示时，将拖拉机置于驻车位并关闭发动机。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜服务警报、信息指示、维修提醒＋停机、驻车、熄火｜原件故障码章节前言写，出现 Service Alert 服务警报或 Information 信息指示时，将拖拉机置于驻车位并关闭发动机。
 
 ## KB-JD-8R-C1-P417-002｜联系经销商前核对原报码是否仍然出现
 
@@ -314,6 +318,10 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜诊断故障码、仪表报码、发动机报码＋是否再次、复现、重新启动｜原件故障码章节前言列，依本机安全条件操作，在联系经销商前核对重新起动时原故障码是否再次出现。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜诊断故障码、仪表报码、发动机报码＋是否再次、复现、重新启动｜原件故障码章节前言列，依本机安全条件操作，在联系经销商前核对重新起动时原故障码是否再次出现。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜诊断故障码、仪表报码、发动机报码＋是否再次、复现、重新启动｜原件故障码章节前言列，依本机安全条件操作，在联系经销商前核对重新起动时原故障码是否再次出现。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜诊断故障码、仪表报码、发动机报码＋是否再次、复现、重新启动｜原件故障码章节前言列，依本机安全条件操作，在联系经销商前核对重新起动时原故障码是否再次出现。
 
 ## KB-JD-8R-C1-P417-003｜重新起动有时重置控制单元通信报文
 
@@ -325,6 +333,10 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜诊断故障码、仪表报码、通信报文＋报文重置、通信重置、重新起动｜原册前言写，重新起动有时会通过重置通信报文消除某些报码。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜诊断故障码、仪表报码、通信报文＋报文重置、通信重置、重新起动｜原册前言写，重新起动有时会通过重置通信报文消除某些报码。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜诊断故障码、仪表报码、通信报文＋报文重置、通信重置、重新起动｜原册前言写，重新起动有时会通过重置通信报文消除某些报码。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜诊断故障码、仪表报码、通信报文＋报文重置、通信重置、重新起动｜原册前言写，重新起动有时会通过重置通信报文消除某些报码。
 
 ## KB-JD-8R-C1-P417-004｜部分服务警报与信息指示可用 SELECT 确认
 
@@ -336,6 +348,10 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜服务警报、信息指示、CommandCenter＋确认、SELECT、哪个按键｜原件写，部分服务警报和信息指示可使用 CommandCenter 上的 SELECT 按钮确认并清除显示。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜服务警报、信息指示、CommandCenter＋确认、SELECT、哪个按键｜原件写，部分服务警报和信息指示可使用 CommandCenter 上的 SELECT 按钮确认并清除显示。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜服务警报、信息指示、CommandCenter＋确认、SELECT、哪个按键｜原件写，部分服务警报和信息指示可使用 CommandCenter 上的 SELECT 按钮确认并清除显示。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜服务警报、信息指示、CommandCenter＋确认、SELECT、哪个按键｜原件写，部分服务警报和信息指示可使用 CommandCenter 上的 SELECT 按钮确认并清除显示。
 
 ## KB-JD-8R-C1-P417-005｜确认部分提示后显示器可恢复正常显示
 
@@ -347,6 +363,10 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜服务警报、信息指示、CommandCenter＋显示恢复、正常界面、正常模式｜原册写，对适用提示按 SELECT 确认后，显示器会恢复正常显示模式，原文列该情形可继续拖拉机功能。实际操作遵循同册警告及机况。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜服务警报、信息指示、CommandCenter＋显示恢复、正常界面、正常模式｜原册写，对适用提示按 SELECT 确认后，显示器会恢复正常显示模式，原文列该情形可继续拖拉机功能。实际操作遵循同册警告及机况。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜服务警报、信息指示、CommandCenter＋显示恢复、正常界面、正常模式｜原册写，对适用提示按 SELECT 确认后，显示器会恢复正常显示模式，原文列该情形可继续拖拉机功能。实际操作遵循同册警告及机况。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜服务警报、信息指示、CommandCenter＋显示恢复、正常界面、正常模式｜原册写，对适用提示按 SELECT 确认后，显示器会恢复正常显示模式，原文列该情形可继续拖拉机功能。实际操作遵循同册警告及机况。
 
 ## KB-JD-8R-C1-P417-006｜导致报码的状态持续时原故障码可以再现
 
@@ -358,6 +378,10 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜诊断故障码、故障码、仪表报码、服务警报＋再次报码、故障码回来、原因还在、仍出现｜原件写，如果引起报码的状态持续存在，故障码以后仍可能再现。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜诊断故障码、故障码、仪表报码、服务警报＋再次报码、故障码回来、原因还在、仍出现｜原件写，如果引起报码的状态持续存在，故障码以后仍可能再现。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜诊断故障码、故障码、仪表报码、服务警报＋再次报码、故障码回来、原因还在、仍出现｜原件写，如果引起报码的状态持续存在，故障码以后仍可能再现。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜诊断故障码、故障码、仪表报码、服务警报＋再次报码、故障码回来、原因还在、仍出现｜原件写，如果引起报码的状态持续存在，故障码以后仍可能再现。
 
 ## KB-JD-8R-C1-P417-007｜原厂故障码章节未列报码时联系经销商
 
@@ -369,3 +393,7 @@
 - 分册图表查值：SRC-JD-OMAR276060-C1-NA｜诊断故障码、仪表报码、故障码表＋表里没有、查不到、联系谁｜原件故障码章节前言写，如该章节未列所报故障码，联系约翰迪尔经销商。
 - 分册依据：SRC-JD-OMRE314044-C1-EU｜PDF物理第339页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
 - 分册图表查值：SRC-JD-OMRE314044-C1-EU｜诊断故障码、仪表报码、故障码表＋表里没有、查不到、联系谁｜原件故障码章节前言写，如该章节未列所报故障码，联系约翰迪尔经销商。
+- 分册依据：SRC-JD-OMAR276055-L3-EXPORT｜PDF物理第404页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276055-L3-EXPORT｜诊断故障码、仪表报码、故障码表＋表里没有、查不到、联系谁｜原件故障码章节前言写，如该章节未列所报故障码，联系约翰迪尔经销商。
+- 分册依据：SRC-JD-OMAR276067-C1-EXPORT｜PDF物理第329页，印刷第130-1页｜Diagnostic Trouble Codes 前言。
+- 分册图表查值：SRC-JD-OMAR276067-C1-EXPORT｜诊断故障码、仪表报码、故障码表＋表里没有、查不到、联系谁｜原件故障码章节前言写，如该章节未列所报故障码，联系约翰迪尔经销商。
