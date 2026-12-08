@@ -1,0 +1,272 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 39,
+  "resulting_formal": 84722,
+  "originals": {
+    "472": {
+      "physical_page": 472,
+      "printed_page": "14A-36",
+      "edition": "Émission 2",
+      "render_sha256": "db893b48dc17036da7c27492bd3644290c80586bcd5858a09b7f31048b5d61ff"
+    },
+    "473": {
+      "physical_page": 473,
+      "printed_page": "14A-37",
+      "edition": "Émission 2",
+      "render_sha256": "ab9123f97ba1f01725cdfbf6769851037be03ba9b392d626373c21009db49d73"
+    },
+    "474": {
+      "physical_page": 474,
+      "printed_page": "14A-38",
+      "edition": "Émission 2",
+      "render_sha256": "9eef932473b7e5b4ac83877c0cbb4369027d9bfe9b3698a3b4f1026f713a325a"
+    },
+    "475": {
+      "physical_page": 475,
+      "printed_page": "14A-39",
+      "edition": "Émission 2",
+      "render_sha256": "c17b490f59fcbb6c3ea0b9ea736a99ad05e886c21e71a127fe6689bb8e937b5b"
+    }
+  },
+  "pages": {
+    "472": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P472-001",
+        "KB-MF-300-1856559M1-FR-P472-002",
+        "KB-MF-300-1856559M1-FR-P472-003",
+        "KB-MF-300-1856559M1-FR-P472-004",
+        "KB-MF-300-1856559M1-FR-P472-005",
+        "KB-MF-300-1856559M1-FR-P472-006",
+        "KB-MF-300-1856559M1-FR-P472-007",
+        "KB-MF-300-1856559M1-FR-P472-008",
+        "KB-MF-300-1856559M1-FR-P472-009",
+        "KB-MF-300-1856559M1-FR-P472-010",
+        "KB-MF-300-1856559M1-FR-P472-011",
+        "KB-MF-300-1856559M1-FR-P472-012"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "473": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P473-001",
+        "KB-MF-300-1856559M1-FR-P473-002",
+        "KB-MF-300-1856559M1-FR-P473-003",
+        "KB-MF-300-1856559M1-FR-P473-004",
+        "KB-MF-300-1856559M1-FR-P473-005",
+        "KB-MF-300-1856559M1-FR-P473-006",
+        "KB-MF-300-1856559M1-FR-P473-007",
+        "KB-MF-300-1856559M1-FR-P473-008",
+        "KB-MF-300-1856559M1-FR-P473-009"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "474": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P474-001",
+        "KB-MF-300-1856559M1-FR-P474-002",
+        "KB-MF-300-1856559M1-FR-P474-003",
+        "KB-MF-300-1856559M1-FR-P474-004",
+        "KB-MF-300-1856559M1-FR-P474-005",
+        "KB-MF-300-1856559M1-FR-P474-006",
+        "KB-MF-300-1856559M1-FR-P474-007",
+        "KB-MF-300-1856559M1-FR-P474-008",
+        "KB-MF-300-1856559M1-FR-P474-009"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P463-008",
+        "KB-MF-300-1856559M1-FR-P464-009",
+        "KB-MF-300-1856559M1-FR-P470-002"
+      ],
+      "fully_split": true
+    },
+    "475": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P475-001",
+        "KB-MF-300-1856559M1-FR-P475-002",
+        "KB-MF-300-1856559M1-FR-P475-003",
+        "KB-MF-300-1856559M1-FR-P475-004",
+        "KB-MF-300-1856559M1-FR-P475-005",
+        "KB-MF-300-1856559M1-FR-P475-006",
+        "KB-MF-300-1856559M1-FR-P475-007",
+        "KB-MF-300-1856559M1-FR-P475-008",
+        "KB-MF-300-1856559M1-FR-P475-009"
+      ],
+      "citations": [],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 3,
+  "agent_checks": {
+    "rows": 39,
+    "modelTests": 351,
+    "counts": {
+      "exact": 351,
+      "wrongPublication": 351,
+      "wrongModel": 39,
+      "wrongOption": 18,
+      "unknownOption": 18,
+      "uncertainOption": 18,
+      "contradictoryOption": 18
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "图TL757起动继电器从什么时候取消？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36在图TL757旁注，序列号 V52268 起随1988年2月更新线束取消此图所示继电器。适用于此原册的起动回路改型。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Note après Figure 3 / TL757 / V52268。 KB-MF-300-1856559M1-FR-P472-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL757起动继电器框端子编号有哪些？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36图TL757早期继电器框内原印为37、30、85、86，以图纸为准。图中86侧引线至搭铁。原件说明从V52268起更新线束取消该继电器。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Figure 3 / TL757 / Relais 37 30 85 86。 KB-MF-300-1856559M1-FR-P472-005"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL757电磁开关控制端查高阻，手册试验1的跨引是什么问题？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36图TL757把电磁开关控制端和起动机换向器端盖搭铁作为指定读数点。开关触点闭合时手册要求读数略低于“试验1第一部分”。前页试验1仅列电解液比重，原书跨引存在歧义，不能从该句推导一个电压值。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Figure 3 / TL757 / Borne d’actionnement et masse。 KB-MF-300-1856559M1-FR-P472-002"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL752起动试验4的图文差异是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36试验4文字指定起动机输入端子到换向器端盖搭铁，停机拉索拉出后读取带负荷电压。图TL752表笔线在画面下方落到蓄电池电极一带，原印图和文字的定位有差异，引用两个位置供核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Essai 4 / Figure 4 / TL752 / Bornes。 KB-MF-300-1856559M1-FR-P472-006"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL752起动试验4与试验3相差0.5V时原表要查什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36表载，如果起动机端电压与试验3读数相差0.5 V，检查相关的全部连接。表内未印大于或小于的符号，不能把原印分支自动改为其他边界。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Essai 4 / TL752 / Différence de 0,5 V。 KB-MF-300-1856559M1-FR-P472-007"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL752起动试验4和试验3读数相同，对应哪项？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36的试验4原表载，若起动机端电压与试验3读数相同，继续原厂试验5，检查电路压降。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Essai 4 / TL752 / Même que l’essai 3。 KB-MF-300-1856559M1-FR-P472-008"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL753起动试验5基本为零，对应下一项是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-36试验5表中，压降读数基本为零则进入试验6，检查起动电磁开关触点压降。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第472页，印刷第14A-36页，Émission 2，14A-04 / Essai 5 / TL753 / Tension pratiquement zéro。 KB-MF-300-1856559M1-FR-P472-012"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL754起动试验6的两个主端子是哪个测量点？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37图TL754把两个主端子作为电磁开关触点压降的指定测量点。原印记载起动开关断开时仪表读电瓶电压，验证带载条件时停机拉索拉出。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 6 / Figure 6 / TL754 / Bornes principales。 KB-MF-300-1856559M1-FR-P473-001"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL754起动试验6触点压降接近零是什么结论？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37试验6原表在电磁开关触点压降几乎为零时，记录电磁开关状态满意。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 6 / TL754 / Tension pratiquement zéro。 KB-MF-300-1856559M1-FR-P473-003"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL755的编号1是哪个部件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37图TL755测点1为起动机换向器端盖（换向器端支座）处的电气搭铁参考点，原厂与蓄电池搭铁端配合测量。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 7 / Figure 7 / TL755 / Point 1。 KB-MF-300-1856559M1-FR-P473-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL755的编号2是什么部件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37图TL755测点2为起动机本体外壳，原厂与蓄电池搭铁端配合测量。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 7 / Figure 7 / TL755 / Point 2。 KB-MF-300-1856559M1-FR-P473-005"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL755的编号3是什么部件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37图TL755测点3为发动机处，原厂与电瓶搭铁端配合测量。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 7 / Figure 7 / TL755 / Point 3。 KB-MF-300-1856559M1-FR-P473-006"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL755的编号4是什么部件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37试验7列表第4点原印为蓄电池搭铁端子。图TL755的4线引向负极与底盘回路，因此查阅时应分别识别蓄电池负极和实际车架连接。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 7 / Figure 7 / TL755 / Point 4。 KB-MF-300-1856559M1-FR-P473-007"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL755起动搭铁压降大于0.5V，应查哪些连接？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-37试验7原表中搭铁回路压降高于0.5 V时，检查起动机至蓄电池之间的全部搭铁连接。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第473页，印刷第14A-37页，Émission 2，14A-04 / Essai 7 / TL755 / Supérieure à 0,5 V。 KB-MF-300-1856559M1-FR-P473-008"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL756交流发电机后盖独立端子用于什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-38图TL756所示交流发电机后盖有一只独立转速表端子，通向仪表台转速表。充电三端子插头的电源与指示灯线路为另一组。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第474页，印刷第14A-38页，Émission 2，14A-05 / Figure 1 / TL756 / Tachymètre。 KB-MF-300-1856559M1-FR-P474-005"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL756发电机三端子插头的IND小端子对应什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-38图TL756所示充电插头的三个端子中，小端子标 IND，通向仪表台的充电指示灯。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第474页，印刷第14A-38页，Émission 2，14A-05 / Figure 1 / TL756 / IND。 KB-MF-300-1856559M1-FR-P474-006"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL756发电机插头为什么有两个正极？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-38图TL756充电三端子插头的另两个端子标正极，通向蓄电池正极。原文说采用两路来减小接插件及线束每路的负荷。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第474页，印刷第14A-38页，Émission 2，14A-05 / Figure 1 / TL756 / Deux bornes positives。 KB-MF-300-1856559M1-FR-P474-007"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-38交流发电机测试前电瓶至少多少电量？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-38发电机试验1用比重计确认原装可加液蓄电池状况良好并至少有70%电量。故障电池可能损害充电回路。比重表的不同气候条件要联查第14A-34。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第474页，印刷第14A-38页，Émission 2，14A-05 / Essai 1 / Figure 2 / TL749 / 70%。 KB-MF-300-1856559M1-FR-P474-008"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL758的发电机皮带按哪一段测量挠度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-39发电机试验2用适度手力，在图TL758的A点按压驱动皮带最长一段来读挠度，数值按实装发动机缸数。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第475页，印刷第14A-39页，Émission 2，14A-05 / Essai 2 / Figure 3 / TL758 / A。 KB-MF-300-1856559M1-FR-P475-001"
+    },
+    {
+      "model": "MF360",
+      "question": "实车装有三缸发动机。图TL758发电机皮带挠度几毫米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-39图TL758对三缸和四缸发动机给皮带在A点的适度按压挠度19 mm，原印0.75 in。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装三或四缸发动机。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第475页，印刷第14A-39页，Émission 2，14A-05 / Essai 2 / Figure 3 / TL758 / 3–4 cylindres。 KB-MF-300-1856559M1-FR-P475-002"
+    },
+    {
+      "model": "MF399",
+      "question": "实车装有六缸发动机。图TL758发电机皮带挠度几毫米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-39图TL758对六缸机给皮带在A点的适度按压挠度10 mm，原印同时列0.375 in。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认实装六缸发动机。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第475页，印刷第14A-39页，Émission 2，14A-05 / Essai 2 / Figure 3 / TL758 / 6 cylindres。 KB-MF-300-1856559M1-FR-P475-003"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL759发电机线束IND读零时看哪个灯泡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-39试验3预期所测各点达到蓄电池端电压。若小端子 IND 显示为零，原表先核对仪表台下排中央的发电机充电指示灯泡。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第475页，印刷第14A-39页，Émission 2，14A-05 / Essai 3 / TL759 / IND zéro。 KB-MF-300-1856559M1-FR-P475-008"
+    }
+  ]
+}

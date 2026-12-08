@@ -2786,6 +2786,13 @@
       "base": "4.1.251",
       "version": "4.1.252",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-starter-alternator-39-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.252",
+      "version": "4.1.253",
+      "date": "2026-12-08"
     }
   ]
 }
