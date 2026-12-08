@@ -2499,6 +2499,13 @@
       "base": "4.1.210",
       "version": "4.1.211",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hydraulic-12a-adjustment-89-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.211",
+      "version": "4.1.212",
+      "date": "2026-12-08"
     }
   ]
 }

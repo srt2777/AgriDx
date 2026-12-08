@@ -32,6 +32,13 @@ test('MF300 lift control lookups cite the original page and respect Intermix mod
   const linkage = await answer('MF399', '连续泵送选择阀的右侧盖连杆怎么动作？');
   assert.match(linkage.understanding, /右侧盖.*吸油位/s);
   assert.match(linkage.sourceNote ?? '', /PDF物理第358页.*P358-007/s);
+
+  const transferCase = await answer('MF390', '图 TL601 带四驱分动箱的拉杆接哪个孔？');
+  assert.match(transferCase.understanding, /B 组下孔/);
+  assert.match(transferCase.sourceNote ?? '', /PDF物理第370页.*TL601/s);
+  const noSpacer = await answer('MF390', '图 TL601 没有间隔件的控制拉杆接哪个孔？');
+  assert.match(noSpacer.understanding, /A 组上孔/);
+  assert.match(noSpacer.sourceNote ?? '', /PDF物理第370页.*TL601/s);
 });
 
 test('MF300 footstep configurations require a confirmed equipment statement', () => {
