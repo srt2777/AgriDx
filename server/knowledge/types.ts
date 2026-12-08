@@ -1,6 +1,6 @@
 import type { RetrievalBasis } from '../../shared/diagnosis';
 
-export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
+export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
   'deere_1_family_beacon', 'deere_1_family_cruise',
   'mf300_dry_air_filter', 'mf300_oil_bath_air_filter',
   'mf300_single_clutch', 'mf300_dual_clutch', 'mf300_clutch_305', 'mf300_clutch_330', 'mf300_12_speed',

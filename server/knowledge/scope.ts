@@ -976,6 +976,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const deerePowerShift = /\bPowerShift\b|全动力换挡变速箱/i;
   const deereActiveSeat = /\bActive[ -]?Seat\b|主动座椅/i;
   const deereJdLink = /\bJD\s*Link\b|JDLink远程信息系统/i;
+  const deereAutoTrac = /\bAuto\s*Trac\b|自动转向(?:系统)?/i;
   const premiumFrontHitch = /增强型前(?:部|置)?悬挂|\bPremium Front Hitch\b/i;
   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
   const deereInstalledAccessory = (option: RegExp) => brand === '约翰迪尔' &&
@@ -1204,6 +1205,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText)],
     ['deere_active_seat', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereActiveSeat) &&
       !deniedOption(deereActiveSeat)],
+    ['deere_autotrac', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereAutoTrac) &&
+      !deniedOption(deereAutoTrac)],
     ['deere_jdlink', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereJdLink) &&
       !deniedOption(deereJdLink)],
     ['rated_50_kmh', equipmentMentioned(configurationText, /(?:额定|标称|最高车速|是)\s*50\s*(?:km\/h|公里\/小时)|50\s*(?:km\/h|公里\/小时)\s*(?:配置|版)|rated(?: speed)?\s*50\s*km\/h/i) &&

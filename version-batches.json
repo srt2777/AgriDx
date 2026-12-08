@@ -2618,6 +2618,13 @@
       "base": "4.1.227",
       "version": "4.1.228",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-rt-scc-steering-electrical-258-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.228",
+      "version": "4.1.229",
+      "date": "2026-12-08"
     }
   ]
 }
