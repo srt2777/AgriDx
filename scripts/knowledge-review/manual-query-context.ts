@@ -99,6 +99,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_auxiliary_cessna_pump: '实车装有 Cessna 辅助液压泵',
   mf300_auxiliary_bosch_pump: '实车装有 Bosch 辅助液压泵',
   mf300_auxiliary_sundstrand_pump: '实车装有 Sundstrand 辅助液压泵',
+  mf300_auxiliary_combined_flow: '实车装有辅助液压合流回路',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

@@ -147,7 +147,7 @@ def check_conditions(record):
                 'mf300_auxiliary_high_pump_combined_flow', 'mf300_multi_power_solenoid',
                 'mf300_auxiliary_distributor_detent', 'mf300_auxiliary_cold_start_valve',
                 'mf300_auxiliary_cessna_pump', 'mf300_auxiliary_bosch_pump',
-                'mf300_auxiliary_sundstrand_pump') and check_models(record.get('models')),
+                'mf300_auxiliary_sundstrand_pump', 'mf300_auxiliary_combined_flow') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),

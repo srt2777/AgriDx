@@ -564,7 +564,7 @@ function modelMentions(text: string): ModelMention[] {
     .replace(gradeBeforeService,
       (_match, label: string, blend: string) => label + ' '.repeat(blend.length))
     .replace(gradeBeforeFuel, blend => ' '.repeat(blend.length))
-    .replace(/(?<![a-z0-9_-])M[1-9]\d?(?=\s*(?:的\s*)?(?:(?:组装|装配|固定|紧固|连接|贯穿|安装)\s*)?(?:螺钉|螺栓|螺母|螺纹|螺丝|紧固件))/gi, size => ' '.repeat(size.length))
+    .replace(/(?<![a-z0-9_-])M[1-9]\d?(?=\s*(?:的\s*)?(?:(?:组装|装配|固定|紧固|连接|贯穿|安装)\s*)?(?:螺钉|螺栓|螺母|螺纹|螺丝|紧固件|快接|快速接头|阳接头|阴接头))/gi, size => ' '.repeat(size.length))
     .replace(displayFaultCodePattern, code => ' '.repeat(code.length))
     .replace(threeFieldFaultCodePattern, code => ' '.repeat(code.length))
     .replace(/((?:故障码|错误码|报警码|报码|\b(?:dtc|(?:fault|error)\s+code)\b)\s*[:：=]?\s*)([a-z]+\d[a-z0-9]*(?:[.-][a-z0-9]+)*|\d{1,7}(?:\.\d{1,2})?)(?![a-z0-9_.-])/gi,
@@ -1203,6 +1203,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_auxiliary_cessna_pump', mfAuxiliaryPump(cessnaAuxiliaryPump)],
     ['mf300_auxiliary_bosch_pump', mfAuxiliaryPump(boschAuxiliaryPump)],
     ['mf300_auxiliary_sundstrand_pump', mfAuxiliaryPump(sundstrandAuxiliaryPump)],
+    ['mf300_auxiliary_combined_flow', mfAuxiliaryEquipment(/(?:(?:辅助(?:液压)?)?合流(?:回路|液压回路|配置|系统)|\bauxiliary combined flow system\b)/i)],
     ['mf300_two_speed_pto', mfTwoSpeedPto],
     ['mf300_either_speed_pto', mfSingleSpeedPto || mfTwoSpeedPto ||
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],
