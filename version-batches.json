@@ -2730,6 +2730,13 @@
       "base": "4.1.243",
       "version": "4.1.244",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-electrical-14a-instruments-wire-battery-108-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.244",
+      "version": "4.1.245",
+      "date": "2026-12-08"
     }
   ]
 }

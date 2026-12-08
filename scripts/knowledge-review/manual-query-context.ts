@@ -130,6 +130,22 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_fuse_early_global: '整机序列号 V52267，实车装有全球版配线',
   mf300_fuse_early_global_cab: '整机序列号 V52267，实车装有全球版配线，实车装有封闭式驾驶室',
   mf300_fuse_early_na: '整机序列号 V52267，实车装有北美版配线',
+  mf300_electrical_3_cylinder: '实车装有三缸发动机',
+  mf300_electrical_4_6_cylinder: '实车装有四缸发动机',
+  mf300_electrical_global: '实车装有全球版配线',
+  mf300_electrical_na: '实车装有北美版配线',
+  mf300_electrical_inline: '实车装有全球版配线',
+  mf300_fuse_late_main_common: '整机序列号 V52268，实车装有全球版配线',
+  mf300_fuse_late_na_platform: '整机序列号 V52268，实车装有北美版配线，台阶式平台，没有驾驶室',
+  mf300_fuse_late_global_cab: '整机序列号 V52268，实车装有全球版配线，实车装有封闭式驾驶室',
+  mf300_fuse_late_na_cab: '整机序列号 V52268，实车装有北美版配线，实车装有封闭式驾驶室',
+  mf300_battery_original_platform_or_black_cab: '整机序列号 N12069，实车装有黑色驾驶室',
+  mf300_battery_low_cold: '实车装有低矮驾驶室，实车用于寒冷气候',
+  mf300_battery_low_silver_temperate: '整机序列号 N12070，实车装有银色低矮驾驶室，实车用于温和气候',
+  mf300_battery_hiline_temperate: '整机序列号 N11006，实车装有HiLine驾驶室，实车用于温和气候',
+  mf300_battery_low_temperate: '实车装有低矮驾驶室，实车用于温和气候',
+  mf300_battery_low_temperate_or_cold: '实车装有低矮驾驶室，实车用于温和气候',
+  mf300_battery_hiline_temperate_or_cold: '实车装有HiLine驾驶室，实车用于寒冷气候',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
