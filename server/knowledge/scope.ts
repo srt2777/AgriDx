@@ -525,6 +525,14 @@ function modelMentions(text: string): ModelMention[] {
           /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(source.slice(offset + label.length))) return label;
       return ' '.repeat(label.length);
     })
+    // A nozzle timing diagram labels its opening pressures and axes P1/P2 and X1/Y1/X2/Y2.
+    .replace(/\b[pxy][12]\b/gi, (label, offset: number, source: string) => {
+      const diagramLookup = /(?:喷油嘴|喷嘴|针阀)[^。！？?]{0,18}(?:开度|升程|开启|压力)[^。！？?]{0,12}(?:图|坐标|曲线)/.test(source) &&
+        /坐标|图例|压力代号|图示|曲线/.test(source);
+      const model = /(?:型号|机型|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(source.slice(0, offset)) ||
+        /^\s*(?:型号|机型|拖拉机|车型|tractor\b)/i.test(source.slice(offset + label.length));
+      return diagramLookup && !model ? ' '.repeat(label.length) : label;
+    })
     // Illustration numbers remain query terms, without becoming additional machine models.
     .replace(/(?<![a-z0-9-])(?:LVAL|LV)\d{5}(?![a-z0-9-])/gi, (code, offset: number, text: string) =>
       /(?:图(?:号|示|例)?\s*|\bfig(?:ure)?\.?\s+)$/i.test(text.slice(0, offset)) ||
