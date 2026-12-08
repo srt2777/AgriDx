@@ -1,0 +1,294 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 2,
+  "resulting_formal": 84948,
+  "originals": {
+    "6": {
+      "physical_page": 6,
+      "printed_page": "1A-3",
+      "edition": "Émission 2",
+      "subject": "三缸组电气、制动、离合、传动和转向规格",
+      "render_sha256": "6104652118e3825a04fd0a2d6bc12c68264bff1bf49eaa0f0042f62b7e322067"
+    },
+    "8": {
+      "physical_page": 8,
+      "printed_page": "1A-5",
+      "edition": "Émission 2",
+      "subject": "三缸组液压、容量、半径与动力输出",
+      "render_sha256": "5b7c4e29d998260a6eb340db4b801fba6a448ddb5f598d60587ae4ec263e531a"
+    },
+    "12": {
+      "physical_page": 12,
+      "printed_page": "1A-9",
+      "edition": "Émission 2",
+      "subject": "四缸组转向、车桥、轮距和电气",
+      "render_sha256": "b2b22d1c5b8110383733a289ced02588bf11079eab389d76ca42da28778143ce"
+    },
+    "14": {
+      "physical_page": 14,
+      "printed_page": "1A-11",
+      "edition": "Émission 2",
+      "subject": "四缸组提升能力、容量、半径和动力输出",
+      "render_sha256": "f65af9ca84e66c7db9a717dbf0b5b53457ab022e298eddfe986a98fbe2b3837d"
+    }
+  },
+  "pages": {
+    "6": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P006-041"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P019-008"
+      ],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P006-001",
+        "KB-MF-300-1856559M1-FR-P006-002",
+        "KB-MF-300-1856559M1-FR-P006-003",
+        "KB-MF-300-1856559M1-FR-P006-004",
+        "KB-MF-300-1856559M1-FR-P006-005",
+        "KB-MF-300-1856559M1-FR-P006-006",
+        "KB-MF-300-1856559M1-FR-P006-007",
+        "KB-MF-300-1856559M1-FR-P006-008",
+        "KB-MF-300-1856559M1-FR-P006-009",
+        "KB-MF-300-1856559M1-FR-P006-010",
+        "KB-MF-300-1856559M1-FR-P006-011",
+        "KB-MF-300-1856559M1-FR-P006-012",
+        "KB-MF-300-1856559M1-FR-P006-013",
+        "KB-MF-300-1856559M1-FR-P006-014",
+        "KB-MF-300-1856559M1-FR-P006-015",
+        "KB-MF-300-1856559M1-FR-P006-016",
+        "KB-MF-300-1856559M1-FR-P006-017",
+        "KB-MF-300-1856559M1-FR-P006-018",
+        "KB-MF-300-1856559M1-FR-P006-019",
+        "KB-MF-300-1856559M1-FR-P006-020",
+        "KB-MF-300-1856559M1-FR-P006-021",
+        "KB-MF-300-1856559M1-FR-P006-022",
+        "KB-MF-300-1856559M1-FR-P006-023",
+        "KB-MF-300-1856559M1-FR-P006-024",
+        "KB-MF-300-1856559M1-FR-P006-025",
+        "KB-MF-300-1856559M1-FR-P006-026",
+        "KB-MF-300-1856559M1-FR-P006-027",
+        "KB-MF-300-1856559M1-FR-P006-028",
+        "KB-MF-300-1856559M1-FR-P006-029",
+        "KB-MF-300-1856559M1-FR-P006-030",
+        "KB-MF-300-1856559M1-FR-P006-031",
+        "KB-MF-300-1856559M1-FR-P006-032",
+        "KB-MF-300-1856559M1-FR-P006-033",
+        "KB-MF-300-1856559M1-FR-P006-034",
+        "KB-MF-300-1856559M1-FR-P006-035",
+        "KB-MF-300-1856559M1-FR-P006-036",
+        "KB-MF-300-1856559M1-FR-P006-037",
+        "KB-MF-300-1856559M1-FR-P006-038",
+        "KB-MF-300-1856559M1-FR-P006-039",
+        "KB-MF-300-1856559M1-FR-P006-040"
+      ],
+      "fully_split": true
+    },
+    "8": {
+      "entries": [],
+      "citations": [],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-001",
+        "KB-MF-300-1856559M1-FR-P008-001",
+        "KB-MF-300-1856559M1-FR-P008-002",
+        "KB-MF-300-1856559M1-FR-P008-003",
+        "KB-MF-300-1856559M1-FR-P008-004",
+        "KB-MF-300-1856559M1-FR-P008-005",
+        "KB-MF-300-1856559M1-FR-P008-006",
+        "KB-MF-300-1856559M1-FR-P008-007",
+        "KB-MF-300-1856559M1-FR-P008-008",
+        "KB-MF-300-1856559M1-FR-P008-009",
+        "KB-MF-300-1856559M1-FR-P008-010",
+        "KB-MF-300-1856559M1-FR-P008-011",
+        "KB-MF-300-1856559M1-FR-P008-012",
+        "KB-MF-300-1856559M1-FR-P008-013",
+        "KB-MF-300-1856559M1-FR-P008-014",
+        "KB-MF-300-1856559M1-FR-P008-015",
+        "KB-MF-300-1856559M1-FR-P008-016",
+        "KB-MF-300-1856559M1-FR-P008-017",
+        "KB-MF-300-1856559M1-FR-P008-018",
+        "KB-MF-300-1856559M1-FR-P008-019",
+        "KB-MF-300-1856559M1-FR-P008-020",
+        "KB-MF-300-1856559M1-FR-P008-021",
+        "KB-MF-300-1856559M1-FR-P008-022",
+        "KB-MF-300-1856559M1-FR-P008-023",
+        "KB-MF-300-1856559M1-FR-P008-024",
+        "KB-MF-300-1856559M1-FR-P008-025",
+        "KB-MF-300-1856559M1-FR-P008-026",
+        "KB-MF-300-1856559M1-FR-P008-027",
+        "KB-MF-300-1856559M1-FR-P008-028",
+        "KB-MF-300-1856559M1-FR-P008-029",
+        "KB-MF-300-1856559M1-FR-P008-030",
+        "KB-MF-300-1856559M1-FR-P008-031",
+        "KB-MF-300-1856559M1-FR-P008-032",
+        "KB-MF-300-1856559M1-FR-P008-033",
+        "KB-MF-300-1856559M1-FR-P008-034",
+        "KB-MF-300-1856559M1-FR-P008-035",
+        "KB-MF-300-1856559M1-FR-P008-036",
+        "KB-MF-300-1856559M1-FR-P008-037",
+        "KB-MF-300-1856559M1-FR-P249-009"
+      ],
+      "fully_split": true
+    },
+    "12": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P012-027"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P019-008"
+      ],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-P006-005",
+        "KB-MF-300-1856559M1-FR-P006-006",
+        "KB-MF-300-1856559M1-FR-P006-010",
+        "KB-MF-300-1856559M1-FR-P006-011",
+        "KB-MF-300-1856559M1-FR-P006-037",
+        "KB-MF-300-1856559M1-FR-P006-039",
+        "KB-MF-300-1856559M1-FR-P007-009",
+        "KB-MF-300-1856559M1-FR-P007-010",
+        "KB-MF-300-1856559M1-FR-P007-012",
+        "KB-MF-300-1856559M1-FR-P007-014",
+        "KB-MF-300-1856559M1-FR-P012-001",
+        "KB-MF-300-1856559M1-FR-P012-002",
+        "KB-MF-300-1856559M1-FR-P012-003",
+        "KB-MF-300-1856559M1-FR-P012-004",
+        "KB-MF-300-1856559M1-FR-P012-005",
+        "KB-MF-300-1856559M1-FR-P012-006",
+        "KB-MF-300-1856559M1-FR-P012-007",
+        "KB-MF-300-1856559M1-FR-P012-008",
+        "KB-MF-300-1856559M1-FR-P012-009",
+        "KB-MF-300-1856559M1-FR-P012-010",
+        "KB-MF-300-1856559M1-FR-P012-011",
+        "KB-MF-300-1856559M1-FR-P012-012",
+        "KB-MF-300-1856559M1-FR-P012-013",
+        "KB-MF-300-1856559M1-FR-P012-014",
+        "KB-MF-300-1856559M1-FR-P012-015",
+        "KB-MF-300-1856559M1-FR-P012-016",
+        "KB-MF-300-1856559M1-FR-P012-017",
+        "KB-MF-300-1856559M1-FR-P012-018",
+        "KB-MF-300-1856559M1-FR-P012-019",
+        "KB-MF-300-1856559M1-FR-P012-020",
+        "KB-MF-300-1856559M1-FR-P012-021",
+        "KB-MF-300-1856559M1-FR-P012-022",
+        "KB-MF-300-1856559M1-FR-P012-023",
+        "KB-MF-300-1856559M1-FR-P012-024",
+        "KB-MF-300-1856559M1-FR-P012-025",
+        "KB-MF-300-1856559M1-FR-P012-026"
+      ],
+      "fully_split": true
+    },
+    "14": {
+      "entries": [],
+      "citations": [],
+      "existing_page_entries": [
+        "KB-MF-300-1856559M1-FR-002",
+        "KB-MF-300-1856559M1-FR-003",
+        "KB-MF-300-1856559M1-FR-P008-013",
+        "KB-MF-300-1856559M1-FR-P008-020",
+        "KB-MF-300-1856559M1-FR-P008-024",
+        "KB-MF-300-1856559M1-FR-P008-025",
+        "KB-MF-300-1856559M1-FR-P008-026",
+        "KB-MF-300-1856559M1-FR-P008-027",
+        "KB-MF-300-1856559M1-FR-P008-028",
+        "KB-MF-300-1856559M1-FR-P014-001",
+        "KB-MF-300-1856559M1-FR-P014-002",
+        "KB-MF-300-1856559M1-FR-P014-003",
+        "KB-MF-300-1856559M1-FR-P014-004",
+        "KB-MF-300-1856559M1-FR-P014-005",
+        "KB-MF-300-1856559M1-FR-P014-006",
+        "KB-MF-300-1856559M1-FR-P014-007",
+        "KB-MF-300-1856559M1-FR-P014-008",
+        "KB-MF-300-1856559M1-FR-P014-009",
+        "KB-MF-300-1856559M1-FR-P014-010",
+        "KB-MF-300-1856559M1-FR-P014-011",
+        "KB-MF-300-1856559M1-FR-P014-012",
+        "KB-MF-300-1856559M1-FR-P014-013",
+        "KB-MF-300-1856559M1-FR-P014-014",
+        "KB-MF-300-1856559M1-FR-P014-015",
+        "KB-MF-300-1856559M1-FR-P014-016",
+        "KB-MF-300-1856559M1-FR-P014-017",
+        "KB-MF-300-1856559M1-FR-P014-018",
+        "KB-MF-300-1856559M1-FR-P014-019",
+        "KB-MF-300-1856559M1-FR-P014-020",
+        "KB-MF-300-1856559M1-FR-P014-021",
+        "KB-MF-300-1856559M1-FR-P014-022",
+        "KB-MF-300-1856559M1-FR-P014-023",
+        "KB-MF-300-1856559M1-FR-P014-024"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 2,
+  "agent_checks": {
+    "rows": 2,
+    "modelTests": 7,
+    "counts": {
+      "exact": 7,
+      "wrongPublication": 7,
+      "wrongModel": 2,
+      "oppositeAxle": 4,
+      "uncertainAxle": 4,
+      "unknownAxle": 1
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF355",
+      "question": "原表的离合器盘直径多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-3 的离合器类型栏紧随双式或单式字样，印 309 × 354 mm 和 12 × 10 in。配件应按具体离合器类型查第6章对应规格及实车。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第6页，印刷第1A-3页，Émission 2，1A-01 / Embrayage / 309 x 354 mm。 KB-MF-300-1856559M1-FR-P006-041"
+    },
+    {
+      "model": "MF355",
+      "question": "发电机铭牌值和手册的45Ah原印单位有何不同？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-3、1A-9 和 1A-16 整机表的发电机栏均印 45 Ah，电气章第14A-2页的 Lucas A127-45 输出栏则印 45 A。资料单位保留差异，核对铭牌确认额定电流。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Circuit électrique / Alternateur / 45 Ah。 同册对照 PDF物理第438页，印刷第14A-2页，Émission 2，Caractéristiques / Alternateur / Puissance de sortie maxi。 同册补证 PDF物理第6页，印刷第1A-3页，Émission 2，1A-01 / Circuit électrique / Alternateur / 45 Ah。 同册补证 PDF物理第12页，印刷第1A-9页，Émission 2，1A-02 / Circuit électrique / Alternateur / 45 Ah。 KB-MF-300-1856559M1-FR-P019-008"
+    },
+    {
+      "model": "MF375",
+      "question": "发电机栏的45Ah和45A是怎么写的？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-3、1A-9 和 1A-16 整机表的发电机栏均印 45 Ah，电气章第14A-2页的 Lucas A127-45 输出栏则印 45 A。资料单位保留差异，核对铭牌确认额定电流。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第19页，印刷第1A-16页，Émission 2，1A-03 / Circuit électrique / Alternateur / 45 Ah。 同册对照 PDF物理第438页，印刷第14A-2页，Émission 2，Caractéristiques / Alternateur / Puissance de sortie maxi。 同册补证 PDF物理第6页，印刷第1A-3页，Émission 2，1A-01 / Circuit électrique / Alternateur / 45 Ah。 同册补证 PDF物理第12页，印刷第1A-9页，Émission 2，1A-02 / Circuit électrique / Alternateur / 45 Ah。 KB-MF-300-1856559M1-FR-P019-008"
+    },
+    {
+      "model": "MF390",
+      "question": "实车是A型后桥。后桥静载多少公斤？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-9 的 A 型标准后桥最大静载栏列 4,537 kg（10,015 lb）。MF390 同时列 A 型和 B 型，按实车后桥配置引用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390。按实车 A 型标准后桥引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第12页，印刷第1A-9页，Émission 2，1A-02 / Pont arrière / Type A。 KB-MF-300-1856559M1-FR-P012-027"
+    },
+    {
+      "model": "MF390",
+      "question": "实车是B型后桥。后桥静载多少公斤？",
+      "pass": true,
+      "answer": "这本手册的图表记载，B 型后桥最大静载为 5,445 kg，原表适用 MF390、MF398 强化后桥配置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的第 1A 节，适用 MF390、MF398，引用范围包含原印 Émission 2 的相关页，按各型号原表及所列实车配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第12页，印刷第1A-9页，规格表。 KB-MF-300-1856559M1-FR-P012-011"
+    },
+    {
+      "model": "MF375",
+      "question": "标准后桥静载多少公斤？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1A-9 的 A 型标准后桥最大静载栏列 4,537 kg（10,015 lb）。MF390 同时列 A 型和 B 型，按实车后桥配置引用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2，适用 MF365、MF375、MF383、MF390。按实车 A 型标准后桥引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第12页，印刷第1A-9页，Émission 2，1A-02 / Pont arrière / Type A。 KB-MF-300-1856559M1-FR-P012-027"
+    },
+    {
+      "model": "MF350",
+      "question": "手册的标准联合泵流量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，标准泵组合时，联合供油流量列 52 L/min。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的第 1A 节，适用 MF350、MF355、MF360，引用范围包含原印 Émission 2 的相关页，按各型号原表及所列实车配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第8页，印刷第1A-5页，规格表。 KB-MF-300-1856559M1-FR-P008-006"
+    },
+    {
+      "model": "MF398",
+      "question": "手册四驱前桥桥壳油容量是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，MF398 四驱前桥桥壳原表列 6.5 L。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的第 1A 节，适用 MF398，引用范围包含原印 Émission 2 的相关页，按各型号原表及所列实车配置核对。 准确适用 四轮驱动 配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第14页，印刷第1A-11页，规格表。 KB-MF-300-1856559M1-FR-P014-016"
+    }
+  ]
+}
