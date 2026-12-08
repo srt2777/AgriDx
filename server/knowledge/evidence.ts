@@ -246,7 +246,7 @@ export function isAirFilterManualEntry(chunk: KnowledgeChunk): boolean {
 }
 
 export function isManualDirectoryLookup(question: string): boolean {
-  return /手册|说明书|目录|索引/.test(question) && /(?:哪(?:一)?|第几)(?:页|章|节)|页码|(?:目录|索引).{0,16}(?:在哪|哪里)|(?:对应|查找|查阅)(?:的)?哪(?:一道|道|项)工序/.test(question);
+  return /手册|说明书|目录|索引/.test(question) && /(?:哪(?:一)?|第几)(?:页|章|节)|页码|(?:目录|索引).{0,16}(?:在哪|哪里)|(?:对应|查找|查阅)(?:的)?哪(?:一道|道|项)工序|(?:看|查(?:阅)?|参照)哪(?:一)?本(?:使用|操作|保养|维修)?(?:手册|说明书)/.test(question);
 }
 
 /** IDs are exact index keys, not fuzzy search terms. */
