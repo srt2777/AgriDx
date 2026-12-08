@@ -83,6 +83,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_steering_combined_pump_reservoir: '转向泵与油箱一体',
   mf300_steering_sundstrand: '转向泵配备 Sundstrand 泵',
   mf300_steering_bendix: '转向泵配备 Bendix Hydraquip 泵',
+  mf300_auxiliary_standard_pump_combined_flow: '标准流量泵，单速动力输出轴，合流模式',
+  mf300_auxiliary_high_pump_combined_flow: '大流量泵，双速动力输出轴，合流模式',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

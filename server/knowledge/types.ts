@@ -15,7 +15,8 @@ export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh',
   'mf300_front_autolock', 'mf300_front_hydralock',
   'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels', 'mf300_lift_assist_cylinder',
   'mf300_steering_without_auxiliary_hydraulics', 'mf300_steering_with_auxiliary_hydraulics',
-  'mf300_steering_combined_pump_reservoir', 'mf300_steering_sundstrand', 'mf300_steering_bendix'] as const;
+  'mf300_steering_combined_pump_reservoir', 'mf300_steering_sundstrand', 'mf300_steering_bendix',
+  'mf300_auxiliary_standard_pump_combined_flow', 'mf300_auxiliary_high_pump_combined_flow'] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
 export type EngineSerialRange = Readonly<{ first?: string; last?: string }>;

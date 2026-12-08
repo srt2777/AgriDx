@@ -140,56 +140,56 @@
 - 手册要点：原印液压转向规格表列转向器制造品牌 Danfoss。
 - 图表查值：液压转向器、转向器厂牌、Orbitrol＋牌子、品牌、厂家｜原印液压转向规格表列转向器制造品牌 Danfoss。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Dispositif de Direction / Marque。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Dispositif de Direction / Marque。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / Marque。
 
 ## KB-MF-300-1856559M1-FR-P319-002｜两轮驱动转向器代码 OSPC100
 
 - 手册要点：法语维修手册的原规格表将两轮驱动的转向器代码列为 Danfoss OSPC100。
 - 图表查值：Danfoss、转向器型号、转向器代码、Orbitrol＋型号、代码、配哪种、规格｜法语维修手册的原规格表将两轮驱动的转向器代码列为 Danfoss OSPC100。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 限两驱实装。 按实车驱动与辅助液压配置选表行。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Caractéristiques / Code Type 两轮驱动。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Caractéristiques / Code Type 两轮驱动。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / 2 roues motrices。
 
 ## KB-MF-300-1856559M1-FR-P319-003｜四驱且无辅助液压转向器代码 OSPC100
 
 - 手册要点：法语维修手册的原规格表将四驱且无辅助液压的转向器代码列为 Danfoss OSPC100。
 - 图表查值：Danfoss、转向器型号、转向器代码、Orbitrol＋型号、代码、配哪种、规格｜法语维修手册的原规格表将四驱且无辅助液压的转向器代码列为 Danfoss OSPC100。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF390、MF398、MF399。 限四驱实装。 按实车驱动与辅助液压配置选表行。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Caractéristiques / Code Type 四驱且无辅助液压。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Caractéristiques / Code Type 四驱且无辅助液压。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / 4 roues sans circuit hydraulique auxiliaire。
 
 ## KB-MF-300-1856559M1-FR-P319-004｜四驱且有辅助液压转向器代码 OSPC125
 
 - 手册要点：法语维修手册的原规格表将四驱且有辅助液压的转向器代码列为 Danfoss OSPC125。
 - 图表查值：Danfoss、转向器型号、转向器代码、Orbitrol＋型号、代码、配哪种、规格｜法语维修手册的原规格表将四驱且有辅助液压的转向器代码列为 Danfoss OSPC125。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF390、MF398、MF399。 限四驱实装。 按实车驱动与辅助液压配置选表行。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Caractéristiques / Code Type 四驱且有辅助液压。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Caractéristiques / Code Type 四驱且有辅助液压。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / 4 roues avec circuit hydraulique auxiliaire。
 
 ## KB-MF-300-1856559M1-FR-P319-005｜三缸转向溢流阀在发动机1200转时的规格
 
 - 手册要点：此三缸规格表原印发动机 1200 r/min 时转向溢流阀设定为 140 bar（2030 lbf/in²）。
 - 图表查值：转向溢流阀、转向卸压阀、转向限压阀＋多少、设定压力、原印、规格｜此三缸规格表原印发动机 1200 r/min 时转向溢流阀设定为 140 bar（2030 lbf/in²）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360。 这是规格表的阀设定。带压检测须遵守对应实装配置的原厂程序。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet de décharge à 1200 tr/min moteur。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet de décharge à 1200 tr/min moteur。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / Tarage du Clapet de Décharge / 3 cylindres。
 
 ## KB-MF-300-1856559M1-FR-P319-006｜三缸转向防冲击阀规格
 
 - 手册要点：三缸行的转向防冲击阀原印设定为 200 bar（2900 lbf/in²）。
 - 图表查值：转向防冲击阀、转向抗冲击阀、Orbitrol冲击阀＋多少、设定压力、原印、规格｜三缸行的转向防冲击阀原印设定为 200 bar（2900 lbf/in²）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet anti-choc。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet anti-choc。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / Tarage du Clapet Anti-Choc / 3 cylindres。
 
 ## KB-MF-300-1856559M1-FR-P319-007｜四缸及六缸转向溢流阀在发动机1200转时的规格
 
 - 手册要点：此四缸及六缸规格表原印发动机 1200 r/min 时转向溢流阀设定为 170 bar（2466 lbf/in²）。
 - 图表查值：转向溢流阀、转向卸压阀、转向限压阀＋多少、设定压力、原印、规格｜此四缸及六缸规格表原印发动机 1200 r/min 时转向溢流阀设定为 170 bar（2466 lbf/in²）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF365、MF375、MF383、MF390、MF398、MF399。 这是规格表的阀设定。带压检测须遵守对应实装配置的原厂程序。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet de décharge à 1200 tr/min moteur。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet de décharge à 1200 tr/min moteur。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / Tarage du Clapet de Décharge / 4 et 6 cylindres。
 
 ## KB-MF-300-1856559M1-FR-P319-008｜四缸及六缸转向防冲击阀规格
 
 - 手册要点：四缸及六缸行的转向防冲击阀原印设定为 220 bar（3190 lbf/in²）。
 - 图表查值：转向防冲击阀、转向抗冲击阀、Orbitrol冲击阀＋多少、设定压力、原印、规格｜四缸及六缸行的转向防冲击阀原印设定为 220 bar（3190 lbf/in²）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet anti-choc。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Tarage du clapet anti-choc。 同册补证 PDF物理第384页，印刷第12B-2页，Émission 1，Dispositif de Direction Orbitrol / Tarage du Clapet Anti-Choc / 4 et 6 cylindres。
 
 ## KB-MF-300-1856559M1-FR-P319-009｜转向章专用工具 M-F454
 
@@ -203,14 +203,14 @@
 - 手册要点：原印专用工具表把 M-F3001 列为压力试验套件用工具。
 - 图表查值：M-F3001、压力试验套件＋工具、用途、干什么、用在哪｜原印专用工具表把 M-F3001 列为压力试验套件用工具。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Outils Spéciaux / M-F3001。 同册补证 PDF物理第323页，印刷第11A-6页，Émission 1，工序11A-01专用工具栏。 同册补证 PDF物理第350页，印刷第12A-2页，Émission 2，12A-2 专用工具 M-F3001 压力试验套件。 同册补证 PDF物理第372页，印刷第12A-24页，Émission 1，12A-11 / Outils Spéciaux / M-F3001。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Outils Spéciaux / M-F3001。 同册补证 PDF物理第323页，印刷第11A-6页，Émission 1，工序11A-01专用工具栏。 同册补证 PDF物理第350页，印刷第12A-2页，Émission 2，12A-2 专用工具 M-F3001 压力试验套件。 同册补证 PDF物理第372页，印刷第12A-24页，Émission 1，12A-11 / Outils Spéciaux / M-F3001。 同册补证 PDF物理第385页，印刷第12B-3页，Émission 1，Outils Spéciaux / M-F3001。
 
 ## KB-MF-300-1856559M1-FR-P319-011｜转向章专用工具 M-F3002
 
 - 手册要点：原印专用工具表把 M-F3002 列为流量试验套件用工具。
 - 图表查值：M-F3002、流量试验套件＋工具、用途、干什么、用在哪｜原印专用工具表把 M-F3002 列为流量试验套件用工具。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Outils Spéciaux / M-F3002。 同册补证 PDF物理第323页，印刷第11A-6页，Émission 1，工序11A-01专用工具栏。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Outils Spéciaux / M-F3002。 同册补证 PDF物理第323页，印刷第11A-6页，Émission 1，工序11A-01专用工具栏。 同册补证 PDF物理第385页，印刷第12B-3页，Émission 1，Outils Spéciaux / M-F3002。
 
 ## KB-MF-300-1856559M1-FR-P319-012｜转向章专用工具 MS62A
 
