@@ -972,6 +972,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const directDrive = /\bDirect\s*Drive\b/i;
   const autoQuad = /\bAutoQuad\s*(?:Plus\b|\+)/i;
   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
+  const deereIvt = /\b(?:AutoPowr|IVT)\b|无级变速(?:箱|器)?/i;
+  const deerePowerShift = /\bPowerShift\b|全动力换挡变速箱/i;
+  const deereActiveSeat = /\bActive[ -]?Seat\b|主动座椅/i;
   const premiumFrontHitch = /增强型前(?:部|置)?悬挂|\bPremium Front Hitch\b/i;
   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
   const deereInstalledAccessory = (option: RegExp) => brand === '约翰迪尔' &&
@@ -1194,6 +1197,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
     ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
+      !deniedOption(deereIvt) && !deerePowerShift.test(configurationText)],
+    ['deere_active_seat', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereActiveSeat) &&
+      !deniedOption(deereActiveSeat)],
     ['rated_50_kmh', equipmentMentioned(configurationText, /(?:额定|标称|最高车速|是)\s*50\s*(?:km\/h|公里\/小时)|50\s*(?:km\/h|公里\/小时)\s*(?:配置|版)|rated(?: speed)?\s*50\s*km\/h/i) &&
       !/(?:额定|标称|最高车速)\s*40\s*(?:km\/h|公里\/小时)/i.test(configurationText) && !deniedOption(/50\s*(?:km\/h|公里\/小时)/i)],
     ['e19_powershift', equipmentMentioned(configurationText, e19PowerShift) && !deniedOption(e19PowerShift) &&

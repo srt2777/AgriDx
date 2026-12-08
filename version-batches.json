@@ -2590,6 +2590,13 @@
       "base": "4.1.223",
       "version": "4.1.224",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-rt-acu-asu-pdu-350-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.224",
+      "version": "4.1.225",
+      "date": "2026-12-08"
     }
   ]
 }
