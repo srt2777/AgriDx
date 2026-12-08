@@ -782559,6 +782559,24 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-8R-OMAR276055-L3-P416-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-OMAR276055-L3-P438-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

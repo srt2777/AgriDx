@@ -2674,6 +2674,13 @@
       "base": "4.1.235",
       "version": "4.1.236",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8r-rt-export-chapter-close-2-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.236",
+      "version": "4.1.237",
+      "date": "2026-12-08"
     }
   ]
 }
