@@ -42,6 +42,24 @@ export function masseyPtoProcedureMatches(question: string, citation: string): b
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  const kitPartNumber = /^零件号(\d{3,4})(\d{3})([mgx])(\d{1,2})$/i.exec(term);
+  if (kitPartNumber) {
+    const part = kitPartNumber.slice(1).join('\\s*');
+    return new RegExp(`(?<![a-z0-9])${part}(?![a-z0-9])`, 'i').test(query);
+  }
+  const tyreSize = /^(\d{2}\.\d)×(\d{2}(?:\.\d)?)$/.exec(term);
+  if (tyreSize) {
+    const size = tyreSize.slice(1).map(value => value.replace('.', '\\.')).join('\\s*[×x-]\\s*');
+    return new RegExp(`(?<![0-9.])${size}(?![0-9.])`, 'i').test(query);
+  }
+  const rollingRadius = /^轮胎滚动半径(可省略)?(\d+)mm$/i.exec(term);
+  if (rollingRadius || term === '缺少滚动半径') {
+    const named = [...query.matchAll(/(?:ISO\s*RR|滚动半径|滚行半径)\s*(?:为|是|[=:：])?\s*(\d{3})(?!\d)/gi)];
+    const printed = [...query.matchAll(/\d{2}\.\d\s*[×x-]\s*\d{2}(?:\.\d)?\s*\(\s*(\d{3})(?:\s*mm|\s*毫米)?\s*\)/gi)];
+    const values = new Set([...named, ...printed].map(match => match[1]));
+    if (!rollingRadius) return values.size === 0;
+    return values.size === 0 && Boolean(rollingRadius[1]) || values.size === 1 && values.has(rollingRadius[2]);
+  }
   const axleHardware = /^(882\s*60[1-9]|894\s*75[7-9]|168\s*054|521\s*401|187\s*689|892\s*17[0-3]|191\s*124)\s*M1$/i.exec(term);
   if (axleHardware) {
     const part = axleHardware[1].replace(/\s/g, '');
@@ -176,7 +194,7 @@ export function isMasseyLiftMechanismLookup(question: string): boolean {
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:只|个|种|支|颗|片|面|段|(?:整)?圈|升|毫升|毫米|厘米|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
+    /多少|几(?:只|个|种|支|颗|片|面|段|针|(?:整)?圈|升|毫升|毫米|厘米|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&

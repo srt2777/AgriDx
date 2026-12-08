@@ -1,0 +1,309 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 63,
+  "resulting_formal": 84804,
+  "originals": {
+    "478": {
+      "physical_page": 478,
+      "printed_page": "14A-42",
+      "edition": "Émission 2",
+      "render_sha256": "e33206eb9cecbe0bb853764ae3f4f27bdf1d437d4310a90e5a965ae4dd523731"
+    },
+    "479": {
+      "physical_page": 479,
+      "printed_page": "14A-43",
+      "edition": "Émission 2",
+      "render_sha256": "f9eb8b835119921fe71adf82a967e0625de39226ac0f36611f4aa799076d9d9e"
+    },
+    "480": {
+      "physical_page": 480,
+      "printed_page": "14A-44",
+      "edition": "Émission 2",
+      "render_sha256": "6588bed71c6edad69314d7d0c4c1de6d8d052f772a475b8f1a70170063cb18dc"
+    }
+  },
+  "pages": {
+    "478": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P479-001",
+        "KB-MF-300-1856559M1-FR-P479-007",
+        "KB-MF-300-1856559M1-FR-P479-008",
+        "KB-MF-300-1856559M1-FR-P479-010",
+        "KB-MF-300-1856559M1-FR-P479-011",
+        "KB-MF-300-1856559M1-FR-P479-012",
+        "KB-MF-300-1856559M1-FR-P479-014",
+        "KB-MF-300-1856559M1-FR-P479-015",
+        "KB-MF-300-1856559M1-FR-P479-016",
+        "KB-MF-300-1856559M1-FR-P479-017",
+        "KB-MF-300-1856559M1-FR-P479-018",
+        "KB-MF-300-1856559M1-FR-P479-019",
+        "KB-MF-300-1856559M1-FR-P479-020",
+        "KB-MF-300-1856559M1-FR-P479-021",
+        "KB-MF-300-1856559M1-FR-P479-022",
+        "KB-MF-300-1856559M1-FR-P479-023",
+        "KB-MF-300-1856559M1-FR-P479-024",
+        "KB-MF-300-1856559M1-FR-P479-025",
+        "KB-MF-300-1856559M1-FR-P479-026",
+        "KB-MF-300-1856559M1-FR-P479-027",
+        "KB-MF-300-1856559M1-FR-P479-028",
+        "KB-MF-300-1856559M1-FR-P479-029",
+        "KB-MF-300-1856559M1-FR-P479-030",
+        "KB-MF-300-1856559M1-FR-P479-031",
+        "KB-MF-300-1856559M1-FR-P479-032"
+      ],
+      "fully_split": true
+    },
+    "479": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P479-001",
+        "KB-MF-300-1856559M1-FR-P479-002",
+        "KB-MF-300-1856559M1-FR-P479-003",
+        "KB-MF-300-1856559M1-FR-P479-004",
+        "KB-MF-300-1856559M1-FR-P479-005",
+        "KB-MF-300-1856559M1-FR-P479-006",
+        "KB-MF-300-1856559M1-FR-P479-007",
+        "KB-MF-300-1856559M1-FR-P479-008",
+        "KB-MF-300-1856559M1-FR-P479-009",
+        "KB-MF-300-1856559M1-FR-P479-010",
+        "KB-MF-300-1856559M1-FR-P479-011",
+        "KB-MF-300-1856559M1-FR-P479-012",
+        "KB-MF-300-1856559M1-FR-P479-013",
+        "KB-MF-300-1856559M1-FR-P479-014",
+        "KB-MF-300-1856559M1-FR-P479-015",
+        "KB-MF-300-1856559M1-FR-P479-016",
+        "KB-MF-300-1856559M1-FR-P479-017",
+        "KB-MF-300-1856559M1-FR-P479-018",
+        "KB-MF-300-1856559M1-FR-P479-019",
+        "KB-MF-300-1856559M1-FR-P479-020",
+        "KB-MF-300-1856559M1-FR-P479-021",
+        "KB-MF-300-1856559M1-FR-P479-022",
+        "KB-MF-300-1856559M1-FR-P479-023",
+        "KB-MF-300-1856559M1-FR-P479-024",
+        "KB-MF-300-1856559M1-FR-P479-025",
+        "KB-MF-300-1856559M1-FR-P479-026",
+        "KB-MF-300-1856559M1-FR-P479-027",
+        "KB-MF-300-1856559M1-FR-P479-028",
+        "KB-MF-300-1856559M1-FR-P479-029",
+        "KB-MF-300-1856559M1-FR-P479-030",
+        "KB-MF-300-1856559M1-FR-P479-031",
+        "KB-MF-300-1856559M1-FR-P479-032"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P440-015",
+        "KB-MF-300-1856559M1-FR-P467-002",
+        "KB-MF-300-1856559M1-FR-P458-002"
+      ],
+      "fully_split": true
+    },
+    "480": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P480-001",
+        "KB-MF-300-1856559M1-FR-P480-002",
+        "KB-MF-300-1856559M1-FR-P480-003",
+        "KB-MF-300-1856559M1-FR-P480-004",
+        "KB-MF-300-1856559M1-FR-P480-005",
+        "KB-MF-300-1856559M1-FR-P480-006",
+        "KB-MF-300-1856559M1-FR-P480-007",
+        "KB-MF-300-1856559M1-FR-P480-008",
+        "KB-MF-300-1856559M1-FR-P480-009",
+        "KB-MF-300-1856559M1-FR-P480-010",
+        "KB-MF-300-1856559M1-FR-P480-011",
+        "KB-MF-300-1856559M1-FR-P480-012",
+        "KB-MF-300-1856559M1-FR-P480-013",
+        "KB-MF-300-1856559M1-FR-P480-014",
+        "KB-MF-300-1856559M1-FR-P480-015",
+        "KB-MF-300-1856559M1-FR-P480-016",
+        "KB-MF-300-1856559M1-FR-P480-017",
+        "KB-MF-300-1856559M1-FR-P480-018",
+        "KB-MF-300-1856559M1-FR-P480-019",
+        "KB-MF-300-1856559M1-FR-P480-020",
+        "KB-MF-300-1856559M1-FR-P480-021",
+        "KB-MF-300-1856559M1-FR-P480-022",
+        "KB-MF-300-1856559M1-FR-P480-023",
+        "KB-MF-300-1856559M1-FR-P480-024",
+        "KB-MF-300-1856559M1-FR-P480-025",
+        "KB-MF-300-1856559M1-FR-P480-026",
+        "KB-MF-300-1856559M1-FR-P480-027",
+        "KB-MF-300-1856559M1-FR-P480-028",
+        "KB-MF-300-1856559M1-FR-P480-029",
+        "KB-MF-300-1856559M1-FR-P480-030",
+        "KB-MF-300-1856559M1-FR-P480-031"
+      ],
+      "citations": [],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 28,
+  "agent_checks": {
+    "rows": 63,
+    "modelTests": 427,
+    "counts": {
+      "exact": 427,
+      "wrongPublication": 427,
+      "wrongModel": 63,
+      "wrongOption": 36,
+      "unknownOption": 36,
+      "uncertainOption": 36,
+      "contradictoryOption": 36
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "图TL763车速表套件的对应表有什么信息？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-42页图TL763把接口组件和后桥传感器分别画在上、下两部分。第14A-43原表用图示标号、零件编号、台阶型数量和驾驶室型数量并列。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / TL763 / Repères 1–18。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-001"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-06车速表测试仪是3001还是3004？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43专用工具框写 M-F 3001，步骤10明确写 M-F 3004 仪表台测试仪。两处代码按原印并列。第14A-23图TL735、TL736及第14A-29也将仪表台测试仪标作 M-F 3004。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Outils Spéciaux et Montage 10。 KB-MF-300-1856559M1-FR-P479-002"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-06安装车速表套件时两只表的前后方向是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43原注写转速表由仪表台前方装入，车速表由后方装入。步骤7两表用短线和三端子插头相连，步骤8至9核对电路板、固定夹及两组各三颗紧固螺钉。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Montage 7–9 / Sens des compteurs。 KB-MF-300-1856559M1-FR-P479-005"
+    },
+    {
+      "model": "MF375",
+      "question": "实车为台阶式平台，没有驾驶室。图TL763车速表电子接口装在哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43步骤14写台阶型电子接口总成2装在专用支架4上，固定位置在仪表台与隔板之间的中央支条。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认台阶式开放平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Montage 14 / TL763 / Marchepieds。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-007"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室。图TL763车速表电子接口装在哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43步骤14写驾驶室型电子接口总成2装在支架5上，固定在左侧怠速指示灯前的侧支条。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Montage 14 / TL763 / Cabine。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-008"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-06车速表电子接口的主线束插头几针？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43步骤15，拖拉机主线束在电子接口附近预留五针插头，原厂用它连接整个接口总成。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Montage 15 / Fiche cinq broches。 KB-MF-300-1856559M1-FR-P479-009"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL763车速表磁传感器和脉冲轮的间隙多少毫米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43步骤28规定磁传感器与脉冲轮间隙1.5 mm，原印0.060 in。确认锁紧螺母固定后复装液压提升顶盖。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Montage 28–29 / TL763 / 1,5 mm。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-012"
+    },
+    {
+      "model": "MF375",
+      "question": "车速表套件零件号3596251M1是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43表的编号2为电子接口总成。零件号 3596 251 M1，台阶型和驾驶室型每套各1件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Tableau / Repère 2 / TL763。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-014"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL763编号7的车速表套件螺栓是什么件号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43表的编号7为支架螺栓。零件号 339 560 X1，台阶型和驾驶室型每套各2件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Tableau / Repère 7 / TL763。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-019"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL763编号8分别是哪些件号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43配件表的编号8分别列螺母339 030 X1和垫圈339 375 X1。台阶型及驾驶室型每套均各需2件。图TL763的编号8与两件配合有关。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Tableau / Repère 8 / TL763。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-032"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL763编号8里的垫圈件号是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43表的编号8垫圈为支架垫圈。零件号 339 375 X1，台阶型和驾驶室型每套各2件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Tableau / Repère 8 / TL763。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-021"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室。图TL763编号5支架是什么件号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-43表的编号5为驾驶室专用支架。零件号 3596 316 G1，驾驶室型1件。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第479页，印刷第14A-43页，Émission 2，14A-06 / Tableau / Repère 5 / TL763。 同册补证 PDF物理第478页，印刷第14A-42页，Émission 2，14A-06 / TL763。 KB-MF-300-1856559M1-FR-P479-017"
+    },
+    {
+      "model": "MF390",
+      "question": "图TL738车速表接口有多少位？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44图TL738的电子接口有15个频率选择位。按实车型号、轮胎规格及表中相应 ISO RR 条件选正确针脚，接入接口的单线并按原厂程序验证车速读数。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / Montage 32–34 / TL738。 KB-MF-300-1856559M1-FR-P480-002"
+    },
+    {
+      "model": "MF390",
+      "question": "图TL738车速表接口的18.4x34轮胎，40km/h对应几号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44原厂频率位表中，MF390 配 18.4×34 轮胎且 ISO RR 为 770 mm 时，使用图TL738的第2号频率位。该表同时列普通与标为40 km/h的同尺寸组合，均用2号针。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF390。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / Broche 2 / 18.4×34 (770)。 KB-MF-300-1856559M1-FR-P480-008"
+    },
+    {
+      "model": "MF399",
+      "question": "图TL738车速表接口配18.4-34轮胎对应哪号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44原厂频率位表中，MF398、MF399 配 18.4×34 轮胎且 ISO RR 为 770 mm 时，使用图TL738的第10号频率位。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / Broche 10 / 18.4×34 (770)。 KB-MF-300-1856559M1-FR-P480-021"
+    },
+    {
+      "model": "MF365",
+      "question": "图TL738车速表接口配16.9×24轮胎对应哪号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44原厂频率位表中，MF350、MF355、MF360、MF365、MF375、MF390 配 16.9×24 轮胎且 ISO RR 为 620 mm 时，使用图TL738的第7号频率位。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF390。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / Broche 7 / 16.9×24 (620)。 KB-MF-300-1856559M1-FR-P480-014"
+    },
+    {
+      "model": "MF355",
+      "question": "图TL738车速表接口配14.9×28轮胎，选哪一针？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44在MF355与MF360的14.9×28轮胎名义尺寸下同时列两种 ISO RR，590 mm 对应6号针，640 mm 对应8号针。仅有名义规格时还需确认实际 ISO RR。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF355、MF360。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / MF355 et MF360 / 14.9×28。 KB-MF-300-1856559M1-FR-P480-004"
+    },
+    {
+      "model": "MF355",
+      "question": "图TL738车速表接口配14.9x28轮胎，ISO RR 590 mm，用哪个针脚？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44原厂频率位表中，MF355、MF360 配 14.9×28 轮胎且 ISO RR 为 590 mm 时，使用图TL738的第6号频率位。该册另列相同名义尺寸、ISO RR 640 mm用8号针。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF355、MF360。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / Broche 6 / 14.9×28 (590)。 KB-MF-300-1856559M1-FR-P480-011"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL738车速表接口配14.9×28 (640)轮胎，用哪号针脚？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44原厂频率位表中，MF350、MF355、MF360 配 14.9×28 轮胎且 ISO RR 为 640 mm 时，使用图TL738的第8号频率位。MF355和MF360在本表另有相同尺寸、ISO RR 590 mm用6号针。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / Broche 8 / 14.9×28 (640)。 KB-MF-300-1856559M1-FR-P480-015"
+    },
+    {
+      "model": "MF390",
+      "question": "图TL738车速表接口第14号频率位用吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-44图TL738频率位表明确把第14号位标注为 Pas utilisée（不使用）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第480页，印刷第14A-44页，Émission 2，14A-06 / TL738 / Broche 14 / Pas utilisée。 KB-MF-300-1856559M1-FR-P480-030"
+    },
+    {
+      "model": "MF390",
+      "question": "查维修手册 1856 559 M1。图TL738车速表接口，18.4×34轮胎的 ISO RR 为650mm，用哪个针脚？",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF390。你描述的是“查维修手册            。图TL738车速表接口，18.4×34轮胎的 ISO RR 为650mm，用哪个针脚？”。目前还不能只凭这一现象确定具体故障。",
+      "kind": "different_rolling_radius"
+    },
+    {
+      "model": "MF355",
+      "question": "查维修手册 1856 559 M1。图TL738车速表接口，14.9×28轮胎的 ISO RR 为999mm，用哪个针脚？",
+      "pass": true,
+      "answer": "你咨询的是麦赛福格森 MF355。你描述的是“查维修手册            。图TL738车速表接口，14.9×28轮胎的 ISO RR 为999mm，用哪个针脚？”。目前还不能只凭这一现象确定具体故障。",
+      "kind": "different_rolling_radius"
+    }
+  ]
+}
