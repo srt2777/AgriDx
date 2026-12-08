@@ -798423,6 +798423,33 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P137-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P137-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P137-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

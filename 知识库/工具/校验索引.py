@@ -303,7 +303,9 @@ def check_electronic_citation(source, locator, body):
 def check_editions(entry, primary, sources, body):
     citations = [line for line in body.splitlines() if line.startswith('- 分册依据：')]
     figure_rows = [line.split('：', 1)[1] for line in body.splitlines() if line.startswith(('- 分册图表查值：', '- 分册图表边界：'))]
-    if 'edition_evidence' not in entry and not citations and not figure_rows:
+    troubleshooting_rows = [line.removeprefix('- 分册故障表：').split('｜')
+                            for line in body.splitlines() if line.startswith('- 分册故障表：')]
+    if 'edition_evidence' not in entry and not citations and not figure_rows and not troubleshooting_rows:
         return
     editions = entry.get('edition_evidence')
     primary_models = entry.get('models', primary.get('models'))
@@ -317,6 +319,14 @@ def check_editions(entry, primary, sources, body):
         edition = next((view for view in editions if isinstance(view, dict) and view.get('source_id') == sid), {})
         valid = answer and answer in edition.get('summary', '') and all(len(term.strip()) >= 2 for group in terms.split('＋') for term in group.split('、'))
         require(valid, 'entry.evidence', f'分册图表答复须出自该分册已核正文：{sid}', 'edition_evidence')
+    if troubleshooting_rows:
+        edition_source_ids = {view.get('source_id') for view in editions if isinstance(view, dict)}
+        troubleshooting_source_ids = {row[0] for row in troubleshooting_rows}
+        require(entry.get('entry_type') == '维护/故障知识'
+                and len(troubleshooting_source_ids) == len(troubleshooting_rows)
+                and troubleshooting_source_ids <= edition_source_ids
+                and all(len(row) == 6 and all(value.strip() for value in row) for row in troubleshooting_rows),
+                'entry.evidence', '分册故障表须注明已核分册、现象、问法、原表原因、检查及处理', 'edition_evidence')
     used_models = {edition_model_key(model): manual_numbers(primary) for model in primary_models}
     used_sources = {entry['source_id']}
     for edition in editions:
