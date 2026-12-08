@@ -797595,6 +797595,33 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-3E-OMTR153655-F6-P090-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3E-OMTR153655-F6-P090-002",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3E-OMTR153655-F6-P090-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

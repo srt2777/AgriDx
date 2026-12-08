@@ -2863,6 +2863,13 @@
       "base": "4.1.262",
       "version": "4.1.263",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-3e-f6-three-pages-3-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.263",
+      "version": "4.1.264",
+      "date": "2026-12-08"
     }
   ]
 }

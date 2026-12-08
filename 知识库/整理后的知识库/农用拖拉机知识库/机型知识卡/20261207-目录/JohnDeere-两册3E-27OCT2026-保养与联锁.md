@@ -421,6 +421,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜塑料外壳、塑料表面＋擦干、水斑、干燥｜原书清洗步骤干燥塑料外壳，避免水点留下斑痕。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜塑料外壳、塑料表面＋擦干、水斑、干燥｜原书清洗步骤干燥塑料外壳，避免水点留下斑痕。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-002｜塑料件用原厂建议的无磨料液体汽车蜡
 
@@ -430,6 +432,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜塑料外壳、塑料表面＋汽车蜡、磨料、什么蜡｜原书选明示不含磨料的液体汽车蜡。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜塑料外壳、塑料表面＋汽车蜡、磨料、什么蜡｜原书选明示不含磨料的液体汽车蜡。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-003｜塑料件去蜡时原书禁止电动抛光工具
 
@@ -439,6 +443,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜塑料外壳、塑料表面、电动抛光＋能否、除蜡、禁止｜原书避免损伤说明禁止用电动抛光机除蜡。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜塑料外壳、塑料表面、电动抛光＋能否、除蜡、禁止｜原书避免损伤说明禁止用电动抛光机除蜡。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-004｜塑料件上蜡后用洁净柔软布手抛
 
@@ -448,6 +454,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜塑料外壳、塑料表面＋手抛、抛光、用什么布｜原书最后一步用洁净柔软的布手工抛光已涂蜡表面。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜塑料外壳、塑料表面＋手抛、抛光、用什么布｜原书最后一步用洁净柔软的布手工抛光已涂蜡表面。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-005｜喷漆金属件可定期用高质量汽车蜡护理
 
@@ -457,6 +465,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜喷漆金属、金属外漆＋汽车蜡、定期、保养｜原书按车辆涂装护理的办法维护机器喷漆金属表面，定期用高质量汽车蜡。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜喷漆金属、金属外漆＋汽车蜡、定期、保养｜原书按车辆涂装护理的办法维护机器喷漆金属表面，定期用高质量汽车蜡。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-006｜金属表面的浅划痕应先彻底清洁
 
@@ -466,6 +476,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜浅划痕、金属表面划痕＋先清洁、第一步｜原书浅划痕修复先彻底洗净待修处。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜浅划痕、金属表面划痕＋先清洁、第一步｜原书浅划痕修复先彻底洗净待修处。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-007｜金属喷漆表面原书禁止使用研磨强的擦研膏
 
@@ -475,6 +487,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜喷漆表面、浅划痕＋rubbing compound、擦研膏、能否｜原书浅划痕警示不得用 rubbing compound 擦研膏于喷漆表面。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜喷漆表面、浅划痕＋rubbing compound、擦研膏、能否｜原书浅划痕警示不得用 rubbing compound 擦研膏于喷漆表面。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-008｜金属喷漆表面浅划痕原书使用汽车抛光剂并上蜡
 
@@ -484,6 +498,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜浅划痕、金属喷漆＋汽车抛光剂、上蜡、怎样｜原书用汽车抛光剂去除表面划伤，然后给整个区域上蜡。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜浅划痕、金属喷漆＋汽车抛光剂、上蜡、怎样｜原书用汽车抛光剂去除表面划伤，然后给整个区域上蜡。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-009｜见金属基体或底漆的深划痕原书先用外用酒精或矿物溶剂清理
 
@@ -493,6 +509,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜深划痕、底漆、金属见底＋清洁溶剂、外用酒精、矿物溶剂｜原书清洁未盖住的基体或底漆处，列外用酒精或矿物溶剂。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜深划痕、底漆、金属见底＋清洁溶剂、外用酒精、矿物溶剂｜原书清洁未盖住的基体或底漆处，列外用酒精或矿物溶剂。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-010｜金属深划痕使用与原车漆色匹配的补漆笔
 
@@ -502,6 +520,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜深划痕、金属见底＋补漆笔、颜色、原厂｜原书用授权经销处供应的原厂匹配色补漆笔填划痕，按笔的说明使用和干燥。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜深划痕、金属见底＋补漆笔、颜色、原厂｜原书用授权经销处供应的原厂匹配色补漆笔填划痕，按笔的说明使用和干燥。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P086-011｜金属深划痕修完的手工抛光和封蜡
 
@@ -511,6 +531,8 @@
 - 证据：SRC-JD-OMTR158915-27OCT2026-NA。PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。
 - 分册依据：SRC-JD-OMTR158922-27OCT2026-EXPORT｜PDF物理第77页，印刷第200-3页｜印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces
 - 分册图表查值：SRC-JD-OMTR158922-27OCT2026-EXPORT｜深划痕、金属面修补＋上蜡、电动抛光、最后｜原书用汽车抛光剂修平，禁止用电动抛光机，随后上蜡。
+- 分册依据：SRC-JD-OMTR153655-F6-NA｜PDF物理第86页，印刷第200-3页｜按 F6 同页相应原印段落。
+- 分册图表查值：SRC-JD-OMTR153655-F6-NA｜深划痕、金属面修补＋上蜡、电动抛光、最后｜原书用汽车抛光剂修平，禁止用电动抛光机，随后上蜡。
 
 ## KB-JD-OMTR158915-27OCT2026-MAINT-P085-017｜空挡启动开关测试的原厂乘坐与后PTO条件
 
