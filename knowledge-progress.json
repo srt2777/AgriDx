@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T12:10:24+08:00",
+  "observedAt": "2026-12-08T12:13:40+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 932,
+    "reviewedDrafts": 844,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T12:10:24+08:00",
+        "observedAt": "2026-12-08T12:13:40+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19522,
-        "pagesWithDraftCitations": 38
+        "pagesWithFormalCitations": 19526,
+        "pagesWithDraftCitations": 34
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-55d61d9c2e38703f7ec05ab2e1df0d9bc94d0ae6c3ec7b5d7be31464068d6b24.json",
+  "indexAsset": "assets/manual-page-ledger-d5bc9ed74b17b5cf3829c5b20c5c065c2ef071ce18bec9e2af93fa9d568a3893.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -756,6 +756,14 @@
       "fully_split_pages": 7,
       "formal_source_commit": "7dc39f21a88a619e8d18ee7c36292059a256a599",
       "at": "2026-12-08T12:10:24+08:00"
+    },
+    "mf300-hydraulic-12b-flow-smp-88-auto-20261207": {
+      "approved_entries": 88,
+      "alternate_citations": 11,
+      "reference_pages": 5,
+      "fully_split_pages": 4,
+      "formal_source_commit": "b237313bb8079e19cd2f0f0879830bc6dae97e28",
+      "at": "2026-12-08T12:13:40+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
