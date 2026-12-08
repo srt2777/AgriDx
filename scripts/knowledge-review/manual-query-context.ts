@@ -118,6 +118,10 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_drawbar_telescopic_hook: '实车装有伸缩牵引杆挂钩',
   mf300_drawbar_telescopic_clevis: '实车装有伸缩牵引杆叉耳',
   mf300_drawbar_auto_hook: '实车装有自动挂钩',
+  mf300_open_drawbar_auto_hook: '台阶式平台，没有驾驶室，实车装有自动牵引挂钩',
+  mf300_cab_tow_hook: '实车装有封闭式驾驶室，实车装有牵引挂钩',
+  mf300_drawbar_swinging_heavy: '实车装有加强型摆动牵引杆',
+  mf300_drawbar_auto_hook_normal: '实车装有普通作业型自动牵引挂钩',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

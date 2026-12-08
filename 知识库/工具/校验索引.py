@@ -166,6 +166,10 @@ def check_conditions(record):
                 'mf300_drawbar_telescopic_hook',
                 'mf300_drawbar_telescopic_clevis',
                 'mf300_drawbar_auto_hook',
+                'mf300_open_drawbar_auto_hook',
+                'mf300_cab_tow_hook',
+                'mf300_drawbar_swinging_heavy',
+                'mf300_drawbar_auto_hook_normal',
                 ) and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
