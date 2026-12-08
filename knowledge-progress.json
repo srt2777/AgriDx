@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T12:16:20+08:00",
+  "observedAt": "2026-12-08T12:19:01+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 1010,
+    "reviewedDrafts": 907,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T12:16:20+08:00",
+        "observedAt": "2026-12-08T12:19:01+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19538,
-        "pagesWithDraftCitations": 38
+        "pagesWithFormalCitations": 19543,
+        "pagesWithDraftCitations": 33
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-50c32c6771fc2ae54984e3acbfa63a13345cabfe54a47e92219de9aa88491022.json",
+  "indexAsset": "assets/manual-page-ledger-66d7a93e619cbd63a0e5cce16ae477651c5d900fa347a343b3bc86b15030c650.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -772,6 +772,14 @@
       "fully_split_pages": 12,
       "formal_source_commit": "420eec8814de4edea8b3c2b7a42b0392346a95f9",
       "at": "2026-12-08T12:16:20+08:00"
+    },
+    "mf300-hydraulic-12b-manifold-trailer-103-auto-20261207": {
+      "approved_entries": 103,
+      "alternate_citations": 20,
+      "reference_pages": 7,
+      "fully_split_pages": 5,
+      "formal_source_commit": "cc63bd07f89cec5e6fb5ab1e67496ce59f35e0c6",
+      "at": "2026-12-08T12:19:01+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
