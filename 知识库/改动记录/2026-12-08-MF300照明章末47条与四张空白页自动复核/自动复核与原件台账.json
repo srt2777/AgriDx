@@ -1,0 +1,388 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 47,
+  "resulting_formal": 84851,
+  "originals": {
+    "481": {
+      "physical_page": 481,
+      "printed_page": "14A-45",
+      "edition": "Émission 2",
+      "render_sha256": "e956b3914705332b5a45aa98a8aa2869c155f099c95d81d278787fb3c9295464"
+    },
+    "482": {
+      "physical_page": 482,
+      "printed_page": "14A-46",
+      "edition": "Émission 2",
+      "render_sha256": "e8c86ed02d0ccdf387724806d9920418bb3148c9e392ca12877a6c1397156c23"
+    },
+    "483": {
+      "physical_page": 483,
+      "printed_page": "14A-47",
+      "edition": "Émission 2",
+      "render_sha256": "c1e762bffaea1311801bc9f231456fd3f854001693c4d85ba8d9e4c72efee3bd"
+    },
+    "484": {
+      "physical_page": 484,
+      "printed_page": "14A-48",
+      "edition": "Émission 2",
+      "render_sha256": "4e9d8e665b5f0f07015c426a6adbf94f9e26752c0db41dd165abf711ac838d59"
+    },
+    "485": {
+      "physical_page": 485,
+      "printed_page": "14A-49",
+      "edition": "Émission 2",
+      "render_sha256": "25a40e8e0b6eda992875c62078e919d81160355632a313cc4d22547712e8ffa6"
+    }
+  },
+  "pages": {
+    "481": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P481-001",
+        "KB-MF-300-1856559M1-FR-P481-002",
+        "KB-MF-300-1856559M1-FR-P481-003",
+        "KB-MF-300-1856559M1-FR-P481-004",
+        "KB-MF-300-1856559M1-FR-P481-005",
+        "KB-MF-300-1856559M1-FR-P481-006",
+        "KB-MF-300-1856559M1-FR-P481-007",
+        "KB-MF-300-1856559M1-FR-P481-008",
+        "KB-MF-300-1856559M1-FR-P481-009",
+        "KB-MF-300-1856559M1-FR-P481-010",
+        "KB-MF-300-1856559M1-FR-P481-011",
+        "KB-MF-300-1856559M1-FR-P481-012",
+        "KB-MF-300-1856559M1-FR-P481-013"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "482": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P482-001",
+        "KB-MF-300-1856559M1-FR-P482-002",
+        "KB-MF-300-1856559M1-FR-P482-003",
+        "KB-MF-300-1856559M1-FR-P482-004",
+        "KB-MF-300-1856559M1-FR-P482-005",
+        "KB-MF-300-1856559M1-FR-P482-006",
+        "KB-MF-300-1856559M1-FR-P482-007",
+        "KB-MF-300-1856559M1-FR-P482-008",
+        "KB-MF-300-1856559M1-FR-P482-009",
+        "KB-MF-300-1856559M1-FR-P482-010",
+        "KB-MF-300-1856559M1-FR-P482-011",
+        "KB-MF-300-1856559M1-FR-P482-012"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P462-008"
+      ],
+      "fully_split": true
+    },
+    "483": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P483-001",
+        "KB-MF-300-1856559M1-FR-P483-002",
+        "KB-MF-300-1856559M1-FR-P483-003",
+        "KB-MF-300-1856559M1-FR-P483-004",
+        "KB-MF-300-1856559M1-FR-P483-005",
+        "KB-MF-300-1856559M1-FR-P483-006",
+        "KB-MF-300-1856559M1-FR-P483-007",
+        "KB-MF-300-1856559M1-FR-P483-008",
+        "KB-MF-300-1856559M1-FR-P483-009",
+        "KB-MF-300-1856559M1-FR-P483-010",
+        "KB-MF-300-1856559M1-FR-P483-011",
+        "KB-MF-300-1856559M1-FR-P483-012",
+        "KB-MF-300-1856559M1-FR-P483-013",
+        "KB-MF-300-1856559M1-FR-P483-014"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "484": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P485-001",
+        "KB-MF-300-1856559M1-FR-P485-002",
+        "KB-MF-300-1856559M1-FR-P485-003",
+        "KB-MF-300-1856559M1-FR-P485-004",
+        "KB-MF-300-1856559M1-FR-P485-005",
+        "KB-MF-300-1856559M1-FR-P485-006"
+      ],
+      "fully_split": true
+    },
+    "485": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P485-001",
+        "KB-MF-300-1856559M1-FR-P485-002",
+        "KB-MF-300-1856559M1-FR-P485-003",
+        "KB-MF-300-1856559M1-FR-P485-004",
+        "KB-MF-300-1856559M1-FR-P485-005",
+        "KB-MF-300-1856559M1-FR-P485-006",
+        "KB-MF-300-1856559M1-FR-P485-007",
+        "KB-MF-300-1856559M1-FR-P485-008"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P481-013"
+      ],
+      "fully_split": true
+    }
+  },
+  "confirmed_blanks": {
+    "89": {
+      "physical_page": 89,
+      "outcome": "confirmed_blank",
+      "reason": "仅留倒置页脚的系列名和发行号",
+      "raster": {
+        "mupdf": {
+          "raster_sha256": "838429b7156901736f72e4f573d4d4cd03bdb25ebfc92f3707c3b678b02a0ebb",
+          "body_dark_fraction": 0.0
+        },
+        "poppler": {
+          "raster_sha256": "472cf9f6b5be96d8ebf354e1e196a3b73967b199baf19ddace84d7fa5bb9cdcf",
+          "body_dark_fraction": 7.383059717140216e-07
+        }
+      }
+    },
+    "141": {
+      "physical_page": 141,
+      "outcome": "confirmed_blank",
+      "reason": "仅留页脚的系列名和发行号",
+      "raster": {
+        "mupdf": {
+          "raster_sha256": "e44d41f753c616a18eec04b9e192bf0d4986da959aca909625a3c127b02d9605",
+          "body_dark_fraction": 7.383059717140216e-06
+        },
+        "poppler": {
+          "raster_sha256": "0a4c87f78d69a6bba7ea8df54c716b9d5123a86e95ad7d9f727ce90b0dfcafae",
+          "body_dark_fraction": 8.121365688854238e-06
+        }
+      }
+    },
+    "282": {
+      "physical_page": 282,
+      "outcome": "confirmed_blank",
+      "reason": "仅留页脚的系列名和发行号",
+      "raster": {
+        "mupdf": {
+          "raster_sha256": "869038eda73d3fa5705e912e81bff92b3f05d7370ef9165f530eb94443b991c3",
+          "body_dark_fraction": 5.168141801998151e-06
+        },
+        "poppler": {
+          "raster_sha256": "2cf03864cc11a48e4005b37e1e24e21c29f3ecf68f815f303db26ccfe918703d",
+          "body_dark_fraction": 5.906447773712173e-06
+        }
+      }
+    },
+    "486": {
+      "physical_page": 486,
+      "outcome": "confirmed_blank",
+      "reason": "仅留页脚的系列名和发行号",
+      "raster": {
+        "mupdf": {
+          "raster_sha256": "1496459670f2b769640740d77a1e675e0dbaec8446627bfb99c1dfd88364a913",
+          "body_dark_fraction": 0.0
+        },
+        "poppler": {
+          "raster_sha256": "da52e354aab8938df050e133bdd30b2d35f44c446cb86477a71c2aa9bf4ac1f5",
+          "body_dark_fraction": 0.0
+        }
+      }
+    }
+  },
+  "alternate_citations": 8,
+  "agent_checks": {
+    "rows": 47,
+    "modelTests": 423,
+    "counts": {
+      "exact": 423,
+      "wrongPublication": 423,
+      "wrongModel": 47,
+      "wrongOption": 90,
+      "unknownOption": 90,
+      "uncertainOption": 90,
+      "contradictoryOption": 90
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "question": "图TL219前照灯调整每只灯有几个螺钉？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45图TL219用箭头标出一只前照灯的三个调整螺钉。原文说明松紧这些螺钉可分别改变灯光的上、下和侧向。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-07 / TL219 / Trois vis。 KB-MF-300-1856559M1-FR-P481-001"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL220前照灯调光时距校准屏多少米？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45步骤1把拖拉机对准墙或校准屏，原厂设定距离为2 m。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-07 / TL220 / Étape 1 / 2 mètres。 KB-MF-300-1856559M1-FR-P481-002"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL220编号1哪条线？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45把机罩的轴线投到墙面作为基准点，图TL220编号1是通过该记号的垂直中心线。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-07 / TL220 / Étapes 2–3 / Axe 1。 KB-MF-300-1856559M1-FR-P481-003"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL220编号2是什么线？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45图TL220编号2为水平定位线，按前照灯高度与编号1的中心垂线相交。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-07 / TL220 / Étape 4 / Axe 2。 KB-MF-300-1856559M1-FR-P481-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL220两个编号3怎么定？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45图TL220的两个编号3标在水平线上，分列中心垂线两侧且等距，间距与两只前照灯的实物间距相同。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-07 / TL220 / Étape 5 / Repères 3。 KB-MF-300-1856559M1-FR-P481-005"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL220编号4是哪项高度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45图TL220编号4对应图中地面至灯高水平线的高度，应以实车前照灯安装标高作墙面基准。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-07 / TL220 / Étape 4 / Hauteur 4。 KB-MF-300-1856559M1-FR-P481-006"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL221编号2是哪个部件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45图TL221编号2是前照灯电气接线插头，原厂灯泡拆卸第3步取下该连接器。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-08 / TL221 / Fiche 2。 KB-MF-300-1856559M1-FR-P481-010"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL221编号3是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45图TL221编号3为前照灯背部的橡胶围罩。取下接线插头后，原厂步骤4取下此罩以接近固定夹。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-08 / TL221 / Entourage 3。 KB-MF-300-1856559M1-FR-P481-011"
+    },
+    {
+      "model": "MF375",
+      "question": "14A-08卤素灯泡怎么拿？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-45警告，部分前照灯采用卤素灯泡，皮肤湿气可能使灯泡点亮时失效。原厂要求用干净布拿持，禁止手指直接触碰卤素灯泡。工作灯采用卤素时，第14A-49重复同一警告。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第481页，印刷第14A-45页，Émission 2，14A-08 / Attention / Ampoules halogènes。 同册补证 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Attention / Ampoules halogènes。 KB-MF-300-1856559M1-FR-P481-013"
+    },
+    {
+      "model": "MF375",
+      "question": "台阶式平台，没有驾驶室。14A-09仪表照明灯从哪边接近？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-46原册对带台阶开放平台的拖拉机说明，拆下仪表台两侧面板即可接近仪表照明灯。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认台阶式开放平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第482页，印刷第14A-46页，Émission 2，14A-09 / Lampes d’éclairage / Marchepieds。 KB-MF-300-1856559M1-FR-P482-001"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室，实车装有暖风系统。图TL1053编号2的暖风上风道有几颗螺栓？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-46图TL1053编号2为固定暖风上风道的四颗螺栓，编号3是上风道本体。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室且实装暖风系统。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第482页，印刷第14A-46页，Émission 2，14A-09 / TL1053 / Repères 2 et 3。 KB-MF-300-1856559M1-FR-P482-004"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室，实车装有暖风系统。图TL1053仪表台编号5是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-46图TL1053编号5为仪表台上面的两只螺母，原厂步骤4松开它们后再移动仪表台。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室且实装暖风系统。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第482页，印刷第14A-46页，Émission 2，14A-09 / TL1053 / Repère 5。 KB-MF-300-1856559M1-FR-P482-006"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1054仪表警示灯C位是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-46注明右下方备用灯位C平常不使用，其灯泡可作为备用件。图TL1054以仪表台背视图标明C的位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第462页，印刷第14A-26页，Émission 2，14A-01 / Essai 6 / Note a / Rechange。 同册补证 PDF物理第459页，印刷第14A-23页，Émission 2，14A-01 / Figure 2 / Dispositif M-F 3004。 同册补证 PDF物理第482页，印刷第14A-46页，Émission 2，14A-09 / TL1054 / Note / Repère C。 KB-MF-300-1856559M1-FR-P462-008"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1054仪表灯泡的空备用灯座怎么封？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-46警告更换仪表台灯泡时不得让空灯座敞开。借用C备用灯泡后，原厂要求用旧灯泡或胶带临时封住空备用灯座直到补换合适灯泡。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第482页，印刷第14A-46页，Émission 2，14A-09 / TL1054 / Attention / Prise non obturée。 KB-MF-300-1856559M1-FR-P482-011"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室。图TL1055的驾驶室顶灯罩往哪边转？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-46图TL1055顶灯拆卸时，灯罩先逆时针旋转解锁，再向上推并转动释放。装新灯泡、点亮试验通过后装回灯罩。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第482页，印刷第14A-46页，Émission 2，14A-10 / TL1055 / Cabochon。 KB-MF-300-1856559M1-FR-P482-012"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1056摇臂开关编号2是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-47图TL1056编号2为开关的接线插头，原印步骤2从需要维修的开关断开这些插头。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第483页，印刷第14A-47页，Émission 2，14A-11 / TL1056 / Repère 2。 KB-MF-300-1856559M1-FR-P483-003"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1057摇臂开关灯编号2是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-47图TL1057编号2为小灯座释放卡扣。原厂步骤4用小螺丝刀按该扣来从开关背部取小灯座。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第483页，印刷第14A-47页，Émission 2，14A-11 / TL1057 / Repère 2。 KB-MF-300-1856559M1-FR-P483-006"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1057摇臂开关灯编号4是什么灯泡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-47图TL1057编号4是无底座小灯泡，按原厂安装说明将灯泡直压入小灯座。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第483页，印刷第14A-47页，Émission 2，14A-11 / TL1057 / Repère 4。 KB-MF-300-1856559M1-FR-P483-008"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1058转向指示灯编号3灯座往哪边转？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-47图TL1058编号3是灯座。原厂拆卸第4步先向右转灯座，再拔出。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第483页，印刷第14A-47页，Émission 2，14A-12 / TL1058 / Repère 3。 KB-MF-300-1856559M1-FR-P483-012"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1058转向指示灯编号4是什么灯泡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-47图TL1058编号4是转向警示灯的无底座灯泡，原厂安装步骤把它压入支座。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第483页，印刷第14A-47页，Émission 2，14A-12 / TL1058 / Repère 4。 KB-MF-300-1856559M1-FR-P483-013"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1059是什么灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-49图号说明将物理第484页图1（TL1059）识别为尾灯和转向灯，或道路警示灯加尾灯的组合，按实车安装查对应灯泡。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Figure 1 / TL1059。 同册补证 PDF物理第484页，印刷第14A-48页，Émission 2，14A-13 / Figure 1 / TL1059。 KB-MF-300-1856559M1-FR-P485-001"
+    },
+    {
+      "model": "MF375",
+      "question": "台阶式平台，没有驾驶室。图TL1060是什么灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-49图号说明将物理第484页图2（TL1060）用于台阶开放平台车辆的示宽位置灯和转向灯。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认台阶式开放平台。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Figure 2 / TL1060。 同册补证 PDF物理第484页，印刷第14A-48页，Émission 2，14A-13 / Figure 2 / TL1060。 KB-MF-300-1856559M1-FR-P485-002"
+    },
+    {
+      "model": "MF375",
+      "question": "实车装有封闭式驾驶室。图TL864/3是什么灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-49图号说明将物理第484页图3（TL864/3）用于驾驶室型车辆的示宽位置灯和转向灯。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。以实车确认封闭式驾驶室。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Figure 3 / TL864/3。 同册补证 PDF物理第484页，印刷第14A-48页，Émission 2，14A-13 / Figure 3 / TL864/3。 KB-MF-300-1856559M1-FR-P485-003"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1122是什么灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-49图号说明将物理第484页图4（TL1122）识别为牌照灯示意，可核对双侧示图的灯泡和护罩。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Figure 4 / TL1122。 同册补证 PDF物理第484页，印刷第14A-48页，Émission 2，14A-13 / Figure 4 / TL1122。 KB-MF-300-1856559M1-FR-P485-004"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL923是什么灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-49图号说明将物理第484页图5（TL923）识别为工作照明灯，可据图核对取灯与灯罩组件关系。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Figure 5 / TL923。 同册补证 PDF物理第484页，印刷第14A-48页，Émission 2，14A-13 / Figure 5 / TL923。 KB-MF-300-1856559M1-FR-P485-005"
+    },
+    {
+      "model": "MF375",
+      "question": "图TL1061是什么灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第14A-49图号说明将物理第484页图6（TL1061）识别为道路警示灯，图示圆灯外罩移开后露出灯泡。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语原厂维修手册 1856 559 M1 Émission 2 所列 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第485页，印刷第14A-49页，Émission 2，14A-13 / Figure 6 / TL1061。 同册补证 PDF物理第484页，印刷第14A-48页，Émission 2，14A-13 / Figure 6 / TL1061。 KB-MF-300-1856559M1-FR-P485-006"
+    }
+  ]
+}

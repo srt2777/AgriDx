@@ -1357,6 +1357,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', mfCab],
+    ['mf300_heated_cab', mfCab && mfAuxiliaryEquipment(/暖风(?:系统|装置|设备)?|\bcab heater\b/i)],
     ['open_platform', mfOpenPlatform],
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
