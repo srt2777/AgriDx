@@ -62,6 +62,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_concentric_brakes: '同心式制动',
   mf300_tangential_brakes: '切向式制动',
   mf300_single_speed_pto: '单速动力输出轴',
+  mf300_ground_speed_540_pto: '单速540地速式动力输出轴',
   mf300_two_speed_pto: '双速动力输出轴',
   mf300_either_speed_pto: '单速动力输出轴',
   mf300_two_speed_mechanical_pto: '双速机械动力输出',
