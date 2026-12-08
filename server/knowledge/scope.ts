@@ -322,8 +322,8 @@ function withoutFastenerSizes(text: string): string {
   return text.replace(metricThread, (size: string, start: number) => {
     const before = text.slice(0, start);
     const after = text.slice(start + size.length);
-    if (/(?:机型|型号|拖拉机)[ \t:：]*(?:为|是)?[ \t]*$/u.test(before) ||
-        /^[ \t]*(?:型)?(?:拖拉机|机型|型号)/u.test(after)) return size;
+    if (/(?:机型|型号|拖拉机|\bmodel)[ \t:：]*(?:为|是)?[ \t]*$/iu.test(before) ||
+        /^[ \t]*(?:型)?(?:拖拉机|机型|型号|tractors?\b)/iu.test(after)) return size;
     const sentenceBefore = before.split(/[。；;！？?!\n]/u).at(-1) ?? '';
     const sentenceAfter = after.split(/[。；;！？?!\n]/u)[0];
     const torqueContext = /(?:紧固|拧紧|复紧|上紧|壳体.{0,8}(?:长度|规格))/.test(sentenceBefore) &&
@@ -343,10 +343,13 @@ function withoutFastenerSizes(text: string): string {
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
+    const namedTorqueRow = /专用(?:紧固)?(?:扭矩|力矩)表/.test(sentenceBefore) &&
+      /^\s*(?:供油管接头|前桥车架(?:装配|安装|固定)?)螺(?:钉|栓)/.test(sentenceAfter);
     // An independently printed pressure-test fitting uses the same notation as a short tractor model.
     const testFitting = /压力试验|测压|压力测试|9C-01/i.test(sentenceBefore + sentenceAfter) &&
       /快接|公头|母头|[阳阴]接头|\bquick coupling\b/i.test(sentenceBefore + sentenceAfter);
-    return part || tableCell || torqueTable || torqueContext || assemblyTorque || testFitting ? ' '.repeat(size.length) : size;
+    return part || tableCell || torqueTable || torqueContext || assemblyTorque || namedTorqueRow || testFitting ?
+      ' '.repeat(size.length) : size;
   });
 }
 
@@ -524,6 +527,14 @@ function modelMentions(text: string): ModelMention[] {
       if (/(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(source.slice(0, offset)) ||
           /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(source.slice(offset + label.length))) return label;
       return ' '.repeat(label.length);
+    })
+    // A nozzle timing diagram labels its opening pressures and axes P1/P2 and X1/Y1/X2/Y2.
+    .replace(/\b[pxy][12]\b/gi, (label, offset: number, source: string) => {
+      const diagramLookup = /(?:喷油嘴|喷嘴|针阀)[^。！？?]{0,18}(?:开度|升程|开启|压力)[^。！？?]{0,12}(?:图|坐标|曲线)/.test(source) &&
+        /坐标|图例|压力代号|图示|曲线/.test(source);
+      const model = /(?:型号|机型|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(source.slice(0, offset)) ||
+        /^\s*(?:型号|机型|拖拉机|车型|tractor\b)/i.test(source.slice(offset + label.length));
+      return diagramLookup && !model ? ' '.repeat(label.length) : label;
     })
     // Illustration numbers remain query terms, without becoming additional machine models.
     .replace(/(?<![a-z0-9-])(?:LVAL|LV)\d{5}(?![a-z0-9-])/gi, (code, offset: number, text: string) =>

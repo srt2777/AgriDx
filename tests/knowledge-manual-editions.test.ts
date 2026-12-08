@@ -927,3 +927,49 @@ test('MF300 differential lookup keeps bevel ratios scoped and shares confirmed b
     assert.match(wear.sourceNote, /PDF物理第217页.*PDF物理第229页/);
   }
 });
+
+test('L2501 nozzle diagrams retain printed pressure and axis labels in manual lookups', async () => {
+  const machine = { brand: '久保田', model: 'L2501', machineType: '拖拉机' };
+  const manual = '维修手册 9Y111-11210，KiSC 2014-09 A。';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+
+  for (const [question, answer] of [
+    ['喷油嘴开度图的 P1 与 P2 压力代号是什么？', /P1.*第一开启压力.*P2.*第二开启压力/],
+    ['喷油嘴开度左图的 X1 与 Y1 左图坐标是什么？', /X1.*凸轮角.*Y1.*喷射率/],
+    ['喷油嘴开度右图的 X2 与 Y2 右图坐标是什么？', /X2.*针阀升程.*Y2.*管内压力/],
+  ] as const) {
+    const content = manual + question;
+    assert.equal(resolveScope(content, machine).identityConflict, false);
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.match(diagnosticReply.understanding, answer);
+    assert.match(diagnosticReply.sourceNote ?? '', /9Y111-11210.*PDF物理第86页，印刷第1-M6页/);
+  }
+  assert.equal(resolveScope('机型 P1。喷油嘴开度图的压力代号是什么？', machine).identityConflict, true);
+  assert.equal(resolveScope('久保田 L2502。喷油嘴开度图的 P1 压力代号是什么？', machine).identityConflict, true);
+});
+
+test('L2501 special torque rows treat M12 and M16 as fastener sizes', async () => {
+  const machine = { brand: '久保田', model: 'L2501', machineType: '拖拉机' };
+  const manual = '维修手册 9Y111-11210，KiSC 2014-09 A。';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+
+  for (const [question, value] of [
+    ['查发动机专用扭矩表，M16 供油管接头螺钉的专用扭矩是多少？', '49–68 N·m'],
+    ['查发动机专用扭矩表，M12 前桥车架装配螺钉的专用扭矩是多少？', '103–117 N·m'],
+  ]) {
+    const content = manual + question;
+    assert.equal(resolveScope(content, machine).identityConflict, false);
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.ok(diagnosticReply.understanding.includes(value));
+    assert.match(diagnosticReply.sourceNote ?? '', /9Y111-11210.*PDF物理第97页，印刷第1-S9页/);
+  }
+  assert.equal(resolveScope(manual + '查专用扭矩表，机型 M12。', machine).identityConflict, true);
+});

@@ -3024,6 +3024,27 @@
       "base": "4.1.285",
       "version": "4.1.286",
       "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-engine-mechanism-91-nine-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.286",
+      "version": "4.1.287",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-engine-troubleshooting-101-four-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.287",
+      "version": "4.1.288",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-engine-specifications-108-six-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.288",
+      "version": "4.1.289",
+      "date": "2026-12-08"
     }
   ]
 }
