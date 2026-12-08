@@ -350,35 +350,35 @@
 - 手册要点：MF300 法语维修手册的转向总述写明该系列采用开中心静液压转向。
 - 图表查值：开中心转向、静液压转向＋结构、系统型式、原理｜MF300 法语维修手册的转向总述写明该系列采用开中心静液压转向。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，TL632 / Dispositif de Direction Orbitrol / Hydrostatique。
 
 ## KB-MF-300-1856559M1-FR-P320-007｜方向盘与车轮之间无机械联接
 
 - 手册要点：原册所述静液压转向是全助力系统。方向盘与拖拉机车轮之间没有直接机械联接。
 - 图表查值：方向盘和车轮、全液压转向＋连接、机械联接、为什么｜原册所述静液压转向是全助力系统。方向盘与拖拉机车轮之间没有直接机械联接。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / sans aucune connexion mécanique。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / sans aucune connexion mécanique。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，TL632 / Dispositif de Direction Orbitrol / Hydrostatique。
 
 ## KB-MF-300-1856559M1-FR-P320-008｜方向盘转动时转向器向转向缸相应一侧供油
 
 - 手册要点：正常供油时，方向盘转动使转向器把所需流量送到转向缸相应一侧。
 - 图表查值：转向器供油方向、转动方向盘＋油流、哪一侧、原理｜正常供油时，方向盘转动使转向器把所需流量送到转向缸相应一侧。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / actionnement du volant。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / actionnement du volant。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，TL632 / Dispositif de Direction Orbitrol / Volume d’huile。
 
 ## KB-MF-300-1856559M1-FR-P320-009｜方向盘不转动时开中心油流可通向下游
 
 - 手册要点：原册描述方向盘静止时，转向器允许油流流向回路中下一个用油装置。
 - 图表查值：方向盘静止、转向器中位＋供油、下游、油流｜原册描述方向盘静止时，转向器允许油流流向回路中下一个用油装置。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / volant immobile。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / volant immobile。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，TL632 / Dispositif de Direction Orbitrol / Volant immobile。
 
 ## KB-MF-300-1856559M1-FR-P320-010｜转向泵供油中断时转向器可由方向盘驱动作为手泵
 
 - 手册要点：原册写明没有机械连杆时，常规供油中断可由方向盘驱动转向器作手泵维持转向控制。该段属于工作原理。
 - 图表查值：转向失去泵供油、转向手泵、动力消失＋原理、如何维持、工作方式｜原册写明没有机械连杆时，常规供油中断可由方向盘驱动转向器作手泵维持转向控制。该段属于工作原理。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / pompe manuelle。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第320页，印刷第11A-3页，Émission 1，Description générale / pompe manuelle。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，TL632 / Dispositif de Direction Orbitrol / Pompe manuelle。
 
 ## KB-MF-300-1856559M1-FR-P320-011｜双泵带辅助液压的完整回路见12B章
 
@@ -644,7 +644,7 @@
 - 手册要点：原文说明泵来油道中的单向阀在转向动作时阻止车轮引起的压力尖峰传回主泵。
 - 图表查值：Orbitrol进油单向阀、转向泵止回阀＋功能、压力尖峰、回冲｜原文说明泵来油道中的单向阀在转向动作时阻止车轮引起的压力尖峰传回主泵。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第322页，印刷第11A-5页，Émission 1，Clapet non-retour / pics de pression。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第322页，印刷第11A-5页，Émission 1，Clapet non-retour / pics de pression。 同册补证 PDF物理第388页，印刷第12B-6页，Émission 1，TL632 / Dispositif de Direction Orbitrol / Anti-retour d’admission。
 
 ## KB-MF-300-1856559M1-FR-P322-015｜Orbitrol 在泵失压时由进油与回油通道间的旁通阀维持回路
 

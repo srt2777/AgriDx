@@ -2555,6 +2555,13 @@
       "base": "4.1.218",
       "version": "4.1.219",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-hydraulic-12b-flow-smp-88-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.219",
+      "version": "4.1.220",
+      "date": "2026-12-08"
     }
   ]
 }
