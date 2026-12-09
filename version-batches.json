@@ -3115,6 +3115,41 @@
       "base": "4.1.298",
       "version": "4.1.299",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-front-directory-133-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.299",
+      "version": "4.1.300",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-second-directory-128-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.300",
+      "version": "4.1.301",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-final-directory-131-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.301",
+      "version": "4.1.302",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-back-index-66-aliases-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.302",
+      "version": "4.1.303",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-tractor-directory-components-20261209",
+      "kind": "knowledge",
+      "base": "4.1.303",
+      "version": "4.1.304",
+      "date": "2026-12-09"
     }
   ]
 }
