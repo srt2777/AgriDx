@@ -3262,6 +3262,13 @@
       "base": "4.1.319",
       "version": "4.1.320",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-speed-torques-glossary-20261209",
+      "kind": "knowledge",
+      "base": "4.1.320",
+      "version": "4.1.321",
+      "date": "2026-12-09"
     }
   ]
 }
