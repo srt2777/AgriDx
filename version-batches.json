@@ -3339,6 +3339,20 @@
       "base": "4.1.330",
       "version": "4.1.331",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-index-three-four-20261209",
+      "kind": "knowledge",
+      "base": "4.1.331",
+      "version": "4.1.332",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-index-five-20261209",
+      "kind": "knowledge",
+      "base": "4.1.332",
+      "version": "4.1.333",
+      "date": "2026-12-09"
     }
   ]
 }
