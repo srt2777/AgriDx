@@ -3094,6 +3094,13 @@
       "base": "4.1.295",
       "version": "4.1.296",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-na-eu-acu-asu-eight-pages-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.296",
+      "version": "4.1.297",
+      "date": "2026-12-09"
     }
   ]
 }
