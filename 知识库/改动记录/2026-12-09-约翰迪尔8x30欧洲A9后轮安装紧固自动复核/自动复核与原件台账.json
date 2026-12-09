@@ -1,0 +1,1252 @@
+{
+  "independent_new": 45,
+  "alternate_citations": 0,
+  "fully_split_pages": 3,
+  "resulting_formal": 88824,
+  "resulting_sources": 499,
+  "page_proof": {
+    "222": {
+      "physical_page": 222,
+      "printed_page": "81-5",
+      "printed_pn": 222,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "782e2c73d2fb5534d43aded7512e4ca4b9cfe0617bcd76cd993eaf419a39db34",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P222-T001",
+        "KB-JD-8X30-OMAR287594-A9-P222-T002",
+        "KB-JD-8X30-OMAR287594-A9-P222-T003",
+        "KB-JD-8X30-OMAR287594-A9-P222-T004",
+        "KB-JD-8X30-OMAR287594-A9-P222-T005",
+        "KB-JD-8X30-OMAR287594-A9-P222-T006",
+        "KB-JD-8X30-OMAR287594-A9-P222-T007",
+        "KB-JD-8X30-OMAR287594-A9-P222-T008",
+        "KB-JD-8X30-OMAR287594-A9-P222-T009",
+        "KB-JD-8X30-OMAR287594-A9-P222-T010",
+        "KB-JD-8X30-OMAR287594-A9-P222-T011",
+        "KB-JD-8X30-OMAR287594-A9-P222-T012",
+        "KB-JD-8X30-OMAR287594-A9-P222-T013",
+        "KB-JD-8X30-OMAR287594-A9-P222-T014",
+        "KB-JD-8X30-OMAR287594-A9-P222-T015",
+        "KB-JD-8X30-OMAR287594-A9-P222-T027"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "223": {
+      "physical_page": 223,
+      "printed_page": "81-6",
+      "printed_pn": 223,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "7e2d83484901c33e5112b008664df5e11a3cfa3a67f1595dbb0244817097e838",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P222-T015",
+        "KB-JD-8X30-OMAR287594-A9-P223-T016",
+        "KB-JD-8X30-OMAR287594-A9-P223-T017",
+        "KB-JD-8X30-OMAR287594-A9-P223-T018",
+        "KB-JD-8X30-OMAR287594-A9-P223-T019",
+        "KB-JD-8X30-OMAR287594-A9-P223-T020",
+        "KB-JD-8X30-OMAR287594-A9-P223-T021",
+        "KB-JD-8X30-OMAR287594-A9-P223-T022",
+        "KB-JD-8X30-OMAR287594-A9-P223-T023",
+        "KB-JD-8X30-OMAR287594-A9-P223-T024",
+        "KB-JD-8X30-OMAR287594-A9-P223-T025",
+        "KB-JD-8X30-OMAR287594-A9-P223-T026",
+        "KB-JD-8X30-OMAR287594-A9-P222-T027",
+        "KB-JD-8X30-OMAR287594-A9-P223-T028",
+        "KB-JD-8X30-OMAR287594-A9-P223-T029"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "224": {
+      "physical_page": 224,
+      "printed_page": "81-7",
+      "printed_pn": 224,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "802195a1ec339b93c286db82b099230744f9d370c552f8ea58acd03eb1d81713",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P222-T027",
+        "KB-JD-8X30-OMAR287594-A9-P223-T028",
+        "KB-JD-8X30-OMAR287594-A9-P223-T029",
+        "KB-JD-8X30-OMAR287594-A9-P224-T030",
+        "KB-JD-8X30-OMAR287594-A9-P224-T031",
+        "KB-JD-8X30-OMAR287594-A9-P224-T032",
+        "KB-JD-8X30-OMAR287594-A9-P224-T033",
+        "KB-JD-8X30-OMAR287594-A9-P224-T034",
+        "KB-JD-8X30-OMAR287594-A9-P224-T035",
+        "KB-JD-8X30-OMAR287594-A9-P224-T036",
+        "KB-JD-8X30-OMAR287594-A9-P224-T037",
+        "KB-JD-8X30-OMAR287594-A9-P224-T038",
+        "KB-JD-8X30-OMAR287594-A9-P224-T039",
+        "KB-JD-8X30-OMAR287594-A9-P224-T040",
+        "KB-JD-8X30-OMAR287594-A9-P224-T041",
+        "KB-JD-8X30-OMAR287594-A9-P224-T042",
+        "KB-JD-8X30-OMAR287594-A9-P224-T043",
+        "KB-JD-8X30-OMAR287594-A9-P224-T044",
+        "KB-JD-8X30-OMAR287594-A9-P224-T045"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    }
+  },
+  "source_witnesses": [
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "左右换位与凹面方向",
+      "terms": "后轮左右换位、左右对调＋凹面、凹进、凹出",
+      "answer": "原书允许通过左右对调获得轮辋凹面向内或向外的轮距方案。",
+      "question": "后轮左右换位时凹面有什么位置？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "switched side to side. This provides either dished in or dished out condition."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T001"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "轮胎旋转方向",
+      "terms": "后轮左右换位、左右对调＋旋转方向、滚动方向",
+      "answer": "左右对调后仍须保持轮胎的正确旋转方向。",
+      "question": "后轮左右换位后轮胎旋转方向有什么要求？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Always maintain correct direction of tire rotation."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T002"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "单胎的运行最小轮距",
+      "terms": "单胎、单轮＋行驶最小轮距、运行最小轮距、最小允许轮距",
+      "answer": "原书禁止在单胎轮距小于 1520 mm（60 in.）时运行拖拉机。",
+      "question": "后单胎的运行最小轮距是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "tread width less than 1520 mm (60 in.)."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T003"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "挡泥板最小间隙",
+      "terms": "后轮胎、后轮＋挡泥板、翼子板＋最小间隙、间距",
+      "answer": "后轮胎与挡泥板 A 至少留 25 mm（1 in.）间隙。",
+      "question": "后轮与挡泥板最小间隙是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Tires must have at least 25 mm (1 in.) clearance with fenders (A)."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T004"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "普通后轮胎内距下限",
+      "terms": "后轮胎、后轮＋普通轮胎内距、轮胎间距下限",
+      "answer": "两后轮胎距离至少 1015 mm（40 in.）。原图 B 是拖拉机中心线，两侧轮胎距中心线相等。",
+      "question": "后轮胎普通轮胎内距的下限是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "tires must be at least 1015 mm (40 in.) with tires equal distances from tractor centerline (B)."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T005"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "限摆块上位的轮胎内距",
+      "terms": "限摆块、摆动限位块＋上位、上方＋轮胎内距、最小间距",
+      "answer": "限摆块在上位且允许摆动时，两轮胎至少相距 1090 mm（43 in.），以免干涉。",
+      "question": "限摆块在上位时两轮胎内距最小多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "minimum distance between tires must be 1090 mm (43 in.) to prevent interference."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T006"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "重载牵引时单胎内距上限",
+      "terms": "重载牵引、牵引重载＋单胎＋内距上限、最大内距",
+      "answer": "原书要求重载牵引时两单胎之间不超过 2800 mm（110 in.）。",
+      "question": "重载牵引的单胎内距上限是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Do not exceed 2800 mm (110 in.) between single tires for pulling heavy loads."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T007"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "后轮和农具之间的间隙",
+      "terms": "后轮、后胎＋农具、机具＋间隙、干涉",
+      "answer": "原书要求检查农具与后轮胎之间有足够间隙。",
+      "question": "检查后轮胎时如何核对与农具的间隙？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Check for adequate clearance between implement and rear tires."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T008"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "后径向胎充气过量",
+      "terms": "子午线轮胎、径向胎＋充气过量、胎压过高＋影响、后果",
+      "answer": "原书指出后径向胎充气过量会降低机器性能，正确胎压有利于牵引表现。",
+      "question": "后径向胎充气过量会有什么影响？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Using the correct inflation pressures will result in optimum tractive performance."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T009"
+    },
+    {
+      "section": "后轮、轮胎和轮距通用规定",
+      "numbers": [
+        222
+      ],
+      "title": "车轮螺栓松动时的运行禁令",
+      "terms": "后轮螺栓、车轮螺栓＋松动、未紧固＋运行、运转",
+      "answer": "后驱动轮安装段警告，车轮螺栓松动时禁止运行拖拉机。",
+      "question": "车轮螺栓松动时原书如何规定运行？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Never operate tractor with loose wheel bolts."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T010"
+    },
+    {
+      "section": "后驱动轮安装",
+      "numbers": [
+        222
+      ],
+      "title": "轮辋紧配孔和槽配孔",
+      "terms": "后轮安装、后驱动轮安装＋紧配孔、槽配孔＋位置、度",
+      "answer": "图 RXA0056891 中 A 为轮辋。紧配孔 B 比其余孔小，槽配孔 C 位于与 B 相隔 180° 的位置，用于帮助车轮居中。",
+      "question": "后驱动轮安装图的紧配孔、槽配孔位置相差多少度？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "One slot fit hole is 180° from the tight fit hole, for improved wheel centering."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T011"
+    },
+    {
+      "section": "后驱动轮安装",
+      "numbers": [
+        222
+      ],
+      "title": "安装手拧螺栓的顺序",
+      "terms": "后轮安装、后驱动轮安装＋手拧、手紧＋顺序、先后",
+      "answer": "先装入并手拧紧配孔 B 的螺栓，再装入并手拧槽配孔 C，随后手拧其余螺栓。",
+      "question": "后驱动轮安装手拧螺栓的顺序是什么？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Install and hand tighten bolt in the tight fit hole (B). Install and hand tighten bolt in the slot fit hole (C). Install and hand tighten remaining bolts."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T012"
+    },
+    {
+      "section": "后驱动轮安装",
+      "numbers": [
+        222
+      ],
+      "title": "安装后重复紧固一遍",
+      "terms": "后轮安装、后驱动轮安装＋紧固、紧扭＋重复、再次、几遍",
+      "answer": "后驱动轮安装段要求所有螺栓按规格紧固后，再按扭矩重新紧固一次。",
+      "question": "后驱动轮安装时紧固完是否需要再次紧固？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Tighten all bolts to torque again."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T013"
+    },
+    {
+      "section": "后驱动轮安装原印距离",
+      "numbers": [
+        222
+      ],
+      "title": "后驱动轮安装复紧的原印距离",
+      "terms": "后轮安装、后驱动轮安装＋复紧距离、行进距离＋原印、多少",
+      "answer": "安装段要求行驶 100 米后复紧。括号中的原印英制读数为 100 yd。",
+      "question": "后驱动轮安装后复紧距离的原印读数是多少？",
+      "entry_type": "资料核验",
+      "original_lines": [
+        "Drive tractor 100 meters (100 yd) and torque bolts."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T014"
+    },
+    {
+      "section": "后驱动轮安装与调节",
+      "numbers": [
+        222,
+        223
+      ],
+      "title": "后驱动轮套筒螺栓最终扭矩",
+      "terms": "后驱动轮套筒、后轮套筒＋最终扭矩、最终紧固扭矩",
+      "answer": "后驱动轮安装、调节两节均列套筒螺栓最终扭矩 600 N·m（445 lb-ft）。",
+      "question": "后驱动轮套筒螺栓的最终扭矩是多少？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Sleeve Bolts—Final Torque 600 N∙m (445 lb-ft)",
+        "Sleeve Bolts—Final Torque 600 N∙m (445 lb-ft)"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T015"
+    },
+    {
+      "section": "后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "后轮架空时禁止挂挡启动运转",
+      "terms": "后轮架空、后轮离地＋发动机运转、发动机运行＋挂挡、在挡",
+      "answer": "后轮离地时，原书禁止发动机在变速箱挂挡的情况下运转。机械前驱轮可能导致后轮脱离支撑。",
+      "question": "后轮架空时，变速箱挂挡可以让发动机运转吗？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Never run the engine with transmission in gear and rear wheels off the ground."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T016"
+    },
+    {
+      "section": "后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "转动车轴前的前驱与挡位",
+      "terms": "转动车轴、转动后桥＋MFWD、前驱＋空挡、挡位",
+      "answer": "调整后驱动轮需转动车轴时，先解除 MFWD，再将变速箱置于 NEUTRAL 空挡。",
+      "question": "转动车轴前 MFWD 要怎样处理，变速箱用哪个挡位？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Disengage MFWD and put transmission in NEUTRAL to rotate axle."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T017"
+    },
+    {
+      "section": "后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "调整后轮前保持齿条朝上",
+      "terms": "后驱动轮调节、后轮调节＋举升、抬起＋齿条、方向",
+      "answer": "原书要求在水平地面举升拖拉机，使后轴上的齿条朝上。",
+      "question": "后驱动轮调节举升时齿条朝哪个方向？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Raise the tractor on level ground with rack upward on the axle."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T018"
+    },
+    {
+      "section": "后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "松开套筒螺栓的程度",
+      "terms": "后驱动轮调节、后轮调节＋套筒螺栓＋松开、松多少",
+      "answer": "只松开 1–10 号套筒螺栓到能移动车轮的程度，保留螺栓在位。",
+      "question": "后驱动轮调节要松开套筒螺栓到什么程度？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Loosen (without removing) sleeve bolts (1—10) just enough to move wheel."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T019"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "小齿轮 A 移动车轮",
+      "terms": "后驱动轮调节、后轮调节＋小齿轮、齿轮A＋移动车轮、用途",
+      "answer": "图 RXA0056944 的小齿轮 A 用来把后驱动轮移到所需位置。",
+      "question": "后驱动轮调节里小齿轮 A 用于什么？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Turn pinion gear (A) to move wheel to desired position."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T020"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "双轮轮毂不装小齿轮",
+      "terms": "后驱动轮调节、后轮调节＋双轮轮毂、双胎轮毂＋小齿轮、齿轮A",
+      "answer": "在后驱动轮调节段，原书注明双轮轮毂没有该小齿轮。",
+      "question": "后驱动轮调节所提双轮轮毂是否装小齿轮？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Dual hub does not have pinion gear."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T021"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "普通后驱动轮的初紧扭矩",
+      "terms": "后驱动轮套筒、后轮套筒＋初始扭矩、初紧扭矩",
+      "answer": "后驱动轮调节段的套筒螺栓初始扭矩为 204 N·m（150 lb-ft）。",
+      "question": "后驱动轮套筒螺栓的初紧扭矩是多少？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Sleeve Bolts—Initial Torque 204 N∙m (150 lb-ft)"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T022"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "普通后驱动轮的中间扭矩",
+      "terms": "后驱动轮套筒、后轮套筒＋中间扭矩、中间紧固",
+      "answer": "后驱动轮调节段的套筒螺栓中间扭矩为 410 N·m（300 lb-ft）。",
+      "question": "后驱动轮套筒螺栓的中间扭矩是多少？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Sleeve Bolts—Intermediate Torque 410 N∙m (300 lb-ft)"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T023"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "初紧和中间紧固按原图编号",
+      "terms": "后驱动轮套筒、后轮套筒＋初紧顺序、中间紧固顺序、编号顺序",
+      "answer": "两轮紧固分别按图示 1 至 10 的数字顺序，先初始扭矩，再按同序到中间扭矩。",
+      "question": "后驱动轮套筒初紧和中间紧固的编号顺序是什么？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Tighten sleeve bolts in numerical order (1—10) to initial torque and then in numerical order (1—10) tighten to intermediate torque."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T024"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "调节套筒时星形复紧",
+      "terms": "后驱动轮套筒、后轮套筒＋星形复紧、星形顺序",
+      "answer": "按星形模式重复紧固，直到全部套筒螺栓均保持规定扭矩。",
+      "question": "后驱动轮套筒怎样进行星形复紧？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Repeat star shaped torquing pattern until ALL sleeve bolts maintain the proper torque."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T025"
+    },
+    {
+      "section": "普通后驱动轮调节",
+      "numbers": [
+        223
+      ],
+      "title": "调节后按最终扭矩复紧的距离",
+      "terms": "后驱动轮调节、后轮调节＋最终复紧、最终紧固＋距离、走多远",
+      "answer": "调节段要求行驶至少 100 米（110 yd），随后按所述程序紧至最终扭矩。",
+      "question": "后驱动轮调节后按最终扭矩复紧距离是多少？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Drive tractor a minimum of 100 meters (110 yd) and using previously described method tighten to final torque."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T026"
+    },
+    {
+      "section": "后轮螺栓复紧时间",
+      "numbers": [
+        222,
+        223,
+        224
+      ],
+      "title": "初期运行后复紧时点",
+      "terms": "后轮螺栓、后轮套筒＋运行首周、首次运行、初期运行＋复紧时间、哪几个时点、何时",
+      "answer": "安装、调节和重型双轮三段均要求在运行 3 小时、10 小时以及首周每天复查并紧固螺栓。",
+      "question": "后轮螺栓初期运行后复紧时间是哪些时点？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "3 HOURS, 10 HOURS, and DAILY for the first week of operation.",
+        "3 HOURS, 10 HOURS, and DAILY during the first week of operation.",
+        "3 HOURS, 10 HOURS, and DAILY during the first week of operation."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P222-T027"
+    },
+    {
+      "section": "车轮松动禁令",
+      "numbers": [
+        223,
+        224
+      ],
+      "title": "轮辋、车轮或轮毂松动的运行禁令",
+      "terms": "轮辋、轮毂＋松动、松开＋运行、使用",
+      "answer": "原书禁止在轮辋、车轮或轮毂松动时运行拖拉机。",
+      "question": "轮毂松动时原书如何规定运行？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Never operate tractor with a loose rim, wheel, or hub.",
+        "Never operate tractor with a loose rim, wheel, or hub."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T028"
+    },
+    {
+      "section": "内六角螺钉限制",
+      "numbers": [
+        223,
+        224
+      ],
+      "title": "两枚内六角螺钉保持原位",
+      "terms": "后轮调节、重型双轮＋内六角螺钉＋松开、拆卸、拆下",
+      "answer": "原书要求两枚内六角螺钉均保持原位，松开或拆除可能造成车轮卡死或损坏。",
+      "question": "后轮调节能否松开两枚内六角螺钉？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Do not loosen or remove the two allen head screws.",
+        "Do not loosen or remove the two allen head screws."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P223-T029"
+    },
+    {
+      "section": "重型双轮配置",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮的车轮和轮毂螺栓数量",
+      "terms": "重型双轮、重载双轮＋车轮螺栓数量、轮毂螺栓数量、几枚螺栓、几个螺栓",
+      "answer": "原书列 12 螺栓重型车轮，配 10 或 12 螺栓轮毂。紧固次序的数字铸在轮毂上。",
+      "question": "重型双轮车轮和轮毂各有几枚螺栓？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "heavy-duty wheels and 10 or 12 bolt hubs."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T030"
+    },
+    {
+      "section": "重型双轮配置",
+      "numbers": [
+        224
+      ],
+      "title": "10 螺栓与 12 螺栓轮毂的图示后轴",
+      "terms": "重型双轮、重载双轮＋图示后轴、车轴直径、图号",
+      "answer": "图 RXA0091580 和 RXA0097661 分别示出 10 螺栓与 12 螺栓重型轮毂，图注均为 120 mm 车轴。",
+      "question": "重型双轮两种轮毂的图示后轴直径是多少？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "Heavy-Duty Hub 12 Bolt (120 mm Axle)"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T031"
+    },
+    {
+      "section": "重型双轮配置",
+      "numbers": [
+        224
+      ],
+      "title": "重型轮毂与调节工具的限制",
+      "terms": "重型轮毂、重型双轮＋调节工具、调节器＋兼容、可以、适用",
+      "answer": "原书注明所述调节工具与重型轮毂不兼容。",
+      "question": "重型轮毂和这里的调节工具是否兼容？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "Adjusting tool is not compatible with heavy-duty wheel hub."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T032"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮调节期间保持变速箱脱挡",
+      "terms": "重型双轮、重载双轮＋调节＋发动机挂挡、挂挡运行",
+      "answer": "调整重型双轮时，原书禁止发动机在变速器挂挡的情况下运转。着地车轮可能把受支撑车轮拉离支架。",
+      "question": "重型双轮调节阶段对发动机挂挡有什么限制？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Never run the engine with transmission in gear when adjusting wheels."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T033"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "安装重型轮毂前清洁车轴",
+      "terms": "重型轮毂、重型双轮＋清洁、擦净＋车轴、轴表面",
+      "answer": "定位和安装轮毂、套筒前，从车轴表面清除漆、油脂、薄膜、锈蚀或碎屑。",
+      "question": "安装重型轮毂前要清洁车轴上的什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Clean any paint, grease, film, rust or debris from axle shafts"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T034"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型轮毂螺纹禁止润滑",
+      "terms": "重型轮毂、重型双轮＋螺纹、螺栓＋润滑、上油",
+      "answer": "原书禁止在重型轮毂帽螺栓或螺纹上施加任何润滑剂。",
+      "question": "重型双轮的轮毂螺纹能否上油润滑？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "DO NOT apply any lubricant to cap screws or threads."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T035"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮举升与支架",
+      "terms": "重型双轮、重载双轮＋举升、抬起＋支架、水平地面",
+      "answer": "在水平地面举升拖拉机，并用千斤顶支架撑稳。",
+      "question": "重型双轮调整举升时需要哪种支架？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Raise the tractor on level ground and support tractor with jackstands."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T036"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型轮毂松开螺栓范围",
+      "terms": "重型轮毂、重型双轮＋套筒螺栓＋松开、编号",
+      "answer": "只松开 1–10 号或 1–12 号套筒螺栓，使车轮能移动，保留螺栓在位。",
+      "question": "重型双轮要松开哪些套筒螺栓？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Loosen (without removing) sleeve bolts (1—10) or (1—12) just enough to move wheel."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T037"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮初紧前车轮与车轴垂直",
+      "terms": "重型双轮、重载双轮＋初紧前、初紧时＋垂直、车轴",
+      "answer": "移到所需位置以后，确认车轮与车轴垂直，再开始编号顺序初紧。",
+      "question": "重型双轮初紧前车轮与车轴保持什么关系？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "While making sure wheel is perpendicular to axle"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T038"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮帽螺栓初始扭矩",
+      "terms": "重型双轮、重载双轮＋初始扭矩、初紧扭矩",
+      "answer": "重型双轮车轮到轮毂的帽螺栓 A 初始扭矩为 405 N·m（300 lb-ft）。",
+      "question": "重型双轮的帽螺栓初始扭矩是多少？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Cap Screws (A)—Initial Torque 405 N∙m 300 lb-ft"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T039"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮帽螺栓最终扭矩",
+      "terms": "重型双轮、重载双轮＋最终扭矩、最终紧固扭矩",
+      "answer": "重型双轮车轮到轮毂的帽螺栓 A 最终扭矩为 610 N·m（450 lb-ft）。",
+      "question": "重型双轮的帽螺栓最终扭矩是多少？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Cap Screws (A)—Final Torque 610 N∙m 450 lb-ft"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T040"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮先按铸号初紧再按序终紧",
+      "terms": "重型双轮、重载双轮＋紧固顺序、紧固次序、编号顺序、初紧和终紧的顺序",
+      "answer": "按轮毂铸出的 1–10 或 1–12 顺序初紧，再按对应顺序紧到规定最终扭矩。",
+      "question": "重型双轮初紧和终紧的顺序是什么？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Tighten bolts (1—10) or (1—12) in numerical order to final torque specifiation."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T041"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮保持扭矩的星形复紧",
+      "terms": "重型双轮、重载双轮＋星形复紧、星形紧固",
+      "answer": "按照星形顺序反复紧固帽螺栓 A，直到全部保持对应扭矩。",
+      "question": "重型双轮怎样进行星形复紧？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Using a star shaped pattern, torque all wheel to hub cap screws (A)"
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T042"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮按编号复紧前的距离",
+      "terms": "重型双轮、重载双轮＋复紧距离、行驶距离、走多远",
+      "answer": "行驶至少 100 米（110 yd），然后按编号顺序将螺栓紧固至保持 610 N·m（450 lb-ft）。",
+      "question": "重型双轮复紧前需要行驶多远？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Drive tractor a minimum of 100 meters (110 yd) and tighten bolts in numerical order until bolts maintain torque of 610 N∙m (450 lb-ft)."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T043"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "重型双轮套筒松动运行后的更换",
+      "terms": "重型双轮、重载双轮＋套筒松动、松套筒＋4到5小时、4至5小时",
+      "answer": "原书要求重型双轮套筒松动已运行 4–5 小时的情况下更换套筒。",
+      "question": "重型双轮套筒松动运行4到5小时，原书要求怎么处理？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "wheel sleeve loose for 4-5 hours, it is necessary to replace sleeves."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T044"
+    },
+    {
+      "section": "重型双轮调节和紧固",
+      "numbers": [
+        224
+      ],
+      "title": "正常刮土机作业的扭矩复查频度",
+      "terms": "重型双轮、重载双轮＋刮土机、刮土作业＋复查频度、多久、每周",
+      "answer": "用于正常刮土机作业时，重型双轮帽螺栓扭矩至少每周检查一次。",
+      "question": "重型双轮用于正常刮土机作业多久复查一次扭矩？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "check torque a minimum of weekly if used for normal scraper operations."
+      ],
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P224-T045"
+    }
+  ],
+  "review": "经授权自动复核，通过。",
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 45,
+    "locatedRows": 45,
+    "counts": {
+      "matchingEdition": 225,
+      "wrongBook": 225,
+      "wrongIssue": 225,
+      "wrongMarket": 225,
+      "wrongSerial": 225,
+      "missingSerial": 225,
+      "wrongModel": 45,
+      "retrieved": 45
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮左右换位时凹面有什么位置？",
+      "pass": true,
+      "answer": "原书允许通过左右对调获得轮辋凹面向内或向外的轮距方案。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮左右换位后轮胎旋转方向有什么要求？",
+      "pass": true,
+      "answer": "左右对调后仍须保持轮胎的正确旋转方向。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后单胎的运行最小轮距是多少？",
+      "pass": true,
+      "answer": "原书禁止在单胎轮距小于 1520 mm（60 in.）时运行拖拉机。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮与挡泥板最小间隙是多少？",
+      "pass": true,
+      "answer": "后轮胎与挡泥板 A 至少留 25 mm（1 in.）间隙。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮胎普通轮胎内距的下限是多少？",
+      "pass": true,
+      "answer": "两后轮胎距离至少 1015 mm（40 in.）。原图 B 是拖拉机中心线，两侧轮胎距中心线相等。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。限摆块在上位时两轮胎内距最小多少？",
+      "pass": true,
+      "answer": "限摆块在上位且允许摆动时，两轮胎至少相距 1090 mm（43 in.），以免干涉。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重载牵引的单胎内距上限是多少？",
+      "pass": true,
+      "answer": "原书要求重载牵引时两单胎之间不超过 2800 mm（110 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。检查后轮胎时如何核对与农具的间隙？",
+      "pass": true,
+      "answer": "原书要求检查农具与后轮胎之间有足够间隙。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后径向胎充气过量会有什么影响？",
+      "pass": true,
+      "answer": "原书指出后径向胎充气过量会降低机器性能，正确胎压有利于牵引表现。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。车轮螺栓松动时原书如何规定运行？",
+      "pass": true,
+      "answer": "后驱动轮安装段警告，车轮螺栓松动时禁止运行拖拉机。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮、轮胎和轮距通用规定”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮安装图的紧配孔、槽配孔位置相差多少度？",
+      "pass": true,
+      "answer": "图 RXA0056891 中 A 为轮辋。紧配孔 B 比其余孔小，槽配孔 C 位于与 B 相隔 180° 的位置，用于帮助车轮居中。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮安装”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮安装手拧螺栓的顺序是什么？",
+      "pass": true,
+      "answer": "先装入并手拧紧配孔 B 的螺栓，再装入并手拧槽配孔 C，随后手拧其余螺栓。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮安装”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮安装时紧固完是否需要再次紧固？",
+      "pass": true,
+      "answer": "后驱动轮安装段要求所有螺栓按规格紧固后，再按扭矩重新紧固一次。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮安装”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮安装后复紧距离的原印读数是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，安装段要求行驶 100 米后复紧。括号中的原印英制读数为 100 yd。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮安装原印距离”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222页，印刷第81-5页 KB-JD-8X30-OMAR287594-A9-P222-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮套筒螺栓的最终扭矩是多少？",
+      "pass": true,
+      "answer": "后驱动轮安装、调节两节均列套筒螺栓最终扭矩 600 N·m（445 lb-ft）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮安装与调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222、223页，印刷第81-5、81-6页 KB-JD-8X30-OMAR287594-A9-P222-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮架空时，变速箱挂挡可以让发动机运转吗？",
+      "pass": true,
+      "answer": "后轮离地时，原书禁止发动机在变速箱挂挡的情况下运转。机械前驱轮可能导致后轮脱离支撑。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。转动车轴前 MFWD 要怎样处理，变速箱用哪个挡位？",
+      "pass": true,
+      "answer": "调整后驱动轮需转动车轴时，先解除 MFWD，再将变速箱置于 NEUTRAL 空挡。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮调节举升时齿条朝哪个方向？",
+      "pass": true,
+      "answer": "原书要求在水平地面举升拖拉机，使后轴上的齿条朝上。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮调节要松开套筒螺栓到什么程度？",
+      "pass": true,
+      "answer": "只松开 1–10 号套筒螺栓到能移动车轮的程度，保留螺栓在位。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮调节里小齿轮 A 用于什么？",
+      "pass": true,
+      "answer": "图 RXA0056944 的小齿轮 A 用来把后驱动轮移到所需位置。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮调节所提双轮轮毂是否装小齿轮？",
+      "pass": true,
+      "answer": "在后驱动轮调节段，原书注明双轮轮毂没有该小齿轮。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮套筒螺栓的初紧扭矩是多少？",
+      "pass": true,
+      "answer": "后驱动轮调节段的套筒螺栓初始扭矩为 204 N·m（150 lb-ft）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮套筒螺栓的中间扭矩是多少？",
+      "pass": true,
+      "answer": "后驱动轮调节段的套筒螺栓中间扭矩为 410 N·m（300 lb-ft）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮套筒初紧和中间紧固的编号顺序是什么？",
+      "pass": true,
+      "answer": "两轮紧固分别按图示 1 至 10 的数字顺序，先初始扭矩，再按同序到中间扭矩。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮套筒怎样进行星形复紧？",
+      "pass": true,
+      "answer": "按星形模式重复紧固，直到全部套筒螺栓均保持规定扭矩。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后驱动轮调节后按最终扭矩复紧距离是多少？",
+      "pass": true,
+      "answer": "调节段要求行驶至少 100 米（110 yd），随后按所述程序紧至最终扭矩。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“普通后驱动轮调节”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223页，印刷第81-6页 KB-JD-8X30-OMAR287594-A9-P223-T026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P222-T027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮螺栓初期运行后复紧时间是哪些时点？",
+      "pass": true,
+      "answer": "安装、调节和重型双轮三段均要求在运行 3 小时、10 小时以及首周每天复查并紧固螺栓。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“后轮螺栓复紧时间”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第222、223、224页，印刷第81-5、81-6、81-7页 KB-JD-8X30-OMAR287594-A9-P222-T027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。轮毂松动时原书如何规定运行？",
+      "pass": true,
+      "answer": "原书禁止在轮辋、车轮或轮毂松动时运行拖拉机。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“车轮松动禁令”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223、224页，印刷第81-6、81-7页 KB-JD-8X30-OMAR287594-A9-P223-T028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P223-T029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后轮调节能否松开两枚内六角螺钉？",
+      "pass": true,
+      "answer": "原书要求两枚内六角螺钉均保持原位，松开或拆除可能造成车轮卡死或损坏。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“内六角螺钉限制”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第223、224页，印刷第81-6、81-7页 KB-JD-8X30-OMAR287594-A9-P223-T029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮车轮和轮毂各有几枚螺栓？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列 12 螺栓重型车轮，配 10 或 12 螺栓轮毂。紧固次序的数字铸在轮毂上。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮配置”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮两种轮毂的图示后轴直径是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 RXA0091580 和 RXA0097661 分别示出 10 螺栓与 12 螺栓重型轮毂，图注均为 120 mm 车轴。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮配置”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T032",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型轮毂和这里的调节工具是否兼容？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书注明所述调节工具与重型轮毂不兼容。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮配置”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮调节阶段对发动机挂挡有什么限制？",
+      "pass": true,
+      "answer": "调整重型双轮时，原书禁止发动机在变速器挂挡的情况下运转。着地车轮可能把受支撑车轮拉离支架。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T034",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。安装重型轮毂前要清洁车轴上的什么？",
+      "pass": true,
+      "answer": "定位和安装轮毂、套筒前，从车轴表面清除漆、油脂、薄膜、锈蚀或碎屑。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮的轮毂螺纹能否上油润滑？",
+      "pass": true,
+      "answer": "原书禁止在重型轮毂帽螺栓或螺纹上施加任何润滑剂。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮调整举升时需要哪种支架？",
+      "pass": true,
+      "answer": "在水平地面举升拖拉机，并用千斤顶支架撑稳。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮要松开哪些套筒螺栓？",
+      "pass": true,
+      "answer": "只松开 1–10 号或 1–12 号套筒螺栓，使车轮能移动，保留螺栓在位。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮初紧前车轮与车轴保持什么关系？",
+      "pass": true,
+      "answer": "移到所需位置以后，确认车轮与车轴垂直，再开始编号顺序初紧。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮的帽螺栓初始扭矩是多少？",
+      "pass": true,
+      "answer": "重型双轮车轮到轮毂的帽螺栓 A 初始扭矩为 405 N·m（300 lb-ft）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T040",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮的帽螺栓最终扭矩是多少？",
+      "pass": true,
+      "answer": "重型双轮车轮到轮毂的帽螺栓 A 最终扭矩为 610 N·m（450 lb-ft）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T040"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T041",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮初紧和终紧的顺序是什么？",
+      "pass": true,
+      "answer": "按轮毂铸出的 1–10 或 1–12 顺序初紧，再按对应顺序紧到规定最终扭矩。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T041"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T042",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮怎样进行星形复紧？",
+      "pass": true,
+      "answer": "按照星形顺序反复紧固帽螺栓 A，直到全部保持对应扭矩。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T042"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T043",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮复紧前需要行驶多远？",
+      "pass": true,
+      "answer": "行驶至少 100 米（110 yd），然后按编号顺序将螺栓紧固至保持 610 N·m（450 lb-ft）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T043"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T044",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮套筒松动运行4到5小时，原书要求怎么处理？",
+      "pass": true,
+      "answer": "原书要求重型双轮套筒松动已运行 4–5 小时的情况下更换套筒。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T044"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P224-T045",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。重型双轮用于正常刮土机作业多久复查一次扭矩？",
+      "pass": true,
+      "answer": "用于正常刮土机作业时，重型双轮帽螺栓扭矩至少每周检查一次。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“重型双轮调节和紧固”章节及相应轮毂、轮胎和实机配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第224页，印刷第81-7页 KB-JD-8X30-OMAR287594-A9-P224-T045"
+    }
+  ],
+  "regression_pass": 56
+}
