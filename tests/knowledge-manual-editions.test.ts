@@ -116,6 +116,17 @@ test('A8 accepts a read-only comparison of two printed code rows within the name
   const printed = await ask(header + comparison);
   assert.match(printed.understanding, /PTO Remote Enable Fault.*PTO Remote Enable Switch Conflict/);
   assert.match(printed.sourceNote ?? '', /PDF物理第430、431页/);
+  for (const [edition, pages] of [
+    ['北美版，随车手册 OMAR259982 A8。', '431、432'],
+    ['欧洲版，随车手册 OMAR259991 A8。', '417、418'],
+  ]) {
+    const regional = await ask(edition + comparison);
+    assert.match(regional.understanding, /PTO Remote Enable Fault.*PTO Remote Enable Switch Conflict/);
+    const locator = new RegExp(`PDF物理第${pages}页`);
+    assert.match(regional.sourceNote ?? '', locator);
+    const regionalDiagnosis = await ask(edition + '仪表报码 CLC 523907.2，是哪里坏了？');
+    assert.doesNotMatch(regionalDiagnosis.sourceNote ?? '', locator);
+  }
   const wrongMarket = await ask(header.replace('英文出口版', '北美版') + comparison);
   assert.doesNotMatch(wrongMarket.sourceNote ?? '', /PDF物理第430、431页/);
   const diagnosis = await ask(header + '仪表报码 CLC 523907.2，是哪里坏了？');
