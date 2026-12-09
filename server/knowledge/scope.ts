@@ -333,7 +333,7 @@ function withoutFastenerSizes(text: string): string {
     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺柱|螺丝|紧固件)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
       /^[ \t]*(?:的)?(?:ISO[ \t]+)?(?:通用|普通|细牙|粗牙|公制|(?:内|外)?六角头?|法兰头?|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|(?:内|外)?螺纹|螺杆|螺柱|螺丝|紧固件)/iu.test(after);
     // A table query can put the strength class and head shape before the part name.
-    const fastenerClass = /^[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
+    const fastenerClass = /^[ \t]*(?:尺寸[ \t]*)?[、，,]?[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
     const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
       (/公制\s*$/.test(sentenceBefore) ||
         /螺栓|螺母|螺钉|紧固件|紧固扭矩/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36)));

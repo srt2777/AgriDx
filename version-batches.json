@@ -3101,6 +3101,13 @@
       "base": "4.1.296",
       "version": "4.1.297",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-speed-fasteners-276-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.297",
+      "version": "4.1.298",
+      "date": "2026-12-09"
     }
   ]
 }
