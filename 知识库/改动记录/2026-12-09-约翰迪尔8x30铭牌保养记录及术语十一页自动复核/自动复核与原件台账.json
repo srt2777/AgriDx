@@ -1,0 +1,1305 @@
+{
+  "independent_new": 100,
+  "retained_page_citations": 0,
+  "linked_page_citations": 5,
+  "fully_split_pages": 11,
+  "resulting_formal": 87705,
+  "page_proof": {
+    "468": {
+      "physical_page": 468,
+      "printed_page": "145-1",
+      "printed_pn": 462,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "023efcce172dd38a2742be63623b92f6ce12f70ea0f82cb8579e5f239e94d604",
+      "raster_sha256": "b375378cbb0f3dfb595d2c411875faa2dd3703f8f4d73dd57360403e31ba4fa3",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P468-I001",
+        "KB-JD-8X30-OMAR259985-A8-P468-I002",
+        "KB-JD-8X30-OMAR259985-A8-P468-I003",
+        "KB-JD-8X30-OMAR259985-A8-P468-I004",
+        "KB-JD-8X30-OMAR259985-A8-P468-I005"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [],
+      "fully_split": true
+    },
+    "469": {
+      "physical_page": 469,
+      "printed_page": "145-2",
+      "printed_pn": 463,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "60761ac4d3510048d4bbc10c0abbf97ae504c049fb6b623a8aa338fbf2e76990",
+      "raster_sha256": "2cb583a8dd3d03d532b3af282cde0ce554eb7f4e935d45b21e526d67803ecff4",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P469-I001",
+        "KB-JD-8X30-OMAR259985-A8-P469-I002",
+        "KB-JD-8X30-OMAR259985-A8-P469-I003"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [],
+      "fully_split": true
+    },
+    "470": {
+      "physical_page": 470,
+      "printed_page": "145-3",
+      "printed_pn": 464,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "ce87c9cd29d2af78814a9398289020d9d58dedb9cd9b82384ec99b3814c532f1",
+      "raster_sha256": "03e33fde2d9a1d91d205d17774344fa03bc7706284915300a257b850a153d896",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P470-I001",
+        "KB-JD-8X30-OMAR259985-A8-P470-I002"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [],
+      "fully_split": true
+    },
+    "471": {
+      "physical_page": 471,
+      "printed_page": "145-4",
+      "printed_pn": 465,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "4f67e0047510e3d64dffcfade53feb1bd38dea6f0108e1d7db1387df55511b16",
+      "raster_sha256": "3c2fb17753b92c8a90c6c47c57ff22128d9fb91eb0c7f08d30945bd16742e8a2",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P471-I001",
+        "KB-JD-8X30-OMAR259985-A8-P471-I002"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [],
+      "fully_split": true
+    },
+    "472": {
+      "physical_page": 472,
+      "printed_page": "145-5",
+      "printed_pn": 466,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "8a798fbd3ab9e40772fd5d9e732fff7b8e19699885b3f5aabfa372fa09f23b5c",
+      "raster_sha256": "353d1cfa73e7fc31b83ee4af1e58cd7af046282ad620091e876edd1c397de818",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P472-I001",
+        "KB-JD-8X30-OMAR259985-A8-P472-I002",
+        "KB-JD-8X30-OMAR259985-A8-P472-I003",
+        "KB-JD-8X30-OMAR259985-A8-P472-I004",
+        "KB-JD-8X30-OMAR259985-A8-P472-I005",
+        "KB-JD-8X30-OMAR259985-A8-P472-I006",
+        "KB-JD-8X30-OMAR259985-A8-P472-I007",
+        "KB-JD-8X30-OMAR259985-A8-P472-I008",
+        "KB-JD-8X30-OMAR259985-A8-P472-I009",
+        "KB-JD-8X30-OMAR259985-A8-P472-I010"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P468-I004"
+      ],
+      "fully_split": true
+    },
+    "473": {
+      "physical_page": 473,
+      "printed_page": "150-1",
+      "printed_pn": 467,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "6eafc01d4aa32b98989c8355d8b64971934360bc8e7c18e9db3b8bf67f1c6f6f",
+      "raster_sha256": "09cff775876782ab0a7634eadca2383f94e5794d49a629261d3a5a912d79f42d",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P473-I001",
+        "KB-JD-8X30-OMAR259985-A8-P473-I002",
+        "KB-JD-8X30-OMAR259985-A8-P473-I003",
+        "KB-JD-8X30-OMAR259985-A8-P473-I004",
+        "KB-JD-8X30-OMAR259985-A8-P473-I005",
+        "KB-JD-8X30-OMAR259985-A8-P473-I006",
+        "KB-JD-8X30-OMAR259985-A8-P473-I007",
+        "KB-JD-8X30-OMAR259985-A8-P473-I008",
+        "KB-JD-8X30-OMAR259985-A8-P473-I009",
+        "KB-JD-8X30-OMAR259985-A8-P473-I010",
+        "KB-JD-8X30-OMAR259985-A8-P473-I011",
+        "KB-JD-8X30-OMAR259985-A8-P473-I012",
+        "KB-JD-8X30-OMAR259985-A8-P473-I013",
+        "KB-JD-8X30-OMAR259985-A8-P473-I014",
+        "KB-JD-8X30-OMAR259985-A8-P473-I015",
+        "KB-JD-8X30-OMAR259985-A8-P473-I016"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [],
+      "fully_split": true
+    },
+    "474": {
+      "physical_page": 474,
+      "printed_page": "150-2",
+      "printed_pn": 468,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "3a1d4aeb92895b8d1d73440737d7efa02ee80e0dd9d77c5e03242ac8fcbeb455",
+      "raster_sha256": "ae1a32396c1e26b702c93a05f152432764e4c4b8077b6c4ec5cd5e7290f94733",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P474-I001",
+        "KB-JD-8X30-OMAR259985-A8-P474-I002",
+        "KB-JD-8X30-OMAR259985-A8-P474-I003",
+        "KB-JD-8X30-OMAR259985-A8-P474-I004"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P473-I016"
+      ],
+      "fully_split": true
+    },
+    "475": {
+      "physical_page": 475,
+      "printed_page": "150-3",
+      "printed_pn": 469,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "e02d42ef32d91a182c75030106b7611e5d25bf0ba409647289b920dc82631a77",
+      "raster_sha256": "69be339f4c2334cdf9a097524c9eab37029315c52232e85372ae15f9963c79bf",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P475-I001",
+        "KB-JD-8X30-OMAR259985-A8-P475-I002",
+        "KB-JD-8X30-OMAR259985-A8-P475-I003",
+        "KB-JD-8X30-OMAR259985-A8-P475-I004",
+        "KB-JD-8X30-OMAR259985-A8-P475-I005",
+        "KB-JD-8X30-OMAR259985-A8-P475-I006",
+        "KB-JD-8X30-OMAR259985-A8-P475-I007",
+        "KB-JD-8X30-OMAR259985-A8-P475-I008",
+        "KB-JD-8X30-OMAR259985-A8-P475-I009",
+        "KB-JD-8X30-OMAR259985-A8-P475-I010"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P473-I016"
+      ],
+      "fully_split": true
+    },
+    "476": {
+      "physical_page": 476,
+      "printed_page": "150-4",
+      "printed_pn": 470,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "67c8e440742b00b8b0e6f57c3ea54585459fcbe02b6ece070feb293d8d874eb4",
+      "raster_sha256": "8ff30532a2a6ee0953913d00ab486a5fab3d108f13f7562b954087f46f223afe",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P476-I001",
+        "KB-JD-8X30-OMAR259985-A8-P476-I002",
+        "KB-JD-8X30-OMAR259985-A8-P476-I003",
+        "KB-JD-8X30-OMAR259985-A8-P476-I004",
+        "KB-JD-8X30-OMAR259985-A8-P476-I005",
+        "KB-JD-8X30-OMAR259985-A8-P476-I006",
+        "KB-JD-8X30-OMAR259985-A8-P476-I007"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P473-I016"
+      ],
+      "fully_split": true
+    },
+    "477": {
+      "physical_page": 477,
+      "printed_page": "150-5",
+      "printed_pn": 471,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "b935eda74de027a4d0d9ebab66382b567f1152d18822b6a329e636fa6fb0c00f",
+      "raster_sha256": "43f00bef5cc6a9c07f940a10dbdcbcc1360363a44e828f933d36ccfc3c21c6e5",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P477-I001"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P473-I016"
+      ],
+      "fully_split": true
+    },
+    "478": {
+      "physical_page": 478,
+      "printed_page": "155-1",
+      "printed_pn": 472,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "6b4459254a82cb10d94a0f3261bb43b7644569ada0dc5afdffad0d3398b859be",
+      "raster_sha256": "2e776672cffd2b01b3c87df0032c191f177f1bfeb61d48a0810e53c5d0b3fbf1",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P478-I001",
+        "KB-JD-8X30-OMAR259985-A8-P478-I002",
+        "KB-JD-8X30-OMAR259985-A8-P478-I003",
+        "KB-JD-8X30-OMAR259985-A8-P478-I004",
+        "KB-JD-8X30-OMAR259985-A8-P478-I005",
+        "KB-JD-8X30-OMAR259985-A8-P478-I006",
+        "KB-JD-8X30-OMAR259985-A8-P478-I007",
+        "KB-JD-8X30-OMAR259985-A8-P478-I008",
+        "KB-JD-8X30-OMAR259985-A8-P478-I009",
+        "KB-JD-8X30-OMAR259985-A8-P478-I010",
+        "KB-JD-8X30-OMAR259985-A8-P478-I011",
+        "KB-JD-8X30-OMAR259985-A8-P478-I012",
+        "KB-JD-8X30-OMAR259985-A8-P478-I013",
+        "KB-JD-8X30-OMAR259985-A8-P478-I014",
+        "KB-JD-8X30-OMAR259985-A8-P478-I015",
+        "KB-JD-8X30-OMAR259985-A8-P478-I016",
+        "KB-JD-8X30-OMAR259985-A8-P478-I017",
+        "KB-JD-8X30-OMAR259985-A8-P478-I018",
+        "KB-JD-8X30-OMAR259985-A8-P478-I019",
+        "KB-JD-8X30-OMAR259985-A8-P478-I020",
+        "KB-JD-8X30-OMAR259985-A8-P478-I021",
+        "KB-JD-8X30-OMAR259985-A8-P478-I022",
+        "KB-JD-8X30-OMAR259985-A8-P478-I023",
+        "KB-JD-8X30-OMAR259985-A8-P478-I024",
+        "KB-JD-8X30-OMAR259985-A8-P478-I025",
+        "KB-JD-8X30-OMAR259985-A8-P478-I026",
+        "KB-JD-8X30-OMAR259985-A8-P478-I027",
+        "KB-JD-8X30-OMAR259985-A8-P478-I028",
+        "KB-JD-8X30-OMAR259985-A8-P478-I029",
+        "KB-JD-8X30-OMAR259985-A8-P478-I030",
+        "KB-JD-8X30-OMAR259985-A8-P478-I031",
+        "KB-JD-8X30-OMAR259985-A8-P478-I032",
+        "KB-JD-8X30-OMAR259985-A8-P478-I033",
+        "KB-JD-8X30-OMAR259985-A8-P478-I034",
+        "KB-JD-8X30-OMAR259985-A8-P478-I035",
+        "KB-JD-8X30-OMAR259985-A8-P478-I036",
+        "KB-JD-8X30-OMAR259985-A8-P478-I037",
+        "KB-JD-8X30-OMAR259985-A8-P478-I038",
+        "KB-JD-8X30-OMAR259985-A8-P478-I039",
+        "KB-JD-8X30-OMAR259985-A8-P478-I040"
+      ],
+      "retained_existing_entries": [],
+      "linked_existing_entries": [],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "independent": 100,
+    "locatedRows": 100,
+    "counts": {
+      "matchingEdition": 500,
+      "wrongBook": 500,
+      "wrongIssue": 500,
+      "wrongMarket": 500,
+      "wrongModel": 100,
+      "retrieved": 100,
+      "wrongConfiguration": 20,
+      "missingConfiguration": 20,
+      "wrongDrive": 20,
+      "missingDrive": 20
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P468-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。铭牌编号中的字符用来识别哪些对象？",
+      "pass": true,
+      "answer": "这本手册的图表记载，铭牌冲印的字母和数字用于识别相应部件或总成。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第468页，印刷第145-1页，页脚 PN=462。 KB-JD-8X30-OMAR259985-A8-P468-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P468-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。订件时需要提供铭牌的哪些字符？",
+      "pass": true,
+      "answer": "这本手册的图表记载，订购零件或用约翰迪尔产品支持计划辨认拖拉机及部件时，需要铭牌的全部字母和数字。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第468页，印刷第145-1页，页脚 PN=462。 KB-JD-8X30-OMAR259985-A8-P468-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P468-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。失窃后铭牌编号有什么追查用途？",
+      "pass": true,
+      "answer": "这本手册的图表记载，设备失窃时，执法机关可用完整铭牌字符追查拖拉机。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第468页，印刷第145-1页，页脚 PN=462。 KB-JD-8X30-OMAR259985-A8-P468-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P468-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。铭牌字符的登记办法和单独备份怎么安排？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在手册对应照片旁准确登记所有字符，并将最新整机及部件序列号清单另存于安全地点。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第468页，印刷第145-1页，页脚 PN=462。；PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P468-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P468-I005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。整机识别号牌在拖拉机什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，整机识别号牌 A 位于拖拉机后部悬挂架。原图为 RXA0078595。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第468页，印刷第145-1页，页脚 PN=462。 KB-JD-8X30-OMAR259985-A8-P468-I005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P469-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。发动机序列号牌在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，发动机识别牌 A 位于发动机左侧，靠近起动机。原图为 RXA0082152。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第469页，印刷第145-2页，页脚 PN=463。 KB-JD-8X30-OMAR259985-A8-P469-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P469-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。驾驶室序列号牌在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，驾驶室识别牌位于驾驶室右下角。原图为 RXA0068539。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第469页，印刷第145-2页，页脚 PN=463。 KB-JD-8X30-OMAR259985-A8-P469-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P469-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。PST 动力换挡变速箱的序列号在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，PST 变速箱识别号 A 位于变速箱右后侧、空调压缩机下方。原图为 RXA0071134。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 须核对相符变速箱配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第469页，印刷第145-2页，页脚 PN=463。 KB-JD-8X30-OMAR259985-A8-P469-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P470-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。IVT 无级变速箱的序列号在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，IVT 变速箱识别号 A 位于变速箱右侧，在空气滤清器安装支架下方约 15.2 cm（6 in.）。原图为 RXA0079746。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 须核对相符变速箱配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第470页，印刷第145-3页，页脚 PN=464。 KB-JD-8X30-OMAR259985-A8-P470-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P470-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车为 4WD 四轮驱动。1300 MFWD 前桥序列号在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，装有 1300 MFWD 前桥时，识别号 A 位于该桥壳右侧。原图为 RXA0071136。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 限实车装有对应型号的机械前驱桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第470页，印刷第145-3页，页脚 PN=464。 KB-JD-8X30-OMAR259985-A8-P470-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P471-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车为 4WD 四轮驱动。1500 MFWD 前桥序列号在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，装有 1500 MFWD 前桥时，识别号 A 冲印在该桥壳右侧。原图为 RXA0087889。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 限实车装有对应型号的机械前驱桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第471页，印刷第145-4页，页脚 PN=465。 KB-JD-8X30-OMAR259985-A8-P471-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P471-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有悬浮前桥。独立连杆悬挂桥的前桥序列号在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，装有独立连杆悬挂桥时，识别号 A 位于拖拉机右侧。原图为 RXA0078601。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 限实车装有相符前桥悬挂。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第471页，印刷第145-4页，页脚 PN=465。 KB-JD-8X30-OMAR259985-A8-P471-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。怎样安排权属证据的铭牌检查？",
+      "pass": true,
+      "answer": "这本手册的图表记载，定期确认识别牌仍在原位。发现篡改迹象时报告执法机关，并订购替代铭牌。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。权属证据能否用自编编号补充？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书建议可用自有编号系统给机器加标记，作为补充权属证据。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。权属证据需保留哪种彩色照片？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书建议给每台机器从几个角度拍摄彩色照片。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。设备防盗可采用什么防破坏装置措施？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书将安装防破坏装置列入机器保管防盗措施。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。防盗停放时农具放在什么位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，设备停放时将所挂农具降到地面。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。设备防盗时的轮距设置是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书防盗段建议按允许的最宽位置设定轮距，以增加整机被装载的难度。具体调节按轮距章节和实机配置。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。设备防盗时钥匙和蓄电池如何处理？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书防盗段列出取走钥匙和拆取蓄电池。蓄电池拆取查对应电气保养步骤。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。室内停放防盗时怎么处理库门？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书要求锁好库房，并把大型机具布置在设备出入口前。现场布置应遵守疏散和消防要求。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。室外设备防盗停放的场地条件是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书建议将机器停放在照明良好并设围栏的区域。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P472-I010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。设备失窃的通报对象有哪些？",
+      "pass": true,
+      "answer": "这本手册的图表记载，记录可疑活动，失窃立即向执法机关报告，并将损失告知约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第472页，印刷第145-5页，页脚 PN=466。 KB-JD-8X30-OMAR259985-A8-P472-I010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录中，发动机机油和滤清器的更换周期是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列更换发动机机油和滤清器。采用 John Deere Plus-50 机油和 John Deere 滤清器时，原书允许将本项间隔延至 375 小时。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录的手动制动检查是什么要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列检查手动制动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录要从燃油箱和集油槽放液吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列给燃油箱与集油槽放液。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录要检查哪些车轮螺栓？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列检查车轮配重螺栓和车轮螺栓。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录里有空挡起动系统检查吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列检查空挡起动系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录里变速箱驻车位置检查要求是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列检查变速箱 PARK 位置。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时记录中驾驶室空气滤清器要清洁哪两类？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列清洁驾驶室空气滤清器及循环空气滤清器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时记录中 MFWD前桥的前桥部件要润滑吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列润滑 MFWD 或独立连杆悬挂前桥部件。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录里独立连杆悬挂的外部润滑嘴需要处理吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列润滑独立连杆悬挂的外部润滑嘴。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录如何列出 MFWD 万向节润滑？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列润滑 MFWD 或独立连杆悬挂的万向节。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车为 2WD 两轮驱动。250小时保养记录中的两驱前轮轴承需要润滑吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列润滑两轮驱动车型的前轮轴承。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 限实车两驱配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有前悬挂。250小时记录的前悬挂部件润滑项是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列润滑前悬挂部件，按装有该部件的配置核对。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 限实车装有前悬挂。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录里 MFWD差速器壳的油位需要检查吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列检查 MFWD 差速器壳油位。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。250小时保养记录里 MFWD轮毂的油位需要检查吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，250 小时记录列检查 MFWD 和／或独立连杆悬挂轮毂油位。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。500小时保养记录里两只燃油滤清器的更换周期是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，500 小时记录规定更换两只燃油滤清器。500 小时或每年，以先到者为准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。 KB-JD-8X30-OMAR259985-A8-P473-I015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P474-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。750小时保养记录中的进气系统检查项是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，750 小时保养记录列检查进气系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第474页，印刷第150-2页，页脚 PN=468。 KB-JD-8X30-OMAR259985-A8-P474-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P474-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。750小时保养记录里冷却液试纸检测有什么要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，750 小时保养记录列用试纸检测冷却液状态，必要时添加调理剂。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第474页，印刷第150-2页，页脚 PN=468。 KB-JD-8X30-OMAR259985-A8-P474-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P474-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。750小时保养记录的燃油箱通气滤清器要清洁吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，750 小时保养记录列清洁燃油箱通气滤清器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第474页，印刷第150-2页，页脚 PN=468。 KB-JD-8X30-OMAR259985-A8-P474-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P474-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。750小时保养记录的 MFWD前桥通气滤清器要清洁吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，750 小时保养记录列清洁 MFWD 前桥通气滤清器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第474页，印刷第150-2页，页脚 PN=468。 KB-JD-8X30-OMAR259985-A8-P474-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时保养记录里变速箱液压油和两只滤清器需要更换吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列更换变速箱／液压油和两只滤清器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时保养记录中的变速箱滤网检查项是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列检查变速箱滤网。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时保养记录中液压油吸油滤网需清洁吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列清洁液压油吸油滤网。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时记录中 MFWD轮毂和差速器壳换油有什么要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列更换 MFWD 轮毂和差速器壳内的油。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时记录中独立连杆悬挂轮毂何时换油？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列更换独立连杆悬挂轮毂油。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时记录对独立连杆悬挂上下蓄能器检查有何要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列检查独立连杆悬挂上下两个蓄能器的充气压力。压力值及操作条件查相应检修章节。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时保养记录的牵引连杆支承轴需要润滑什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列润滑牵引连杆支承轴衬套。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。1500小时记录的独立连杆悬挂内部球节需要润滑吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列润滑独立连杆悬挂内部球节。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车为 2WD 两轮驱动。1500小时记录里两驱前轮轴承的重新填脂有何要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，1500 小时记录列对两轮驱动车型的前轮轴承重新填脂。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 限实车两驱配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P475-I010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。2000小时保养记录中气门间隙的保养项目是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，2000 小时记录的项目是调整发动机气门间隙。具体间隙读数查专用章节。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第475页，印刷第150-3页，页脚 PN=469。 KB-JD-8X30-OMAR259985-A8-P475-I010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。年度保养记录里蓄电池端子有何维护要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，年度保养记录列维护蓄电池端子。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。年度记录的发动机空气滤清器需要更换吗？",
+      "pass": true,
+      "answer": "这本手册的图表记载，年度保养记录列更换发动机空气滤清器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。年度保养记录要更换哪两种驾驶室空气滤清器？",
+      "pass": true,
+      "answer": "这本手册的图表记载，年度保养记录列更换驾驶室空气滤清器和循环空气滤清器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。年度保养记录里的座椅安全带检查项是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，年度保养记录列检查座椅安全带。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。年度保养记录里的附件皮带张紧器检查项是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，年度保养记录列检查附件皮带张紧器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。两年保养记录的冷却系统冲洗项目是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，两年保养记录列排放、冲洗并重新加注冷却系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P476-I007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。两年保养记录里节温器和散热器盖要测试哪些项目？",
+      "pass": true,
+      "answer": "这本手册的图表记载，两年保养记录列更换或测试节温器和散热器盖。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第476页，印刷第150-4页，页脚 PN=470。 KB-JD-8X30-OMAR259985-A8-P476-I007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P477-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。4500小时记录中的发动机曲轴减振器更换要求是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，4500 小时保养记录列更换发动机曲轴减振器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第477页，印刷第150-5页，页脚 PN=471。 KB-JD-8X30-OMAR259985-A8-P477-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P473-I016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。保养记录表的工时和日期分别是哪两个记录字段？",
+      "pass": true,
+      "answer": "这本手册的图表记载，各周期保养记录表设置机具工时（Hours）及日期（Date）栏，用于登记保养记录。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第473页，印刷第150-1页，页脚 PN=467。；PDF物理第474页，印刷第150-2页，页脚 PN=468。；PDF物理第475页，印刷第150-3页，页脚 PN=469。；PDF物理第476页，印刷第150-4页，页脚 PN=470。；PDF物理第477页，印刷第150-5页，页脚 PN=471。 KB-JD-8X30-OMAR259985-A8-P473-I016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 AC 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，AC 为 Alternating Current（交流电）。方向按有规律的时间间隔反转的电流。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 A/C 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，A/C 为 Air Conditioning（空调）。用于调节驾驶室空气的系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ACC 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ACC 为 Accessory（附件电路）。术语表解释为辅助电气系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ASU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ASU 为 Active Seat Control Unit（主动座椅控制单元）。控制主动座椅功能的系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 AQS 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，AQS 为 Air Quality System（空气质量系统）。用于控制驾驶室内经调节空气的系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ACU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ACU 为 Armrest Control Unit（扶手控制单元）。设在扶手处，用于操控拖拉机功能。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 CCA 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，CCA 为 Cold Cranking Amperes（冷起动电流）。说明蓄电池在寒冷天气下的工作能力。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 CCU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，CCU 为 Central Control Unit（中央控制单元）。监视拖拉机的计算机控制系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 CTM 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，CTM 为 Component Technical Manual（部件技术手册）。为主要部件维修编写的技术手册。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 DC 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，DC 为 Direct Current（直流电）。仅沿一个方向流动的电流。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ECU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ECU 为 Engine Control Unit（发动机控制单元）。用于调节发动机转速的计算机控制系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 EH 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，EH 为 Electro-Hydraulic（电液）。指液压阀功能由电控制。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 EHDC 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，EHDC 为 Electro-Hydraulic Depth Control（电液深度控制）。原表列出全称和缩写。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 EH SCV 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，EH SCV 为 Electro-Hydraulic Selective Control Valve（电液选择控制阀）。由电磁线圈操纵的选择控制阀。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 gpm 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，gpm 为 Gallons Per Minute（每分钟加仑）。表示一分钟流过的液体体积。此术语页未指定加仑制式。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 HID 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，HID 为 High Intensity Discharge（高强度放电灯）。术语表说明为用于前部照明的氙气工作灯。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 HCU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，HCU 为 Hitch Control Unit（悬挂控制单元）。控制悬挂功能的计算机控制系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 HSC 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，HSC 为 Hitch Slip Command（悬挂滑移控制）。用于辅助悬挂牵引阻力控制的计算机系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ICU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ICU 为 Instrument Control Unit（仪表控制单元）。控制拖拉机告警功能的计算机系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 IGN 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，IGN 为 Ignition（点火）。术语表说明为起动和停止拖拉机的控制。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ILS 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ILS 为 Independent Link Suspension（独立连杆悬挂）。一种前桥悬挂。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 IMS 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，IMS 为 Implement Management System（农具管理系统）。用于执行多种拖拉机作业功能的计算机系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 ISO 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，ISO 为 International Standards Organization（国际标准组织）。原表英文写作 International Standards Organization，释义为标准制定组织。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 MFWD 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，MFWD 为 Mechanical Front Wheel Drive（机械前轮驱动）。由变速箱机械驱动的动力前桥。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 No. 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，No. 为 Number（编号）。原表列为 Number 的缩写。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 PTI 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，PTI 为 Power Control Unit（动力控制单元）。本术语表将 PTI 对应为 Power Control Unit，释义一栏空白。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 PCU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，PCU 为 Powershift Control Unit（动力换挡控制单元）。控制变速箱换挡功能的计算机系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 PST 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，PST 为 Powershift Transmission（动力换挡变速箱）。原表列出全称和缩写。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 PTO 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，PTO 为 Power Take-Off（动力输出装置）。原表列出全称和缩写。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 PCV 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，PCV 为 Pressure Control Valve（压力控制阀）。用于控制系统内压力的阀。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 PIN 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，PIN 为 Product Identification Number（产品识别号）。用于辨识拖拉机的序列号。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I032",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 rpm 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，rpm 为 Revolutions Per Minute（每分钟转数）。原表列出全称和缩写。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 SAE 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，SAE 为 Society of Automotive Engineers（汽车工程师学会）。原表将其列为标准组织。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I034",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 SCV 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，SCV 为 Selective Control Valve（选择控制阀）。用于控制远程液压功能的装置。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 SCU 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，SCU 为 Selective Control Unit（选择控制单元）。术语表所列用途为控制第 1、2、3 个选择控制阀功能。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 SCo 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，SCo 为 Selective Control Option（选择控制选件）。术语表所列用途为控制第 4、5 个选择控制阀。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 SMV 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，SMV 为 Slow Moving Vehicle（低速车辆）。术语表说明为拖拉机后部的警示标志。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本册术语表中的 SUP 缩略语是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表中，SUP 为 Set-Up Panel（设置面板）。驾驶员用于设定选择控制阀功能的控制面板。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。术语表循环风机的标记 O 表示什么速度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表将循环风机的 O 标记列作中速（Medium Speed）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P478-I040",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。术语表循环风机的标记 ++ 表示什么速度？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册术语表将循环风机的 ++ 标记列作最高速（Fastest Speed）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第478页，印刷第155-1页，页脚 PN=472。 KB-JD-8X30-OMAR259985-A8-P478-I040"
+    }
+  ],
+  "index_errors": 0,
+  "targeted_regressions": 58
+}

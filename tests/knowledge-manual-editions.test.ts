@@ -34,6 +34,25 @@ test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine id
   assert.doesNotMatch(wrongIssue.sourceNote ?? '', /OMTR135773 E3.*PDF物理第143页/);
 });
 
+test('8x30 torque lookup treats metric size as hardware and retains the original units', async () => {
+  const machine = { brand: '约翰迪尔', model: '8530', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMAR259985 A8。';
+  const question = '公制 M6 尺寸、等级4.8、润滑的通用螺栓扭矩是多少？';
+  assert.equal(resolveScope(header + question, machine).identityConflict, false);
+  assert.equal(resolveScope(header + '拖拉机型号 M6。' + question, machine).identityConflict, true);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (edition: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: edition + question }],
+  }))).diagnosticReply;
+  const reply = await ask(header);
+  assert.match(reply.understanding, /4\.7 N·m.*42 lb-in/);
+  assert.match(reply.sourceNote ?? '', /OMAR259985.*PDF物理第465页/);
+  const wrongIssue = await ask(header.replace('A8', 'A9'));
+  assert.doesNotMatch(wrongIssue.sourceNote ?? '', /OMAR259985.*PDF物理第465页/);
+});
+
 test('2025R troubleshooting uses the cited edition’s cause and repair fields', () => {
   const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
   const symptom = '整机操作迟缓，原厂故障表里漏油这一项怎么检查？';
