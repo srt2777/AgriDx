@@ -2738,5 +2738,27 @@
     }
   ],
   "index_errors": 0,
-  "targeted_regressions": 55
+  "targeted_regressions": 55,
+  "directory_component_regression": {
+    "verified_tests": 76,
+    "failed_tests": 0,
+    "scope": [
+      "目录证据计数",
+      "社区知识报告",
+      "手册印次",
+      "Graphify 导出",
+      "新旧版点云"
+    ],
+    "changes": {
+      "P007-N053": "electrical",
+      "P007-N054": "electrical",
+      "P007-N056": "cab",
+      "P008-N043": "machine",
+      "P008-N044": "machine",
+      "P008-N045": "machine",
+      "P008-N046": "machine",
+      "P008-N047": "transmission",
+      "P009-N054": "machine"
+    }
+  }
 }

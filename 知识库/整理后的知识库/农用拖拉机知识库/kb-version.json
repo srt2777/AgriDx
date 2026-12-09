@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "kb_version": "2026.12.187",
+  "kb_version": "2026.12.188",
   "released": "2026-12-09",
-  "project_version": "4.1.303",
+  "project_version": "4.1.304",
   "counts": {
     "archive": 88097,
     "learning": 6875,
@@ -12,7 +12,7 @@
   "content_hash": {
     "entries": "60405f537c81e013d4b0ac9c08f3b27496b2c8256864bee19f81ef75c1f72a04",
     "sources": "e85b6152455488ec3c87edebace0f5e2eadc45dfc9d4a3083dfd5ae6d3ceb82b",
-    "hierarchy": "c1c6f02182b1b9c421ba4c612e7412f78d1d6c051d86467424a092a7120a14dc",
+    "hierarchy": "1d680c16e11431d014a9a607fda62d036c1f37778459abc71d441e0e673ec420",
     "entry_roles": "d721675d47ff0b849249ef18a2075299ca2067d003c182486705166651272328",
     "role_review_queue": "120d3085a8857de57c49f63fd32b899724d45387700b3b38a1e80d26320edc16",
     "learning_index": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",

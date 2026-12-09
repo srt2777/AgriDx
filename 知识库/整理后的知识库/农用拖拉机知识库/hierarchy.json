@@ -821387,7 +821387,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N053",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "electrical",
           "part_ids": []
         }
       ]
@@ -821396,7 +821396,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N054",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "electrical",
           "part_ids": []
         }
       ]
@@ -821414,7 +821414,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N056",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "cab",
           "part_ids": []
         }
       ]
@@ -821828,7 +821828,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N043",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -821837,7 +821837,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N044",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -821846,7 +821846,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N045",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -821855,7 +821855,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N046",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -821864,7 +821864,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N047",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "transmission",
           "part_ids": []
         }
       ]
@@ -822593,7 +822593,7 @@
       "entry_id": "KB-JD-8X30-OMAR259985-A8-P009-N054",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
