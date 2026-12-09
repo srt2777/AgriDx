@@ -3080,6 +3080,13 @@
       "base": "4.1.293",
       "version": "4.1.294",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-dtc-chapter-close-106-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.294",
+      "version": "4.1.295",
+      "date": "2026-12-09"
     }
   ]
 }
