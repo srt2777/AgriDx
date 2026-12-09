@@ -27313,5 +27313,53 @@
       "319": "印刷第130-4页、页脚 PN=315。已按原件核对报码、显示栏和处理栏。"
     },
     "status": "已审核原件封面和扶手控制器报码原表三页。"
+  },
+  {
+    "source_id": "SRC-JD-OMAR287594-A9-EU",
+    "brand": "约翰迪尔",
+    "models": [
+      "8130",
+      "8230",
+      "8330",
+      "8430",
+      "8530"
+    ],
+    "model_ids": [
+      "8130",
+      "8230",
+      "8330",
+      "8430",
+      "8530"
+    ],
+    "model": "8130 / 8230 / 8330 / 8430 / 8530",
+    "title": "John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9",
+    "version": "OMAR287594 A9 欧洲版英文",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "language": "英语",
+    "title_status": "已核对",
+    "title_evidence": "已目视核对封面、厂方印次、适用序列号及五个机型。",
+    "path": "知识库/原始农机说明书/约翰迪尔/OMAR287594-A9-Europe/来源记录.md",
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=8530",
+    "download_url": "https://techpubs.deere.com/api/download/free",
+    "scope_boundary": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。",
+    "storage_type": "link_and_source_record",
+    "sha256": "a3832a7727e62d12201bcb216c66dc060193be216e00879026bec1ca1b3894ab",
+    "bytes": 679,
+    "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+    "manual_bytes": 31268949,
+    "manual_pdf_pages": 388,
+    "minimum_machine_serial": "040000",
+    "required_manual_issue": "A9",
+    "required_market": "EU",
+    "require_explicit_brand": true,
+    "verified_pdf_pages": {
+      "1": "已目视核对封面、厂方印次、适用序列号及五个机型。",
+      "336": "印刷第130-2页、页脚 PN=336。已逐项核对原表及正文。",
+      "337": "印刷第130-3页、页脚 PN=337。已逐项核对原表及正文。",
+      "338": "印刷第130-4页、页脚 PN=338。已逐项核对原表及正文。",
+      "339": "印刷第130-5页、页脚 PN=339。已逐项核对原表及正文。"
+    },
+    "status": "已目视核对封面及首四页控制器报码原表。"
   }
 ]
