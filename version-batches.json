@@ -3199,6 +3199,13 @@
       "base": "4.1.310",
       "version": "4.1.311",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-2025r-j4-troubleshooting-115-refs-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.311",
+      "version": "4.1.312",
+      "date": "2026-12-09"
     }
   ]
 }
