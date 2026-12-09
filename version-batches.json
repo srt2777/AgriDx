@@ -3087,6 +3087,13 @@
       "base": "4.1.294",
       "version": "4.1.295",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-storage-spec-127-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.295",
+      "version": "4.1.296",
+      "date": "2026-12-09"
     }
   ]
 }
