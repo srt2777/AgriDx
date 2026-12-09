@@ -1,0 +1,3401 @@
+{
+  "independent_new": 124,
+  "retained_page_citations": 2,
+  "fully_split_pages": 5,
+  "resulting_formal": 86991,
+  "page_proof": {
+    "440": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 440,
+      "printed_page": "130-23",
+      "printed_pn": 434,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "773df1fcf26d0ded794414044bd85f23675498f0da7472507943281981a9b34f",
+      "raster_sha256": "5160980f859b12fac59c9cf597aa5e1b41b36eabe08f9a9518ac44706824271e",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P440-V001",
+        "KB-JD-8X30-OMAR259985-A8-P440-V002",
+        "KB-JD-8X30-OMAR259985-A8-P440-V003",
+        "KB-JD-8X30-OMAR259985-A8-P440-V004",
+        "KB-JD-8X30-OMAR259985-A8-P440-V005",
+        "KB-JD-8X30-OMAR259985-A8-P440-V006",
+        "KB-JD-8X30-OMAR259985-A8-P440-V007",
+        "KB-JD-8X30-OMAR259985-A8-P440-V008",
+        "KB-JD-8X30-OMAR259985-A8-P440-V009",
+        "KB-JD-8X30-OMAR259985-A8-P440-V010",
+        "KB-JD-8X30-OMAR259985-A8-P440-V011",
+        "KB-JD-8X30-OMAR259985-A8-P440-V012",
+        "KB-JD-8X30-OMAR259985-A8-P440-V013",
+        "KB-JD-8X30-OMAR259985-A8-P440-V014",
+        "KB-JD-8X30-OMAR259985-A8-P440-V015",
+        "KB-JD-8X30-OMAR259985-A8-P440-V016",
+        "KB-JD-8X30-OMAR259985-A8-P440-V017",
+        "KB-JD-8X30-OMAR259985-A8-P440-V018",
+        "KB-JD-8X30-OMAR259985-A8-P440-V019",
+        "KB-JD-8X30-OMAR259985-A8-P440-V020",
+        "KB-JD-8X30-OMAR259985-A8-P440-V021",
+        "KB-JD-8X30-OMAR259985-A8-P440-V022",
+        "KB-JD-8X30-OMAR259985-A8-P440-V023",
+        "KB-JD-8X30-OMAR259985-A8-P440-V024",
+        "KB-JD-8X30-OMAR259985-A8-P440-V025",
+        "KB-JD-8X30-OMAR259985-A8-P440-V026"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V001",
+          "original_code": "PTI 000158.01",
+          "code": "PTI 158.01",
+          "original_display": "Transmission system",
+          "original_wording": "PTI Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "9f2ab2bb758e4ba0164fabc6e206dbac6bc3fd4451a379f617298dd5c6240c8d",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V002",
+          "original_code": "PTI 000168.01",
+          "code": "PTI 168.01",
+          "original_display": "Transmission system",
+          "original_wording": "PTI Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "9f2ab2bb758e4ba0164fabc6e206dbac6bc3fd4451a379f617298dd5c6240c8d",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V003",
+          "original_code": "PTI 000177.17",
+          "code": "PTI 177.17",
+          "original_display": "Transmission Oil Temperature",
+          "original_wording": "Engine Speed Limited Due to Cold Oil. Warm up hydraulic system.",
+          "row_bbox": [
+            41.99745178222656,
+            180.86468505859375,
+            532.9319458007812,
+            194.11865234375
+          ],
+          "row_raster_sha256": "a99789ea65ff96145d782623e4678c6eec3e76d7095f955e24978312268a3e7f",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V004",
+          "original_code": "PTI 000190.00",
+          "code": "PTI 190.00",
+          "original_display": "Engine speed high",
+          "original_wording": "Engine Overspeed. Slow engine.",
+          "row_bbox": [
+            41.99745178222656,
+            194.11865234375,
+            532.9319458007812,
+            207.37350463867188
+          ],
+          "row_raster_sha256": "f264470e0309474eacea9fbb247017206c04568f95ca2bd8a2268ca8db2e11e2",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V005",
+          "original_code": "PTI 000190.02",
+          "code": "PTI 190.02",
+          "original_display": "Transmission System",
+          "original_wording": "Engine Speed Mismatch. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            207.37350463867188,
+            532.9319458007812,
+            220.62744140625
+          ],
+          "row_raster_sha256": "6fbfd41e6dfbd32611ade0b789dd11d5c7c0042bb4339af612ddb758716aa252",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V006",
+          "original_code": "PTI 000191.00",
+          "code": "PTI 191.00",
+          "original_display": "Transmission speed high",
+          "original_wording": "Transmission Overspeed. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            220.62744140625,
+            532.9319458007812,
+            233.88134765625
+          ],
+          "row_raster_sha256": "af89ffe3de7be025e588d7d874ee75838ff84681d2d615a3345600c8226451f9",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V007",
+          "original_code": "PTI 000191.02",
+          "code": "PTI 191.02",
+          "original_display": "Transmission system",
+          "original_wording": "Wheel Speed Mismatch. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            233.88134765625,
+            532.9319458007812,
+            247.13525390625
+          ],
+          "row_raster_sha256": "3b7585ba810ee2e8a07637323d3592e4b851e0135dad870bde16b8737c1754d4",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V008",
+          "original_code": "PTI 000619.05",
+          "code": "PTI 619.05",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            247.13525390625,
+            532.9319458007812,
+            269.85589599609375
+          ],
+          "row_raster_sha256": "b137d250e861bbd3f06720a888e2b1b584a4feb48bf3227f039260364c1044d0",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V009",
+          "original_code": "PTI 000628.02",
+          "code": "PTI 628.02",
+          "original_display": "Transmission System",
+          "original_wording": "PTI EOL Data Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            269.85589599609375,
+            532.9319458007812,
+            283.1098327636719
+          ],
+          "row_raster_sha256": "6715be472827af1f25c1d5d877de7389ede0afcac781ac52fd7b53ce5b088699",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V010",
+          "original_code": "PTI 000628.12",
+          "code": "PTI 628.12",
+          "original_display": "Programming",
+          "original_wording": "PTI Programming. Displays while programming. If displays any other time, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            283.1098327636719,
+            532.9319458007812,
+            305.8313903808594
+          ],
+          "row_raster_sha256": "7a286314f35fa76849d03aeda5e26e541885bf66cbdfe475303fdbaf517e907b",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V011",
+          "original_code": "PTI 000630.13",
+          "code": "PTI 630.13",
+          "original_display": "Transmission Calibration",
+          "original_wording": "Calibration Fault/Not Calibrated. Heat transmission oil, set throttle to 1000 rpm, shift to PARK and wait 20 seconds. See Operating the Transmission. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            305.8313903808594,
+            532.9319458007812,
+            338.0196533203125
+          ],
+          "row_raster_sha256": "39e976faa125a0e1ca7f7be56d96b571fc226ffd3f5543aa5a534c789bd33a69",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V012",
+          "original_code": "PTI 000630.14",
+          "code": "PTI 630.14",
+          "original_display": "Transmission Calibration",
+          "original_wording": "Calibration Fault/Not Calibrated. Heat transmission oil, set throttle to 1000 rpm, shift to PARK and wait 20 seconds. See Operating the Transmission. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            305.8313903808594,
+            532.9319458007812,
+            338.0196533203125
+          ],
+          "row_raster_sha256": "39e976faa125a0e1ca7f7be56d96b571fc226ffd3f5543aa5a534c789bd33a69",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V013",
+          "original_code": "PTI 000734.05",
+          "code": "PTI 734.05",
+          "original_display": "Transmission System",
+          "original_wording": "Low Clutch Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            338.0196533203125,
+            532.9319458007812,
+            360.7411804199219
+          ],
+          "row_raster_sha256": "37a7a246ec2d648372fd5dcf54df0d322d91669ef2f4175ba5b9e43120617a18",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V014",
+          "original_code": "PTI 000735.05",
+          "code": "PTI 735.05",
+          "original_display": "Transmission System",
+          "original_wording": "High Clutch Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            360.7411804199219,
+            532.9319458007812,
+            383.4618225097656
+          ],
+          "row_raster_sha256": "e46666d46718c0e667fefceddab390be684c60e8b44a97500a34757897d1d408",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V015",
+          "original_code": "PTI 000736.05",
+          "code": "PTI 736.05",
+          "original_display": "Transmission system",
+          "original_wording": "Reverse Brake Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            383.4618225097656,
+            532.9319458007812,
+            406.1833801269531
+          ],
+          "row_raster_sha256": "279d350b32404c32996db47f1bf0b94f4f77e51b5fa78b2e7cba5c9b9102c59e",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V016",
+          "original_code": "PTI 000737.05",
+          "code": "PTI 737.05",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch 1 (C1) Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            406.1833801269531,
+            532.9319458007812,
+            428.9049377441406
+          ],
+          "row_raster_sha256": "f0effa97a4462b45d1c0d814148e782be2d7fb707816d930635d7b0c9bc08fe8",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V017",
+          "original_code": "PTI 000738.05",
+          "code": "PTI 738.05",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch 2 (C2) Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            428.9049377441406,
+            532.9319458007812,
+            451.6255798339844
+          ],
+          "row_raster_sha256": "433225633409b7e86cadc678ed2726bd93ffdc69102ff9ab4456f5925dec21c9",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V018",
+          "original_code": "PTI 000739.05",
+          "code": "PTI 739.05",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch C3 circuit fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            451.6255798339844,
+            532.9319458007812,
+            464.8794860839844
+          ],
+          "row_raster_sha256": "adfc0e94adc30d72aa706ddc2bd35d64e8313a7c91c11d49c23c2b47983c0d19",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V019",
+          "original_code": "PTI 000754.18",
+          "code": "PTI 754.18",
+          "original_display": "Transmission oil pressure low",
+          "original_wording": "Clutch Enable Pressure Low/LC Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            464.8794860839844,
+            532.9319458007812,
+            487.6010437011719
+          ],
+          "row_raster_sha256": "a081f0761127797bfdd56afdd718b47953d013356c63d72d6f4639fa31df244b",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V020",
+          "original_code": "PTI 000755.18",
+          "code": "PTI 755.18",
+          "original_display": "Transmission oil pressure low",
+          "original_wording": "Clutch Enable Pressure Low/HC Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            487.6010437011719,
+            532.9319458007812,
+            510.3216857910156
+          ],
+          "row_raster_sha256": "d3e23fb4dd0e4d062dcb370cc5ba3c123602c6463498fd1eb8b88d52eb2b81f0",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V021",
+          "original_code": "PTI 000756.18",
+          "code": "PTI 756.18",
+          "original_display": "Transmission oil pressure low",
+          "original_wording": "Clutch Enable Pressure Low/RB Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            510.3216857910156,
+            532.9319458007812,
+            533.0432739257812
+          ],
+          "row_raster_sha256": "1b85b3a121f139a16ba61bd842b4e266f95b941560f868c25bf8e95a54e5daf4",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V022",
+          "original_code": "PTI 001079.04",
+          "code": "PTI 1079.04",
+          "original_display": "Transmission System",
+          "original_wording": "PTI Sensor Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            533.0432739257812,
+            532.9319458007812,
+            555.7648315429688
+          ],
+          "row_raster_sha256": "fe5dd229f840df4ff9c32d0e3848246be9cd7f94ad4465b1718af5d9597e6682",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V023",
+          "original_code": "PTI 002000.09",
+          "code": "PTI 2000.09",
+          "original_display": "Communication System",
+          "original_wording": "ECU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            555.7648315429688,
+            532.9319458007812,
+            569.0187377929688
+          ],
+          "row_raster_sha256": "a906dabecc65bb837a83e167bf5d01ca199d30ccf912425d559aa3d1b645b29f",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V024",
+          "original_code": "PTI 002005.09",
+          "code": "PTI 2005.09",
+          "original_display": "Communication System",
+          "original_wording": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            569.0187377929688,
+            532.9319458007812,
+            582.2726440429688
+          ],
+          "row_raster_sha256": "4c1e41a4c559c456b819c5a984621193013ca803ea31db7cc4114e98850d3499",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V025",
+          "original_code": "PTI 523911.05",
+          "code": "PTI 523911.05",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Hydro Control Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            582.2726440429688,
+            532.9319458007812,
+            604.9932861328125
+          ],
+          "row_raster_sha256": "897abb4710a85ba5cbd5745483cff273fd44f4ec1fa77784e8d00567f48b1a27",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P440-V026",
+          "original_code": "PTI 523911.13",
+          "code": "PTI 523911.13",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Hydro Valve Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            604.9932861328125,
+            532.9319458007812,
+            627.71484375
+          ],
+          "row_raster_sha256": "89fc5ccf5f5e09518f1c7a171640068001efb3f00c5a1ace912a827f80d34f54",
+          "configuration": "deere_ivt"
+        }
+      ],
+      "fully_split": true
+    },
+    "441": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 441,
+      "printed_page": "130-24",
+      "printed_pn": 435,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "455719cd070c4cde004a223c568cf5b7ce8a23d475217e2c47f50275210aece6",
+      "raster_sha256": "9b0b964c558c790be345504a6dd5707278ee85c45119a9af908beb6d528ea730",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P441-V001",
+        "KB-JD-8X30-OMAR259985-A8-P441-V002",
+        "KB-JD-8X30-OMAR259985-A8-P441-V003",
+        "KB-JD-8X30-OMAR259985-A8-P441-V004",
+        "KB-JD-8X30-OMAR259985-A8-P441-V005",
+        "KB-JD-8X30-OMAR259985-A8-P441-V006",
+        "KB-JD-8X30-OMAR259985-A8-P441-V007",
+        "KB-JD-8X30-OMAR259985-A8-P441-V008",
+        "KB-JD-8X30-OMAR259985-A8-P441-V009",
+        "KB-JD-8X30-OMAR259985-A8-P441-V010",
+        "KB-JD-8X30-OMAR259985-A8-P441-V011",
+        "KB-JD-8X30-OMAR259985-A8-P441-V012",
+        "KB-JD-8X30-OMAR259985-A8-P441-V013",
+        "KB-JD-8X30-OMAR259985-A8-P441-V014",
+        "KB-JD-8X30-OMAR259985-A8-P441-V015",
+        "KB-JD-8X30-OMAR259985-A8-P441-V016",
+        "KB-JD-8X30-OMAR259985-A8-P441-V017",
+        "KB-JD-8X30-OMAR259985-A8-P441-V018",
+        "KB-JD-8X30-OMAR259985-A8-P441-V019",
+        "KB-JD-8X30-OMAR259985-A8-P441-V020",
+        "KB-JD-8X30-OMAR259985-A8-P441-V021",
+        "KB-JD-8X30-OMAR259985-A8-P441-V022",
+        "KB-JD-8X30-OMAR259985-A8-P441-V023",
+        "KB-JD-8X30-OMAR259985-A8-P441-V024",
+        "KB-JD-8X30-OMAR259985-A8-P441-V025",
+        "KB-JD-8X30-OMAR259985-A8-P441-V026"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V001",
+          "original_code": "PTI 523912.05",
+          "code": "PTI 523912.05",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch Unit Hydro Control Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster_sha256": "8309a7b93b7bf81316286de8e16f35820b6865e79643a318bb222633996e7e4a",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V002",
+          "original_code": "PTI 523912.13",
+          "code": "PTI 523912.13",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch Unit Hydro Valve Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "4d825ef6ee9b3b45e8acd7305e1f88637b71c15765d261088879cd8a6e9b1f49",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V003",
+          "original_code": "PTI 523913.05",
+          "code": "PTI 523913.05",
+          "original_display": "Transmission System",
+          "original_wording": "Loop Flush Cut Off Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            167.61077880859375,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "60f69b6036bae7f7a13ddf4c866fac47dc82b7155f6bca3376987eb0bbf75fc2",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V004",
+          "original_code": "PTI 523917.07",
+          "code": "PTI 523917.07",
+          "original_display": "Transmission System",
+          "original_wording": "Speed Synchronizer Mismatch. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            190.33233642578125,
+            566.74951171875,
+            213.05291748046875
+          ],
+          "row_raster_sha256": "bc331de38d817ce74c3e26d66931379ea4d09d595becfd3a81231c25d56c8239",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V005",
+          "original_code": "PTI 523917.11",
+          "code": "PTI 523917.11",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch 1 (C1) Engagement Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            213.05291748046875,
+            566.74951171875,
+            235.77447509765625
+          ],
+          "row_raster_sha256": "b088acbeca6fbe710e738608f3291bf7a31a85a3b9aa55dde475ce4c4e8a171d",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V006",
+          "original_code": "PTI 523917.17",
+          "code": "PTI 523917.17",
+          "original_display": "Transmission System",
+          "original_wording": "CU Idler Speed Low at Start-up",
+          "row_bbox": [
+            75.81504821777344,
+            235.77447509765625,
+            566.74951171875,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "a11ce4a243bcb6ce6dbea4f19d796aacb9d5e29c35890dcb558faf99dfb22e1e",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V007",
+          "original_code": "PTI 523917.30",
+          "code": "PTI 523917.30",
+          "original_display": "Transmission System",
+          "original_wording": "523917.30 Synchronizer Engagement Fault",
+          "row_bbox": [
+            75.81504821777344,
+            249.0284423828125,
+            566.74951171875,
+            262.2823486328125
+          ],
+          "row_raster_sha256": "6e15d6ba14fb3562ec1fdfa729591494c3c77e783bf3d53f9e9bf793e314dc53",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V008",
+          "original_code": "PTI 523917.31",
+          "code": "PTI 523917.31",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch C1/C2 engagement fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            262.2823486328125,
+            566.74951171875,
+            285.0039367675781
+          ],
+          "row_raster_sha256": "20c476b487dc011bf0655fa009aefe94501c7f5b395551ea0acbfa564f56c2ad",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V009",
+          "original_code": "PTI 523918.02",
+          "code": "PTI 523918.02",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Position Sensor Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            285.0039367675781,
+            566.74951171875,
+            307.72454833984375
+          ],
+          "row_raster_sha256": "99372fe69554bd001b56a44e6bfe2685e4f52ea22023996035ad246e031b959c",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V010",
+          "original_code": "PTI 523918.03",
+          "code": "PTI 523918.03",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Position Sensor Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            307.72454833984375,
+            566.74951171875,
+            330.44610595703125
+          ],
+          "row_raster_sha256": "53413f80fe4ee39b24c332918cfcfec0646de7c2ab7fc620c25f39ce7f58c6cb",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V011",
+          "original_code": "PTI 523918.04",
+          "code": "PTI 523918.04",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Position Sensor Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            307.72454833984375,
+            566.74951171875,
+            330.44610595703125
+          ],
+          "row_raster_sha256": "53413f80fe4ee39b24c332918cfcfec0646de7c2ab7fc620c25f39ce7f58c6cb",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V012",
+          "original_code": "PTI 523918.13",
+          "code": "PTI 523918.13",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Position Sensor Calibration Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            330.44610595703125,
+            566.74951171875,
+            353.16766357421875
+          ],
+          "row_raster_sha256": "7ace84841924bf43abf659faa5a7e09e6c1af76ab3e78cae7fbd41fbaf01d57c",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V013",
+          "original_code": "PTI 524226.08",
+          "code": "PTI 524226.08",
+          "original_display": "Transmission system",
+          "original_wording": "Direction Sensing Incorrect. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            353.16766357421875,
+            566.74951171875,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "b1b024febc53e34f6dc884e4bb68be3fa426a4b8f7ed3f72e4c86d6054f42ffe",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V014",
+          "original_code": "PTI 524228.05",
+          "code": "PTI 524228.05",
+          "original_display": "Park System",
+          "original_wording": "Park Sump Block Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            366.4216003417969,
+            566.74951171875,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "b2c16337e6bd80e20c197f3f2d59f39f400a7d1fe7523e2dd9a3c0e7f2c05591",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V015",
+          "original_code": "PTI 524228.11",
+          "code": "PTI 524228.11",
+          "original_display": "Park System",
+          "original_wording": "Park Sump Block Valve Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            389.1422119140625,
+            566.74951171875,
+            411.86376953125
+          ],
+          "row_raster_sha256": "de04524e186a832c0f72d331b96ef6bf82b7a46625861133ae2ad5d1cd95a0d7",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V016",
+          "original_code": "PTI 524230.03",
+          "code": "PTI 524230.03",
+          "original_display": "Transmission system",
+          "original_wording": "Unexpected Enable Pressure",
+          "row_bbox": [
+            75.81504821777344,
+            411.86376953125,
+            566.74951171875,
+            425.1177062988281
+          ],
+          "row_raster_sha256": "babaada347225e2fd9b6d568ecb1079f9ad5661f99644d912b95b8c0f2a4ef0a",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V017",
+          "original_code": "PTI 524230.05",
+          "code": "PTI 524230.05",
+          "original_display": "Transmission system",
+          "original_wording": "Clutch Enable Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            425.1177062988281,
+            566.74951171875,
+            447.8392639160156
+          ],
+          "row_raster_sha256": "08ba6de8a6abf3fd5ec2adca01b6127aef02aa794e4f2cd35c15069b508d5358",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V018",
+          "original_code": "PTI 524232.01",
+          "code": "PTI 524232.01",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure Low/Gear Commanded. Have your John Deere dealer repair immediately.",
+          "row_bbox": [
+            75.81504821777344,
+            447.8392639160156,
+            566.74951171875,
+            470.5599060058594
+          ],
+          "row_raster_sha256": "a869f2a1a5de65121de97a7d6bc9eadb64a42c01ff751a8427b9f22ebc4a1501",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V019",
+          "original_code": "PTI 524232.02",
+          "code": "PTI 524232.02",
+          "original_display": "Transmission system",
+          "original_wording": "Park Brake Pressure/Transmission Pump and Enable Pressure Sensor Conflict. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            470.5599060058594,
+            566.74951171875,
+            493.2814636230469
+          ],
+          "row_raster_sha256": "dabccd054caccec140090256b6ec8a7a3c9c31b4c39073b5ccfbe01c41afe0a6",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V020",
+          "original_code": "PTI 524232.04",
+          "code": "PTI 524232.04",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure Sensor Circuit Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            493.2814636230469,
+            566.74951171875,
+            516.0020751953125
+          ],
+          "row_raster_sha256": "c97bff6e0966ccfa52a04c2940bb559508ac5a800724e71df8c7184dd223b264",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V021",
+          "original_code": "PTI 524232.14",
+          "code": "PTI 524232.14",
+          "original_display": "Park Oil Pressure Low",
+          "original_wording": "Park Brake Pressure Low in Come Home Mode. Stop tractor.",
+          "row_bbox": [
+            75.81504821777344,
+            516.0020751953125,
+            566.74951171875,
+            529.2559814453125
+          ],
+          "row_raster_sha256": "9c69f14687f0274be74b72d3efdc70f3471707b7d5aeb4086d8335c7ab6793ab",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V022",
+          "original_code": "PTI 524232.16",
+          "code": "PTI 524232.16",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure High/Park Commanded. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            529.2559814453125,
+            566.74951171875,
+            551.9775390625
+          ],
+          "row_raster_sha256": "f7512cd7111347e670f754ab1935bfbe0ecff4a1f63b0b4225447000aba26645",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V023",
+          "original_code": "PTI 524232.17",
+          "code": "PTI 524232.17",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure Low/Park Not Commanded. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            551.9775390625,
+            566.74951171875,
+            574.6991577148438
+          ],
+          "row_raster_sha256": "314fc43763c6ba7ef81c98a2310019e99115bd57a1913c83269bb2309278950b",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V024",
+          "original_code": "PTI 524232.18",
+          "code": "PTI 524232.18",
+          "original_display": "Park oil pressure low",
+          "original_wording": "Park Brake Pressure Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            574.6991577148438,
+            566.74951171875,
+            587.9530639648438
+          ],
+          "row_raster_sha256": "a884e9672e947643e330fd0ce1894a96cfed0a50c87004396dcf799cf964d269",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V025",
+          "original_code": "PTI 524233.00",
+          "code": "PTI 524233.00",
+          "original_display": "Transmission System",
+          "original_wording": "Hydro Ring Unit Overspeed. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            587.9530639648438,
+            566.74951171875,
+            601.2069702148438
+          ],
+          "row_raster_sha256": "22c1508ba4e800676a3272afea8284a175f6bbcce601d57dac5ef3ab15439f5a",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P441-V026",
+          "original_code": "PTI 524233.02",
+          "code": "PTI 524233.02",
+          "original_display": "Transmission System",
+          "original_wording": "Ring 2 Speed Sensor Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            601.2069702148438,
+            566.74951171875,
+            623.9276123046875
+          ],
+          "row_raster_sha256": "cae0bccb3ee28ee463416a96dabfce516dfe3f6d9004006e54eb4aa6c66412b4",
+          "configuration": "deere_ivt"
+        }
+      ],
+      "fully_split": true
+    },
+    "442": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 442,
+      "printed_page": "130-25",
+      "printed_pn": 436,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "83757bfd531b561444710fb594db6896332122c7c2d94d26bceab546534cc34c",
+      "raster_sha256": "ea8d9b5120da58b1c5b4034651c5566b3cdb7e23da82088c9fcb4fff8fd5d503",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P442-V001",
+        "KB-JD-8X30-OMAR259985-A8-P442-V002",
+        "KB-JD-8X30-OMAR259985-A8-P442-V003",
+        "KB-JD-8X30-OMAR259985-A8-P442-V004",
+        "KB-JD-8X30-OMAR259985-A8-P442-V005",
+        "KB-JD-8X30-OMAR259985-A8-P442-V006",
+        "KB-JD-8X30-OMAR259985-A8-P442-V007",
+        "KB-JD-8X30-OMAR259985-A8-P442-V008",
+        "KB-JD-8X30-OMAR259985-A8-P442-V009",
+        "KB-JD-8X30-OMAR259985-A8-P442-V010",
+        "KB-JD-8X30-OMAR259985-A8-P442-V011",
+        "KB-JD-8X30-OMAR259985-A8-P442-V012",
+        "KB-JD-8X30-OMAR259985-A8-P442-V013",
+        "KB-JD-8X30-OMAR259985-A8-P442-V014",
+        "KB-JD-8X30-OMAR259985-A8-P442-V015",
+        "KB-JD-8X30-OMAR259985-A8-P442-V016",
+        "KB-JD-8X30-OMAR259985-A8-P442-V017",
+        "KB-JD-8X30-OMAR259985-A8-P442-V018",
+        "KB-JD-8X30-OMAR259985-A8-P442-V019",
+        "KB-JD-8X30-OMAR259985-A8-P442-V020",
+        "KB-JD-8X30-OMAR259985-A8-P442-V021",
+        "KB-JD-8X30-OMAR259985-A8-P442-V022",
+        "KB-JD-8X30-OMAR259985-A8-P442-V023",
+        "KB-JD-8X30-OMAR259985-A8-P442-V024"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V001",
+          "original_code": "PTI 524233.07",
+          "code": "PTI 524233.07",
+          "original_display": "Transmission System",
+          "original_wording": "Hydro Speed Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            135.4224853515625
+          ],
+          "row_raster_sha256": "af588334926cf4af85a4a8580f26664f036a1f3ea309c28e7370fba835262283",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V002",
+          "original_code": "PTI 524233.15",
+          "code": "PTI 524233.15",
+          "original_display": "Transmission system",
+          "original_wording": "Hydro Speed Incorrect/Park Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            135.4224853515625,
+            532.9319458007812,
+            158.14410400390625
+          ],
+          "row_raster_sha256": "0a90c9fd0e2b82e2f1816fe4f095a6ad2334ad52c72ef2a1e66a3ce5bba8bfce",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V003",
+          "original_code": "PTI 524233.16",
+          "code": "PTI 524233.16",
+          "original_display": "Transmission system",
+          "original_wording": "Hydro Speed Incorrect/Park Not Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "f4ce2f86d465d3d992f967bbd24f9abd67f35e66f4b72185a88c287a5460da92",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V004",
+          "original_code": "PTI 524233.17",
+          "code": "PTI 524233.17",
+          "original_display": "Transmission System",
+          "original_wording": "Ring Unit Speed Low At Start Up. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            180.86468505859375,
+            532.9319458007812,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "b65711214e142863829bc2ca04e244625e22bfd81c4c97112e858b8d388e8d75",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V005",
+          "original_code": "PTI 524234.02",
+          "code": "PTI 524234.02",
+          "original_display": "Transmission system",
+          "original_wording": "Clutch Enable Pressure Sensor Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            226.30783081054688
+          ],
+          "row_raster_sha256": "6e2ae844c6d4e24f6e65f5495bb2d42f811bafb84dbfb446b399bc977fc7ffba",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V006",
+          "original_code": "PTI 524234.04",
+          "code": "PTI 524234.04",
+          "original_display": "Transmission system",
+          "original_wording": "Clutch Enable Pressure Sensor Circuit Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            226.30783081054688,
+            532.9319458007812,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "8ca54b1d82c190267b3c5fe5a0b323015e0f51d4c8a7287c9dc59bed0ce3f4b9",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V007",
+          "original_code": "PTI 524237.31",
+          "code": "PTI 524237.31",
+          "original_display": "Operator Controls",
+          "original_wording": "LHR Park and Neutral Switches Both On. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            249.0284423828125,
+            532.9319458007812,
+            271.75
+          ],
+          "row_raster_sha256": "99f70537ed13f682459426097ba923a0c02c7b2820d6a916335cf66885971f47",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V008",
+          "original_code": "PTI 524238.31",
+          "code": "PTI 524238.31",
+          "original_display": "Transmission Lever Not in Park",
+          "original_wording": "LHR Park and Neutral Switches Off At Power Up. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            271.75,
+            532.9319458007812,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "05b326d1cdd1606586c24eb1c5726647f55cc05bd5427bc62fbaf79bb2ee329f",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V009",
+          "original_code": "PTI 524239.31",
+          "code": "PTI 524239.31",
+          "original_display": "Transmission system",
+          "original_wording": "No Motion/Engine Running. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            294.4706115722656,
+            532.9319458007812,
+            307.72454833984375
+          ],
+          "row_raster_sha256": "dce596338d2f6d985925fe95fd29b14dd3ffbae0b0b4488481dd0641567c0733",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V010",
+          "original_code": "PTI 524240.14",
+          "code": "PTI 524240.14",
+          "original_display": "Transmission System",
+          "original_wording": "No Motion/Come Home Mode. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            307.72454833984375,
+            532.9319458007812,
+            330.44610595703125
+          ],
+          "row_raster_sha256": "40757e8b129569715465aef83e8373b6dd17b059b597ba6549a67d8bedb1f091",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V011",
+          "original_code": "PTI 524241.02",
+          "code": "PTI 524241.02",
+          "original_display": "Transmission system",
+          "original_wording": "Carrier or Ring Unit Speed Incorrect. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            330.44610595703125,
+            532.9319458007812,
+            353.16766357421875
+          ],
+          "row_raster_sha256": "96a7f71e88a75c3365368e8fb84baa644b7af61920dbe0dc5e560dab33c2b151",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V012",
+          "original_code": "PTI 524241.11",
+          "code": "PTI 524241.11",
+          "original_display": "Transmission System",
+          "original_wording": "Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            353.16766357421875,
+            532.9319458007812,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "48b218bbbb7650a884c9543bd5986e1139eb51927b58e05d6ccf3acf947a8ba2",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V013",
+          "original_code": "PTI 524242.00",
+          "code": "PTI 524242.00",
+          "original_display": "Transmission oil pressure high",
+          "original_wording": "Transmission, Park, and Enable Pressure High. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            366.4216003417969,
+            532.9319458007812,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "9df7c1b177d05eed35c68013ba5406da5cc22c1ae4ccf206a16cfb06dca8ccb5",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V014",
+          "original_code": "PTI 524243.31",
+          "code": "PTI 524243.31",
+          "original_display": "Operator Controls",
+          "original_wording": "PTI Park/ACU Gear Command Conflict. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            389.1422119140625,
+            532.9319458007812,
+            411.86376953125
+          ],
+          "row_raster_sha256": "7cf0b9656e109d448d0d1c7d9ec09e080f4aee92ee65d5fa9623acfcee961bc7",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V015",
+          "original_code": "PTI 524244.31",
+          "code": "PTI 524244.31",
+          "original_display": "Operator Controls",
+          "original_wording": "PTI Park/ACU Neutral Command Conflict. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            434.58441162109375
+          ],
+          "row_raster_sha256": "d39590e21f432aed93e61358916a3a1ab9dba9be344e8bbe3e677ae7fe79acad",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V016",
+          "original_code": "PTI 524245.31",
+          "code": "PTI 524245.31",
+          "original_display": "Operator Controls",
+          "original_wording": "PTI Neutral/ACU Gear Command Conflict. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            434.58441162109375,
+            532.9319458007812,
+            457.30596923828125
+          ],
+          "row_raster_sha256": "a7c6532d80b8c9c32ef09e842f1e1f4cbf3832addaf1fb7c23800694529cf2ce",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V017",
+          "original_code": "PTI 524247.02",
+          "code": "PTI 524247.02",
+          "original_display": "Transmission system",
+          "original_wording": "Carrier Speed Sensor Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            457.30596923828125,
+            532.9319458007812,
+            480.02752685546875
+          ],
+          "row_raster_sha256": "948d2e58262daba2fe4cd479db10cc9f974d99bcbfd05590bb8da8178c52220f",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V018",
+          "original_code": "PTI 524247.17",
+          "code": "PTI 524247.17",
+          "original_display": "Transmission system",
+          "original_wording": "Carrier Speed Low at Start-Up. Check hydraulic oil level. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            480.02752685546875,
+            532.9319458007812,
+            502.7481384277344
+          ],
+          "row_raster_sha256": "e8562a468f3a0242472a8b8d1f0217e2d06811c2e9f0fa49ed2a8bc16a793c58",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V019",
+          "original_code": "PTI 524248.31",
+          "code": "PTI 524248.31",
+          "original_display": "Park System",
+          "original_wording": "Vehicle Motion With Park Brake Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            502.7481384277344,
+            532.9319458007812,
+            525.4696655273438
+          ],
+          "row_raster_sha256": "b35592cb0bdc1652cdcd28d3e6e0e755fe0d8d00fc385854c181c33ebb6258f5",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V020",
+          "original_code": "PTI 524249.31",
+          "code": "PTI 524249.31",
+          "original_display": "Transmission not in Park",
+          "original_wording": "Operator Not Seated/Transmission In Neutral.",
+          "row_bbox": [
+            41.99745178222656,
+            525.4696655273438,
+            532.9319458007812,
+            538.7236328125
+          ],
+          "row_raster_sha256": "992467ac13df50e66763c9b2f1406cacdcdc452a6dfa31f7d27862afaa8fcf41",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V021",
+          "original_code": "PTI 524250.31",
+          "code": "PTI 524250.31",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Previously Failed/May Not Hold. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            538.7236328125,
+            532.9319458007812,
+            561.4442138671875
+          ],
+          "row_raster_sha256": "73f8ed62ac843ee4c7a25b6f29230380c0aeaa729e6d223042d16e538033b0fe",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V022",
+          "original_code": "PTI 524253.02",
+          "code": "PTI 524253.02",
+          "original_display": "Transmission system",
+          "original_wording": "ACU Not Commanding Park At Power Up. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            561.4442138671875,
+            532.9319458007812,
+            584.1658325195312
+          ],
+          "row_raster_sha256": "807f6f2f0f068dc11ee5f1464b834471b726afd812617674063275245cf4cde9",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V023",
+          "original_code": "PTI 524254.03",
+          "code": "PTI 524254.03",
+          "original_display": "Transmission System",
+          "original_wording": "Transmission Enable Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            584.1658325195312,
+            532.9319458007812,
+            606.8873901367188
+          ],
+          "row_raster_sha256": "232c02e155c3f63f5f39630ed58e293dfae32ebe90cad5a458b7f61a5d008946",
+          "configuration": "deere_ivt"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P442-V024",
+          "original_code": "PTI 524254.04",
+          "code": "PTI 524254.04",
+          "original_display": "Transmission System",
+          "original_wording": "Transmission Enable Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            584.1658325195312,
+            532.9319458007812,
+            606.8873901367188
+          ],
+          "row_raster_sha256": "232c02e155c3f63f5f39630ed58e293dfae32ebe90cad5a458b7f61a5d008946",
+          "configuration": "deere_ivt"
+        }
+      ],
+      "fully_split": true
+    },
+    "443": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 443,
+      "printed_page": "130-26",
+      "printed_pn": 437,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "27a26b722e930a2082074380d4716e3f9ff63e389008501178d253f7ed80b24b",
+      "raster_sha256": "2183373a533bd8e549cd0e2d0fe4032a12d003f455d5b662e3b331abd58544c8",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P443-V001",
+        "KB-JD-8X30-OMAR259985-A8-P443-V002",
+        "KB-JD-8X30-OMAR259985-A8-P443-V003",
+        "KB-JD-8X30-OMAR259985-A8-P443-V004",
+        "KB-JD-8X30-OMAR259985-A8-P443-V005",
+        "KB-JD-8X30-OMAR259985-A8-P443-V006",
+        "KB-JD-8X30-OMAR259985-A8-P443-V007",
+        "KB-JD-8X30-OMAR259985-A8-P443-V008",
+        "KB-JD-8X30-OMAR259985-A8-P443-V009",
+        "KB-JD-8X30-OMAR259985-A8-P443-V010",
+        "KB-JD-8X30-OMAR259985-A8-P443-V011",
+        "KB-JD-8X30-OMAR259985-A8-P443-V012",
+        "KB-JD-8X30-OMAR259985-A8-P443-V013",
+        "KB-JD-8X30-OMAR259985-A8-P443-V014",
+        "KB-JD-8X30-OMAR259985-A8-P443-V015",
+        "KB-JD-8X30-OMAR259985-A8-P443-V016",
+        "KB-JD-8X30-OMAR259985-A8-P443-V017",
+        "KB-JD-8X30-OMAR259985-A8-P443-V018",
+        "KB-JD-8X30-OMAR259985-A8-P443-V019",
+        "KB-JD-8X30-OMAR259985-A8-P443-V020",
+        "KB-JD-8X30-OMAR259985-A8-P443-V021",
+        "KB-JD-8X30-OMAR259985-A8-P443-V022",
+        "KB-JD-8X30-OMAR259985-A8-P443-V023",
+        "KB-JD-8X30-OMAR259985-A8-P443-V024"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V001",
+          "original_code": "PTP 000084.07",
+          "code": "PTP 84.07",
+          "original_display": "Transmission Calibration",
+          "original_wording": "Vehicle Motion During Calibration. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            158.14410400390625,
+            566.74951171875,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "2b9445a436d22b6678f3b73c214e85f4f6a420569e422e9fa1ed8db324d3b831",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V002",
+          "original_code": "PTP 000084.18",
+          "code": "PTP 84.18",
+          "original_display": "Transmission System",
+          "original_wording": "Vehicle Slow Motion Fault. May happen when overloading or stalling the tractor. Reduce load. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            180.86468505859375,
+            566.74951171875,
+            213.05291748046875
+          ],
+          "row_raster_sha256": "271c7842f194662cd58499086caa82f8fbe79b4f66afd862f7b4b5dcde91b8db",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V003",
+          "original_code": "PTP 000092.16",
+          "code": "PTP 92.16",
+          "original_display": "Transmission System",
+          "original_wording": "Engine Load Excessive In 4R/5R. Transmission will downshift to 3R. Check fuel filters. Reduce load on engine.",
+          "row_bbox": [
+            75.81504821777344,
+            213.05291748046875,
+            566.74951171875,
+            235.77447509765625
+          ],
+          "row_raster_sha256": "3e8713595ac4de4c13f3511db41b19b9dd77e31da1c7fbd688e3eb963b275cc1",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V004",
+          "original_code": "PTP 000123.03",
+          "code": "PTP 123.03",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch Pressure Sensor/Switch Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            235.77447509765625,
+            566.74951171875,
+            258.49609375
+          ],
+          "row_raster_sha256": "30a81c6d4eb61a9d13591522b580e8a0ef385facf9ac42e8d68262284d7ee932",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V005",
+          "original_code": "PTP 000123.04",
+          "code": "PTP 123.04",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch Pressure Sensor/Switch Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            235.77447509765625,
+            566.74951171875,
+            258.49609375
+          ],
+          "row_raster_sha256": "30a81c6d4eb61a9d13591522b580e8a0ef385facf9ac42e8d68262284d7ee932",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V006",
+          "original_code": "PTP 000123.18",
+          "code": "PTP 123.18",
+          "original_display": "Clutch Partially Engaged",
+          "original_wording": "Clutch Pressure Low. Make sure clutch pedal is fully released. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            258.49609375,
+            566.74951171875,
+            281.2166748046875
+          ],
+          "row_raster_sha256": "1b54d0a378836a7fa4543209b0dc1b28b313375bde7b5b5f730481211d10585a",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V007",
+          "original_code": "PTP 000127.01",
+          "code": "PTP 127.01",
+          "original_display": "Transmission oil pressure low",
+          "original_wording": "Transmission Oil Pressure Very Low. Check transmission/hydraulic oil level.",
+          "row_bbox": [
+            75.81504821777344,
+            281.2166748046875,
+            566.74951171875,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "138ecacab4b95038580e666a607dfc46fa1a9f025bb568ce58d2ced9c509575f",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V008",
+          "original_code": "PTP 000158.01",
+          "code": "PTP 158.01",
+          "original_display": "Transmission System",
+          "original_wording": "PTP Supply Voltage Problem. Visually inspect around the batteries and alternator for damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            294.4706115722656,
+            566.74951171875,
+            326.65887451171875
+          ],
+          "row_raster_sha256": "04cfb7388b9a94c9c48691f6b31d5f945f240d20e3edec55ef95cf277c4c2ecd",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V009",
+          "original_code": "PTP 000168.03",
+          "code": "PTP 168.03",
+          "original_display": "Transmission System",
+          "original_wording": "PTP Supply Voltage Problem. Visually inspect around the batteries and alternator for damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            294.4706115722656,
+            566.74951171875,
+            326.65887451171875
+          ],
+          "row_raster_sha256": "04cfb7388b9a94c9c48691f6b31d5f945f240d20e3edec55ef95cf277c4c2ecd",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V010",
+          "original_code": "PTP 000168.04",
+          "code": "PTP 168.04",
+          "original_display": "Transmission System",
+          "original_wording": "PTP Supply Voltage Problem. Visually inspect around the batteries and alternator for damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            294.4706115722656,
+            566.74951171875,
+            326.65887451171875
+          ],
+          "row_raster_sha256": "04cfb7388b9a94c9c48691f6b31d5f945f240d20e3edec55ef95cf277c4c2ecd",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V011",
+          "original_code": "PTP 000177.17",
+          "code": "PTP 177.17",
+          "original_display": "Transmission Oil Temperature",
+          "original_wording": "Gear Limited to 14F Due to Cold Oil. Slow engine speed to less than 1500 rpm and heat hydraulic oil with a jumper hose as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            326.65887451171875,
+            566.74951171875,
+            349.38043212890625
+          ],
+          "row_raster_sha256": "47a363d90d5c9862218717e92762451a9ec2ecbcc1745f57d073d6f16b00af8e",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V012",
+          "original_code": "PTP 000190.18",
+          "code": "PTP 190.18",
+          "original_display": "Transmission System",
+          "original_wording": "Engine Speed Low. Speed up engine.",
+          "row_bbox": [
+            75.81504821777344,
+            349.38043212890625,
+            566.74951171875,
+            362.63433837890625
+          ],
+          "row_raster_sha256": "3a24a0b5d380bb8349cf8bb0f6c19ea92601de983b9643c01b32a79a3f015377",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V013",
+          "original_code": "PTP 000598.02",
+          "code": "PTP 598.02",
+          "original_display": "Transmission System",
+          "original_wording": "Clutch Pedal Switch/Sensor Circuit Conflict. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            362.63433837890625,
+            566.74951171875,
+            385.3559265136719
+          ],
+          "row_raster_sha256": "fbbdb7da888c8d1c5100bf7845deb9134791328e952330465a901c4599deacb8",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V014",
+          "original_code": "PTP 000619.05",
+          "code": "PTP 619.05",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            385.3559265136719,
+            566.74951171875,
+            408.0765380859375
+          ],
+          "row_raster_sha256": "ec66109babbff178c045775d41112c4cb12a91a96e1644ab085617202c468c70",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V015",
+          "original_code": "PTP 000628.02",
+          "code": "PTP 628.02",
+          "original_display": "Transmission System",
+          "original_wording": "PTP EOL Data Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            408.0765380859375,
+            566.74951171875,
+            421.3304748535156
+          ],
+          "row_raster_sha256": "278b2facd5f474c52e3bdb03b7cd307ea5fd08b03109d490c9c7e30931f95056",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V016",
+          "original_code": "PTP 000628.12",
+          "code": "PTP 628.12",
+          "original_display": "Programming",
+          "original_wording": "PTP Programming.",
+          "row_bbox": [
+            75.81504821777344,
+            421.3304748535156,
+            566.74951171875,
+            434.58441162109375
+          ],
+          "row_raster_sha256": "6704e2306e6903806a4d8cf8a790d0571f8fa740aa29eedd00565067ba3694aa",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V017",
+          "original_code": "PTP 000629.12",
+          "code": "PTP 629.12",
+          "original_display": "Transmission System",
+          "original_wording": "PTP Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            434.58441162109375,
+            566.74951171875,
+            447.8392639160156
+          ],
+          "row_raster_sha256": "03a21a6b40aa5a56bffaa4124bbe87692f256b25cf7045717ee69c05c5dd1ed0",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V018",
+          "original_code": "PTP 000630.02",
+          "code": "PTP 630.02",
+          "original_display": "Transmission System",
+          "original_wording": "PTP Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            447.8392639160156,
+            566.74951171875,
+            470.5599060058594
+          ],
+          "row_raster_sha256": "7f44234852931b305a68fc3c503b017dd649b3bfa06297fbd4c03786174d6045",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V019",
+          "original_code": "PTP 000630.14",
+          "code": "PTP 630.14",
+          "original_display": "Transmission Calibration",
+          "original_wording": "Transmission Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            470.5599060058594,
+            566.74951171875,
+            493.2814636230469
+          ],
+          "row_raster_sha256": "40c162c1ef2295dfbcf0f29754fd4654ef2e6adc6048aa61e83065af61bbff46",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V020",
+          "original_code": "PTP 000734.05",
+          "code": "PTP 734.05",
+          "original_display": "Electrical Clutch",
+          "original_wording": "Clutch C1 Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            493.2814636230469,
+            566.74951171875,
+            516.0020751953125
+          ],
+          "row_raster_sha256": "22cd76112a720b0204e61c0a9cf303076048ef8d2044d6181415c42ef39d3576",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V021",
+          "original_code": "PTP 000735.05",
+          "code": "PTP 735.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "Clutch C2 Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            516.0020751953125,
+            566.74951171875,
+            538.7236328125
+          ],
+          "row_raster_sha256": "112ee71ef44f5b9ca2e6d77f2d07eb2f75da690ad6a07b8c10948d93f2af88ea",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V022",
+          "original_code": "PTP 000736.05",
+          "code": "PTP 736.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "Clutch C3 Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            538.7236328125,
+            566.74951171875,
+            561.4442138671875
+          ],
+          "row_raster_sha256": "405317cc8fed6d50a7129dadef05d6f73fcd5abdf401fe7904132f1460e2855c",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V023",
+          "original_code": "PTP 000737.05",
+          "code": "PTP 737.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "Clutch 4 (C4) Valve Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            561.4442138671875,
+            566.74951171875,
+            584.1658325195312
+          ],
+          "row_raster_sha256": "5cecbfa3e58b4fadfcb120e7b04ff852b4e432dd5b0996481324570807c29133",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P443-V024",
+          "original_code": "PTP 000738.05",
+          "code": "PTP 738.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "Clutch R (CR) Valve Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            584.1658325195312,
+            566.74951171875,
+            606.8873901367188
+          ],
+          "row_raster_sha256": "d3e90f2b05b2841429fd461db3db85909c4e1b80d4ba198e29497e58f3a548b3",
+          "configuration": "deere_powershift"
+        }
+      ],
+      "fully_split": true
+    },
+    "444": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 444,
+      "printed_page": "130-27",
+      "printed_pn": 438,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "7f8fb335ab6b40c27b6cc24126ac3c6e2a0ff92151e8019fd228a042328b2d56",
+      "raster_sha256": "18d6eb2eb5007822423645257db7fb92d7d2c7a665988b715e660f56f498c77e",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P444-V001",
+        "KB-JD-8X30-OMAR259985-A8-P444-V002",
+        "KB-JD-8X30-OMAR259985-A8-P444-V003",
+        "KB-JD-8X30-OMAR259985-A8-P444-V004",
+        "KB-JD-8X30-OMAR259985-A8-P444-V005",
+        "KB-JD-8X30-OMAR259985-A8-P444-V006",
+        "KB-JD-8X30-OMAR259985-A8-P444-V007",
+        "KB-JD-8X30-OMAR259985-A8-P444-V008",
+        "KB-JD-8X30-OMAR259985-A8-P444-V009",
+        "KB-JD-8X30-OMAR259985-A8-P444-V010",
+        "KB-JD-8X30-OMAR259985-A8-P444-V011",
+        "KB-JD-8X30-OMAR259985-A8-P444-V012",
+        "KB-JD-8X30-OMAR259985-A8-P444-V013",
+        "KB-JD-8X30-OMAR259985-A8-P444-V014",
+        "KB-JD-8X30-OMAR259985-A8-P444-V015",
+        "KB-JD-8X30-OMAR259985-A8-P444-V016",
+        "KB-JD-8X30-OMAR259985-A8-P444-V017",
+        "KB-JD-8X30-OMAR259985-A8-P444-V018",
+        "KB-JD-8X30-OMAR259985-A8-P444-V019",
+        "KB-JD-8X30-OMAR259985-A8-P444-V020",
+        "KB-JD-8X30-OMAR259985-A8-P444-V021",
+        "KB-JD-8X30-OMAR259985-A8-P444-V022",
+        "KB-JD-8X30-OMAR259985-A8-P444-V023",
+        "KB-JD-8X30-OMAR259985-A8-P444-V024"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V001",
+          "original_code": "PTP 000739.05",
+          "code": "PTP 739.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "D Clutch (DC) Valve Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            144.89013671875
+          ],
+          "row_raster_sha256": "8bf8d567196c3f7f19f5e97d2186842a523b0042c3ac85a25b8bec36910c5560",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V002",
+          "original_code": "PTP 000810.02",
+          "code": "PTP 810.02",
+          "original_display": "Transmission System",
+          "original_wording": "Countershaft Speed Sensor Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "629b3cbbf48bdeae199782e31abb86b06a537f41394ac2fd8fd087cee6a40bdc",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V003",
+          "original_code": "PTP 002000.09",
+          "code": "PTP 2000.09",
+          "original_display": "Communication System",
+          "original_wording": "ECU Message Missing. Check fuses F24.",
+          "row_bbox": [
+            41.99745178222656,
+            167.61077880859375,
+            532.9319458007812,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "dcfa9189ca65accf900649c5313dcf56cd539d6da2a27da463c14ca439f59a80",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V004",
+          "original_code": "PTP 002005.09",
+          "code": "PTP 2005.09",
+          "original_display": "Communication System",
+          "original_wording": "ACU Message Missing. Shift in and out of Neutral. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            180.86468505859375,
+            532.9319458007812,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "33fafbad715f18bc572c5f51b76b42b8952e519bb6c34ab8073226be878157a9",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V005",
+          "original_code": "PTP 002020.09",
+          "code": "PTP 2020.09",
+          "original_display": "Communication System",
+          "original_wording": "SFA Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            216.8402099609375
+          ],
+          "row_raster_sha256": "904c02ef0ebea0ac439f0c443d26338266efc2b670afa85c0a043c48abf44fac",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V006",
+          "original_code": "PTP 523953.02",
+          "code": "PTP 523953.02",
+          "original_display": "Operator Controls",
+          "original_wording": "Speed Control Lever Sensor Circuit Conflict. Shift to PARK. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            216.8402099609375,
+            532.9319458007812,
+            239.561767578125
+          ],
+          "row_raster_sha256": "8600b43d5767b5b8e4c097127432d62eea61d31cd9539772f7d17a88c37c60dc",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V007",
+          "original_code": "PTP 523960.31",
+          "code": "PTP 523960.31",
+          "original_display": "Operator not in seat",
+          "original_wording": "Operator Not Seated During Reverser Command. Be sure operator is firmly seated in the seat. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            239.561767578125,
+            532.9319458007812,
+            262.2823486328125
+          ],
+          "row_raster_sha256": "bed285d6ff008255c26f9cbeb5257b7170ec190939dcb572ad1bc045662f4c00",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V008",
+          "original_code": "PTP 524020.31",
+          "code": "PTP 524020.31",
+          "original_display": "Operator Controls",
+          "original_wording": "Transmission In Gear at Power Up. Move shift lever to PARK and restart.",
+          "row_bbox": [
+            41.99745178222656,
+            262.2823486328125,
+            532.9319458007812,
+            275.53631591796875
+          ],
+          "row_raster_sha256": "822af1e0eadb3297f27b17b3b872abe3e2bbc2f80f5ba097259972a31cc87f4d",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V009",
+          "original_code": "PTP 524228.05",
+          "code": "PTP 524228.05",
+          "original_display": "Park System",
+          "original_wording": "Park Sump Block Solenoid Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            275.53631591796875,
+            532.9319458007812,
+            298.25787353515625
+          ],
+          "row_raster_sha256": "0ad0b128561e5abd58f967a1d9aa74a28fb58f87fe6b1844c214b22aa48927b6",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V010",
+          "original_code": "PTP 524228.11",
+          "code": "PTP 524228.11",
+          "original_display": "Park System",
+          "original_wording": "Park Sump Block Valve Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            298.25787353515625,
+            532.9319458007812,
+            320.97845458984375
+          ],
+          "row_raster_sha256": "f4a43a38758d4c1be4abbc0edfea47173cf6967fe0921e0ee8eeddda474c01f6",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V011",
+          "original_code": "PTP 524232.03",
+          "code": "PTP 524232.03",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            320.97845458984375,
+            532.9319458007812,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "5cefde6dedc5b57fdacaa1223f5a2af36591cf883d58667394e3006b17e51631",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V012",
+          "original_code": "PTP 524232.04",
+          "code": "PTP 524232.04",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            320.97845458984375,
+            532.9319458007812,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "5cefde6dedc5b57fdacaa1223f5a2af36591cf883d58667394e3006b17e51631",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V013",
+          "original_code": "PTP 524232.16",
+          "code": "PTP 524232.16",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure High/Park Commanded. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            343.7000427246094,
+            532.9319458007812,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "408073885a86ef46d7a076ae1f73fdd8b6b8b718273b8a3506a05e0e67cc55fe",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V014",
+          "original_code": "PTP 524232.17",
+          "code": "PTP 524232.17",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Pressure Low/Park Not Commanded. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            366.4216003417969,
+            532.9319458007812,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "1bbddfe5f326aef3d0a52830be3c161885b292ba1d72fec8ab941f452ff20ddd",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V015",
+          "original_code": "PTP 524239.31",
+          "code": "PTP 524239.31",
+          "original_display": "Transmission System",
+          "original_wording": "No Motion with Engine Running and Transmission in Gear. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            389.1422119140625,
+            532.9319458007812,
+            411.86376953125
+          ],
+          "row_raster_sha256": "0b775b3d4f29bace61a6582bac29de61fde9ce21f8612417853bf98087f12eb4",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V016",
+          "original_code": "PTP 524248.31",
+          "code": "PTP 524248.31",
+          "original_display": "Park System",
+          "original_wording": "Vehicle Motion With Park Brake Engaged. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            434.58441162109375
+          ],
+          "row_raster_sha256": "1ce1a4cfb9f2020ed14143c12e9089f6dd294cba79aefc151b48e39060dae252",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V017",
+          "original_code": "PTP 524250.31",
+          "code": "PTP 524250.31",
+          "original_display": "Park System",
+          "original_wording": "Park Brake Previously Failed/May Not Hold. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            434.58441162109375,
+            532.9319458007812,
+            457.30596923828125
+          ],
+          "row_raster_sha256": "1e6706d49f6d36cb35892cdb49fb77ded705918224c19a77fec39b44c64fb895",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V018",
+          "original_code": "PTP 524267.15",
+          "code": "PTP 524267.15",
+          "original_display": "Clutch Partially Engaged",
+          "original_wording": "C Clutch (CC) or D Clutch (DC) Slipping Too Long. Transmission may downshift to A or B. Insure foot is not resting on clutch pedal. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            457.30596923828125,
+            532.9319458007812,
+            489.49420166015625
+          ],
+          "row_raster_sha256": "2eb1fdbf56df340131c9125e6c8dba84f2fcef894831e475b23a27ec78903bff",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V019",
+          "original_code": "PTP 524267.16",
+          "code": "PTP 524267.16",
+          "original_display": "Clutch Partially Engaged",
+          "original_wording": "Clutch Slipping Too Long. Insure foot is not resting on clutch pedal. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            489.49420166015625,
+            532.9319458007812,
+            512.2157592773438
+          ],
+          "row_raster_sha256": "e8ad09cb6d51ac24512925415e0c2bee837c3a173fac1cff77edb9da75bcc301",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V020",
+          "original_code": "PTP 524267.31",
+          "code": "PTP 524267.31",
+          "original_display": "Clutch Partially Engaged",
+          "original_wording": "A Brake (AB) or B Clutch (BC) Slipping Too Long. Insure foot is not resting on clutch pedal. If code returns, have your John Deere dealer repair immediately.",
+          "row_bbox": [
+            41.99745178222656,
+            512.2157592773438,
+            532.9319458007812,
+            534.9364013671875
+          ],
+          "row_raster_sha256": "96fda899bc9033d8528a2922f80b44f2efa1d3ec6b1c34eae8e7385a245a7afd",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V021",
+          "original_code": "PTP 524271.05",
+          "code": "PTP 524271.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "C Clutch (CC) Valve Circuit Fault. Shift to Neutral. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            534.9364013671875,
+            532.9319458007812,
+            557.657958984375
+          ],
+          "row_raster_sha256": "eebc289a0a91ff5811e4664ff2fb6e3ce8879c201c7e70bac99cc84364d4774f",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V022",
+          "original_code": "PTP 524272.05",
+          "code": "PTP 524272.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "B Clutch (BC) Valve Circuit Fault. Shift to Neutral. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            557.657958984375,
+            532.9319458007812,
+            580.3786010742188
+          ],
+          "row_raster_sha256": "acb4d01fcdb7619f863e9804974e391e40ff7bd3d304db9d44d667a352a29104",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V023",
+          "original_code": "PTP 524273.05",
+          "code": "PTP 524273.05",
+          "original_display": "Clutch Electrical",
+          "original_wording": "A Brake (AB ) Valve Circuit Fault. Shift to Neutral. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            580.3786010742188,
+            532.9319458007812,
+            603.1001586914062
+          ],
+          "row_raster_sha256": "d06685d78f6451a35d8772cf5d220f6e1b87a1c93aecc06aac0b8841729975b8",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P444-V024",
+          "original_code": "PTP 524277.00",
+          "code": "PTP 524277.00",
+          "original_display": "Engine Overspeed",
+          "original_wording": "Engine Speed Too High For Downshift. Slow vehicle before downshifting. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            603.1001586914062,
+            532.9319458007812,
+            625.8217163085938
+          ],
+          "row_raster_sha256": "c6f0116d5dbfe68ed5fd056b508274adcd7d513356231db9f029b4be08d4676c",
+          "configuration": "deere_powershift"
+        }
+      ],
+      "fully_split": true
+    },
+    "445": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 445,
+      "printed_page": "130-28",
+      "printed_pn": 439,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "c0c7e9cd731edd3d977e25f7bb82a997b89893b0af34eb47b63c410d1dbeeee3",
+      "raster_sha256": "28328fdcf7829e02c58c4590c014e588501c17fee42a4d1230ee152dca2d56d7",
+      "independent_entries": [],
+      "retained_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P445-001",
+        "KB-JD-8X30-OMAR259985-A8-P445-002"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P445-001",
+          "original_code": "PTP 524279.31",
+          "code": "PTP 524279.31",
+          "original_display": "Transmission in neutral",
+          "original_wording": "Operator Not Seated With Transmission In Neutral. Be sure operator is firmly seated in the seat. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            144.89013671875
+          ],
+          "row_raster_sha256": "e656ee58023484f8742cb3fa2f015f597049cacd4de900cbcd6733e9196ca4ff",
+          "configuration": "deere_powershift"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P445-002",
+          "original_code": "PTP 524280.31",
+          "code": "PTP 524280.31",
+          "original_display": "Park Delayed",
+          "original_wording": "Vehicle Motion While Shifting to Park. Lever has been placed in PARK and is coming ON when vehicle speed is less than 4 km/h (2.5 mph).",
+          "row_bbox": [
+            75.81504821777344,
+            144.89013671875,
+            566.74951171875,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "249a314e3e65cc4c45887e6dd5e36bfc339b3db34ca3faaf6279bd1db9ffbadd",
+          "configuration": "deere_powershift"
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "independent": 126,
+    "locatedRows": 126,
+    "counts": {
+      "matchingEdition": 630,
+      "wrongBook": 630,
+      "wrongIssue": 630,
+      "wrongMarket": 630,
+      "wrongTransmission": 630,
+      "missingTransmission": 630,
+      "wrongModel": 126,
+      "retrieved": 126,
+      "wrongController": 126
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V001",
+      "code": "PTI 158.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000158.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 158.01。原表显示栏为变速箱系统。PTI 供电电压低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V002",
+      "code": "PTI 168.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000168.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 168.01。原表显示栏为变速箱系统。PTI 供电电压低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V003",
+      "code": "PTI 177.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000177.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 177.17。原表显示栏为变速箱油温。液压油温度低造成发动机限速。原表要求暖热液压系统。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V004",
+      "code": "PTI 190.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000190.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 190.00。原表显示栏为发动机转速高。发动机超速。原表列降低发动机转速。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V005",
+      "code": "PTI 190.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000190.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 190.02。原表显示栏为变速箱系统。发动机转速信号不匹配。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V006",
+      "code": "PTI 191.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000191.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 191.00。原表显示栏为变速箱转速过高。变速箱转速过高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V007",
+      "code": "PTI 191.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000191.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 191.02。原表显示栏为变速箱系统。车轮速度信号不匹配。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V008",
+      "code": "PTI 619.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000619.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 619.05。原表显示栏为驻车系统。驻车制动电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V009",
+      "code": "PTI 628.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000628.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 628.02。原表显示栏为变速箱系统。PTI EOL 数据故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V010",
+      "code": "PTI 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 628.12。原表显示栏为编程。PTI 编程时会显示此码。若在其他时候出现，原表要求尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V011",
+      "code": "PTI 630.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000630.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 630.13。原表显示栏为变速箱校准。校准故障或未校准。原表指向变速箱操作章节，列出的条件是变速箱油暖热、油门设到 1000 r/min、置于驻车挡 PARK 后等 20 秒。报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V012",
+      "code": "PTI 630.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000630.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 630.14。原表显示栏为变速箱校准。校准故障或未校准。原表指向变速箱操作章节，列出的条件是变速箱油暖热、油门设到 1000 r/min、置于驻车挡 PARK 后等 20 秒。报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V013",
+      "code": "PTI 734.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000734.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 734.05。原表显示栏为变速箱系统。低档离合器电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V014",
+      "code": "PTI 735.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000735.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 735.05。原表显示栏为变速箱系统。高档离合器电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V015",
+      "code": "PTI 736.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000736.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 736.05。原表显示栏为变速箱系统。倒挡制动器电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V016",
+      "code": "PTI 737.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000737.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 737.05。原表显示栏为变速箱系统。1 号离合器 C1 电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V017",
+      "code": "PTI 738.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000738.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 738.05。原表显示栏为变速箱系统。2 号离合器 C2 电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V018",
+      "code": "PTI 739.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000739.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 739.05。原表显示栏为变速箱系统。C3 离合器电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V019",
+      "code": "PTI 754.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000754.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 754.18。原表显示栏为变速箱油压力低。低档离合器 LC 已接合时，离合器启用压力低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V020",
+      "code": "PTI 755.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000755.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 755.18。原表显示栏为变速箱油压力低。高档离合器 HC 已接合时，离合器启用压力低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V021",
+      "code": "PTI 756.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 000756.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 756.18。原表显示栏为变速箱油压力低。倒挡制动器 RB 已接合时，离合器启用压力低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V022",
+      "code": "PTI 1079.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 001079.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 1079.04。原表显示栏为变速箱系统。PTI 传感器供电电压低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V023",
+      "code": "PTI 2000.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 002000.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 2000.09。原表显示栏为通信系统。ECU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V024",
+      "code": "PTI 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 2005.09。原表显示栏为通信系统。ACU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V025",
+      "code": "PTI 523911.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523911.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523911.05。原表显示栏为变速箱系统。齿圈单元静液压控制电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P440-V026",
+      "code": "PTI 523911.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523911.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523911.13。原表显示栏为变速箱系统。齿圈单元静液压控制阀未校准。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第440页，印刷第130-23页，印刷页脚 PN=434。 KB-JD-8X30-OMAR259985-A8-P440-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V001",
+      "code": "PTI 523912.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523912.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523912.05。原表显示栏为变速箱系统。离合器单元静液压控制电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V002",
+      "code": "PTI 523912.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523912.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523912.13。原表显示栏为变速箱系统。离合器单元静液压控制阀未校准。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V003",
+      "code": "PTI 523913.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523913.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523913.05。原表显示栏为变速箱系统。回路冲洗切断电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V004",
+      "code": "PTI 523917.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523917.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523917.07。原表显示栏为变速箱系统。速度同步器不匹配。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V005",
+      "code": "PTI 523917.11",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523917.11，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523917.11。原表显示栏为变速箱系统。1 号离合器 C1 接合故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V006",
+      "code": "PTI 523917.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523917.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523917.17。原表显示栏为变速箱系统。起动时 CU 的惰轮转速低。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V007",
+      "code": "PTI 523917.30",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523917.30，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523917.30。原表显示栏为变速箱系统。处置栏也原印 523917.30，标示同步器接合故障。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V008",
+      "code": "PTI 523917.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523917.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523917.31。原表显示栏为变速箱系统。C1／C2 离合器接合故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V009",
+      "code": "PTI 523918.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523918.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523918.02。原表显示栏为变速箱系统。齿圈单元位置传感器信号无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V010",
+      "code": "PTI 523918.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523918.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523918.03。原表显示栏为变速箱系统。齿圈单元位置传感器电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V011",
+      "code": "PTI 523918.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523918.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523918.04。原表显示栏为变速箱系统。齿圈单元位置传感器电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V012",
+      "code": "PTI 523918.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 523918.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 523918.13。原表显示栏为变速箱系统。齿圈单元位置传感器校准无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V013",
+      "code": "PTI 524226.08",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524226.08，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524226.08。原表显示栏为变速箱系统。方向检测不正确。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V014",
+      "code": "PTI 524228.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524228.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524228.05。原表显示栏为驻车系统。驻车集油回路隔断电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V015",
+      "code": "PTI 524228.11",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524228.11，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524228.11。原表显示栏为驻车系统。驻车集油回路隔断阀故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V016",
+      "code": "PTI 524230.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524230.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524230.03。原表显示栏为变速箱系统。出现非预期的启用压力。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V017",
+      "code": "PTI 524230.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524230.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524230.05。原表显示栏为变速箱系统。离合器启用电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V018",
+      "code": "PTI 524232.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.01。原表显示栏为驻车系统。有挂挡指令时驻车制动压力低。立即由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V019",
+      "code": "PTI 524232.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.02。原表显示栏为变速箱系统。驻车制动压力信号与变速箱泵及启用压力传感器信号冲突。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V020",
+      "code": "PTI 524232.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.04。原表显示栏为驻车系统。驻车制动压力传感器电路电压低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V021",
+      "code": "PTI 524232.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.14。原表显示栏为驻车油压力低。应急回行模式下驻车制动压力低。原表要求停住拖拉机。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V022",
+      "code": "PTI 524232.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.16。原表显示栏为驻车系统。有驻车指令时驻车制动压力高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V023",
+      "code": "PTI 524232.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.17。原表显示栏为驻车系统。无驻车指令时驻车制动压力低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V024",
+      "code": "PTI 524232.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524232.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524232.18。原表显示栏为驻车油压力低。驻车制动压力低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V025",
+      "code": "PTI 524233.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524233.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524233.00。原表显示栏为变速箱系统。静液压齿圈单元转速过高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P441-V026",
+      "code": "PTI 524233.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524233.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524233.02。原表显示栏为变速箱系统。2 号齿圈转速传感器电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第441页，印刷第130-24页，印刷页脚 PN=435。 KB-JD-8X30-OMAR259985-A8-P441-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V001",
+      "code": "PTI 524233.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524233.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524233.07。原表显示栏为变速箱系统。静液压单元转速故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V002",
+      "code": "PTI 524233.15",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524233.15，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524233.15。原表显示栏为变速箱系统。驻车已接合时静液压单元转速错误。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V003",
+      "code": "PTI 524233.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524233.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524233.16。原表显示栏为变速箱系统。驻车未接合时静液压单元转速错误。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V004",
+      "code": "PTI 524233.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524233.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524233.17。原表显示栏为变速箱系统。起动时齿圈单元转速低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V005",
+      "code": "PTI 524234.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524234.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524234.02。原表显示栏为变速箱系统。离合器启用压力传感器电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V006",
+      "code": "PTI 524234.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524234.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524234.04。原表显示栏为变速箱系统。离合器启用压力传感器电路电压低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V007",
+      "code": "PTI 524237.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524237.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524237.31。原表显示栏为驾驶员操纵件。左手换向器的驻车和空挡开关同时接通。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V008",
+      "code": "PTI 524238.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524238.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524238.31。原表显示栏为变速操纵杆未在驻车位。上电时左手换向器的驻车和空挡开关均断开。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V009",
+      "code": "PTI 524239.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524239.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524239.31。原表显示栏为变速箱系统。发动机运行但车辆不移动。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V010",
+      "code": "PTI 524240.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524240.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524240.14。原表显示栏为变速箱系统。应急回行模式下车辆不移动。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V011",
+      "code": "PTI 524241.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524241.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524241.02。原表显示栏为变速箱系统。行星架或齿圈单元转速不正确。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V012",
+      "code": "PTI 524241.11",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524241.11，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524241.11。原表显示栏为变速箱系统。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V013",
+      "code": "PTI 524242.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524242.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524242.00。原表显示栏为变速箱油压力高。变速箱、驻车及启用压力高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V014",
+      "code": "PTI 524243.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524243.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524243.31。原表显示栏为驾驶员操纵件。PTI 驻车指令与 ACU 挂挡指令冲突。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V015",
+      "code": "PTI 524244.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524244.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524244.31。原表显示栏为驾驶员操纵件。PTI 驻车指令与 ACU 空挡指令冲突。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V016",
+      "code": "PTI 524245.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524245.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524245.31。原表显示栏为驾驶员操纵件。PTI 空挡指令与 ACU 挂挡指令冲突。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V017",
+      "code": "PTI 524247.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524247.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524247.02。原表显示栏为变速箱系统。行星架转速传感器电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V018",
+      "code": "PTI 524247.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524247.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524247.17。原表显示栏为变速箱系统。起动时行星架转速低。原表列检查液压油液位。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V019",
+      "code": "PTI 524248.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524248.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524248.31。原表显示栏为驻车系统。驻车制动接合时车辆移动。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V020",
+      "code": "PTI 524249.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524249.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524249.31。原表显示栏为变速箱未在驻车位。驾驶员未坐好且变速箱在空挡。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V021",
+      "code": "PTI 524250.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524250.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524250.31。原表显示栏为驻车系统。驻车制动此前失效，可能无法保持驻车。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V022",
+      "code": "PTI 524253.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524253.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524253.02。原表显示栏为变速箱系统。上电时 ACU 未发出驻车指令。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V023",
+      "code": "PTI 524254.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524254.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524254.03。原表显示栏为变速箱系统。变速箱启用电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P442-V024",
+      "code": "PTI 524254.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 IVT 无级变速箱。仪表报码 PTI 524254.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTI 524254.04。原表显示栏为变速箱系统。变速箱启用电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 IVT 无级变速 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第442页，印刷第130-25页，印刷页脚 PN=436。 KB-JD-8X30-OMAR259985-A8-P442-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V001",
+      "code": "PTP 84.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000084.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 84.07。原表显示栏为变速箱校准。校准时车辆移动。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V002",
+      "code": "PTP 84.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000084.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 84.18。原表显示栏为变速箱系统。车辆移动过慢的故障可发生于过载或拖拉机憋停。原表列降低负荷，报码再次出现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V003",
+      "code": "PTP 92.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000092.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 92.16。原表显示栏为变速箱系统。倒挡 4R／5R 的发动机负荷过大，变速箱会降至 3R。原表列检查燃油滤清器、降低发动机负荷。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V004",
+      "code": "PTP 123.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000123.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 123.03。原表显示栏为变速箱系统。离合器压力传感器或开关电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V005",
+      "code": "PTP 123.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000123.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 123.04。原表显示栏为变速箱系统。离合器压力传感器或开关电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V006",
+      "code": "PTP 123.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000123.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 123.18。原表显示栏为离合器部分接合。离合器压力低。原表列确认离合器踏板完全松开，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V007",
+      "code": "PTP 127.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000127.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 127.01。原表显示栏为变速箱油压力低。变速箱油压力过低。原表列检查传动／液压油液位。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V008",
+      "code": "PTP 158.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000158.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 158.01。原表显示栏为变速箱系统。PTP 供电电压异常。目视检查蓄电池、交流发电机周围是否有损伤或杂物积聚。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V009",
+      "code": "PTP 168.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000168.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 168.03。原表显示栏为变速箱系统。PTP 供电电压异常。目视检查蓄电池、交流发电机周围是否有损伤或杂物积聚。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V010",
+      "code": "PTP 168.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000168.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 168.04。原表显示栏为变速箱系统。PTP 供电电压异常。目视检查蓄电池、交流发电机周围是否有损伤或杂物积聚。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V011",
+      "code": "PTP 177.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000177.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 177.17。原表显示栏为变速箱油温。油温低使最高挡受限于前进 14 挡。原印要求把转速降至低于 1500 r/min，并列通过连接软管加热液压油的原厂服务工序。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V012",
+      "code": "PTP 190.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000190.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 190.18。原表显示栏为变速箱系统。发动机转速低。原表列提高发动机转速。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V013",
+      "code": "PTP 598.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000598.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 598.02。原表显示栏为变速箱系统。离合器踏板开关与传感器电路冲突。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V014",
+      "code": "PTP 619.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000619.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 619.05。原表显示栏为驻车系统。驻车制动电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V015",
+      "code": "PTP 628.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000628.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 628.02。原表显示栏为变速箱系统。PTP EOL 数据故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V016",
+      "code": "PTP 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 628.12。原表显示栏为编程。PTP 编程。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V017",
+      "code": "PTP 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 629.12。原表显示栏为变速箱系统。PTP 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V018",
+      "code": "PTP 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 630.02。原表显示栏为变速箱系统。PTP 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V019",
+      "code": "PTP 630.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000630.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 630.14。原表显示栏为变速箱校准。变速箱未校准。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V020",
+      "code": "PTP 734.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000734.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 734.05。原表显示栏为离合器电气。C1 离合器电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V021",
+      "code": "PTP 735.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000735.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 735.05。原表显示栏为离合器电气。C2 离合器电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V022",
+      "code": "PTP 736.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000736.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 736.05。原表显示栏为离合器电气。C3 离合器电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V023",
+      "code": "PTP 737.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000737.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 737.05。原表显示栏为离合器电气。4 号离合器 C4 阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P443-V024",
+      "code": "PTP 738.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000738.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 738.05。原表显示栏为离合器电气。倒挡离合器 CR 阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第443页，印刷第130-26页，印刷页脚 PN=437。 KB-JD-8X30-OMAR259985-A8-P443-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V001",
+      "code": "PTP 739.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000739.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 739.05。原表显示栏为离合器电气。D 离合器 DC 阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V002",
+      "code": "PTP 810.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 000810.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 810.02。原表显示栏为变速箱系统。中间轴转速传感器故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V003",
+      "code": "PTP 2000.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 002000.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 2000.09。原表显示栏为通信系统。ECU 报文缺失。原表列检查 F24 熔丝。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V004",
+      "code": "PTP 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 2005.09。原表显示栏为通信系统。ACU 报文缺失。原表列换入再退出空挡，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V005",
+      "code": "PTP 2020.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 002020.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 2020.09。原表显示栏为通信系统。SFA 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V006",
+      "code": "PTP 523953.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 523953.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 523953.02。原表显示栏为驾驶员操纵件。速度控制杆传感器电路冲突。原表列置于驻车挡 PARK，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V007",
+      "code": "PTP 523960.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 523960.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 523960.31。原表显示栏为驾驶员未入座。发出换向指令时驾驶员未在座。原表列确认驾驶员坐稳，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V008",
+      "code": "PTP 524020.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524020.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524020.31。原表显示栏为驾驶员操纵件。上电时变速箱已挂挡。原表列换挡杆置于驻车挡 PARK 后重新起动。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V009",
+      "code": "PTP 524228.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524228.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524228.05。原表显示栏为驻车系统。驻车集油回路隔断电磁阀电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V010",
+      "code": "PTP 524228.11",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524228.11，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524228.11。原表显示栏为驻车系统。驻车集油回路隔断阀故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V011",
+      "code": "PTP 524232.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524232.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524232.03。原表显示栏为驻车系统。驻车制动压力传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V012",
+      "code": "PTP 524232.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524232.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524232.04。原表显示栏为驻车系统。驻车制动压力传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V013",
+      "code": "PTP 524232.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524232.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524232.16。原表显示栏为驻车系统。有驻车指令时驻车制动压力高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V014",
+      "code": "PTP 524232.17",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524232.17，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524232.17。原表显示栏为驻车系统。无驻车指令时驻车制动压力低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V015",
+      "code": "PTP 524239.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524239.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524239.31。原表显示栏为变速箱系统。发动机运行且变速箱挂挡，但车辆不移动。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V016",
+      "code": "PTP 524248.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524248.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524248.31。原表显示栏为驻车系统。驻车制动接合时车辆移动。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V017",
+      "code": "PTP 524250.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524250.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524250.31。原表显示栏为驻车系统。驻车制动此前失效，可能无法保持驻车。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V018",
+      "code": "PTP 524267.15",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524267.15，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524267.15。原表显示栏为离合器部分接合。C 离合器 CC 或 D 离合器 DC 滑磨过久，变速箱可能降至 A 或 B 挡。原表列确认脚未压在离合器踏板上，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V019",
+      "code": "PTP 524267.16",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524267.16，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524267.16。原表显示栏为离合器部分接合。离合器滑磨过久。原表列确认脚未压在离合器踏板上，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V020",
+      "code": "PTP 524267.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524267.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524267.31。原表显示栏为离合器部分接合。A 制动器 AB 或 B 离合器 BC 滑磨过久。原表列确认脚未压在离合器踏板上，报码复现时立即由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V021",
+      "code": "PTP 524271.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524271.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524271.05。原表显示栏为离合器电气。C 离合器 CC 阀电路故障。原表列换到空挡，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V022",
+      "code": "PTP 524272.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524272.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524272.05。原表显示栏为离合器电气。B 离合器 BC 阀电路故障。原表列换到空挡，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V023",
+      "code": "PTP 524273.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524273.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524273.05。原表显示栏为离合器电气。A 制动器 AB 阀电路故障。原表列换到空挡，报码复现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P444-V024",
+      "code": "PTP 524277.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524277.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524277.00。原表显示栏为发动机超速。降挡所允许的发动机转速被超出。原表列先降低车速再降挡。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 该原表仅适用于配备 PowerShift 动力换挡 变速箱的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第444页，印刷第130-27页，印刷页脚 PN=438。 KB-JD-8X30-OMAR259985-A8-P444-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P445-001",
+      "code": "PTP 524279.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524279.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524279.31。原表显示栏为变速箱在空挡。变速箱在空挡时驾驶员未入座。原表列确认驾驶员稳坐在座椅，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车 PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第445页，印刷第130-28页，原印报码 PTP 524279.31，页脚 PN=439。 KB-JD-8X30-OMAR259985-A8-P445-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P445-002",
+      "code": "PTP 524280.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 PowerShift 动力换挡变速箱。仪表报码 PTP 524280.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "PTP 524280.31。原表显示栏为驻车接合延迟。换入驻车位时车辆仍在移动。原表说操纵杆已置 PARK，并列车速低于 4 km/h（2.5 mph）时为进入启用状态的条件。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车 PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第445页，印刷第130-28页，原印报码 PTP 524280.31，页脚 PN=439。 KB-JD-8X30-OMAR259985-A8-P445-002"
+    }
+  ],
+  "index_errors": 0,
+  "regression_checks": 54,
+  "dedup": "按原厂报码、表格、变速箱配置和印次匹配。第 445 页两条继续沿用此前正式编号。"
+}
