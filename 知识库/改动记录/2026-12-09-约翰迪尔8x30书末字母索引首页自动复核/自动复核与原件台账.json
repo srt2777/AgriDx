@@ -1,0 +1,2742 @@
+{
+  "independent_new": 0,
+  "resulting_formal": 88097,
+  "linked_page_citations": 53,
+  "verified_index_aliases": 66,
+  "fully_split_pages": 1,
+  "page_proof": {
+    "479": {
+      "physical_page": 479,
+      "printed_page": "Index-1",
+      "printed_pn": 1,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "independent_entries": [],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P007-N013",
+        "KB-JD-8X30-OMAR259985-A8-P007-N033",
+        "KB-JD-8X30-OMAR259985-A8-P007-N035",
+        "KB-JD-8X30-OMAR259985-A8-P007-N036",
+        "KB-JD-8X30-OMAR259985-A8-P007-N040",
+        "KB-JD-8X30-OMAR259985-A8-P007-N041",
+        "KB-JD-8X30-OMAR259985-A8-P007-N052",
+        "KB-JD-8X30-OMAR259985-A8-P007-N055",
+        "KB-JD-8X30-OMAR259985-A8-P008-N001",
+        "KB-JD-8X30-OMAR259985-A8-P008-N008",
+        "KB-JD-8X30-OMAR259985-A8-P008-N009",
+        "KB-JD-8X30-OMAR259985-A8-P008-N018",
+        "KB-JD-8X30-OMAR259985-A8-P008-N021",
+        "KB-JD-8X30-OMAR259985-A8-P008-N022",
+        "KB-JD-8X30-OMAR259985-A8-P008-N026",
+        "KB-JD-8X30-OMAR259985-A8-P008-N037",
+        "KB-JD-8X30-OMAR259985-A8-P009-N036",
+        "KB-JD-8X30-OMAR259985-A8-P009-N037",
+        "KB-JD-8X30-OMAR259985-A8-P009-N038",
+        "KB-JD-8X30-OMAR259985-A8-P009-N039",
+        "KB-JD-8X30-OMAR259985-A8-P009-N040",
+        "KB-JD-8X30-OMAR259985-A8-P009-N041",
+        "KB-JD-8X30-OMAR259985-A8-P009-N061",
+        "KB-JD-8X30-OMAR259985-A8-P010-N001",
+        "KB-JD-8X30-OMAR259985-A8-P010-N002",
+        "KB-JD-8X30-OMAR259985-A8-P010-N003",
+        "KB-JD-8X30-OMAR259985-A8-P010-N004",
+        "KB-JD-8X30-OMAR259985-A8-P010-N005",
+        "KB-JD-8X30-OMAR259985-A8-P011-N016",
+        "KB-JD-8X30-OMAR259985-A8-P011-N017",
+        "KB-JD-8X30-OMAR259985-A8-P011-N018",
+        "KB-JD-8X30-OMAR259985-A8-P011-N019",
+        "KB-JD-8X30-OMAR259985-A8-P011-N020",
+        "KB-JD-8X30-OMAR259985-A8-P011-N021",
+        "KB-JD-8X30-OMAR259985-A8-P011-N022",
+        "KB-JD-8X30-OMAR259985-A8-P011-N023",
+        "KB-JD-8X30-OMAR259985-A8-P011-N024",
+        "KB-JD-8X30-OMAR259985-A8-P011-N028",
+        "KB-JD-8X30-OMAR259985-A8-P011-N029",
+        "KB-JD-8X30-OMAR259985-A8-P011-N039",
+        "KB-JD-8X30-OMAR259985-A8-P011-N042",
+        "KB-JD-8X30-OMAR259985-A8-P011-N043",
+        "KB-JD-8X30-OMAR259985-A8-P011-N044",
+        "KB-JD-8X30-OMAR259985-A8-P011-N045",
+        "KB-JD-8X30-OMAR259985-A8-P011-N046",
+        "KB-JD-8X30-OMAR259985-A8-P011-N047",
+        "KB-JD-8X30-OMAR259985-A8-P011-N061",
+        "KB-JD-8X30-OMAR259985-A8-P012-N006",
+        "KB-JD-8X30-OMAR259985-A8-P012-N010",
+        "KB-JD-8X30-OMAR259985-A8-P012-N024",
+        "KB-JD-8X30-OMAR259985-A8-P012-N025",
+        "KB-JD-8X30-OMAR259985-A8-P012-N027",
+        "KB-JD-8X30-OMAR259985-A8-P012-N062"
+      ],
+      "retained_existing_entries": [],
+      "fully_split": true,
+      "page_raster_sha256": "45bbc60b991af82a5f7e52f72f56930bdf56ee66358c5b7c5b196afcd8c08bb1",
+      "original_index_rows": [
+        {
+          "index_ordinal": 1,
+          "alias": "缩略语索引",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P012-N062"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Abbreviations",
+          "printed_hierarchy": [
+            "Abbreviations"
+          ],
+          "references": [
+            {
+              "printed": "155-1",
+              "physical": 478,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Abbreviations . . . . . . . . . . . . . . . . . . . . . . . . . . 155-1",
+          "source_bounds": [
+            75.5802993774414,
+            137.81405639648438,
+            302.3664245605469,
+            147.272705078125
+          ],
+          "row_raster_sha256": "f1bfaa69dc9c8ed1566277d790fc8d0d75f0b33e66e39493a8b10679bb1d63c6"
+        },
+        {
+          "index_ordinal": 2,
+          "alias": "空调压缩机皮带检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N023"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Inspecting",
+          "printed_hierarchy": [
+            "AC Compressor Belt",
+            "Inspecting"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Inspecting . . . . . . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            85.03089904785156,
+            160.53414916992188,
+            302.4231262207031,
+            169.9927978515625
+          ],
+          "row_raster_sha256": "9ca52f8ff73571553822aee8eded07e6f98d4a3530ca0717b1810623659f7183"
+        },
+        {
+          "index_ordinal": 3,
+          "alias": "空调压缩机皮带更换",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N024"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Replacing",
+          "printed_hierarchy": [
+            "AC Compressor Belt",
+            "Replacing"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Replacing . . . . . . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            85.03089904785156,
+            171.89437866210938,
+            302.4231262207031,
+            181.35302734375
+          ],
+          "row_raster_sha256": "81f358586aebe533bebf76190081a8b3cde4ff685a9f4dfcc788d43f66bdb07d"
+        },
+        {
+          "index_ordinal": 4,
+          "alias": "主动座椅",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N036"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Active seat",
+          "printed_hierarchy": [
+            "Active seat"
+          ],
+          "references": [
+            {
+              "printed": "25-2",
+              "physical": 75,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Active seat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25-2",
+          "source_bounds": [
+            75.5802993774414,
+            183.25442504882812,
+            302.4042053222656,
+            192.71307373046875
+          ],
+          "row_raster_sha256": "409351cf182d583b8348e826e02fb2a1db48e108f08b452e671dfa7b7411945e"
+        },
+        {
+          "index_ordinal": 5,
+          "alias": "扶手控制单元 ACU 的诊断代码章节",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P012-N024"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Diagnostic Trouble Codes",
+          "printed_hierarchy": [
+            "ACU - Armrest Control Unit",
+            "Diagnostic Trouble Codes"
+          ],
+          "references": [
+            {
+              "printed": "130-2",
+              "physical": 419,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Diagnostic Trouble Codes. . . . . . . . . . . . . . . 130-2",
+          "source_bounds": [
+            85.03089904785156,
+            205.97457885742188,
+            302.36639404296875,
+            215.4332275390625
+          ],
+          "row_raster_sha256": "b73e2d9536271035778d0ceab8797ae14f1cdc7915be5dcf2a9c40b7e359a188"
+        },
+        {
+          "index_ordinal": 6,
+          "alias": "前照灯对光",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P012-N006"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Aiming Head lights",
+          "printed_hierarchy": [
+            "Aiming Head lights"
+          ],
+          "references": [
+            {
+              "printed": "120-9",
+              "physical": 398,
+              "exact_front_topic": "Aiming Head Lights"
+            }
+          ],
+          "source_row": "Aiming Head lights . . . . . . . . . . . . . . . . . . . . . . 120-9",
+          "source_bounds": [
+            75.5802993774414,
+            217.33456420898438,
+            302.3664245605469,
+            226.793212890625
+          ],
+          "row_raster_sha256": "c75ed7bf4ed1870b615627405045a553d480a079bfd6083243743a3952d5016f"
+        },
+        {
+          "index_ordinal": 7,
+          "alias": "进气",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N019"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Intake",
+          "printed_hierarchy": [
+            "Air",
+            "Intake"
+          ],
+          "references": [
+            {
+              "printed": "100-8",
+              "physical": 339,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Intake . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-8",
+          "source_bounds": [
+            85.03089904785156,
+            240.05477905273438,
+            302.3664245605469,
+            249.513427734375
+          ],
+          "row_raster_sha256": "faf01835a0a6b8422560f45455998d3825f2eaa8bdc2b44298b4241ea41e2c2b"
+        },
+        {
+          "index_ordinal": 8,
+          "alias": "挂车气压制动",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N022"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Trailer brakes",
+          "printed_hierarchy": [
+            "Air",
+            "Trailer brakes"
+          ],
+          "references": [
+            {
+              "printed": "40-9",
+              "physical": 111,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Trailer brakes . . . . . . . . . . . . . . . . . . . . . . . . . 40-9",
+          "source_bounds": [
+            85.03089904785156,
+            251.41476440429688,
+            302.4042053222656,
+            260.8734130859375
+          ],
+          "row_raster_sha256": "5408d7728c9d002a9a67a12553af328d26c9723915d887a807e174afe8811819"
+        },
+        {
+          "index_ordinal": 9,
+          "alias": "气压制动皮带更换索引",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N024"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Replacing",
+          "printed_hierarchy": [
+            "Air Brake Belt",
+            "Replacing"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Replacing . . . . . . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            85.03089904785156,
+            274.13494873046875,
+            302.4231262207031,
+            283.5935974121094
+          ],
+          "row_raster_sha256": "81f358586aebe533bebf76190081a8b3cde4ff685a9f4dfcc788d43f66bdb07d"
+        },
+        {
+          "index_ordinal": 10,
+          "alias": "空调冷凝器清洁",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N020"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Cleaning",
+          "printed_hierarchy": [
+            "Air conditioner condensor",
+            "Cleaning"
+          ],
+          "references": [
+            {
+              "printed": "100-9",
+              "physical": 340,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Cleaning . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-9",
+          "source_bounds": [
+            85.03089904785156,
+            296.85504150390625,
+            302.3664245605469,
+            306.3136901855469
+          ],
+          "row_raster_sha256": "0f4d47e9812967b07ec2f777bbc4f7ea0bc7ee3b6b3f744ec12d9b88013948b8"
+        },
+        {
+          "index_ordinal": 11,
+          "alias": "空调检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N021"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Checking",
+          "printed_hierarchy": [
+            "Air Conditioning",
+            "Checking"
+          ],
+          "references": [
+            {
+              "printed": "100-10",
+              "physical": 341,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Checking. . . . . . . . . . . . . . . . . . . . . . . . . . . 100-10",
+          "source_bounds": [
+            85.03089904785156,
+            319.5751647949219,
+            302.4231262207031,
+            329.0338134765625
+          ],
+          "row_raster_sha256": "1aec06fc71cde040aa91f2f264e58a7e390b47a23a48128f078ff99fceb04216"
+        },
+        {
+          "index_ordinal": 12,
+          "alias": "ClimaTrak 空调调节",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N041"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "ClimaTrak",
+          "printed_hierarchy": [
+            "Air conditioning, operating",
+            "ClimaTrak"
+          ],
+          "references": [
+            {
+              "printed": "25-7",
+              "physical": 80,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "ClimaTrak . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25-7",
+          "source_bounds": [
+            85.03089904785156,
+            342.29534912109375,
+            302.4042053222656,
+            351.7539978027344
+          ],
+          "row_raster_sha256": "4872ce49484c889ab4baf7570459b4a75a7a0d63dae34bf7d930d2a94d4fe035"
+        },
+        {
+          "index_ordinal": 13,
+          "alias": "标准空调操作",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N040"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Standard",
+          "printed_hierarchy": [
+            "Air conditioning, operating",
+            "Standard"
+          ],
+          "references": [
+            {
+              "printed": "25-6",
+              "physical": 79,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Standard . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25-6",
+          "source_bounds": [
+            85.03089904785156,
+            353.6553649902344,
+            302.4042053222656,
+            363.114013671875
+          ],
+          "row_raster_sha256": "c2aef3bbe4996eea4fe269ce3d7f7cd9a40350298cfea6df2be63ce6209698ed"
+        },
+        {
+          "index_ordinal": 14,
+          "alias": "42组胎压",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N061"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 42",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 42"
+          ],
+          "references": [
+            {
+              "printed": "80-5",
+              "physical": 238,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 42. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80-5",
+          "source_bounds": [
+            85.03089904785156,
+            376.3754577636719,
+            302.4042053222656,
+            385.8341064453125
+          ],
+          "row_raster_sha256": "67524dffb79e8a8f80613157cf4f16c511c123690f35e57a26c932b416fbd75e"
+        },
+        {
+          "index_ordinal": 15,
+          "alias": "42组胎压续页",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N061"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 42 Continued",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 42 Continued"
+          ],
+          "references": [
+            {
+              "printed": "80-6",
+              "physical": 239,
+              "exact_front_topic": null
+            },
+            {
+              "printed": "80-7",
+              "physical": 240,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 42 Continued . . . . . . . . . . . . . . . .80-6, 80-7",
+          "source_bounds": [
+            85.03009033203125,
+            387.7355651855469,
+            302.39398193359375,
+            397.1942138671875
+          ],
+          "row_raster_sha256": "8c9753625dad83009f59cc650957947e2476fffebacc0d2212b19c43af634d8a"
+        },
+        {
+          "index_ordinal": 16,
+          "alias": "43组胎压",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N001"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 43",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 43"
+          ],
+          "references": [
+            {
+              "printed": "80-8",
+              "physical": 241,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 43. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80-8",
+          "source_bounds": [
+            85.03089904785156,
+            399.09564208984375,
+            302.4042053222656,
+            408.5542907714844
+          ],
+          "row_raster_sha256": "5448a2acf3ad7ce603ccb7f6bde5a29f2968a21b5cfcb05b236797fadb76f7f8"
+        },
+        {
+          "index_ordinal": 17,
+          "alias": "43组胎压续页",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N001"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 43 Continued",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 43 Continued"
+          ],
+          "references": [
+            {
+              "printed": "80-9",
+              "physical": 242,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 43 Continued . . . . . . . . . . . . . . . . . . . . 80-9",
+          "source_bounds": [
+            85.03005981445312,
+            410.4556579589844,
+            302.40338134765625,
+            419.914306640625
+          ],
+          "row_raster_sha256": "2fbd3e2e3a0723aa4bf71ae00a98e78db7a9457228568c6e3d165bc7e21f889c"
+        },
+        {
+          "index_ordinal": 18,
+          "alias": "44组胎压",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N002"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 44",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 44"
+          ],
+          "references": [
+            {
+              "printed": "80-10",
+              "physical": 243,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 44. . . . . . . . . . . . . . . . . . . . . . . . . . . . 80-10",
+          "source_bounds": [
+            85.03089904785156,
+            421.8157653808594,
+            302.3664245605469,
+            431.2744140625
+          ],
+          "row_raster_sha256": "0b21be08a273b2981b203c0b606c11260cc5b785468a0f1dc5399b6a0eb4ef1e"
+        },
+        {
+          "index_ordinal": 19,
+          "alias": "47组胎压",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N003"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 47",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 47"
+          ],
+          "references": [
+            {
+              "printed": "80-11",
+              "physical": 244,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 47. . . . . . . . . . . . . . . . . . . . . . . . . . . . 80-11",
+          "source_bounds": [
+            85.03005981445312,
+            433.17584228515625,
+            302.3655700683594,
+            442.6344909667969
+          ],
+          "row_raster_sha256": "2dda8cd330fc1f98377ddfa8a26be4266678b481165429242a0c59083233be97"
+        },
+        {
+          "index_ordinal": 20,
+          "alias": "47组胎压续页",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N003"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 47 Continued",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 47 Continued"
+          ],
+          "references": [
+            {
+              "printed": "80-12",
+              "physical": 245,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 47 Continued . . . . . . . . . . . . . . . . . . . 80-12",
+          "source_bounds": [
+            85.03089904785156,
+            444.5358581542969,
+            302.3664245605469,
+            453.9945068359375
+          ],
+          "row_raster_sha256": "e9b993b2a6128069e1f29368243a7b4a96e5fb3f8577a6938aff7c62143d2c1e"
+        },
+        {
+          "index_ordinal": 21,
+          "alias": "48组胎压",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N004"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 48",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 48"
+          ],
+          "references": [
+            {
+              "printed": "80-13",
+              "physical": 246,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 48. . . . . . . . . . . . . . . . . . . . . . . . . . . . 80-13",
+          "source_bounds": [
+            85.03005981445312,
+            455.8959655761719,
+            302.3655700683594,
+            465.3546142578125
+          ],
+          "row_raster_sha256": "9ae8cc6b8ccad585358df834ad5a3dd892d1820216208c8f1a997b0efdcc48b9"
+        },
+        {
+          "index_ordinal": 22,
+          "alias": "48组胎压续页",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N004"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Group 48 Continued",
+          "printed_hierarchy": [
+            "Air pressure",
+            "Group 48 Continued"
+          ],
+          "references": [
+            {
+              "printed": "80-14",
+              "physical": 247,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Group 48 Continued . . . . . . . . . . . . . . . . . . . 80-14",
+          "source_bounds": [
+            85.03089904785156,
+            467.2559509277344,
+            302.3664245605469,
+            476.714599609375
+          ],
+          "row_raster_sha256": "a6c763e035020f724ca6d4983b2a6e8a3dc892f657bbd46e671c10f884a033f0"
+        },
+        {
+          "index_ordinal": 23,
+          "alias": "空气减振座椅",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N035"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Air suspension seat",
+          "printed_hierarchy": [
+            "Air suspension seat"
+          ],
+          "references": [
+            {
+              "printed": "25-1",
+              "physical": 74,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Air suspension seat . . . . . . . . . . . . . . . . . . . . . . 25-1",
+          "source_bounds": [
+            75.57943725585938,
+            478.6160583496094,
+            302.4033203125,
+            488.07470703125
+          ],
+          "row_raster_sha256": "75f20f842b9d3a5ce6bf6a759bb1aaef27437550dd39c65907a1eb5795382905"
+        },
+        {
+          "index_ordinal": 24,
+          "alias": "发电机皮带检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N023"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Inspecting",
+          "printed_hierarchy": [
+            "Alternator Belt",
+            "Inspecting"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Inspecting . . . . . . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            85.03005981445312,
+            501.3361511230469,
+            302.42230224609375,
+            510.7947998046875
+          ],
+          "row_raster_sha256": "9ca52f8ff73571553822aee8eded07e6f98d4a3530ca0717b1810623659f7183"
+        },
+        {
+          "index_ordinal": 25,
+          "alias": "发电机皮带更换",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N024"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Replacing",
+          "printed_hierarchy": [
+            "Alternator Belt",
+            "Replacing"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Replacing . . . . . . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            85.03089904785156,
+            512.6962280273438,
+            302.4231262207031,
+            522.1549072265625
+          ],
+          "row_raster_sha256": "6069a732e5e153fd9f167da9a85fdcfc31f42e019814cbbf2518417cf2895675"
+        },
+        {
+          "index_ordinal": 26,
+          "alias": "年度蓄电池保养索引",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N022"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Batteries",
+          "printed_hierarchy": [
+            "Annual Service",
+            "Batteries"
+          ],
+          "references": [
+            {
+              "printed": "100-11",
+              "physical": 342,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Batteries . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-11",
+          "source_bounds": [
+            85.03089904785156,
+            535.4163208007812,
+            302.4231262207031,
+            544.875
+          ],
+          "row_raster_sha256": "10f5379d3446b354b0539f29c4b997ba50ea234594f5dc9642d8750c96345cc1"
+        },
+        {
+          "index_ordinal": 27,
+          "alias": "年度索引中的主空气滤清器清洁检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N016"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "filter",
+          "printed_hierarchy": [
+            "Annual Service",
+            "Cleaning and inspecting primary engine air",
+            "filter"
+          ],
+          "references": [
+            {
+              "printed": "100-5",
+              "physical": 336,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "filter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-5",
+          "source_bounds": [
+            94.48149871826172,
+            558.1365356445312,
+            302.3664245605469,
+            567.59521484375
+          ],
+          "row_raster_sha256": "769b2a6134f0c1bcbf26bc26ce858ab5bf1872c023c0de27c1a9bdf5254c749b"
+        },
+        {
+          "index_ordinal": 28,
+          "alias": "年度索引中的辅助传动皮带检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N023"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Inspecting auxiliary drive belt",
+          "printed_hierarchy": [
+            "Annual Service",
+            "Inspecting auxiliary drive belt"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": "Inspecting Auxiliary Drive Belt"
+            }
+          ],
+          "source_row": "Inspecting auxiliary drive belt . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            85.03007507324219,
+            569.4965209960938,
+            302.42230224609375,
+            578.9552001953125
+          ],
+          "row_raster_sha256": "298a193e86973e10883c343c26c9b4a79634d7cd18bac80627697d8fe15d7eda"
+        },
+        {
+          "index_ordinal": 29,
+          "alias": "年度索引中的安全带检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N029"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Inspecting seat belts",
+          "printed_hierarchy": [
+            "Annual Service",
+            "Inspecting seat belts"
+          ],
+          "references": [
+            {
+              "printed": "100-19",
+              "physical": 350,
+              "exact_front_topic": "Inspecting Seat Belts"
+            }
+          ],
+          "source_row": "Inspecting seat belts . . . . . . . . . . . . . . . . . . 100-19",
+          "source_bounds": [
+            85.03089904785156,
+            580.8566284179688,
+            302.4231262207031,
+            590.3153076171875
+          ],
+          "row_raster_sha256": "099ee62c2ce6b9b1f0a5202de8ebadd52a60d10e7c86a247d699bd5ad0badebc"
+        },
+        {
+          "index_ordinal": 30,
+          "alias": "年度索引中的驾驶室空滤更换",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N018"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Replacing cab air filters",
+          "printed_hierarchy": [
+            "Annual Service",
+            "Replacing cab air filters"
+          ],
+          "references": [
+            {
+              "printed": "100-7",
+              "physical": 338,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Replacing cab air filters. . . . . . . . . . . . . . . . . 100-7",
+          "source_bounds": [
+            85.03005981445312,
+            592.2166137695312,
+            302.3655700683594,
+            601.67529296875
+          ],
+          "row_raster_sha256": "1a46aeaf3a0f9ffe6a88f31282dfc783ace5687f2226ad52696e997479d1b676"
+        },
+        {
+          "index_ordinal": 31,
+          "alias": "年度索引中的发动机主副空滤更换",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N017"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "filters",
+          "printed_hierarchy": [
+            "Annual Service",
+            "Replacing primary and secondary engine air",
+            "filters"
+          ],
+          "references": [
+            {
+              "printed": "100-6",
+              "physical": 337,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "filters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-6",
+          "source_bounds": [
+            94.48065185546875,
+            614.9368286132812,
+            302.3655700683594,
+            624.3955078125
+          ],
+          "row_raster_sha256": "c69684014a73eb0decf98a57052b3e1d974c1d2535551555e89a6909a3a33aaf"
+        },
+        {
+          "index_ordinal": 32,
+          "alias": "主动座椅 ASU 的诊断代码章节",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P012-N025"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Diagnostic Trouble Codes",
+          "printed_hierarchy": [
+            "ASU Active Seat Control Unit",
+            "Diagnostic Trouble Codes"
+          ],
+          "references": [
+            {
+              "printed": "130-5",
+              "physical": 422,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Diagnostic Trouble Codes. . . . . . . . . . . . . . . 130-5",
+          "source_bounds": [
+            85.03005981445312,
+            637.6569213867188,
+            302.3655700683594,
+            647.1156005859375
+          ],
+          "row_raster_sha256": "f54ddd2ba994d6b3ad02c9ea678e96ad19d824fe81a466943353ad790fdcf36f"
+        },
+        {
+          "index_ordinal": 33,
+          "alias": "ATC 显示面板",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N041"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Display Panel",
+          "printed_hierarchy": [
+            "ATC",
+            "Display Panel"
+          ],
+          "references": [
+            {
+              "printed": "25-7",
+              "physical": 80,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Display Panel . . . . . . . . . . . . . . . . . . . . . . . . . 25-7",
+          "source_bounds": [
+            85.03005981445312,
+            660.3770141601562,
+            302.4033508300781,
+            669.835693359375
+          ],
+          "row_raster_sha256": "8a4f95b4fc807406a761390c87413058b6907941e74878cbf6ce10cb8ca4b6f9"
+        },
+        {
+          "index_ordinal": 34,
+          "alias": "自动动力换挡功能",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N026"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Automatic PowerShift feature",
+          "printed_hierarchy": [
+            "Automatic PowerShift feature"
+          ],
+          "references": [
+            {
+              "printed": "41-5",
+              "physical": 118,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Automatic PowerShift feature . . . . . . . . . . . . . . . 41-5",
+          "source_bounds": [
+            75.5802993774414,
+            671.7371215820312,
+            302.4041748046875,
+            681.19580078125
+          ],
+          "row_raster_sha256": "cf3c3a318ba596ae746e937921ad8f8d51142d57c2dc6b9602fc9c6c9b641e8b"
+        },
+        {
+          "index_ordinal": 35,
+          "alias": "AutoTrac 辅助自动转向",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N055"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "AutoTrac Assisted Steering System",
+          "printed_hierarchy": [
+            "AutoTrac Assisted Steering System"
+          ],
+          "references": [
+            {
+              "printed": "25-18",
+              "physical": 91,
+              "exact_front_topic": null
+            },
+            {
+              "printed": "40-11",
+              "physical": 113,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "AutoTrac Assisted Steering System . . . .25-18, 40-11",
+          "source_bounds": [
+            75.57943725585938,
+            683.0971069335938,
+            302.4128112792969,
+            692.5557861328125
+          ],
+          "row_raster_sha256": "9f0d125f59107057d5b4e37ba63b89977d2b547dee5637491d876b25678e39b5"
+        },
+        {
+          "index_ordinal": 36,
+          "alias": "辅助传动皮带",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N023",
+            "KB-JD-8X30-OMAR259985-A8-P011-N024"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 0,
+          "label": "Auxiliary drive belt",
+          "printed_hierarchy": [
+            "Auxiliary drive belt"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Auxiliary drive belt . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            75.5802993774414,
+            694.4572143554688,
+            302.4231262207031,
+            703.9158935546875
+          ],
+          "row_raster_sha256": "104299cd564e1bd4f2a8ef1e130934de78377c63652d966fad23d3c60d822d89"
+        },
+        {
+          "index_ordinal": 37,
+          "alias": "使用辅助加热器",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N008"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Auxiliary heaters, using",
+          "printed_hierarchy": [
+            "Auxiliary heaters, using"
+          ],
+          "references": [
+            {
+              "printed": "35-6",
+              "physical": 101,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Auxiliary heaters, using . . . . . . . . . . . . . . . . . . . 35-6",
+          "source_bounds": [
+            334.5259094238281,
+            113.20064544677734,
+            561.3496704101562,
+            122.65929412841797
+          ],
+          "row_raster_sha256": "76713b62f3a715f9360fa459e7fe0631cf32a3c1dfaa2085ff69dfc1d7224f02"
+        },
+        {
+          "index_ordinal": 38,
+          "alias": "辅助电源插口",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N052"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Auxiliary outlet",
+          "printed_hierarchy": [
+            "Auxiliary outlet"
+          ],
+          "references": [
+            {
+              "printed": "25-15",
+              "physical": 88,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Auxiliary outlet . . . . . . . . . . . . . . . . . . . . . . . . . 25-15",
+          "source_bounds": [
+            334.5259094238281,
+            124.56075286865234,
+            561.3118896484375,
+            134.0194091796875
+          ],
+          "row_raster_sha256": "61f4d989ff8f92e8f34c44cd2c75f03ddff99dbca0eba2e6c1a6514c796524cd"
+        },
+        {
+          "index_ordinal": 39,
+          "alias": "可调前桥调整",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P010-N005"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Adjusting adjustable front axle",
+          "printed_hierarchy": [
+            "Axle",
+            "Adjusting adjustable front axle"
+          ],
+          "references": [
+            {
+              "printed": "80-15",
+              "physical": 248,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Adjusting adjustable front axle . . . . . . . . . . . 80-15",
+          "source_bounds": [
+            343.97650146484375,
+            147.28085327148438,
+            561.3118896484375,
+            156.739501953125
+          ],
+          "row_raster_sha256": "86e4ba3f4c69d3137f76441544fd60fb2a8a7082cd50f5af02385c0a75c7075f"
+        },
+        {
+          "index_ordinal": 40,
+          "alias": "独立连杆悬挂桥万向节润滑",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N046"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "U-joints",
+          "printed_hierarchy": [
+            "Axle",
+            "Lubricating",
+            "Independent Link Suspension",
+            "U-joints"
+          ],
+          "references": [
+            {
+              "printed": "105-17",
+              "physical": 367,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "U-joints . . . . . . . . . . . . . . . . . . . . . . . . 105-17",
+          "source_bounds": [
+            362.8775939941406,
+            181.36105346679688,
+            561.3684692382812,
+            190.8197021484375
+          ],
+          "row_raster_sha256": "cef02197b5069d0603129f4e997b37ce870e1b0a67d16d5bf6592524a1f62cf9"
+        },
+        {
+          "index_ordinal": 41,
+          "alias": "两轮驱动前桥润滑",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N039"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Two wheel drive axle",
+          "printed_hierarchy": [
+            "Axle",
+            "Lubrication",
+            "Two wheel drive axle"
+          ],
+          "references": [
+            {
+              "printed": "105-10",
+              "physical": 360,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Two wheel drive axle. . . . . . . . . . . . . . . . 105-10",
+          "source_bounds": [
+            353.4270935058594,
+            204.08102416992188,
+            561.3685302734375,
+            213.5396728515625
+          ],
+          "row_raster_sha256": "d286a50c4b4ee51afa61a66cb5a28f31f3b60b537b6cb7e23f82882672f5cd9c"
+        },
+        {
+          "index_ordinal": 42,
+          "alias": "机械前轮驱动差速器油位",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N047"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "MFWD Oil Level",
+          "printed_hierarchy": [
+            "Axle",
+            "MFWD Oil Level"
+          ],
+          "references": [
+            {
+              "printed": "105-17",
+              "physical": 367,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "MFWD Oil Level . . . . . . . . . . . . . . . . . . . . . 105-17",
+          "source_bounds": [
+            343.97650146484375,
+            215.44125366210938,
+            561.3685302734375,
+            224.89990234375
+          ],
+          "row_raster_sha256": "ffb661ee6aa2f8384fa9d4ea886c1a455cbc04ab535df5b421018dc7432f7d01"
+        },
+        {
+          "index_ordinal": 43,
+          "alias": "独立连杆悬挂桥外部接头润滑",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N044"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Lubricating external fittings",
+          "printed_hierarchy": [
+            "Axle, Independent Link Suspension",
+            "Lubricating external fittings"
+          ],
+          "references": [
+            {
+              "printed": "105-14",
+              "physical": 364,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Lubricating external fittings . . . . . . . . . . . . . 105-14",
+          "source_bounds": [
+            343.97650146484375,
+            238.16134643554688,
+            561.3685302734375,
+            247.6199951171875
+          ],
+          "row_raster_sha256": "3f179e424026bc490fb8364690d285fb6af8d5b2443f58a1dd30ca5ce07569cf"
+        },
+        {
+          "index_ordinal": 44,
+          "alias": "独立连杆悬挂桥内部球节润滑",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N045"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Lubricating internal ball joints",
+          "printed_hierarchy": [
+            "Axle, Independent Link Suspension",
+            "Lubricating internal ball joints"
+          ],
+          "references": [
+            {
+              "printed": "105-15",
+              "physical": 365,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Lubricating internal ball joints . . . . . . . . . . . 105-15",
+          "source_bounds": [
+            343.97650146484375,
+            249.52145385742188,
+            561.3685913085938,
+            258.9801025390625
+          ],
+          "row_raster_sha256": "9e759a26b96bfa4c27509772b17409cd783280e6a5f8c0233f08285d5f7319c7"
+        },
+        {
+          "index_ordinal": 45,
+          "alias": "机械前轮驱动桥润滑",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N042"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Lubricating",
+          "printed_hierarchy": [
+            "Axle, MFWD",
+            "Lubricating"
+          ],
+          "references": [
+            {
+              "printed": "105-12",
+              "physical": 362,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Lubricating . . . . . . . . . . . . . . . . . . . . . . . . . 105-12",
+          "source_bounds": [
+            343.97650146484375,
+            272.2415466308594,
+            561.3685913085938,
+            281.7001953125
+          ],
+          "row_raster_sha256": "5e8b6f830e8100a7cd2ce0e56a418172d83147063b88e983e4a4d356e50e1f47"
+        },
+        {
+          "index_ordinal": 46,
+          "alias": "机械前轮驱动桥万向节润滑",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N043"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Lubricating U-Joints",
+          "printed_hierarchy": [
+            "Axle, MFWD",
+            "Lubricating U-Joints"
+          ],
+          "references": [
+            {
+              "printed": "105-13",
+              "physical": 363,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Lubricating U-Joints . . . . . . . . . . . . . . . . . . 105-13",
+          "source_bounds": [
+            343.97650146484375,
+            283.6016540527344,
+            561.3685302734375,
+            293.060302734375
+          ],
+          "row_raster_sha256": "d9e7277b94e0e911763de5446d32f65fc6da81d95225a6fc62bc2cbd1cdc3259"
+        },
+        {
+          "index_ordinal": 47,
+          "alias": "选装燃油油水分离器反冲",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N061"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Optional fuel water separator (if equipped)",
+          "printed_hierarchy": [
+            "Back Flushing",
+            "Optional fuel water separator (if equipped)"
+          ],
+          "references": [
+            {
+              "printed": "115-4",
+              "physical": 384,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Optional fuel water separator (if equipped) . . 115-4",
+          "source_bounds": [
+            343.97650146484375,
+            365.01544189453125,
+            561.3120727539062,
+            374.4740905761719
+          ],
+          "row_raster_sha256": "69ba6a73f66e51d247b875056e7b51eccad6286139c05655dcc8326831ce72e9"
+        },
+        {
+          "index_ordinal": 48,
+          "alias": "配重后的拖拉机重量确定",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N041"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Determining ballasted tractor weight",
+          "printed_hierarchy": [
+            "Ballast",
+            "Determining ballasted tractor weight"
+          ],
+          "references": [
+            {
+              "printed": "75-10",
+              "physical": 205,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Determining ballasted tractor weight . . . . . . . 75-10",
+          "source_bounds": [
+            343.97650146484375,
+            387.7355651855469,
+            561.3118896484375,
+            397.1942138671875
+          ],
+          "row_raster_sha256": "6ad4a97c3e7bb49ea4ac8c40f6844e352a32e4f67a6eb42b55c26130c710f747"
+        },
+        {
+          "index_ordinal": 49,
+          "alias": "重量分配指南",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N038"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "General weight split guidelines",
+          "printed_hierarchy": [
+            "Ballast",
+            "General weight split guidelines"
+          ],
+          "references": [
+            {
+              "printed": "75-3",
+              "physical": 198,
+              "exact_front_topic": "General Weight Split Guidelines"
+            }
+          ],
+          "source_row": "General weight split guidelines . . . . . . . . . . . . 75-3",
+          "source_bounds": [
+            343.9773864746094,
+            399.09564208984375,
+            561.3505249023438,
+            408.5542907714844
+          ],
+          "row_raster_sha256": "485e16ac30c61d0f046b3beaf85048fbd80bb51ddad16aa6d0f9c9158a07dacd"
+        },
+        {
+          "index_ordinal": 50,
+          "alias": "配重资料和指南",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N036"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Information and guidelines",
+          "printed_hierarchy": [
+            "Ballast",
+            "Information and guidelines"
+          ],
+          "references": [
+            {
+              "printed": "75-1",
+              "physical": 196,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Information and guidelines . . . . . . . . . . . . . . . 75-1",
+          "source_bounds": [
+            343.97650146484375,
+            410.4556579589844,
+            561.3496704101562,
+            419.914306640625
+          ],
+          "row_raster_sha256": "2c9d42c84eaf9e9c1f06d2e667905e2c6dab25bea3f6f684f05a9939ba6d024a"
+        },
+        {
+          "index_ordinal": 51,
+          "alias": "按动力输出马力配重",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N037"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "PTO horsepower",
+          "printed_hierarchy": [
+            "Ballast",
+            "PTO horsepower"
+          ],
+          "references": [
+            {
+              "printed": "75-2",
+              "physical": 197,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "PTO horsepower. . . . . . . . . . . . . . . . . . . . . . . 75-2",
+          "source_bounds": [
+            343.9774169921875,
+            421.8157653808594,
+            561.3505249023438,
+            431.2744140625
+          ],
+          "row_raster_sha256": "ca74b78be6173792a3d84cdb193ac556a0534f9c8912b1793b1b65440f6da4ae"
+        },
+        {
+          "index_ordinal": 52,
+          "alias": "机械前驱配不同农具的配重建议",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N040"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "used with MFWD tractors",
+          "printed_hierarchy": [
+            "Ballast",
+            "Suggestions for different types of implements",
+            "used with MFWD tractors"
+          ],
+          "references": [
+            {
+              "printed": "75-7",
+              "physical": 202,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "used with MFWD tractors . . . . . . . . . . . . . . 75-7",
+          "source_bounds": [
+            353.4279479980469,
+            444.5358581542969,
+            561.3505249023438,
+            453.9945068359375
+          ],
+          "row_raster_sha256": "8b5b40d8eab3a5f504f69fd7d434cc902a92479df4ca942950069f9c13c01038"
+        },
+        {
+          "index_ordinal": 53,
+          "alias": "配重种类",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P009-N039"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Types",
+          "printed_hierarchy": [
+            "Ballast",
+            "Types"
+          ],
+          "references": [
+            {
+              "printed": "75-4",
+              "physical": 199,
+              "exact_front_topic": "Ballast Types"
+            }
+          ],
+          "source_row": "Types . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75-4",
+          "source_bounds": [
+            343.97650146484375,
+            455.8959655761719,
+            561.3496704101562,
+            465.3546142578125
+          ],
+          "row_raster_sha256": "531766ffcf34c49275d42ebdc6de2383e91d1dd906c65a378bce0ee11cc5eafc"
+        },
+        {
+          "index_ordinal": 54,
+          "alias": "蓄电池充电",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N009"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Charging",
+          "printed_hierarchy": [
+            "Battery",
+            "Charging"
+          ],
+          "references": [
+            {
+              "printed": "35-7",
+              "physical": 102,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Charging . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35-7",
+          "source_bounds": [
+            343.97650146484375,
+            478.6160583496094,
+            561.3496704101562,
+            488.07470703125
+          ],
+          "row_raster_sha256": "ed4c3463e46dbd5ae1b806d3df07f15bf8a40d53a1831e372c513d6564f0b502"
+        },
+        {
+          "index_ordinal": 55,
+          "alias": "蓄电池维护",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N022"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Service",
+          "printed_hierarchy": [
+            "Battery",
+            "Service"
+          ],
+          "references": [
+            {
+              "printed": "100-11",
+              "physical": 342,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Service . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-11",
+          "source_bounds": [
+            343.9773254394531,
+            489.9761657714844,
+            561.369384765625,
+            499.434814453125
+          ],
+          "row_raster_sha256": "7d24b905ce7b79644414600b5a726afa3f62e74679ac59c702a4d66196608420"
+        },
+        {
+          "index_ordinal": 56,
+          "alias": "旋转警示灯",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N033"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Beacon light",
+          "printed_hierarchy": [
+            "Beacon light"
+          ],
+          "references": [
+            {
+              "printed": "20-6",
+              "physical": 72,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Beacon light . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20-6",
+          "source_bounds": [
+            334.5259094238281,
+            501.3361511230469,
+            561.3496704101562,
+            510.7947998046875
+          ],
+          "row_raster_sha256": "f0772e7c2a7a56a9b7b82f92873df7ee6ee803990127f7d77999ff2690cac814"
+        },
+        {
+          "index_ordinal": 57,
+          "alias": "皮带",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N023",
+            "KB-JD-8X30-OMAR259985-A8-P011-N024"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Belts",
+          "printed_hierarchy": [
+            "Belts"
+          ],
+          "references": [
+            {
+              "printed": "100-12",
+              "physical": 343,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Belts. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100-12",
+          "source_bounds": [
+            334.5268249511719,
+            512.6962280273438,
+            561.369384765625,
+            522.1549072265625
+          ],
+          "row_raster_sha256": "5a212b4cf20a490c2fdb1c7207dac46e2538a642a4a73850f468a33b57a3900c"
+        },
+        {
+          "index_ordinal": 58,
+          "alias": "制动灯灯泡更换",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P012-N010"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Replacing",
+          "printed_hierarchy": [
+            "Brake light bulb",
+            "Replacing"
+          ],
+          "references": [
+            {
+              "printed": "120-11",
+              "physical": 400,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Replacing . . . . . . . . . . . . . . . . . . . . . . . . . . 120-11",
+          "source_bounds": [
+            343.9774169921875,
+            535.4163208007812,
+            561.369384765625,
+            544.875
+          ],
+          "row_raster_sha256": "a105361ceb619ddc422df2123bb8d77a584b94e14ef38abc7c630007b57524b2"
+        },
+        {
+          "index_ordinal": 59,
+          "alias": "单侧制动踏板用法",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N037"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Using",
+          "printed_hierarchy": [
+            "Brake pedals, individual",
+            "Using"
+          ],
+          "references": [
+            {
+              "printed": "42-10",
+              "physical": 129,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Using . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42-10",
+          "source_bounds": [
+            343.9774169921875,
+            558.1365356445312,
+            561.3126831054688,
+            567.59521484375
+          ],
+          "row_raster_sha256": "93513e097d2fc3445d3cf685257115a18f7fff426d7d33eb86c805ef41dc0d6e"
+        },
+        {
+          "index_ordinal": 60,
+          "alias": "制动器检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P011-N028"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Checking",
+          "printed_hierarchy": [
+            "Brakes",
+            "Checking"
+          ],
+          "references": [
+            {
+              "printed": "100-18",
+              "physical": 349,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Checking. . . . . . . . . . . . . . . . . . . . . . . . . . . 100-18",
+          "source_bounds": [
+            343.9774169921875,
+            580.8566284179688,
+            561.369384765625,
+            590.3153076171875
+          ],
+          "row_raster_sha256": "cb1d04455881e59867e9cc4046085f95cd6cefd05f6776849acfaff5f75fe2a3"
+        },
+        {
+          "index_ordinal": 61,
+          "alias": "挂车空气制动",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N022"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Air",
+          "printed_hierarchy": [
+            "Brakes",
+            "Trailer",
+            "Air"
+          ],
+          "references": [
+            {
+              "printed": "40-9",
+              "physical": 111,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Air . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40-9",
+          "source_bounds": [
+            353.42791748046875,
+            603.5767211914062,
+            561.3505249023438,
+            613.035400390625
+          ],
+          "row_raster_sha256": "cf02cb07389103b65afb2ccef2067ea38db27f97df02a1ced99abf7224b579c8"
+        },
+        {
+          "index_ordinal": 62,
+          "alias": "挂车油压制动",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N021"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Hydraulic",
+          "printed_hierarchy": [
+            "Brakes",
+            "Trailer",
+            "Hydraulic"
+          ],
+          "references": [
+            {
+              "printed": "40-8",
+              "physical": 110,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Hydraulic . . . . . . . . . . . . . . . . . . . . . . . . . . . 40-8",
+          "source_bounds": [
+            353.4270935058594,
+            614.9368286132812,
+            561.3496704101562,
+            624.3955078125
+          ],
+          "row_raster_sha256": "287e6b8c870e840236d60f95ff4d864c7f03c033bad60dca0a4aad8ec308a974"
+        },
+        {
+          "index_ordinal": 63,
+          "alias": "挂车气压制动驻车阀",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P007-N013"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Park valve",
+          "printed_hierarchy": [
+            "Brakes, trailer air",
+            "Park valve"
+          ],
+          "references": [
+            {
+              "printed": "15-7",
+              "physical": 46,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Park valve. . . . . . . . . . . . . . . . . . . . . . . . . . . . 15-7",
+          "source_bounds": [
+            343.97650146484375,
+            637.6569213867188,
+            561.3496704101562,
+            647.1156005859375
+          ],
+          "row_raster_sha256": "5982ccf002e28adfe44187fc18c80c4ec13c329d9279104012fc10a24e763213"
+        },
+        {
+          "index_ordinal": 64,
+          "alias": "IVT 制动器操作索引",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N018"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "IVT",
+          "printed_hierarchy": [
+            "Brakes, using",
+            "IVT"
+          ],
+          "references": [
+            {
+              "printed": "40-6",
+              "physical": 108,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "IVT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40-6",
+          "source_bounds": [
+            343.97650146484375,
+            660.3770141601562,
+            561.3496704101562,
+            669.835693359375
+          ],
+          "row_raster_sha256": "3adca7515d3026706b62e0a16700d075efee1077c50323507b10fa04262b3fee"
+        },
+        {
+          "index_ordinal": 65,
+          "alias": "制动控制单元 BRC 的诊断代码章节",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P012-N027"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Diagnostic Trouble Codes",
+          "printed_hierarchy": [
+            "BRC - Brake Control Unit",
+            "Diagnostic Trouble Codes"
+          ],
+          "references": [
+            {
+              "printed": "130-8",
+              "physical": 425,
+              "exact_front_topic": null
+            }
+          ],
+          "source_row": "Diagnostic Trouble Codes. . . . . . . . . . . . . . . 130-8",
+          "source_bounds": [
+            343.97650146484375,
+            683.0971069335938,
+            561.3118286132812,
+            692.5557861328125
+          ],
+          "row_raster_sha256": "2cbee3ef9b4ad5bd4e4d5c20d0a6d2e2811752b6ebed357106526e6ab7db8d85"
+        },
+        {
+          "index_ordinal": 66,
+          "alias": "磨合检查",
+          "linked_entry_ids": [
+            "KB-JD-8X30-OMAR259985-A8-P008-N001"
+          ],
+          "physical": 479,
+          "printed": "Index-1",
+          "column": 1,
+          "label": "Break-in checks",
+          "printed_hierarchy": [
+            "Break-in checks"
+          ],
+          "references": [
+            {
+              "printed": "30-1",
+              "physical": 95,
+              "exact_front_topic": "Break-In Checks"
+            }
+          ],
+          "source_row": "Break-in checks . . . . . . . . . . . . . . . . . . . . . . . . . 30-1",
+          "source_bounds": [
+            334.5268249511719,
+            694.4572143554688,
+            561.3505249023438,
+            703.9158935546875
+          ],
+          "row_raster_sha256": "fad0e57b8b99251db0712969b926b8d1781388b15915ece5db316c10cd70089c"
+        }
+      ]
+    }
+  },
+  "agent_checks": {
+    "independent": 53,
+    "locatedRows": 66,
+    "counts": {
+      "matchingEdition": 330,
+      "wrongBook": 330,
+      "wrongIssue": 330,
+      "wrongMarket": 330,
+      "wrongModel": 66,
+      "retrieved": 66
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N062",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，缩略语索引在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Abbreviations”（缩略语索引）指向印刷第155-1页（PDF物理第478页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第12页，印刷第vi页，页脚 PN=6。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P012-N062"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，空调压缩机皮带检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“AC Compressor Belt / Inspecting”（空调压缩机皮带检查）指向印刷第100-12页（PDF物理第343页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，空调压缩机皮带更换在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“AC Compressor Belt / Replacing”（空调压缩机皮带更换）指向印刷第100-12页（PDF物理第343页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，主动座椅在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Active seat”（主动座椅）指向印刷第25-2页（PDF物理第75页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为主动座椅选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，扶手控制单元 ACU 的诊断代码章节在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“ACU - Armrest Control Unit / Diagnostic Trouble Codes”（扶手控制单元 ACU 的诊断代码章节）指向印刷第130-2页（PDF物理第419页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第12页，印刷第vi页，页脚 PN=6。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P012-N024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，前照灯对光在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Aiming Head lights”（前照灯对光）指向印刷第120-9页（PDF物理第398页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第12页，印刷第vi页，页脚 PN=6。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P012-N006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，进气在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air / Intake”（进气）指向印刷第100-8页（PDF物理第339页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，挂车气压制动在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air / Trailer brakes”（挂车气压制动）指向印刷第40-9页（PDF物理第111页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为拖车气压制动选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，气压制动皮带更换索引在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air Brake Belt / Replacing”（气压制动皮带更换索引）指向印刷第100-12页（PDF物理第343页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，空调冷凝器清洁在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air conditioner condensor / Cleaning”（空调冷凝器清洁）指向印刷第100-9页（PDF物理第340页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，空调检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air Conditioning / Checking”（空调检查）指向印刷第100-10页（PDF物理第341页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N041",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，ClimaTrak 空调调节在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air conditioning, operating / ClimaTrak”（ClimaTrak 空调调节）指向印刷第25-7页（PDF物理第80页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为ClimaTrak 选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N041"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N040",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，标准空调操作在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air conditioning, operating / Standard”（标准空调操作）指向印刷第25-6页（PDF物理第79页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为标准驾驶室设备。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N040"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N061",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，42组胎压在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 42”（42组胎压）指向印刷第80-5页（PDF物理第238页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N061"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N061",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，42组胎压续页在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 42 Continued”（42组胎压续页）指向印刷第80-6页（PDF物理第239页）、印刷第80-7页（PDF物理第240页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N061"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，43组胎压在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 43”（43组胎压）指向印刷第80-8页（PDF物理第241页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，43组胎压续页在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 43 Continued”（43组胎压续页）指向印刷第80-9页（PDF物理第242页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，44组胎压在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 44”（44组胎压）指向印刷第80-10页（PDF物理第243页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，47组胎压在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 47”（47组胎压）指向印刷第80-11页（PDF物理第244页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，47组胎压续页在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 47 Continued”（47组胎压续页）指向印刷第80-12页（PDF物理第245页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，48组胎压在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 48”（48组胎压）指向印刷第80-13页（PDF物理第246页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，48组胎压续页在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air pressure / Group 48 Continued”（48组胎压续页）指向印刷第80-14页（PDF物理第247页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，空气减振座椅在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Air suspension seat”（空气减振座椅）指向印刷第25-1页（PDF物理第74页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，发电机皮带检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Alternator Belt / Inspecting”（发电机皮带检查）指向印刷第100-12页（PDF物理第343页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，发电机皮带更换在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Alternator Belt / Replacing”（发电机皮带更换）指向印刷第100-12页（PDF物理第343页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，年度蓄电池保养索引在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Annual Service / Batteries”（年度蓄电池保养索引）指向印刷第100-11页（PDF物理第342页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，年度索引中的主空气滤清器清洁检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Annual Service / Cleaning and inspecting primary engine air / filter”（年度索引中的主空气滤清器清洁检查）指向印刷第100-5页（PDF物理第336页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，年度索引中的辅助传动皮带检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Annual Service / Inspecting auxiliary drive belt”（年度索引中的辅助传动皮带检查）指向印刷第100-12页（PDF物理第343页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，年度索引中的安全带检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Annual Service / Inspecting seat belts”（年度索引中的安全带检查）指向印刷第100-19页（PDF物理第350页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，年度索引中的驾驶室空滤更换在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Annual Service / Replacing cab air filters”（年度索引中的驾驶室空滤更换）指向印刷第100-7页（PDF物理第338页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，年度索引中的发动机主副空滤更换在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Annual Service / Replacing primary and secondary engine air / filters”（年度索引中的发动机主副空滤更换）指向印刷第100-6页（PDF物理第337页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，主动座椅 ASU 的诊断代码章节在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“ASU Active Seat Control Unit / Diagnostic Trouble Codes”（主动座椅 ASU 的诊断代码章节）指向印刷第130-5页（PDF物理第422页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第12页，印刷第vi页，页脚 PN=6。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P012-N025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N041",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，ATC 显示面板在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“ATC / Display Panel”（ATC 显示面板）指向印刷第25-7页（PDF物理第80页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为ClimaTrak 选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N041"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，自动动力换挡功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Automatic PowerShift feature”（自动动力换挡功能）指向印刷第41-5页（PDF物理第118页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N055",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，AutoTrac 辅助自动转向在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“AutoTrac Assisted Steering System”（AutoTrac 辅助自动转向）指向印刷第25-18页（PDF物理第91页）、印刷第40-11页（PDF物理第113页）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N055"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，辅助传动皮带在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Auxiliary drive belt”（辅助传动皮带）指向印刷第100-12页（PDF物理第343页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，使用辅助加热器在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Auxiliary heaters, using”（使用辅助加热器）指向印刷第35-6页（PDF物理第101页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N052",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，辅助电源插口在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Auxiliary outlet”（辅助电源插口）指向印刷第25-15页（PDF物理第88页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N052"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，可调前桥调整在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle / Adjusting adjustable front axle”（可调前桥调整）指向印刷第80-15页（PDF物理第248页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第10页，印刷第iv页，页脚 PN=4。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P010-N005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N046",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，独立连杆悬挂桥万向节润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle / Lubricating / Independent Link Suspension / U-joints”（独立连杆悬挂桥万向节润滑）指向印刷第105-17页（PDF物理第367页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N046"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，两轮驱动前桥润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle / Lubrication / Two wheel drive axle”（两轮驱动前桥润滑）指向印刷第105-10页（PDF物理第360页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N047",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，机械前轮驱动差速器油位在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle / MFWD Oil Level”（机械前轮驱动差速器油位）指向印刷第105-17页（PDF物理第367页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N047"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N044",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，独立连杆悬挂桥外部接头润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle, Independent Link Suspension / Lubricating external fittings”（独立连杆悬挂桥外部接头润滑）指向印刷第105-14页（PDF物理第364页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N044"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N045",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，独立连杆悬挂桥内部球节润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle, Independent Link Suspension / Lubricating internal ball joints”（独立连杆悬挂桥内部球节润滑）指向印刷第105-15页（PDF物理第365页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N045"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N042",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，机械前轮驱动桥润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle, MFWD / Lubricating”（机械前轮驱动桥润滑）指向印刷第105-12页（PDF物理第362页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N042"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N043",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，机械前轮驱动桥万向节润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Axle, MFWD / Lubricating U-Joints”（机械前轮驱动桥万向节润滑）指向印刷第105-13页（PDF物理第363页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N043"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N061",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，选装燃油油水分离器反冲在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Back Flushing / Optional fuel water separator (if equipped)”（选装燃油油水分离器反冲）指向印刷第115-4页（PDF物理第384页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N061"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N041",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，配重后的拖拉机重量确定在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ballast / Determining ballasted tractor weight”（配重后的拖拉机重量确定）指向印刷第75-10页（PDF物理第205页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N041"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，重量分配指南在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ballast / General weight split guidelines”（重量分配指南）指向印刷第75-3页（PDF物理第198页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，配重资料和指南在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ballast / Information and guidelines”（配重资料和指南）指向印刷第75-1页（PDF物理第196页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，按动力输出马力配重在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ballast / PTO horsepower”（按动力输出马力配重）指向印刷第75-2页（PDF物理第197页）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N040",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，机械前驱配不同农具的配重建议在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ballast / Suggestions for different types of implements / used with MFWD tractors”（机械前驱配不同农具的配重建议）指向印刷第75-7页（PDF物理第202页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N040"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，配重种类在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ballast / Types”（配重种类）指向印刷第75-4页（PDF物理第199页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第9页，印刷第iii页，页脚 PN=3。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P009-N039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，蓄电池充电在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Battery / Charging”（蓄电池充电）指向印刷第35-7页（PDF物理第102页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，蓄电池维护在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Battery / Service”（蓄电池维护）指向印刷第100-11页（PDF物理第342页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，旋转警示灯在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Beacon light”（旋转警示灯）指向印刷第20-6页（PDF物理第72页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，皮带在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Belts”（皮带）指向印刷第100-12页（PDF物理第343页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，制动灯灯泡更换在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brake light bulb / Replacing”（制动灯灯泡更换）指向印刷第120-11页（PDF物理第400页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第12页，印刷第vi页，页脚 PN=6。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P012-N010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，单侧制动踏板用法在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brake pedals, individual / Using”（单侧制动踏板用法）指向印刷第42-10页（PDF物理第129页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，制动器检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brakes / Checking”（制动器检查）指向印刷第100-18页（PDF物理第349页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第11页，印刷第v页，页脚 PN=5。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P011-N028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，挂车空气制动在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brakes / Trailer / Air”（挂车空气制动）指向印刷第40-9页（PDF物理第111页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为拖车气压制动选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，挂车油压制动在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brakes / Trailer / Hydraulic”（挂车油压制动）指向印刷第40-8页（PDF物理第110页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为拖车液压制动选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，挂车气压制动驻车阀在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brakes, trailer air / Park valve”（挂车气压制动驻车阀）指向印刷第15-7页（PDF物理第46页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 目录原表条件为挂车气压制动选装。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第7页，印刷第i页，页脚 PN=1。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P007-N013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，IVT 制动器操作索引在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Brakes, using / IVT”（IVT 制动器操作索引）指向印刷第40-6页（PDF物理第108页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，制动控制单元 BRC 的诊断代码章节在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“BRC - Brake Control Unit / Diagnostic Trouble Codes”（制动控制单元 BRC 的诊断代码章节）指向印刷第130-8页（PDF物理第425页）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第12页，印刷第vi页，页脚 PN=6。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P012-N027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。书末字母索引里，磨合检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Break-in checks”（磨合检查）指向印刷第30-1页（PDF物理第95页）。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版原厂操作手册 OMAR259985 A8。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第8页，印刷第ii页，页脚 PN=2。；PDF物理第479页，印刷第Index-1页，页脚 PN=1。 KB-JD-8X30-OMAR259985-A8-P008-N001"
+    }
+  ],
+  "index_errors": 0,
+  "targeted_regressions": 55
+}
