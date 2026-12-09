@@ -3108,6 +3108,13 @@
       "base": "4.1.297",
       "version": "4.1.298",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-identity-service-glossary-100-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.298",
+      "version": "4.1.299",
+      "date": "2026-12-09"
     }
   ]
 }
