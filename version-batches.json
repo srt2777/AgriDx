@@ -3206,6 +3206,13 @@
       "base": "4.1.311",
       "version": "4.1.312",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-2025r-j4-cover-and-records-20261209",
+      "kind": "knowledge",
+      "base": "4.1.312",
+      "version": "4.1.313",
+      "date": "2026-12-09"
     }
   ]
 }
