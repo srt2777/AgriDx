@@ -3185,6 +3185,34 @@
       "base": "4.1.308",
       "version": "4.1.309",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-first-dtc-and-cover-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.309",
+      "version": "4.1.310",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-2025r-j4-maintenance-140-refs-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.310",
+      "version": "4.1.311",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-2025r-j4-troubleshooting-115-refs-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.311",
+      "version": "4.1.312",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-2025r-j4-cover-and-records-20261209",
+      "kind": "knowledge",
+      "base": "4.1.312",
+      "version": "4.1.313",
+      "date": "2026-12-09"
     }
   ]
 }

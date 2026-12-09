@@ -1,0 +1,480 @@
+{
+  "independent_new": 8,
+  "alternate_citations": 23,
+  "physical_citations": 28,
+  "resulting_formal": 88292,
+  "fully_split_pages": 3,
+  "page_proof": {
+    "1": {
+      "physical_page": 1,
+      "printed_page": null,
+      "locator": "PDF物理第1页，原件未印页码",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "e1fab77c9c8c18169d74bf191f61dad175d5a868c8bcd7fa780ce1df732d2e2a",
+      "full_page_raster_sha256": "a0fdc55cc31dc9202b4104d6c11a99eb465a0d0d2a809e06d16f4b50570c64ad",
+      "independent_entries": [
+        "KB-JD-2025R-OMTR139957-J4-P001-001",
+        "KB-JD-2025R-OMTR139957-J4-P001-002",
+        "KB-JD-2025R-OMTR139957-J4-P001-003",
+        "KB-JD-2025R-OMTR139957-J4-P001-004",
+        "KB-JD-2025R-OMTR139957-J4-P001-005",
+        "KB-JD-2025R-OMTR139957-J4-P001-006",
+        "KB-JD-2025R-OMTR139957-J4-P001-007",
+        "KB-JD-2025R-OMTR139957-J4-P001-008"
+      ],
+      "alternate_citations": [],
+      "fully_split": true
+    },
+    "131": {
+      "physical_page": 131,
+      "printed_page": "300A-1",
+      "locator": "PDF物理第131页，印刷第300A-1页",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "db4b4b3c79098cf0bf3ff197beb3553b2e29ab5158505908b8ccf16f608f4c66",
+      "full_page_raster_sha256": "2fd53314fa0c4ce7058fc5f79de751a1d516a5ded20700cf537a84ea99447c8d",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P145-001",
+        "KB-JD-2025R-OMTR153282-K5-P145-002",
+        "KB-JD-2025R-OMTR153282-K5-P145-003",
+        "KB-JD-2025R-OMTR153282-K5-P145-004",
+        "KB-JD-2025R-OMTR153282-K5-P145-005",
+        "KB-JD-2025R-OMTR153282-K5-P145-006",
+        "KB-JD-2025R-OMTR153282-K5-P145-007"
+      ],
+      "fully_split": true,
+      "matching_reference": {
+        "source": "SRC-JD-2025R-OMTR153282-K5",
+        "page": 145
+      }
+    },
+    "143": {
+      "physical_page": 143,
+      "printed_page": "500-3",
+      "locator": "PDF物理第143页，印刷第500-3页",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "f47173769ecffa9c882b401985091c51cd971805aa6412b258bdf57015320e0f",
+      "full_page_raster_sha256": "fc7ee484d1f2f456c05133ca2bed20a94b712ba31e496f2054b7f628be9b9b27",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P160-001",
+        "KB-JD-2025R-OMTR153282-K5-P161-001",
+        "KB-JD-2025R-OMTR153282-K5-P161-002",
+        "KB-JD-2025R-OMTR153282-K5-P161-003",
+        "KB-JD-2025R-OMTR153282-K5-P101-001",
+        "KB-JD-2025R-OMTR153282-K5-P101-002",
+        "KB-JD-2025R-OMTR153282-K5-P101-003",
+        "KB-JD-2025R-OMTR153282-K5-P101-004",
+        "KB-JD-2025R-OMTR153282-K5-P101-005",
+        "KB-JD-2025R-OMTR153282-K5-P101-006",
+        "KB-JD-2025R-OMTR153282-K5-P101-007",
+        "KB-JD-2025R-OMTR153282-K5-P101-008",
+        "KB-JD-2025R-OMTR153282-K5-P101-009",
+        "KB-JD-2025R-OMTR153282-K5-P101-010",
+        "KB-JD-2025R-OMTR153282-K5-P101-011",
+        "KB-JD-2025R-OMTR153282-K5-P101-012"
+      ],
+      "fully_split": true,
+      "matching_reference": {
+        "source": "SRC-JD-2025R-OMTR153282-K5",
+        "page": 161
+      }
+    }
+  },
+  "partial_pages": {
+    "78": {
+      "physical_page": 78,
+      "printed_page": "200-1",
+      "locator": "PDF物理第78页，印刷第200-1页",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "75879a953d322ca9bc770dabd714e79d6031426763b5f6fe4ce4d58326d69913",
+      "full_page_raster_sha256": "cb4d75b8bd14e9868fa81ef64cf170f518cb0949b9af5b076f841bc0dd671ab5",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P161-001"
+      ],
+      "fully_split": false,
+      "reviewed_section": "本页冷却液换液总表起始行"
+    },
+    "79": {
+      "physical_page": 79,
+      "printed_page": "200-2",
+      "locator": "PDF物理第79页，印刷第200-2页",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "9adf9797b7b3e6b8664031f2722cecc74a5a95dc86fee9692a191e384befb5ec",
+      "full_page_raster_sha256": "a5af8fbd2bc3f9f8f19fa6f5190fd4bd4be673e7114f4ab224818edf59c5412f",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P161-001",
+        "KB-JD-2025R-OMTR153282-K5-P161-002"
+      ],
+      "fully_split": false,
+      "reviewed_section": "本页冷却液换液总表续行及注脚"
+    },
+    "142": {
+      "physical_page": 142,
+      "printed_page": "500-2",
+      "locator": "PDF物理第142页，印刷第500-2页",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "9f0bc28a0a0e040b3276c4031057ad0eb1c8fe735558226935e356dcd6fc25c7",
+      "full_page_raster_sha256": "8f552ab67790a58da6a4c16339e9ab2023c771a9f2804e2aede78999efe2ef25",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P160-001"
+      ],
+      "fully_split": false,
+      "reviewed_section": "本页保养记录表标题及末段"
+    },
+    "144": {
+      "physical_page": 144,
+      "printed_page": "500-4",
+      "locator": "PDF物理第144页，印刷第500-4页",
+      "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "native_sha256": "37eef513f1e0d1c7376b157dc2b4e2cff0612ffbcad906cdd751a170d6a69102",
+      "full_page_raster_sha256": "5fb89f5d4c04c0b21c9a0fb950c26cb5bbf61b3921bb9175b60147302623c699",
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-2025R-OMTR153282-K5-P161-003"
+      ],
+      "fully_split": false,
+      "reviewed_section": "本页顶部按需保养登记栏"
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 31,
+    "locatedRows": 31,
+    "counts": {
+      "matchingEdition": 31,
+      "wrongBook": 31,
+      "wrongIssue": 31,
+      "wrongMarket": 31,
+      "wrongSerial": 31,
+      "missingSerial": 31,
+      "wrongModel": 31,
+      "wrongSiblingModel": 31,
+      "retrieved": 31
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-001",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。原书封面的手册册号和印次是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面印有手册册号 OMTR139957 和印次 J4。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-002",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。封面列出哪种机型和车辆类别？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面标示 2025R Compact Utility Tractor，即 2025R 紧凑型多用途拖拉机。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-003",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。原书封面把本册标为哪类资料？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面标注 OPERATOR’S MANUAL，属于拖拉机操作手册。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-004",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。原书封面的市场标识是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面标注 Export Edition，即出口版。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-005",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。原书封面标注的资料语种是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面标注 ENGLISH，手册语言为英文。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-005"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-006",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。原书封面的 S.N. 序列起点是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面整机序列号从 RS000001 起，含 RS000001。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-006"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-007",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。封面所印出版署名是哪个单位？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面底部署名 John Deere Augusta Works。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-007"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR139957-J4-P001-008",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。封面所印印刷地点是哪个国家？",
+      "pass": true,
+      "answer": "这本手册的图表记载，封面印有 PRINTED IN U.S.A.，表示该手册标示在美国印刷。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第1页，原件未印页码 KB-JD-2025R-OMTR139957-J4-P001-008"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-001",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。车载诊断 LVP18558 图A是哪个仪表信息显示区？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在本页车载诊断原图 LVP18558 中，A 标示仪表信息显示区。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-002",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。车载诊断 LVP18558 图B是哪个维修警示指示灯？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在本页车载诊断原图 LVP18558 中，B 标示 Service Alert Indicator（维修警示指示灯）。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-003",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。车载诊断 OBD 信息在哪里看，显示在哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂说明车载诊断信息通过仪表指示灯及图示 A 信息显示区共同呈现。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-004",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。信息显示区在什么情况下显示错误消息，超范围时怎么样？",
+      "pass": true,
+      "answer": "这本手册的图表记载，当控制单元软件发现故障或状态超出允许范围，原书说明信息区显示错误消息或诊断故障码。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-005",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。车载诊断的报码数字用来表示什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂说明诊断报码数字标识机器系统和问题类型。解释具体报码时要核对原码、控制器以及本册适用的代码资料。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-005"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-006",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。维修警示指示灯亮表示什么？",
+      "pass": true,
+      "answer": "图 B 点亮时原书提示性能问题或异常应尽快处理。结合所显示的故障码和本机安全规程核查。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-006"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P145-007",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。维修警示指示灯亮后拖延有什么后果？",
+      "pass": true,
+      "answer": "原厂指出应尽快采取与原因相符的处置。延迟适当检修或切换适合的运行方式可带来明显性能下降或机器损坏。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第300A-1页 KB-JD-2025R-OMTR153282-K5-P145-007"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P160-001",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。保养记录里的1000小时记录原表与登记栏在哪页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，每400小时、每600小时、年度及每1000小时的项目从物理第142页（500-2）开始；1000小时表的登记栏续在物理第143页（500-3）顶部。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第142、143页，印刷第500-2、500-3页 KB-JD-2025R-OMTR153282-K5-P160-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P161-001",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。换冷却液的保养总表和维护记录都写2000小时，一个每年，一个两年，怎么复核这个差异？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册总表把“未每年检查或未用预混 Cool-Gard II”的一行置于“每2000小时或每年”栏，表下注 a 另写不使用 Cool-Gard II 且不逐年检测。保养记录把同一换液条件写在“每2000小时或每两年”标题下。执行前核对现行勘误或向厂方确认具体周期。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第78、79、143页，印刷第200-1、200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P161-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P161-002",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。使用预混 Cool-Gard II 的6000小时或六年保养记录在哪页填写？",
+      "pass": true,
+      "answer": "这本手册的图表记载，物理第143页（500-3）中部是每6000小时或六年的换液记录，原书同时要求逐年检查并使用预混 Cool-Gard II，保养总表见第79页。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第79、143页，印刷第200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P161-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P161-003",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需保养的记录表和清单分别在哪页填写？",
+      "pass": true,
+      "answer": "这本手册的图表记载，按需保养勾选清单在物理第143页（500-3）下半，工时、日期、作业人等登记栏在物理第144页（500-4）顶部。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第143、144页，印刷第500-3、500-4页 KB-JD-2025R-OMTR153282-K5-P161-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-001",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，发电机皮带，手册怎么说？",
+      "pass": true,
+      "answer": "按需维护清单列出更换交流发电机皮带。适用规格、拆装条件和原厂步骤见该部件的维修段。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-002",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，空气滤芯，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需表中有更换空气滤芯；是否需要更换以对应保养章节的检查结果和条件为准。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-003",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，灯泡，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需清单列灯泡。灯泡和灯组的实际型号及更换要求看已装灯具的相应原厂资料。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-004",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，熔断器，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需清单列换熔断器。熔断原因与额定值仍按对应回路核对。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-005",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，蓄电池，手册怎么说？",
+      "pass": true,
+      "answer": "原厂将清洁与更换蓄电池列为按需保养项，使用本机正确电池规格和保养程序。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-005"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-006",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，散热器软管，手册怎么说？",
+      "pass": true,
+      "answer": "按需清单列更换散热器软管与卡箍；实际更换依冷却系统原厂安全保养程序。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-006"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-007",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，胎压，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需保养清单要求根据实况检查轮胎充气压力。胎型和工况的压力值见原厂轮胎章。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-007"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-008",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，燃油箱，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需清单列清洁燃油箱防过量加注的收集槽。按燃油系统原厂步骤核对溢流部位。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-008"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-009",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，沉淀杯，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需表要求排放沉淀杯里水和沉渣，并保养油水分离器。具体操作按该部件的原厂章节。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-009"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-010",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，前格栅，手册怎么说？",
+      "pass": true,
+      "answer": "原厂在按需清单列出检查并清洁前格栅与侧面筛网。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-010"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-011",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，散热器冷却筛网，手册怎么说？",
+      "pass": true,
+      "answer": "原厂按需清单列检查、清理散热器冷却筛网。按对应部位要求清洁。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-011"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P101-012",
+      "code": null,
+      "model": "2025R",
+      "book": "OMTR139957",
+      "question": "英文出口版，随车手册 OMTR139957 J4，整机序列号 RS000001。按需，发动机舱，手册怎么说？",
+      "pass": true,
+      "answer": "原厂保养清单要求按需要从发动机舱清理杂物。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限原厂 2025R 英文出口手册 OMTR139957 J4。封面登记序列号 RS000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第88、143页，印刷第200B-1、500-3页 KB-JD-2025R-OMTR153282-K5-P101-012"
+    }
+  ],
+  "review_method": "原厂 PDF 原图、原文及页码核对，逐条检索与真实 Agent 复核。"
+}

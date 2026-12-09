@@ -34,6 +34,7 @@ interface CatalogState {
   commonDefinition: CommonFrameworkDefinition;
   library: LibraryRow[];
   libraryById: Map<string, LibraryRow>;
+  modelLibraryRows: WeakMap<KnowledgeChunk[], readonly LibraryRow[]>;
 }
 
 /** Group the existing records exactly once; no facts, causal edges or applicability are inferred. */
@@ -307,7 +308,8 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     [chunk.entryId, chunk.editionEvidence!.map(view => searchable(archiveEntry(view)))]));
   const library = combined.map(entry => ({ ...searchable(entry), editions: editions.get(entry.entryId) }));
   const libraryById = new Map(library.map(row => [row.entry.entryId, row]));
-  const state = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById };
+  const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById,
+    modelLibraryRows: new WeakMap() };
   const recentModels = new Map<string, KnowledgeCatalog>();
   return (filters = {}) => {
     // A new search or page does not change the selected model's navigation.
@@ -328,28 +330,32 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
 
 function normalizeSearch(value: string): string { return value.normalize('NFKC').toLocaleLowerCase(); }
 
-function libraryCandidates(state: CatalogState, filters: CatalogFilters): readonly LibraryRow[] {
+function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?: string): readonly LibraryRow[] {
   if (filters.entry) {
     const row = state.libraryById.get(filters.entry);
     return row ? [row] : [];
   }
   if (!filters.model) return state.library;
-  const brand = canonicalCatalogBrand(filters.brand);
-  const views = (brand ? state.chunksByModel.get(brand)?.get(filters.model) : undefined) ?? [];
-  // Model membership includes independently cited editions. Keep index
-  // order and let the normal search select the matching edition's evidence.
+  const views = brand ? state.chunksByModel.get(brand)?.get(filters.model) : undefined;
+  if (!views) return [];
+  const existing = state.modelLibraryRows.get(views);
+  if (existing) return existing;
+  // Keep the existing row order and the set of IDs from every applicable edition.
   const ids = new Set(views.map(chunk => chunk.entryId!));
-  return [...ids].map(id => state.libraryById.get(id)!);
+  const candidates = [...ids].map(id => state.libraryById.get(id)!);
+  state.modelLibraryRows.set(views, candidates);
+  return candidates;
 }
 
 function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeLibrary {
   const collection = filters.collection ?? 'all';
   const query = filters.q?.trim() ?? '';
   const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
+  const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
   const matchesView = ({ entry, searchable }: SearchableLibraryEntry) =>
     (collection === 'all' || entry.collection === collection) &&
     (!filters.entry || entry.entryId === filters.entry) &&
-    (!filters.model || (entry.collection === 'archive' && entry.models.includes(filters.model) && entry.brand === canonicalCatalogBrand(filters.brand!))) &&
+    (!filters.model || (entry.collection === 'archive' && entry.models.includes(filters.model) && entry.brand === brand)) &&
     (!filters.kind || libraryKind(entry) === filters.kind) &&
     (!filters.topic || (entry.collection === 'learning' && entry.topic === filters.topic)) &&
     (!filters.entryType || (entry.collection === 'archive' && entry.entryType === filters.entryType)) &&
@@ -358,7 +364,7 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   const matches = unfiltered ? state.library : [];
   if (!unfiltered) {
-    for (const row of libraryCandidates(state, filters)) {
+    for (const row of libraryCandidates(state, filters, brand)) {
       const match = matchesView(row) ? row : row.editions?.find(matchesView);
       if (match) matches.push(match);
     }
