@@ -903,6 +903,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // (KB-JD-8RG4-OMTA30801-G3-CN-274《调整后视镜：电动手动伸缩与加热》was
   // misread as an electric-tractor question).
   const queryPowerIdentity = queryIdentity.replace(/电动(?:工具|扳手|螺丝刀)|\belectric\s+(?:tools?|wrenches?|screwdrivers?)\b/gi, ' ')
+    .replace(/\belectric(?:al)?\s+(?=outlets?\b|sockets?\b)/gi, '')
     .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜|镜(?!头)|小时计|计时表)|\belectric(?:al)?\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b|hour[ -]meters?\b)/gi, '')
     .replace(/电动(?=(?:燃油|供油|汽油)(?:截止阀|截止件|切断阀))|\belectric(?:al)?\s+(?=(?:fuel\s+)?shut[- ]?off\s+solenoid\b)/gi, '')
     .replace(/((?:后视镜|双镜|镜臂)[^。！？?，,]{0,24})电动(?=调整|调角|伸出|缩回)/g, '$1')

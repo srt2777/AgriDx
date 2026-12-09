@@ -68,6 +68,24 @@ test('Deere A9 load center lookups keep slot numbers, figure values and circuit 
   assert.doesNotMatch(otherIssue.sourceNote ?? '', /OMAR287594 A9.*PDF物理第233、312页/);
 });
 
+test('Deere A9 index combines repeated headings and recognizes an electrical outlet as a component', async () => {
+  const machine = { brand: '约翰迪尔', model: '8530', machineType: '拖拉机' };
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const heading = '欧洲版随车手册 OMAR287594 A9，整机序列号 040001。';
+  const question = '书末字母索引里，Electrical outlet 在手册哪一页？';
+  assert.equal(resolveScope(heading + question, machine).electric, false);
+  assert.equal(resolveScope('Electric tractor with an electrical outlet', { machineType: '拖拉机' }).electric, true);
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({ ...machine,
+    diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: heading + text }] }))).diagnosticReply;
+  const outlet = await ask(question);
+  assert.match(outlet.understanding, /印刷第25-10页（PDF物理第73页）/);
+  assert.match(outlet.sourceNote ?? '', /PDF物理第379、381页/);
+  const heater = await ask('书末字母索引里，Engine Coolant Heater 在哪一页？');
+  assert.match(heater.understanding, /Engine Coolant Heater.*印刷第35-2页（PDF物理第81页）/);
+  assert.match(heater.sourceNote ?? '', /PDF物理第380、381页/);
+});
+
 test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {
   const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
   const header = '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。';
