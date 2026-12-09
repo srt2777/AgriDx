@@ -1,0 +1,3062 @@
+{
+  "independent_new": 9,
+  "alternate_citations": 82,
+  "physical_citations": 82,
+  "fully_split_pages": 3,
+  "resulting_formal": 88433,
+  "resulting_sources": 499,
+  "page_proof": {
+    "363": {
+      "physical_page": 363,
+      "printed_page": "140-1",
+      "printed_pn": 363,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "54ea948d8e8ed767a1385c6a778f7e6a8df50e82b0c14b37e13eb0d254d04ad8",
+      "fully_split": true,
+      "independent_entries": [],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P459-S001",
+        "KB-JD-8X30-OMAR259985-A8-P459-S002",
+        "KB-JD-8X30-OMAR259985-A8-P459-S003",
+        "KB-JD-8X30-OMAR259985-A8-P459-S004",
+        "KB-JD-8X30-OMAR259985-A8-P459-S005",
+        "KB-JD-8X30-OMAR259985-A8-P459-S006",
+        "KB-JD-8X30-OMAR259985-A8-P459-S007",
+        "KB-JD-8X30-OMAR259985-A8-P459-S008",
+        "KB-JD-8X30-OMAR259985-A8-P459-S009",
+        "KB-JD-8X30-OMAR259985-A8-P459-S010",
+        "KB-JD-8X30-OMAR259985-A8-P459-S011",
+        "KB-JD-8X30-OMAR259985-A8-P459-S012",
+        "KB-JD-8X30-OMAR259985-A8-P459-S013",
+        "KB-JD-8X30-OMAR259985-A8-P459-S014",
+        "KB-JD-8X30-OMAR259985-A8-P459-S015",
+        "KB-JD-8X30-OMAR259985-A8-P459-S016",
+        "KB-JD-8X30-OMAR259985-A8-P459-S017",
+        "KB-JD-8X30-OMAR259985-A8-P459-S018",
+        "KB-JD-8X30-OMAR259985-A8-P459-S019",
+        "KB-JD-8X30-OMAR259985-A8-P459-S020",
+        "KB-JD-8X30-OMAR259985-A8-P460-S001",
+        "KB-JD-8X30-OMAR259985-A8-P460-S002",
+        "KB-JD-8X30-OMAR259985-A8-P460-S003",
+        "KB-JD-8X30-OMAR259985-A8-P460-S004",
+        "KB-JD-8X30-OMAR259985-A8-P460-S005",
+        "KB-JD-8X30-OMAR259985-A8-P460-S006",
+        "KB-JD-8X30-OMAR259985-A8-P460-S007",
+        "KB-JD-8X30-OMAR259985-A8-P460-S008",
+        "KB-JD-8X30-OMAR259985-A8-P460-S009",
+        "KB-JD-8X30-OMAR259985-A8-P460-S010",
+        "KB-JD-8X30-OMAR259985-A8-P460-S011",
+        "KB-JD-8X30-OMAR259985-A8-P460-S012",
+        "KB-JD-8X30-OMAR259985-A8-P460-S013",
+        "KB-JD-8X30-OMAR259985-A8-P460-S014",
+        "KB-JD-8X30-OMAR259985-A8-P460-S015",
+        "KB-JD-8X30-OMAR259985-A8-P460-S016",
+        "KB-JD-8X30-OMAR259985-A8-P460-S017"
+      ],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "364": {
+      "physical_page": 364,
+      "printed_page": "140-2",
+      "printed_pn": 364,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "e22968fc09e3f71d021bbed6b6dd30fe0d096a79799ccb8ff699ff0bed276554",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P364-S001",
+        "KB-JD-8X30-OMAR287594-A9-P364-S002",
+        "KB-JD-8X30-OMAR287594-A9-P364-S003",
+        "KB-JD-8X30-OMAR287594-A9-P364-S004",
+        "KB-JD-8X30-OMAR287594-A9-P364-S005",
+        "KB-JD-8X30-OMAR287594-A9-P364-S006"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P460-S018",
+        "KB-JD-8X30-OMAR259985-A8-P460-S019",
+        "KB-JD-8X30-OMAR259985-A8-P460-S020",
+        "KB-JD-8X30-OMAR259985-A8-P460-S021",
+        "KB-JD-8X30-OMAR259985-A8-P460-S022",
+        "KB-JD-8X30-OMAR259985-A8-P461-S001",
+        "KB-JD-8X30-OMAR259985-A8-P461-S002",
+        "KB-JD-8X30-OMAR259985-A8-P461-S003",
+        "KB-JD-8X30-OMAR259985-A8-P461-S004",
+        "KB-JD-8X30-OMAR259985-A8-P461-S005",
+        "KB-JD-8X30-OMAR259985-A8-P461-S006",
+        "KB-JD-8X30-OMAR259985-A8-P461-S007",
+        "KB-JD-8X30-OMAR259985-A8-P461-S008",
+        "KB-JD-8X30-OMAR259985-A8-P461-S009",
+        "KB-JD-8X30-OMAR259985-A8-P461-S010",
+        "KB-JD-8X30-OMAR259985-A8-P461-S011",
+        "KB-JD-8X30-OMAR259985-A8-P461-S012",
+        "KB-JD-8X30-OMAR259985-A8-P461-S013",
+        "KB-JD-8X30-OMAR259985-A8-P461-S014",
+        "KB-JD-8X30-OMAR259985-A8-P461-S015",
+        "KB-JD-8X30-OMAR259985-A8-P461-S016",
+        "KB-JD-8X30-OMAR259985-A8-P461-S017",
+        "KB-JD-8X30-OMAR259985-A8-P461-S018",
+        "KB-JD-8X30-OMAR259985-A8-P461-S019",
+        "KB-JD-8X30-OMAR259985-A8-P461-S020",
+        "KB-JD-8X30-OMAR259985-A8-P461-S021",
+        "KB-JD-8X30-OMAR259985-A8-P461-S022"
+      ],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "365": {
+      "physical_page": 365,
+      "printed_page": "140-3",
+      "printed_pn": 365,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "b8be754c1a0249ee22ba28d956dc8ed4bc15278ce2196155dea2191894988bae",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P365-S007",
+        "KB-JD-8X30-OMAR287594-A9-P365-S008",
+        "KB-JD-8X30-OMAR287594-A9-P365-S009"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P461-S023",
+        "KB-JD-8X30-OMAR259985-A8-P461-S024",
+        "KB-JD-8X30-OMAR259985-A8-P461-S025",
+        "KB-JD-8X30-OMAR259985-A8-P461-S026",
+        "KB-JD-8X30-OMAR259985-A8-P461-S027",
+        "KB-JD-8X30-OMAR259985-A8-P461-S028",
+        "KB-JD-8X30-OMAR259985-A8-P461-S029",
+        "KB-JD-8X30-OMAR259985-A8-P461-S030",
+        "KB-JD-8X30-OMAR259985-A8-P461-S031",
+        "KB-JD-8X30-OMAR259985-A8-P461-S032",
+        "KB-JD-8X30-OMAR259985-A8-P461-S033",
+        "KB-JD-8X30-OMAR259985-A8-P462-S001",
+        "KB-JD-8X30-OMAR259985-A8-P462-S003",
+        "KB-JD-8X30-OMAR259985-A8-P462-S004",
+        "KB-JD-8X30-OMAR259985-A8-P462-S006",
+        "KB-JD-8X30-OMAR259985-A8-P462-S007",
+        "KB-JD-8X30-OMAR259985-A8-P462-S009",
+        "KB-JD-8X30-OMAR259985-A8-P462-S010"
+      ],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    }
+  },
+  "model_cells": {
+    "363": [
+      {
+        "parameter": "pto",
+        "cells": {
+          "8130": {
+            "printed_value": "180 hp (132 kW)",
+            "bounds": [
+              217.74551391601562,
+              125.52000000000001,
+              285.7455139160156,
+              138.0
+            ],
+            "raster_sha256": "bf2def9ae52cfbc895b4b8d909c21d394103cec228cb43a2c126773d894ca14c"
+          },
+          "8230": {
+            "printed_value": "200 hp (149 kW)",
+            "bounds": [
+              289.0093994140625,
+              125.52000000000001,
+              357.0093994140625,
+              138.0
+            ],
+            "raster_sha256": "9b617230aa19455974beeee52aba0cbd735385cafda0ba5f559fc1b7791a33ea"
+          },
+          "8330": {
+            "printed_value": "225 hp (168 kW)",
+            "bounds": [
+              360.2732849121094,
+              125.52000000000001,
+              428.2732849121094,
+              138.0
+            ],
+            "raster_sha256": "1e1a5f14ca346ab5be3ca19b9e294f32f13c74d02b68f965ad702663a7bdb183"
+          },
+          "8430": {
+            "printed_value": "250 hp (186 kW)",
+            "bounds": [
+              430.69671630859375,
+              125.52000000000001,
+              498.69671630859375,
+              138.0
+            ],
+            "raster_sha256": "de03af54b694473e544ca522d8523019531e03f2a54e144e6d35b5cacaf8cda5"
+          },
+          "8530": {
+            "printed_value": "275 hp (205 kW)",
+            "bounds": [
+              501.1202392578125,
+              125.52000000000001,
+              569.1202392578125,
+              138.0
+            ],
+            "raster_sha256": "50b7c665f3016edd9c33be41e6a7c747dee3e4dff7c84eb92d78d974939b1f48"
+          }
+        }
+      },
+      {
+        "parameter": "rated",
+        "cells": {
+          "8130": {
+            "printed_value": "2100 rpm",
+            "bounds": [
+              217.74551391601562,
+              137.72,
+              285.7455139160156,
+              148.0
+            ],
+            "raster_sha256": "14792894ae3539212424174b53b6448913ff06c383bd3b0ae84e558b36405c2d"
+          },
+          "8230": {
+            "printed_value": "2100 rpm",
+            "bounds": [
+              289.0093994140625,
+              137.72,
+              357.0093994140625,
+              148.0
+            ],
+            "raster_sha256": "4dd959e345b6b8c670495bac1d483f08e67195026061341d5c6c62b32e5af01c"
+          },
+          "8330": {
+            "printed_value": "2100 rpm",
+            "bounds": [
+              360.2732849121094,
+              137.72,
+              428.2732849121094,
+              148.0
+            ],
+            "raster_sha256": "38a5db41883b42a1a35a2d3c8cbd0487ba1672fc7a87113a614bd5aff7859ced"
+          },
+          "8430": {
+            "printed_value": "2100 rpm",
+            "bounds": [
+              430.69671630859375,
+              137.72,
+              498.69671630859375,
+              148.0
+            ],
+            "raster_sha256": "3cfaa7fad5873292cee26c815596d50c74e69515cb652e631ad28c3155a45779"
+          },
+          "8530": {
+            "printed_value": "2100 rpm",
+            "bounds": [
+              501.1202392578125,
+              137.72,
+              569.1202392578125,
+              148.0
+            ],
+            "raster_sha256": "2d08b9484185f38fefd613216db81ef33f897b2db2118fa704fb8c5b30183517"
+          }
+        }
+      },
+      {
+        "parameter": "pto1000",
+        "cells": {
+          "8130": {
+            "printed_value": "2000 rpm",
+            "bounds": [
+              217.74551391601562,
+              161.92000000000002,
+              285.7455139160156,
+              172.0
+            ],
+            "raster_sha256": "677a19dc83b085fde78635775287dc2227d51e0145a6019b369073909ed4adf2"
+          },
+          "8230": {
+            "printed_value": "2000 rpm",
+            "bounds": [
+              289.0093994140625,
+              161.92000000000002,
+              357.0093994140625,
+              172.0
+            ],
+            "raster_sha256": "f05a54324daf7044a1c707a179316d69d1293835692d2213f0135f31fca665ab"
+          },
+          "8330": {
+            "printed_value": "2000 rpm",
+            "bounds": [
+              360.2732849121094,
+              161.92000000000002,
+              428.2732849121094,
+              172.0
+            ],
+            "raster_sha256": "1da5605b77c486be42f31a622a73d52da18f845170ec1519256a55617bcfb71f"
+          },
+          "8430": {
+            "printed_value": "2000 rpm",
+            "bounds": [
+              430.69671630859375,
+              161.92000000000002,
+              498.69671630859375,
+              172.0
+            ],
+            "raster_sha256": "a8551013bf412721dcfabc202e0f043f1c0bdbda84e5035cf87d56a800c1ed8a"
+          },
+          "8530": {
+            "printed_value": "2000 rpm",
+            "bounds": [
+              501.1202392578125,
+              161.92000000000002,
+              569.1202392578125,
+              172.0
+            ],
+            "raster_sha256": "b943a9d906e397f34de3c00e93eccc71838f1f91b79eb98e198aecc6791216b4"
+          }
+        }
+      },
+      {
+        "parameter": "pto540",
+        "cells": {
+          "8130": {
+            "printed_value": "1817 rpm",
+            "bounds": [
+              217.74551391601562,
+              174.02,
+              285.7455139160156,
+              184.0
+            ],
+            "raster_sha256": "48ab19d54f34a245e3be458bb02dac709d4968c94f30eb714edcd4209651a362"
+          },
+          "8230": {
+            "printed_value": "1817 rpm",
+            "bounds": [
+              289.0093994140625,
+              174.02,
+              357.0093994140625,
+              184.0
+            ],
+            "raster_sha256": "cdf751496ae4966faa7447c134e44fd6be2018c537b267be96faff94d809011c"
+          },
+          "8330": {
+            "printed_value": "1817 rpm",
+            "bounds": [
+              360.2732849121094,
+              174.02,
+              428.2732849121094,
+              184.0
+            ],
+            "raster_sha256": "df753d08e2f7cb8926acbe5e7145b6c48d5937e26b4e0a3af99c4ea5563f829a"
+          },
+          "8430": {
+            "printed_value": "1817 rpm",
+            "bounds": [
+              430.69671630859375,
+              174.02,
+              498.69671630859375,
+              184.0
+            ],
+            "raster_sha256": "5244f2744c09570e92e24e7be380368ecc3c9a311e7088a85cf84d4c3fee00b0"
+          },
+          "8530": {
+            "printed_value": "1817 rpm",
+            "bounds": [
+              501.1202392578125,
+              174.02,
+              569.1202392578125,
+              184.0
+            ],
+            "raster_sha256": "7e2043e3797d3ce6e53061ecb2888671985018d6e14278a0d39361eaa7ee3015"
+          }
+        }
+      },
+      {
+        "parameter": "governed",
+        "cells": {
+          "8130": {
+            "printed_value": "900—2200 rpm",
+            "bounds": [
+              217.74551391601562,
+              186.12,
+              285.7455139160156,
+              196.0
+            ],
+            "raster_sha256": "3f61736958123ce07e4f5d8dce73344665c96308a5d67d53a3b246eaceec0d59"
+          },
+          "8230": {
+            "printed_value": "900—2200 rpm",
+            "bounds": [
+              289.0093994140625,
+              186.12,
+              357.0093994140625,
+              196.0
+            ],
+            "raster_sha256": "961c3ed30c68becc27d984d9638a248dbf13d5ec6535f6997ca4c87602ae2109"
+          },
+          "8330": {
+            "printed_value": "900—2200 rpm",
+            "bounds": [
+              360.2732849121094,
+              186.12,
+              428.2732849121094,
+              196.0
+            ],
+            "raster_sha256": "9c7e4436bdcb3c5e45b45335f687587647971ef89279505754dc4d589bcf03f0"
+          },
+          "8430": {
+            "printed_value": "900—2200 rpm",
+            "bounds": [
+              430.69671630859375,
+              186.12,
+              498.69671630859375,
+              196.0
+            ],
+            "raster_sha256": "5d60f9646da0855ce4ce3ade9c31fa6070ab1c9f5486557d2ba8a134f6587653"
+          },
+          "8530": {
+            "printed_value": "900—2200 rpm",
+            "bounds": [
+              501.1202392578125,
+              186.12,
+              569.1202392578125,
+              196.0
+            ],
+            "raster_sha256": "f88a84c3a2dc0c7d934ccb7430ad96bf1f2927330f22b67e85c2e4896cf30903"
+          }
+        }
+      },
+      {
+        "parameter": "operating",
+        "cells": {
+          "8130": {
+            "printed_value": "1500—2100 rpm",
+            "bounds": [
+              217.74551391601562,
+              198.32,
+              285.7455139160156,
+              208.0
+            ],
+            "raster_sha256": "322534c5e211012e268be55b2fa2c16ac07fc948826fe98ed74f7307356b4474"
+          },
+          "8230": {
+            "printed_value": "1500—2100 rpm",
+            "bounds": [
+              289.0093994140625,
+              198.32,
+              357.0093994140625,
+              208.0
+            ],
+            "raster_sha256": "1fdaaf5cfffee50491166725fb7f53059b58966aea6aea6713efd0d79e1f4bf8"
+          },
+          "8330": {
+            "printed_value": "1500—2100 rpm",
+            "bounds": [
+              360.2732849121094,
+              198.32,
+              428.2732849121094,
+              208.0
+            ],
+            "raster_sha256": "5916cf710d617506e2bf728040de023533b2f57af5ce10680db37947e3695def"
+          },
+          "8430": {
+            "printed_value": "1500—2100 rpm",
+            "bounds": [
+              430.69671630859375,
+              198.32,
+              498.69671630859375,
+              208.0
+            ],
+            "raster_sha256": "2a4445e73fbc5d5de36fd506f93cab4cbdfe1ce632f11482bb5b43b37e4bb55f"
+          },
+          "8530": {
+            "printed_value": "1500—2100 rpm",
+            "bounds": [
+              501.1202392578125,
+              198.32,
+              569.1202392578125,
+              208.0
+            ],
+            "raster_sha256": "eedda43a1fc85122101c13b7229b0f60663b66fd964a2ae3ebd688d293f6d4ea"
+          }
+        }
+      },
+      {
+        "parameter": "slow_idle",
+        "cells": {
+          "8130": {
+            "printed_value": "900±10 rpm",
+            "bounds": [
+              217.74551391601562,
+              210.52,
+              285.7455139160156,
+              221.0
+            ],
+            "raster_sha256": "9b32f832411417c4247841c53a01e0020c39cc3ca337fbf6d6d143c5f232463f"
+          },
+          "8230": {
+            "printed_value": "900±10 rpm",
+            "bounds": [
+              289.0093994140625,
+              210.52,
+              357.0093994140625,
+              221.0
+            ],
+            "raster_sha256": "60d35a861ea50a737f86f08b693f2e209c214b898cb655a7b70a1fe27a056e0e"
+          },
+          "8330": {
+            "printed_value": "900±10 rpm",
+            "bounds": [
+              360.2732849121094,
+              210.52,
+              428.2732849121094,
+              221.0
+            ],
+            "raster_sha256": "10c3d0aeaf20a33e4b5b6124e1fcf5d42a7d42f4a84ad043fd758c16b50fa26e"
+          },
+          "8430": {
+            "printed_value": "900±10 rpm",
+            "bounds": [
+              430.69671630859375,
+              210.52,
+              498.69671630859375,
+              221.0
+            ],
+            "raster_sha256": "d19d1bbba28b3e0101d3064a22efe8a21616b137116743c6383f6bc65e756716"
+          },
+          "8530": {
+            "printed_value": "900±10 rpm",
+            "bounds": [
+              501.1202392578125,
+              210.52,
+              569.1202392578125,
+              221.0
+            ],
+            "raster_sha256": "cbc30ba986c14b4fad19a1132cc42a2f7740eda2a8aa8167417e9333e65c2697"
+          }
+        }
+      },
+      {
+        "parameter": "fast_idle",
+        "cells": {
+          "8130": {
+            "printed_value": "2200±25 rpm",
+            "bounds": [
+              217.74551391601562,
+              222.52,
+              285.7455139160156,
+              236.0
+            ],
+            "raster_sha256": "e2188ab71b3e99a731593a7ea0c7f13ae4616b3b841c53159089f34718a7a90c"
+          },
+          "8230": {
+            "printed_value": "2200±25 rpm",
+            "bounds": [
+              289.0093994140625,
+              222.52,
+              357.0093994140625,
+              236.0
+            ],
+            "raster_sha256": "e88347a74c2bc822c29482b35b7c619ca26f3d19450fab33ef2199f8b8e330f7"
+          },
+          "8330": {
+            "printed_value": "2200±25 rpm",
+            "bounds": [
+              360.2732849121094,
+              222.52,
+              428.2732849121094,
+              236.0
+            ],
+            "raster_sha256": "65b7c572d33928e99e5cc3e96b4bc05a64ca045b1d29ecd5fba3a02a12bb8bcf"
+          },
+          "8430": {
+            "printed_value": "2200±25 rpm",
+            "bounds": [
+              430.69671630859375,
+              222.52,
+              498.69671630859375,
+              236.0
+            ],
+            "raster_sha256": "eae1760fd70b050cd2f279b95c292d5ce7c5ed9ca46c77c033171b0f0de16258"
+          },
+          "8530": {
+            "printed_value": "2200±25 rpm",
+            "bounds": [
+              501.1202392578125,
+              222.52,
+              569.1202392578125,
+              236.0
+            ],
+            "raster_sha256": "7d87ea33c89115816d9fee710227295e486f9327284586673768504cd644bd68"
+          }
+        }
+      },
+      {
+        "parameter": "type",
+        "cells": {
+          "8130": {
+            "printed_value": "Diesel",
+            "bounds": [
+              217.74551391601562,
+              267.12,
+              285.7455139160156,
+              278.0
+            ],
+            "raster_sha256": "3ce6572c9852c72247d089ecf364e48731f22fe136d69c1526cb55f352f216c0"
+          },
+          "8230": {
+            "printed_value": "Diesel",
+            "bounds": [
+              289.0093994140625,
+              267.12,
+              357.0093994140625,
+              278.0
+            ],
+            "raster_sha256": "80aa1da6511e10ca1b445439c5e8ef9fca30892a7d8bb3af43303497ebaaa6fa"
+          },
+          "8330": {
+            "printed_value": "Diesel",
+            "bounds": [
+              360.2732849121094,
+              267.12,
+              428.2732849121094,
+              278.0
+            ],
+            "raster_sha256": "8e7536c9101a0fcdcf414f0f0b06d6577ce9aaefb764c8ce09557db81a99e7fb"
+          },
+          "8430": {
+            "printed_value": "Diesel",
+            "bounds": [
+              430.69671630859375,
+              267.12,
+              498.69671630859375,
+              278.0
+            ],
+            "raster_sha256": "63954a46a97141be8eb99754baba65c1db36099cd9b447fe7976fc8bb5d57269"
+          },
+          "8530": {
+            "printed_value": "Diesel",
+            "bounds": [
+              501.1202392578125,
+              267.12,
+              569.1202392578125,
+              278.0
+            ],
+            "raster_sha256": "7d681a40995f5f0eb987f4e770a5a60c1d84bcd5150a506533810333958bcb08"
+          }
+        }
+      },
+      {
+        "parameter": "cylinders",
+        "cells": {
+          "8130": {
+            "printed_value": "In-line 6",
+            "bounds": [
+              217.74551391601562,
+              279.32,
+              285.7455139160156,
+              290.0
+            ],
+            "raster_sha256": "551a601dede065327f87d1fb765aef0068450ded9d4015c8636d370e1b7c340b"
+          },
+          "8230": {
+            "printed_value": "In-line 6",
+            "bounds": [
+              289.0093994140625,
+              279.32,
+              357.0093994140625,
+              290.0
+            ],
+            "raster_sha256": "61ef1d4b0d20fd4ba2df4281477bb7c45b96974590cc1119588c0d9dfd0035b4"
+          },
+          "8330": {
+            "printed_value": "In-line 6",
+            "bounds": [
+              360.2732849121094,
+              279.32,
+              428.2732849121094,
+              290.0
+            ],
+            "raster_sha256": "203e0378360ab7ccb59871f7e5184763ccba3a95cbb4a001d29c9278f4c13db8"
+          },
+          "8430": {
+            "printed_value": "In-line 6",
+            "bounds": [
+              430.69671630859375,
+              279.32,
+              498.69671630859375,
+              290.0
+            ],
+            "raster_sha256": "c3e4d670bf81c723eb33e4e92bbb9950ac4d0d08dac1defeaa5b9a556e75227c"
+          },
+          "8530": {
+            "printed_value": "In-line 6",
+            "bounds": [
+              501.1202392578125,
+              279.32,
+              569.1202392578125,
+              290.0
+            ],
+            "raster_sha256": "b2ca8e07e7955b09c43ba54b272e68274069a6cbe7cad46fc71fddbffd7b74bf"
+          }
+        }
+      },
+      {
+        "parameter": "aspiration",
+        "cells": {
+          "8130": {
+            "printed_value": "Turbocharged and Air-to-Air Aftercooled",
+            "bounds": [
+              217.74551391601562,
+              291.42,
+              285.7455139160156,
+              320.0
+            ],
+            "raster_sha256": "99a9b3a2c8e69834a1fbe4e91d504c959a311d5c0b930f529c9659a446a64969"
+          },
+          "8230": {
+            "printed_value": "Turbocharged and Air-to-Air Aftercooled",
+            "bounds": [
+              289.0093994140625,
+              291.42,
+              357.0093994140625,
+              320.0
+            ],
+            "raster_sha256": "af0ba610da11ff0db7643a11e6719e9ea2c95f32ea0c6004ea56ca1152c2c7f7"
+          },
+          "8330": {
+            "printed_value": "Turbocharged and Air-to-Air Aftercooled",
+            "bounds": [
+              360.2732849121094,
+              291.42,
+              428.2732849121094,
+              320.0
+            ],
+            "raster_sha256": "5009ab06c8e314beb5089ccab2cc0f351ada7e8ba5b6490ddb53a5137cec078a"
+          },
+          "8430": {
+            "printed_value": "Turbocharged and Air-to-Air Aftercooled",
+            "bounds": [
+              430.69671630859375,
+              291.42,
+              498.69671630859375,
+              320.0
+            ],
+            "raster_sha256": "fc9db6fe77519c79020426a025a7947a7d1134b85e332b515eb0cedf87584764"
+          },
+          "8530": {
+            "printed_value": "Turbocharged and Air-to-Air Aftercooled",
+            "bounds": [
+              501.1202392578125,
+              291.42,
+              569.1202392578125,
+              320.0
+            ],
+            "raster_sha256": "640f049d4076de780a4b02a25a1e1fe42e31210cab1553b9ac22a3e94fd4c678"
+          }
+        }
+      },
+      {
+        "parameter": "lubrication",
+        "cells": {
+          "8130": {
+            "printed_value": "Full-Flow Filtration with Bypass",
+            "bounds": [
+              217.74551391601562,
+              320.52,
+              285.7455139160156,
+              340.0
+            ],
+            "raster_sha256": "0b646100dcb7919cf23dfdbdd0d44618bd2c579d202989fa6c718ed3d4fb70f0"
+          },
+          "8230": {
+            "printed_value": "Full-Flow Filtration with Bypass",
+            "bounds": [
+              289.0093994140625,
+              320.52,
+              357.0093994140625,
+              340.0
+            ],
+            "raster_sha256": "0cb9fd0895ca6c738f4e4a59e031fb3d5553b6a41c38c699ef55ea4f9c3084d2"
+          },
+          "8330": {
+            "printed_value": "Full-Flow Filtration with Bypass",
+            "bounds": [
+              360.2732849121094,
+              320.52,
+              428.2732849121094,
+              340.0
+            ],
+            "raster_sha256": "aab57b0ee684bebf3f53d2c745f4b1941bed9fdf9f63d3780d37f49555ef3480"
+          },
+          "8430": {
+            "printed_value": "Full-Flow Filtration with Bypass",
+            "bounds": [
+              430.69671630859375,
+              320.52,
+              498.69671630859375,
+              340.0
+            ],
+            "raster_sha256": "7e7bc13ba3a95cedb24aaaa5e42f436c93f322ee8ba146559c41118749b55bad"
+          },
+          "8530": {
+            "printed_value": "Full-Flow Filtration with Bypass",
+            "bounds": [
+              501.1202392578125,
+              320.52,
+              569.1202392578125,
+              340.0
+            ],
+            "raster_sha256": "1f1fbc0330a30c95a54274f5f8b9d7019537a844a9f1eb1f00e2aa4eb3a20f2d"
+          }
+        }
+      },
+      {
+        "parameter": "displacement",
+        "cells": {
+          "8130": {
+            "printed_value": "9L (548 in.3 )",
+            "bounds": [
+              217.74551391601562,
+              341.62,
+              285.7455139160156,
+              352.0
+            ],
+            "raster_sha256": "634a6756b537dae6308c1fc4278e4016025f8ccd2110a0c96489eca039ddeec7"
+          },
+          "8230": {
+            "printed_value": "9L (548 in.3 )",
+            "bounds": [
+              289.0093994140625,
+              341.62,
+              357.0093994140625,
+              352.0
+            ],
+            "raster_sha256": "bacc576f5275cfc8f76a97ac503c109d075ad65ff7830c5f9e06ff28c4c71c6b"
+          },
+          "8330": {
+            "printed_value": "9L (548 in.3 )",
+            "bounds": [
+              360.2732849121094,
+              341.62,
+              428.2732849121094,
+              352.0
+            ],
+            "raster_sha256": "1c61bf6e20b8f4588717e83587516fc264789cd47348ae342c71e06b1a9a447a"
+          },
+          "8430": {
+            "printed_value": "9L (548 in.3 )",
+            "bounds": [
+              430.69671630859375,
+              341.62,
+              498.69671630859375,
+              352.0
+            ],
+            "raster_sha256": "217870d181796d5b1eed28652cffca5dcb9f86ac2503472c7dc9221d4b6714f5"
+          },
+          "8530": {
+            "printed_value": "9L (548 in.3 )",
+            "bounds": [
+              501.1202392578125,
+              341.62,
+              569.1202392578125,
+              352.0
+            ],
+            "raster_sha256": "8e1ed35b49f9a3d2b0388dcebc5c732bf0787b8ef5a7d9f3342bb0eee3cbd1ba"
+          }
+        }
+      },
+      {
+        "parameter": "bore",
+        "cells": {
+          "8130": {
+            "printed_value": "118 mm (4.66 in.)",
+            "bounds": [
+              217.74551391601562,
+              353.22,
+              285.7455139160156,
+              363.0
+            ],
+            "raster_sha256": "e3b4bf2b9109833a30a0323698bdb068fe50ebbfab6f8a7e10a1d64415e9f78c"
+          },
+          "8230": {
+            "printed_value": "118 mm (4.66 in.)",
+            "bounds": [
+              289.0093994140625,
+              353.22,
+              357.0093994140625,
+              363.0
+            ],
+            "raster_sha256": "f03b0c49726b8c7636aed4d6828d6c1a4626dfbf46627abe063fe51934d33fe1"
+          },
+          "8330": {
+            "printed_value": "118 mm (4.66 in.)",
+            "bounds": [
+              360.2732849121094,
+              353.22,
+              428.2732849121094,
+              363.0
+            ],
+            "raster_sha256": "e5e996bc5c47d362561c14ec47c0274a42741cc0b1251993a783bad7c0470a6c"
+          },
+          "8430": {
+            "printed_value": "118 mm (4.66 in.)",
+            "bounds": [
+              430.69671630859375,
+              353.22,
+              498.69671630859375,
+              363.0
+            ],
+            "raster_sha256": "8403bfe94e985b715bdfdc9e585c48fb4994a9ec3e472c733a43285b0d87dda7"
+          },
+          "8530": {
+            "printed_value": "118 mm (4.66 in.)",
+            "bounds": [
+              501.1202392578125,
+              353.22,
+              569.1202392578125,
+              363.0
+            ],
+            "raster_sha256": "9babf8ab4215d7afd58d798255c0c25e8fe40402cb259b9238181034f1503ea5"
+          }
+        }
+      },
+      {
+        "parameter": "stroke",
+        "cells": {
+          "8130": {
+            "printed_value": "136 mm (5.35 in.)",
+            "bounds": [
+              217.74551391601562,
+              365.42,
+              285.7455139160156,
+              375.0
+            ],
+            "raster_sha256": "031533e5c889092e431f5108108feb1072586e83f7e63299bd1959d3694892ba"
+          },
+          "8230": {
+            "printed_value": "136 mm (5.35 in.)",
+            "bounds": [
+              289.0093994140625,
+              365.42,
+              357.0093994140625,
+              375.0
+            ],
+            "raster_sha256": "8a2b5ff67027ba9bc05ae0b6f1659086da2c353e09ce964ee242477cf57a2e43"
+          },
+          "8330": {
+            "printed_value": "136 mm (5.35 in.)",
+            "bounds": [
+              360.2732849121094,
+              365.42,
+              428.2732849121094,
+              375.0
+            ],
+            "raster_sha256": "a785c45a071ed183bffe729d67e08aa90dc08914cb18d49e5023db1256bc3a28"
+          },
+          "8430": {
+            "printed_value": "136 mm (5.35 in.)",
+            "bounds": [
+              430.69671630859375,
+              365.42,
+              498.69671630859375,
+              375.0
+            ],
+            "raster_sha256": "a843faa85e9322804e9bdaf3c2722f13462b63ced1a9049009f4ba5680e149c7"
+          },
+          "8530": {
+            "printed_value": "136 mm (5.35 in.)",
+            "bounds": [
+              501.1202392578125,
+              365.42,
+              569.1202392578125,
+              375.0
+            ],
+            "raster_sha256": "7e9b3cd7d7415000b201e02749c7522000da7d184c68fd6b5bab26da61326247"
+          }
+        }
+      },
+      {
+        "parameter": "compression",
+        "cells": {
+          "8130": {
+            "printed_value": "16.3:1",
+            "bounds": [
+              217.74551391601562,
+              377.62,
+              285.7455139160156,
+              388.0
+            ],
+            "raster_sha256": "65b33fb44ca6e55c6d3d1f3034f52a18c966f8c2488d163b498d42e9f34720d5"
+          },
+          "8230": {
+            "printed_value": "16.3:1",
+            "bounds": [
+              289.0093994140625,
+              377.62,
+              357.0093994140625,
+              388.0
+            ],
+            "raster_sha256": "4e52221f9fb5341551f663e1d901e35ccf8e109e5e70af8cbae12d0fc804cbd4"
+          },
+          "8330": {
+            "printed_value": "16.3:1",
+            "bounds": [
+              360.2732849121094,
+              377.62,
+              428.2732849121094,
+              388.0
+            ],
+            "raster_sha256": "426a0ac91244a131d63699e7f6d4742a0432e19346ef5078e396ea5f0db2a561"
+          },
+          "8430": {
+            "printed_value": "16.3:1",
+            "bounds": [
+              430.69671630859375,
+              377.62,
+              498.69671630859375,
+              388.0
+            ],
+            "raster_sha256": "523fcab3dcd68f65ad16ac3b97c74518a71e8aedd88c24192c2065f768e365de"
+          },
+          "8530": {
+            "printed_value": "16.3:1",
+            "bounds": [
+              501.1202392578125,
+              377.62,
+              569.1202392578125,
+              388.0
+            ],
+            "raster_sha256": "578850946e7f0cb60b37963e736560fc0c270b8038347cce54d39dbc41371eca"
+          }
+        }
+      },
+      {
+        "parameter": "fuel",
+        "cells": {
+          "8130": {
+            "printed_value": "681 L (180 gal)",
+            "bounds": [
+              217.74551391601562,
+              434.32,
+              285.7455139160156,
+              444.0
+            ],
+            "raster_sha256": "9121b4d4b112cb2d592a91d498f367e7bf32817e2d6f5d6b7afe96c62b96b831"
+          },
+          "8230": {
+            "printed_value": "681 L (180 gal)",
+            "bounds": [
+              289.0093994140625,
+              434.32,
+              357.0093994140625,
+              444.0
+            ],
+            "raster_sha256": "a792e2818593bc08d22bf5985a495564924a846c4cd010a79cb70a0631d787f3"
+          },
+          "8330": {
+            "printed_value": "681 L (180 gal)",
+            "bounds": [
+              360.2732849121094,
+              434.32,
+              428.2732849121094,
+              444.0
+            ],
+            "raster_sha256": "a65cf088fb47b8c5b8a6f448f638ca6a598463888e6de4d6d635e8980876c564"
+          },
+          "8430": {
+            "printed_value": "681 L (180 gal)",
+            "bounds": [
+              430.69671630859375,
+              434.32,
+              498.69671630859375,
+              444.0
+            ],
+            "raster_sha256": "4402225738f25c5e8760e46663ed9b2a572e239e2f94b00ba8852c373fd7f09b"
+          },
+          "8530": {
+            "printed_value": "681 L (180 gal)",
+            "bounds": [
+              501.1202392578125,
+              434.32,
+              569.1202392578125,
+              444.0
+            ],
+            "raster_sha256": "1d5680396ca1b35979d57caee07e023d47bf368ee0f75cfe66aee31e82c233da"
+          }
+        }
+      },
+      {
+        "parameter": "coolant",
+        "cells": {
+          "8130": {
+            "printed_value": "40 L (42.3 qt)",
+            "bounds": [
+              217.74551391601562,
+              446.62,
+              285.7455139160156,
+              456.0
+            ],
+            "raster_sha256": "63e956c6c000a6350478d8c8515ec37b615e22fc0d369d67e0cf7c895c511797"
+          },
+          "8230": {
+            "printed_value": "40 L (42.3 qt)",
+            "bounds": [
+              289.0093994140625,
+              446.62,
+              357.0093994140625,
+              456.0
+            ],
+            "raster_sha256": "215a6a3c18e97065de609f2586db68d0596b9366246057300689c209a3578b27"
+          },
+          "8330": {
+            "printed_value": "40 L (42.3 qt)",
+            "bounds": [
+              360.2732849121094,
+              446.62,
+              428.2732849121094,
+              456.0
+            ],
+            "raster_sha256": "0968ef60678acc9c907de699f3d606179a2029eacab3bad1ba5d6a87633a5602"
+          },
+          "8430": {
+            "printed_value": "40 L (42.3 qt)",
+            "bounds": [
+              430.69671630859375,
+              446.62,
+              498.69671630859375,
+              456.0
+            ],
+            "raster_sha256": "3167d940fd678cd0c40ef9d7ffbf921c0907047ec778bc0f1aeec21669f53462"
+          },
+          "8530": {
+            "printed_value": "40 L (42.3 qt)",
+            "bounds": [
+              501.1202392578125,
+              446.62,
+              569.1202392578125,
+              456.0
+            ],
+            "raster_sha256": "e120ff670cb0464fafd108cf76edc1fb61131d8245e6ebf5b6473270e09b63cf"
+          }
+        }
+      },
+      {
+        "parameter": "1300_oil",
+        "cells": {
+          "8130": {
+            "printed_value": "24L (25.5 qt)",
+            "bounds": [
+              217.74551391601562,
+              458.72,
+              285.7455139160156,
+              468.0
+            ],
+            "raster_sha256": "4864fdb466099d926f5ead75c12e46a968f4bf2bf527350a2a1a19831eef9864"
+          },
+          "8230": {
+            "printed_value": "24L (25.5 qt)",
+            "bounds": [
+              289.0093994140625,
+              458.72,
+              357.0093994140625,
+              468.0
+            ],
+            "raster_sha256": "a0881721fdf798e9557909d0bf09eae243532605b3ea0b7c24b34987e29db914"
+          },
+          "8330": {
+            "printed_value": "24L (25.5 qt)",
+            "bounds": [
+              360.2732849121094,
+              458.72,
+              428.2732849121094,
+              468.0
+            ],
+            "raster_sha256": "56b18277f54d5dffc16debbbdd06916886bdc374909c0098323992d196cff35b"
+          },
+          "8430": {
+            "printed_value": "25.5L (27 qt)",
+            "bounds": [
+              430.69671630859375,
+              458.72,
+              498.69671630859375,
+              468.0
+            ],
+            "raster_sha256": "7925d2481e020c5e633ab8bc6738d52cf1c1bf0591ffbf6d2a280725a99bdafc"
+          },
+          "8530": {
+            "printed_value": "—",
+            "bounds": [
+              501.1202392578125,
+              458.72,
+              569.1202392578125,
+              468.0
+            ],
+            "raster_sha256": "af8c9fc7d704c44b11b1edc95222f9597120646952914d6ba5bbb9e47cf309d6"
+          }
+        }
+      },
+      {
+        "parameter": "1300_b_oil",
+        "cells": {
+          "8130": {
+            "printed_value": "25.5 L (27 qt.)",
+            "bounds": [
+              217.74551391601562,
+              470.92,
+              285.7455139160156,
+              481.0
+            ],
+            "raster_sha256": "b69cdb78070938db13907fc8229d6b2d5fe2ce83797b93f001558f6610933719"
+          },
+          "8230": {
+            "printed_value": "25.5 L (27 qt.)",
+            "bounds": [
+              289.0093994140625,
+              470.92,
+              357.0093994140625,
+              481.0
+            ],
+            "raster_sha256": "bc9c58de4f055fe59317c1281b2d306b2cdc944c78081406743e7d305577de59"
+          },
+          "8330": {
+            "printed_value": "25.5 L (27 qt.)",
+            "bounds": [
+              360.2732849121094,
+              470.92,
+              428.2732849121094,
+              481.0
+            ],
+            "raster_sha256": "164b2a9d049d55aa1eaed291afe1ef0f3e8d741ca1c4964ad2869c7b91e01d25"
+          },
+          "8430": {
+            "printed_value": "25.5 L (27 qt.)",
+            "bounds": [
+              430.69671630859375,
+              470.92,
+              498.69671630859375,
+              481.0
+            ],
+            "raster_sha256": "09f593de1850b4efd70147dd32ee46da5cbe23292690ec05971ad4fda0b6a0fa"
+          },
+          "8530": {
+            "printed_value": "25.5 L (27 qt.)",
+            "bounds": [
+              501.1202392578125,
+              470.92,
+              569.1202392578125,
+              481.0
+            ],
+            "raster_sha256": "bb4755022f12d8abc37c048d2ccd388067907d0f74198d70b5cfc0aa2be5e523"
+          }
+        }
+      },
+      {
+        "parameter": "1500_ils_oil",
+        "cells": {
+          "8130": {
+            "printed_value": "24.5 L (26 qt.)",
+            "bounds": [
+              217.74551391601562,
+              491.52,
+              285.7455139160156,
+              502.0
+            ],
+            "raster_sha256": "8f8417e28907582fbed1549d7fa05e2a7274a8eab976c5a875abdd2832e1555d"
+          },
+          "8230": {
+            "printed_value": "24.5 L (26 qt.)",
+            "bounds": [
+              289.0093994140625,
+              491.52,
+              357.0093994140625,
+              502.0
+            ],
+            "raster_sha256": "17fb18d8bc526c9daaabd49ac4ce9b5d87c680b9013327ac2181ac984d5e0b85"
+          },
+          "8330": {
+            "printed_value": "24.5 L (26 qt.)",
+            "bounds": [
+              360.2732849121094,
+              491.52,
+              428.2732849121094,
+              502.0
+            ],
+            "raster_sha256": "6bbc3b9f8309da7b745b131e1859591a43e800c5e949a5c715db5e8c6793503d"
+          },
+          "8430": {
+            "printed_value": "28 L (29.5 qt)",
+            "bounds": [
+              430.69671630859375,
+              491.52,
+              498.69671630859375,
+              502.0
+            ],
+            "raster_sha256": "38e23ed39cafa94fc1bf0f6fe8bc738154dcb132815eb242a948fd1d46da6e52"
+          },
+          "8530": {
+            "printed_value": "28 L (29.5 qt.)",
+            "bounds": [
+              501.1202392578125,
+              491.52,
+              569.1202392578125,
+              502.0
+            ],
+            "raster_sha256": "2ba3e4b692e9cc82b8258fe76826b6cbcdba8f48834ce1ffd50cd722c7a70556"
+          }
+        }
+      },
+      {
+        "parameter": "1500_ils_b_oil",
+        "cells": {
+          "8130": {
+            "printed_value": "28 L (29.5 qt)",
+            "bounds": [
+              217.74551391601562,
+              512.22,
+              285.7455139160156,
+              522.0
+            ],
+            "raster_sha256": "0c5eccf4724c90dfb2f36aa15689d13f8960c6ce33cceaa2ba4847ac5bfaa7c3"
+          },
+          "8230": {
+            "printed_value": "28 L (29.5 qt.)",
+            "bounds": [
+              289.0093994140625,
+              512.22,
+              357.0093994140625,
+              522.0
+            ],
+            "raster_sha256": "9bb558a6069d3dbd2ea04408e8f7bdb62f92bac317885a0cf58c704032b5ef71"
+          },
+          "8330": {
+            "printed_value": "28 L (29.5 qt)",
+            "bounds": [
+              360.2732849121094,
+              512.22,
+              428.2732849121094,
+              522.0
+            ],
+            "raster_sha256": "969b2b70810974719a495cb328cbc821b623c7c6648fab1cc087b8b9d19d4aae"
+          },
+          "8430": {
+            "printed_value": "28 L (29.5 qt.)",
+            "bounds": [
+              430.69671630859375,
+              512.22,
+              498.69671630859375,
+              522.0
+            ],
+            "raster_sha256": "fa0b4b497cc580cfd2b7dacab6db84fc7a82491aef869e310081fb46dbb3e818"
+          },
+          "8530": {
+            "printed_value": "28 L (29.5 qt.)",
+            "bounds": [
+              501.1202392578125,
+              512.22,
+              569.1202392578125,
+              522.0
+            ],
+            "raster_sha256": "201e10744c480b807c8a48439fa6180c7e64cffae16e3155c33240df8413d518"
+          }
+        }
+      },
+      {
+        "parameter": "mfwd_hydraulic",
+        "cells": {
+          "8130": {
+            "printed_value": "150 L (40 gal)",
+            "bounds": [
+              217.74551391601562,
+              552.62,
+              285.7455139160156,
+              563.0
+            ],
+            "raster_sha256": "451adbb5190d5a2ec633480832281c36373eeeee7e6ee2c2790679bb6249da58"
+          },
+          "8230": {
+            "printed_value": "150 L (40 gal)",
+            "bounds": [
+              289.0093994140625,
+              552.62,
+              357.0093994140625,
+              563.0
+            ],
+            "raster_sha256": "525f3e820f3a6121e6b5bc9e0d52e1aea3df822a14a8ac0d6fb9964a7b6d0e30"
+          },
+          "8330": {
+            "printed_value": "150 L (40 gal)",
+            "bounds": [
+              360.2732849121094,
+              552.62,
+              428.2732849121094,
+              563.0
+            ],
+            "raster_sha256": "d3256da97c568ec85f009196920f8c0137576676125f5886d3a1ab4245e61254"
+          },
+          "8430": {
+            "printed_value": "150 L (40 gal)",
+            "bounds": [
+              430.69671630859375,
+              552.62,
+              498.69671630859375,
+              563.0
+            ],
+            "raster_sha256": "6c4d862debbd6d9ca0dac19487ccdfbeaa5e18b2c4ad1d8731f5c20506d64cff"
+          },
+          "8530": {
+            "printed_value": "150 L (40 gal)",
+            "bounds": [
+              501.1202392578125,
+              552.62,
+              569.1202392578125,
+              563.0
+            ],
+            "raster_sha256": "d7e3d204c277539871ce9be6b8b2de0e489688e22f61fdb69e98817659c2c7e3"
+          }
+        }
+      },
+      {
+        "parameter": "ils_hydraulic",
+        "cells": {
+          "8130": {
+            "printed_value": "160 L (42 gal)",
+            "bounds": [
+              217.74551391601562,
+              565.62,
+              285.7455139160156,
+              576.0
+            ],
+            "raster_sha256": "12df2375699fb19d9688921bbac1d486549c6b803cefdc23288d5d71b2337b91"
+          },
+          "8230": {
+            "printed_value": "160 L (42 gal)",
+            "bounds": [
+              289.0093994140625,
+              565.62,
+              357.0093994140625,
+              576.0
+            ],
+            "raster_sha256": "22943a71ef528e9cec594082714f534a68aecdd5c16fa8342f58fc0e103e31c1"
+          },
+          "8330": {
+            "printed_value": "160 L (42 gal)",
+            "bounds": [
+              360.2732849121094,
+              565.62,
+              428.2732849121094,
+              576.0
+            ],
+            "raster_sha256": "11fbd6855c3c884f988069106009525ef0687324802de22fe58518afe8cc1748"
+          },
+          "8430": {
+            "printed_value": "160 L (42 gal)",
+            "bounds": [
+              430.69671630859375,
+              565.62,
+              498.69671630859375,
+              576.0
+            ],
+            "raster_sha256": "113d0213beb4c94511717f3470001b375140c34175bb6dc63896410c7c8a03dd"
+          },
+          "8530": {
+            "printed_value": "160 L (42 gal)",
+            "bounds": [
+              501.1202392578125,
+              565.62,
+              569.1202392578125,
+              576.0
+            ],
+            "raster_sha256": "de1567a495757b9cd1172e85f07d95a136e360cd90ceb533506f75652c6468fa"
+          }
+        }
+      },
+      {
+        "parameter": "1300_axle",
+        "cells": {
+          "8130": {
+            "printed_value": "13.6 L (14.2 qt.)",
+            "bounds": [
+              217.74551391601562,
+              589.92,
+              285.7455139160156,
+              600.0
+            ],
+            "raster_sha256": "0a7b6353190c4df280725fbd35c5a4042385433944452d4281a754e1df808dfb"
+          },
+          "8230": {
+            "printed_value": "13.6 L (14.2 qt.)",
+            "bounds": [
+              289.0093994140625,
+              589.92,
+              357.0093994140625,
+              600.0
+            ],
+            "raster_sha256": "fea57015592be6f677f786df99b94b7ebcf998f920ce539b9fe6ecb1e962328b"
+          },
+          "8330": {
+            "printed_value": "13.6 L (14.2 qt.)",
+            "bounds": [
+              360.2732849121094,
+              589.92,
+              428.2732849121094,
+              600.0
+            ],
+            "raster_sha256": "17fda68e995c1f94445d13315f195b651bd3dd84162eb05aad887f11d9face25"
+          },
+          "8430": {
+            "printed_value": "13.6 L (14.2 qt.)",
+            "bounds": [
+              430.69671630859375,
+              589.92,
+              498.69671630859375,
+              600.0
+            ],
+            "raster_sha256": "965d7a9e4ebdb7a8b4393c09d03c998f75a8410d08eca8900d4b60fa81762672"
+          },
+          "8530": {
+            "printed_value": "13.6 L (14.2 qt.)",
+            "bounds": [
+              501.1202392578125,
+              589.92,
+              569.1202392578125,
+              600.0
+            ],
+            "raster_sha256": "8e17a7c2cc458cdb3108212438fedc16d22f3e3c2c6f6b6e78147da6377a783d"
+          }
+        }
+      },
+      {
+        "parameter": "1500_axle",
+        "cells": {
+          "8130": {
+            "printed_value": "18.7 L (19.7 qt.)",
+            "bounds": [
+              217.74551391601562,
+              602.12,
+              285.7455139160156,
+              612.0
+            ],
+            "raster_sha256": "25f485616dbea4c07483a4f43b659b71992b679c2880c2b5b7f7e1d8a863a8d4"
+          },
+          "8230": {
+            "printed_value": "18.7 L (19.7 qt.)",
+            "bounds": [
+              289.0093994140625,
+              602.12,
+              357.0093994140625,
+              612.0
+            ],
+            "raster_sha256": "a3aa1330f10d0316e7c37367bafc8d6a154f428295ced32dfe5a64bc28d4e5b1"
+          },
+          "8330": {
+            "printed_value": "18.7 L (19.7 qt.)",
+            "bounds": [
+              360.2732849121094,
+              602.12,
+              428.2732849121094,
+              612.0
+            ],
+            "raster_sha256": "2354cf157da22bc3e61dfc496ce6561cc75222e73e8720cd59491fc0d8dc7799"
+          },
+          "8430": {
+            "printed_value": "18.7 L (19.7 qt.)",
+            "bounds": [
+              430.69671630859375,
+              602.12,
+              498.69671630859375,
+              612.0
+            ],
+            "raster_sha256": "a9b03ea060d0fc95a355421ef37bd1b42a82dbb8da3d147a14891767fe8735a4"
+          },
+          "8530": {
+            "printed_value": "18.7 L (19.7 qt.)",
+            "bounds": [
+              501.1202392578125,
+              602.12,
+              569.1202392578125,
+              612.0
+            ],
+            "raster_sha256": "d629e7c9376b28cdfc2e6a3747f05cfe1209f4c1aecaa309f9e6f54782aeb9dc"
+          }
+        }
+      },
+      {
+        "parameter": "mfwd_hub",
+        "cells": {
+          "8130": {
+            "printed_value": "3.4 L (3.6 qt)",
+            "bounds": [
+              217.74551391601562,
+              614.22,
+              285.7455139160156,
+              625.0
+            ],
+            "raster_sha256": "0502ae32239c7f0cc1193c0c9fb9c6370a1534892db6295d6e5e29358e002858"
+          },
+          "8230": {
+            "printed_value": "3.4 L (3.6 qt)",
+            "bounds": [
+              289.0093994140625,
+              614.22,
+              357.0093994140625,
+              625.0
+            ],
+            "raster_sha256": "ed674b1580cd76d3f0232fd803a048e2818d6855c604a067a10eaab737d66335"
+          },
+          "8330": {
+            "printed_value": "3.4 L (3.6 qt)",
+            "bounds": [
+              360.2732849121094,
+              614.22,
+              428.2732849121094,
+              625.0
+            ],
+            "raster_sha256": "6cdaa3eba8cb2c95259a510bab409415eda2e0c196c0b7e14f3568e582896161"
+          },
+          "8430": {
+            "printed_value": "3.4 L (3.6 qt)",
+            "bounds": [
+              430.69671630859375,
+              614.22,
+              498.69671630859375,
+              625.0
+            ],
+            "raster_sha256": "44a50204c657350735e77438a5d23dd4ca3fdc868b4f4694c2af9e3b984b3671"
+          },
+          "8530": {
+            "printed_value": "3.4 L (3.6 qt)",
+            "bounds": [
+              501.1202392578125,
+              614.22,
+              569.1202392578125,
+              625.0
+            ],
+            "raster_sha256": "8e0cf80def0d6a4171774b5965e80c006e17a795f718539f0c7e05158436bae6"
+          }
+        }
+      },
+      {
+        "parameter": "ils_hub",
+        "cells": {
+          "8130": {
+            "printed_value": "4.0 L (4.2 qt)",
+            "bounds": [
+              217.74551391601562,
+              626.42,
+              285.7455139160156,
+              638.0
+            ],
+            "raster_sha256": "4dde7855045df16732fbf598bcd90107673e308efa60b36060e85c482babf018"
+          },
+          "8230": {
+            "printed_value": "4.0 L (4.2 qt)",
+            "bounds": [
+              289.0093994140625,
+              626.42,
+              357.0093994140625,
+              638.0
+            ],
+            "raster_sha256": "da32bd0e4545d180b5d33720f7b07109aef36b43bae98f8fea1effb0d35a379d"
+          },
+          "8330": {
+            "printed_value": "4.0 L (4.2 qt)",
+            "bounds": [
+              360.2732849121094,
+              626.42,
+              428.2732849121094,
+              638.0
+            ],
+            "raster_sha256": "0a994fd728ea4322a7e33a99a98e06bf6745cb9fd439f5c41af606b56605b336"
+          },
+          "8430": {
+            "printed_value": "4.0 L (4.2 qt)",
+            "bounds": [
+              430.69671630859375,
+              626.42,
+              498.69671630859375,
+              638.0
+            ],
+            "raster_sha256": "10214322e4cae04ee2648ad03d3b94365ad4ae92099eaaa196af625f78620e87"
+          },
+          "8530": {
+            "printed_value": "4.0 L (4.2 qt)",
+            "bounds": [
+              501.1202392578125,
+              626.42,
+              569.1202392578125,
+              638.0
+            ],
+            "raster_sha256": "5125a93c7a795036b95b68df6c88a35a15cf0de3434848ed13fab89ef9938726"
+          }
+        }
+      }
+    ],
+    "365": [
+      {
+        "parameter": "1300_weight",
+        "cells": {
+          "8130": {
+            "printed_value": "9889 kg (21800 lbs)",
+            "bounds": [
+              216.64302825927734,
+              408.72,
+              284.64302825927734,
+              429.0
+            ],
+            "raster_sha256": "f58821530bb87f8a3d6d4303a1016dfeca6ba196bb76bee7f4d9e8699a93e859"
+          },
+          "8230": {
+            "printed_value": "9889 kg (21800 lbs)",
+            "bounds": [
+              287.8009033203125,
+              408.72,
+              355.8009033203125,
+              429.0
+            ],
+            "raster_sha256": "0bb7039eee9eacbfbcfc2fec3612b87d74934a2f1f46e52329ca69b7f5709b66"
+          },
+          "8330": {
+            "printed_value": "9889 kg (21800 lbs)",
+            "bounds": [
+              359.52667236328125,
+              408.72,
+              427.52667236328125,
+              429.0
+            ],
+            "raster_sha256": "6803535d9356e09b8e7c9c93e16fe56869b45219569bedd85d72cdf3be4feb9c"
+          },
+          "8430": {
+            "printed_value": "9889 kg (21800 lbs)",
+            "bounds": [
+              430.6845703125,
+              408.72,
+              498.6845703125,
+              429.0
+            ],
+            "raster_sha256": "018a52d488e199be8f6a522b57b2aaa85529955daac784a0d00f2e784c93017a"
+          },
+          "8530": {
+            "printed_value": "",
+            "bounds": [
+              501.274658203125,
+              408.72,
+              569.274658203125,
+              429.0
+            ],
+            "raster_sha256": "201ad4217993006d3493f4dcaa43eb07616ba99ad352acc9a7b1288c6f9c74aa"
+          }
+        }
+      },
+      {
+        "parameter": "1500_weight",
+        "cells": {
+          "8130": {
+            "printed_value": "10179 kg (22440)",
+            "bounds": [
+              216.64302825927734,
+              429.32,
+              284.64302825927734,
+              450.0
+            ],
+            "raster_sha256": "f8fa7474946983f02ecfbdddea78166eefb296caa964b2a09892070a2416abe3"
+          },
+          "8230": {
+            "printed_value": "10179 kg (22440)",
+            "bounds": [
+              287.8009033203125,
+              429.32,
+              355.8009033203125,
+              450.0
+            ],
+            "raster_sha256": "7ecf96ebcc884861278e63376b703e7a036cadc4d5e8e5bebf2d2b1961ea5d88"
+          },
+          "8330": {
+            "printed_value": "10179 kg (22440)",
+            "bounds": [
+              359.52667236328125,
+              429.32,
+              427.52667236328125,
+              450.0
+            ],
+            "raster_sha256": "6cbb3e58bbe633d51938347b7d46356f3c6de226bf8e3366ca7415931a312410"
+          },
+          "8430": {
+            "printed_value": "10179 kg (22440)",
+            "bounds": [
+              430.6845703125,
+              429.32,
+              498.6845703125,
+              450.0
+            ],
+            "raster_sha256": "d61eed7ad9856f4f4a6dd202aed35408f9f40d90f85a34c88ca469189ee2c5e6"
+          },
+          "8530": {
+            "printed_value": "10179 kg (22440)",
+            "bounds": [
+              501.274658203125,
+              429.32,
+              569.274658203125,
+              450.0
+            ],
+            "raster_sha256": "733c8fab61af58aeeb95ec9e970f934ce085d65c4609e598c83df0fc4cb2da49"
+          }
+        }
+      },
+      {
+        "parameter": "ils_pst_weight",
+        "cells": {
+          "8130": {
+            "printed_value": "11027 kg (24310 lbs)",
+            "bounds": [
+              216.64302825927734,
+              449.92,
+              284.64302825927734,
+              470.0
+            ],
+            "raster_sha256": "f8b56e90504af85d8bf995d48f2e9223457987928fe0e9b85d34905c4db0c771"
+          },
+          "8230": {
+            "printed_value": "11027 kg (24310 lbs)",
+            "bounds": [
+              287.8009033203125,
+              449.92,
+              355.8009033203125,
+              470.0
+            ],
+            "raster_sha256": "9e017f1f25422464fac25d753b210f12fac820b31aeac5b4783b4562d964f726"
+          },
+          "8330": {
+            "printed_value": "11027 kg (24310 lbs)",
+            "bounds": [
+              359.52667236328125,
+              449.92,
+              427.52667236328125,
+              470.0
+            ],
+            "raster_sha256": "6f2e70c5a17c18be69bf685e1b73a929b303fb2bf7697146a389bf5e35119674"
+          },
+          "8430": {
+            "printed_value": "11027 kg (24310 lbs)",
+            "bounds": [
+              430.6845703125,
+              449.92,
+              498.6845703125,
+              470.0
+            ],
+            "raster_sha256": "e2962998b7675b7236e583ada00490b559c9222918757fe8093313129e985d76"
+          },
+          "8530": {
+            "printed_value": "11027 kg (24310 lbs)",
+            "bounds": [
+              501.274658203125,
+              449.92,
+              569.274658203125,
+              470.0
+            ],
+            "raster_sha256": "274aed347c5f078d05474d2eff86d39f42cf4ef834def3e3815d196f40316f6b"
+          }
+        }
+      },
+      {
+        "parameter": "ils_autopowr_weight",
+        "cells": {
+          "8130": {
+            "printed_value": "11298 kg (24907 lbs)",
+            "bounds": [
+              216.64302825927734,
+              470.62,
+              284.64302825927734,
+              491.0
+            ],
+            "raster_sha256": "3a9c41cb5500917d6984f739208bd0544e6f9690bb5133b0b344f754cd1e26f3"
+          },
+          "8230": {
+            "printed_value": "11298 kg (24907 lbs)",
+            "bounds": [
+              287.8009033203125,
+              470.62,
+              355.8009033203125,
+              491.0
+            ],
+            "raster_sha256": "3b4d40a49cfcd00a7220c1f6100946957a1e079f81f71d5e904ec0b7e2333f22"
+          },
+          "8330": {
+            "printed_value": "11298 kg (24907 lbs)",
+            "bounds": [
+              359.52667236328125,
+              470.62,
+              427.52667236328125,
+              491.0
+            ],
+            "raster_sha256": "44e4e82ca14dd68853aa7d46d975fba9127aeadc889764026cc981560d122252"
+          },
+          "8430": {
+            "printed_value": "11298 kg (24907 lbs)",
+            "bounds": [
+              430.6845703125,
+              470.62,
+              498.6845703125,
+              491.0
+            ],
+            "raster_sha256": "919a51993d0a71a4d232e8276ca1dbc61a27df39576ca766439aff302eb83e4c"
+          },
+          "8530": {
+            "printed_value": "11298 kg (24907 lbs)",
+            "bounds": [
+              501.274658203125,
+              470.62,
+              569.274658203125,
+              491.0
+            ],
+            "raster_sha256": "61d7aa740c43331b699af9e2cb674c95dfb6a54fc6d780dabd974d932fa06cdf"
+          }
+        }
+      },
+      {
+        "parameter": "length",
+        "cells": {
+          "8130": {
+            "printed_value": "5739 mm (225.9 in.)",
+            "bounds": [
+              216.64302825927734,
+              491.32,
+              284.64302825927734,
+              511.0
+            ],
+            "raster_sha256": "8e5f97a6951e83a08500c27774b652573b0f0b505726cc0c52b700b26605fda0"
+          },
+          "8230": {
+            "printed_value": "5739 mm (225.9 in.)",
+            "bounds": [
+              287.8009033203125,
+              491.32,
+              355.8009033203125,
+              511.0
+            ],
+            "raster_sha256": "9e9ba39d2660e317d60e9eec4ecc219c2b9a9420e7db0c05b755d43d6afedf19"
+          },
+          "8330": {
+            "printed_value": "5739 mm (225.9 in.)",
+            "bounds": [
+              359.52667236328125,
+              491.32,
+              427.52667236328125,
+              511.0
+            ],
+            "raster_sha256": "c85f32923c27ad734bd43d032e92c18743beb0554e91ce0bcea18591a4a0b53d"
+          },
+          "8430": {
+            "printed_value": "5739 mm (225.9 in.)",
+            "bounds": [
+              430.6845703125,
+              491.32,
+              498.6845703125,
+              511.0
+            ],
+            "raster_sha256": "3df01fb0a81a9cf1d8fe7d8ff5fa20ce8f65695a40fa51eb714eafa9c67c4247"
+          },
+          "8530": {
+            "printed_value": "5739 mm (225.9 in.)",
+            "bounds": [
+              501.274658203125,
+              491.32,
+              569.274658203125,
+              511.0
+            ],
+            "raster_sha256": "5c0044b78c6229e6d42189801f8bd949d30b8510468559ac5f3b0920517c87e8"
+          }
+        }
+      },
+      {
+        "parameter": "height",
+        "cells": {
+          "8130": {
+            "printed_value": "3053 mm (120.2 in.)",
+            "bounds": [
+              216.64302825927734,
+              511.91999999999996,
+              284.64302825927734,
+              532.0
+            ],
+            "raster_sha256": "b43a0d29349e2379832fdafb83c993fb4e054aebaebaf7d83ff7a0720823346e"
+          },
+          "8230": {
+            "printed_value": "3053 mm (120.2 in.)",
+            "bounds": [
+              287.8009033203125,
+              511.91999999999996,
+              355.8009033203125,
+              532.0
+            ],
+            "raster_sha256": "6ba22c0bd4971fafd88cb2541ff1c9841b7dc05d02d639dc15f9eb213053ddca"
+          },
+          "8330": {
+            "printed_value": "3053 mm (120.2 in. )",
+            "bounds": [
+              359.52667236328125,
+              511.91999999999996,
+              427.52667236328125,
+              532.0
+            ],
+            "raster_sha256": "1bbaf94887b226ce0c2556f5537f52112d791a28b3f9f92d3f6d314357caba26"
+          },
+          "8430": {
+            "printed_value": "3053 mm (120.2 in.)",
+            "bounds": [
+              430.6845703125,
+              511.91999999999996,
+              498.6845703125,
+              532.0
+            ],
+            "raster_sha256": "10837194009448347c26153149db9afb8bfe54ff3130ee8c250235dfb022fe1d"
+          },
+          "8530": {
+            "printed_value": "3053 mm (120.2 in.)",
+            "bounds": [
+              501.274658203125,
+              511.91999999999996,
+              569.274658203125,
+              532.0
+            ],
+            "raster_sha256": "180de1b7d28ce240cc00f31bd3fbcd0e8b477442e3f5a8d33224b426b7dc80c5"
+          }
+        }
+      },
+      {
+        "parameter": "1300_wheelbase",
+        "cells": {
+          "8130": {
+            "printed_value": "3050 mm (120 in.)",
+            "bounds": [
+              216.64302825927734,
+              544.52,
+              284.64302825927734,
+              565.0
+            ],
+            "raster_sha256": "01ac7ef4c0e10f03206ac15cbf66764ad226c4ffcc29de1777302ed8b14c5ef4"
+          },
+          "8230": {
+            "printed_value": "3050 mm (120 in.)",
+            "bounds": [
+              287.8009033203125,
+              544.52,
+              355.8009033203125,
+              565.0
+            ],
+            "raster_sha256": "f3aba4c88bd9c345a3bfd8e76323f680fe8638bf22ea4ed09a4953dbd568a293"
+          },
+          "8330": {
+            "printed_value": "3050 mm (120 in.)",
+            "bounds": [
+              359.52667236328125,
+              544.52,
+              427.52667236328125,
+              565.0
+            ],
+            "raster_sha256": "90d47f71196e6fa4a5f71d54e26012c294ee21ec1bf05f5567a940f38033a132"
+          },
+          "8430": {
+            "printed_value": "3050 mm (120 in.)",
+            "bounds": [
+              430.6845703125,
+              544.52,
+              498.6845703125,
+              565.0
+            ],
+            "raster_sha256": "421852e530f93128a3243e5b34bcab80878388484160493a9a83ed390c8cff1d"
+          },
+          "8530": {
+            "printed_value": "",
+            "bounds": [
+              501.274658203125,
+              544.52,
+              569.274658203125,
+              565.0
+            ],
+            "raster_sha256": "201ad4217993006d3493f4dcaa43eb07616ba99ad352acc9a7b1288c6f9c74aa"
+          }
+        }
+      },
+      {
+        "parameter": "1500_ils_wheelbase",
+        "cells": {
+          "8130": {
+            "printed_value": "3020 mm (119 in.)",
+            "bounds": [
+              216.64302825927734,
+              565.12,
+              284.64302825927734,
+              585.0
+            ],
+            "raster_sha256": "dcaa9250ead0bfe15f0e436c4a86015a6558f35863ea473278052f3692a312e1"
+          },
+          "8230": {
+            "printed_value": "3020 mm (119 in.)",
+            "bounds": [
+              287.8009033203125,
+              565.12,
+              355.8009033203125,
+              585.0
+            ],
+            "raster_sha256": "98d4d4651b1c0fd4b971e4cabbd24b2a3923a19937818ff66d93aa8c1eb7daa5"
+          },
+          "8330": {
+            "printed_value": "3020 mm (119 in.)",
+            "bounds": [
+              359.52667236328125,
+              565.12,
+              427.52667236328125,
+              585.0
+            ],
+            "raster_sha256": "92716ab573a55f29acde0cf2c052841bbdd2422f7f3bf9891ee6267fea734086"
+          },
+          "8430": {
+            "printed_value": "3020 mm (119 in.)",
+            "bounds": [
+              430.6845703125,
+              565.12,
+              498.6845703125,
+              585.0
+            ],
+            "raster_sha256": "bc28e5da0c8909604212d13c309d250538243bc72d31786c1a39354b92220148"
+          },
+          "8530": {
+            "printed_value": "3020 mm (119 in.)",
+            "bounds": [
+              501.274658203125,
+              565.12,
+              569.274658203125,
+              585.0
+            ],
+            "raster_sha256": "b610201daa8512258e383e2fdb94eb2ceb5a0f8cdc91456c10a7c9258c4a10cd"
+          }
+        }
+      }
+    ]
+  },
+  "review": "经授权自动复核，通过。",
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 91,
+    "locatedRows": 91,
+    "counts": {
+      "matchingEdition": 389,
+      "wrongBook": 389,
+      "wrongIssue": 389,
+      "wrongMarket": 389,
+      "wrongSerial": 389,
+      "missingSerial": 389,
+      "wrongModel": 91,
+      "wrongSiblingModel": 21,
+      "retrieved": 91,
+      "wrongDrive": 33,
+      "missingDrive": 33,
+      "wrongTransmission": 45,
+      "missingTransmission": 45,
+      "wrongAttachment": 10,
+      "missingAttachment": 10
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S001",
+      "code": null,
+      "model": "8130",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴功率的出厂实测是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，8130 原表出厂实测动力输出轴功率为 180 hp（132 kW）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S002",
+      "code": null,
+      "model": "8230",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴功率的出厂实测是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，8230 原表出厂实测动力输出轴功率为 200 hp（149 kW）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S003",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴功率的出厂实测是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，8330 原表出厂实测动力输出轴功率为 225 hp（168 kW）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S004",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴功率的出厂实测是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，8430 原表出厂实测动力输出轴功率为 250 hp（186 kW）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴功率的出厂实测是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，8530 原表出厂实测动力输出轴功率为 275 hp（205 kW）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机额定转速的额定转速是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列发动机额定转速为 2100 r/min。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴1000转的对应发动机转速是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，动力输出轴为 1000 r/min 时，原表对应的发动机转速为 2000 r/min。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴540转的对应发动机转速是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，动力输出轴为 540 r/min 时，原表对应的发动机转速为 1817 r/min。只有配装相应动力输出轴的实机才适用。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机调速的调速范围是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的发动机调速范围为 900–2200 r/min。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机工作转速的工作范围是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的发动机工作转速范围为 1500–2100 r/min。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机低怠速的转速值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表规定发动机低怠速为 900±10 r/min。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机高怠速的转速值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表规定发动机高怠速为 2200±25 r/min。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机燃料的类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂规格所列发动机类型为柴油机。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机气缸的排列方式是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表注明采用直列 6 缸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机进气的增压方式是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列进气方式是涡轮增压与空对空后冷却。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机润滑的过滤方式是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂规格所列润滑方式为带旁通的全流过滤。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机排量的排量值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列发动机排量为 9 L（548 in³）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机缸径的直径是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表缸径为 118 mm（4.66 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机活塞行程的行程值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表活塞行程为 136 mm（5.35 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P459-S020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机压缩比的比值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表压缩比为 16.3∶1。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P459-S020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，燃油箱的标称容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列燃油箱容量为 681 L（180 gal）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机冷却系统的标称容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列冷却系统容量为 40 L（42.3 qt）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S003",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1300前桥曲轴箱的曲轴箱油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8130、8230、8330 的 1300 MFWD 曲轴箱列 24 L（25.5 qt），包含滤清器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 非排放认证 PowerTech 须查原表专行。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S004",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1300前桥曲轴箱的曲轴箱油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8430 的 1300 MFWD 曲轴箱列 25.5 L（27 qt），包含滤清器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 非排放认证 PowerTech 须查原表专行。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1300前桥曲轴箱的是否列容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，8530 在 1300 MFWD 的普通曲轴箱行原印为横线。该行没有容量数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 非排放认证 PowerTech 须查原表专行。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1300前桥非认证PowerTech曲轴箱的曲轴箱油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表非排放认证 PowerTech 的 1300 MFWD 曲轴箱行列 25.5 L（27 qt），包含滤清器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 仅用于原册列出的非排放认证 PowerTech 和该行前桥配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S007",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，1500前桥曲轴箱的曲轴箱油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8130、8230、8330 的 1500 MFWD 或独立连杆悬挂曲轴箱列 24.5 L（26 qt），包含滤清器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，1500前桥曲轴箱的曲轴箱油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8430、8530 的 1500 MFWD 或独立连杆悬挂曲轴箱列 28 L（29.5 qt），包含滤清器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，1500非认证PowerTech曲轴箱的曲轴箱油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表非排放认证 PowerTech 的 1500 MFWD 或独立连杆悬挂曲轴箱行列 28 L（29.5 qt），包含滤清器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于原册列出的非排放认证 PowerTech 和该行前桥配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，非排放认证PowerTech的序列号字母是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册脚注指出，可通过发动机序列号包含字母 B 来识别该表的非排放认证 PowerTech 发动机。本册给出的示例为 RG6090BXXXXXX。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，机械前驱传动液压的系统容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的MFWD 配置传动液压系统容量为 150 L（40 gal），包含清洁油箱的 33 L。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，独立连杆悬挂传动液压的系统容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的独立连杆悬挂配置传动液压系统容量为 160 L（42 gal），包含清洁油箱的 33 L。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，传动液压清洁油箱的包含容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表脚注注明，传动液压系统整套容量已包含清洁油箱的 33 L（8.7 gal）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，1300前桥差速器壳的差速器油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 1300 MFWD 前桥差速器壳的容量为 13.6 L（14.2 qt）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，1500前桥差速器壳的差速器油量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 1500 MFWD 前桥差速器壳的容量为 18.7 L（19.7 qt）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，机械前驱桥轮毂的单个轮毂容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表普通 MFWD 前桥轮毂行列 3.4 L（3.6 qt）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，独立连杆悬挂轮毂的单个轮毂容量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表独立连杆悬挂轮毂行列 4.0 L（4.2 qt）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第363页，印刷第140-1页 KB-JD-8X30-OMAR259985-A8-P460-S017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，喷油泵的高压共轨是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂规格列自预充、电子喷射及电子调速的高压共轨系统，配电动燃油输送泵。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P460-S018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，空气滤清器的滤芯类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表空气滤清器为干式，带二级滤芯。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P460-S019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机冷却系统的压力规格是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表冷却系统列 70 kPa（0.7 bar，10 psi），采用离心泵。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P460-S020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，冷却风扇的驱动方式是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表风扇采用可变传动比皮带驱动。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P460-S021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P460-S022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，发动机节温器的装几只是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表列两只重载型节温器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P460-S022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，主液压系统的补偿类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表液压系统为压力／流量补偿型。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。查本版规格表，PowerShift变速箱泵的单联泵类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 PowerShift（PST）变速箱采用单联齿轮泵。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。查本版规格表，AutoPowr变速箱泵的双联泵类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 AutoPowr 变速箱采用双联齿轮泵。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车AutoPowr 无级变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，集成补油泵的最高压力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列与主液压泵集成的补油泵最高压力为 20,000 kPa（200 bar，2900 psi）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，主液压泵的泵类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表主液压泵为轴向柱塞泵，服务转向、制动、悬挂和选择控制阀。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，标准泵的额定流量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，标准 63 cm³ 泵的原表额定流量为 167.5 L/min（44.2 gpm）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装泵的额定流量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，选装 85 cm³ 泵的原表额定流量为 226 L/min（59.7 gpm）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，一个选择控制阀的可用流量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列一个 SCV 的可用流量为 120 L/min（31.7 gpm）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选择控制阀的控制方式是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的选择控制阀采用电液控制。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S010",
+      "code": null,
+      "model": "8230",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，标准悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8130、8230 标准悬挂的提升能力为 5625 kg（12400 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S011",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，标准悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8330 标准悬挂的提升能力为 6260 kg（13800 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S012",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，标准三类悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8430 标准 Cat 3 悬挂的提升能力为 6894 kg（15200 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，标准悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8530 标准悬挂的提升能力为 8300 kg（18300 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S014",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装三类悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8130、8230、8330 的选装 Cat 3 悬挂提升能力为 6894 kg（15200 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S015",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装四类窄悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8130、8230、8330 的选装 Cat 4N 悬挂提升能力为 8300 kg（18300 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S016",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装三类悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8430 的选装 Cat 3 悬挂提升能力为 7847 kg（17300 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S017",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装四类窄悬挂的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 8430 的选装 Cat 4N 悬挂提升能力为 8300 kg（18300 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，前悬挂钩点的提升能力是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的选装前悬挂在钩点处列 4990 kg（11000 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，整机电气系统的标称电压是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表电气系统标称 12 V。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，交流发电机的额定电流是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表交流发电机列 200 A。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，蓄电池配置的数量和电压是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列蓄电池为两只单只 12 V 的蓄电池。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，冷起动电流的电流规格是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表冷起动电流为 1850 A。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR259985-A8-P461-S022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，制动系统的原厂类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表制动器为液压动力操纵的湿式盘式制动器。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。查本版规格表，PowerShift变速箱的类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表所列为自动动力换挡，采用电子控制和液压执行的湿式离合器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。查本版规格表，PowerShift变速箱的挡位数是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 PowerShift 列 16 个前进挡和 4 个倒挡。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车PowerShift 动力换挡变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。查本版规格表，AutoPowr变速箱的结构类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 AutoPowr 为液压机械式，配静液压模块、湿式盘离合器和湿式制动器。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车AutoPowr 无级变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。查本版规格表，AutoPowr变速箱的负荷换挡是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表列 AutoPowr 可在负荷下自动换挡。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车AutoPowr 无级变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。查本版规格表，AutoPowr变速箱的40K速度是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表速度选择栏列 40K，可随发动机负荷无级改变速度。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须匹配实车AutoPowr 无级变速箱。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴的原厂类型是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表动力输出轴类型为完全独立式。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，标准动力输出轴的轴尺寸是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表标准轴为 45 mm（1-3/4 in.）、1000 r/min。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装动力输出轴的1000转尺寸是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表选装动力输出轴组合列 45 mm（1-3/4 in.）1000 r/min 和 35 mm（1-3/8 in.）1000 r/min。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S032",
+      "code": null,
+      "model": "8330",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，选装540转适配器的适配器尺寸是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表选装组合末项列 35 mm（1-3/8 in.）、540 r/min 适配器。脚注说 8430、8530 未配该适配项。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P461-S033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，动力输出轴离合器的多片湿式是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表动力输出轴离合器为多片湿式、液压执行。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P461-S033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，平均基本重量的称重配置是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表称重基于620/70R42 后轮胎、满油箱及已装快换挂接器。平均基本重量栏为无配重。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S003",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1300前桥基本重量的基本重量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表配 1300 MFWD 前桥的 8130、8230、8330、8430 平均基本重量为 9889 kg（21800 lb）。原表称重基于620/70R42 后轮胎、满油箱及已装快换挂接器。平均基本重量栏为无配重。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1500前桥基本重量的基本重量是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表配 1500 MFWD 前桥的平均基本重量为 10179 kg（原印 22440）。原表称重基于620/70R42 后轮胎、满油箱及已装快换挂接器。平均基本重量栏为无配重。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，机械前驱整机总长的总长度是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 MFWD 整机总长为 5739 mm（225.9 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，驾驶室顶部的整机高度是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表量到驾驶室顶部的整机高度为 3053 mm（120.2 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S009",
+      "code": null,
+      "model": "8430",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车为四轮驱动型 MFWD。查本版规格表，1300机械前驱轴距的轴距值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表的 1300 MFWD 前桥行给 8130、8230、8330、8430 各列 3050 mm（120 in.），8530 该行空白。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列 MFWD 机械前轮驱动配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P462-S010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。查本版规格表，1500前桥轴距的轴距值是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 1500 MFWD 和独立连杆悬挂行的轴距为 3020 mm（119 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR259985-A8-P462-S010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P364-S001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。牵引杆伸出的最大允许静态垂直载荷是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，牵引杆在伸出位置时，欧洲 A9 表列最大允许静态垂直载荷为 1430 kg（3150 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原表实车挂接器及接头位置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR287594-A9-P364-S001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P364-S002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。牵引杆完全缩回的最大允许静态垂直载荷是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，牵引杆在完全缩回位置时，欧洲 A9 表列最大允许静态垂直载荷为 2800 kg（6174 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原表实车挂接器及接头位置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR287594-A9-P364-S002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P364-S003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拾取式挂钩的最大允许静态垂直载荷是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，拾取式挂接器的钩式接头，欧洲 A9 表列最大允许静态垂直载荷为 3000 kg（6600 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原表实车挂接器及接头位置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR287594-A9-P364-S003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P364-S004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。三合一挂接器挂车接头的最大允许静态垂直载荷是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，三合一挂接器的挂车接头，欧洲 A9 表列最大允许静态垂直载荷为 2000 kg（4400 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原表实车挂接器及接头位置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR287594-A9-P364-S004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P364-S005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。三合一挂接器球式接头的最大允许静态垂直载荷是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，三合一挂接器的球式接头，欧洲 A9 表列最大允许静态垂直载荷为 3000 kg（6600 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原表实车挂接器及接头位置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR287594-A9-P364-S005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P364-S006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。三合一挂接器 Piton 接头的最大允许静态垂直载荷是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，三合一挂接器的 Piton 接头，欧洲 A9 表列最大允许静态垂直载荷为 3000 kg（6600 lb）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原表实车挂接器及接头位置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第364页，印刷第140-2页 KB-JD-8X30-OMAR287594-A9-P364-S006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P365-S007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱，实车装有独立连杆悬挂。配独立连杆悬挂和 PowerShift 的平均基本重量是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，独立连杆悬挂搭配 PowerShift 时，原表平均基本重量为 11027 kg（24310 lb）。按 620/70R42 后轮胎、满油箱及已装快换挂接器称重，无配重。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须核对独立连杆悬挂和实车 PowerShift，称重条件按原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR287594-A9-P365-S007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P365-S008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱，实车装有独立连杆悬挂。配独立连杆悬挂和 AutoPowr 的平均基本重量是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，独立连杆悬挂搭配 AutoPowr 时，原表平均基本重量为 11298 kg（24907 lb）。按 620/70R42 后轮胎、满油箱及已装快换挂接器称重，无配重。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 须核对独立连杆悬挂和实车 AutoPowr，称重条件按原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR287594-A9-P365-S008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P365-S009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。驾驶室关闭时，操作者耳旁最大声级是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册列所有机型在驾驶室关闭时的操作者耳旁最大声级为 75 dBa。限值依据原表列出的 86/188 EEC，测量按 77/311 EEC 附件 II。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原书驾驶室关闭的测量条件引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第365页，印刷第140-3页 KB-JD-8X30-OMAR287594-A9-P365-S009"
+    }
+  ],
+  "regression_pass": 56
+}

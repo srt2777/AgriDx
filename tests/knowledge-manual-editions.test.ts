@@ -10,6 +10,13 @@ import { parseDiagnosticRequest } from '../server/diagnosis/request';
 
 before(() => { loadKnowledgeBase(); });
 
+test('Deere independent link suspension identifies the equipped front axle', () => {
+  const machine = { brand: '约翰迪尔', model: '8530', machineType: '拖拉机' };
+  assert.equal(resolveScope('实车装有独立连杆悬挂。', machine).frontAxleSuspension, true);
+  assert.equal(resolveScope('Equipped with independent link suspension.', machine).frontAxleSuspension, true);
+  assert.equal(resolveScope('实车未装独立连杆悬挂。', machine).frontAxleSuspension, false);
+});
+
 test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {
   const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
   const header = '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。';
