@@ -80,10 +80,17 @@ test('Deere A9 index combines repeated headings and recognizes an electrical out
     diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: heading + text }] }))).diagnosticReply;
   const outlet = await ask(question);
   assert.match(outlet.understanding, /印刷第25-10页（PDF物理第73页）/);
-  assert.match(outlet.sourceNote ?? '', /PDF物理第379、381页/);
+  const outletPages = outlet.sourceNote?.match(/PDF物理第([\d、]+)页/)?.[1].split('、') ?? [];
+  assert.ok(outletPages.includes('379') && outletPages.includes('381'));
   const heater = await ask('书末字母索引里，Engine Coolant Heater 在哪一页？');
   assert.match(heater.understanding, /Engine Coolant Heater.*印刷第35-2页（PDF物理第81页）/);
   assert.match(heater.sourceNote ?? '', /PDF物理第380、381页/);
+  const lockPin = '书末字母索引里，Pick-up hitch Lock pin lever 在手册哪一页？';
+  assert.equal(resolveScope(heading + lockPin, machine).machineSerial, '040001');
+  const lever = await ask(lockPin);
+  assert.match(lever.understanding, /Lock pin lever.*印刷第15-10页（PDF物理第40页）/);
+  const leverPages = lever.sourceNote?.match(/PDF物理第([\d、]+)页/)?.[1].split('、') ?? [];
+  assert.ok(leverPages.includes('382') && leverPages.includes('384'));
 });
 
 test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {

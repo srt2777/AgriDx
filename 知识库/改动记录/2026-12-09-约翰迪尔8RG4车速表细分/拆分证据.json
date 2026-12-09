@@ -1,0 +1,1990 @@
+{
+  "manual_sha256": "0532b6bd86ce0ba6f03b9e4c2a84d34703667ed6f99c148523e8a7a336acedd7",
+  "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+  "physical_pages": {
+    "375": {
+      "printed": "500A-5",
+      "tables": [
+        {
+          "mode": "forward",
+          "bbox": [
+            336.16599527994794,
+            596.7800089518229,
+            581.8340047200521,
+            739.4106038411459
+          ]
+        }
+      ],
+      "visual_sha256": "a96c23437b84f3eb190d09c3143c248247ce5b59822938ca87440deb87bb71c8"
+    },
+    "376": {
+      "printed": "500A-6",
+      "tables": [
+        {
+          "mode": "forward",
+          "bbox": [
+            30.16593360900879,
+            69.16599527994792,
+            275.83400472005206,
+            304.44800821940106
+          ]
+        },
+        {
+          "mode": "reverse",
+          "bbox": [
+            30.16593360900879,
+            364.5550028483073,
+            275.83400472005206,
+            496.72499593098956
+          ]
+        }
+      ],
+      "visual_sha256": "877053399bb17dd0e1db3a8c61cbbf50869fbc2bd35c109bc25183b0a552d84a"
+    }
+  },
+  "page_counts": {
+    "375": 16,
+    "376": 44
+  },
+  "split_parents": 1,
+  "independently_queryable": 60,
+  "newly_split_pages": 0,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G1-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "1",
+      "direction": "forward",
+      "km_h": "1.9",
+      "miles_h": "1.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "1.9 (1.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G1-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "1",
+      "direction": "forward",
+      "km_h": "2.0",
+      "miles_h": "1.2",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "2.0 (1.2)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G1-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "1",
+      "direction": "forward",
+      "km_h": "2.1",
+      "miles_h": "1.3",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "2.1 (1.3)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G2-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "2",
+      "direction": "forward",
+      "km_h": "2.5",
+      "miles_h": "1.5",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "2.5 (1.5)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G2-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "2",
+      "direction": "forward",
+      "km_h": "2.6",
+      "miles_h": "1.6",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "2.6 (1.6)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G2-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "2",
+      "direction": "forward",
+      "km_h": "2.8",
+      "miles_h": "1.7",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "2.8 (1.7)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G3-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "3",
+      "direction": "forward",
+      "km_h": "3.3",
+      "miles_h": "2.0",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "3.3 (2.0)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G3-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "3",
+      "direction": "forward",
+      "km_h": "3.5",
+      "miles_h": "2.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "3.5 (2.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G3-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "3",
+      "direction": "forward",
+      "km_h": "3.7",
+      "miles_h": "2.2",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "3.7 (2.2)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G4-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "4",
+      "direction": "forward",
+      "km_h": "4.5",
+      "miles_h": "2.7",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "4.5 (2.7)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G4-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "4",
+      "direction": "forward",
+      "km_h": "4.7",
+      "miles_h": "2.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "4.7 (2.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G4-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "4",
+      "direction": "forward",
+      "km_h": "5.0",
+      "miles_h": "3.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "5.0 (3.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G5-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "5",
+      "direction": "forward",
+      "km_h": "5.0",
+      "miles_h": "3.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "5.0 (3.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G5-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "5",
+      "direction": "forward",
+      "km_h": "5.3",
+      "miles_h": "3.2",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "5.3 (3.2)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-G5-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "5",
+      "direction": "forward",
+      "km_h": "5.6",
+      "miles_h": "3.4",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "5.6 (3.4)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G6-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "6",
+      "direction": "forward",
+      "km_h": "5.8",
+      "miles_h": "3.6",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "5.8 (3.6)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G6-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "6",
+      "direction": "forward",
+      "km_h": "6.1",
+      "miles_h": "3.7",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "6.1 (3.7)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G6-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "6",
+      "direction": "forward",
+      "km_h": "6.4",
+      "miles_h": "3.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "6.4 (3.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G7-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "7",
+      "direction": "forward",
+      "km_h": "6.7",
+      "miles_h": "4.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "6.7 (4.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G7-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "7",
+      "direction": "forward",
+      "km_h": "7.1",
+      "miles_h": "4.4",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "7.1 (4.4)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G7-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "7",
+      "direction": "forward",
+      "km_h": "7.4",
+      "miles_h": "4.5",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "7.4 (4.5)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G8-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "8",
+      "direction": "forward",
+      "km_h": "7.7",
+      "miles_h": "4.7",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "7.7 (4.7)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G8-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "8",
+      "direction": "forward",
+      "km_h": "8.1",
+      "miles_h": "5.0",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "8.1 (5.0)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G8-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "8",
+      "direction": "forward",
+      "km_h": "8.6",
+      "miles_h": "5.3",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "8.6 (5.3)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G9-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "9",
+      "direction": "forward",
+      "km_h": "8.9",
+      "miles_h": "5.5",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "8.9 (5.5)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G9-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "9",
+      "direction": "forward",
+      "km_h": "9.4",
+      "miles_h": "5.8",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "9.4 (5.8)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G9-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "9",
+      "direction": "forward",
+      "km_h": "9.9",
+      "miles_h": "6.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "9.9 (6.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G10-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "10",
+      "direction": "forward",
+      "km_h": "10.3",
+      "miles_h": "6.4",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "10.3 (6.4)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G10-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "10",
+      "direction": "forward",
+      "km_h": "10.8",
+      "miles_h": "6.7",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "10.8 (6.7)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G10-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "10",
+      "direction": "forward",
+      "km_h": "11.4",
+      "miles_h": "7.0",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "11.4 (7.0)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G11-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "11",
+      "direction": "forward",
+      "km_h": "11.9",
+      "miles_h": "7.3",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "11.9 (7.3)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G11-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "11",
+      "direction": "forward",
+      "km_h": "12.6",
+      "miles_h": "7.8",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "12.6 (7.8)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G11-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "11",
+      "direction": "forward",
+      "km_h": "13.3",
+      "miles_h": "8.2",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "13.3 (8.2)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G12-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "12",
+      "direction": "forward",
+      "km_h": "13.8",
+      "miles_h": "8.5",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "13.8 (8.5)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G12-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "12",
+      "direction": "forward",
+      "km_h": "14.5",
+      "miles_h": "9.0",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "14.5 (9.0)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G12-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "12",
+      "direction": "forward",
+      "km_h": "15.3",
+      "miles_h": "9.5",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "15.3 (9.5)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G13-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "13",
+      "direction": "forward",
+      "km_h": "16.2",
+      "miles_h": "10.0",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "16.2 (10.0)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G13-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "13",
+      "direction": "forward",
+      "km_h": "17.1",
+      "miles_h": "10.6",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "17.1 (10.6)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G13-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "13",
+      "direction": "forward",
+      "km_h": "18.0",
+      "miles_h": "11.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "18.0 (11.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G14-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "14",
+      "direction": "forward",
+      "km_h": "21.7",
+      "miles_h": "13.4",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "21.7 (13.4)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G14-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "14",
+      "direction": "forward",
+      "km_h": "22.9",
+      "miles_h": "14.2",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "22.9 (14.2)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G14-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "14",
+      "direction": "forward",
+      "km_h": "24.1",
+      "miles_h": "14.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "24.1 (14.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G15-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "15",
+      "direction": "forward",
+      "km_h": "28.9",
+      "miles_h": "17.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "28.9 (17.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G15-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "15",
+      "direction": "forward",
+      "km_h": "30.5",
+      "miles_h": "18.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "30.5 (18.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G15-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "15",
+      "direction": "forward",
+      "km_h": "32.1",
+      "miles_h": "19.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "32.1 (19.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G16-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "16",
+      "direction": "forward",
+      "km_h": "40.0",
+      "miles_h": "25.0",
+      "engine_rpm": "2168",
+      "electronic_limit": true,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "40.0（25.0）发动\n机转速为2168 转/\n分时b"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G16-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "16",
+      "direction": "forward",
+      "km_h": "40.0",
+      "miles_h": "25.0",
+      "engine_rpm": "2057",
+      "electronic_limit": true,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "40.0 (25.0)，当发\n动机转速为2057\n转/分时b"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-G16-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "16",
+      "direction": "forward",
+      "km_h": "40.0",
+      "miles_h": "25.0",
+      "engine_rpm": "1952",
+      "electronic_limit": true,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "40.0（25.0）发动\n机转速为1952 转/\n分时b"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R1-T47-48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R1",
+      "direction": "reverse",
+      "km_h": "1.8",
+      "miles_h": "1.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "1.8 (1.1)"
+        },
+        {
+          "wheel_group": "48",
+          "raw_cell": "1.8 (1.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R1-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R1",
+      "direction": "reverse",
+      "km_h": "1.9",
+      "miles_h": "1.1",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "1.9 (1.1)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R2-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R2",
+      "direction": "reverse",
+      "km_h": "4.7",
+      "miles_h": "2.9",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "4.7 (2.9)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R2-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R2",
+      "direction": "reverse",
+      "km_h": "4.9",
+      "miles_h": "3.0",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "4.9 (3.0)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R2-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R2",
+      "direction": "reverse",
+      "km_h": "5.2",
+      "miles_h": "3.2",
+      "engine_rpm": "2100",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "5.2 (3.2)"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R3-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R3",
+      "direction": "reverse",
+      "km_h": "5.9",
+      "miles_h": "3.6",
+      "engine_rpm": "2300",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "5.9 (3.6)，当发动\n机转速为2300 转/\n分时"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R3-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R3",
+      "direction": "reverse",
+      "km_h": "6.2",
+      "miles_h": "3.8",
+      "engine_rpm": "2300",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "6.2 (3.8)，当发动\n机转速为2300 转/\n分时"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R3-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R3",
+      "direction": "reverse",
+      "km_h": "6.6",
+      "miles_h": "4.1",
+      "engine_rpm": "2300",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "6.6 (4.1)，当发动机\n转速为2300 转/分\n时"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R4-T47",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R4",
+      "direction": "reverse",
+      "km_h": "10.8",
+      "miles_h": "6.7",
+      "engine_rpm": "1500",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "10.8 (6.7)，当发动\n机转速为1500 转/\n分时"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R4-T48",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R4",
+      "direction": "reverse",
+      "km_h": "11.4",
+      "miles_h": "7.0",
+      "engine_rpm": "1500",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "48",
+          "raw_cell": "11.4 (7.0)，当发动\n机转速为1500 转/\n分时"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P376-R4-T49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 376,
+      "printed": "500A-6",
+      "gear": "R4",
+      "direction": "reverse",
+      "km_h": "12.0",
+      "miles_h": "7.4",
+      "engine_rpm": "1500",
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "49",
+          "raw_cell": "12.0 (7.4)，当发动\n机转速为1500 转/\n分时"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P375-MAX-T47-48-49",
+      "parent_id": "KB-JD-8RG4-OMTA30801-G3-CN-547",
+      "page": 375,
+      "printed": "500A-5",
+      "gear": "max",
+      "direction": "both",
+      "km_h": "40",
+      "miles_h": "25",
+      "engine_rpm": null,
+      "electronic_limit": false,
+      "raw_cells": [
+        {
+          "wheel_group": "47",
+          "raw_cell": "40 (25)"
+        },
+        {
+          "wheel_group": "48",
+          "raw_cell": "40 (25)"
+        },
+        {
+          "wheel_group": "49",
+          "raw_cell": "40 (25)"
+        }
+      ]
+    }
+  ],
+  "resulting_formal": 89425,
+  "agent_answers": [
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G1-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第1挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G1-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第1挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G1-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第1挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G2-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第2挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G2-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第2挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G2-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第2挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G3-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第3挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G3-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第3挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G3-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第3挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G4-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第4挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G4-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第4挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G4-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第4挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G5-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第5挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G5-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第5挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-G5-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第5挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G6-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第6挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G6-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第6挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G6-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第6挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G7-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第7挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G7-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第7挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G7-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第7挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G8-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第8挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G8-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第8挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G8-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第8挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G9-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第9挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G9-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第9挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G9-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第9挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G10-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第10挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G10-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第10挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G10-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第10挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G11-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第11挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G11-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第11挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G11-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第11挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G12-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第12挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G12-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第12挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G12-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第12挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G13-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第13挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G13-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第13挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G13-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第13挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G14-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第14挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G14-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第14挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G14-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第14挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G15-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第15挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G15-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第15挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G15-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第15挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G16-T47",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，前进第16挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G16-T48",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，前进第16挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-G16-T49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，前进第16挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R1-T47-48",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，倒车R1挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R1-T49",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，倒车R1挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R2-T47",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，倒车R2挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R2-T48",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，倒车R2挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R2-T49",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，倒车R2挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R3-T47",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，倒车R3挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R3-T48",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，倒车R3挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R3-T49",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，倒车R3挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R4-T47",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组47，倒车R4挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R4-T48",
+      "model": "8R-2304(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组48，倒车R4挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P376-R4-T49",
+      "model": "8R-2704(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。16速动力换档变速箱，轮胎组49，倒车R4挡的表列地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    },
+    {
+      "id": "KB-JD-8RG4-OMTA30801-G3-P375-MAX-T47-48-49",
+      "model": "8R-3004(G4)",
+      "query": "随车手册 OMTA30801 G3，整机序列号 074101，实车装有16速动力换档变速箱（PowerShift）。在16速动力换档变速箱地面速度表中，标称最高地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "positive": true,
+      "wrongModel": true,
+      "wrongManual": true,
+      "wrongIssue": true,
+      "wrongConfig": true
+    }
+  ],
+  "automatic_review": "通过"
+}

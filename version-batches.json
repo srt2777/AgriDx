@@ -3360,6 +3360,48 @@
       "base": "4.1.333",
       "version": "4.1.334",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-index-six-seven-20261209",
+      "kind": "knowledge",
+      "base": "4.1.334",
+      "version": "4.1.335",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-index-eight-nine-20261209",
+      "kind": "knowledge",
+      "base": "4.1.335",
+      "version": "4.1.336",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-export-a9-shared-fault-pages-20261209",
+      "kind": "knowledge",
+      "base": "4.1.336",
+      "version": "4.1.337",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-engine-troubleshooting-20261209",
+      "kind": "knowledge",
+      "base": "4.1.337",
+      "version": "4.1.338",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-1023e-1026r-spec-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.338",
+      "version": "4.1.339",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8rg4-speed-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.339",
+      "version": "4.1.340",
+      "date": "2026-12-09"
     }
   ]
 }
