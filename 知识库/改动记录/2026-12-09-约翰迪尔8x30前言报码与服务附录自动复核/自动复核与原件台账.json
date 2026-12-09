@@ -1,0 +1,1832 @@
+{
+  "independent_new": 78,
+  "linked_page_citations": 1,
+  "retained_page_citations": 0,
+  "fully_split_pages": 8,
+  "resulting_formal": 88175,
+  "page_proof": {
+    "2": {
+      "physical_page": 2,
+      "printed_page": null,
+      "printed_pn": 2,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "7606ba1d910a0dc72525c6ae60e051eb20eba9490157a0cab23cd392003f6315",
+      "raster_sha256": "33f3637b6eb4a98acbca5a2bfd510d42cad0c0bf781ed25cab62a973a40d22a7",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P002-A001",
+        "KB-JD-8X30-OMAR259985-A8-P002-A002",
+        "KB-JD-8X30-OMAR259985-A8-P002-A003",
+        "KB-JD-8X30-OMAR259985-A8-P002-A004",
+        "KB-JD-8X30-OMAR259985-A8-P002-A005",
+        "KB-JD-8X30-OMAR259985-A8-P002-A006",
+        "KB-JD-8X30-OMAR259985-A8-P002-A007",
+        "KB-JD-8X30-OMAR259985-A8-P002-A008",
+        "KB-JD-8X30-OMAR259985-A8-P002-A009",
+        "KB-JD-8X30-OMAR259985-A8-P002-A010"
+      ],
+      "linked_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P468-I004"
+      ],
+      "retained_existing_entries": [],
+      "fully_split": true
+    },
+    "3": {
+      "physical_page": 3,
+      "printed_page": null,
+      "printed_pn": 3,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "8055d89de299a46d90f214ab865cb5300a27f206b35577be0976cb3790d7b5f8",
+      "raster_sha256": "91f85f31b798d537e6ecb91edd86aa6a16e0c581901a1fd0848879363037a852",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P003-A001",
+        "KB-JD-8X30-OMAR259985-A8-P003-A002",
+        "KB-JD-8X30-OMAR259985-A8-P003-A003",
+        "KB-JD-8X30-OMAR259985-A8-P003-A004",
+        "KB-JD-8X30-OMAR259985-A8-P003-A005"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true
+    },
+    "4": {
+      "physical_page": 4,
+      "printed_page": null,
+      "printed_pn": 4,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "e888c359267560cd0c2067de8a934e051e58345d4c5cc19d69ddd651fa7712d3",
+      "raster_sha256": "acbefe93056c7af97c32df9477c81da03ddfc7493ad76fb4269012740ede2646",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P004-A001",
+        "KB-JD-8X30-OMAR259985-A8-P004-A002",
+        "KB-JD-8X30-OMAR259985-A8-P004-A003",
+        "KB-JD-8X30-OMAR259985-A8-P004-A004",
+        "KB-JD-8X30-OMAR259985-A8-P004-A005",
+        "KB-JD-8X30-OMAR259985-A8-P004-A006",
+        "KB-JD-8X30-OMAR259985-A8-P004-A007",
+        "KB-JD-8X30-OMAR259985-A8-P004-A008",
+        "KB-JD-8X30-OMAR259985-A8-P004-A009",
+        "KB-JD-8X30-OMAR259985-A8-P004-A010",
+        "KB-JD-8X30-OMAR259985-A8-P004-A011",
+        "KB-JD-8X30-OMAR259985-A8-P004-A012",
+        "KB-JD-8X30-OMAR259985-A8-P004-A013",
+        "KB-JD-8X30-OMAR259985-A8-P004-A014",
+        "KB-JD-8X30-OMAR259985-A8-P004-A015",
+        "KB-JD-8X30-OMAR259985-A8-P004-A016",
+        "KB-JD-8X30-OMAR259985-A8-P004-A017",
+        "KB-JD-8X30-OMAR259985-A8-P004-A018",
+        "KB-JD-8X30-OMAR259985-A8-P004-A019",
+        "KB-JD-8X30-OMAR259985-A8-P004-A020",
+        "KB-JD-8X30-OMAR259985-A8-P004-A021",
+        "KB-JD-8X30-OMAR259985-A8-P004-A022",
+        "KB-JD-8X30-OMAR259985-A8-P004-A023",
+        "KB-JD-8X30-OMAR259985-A8-P004-A024",
+        "KB-JD-8X30-OMAR259985-A8-P004-A025",
+        "KB-JD-8X30-OMAR259985-A8-P004-A026",
+        "KB-JD-8X30-OMAR259985-A8-P004-A027",
+        "KB-JD-8X30-OMAR259985-A8-P004-A028",
+        "KB-JD-8X30-OMAR259985-A8-P004-A029",
+        "KB-JD-8X30-OMAR259985-A8-P004-A030",
+        "KB-JD-8X30-OMAR259985-A8-P004-A031",
+        "KB-JD-8X30-OMAR259985-A8-P004-A032",
+        "KB-JD-8X30-OMAR259985-A8-P004-A033",
+        "KB-JD-8X30-OMAR259985-A8-P004-A034",
+        "KB-JD-8X30-OMAR259985-A8-P004-A035",
+        "KB-JD-8X30-OMAR259985-A8-P004-A036",
+        "KB-JD-8X30-OMAR259985-A8-P004-A037",
+        "KB-JD-8X30-OMAR259985-A8-P004-A038"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true,
+      "trademark_table_witnesses": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A001",
+          "original_label": "AccuDepth",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              122.16857147216797,
+              287.51214599609375,
+              135.4224853515625
+            ],
+            [
+              287.51214599609375,
+              122.16857147216797,
+              532.9319458007812,
+              135.4224853515625
+            ]
+          ],
+          "original_raster_sha256": "0632d5a66485a8d815e9bc5735106f90a045068d740b70b20c09f5a68bf055b4"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A002",
+          "original_label": "ActiveSeat",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              135.4224853515625,
+              287.51214599609375,
+              148.67645263671875
+            ],
+            [
+              287.51214599609375,
+              135.4224853515625,
+              532.9319458007812,
+              148.67645263671875
+            ]
+          ],
+          "original_raster_sha256": "6afa6682edee94c61c981feede59ec21dc53feb7c3d77cf58d0eb7bbd83d83ff"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A003",
+          "original_label": "AutoLoad",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              148.67645263671875,
+              287.51214599609375,
+              161.93035888671875
+            ],
+            [
+              287.51214599609375,
+              148.67645263671875,
+              532.9319458007812,
+              161.93035888671875
+            ]
+          ],
+          "original_raster_sha256": "042e058a1b9c598a687619d92ffac70f67a8f3eb9dfcb4477e4aaf13e9469b1b"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A004",
+          "original_label": "AutoPowr",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              161.93035888671875,
+              287.51214599609375,
+              175.18426513671875
+            ],
+            [
+              287.51214599609375,
+              161.93035888671875,
+              532.9319458007812,
+              175.18426513671875
+            ]
+          ],
+          "original_raster_sha256": "f27d41e55fabc97b101c8f5074fb422f4206011229cdb98b194bc343d4a1d21c"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A005",
+          "original_label": "AutoQuad-II",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              175.18426513671875,
+              287.51214599609375,
+              188.43917846679688
+            ],
+            [
+              287.51214599609375,
+              175.18426513671875,
+              532.9319458007812,
+              188.43917846679688
+            ]
+          ],
+          "original_raster_sha256": "0b1572520bc20106addb8e67e82c48c626a777d2570a6221cb2fa66bb5343662"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A006",
+          "original_label": "AutoQuad PLUS",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              188.43917846679688,
+              287.51214599609375,
+              201.693115234375
+            ],
+            [
+              287.51214599609375,
+              188.43917846679688,
+              532.9319458007812,
+              201.693115234375
+            ]
+          ],
+          "original_raster_sha256": "d8cee6c970ec5f39f42913d3cd45c3f584710941dfd93f58723c84457a9ff7b7"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A007",
+          "original_label": "AutoTrac",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              201.693115234375,
+              287.51214599609375,
+              214.947021484375
+            ],
+            [
+              287.51214599609375,
+              201.693115234375,
+              532.9319458007812,
+              214.947021484375
+            ]
+          ],
+          "original_raster_sha256": "022f601d82f60f5ba2ee24202f05a2a0f43676c757c468e8a60527ae78c80067"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A008",
+          "original_label": "ClimaTrak",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              214.947021484375,
+              287.51214599609375,
+              228.20098876953125
+            ],
+            [
+              287.51214599609375,
+              214.947021484375,
+              532.9319458007812,
+              228.20098876953125
+            ]
+          ],
+          "original_raster_sha256": "a2dc32de8ff23a86ef771aed64900ca0497e4fc0ce343ca26e94ba96491c83ec"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A009",
+          "original_label": "ComfortGard",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              228.20098876953125,
+              287.51214599609375,
+              241.45489501953125
+            ],
+            [
+              287.51214599609375,
+              228.20098876953125,
+              532.9319458007812,
+              241.45489501953125
+            ]
+          ],
+          "original_raster_sha256": "4a2f61f53beb1614793cd508b520d3d3fc8cf148975c5d42ac9c0f9b6aa2eb7b"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A010",
+          "original_label": "ComfortGard Deluxe",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              241.45489501953125,
+              287.51214599609375,
+              254.7088623046875
+            ],
+            [
+              287.51214599609375,
+              241.45489501953125,
+              532.9319458007812,
+              254.7088623046875
+            ]
+          ],
+          "original_raster_sha256": "e120147476b481d4624606a23a1b78e779568e1e449176b9a898aa3c04b37397"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A011",
+          "original_label": "CommandARM",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              254.7088623046875,
+              287.51214599609375,
+              267.9627685546875
+            ],
+            [
+              287.51214599609375,
+              254.7088623046875,
+              532.9319458007812,
+              267.9627685546875
+            ]
+          ],
+          "original_raster_sha256": "3151c36238153d4e01def59dc7a3c03c651234ce9733a58b84ac6d46f1760a57"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A012",
+          "original_label": "CommandCenter",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              267.9627685546875,
+              287.51214599609375,
+              281.2166748046875
+            ],
+            [
+              287.51214599609375,
+              267.9627685546875,
+              532.9319458007812,
+              281.2166748046875
+            ]
+          ],
+          "original_raster_sha256": "685c9636bf6ac34e961b1882f210993728bfd2cd3c62bd4519c773420fd49b58"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A013",
+          "original_label": "Deere",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              281.2166748046875,
+              287.51214599609375,
+              294.4706115722656
+            ],
+            [
+              287.51214599609375,
+              281.2166748046875,
+              532.9319458007812,
+              294.4706115722656
+            ]
+          ],
+          "original_raster_sha256": "97199821af7c5ca6b35d2cd7bf99761a8b057ca5b7ac64f144a1585d83d1a863"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A014",
+          "original_label": "FieldCruise",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              294.4706115722656,
+              287.51214599609375,
+              307.72454833984375
+            ],
+            [
+              287.51214599609375,
+              294.4706115722656,
+              532.9319458007812,
+              307.72454833984375
+            ]
+          ],
+          "original_raster_sha256": "3bc75dffc6bf8ccef3b01a401f0f876f0bcd868a56d2a9bec65ed346cd08d02e"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A015",
+          "original_label": "Field Doc",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              307.72454833984375,
+              287.51214599609375,
+              320.97845458984375
+            ],
+            [
+              287.51214599609375,
+              307.72454833984375,
+              532.9319458007812,
+              320.97845458984375
+            ]
+          ],
+          "original_raster_sha256": "0ab4b435d59065dd4026e3716cf85d3a851b0767a4548a4633b3b1f3820a6a2e"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A016",
+          "original_label": "Field Office",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              320.97845458984375,
+              287.51214599609375,
+              334.23333740234375
+            ],
+            [
+              287.51214599609375,
+              320.97845458984375,
+              532.9319458007812,
+              334.23333740234375
+            ]
+          ],
+          "original_raster_sha256": "bc0f9f9ae214635aafbd9b1085e884a3214c7edf3045f621b5c3ddc52beb2801"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A017",
+          "original_label": "GreenStar",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              334.23333740234375,
+              287.51214599609375,
+              347.4872741699219
+            ],
+            [
+              287.51214599609375,
+              334.23333740234375,
+              532.9319458007812,
+              347.4872741699219
+            ]
+          ],
+          "original_raster_sha256": "2da84e30f6e937289a8cef57b8002641038e8ad0012e8e20104f1a147dad6684"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A018",
+          "original_label": "ILS",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              347.4872741699219,
+              287.51214599609375,
+              360.7411804199219
+            ],
+            [
+              287.51214599609375,
+              347.4872741699219,
+              532.9319458007812,
+              360.7411804199219
+            ]
+          ],
+          "original_raster_sha256": "f59b7a211087eff95796ecc7ee4b3eed94eabbf2cfb1bff473ad39c9db8881d2"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A019",
+          "original_label": "HY-GARD",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              360.7411804199219,
+              287.51214599609375,
+              373.9951477050781
+            ],
+            [
+              287.51214599609375,
+              360.7411804199219,
+              532.9319458007812,
+              373.9951477050781
+            ]
+          ],
+          "original_raster_sha256": "c769df626639abaaced9cadcb186840646927b11dccea5c6467aa244f9aa7b57"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A020",
+          "original_label": "IVT",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              373.9951477050781,
+              287.51214599609375,
+              387.24908447265625
+            ],
+            [
+              287.51214599609375,
+              373.9951477050781,
+              532.9319458007812,
+              387.24908447265625
+            ]
+          ],
+          "original_raster_sha256": "baac28eb47307d642399fdde2f03527329adc92bc426baa90d11e33bda27a006"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A021",
+          "original_label": "IVT Selector",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              387.24908447265625,
+              287.51214599609375,
+              400.50299072265625
+            ],
+            [
+              287.51214599609375,
+              387.24908447265625,
+              532.9319458007812,
+              400.50299072265625
+            ]
+          ],
+          "original_raster_sha256": "008179c37a55e3fec2c7b65bd33ee7e3b277c1de5ecd7cfe8b9834b1a1964114"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A022",
+          "original_label": "JDLink",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              400.50299072265625,
+              287.51214599609375,
+              413.7569274902344
+            ],
+            [
+              287.51214599609375,
+              400.50299072265625,
+              532.9319458007812,
+              413.7569274902344
+            ]
+          ],
+          "original_raster_sha256": "62e07a0477d764e134f1a79203525cc3248e45f978e47c66df81483439d9e468"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A023",
+          "original_label": "JDOffice",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              413.7569274902344,
+              287.51214599609375,
+              427.0108642578125
+            ],
+            [
+              287.51214599609375,
+              413.7569274902344,
+              532.9319458007812,
+              427.0108642578125
+            ]
+          ],
+          "original_raster_sha256": "fa1e5e3324eeae1c5e245bd4414604285cde530cccffdd913fb752c8871d51bd"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A024",
+          "original_label": "John Deere",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              427.0108642578125,
+              287.51214599609375,
+              440.2647705078125
+            ],
+            [
+              287.51214599609375,
+              427.0108642578125,
+              532.9319458007812,
+              440.2647705078125
+            ]
+          ],
+          "original_raster_sha256": "eef83cf640a7152b0a894000990b2583b8d714c6a94d4cb620448f3848fafd17"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A025",
+          "original_label": "Parallel Tracking",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              440.2647705078125,
+              287.51214599609375,
+              453.5187072753906
+            ],
+            [
+              287.51214599609375,
+              440.2647705078125,
+              532.9319458007812,
+              453.5187072753906
+            ]
+          ],
+          "original_raster_sha256": "6dba1c7a24524a00def78b2b4e4604cd6aab1e1c4252433b2cc1816ef6cf9ae0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A026",
+          "original_label": "PLUS50",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              453.5187072753906,
+              287.51214599609375,
+              466.7735900878906
+            ],
+            [
+              287.51214599609375,
+              453.5187072753906,
+              532.9319458007812,
+              466.7735900878906
+            ]
+          ],
+          "original_raster_sha256": "0731c0096b3a353bb202a4289d8c710c6960f682a2f61410bae9b22cd5de0097"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A027",
+          "original_label": "PowerTech",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              466.7735900878906,
+              287.51214599609375,
+              480.02752685546875
+            ],
+            [
+              287.51214599609375,
+              466.7735900878906,
+              532.9319458007812,
+              480.02752685546875
+            ]
+          ],
+          "original_raster_sha256": "6b20681f3bacc91f96decdcd273e6f6e46840d74f54be2fec5a0b6742226fc73"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A028",
+          "original_label": "PowerTech Plus",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              480.02752685546875,
+              287.51214599609375,
+              493.2814636230469
+            ],
+            [
+              287.51214599609375,
+              480.02752685546875,
+              532.9319458007812,
+              493.2814636230469
+            ]
+          ],
+          "original_raster_sha256": "1b8f585502bef2c009e81d5eb5089f7213c4713b9f57dd181f6029981a2cac96"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A029",
+          "original_label": "Power Zero",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              493.2814636230469,
+              287.51214599609375,
+              506.535400390625
+            ],
+            [
+              287.51214599609375,
+              493.2814636230469,
+              532.9319458007812,
+              506.535400390625
+            ]
+          ],
+          "original_raster_sha256": "136b34cd27a56ddcb937b504835da9803574c7bc4515cbcb59e68bba02ce7c31"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A030",
+          "original_label": "PowrQuad",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              506.535400390625,
+              287.51214599609375,
+              519.789306640625
+            ],
+            [
+              287.51214599609375,
+              506.535400390625,
+              532.9319458007812,
+              519.789306640625
+            ]
+          ],
+          "original_raster_sha256": "389e258ee1e4237e96a1fe6597535ad7618ace0d67fef826f9d37709a11949fa"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A031",
+          "original_label": "PowrQuad PLUS",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              519.789306640625,
+              287.51214599609375,
+              533.0432739257812
+            ],
+            [
+              287.51214599609375,
+              519.789306640625,
+              532.9319458007812,
+              533.0432739257812
+            ]
+          ],
+          "original_raster_sha256": "ecc6ebf43526b1762bee6003be29be0d13df67339cdb1764690e118e5a6040eb"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A032",
+          "original_label": "Row-Trak",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              533.0432739257812,
+              287.51214599609375,
+              546.2971801757812
+            ],
+            [
+              287.51214599609375,
+              533.0432739257812,
+              532.9319458007812,
+              546.2971801757812
+            ]
+          ],
+          "original_raster_sha256": "2e8d8ad8d126c68c222353cee8a5659c92973668f2104ebaf025fb5e945d8f3e"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A033",
+          "original_label": "ServiceAdvisor",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              546.2971801757812,
+              287.51214599609375,
+              559.5510864257812
+            ],
+            [
+              287.51214599609375,
+              546.2971801757812,
+              532.9319458007812,
+              559.5510864257812
+            ]
+          ],
+          "original_raster_sha256": "c9ee6c49130ab0a99d00fc2550164a7e1f5b3eb4331a4ff3c85966a4e732654f"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A034",
+          "original_label": "SERVICEGARD",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              559.5510864257812,
+              287.51214599609375,
+              572.8049926757812
+            ],
+            [
+              287.51214599609375,
+              559.5510864257812,
+              532.9319458007812,
+              572.8049926757812
+            ]
+          ],
+          "original_raster_sha256": "d6f8fbc2d809f665978d76d81d1ae9ab35aa31e396d1d3f51fb1998bfe3713cb"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A035",
+          "original_label": "StarFire",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              572.8049926757812,
+              287.51214599609375,
+              586.0589599609375
+            ],
+            [
+              287.51214599609375,
+              572.8049926757812,
+              532.9319458007812,
+              586.0589599609375
+            ]
+          ],
+          "original_raster_sha256": "6a29a0078a9d3252e299bf2f0a3c17923277c7129a99fe874a430d9537f53a60"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A036",
+          "original_label": "StarFire iTC",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              586.0589599609375,
+              287.51214599609375,
+              599.3128662109375
+            ],
+            [
+              287.51214599609375,
+              586.0589599609375,
+              532.9319458007812,
+              599.3128662109375
+            ]
+          ],
+          "original_raster_sha256": "af85f251951181af9c545dd1558cb060df268d559d51c7ec0c1c1d54df90e5e8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A037",
+          "original_label": "StellarSupport",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              599.3128662109375,
+              287.51214599609375,
+              612.5677490234375
+            ],
+            [
+              287.51214599609375,
+              599.3128662109375,
+              532.9319458007812,
+              612.5677490234375
+            ]
+          ],
+          "original_raster_sha256": "317329ec096ff9a8ea39e53bac1cce8e0f989a8356fb71d371b94f384428ac19"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P004-A038",
+          "original_label": "TLS",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              41.99745168441381,
+              612.5677490234375,
+              287.51214599609375,
+              625.8217163085938
+            ],
+            [
+              287.51214599609375,
+              612.5677490234375,
+              532.9319458007812,
+              625.8217163085938
+            ]
+          ],
+          "original_raster_sha256": "cad6b18feb75f0d5d89f2fba69b5437a033f2c90e4d34ab6a7a0ce11ea0aa318"
+        }
+      ]
+    },
+    "5": {
+      "physical_page": 5,
+      "printed_page": null,
+      "printed_pn": 5,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "c7ef46e5c098e3002e4a92a6785d5bc0f37413a5ea9bccce92051c56c98c2dcc",
+      "raster_sha256": "b2e401c632c7692137028d4f46dfe5dcea8b0fbebce93c203d758319818dcbfb",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P005-A001",
+        "KB-JD-8X30-OMAR259985-A8-P005-A002",
+        "KB-JD-8X30-OMAR259985-A8-P005-A003"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true,
+      "trademark_table_witnesses": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P005-A001",
+          "original_label": "TouchSet",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              75.81504726409912,
+              99.44701385498047,
+              321.32977294921875,
+              112.70187377929688
+            ],
+            [
+              321.32977294921875,
+              99.44701385498047,
+              566.74951171875,
+              112.70187377929688
+            ]
+          ],
+          "original_raster_sha256": "4837592ca60e3eb240fc9f4d6ca0b8f4ad604427f1fcc3b1305fd4af94dcf116"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P005-A002",
+          "original_label": "Triple Link Suspension",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              75.81504726409912,
+              112.70187377929688,
+              321.32977294921875,
+              125.95580291748047
+            ],
+            [
+              321.32977294921875,
+              112.70187377929688,
+              566.74951171875,
+              125.95580291748047
+            ]
+          ],
+          "original_raster_sha256": "f05507a7036f7d73c66783d3daa04360c6c8c373af5f9e74f98839ed14d774b2"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P005-A003",
+          "original_label": "Vari-Cool",
+          "original_owner": "Trademark of Deere and Company",
+          "cell_bounds": [
+            [
+              75.81504726409912,
+              125.95580291748047,
+              321.32977294921875,
+              139.20977783203125
+            ],
+            [
+              321.32977294921875,
+              125.95580291748047,
+              566.74951171875,
+              139.20977783203125
+            ]
+          ],
+          "original_raster_sha256": "df7b88cdcaa9ecbedc35dc61a41c63b7f29c6a00942b14605b551317b40a3837"
+        }
+      ]
+    },
+    "418": {
+      "physical_page": 418,
+      "printed_page": "130-1",
+      "printed_pn": 412,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "1c3cb30d76b6775e180c1de9a911b20eb2961494d1f73821494a1592b7cac7de",
+      "raster_sha256": "ffe4a3e8fa599c4bee6b72910129df6dc67355eb2713a8c38cf786df79757d0b",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P418-A001",
+        "KB-JD-8X30-OMAR259985-A8-P418-A002",
+        "KB-JD-8X30-OMAR259985-A8-P418-A003",
+        "KB-JD-8X30-OMAR259985-A8-P418-A004"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true
+    },
+    "491": {
+      "physical_page": 491,
+      "printed_page": null,
+      "printed_pn": 475,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "600e6f26e6bd46e396e73fe5c82a39c5d3fad351494225e5bb5bbefe6f0bd399",
+      "raster_sha256": "e5d33bf91a9a440d681ba91b00ad5efa6827f805d9b788213adc4fbf4c47eac3",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P491-A001",
+        "KB-JD-8X30-OMAR259985-A8-P491-A002",
+        "KB-JD-8X30-OMAR259985-A8-P491-A003",
+        "KB-JD-8X30-OMAR259985-A8-P491-A004",
+        "KB-JD-8X30-OMAR259985-A8-P491-A005",
+        "KB-JD-8X30-OMAR259985-A8-P491-A006",
+        "KB-JD-8X30-OMAR259985-A8-P491-A007",
+        "KB-JD-8X30-OMAR259985-A8-P491-A008",
+        "KB-JD-8X30-OMAR259985-A8-P491-A009",
+        "KB-JD-8X30-OMAR259985-A8-P491-A010",
+        "KB-JD-8X30-OMAR259985-A8-P491-A011"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true
+    },
+    "492": {
+      "physical_page": 492,
+      "printed_page": null,
+      "printed_pn": 476,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "c542b0a2ba166d573bf70bcffa3f3d5d5e9e3fe3bba38b03faaa591c67427103",
+      "raster_sha256": "31382acc4c6825379e32957add5ee564e60fa3800f5f3cc87ab5f35307a1415f",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P492-A001"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true
+    },
+    "493": {
+      "physical_page": 493,
+      "printed_page": null,
+      "printed_pn": 477,
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "0d8d97fe6e8ad2b8a9661f68845cbd5368394455b9f441da76251e4bb2289c33",
+      "raster_sha256": "c77575a701df69a46701fb37448c1c4f40a2cd66073c0c4e54fe90df2c5259b1",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P493-A001",
+        "KB-JD-8X30-OMAR259985-A8-P493-A002",
+        "KB-JD-8X30-OMAR259985-A8-P493-A003",
+        "KB-JD-8X30-OMAR259985-A8-P493-A004",
+        "KB-JD-8X30-OMAR259985-A8-P493-A005",
+        "KB-JD-8X30-OMAR259985-A8-P493-A006"
+      ],
+      "linked_existing_entries": [],
+      "retained_existing_entries": [],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "independent": 79,
+    "locatedRows": 79,
+    "counts": {
+      "matchingEdition": 395,
+      "wrongBook": 395,
+      "wrongIssue": 395,
+      "wrongMarket": 395,
+      "wrongModel": 79,
+      "retrieved": 79
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。随车手册应在操作保养前何时阅读？",
+      "pass": true,
+      "answer": "这本手册的图表记载，前言要求先阅读随车手册，了解正确操作及保养方法，避免人员受伤或机器损坏。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。其他语言的操作手册及安全标识在哪里获取？",
+      "pass": true,
+      "answer": "这本手册的图表记载，前言注明操作手册和机上安全标识可能有其他语言版本，可向约翰迪尔经销商询购。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。设备转手时随车手册是否要随设备转交？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂前言把随车手册视为机械的永久组成部分，出售设备时随设备移交。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。手册单位采用公制还是美国惯用单位？",
+      "pass": true,
+      "answer": "这本手册的图表记载，前言列明本册同时采用公制与美国惯用等值单位。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。公英制工具的扳手如何选择？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书要求选用正确的替换零件及紧固件。公制与英制紧固件可能各需相应规格的扳手。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。手册中的左右侧如何判定？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册中的机器左右侧，以面向拖拉机正向行驶方向为准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。保修文件的条款在哪里查？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书说明保修随遵循手册操作和保养而适用，具体条款见经销商发出的保修证书。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。超出原厂规格的改装对原书保修有什么影响？",
+      "pass": true,
+      "answer": "这本手册的图表记载，前言称滥用设备或改装至超出原厂规格可能导致保修失效及拒绝现场改进。原书把超规格供油或提高功率列为相关行为。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。轮胎厂家保修在美国以外的适用范围是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，前言指出随设备提供的轮胎厂家保修可能在美国以外不适用，具体以该设备保修文件为准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P002-A010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。手册对设计用途和农业作业的适用范围是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书将设备预定用途限定为常规农业或类似作业，并将遵照厂方操作、保养及维修条件列为预定用途的组成部分。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P002-A010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P003-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。补充资料是在印刷后的什么时候提供？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书说明在手册印刷后出现的新资料或修订内容，可通过随车资料包提供补充。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第3页，原件未印页码，页脚 PN=3。 KB-JD-8X30-OMAR259985-A8-P003-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P003-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。随车补充资料可能有哪些标题？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列出 Direction(s) Sheet、Installation Instructions 和 Publications Supplement 三种常见标题。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第3页，原件未印页码，页脚 PN=3。 KB-JD-8X30-OMAR259985-A8-P003-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P003-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。第一次阅读前要查看随车资料包的什么内容？",
+      "pass": true,
+      "answer": "这本手册的图表记载，首次阅读前应检查随车资料包是否有补充文件，并确认修订说明影响或改动的操作程序。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第3页，原件未印页码，页脚 PN=3。 KB-JD-8X30-OMAR259985-A8-P003-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P003-A004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。补充资料里有哪些安全提示标识要注意？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书要求留意补充资料中的 CAUTION 与 IMPORTANT 提醒，分别核对人员及机器运行相关的安全事项。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第3页，原件未印页码，页脚 PN=3。 KB-JD-8X30-OMAR259985-A8-P003-A004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P003-A005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。新版手册是否并入此前单发的补充资料？",
+      "pass": true,
+      "answer": "这本手册的图表记载，修订操作手册时，补充内容可直接并入手册，原来独立的补充文件随之取消。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第3页，原件未印页码，页脚 PN=3。 KB-JD-8X30-OMAR259985-A8-P003-A005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P418-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。原厂对信息指示亮起有何初始处理要求？",
+      "pass": true,
+      "answer": "这本手册的图表记载，报码章节前言指出，出现维修警示或信息指示时，应将拖拉机置于驻车状态并熄火。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第418页，印刷第130-1页，页脚 PN=412。 KB-JD-8X30-OMAR259985-A8-P418-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P418-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。联系经销商前，如何核对活动报码是否复现？",
+      "pass": true,
+      "answer": "这本手册的图表记载，报码前言要求确认重新起动发动机后活动报码是否再次出现，再向经销商报告。重启有时会重置通信消息。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第418页，印刷第130-1页，页脚 PN=412。 KB-JD-8X30-OMAR259985-A8-P418-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P418-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。CommandCenter 的 SELECT 可以确认哪些提醒？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列有部分维修警示和信息提醒可按 CommandCenter 的 SELECT 确认并清除显示，返回正常显示；条件仍存在时，报码可能再次出现。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第418页，印刷第130-1页，页脚 PN=412。 KB-JD-8X30-OMAR259985-A8-P418-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P418-A004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。报码表未收录的报码应联系谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂前言说明，遇到本章未列的报码时，联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第418页，印刷第130-1页，页脚 PN=412。 KB-JD-8X30-OMAR259985-A8-P418-A004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。订购技术资料时需要哪些准备信息？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书要求订购技术资料时准备机型、序列号和产品名称，并可向经销商询购。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。技术资料原印列出哪些电子载体或纸质形式？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂资料说明中，一部分技术资料可用电子载体（如 CD-ROM 光盘）和印刷形式取得。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。零件目录的资料内容有哪些？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书说明零件目录列可供应零件并用分解图帮助识别，也可供装配及拆卸查阅。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。操作手册主要有哪些资料内容？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂服务资料说明称操作手册包括安全、操作、保养和维修服务信息。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。操作录像带的资料内容和格式有哪些？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书出版信息列操作录像带，可涵盖安全、操作、保养与维修要点，并可能有不同语言和载体格式。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。维修技术手册都有哪些资料内容或系统图？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书说明技术手册列维修规格、带图装拆程序、液压流向图和接线图。某些产品的维修与诊断各有分册。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。发动机等主要部件是否另有独立手册？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书资料说明称发动机等部分部件可能有单独的部件技术手册。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。农业基础系列的资料内容是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列农业基础系列涵盖农牧技术，并举计算机、互联网和精准农业等专题。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。农场经营管理系列的资料内容是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列农场经营管理系列涉及市场、融资、设备选择及合规等经营问题。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。维修基础系列的用途是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列维修基础手册说明非公路设备的维修与维护。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P492-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。机器操作基础手册有哪些资料内容？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列机器操作基础手册说明设备能力、调整、提升机器表现并减少不必要的田间作业。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第492页，原件未印页码，页脚 PN=476。 KB-JD-8X30-OMAR259985-A8-P492-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P493-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。联系经销商前，原手册要求准备哪些信息？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书列联系经销商时准备设备机型、产品识别号、购买日期及问题性质。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第493页，原件未印页码，页脚 PN=477。 KB-JD-8X30-OMAR259985-A8-P493-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P493-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。经销商售后问题初次沟通要找谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书客户问题解决流程列先与经销商服务经理讨论设备问题。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第493页，原件未印页码，页脚 PN=477。 KB-JD-8X30-OMAR259985-A8-P493-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P493-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。与服务经理讨论后仍无法解决，原手册建议找谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，与服务经理讨论后仍无法解决时，原书建议向经销商负责人说明问题并请求协助。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第493页，原件未印页码，页脚 PN=477。 KB-JD-8X30-OMAR259985-A8-P493-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P493-A004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。持续未解决的设备问题应由谁联络厂家支持？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书称问题持续且经销商无法解决时，可请经销商联络约翰迪尔请求支持。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第493页，原件未印页码，页脚 PN=477。 KB-JD-8X30-OMAR259985-A8-P493-A004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P491-A011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。技术资料订购的原书渠道有哪些？",
+      "pass": true,
+      "answer": "这本手册的图表记载，印刷当时列经销商、电话订购和 John Deere 官网三种查找或购买方式。现用入口需以相应地区的厂方页面为准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第491页，原件未印页码，页脚 PN=475。 KB-JD-8X30-OMAR259985-A8-P491-A011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P493-A005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。经销商支持包含哪些零件支持？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书服务说明将保养件与维修零件列为经销商支持内容。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第493页，原件未印页码，页脚 PN=477。 KB-JD-8X30-OMAR259985-A8-P493-A005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P493-A006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。经销商支持包含哪些维修人员与工具？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书服务说明列培训过的维修人员及所需诊断、维修工具。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第493页，原件未印页码，页脚 PN=477。 KB-JD-8X30-OMAR259985-A8-P493-A006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，AccuDepth属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 AccuDepth™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，ActiveSeat属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 ActiveSeat™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，AutoLoad属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 AutoLoad™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，AutoPowr属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 AutoPowr™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，AutoQuad-II属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 AutoQuad-II™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，AutoQuad PLUS属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 AutoQuad PLUS™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，AutoTrac属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 AutoTrac™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，ClimaTrak属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 ClimaTrak™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，ComfortGard属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 ComfortGard™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，ComfortGard Deluxe属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 ComfortGard Deluxe™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，CommandARM属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 CommandARM™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，CommandCenter属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 CommandCenter™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，迪尔简称字样属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Deere™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，FieldCruise属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 FieldCruise™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Field Doc属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Field Doc™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Field Office属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Field Office™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，GreenStar属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 GreenStar™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，ILS属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 ILS™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，HY-GARD属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 HY-GARD™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，IVT属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 IVT™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，IVT Selector属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 IVT Selector™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，JDLink属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 JDLink™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，JDOffice属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 JDOffice™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，迪尔完整品牌字样属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 John Deere™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Parallel Tracking属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Parallel Tracking™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，PLUS50属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 PLUS50™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，PowerTech属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 PowerTech™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，PowerTech Plus属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 PowerTech Plus™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Power Zero属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Power Zero™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，PowrQuad属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 PowrQuad™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，PowrQuad PLUS属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 PowrQuad PLUS™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A032",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Row-Trak属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Row-Trak™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，ServiceAdvisor属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 ServiceAdvisor™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A034",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，SERVICEGARD属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 SERVICEGARD™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，StarFire属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 StarFire™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，StarFire iTC属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 StarFire iTC™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，StellarSupport属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 StellarSupport™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P004-A038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，TLS属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 TLS™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第4页，原件未印页码，页脚 PN=4。 KB-JD-8X30-OMAR259985-A8-P004-A038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P005-A001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，TouchSet属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 TouchSet™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第5页，原件未印页码，页脚 PN=5。 KB-JD-8X30-OMAR259985-A8-P005-A001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P005-A002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Triple Link Suspension属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Triple Link Suspension™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第5页，原件未印页码，页脚 PN=5。 KB-JD-8X30-OMAR259985-A8-P005-A002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P005-A003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。本版商标表里，Vari-Cool属于哪家公司？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册商标表将 Vari-Cool™ 列作 Deere and Company（迪尔公司）的商标。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 英文出口版操作手册 OMAR259985 A8。按原书适用条件查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第5页，原件未印页码，页脚 PN=5。 KB-JD-8X30-OMAR259985-A8-P005-A003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P468-I004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。这本手册前言规定产品识别号填写在哪一章？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂前言指定在规格或识别号码章节填写产品识别号。完整号码应另存于车外的安全地点。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 及英文出口版手册 OMAR259985 A8，按原书记录和对应配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第468页，印刷第145-1页，页脚 PN=462。；PDF物理第472页，印刷第145-5页，页脚 PN=466。；PDF物理第2页，原件未印页码，页脚 PN=2。 KB-JD-8X30-OMAR259985-A8-P468-I004"
+    }
+  ],
+  "index_errors": 0,
+  "targeted_regressions": 76
+}

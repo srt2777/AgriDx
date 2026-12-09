@@ -3150,6 +3150,13 @@
       "base": "4.1.303",
       "version": "4.1.304",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-opening-appendix-78-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.304",
+      "version": "4.1.305",
+      "date": "2026-12-09"
     }
   ]
 }
