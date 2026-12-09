@@ -318,7 +318,7 @@ const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'sc
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
-  heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[]): KnowledgeChunk[] {
+  heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryCodes: readonly string[]): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
   const primaryModels = entry.models ?? primary.models;
   if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
@@ -410,7 +410,15 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
       model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: source.verified_html_chapters ? '已对照网页正文。' : '引用选页已核对。' };
-    const text = [`- 手册要点：${edition.summary}`, ...(figures.get(edition.source_id) ?? []),
+    const editionFigures = figures.get(edition.source_id) ?? [];
+    // Checked comparisons use the code for documentary lookup across the cited rows.
+    const boundaryLabel = '- 图表边界：';
+    const comparisonCodes = entry.entry_type === '资料核验' && pages.length > 1
+      ? primaryCodes.filter(code => editionFigures.some(line => line.startsWith(boundaryLabel) &&
+        line.slice(boundaryLabel.length).split('｜', 1)[0].split(/[＋、]/).includes(code)))
+      : [];
+    const text = [`- 手册要点：${edition.summary}`, ...editionFigures,
+      ...(comparisonCodes.length ? [`- 故障码：${comparisonCodes.join('、')}`] : []),
       ...(troubleshooting.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       citation.replace('- 分册依据：', '- 依据 ')].join('\n');
     const view = evidenceChunk(projection, source, heading, text);
@@ -554,7 +562,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
     const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
-      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting);
+      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting,
+        primary.faultCodes ?? []);
     }
     chunks.push(primary);
   }

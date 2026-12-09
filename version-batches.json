@@ -3150,6 +3150,41 @@
       "base": "4.1.303",
       "version": "4.1.304",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-opening-appendix-78-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.304",
+      "version": "4.1.305",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-back-index-134-aliases-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.305",
+      "version": "4.1.306",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-na-eu-brc-cab-ccu-clc-14-pages-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.306",
+      "version": "4.1.307",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-back-index-146-aliases-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.307",
+      "version": "4.1.308",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8230t-na-acu-cover-85-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.308",
+      "version": "4.1.309",
+      "date": "2026-12-09"
     }
   ]
 }
