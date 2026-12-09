@@ -827376,6 +827376,15 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P367-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }
