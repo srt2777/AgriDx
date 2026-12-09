@@ -554,11 +554,20 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     const section = document.sections.get(entry.entry_id);
     if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
-    const citations = section.text.split('\n').filter(line => line.startsWith('- 分册依据：'));
-    const figures = section.text.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
-    const troubleshooting = section.text.split('\n').filter(line => line.startsWith('- 分册故障表：'));
-    const primaryText = citations.length || figures.length || troubleshooting.length ? section.text.split('\n')
-      .filter(line => !/^- 分册(?:依据|图表查值|图表边界|故障表)：/.test(line)).join('\n').trim() : section.text;
+    const citations: string[] = [];
+    const figures: string[] = [];
+    const troubleshooting: string[] = [];
+    let primaryText = section.text;
+    if (entry.edition_evidence !== undefined || primaryText.includes('- 分册')) {
+      const mainLines: string[] = [];
+      for (const line of primaryText.split('\n')) {
+        if (line.startsWith('- 分册依据：')) citations.push(line);
+        else if (/^- 分册图表(?:查值|边界)：/.test(line)) figures.push(line);
+        else if (line.startsWith('- 分册故障表：')) troubleshooting.push(line);
+        else mainLines.push(line);
+      }
+      if (citations.length || figures.length || troubleshooting.length) primaryText = mainLines.join('\n').trim();
+    }
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
     const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
