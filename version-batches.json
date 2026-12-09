@@ -3157,6 +3157,13 @@
       "base": "4.1.304",
       "version": "4.1.305",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-back-index-134-aliases-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.305",
+      "version": "4.1.306",
+      "date": "2026-12-09"
     }
   ]
 }
