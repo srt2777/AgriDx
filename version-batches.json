@@ -3374,6 +3374,13 @@
       "base": "4.1.335",
       "version": "4.1.336",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-export-a9-shared-fault-pages-20261209",
+      "kind": "knowledge",
+      "base": "4.1.336",
+      "version": "4.1.337",
+      "date": "2026-12-09"
     }
   ]
 }
