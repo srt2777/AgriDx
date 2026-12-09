@@ -3416,6 +3416,13 @@
       "base": "4.1.341",
       "version": "4.1.342",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-directdrive-large-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.342",
+      "version": "4.1.343",
+      "date": "2026-12-09"
     }
   ]
 }
