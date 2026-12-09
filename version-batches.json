@@ -3213,6 +3213,13 @@
       "base": "4.1.312",
       "version": "4.1.313",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-eight-code-pages-20261209",
+      "kind": "knowledge",
+      "base": "4.1.313",
+      "version": "4.1.314",
+      "date": "2026-12-09"
     }
   ]
 }
