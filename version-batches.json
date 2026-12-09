@@ -3115,6 +3115,13 @@
       "base": "4.1.298",
       "version": "4.1.299",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-front-directory-133-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.299",
+      "version": "4.1.300",
+      "date": "2026-12-09"
     }
   ]
 }
