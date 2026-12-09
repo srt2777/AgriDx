@@ -3388,6 +3388,13 @@
       "base": "4.1.337",
       "version": "4.1.338",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-1023e-1026r-spec-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.338",
+      "version": "4.1.339",
+      "date": "2026-12-09"
     }
   ]
 }

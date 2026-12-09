@@ -1,0 +1,2121 @@
+{
+  "base_main": "69eb0a95b2739d8432f7227e04e079f69bdf7c3d",
+  "batch_base": "6a7038f623d52dca71784dea237a4a47eaab6984",
+  "source_id": "SRC-JD-1023E-OMLVU25251",
+  "manual_sha256": "5defc2508a3b7d61d5239faf1725d4b0e4bbd26ddfcd68fef313d56f39d860aa",
+  "manual_pdf_pages": 92,
+  "split_parents": 9,
+  "independently_queryable": 52,
+  "page_counts": {
+    "82": 22,
+    "83": 16,
+    "84": 14
+  },
+  "newly_split_pages": 0,
+  "resulting_formal": 89365,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S01",
+      "parents": [
+        "KB-JD-1023E-226"
+      ],
+      "section": "Engine / Model 1023E",
+      "models": [
+        "1023E"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Model Number 3TNM72"
+      ],
+      "matched_raw_value": "3TNM72",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S02",
+      "parents": [
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1026R",
+      "models": [
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Model Number 3TNV76"
+      ],
+      "matched_raw_value": "3TNV76",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S03",
+      "parents": [
+        "KB-JD-1023E-226"
+      ],
+      "section": "Engine / Model 1023E",
+      "models": [
+        "1023E"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Engine Power1 at 3200 engine rpm 16.5 kW (22.4 hp2)"
+      ],
+      "matched_raw_value": "16.5 kW",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S04",
+      "parents": [
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1026R",
+      "models": [
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Engine Power1 at 3200 engine rpm 18.5 kW (25.2 hp2)"
+      ],
+      "matched_raw_value": "18.5 kW",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S05",
+      "parents": [
+        "KB-JD-1023E-226"
+      ],
+      "section": "Engine / Model 1023E",
+      "models": [
+        "1023E"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "PTO Horsepower 11.4 kW (15.3 hp)"
+      ],
+      "matched_raw_value": "11.4 kW",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S06",
+      "parents": [
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1026R",
+      "models": [
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "PTO Horsepower 13.4 kW (18.0 hp)"
+      ],
+      "matched_raw_value": "13.4 kW",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S07",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Manufacturer Yanmar",
+        "Manufacturer Yanmar"
+      ],
+      "matched_raw_value": "Yanmar",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S08",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Type Diesel",
+        "Type Diesel"
+      ],
+      "matched_raw_value": "Diesel",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S09",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Cylinders Three",
+        "Cylinders Three"
+      ],
+      "matched_raw_value": "Three",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S10",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Rated Engine Speed 3200 rpm",
+        "Rated Engine Speed 3200 rpm"
+      ],
+      "matched_raw_value": "3200 rpm",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S11",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Operating Range 1575 - 3370 rpm",
+        "Operating Range 1575 - 3370 rpm"
+      ],
+      "matched_raw_value": "1575 - 3370 rpm",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S12",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Cooling Type Liquid",
+        "Cooling Type Liquid"
+      ],
+      "matched_raw_value": "Liquid",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S13",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Oil Filter Standard Single Element",
+        "Oil Filter Standard Single Element"
+      ],
+      "matched_raw_value": "Standard Single Element",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S14",
+      "parents": [
+        "KB-JD-1023E-226",
+        "KB-JD-1026R-006"
+      ],
+      "section": "Engine / Model 1023E and Model 1026R",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Air Cleaner Dry Type, Two Stage",
+        "Air Cleaner Dry Type, Two Stage"
+      ],
+      "matched_raw_value": "Dry Type, Two Stage",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S15",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Type 2 Range Hydrostatic"
+      ],
+      "matched_raw_value": "2 Range Hydrostatic",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S16",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Number of Speeds Infinite"
+      ],
+      "matched_raw_value": "Infinite",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S17",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Mechanical Front Wheel Drive (MFWD) Standard"
+      ],
+      "matched_raw_value": "Standard",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S18",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "MFWD Capability All Ranges"
+      ],
+      "matched_raw_value": "All Ranges",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S19",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "MFWD Engagement On The Go"
+      ],
+      "matched_raw_value": "On The Go",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S20",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Final Drive Spur Gear"
+      ],
+      "matched_raw_value": "Spur Gear",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S21",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Rear Axle Capacity (Continuous) 715 kg (1576 lb)"
+      ],
+      "matched_raw_value": "715 kg",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P82-S22",
+      "parents": [
+        "KB-JD-1023E-227"
+      ],
+      "section": "Drivetrain",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 82,
+      "printed_page": 78,
+      "original_rows": [
+        "Front Axle Capacity (Continuous) 612 kg (1349 lb)"
+      ],
+      "matched_raw_value": "612 kg",
+      "page_image_sha256": "1ee50035039ab0b86ee13b1c795cbd56fc6ec8320c26155b43c07d20dcae183a"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S01",
+      "parents": [
+        "KB-JD-1023E-228"
+      ],
+      "section": "Electrical System",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Type 12 Volt"
+      ],
+      "matched_raw_value": "12 Volt",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S02",
+      "parents": [
+        "KB-JD-1023E-228"
+      ],
+      "section": "Electrical System",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Battery Size 500 Cold Cranking Amps @ -18°C (0°F)"
+      ],
+      "matched_raw_value": "500 Cold Cranking Amps @ -18°C",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S03",
+      "parents": [
+        "KB-JD-1023E-228"
+      ],
+      "section": "Electrical System",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Alternator 40 amp"
+      ],
+      "matched_raw_value": "40 amp",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S04",
+      "parents": [
+        "KB-JD-1023E-229"
+      ],
+      "section": "Front Wheels and Tires",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Standard 18x8.5-10 R4"
+      ],
+      "matched_raw_value": "18x8.5-10 R4",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S05",
+      "parents": [
+        "KB-JD-1023E-229"
+      ],
+      "section": "Front Wheels and Tires",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Optional 18x8.5-10 R3"
+      ],
+      "matched_raw_value": "18x8.5-10 R3",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S06",
+      "parents": [
+        "KB-JD-1023E-229"
+      ],
+      "section": "Rear Wheels and Tires",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Standard 26x12.00-12 R4"
+      ],
+      "matched_raw_value": "26x12.00-12 R4",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S07",
+      "parents": [
+        "KB-JD-1023E-229"
+      ],
+      "section": "Rear Wheels and Tires",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Optional 26x12.00-12 R3"
+      ],
+      "matched_raw_value": "26x12.00-12 R3",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S08",
+      "parents": [
+        "KB-JD-1023E-229"
+      ],
+      "section": "Front Tire Inflation Pressures (Maximum)",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "18x8.5-10 R4 152 kPa (22 psi)",
+        "18x8.5-10 R3 152 kPa (22 psi)"
+      ],
+      "matched_raw_value": "152 kPa (22 psi)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S09",
+      "parents": [
+        "KB-JD-1023E-229"
+      ],
+      "section": "Rear Tire Inflation Pressures (Maximum)",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "26x12.00-12 R4 138 kPa (20 psi)",
+        "26x12.00-12 R3 138 kPa (20 psi)"
+      ],
+      "matched_raw_value": "138 kPa (20 psi)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S10",
+      "parents": [
+        "KB-JD-1023E-230"
+      ],
+      "section": "Fluid Capacities",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Fuel Tank 21.2 L (5.6 gal)"
+      ],
+      "matched_raw_value": "21.2 L (5.6 gal)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S11",
+      "parents": [
+        "KB-JD-1023E-230"
+      ],
+      "section": "Fluid Capacities",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Cooling System 3.7 L (3.9 qt)"
+      ],
+      "matched_raw_value": "3.7 L (3.9 qt)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S12",
+      "parents": [
+        "KB-JD-1023E-230"
+      ],
+      "section": "Fluid Capacities",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Crankcase with Filter 2.7 L (2.9 qt)"
+      ],
+      "matched_raw_value": "2.7 L (2.9 qt)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S13",
+      "parents": [
+        "KB-JD-1023E-230"
+      ],
+      "section": "Fluid Capacities",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Transmission and Hydraulic System 12.3 L (13 qt)"
+      ],
+      "matched_raw_value": "12.3 L (13 qt)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S14",
+      "parents": [
+        "KB-JD-1023E-230"
+      ],
+      "section": "Fluid Capacities",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Front Axle 2.8 L (3.0 qt)"
+      ],
+      "matched_raw_value": "2.8 L (3.0 qt)",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S15",
+      "parents": [
+        "KB-JD-1023E-231"
+      ],
+      "section": "Ground Speeds",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Forward and Reverse - Range High 0-14.6 km/h (0-9.1 mph)"
+      ],
+      "matched_raw_value": "0-14.6 km/h",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P83-S16",
+      "parents": [
+        "KB-JD-1023E-231"
+      ],
+      "section": "Ground Speeds",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 83,
+      "printed_page": 79,
+      "original_rows": [
+        "Forward and Reverse - Range Low 0-6.6 km/h (0-4.1 mph)"
+      ],
+      "matched_raw_value": "0-6.6 km/h",
+      "page_image_sha256": "aea59f14bb2aa9062c17746b62bfc4cefe99a0c84a5c47eca2b105f3a37cd1d2"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S01",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Dimensions",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Wheelbase 1450 mm (57.1 in.)"
+      ],
+      "matched_raw_value": "1450 mm (57.1 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S02",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Dimensions",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Overall Length with 3-point Hitch 2605 mm (102.6 in.)"
+      ],
+      "matched_raw_value": "2605 mm (102.6 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S03",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Dimensions",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Overall Width 1202 mm (47.3 in.)"
+      ],
+      "matched_raw_value": "1202 mm (47.3 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S04",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Tread Width",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Front 918 mm (36.1 in.)"
+      ],
+      "matched_raw_value": "918 mm (36.1 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S05",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Tread Width",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Rear 895 mm (35.2 in.)"
+      ],
+      "matched_raw_value": "895 mm (35.2 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S06",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Height From Ground",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "To Top of Hood (R3 Tires) 1061 mm (42 in.)"
+      ],
+      "matched_raw_value": "1061 mm (42 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S07",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Height From Ground",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "To Top of ROPS 2190 mm (86.2 in.)"
+      ],
+      "matched_raw_value": "2190 mm (86.2 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S08",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Ground Clearance",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Front Axle 195 mm (7.7 in.)"
+      ],
+      "matched_raw_value": "195 mm (7.7 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S09",
+      "parents": [
+        "KB-JD-1023E-232"
+      ],
+      "section": "Turning Radius",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "MFWD Off 2256 mm (88.8 in.)"
+      ],
+      "matched_raw_value": "2256 mm (88.8 in.)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S10",
+      "parents": [
+        "KB-JD-1023E-233"
+      ],
+      "section": "Weight",
+      "models": [
+        "1023E"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "1023E 610 kg (1345 lb)"
+      ],
+      "matched_raw_value": "610 kg (1345 lb)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S11",
+      "parents": [
+        "KB-JD-1023E-233"
+      ],
+      "section": "Weight",
+      "models": [
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "1026R 655 kg (1444 lb)"
+      ],
+      "matched_raw_value": "655 kg (1444 lb)",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S12",
+      "parents": [
+        "KB-JD-1023E-233"
+      ],
+      "section": "3-Point Hitch",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Type Limited Category 1"
+      ],
+      "matched_raw_value": "Limited Category 1",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S13",
+      "parents": [
+        "KB-JD-1023E-233"
+      ],
+      "section": "3-Point Hitch",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Lift Capacity-61 cm (24 in.) behind link arms 309 kg (681 lb)"
+      ],
+      "matched_raw_value": "309 kg",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU25251-A4-P84-S14",
+      "parents": [
+        "KB-JD-1023E-233"
+      ],
+      "section": "3-Point Hitch",
+      "models": [
+        "1023E",
+        "1026R"
+      ],
+      "pdf_page": 84,
+      "printed_page": 80,
+      "original_rows": [
+        "Lift Capacity-at link ends 650 kg (1433 lb)"
+      ],
+      "matched_raw_value": "650 kg",
+      "page_image_sha256": "6addb00875dc8d3d6fcf33c5a52acc67d80166ca086847322c35ec65ecb71fc8"
+    }
+  ],
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S01",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机型号哪个型号？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S02",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机型号哪个型号？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S03",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。额定发动机功率多少千瓦？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S04",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。额定发动机功率多少千瓦？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S05",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。动力输出轴功率多少千瓦？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S06",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。动力输出轴功率多少千瓦？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S07",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机制造商哪家生产？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S07",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机制造商哪家生产？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S08",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机燃料类型什么燃料？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S08",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机燃料类型什么燃料？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S09",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机气缸数有几个缸？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S09",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机气缸数有几个缸？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S10",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机额定转速多少转？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S10",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机额定转速多少转？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S11",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机运行转速范围多少转？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S11",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机运行转速范围多少转？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S12",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机冷却型式液冷还是风冷？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S12",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机冷却型式液冷还是风冷？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S13",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机油滤清器滤芯形式几个滤芯？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S13",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机油滤清器滤芯形式几个滤芯？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S14",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机空气滤清器形式干式还是湿式？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S14",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机空气滤清器形式干式还是湿式？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S15",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。变速箱类型什么类型？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S15",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。变速箱类型什么类型？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S16",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。静液压变速箱调速方式是不是无级？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S16",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。静液压变速箱调速方式是不是无级？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S17",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机械前轮驱动配置是标配吗？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S17",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机械前轮驱动配置是标配吗？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S18",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机械前轮驱动适用速度范围所有挡都能用吗？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S18",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机械前轮驱动适用速度范围所有挡都能用吗？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S19",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机械前轮驱动接合规格规格怎么写？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S19",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。机械前轮驱动接合规格规格怎么写？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S20",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。终传动齿轮类型哪种齿轮？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S20",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。终传动齿轮类型哪种齿轮？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S21",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。后桥持续承载额定值多少千克？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S21",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。后桥持续承载额定值多少千克？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S22",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前桥持续承载额定值多少千克？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P82-S22",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前桥持续承载额定值多少千克？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S01",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。电气系统标称电压多少伏？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S01",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。电气系统标称电压多少伏？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S02",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。蓄电池冷启动电流多少安？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S02",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。蓄电池冷启动电流多少安？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S03",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。交流发电机额定电流多少安？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S03",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。交流发电机额定电流多少安？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S04",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。标准前轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S04",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。标准前轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S05",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。选装前轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S05",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。选装前轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S06",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。标准后轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S06",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。标准后轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S07",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。选装后轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S07",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。选装后轮胎规格什么规格？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S08",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前胎最高充气压力多少千帕？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S08",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前胎最高充气压力多少千帕？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S09",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。后胎最高充气压力多少千帕？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S09",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。后胎最高充气压力多少千帕？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S10",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。燃油箱容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S10",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。燃油箱容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S11",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。冷却系统容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S11",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。冷却系统容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S12",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。带滤清器的曲轴箱容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S12",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。带滤清器的曲轴箱容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S13",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。变速箱与液压系统总容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S13",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。变速箱与液压系统总容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S14",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前桥油液容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S14",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前桥油液容量多少升？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S15",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。技术规格表的高速挡地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S15",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。技术规格表的高速挡地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S16",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。技术规格表的低速挡地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P83-S16",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。技术规格表的低速挡地面速度是多少公里每小时？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S01",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。轴距多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S01",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。轴距多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S02",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。带三点悬挂的整机总长多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S02",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。带三点悬挂的整机总长多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S03",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。整机总宽多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S03",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。整机总宽多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S04",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前轮距多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S04",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前轮距多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S05",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。后轮距多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S05",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。后轮距多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S06",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机罩顶离地高度多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S06",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。发动机罩顶离地高度多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S07",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。防翻架顶部离地高度多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S07",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。防翻架顶部离地高度多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S08",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前桥离地间隙多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S08",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。前桥离地间隙多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S09",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。关闭机械前驱时转弯半径多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S09",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。关闭机械前驱时转弯半径多少毫米？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S10",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。本机为防翻架（ROPS）结构，装有三点悬挂，使用标准 R4 胎并计入全部油液。整机重量多少公斤？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S11",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。本机为防翻架（ROPS）结构，装有三点悬挂，使用标准 R4 胎并计入全部油液。整机重量多少公斤？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S12",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。规格表写的三点悬挂是什么类型？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S12",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。规格表写的三点悬挂是什么类型？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S13",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。连杆臂后方61厘米的悬挂提升能力多少公斤？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S13",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。连杆臂后方61厘米的悬挂提升能力多少公斤？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S14",
+      "model": "1023E",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。连杆端点的悬挂提升能力多少公斤？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    },
+    {
+      "id": "KB-JD-OMLVU25251-A4-P84-S14",
+      "model": "1026R",
+      "query": "随车手册 OMLVU25251 A4，整机序列号 210001。连杆端点的悬挂提升能力多少公斤？",
+      "pass": true,
+      "retrieved": true,
+      "answer": true,
+      "citation": true,
+      "rejected": true,
+      "wrongManual": true,
+      "wrongIssue": true
+    }
+  ],
+  "agent_check_count": 96,
+  "automatic_review": "通过",
+  "regression_tests_passed": 60
+}
