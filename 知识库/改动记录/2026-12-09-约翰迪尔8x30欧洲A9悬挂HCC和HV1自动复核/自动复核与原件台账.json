@@ -1,0 +1,2302 @@
+{
+  "independent_new": 51,
+  "fully_split_pages": 2,
+  "blank_treatment_cells": 5,
+  "resulting_formal": 88343,
+  "resulting_sources": 499,
+  "page_proof": {
+    "348": {
+      "physical_page": 348,
+      "printed_page": "130-14",
+      "printed_pn": 348,
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "5b95e998fec27dc09c992176134124eb998ed46a5067c363e68b9f66a1d711ba",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P348-H001",
+        "KB-JD-8X30-OMAR287594-A9-P348-H002",
+        "KB-JD-8X30-OMAR287594-A9-P348-H003",
+        "KB-JD-8X30-OMAR287594-A9-P348-H004",
+        "KB-JD-8X30-OMAR287594-A9-P348-H005",
+        "KB-JD-8X30-OMAR287594-A9-P348-H006",
+        "KB-JD-8X30-OMAR287594-A9-P348-H007",
+        "KB-JD-8X30-OMAR287594-A9-P348-H008",
+        "KB-JD-8X30-OMAR287594-A9-P348-H009",
+        "KB-JD-8X30-OMAR287594-A9-P348-H010",
+        "KB-JD-8X30-OMAR287594-A9-P348-H011",
+        "KB-JD-8X30-OMAR287594-A9-P348-H012",
+        "KB-JD-8X30-OMAR287594-A9-P348-H013",
+        "KB-JD-8X30-OMAR287594-A9-P348-H014",
+        "KB-JD-8X30-OMAR287594-A9-P348-H015",
+        "KB-JD-8X30-OMAR287594-A9-P348-H016",
+        "KB-JD-8X30-OMAR287594-A9-P348-H017",
+        "KB-JD-8X30-OMAR287594-A9-P348-H018",
+        "KB-JD-8X30-OMAR287594-A9-P348-H019",
+        "KB-JD-8X30-OMAR287594-A9-P348-H020",
+        "KB-JD-8X30-OMAR287594-A9-P348-H021",
+        "KB-JD-8X30-OMAR287594-A9-P348-H022",
+        "KB-JD-8X30-OMAR287594-A9-P348-H023",
+        "KB-JD-8X30-OMAR287594-A9-P348-H024",
+        "KB-JD-8X30-OMAR287594-A9-P348-H025",
+        "KB-JD-8X30-OMAR287594-A9-P348-H026",
+        "KB-JD-8X30-OMAR287594-A9-P348-H027",
+        "KB-JD-8X30-OMAR287594-A9-P348-H028",
+        "KB-JD-8X30-OMAR287594-A9-P348-H029",
+        "KB-JD-8X30-OMAR287594-A9-P348-H030",
+        "KB-JD-8X30-OMAR287594-A9-P348-H031",
+        "KB-JD-8X30-OMAR287594-A9-P348-H032",
+        "KB-JD-8X30-OMAR287594-A9-P348-H033",
+        "KB-JD-8X30-OMAR287594-A9-P348-H034",
+        "KB-JD-8X30-OMAR287594-A9-P348-H035",
+        "KB-JD-8X30-OMAR287594-A9-P348-H036",
+        "KB-JD-8X30-OMAR287594-A9-P348-H037",
+        "KB-JD-8X30-OMAR287594-A9-P348-H038",
+        "KB-JD-8X30-OMAR287594-A9-P348-H039",
+        "KB-JD-8X30-OMAR287594-A9-P348-H040"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H002",
+          "code": "HCC 158.04",
+          "raw": "HCC 000158.04",
+          "source_group": [
+            "HCC 000158.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Switched Supply Voltage Low. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 受开关控制的电源电压低。原表列目视检查蓄电池与发电机周边有无损伤或杂物堆积，再尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              134.1233367919922,
+              103.75277328491211,
+              163.3119888305664
+            ],
+            [
+              103.75277328491211,
+              134.1233367919922,
+              224.37672424316406,
+              163.3119888305664
+            ],
+            [
+              224.37672424316406,
+              134.1233367919922,
+              537.376953125,
+              163.3119888305664
+            ]
+          ],
+          "raster_sha256": "acb895622cf215b89877ae0122f093ceea251004a10447f651591278d23c2123"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H003",
+          "code": "HCC 168.04",
+          "raw": "HCC 000168.04",
+          "source_group": [
+            "HCC 000168.04"
+          ],
+          "display": "Electrical System",
+          "treatment": "HCC Unswitched Supply Voltage Low. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "translated_label": "电气系统",
+          "answer": "HCC 常供电源电压低。原表列目视检查蓄电池与发电机周边有无损伤或杂物堆积，并检查 F30 熔断器。报码仍在时尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              163.3119888305664,
+              103.75277328491211,
+              192.50064849853516
+            ],
+            [
+              103.75277328491211,
+              163.3119888305664,
+              224.37672424316406,
+              192.50064849853516
+            ],
+            [
+              224.37672424316406,
+              163.3119888305664,
+              537.376953125,
+              192.50064849853516
+            ]
+          ],
+          "raster_sha256": "93e4ee7f26be8a97835d293dce40eb35c6ce4329d9f147b31c5e6d2035a86cf2"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H004",
+          "code": "HCC 190.02",
+          "raw": "HCC 000190.02",
+          "source_group": [
+            "HCC 000190.02"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Calibration Fault/Engine Speed Low. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂校准故障或发动机转速低。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              192.50064849853516,
+              103.75277328491211,
+              213.17066955566406
+            ],
+            [
+              103.75277328491211,
+              192.50064849853516,
+              224.37672424316406,
+              213.17066955566406
+            ],
+            [
+              224.37672424316406,
+              192.50064849853516,
+              537.376953125,
+              213.17066955566406
+            ]
+          ],
+          "raster_sha256": "49dce676423dc22884ca08ee3a5f9bce582c75d8ccd899161dbc05868aac6295"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H005",
+          "code": "HCC 629.12",
+          "raw": "HCC 000629.12",
+          "source_group": [
+            "HCC 000629.12"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 控制单元故障。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              213.17066955566406,
+              103.75277328491211,
+              225.3230438232422
+            ],
+            [
+              103.75277328491211,
+              213.17066955566406,
+              224.37672424316406,
+              225.3230438232422
+            ],
+            [
+              224.37672424316406,
+              213.17066955566406,
+              537.376953125,
+              225.3230438232422
+            ]
+          ],
+          "raster_sha256": "cf2cc17bc64a7d4541170aed3f32b4bb0ddd135b89f40fdf38f89e92810e2956"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H006",
+          "code": "HCC 630.13",
+          "raw": "HCC 000630.13",
+          "source_group": [
+            "HCC 000630.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂尚未校准。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              225.3230438232422,
+              103.75277328491211,
+              237.47634887695312
+            ],
+            [
+              103.75277328491211,
+              225.3230438232422,
+              224.37672424316406,
+              237.47634887695312
+            ],
+            [
+              224.37672424316406,
+              225.3230438232422,
+              537.376953125,
+              237.47634887695312
+            ]
+          ],
+          "raster_sha256": "ded08fc4c594310c033389f71189c20bf04e35100b9347386659426015c19e24"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H007",
+          "code": "HCC 1079.03",
+          "raw": "HCC 001079.03",
+          "source_group": [
+            "HCC 001079.03",
+            "HCC 001079.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 传感器供电电压异常。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              237.47634887695312,
+              103.75277328491211,
+              258.14637756347656
+            ],
+            [
+              103.75277328491211,
+              237.47634887695312,
+              224.37672424316406,
+              258.14637756347656
+            ],
+            [
+              224.37672424316406,
+              237.47634887695312,
+              537.376953125,
+              258.14637756347656
+            ]
+          ],
+          "raster_sha256": "b6e835e8140e4c8f6616f3dd1b1e211d64caa69cfc08623e1aa206374c43be7d"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H008",
+          "code": "HCC 1079.04",
+          "raw": "HCC 001079.04",
+          "source_group": [
+            "HCC 001079.03",
+            "HCC 001079.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 传感器供电电压异常。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              237.47634887695312,
+              103.75277328491211,
+              258.14637756347656
+            ],
+            [
+              103.75277328491211,
+              237.47634887695312,
+              224.37672424316406,
+              258.14637756347656
+            ],
+            [
+              224.37672424316406,
+              237.47634887695312,
+              537.376953125,
+              258.14637756347656
+            ]
+          ],
+          "raster_sha256": "b6e835e8140e4c8f6616f3dd1b1e211d64caa69cfc08623e1aa206374c43be7d"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H009",
+          "code": "HCC 1638.02",
+          "raw": "HCC 001638.02",
+          "source_group": [
+            "HCC 001638.02"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Calibration Fault/Hydraulic Oil Temperature Low. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 校准故障或液压油温度低。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              258.14637756347656,
+              103.75277328491211,
+              278.81640625
+            ],
+            [
+              103.75277328491211,
+              258.14637756347656,
+              224.37672424316406,
+              278.81640625
+            ],
+            [
+              224.37672424316406,
+              258.14637756347656,
+              537.376953125,
+              278.81640625
+            ]
+          ],
+          "raster_sha256": "19ad6a3aa2af09bea9e79dce91addc940887769934b71852a53d644d33aae0c5"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H010",
+          "code": "HCC 1873.02",
+          "raw": "HCC 001873.02",
+          "source_group": [
+            "HCC 001873.02",
+            "HCC 001873.03",
+            "HCC 001873.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂位置传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              278.81640625,
+              103.75277328491211,
+              308.00506591796875
+            ],
+            [
+              103.75277328491211,
+              278.81640625,
+              224.37672424316406,
+              308.00506591796875
+            ],
+            [
+              224.37672424316406,
+              278.81640625,
+              537.376953125,
+              308.00506591796875
+            ]
+          ],
+          "raster_sha256": "33deee181ee4e09665c99ac9f6e31d578b482b98018a78d05a966934ade268b8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H011",
+          "code": "HCC 1873.03",
+          "raw": "HCC 001873.03",
+          "source_group": [
+            "HCC 001873.02",
+            "HCC 001873.03",
+            "HCC 001873.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂位置传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              278.81640625,
+              103.75277328491211,
+              308.00506591796875
+            ],
+            [
+              103.75277328491211,
+              278.81640625,
+              224.37672424316406,
+              308.00506591796875
+            ],
+            [
+              224.37672424316406,
+              278.81640625,
+              537.376953125,
+              308.00506591796875
+            ]
+          ],
+          "raster_sha256": "33deee181ee4e09665c99ac9f6e31d578b482b98018a78d05a966934ade268b8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H012",
+          "code": "HCC 1873.04",
+          "raw": "HCC 001873.04",
+          "source_group": [
+            "HCC 001873.02",
+            "HCC 001873.03",
+            "HCC 001873.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂位置传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              278.81640625,
+              103.75277328491211,
+              308.00506591796875
+            ],
+            [
+              103.75277328491211,
+              278.81640625,
+              224.37672424316406,
+              308.00506591796875
+            ],
+            [
+              224.37672424316406,
+              278.81640625,
+              537.376953125,
+              308.00506591796875
+            ]
+          ],
+          "raster_sha256": "33deee181ee4e09665c99ac9f6e31d578b482b98018a78d05a966934ade268b8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H013",
+          "code": "HCC 1873.13",
+          "raw": "HCC 001873.13",
+          "source_group": [
+            "HCC 001873.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Calibration Fault/Rear Hitch Position Sensor Circuit. Have your John Deere dealer calibrate hitch as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 校准故障或后悬挂位置传感器电路故障。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              308.00506591796875,
+              103.75277328491211,
+              328.6760559082031
+            ],
+            [
+              103.75277328491211,
+              308.00506591796875,
+              224.37672424316406,
+              328.6760559082031
+            ],
+            [
+              224.37672424316406,
+              308.00506591796875,
+              537.376953125,
+              328.6760559082031
+            ]
+          ],
+          "raster_sha256": "d4aa859555a36bbb4020f24a8eeb2e6e626eee0a615a77e9bc5ff27cd01d5d3f"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H014",
+          "code": "HCC 1881.03",
+          "raw": "HCC 001881.03",
+          "source_group": [
+            "HCC 001881.03",
+            "HCC 001881.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Draft Sensor Circuit Voltage Problem. May have manual switch control. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂牵引阻力传感器电路电压异常。原表说明手动开关可能仍可控制。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              328.6760559082031,
+              103.75277328491211,
+              349.34608459472656
+            ],
+            [
+              103.75277328491211,
+              328.6760559082031,
+              224.37672424316406,
+              349.34608459472656
+            ],
+            [
+              224.37672424316406,
+              328.6760559082031,
+              537.376953125,
+              349.34608459472656
+            ]
+          ],
+          "raster_sha256": "8fdfcf8613e821264dc3732a316d2af4170a4ab5b0a82e5ffcf546dd82eb67d4"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H015",
+          "code": "HCC 1881.04",
+          "raw": "HCC 001881.04",
+          "source_group": [
+            "HCC 001881.03",
+            "HCC 001881.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Draft Sensor Circuit Voltage Problem. May have manual switch control. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂牵引阻力传感器电路电压异常。原表说明手动开关可能仍可控制。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              328.6760559082031,
+              103.75277328491211,
+              349.34608459472656
+            ],
+            [
+              103.75277328491211,
+              328.6760559082031,
+              224.37672424316406,
+              349.34608459472656
+            ],
+            [
+              224.37672424316406,
+              328.6760559082031,
+              537.376953125,
+              349.34608459472656
+            ]
+          ],
+          "raster_sha256": "8fdfcf8613e821264dc3732a316d2af4170a4ab5b0a82e5ffcf546dd82eb67d4"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H016",
+          "code": "HCC 1881.13",
+          "raw": "HCC 001881.13",
+          "source_group": [
+            "HCC 001881.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Calibration Fault/Rear Hitch Draft Sensor Circuit. May still have manual switch control. Have your John Deere dealer calibrate hitch as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 校准故障或后悬挂牵引阻力传感器电路故障。原表说明手动开关可能仍可控制。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              349.34608459472656,
+              103.75277328491211,
+              370.01707458496094
+            ],
+            [
+              103.75277328491211,
+              349.34608459472656,
+              224.37672424316406,
+              370.01707458496094
+            ],
+            [
+              224.37672424316406,
+              349.34608459472656,
+              537.376953125,
+              370.01707458496094
+            ]
+          ],
+          "raster_sha256": "32748d581d66db29e2fc30ca251552ec9be934bb56be39c32d19fd29e38a5758"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H017",
+          "code": "HCC 2003.09",
+          "raw": "HCC 002003.09",
+          "source_group": [
+            "HCC 002003.09"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Vehicle Speed Update Fault. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "车速更新故障。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              370.01707458496094,
+              103.75277328491211,
+              382.16847229003906
+            ],
+            [
+              103.75277328491211,
+              370.01707458496094,
+              224.37672424316406,
+              382.16847229003906
+            ],
+            [
+              224.37672424316406,
+              370.01707458496094,
+              537.376953125,
+              382.16847229003906
+            ]
+          ],
+          "raster_sha256": "860932b3b76fd3dea8280b7b7a044d94d00ad96b53d7f6e5087deef855793fec"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H018",
+          "code": "HCC 2005.09",
+          "raw": "HCC 002005.09",
+          "source_group": [
+            "HCC 002005.09"
+          ],
+          "display": "Communication System",
+          "treatment": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "通信系统",
+          "answer": "缺少 ACU 消息。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              382.16847229003906,
+              103.75277328491211,
+              394.32176208496094
+            ],
+            [
+              103.75277328491211,
+              382.16847229003906,
+              224.37672424316406,
+              394.32176208496094
+            ],
+            [
+              224.37672424316406,
+              382.16847229003906,
+              537.376953125,
+              394.32176208496094
+            ]
+          ],
+          "raster_sha256": "2184d2b83fa961b59e5a9be9563244917582b6f081eb030df1d92ef51d4717fd"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H019",
+          "code": "HCC 2071.09",
+          "raw": "HCC 002071.9",
+          "source_group": [
+            "HCC 002071.9"
+          ],
+          "display": "Communication System",
+          "treatment": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "通信系统",
+          "answer": "缺少 CCU 消息。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              394.32176208496094,
+              103.75277328491211,
+              406.47413635253906
+            ],
+            [
+              103.75277328491211,
+              394.32176208496094,
+              224.37672424316406,
+              406.47413635253906
+            ],
+            [
+              224.37672424316406,
+              394.32176208496094,
+              537.376953125,
+              406.47413635253906
+            ]
+          ],
+          "raster_sha256": "5afd5a66fa3aeb6171a672769b4ce09c4315b330956da0a95eb6f03ad530495f"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H020",
+          "code": "HCC 2152.09",
+          "raw": "HCC 002152.9",
+          "source_group": [
+            "HCC 002152.9"
+          ],
+          "display": "Communication System",
+          "treatment": "HV1 Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "通信系统",
+          "answer": "缺少 HV1 消息。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              406.47413635253906,
+              103.75277328491211,
+              418.6265106201172
+            ],
+            [
+              103.75277328491211,
+              406.47413635253906,
+              224.37672424316406,
+              418.6265106201172
+            ],
+            [
+              224.37672424316406,
+              406.47413635253906,
+              537.376953125,
+              418.6265106201172
+            ]
+          ],
+          "raster_sha256": "b224f5834f53f12a41f65937a694f6e4dd1b40e10001e2b6a9a6eb6108b777b7"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H021",
+          "code": "HCC 2602.18",
+          "raw": "HCC 002602.18",
+          "source_group": [
+            "HCC 002602.18"
+          ],
+          "display": "Hydraulic System",
+          "treatment": "Hydraulic Oil Level Low. Check hydraulic oil level. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "translated_label": "液压系统",
+          "answer": "液压油液位低。按原厂方法检查液压油液位。报码仍在时尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              418.6265106201172,
+              103.75277328491211,
+              439.29652404785156
+            ],
+            [
+              103.75277328491211,
+              418.6265106201172,
+              224.37672424316406,
+              439.29652404785156
+            ],
+            [
+              224.37672424316406,
+              418.6265106201172,
+              537.376953125,
+              439.29652404785156
+            ]
+          ],
+          "raster_sha256": "070d9f49e2b23c53d7d45ad693211617ebbade31e6948b5435423f2856043283"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H022",
+          "code": "HCC 4084.18",
+          "raw": "HCC 004084.18",
+          "source_group": [
+            "HCC 004084.18"
+          ],
+          "display": "Spool Deflection Too Short",
+          "treatment": "Stored Code. Displayed when hitch lever is manipulated, key is on, but tractor is off. Clear codes and if this code returns, contact you John Deere dealer.",
+          "translated_label": "阀芯偏移不足",
+          "answer": "原表称这是已存储的报码，出现在钥匙接通、拖拉机未启动而拨动悬挂操纵杆时。原表列清除记录，若此报码再出现则联系约翰迪尔经销商。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              439.29652404785156,
+              103.75277328491211,
+              459.96656799316406
+            ],
+            [
+              103.75277328491211,
+              439.29652404785156,
+              224.37672424316406,
+              459.96656799316406
+            ],
+            [
+              224.37672424316406,
+              439.29652404785156,
+              537.376953125,
+              459.96656799316406
+            ]
+          ],
+          "raster_sha256": "306e09778d651839f89d9af14f54372779b68932b09e387eb6844cc9cfeeb9da"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H023",
+          "code": "HCC 521000.02",
+          "raw": "HCC 521000.02",
+          "source_group": [
+            "HCC 521000.02",
+            "HCC 521000.31"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch External Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂外部开关电路故障。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              459.96656799316406,
+              103.75277328491211,
+              480.63755798339844
+            ],
+            [
+              103.75277328491211,
+              459.96656799316406,
+              224.37672424316406,
+              480.63755798339844
+            ],
+            [
+              224.37672424316406,
+              459.96656799316406,
+              537.376953125,
+              480.63755798339844
+            ]
+          ],
+          "raster_sha256": "8975ae1cbc9c8f9b7ac9793cc0efa1d592a2ed9715fa0ee0f07d936db28f5b83"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H024",
+          "code": "HCC 521000.31",
+          "raw": "HCC 521000.31",
+          "source_group": [
+            "HCC 521000.02",
+            "HCC 521000.31"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch External Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂外部开关电路故障。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              459.96656799316406,
+              103.75277328491211,
+              480.63755798339844
+            ],
+            [
+              103.75277328491211,
+              459.96656799316406,
+              224.37672424316406,
+              480.63755798339844
+            ],
+            [
+              224.37672424316406,
+              459.96656799316406,
+              537.376953125,
+              480.63755798339844
+            ]
+          ],
+          "raster_sha256": "8975ae1cbc9c8f9b7ac9793cc0efa1d592a2ed9715fa0ee0f07d936db28f5b83"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H025",
+          "code": "HCC 521001.02",
+          "raw": "HCC 521001.02",
+          "source_group": [
+            "HCC 521001.02"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Calibration Fault/Rear Hitch Pressure Valve Gain. Have your John Deere dealer calibrate hitch as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 校准故障或后悬挂压力阀增益异常。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              480.63755798339844,
+              103.75277328491211,
+              501.3075714111328
+            ],
+            [
+              103.75277328491211,
+              480.63755798339844,
+              224.37672424316406,
+              501.3075714111328
+            ],
+            [
+              224.37672424316406,
+              480.63755798339844,
+              537.376953125,
+              501.3075714111328
+            ]
+          ],
+          "raster_sha256": "0b4c7d4e2834b742817d8aeea5340f1b51c39ed102707057ee23808945c00597"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H026",
+          "code": "HCC 521001.05",
+          "raw": "HCC 521001.05",
+          "source_group": [
+            "HCC 521001.05",
+            "HCC 521001.06"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Raise Valve Fault. Hitch will not raise. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂提升阀故障，悬挂不会提升。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              501.3075714111328,
+              103.75277328491211,
+              521.9785766601562
+            ],
+            [
+              103.75277328491211,
+              501.3075714111328,
+              224.37672424316406,
+              521.9785766601562
+            ],
+            [
+              224.37672424316406,
+              501.3075714111328,
+              537.376953125,
+              521.9785766601562
+            ]
+          ],
+          "raster_sha256": "bfc85f7d21b27cc050f7335404edf6728d849ee0499c22750e51a74c562615e0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H027",
+          "code": "HCC 521001.06",
+          "raw": "HCC 521001.06",
+          "source_group": [
+            "HCC 521001.05",
+            "HCC 521001.06"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Raise Valve Fault. Hitch will not raise. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂提升阀故障，悬挂不会提升。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              501.3075714111328,
+              103.75277328491211,
+              521.9785766601562
+            ],
+            [
+              103.75277328491211,
+              501.3075714111328,
+              224.37672424316406,
+              521.9785766601562
+            ],
+            [
+              224.37672424316406,
+              501.3075714111328,
+              537.376953125,
+              521.9785766601562
+            ]
+          ],
+          "raster_sha256": "bfc85f7d21b27cc050f7335404edf6728d849ee0499c22750e51a74c562615e0"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H028",
+          "code": "HCC 521001.07",
+          "raw": "HCC 521001.07",
+          "source_group": [
+            "HCC 521001.07",
+            "HCC 521001.11",
+            "HCC 521001.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Hitch Raise Valve Fault. Raise valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "悬挂提升阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              521.9785766601562,
+              103.75277328491211,
+              551.166259765625
+            ],
+            [
+              103.75277328491211,
+              521.9785766601562,
+              224.37672424316406,
+              551.166259765625
+            ],
+            [
+              224.37672424316406,
+              521.9785766601562,
+              537.376953125,
+              551.166259765625
+            ]
+          ],
+          "raster_sha256": "3c00174d40ab0023b65d09be323f6ceee82af8a33bc9edbe96903bf2574c9c90"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H029",
+          "code": "HCC 521001.11",
+          "raw": "HCC 521001.11",
+          "source_group": [
+            "HCC 521001.07",
+            "HCC 521001.11",
+            "HCC 521001.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Hitch Raise Valve Fault. Raise valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "悬挂提升阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              521.9785766601562,
+              103.75277328491211,
+              551.166259765625
+            ],
+            [
+              103.75277328491211,
+              521.9785766601562,
+              224.37672424316406,
+              551.166259765625
+            ],
+            [
+              224.37672424316406,
+              521.9785766601562,
+              537.376953125,
+              551.166259765625
+            ]
+          ],
+          "raster_sha256": "3c00174d40ab0023b65d09be323f6ceee82af8a33bc9edbe96903bf2574c9c90"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H030",
+          "code": "HCC 521001.13",
+          "raw": "HCC 521001.13",
+          "source_group": [
+            "HCC 521001.07",
+            "HCC 521001.11",
+            "HCC 521001.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Hitch Raise Valve Fault. Raise valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "悬挂提升阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              521.9785766601562,
+              103.75277328491211,
+              551.166259765625
+            ],
+            [
+              103.75277328491211,
+              521.9785766601562,
+              224.37672424316406,
+              551.166259765625
+            ],
+            [
+              224.37672424316406,
+              521.9785766601562,
+              537.376953125,
+              551.166259765625
+            ]
+          ],
+          "raster_sha256": "3c00174d40ab0023b65d09be323f6ceee82af8a33bc9edbe96903bf2574c9c90"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H031",
+          "code": "HCC 521002.05",
+          "raw": "HCC 521002.05",
+          "source_group": [
+            "HCC 521002.05",
+            "HCC 521002.06"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Lower Valve Fault. Hitch will not lower. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂下降阀故障，悬挂不会下降。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              551.166259765625,
+              103.75277328491211,
+              571.8372192382812
+            ],
+            [
+              103.75277328491211,
+              551.166259765625,
+              224.37672424316406,
+              571.8372192382812
+            ],
+            [
+              224.37672424316406,
+              551.166259765625,
+              537.376953125,
+              571.8372192382812
+            ]
+          ],
+          "raster_sha256": "88d940f264b05f03ec34a528d5786a7a871940ef91f9f1016e0383b43f6fdbfe"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H032",
+          "code": "HCC 521002.06",
+          "raw": "HCC 521002.06",
+          "source_group": [
+            "HCC 521002.05",
+            "HCC 521002.06"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Lower Valve Fault. Hitch will not lower. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂下降阀故障，悬挂不会下降。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              551.166259765625,
+              103.75277328491211,
+              571.8372192382812
+            ],
+            [
+              103.75277328491211,
+              551.166259765625,
+              224.37672424316406,
+              571.8372192382812
+            ],
+            [
+              224.37672424316406,
+              551.166259765625,
+              537.376953125,
+              571.8372192382812
+            ]
+          ],
+          "raster_sha256": "88d940f264b05f03ec34a528d5786a7a871940ef91f9f1016e0383b43f6fdbfe"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H033",
+          "code": "HCC 521002.07",
+          "raw": "HCC 521002.07",
+          "source_group": [
+            "HCC 521002.07",
+            "HCC 521002.11",
+            "HCC 521002.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Return Valve Fault. Return valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂回油阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              571.8372192382812,
+              103.75277328491211,
+              601.0259094238281
+            ],
+            [
+              103.75277328491211,
+              571.8372192382812,
+              224.37672424316406,
+              601.0259094238281
+            ],
+            [
+              224.37672424316406,
+              571.8372192382812,
+              537.376953125,
+              601.0259094238281
+            ]
+          ],
+          "raster_sha256": "c7fc2403e2fc6cff206aa3b2b2720ec53e16ddb1a6d73ada02afd62018803973"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H034",
+          "code": "HCC 521002.11",
+          "raw": "HCC 521002.11",
+          "source_group": [
+            "HCC 521002.07",
+            "HCC 521002.11",
+            "HCC 521002.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Return Valve Fault. Return valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂回油阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              571.8372192382812,
+              103.75277328491211,
+              601.0259094238281
+            ],
+            [
+              103.75277328491211,
+              571.8372192382812,
+              224.37672424316406,
+              601.0259094238281
+            ],
+            [
+              224.37672424316406,
+              571.8372192382812,
+              537.376953125,
+              601.0259094238281
+            ]
+          ],
+          "raster_sha256": "c7fc2403e2fc6cff206aa3b2b2720ec53e16ddb1a6d73ada02afd62018803973"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H035",
+          "code": "HCC 521002.13",
+          "raw": "HCC 521002.13",
+          "source_group": [
+            "HCC 521002.07",
+            "HCC 521002.11",
+            "HCC 521002.13"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Rear Hitch Return Valve Fault. Return valve not calibrated. Hitch will work in manual mode. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "后悬挂回油阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              571.8372192382812,
+              103.75277328491211,
+              601.0259094238281
+            ],
+            [
+              103.75277328491211,
+              571.8372192382812,
+              224.37672424316406,
+              601.0259094238281
+            ],
+            [
+              224.37672424316406,
+              571.8372192382812,
+              537.376953125,
+              601.0259094238281
+            ]
+          ],
+          "raster_sha256": "c7fc2403e2fc6cff206aa3b2b2720ec53e16ddb1a6d73ada02afd62018803973"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H036",
+          "code": "HCC 523652.02",
+          "raw": "HCC 523652.02",
+          "source_group": [
+            "HCC 523652.02"
+          ],
+          "display": "Hydraulic System",
+          "treatment": "Wire Connector Fault. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "液压系统",
+          "answer": "线束连接器故障。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              601.0259094238281,
+              103.75277328491211,
+              613.1783142089844
+            ],
+            [
+              103.75277328491211,
+              601.0259094238281,
+              224.37672424316406,
+              613.1783142089844
+            ],
+            [
+              224.37672424316406,
+              601.0259094238281,
+              537.376953125,
+              613.1783142089844
+            ]
+          ],
+          "raster_sha256": "5a85492691f5aaed8df8329d9287d8ea8e9bed9918b89664775e5df1a8e75ccd"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H037",
+          "code": "HCC 523788.02",
+          "raw": "HCC 523788.02",
+          "source_group": [
+            "HCC 523788.02",
+            "HCC 523788.14"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Hydraulic Option Configuration Problem. Hook up last used implement and cycle key switch ON and OFF to reset.",
+          "translated_label": "后悬挂系统",
+          "answer": "液压选装配置异常。原表列接上上次使用的机具，然后将钥匙开关接通再断开以复位。机具连接依本册安全规定。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              613.1783142089844,
+              103.75277328491211,
+              633.8483581542969
+            ],
+            [
+              103.75277328491211,
+              613.1783142089844,
+              224.37672424316406,
+              633.8483581542969
+            ],
+            [
+              224.37672424316406,
+              613.1783142089844,
+              537.376953125,
+              633.8483581542969
+            ]
+          ],
+          "raster_sha256": "a14e2372ecc5c74aa62bddb46aae84fbe507ecc0fbb2b782e9ac1b2b9e996874"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H038",
+          "code": "HCC 523788.14",
+          "raw": "HCC 523788.14",
+          "source_group": [
+            "HCC 523788.02",
+            "HCC 523788.14"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "Hydraulic Option Configuration Problem. Hook up last used implement and cycle key switch ON and OFF to reset.",
+          "translated_label": "后悬挂系统",
+          "answer": "液压选装配置异常。原表列接上上次使用的机具，然后将钥匙开关接通再断开以复位。机具连接依本册安全规定。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              613.1783142089844,
+              103.75277328491211,
+              633.8483581542969
+            ],
+            [
+              103.75277328491211,
+              613.1783142089844,
+              224.37672424316406,
+              633.8483581542969
+            ],
+            [
+              224.37672424316406,
+              613.1783142089844,
+              537.376953125,
+              633.8483581542969
+            ]
+          ],
+          "raster_sha256": "a14e2372ecc5c74aa62bddb46aae84fbe507ecc0fbb2b782e9ac1b2b9e996874"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H039",
+          "code": "HCC 523910.02",
+          "raw": "HCC 523910.02",
+          "source_group": [
+            "HCC 523910.02"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Control Unit Fault. May not have all hitch features. Have your John Deere dealer calibrate as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 控制单元故障。部分悬挂功能可能不可用。尽快由约翰迪尔经销商校准。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              633.8483581542969,
+              103.75277328491211,
+              654.5192565917969
+            ],
+            [
+              103.75277328491211,
+              633.8483581542969,
+              224.37672424316406,
+              654.5192565917969
+            ],
+            [
+              224.37672424316406,
+              633.8483581542969,
+              537.376953125,
+              654.5192565917969
+            ]
+          ],
+          "raster_sha256": "ee7498eb8ac6f5384a19a92da3879749c0a2409c042defd1d7f2f517627dc232"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P348-H040",
+          "code": "HCC 523952.31",
+          "raw": "HCC 523952.31",
+          "source_group": [
+            "HCC 523952.31"
+          ],
+          "display": "Rear Hitch Disabled",
+          "treatment": "Rear Hitch Disabled/HCC Configuration. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂停用",
+          "answer": "后悬挂停用，原表指向 HCC 配置。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              41.46622848510742,
+              654.5192565917969,
+              103.75277328491211,
+              675.1893005371094
+            ],
+            [
+              103.75277328491211,
+              654.5192565917969,
+              224.37672424316406,
+              675.1893005371094
+            ],
+            [
+              224.37672424316406,
+              654.5192565917969,
+              537.376953125,
+              675.1893005371094
+            ]
+          ],
+          "raster_sha256": "3f3353771ec5b01b9f966fcff9a0bc6cdfbbddb21cafd412d0c7968d21e11a88"
+        }
+      ],
+      "fully_split": true
+    },
+    "349": {
+      "physical_page": 349,
+      "printed_page": "130-15",
+      "printed_pn": 349,
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "b768788ace2b21eb03f6a9de86d551726ad4e1843f32bf0947420aa1e39f857e",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P349-H001",
+        "KB-JD-8X30-OMAR287594-A9-P349-H002",
+        "KB-JD-8X30-OMAR287594-A9-P349-H003",
+        "KB-JD-8X30-OMAR287594-A9-P349-H004",
+        "KB-JD-8X30-OMAR287594-A9-P349-H005",
+        "KB-JD-8X30-OMAR287594-A9-P349-H006",
+        "KB-JD-8X30-OMAR287594-A9-P349-H007",
+        "KB-JD-8X30-OMAR287594-A9-P349-H008",
+        "KB-JD-8X30-OMAR287594-A9-P349-H009",
+        "KB-JD-8X30-OMAR287594-A9-P349-H010",
+        "KB-JD-8X30-OMAR287594-A9-P349-H011"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H001",
+          "code": "HCC 524016.04",
+          "raw": "HCC 524016.04",
+          "source_group": [
+            "HCC 524016.04"
+          ],
+          "display": "Rear Hitch System",
+          "treatment": "HCC Valve Supply Voltage Low/Rear Hitch Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "后悬挂系统",
+          "answer": "HCC 阀供电电压低，原表关联后悬挂电磁阀。原表列目视检查蓄电池与发电机周边有无损伤或杂物并检查 F30 熔断器，尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              103.83743286132812,
+              136.9181137084961,
+              133.02608489990234
+            ],
+            [
+              136.9181137084961,
+              103.83743286132812,
+              257.5420684814453,
+              133.02608489990234
+            ],
+            [
+              257.5420684814453,
+              103.83743286132812,
+              570.5422973632812,
+              133.02608489990234
+            ]
+          ],
+          "raster_sha256": "a62e2fe56e23155fc3e4a2e369116f386b904b076705b70a27b610bbb0a607fc"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H002",
+          "code": "HCC 524212.19",
+          "raw": "HCC 524212.19",
+          "source_group": [
+            "HCC 524212.19",
+            "HCC 524212.31"
+          ],
+          "display": "Hydraulic System",
+          "treatment": "Rear Hitch Control Lever Fault Message Received. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "液压系统",
+          "answer": "收到后悬挂操纵杆故障消息。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              133.02608489990234,
+              136.9181137084961,
+              153.6961212158203
+            ],
+            [
+              136.9181137084961,
+              133.02608489990234,
+              257.5420684814453,
+              153.6961212158203
+            ],
+            [
+              257.5420684814453,
+              133.02608489990234,
+              570.5422973632812,
+              153.6961212158203
+            ]
+          ],
+          "raster_sha256": "9a59d4620d196f446a45825cf6b552f0de50ba5fab02d3051c22e1fe81ffa926"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H003",
+          "code": "HCC 524212.31",
+          "raw": "HCC 524212.31",
+          "source_group": [
+            "HCC 524212.19",
+            "HCC 524212.31"
+          ],
+          "display": "Hydraulic System",
+          "treatment": "Rear Hitch Control Lever Fault Message Received. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "液压系统",
+          "answer": "收到后悬挂操纵杆故障消息。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              133.02608489990234,
+              136.9181137084961,
+              153.6961212158203
+            ],
+            [
+              136.9181137084961,
+              133.02608489990234,
+              257.5420684814453,
+              153.6961212158203
+            ],
+            [
+              257.5420684814453,
+              133.02608489990234,
+              570.5422973632812,
+              153.6961212158203
+            ]
+          ],
+          "raster_sha256": "9a59d4620d196f446a45825cf6b552f0de50ba5fab02d3051c22e1fe81ffa926"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H004",
+          "code": "HV1 158.03",
+          "raw": "HV I 000158.03",
+          "source_group": [
+            "HV I 000158.03"
+          ],
+          "display": "Electrical System",
+          "treatment": "HV I Switched Supply Voltage High. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "电气系统",
+          "answer": "HV I 受开关控制的电源电压高。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              234.23875427246094,
+              136.9181137084961,
+              254.9097442626953
+            ],
+            [
+              136.9181137084961,
+              234.23875427246094,
+              257.5420684814453,
+              254.9097442626953
+            ],
+            [
+              257.5420684814453,
+              234.23875427246094,
+              570.5422973632812,
+              254.9097442626953
+            ]
+          ],
+          "raster_sha256": "08a1d263d09ec33c344202ce5886587a287b3b2e921514ee869ef300f04d6317"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H005",
+          "code": "HV1 158.04",
+          "raw": "HV I 000158.04",
+          "source_group": [
+            "HV I 000158.04"
+          ],
+          "display": "Electrical System",
+          "treatment": "HV I Switched Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "电气系统",
+          "answer": "HV I 受开关控制的电源电压低。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              254.9097442626953,
+              136.9181137084961,
+              267.0620880126953
+            ],
+            [
+              136.9181137084961,
+              254.9097442626953,
+              257.5420684814453,
+              267.0620880126953
+            ],
+            [
+              257.5420684814453,
+              254.9097442626953,
+              570.5422973632812,
+              267.0620880126953
+            ]
+          ],
+          "raster_sha256": "ab9e49f81d67fe4c1f77a1795d78f2de5ba8f8e134c8551c2f458a0be09dbc63"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H006",
+          "code": "HV1 2035.09",
+          "raw": "HV I 002035.09",
+          "source_group": [
+            "HV I 002035.09"
+          ],
+          "display": "Communications System",
+          "treatment": "HCC Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "translated_label": "通信系统",
+          "answer": "缺少 HCC 消息。尽快由约翰迪尔经销商检修。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              267.0620880126953,
+              136.9181137084961,
+              279.21446228027344
+            ],
+            [
+              136.9181137084961,
+              267.0620880126953,
+              257.5420684814453,
+              279.21446228027344
+            ],
+            [
+              257.5420684814453,
+              267.0620880126953,
+              570.5422973632812,
+              279.21446228027344
+            ]
+          ],
+          "raster_sha256": "c753607e042402527d0fcb894a5f4b099b21e90b4beb0f27e03e0a03e97a4b57"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H007",
+          "code": "HV1 4084.07",
+          "raw": "HV I 004084.07",
+          "source_group": [
+            "HV I 004084.07"
+          ],
+          "display": "HV I Not in FLOAT Position",
+          "treatment": "",
+          "translated_label": "HV I 未处于浮动位置",
+          "answer": "原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              279.21446228027344,
+              136.9181137084961,
+              291.36680603027344
+            ],
+            [
+              136.9181137084961,
+              279.21446228027344,
+              257.5420684814453,
+              291.36680603027344
+            ],
+            [
+              257.5420684814453,
+              279.21446228027344,
+              570.5422973632812,
+              291.36680603027344
+            ]
+          ],
+          "raster_sha256": "8dad371705f3f0f97d88d93062011ddb59babcd8270d43407c3dc0ff5ec23d36"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H008",
+          "code": "HV1 4084.16",
+          "raw": "HV I 004084.16",
+          "source_group": [
+            "HV I 004084.16"
+          ],
+          "display": "HV I Overshot Commanded Position",
+          "treatment": "",
+          "translated_label": "HV I 越过指令位置",
+          "answer": "原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              291.36680603027344,
+              136.9181137084961,
+              312.03684997558594
+            ],
+            [
+              136.9181137084961,
+              291.36680603027344,
+              257.5420684814453,
+              312.03684997558594
+            ],
+            [
+              257.5420684814453,
+              291.36680603027344,
+              570.5422973632812,
+              312.03684997558594
+            ]
+          ],
+          "raster_sha256": "28b3ab8ca481d6e5758554430cdb8d7e55c66020508d9ac430ca7a034ba1f7a8"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H009",
+          "code": "HV1 4084.18",
+          "raw": "HV I 004084.18",
+          "source_group": [
+            "HV I 004084.18"
+          ],
+          "display": "HV I Failed to Reach Commanded Position",
+          "treatment": "",
+          "translated_label": "HV I 未到达指令位置",
+          "answer": "原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              312.03684997558594,
+              136.9181137084961,
+              332.70782470703125
+            ],
+            [
+              136.9181137084961,
+              312.03684997558594,
+              257.5420684814453,
+              332.70782470703125
+            ],
+            [
+              257.5420684814453,
+              312.03684997558594,
+              570.5422973632812,
+              332.70782470703125
+            ]
+          ],
+          "raster_sha256": "13afd20600fc0e4fc2fe0dcdd766e4c3136b00f4ea7a9b1f8114144d21c645da"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H010",
+          "code": "HV1 4085.07",
+          "raw": "HV I 004085.07",
+          "source_group": [
+            "HV I 004085.07"
+          ],
+          "display": "HV I Not in Neutral Position",
+          "treatment": "",
+          "translated_label": "HV I 未处于中位",
+          "answer": "原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              332.70782470703125,
+              136.9181137084961,
+              344.78419494628906
+            ],
+            [
+              136.9181137084961,
+              332.70782470703125,
+              257.5420684814453,
+              344.78419494628906
+            ],
+            [
+              257.5420684814453,
+              332.70782470703125,
+              570.5422973632812,
+              344.78419494628906
+            ]
+          ],
+          "raster_sha256": "096ffd7326c961eaa7bd65e521d3e3b8167e18b3617b9de5cdf340062f448291"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P349-H011",
+          "code": "HV1 4085.12",
+          "raw": "HV I 004085.12",
+          "source_group": [
+            "HV I 004085.12"
+          ],
+          "display": "HV I Control Unit Fault",
+          "treatment": "",
+          "translated_label": "HV I 控制单元故障",
+          "answer": "原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+          "cell_bounds": [
+            [
+              74.63157272338867,
+              344.78419494628906,
+              136.9181137084961,
+              356.93653869628906
+            ],
+            [
+              136.9181137084961,
+              344.78419494628906,
+              257.5420684814453,
+              356.93653869628906
+            ],
+            [
+              257.5420684814453,
+              344.78419494628906,
+              570.5422973632812,
+              356.93653869628906
+            ]
+          ],
+          "raster_sha256": "46d3fcff18c27e29c1460e5f170a8b293aa71e8469a537f6b5b1138012f047b0"
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 51,
+    "locatedRows": 51,
+    "counts": {
+      "matchingEdition": 255,
+      "wrongBook": 255,
+      "wrongIssue": 255,
+      "wrongMarket": 255,
+      "wrongSerial": 255,
+      "missingSerial": 255,
+      "wrongModel": 51,
+      "retrieved": 51,
+      "wrongEquipment": 210,
+      "missingEquipment": 210,
+      "wrongController": 50
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。本册后悬挂报码表中 HCC 是什么缩略语，它的全称是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册报码表标题写为 Hitch Control Unit (HCC)，即悬挂控制单元，原书采用缩写 HCC。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 KB-JD-8X30-OMAR287594-A9-P348-H001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H002",
+      "code": "HCC 158.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 000158.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 158.04。原表显示栏为后悬挂系统。HCC 受开关控制的电源电压低。原表列目视检查蓄电池与发电机周边有无损伤或杂物堆积，再尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 000158.04。 KB-JD-8X30-OMAR287594-A9-P348-H002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H003",
+      "code": "HCC 168.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 000168.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 168.04。原表显示栏为电气系统。HCC 常供电源电压低。原表列目视检查蓄电池与发电机周边有无损伤或杂物堆积，并检查 F30 熔断器。报码仍在时尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 000168.04。 KB-JD-8X30-OMAR287594-A9-P348-H003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H004",
+      "code": "HCC 190.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 000190.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 190.02。原表显示栏为后悬挂系统。后悬挂校准故障或发动机转速低。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 000190.02。 KB-JD-8X30-OMAR287594-A9-P348-H004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H005",
+      "code": "HCC 629.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 000629.12，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 629.12。原表显示栏为后悬挂系统。HCC 控制单元故障。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 000629.12。 KB-JD-8X30-OMAR287594-A9-P348-H005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H006",
+      "code": "HCC 630.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 000630.13，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 630.13。原表显示栏为后悬挂系统。后悬挂尚未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 000630.13。 KB-JD-8X30-OMAR287594-A9-P348-H006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H007",
+      "code": "HCC 1079.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001079.03，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1079.03。原表显示栏为后悬挂系统。HCC 传感器供电电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001079.03。 KB-JD-8X30-OMAR287594-A9-P348-H007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H008",
+      "code": "HCC 1079.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001079.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1079.04。原表显示栏为后悬挂系统。HCC 传感器供电电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001079.04。 KB-JD-8X30-OMAR287594-A9-P348-H008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H009",
+      "code": "HCC 1638.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001638.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1638.02。原表显示栏为后悬挂系统。HCC 校准故障或液压油温度低。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001638.02。 KB-JD-8X30-OMAR287594-A9-P348-H009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H010",
+      "code": "HCC 1873.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001873.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1873.02。原表显示栏为后悬挂系统。后悬挂位置传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001873.02。 KB-JD-8X30-OMAR287594-A9-P348-H010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H011",
+      "code": "HCC 1873.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001873.03，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1873.03。原表显示栏为后悬挂系统。后悬挂位置传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001873.03。 KB-JD-8X30-OMAR287594-A9-P348-H011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H012",
+      "code": "HCC 1873.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001873.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1873.04。原表显示栏为后悬挂系统。后悬挂位置传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001873.04。 KB-JD-8X30-OMAR287594-A9-P348-H012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H013",
+      "code": "HCC 1873.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001873.13，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1873.13。原表显示栏为后悬挂系统。HCC 校准故障或后悬挂位置传感器电路故障。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001873.13。 KB-JD-8X30-OMAR287594-A9-P348-H013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H014",
+      "code": "HCC 1881.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001881.03，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1881.03。原表显示栏为后悬挂系统。后悬挂牵引阻力传感器电路电压异常。原表说明手动开关可能仍可控制。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001881.03。 KB-JD-8X30-OMAR287594-A9-P348-H014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H015",
+      "code": "HCC 1881.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001881.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1881.04。原表显示栏为后悬挂系统。后悬挂牵引阻力传感器电路电压异常。原表说明手动开关可能仍可控制。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001881.04。 KB-JD-8X30-OMAR287594-A9-P348-H015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H016",
+      "code": "HCC 1881.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 001881.13，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 1881.13。原表显示栏为后悬挂系统。HCC 校准故障或后悬挂牵引阻力传感器电路故障。原表说明手动开关可能仍可控制。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 001881.13。 KB-JD-8X30-OMAR287594-A9-P348-H016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H017",
+      "code": "HCC 2003.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 002003.09，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 2003.09。原表显示栏为后悬挂系统。车速更新故障。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 002003.09。 KB-JD-8X30-OMAR287594-A9-P348-H017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H018",
+      "code": "HCC 2005.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 002005.09，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 2005.09。原表显示栏为通信系统。缺少 ACU 消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 002005.09。 KB-JD-8X30-OMAR287594-A9-P348-H018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H019",
+      "code": "HCC 2071.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 002071.9，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 2071.09。原表显示栏为通信系统。缺少 CCU 消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 002071.9。 KB-JD-8X30-OMAR287594-A9-P348-H019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H020",
+      "code": "HCC 2152.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 002152.9，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 2152.09。原表显示栏为通信系统。缺少 HV1 消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 002152.9。 KB-JD-8X30-OMAR287594-A9-P348-H020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H021",
+      "code": "HCC 2602.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 002602.18，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 2602.18。原表显示栏为液压系统。液压油液位低。按原厂方法检查液压油液位。报码仍在时尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 002602.18。 KB-JD-8X30-OMAR287594-A9-P348-H021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H022",
+      "code": "HCC 4084.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 004084.18，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 4084.18。原表显示栏为阀芯偏移不足。原表称这是已存储的报码，出现在钥匙接通、拖拉机未启动而拨动悬挂操纵杆时。原表列清除记录，若此报码再出现则联系约翰迪尔经销商。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 004084.18。 KB-JD-8X30-OMAR287594-A9-P348-H022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H023",
+      "code": "HCC 521000.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521000.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521000.02。原表显示栏为后悬挂系统。后悬挂外部开关电路故障。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521000.02。 KB-JD-8X30-OMAR287594-A9-P348-H023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H024",
+      "code": "HCC 521000.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521000.31，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521000.31。原表显示栏为后悬挂系统。后悬挂外部开关电路故障。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521000.31。 KB-JD-8X30-OMAR287594-A9-P348-H024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H025",
+      "code": "HCC 521001.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521001.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521001.02。原表显示栏为后悬挂系统。HCC 校准故障或后悬挂压力阀增益异常。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521001.02。 KB-JD-8X30-OMAR287594-A9-P348-H025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H026",
+      "code": "HCC 521001.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521001.05，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521001.05。原表显示栏为后悬挂系统。后悬挂提升阀故障，悬挂不会提升。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521001.05。 KB-JD-8X30-OMAR287594-A9-P348-H026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H027",
+      "code": "HCC 521001.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521001.06，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521001.06。原表显示栏为后悬挂系统。后悬挂提升阀故障，悬挂不会提升。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521001.06。 KB-JD-8X30-OMAR287594-A9-P348-H027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H028",
+      "code": "HCC 521001.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521001.07，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521001.07。原表显示栏为后悬挂系统。悬挂提升阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521001.07。 KB-JD-8X30-OMAR287594-A9-P348-H028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H029",
+      "code": "HCC 521001.11",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521001.11，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521001.11。原表显示栏为后悬挂系统。悬挂提升阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521001.11。 KB-JD-8X30-OMAR287594-A9-P348-H029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H030",
+      "code": "HCC 521001.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521001.13，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521001.13。原表显示栏为后悬挂系统。悬挂提升阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521001.13。 KB-JD-8X30-OMAR287594-A9-P348-H030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H031",
+      "code": "HCC 521002.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521002.05，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521002.05。原表显示栏为后悬挂系统。后悬挂下降阀故障，悬挂不会下降。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521002.05。 KB-JD-8X30-OMAR287594-A9-P348-H031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H032",
+      "code": "HCC 521002.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521002.06，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521002.06。原表显示栏为后悬挂系统。后悬挂下降阀故障，悬挂不会下降。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521002.06。 KB-JD-8X30-OMAR287594-A9-P348-H032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H033",
+      "code": "HCC 521002.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521002.07，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521002.07。原表显示栏为后悬挂系统。后悬挂回油阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521002.07。 KB-JD-8X30-OMAR287594-A9-P348-H033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H034",
+      "code": "HCC 521002.11",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521002.11，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521002.11。原表显示栏为后悬挂系统。后悬挂回油阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521002.11。 KB-JD-8X30-OMAR287594-A9-P348-H034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H035",
+      "code": "HCC 521002.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 521002.13，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 521002.13。原表显示栏为后悬挂系统。后悬挂回油阀故障且未校准。原表说明悬挂可在手动模式工作。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 521002.13。 KB-JD-8X30-OMAR287594-A9-P348-H035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H036",
+      "code": "HCC 523652.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 523652.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 523652.02。原表显示栏为液压系统。线束连接器故障。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 523652.02。 KB-JD-8X30-OMAR287594-A9-P348-H036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H037",
+      "code": "HCC 523788.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 523788.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 523788.02。原表显示栏为后悬挂系统。液压选装配置异常。原表列接上上次使用的机具，然后将钥匙开关接通再断开以复位。机具连接依本册安全规定。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 523788.02。 KB-JD-8X30-OMAR287594-A9-P348-H037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H038",
+      "code": "HCC 523788.14",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 523788.14，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 523788.14。原表显示栏为后悬挂系统。液压选装配置异常。原表列接上上次使用的机具，然后将钥匙开关接通再断开以复位。机具连接依本册安全规定。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 523788.14。 KB-JD-8X30-OMAR287594-A9-P348-H038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H039",
+      "code": "HCC 523910.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 523910.02，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 523910.02。原表显示栏为后悬挂系统。HCC 控制单元故障。部分悬挂功能可能不可用。尽快由约翰迪尔经销商校准。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 523910.02。 KB-JD-8X30-OMAR287594-A9-P348-H039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P348-H040",
+      "code": "HCC 523952.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 523952.31，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 523952.31。原表显示栏为后悬挂停用。后悬挂停用，原表指向 HCC 配置。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第348页，印刷第130-14页，页脚 PN=348。 原印报码 HCC 523952.31。 KB-JD-8X30-OMAR287594-A9-P348-H040"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H001",
+      "code": "HCC 524016.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 524016.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 524016.04。原表显示栏为后悬挂系统。HCC 阀供电电压低，原表关联后悬挂电磁阀。原表列目视检查蓄电池与发电机周边有无损伤或杂物并检查 F30 熔断器，尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HCC 524016.04。 KB-JD-8X30-OMAR287594-A9-P349-H001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H002",
+      "code": "HCC 524212.19",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 524212.19，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 524212.19。原表显示栏为液压系统。收到后悬挂操纵杆故障消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HCC 524212.19。 KB-JD-8X30-OMAR287594-A9-P349-H002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H003",
+      "code": "HCC 524212.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车配备后悬挂。仪表报码 HCC 524212.31，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HCC 524212.31。原表显示栏为液压系统。收到后悬挂操纵杆故障消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车配备本册所述后悬挂与 HCC 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HCC 524212.31。 KB-JD-8X30-OMAR287594-A9-P349-H003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H004",
+      "code": "HV1 158.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 000158.03，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 158.03。原印控制器为 HV I。原表显示栏为电气系统。HV I 受开关控制的电源电压高。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 000158.03。 KB-JD-8X30-OMAR287594-A9-P349-H004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H005",
+      "code": "HV1 158.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 000158.04，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 158.04。原印控制器为 HV I。原表显示栏为电气系统。HV I 受开关控制的电源电压低。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 000158.04。 KB-JD-8X30-OMAR287594-A9-P349-H005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H006",
+      "code": "HV1 2035.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 002035.09，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 2035.09。原印控制器为 HV I。原表显示栏为通信系统。缺少 HCC 消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 002035.09。 KB-JD-8X30-OMAR287594-A9-P349-H006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H007",
+      "code": "HV1 4084.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 004084.07，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4084.07。原印控制器为 HV I。原表显示栏为HV I 未处于浮动位置。原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 004084.07。 KB-JD-8X30-OMAR287594-A9-P349-H007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H008",
+      "code": "HV1 4084.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 004084.16，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4084.16。原印控制器为 HV I。原表显示栏为HV I 越过指令位置。原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 004084.16。 KB-JD-8X30-OMAR287594-A9-P349-H008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H009",
+      "code": "HV1 4084.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 004084.18，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4084.18。原印控制器为 HV I。原表显示栏为HV I 未到达指令位置。原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 004084.18。 KB-JD-8X30-OMAR287594-A9-P349-H009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H010",
+      "code": "HV1 4085.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 004085.07，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4085.07。原印控制器为 HV I。原表显示栏为HV I 未处于中位。原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 004085.07。 KB-JD-8X30-OMAR287594-A9-P349-H010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P349-H011",
+      "code": "HV1 4085.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 HV I 004085.12，本册原表是什么意思？",
+      "pass": true,
+      "answer": "HV1 4085.12。原印控制器为 HV I。原表显示栏为HV I 控制单元故障。原表解决方法栏留空。用此表述核对显示；需要排查时应结合本机手册和相应技术资料。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限与本册所列 HV I 控制装置相符。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第349页，印刷第130-15页，页脚 PN=349。 原印报码 HV I 004085.12。 KB-JD-8X30-OMAR287594-A9-P349-H011"
+    }
+  ],
+  "review_method": "定位完整三栏原表，逐个原印报码和解法核对，并在 Agent 问答中复核版次、配置和原件页码。"
+}
