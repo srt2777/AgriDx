@@ -17,6 +17,17 @@ test('Deere independent link suspension identifies the equipped front axle', () 
   assert.equal(resolveScope('实车未装独立连杆悬挂。', machine).frontAxleSuspension, false);
 });
 
+test('Deere road transport observation questions cite the relevant handbook page', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '8530', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '欧洲版随车手册 OMAR287594 A9，整机序列号 040001。公路行驶转弯时要怎么观察后方交通？' }],
+  }));
+  assert.match(diagnosticReply.understanding, /观察后方是否来车/);
+  assert.match(diagnosticReply.sourceNote ?? '', /OMAR287594 A9.*PDF物理第230页/);
+});
+
 test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {
   const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
   const header = '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。';

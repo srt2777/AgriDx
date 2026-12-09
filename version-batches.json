@@ -3318,6 +3318,13 @@
       "base": "4.1.327",
       "version": "4.1.328",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-road-and-towing-20261209",
+      "kind": "knowledge",
+      "base": "4.1.328",
+      "version": "4.1.329",
+      "date": "2026-12-09"
     }
   ]
 }

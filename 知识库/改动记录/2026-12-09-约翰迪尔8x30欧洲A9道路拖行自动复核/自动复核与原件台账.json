@@ -1,0 +1,1331 @@
+{
+  "independent_new": 45,
+  "alternate_citations": 0,
+  "fully_split_pages": 3,
+  "resulting_formal": 88869,
+  "resulting_sources": 499,
+  "page_proof": {
+    "230": {
+      "physical_page": 230,
+      "printed_page": "85-1",
+      "printed_pn": 230,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "673fe0ae2ee9e1ac6cb66596eeb004f701ad5880009a42b39703c96368950340",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P230-T001",
+        "KB-JD-8X30-OMAR287594-A9-P230-T002",
+        "KB-JD-8X30-OMAR287594-A9-P230-T003",
+        "KB-JD-8X30-OMAR287594-A9-P230-T004",
+        "KB-JD-8X30-OMAR287594-A9-P230-T005",
+        "KB-JD-8X30-OMAR287594-A9-P230-T006",
+        "KB-JD-8X30-OMAR287594-A9-P230-T007",
+        "KB-JD-8X30-OMAR287594-A9-P230-T008",
+        "KB-JD-8X30-OMAR287594-A9-P230-T009",
+        "KB-JD-8X30-OMAR287594-A9-P230-T010",
+        "KB-JD-8X30-OMAR287594-A9-P230-T011",
+        "KB-JD-8X30-OMAR287594-A9-P230-T012",
+        "KB-JD-8X30-OMAR287594-A9-P230-T013",
+        "KB-JD-8X30-OMAR287594-A9-P230-T014",
+        "KB-JD-8X30-OMAR287594-A9-P230-T015",
+        "KB-JD-8X30-OMAR287594-A9-P230-T016",
+        "KB-JD-8X30-OMAR287594-A9-P230-T017",
+        "KB-JD-8X30-OMAR287594-A9-P230-T018",
+        "KB-JD-8X30-OMAR287594-A9-P230-T019",
+        "KB-JD-8X30-OMAR287594-A9-P230-T020"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "231": {
+      "physical_page": 231,
+      "printed_page": "85-2",
+      "printed_pn": 231,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "b3ecabd07737a26a68c71a906781598b845266f5ff8b270ae2ab74d7e404c885",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P231-T021",
+        "KB-JD-8X30-OMAR287594-A9-P231-T022",
+        "KB-JD-8X30-OMAR287594-A9-P231-T023",
+        "KB-JD-8X30-OMAR287594-A9-P231-T024",
+        "KB-JD-8X30-OMAR287594-A9-P231-T025",
+        "KB-JD-8X30-OMAR287594-A9-P231-T026",
+        "KB-JD-8X30-OMAR287594-A9-P231-T027",
+        "KB-JD-8X30-OMAR287594-A9-P231-T028",
+        "KB-JD-8X30-OMAR287594-A9-P231-T029",
+        "KB-JD-8X30-OMAR287594-A9-P231-T030",
+        "KB-JD-8X30-OMAR287594-A9-P231-T031",
+        "KB-JD-8X30-OMAR287594-A9-P231-T032",
+        "KB-JD-8X30-OMAR287594-A9-P231-T033",
+        "KB-JD-8X30-OMAR287594-A9-P231-T034",
+        "KB-JD-8X30-OMAR287594-A9-P231-T035",
+        "KB-JD-8X30-OMAR287594-A9-P231-T036",
+        "KB-JD-8X30-OMAR287594-A9-P231-T037"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "232": {
+      "physical_page": 232,
+      "printed_page": "85-3",
+      "printed_pn": 232,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "424334eded9eb30b1408b91980ead3ade34f5ca50ab163d3e19a1f78bc65b7fd",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P232-T038",
+        "KB-JD-8X30-OMAR287594-A9-P232-T039",
+        "KB-JD-8X30-OMAR287594-A9-P232-T040",
+        "KB-JD-8X30-OMAR287594-A9-P232-T041",
+        "KB-JD-8X30-OMAR287594-A9-P232-T042",
+        "KB-JD-8X30-OMAR287594-A9-P232-T043",
+        "KB-JD-8X30-OMAR287594-A9-P232-T044",
+        "KB-JD-8X30-OMAR287594-A9-P232-T045"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    }
+  },
+  "source_witnesses": [
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "上路前联结两只制动踏板",
+      "terms": "道路行驶、公路行驶＋制动踏板、刹车踏板＋联接、联结、连在一起",
+      "answer": "驶上道路前要联结两只制动踏板。",
+      "question": "道路行驶前两只制动踏板是否联结在一起？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Couple brake pedals together before driving on a road."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T001"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路优先用脚油门",
+      "terms": "道路行驶、公路行驶＋脚油门、脚踏油门＋手油门、手控油门",
+      "answer": "若配有脚油门，原书道路行驶提示用脚油门代替手油门。",
+      "question": "道路行驶时脚油门和手油门怎么选？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "use foot throttle instead of hand throttle"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T002"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "冰湿及碎石道路减速",
+      "terms": "道路行驶、公路行驶＋结冰、湿滑、碎石＋速度、减速",
+      "answer": "在结冰、湿润或铺碎石的路面行驶时减速。",
+      "question": "道路行驶遇结冰或碎石时对速度有什么要求？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Reduce speed when driving on icy, wet, or graveled surfaces"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T003"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路行驶配重依据",
+      "terms": "道路行驶、公路行驶＋配重、额外重量＋章节、怎么查",
+      "answer": "道路行驶应为拖拉机正确配重，原书指向 Performance Ballasting 章节。",
+      "question": "道路行驶配重应该查哪个章节？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Ballast tractor correctly (See Performance Ballasting section)"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T004"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路转向前观察后方",
+      "terms": "道路行驶、公路行驶＋后方车流、后方交通＋转向、转弯",
+      "answer": "道路行驶时经常观察后方是否来车，转弯时尤其如此，并使用转向灯。",
+      "question": "公路行驶转弯时要怎么观察后方交通？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Frequently check for traffic from the rear, especially in turns, and use turn signal lights."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T005"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路出发前检查灯具",
+      "terms": "道路行驶、公路行驶＋出发前、上路前＋灯具、车灯",
+      "answer": "上路前检查前照灯、闪光警示灯和尾灯。",
+      "question": "公路行驶出发前需要检查哪些灯具？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Check headlights, flashing warning lights and tail lights before operating tractor on highway."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T006"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路出发前调整后视镜和清窗",
+      "terms": "道路行驶、公路行驶＋后视镜、车窗＋清洁、调整",
+      "answer": "上路前调整后视镜并清洁车窗。",
+      "question": "道路行驶前后视镜和车窗怎样调整清洁？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Adjust rear-view mirrors and clean windows."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T007"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "公共道路的闪光警示灯",
+      "terms": "公共道路、公路行驶＋闪光警示灯、闪光灯＋法律、例外、使用",
+      "answer": "原书要求在高速公路或公共道路上使用闪光灯，但须遵从当地禁用规定。",
+      "question": "公共道路闪光警示灯在什么情况下有例外？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "traveling on a highway or public roads, except where prohibited by law."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T008"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "昼夜使用前照灯和转向灯",
+      "terms": "道路照明、公路行驶＋前照灯、转向灯＋白天、夜间",
+      "answer": "道路行驶时白天和夜间都要使用前照灯及转向灯。",
+      "question": "公路行驶白天是否也要开前照灯和转向灯？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Use headlights and turn signals day and night."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T009"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "运输灯具与标识的状态",
+      "terms": "道路运输、道路行驶＋照明标识、灯具标识＋当地规定、破损、损坏、更换",
+      "answer": "按当地规则使用设备照明和标识，使其可见及有效。损坏或丢失的照明和标识应维修或更换。",
+      "question": "道路运输的灯具标识损坏了怎么处理？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Replace or repair lighting and marking that has been damaged or lost."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T010"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "配套农具安全照明套件",
+      "terms": "农具安全照明、机具安全照明＋套件、灯具套件＋经销商、哪里",
+      "answer": "原书说明约翰迪尔经销商供应农具安全照明套件。",
+      "question": "农具安全照明套件可以到哪里找？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "An implement safety lighting kit is available from your John Deere dealer."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T011"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路运输确认差速锁解除",
+      "terms": "道路行驶、公路行驶＋差速锁＋确认、解除、踏板",
+      "answer": "轻踩制动踏板，确认差速锁未接合。",
+      "question": "道路行驶前如何确认差速锁已解除？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Tap brake pedal to ensure differential lock is NOT engaged."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T012"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "道路避免猛踩制动",
+      "terms": "道路行驶、公路行驶＋猛踩制动、急踩刹车、猛制动",
+      "answer": "原书要求避免猛烈施加制动。",
+      "question": "道路行驶原书对猛踩制动有什么规定？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Avoid hard application of brakes."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T013"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "MFWD 道路制动辅助挡位",
+      "terms": "道路行驶、公路行驶＋MFWD、机械前驱＋制动辅助、BRAKE ASSIST",
+      "answer": "原书写明运输时解除前轮驱动，公路行驶将 MFWD 开关置 BRAKE ASSIST，以获得四轮制动。",
+      "question": "公路行驶时 MFWD 的制动辅助挡位是什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "engage BRAKE ASSIST position of MFWD switch to provide four wheel braking."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T014"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "遥控液压缸的运输锁",
+      "terms": "道路运输、公路运输＋遥控液压缸、远程油缸＋运输锁、防下降",
+      "answer": "设置遥控液压缸的运输锁，避免误碰伸缩操纵杆使农具下降。",
+      "question": "公路运输时遥控液压缸的运输锁有什么用途？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Position transport lock switch(es) to eliminate possibility of lowering an implement during transport"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T015"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "前后悬挂锁在运输位",
+      "terms": "道路运输、公路运输＋前悬挂、后悬挂＋运输位、运输位置",
+      "answer": "将前或后悬挂置于运输位置并按原书锁止，以免误碰升降操纵杆导致农具下降。",
+      "question": "公路运输时前悬挂或后悬挂放在哪个运输位置？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Position or lock hitch in transport position to eliminate possibility of lowering an implement"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T016"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "带重型后置农具遇粗糙地面减速",
+      "terms": "重型后置农具、重型后挂农具＋粗糙地面、颠簸地面＋速度、减速",
+      "answer": "运输重型后置农具通过粗糙地面要慢行，已加配重时仍适用。",
+      "question": "运输重型后置农具通过粗糙地面时对速度有什么要求？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Drive slowly over rough ground, regardless of how much ballast is used."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T017"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "前端补配重维持转向和稳定",
+      "terms": "重型后置农具、重型后挂农具＋前端配重、前配重＋稳定、转向、用于、用途",
+      "answer": "重拉或重型后置农具可能抬起前轮，需要时按农具手册增加前配重以维持稳定与转向。",
+      "question": "运输重型后置农具的前端配重用于什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Add weight to front end if needed to maintain stability and steering control."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T018"
+    },
+    {
+      "section": "道路行驶",
+      "numbers": [
+        230
+      ],
+      "title": "查最少的前配重块数",
+      "terms": "农具运输、重型后置农具＋最少前配重、最少前配重块数＋农具代码、手册、怎么查",
+      "answer": "最少需要的前配重块数用农具操作手册中的农具代码确定。",
+      "question": "运输重型后置农具的最少前配重块数怎么查？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "determine the minimum number of front weights required."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T019"
+    },
+    {
+      "section": "AutoPowr 道路防滑",
+      "numbers": [
+        230
+      ],
+      "title": "AutoPowr 防止轮胎抱死侧滑",
+      "terms": "AutoPowr、无级变速＋道路行驶、公路行驶＋抱死、侧滑、下坡",
+      "answer": "原书要求有 AutoPowr 的机器避免车轮抱死和侧滑，并引用 AutoPowr 的湿滑下坡操作章节。",
+      "question": "AutoPowr 公路行驶的轮胎抱死和侧滑要求是什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Prevent wheels from locking and skidding on tractors equipped with AutoPowr transmission."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P230-T020"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "前轮上载架时脱开前驱传动轴",
+      "terms": "前轮载架、前轮上载架＋拖行、牵引＋传动轴、前驱轴",
+      "answer": "当前轮上载架拖行时，原书要求按对应 MFWD 或独立连杆悬挂配置脱开传动轴。",
+      "question": "前轮上载架拖行时 MFWD 或 ILS 传动轴怎样处理？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Disconnect MFWD or ILS drive shaft(s) if towing tractor with front wheels on a carrier."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T021"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "电源或液压压力丧失时前驱会接合",
+      "terms": "前轮载架、前轮上载架＋失压、断电、电源丧失＋前驱、MFWD",
+      "answer": "断电或传动液压系统失压会使 MFWD 接合，即使开关在解除位置，也可能把拖拉机拉离载架。",
+      "question": "拖行时前轮上载架如果突然失压，前驱会怎样？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "system pressure will engage the MFWD and pull tractor off carrier, even with switch in the DISENGAGED position."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T022"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "禁止通过拖行启动发动机",
+      "terms": "拖行、牵引拖拉机＋启动发动机、起动发动机＋能否、可以、禁止",
+      "answer": "原书禁止通过拖行尝试启动拖拉机，发动机不会由此起动。",
+      "question": "能否通过拖行启动发动机？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Never attempt to start tractor by towing. Engine will not start."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T023"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "可能时拖行发动机转速",
+      "terms": "拖行、牵引拖拉机＋发动机转速、发动机运转、发动机能够运转、最低转速＋多少、最低",
+      "answer": "原书写明在可能时将发动机维持在 1250 r/min 以上，以提供润滑、转向和制动助力。",
+      "question": "拖行时发动机能够运转，原册列的最低转速是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "operate engine above 1250 rpm to provide lubrication, power steering and power brakes."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T024"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "拖行牵引速度上限",
+      "terms": "拖行、牵引拖拉机＋最高拖行速度、牵引限速、速度上限",
+      "answer": "原书列拖行速度不得超过 8 km/h（5 mph）。",
+      "question": "拖行的速度上限是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Do not tow a tractor faster than 8 km/h (5 mph)."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T025"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "低于冰点的起始拖行限速",
+      "terms": "拖行、牵引拖拉机＋低于冰点、零下、低温＋限速、速度",
+      "answer": "低于冰点时，拖行最初 10 分钟不得超过 3 km/h（2 mph）。",
+      "question": "低于冰点开始拖行时限速是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Do not exceed 3 km/h (2 mph) for the first ten minutes in below freezing temperatures."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T026"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "拖行前查传动液压油液位",
+      "terms": "拖行、前轮载架＋传动液压油、传动液压油位＋检查、液位",
+      "answer": "拖行前检查传动液压油液位。",
+      "question": "拖行前是否检查传动液压油液位？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Check transmission-hydraulic oil level."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T027"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "前轮抬高时的补油对应关系",
+      "terms": "前轮载架、前轮上载架＋抬高高度、每抬高＋补油、补多少",
+      "answer": "原书写明前轮每离地抬高 152 mm（6 in.），补入 4 L（1 gal）传动液压油。另受最大抬高高度约束。",
+      "question": "前轮上载架每抬高 152 mm 要补多少油？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Add 4 L (1 gal) for each 152 mm (6 in.) front wheels are raised off the ground."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T028"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "载架前轮最大抬高高度",
+      "terms": "前轮载架、前轮上载架＋最大抬高高度、抬高上限",
+      "answer": "前轮抬高限制为不超过 305 mm（12 in.）。",
+      "question": "前轮载架最大抬高高度是多少？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Do not raise wheels more than 305 mm (12 in.)."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T029"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "拖行后排放超额油液",
+      "terms": "拖行结束、拖行完成、前轮载架＋多余油液、超额油量、超额油液＋排放、放掉",
+      "answer": "拖行或载运结束后应排出之前为抬高前轮而多加的油液。",
+      "question": "拖行结束后多余油液是否需要排放？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Drain excess oil after transporting."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T030"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "标准 MFWD 图 A 是传动轴护罩",
+      "terms": "标准MFWD、机械前驱＋载架拖行、拖行＋传动轴护罩、图A",
+      "answer": "标准 MFWD 的 RW55349A / RW55350A 图中 A 是传动轴护罩，B 为卡环。",
+      "question": "标准 MFWD 载架拖行图 A 的传动轴护罩和 B 分别是什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "A—Drive Shaft Shield B—Snap Ring"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T031"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "标准 MFWD 脱开传动轴的方向",
+      "terms": "标准MFWD、机械前驱＋载架拖行、拖行＋卡环、传动轴方向",
+      "answer": "标准 MFWD 按图先拆护罩 A，张开卡环 B，把传动轴向前滑离离合器。",
+      "question": "标准 MFWD 载架拖行时张开卡环后传动轴朝哪滑动？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Spread snap ring (B) and slide shaft forward from clutch."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T032"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "标准 MFWD 断开后离合器壳防尘",
+      "terms": "标准MFWD、机械前驱＋载架拖行、拖行＋离合器壳、防尘",
+      "answer": "脱开标准 MFWD 传动轴后，在离合器壳装保护塞防止进灰。",
+      "question": "标准 MFWD 载架拖行中离合器壳怎样防尘？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Install cap plug in clutch housing to protect from dirt."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T033"
+    },
+    {
+      "section": "拖行车辆和前轮载架",
+      "numbers": [
+        231
+      ],
+      "title": "拖行前确认差速锁脱开",
+      "terms": "拖行、前轮载架＋差速锁＋制动踏板、解除、脱开",
+      "answer": "短时踩下制动踏板确认差速锁未接合。",
+      "question": "拖行前怎样用制动踏板确认差速锁脱开？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Momentarily depress brake pedals to make sure differential lock is not engaged."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T034"
+    },
+    {
+      "section": "独立连杆悬挂前轮载架拖行",
+      "numbers": [
+        231
+      ],
+      "title": "ILS 传动轴叉的帽螺栓 A",
+      "terms": "独立连杆悬挂、ILS＋前轮载架、载架拖行＋帽螺栓、传动轴叉",
+      "answer": "原图 RXA0087519 中 A 表示帽螺栓。按对应程序卸下每侧传动轴叉的上、下帽螺栓。",
+      "question": "独立连杆悬挂前轮载架拖行要核对传动轴叉的什么帽螺栓？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Remove top and bottom cap screws (A) from each side of the drive shaft yoke."
+      ],
+      "option": null,
+      "attachment": "front_axle_suspension",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T035"
+    },
+    {
+      "section": "独立连杆悬挂前轮载架拖行",
+      "numbers": [
+        231
+      ],
+      "title": "ILS 两传动轴缩到最短",
+      "terms": "独立连杆悬挂、ILS＋前轮载架、载架拖行＋传动轴缩短、最短长度",
+      "answer": "原书要求将图中 B 所示的两根传动轴分别缩至最短长度。",
+      "question": "独立连杆悬挂前轮载架拖行时传动轴缩短到什么长度？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Collapse each drive shaft (B) to minimum length."
+      ],
+      "option": null,
+      "attachment": "front_axle_suspension",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T036"
+    },
+    {
+      "section": "独立连杆悬挂前轮载架拖行",
+      "numbers": [
+        231
+      ],
+      "title": "ILS 传动轴用吊带吊起",
+      "terms": "独立连杆悬挂、ILS＋前轮载架、载架拖行＋吊带、悬吊",
+      "answer": "已脱开的每根传动轴用吊带吊起。",
+      "question": "独立连杆悬挂前轮载架拖行时如何悬吊传动轴？",
+      "entry_type": "操作/维护知识",
+      "original_lines": [
+        "Suspend each drive shaft using a sling."
+      ],
+      "option": null,
+      "attachment": "front_axle_suspension",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P231-T037"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "驻车制动释放前平地驻车或止轮",
+      "terms": "动力换挡、PowerShift＋拖行＋释放前、准备＋平地、止轮、驻车",
+      "answer": "按 PowerShift 专用程序释放驻车制动前，置于水平地面或止住车轮防移动，再把操纵杆置 PARK。",
+      "question": "PowerShift 拖行释放前须怎样止轮和驻车？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "tractor on level surface (or block wheels to prevent motion), move gear shift lever to PARK position."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T038"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "驻车制动释放阀 A 的位置",
+      "terms": "动力换挡、PowerShift＋驻车制动释放阀、驻车制动阀＋图A、位置、哪里",
+      "answer": "PowerShift 拖行程序图 RXA0082665 的 A 是驻车制动释放阀，位于打开的蓄电池舱内。",
+      "question": "PowerShift 驻车制动释放阀 A 在哪里？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Open battery compartment to expose park brake valve (A)"
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T039"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "拖行准备时原书所列释放阀动作",
+      "terms": "动力换挡、PowerShift＋拖行准备、拖行释放＋驻车制动阀、驻车制动释放阀＋按下、推下、动作",
+      "answer": "完成止轮并将变速杆置于 PARK 后，PowerShift 原书专用拖行准备程序要求打开蓄电池舱，用手按下图中 A 所示的驻车制动阀。",
+      "question": "PowerShift 拖行准备时驻车制动阀的动作是什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Open battery compartment to expose park brake valve (A) and push it down with your hand."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T040"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "原册解除时的离合器操作次数",
+      "terms": "动力换挡、PowerShift＋释放驻车制动、解除驻车制动＋离合器＋多少次、次数",
+      "answer": "在原书完成止轮和阀位准备的 PowerShift 拖行程序中，踩离合器约 20 次，或直到踏板不能完全回位。",
+      "question": "PowerShift 解除驻车制动时原册列离合器踩多少次？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "pump clutch pedal approximately 20 times or until clutch pedal no longer fully returns."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T041"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "低温释放驻车制动所列备用方式",
+      "terms": "动力换挡、PowerShift＋低温、寒冷＋驻车制动、离合器＋手泵、备用方式",
+      "answer": "低温时踩离合踏板可能无效。原书列可以用液压手泵，并要求查约翰迪尔经销商。",
+      "question": "PowerShift 低温时驻车制动释放有哪些手泵备用方式？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "In cold temperatures pumping the clutch pedal may not work. A hydraulic hand pump can be used."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T042"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "PowerShift 拖行的变速杆位置",
+      "terms": "动力换挡、PowerShift＋拖行＋变速杆、操纵杆、挡位",
+      "answer": "PowerShift 拖行时变速杆置于 NEUTRAL 空挡。",
+      "question": "PowerShift 拖行期间变速杆处于哪个挡位？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Move gear shift lever to NEUTRAL position when towing."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T043"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "PowerShift 拖行完成的阀位复位",
+      "terms": "动力换挡、PowerShift＋拖行结束、拖行完成＋释放阀、阀位＋复位、拉起",
+      "answer": "拖行结束后，从拖行位置拉起驻车制动释放阀，随后按本册由 NEUTRAL 切至 PARK 再启动。",
+      "question": "PowerShift 拖行完成时释放阀如何复位？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "After towing, pull up park brake release valve from the tow position. Move shift lever from NEUTRAL to PARK position and start engine."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T044"
+    },
+    {
+      "section": "PowerShift 拖行驻车制动程序",
+      "numbers": [
+        232
+      ],
+      "title": "移出 PARK 离合踏板的回弹警告",
+      "terms": "动力换挡、PowerShift＋移出PARK、离开驻车挡＋离合踏板、离合器踏板＋回弹、回位",
+      "answer": "操纵杆移出 PARK 时，离合踏板会快速回弹且力较大。原书要求踩下离合踏板后缓慢松开，防止受伤。",
+      "question": "PowerShift 移出 PARK 时离合踏板如何回弹？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Clutch pedal will return quickly with a strong force when shift lever is moved from the PARK position."
+      ],
+      "option": "deere_powershift",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P232-T045"
+    }
+  ],
+  "review": "经授权自动复核，通过。",
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 45,
+    "locatedRows": 45,
+    "counts": {
+      "matchingEdition": 225,
+      "wrongBook": 225,
+      "wrongIssue": 225,
+      "wrongMarket": 225,
+      "wrongSerial": 225,
+      "missingSerial": 225,
+      "wrongModel": 45,
+      "retrieved": 45,
+      "wrongTransmission": 45,
+      "missingTransmission": 45,
+      "wrongAttachment": 15,
+      "missingAttachment": 15
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶前两只制动踏板是否联结在一起？",
+      "pass": true,
+      "answer": "驶上道路前要联结两只制动踏板。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶时脚油门和手油门怎么选？",
+      "pass": true,
+      "answer": "若配有脚油门，原书道路行驶提示用脚油门代替手油门。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶遇结冰或碎石时对速度有什么要求？",
+      "pass": true,
+      "answer": "在结冰、湿润或铺碎石的路面行驶时减速。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶配重应该查哪个章节？",
+      "pass": true,
+      "answer": "道路行驶应为拖拉机正确配重，原书指向 Performance Ballasting 章节。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公路行驶转弯时要怎么观察后方交通？",
+      "pass": true,
+      "answer": "道路行驶时经常观察后方是否来车，转弯时尤其如此，并使用转向灯。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公路行驶出发前需要检查哪些灯具？",
+      "pass": true,
+      "answer": "上路前检查前照灯、闪光警示灯和尾灯。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶前后视镜和车窗怎样调整清洁？",
+      "pass": true,
+      "answer": "上路前调整后视镜并清洁车窗。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公共道路闪光警示灯在什么情况下有例外？",
+      "pass": true,
+      "answer": "原书要求在高速公路或公共道路上使用闪光灯，但须遵从当地禁用规定。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公路行驶白天是否也要开前照灯和转向灯？",
+      "pass": true,
+      "answer": "道路行驶时白天和夜间都要使用前照灯及转向灯。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路运输的灯具标识损坏了怎么处理？",
+      "pass": true,
+      "answer": "按当地规则使用设备照明和标识，使其可见及有效。损坏或丢失的照明和标识应维修或更换。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。农具安全照明套件可以到哪里找？",
+      "pass": true,
+      "answer": "原书说明约翰迪尔经销商供应农具安全照明套件。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶前如何确认差速锁已解除？",
+      "pass": true,
+      "answer": "轻踩制动踏板，确认差速锁未接合。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。道路行驶原书对猛踩制动有什么规定？",
+      "pass": true,
+      "answer": "原书要求避免猛烈施加制动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公路行驶时 MFWD 的制动辅助挡位是什么？",
+      "pass": true,
+      "answer": "原书写明运输时解除前轮驱动，公路行驶将 MFWD 开关置 BRAKE ASSIST，以获得四轮制动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公路运输时遥控液压缸的运输锁有什么用途？",
+      "pass": true,
+      "answer": "设置遥控液压缸的运输锁，避免误碰伸缩操纵杆使农具下降。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。公路运输时前悬挂或后悬挂放在哪个运输位置？",
+      "pass": true,
+      "answer": "将前或后悬挂置于运输位置并按原书锁止，以免误碰升降操纵杆导致农具下降。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。运输重型后置农具通过粗糙地面时对速度有什么要求？",
+      "pass": true,
+      "answer": "运输重型后置农具通过粗糙地面要慢行，已加配重时仍适用。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。运输重型后置农具的前端配重用于什么？",
+      "pass": true,
+      "answer": "重拉或重型后置农具可能抬起前轮，需要时按农具手册增加前配重以维持稳定与转向。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。运输重型后置农具的最少前配重块数怎么查？",
+      "pass": true,
+      "answer": "最少需要的前配重块数用农具操作手册中的农具代码确定。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 公路行驶的轮胎抱死和侧滑要求是什么？",
+      "pass": true,
+      "answer": "原书要求有 AutoPowr 的机器避免车轮抱死和侧滑，并引用 AutoPowr 的湿滑下坡操作章节。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 道路防滑”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230页，印刷第85-1页 KB-JD-8X30-OMAR287594-A9-P230-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。前轮上载架拖行时 MFWD 或 ILS 传动轴怎样处理？",
+      "pass": true,
+      "answer": "当前轮上载架拖行时，原书要求按对应 MFWD 或独立连杆悬挂配置脱开传动轴。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拖行时前轮上载架如果突然失压，前驱会怎样？",
+      "pass": true,
+      "answer": "断电或传动液压系统失压会使 MFWD 接合，即使开关在解除位置，也可能把拖拉机拉离载架。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。能否通过拖行启动发动机？",
+      "pass": true,
+      "answer": "原书禁止通过拖行尝试启动拖拉机，发动机不会由此起动。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拖行时发动机能够运转，原册列的最低转速是多少？",
+      "pass": true,
+      "answer": "原书写明在可能时将发动机维持在 1250 r/min 以上，以提供润滑、转向和制动助力。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拖行的速度上限是多少？",
+      "pass": true,
+      "answer": "原书列拖行速度不得超过 8 km/h（5 mph）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。低于冰点开始拖行时限速是多少？",
+      "pass": true,
+      "answer": "低于冰点时，拖行最初 10 分钟不得超过 3 km/h（2 mph）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拖行前是否检查传动液压油液位？",
+      "pass": true,
+      "answer": "拖行前检查传动液压油液位。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。前轮上载架每抬高 152 mm 要补多少油？",
+      "pass": true,
+      "answer": "原书写明前轮每离地抬高 152 mm（6 in.），补入 4 L（1 gal）传动液压油。另受最大抬高高度约束。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。前轮载架最大抬高高度是多少？",
+      "pass": true,
+      "answer": "前轮抬高限制为不超过 305 mm（12 in.）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拖行结束后多余油液是否需要排放？",
+      "pass": true,
+      "answer": "拖行或载运结束后应排出之前为抬高前轮而多加的油液。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。标准 MFWD 载架拖行图 A 的传动轴护罩和 B 分别是什么？",
+      "pass": true,
+      "answer": "标准 MFWD 的 RW55349A / RW55350A 图中 A 是传动轴护罩，B 为卡环。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T032",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。标准 MFWD 载架拖行时张开卡环后传动轴朝哪滑动？",
+      "pass": true,
+      "answer": "标准 MFWD 按图先拆护罩 A，张开卡环 B，把传动轴向前滑离离合器。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。标准 MFWD 载架拖行中离合器壳怎样防尘？",
+      "pass": true,
+      "answer": "脱开标准 MFWD 传动轴后，在离合器壳装保护塞防止进灰。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T034",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。拖行前怎样用制动踏板确认差速锁脱开？",
+      "pass": true,
+      "answer": "短时踩下制动踏板确认差速锁未接合。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“拖行车辆和前轮载架”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有独立连杆悬挂。独立连杆悬挂前轮载架拖行要核对传动轴叉的什么帽螺栓？",
+      "pass": true,
+      "answer": "原图 RXA0087519 中 A 表示帽螺栓。按对应程序卸下每侧传动轴叉的上、下帽螺栓。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“独立连杆悬挂前轮载架拖行”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有独立连杆悬挂。独立连杆悬挂前轮载架拖行时传动轴缩短到什么长度？",
+      "pass": true,
+      "answer": "原书要求将图中 B 所示的两根传动轴分别缩至最短长度。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“独立连杆悬挂前轮载架拖行”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P231-T037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有独立连杆悬挂。独立连杆悬挂前轮载架拖行时如何悬吊传动轴？",
+      "pass": true,
+      "answer": "已脱开的每根传动轴用吊带吊起。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“独立连杆悬挂前轮载架拖行”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第231页，印刷第85-2页 KB-JD-8X30-OMAR287594-A9-P231-T037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 拖行释放前须怎样止轮和驻车？",
+      "pass": true,
+      "answer": "按 PowerShift 专用程序释放驻车制动前，置于水平地面或止住车轮防移动，再把操纵杆置 PARK。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 驻车制动释放阀 A 在哪里？",
+      "pass": true,
+      "answer": "PowerShift 拖行程序图 RXA0082665 的 A 是驻车制动释放阀，位于打开的蓄电池舱内。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T040",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 拖行准备时驻车制动阀的动作是什么？",
+      "pass": true,
+      "answer": "完成止轮并将变速杆置于 PARK 后，PowerShift 原书专用拖行准备程序要求打开蓄电池舱，用手按下图中 A 所示的驻车制动阀。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T040"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T041",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 解除驻车制动时原册列离合器踩多少次？",
+      "pass": true,
+      "answer": "在原书完成止轮和阀位准备的 PowerShift 拖行程序中，踩离合器约 20 次，或直到踏板不能完全回位。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T041"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T042",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 低温时驻车制动释放有哪些手泵备用方式？",
+      "pass": true,
+      "answer": "低温时踩离合踏板可能无效。原书列可以用液压手泵，并要求查约翰迪尔经销商。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T042"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T043",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 拖行期间变速杆处于哪个挡位？",
+      "pass": true,
+      "answer": "PowerShift 拖行时变速杆置于 NEUTRAL 空挡。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T043"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T044",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 拖行完成时释放阀如何复位？",
+      "pass": true,
+      "answer": "拖行结束后，从拖行位置拉起驻车制动释放阀，随后按本册由 NEUTRAL 切至 PARK 再启动。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T044"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P232-T045",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。PowerShift 移出 PARK 时离合踏板如何回弹？",
+      "pass": true,
+      "answer": "操纵杆移出 PARK 时，离合踏板会快速回弹且力较大。原书要求踩下离合踏板后缓慢松开，防止受伤。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“PowerShift 拖行驻车制动程序”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第232页，印刷第85-3页 KB-JD-8X30-OMAR287594-A9-P232-T045"
+    }
+  ],
+  "regression_pass": 57
+}
