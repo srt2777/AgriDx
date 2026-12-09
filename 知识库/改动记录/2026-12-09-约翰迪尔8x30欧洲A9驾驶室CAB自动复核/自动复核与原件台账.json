@@ -1,0 +1,2676 @@
+{
+  "independent_new": 12,
+  "alternate_citations": 27,
+  "physical_source_rows": 44,
+  "multiple_row_codes": 5,
+  "fully_split_pages": 1,
+  "resulting_formal": 88355,
+  "resulting_sources": 499,
+  "page_proof": {
+    "340": {
+      "physical_page": 340,
+      "printed_page": "130-6",
+      "printed_pn": 340,
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "2f47d959e6d30b7432fea877eb48a42b40cf2d0039886ec106f9e71c27aabb34",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB001",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB002",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB003",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB004",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB005",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB006",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB007",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB008",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB009",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB010",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB011",
+        "KB-JD-8X30-OMAR287594-A9-P340-CAB012"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P426-D001",
+        "KB-JD-8X30-OMAR259985-A8-P426-D002",
+        "KB-JD-8X30-OMAR259985-A8-P426-D003",
+        "KB-JD-8X30-OMAR259985-A8-P426-D004",
+        "KB-JD-8X30-OMAR259985-A8-P426-D005",
+        "KB-JD-8X30-OMAR259985-A8-P426-D006",
+        "KB-JD-8X30-OMAR259985-A8-P426-D007",
+        "KB-JD-8X30-OMAR259985-A8-P426-D008",
+        "KB-JD-8X30-OMAR259985-A8-P426-D009",
+        "KB-JD-8X30-OMAR259985-A8-P426-D010",
+        "KB-JD-8X30-OMAR259985-A8-P426-D011",
+        "KB-JD-8X30-OMAR259985-A8-P426-D012",
+        "KB-JD-8X30-OMAR259985-A8-P426-D013",
+        "KB-JD-8X30-OMAR259985-A8-P426-D026",
+        "KB-JD-8X30-OMAR259985-A8-P426-D027",
+        "KB-JD-8X30-OMAR259985-A8-P426-D028",
+        "KB-JD-8X30-OMAR259985-A8-P426-D031",
+        "KB-JD-8X30-OMAR259985-A8-P426-D032",
+        "KB-JD-8X30-OMAR259985-A8-P426-D029",
+        "KB-JD-8X30-OMAR259985-A8-P426-D030",
+        "KB-JD-8X30-OMAR259985-A8-P426-D033",
+        "KB-JD-8X30-OMAR259985-A8-P426-D034",
+        "KB-JD-8X30-OMAR259985-A8-P426-D035",
+        "KB-JD-8X30-OMAR259985-A8-P427-001",
+        "KB-JD-8X30-OMAR259985-A8-P427-002",
+        "KB-JD-8X30-OMAR259985-A8-P427-003",
+        "KB-JD-8X30-OMAR259985-A8-P427-004"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D001",
+          "canonical": "CAB 91.02",
+          "raw_code": "CAB 000091.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D001"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000091.02",
+              "source_group": [
+                "CAB 000091.02",
+                "CAB 000091.03",
+                "CAB 000091.04"
+              ],
+              "display": "Operator Controls",
+              "solution": "Foot Throttle Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                134.1233367919922,
+                537.3861083984375,
+                163.31198120117188
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  134.1233367919922,
+                  105.03906631469727,
+                  163.3119888305664
+                ],
+                [
+                  105.03906631469727,
+                  134.1233367919922,
+                  226.17507934570312,
+                  163.3119888305664
+                ],
+                [
+                  226.17507934570312,
+                  134.1233367919922,
+                  537.3860790546124,
+                  163.3119888305664
+                ]
+              ],
+              "raster_sha256": "901e8e0b31e5cf56eccedb10e1b1efc8c488a5f5fb8227d911b9dbc4a773c4b8"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D002",
+          "canonical": "CAB 91.03",
+          "raw_code": "CAB 000091.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D002"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000091.03",
+              "source_group": [
+                "CAB 000091.02",
+                "CAB 000091.03",
+                "CAB 000091.04"
+              ],
+              "display": "Operator Controls",
+              "solution": "Foot Throttle Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                134.1233367919922,
+                537.3861083984375,
+                163.31198120117188
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  134.1233367919922,
+                  105.03906631469727,
+                  163.3119888305664
+                ],
+                [
+                  105.03906631469727,
+                  134.1233367919922,
+                  226.17507934570312,
+                  163.3119888305664
+                ],
+                [
+                  226.17507934570312,
+                  134.1233367919922,
+                  537.3860790546124,
+                  163.3119888305664
+                ]
+              ],
+              "raster_sha256": "901e8e0b31e5cf56eccedb10e1b1efc8c488a5f5fb8227d911b9dbc4a773c4b8"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D003",
+          "canonical": "CAB 91.04",
+          "raw_code": "CAB 000091.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D003"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000091.04",
+              "source_group": [
+                "CAB 000091.02",
+                "CAB 000091.03",
+                "CAB 000091.04"
+              ],
+              "display": "Operator Controls",
+              "solution": "Foot Throttle Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                134.1233367919922,
+                537.3861083984375,
+                163.31198120117188
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  134.1233367919922,
+                  105.03906631469727,
+                  163.3119888305664
+                ],
+                [
+                  105.03906631469727,
+                  134.1233367919922,
+                  226.17507934570312,
+                  163.3119888305664
+                ],
+                [
+                  226.17507934570312,
+                  134.1233367919922,
+                  537.3860790546124,
+                  163.3119888305664
+                ]
+              ],
+              "raster_sha256": "901e8e0b31e5cf56eccedb10e1b1efc8c488a5f5fb8227d911b9dbc4a773c4b8"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D004",
+          "canonical": "CAB 158.03",
+          "raw_code": "CAB 000158.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D004"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000158.03",
+              "source_group": [
+                "CAB 000158.03",
+                "CAB 000158.04"
+              ],
+              "display": "Electrical System Voltage",
+              "solution": "CAB Switched Supply Voltage Problem. Check alternator cable, and battery cables. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                163.31198120117188,
+                537.3861083984375,
+                183.98297119140625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  163.3119888305664,
+                  105.03906631469727,
+                  183.98297119140625
+                ],
+                [
+                  105.03906631469727,
+                  163.3119888305664,
+                  226.17507934570312,
+                  183.98297119140625
+                ],
+                [
+                  226.17507934570312,
+                  163.3119888305664,
+                  537.3860790546124,
+                  183.98297119140625
+                ]
+              ],
+              "raster_sha256": "c4dab13e10d784cb032ee4467aa6cc436b92cc2be53da1b2f2149c59545133d8"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D005",
+          "canonical": "CAB 158.04",
+          "raw_code": "CAB 000158.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D005"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000158.04",
+              "source_group": [
+                "CAB 000158.03",
+                "CAB 000158.04"
+              ],
+              "display": "Electrical System Voltage",
+              "solution": "CAB Switched Supply Voltage Problem. Check alternator cable, and battery cables. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                163.31198120117188,
+                537.3861083984375,
+                183.98297119140625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  163.3119888305664,
+                  105.03906631469727,
+                  183.98297119140625
+                ],
+                [
+                  105.03906631469727,
+                  163.3119888305664,
+                  226.17507934570312,
+                  183.98297119140625
+                ],
+                [
+                  226.17507934570312,
+                  163.3119888305664,
+                  537.3860790546124,
+                  183.98297119140625
+                ]
+              ],
+              "raster_sha256": "c4dab13e10d784cb032ee4467aa6cc436b92cc2be53da1b2f2149c59545133d8"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D006",
+          "canonical": "CAB 628.02",
+          "raw_code": "CAB 000628.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D006"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000628.02",
+              "source_group": [
+                "CAB 000628.02"
+              ],
+              "display": "Programming",
+              "solution": "CAB EOL Data Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                183.98297119140625,
+                537.3861083984375,
+                196.1353302001953
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  183.98297119140625,
+                  105.03906631469727,
+                  196.1353302001953
+                ],
+                [
+                  105.03906631469727,
+                  183.98297119140625,
+                  226.17507934570312,
+                  196.1353302001953
+                ],
+                [
+                  226.17507934570312,
+                  183.98297119140625,
+                  537.3860790546124,
+                  196.1353302001953
+                ]
+              ],
+              "raster_sha256": "4e602143fdb3d1097a027bf853891d9252c4e360d32e6c79aa27af712ba59b31"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D007",
+          "canonical": "CAB 628.12",
+          "raw_code": "CAB 000628.12",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D007"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000628.12",
+              "source_group": [
+                "CAB 000628.12"
+              ],
+              "display": "Programming",
+              "solution": "CAB Programming. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                196.1353302001953,
+                537.3861083984375,
+                208.28768920898438
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  196.1353302001953,
+                  105.03906631469727,
+                  208.2876968383789
+                ],
+                [
+                  105.03906631469727,
+                  196.1353302001953,
+                  226.17507934570312,
+                  208.2876968383789
+                ],
+                [
+                  226.17507934570312,
+                  196.1353302001953,
+                  537.3860790546124,
+                  208.2876968383789
+                ]
+              ],
+              "raster_sha256": "48c82fb75ed22ff065f514f2f11a68d2aeb02a53ab88034d5d98694256de5679"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D008",
+          "canonical": "CAB 629.11",
+          "raw_code": "CAB 000629.11",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D008"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000629.11",
+              "source_group": [
+                "CAB 000629.11",
+                "CAB 000629.12"
+              ],
+              "display": "Electrical System",
+              "solution": "CAB Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                208.28768920898438,
+                537.3861083984375,
+                228.9577178955078
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  208.2876968383789,
+                  105.03906631469727,
+                  228.9577178955078
+                ],
+                [
+                  105.03906631469727,
+                  208.2876968383789,
+                  226.17507934570312,
+                  228.9577178955078
+                ],
+                [
+                  226.17507934570312,
+                  208.2876968383789,
+                  537.3860790546124,
+                  228.9577178955078
+                ]
+              ],
+              "raster_sha256": "b67c4d681174245ef7dd7d6235756171deb33c10454e5ca1469846f31bb6ac91"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D009",
+          "canonical": "CAB 629.12",
+          "raw_code": "CAB 000629.12",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D009"
+              ],
+              "other_same_code": [],
+              "code": "CAB 000629.12",
+              "source_group": [
+                "CAB 000629.11",
+                "CAB 000629.12"
+              ],
+              "display": "Electrical System",
+              "solution": "CAB Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                208.28768920898438,
+                537.3861083984375,
+                228.9577178955078
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  208.2876968383789,
+                  105.03906631469727,
+                  228.9577178955078
+                ],
+                [
+                  105.03906631469727,
+                  208.2876968383789,
+                  226.17507934570312,
+                  228.9577178955078
+                ],
+                [
+                  226.17507934570312,
+                  208.2876968383789,
+                  537.3860790546124,
+                  228.9577178955078
+                ]
+              ],
+              "raster_sha256": "b67c4d681174245ef7dd7d6235756171deb33c10454e5ca1469846f31bb6ac91"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D010",
+          "canonical": "CAB 1079.02",
+          "raw_code": "CAB 001079.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D010"
+              ],
+              "other_same_code": [],
+              "code": "CAB 001079.02",
+              "source_group": [
+                "CAB 001079.02",
+                "CAB 001079.03",
+                "CAB 001079.04"
+              ],
+              "display": "Transmission System",
+              "solution": "CAB Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                228.9577178955078,
+                537.3861083984375,
+                258.1463623046875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  228.9577178955078,
+                  105.03906631469727,
+                  258.14637756347656
+                ],
+                [
+                  105.03906631469727,
+                  228.9577178955078,
+                  226.17507934570312,
+                  258.14637756347656
+                ],
+                [
+                  226.17507934570312,
+                  228.9577178955078,
+                  537.3860790546124,
+                  258.14637756347656
+                ]
+              ],
+              "raster_sha256": "52f26fbf072da5006f2e8a043c8dff8692ba83463b32b90460cfa8a42fdf0f01"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D011",
+          "canonical": "CAB 1079.03",
+          "raw_code": "CAB 001079.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D011"
+              ],
+              "other_same_code": [],
+              "code": "CAB 001079.03",
+              "source_group": [
+                "CAB 001079.02",
+                "CAB 001079.03",
+                "CAB 001079.04"
+              ],
+              "display": "Transmission System",
+              "solution": "CAB Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                228.9577178955078,
+                537.3861083984375,
+                258.1463623046875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  228.9577178955078,
+                  105.03906631469727,
+                  258.14637756347656
+                ],
+                [
+                  105.03906631469727,
+                  228.9577178955078,
+                  226.17507934570312,
+                  258.14637756347656
+                ],
+                [
+                  226.17507934570312,
+                  228.9577178955078,
+                  537.3860790546124,
+                  258.14637756347656
+                ]
+              ],
+              "raster_sha256": "52f26fbf072da5006f2e8a043c8dff8692ba83463b32b90460cfa8a42fdf0f01"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D012",
+          "canonical": "CAB 1079.04",
+          "raw_code": "CAB 001079.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D012"
+              ],
+              "other_same_code": [],
+              "code": "CAB 001079.04",
+              "source_group": [
+                "CAB 001079.02",
+                "CAB 001079.03",
+                "CAB 001079.04"
+              ],
+              "display": "Transmission System",
+              "solution": "CAB Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                228.9577178955078,
+                537.3861083984375,
+                258.1463623046875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  228.9577178955078,
+                  105.03906631469727,
+                  258.14637756347656
+                ],
+                [
+                  105.03906631469727,
+                  228.9577178955078,
+                  226.17507934570312,
+                  258.14637756347656
+                ],
+                [
+                  226.17507934570312,
+                  228.9577178955078,
+                  537.3860790546124,
+                  258.14637756347656
+                ]
+              ],
+              "raster_sha256": "52f26fbf072da5006f2e8a043c8dff8692ba83463b32b90460cfa8a42fdf0f01"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D013",
+          "canonical": "CAB 1504.30",
+          "raw_code": "CAB 001504.30",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D013"
+              ],
+              "other_same_code": [],
+              "code": "CAB 001504.30",
+              "source_group": [
+                "CAB 001504.30"
+              ],
+              "display": "Operator Controls",
+              "solution": "Seat Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                258.1463623046875,
+                537.3861083984375,
+                270.2987365722656
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  258.14637756347656,
+                  105.03906631469727,
+                  270.2987365722656
+                ],
+                [
+                  105.03906631469727,
+                  258.14637756347656,
+                  226.17507934570312,
+                  270.2987365722656
+                ],
+                [
+                  226.17507934570312,
+                  258.14637756347656,
+                  537.3860790546124,
+                  270.2987365722656
+                ]
+              ],
+              "raster_sha256": "1ec9d1c202d56e54f94ad177602d0102cd68b0a4527be35eb10648c0ff0833c5"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB001",
+          "canonical": "CAB 523839.02",
+          "raw_code": "CAB 523839.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523839.02",
+              "source_group": [
+                "CAB 523839.02",
+                "CAB 523839.13",
+                "CAB 523841.02",
+                "CAB 523841.03",
+                "CAB 523841.04"
+              ],
+              "display": "Secondary Hand Brake",
+              "solution": "See your John Deere dealer as this could effect braking performance.",
+              "bbox": [
+                41.46622848510742,
+                270.2987365722656,
+                537.3861083984375,
+                316.523681640625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  270.2987365722656,
+                  105.03906631469727,
+                  316.523681640625
+                ],
+                [
+                  105.03906631469727,
+                  270.2987365722656,
+                  226.17507934570312,
+                  316.523681640625
+                ],
+                [
+                  226.17507934570312,
+                  270.2987365722656,
+                  537.3860790546124,
+                  316.523681640625
+                ]
+              ],
+              "raster_sha256": "6666628c32fc0630813d9d92fb85c878a9a8eb9e737cd1b48797529dec3dfb2f"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB002",
+          "canonical": "CAB 523839.13",
+          "raw_code": "CAB 523839.13",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523839.13",
+              "source_group": [
+                "CAB 523839.02",
+                "CAB 523839.13",
+                "CAB 523841.02",
+                "CAB 523841.03",
+                "CAB 523841.04"
+              ],
+              "display": "Secondary Hand Brake",
+              "solution": "See your John Deere dealer as this could effect braking performance.",
+              "bbox": [
+                41.46622848510742,
+                270.2987365722656,
+                537.3861083984375,
+                316.523681640625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  270.2987365722656,
+                  105.03906631469727,
+                  316.523681640625
+                ],
+                [
+                  105.03906631469727,
+                  270.2987365722656,
+                  226.17507934570312,
+                  316.523681640625
+                ],
+                [
+                  226.17507934570312,
+                  270.2987365722656,
+                  537.3860790546124,
+                  316.523681640625
+                ]
+              ],
+              "raster_sha256": "6666628c32fc0630813d9d92fb85c878a9a8eb9e737cd1b48797529dec3dfb2f"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB003",
+          "canonical": "CAB 523841.02",
+          "raw_code": "CAB 523841.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523841.02",
+              "source_group": [
+                "CAB 523839.02",
+                "CAB 523839.13",
+                "CAB 523841.02",
+                "CAB 523841.03",
+                "CAB 523841.04"
+              ],
+              "display": "Secondary Hand Brake",
+              "solution": "See your John Deere dealer as this could effect braking performance.",
+              "bbox": [
+                41.46622848510742,
+                270.2987365722656,
+                537.3861083984375,
+                316.523681640625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  270.2987365722656,
+                  105.03906631469727,
+                  316.523681640625
+                ],
+                [
+                  105.03906631469727,
+                  270.2987365722656,
+                  226.17507934570312,
+                  316.523681640625
+                ],
+                [
+                  226.17507934570312,
+                  270.2987365722656,
+                  537.3860790546124,
+                  316.523681640625
+                ]
+              ],
+              "raster_sha256": "6666628c32fc0630813d9d92fb85c878a9a8eb9e737cd1b48797529dec3dfb2f"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB004",
+          "canonical": "CAB 523841.03",
+          "raw_code": "CAB 523841.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523841.03",
+              "source_group": [
+                "CAB 523839.02",
+                "CAB 523839.13",
+                "CAB 523841.02",
+                "CAB 523841.03",
+                "CAB 523841.04"
+              ],
+              "display": "Secondary Hand Brake",
+              "solution": "See your John Deere dealer as this could effect braking performance.",
+              "bbox": [
+                41.46622848510742,
+                270.2987365722656,
+                537.3861083984375,
+                316.523681640625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  270.2987365722656,
+                  105.03906631469727,
+                  316.523681640625
+                ],
+                [
+                  105.03906631469727,
+                  270.2987365722656,
+                  226.17507934570312,
+                  316.523681640625
+                ],
+                [
+                  226.17507934570312,
+                  270.2987365722656,
+                  537.3860790546124,
+                  316.523681640625
+                ]
+              ],
+              "raster_sha256": "6666628c32fc0630813d9d92fb85c878a9a8eb9e737cd1b48797529dec3dfb2f"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB005",
+          "canonical": "CAB 523841.04",
+          "raw_code": "CAB 523841.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523841.04",
+              "source_group": [
+                "CAB 523839.02",
+                "CAB 523839.13",
+                "CAB 523841.02",
+                "CAB 523841.03",
+                "CAB 523841.04"
+              ],
+              "display": "Secondary Hand Brake",
+              "solution": "See your John Deere dealer as this could effect braking performance.",
+              "bbox": [
+                41.46622848510742,
+                270.2987365722656,
+                537.3861083984375,
+                316.523681640625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  270.2987365722656,
+                  105.03906631469727,
+                  316.523681640625
+                ],
+                [
+                  105.03906631469727,
+                  270.2987365722656,
+                  226.17507934570312,
+                  316.523681640625
+                ],
+                [
+                  226.17507934570312,
+                  270.2987365722656,
+                  537.3860790546124,
+                  316.523681640625
+                ]
+              ],
+              "raster_sha256": "6666628c32fc0630813d9d92fb85c878a9a8eb9e737cd1b48797529dec3dfb2f"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB006",
+          "canonical": "CAB 523908.02",
+          "raw_code": "CAB 523908.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523908.02",
+              "source_group": [
+                "CAB 523908.02"
+              ],
+              "display": "Rear PTO External Switch Conflict",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                316.523681640625,
+                537.3861083984375,
+                328.6760559082031
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  316.523681640625,
+                  105.03906631469727,
+                  328.6760559082031
+                ],
+                [
+                  105.03906631469727,
+                  316.523681640625,
+                  226.17507934570312,
+                  328.6760559082031
+                ],
+                [
+                  226.17507934570312,
+                  316.523681640625,
+                  537.3860790546124,
+                  328.6760559082031
+                ]
+              ],
+              "raster_sha256": "77734b505b2a417dc3fc883548f19c566668a09c7ecc757173efeee82615884b"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB007",
+          "canonical": "CAB 523922.31",
+          "raw_code": "CAB 523922.31",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 523922.31",
+              "source_group": [
+                "CAB 523922.31"
+              ],
+              "display": "Secondary Hand Brake On While Moving",
+              "solution": "Take secondary hand brake off before continuing.",
+              "bbox": [
+                41.46622848510742,
+                328.6760559082031,
+                537.3861083984375,
+                349.3460693359375
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  328.6760559082031,
+                  105.03906631469727,
+                  349.34608459472656
+                ],
+                [
+                  105.03906631469727,
+                  328.6760559082031,
+                  226.17507934570312,
+                  349.34608459472656
+                ],
+                [
+                  226.17507934570312,
+                  328.6760559082031,
+                  537.3860790546124,
+                  349.34608459472656
+                ]
+              ],
+              "raster_sha256": "66d22de2206cef8fa49cd1201519d4aac8a0494996ad66412505f882744a21e9"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D026",
+          "canonical": "CAB 524016.04",
+          "raw_code": "CAB 524016.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D026"
+              ],
+              "code": "CAB 524016.04",
+              "source_group": [
+                "CAB 524016.04"
+              ],
+              "display": "Cab Switched Supply Voltage Low",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                349.3460693359375,
+                537.3861083984375,
+                361.4984130859375
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  349.34608459472656,
+                  105.03906631469727,
+                  361.49842834472656
+                ],
+                [
+                  105.03906631469727,
+                  349.34608459472656,
+                  226.17507934570312,
+                  361.49842834472656
+                ],
+                [
+                  226.17507934570312,
+                  349.34608459472656,
+                  537.3860790546124,
+                  361.49842834472656
+                ]
+              ],
+              "raster_sha256": "f3e0d308362a43966905839303b396fdbb268be3d0b9508a29013788b540e14a"
+            },
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D026"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524016.04",
+              "source_group": [
+                "CAB 524016.04"
+              ],
+              "display": "Operator Controls",
+              "solution": "CAB Switched Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                399.20477294921875,
+                537.3861083984375,
+                419.875732421875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  399.2047576904297,
+                  105.03906631469727,
+                  419.87574768066406
+                ],
+                [
+                  105.03906631469727,
+                  399.2047576904297,
+                  226.17507934570312,
+                  419.87574768066406
+                ],
+                [
+                  226.17507934570312,
+                  399.2047576904297,
+                  537.3860790546124,
+                  419.87574768066406
+                ]
+              ],
+              "raster_sha256": "3d4d7beca3d0e519c5382a3275213a61acaaa3544db08fc359be7662b2691ca4"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D027",
+          "canonical": "CAB 524017.13",
+          "raw_code": "CAB 524017.13",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D027"
+              ],
+              "code": "CAB 524017.13",
+              "source_group": [
+                "CAB 524017.13",
+                "CAB 524017.31",
+                "CAB 524020.31",
+                "CAB 524021.31"
+              ],
+              "display": "Left-Hand Reverser Error",
+              "solution": "Check left-hand reverser lever position. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                361.4984130859375,
+                537.3861083984375,
+                399.20477294921875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  361.49842834472656,
+                  105.03906631469727,
+                  399.2047576904297
+                ],
+                [
+                  105.03906631469727,
+                  361.49842834472656,
+                  226.17507934570312,
+                  399.2047576904297
+                ],
+                [
+                  226.17507934570312,
+                  361.49842834472656,
+                  537.3860790546124,
+                  399.2047576904297
+                ]
+              ],
+              "raster_sha256": "a256532dbf2041a6c936501987c728d9100591783d1bb7fb15c9497f303963ee"
+            },
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D027"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524017.13",
+              "source_group": [
+                "CAB 524017.13"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left-Hand Reverser Lever Type Not Selected. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                419.875732421875,
+                537.3861083984375,
+                440.5457763671875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  419.87574768066406,
+                  105.03906631469727,
+                  440.54579162597656
+                ],
+                [
+                  105.03906631469727,
+                  419.87574768066406,
+                  226.17507934570312,
+                  440.54579162597656
+                ],
+                [
+                  226.17507934570312,
+                  419.87574768066406,
+                  537.3860790546124,
+                  440.54579162597656
+                ]
+              ],
+              "raster_sha256": "d5205be1be8c7e115bfdf56e9de961a85b78a03833e9b19cd23f9561279da015"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D028",
+          "canonical": "CAB 524017.31",
+          "raw_code": "CAB 524017.31",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D028"
+              ],
+              "code": "CAB 524017.31",
+              "source_group": [
+                "CAB 524017.13",
+                "CAB 524017.31",
+                "CAB 524020.31",
+                "CAB 524021.31"
+              ],
+              "display": "Left-Hand Reverser Error",
+              "solution": "Check left-hand reverser lever position. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                361.4984130859375,
+                537.3861083984375,
+                399.20477294921875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  361.49842834472656,
+                  105.03906631469727,
+                  399.2047576904297
+                ],
+                [
+                  105.03906631469727,
+                  361.49842834472656,
+                  226.17507934570312,
+                  399.2047576904297
+                ],
+                [
+                  226.17507934570312,
+                  361.49842834472656,
+                  537.3860790546124,
+                  399.2047576904297
+                ]
+              ],
+              "raster_sha256": "a256532dbf2041a6c936501987c728d9100591783d1bb7fb15c9497f303963ee"
+            },
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D028"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524017.31",
+              "source_group": [
+                "CAB 524017.31"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left-Hand Reverser Power Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                440.5457763671875,
+                537.3861083984375,
+                461.21673583984375
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  440.54579162597656,
+                  105.03906631469727,
+                  461.2167510986328
+                ],
+                [
+                  105.03906631469727,
+                  440.54579162597656,
+                  226.17507934570312,
+                  461.2167510986328
+                ],
+                [
+                  226.17507934570312,
+                  440.54579162597656,
+                  537.3860790546124,
+                  461.2167510986328
+                ]
+              ],
+              "raster_sha256": "2b56d5dc44fc832b8d3009cd5697570307e81c534ee9be64f4af415af9235e11"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D031",
+          "canonical": "CAB 524020.31",
+          "raw_code": "CAB 524020.31",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D031"
+              ],
+              "code": "CAB 524020.31",
+              "source_group": [
+                "CAB 524017.13",
+                "CAB 524017.31",
+                "CAB 524020.31",
+                "CAB 524021.31"
+              ],
+              "display": "Left-Hand Reverser Error",
+              "solution": "Check left-hand reverser lever position. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                361.4984130859375,
+                537.3861083984375,
+                399.20477294921875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  361.49842834472656,
+                  105.03906631469727,
+                  399.2047576904297
+                ],
+                [
+                  105.03906631469727,
+                  361.49842834472656,
+                  226.17507934570312,
+                  399.2047576904297
+                ],
+                [
+                  226.17507934570312,
+                  361.49842834472656,
+                  537.3860790546124,
+                  399.2047576904297
+                ]
+              ],
+              "raster_sha256": "a256532dbf2041a6c936501987c728d9100591783d1bb7fb15c9497f303963ee"
+            },
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D031"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524020.31",
+              "source_group": [
+                "CAB 524020.31"
+              ],
+              "display": "Lever not in park",
+              "solution": "Left-Hand Reverser in Gear at Power Up. Move left-hand reverser to NEUTRAL or PARK before starting.",
+              "bbox": [
+                41.46622848510742,
+                481.88677978515625,
+                537.3861083984375,
+                502.55682373046875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  481.8867950439453,
+                  105.03906631469727,
+                  502.5568084716797
+                ],
+                [
+                  105.03906631469727,
+                  481.8867950439453,
+                  226.17507934570312,
+                  502.5568084716797
+                ],
+                [
+                  226.17507934570312,
+                  481.8867950439453,
+                  537.3860790546124,
+                  502.5568084716797
+                ]
+              ],
+              "raster_sha256": "e2d5f5b6d82702703ddc5277d85db75f4cd1eb39d3cb052b495edf2fcb5a2e60"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D032",
+          "canonical": "CAB 524021.31",
+          "raw_code": "CAB 524021.31",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D032"
+              ],
+              "code": "CAB 524021.31",
+              "source_group": [
+                "CAB 524017.13",
+                "CAB 524017.31",
+                "CAB 524020.31",
+                "CAB 524021.31"
+              ],
+              "display": "Left-Hand Reverser Error",
+              "solution": "Check left-hand reverser lever position. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                361.4984130859375,
+                537.3861083984375,
+                399.20477294921875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  361.49842834472656,
+                  105.03906631469727,
+                  399.2047576904297
+                ],
+                [
+                  105.03906631469727,
+                  361.49842834472656,
+                  226.17507934570312,
+                  399.2047576904297
+                ],
+                [
+                  226.17507934570312,
+                  361.49842834472656,
+                  537.3860790546124,
+                  399.2047576904297
+                ]
+              ],
+              "raster_sha256": "a256532dbf2041a6c936501987c728d9100591783d1bb7fb15c9497f303963ee"
+            },
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D032"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524021.31",
+              "source_group": [
+                "CAB 524021.31"
+              ],
+              "display": "Operator Controls",
+              "solution": "LHR Multiple Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                502.55682373046875,
+                537.3861083984375,
+                514.7101440429688
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  502.5568084716797,
+                  105.03906631469727,
+                  514.7101440429688
+                ],
+                [
+                  105.03906631469727,
+                  502.5568084716797,
+                  226.17507934570312,
+                  514.7101440429688
+                ],
+                [
+                  226.17507934570312,
+                  502.5568084716797,
+                  537.3860790546124,
+                  514.7101440429688
+                ]
+              ],
+              "raster_sha256": "56a0e106e9c9ac1f6d96d33c66eae8c3768e9d1ccbbdaf6a5ef1f197bb331887"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D029",
+          "canonical": "CAB 524018.31",
+          "raw_code": "CAB 524018.31",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D029"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524018.31",
+              "source_group": [
+                "CAB 524018.31",
+                "CAB 524019.31"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left-Hand Reverser Transition Fault. Lever is held in an invalid position. Move lever to PARK. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                461.21673583984375,
+                537.3861083984375,
+                481.88677978515625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  461.2167510986328,
+                  105.03906631469727,
+                  481.8867950439453
+                ],
+                [
+                  105.03906631469727,
+                  461.2167510986328,
+                  226.17507934570312,
+                  481.8867950439453
+                ],
+                [
+                  226.17507934570312,
+                  461.2167510986328,
+                  537.3860790546124,
+                  481.8867950439453
+                ]
+              ],
+              "raster_sha256": "1079c02776950b73f2a8dcbaf34d7a8c4df53ed6ad583463e73413b9a8f5c66d"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D030",
+          "canonical": "CAB 524019.31",
+          "raw_code": "CAB 524019.31",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D030"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524019.31",
+              "source_group": [
+                "CAB 524018.31",
+                "CAB 524019.31"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left-Hand Reverser Transition Fault. Lever is held in an invalid position. Move lever to PARK. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                461.21673583984375,
+                537.3861083984375,
+                481.88677978515625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  461.2167510986328,
+                  105.03906631469727,
+                  481.8867950439453
+                ],
+                [
+                  105.03906631469727,
+                  461.2167510986328,
+                  226.17507934570312,
+                  481.8867950439453
+                ],
+                [
+                  226.17507934570312,
+                  461.2167510986328,
+                  537.3860790546124,
+                  481.8867950439453
+                ]
+              ],
+              "raster_sha256": "1079c02776950b73f2a8dcbaf34d7a8c4df53ed6ad583463e73413b9a8f5c66d"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D033",
+          "canonical": "CAB 524166.02",
+          "raw_code": "CAB 524166.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D033"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524166.02",
+              "source_group": [
+                "CAB 524166.02"
+              ],
+              "display": "Operator Controls",
+              "solution": "Right Brake Pedal Switch/Sensor Circuit Conflict. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                514.7101440429688,
+                537.3861083984375,
+                535.380126953125
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  514.7101440429688,
+                  105.03906631469727,
+                  535.3801574707031
+                ],
+                [
+                  105.03906631469727,
+                  514.7101440429688,
+                  226.17507934570312,
+                  535.3801574707031
+                ],
+                [
+                  226.17507934570312,
+                  514.7101440429688,
+                  537.3860790546124,
+                  535.3801574707031
+                ]
+              ],
+              "raster_sha256": "b268ac2c5b97007d27c7b7f97e6da2ca73172e0224ceaa853ee67f0e7d1dac8e"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D034",
+          "canonical": "CAB 524166.03",
+          "raw_code": "CAB 524166.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D034"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524166.03",
+              "source_group": [
+                "CAB 524166.03",
+                "CAB 524166.04"
+              ],
+              "display": "Operator Controls",
+              "solution": "Right Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                535.380126953125,
+                537.3861083984375,
+                556.0501708984375
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  535.3801574707031,
+                  105.03906631469727,
+                  556.0502014160156
+                ],
+                [
+                  105.03906631469727,
+                  535.3801574707031,
+                  226.17507934570312,
+                  556.0502014160156
+                ],
+                [
+                  226.17507934570312,
+                  535.3801574707031,
+                  537.3860790546124,
+                  556.0502014160156
+                ]
+              ],
+              "raster_sha256": "d27c797053d2d83fe13033f8e881277ed79a3e876e8fe19c20a780becd063c28"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P426-D035",
+          "canonical": "CAB 524166.04",
+          "raw_code": "CAB 524166.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P426-D035"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524166.04",
+              "source_group": [
+                "CAB 524166.03",
+                "CAB 524166.04"
+              ],
+              "display": "Operator Controls",
+              "solution": "Right Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                535.380126953125,
+                537.3861083984375,
+                556.0501708984375
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  535.3801574707031,
+                  105.03906631469727,
+                  556.0502014160156
+                ],
+                [
+                  105.03906631469727,
+                  535.3801574707031,
+                  226.17507934570312,
+                  556.0502014160156
+                ],
+                [
+                  226.17507934570312,
+                  535.3801574707031,
+                  537.3860790546124,
+                  556.0502014160156
+                ]
+              ],
+              "raster_sha256": "d27c797053d2d83fe13033f8e881277ed79a3e876e8fe19c20a780becd063c28"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-001",
+          "canonical": "CAB 524166.30",
+          "raw_code": "CAB 524166.30",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P427-001"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524166.30",
+              "source_group": [
+                "CAB 524166.30"
+              ],
+              "display": "Operator Controls",
+              "solution": "Right Brake Pedal Sensor Adjustment Fault. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                556.0501708984375,
+                537.3861083984375,
+                576.72119140625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  556.0502014160156,
+                  105.03906631469727,
+                  576.72119140625
+                ],
+                [
+                  105.03906631469727,
+                  556.0502014160156,
+                  226.17507934570312,
+                  576.72119140625
+                ],
+                [
+                  226.17507934570312,
+                  556.0502014160156,
+                  537.3860790546124,
+                  576.72119140625
+                ]
+              ],
+              "raster_sha256": "2916a8de8cc22874397ba0ff33030e2d3d7676368c84931fb776f56ff76d0dd0"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-002",
+          "canonical": "CAB 524169.02",
+          "raw_code": "CAB 524169.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P427-002"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524169.02",
+              "source_group": [
+                "CAB 524169.02"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left Brake Pedal Switch/Sensor Circuit Conflict. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                576.72119140625,
+                537.3861083984375,
+                597.3912353515625
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  576.72119140625,
+                  105.03906631469727,
+                  597.3912048339844
+                ],
+                [
+                  105.03906631469727,
+                  576.72119140625,
+                  226.17507934570312,
+                  597.3912048339844
+                ],
+                [
+                  226.17507934570312,
+                  576.72119140625,
+                  537.3860790546124,
+                  597.3912048339844
+                ]
+              ],
+              "raster_sha256": "744a7d98cff9e61f588ba4a566c0f3ee5924bebe15172b5dff011102ce420b2b"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-003",
+          "canonical": "CAB 524169.03",
+          "raw_code": "CAB 524169.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P427-003"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524169.03",
+              "source_group": [
+                "CAB 524169.03",
+                "CAB 524169.04",
+                "CAB 524169.13",
+                "CAB 524169.30"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                597.3912353515625,
+                537.3861083984375,
+                635.0975341796875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  597.3912048339844,
+                  105.03906631469727,
+                  635.0975646972656
+                ],
+                [
+                  105.03906631469727,
+                  597.3912048339844,
+                  226.17507934570312,
+                  635.0975646972656
+                ],
+                [
+                  226.17507934570312,
+                  597.3912048339844,
+                  537.3860790546124,
+                  635.0975646972656
+                ]
+              ],
+              "raster_sha256": "f8a3d0de1e169d7aba2b5cd0be0d3542ea193973bbd580bfd456c120b4f62c3b"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P427-004",
+          "canonical": "CAB 524169.04",
+          "raw_code": "CAB 524169.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [
+                "KB-JD-8X30-OMAR259985-A8-P427-004"
+              ],
+              "other_same_code": [],
+              "code": "CAB 524169.04",
+              "source_group": [
+                "CAB 524169.03",
+                "CAB 524169.04",
+                "CAB 524169.13",
+                "CAB 524169.30"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                597.3912353515625,
+                537.3861083984375,
+                635.0975341796875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  597.3912048339844,
+                  105.03906631469727,
+                  635.0975646972656
+                ],
+                [
+                  105.03906631469727,
+                  597.3912048339844,
+                  226.17507934570312,
+                  635.0975646972656
+                ],
+                [
+                  226.17507934570312,
+                  597.3912048339844,
+                  537.3860790546124,
+                  635.0975646972656
+                ]
+              ],
+              "raster_sha256": "f8a3d0de1e169d7aba2b5cd0be0d3542ea193973bbd580bfd456c120b4f62c3b"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB008",
+          "canonical": "CAB 524169.13",
+          "raw_code": "CAB 524169.13",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 524169.13",
+              "source_group": [
+                "CAB 524169.03",
+                "CAB 524169.04",
+                "CAB 524169.13",
+                "CAB 524169.30"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                597.3912353515625,
+                537.3861083984375,
+                635.0975341796875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  597.3912048339844,
+                  105.03906631469727,
+                  635.0975646972656
+                ],
+                [
+                  105.03906631469727,
+                  597.3912048339844,
+                  226.17507934570312,
+                  635.0975646972656
+                ],
+                [
+                  226.17507934570312,
+                  597.3912048339844,
+                  537.3860790546124,
+                  635.0975646972656
+                ]
+              ],
+              "raster_sha256": "f8a3d0de1e169d7aba2b5cd0be0d3542ea193973bbd580bfd456c120b4f62c3b"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB009",
+          "canonical": "CAB 524169.30",
+          "raw_code": "CAB 524169.30",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 524169.30",
+              "source_group": [
+                "CAB 524169.03",
+                "CAB 524169.04",
+                "CAB 524169.13",
+                "CAB 524169.30"
+              ],
+              "display": "Operator Controls",
+              "solution": "Left Brake Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                597.3912353515625,
+                537.3861083984375,
+                635.0975341796875
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  597.3912048339844,
+                  105.03906631469727,
+                  635.0975646972656
+                ],
+                [
+                  105.03906631469727,
+                  597.3912048339844,
+                  226.17507934570312,
+                  635.0975646972656
+                ],
+                [
+                  226.17507934570312,
+                  597.3912048339844,
+                  537.3860790546124,
+                  635.0975646972656
+                ]
+              ],
+              "raster_sha256": "f8a3d0de1e169d7aba2b5cd0be0d3542ea193973bbd580bfd456c120b4f62c3b"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB010",
+          "canonical": "CAB 524172.04",
+          "raw_code": "CAB 524172.04",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 524172.04",
+              "source_group": [
+                "CAB 524172.04",
+                "CAB 524173.02",
+                "CAB 524173.03"
+              ],
+              "display": "Operator Controls",
+              "solution": "Clutch Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                635.0975341796875,
+                537.3861083984375,
+                664.2862548828125
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  635.0975646972656,
+                  105.03906631469727,
+                  664.2862243652344
+                ],
+                [
+                  105.03906631469727,
+                  635.0975646972656,
+                  226.17507934570312,
+                  664.2862243652344
+                ],
+                [
+                  226.17507934570312,
+                  635.0975646972656,
+                  537.3860790546124,
+                  664.2862243652344
+                ]
+              ],
+              "raster_sha256": "6742ecb2f050032e1ef69ebe0ae85a89d76546c982b0b211281709b1fea70c0c"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB011",
+          "canonical": "CAB 524173.02",
+          "raw_code": "CAB 524173.02",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 524173.02",
+              "source_group": [
+                "CAB 524172.04",
+                "CAB 524173.02",
+                "CAB 524173.03"
+              ],
+              "display": "Operator Controls",
+              "solution": "Clutch Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                635.0975341796875,
+                537.3861083984375,
+                664.2862548828125
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  635.0975646972656,
+                  105.03906631469727,
+                  664.2862243652344
+                ],
+                [
+                  105.03906631469727,
+                  635.0975646972656,
+                  226.17507934570312,
+                  664.2862243652344
+                ],
+                [
+                  226.17507934570312,
+                  635.0975646972656,
+                  537.3860790546124,
+                  664.2862243652344
+                ]
+              ],
+              "raster_sha256": "6742ecb2f050032e1ef69ebe0ae85a89d76546c982b0b211281709b1fea70c0c"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P340-CAB012",
+          "canonical": "CAB 524173.03",
+          "raw_code": "CAB 524173.03",
+          "table_rows": [
+            {
+              "page": 340,
+              "folio": "130-6",
+              "edition_evidence_ids": [],
+              "other_same_code": [],
+              "code": "CAB 524173.03",
+              "source_group": [
+                "CAB 524172.04",
+                "CAB 524173.02",
+                "CAB 524173.03"
+              ],
+              "display": "Operator Controls",
+              "solution": "Clutch Pedal Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "bbox": [
+                41.46622848510742,
+                635.0975341796875,
+                537.3861083984375,
+                664.2862548828125
+              ],
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  635.0975646972656,
+                  105.03906631469727,
+                  664.2862243652344
+                ],
+                [
+                  105.03906631469727,
+                  635.0975646972656,
+                  226.17507934570312,
+                  664.2862243652344
+                ],
+                [
+                  226.17507934570312,
+                  635.0975646972656,
+                  537.3860790546124,
+                  664.2862243652344
+                ]
+              ],
+              "raster_sha256": "6742ecb2f050032e1ef69ebe0ae85a89d76546c982b0b211281709b1fea70c0c"
+            }
+          ]
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 39,
+    "locatedRows": 39,
+    "counts": {
+      "matchingEdition": 195,
+      "wrongBook": 195,
+      "wrongIssue": 195,
+      "wrongMarket": 195,
+      "wrongSerial": 195,
+      "missingSerial": 195,
+      "wrongModel": 39,
+      "retrieved": 39,
+      "wrongController": 39
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D001",
+      "code": "CAB 91.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000091.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 91.02。原表显示栏为驾驶员操纵件。脚油门传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D002",
+      "code": "CAB 91.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000091.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 91.03。原表显示栏为驾驶员操纵件。脚油门传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D003",
+      "code": "CAB 91.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000091.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 91.04。原表显示栏为驾驶员操纵件。脚油门传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D004",
+      "code": "CAB 158.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000158.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 158.03。原表显示栏为电气系统电压。CAB 开关控制电源电压异常。检查交流发电机电缆和蓄电池电缆；报码持续时尽快联系约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D005",
+      "code": "CAB 158.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000158.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 158.04。原表显示栏为电气系统电压。CAB 开关控制电源电压异常。检查交流发电机电缆和蓄电池电缆；报码持续时尽快联系约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D006",
+      "code": "CAB 628.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000628.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 628.02。原表显示栏为编程。CAB EOL 数据故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D007",
+      "code": "CAB 628.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000628.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 628.12。原表显示栏为编程。CAB 编程。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D008",
+      "code": "CAB 629.11",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000629.11 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 629.11。原表显示栏为电气系统。CAB 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D009",
+      "code": "CAB 629.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 000629.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 629.12。原表显示栏为电气系统。CAB 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D010",
+      "code": "CAB 1079.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 001079.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 1079.02。原表显示栏为变速箱系统。CAB 传感器供电电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D011",
+      "code": "CAB 1079.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 001079.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 1079.03。原表显示栏为变速箱系统。CAB 传感器供电电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D012",
+      "code": "CAB 1079.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 001079.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 1079.04。原表显示栏为变速箱系统。CAB 传感器供电电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D013",
+      "code": "CAB 1504.30",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 001504.30 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 1504.30。原表显示栏为驾驶员操纵件。座椅开关电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB001",
+      "code": "CAB 523839.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523839.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523839.02。原表显示栏为辅助手制动。原表提示此报码可能影响制动性能，应联系约翰迪尔经销商。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 本条涉及配装辅助手制动的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523839.02。 KB-JD-8X30-OMAR287594-A9-P340-CAB001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB002",
+      "code": "CAB 523839.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523839.13 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523839.13。原表显示栏为辅助手制动。原表提示此报码可能影响制动性能，应联系约翰迪尔经销商。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 本条涉及配装辅助手制动的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523839.13。 KB-JD-8X30-OMAR287594-A9-P340-CAB002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB003",
+      "code": "CAB 523841.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523841.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523841.02。原表显示栏为辅助手制动。原表提示此报码可能影响制动性能，应联系约翰迪尔经销商。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 本条涉及配装辅助手制动的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523841.02。 KB-JD-8X30-OMAR287594-A9-P340-CAB003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB004",
+      "code": "CAB 523841.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523841.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523841.03。原表显示栏为辅助手制动。原表提示此报码可能影响制动性能，应联系约翰迪尔经销商。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 本条涉及配装辅助手制动的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523841.03。 KB-JD-8X30-OMAR287594-A9-P340-CAB004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB005",
+      "code": "CAB 523841.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523841.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523841.04。原表显示栏为辅助手制动。原表提示此报码可能影响制动性能，应联系约翰迪尔经销商。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 本条涉及配装辅助手制动的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523841.04。 KB-JD-8X30-OMAR287594-A9-P340-CAB005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB006",
+      "code": "CAB 523908.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523908.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523908.02。原表显示栏为后动力输出轴外部开关冲突。原表要求尽快由约翰迪尔经销商检修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523908.02。 KB-JD-8X30-OMAR287594-A9-P340-CAB006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB007",
+      "code": "CAB 523922.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 523922.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 523922.31。原表显示栏为行驶中辅助手制动仍接合。显示表示行驶时辅助手制动仍接合。原表写明在继续行驶前解除辅助手制动。先按安全规程驻车并确认制动状态。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 本条涉及配装辅助手制动的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 523922.31。 KB-JD-8X30-OMAR287594-A9-P340-CAB007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D026",
+      "code": "CAB 524016.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524016.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524016.04。原表显示栏为驾驶员操纵件。CAB 开关控制电源电压低。尽快由约翰迪尔经销商维修。 本版同一页还列了“驾驶室受开关控制的供电电压偏低”一行。原表在这一显示栏提示尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D027",
+      "code": "CAB 524017.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524017.13 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524017.13。原表显示栏为驾驶员操纵件。左手换向杆类型未选择。尽快由约翰迪尔经销商维修。 本版同一页还列了“左手换向器错误”一行。原表列检查左手换向操纵杆位置。报码仍在时，尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D028",
+      "code": "CAB 524017.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524017.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524017.31。原表显示栏为驾驶员操纵件。左手换向器电源电路故障。尽快由约翰迪尔经销商维修。 本版同一页还列了“左手换向器错误”一行。原表列检查左手换向操纵杆位置。报码仍在时，尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D031",
+      "code": "CAB 524020.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524020.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524020.31。原表显示栏为操纵杆未在驻车位。上电时左手换向器在驱动挡。起动前将左手换向杆置于空挡 NEUTRAL 或驻车挡 PARK。 本版同一页还列了“左手换向器错误”一行。原表列检查左手换向操纵杆位置。报码仍在时，尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D032",
+      "code": "CAB 524021.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524021.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524021.31。原表显示栏为驾驶员操纵件。左手换向器 LHR 的多开关电路故障。尽快由约翰迪尔经销商维修。 本版同一页还列了“左手换向器错误”一行。原表列检查左手换向操纵杆位置。报码仍在时，尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D029",
+      "code": "CAB 524018.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524018.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524018.31。原表显示栏为驾驶员操纵件。左手换向器切换故障，操纵杆停在无效位置。原表列将操纵杆置于驻车挡 PARK，并尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D030",
+      "code": "CAB 524019.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524019.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524019.31。原表显示栏为驾驶员操纵件。左手换向器切换故障，操纵杆停在无效位置。原表列将操纵杆置于驻车挡 PARK，并尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D033",
+      "code": "CAB 524166.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524166.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524166.02。原表显示栏为驾驶员操纵件。右制动踏板开关与传感器电路信号冲突。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D034",
+      "code": "CAB 524166.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524166.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524166.03。原表显示栏为驾驶员操纵件。右制动踏板传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P426-D035",
+      "code": "CAB 524166.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524166.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524166.04。原表显示栏为驾驶员操纵件。右制动踏板传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P426-D035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P427-001",
+      "code": "CAB 524166.30",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524166.30 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524166.30。右制动踏板传感器调整故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P427-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P427-002",
+      "code": "CAB 524169.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524169.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524169.02。左制动踏板开关和传感器电路信号冲突，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P427-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P427-003",
+      "code": "CAB 524169.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524169.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524169.03。左制动踏板传感器电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P427-003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P427-004",
+      "code": "CAB 524169.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524169.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524169.04。左制动踏板传感器电路电压异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页 KB-JD-8X30-OMAR259985-A8-P427-004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB008",
+      "code": "CAB 524169.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524169.13 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524169.13。原表显示栏为操作控制。左制动踏板传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 524169.13。 KB-JD-8X30-OMAR287594-A9-P340-CAB008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB009",
+      "code": "CAB 524169.30",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524169.30 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524169.30。原表显示栏为操作控制。左制动踏板传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 524169.30。 KB-JD-8X30-OMAR287594-A9-P340-CAB009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB010",
+      "code": "CAB 524172.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524172.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524172.04。原表显示栏为操作控制。离合器踏板传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 524172.04。 KB-JD-8X30-OMAR287594-A9-P340-CAB010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB011",
+      "code": "CAB 524173.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524173.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524173.02。原表显示栏为操作控制。离合器踏板传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 524173.02。 KB-JD-8X30-OMAR287594-A9-P340-CAB011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P340-CAB012",
+      "code": "CAB 524173.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CAB 524173.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CAB 524173.03。原表显示栏为操作控制。离合器踏板传感器电路电压异常。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车使用本册所列 CAB 控制单元。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第340页，印刷第130-6页，页脚 PN=340。原印报码 CAB 524173.03。 KB-JD-8X30-OMAR287594-A9-P340-CAB012"
+    }
+  ],
+  "archive_load_measurement": {
+    "before": [
+      {
+        "elapsedMs": 10460,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 8408,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 9975,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 17054,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 11337,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 8332,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      }
+    ],
+    "after": [
+      {
+        "elapsedMs": 10425,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 7965,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 7844,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 9831,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 9812,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      },
+      {
+        "elapsedMs": 6103,
+        "files": 753,
+        "entries": 88206,
+        "sha256": "122a08bc6b1ec56676dd7fb18b6defa2ec0cb6badeda6f606ccb04f2206928d8"
+      }
+    ]
+  },
+  "review_method": "原厂手册原表核对，括录同码多个显示和处理栏，逐条运行 Agent 实际问答。"
+}
