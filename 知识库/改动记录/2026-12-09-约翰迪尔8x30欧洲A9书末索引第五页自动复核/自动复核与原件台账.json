@@ -1,0 +1,3753 @@
+{
+  "independent_new": 43,
+  "alternate_citations": 12,
+  "retained_existing_views": 16,
+  "retained_same_source": 3,
+  "physical_citations": 28,
+  "source_rows": 86,
+  "source_destinations": 91,
+  "fully_split_pages": 1,
+  "resulting_formal": 89134,
+  "resulting_sources": 499,
+  "page_proof": {
+    "383": {
+      "physical_page": 383,
+      "printed_page": "Index-5",
+      "printed_pn": 5,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "d4313a026e6802052e4f2ed652636d9a743264945101e2eaf795179dfeb58b60",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P383-N318",
+        "KB-JD-8X30-OMAR287594-A9-P383-N319",
+        "KB-JD-8X30-OMAR287594-A9-P383-N320",
+        "KB-JD-8X30-OMAR287594-A9-P383-N321",
+        "KB-JD-8X30-OMAR287594-A9-P383-N322",
+        "KB-JD-8X30-OMAR287594-A9-P383-N323",
+        "KB-JD-8X30-OMAR287594-A9-P383-N324",
+        "KB-JD-8X30-OMAR287594-A9-P383-N328",
+        "KB-JD-8X30-OMAR287594-A9-P383-N329",
+        "KB-JD-8X30-OMAR287594-A9-P383-N330",
+        "KB-JD-8X30-OMAR287594-A9-P383-N332",
+        "KB-JD-8X30-OMAR287594-A9-P383-N333",
+        "KB-JD-8X30-OMAR287594-A9-P383-N334",
+        "KB-JD-8X30-OMAR287594-A9-P383-N335",
+        "KB-JD-8X30-OMAR287594-A9-P383-N336",
+        "KB-JD-8X30-OMAR287594-A9-P383-N337",
+        "KB-JD-8X30-OMAR287594-A9-P383-N338",
+        "KB-JD-8X30-OMAR287594-A9-P383-N339",
+        "KB-JD-8X30-OMAR287594-A9-P383-N350",
+        "KB-JD-8X30-OMAR287594-A9-P383-N368",
+        "KB-JD-8X30-OMAR287594-A9-P383-N369",
+        "KB-JD-8X30-OMAR287594-A9-P383-N370",
+        "KB-JD-8X30-OMAR287594-A9-P383-N371",
+        "KB-JD-8X30-OMAR287594-A9-P383-N372",
+        "KB-JD-8X30-OMAR287594-A9-P383-N374",
+        "KB-JD-8X30-OMAR287594-A9-P383-N375",
+        "KB-JD-8X30-OMAR287594-A9-P383-N376",
+        "KB-JD-8X30-OMAR287594-A9-P383-N379",
+        "KB-JD-8X30-OMAR287594-A9-P383-N380",
+        "KB-JD-8X30-OMAR287594-A9-P383-N381",
+        "KB-JD-8X30-OMAR287594-A9-P383-N382",
+        "KB-JD-8X30-OMAR287594-A9-P383-N387",
+        "KB-JD-8X30-OMAR287594-A9-P383-N388",
+        "KB-JD-8X30-OMAR287594-A9-P383-N389",
+        "KB-JD-8X30-OMAR287594-A9-P383-N390",
+        "KB-JD-8X30-OMAR287594-A9-P383-N391",
+        "KB-JD-8X30-OMAR287594-A9-P383-N392",
+        "KB-JD-8X30-OMAR287594-A9-P383-N393",
+        "KB-JD-8X30-OMAR287594-A9-P383-N394",
+        "KB-JD-8X30-OMAR287594-A9-P383-N395",
+        "KB-JD-8X30-OMAR287594-A9-P383-N397",
+        "KB-JD-8X30-OMAR287594-A9-P383-N398",
+        "KB-JD-8X30-OMAR287594-A9-P383-N400"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P008-N046",
+        "KB-JD-8X30-OMAR259985-A8-P008-N043",
+        "KB-JD-8X30-OMAR259985-A8-P008-N044",
+        "KB-JD-8X30-OMAR259985-A8-P007-N022",
+        "KB-JD-8X30-OMAR259985-A8-P010-N042",
+        "KB-JD-8X30-OMAR259985-A8-P007-N005",
+        "KB-JD-8X30-OMAR259985-A8-P011-N023",
+        "KB-JD-8X30-OMAR259985-A8-P011-N029",
+        "KB-JD-8X30-OMAR259985-A8-P007-N037",
+        "KB-JD-8X30-OMAR259985-A8-P012-N009",
+        "KB-JD-8X30-OMAR259985-A8-P007-N018",
+        "KB-JD-8X30-OMAR259985-A8-P011-N066",
+        "KB-JD-8X30-OMAR259985-A8-P007-N023",
+        "KB-JD-8X30-OMAR259985-A8-P012-N005",
+        "KB-JD-8X30-OMAR259985-A8-P012-N006",
+        "KB-JD-8X30-OMAR259985-A8-P007-N029",
+        "KB-JD-8X30-OMAR259985-A8-P012-N010",
+        "KB-JD-8X30-OMAR259985-A8-P012-N008",
+        "KB-JD-8X30-OMAR259985-A8-P012-N007",
+        "KB-JD-8X30-OMAR259985-A8-P012-N011",
+        "KB-JD-8X30-OMAR259985-A8-P012-N012",
+        "KB-JD-8X30-OMAR259985-A8-P012-N001",
+        "KB-JD-8X30-OMAR259985-A8-P012-N004",
+        "KB-JD-8X30-OMAR259985-A8-P012-N002",
+        "KB-JD-8X30-OMAR259985-A8-P009-N053",
+        "KB-JD-8X30-OMAR259985-A8-P008-N052",
+        "KB-JD-8X30-OMAR259985-A8-P010-N023",
+        "KB-JD-8X30-OMAR259985-A8-P010-N049"
+      ],
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "same_source_references": [
+        "KB-JD-8X30-OMAR287594-A9-P382-N314",
+        "KB-JD-8X30-OMAR287594-A9-P380-N095",
+        "KB-JD-8X30-OMAR287594-A9-P382-N238"
+      ],
+      "index_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N046",
+          "index_ordinal": 315,
+          "answer": "书末字母索引将“Implement management system (IMS) / Aborting”（中断 IMS 农具管理顺序）指向印刷第45-7页（PDF物理第119页）。",
+          "row": {
+            "index_ordinal": 315,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Aborting",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Aborting"
+            ],
+            "references": [
+              {
+                "printed": "45-7",
+                "physical": 119,
+                "footer_sha256": "1e2e2c5f95bc3cb0bdd20b3dd227853f0db8ee072e1bb17a138e2067ef9de6a5"
+              }
+            ],
+            "source_row": "Aborting................................................................... 45-7",
+            "source_bounds": [
+              84.09640502929688,
+              94.18244934082031,
+              316.9017639160156,
+              103.6468505859375
+            ],
+            "row_raster_sha256": "0fc986fa7c81557ec561b1df6d0c3cd184d91ce575f247a063ef0ce82adf66ea",
+            "alias": "中断 IMS 农具管理顺序"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N046",
+          "index_ordinal": 316,
+          "answer": "书末字母索引将“Implement management system (IMS) / Clearing sequence”（清除 IMS 农具管理顺序）指向印刷第45-7页（PDF物理第119页）。",
+          "row": {
+            "index_ordinal": 316,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Clearing sequence",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Clearing sequence"
+            ],
+            "references": [
+              {
+                "printed": "45-7",
+                "physical": 119,
+                "footer_sha256": "1e2e2c5f95bc3cb0bdd20b3dd227853f0db8ee072e1bb17a138e2067ef9de6a5"
+              }
+            ],
+            "source_row": "Clearing sequence.................................................. 45-7",
+            "source_bounds": [
+              84.09640502929688,
+              104.59327697753906,
+              316.9017639160156,
+              114.05767822265625
+            ],
+            "row_raster_sha256": "069888566908b7d24fb0e70ba52c194c78b944e07ef047984ae3d76cf20ee699",
+            "alias": "清除 IMS 农具管理顺序"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N043",
+          "index_ordinal": 317,
+          "answer": "书末字母索引将“Implement management system (IMS) / Description and display”（IMS 农具管理说明和显示）指向印刷第45-1页（PDF物理第113页）。",
+          "row": {
+            "index_ordinal": 317,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Description and display",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Description and display"
+            ],
+            "references": [
+              {
+                "printed": "45-1",
+                "physical": 113,
+                "footer_sha256": "cb3e0fce892ecae48c851678bc65faffb0f50ac4076664d95f02f0e772a6db46"
+              }
+            ],
+            "source_row": "Description and display........................................... 45-1",
+            "source_bounds": [
+              84.09640502929688,
+              115.00410461425781,
+              316.9017028808594,
+              124.468505859375
+            ],
+            "row_raster_sha256": "9819e35fadb2f903be198863913abc44a93703e9cfffd570b70ffb83b00f0170",
+            "alias": "IMS 农具管理说明和显示"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N318",
+          "index_ordinal": 318,
+          "answer": "书末字母索引将“Implement management system (IMS) / Functions / AutoPowr Transmission”（IMS 农具管理系统的 AutoPowr 变速箱功能）指向印刷第45-3页（PDF物理第115页）。",
+          "row": {
+            "index_ordinal": 318,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "AutoPowr Transmission",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Functions",
+              "AutoPowr Transmission"
+            ],
+            "references": [
+              {
+                "printed": "45-3",
+                "physical": 115,
+                "footer_sha256": "f6158ea637463f361112290a609a46b6ddf1eb6573926ff87f6c9d834312120f"
+              }
+            ],
+            "source_row": "AutoPowr Transmission ...................................... 45-3",
+            "source_bounds": [
+              93.56080627441406,
+              135.8257598876953,
+              316.9017639160156,
+              145.2901611328125
+            ],
+            "row_raster_sha256": "9b94da142b6a4360886a7c307d7ee102eb257e8411945fa39bbd777a2f8690a2",
+            "alias": "IMS 农具管理系统的 AutoPowr 变速箱功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N319",
+          "index_ordinal": 319,
+          "answer": "书末字母索引将“Implement management system (IMS) / Functions / Differential lock”（IMS 农具管理系统的差速锁功能）指向印刷第45-5页（PDF物理第117页）。",
+          "row": {
+            "index_ordinal": 319,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Differential lock",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Functions",
+              "Differential lock"
+            ],
+            "references": [
+              {
+                "printed": "45-5",
+                "physical": 117,
+                "footer_sha256": "b7be8ade99d1c2522ac786d0ed1cc44968ffd1435183d7284b86e2d4db7b3312"
+              }
+            ],
+            "source_row": "Differential lock.................................................... 45-5",
+            "source_bounds": [
+              93.56080627441406,
+              146.23658752441406,
+              316.9017333984375,
+              155.70098876953125
+            ],
+            "row_raster_sha256": "d2c96423bc6037cf605898869edabb5028a1acef2098286dda831fae6f50500b",
+            "alias": "IMS 农具管理系统的差速锁功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N320",
+          "index_ordinal": 320,
+          "answer": "书末字母索引将“Implement management system (IMS) / Functions / Hitch”（IMS 农具管理系统的悬挂功能）指向印刷第45-4页（PDF物理第116页）。",
+          "row": {
+            "index_ordinal": 320,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Hitch",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Functions",
+              "Hitch"
+            ],
+            "references": [
+              {
+                "printed": "45-4",
+                "physical": 116,
+                "footer_sha256": "1446d0188ba80ea7da21379eeb834fb1b4a35d3b8de59852be886eead5849c2f"
+              }
+            ],
+            "source_row": "Hitch .................................................................... 45-4",
+            "source_bounds": [
+              93.56080627441406,
+              156.6474151611328,
+              316.9017639160156,
+              166.11181640625
+            ],
+            "row_raster_sha256": "ec4fb28aaff372bf1ce52d2dc91958e083bf59bd95938737dd77cf9fbc09785c",
+            "alias": "IMS 农具管理系统的悬挂功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N321",
+          "index_ordinal": 321,
+          "answer": "书末字母索引将“Implement management system (IMS) / Functions / MFWD”（IMS 农具管理系统的 MFWD 前驱动功能）指向印刷第45-4页（PDF物理第116页）。",
+          "row": {
+            "index_ordinal": 321,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "MFWD",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Functions",
+              "MFWD"
+            ],
+            "references": [
+              {
+                "printed": "45-4",
+                "physical": 116,
+                "footer_sha256": "1446d0188ba80ea7da21379eeb834fb1b4a35d3b8de59852be886eead5849c2f"
+              }
+            ],
+            "source_row": "MFWD ................................................................. 45-4",
+            "source_bounds": [
+              93.56080627441406,
+              167.05824279785156,
+              316.9017639160156,
+              176.52264404296875
+            ],
+            "row_raster_sha256": "8a148882785dd16e8c702529baf64fb5a6702eda6a274b32489766edc6f556d3",
+            "alias": "IMS 农具管理系统的 MFWD 前驱动功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N322",
+          "index_ordinal": 322,
+          "answer": "书末字母索引将“Implement management system (IMS) / Functions / Rear PTO”（IMS 农具管理系统的后 PTO 功能）指向印刷第45-5页（PDF物理第117页）。",
+          "row": {
+            "index_ordinal": 322,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Rear PTO",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Functions",
+              "Rear PTO"
+            ],
+            "references": [
+              {
+                "printed": "45-5",
+                "physical": 117,
+                "footer_sha256": "b7be8ade99d1c2522ac786d0ed1cc44968ffd1435183d7284b86e2d4db7b3312"
+              }
+            ],
+            "source_row": "Rear PTO ............................................................ 45-5",
+            "source_bounds": [
+              93.56080627441406,
+              177.4690704345703,
+              316.9017639160156,
+              186.9334716796875
+            ],
+            "row_raster_sha256": "aeaf49349e56d1d9d63ce126fc710ab5be422434e0528780a189b5a06a6905b0",
+            "alias": "IMS 农具管理系统的后 PTO 功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N323",
+          "index_ordinal": 323,
+          "answer": "书末字母索引将“Implement management system (IMS) / Functions / Selective control valves (SCV)”（IMS 农具管理系统的 SCV 选择控制阀功能）指向印刷第45-4页（PDF物理第116页）。",
+          "row": {
+            "index_ordinal": 323,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Selective control valves (SCV)",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Functions",
+              "Selective control valves (SCV)"
+            ],
+            "references": [
+              {
+                "printed": "45-4",
+                "physical": 116,
+                "footer_sha256": "1446d0188ba80ea7da21379eeb834fb1b4a35d3b8de59852be886eead5849c2f"
+              }
+            ],
+            "source_row": "Selective control valves (SCV)............................ 45-4",
+            "source_bounds": [
+              93.56080627441406,
+              187.87989807128906,
+              316.9017028808594,
+              197.34429931640625
+            ],
+            "row_raster_sha256": "af5989c090e552c613ea40c6c8ce9f1673262df4184eb64ca7665fd278bc393d",
+            "alias": "IMS 农具管理系统的 SCV 选择控制阀功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N324",
+          "index_ordinal": 324,
+          "answer": "书末字母索引将“Implement management system (IMS) / Learned functions”（IMS 已学习的农具管理功能）指向印刷第45-2页（PDF物理第114页）。",
+          "row": {
+            "index_ordinal": 324,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Learned functions",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Learned functions"
+            ],
+            "references": [
+              {
+                "printed": "45-2",
+                "physical": 114,
+                "footer_sha256": "dc058e58bae0d0b108e7326df9c79dd7b088ed8c9944a6d50e910e5240480a4e"
+              }
+            ],
+            "source_row": "Learned functions ................................................... 45-2",
+            "source_bounds": [
+              84.09640502929688,
+              198.2907257080078,
+              316.9017028808594,
+              207.755126953125
+            ],
+            "row_raster_sha256": "07123f409d8e1143442ca012e724cc85d06aa2ac1bf5aa2316719a31c92747ff",
+            "alias": "IMS 已学习的农具管理功能"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N044",
+          "index_ordinal": 325,
+          "answer": "书末字母索引将“Implement management system (IMS) / Operating”（操作 IMS 农具管理系统）指向印刷第45-6页（PDF物理第118页）。",
+          "row": {
+            "index_ordinal": 325,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Operating",
+            "printed_hierarchy": [
+              "Implement management system (IMS)",
+              "Operating"
+            ],
+            "references": [
+              {
+                "printed": "45-6",
+                "physical": 118,
+                "footer_sha256": "d6d67587f2bc9ac7f376be2a6d490614df8edaf44fe0ac09d1382fc0aab443e7"
+              }
+            ],
+            "source_row": "Operating ................................................................ 45-6",
+            "source_bounds": [
+              84.09640502929688,
+              208.70155334472656,
+              316.9017639160156,
+              218.16595458984375
+            ],
+            "row_raster_sha256": "e9fb4e467f43be2eddf20bfdd67cac743a8e23867defe2779dca48955d53d63a",
+            "alias": "操作 IMS 农具管理系统"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N022",
+          "index_ordinal": 326,
+          "answer": "书末字母索引将“Implement selection, setting”（设定农具选择）指向印刷第16-11页（PDF物理第52页）。",
+          "row": {
+            "index_ordinal": 326,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Implement selection, setting",
+            "printed_hierarchy": [
+              "Implement selection, setting"
+            ],
+            "references": [
+              {
+                "printed": "16-11",
+                "physical": 52,
+                "footer_sha256": "a9f4114a2175df9431b2c0531abc29c0b01de32052051db5d5bda404af0edf95"
+              }
+            ],
+            "source_row": "Implement selection, setting......................................16-11",
+            "source_bounds": [
+              74.63200378417969,
+              219.1123809814453,
+              316.9017333984375,
+              228.5767822265625
+            ],
+            "row_raster_sha256": "55f096c28cfc952976925670f56e85658c882af430ebdd446b4bd957c983e6af",
+            "alias": "设定农具选择"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P010-N042",
+          "index_ordinal": 327,
+          "answer": "书末字母索引将“Independent Link Suspension”（独立连杆悬架的牵引查阅位置）指向印刷第85-2页（PDF物理第231页）。",
+          "row": {
+            "index_ordinal": 327,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Independent Link Suspension",
+            "printed_hierarchy": [
+              "Independent Link Suspension"
+            ],
+            "references": [
+              {
+                "printed": "85-2",
+                "physical": 231,
+                "footer_sha256": "1de27318695693a61cb4cc65ab3ca2a6d50dc77918cf21c8e3e09962f6db66e9"
+              }
+            ],
+            "source_row": "Independent Link Suspension .................................... 85-2",
+            "source_bounds": [
+              74.63200378417969,
+              229.52320861816406,
+              316.9017333984375,
+              238.98760986328125
+            ],
+            "row_raster_sha256": "20fc48cbf6b7f9bd85077fd5ef6335b4198ece8bfa77cb894110d3aabeacaf1d",
+            "alias": "独立连杆悬架的牵引查阅位置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N328",
+          "index_ordinal": 328,
+          "answer": "书末字母索引将“Independent Link Suspension / Adjust toe-in”（独立连杆悬挂前轮前束调整）指向印刷第80-10页（PDF物理第205页）。",
+          "row": {
+            "index_ordinal": 328,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Adjust toe-in",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Adjust toe-in"
+            ],
+            "references": [
+              {
+                "printed": "80-10",
+                "physical": 205,
+                "footer_sha256": "ce520918e2915eafefa8330b90aaa1724105e2e0428321c6d5ce03498bec30bc"
+              }
+            ],
+            "source_row": "Adjust toe-in.......................................................... 80-10",
+            "source_bounds": [
+              84.09640502929688,
+              239.9340362548828,
+              316.9017639160156,
+              249.3984375
+            ],
+            "row_raster_sha256": "cb67dc64b16d92a551454addc5fa904bc64f5b47bce20f4f1c21bdc041337ab2",
+            "alias": "独立连杆悬挂前轮前束调整"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N329",
+          "index_ordinal": 329,
+          "answer": "书末字母索引将“Independent Link Suspension / External axle ﬁttings”、“Lubricating / Independent Link Suspension axle--external ﬁttings”（独立连杆悬挂前桥外部润滑嘴）指向印刷第102-5页（PDF物理第265页）。",
+          "row": {
+            "index_ordinal": 329,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "External axle ﬁttings",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "External axle ﬁttings"
+            ],
+            "references": [
+              {
+                "printed": "102-5",
+                "physical": 265,
+                "footer_sha256": "425915eddef1c99d3ae1e0f47e9b44ad5c0b6a3c25218a40b7b9b0f2db7cd047"
+              }
+            ],
+            "source_row": "External axle ﬁttings.............................................. 102-5",
+            "source_bounds": [
+              84.09640502929688,
+              250.34486389160156,
+              316.9017028808594,
+              259.80926513671875
+            ],
+            "row_raster_sha256": "7049941192db8ac78e379d5bd62023a17f25de017f6b75387573dbd1ea1637fe",
+            "alias": "独立连杆悬挂前桥外部润滑嘴"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N330",
+          "index_ordinal": 330,
+          "answer": "书末字母索引将“Independent Link Suspension / Fender settings”（独立连杆悬挂挡泥板三处设置）指向印刷第80-15页（PDF物理第210页）、印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+          "row": {
+            "index_ordinal": 330,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Fender settings",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Fender settings"
+            ],
+            "references": [
+              {
+                "printed": "80-15",
+                "physical": 210,
+                "footer_sha256": "efd51cc8c6df93038b451564893517387784f99e3d6ca24693aa8bac58be557a"
+              },
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              },
+              {
+                "printed": "80-19",
+                "physical": 214,
+                "footer_sha256": "be8fda44ceaa55073ef310bd72801a91f0cf542b5dafdc1b30cf44ba5ea3ef04"
+              }
+            ],
+            "source_row": "Fender settings ...............................80-15, 80-16, 80-19",
+            "source_bounds": [
+              84.09640502929688,
+              260.75567626953125,
+              316.9017333984375,
+              270.2200927734375
+            ],
+            "row_raster_sha256": "ebf064bafb44659c2731dc4891ebf93c5b423c0d5e0d21a7aa50e70f4390d6ea",
+            "alias": "独立连杆悬挂挡泥板三处设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P010-N023",
+          "index_ordinal": 331,
+          "answer": "书末字母索引将“Independent Link Suspension / Front tire settings”（独立连杆悬挂前轮胎设置）指向印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+          "row": {
+            "index_ordinal": 331,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Front tire settings",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Front tire settings"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              },
+              {
+                "printed": "80-19",
+                "physical": 214,
+                "footer_sha256": "be8fda44ceaa55073ef310bd72801a91f0cf542b5dafdc1b30cf44ba5ea3ef04"
+              }
+            ],
+            "source_row": "Front tire settings ....................................... 80-16, 80-19",
+            "source_bounds": [
+              84.09640502929688,
+              271.16650390625,
+              316.9017028808594,
+              280.63092041015625
+            ],
+            "row_raster_sha256": "fdea5a1ff9c9fe26d522298bc0d7bbb99d156cdf94bf3833a152b558c1d5f529",
+            "alias": "独立连杆悬挂前轮胎设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N332",
+          "index_ordinal": 332,
+          "answer": "书末字母索引将“Independent Link Suspension / Internal ball joints”（独立连杆悬挂内部球节）指向印刷第106-7页（PDF物理第287页）。",
+          "row": {
+            "index_ordinal": 332,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Internal ball joints",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Internal ball joints"
+            ],
+            "references": [
+              {
+                "printed": "106-7",
+                "physical": 287,
+                "footer_sha256": "3ee3d6f8a6757f57cc547f65db4f322f12342620c9c4b5cf3043a3ff3e8414f0"
+              }
+            ],
+            "source_row": "Internal ball joints.................................................. 106-7",
+            "source_bounds": [
+              84.09640502929688,
+              281.57733154296875,
+              316.9017639160156,
+              291.041748046875
+            ],
+            "row_raster_sha256": "d9f3e9b9b6c92f15bde6fa06031408fc084c3f6d8a2052ee49d6e48a494a9f8d",
+            "alias": "独立连杆悬挂内部球节"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N333",
+          "index_ordinal": 333,
+          "answer": "书末字母索引将“Independent Link Suspension / Operating tractor”（独立连杆悬挂拖拉机操作）指向印刷第40-5页（PDF物理第87页）。",
+          "row": {
+            "index_ordinal": 333,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Operating tractor",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Operating tractor"
+            ],
+            "references": [
+              {
+                "printed": "40-5",
+                "physical": 87,
+                "footer_sha256": "7e2d75a7118ef96006695617ecccebf979fe3394cd799bf6072529762f74f022"
+              }
+            ],
+            "source_row": "Operating tractor..................................................... 40-5",
+            "source_bounds": [
+              84.09640502929688,
+              291.9881591796875,
+              316.9017333984375,
+              301.45257568359375
+            ],
+            "row_raster_sha256": "68e3f99f8ba12044730bc8692daa8b00c4da29ea0c5a191e7951dea11802d291",
+            "alias": "独立连杆悬挂拖拉机操作"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N334",
+          "index_ordinal": 334,
+          "answer": "书末字母索引将“Independent Link Suspension / Steering stop”（独立连杆悬挂转向止挡查找）指向印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+          "row": {
+            "index_ordinal": 334,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Steering stop",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Steering stop"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              },
+              {
+                "printed": "80-19",
+                "physical": 214,
+                "footer_sha256": "be8fda44ceaa55073ef310bd72801a91f0cf542b5dafdc1b30cf44ba5ea3ef04"
+              }
+            ],
+            "source_row": "Steering stop.............................................. 80-16, 80-19",
+            "source_bounds": [
+              84.09640502929688,
+              302.39898681640625,
+              316.9017639160156,
+              311.8634033203125
+            ],
+            "row_raster_sha256": "37e41c6d50b5ddc11e1af0360053f8c6b3b9c88c065c49ef1b2cbfb783fa574f",
+            "alias": "独立连杆悬挂转向止挡查找"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N335",
+          "index_ordinal": 335,
+          "answer": "书末字母索引将“Independent Link Suspension / Steering stop settings”（独立连杆悬挂转向止挡设置）指向印刷第80-12页（PDF物理第207页）。",
+          "row": {
+            "index_ordinal": 335,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Steering stop settings",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Steering stop settings"
+            ],
+            "references": [
+              {
+                "printed": "80-12",
+                "physical": 207,
+                "footer_sha256": "6894d7aac7fd6cb08a167d06900f10c04da32a4fdb2776c3c52d30e586bcfca4"
+              }
+            ],
+            "source_row": "Steering stop settings ........................................... 80-12",
+            "source_bounds": [
+              84.09640502929688,
+              312.809814453125,
+              316.9017333984375,
+              322.27423095703125
+            ],
+            "row_raster_sha256": "944e346ed49777b0d3a4a2fb235149357081737d791da35d90c9060479381f2e",
+            "alias": "独立连杆悬挂转向止挡设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N336",
+          "index_ordinal": 336,
+          "answer": "书末字母索引将“Independent Link Suspension / Tightening front wheel bolts”（独立连杆悬挂前轮螺栓紧固）指向印刷第80-8页（PDF物理第203页）。",
+          "row": {
+            "index_ordinal": 336,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Tightening front wheel bolts",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Tightening front wheel bolts"
+            ],
+            "references": [
+              {
+                "printed": "80-8",
+                "physical": 203,
+                "footer_sha256": "ad1db24a0d38931b25df6bef46d4951f8da80f31967948046579cb97418e5209"
+              }
+            ],
+            "source_row": "Tightening front wheel bolts .................................... 80-8",
+            "source_bounds": [
+              84.09640502929688,
+              323.22064208984375,
+              316.9017333984375,
+              332.68505859375
+            ],
+            "row_raster_sha256": "bbe667aae1c7ca871a4323b7d07d78222727dbf61fad5d123f99a8a84598e9fd",
+            "alias": "独立连杆悬挂前轮螺栓紧固"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N337",
+          "index_ordinal": 337,
+          "answer": "书末字母索引将“Independent Link Suspension / Tire combinations”（独立连杆悬挂轮胎组合）指向印刷第80-2页（PDF物理第197页）。",
+          "row": {
+            "index_ordinal": 337,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Tire combinations",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Tire combinations"
+            ],
+            "references": [
+              {
+                "printed": "80-2",
+                "physical": 197,
+                "footer_sha256": "abcab49581225a3602ea5695df64da4705b556a0ff194682da23cc50130d7a61"
+              }
+            ],
+            "source_row": "Tire combinations.................................................... 80-2",
+            "source_bounds": [
+              84.09640502929688,
+              333.6314697265625,
+              316.9017333984375,
+              343.09588623046875
+            ],
+            "row_raster_sha256": "eaae3e0421a96182300665699ff82a27a58edf01f4bc6f9deb9f9da94fd9adee",
+            "alias": "独立连杆悬挂轮胎组合"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N338",
+          "index_ordinal": 338,
+          "answer": "书末字母索引将“Independent Link Suspension / Turning radius”（独立连杆悬挂转弯半径）指向印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+          "row": {
+            "index_ordinal": 338,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Turning radius",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Turning radius"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              },
+              {
+                "printed": "80-19",
+                "physical": 214,
+                "footer_sha256": "be8fda44ceaa55073ef310bd72801a91f0cf542b5dafdc1b30cf44ba5ea3ef04"
+              }
+            ],
+            "source_row": "Turning radius ............................................ 80-16, 80-19",
+            "source_bounds": [
+              84.09640502929688,
+              344.04229736328125,
+              316.9017333984375,
+              353.5067138671875
+            ],
+            "row_raster_sha256": "81f891d6900179c3a268c528d9d017cbfb51bd428c074bb955507e5067692bac",
+            "alias": "独立连杆悬挂转弯半径"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N339",
+          "index_ordinal": 339,
+          "answer": "书末字母索引将“Independent Link Suspension / Upper and lower rod and head end accumulator charge pressure”（独立连杆悬挂上下拉杆与缸头侧蓄能器充压）指向印刷第105-4页（PDF物理第280页）。",
+          "row": {
+            "index_ordinal": 339,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Upper and lower rod and head end accumulator charge pressure",
+            "printed_hierarchy": [
+              "Independent Link Suspension",
+              "Upper and lower rod and head end accumulator charge pressure"
+            ],
+            "references": [
+              {
+                "printed": "105-4",
+                "physical": 280,
+                "footer_sha256": "260de670094d23ec4a261466d685d5445ba828d6493942dc000c7724c7922659"
+              }
+            ],
+            "source_row": "Upper and lower rod and head end accumulator charge pressure.............................. 105-4",
+            "source_bounds": [
+              84.09640502929688,
+              354.453125,
+              316.9017028808594,
+              374.328369140625
+            ],
+            "row_raster_sha256": "6208c6ef6d9fb05de5ab620526c87b0b9b7ce50563dc53258162a93d43567b33",
+            "alias": "独立连杆悬挂上下拉杆与缸头侧蓄能器充压"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N005",
+          "index_ordinal": 340,
+          "answer": "书末字母索引将“Information indicators”（信息提示指示灯）指向印刷第15-3页（PDF物理第33页）。",
+          "row": {
+            "index_ordinal": 340,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Information indicators",
+            "printed_hierarchy": [
+              "Information indicators"
+            ],
+            "references": [
+              {
+                "printed": "15-3",
+                "physical": 33,
+                "footer_sha256": "a404f8c4e66d64e4d07ae4ee6782d565f4e30be1358b7262b806264166542eb6"
+              }
+            ],
+            "source_row": "Information indicators ................................................. 15-3",
+            "source_bounds": [
+              74.63200378417969,
+              375.2747802734375,
+              316.9017333984375,
+              384.73919677734375
+            ],
+            "row_raster_sha256": "eb5766bf4e85e5a501edd5f4cf7f8043f4542af609217ffaba280b18fe0e588b",
+            "alias": "信息提示指示灯"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+          "index_ordinal": 341,
+          "answer": "书末字母索引将“Inspecting / Auxiliary drive belt”（检查辅助驱动皮带）指向印刷第105-3页（PDF物理第279页）。",
+          "row": {
+            "index_ordinal": 341,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Auxiliary drive belt",
+            "printed_hierarchy": [
+              "Inspecting",
+              "Auxiliary drive belt"
+            ],
+            "references": [
+              {
+                "printed": "105-3",
+                "physical": 279,
+                "footer_sha256": "effbae5247aed673021afb85f437d5c317d4d3c1b8987f47d8709a10cc9755a6"
+              }
+            ],
+            "source_row": "Auxiliary drive belt................................................. 105-3",
+            "source_bounds": [
+              84.09640502929688,
+              396.096435546875,
+              316.9017333984375,
+              405.56085205078125
+            ],
+            "row_raster_sha256": "96cfa49c2c82c97c1d05989986317606308d4b40ac2a2d7e15b7a781decc370e",
+            "alias": "检查辅助驱动皮带"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P011-N029",
+          "index_ordinal": 342,
+          "answer": "书末字母索引将“Inspecting / Seat Belts”（检查安全带）指向印刷第105-3页（PDF物理第279页）。",
+          "row": {
+            "index_ordinal": 342,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Seat Belts",
+            "printed_hierarchy": [
+              "Inspecting",
+              "Seat Belts"
+            ],
+            "references": [
+              {
+                "printed": "105-3",
+                "physical": 279,
+                "footer_sha256": "effbae5247aed673021afb85f437d5c317d4d3c1b8987f47d8709a10cc9755a6"
+              }
+            ],
+            "source_row": "Seat Belts.............................................................. 105-3",
+            "source_bounds": [
+              84.09640502929688,
+              406.50726318359375,
+              316.9017639160156,
+              415.9716796875
+            ],
+            "row_raster_sha256": "70279a4606707c0df9e36487dccf6fd47f6e5b461a6a4f165240cc96eac69087",
+            "alias": "检查安全带"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N037",
+          "index_ordinal": 343,
+          "answer": "书末字母索引将“Instructional seat”（教学随车座椅）指向印刷第25-2页（PDF物理第65页）。",
+          "row": {
+            "index_ordinal": 343,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Instructional seat",
+            "printed_hierarchy": [
+              "Instructional seat"
+            ],
+            "references": [
+              {
+                "printed": "25-2",
+                "physical": 65,
+                "footer_sha256": "3d3288a4f935abe6cc96dd3040474c8d21b79dac5cf06f101d0f193155c8ccac"
+              }
+            ],
+            "source_row": "Instructional seat ........................................................ 25-2",
+            "source_bounds": [
+              74.63200378417969,
+              416.9180908203125,
+              316.9017333984375,
+              426.38250732421875
+            ],
+            "row_raster_sha256": "91448a93c3b94903f4adf1483515406366385f65c711a1701fa972d073d10b7c",
+            "alias": "教学随车座椅"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N009",
+          "index_ordinal": 344,
+          "answer": "书末字母索引将“Instrument and display illumination bulb / Replacing”（更换仪表显示照明灯泡）指向印刷第120-8页（PDF物理第318页）。",
+          "row": {
+            "index_ordinal": 344,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing",
+            "printed_hierarchy": [
+              "Instrument and display illumination bulb",
+              "Replacing"
+            ],
+            "references": [
+              {
+                "printed": "120-8",
+                "physical": 318,
+                "footer_sha256": "4289fcc54194af86b016a22fa398c5f80d1ae6c9eb7a57ebeebd17eff280ce00"
+              }
+            ],
+            "source_row": "Replacing.............................................................. 120-8",
+            "source_bounds": [
+              84.09640502929688,
+              437.73974609375,
+              316.9017639160156,
+              447.20416259765625
+            ],
+            "row_raster_sha256": "43f1a948fa5bbde7c47b36bafc210b94d0643890268d20ba47ce5083bb25db47",
+            "alias": "更换仪表显示照明灯泡"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N009",
+          "index_ordinal": 345,
+          "answer": "书末字母索引将“Instrument and display illumination light bulb”（仪表和显示的照明灯泡）指向印刷第120-8页（PDF物理第318页）。",
+          "row": {
+            "index_ordinal": 345,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Instrument and display illumination light bulb",
+            "printed_hierarchy": [
+              "Instrument and display illumination light bulb"
+            ],
+            "references": [
+              {
+                "printed": "120-8",
+                "physical": 318,
+                "footer_sha256": "4289fcc54194af86b016a22fa398c5f80d1ae6c9eb7a57ebeebd17eff280ce00"
+              }
+            ],
+            "source_row": "Instrument and display illumination light bulb........... 120-8",
+            "source_bounds": [
+              74.63200378417969,
+              448.15057373046875,
+              316.9017639160156,
+              457.614990234375
+            ],
+            "row_raster_sha256": "bf5a8d0f3047129e13a8566e48199f6b1f64877720292cf69424b1652afa670e",
+            "alias": "仪表和显示的照明灯泡"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N018",
+          "index_ordinal": 346,
+          "answer": "书末字母索引将“Intelligent Power Management”（智能功率管理 IPM）指向印刷第16-7页（PDF物理第48页）。",
+          "row": {
+            "index_ordinal": 346,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Intelligent Power Management",
+            "printed_hierarchy": [
+              "Intelligent Power Management"
+            ],
+            "references": [
+              {
+                "printed": "16-7",
+                "physical": 48,
+                "footer_sha256": "5d71eab9d7cc79f781e9e83b5ffdcdd50855da30895b3af39eaad58e10dbc592"
+              }
+            ],
+            "source_row": "Intelligent Power Management................................... 16-7",
+            "source_bounds": [
+              74.63200378417969,
+              458.5614013671875,
+              316.9017639160156,
+              468.02581787109375
+            ],
+            "row_raster_sha256": "6ecb2d941bdbb579ab6585a1f2be038eba66ab309935bcc2e90d46a6e201e89b",
+            "alias": "智能功率管理 IPM"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P011-N066",
+          "index_ordinal": 347,
+          "answer": "书末字母索引将“Introduction to / Electrical system”（电气系统章节的介绍）指向印刷第120-1页（PDF物理第311页）。",
+          "row": {
+            "index_ordinal": 347,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Electrical system",
+            "printed_hierarchy": [
+              "Introduction to",
+              "Electrical system"
+            ],
+            "references": [
+              {
+                "printed": "120-1",
+                "physical": 311,
+                "footer_sha256": "434185312b258b1bd5ab09e4da4ef6016b802e60297a87beaf2386e5abbde8b1"
+              }
+            ],
+            "source_row": "Electrical system................................................... 120-1",
+            "source_bounds": [
+              84.09640502929688,
+              479.383056640625,
+              316.9017333984375,
+              488.84747314453125
+            ],
+            "row_raster_sha256": "4190efc3faac9724c928818690c064d5b33537c7033b9cb760c3696a261e0ec6",
+            "alias": "电气系统章节的介绍"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P382-N314",
+          "index_ordinal": 348,
+          "answer": "书末字母索引将“Ignition switch”、“Key switch”（钥匙点火开关）指向印刷第15-1页（PDF物理第31页）。",
+          "row": {
+            "index_ordinal": 348,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Key switch",
+            "printed_hierarchy": [
+              "Key switch"
+            ],
+            "references": [
+              {
+                "printed": "15-1",
+                "physical": 31,
+                "footer_sha256": "eb55b77cfa1e946f3aae7a1f3344dd6d5ee39379e11eeced97962bd1206e775d"
+              }
+            ],
+            "source_row": "Key switch .................................................................. 15-1",
+            "source_bounds": [
+              74.61329650878906,
+              522.9232788085938,
+              316.883056640625,
+              532.3876953125
+            ],
+            "row_raster_sha256": "76547a0e05e4cafe386c5304107247c85d995fa7da6c44e1912b457e77a0843c",
+            "alias": "钥匙点火开关"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N023",
+          "index_ordinal": 349,
+          "answer": "书末字母索引将“Language, selecting”（选择界面语言）指向印刷第16-12页（PDF物理第53页）。",
+          "row": {
+            "index_ordinal": 349,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Language, selecting",
+            "printed_hierarchy": [
+              "Language, selecting"
+            ],
+            "references": [
+              {
+                "printed": "16-12",
+                "physical": 53,
+                "footer_sha256": "d3e7b9fd81bfad2602630ae772822038eff6058ccd1f4172d23db5fba18932e6"
+              }
+            ],
+            "source_row": "Language, selecting ................................................. 16-12",
+            "source_bounds": [
+              74.61270141601562,
+              566.4598999023438,
+              316.8824462890625,
+              575.92431640625
+            ],
+            "row_raster_sha256": "de8f50bcb8053e432d8258a10bd806a7d10b0853fdfaa41f04fa702a84fa8424",
+            "alias": "选择界面语言"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N350",
+          "index_ordinal": 350,
+          "answer": "书末字母索引将“Left-hand reverser / AutoPowr”（AutoPowr 左手换向杆）指向印刷第42-2页（PDF物理第99页）。",
+          "row": {
+            "index_ordinal": 350,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "AutoPowr",
+            "printed_hierarchy": [
+              "Left-hand reverser",
+              "AutoPowr"
+            ],
+            "references": [
+              {
+                "printed": "42-2",
+                "physical": 99,
+                "footer_sha256": "61ee0d32035de5de75c5896a8e246fb8a465fb7be2f4263b53ae7a7c92513ed9"
+              }
+            ],
+            "source_row": "AutoPowr ................................................................ 42-2",
+            "source_bounds": [
+              84.07710266113281,
+              587.2815551757812,
+              316.8824462890625,
+              596.7459716796875
+            ],
+            "row_raster_sha256": "d32c5dda470b41d39a129334a76f8d7f6a63de97662a9ee6a70253d1105c6bed",
+            "alias": "AutoPowr 左手换向杆"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N005",
+          "index_ordinal": 351,
+          "answer": "书末字母索引将“Lights / Adjusting front grille lights”（前格栅灯光的调整）指向印刷第120-6页（PDF物理第316页）。",
+          "row": {
+            "index_ordinal": 351,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Adjusting front grille lights",
+            "printed_hierarchy": [
+              "Lights",
+              "Adjusting front grille lights"
+            ],
+            "references": [
+              {
+                "printed": "120-6",
+                "physical": 316,
+                "footer_sha256": "25aee7f5283e5d3f547f898c12d2154838fd813a2856508765bf3145f4dec516"
+              }
+            ],
+            "source_row": "Adjusting front grille lights..................................... 120-6",
+            "source_bounds": [
+              84.07710266113281,
+              608.103271484375,
+              316.8824768066406,
+              617.5676879882812
+            ],
+            "row_raster_sha256": "30a80740d3fd442144d8bde2aa8fa60b22e91d0c1cf7e7f11735f378f5d81302",
+            "alias": "前格栅灯光的调整"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N006",
+          "index_ordinal": 352,
+          "answer": "书末字母索引将“Lights / Aiming head lights”（调整前照灯照射方向）指向印刷第120-7页（PDF物理第317页）。",
+          "row": {
+            "index_ordinal": 352,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Aiming head lights",
+            "printed_hierarchy": [
+              "Lights",
+              "Aiming head lights"
+            ],
+            "references": [
+              {
+                "printed": "120-7",
+                "physical": 317,
+                "footer_sha256": "cdba02d279c98a5c6b1e98c996d5739856ac15cbf98a28da308f5972d4bb102c"
+              }
+            ],
+            "source_row": "Aiming head lights................................................. 120-7",
+            "source_bounds": [
+              84.07710266113281,
+              618.5140991210938,
+              316.8824462890625,
+              627.978515625
+            ],
+            "row_raster_sha256": "086509a42f284c1f1665eafc92c4bc6a36381c6342fc1282ab9854ae3b17ece5",
+            "alias": "调整前照灯照射方向"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P007-N029",
+          "index_ordinal": 353,
+          "answer": "书末字母索引将“Lights / Identiﬁcation”（道路灯与作业灯识别）指向印刷第20-1页（PDF物理第58页）。",
+          "row": {
+            "index_ordinal": 353,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Identiﬁcation",
+            "printed_hierarchy": [
+              "Lights",
+              "Identiﬁcation"
+            ],
+            "references": [
+              {
+                "printed": "20-1",
+                "physical": 58,
+                "footer_sha256": "51df8f41b0959c2ccfc66a45dfa5964d8a3cf957939cc62e6dde7fe549d0c051"
+              }
+            ],
+            "source_row": "Identiﬁcation............................................................ 20-1",
+            "source_bounds": [
+              84.07710266113281,
+              628.9249267578125,
+              316.8824462890625,
+              638.3893432617188
+            ],
+            "row_raster_sha256": "faf0bb72b5ae11b768a6c588b4506a1c4c66ac4510f561ca9dae1fb9b473c7e4",
+            "alias": "道路灯与作业灯识别"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N010",
+          "index_ordinal": 354,
+          "answer": "书末字母索引将“Lights / Replacing brake light bulb”（更换制动灯泡）指向印刷第120-9页（PDF物理第319页）。",
+          "row": {
+            "index_ordinal": 354,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing brake light bulb",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing brake light bulb"
+            ],
+            "references": [
+              {
+                "printed": "120-9",
+                "physical": 319,
+                "footer_sha256": "81e1981f2f839506d66f5635fe5f8e31d1475999b4544e7e6deac657ec7f1213"
+              }
+            ],
+            "source_row": "Replacing brake light bulb..................................... 120-9",
+            "source_bounds": [
+              84.07710266113281,
+              639.3357543945312,
+              316.8824157714844,
+              648.8001708984375
+            ],
+            "row_raster_sha256": "f5e1f4831061150272cd00f9191971e9f301d1be2fb9e54f6b096c308f42b43d",
+            "alias": "更换制动灯泡"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N008",
+          "index_ordinal": 355,
+          "answer": "书末字母索引将“Lights / Replacing cab roof hazard light bulbs”（更换驾驶室车顶警示灯）指向印刷第120-8页（PDF物理第318页）。",
+          "row": {
+            "index_ordinal": 355,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing cab roof hazard light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing cab roof hazard light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-8",
+                "physical": 318,
+                "footer_sha256": "4289fcc54194af86b016a22fa398c5f80d1ae6c9eb7a57ebeebd17eff280ce00"
+              }
+            ],
+            "source_row": "Replacing cab roof hazard light bulbs................... 120-8",
+            "source_bounds": [
+              84.07710266113281,
+              649.7466430664062,
+              316.8824157714844,
+              659.2110595703125
+            ],
+            "row_raster_sha256": "450364330fd2d5c6824dd9e6f1e57619ead435bac51000dd45e870a59d848502",
+            "alias": "更换驾驶室车顶警示灯"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+          "index_ordinal": 356,
+          "answer": "书末字母索引将“Lights / Replacing cab roof rear light bulbs”（更换驾驶室车顶后灯）指向印刷第120-7页（PDF物理第317页）。",
+          "row": {
+            "index_ordinal": 356,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing cab roof rear light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing cab roof rear light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-7",
+                "physical": 317,
+                "footer_sha256": "cdba02d279c98a5c6b1e98c996d5739856ac15cbf98a28da308f5972d4bb102c"
+              }
+            ],
+            "source_row": "Replacing cab roof rear light bulbs ....................... 120-7",
+            "source_bounds": [
+              84.07710266113281,
+              660.157470703125,
+              316.8824157714844,
+              669.6218872070312
+            ],
+            "row_raster_sha256": "b4d85f9cba34e84722ee45d7b9e62e9ea4664a94dd110906739bb39b071b10f7",
+            "alias": "更换驾驶室车顶后灯"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+          "index_ordinal": 357,
+          "answer": "书末字母索引将“Lights / Replacing cab roof side light bulbs”（更换驾驶室车顶侧灯）指向印刷第120-7页（PDF物理第317页）。",
+          "row": {
+            "index_ordinal": 357,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing cab roof side light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing cab roof side light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-7",
+                "physical": 317,
+                "footer_sha256": "cdba02d279c98a5c6b1e98c996d5739856ac15cbf98a28da308f5972d4bb102c"
+              }
+            ],
+            "source_row": "Replacing cab roof side light bulbs ....................... 120-7",
+            "source_bounds": [
+              84.07710266113281,
+              670.5682983398438,
+              316.8824462890625,
+              680.03271484375
+            ],
+            "row_raster_sha256": "8718fd036a657f8fca27469460c7780afa037c122c6288120494cd83b10dd219",
+            "alias": "更换驾驶室车顶侧灯"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N011",
+          "index_ordinal": 358,
+          "answer": "书末字母索引将“Lights / Replacing dome light bulb”（更换驾驶室顶灯）指向印刷第120-9页（PDF物理第319页）。",
+          "row": {
+            "index_ordinal": 358,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing dome light bulb",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing dome light bulb"
+            ],
+            "references": [
+              {
+                "printed": "120-9",
+                "physical": 319,
+                "footer_sha256": "81e1981f2f839506d66f5635fe5f8e31d1475999b4544e7e6deac657ec7f1213"
+              }
+            ],
+            "source_row": "Replacing dome light bulb..................................... 120-9",
+            "source_bounds": [
+              84.07710266113281,
+              680.9791870117188,
+              316.8824768066406,
+              690.443603515625
+            ],
+            "row_raster_sha256": "6b79440c1f7a84ab4b85930fbd47ccf91750cddcafdac6d68262884ec0929fb2",
+            "alias": "更换驾驶室顶灯"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N012",
+          "index_ordinal": 359,
+          "answer": "书末字母索引将“Lights / Replacing extremity warning light bulb”（更换外端警告灯灯泡）指向印刷第120-10页（PDF物理第320页）。",
+          "row": {
+            "index_ordinal": 359,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 0,
+            "label": "Replacing extremity warning light bulb",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing extremity warning light bulb"
+            ],
+            "references": [
+              {
+                "printed": "120-10",
+                "physical": 320,
+                "footer_sha256": "7759a56b345534de6db54fbd84e35fea4c31070fde3e7ff725b191fea1a9738d"
+              }
+            ],
+            "source_row": "Replacing extremity warning light bulb ............... 120-10",
+            "source_bounds": [
+              84.07710266113281,
+              691.3900146484375,
+              316.8824462890625,
+              700.8544311523438
+            ],
+            "row_raster_sha256": "397ee8f51eaa427aec26a176ad130982ba87ae09314930a0e9fe0b756dc4f116",
+            "alias": "更换外端警告灯灯泡"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+          "index_ordinal": 360,
+          "answer": "书末字母索引将“Lights / Replacing front belt line light bulbs”（更换前腰线灯灯泡）指向印刷第120-7页（PDF物理第317页）。",
+          "row": {
+            "index_ordinal": 360,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Replacing front belt line light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing front belt line light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-7",
+                "physical": 317,
+                "footer_sha256": "cdba02d279c98a5c6b1e98c996d5739856ac15cbf98a28da308f5972d4bb102c"
+              }
+            ],
+            "source_row": "Replacing front belt line light bulbs ....................... 120-7",
+            "source_bounds": [
+              337.70220947265625,
+              83.77070617675781,
+              570.5076904296875,
+              93.235107421875
+            ],
+            "row_raster_sha256": "1e4941d053ce9d798ec57c87d6dd1425fac7c73776e062e7a796d36d7704ff09",
+            "alias": "更换前腰线灯灯泡"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N001",
+          "index_ordinal": 361,
+          "answer": "书末字母索引将“Lights / Replacing front grille ﬂood light bulbs (standard lighting”（标准照明前格栅泛光灯更换）指向印刷第120-4页（PDF物理第314页）。",
+          "row": {
+            "index_ordinal": 361,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Replacing front grille ﬂood light bulbs (standard lighting",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing front grille ﬂood light bulbs (standard lighting"
+            ],
+            "references": [
+              {
+                "printed": "120-4",
+                "physical": 314,
+                "footer_sha256": "ad2c5b03c0b7cfb445f0eb41ad786bb4ede01b74f217cf1858ae2c6252d9c714"
+              }
+            ],
+            "source_row": "Replacing front grille ﬂood light bulbs (standard lighting................................................. 120-4",
+            "source_bounds": [
+              337.70220947265625,
+              94.18153381347656,
+              570.5076293945312,
+              114.0567626953125
+            ],
+            "row_raster_sha256": "8d88985647e824d56a1dbf05e77d87fe337e887ef3117762f7f804e38eabad3d",
+            "alias": "标准照明前格栅泛光灯更换"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N004",
+          "index_ordinal": 362,
+          "answer": "书末字母索引将“Lights / Replacing HID light bulbs”（HID 灯泡更换章节）指向印刷第120-5页（PDF物理第315页）。",
+          "row": {
+            "index_ordinal": 362,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Replacing HID light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing HID light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-5",
+                "physical": 315,
+                "footer_sha256": "e2a31ff76870e0703ef3e61a98e8db545b065f6b864632dbcf3d85019089605f"
+              }
+            ],
+            "source_row": "Replacing HID light bulbs...................................... 120-5",
+            "source_bounds": [
+              337.70220947265625,
+              115.00318908691406,
+              570.5076904296875,
+              124.46759033203125
+            ],
+            "row_raster_sha256": "c6d1e13709215847e18c84e0765ffe5ff2fb92fd92efb90e49cb3d8c8c736044",
+            "alias": "HID 灯泡更换章节"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N009",
+          "index_ordinal": 363,
+          "answer": "书末字母索引将“Lights / Replacing instrument and display illumination light bulb”（仪表与屏幕照明灯泡更换）指向印刷第120-8页（PDF物理第318页）。",
+          "row": {
+            "index_ordinal": 363,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Replacing instrument and display illumination light bulb",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing instrument and display illumination light bulb"
+            ],
+            "references": [
+              {
+                "printed": "120-8",
+                "physical": 318,
+                "footer_sha256": "4289fcc54194af86b016a22fa398c5f80d1ae6c9eb7a57ebeebd17eff280ce00"
+              }
+            ],
+            "source_row": "Replacing instrument and display illumination light bulb........................................... 120-8",
+            "source_bounds": [
+              337.70220947265625,
+              125.41401672363281,
+              570.5076904296875,
+              145.28924560546875
+            ],
+            "row_raster_sha256": "ee3bce51a1e4115b52dacbaa06ee8e4395ae83b67bb1d0e03f5b700fcf021312",
+            "alias": "仪表与屏幕照明灯泡更换"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+          "index_ordinal": 364,
+          "answer": "书末字母索引将“Lights / Replacing rear fender light bulbs”（更换后翼子板照明灯）指向印刷第120-7页（PDF物理第317页）。",
+          "row": {
+            "index_ordinal": 364,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Replacing rear fender light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing rear fender light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-7",
+                "physical": 317,
+                "footer_sha256": "cdba02d279c98a5c6b1e98c996d5739856ac15cbf98a28da308f5972d4bb102c"
+              }
+            ],
+            "source_row": "Replacing rear fender light bulbs .......................... 120-7",
+            "source_bounds": [
+              337.70220947265625,
+              146.2356719970703,
+              570.5076293945312,
+              155.7000732421875
+            ],
+            "row_raster_sha256": "bc7ce92557c19d0498bce87dc99553fbfc336b1d790ca16da3e7963f30ea4114",
+            "alias": "更换后翼子板照明灯"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P012-N002",
+          "index_ordinal": 365,
+          "answer": "书末字母索引将“Lights / Replacing road light bulbs”（更换公路照明灯泡）指向印刷第120-4页（PDF物理第314页）。",
+          "row": {
+            "index_ordinal": 365,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Replacing road light bulbs",
+            "printed_hierarchy": [
+              "Lights",
+              "Replacing road light bulbs"
+            ],
+            "references": [
+              {
+                "printed": "120-4",
+                "physical": 314,
+                "footer_sha256": "ad2c5b03c0b7cfb445f0eb41ad786bb4ede01b74f217cf1858ae2c6252d9c714"
+              }
+            ],
+            "source_row": "Replacing road light bulbs..................................... 120-4",
+            "source_bounds": [
+              337.70220947265625,
+              156.64649963378906,
+              570.5076904296875,
+              166.11090087890625
+            ],
+            "row_raster_sha256": "12adc11ea2ef0da57bcf67d6d51b99714bf58a6f0203630d0134620f1e2417af",
+            "alias": "更换公路照明灯泡"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P009-N053",
+          "index_ordinal": 366,
+          "answer": "书末字母索引将“Liquid ballast”（液体配重）指向印刷第75-15页（PDF物理第192页）。",
+          "row": {
+            "index_ordinal": 366,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Liquid ballast",
+            "printed_hierarchy": [
+              "Liquid ballast"
+            ],
+            "references": [
+              {
+                "printed": "75-15",
+                "physical": 192,
+                "footer_sha256": "937d5db11f443684b4139ff6f47716b6064df54d90bd06bd1abc66573a37d717"
+              }
+            ],
+            "source_row": "Liquid ballast............................................................. 75-15",
+            "source_bounds": [
+              328.2378234863281,
+              167.0573272705078,
+              570.5076293945312,
+              176.521728515625
+            ],
+            "row_raster_sha256": "4c6f2686b53b2e2891c77a6e16b514d9adaebc562ee0e15956f35f30f6c49557",
+            "alias": "液体配重"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P008-N052",
+          "index_ordinal": 367,
+          "answer": "书末字母索引将“Load/Depth Control / Hitch”（悬挂深度和牵引力控制）指向印刷第50-5页（PDF物理第124页）。",
+          "row": {
+            "index_ordinal": 367,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Hitch",
+            "printed_hierarchy": [
+              "Load/Depth Control",
+              "Hitch"
+            ],
+            "references": [
+              {
+                "printed": "50-5",
+                "physical": 124,
+                "footer_sha256": "f99f1fd8a4d0f9c1a91fd6679df58b48eeb32f435ffe6dd25621ee7431571e53"
+              }
+            ],
+            "source_row": "Hitch........................................................................ 50-5",
+            "source_bounds": [
+              337.70220947265625,
+              187.8789825439453,
+              570.5076293945312,
+              197.3433837890625
+            ],
+            "row_raster_sha256": "52898320274daa291f0f03d5b20f5317d17d3a12bf75cdbac30d9d32a7d271eb",
+            "alias": "悬挂深度和牵引力控制"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N368",
+          "index_ordinal": 368,
+          "answer": "书末字母索引将“Lubricant / Mixing”、“Mixing lubricants”（润滑剂混用）指向印刷第90-15页（PDF物理第251页）。",
+          "row": {
+            "index_ordinal": 368,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Mixing",
+            "printed_hierarchy": [
+              "Lubricant",
+              "Mixing"
+            ],
+            "references": [
+              {
+                "printed": "90-15",
+                "physical": 251,
+                "footer_sha256": "daa9d391cf7a79173511100e9df0f86143132d03445fd1b89713fc90b98ed9aa"
+              }
+            ],
+            "source_row": "Mixing.................................................................... 90-15",
+            "source_bounds": [
+              337.70220947265625,
+              208.7006378173828,
+              570.507568359375,
+              218.1650390625
+            ],
+            "row_raster_sha256": "d31b406986fb24ad8ebc8c228d90b264ada942ec90dd3ec720e7411260fb2bce",
+            "alias": "润滑剂混用"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N369",
+          "index_ordinal": 369,
+          "answer": "书末字母索引将“Lubricant / Storage”（润滑剂储存）指向印刷第90-15页（PDF物理第251页）。",
+          "row": {
+            "index_ordinal": 369,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Storage",
+            "printed_hierarchy": [
+              "Lubricant",
+              "Storage"
+            ],
+            "references": [
+              {
+                "printed": "90-15",
+                "physical": 251,
+                "footer_sha256": "daa9d391cf7a79173511100e9df0f86143132d03445fd1b89713fc90b98ed9aa"
+              }
+            ],
+            "source_row": "Storage ................................................................. 90-15",
+            "source_bounds": [
+              337.70220947265625,
+              219.11146545410156,
+              570.507568359375,
+              228.57586669921875
+            ],
+            "row_raster_sha256": "1cf2225a365d22dcb5ecb1ded31045ed23d3ed462d74b989f943c638598945f5",
+            "alias": "润滑剂储存"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N370",
+          "index_ordinal": 370,
+          "answer": "书末字母索引将“Lubricating / Draft link support shaft bushing”（下拉杆支撑轴衬套润滑）指向印刷第106-10页（PDF物理第290页）。",
+          "row": {
+            "index_ordinal": 370,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Draft link support shaft bushing",
+            "printed_hierarchy": [
+              "Lubricating",
+              "Draft link support shaft bushing"
+            ],
+            "references": [
+              {
+                "printed": "106-10",
+                "physical": 290,
+                "footer_sha256": "d2154c4866c0e5d3295f3827771df57ecc868143a9fce577d24810ba4d17e694"
+              }
+            ],
+            "source_row": "Draft link support shaft bushing .......................... 106-10",
+            "source_bounds": [
+              337.70220947265625,
+              239.93312072753906,
+              570.5076904296875,
+              249.39752197265625
+            ],
+            "row_raster_sha256": "1f4299d071e93981933301dc8147a9b8b110a725f8408033674e0000bcbadb19",
+            "alias": "下拉杆支撑轴衬套润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N371",
+          "index_ordinal": 371,
+          "answer": "书末字母索引将“Lubricating / Front hitch components”（前悬挂元件润滑）指向印刷第102-7页（PDF物理第267页）。",
+          "row": {
+            "index_ordinal": 371,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Front hitch components",
+            "printed_hierarchy": [
+              "Lubricating",
+              "Front hitch components"
+            ],
+            "references": [
+              {
+                "printed": "102-7",
+                "physical": 267,
+                "footer_sha256": "5cc0b5586a1ec206b6f56d59deaf4eb3987043d50fa38d0da9462b76eb748572"
+              }
+            ],
+            "source_row": "Front hitch components ........................................ 102-7",
+            "source_bounds": [
+              337.70220947265625,
+              250.3439483642578,
+              570.507568359375,
+              259.808349609375
+            ],
+            "row_raster_sha256": "51d084d44962fa93eea1b25b1815daf84367ad0b54ce8ab296f81a956c5a71f1",
+            "alias": "前悬挂元件润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N372",
+          "index_ordinal": 372,
+          "answer": "书末字母索引将“Lubricating / Hitch components”（悬挂元件润滑）指向印刷第100-3页（PDF物理第258页）。",
+          "row": {
+            "index_ordinal": 372,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Hitch components",
+            "printed_hierarchy": [
+              "Lubricating",
+              "Hitch components"
+            ],
+            "references": [
+              {
+                "printed": "100-3",
+                "physical": 258,
+                "footer_sha256": "80a81ab5fb481647d965a9974f1dd736d1a401160e388f0dfd4fa381c0083efe"
+              }
+            ],
+            "source_row": "Hitch components ................................................. 100-3",
+            "source_bounds": [
+              337.70220947265625,
+              260.7547607421875,
+              570.5076293945312,
+              270.21917724609375
+            ],
+            "row_raster_sha256": "d42bda59cb2c731eaae7f54043483b1e6ca913b375544f302b31b2ab0f287152",
+            "alias": "悬挂元件润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N329",
+          "index_ordinal": 373,
+          "answer": "书末字母索引将“Independent Link Suspension / External axle ﬁttings”、“Lubricating / Independent Link Suspension axle--external ﬁttings”（独立连杆悬挂前桥外部润滑嘴）指向印刷第102-5页（PDF物理第265页）。",
+          "row": {
+            "index_ordinal": 373,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Independent Link Suspension axle--external ﬁttings",
+            "printed_hierarchy": [
+              "Lubricating",
+              "Independent Link Suspension axle--external ﬁttings"
+            ],
+            "references": [
+              {
+                "printed": "102-5",
+                "physical": 265,
+                "footer_sha256": "425915eddef1c99d3ae1e0f47e9b44ad5c0b6a3c25218a40b7b9b0f2db7cd047"
+              }
+            ],
+            "source_row": "Independent Link Suspension axle--external ﬁttings........................................... 102-5",
+            "source_bounds": [
+              337.70220947265625,
+              271.16558837890625,
+              570.5076293945312,
+              291.04083251953125
+            ],
+            "row_raster_sha256": "dcfb5c49012ec0292f7935298d4793aa7b124f2a31139e62837c600fe29d97a6",
+            "alias": "独立连杆悬挂前桥外部润滑嘴"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N374",
+          "index_ordinal": 374,
+          "answer": "书末字母索引将“Lubricating / Independent Link Suspension axle--tie rod internal ball joints”（独立连杆悬挂横拉杆内球节润滑）指向印刷第106-7页（PDF物理第287页）。",
+          "row": {
+            "index_ordinal": 374,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Independent Link Suspension axle--tie rod internal ball joints",
+            "printed_hierarchy": [
+              "Lubricating",
+              "Independent Link Suspension axle--tie rod internal ball joints"
+            ],
+            "references": [
+              {
+                "printed": "106-7",
+                "physical": 287,
+                "footer_sha256": "3ee3d6f8a6757f57cc547f65db4f322f12342620c9c4b5cf3043a3ff3e8414f0"
+              }
+            ],
+            "source_row": "Independent Link Suspension axle--tie rod internal ball joints .......................................... 106-7",
+            "source_bounds": [
+              337.70220947265625,
+              291.98724365234375,
+              570.5076293945312,
+              311.86248779296875
+            ],
+            "row_raster_sha256": "0191d1750167740b1f3443b50138eda08d1cf90da307f6a99c761476e1180dbd",
+            "alias": "独立连杆悬挂横拉杆内球节润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N375",
+          "index_ordinal": 375,
+          "answer": "书末字母索引将“Lubricating / MFWD axle”、“MFWD / Lubricating axle”（MFWD 机械前驱动桥润滑）指向印刷第102-5页（PDF物理第265页）。",
+          "row": {
+            "index_ordinal": 375,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "MFWD axle",
+            "printed_hierarchy": [
+              "Lubricating",
+              "MFWD axle"
+            ],
+            "references": [
+              {
+                "printed": "102-5",
+                "physical": 265,
+                "footer_sha256": "425915eddef1c99d3ae1e0f47e9b44ad5c0b6a3c25218a40b7b9b0f2db7cd047"
+              }
+            ],
+            "source_row": "MFWD axle ........................................................... 102-5",
+            "source_bounds": [
+              337.70220947265625,
+              312.80889892578125,
+              570.507568359375,
+              322.2733154296875
+            ],
+            "row_raster_sha256": "b8adf49c686ee307aacd90874e8a68e26effde05b2d05bcca078b7289f7588b2",
+            "alias": "MFWD 机械前驱动桥润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N376",
+          "index_ordinal": 376,
+          "answer": "书末字母索引将“Lubricating / MFWD U-joints”、“MFWD Axle / Lubricating U-Joints”（MFWD 万向节润滑）指向印刷第102-4页（PDF物理第264页）。",
+          "row": {
+            "index_ordinal": 376,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "MFWD U-joints",
+            "printed_hierarchy": [
+              "Lubricating",
+              "MFWD U-joints"
+            ],
+            "references": [
+              {
+                "printed": "102-4",
+                "physical": 264,
+                "footer_sha256": "0a19bc72c1152db1b4c116930bfebcb57f175dd3b75d1e42d59cde140d719560"
+              }
+            ],
+            "source_row": "MFWD U-joints...................................................... 102-4",
+            "source_bounds": [
+              337.70220947265625,
+              323.2197265625,
+              570.507568359375,
+              332.68414306640625
+            ],
+            "row_raster_sha256": "12392076960845847476cb5b8de37fe5ccd390e580bba9154c1efc450a0a5b43",
+            "alias": "MFWD 万向节润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P380-N095",
+          "index_ordinal": 377,
+          "answer": "书末字母索引将“Checking / Engine oil and ﬁlter”、“Lubrication / Checking engine oil and ﬁlter”（检查发动机机油和滤清器）指向印刷第100-1页（PDF物理第256页）。",
+          "row": {
+            "index_ordinal": 377,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Checking engine oil and ﬁlter",
+            "printed_hierarchy": [
+              "Lubrication",
+              "Checking engine oil and ﬁlter"
+            ],
+            "references": [
+              {
+                "printed": "100-1",
+                "physical": 256,
+                "footer_sha256": "9641e45b2474602622ff00a50ab1dfe6eb2263824324470c59843b219fff386a"
+              }
+            ],
+            "source_row": "Checking engine oil and ﬁlter................................ 100-1",
+            "source_bounds": [
+              337.70220947265625,
+              344.0413818359375,
+              570.5076904296875,
+              353.50579833984375
+            ],
+            "row_raster_sha256": "c50b5101694727dcf9610c74cc280d3900ed66732acb2901280515fb3dc6eadc",
+            "alias": "检查发动机机油和滤清器"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P010-N049",
+          "index_ordinal": 378,
+          "answer": "书末字母索引将“Lubricity of diesel fuel”（柴油润滑性）指向印刷第90-2页（PDF物理第238页）。",
+          "row": {
+            "index_ordinal": 378,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Lubricity of diesel fuel",
+            "printed_hierarchy": [
+              "Lubricity of diesel fuel"
+            ],
+            "references": [
+              {
+                "printed": "90-2",
+                "physical": 238,
+                "footer_sha256": "c7a0291ba26dad25af34e4f1397d57647d0b6483c055022218c63f9e597fd300"
+              }
+            ],
+            "source_row": "Lubricity of diesel fuel................................................. 90-2",
+            "source_bounds": [
+              328.2378234863281,
+              354.45220947265625,
+              570.5076904296875,
+              363.9166259765625
+            ],
+            "row_raster_sha256": "52af5fd51b3a54ee52b6f7f15a9be9b6fd751c194a7dda255381ae7f6019e130",
+            "alias": "柴油润滑性"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N379",
+          "index_ordinal": 379,
+          "answer": "书末字母索引将“Maintaining / Optional fuel water separator (if equipped)”（选装燃油水分离器维护）指向印刷第110-10页（PDF物理第307页）。",
+          "row": {
+            "index_ordinal": 379,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Optional fuel water separator (if equipped)",
+            "printed_hierarchy": [
+              "Maintaining",
+              "Optional fuel water separator (if equipped)"
+            ],
+            "references": [
+              {
+                "printed": "110-10",
+                "physical": 307,
+                "footer_sha256": "3d079023428471b6961894dfab9716fd206677be5ee242788d63340a2c5d94a1"
+              }
+            ],
+            "source_row": "Optional fuel water separator (if equipped)..........110-10",
+            "source_bounds": [
+              337.6914978027344,
+              408.402099609375,
+              570.4968872070312,
+              417.86651611328125
+            ],
+            "row_raster_sha256": "040fc4470c04eac49bfa40e92686fd7307db62ba8aaa66ab5877663cb10384e0",
+            "alias": "选装燃油水分离器维护"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N380",
+          "index_ordinal": 380,
+          "answer": "书末字母索引将“Maintenance intervals”（维护周期）指向印刷第95-2页（PDF物理第254页）。",
+          "row": {
+            "index_ordinal": 380,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Maintenance intervals",
+            "printed_hierarchy": [
+              "Maintenance intervals"
+            ],
+            "references": [
+              {
+                "printed": "95-2",
+                "physical": 254,
+                "footer_sha256": "93cf9c360bca2a8c807dc20709ab6c6e5055b88850066f9d59bbb98f214ec43a"
+              }
+            ],
+            "source_row": "Maintenance intervals................................................. 95-2",
+            "source_bounds": [
+              328.22711181640625,
+              418.81292724609375,
+              570.4969482421875,
+              428.27734375
+            ],
+            "row_raster_sha256": "6db26e9ba6d233511a8f61b0e816ad401b281ad4a3330f0abdf991eb0e937089",
+            "alias": "维护周期"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N381",
+          "index_ordinal": 381,
+          "answer": "书末字母索引将“Maintenance records”（保养记录）指向印刷第150-1页（PDF物理第375页）。",
+          "row": {
+            "index_ordinal": 381,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Maintenance records",
+            "printed_hierarchy": [
+              "Maintenance records"
+            ],
+            "references": [
+              {
+                "printed": "150-1",
+                "physical": 375,
+                "footer_sha256": "66f7418c9a7fa7e599203d1e40a983bdfe0eae73e3cd272572aec0182da31659"
+              }
+            ],
+            "source_row": "Maintenance records................................................ 150-1",
+            "source_bounds": [
+              328.22711181640625,
+              429.2237548828125,
+              570.4969482421875,
+              438.68817138671875
+            ],
+            "row_raster_sha256": "2f0e0e785efaa0daa5a860dc26b71b93fe6d30f9124694c1016962dcfd91389d",
+            "alias": "保养记录"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N382",
+          "index_ordinal": 382,
+          "answer": "书末字母索引将“MFWD”（MFWD 机械前轮驱动的使用）指向印刷第40-6页（PDF物理第88页）。",
+          "row": {
+            "index_ordinal": 382,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "MFWD",
+            "printed_hierarchy": [
+              "MFWD"
+            ],
+            "references": [
+              {
+                "printed": "40-6",
+                "physical": 88,
+                "footer_sha256": "23d262c602dbd7067547cc26b97d8c7bd8f105002d6b27b3ff008d73928382fa"
+              }
+            ],
+            "source_row": "MFWD ........................................................................ 40-6",
+            "source_bounds": [
+              328.22711181640625,
+              439.63458251953125,
+              570.496826171875,
+              449.0989990234375
+            ],
+            "row_raster_sha256": "3ad78de4804b75088dc90ca46869fcded868533b2680834ba44886c7d8483531",
+            "alias": "MFWD 机械前轮驱动的使用"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P382-N238",
+          "index_ordinal": 383,
+          "answer": "书末字母索引将“Front Tires / 1300 MFWD Settings”、“MFWD / 1300 front tire settings”（1300 MFWD 前轮胎设置）指向印刷第80-17页（PDF物理第212页）。",
+          "row": {
+            "index_ordinal": 383,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "1300 front tire settings",
+            "printed_hierarchy": [
+              "MFWD",
+              "1300 front tire settings"
+            ],
+            "references": [
+              {
+                "printed": "80-17",
+                "physical": 212,
+                "footer_sha256": "dc889403180316ec3060f2cdca83f2301645e664e7b3fbfc91d213015b5071e5"
+              }
+            ],
+            "source_row": "1300 front tire settings .......................................... 80-17",
+            "source_bounds": [
+              337.6914978027344,
+              450.04541015625,
+              570.4968872070312,
+              459.50982666015625
+            ],
+            "row_raster_sha256": "73ad460d18775a4937ce5b035c9f04b116cc5e4869911c8551d5a479253083b6",
+            "alias": "1300 MFWD 前轮胎设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P010-N023",
+          "index_ordinal": 384,
+          "answer": "书末字母索引将“MFWD / Fender settings”（MFWD 前挡泥板设置）指向印刷第80-16页（PDF物理第211页）。",
+          "row": {
+            "index_ordinal": 384,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Fender settings",
+            "printed_hierarchy": [
+              "MFWD",
+              "Fender settings"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              }
+            ],
+            "source_row": "Fender settings ..................................................... 80-16",
+            "source_bounds": [
+              337.6914978027344,
+              460.45623779296875,
+              570.4968872070312,
+              469.920654296875
+            ],
+            "row_raster_sha256": "5e5591d9d7f4090fd6a880e9dd1587b60d1c4ea45255b9bb09dc4d47c2e1350b",
+            "alias": "MFWD 前挡泥板设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P010-N023",
+          "index_ordinal": 385,
+          "answer": "书末字母索引将“MFWD / Front tire settings”（MFWD 前轮胎设置）指向印刷第80-16页（PDF物理第211页）。",
+          "row": {
+            "index_ordinal": 385,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Front tire settings",
+            "printed_hierarchy": [
+              "MFWD",
+              "Front tire settings"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              }
+            ],
+            "source_row": "Front tire settings .................................................. 80-16",
+            "source_bounds": [
+              337.6914978027344,
+              470.8670654296875,
+              570.4968872070312,
+              480.33148193359375
+            ],
+            "row_raster_sha256": "9ab8f966b639be5cf9e6f81a50b9aa0a44d0262fb1d34456816cc98bd184abe7",
+            "alias": "MFWD 前轮胎设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N375",
+          "index_ordinal": 386,
+          "answer": "书末字母索引将“Lubricating / MFWD axle”、“MFWD / Lubricating axle”（MFWD 机械前驱动桥润滑）指向印刷第102-5页（PDF物理第265页）。",
+          "row": {
+            "index_ordinal": 386,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Lubricating axle",
+            "printed_hierarchy": [
+              "MFWD",
+              "Lubricating axle"
+            ],
+            "references": [
+              {
+                "printed": "102-5",
+                "physical": 265,
+                "footer_sha256": "425915eddef1c99d3ae1e0f47e9b44ad5c0b6a3c25218a40b7b9b0f2db7cd047"
+              }
+            ],
+            "source_row": "Lubricating axle..................................................... 102-5",
+            "source_bounds": [
+              337.6914978027344,
+              481.27789306640625,
+              570.4969482421875,
+              490.7423095703125
+            ],
+            "row_raster_sha256": "52f4b527a77c3f812065b6559c722687da4c1679a40493e86e360b35b1133c86",
+            "alias": "MFWD 机械前驱动桥润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N387",
+          "index_ordinal": 387,
+          "answer": "书末字母索引将“MFWD / Steering stop”（MFWD 转向止挡查找）指向印刷第80-16页（PDF物理第211页）。",
+          "row": {
+            "index_ordinal": 387,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Steering stop",
+            "printed_hierarchy": [
+              "MFWD",
+              "Steering stop"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              }
+            ],
+            "source_row": "Steering stop......................................................... 80-16",
+            "source_bounds": [
+              337.6914978027344,
+              491.688720703125,
+              570.4968872070312,
+              501.15313720703125
+            ],
+            "row_raster_sha256": "5b5e576f43a34309af0148342b18d88c9aea4dbf5e24dd3a65b6f6d546e39b8e",
+            "alias": "MFWD 转向止挡查找"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N388",
+          "index_ordinal": 388,
+          "answer": "书末字母索引将“MFWD / Steering stops settings”（MFWD 转向止挡设置）指向印刷第80-11页（PDF物理第206页）。",
+          "row": {
+            "index_ordinal": 388,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Steering stops settings",
+            "printed_hierarchy": [
+              "MFWD",
+              "Steering stops settings"
+            ],
+            "references": [
+              {
+                "printed": "80-11",
+                "physical": 206,
+                "footer_sha256": "9f2ddaf4f0e73d5c67089aa3dccf0cb8ad07051999310d64fd8829f987050bec"
+              }
+            ],
+            "source_row": "Steering stops settings...........................................80-11",
+            "source_bounds": [
+              337.6914978027344,
+              502.09954833984375,
+              570.4969482421875,
+              511.56396484375
+            ],
+            "row_raster_sha256": "7a18fa1d61f6b1ff9143911bbdf1d573452f5176ecf0b2c362ef830729b552fb",
+            "alias": "MFWD 转向止挡设置"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N389",
+          "index_ordinal": 389,
+          "answer": "书末字母索引将“MFWD / Tightening front wheel bolts”（MFWD 前轮螺栓紧固）指向印刷第80-8页（PDF物理第203页）。",
+          "row": {
+            "index_ordinal": 389,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Tightening front wheel bolts",
+            "printed_hierarchy": [
+              "MFWD",
+              "Tightening front wheel bolts"
+            ],
+            "references": [
+              {
+                "printed": "80-8",
+                "physical": 203,
+                "footer_sha256": "ad1db24a0d38931b25df6bef46d4951f8da80f31967948046579cb97418e5209"
+              }
+            ],
+            "source_row": "Tightening front wheel bolts .................................... 80-8",
+            "source_bounds": [
+              337.6914978027344,
+              512.5103759765625,
+              570.4969482421875,
+              521.9747924804688
+            ],
+            "row_raster_sha256": "e6a8c8067aa5b2dc31d82df4b44c8b50922332d0ea2d59caad93aae768b0d5ee",
+            "alias": "MFWD 前轮螺栓紧固"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N390",
+          "index_ordinal": 390,
+          "answer": "书末字母索引将“MFWD / Tire combinations”（MFWD 轮胎组合）指向印刷第80-2页（PDF物理第197页）。",
+          "row": {
+            "index_ordinal": 390,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Tire combinations",
+            "printed_hierarchy": [
+              "MFWD",
+              "Tire combinations"
+            ],
+            "references": [
+              {
+                "printed": "80-2",
+                "physical": 197,
+                "footer_sha256": "abcab49581225a3602ea5695df64da4705b556a0ff194682da23cc50130d7a61"
+              }
+            ],
+            "source_row": "Tire combinations.................................................... 80-2",
+            "source_bounds": [
+              337.6914978027344,
+              522.9212036132812,
+              570.4968872070312,
+              532.3856201171875
+            ],
+            "row_raster_sha256": "213178ef9bc4762796967e98ad9c7d9cd84d37579ae610473f16098088f67e91",
+            "alias": "MFWD 轮胎组合"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N391",
+          "index_ordinal": 391,
+          "answer": "书末字母索引将“MFWD / Toe-in check”（MFWD 前轮前束检查）指向印刷第80-9页（PDF物理第204页）。",
+          "row": {
+            "index_ordinal": 391,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Toe-in check",
+            "printed_hierarchy": [
+              "MFWD",
+              "Toe-in check"
+            ],
+            "references": [
+              {
+                "printed": "80-9",
+                "physical": 204,
+                "footer_sha256": "9c1179b7a0e79a3674b9f0f246aac25288431169d57c07dc1773ad61a73fdd9c"
+              }
+            ],
+            "source_row": "Toe-in check............................................................ 80-9",
+            "source_bounds": [
+              337.6914978027344,
+              533.33203125,
+              570.4969482421875,
+              542.7964477539062
+            ],
+            "row_raster_sha256": "f4faf0335e2e4eed7bb142a5f5475387b930e6b27ce7d95a9dd464c2e1e0451d",
+            "alias": "MFWD 前轮前束检查"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N392",
+          "index_ordinal": 392,
+          "answer": "书末字母索引将“MFWD / Turning radius”（MFWD 转弯半径）指向印刷第80-16页（PDF物理第211页）。",
+          "row": {
+            "index_ordinal": 392,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Turning radius",
+            "printed_hierarchy": [
+              "MFWD",
+              "Turning radius"
+            ],
+            "references": [
+              {
+                "printed": "80-16",
+                "physical": 211,
+                "footer_sha256": "d533a91cfe9e5bf037caf1b30757bd71b58d2b002f835df17273dac986b5ff35"
+              }
+            ],
+            "source_row": "Turning radius ....................................................... 80-16",
+            "source_bounds": [
+              337.6914978027344,
+              543.7428588867188,
+              570.4968872070312,
+              553.207275390625
+            ],
+            "row_raster_sha256": "6f93e273d963e4ec7530fc79dc7997f5ad2dd4da276195ec02f9c359de1d093a",
+            "alias": "MFWD 转弯半径"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N393",
+          "index_ordinal": 393,
+          "answer": "书末字母索引将“MFWD (1300 Axle) / Adjusting toe-in”（1300 MFWD 前轮前束调整）指向印刷第80-9页（PDF物理第204页）。",
+          "row": {
+            "index_ordinal": 393,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Adjusting toe-in",
+            "printed_hierarchy": [
+              "MFWD (1300 Axle)",
+              "Adjusting toe-in"
+            ],
+            "references": [
+              {
+                "printed": "80-9",
+                "physical": 204,
+                "footer_sha256": "9c1179b7a0e79a3674b9f0f246aac25288431169d57c07dc1773ad61a73fdd9c"
+              }
+            ],
+            "source_row": "Adjusting toe-in ....................................................... 80-9",
+            "source_bounds": [
+              337.6914978027344,
+              564.5645751953125,
+              570.4968872070312,
+              574.0289916992188
+            ],
+            "row_raster_sha256": "28979f97dccca930b3fc2a6e93d79757f4a1caf22824de7529d921fb038cc96f",
+            "alias": "1300 MFWD 前轮前束调整"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N394",
+          "index_ordinal": 394,
+          "answer": "书末字母索引将“MFWD (1500 Axle) / Adjusting toe-in”（1500 MFWD 前轮前束调整）指向印刷第80-10页（PDF物理第205页）。",
+          "row": {
+            "index_ordinal": 394,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Adjusting toe-in",
+            "printed_hierarchy": [
+              "MFWD (1500 Axle)",
+              "Adjusting toe-in"
+            ],
+            "references": [
+              {
+                "printed": "80-10",
+                "physical": 205,
+                "footer_sha256": "ce520918e2915eafefa8330b90aaa1724105e2e0428321c6d5ce03498bec30bc"
+              }
+            ],
+            "source_row": "Adjusting toe-in ..................................................... 80-10",
+            "source_bounds": [
+              337.6914978027344,
+              585.3862915039062,
+              570.4968872070312,
+              594.8507080078125
+            ],
+            "row_raster_sha256": "736eacfbfbac9b9526f7bfce7be8020a97f8d3d0970f25abcd534faab35cf751",
+            "alias": "1500 MFWD 前轮前束调整"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N395",
+          "index_ordinal": 395,
+          "answer": "书末字母索引将“MFWD and Independent Link Suspension / Front wheel bolts tightening”（MFWD 和独立连杆悬挂前轮螺栓紧固）指向印刷第80-8页（PDF物理第203页）。",
+          "row": {
+            "index_ordinal": 395,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Front wheel bolts tightening",
+            "printed_hierarchy": [
+              "MFWD and Independent Link Suspension",
+              "Front wheel bolts tightening"
+            ],
+            "references": [
+              {
+                "printed": "80-8",
+                "physical": 203,
+                "footer_sha256": "ad1db24a0d38931b25df6bef46d4951f8da80f31967948046579cb97418e5209"
+              }
+            ],
+            "source_row": "Front wheel bolts tightening.................................... 80-8",
+            "source_bounds": [
+              337.6914978027344,
+              606.2079467773438,
+              570.4968872070312,
+              615.67236328125
+            ],
+            "row_raster_sha256": "427fefa4ccaa36964687552923dd7a99dc64e455a6f91c7a840aa7170cb6a1bf",
+            "alias": "MFWD 和独立连杆悬挂前轮螺栓紧固"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N376",
+          "index_ordinal": 396,
+          "answer": "书末字母索引将“Lubricating / MFWD U-joints”、“MFWD Axle / Lubricating U-Joints”（MFWD 万向节润滑）指向印刷第102-4页（PDF物理第264页）。",
+          "row": {
+            "index_ordinal": 396,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Lubricating U-Joints",
+            "printed_hierarchy": [
+              "MFWD Axle",
+              "Lubricating U-Joints"
+            ],
+            "references": [
+              {
+                "printed": "102-4",
+                "physical": 264,
+                "footer_sha256": "0a19bc72c1152db1b4c116930bfebcb57f175dd3b75d1e42d59cde140d719560"
+              }
+            ],
+            "source_row": "Lubricating U-Joints .............................................. 102-4",
+            "source_bounds": [
+              337.6914978027344,
+              627.0296020507812,
+              570.4968872070312,
+              636.4940185546875
+            ],
+            "row_raster_sha256": "6c0112621a7cb86d71653d2ee7d1de07c93f7e5a5ad33a320fdc1fda969699f8",
+            "alias": "MFWD 万向节润滑"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N397",
+          "index_ordinal": 397,
+          "answer": "书末字母索引将“Mired machine, freeing”（泥陷救援）指向印刷第85-6页（PDF物理第235页）。",
+          "row": {
+            "index_ordinal": 397,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Mired machine, freeing",
+            "printed_hierarchy": [
+              "Mired machine, freeing"
+            ],
+            "references": [
+              {
+                "printed": "85-6",
+                "physical": 235,
+                "footer_sha256": "b52129cd89f6af317796b36c290d9b246289c17434994cfdab69fa77e41e5e5b"
+              }
+            ],
+            "source_row": "Mired machine, freeing............................................... 85-6",
+            "source_bounds": [
+              328.22711181640625,
+              637.4404907226562,
+              570.4969482421875,
+              646.9049072265625
+            ],
+            "row_raster_sha256": "a58b36656b404ed4744557115dba5486a6e9b908cf65c66f312390b467f0765e",
+            "alias": "泥陷救援"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N398",
+          "index_ordinal": 398,
+          "answer": "书末字母索引将“Mirror / Side (Rear View)”（侧后视镜）指向印刷第25-14页（PDF物理第77页）。",
+          "row": {
+            "index_ordinal": 398,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Side (Rear View)",
+            "printed_hierarchy": [
+              "Mirror",
+              "Side (Rear View)"
+            ],
+            "references": [
+              {
+                "printed": "25-14",
+                "physical": 77,
+                "footer_sha256": "51ade39c32d1369df3af5225c958dd403656d5dfc7b2f60ef330c29b063a35fc"
+              }
+            ],
+            "source_row": "Side (Rear View)................................................... 25-14",
+            "source_bounds": [
+              337.6914978027344,
+              658.2621459960938,
+              570.496826171875,
+              667.7265625
+            ],
+            "row_raster_sha256": "bc7cd7d8e17a17e2dd8b82496952f1bfcd57e21d94caa3b2dedc21fd5f180626",
+            "alias": "侧后视镜"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N368",
+          "index_ordinal": 399,
+          "answer": "书末字母索引将“Lubricant / Mixing”、“Mixing lubricants”（润滑剂混用）指向印刷第90-15页（PDF物理第251页）。",
+          "row": {
+            "index_ordinal": 399,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Mixing lubricants",
+            "printed_hierarchy": [
+              "Mixing lubricants"
+            ],
+            "references": [
+              {
+                "printed": "90-15",
+                "physical": 251,
+                "footer_sha256": "daa9d391cf7a79173511100e9df0f86143132d03445fd1b89713fc90b98ed9aa"
+              }
+            ],
+            "source_row": "Mixing lubricants....................................................... 90-15",
+            "source_bounds": [
+              328.22711181640625,
+              668.6730346679688,
+              570.4969482421875,
+              678.137451171875
+            ],
+            "row_raster_sha256": "922ec93ee70af551405ac05767180ce0fcaf41d7e7a5ee7288496d20b2ff7697",
+            "alias": "润滑剂混用"
+          }
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P383-N400",
+          "index_ordinal": 400,
+          "answer": "书末字母索引将“Monitor / Mounts”（显示器安装座）指向印刷第25-14页（PDF物理第77页）。",
+          "row": {
+            "index_ordinal": 400,
+            "physical": 383,
+            "printed": "Index-5",
+            "column": 1,
+            "label": "Mounts",
+            "printed_hierarchy": [
+              "Monitor",
+              "Mounts"
+            ],
+            "references": [
+              {
+                "printed": "25-14",
+                "physical": 77,
+                "footer_sha256": "51ade39c32d1369df3af5225c958dd403656d5dfc7b2f60ef330c29b063a35fc"
+              }
+            ],
+            "source_row": "Mounts .................................................................. 25-14",
+            "source_bounds": [
+              337.6914978027344,
+              689.4946899414062,
+              570.4968872070312,
+              698.9591064453125
+            ],
+            "row_raster_sha256": "be72077b9c1718c9855158cd4c84a6bcd5f78404e5697e46193cfcc9f210abbf",
+            "alias": "显示器安装座"
+          }
+        }
+      ]
+    }
+  },
+  "review": "自动复核通过，核对原版索引、准确正文页码与同义索引行。",
+  "index_errors": 0,
+  "regression_pass": 60,
+  "agent_checks": {
+    "independent": 74,
+    "locatedRows": 86,
+    "counts": {
+      "matchingEdition": 430,
+      "wrongBook": 430,
+      "wrongIssue": 430,
+      "wrongMarket": 430,
+      "wrongSerial": 430,
+      "missingSerial": 430,
+      "wrongModel": 86,
+      "retrieved": 86
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N046",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，中断 IMS 农具管理顺序在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Aborting”（中断 IMS 农具管理顺序）指向印刷第45-7页（PDF物理第119页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P008-N046"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N046",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，清除 IMS 农具管理顺序在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Clearing sequence”（清除 IMS 农具管理顺序）指向印刷第45-7页（PDF物理第119页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P008-N046"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N043",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理说明和显示在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Description and display”（IMS 农具管理说明和显示）指向印刷第45-1页（PDF物理第113页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P008-N043"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N044",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，操作 IMS 农具管理系统在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Operating”（操作 IMS 农具管理系统）指向印刷第45-6页（PDF物理第118页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P008-N044"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，设定农具选择在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement selection, setting”（设定农具选择）指向印刷第16-11页（PDF物理第52页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P007-N022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N042",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬架的牵引查阅位置在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension”（独立连杆悬架的牵引查阅位置）指向印刷第85-2页（PDF物理第231页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P010-N042"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，信息提示指示灯在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Information indicators”（信息提示指示灯）指向印刷第15-3页（PDF物理第33页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P007-N005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Inspecting Auxiliary drive belt在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Inspecting / Auxiliary drive belt”（检查辅助驱动皮带）指向印刷第105-3页（PDF物理第279页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第379、383页，印刷第INDEX-1、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P011-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，检查安全带在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Inspecting / Seat Belts”（检查安全带）指向印刷第105-3页（PDF物理第279页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P011-N029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，教学随车座椅在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Instructional seat”（教学随车座椅）指向印刷第25-2页（PDF物理第65页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P007-N037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，更换仪表显示照明灯泡在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Instrument and display illumination bulb / Replacing”（更换仪表显示照明灯泡）指向印刷第120-8页（PDF物理第318页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，仪表和显示的照明灯泡在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Instrument and display illumination light bulb”（仪表和显示的照明灯泡）指向印刷第120-8页（PDF物理第318页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，仪表与屏幕照明灯泡更换在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing instrument and display illumination light bulb”（仪表与屏幕照明灯泡更换）指向印刷第120-8页（PDF物理第318页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，智能功率管理 IPM在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Intelligent Power Management”（智能功率管理 IPM）指向印刷第16-7页（PDF物理第48页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P007-N018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P011-N066",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Introduction to Electrical system在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Introduction to / Electrical system”（电气系统章节的介绍）指向印刷第120-1页（PDF物理第311页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、383页，印刷第INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P011-N066"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，选择界面语言在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Language, selecting”（选择界面语言）指向印刷第16-12页（PDF物理第53页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P007-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Adjusting front grille lights在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Adjusting front grille lights”（前格栅灯光的调整）指向印刷第120-6页（PDF物理第316页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、383页，印刷第INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Aiming head lights在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Aiming head lights”（调整前照灯照射方向）指向印刷第120-7页（PDF物理第317页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第379、382、383页，印刷第INDEX-1、INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P007-N029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Identification在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Identiﬁcation”（道路灯与作业灯识别）指向印刷第20-1页（PDF物理第58页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、383页，印刷第INDEX-2、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P007-N029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing brake light bulb在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing brake light bulb”（更换制动灯泡）指向印刷第120-9页（PDF物理第319页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第379、383页，印刷第INDEX-1、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing cab roof hazard light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing cab roof hazard light bulbs”（更换驾驶室车顶警示灯）指向印刷第120-8页（PDF物理第318页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、383页，印刷第INDEX-2、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing cab roof rear light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing cab roof rear light bulbs”（更换驾驶室车顶后灯）指向印刷第120-7页（PDF物理第317页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、381、383页，印刷第INDEX-2、INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing cab roof side light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing cab roof side light bulbs”（更换驾驶室车顶侧灯）指向印刷第120-7页（PDF物理第317页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、381、383页，印刷第INDEX-2、INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing front belt line light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing front belt line light bulbs”（更换前腰线灯灯泡）指向印刷第120-7页（PDF物理第317页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、381、383页，印刷第INDEX-2、INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing rear fender light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing rear fender light bulbs”（更换后翼子板照明灯）指向印刷第120-7页（PDF物理第317页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、381、383页，印刷第INDEX-2、INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing dome light bulb在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing dome light bulb”（更换驾驶室顶灯）指向印刷第120-9页（PDF物理第319页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、383页，印刷第INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing extremity warning light bulb在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing extremity warning light bulb”（更换外端警告灯灯泡）指向印刷第120-10页（PDF物理第320页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、383页，印刷第INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing front grille flood light bulbs (standard lighting在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing front grille ﬂood light bulbs (standard lighting”（标准照明前格栅泛光灯更换）指向印刷第120-4页（PDF物理第314页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、383页，印刷第INDEX-3、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing HID light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing HID light bulbs”（HID 灯泡更换章节）指向印刷第120-5页（PDF物理第315页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第382、383页，印刷第INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P012-N002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lights Replacing road light bulbs在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lights / Replacing road light bulbs”（更换公路照明灯泡）指向印刷第120-4页（PDF物理第314页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第382、383页，印刷第INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P012-N002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P009-N053",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，液体配重在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Liquid ballast”（液体配重）指向印刷第75-15页（PDF物理第192页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR259985-A8-P009-N053"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P008-N052",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Load/Depth Control Hitch在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Load/Depth Control / Hitch”（悬挂深度和牵引力控制）指向印刷第50-5页（PDF物理第124页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第382、383页，印刷第INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P008-N052"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Independent Link Suspension Front tire settings在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Front tire settings”（独立连杆悬挂前轮胎设置）指向印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、382、383页，印刷第INDEX-3、INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P010-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD Fender settings在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Fender settings”（MFWD 前挡泥板设置）指向印刷第80-16页（PDF物理第211页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、382、383页，印刷第INDEX-3、INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P010-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD Front tire settings在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Front tire settings”（MFWD 前轮胎设置）指向印刷第80-16页（PDF物理第211页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第381、382、383页，印刷第INDEX-3、INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P010-N023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P010-N049",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lubricity of diesel fuel在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricity of diesel fuel”（柴油润滑性）指向印刷第90-2页（PDF物理第238页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第382、383页，印刷第INDEX-4、INDEX-5页 KB-JD-8X30-OMAR259985-A8-P010-N049"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P382-N314",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Key switch在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Ignition switch”、“Key switch”（钥匙点火开关）指向印刷第15-1页（PDF物理第31页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第382、383页，印刷第INDEX-4、INDEX-5页 KB-JD-8X30-OMAR287594-A9-P382-N314"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P380-N095",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lubrication Checking engine oil and filter在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Checking / Engine oil and ﬁlter”、“Lubrication / Checking engine oil and ﬁlter”（检查发动机机油和滤清器）指向印刷第100-1页（PDF物理第256页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第380、383页，印刷第INDEX-2、INDEX-5页 KB-JD-8X30-OMAR287594-A9-P380-N095"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P382-N238",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 1300 front tire settings在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Front Tires / 1300 MFWD Settings”、“MFWD / 1300 front tire settings”（1300 MFWD 前轮胎设置）指向印刷第80-17页（PDF物理第212页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第382、383页，印刷第INDEX-4、INDEX-5页 KB-JD-8X30-OMAR287594-A9-P382-N238"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N318",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理系统的 AutoPowr 变速箱功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Functions / AutoPowr Transmission”（IMS 农具管理系统的 AutoPowr 变速箱功能）指向印刷第45-3页（PDF物理第115页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N318"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N319",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理系统的差速锁功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Functions / Differential lock”（IMS 农具管理系统的差速锁功能）指向印刷第45-5页（PDF物理第117页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N319"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N320",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理系统的悬挂功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Functions / Hitch”（IMS 农具管理系统的悬挂功能）指向印刷第45-4页（PDF物理第116页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N320"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N321",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理系统的 MFWD 前驱动功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Functions / MFWD”（IMS 农具管理系统的 MFWD 前驱动功能）指向印刷第45-4页（PDF物理第116页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N321"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N322",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理系统的后 PTO 功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Functions / Rear PTO”（IMS 农具管理系统的后 PTO 功能）指向印刷第45-5页（PDF物理第117页）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N322"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N323",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 农具管理系统的 SCV 选择控制阀功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Functions / Selective control valves (SCV)”（IMS 农具管理系统的 SCV 选择控制阀功能）指向印刷第45-4页（PDF物理第116页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N323"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N324",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，IMS 已学习的农具管理功能在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Implement management system (IMS) / Learned functions”（IMS 已学习的农具管理功能）指向印刷第45-2页（PDF物理第114页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N324"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N328",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂前轮前束调整在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Adjust toe-in”（独立连杆悬挂前轮前束调整）指向印刷第80-10页（PDF物理第205页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N328"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N329",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂前桥外部润滑嘴在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / External axle ﬁttings”、“Lubricating / Independent Link Suspension axle--external ﬁttings”（独立连杆悬挂前桥外部润滑嘴）指向印刷第102-5页（PDF物理第265页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N329"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N329",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Lubricating Independent Link Suspension axle--external fittings在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / External axle ﬁttings”、“Lubricating / Independent Link Suspension axle--external ﬁttings”（独立连杆悬挂前桥外部润滑嘴）指向印刷第102-5页（PDF物理第265页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N329"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N330",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂挡泥板三处设置在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Fender settings”（独立连杆悬挂挡泥板三处设置）指向印刷第80-15页（PDF物理第210页）、印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N330"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N332",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂内部球节在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Internal ball joints”（独立连杆悬挂内部球节）指向印刷第106-7页（PDF物理第287页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N332"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N333",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂拖拉机操作在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Operating tractor”（独立连杆悬挂拖拉机操作）指向印刷第40-5页（PDF物理第87页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N333"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N334",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂转向止挡查找在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Steering stop”（独立连杆悬挂转向止挡查找）指向印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N334"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N335",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂转向止挡设置在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Steering stop settings”（独立连杆悬挂转向止挡设置）指向印刷第80-12页（PDF物理第207页）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N335"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N336",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂前轮螺栓紧固在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Tightening front wheel bolts”（独立连杆悬挂前轮螺栓紧固）指向印刷第80-8页（PDF物理第203页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N336"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N337",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂轮胎组合在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Tire combinations”（独立连杆悬挂轮胎组合）指向印刷第80-2页（PDF物理第197页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N337"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N338",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂转弯半径在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Turning radius”（独立连杆悬挂转弯半径）指向印刷第80-16页（PDF物理第211页）、印刷第80-19页（PDF物理第214页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N338"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N339",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂上下拉杆与缸头侧蓄能器充压在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Independent Link Suspension / Upper and lower rod and head end accumulator charge pressure”（独立连杆悬挂上下拉杆与缸头侧蓄能器充压）指向印刷第105-4页（PDF物理第280页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N339"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N350",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，AutoPowr 左手换向杆在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Left-hand reverser / AutoPowr”（AutoPowr 左手换向杆）指向印刷第42-2页（PDF物理第99页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N350"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N368",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，润滑剂混用在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricant / Mixing”、“Mixing lubricants”（润滑剂混用）指向印刷第90-15页（PDF物理第251页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N368"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N368",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，Mixing lubricants在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricant / Mixing”、“Mixing lubricants”（润滑剂混用）指向印刷第90-15页（PDF物理第251页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N368"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N369",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，润滑剂储存在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricant / Storage”（润滑剂储存）指向印刷第90-15页（PDF物理第251页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N369"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N370",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，下拉杆支撑轴衬套润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / Draft link support shaft bushing”（下拉杆支撑轴衬套润滑）指向印刷第106-10页（PDF物理第290页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N370"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N371",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，前悬挂元件润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / Front hitch components”（前悬挂元件润滑）指向印刷第102-7页（PDF物理第267页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N371"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N372",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，悬挂元件润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / Hitch components”（悬挂元件润滑）指向印刷第100-3页（PDF物理第258页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N372"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N374",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，独立连杆悬挂横拉杆内球节润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / Independent Link Suspension axle--tie rod internal ball joints”（独立连杆悬挂横拉杆内球节润滑）指向印刷第106-7页（PDF物理第287页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N374"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N375",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 机械前驱动桥润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / MFWD axle”、“MFWD / Lubricating axle”（MFWD 机械前驱动桥润滑）指向印刷第102-5页（PDF物理第265页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N375"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N375",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD Lubricating axle在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / MFWD axle”、“MFWD / Lubricating axle”（MFWD 机械前驱动桥润滑）指向印刷第102-5页（PDF物理第265页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N375"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N376",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 万向节润滑在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / MFWD U-joints”、“MFWD Axle / Lubricating U-Joints”（MFWD 万向节润滑）指向印刷第102-4页（PDF物理第264页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N376"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N376",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD Axle Lubricating U-Joints在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Lubricating / MFWD U-joints”、“MFWD Axle / Lubricating U-Joints”（MFWD 万向节润滑）指向印刷第102-4页（PDF物理第264页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N376"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N379",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，选装燃油水分离器维护在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Maintaining / Optional fuel water separator (if equipped)”（选装燃油水分离器维护）指向印刷第110-10页（PDF物理第307页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N379"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N380",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，维护周期在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Maintenance intervals”（维护周期）指向印刷第95-2页（PDF物理第254页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N380"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N381",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，保养记录在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Maintenance records”（保养记录）指向印刷第150-1页（PDF物理第375页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N381"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N382",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 机械前轮驱动的使用在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD”（MFWD 机械前轮驱动的使用）指向印刷第40-6页（PDF物理第88页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N382"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N387",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 转向止挡查找在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Steering stop”（MFWD 转向止挡查找）指向印刷第80-16页（PDF物理第211页）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N387"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N388",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 转向止挡设置在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Steering stops settings”（MFWD 转向止挡设置）指向印刷第80-11页（PDF物理第206页）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N388"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N389",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 前轮螺栓紧固在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Tightening front wheel bolts”（MFWD 前轮螺栓紧固）指向印刷第80-8页（PDF物理第203页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N389"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N390",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 轮胎组合在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Tire combinations”（MFWD 轮胎组合）指向印刷第80-2页（PDF物理第197页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N390"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N391",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 前轮前束检查在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Toe-in check”（MFWD 前轮前束检查）指向印刷第80-9页（PDF物理第204页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N391"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N392",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 转弯半径在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD / Turning radius”（MFWD 转弯半径）指向印刷第80-16页（PDF物理第211页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N392"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N393",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，1300 MFWD 前轮前束调整在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD (1300 Axle) / Adjusting toe-in”（1300 MFWD 前轮前束调整）指向印刷第80-9页（PDF物理第204页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N393"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N394",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，1500 MFWD 前轮前束调整在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD (1500 Axle) / Adjusting toe-in”（1500 MFWD 前轮前束调整）指向印刷第80-10页（PDF物理第205页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N394"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N395",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，MFWD 和独立连杆悬挂前轮螺栓紧固在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“MFWD and Independent Link Suspension / Front wheel bolts tightening”（MFWD 和独立连杆悬挂前轮螺栓紧固）指向印刷第80-8页（PDF物理第203页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N395"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N397",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，泥陷救援在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Mired machine, freeing”（泥陷救援）指向印刷第85-6页（PDF物理第235页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N397"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N398",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，侧后视镜在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Mirror / Side (Rear View)”（侧后视镜）指向印刷第25-14页（PDF物理第77页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N398"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P383-N400",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。书末字母索引里，显示器安装座在手册哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，书末字母索引将“Monitor / Mounts”（显示器安装座）指向印刷第25-14页（PDF物理第77页）。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 仅用于该版书末索引定位，按目标正文与实车配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第383页，印刷第INDEX-5页 KB-JD-8X30-OMAR287594-A9-P383-N400"
+    }
+  ]
+}
