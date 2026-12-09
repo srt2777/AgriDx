@@ -3304,6 +3304,13 @@
       "base": "4.1.325",
       "version": "4.1.326",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-single-crop-treads-20261209",
+      "kind": "knowledge",
+      "base": "4.1.326",
+      "version": "4.1.327",
+      "date": "2026-12-09"
     }
   ]
 }

@@ -1,0 +1,5164 @@
+{
+  "independent_new": 115,
+  "alternate_citations": 0,
+  "source_cell_count": 190,
+  "na_cells": 85,
+  "nr_cells": 9,
+  "matrix_entries": 112,
+  "fully_split_pages": 2,
+  "resulting_formal": 88779,
+  "resulting_sources": 499,
+  "page_proof": {
+    "225": {
+      "physical_page": 225,
+      "printed_pn": 225,
+      "printed_page": "81-8",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "1ef813602b624bacfdc3b7bbf07b04df9d96535adb519341b56ab5d11dcc32cd",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P225-T001",
+        "KB-JD-8X30-OMAR287594-A9-P225-T002",
+        "KB-JD-8X30-OMAR287594-A9-P225-T003",
+        "KB-JD-8X30-OMAR287594-A9-P225-T004",
+        "KB-JD-8X30-OMAR287594-A9-P225-T005",
+        "KB-JD-8X30-OMAR287594-A9-P225-T006",
+        "KB-JD-8X30-OMAR287594-A9-P225-T007",
+        "KB-JD-8X30-OMAR287594-A9-P225-T008",
+        "KB-JD-8X30-OMAR287594-A9-P225-T009",
+        "KB-JD-8X30-OMAR287594-A9-P225-T010",
+        "KB-JD-8X30-OMAR287594-A9-P225-T011",
+        "KB-JD-8X30-OMAR287594-A9-P225-T012",
+        "KB-JD-8X30-OMAR287594-A9-P225-T013",
+        "KB-JD-8X30-OMAR287594-A9-P225-T014",
+        "KB-JD-8X30-OMAR287594-A9-P225-T015",
+        "KB-JD-8X30-OMAR287594-A9-P225-T016",
+        "KB-JD-8X30-OMAR287594-A9-P225-T017",
+        "KB-JD-8X30-OMAR287594-A9-P225-T018",
+        "KB-JD-8X30-OMAR287594-A9-P225-T019",
+        "KB-JD-8X30-OMAR287594-A9-P225-T020",
+        "KB-JD-8X30-OMAR287594-A9-P225-T021",
+        "KB-JD-8X30-OMAR287594-A9-P225-T022",
+        "KB-JD-8X30-OMAR287594-A9-P225-T023",
+        "KB-JD-8X30-OMAR287594-A9-P225-T024",
+        "KB-JD-8X30-OMAR287594-A9-P225-T025",
+        "KB-JD-8X30-OMAR287594-A9-P225-T026",
+        "KB-JD-8X30-OMAR287594-A9-P225-T027",
+        "KB-JD-8X30-OMAR287594-A9-P225-T028",
+        "KB-JD-8X30-OMAR287594-A9-P225-T029",
+        "KB-JD-8X30-OMAR287594-A9-P225-T030"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "228": {
+      "physical_page": 228,
+      "printed_pn": 228,
+      "printed_page": "81-11",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "fdec8cbbb16af27791a31347ece0f858fb1ecc2ddb7b9ecca0e5333dd6229f33",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P228-T031",
+        "KB-JD-8X30-OMAR287594-A9-P228-T032",
+        "KB-JD-8X30-OMAR287594-A9-P228-T033",
+        "KB-JD-8X30-OMAR287594-A9-P228-T034",
+        "KB-JD-8X30-OMAR287594-A9-P228-T035",
+        "KB-JD-8X30-OMAR287594-A9-P228-T036",
+        "KB-JD-8X30-OMAR287594-A9-P228-T037",
+        "KB-JD-8X30-OMAR287594-A9-P228-T038",
+        "KB-JD-8X30-OMAR287594-A9-P228-T039",
+        "KB-JD-8X30-OMAR287594-A9-P228-T040",
+        "KB-JD-8X30-OMAR287594-A9-P228-T041",
+        "KB-JD-8X30-OMAR287594-A9-P228-T042",
+        "KB-JD-8X30-OMAR287594-A9-P228-T043",
+        "KB-JD-8X30-OMAR287594-A9-P228-T044",
+        "KB-JD-8X30-OMAR287594-A9-P228-T045",
+        "KB-JD-8X30-OMAR287594-A9-P228-T046",
+        "KB-JD-8X30-OMAR287594-A9-P228-T047",
+        "KB-JD-8X30-OMAR287594-A9-P228-T048",
+        "KB-JD-8X30-OMAR287594-A9-P228-T049",
+        "KB-JD-8X30-OMAR287594-A9-P228-T050",
+        "KB-JD-8X30-OMAR287594-A9-P228-T051",
+        "KB-JD-8X30-OMAR287594-A9-P228-T052",
+        "KB-JD-8X30-OMAR287594-A9-P228-T053",
+        "KB-JD-8X30-OMAR287594-A9-P228-T054",
+        "KB-JD-8X30-OMAR287594-A9-P228-T055",
+        "KB-JD-8X30-OMAR287594-A9-P228-T056",
+        "KB-JD-8X30-OMAR287594-A9-P228-T057",
+        "KB-JD-8X30-OMAR287594-A9-P228-T058",
+        "KB-JD-8X30-OMAR287594-A9-P228-T059",
+        "KB-JD-8X30-OMAR287594-A9-P228-T060",
+        "KB-JD-8X30-OMAR287594-A9-P228-T061",
+        "KB-JD-8X30-OMAR287594-A9-P228-T062",
+        "KB-JD-8X30-OMAR287594-A9-P228-T063",
+        "KB-JD-8X30-OMAR287594-A9-P228-T064",
+        "KB-JD-8X30-OMAR287594-A9-P228-T065",
+        "KB-JD-8X30-OMAR287594-A9-P228-T066",
+        "KB-JD-8X30-OMAR287594-A9-P228-T067",
+        "KB-JD-8X30-OMAR287594-A9-P228-T068",
+        "KB-JD-8X30-OMAR287594-A9-P228-T069",
+        "KB-JD-8X30-OMAR287594-A9-P228-T070",
+        "KB-JD-8X30-OMAR287594-A9-P228-T071",
+        "KB-JD-8X30-OMAR287594-A9-P228-T072",
+        "KB-JD-8X30-OMAR287594-A9-P228-T073",
+        "KB-JD-8X30-OMAR287594-A9-P228-T074",
+        "KB-JD-8X30-OMAR287594-A9-P228-T075",
+        "KB-JD-8X30-OMAR287594-A9-P228-T076",
+        "KB-JD-8X30-OMAR287594-A9-P228-T077",
+        "KB-JD-8X30-OMAR287594-A9-P228-T078",
+        "KB-JD-8X30-OMAR287594-A9-P228-T079",
+        "KB-JD-8X30-OMAR287594-A9-P228-T080",
+        "KB-JD-8X30-OMAR287594-A9-P228-T081",
+        "KB-JD-8X30-OMAR287594-A9-P228-T082",
+        "KB-JD-8X30-OMAR287594-A9-P228-T083",
+        "KB-JD-8X30-OMAR287594-A9-P228-T084",
+        "KB-JD-8X30-OMAR287594-A9-P228-T085",
+        "KB-JD-8X30-OMAR287594-A9-P228-T086",
+        "KB-JD-8X30-OMAR287594-A9-P228-T087",
+        "KB-JD-8X30-OMAR287594-A9-P228-T088",
+        "KB-JD-8X30-OMAR287594-A9-P228-T089",
+        "KB-JD-8X30-OMAR287594-A9-P228-T090",
+        "KB-JD-8X30-OMAR287594-A9-P228-T091",
+        "KB-JD-8X30-OMAR287594-A9-P228-T092",
+        "KB-JD-8X30-OMAR287594-A9-P228-T093",
+        "KB-JD-8X30-OMAR287594-A9-P228-T094",
+        "KB-JD-8X30-OMAR287594-A9-P228-T095",
+        "KB-JD-8X30-OMAR287594-A9-P228-T096",
+        "KB-JD-8X30-OMAR287594-A9-P228-T097",
+        "KB-JD-8X30-OMAR287594-A9-P228-T098",
+        "KB-JD-8X30-OMAR287594-A9-P228-T099",
+        "KB-JD-8X30-OMAR287594-A9-P228-T100",
+        "KB-JD-8X30-OMAR287594-A9-P228-T101",
+        "KB-JD-8X30-OMAR287594-A9-P228-T102",
+        "KB-JD-8X30-OMAR287594-A9-P228-T103",
+        "KB-JD-8X30-OMAR287594-A9-P228-T104",
+        "KB-JD-8X30-OMAR287594-A9-P228-T105",
+        "KB-JD-8X30-OMAR287594-A9-P228-T106",
+        "KB-JD-8X30-OMAR287594-A9-P228-T107",
+        "KB-JD-8X30-OMAR287594-A9-P228-T108",
+        "KB-JD-8X30-OMAR287594-A9-P228-T109",
+        "KB-JD-8X30-OMAR287594-A9-P228-T110",
+        "KB-JD-8X30-OMAR287594-A9-P228-T111",
+        "KB-JD-8X30-OMAR287594-A9-P228-T112",
+        "KB-JD-8X30-OMAR287594-A9-P228-T113",
+        "KB-JD-8X30-OMAR287594-A9-P228-T114",
+        "KB-JD-8X30-OMAR287594-A9-P228-T115"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    }
+  },
+  "source_cells": [
+    {
+      "page": 225,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "position": "IN",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        139.65135955810547,
+        313.6289367675781,
+        151.80372619628906
+      ],
+      "raster_sha256": "94180e6ed3ba14e6c008b18cf556ff26ea5026859babcac38bf38cf36bf73ade",
+      "value": "1555 mm ( 61.2 in.)",
+      "table_row": 4,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T001"
+    },
+    {
+      "page": 225,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "position": "IN",
+      "key": "2438_max",
+      "bounds": [
+        313.6289367675781,
+        139.65135955810547,
+        438.0585632324219,
+        151.80372619628906
+      ],
+      "raster_sha256": "f3b10af81fa20a1bade85a56ac166ecbb385386172eb89ca2a623eb0015af1e0",
+      "value": "1875 mm (73.8 in.)",
+      "table_row": 4,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T002"
+    },
+    {
+      "page": 225,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "position": "IN",
+      "key": "3015_max",
+      "bounds": [
+        438.0585632324219,
+        139.65135955810547,
+        570.5407155354818,
+        151.80372619628906
+      ],
+      "raster_sha256": "8a40ed949bf1233e34933214d231076b37b1c6d6f67e074b915cf5e2e3338df6",
+      "value": "2449 mm (96.4 in.)",
+      "table_row": 4,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T003"
+    },
+    {
+      "page": 225,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "position": "OUT",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        151.80372619628906,
+        313.6289367675781,
+        164.2714869181315
+      ],
+      "raster_sha256": "4e122d08b6acb2d5735ddb651db840e76e4e3ee9688e4fe2c8d87b0effe3c5fa",
+      "value": "1821 mm ( 71.7 in.)",
+      "table_row": 5,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T004"
+    },
+    {
+      "page": 225,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "position": "OUT",
+      "key": "2438_max",
+      "bounds": [
+        313.6289367675781,
+        151.80372619628906,
+        438.0585632324219,
+        164.2714869181315
+      ],
+      "raster_sha256": "f3c442c6aa30b60df9ce0f47669ccef49e37ec171e6f6bdc3e860c03653959b1",
+      "value": "2180 mm (85.8 in.)",
+      "table_row": 5,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T005"
+    },
+    {
+      "page": 225,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "position": "OUT",
+      "key": "3015_max",
+      "bounds": [
+        438.0585632324219,
+        151.80372619628906,
+        570.5407155354818,
+        164.2714869181315
+      ],
+      "raster_sha256": "094deb64c5ac3751147383bc73fdb8ce2b2b6593badc7bae1f3c25c777af91d1",
+      "value": "2754 mm (108.4 in.)",
+      "table_row": 5,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T006"
+    },
+    {
+      "page": 225,
+      "section": [
+        "620"
+      ],
+      "position": "IN",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        209.80198669433594,
+        313.6289367675781,
+        221.954345703125
+      ],
+      "raster_sha256": "878cd903ebb8f1b740dee1a5fa2313d0614e2f8fe0afaa9e9ddaa06253393d29",
+      "value": "1659 mm (65.3 in.)",
+      "table_row": 9,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T007"
+    },
+    {
+      "page": 225,
+      "section": [
+        "620"
+      ],
+      "position": "IN",
+      "key": "2438_max",
+      "bounds": [
+        313.6289367675781,
+        209.80198669433594,
+        438.0585632324219,
+        221.954345703125
+      ],
+      "raster_sha256": "04a85b4ee0191fc4a77221a7b359fc21c45f44fdde641873c52b3f7e7b09b0a5",
+      "value": "1875 mm (73.8 in.)",
+      "table_row": 9,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T008"
+    },
+    {
+      "page": 225,
+      "section": [
+        "620"
+      ],
+      "position": "IN",
+      "key": "3015_max",
+      "bounds": [
+        438.0585632324219,
+        209.80198669433594,
+        570.5407155354818,
+        221.954345703125
+      ],
+      "raster_sha256": "44c8c55f8fe9ad522c37a3cea12c22842393f3390f7002894b6837fd8b2fbdf1",
+      "value": "2449 mm (96.4 in.)",
+      "table_row": 9,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T009"
+    },
+    {
+      "page": 225,
+      "section": [
+        "620"
+      ],
+      "position": "OUT",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        221.954345703125,
+        313.6289367675781,
+        234.5797996520996
+      ],
+      "raster_sha256": "453093fa19eebc2c8a5d5db0d9eab593e391bf4683451c96ba1b9650d0013f2a",
+      "value": "1821 mm (71.7 in.)",
+      "table_row": 10,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T010"
+    },
+    {
+      "page": 225,
+      "section": [
+        "620"
+      ],
+      "position": "OUT",
+      "key": "2438_max",
+      "bounds": [
+        313.6289367675781,
+        221.954345703125,
+        438.0585632324219,
+        234.5797996520996
+      ],
+      "raster_sha256": "47f510c7b8b60c507939c30fa4724bfd740ad76a32675f3fc17d6164d88e0db0",
+      "value": "2180 mm (85.8 in.)",
+      "table_row": 10,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T011"
+    },
+    {
+      "page": 225,
+      "section": [
+        "620"
+      ],
+      "position": "OUT",
+      "key": "3015_max",
+      "bounds": [
+        438.0585632324219,
+        221.954345703125,
+        570.5407155354818,
+        234.5797996520996
+      ],
+      "raster_sha256": "58a3bfb8ea0199e3fd79fd367c63a0b1b26a28b7a9cb54625b9491697849cce0",
+      "value": "2754 mm (108.4 in.)",
+      "table_row": 10,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T012"
+    },
+    {
+      "page": 225,
+      "section": [
+        "650"
+      ],
+      "position": "IN",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        286.577880859375,
+        313.6289367675781,
+        298.73023986816406
+      ],
+      "raster_sha256": "f09a2d1c129e39e4ab144db39415f37c82d3908b263959b76e14a820d6105b71",
+      "value": "1690 mm (65.31 in.)",
+      "table_row": 4,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T013"
+    },
+    {
+      "page": 225,
+      "section": [
+        "650"
+      ],
+      "position": "IN",
+      "key": "2438_max",
+      "bounds": [
+        313.6289367675781,
+        286.577880859375,
+        438.0585632324219,
+        298.73023986816406
+      ],
+      "raster_sha256": "e717fa45e095205523a294ded5aee9c0f3696713cf3a298e7c468caaff63f832",
+      "value": "1875 mm (73.8 in.)",
+      "table_row": 4,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T014"
+    },
+    {
+      "page": 225,
+      "section": [
+        "650"
+      ],
+      "position": "IN",
+      "key": "3015_max",
+      "bounds": [
+        438.0585632324219,
+        286.577880859375,
+        570.5407155354818,
+        298.73023986816406
+      ],
+      "raster_sha256": "08cdfa9494cfee5fd178a209166780e7d3a3ecb421b719de9a5954b32b018725",
+      "value": "2449 mm (96.4 in.)",
+      "table_row": 4,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T015"
+    },
+    {
+      "page": 225,
+      "section": [
+        "650"
+      ],
+      "position": "OUT",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        298.73023986816406,
+        313.6289367675781,
+        311.35569763183594
+      ],
+      "raster_sha256": "76932a657757bc9d14a3adeaf7997bdf82064acfe48a9f25065ca92e72b5de45",
+      "value": "1821 mm (71.1 in.)",
+      "table_row": 5,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T016"
+    },
+    {
+      "page": 225,
+      "section": [
+        "650"
+      ],
+      "position": "OUT",
+      "key": "2438_max",
+      "bounds": [
+        313.6289367675781,
+        298.73023986816406,
+        438.0585632324219,
+        311.35569763183594
+      ],
+      "raster_sha256": "fcdb530572a4e1ad15e50eca6c23124dbe9a61742ad5c400f6d1b862708fdb97",
+      "value": "2180 mm (85.8 in.)",
+      "table_row": 5,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T017"
+    },
+    {
+      "page": 225,
+      "section": [
+        "650"
+      ],
+      "position": "OUT",
+      "key": "3015_max",
+      "bounds": [
+        438.0585632324219,
+        298.73023986816406,
+        570.5407155354818,
+        311.35569763183594
+      ],
+      "raster_sha256": "78d975b7c1f3d4e065a3a5346eb0fd017863150cc492f2a2e3acce9f8a994b3f",
+      "value": "2754 mm (108.4 in.)",
+      "table_row": 5,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T018"
+    },
+    {
+      "page": 225,
+      "section": [
+        "710"
+      ],
+      "position": "IN",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        363.35377502441406,
+        309.1525573730469,
+        375.50611877441406
+      ],
+      "raster_sha256": "33d36871b1af7bf45bfa1ecd807b793f13af42266f40a3aa4d5a9b685dec40c1",
+      "value": "1752 mm ( 69 in.)",
+      "table_row": 4,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T019"
+    },
+    {
+      "page": 225,
+      "section": [
+        "710"
+      ],
+      "position": "IN",
+      "key": "2438_max",
+      "bounds": [
+        309.1525573730469,
+        363.35377502441406,
+        432.68255615234375,
+        375.50611877441406
+      ],
+      "raster_sha256": "34d6c12b3d302297b0f442e58c0b2e3987bf2a94d6c7cc63fbf9f10527d043c3",
+      "value": "1875 mm (73.8 in.)",
+      "table_row": 4,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T020"
+    },
+    {
+      "page": 225,
+      "section": [
+        "710"
+      ],
+      "position": "IN",
+      "key": "3015_max",
+      "bounds": [
+        432.68255615234375,
+        363.35377502441406,
+        570.5407155354818,
+        375.50611877441406
+      ],
+      "raster_sha256": "98228e35b58a3d41ea3c702e64bde9dcfedb8bd6f3cbe77f9bd62dc396146628",
+      "value": "2449 mm (96.4 in.)",
+      "table_row": 4,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T021"
+    },
+    {
+      "page": 225,
+      "section": [
+        "710"
+      ],
+      "position": "OUT",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        375.50611877441406,
+        309.1525573730469,
+        388.1316223144531
+      ],
+      "raster_sha256": "628ecf0b1f02fa0bed7a5bf0aaca24f486b5600f3d2335feec358559f816d848",
+      "value": "1821 mm (81.7 in.)",
+      "table_row": 5,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T022"
+    },
+    {
+      "page": 225,
+      "section": [
+        "710"
+      ],
+      "position": "OUT",
+      "key": "2438_max",
+      "bounds": [
+        309.1525573730469,
+        375.50611877441406,
+        432.68255615234375,
+        388.1316223144531
+      ],
+      "raster_sha256": "1849b3759cbf90712a72fff44e714698c42f1ba13f5008951b46e596988b9f73",
+      "value": "2180 mm (85.8 in.)",
+      "table_row": 5,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T023"
+    },
+    {
+      "page": 225,
+      "section": [
+        "710"
+      ],
+      "position": "OUT",
+      "key": "3015_max",
+      "bounds": [
+        432.68255615234375,
+        375.50611877441406,
+        570.5407155354818,
+        388.1316223144531
+      ],
+      "raster_sha256": "39b4efd741c70c183c0e9736e9882f2cb936b88dbd6ef5e6ab4d1cc78b669d16",
+      "value": "2754 mm (108.4 in.)",
+      "table_row": 5,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T024"
+    },
+    {
+      "page": 225,
+      "section": [
+        "800"
+      ],
+      "position": "IN",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        431.6120147705078,
+        306.0574645996094,
+        443.7643585205078
+      ],
+      "raster_sha256": "38126b3f92b18be8531d0a5ac8fe6375646236ed98d89c909419e93071260a1d",
+      "value": "1846 mm (72.7 in.)",
+      "table_row": 4,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T025"
+    },
+    {
+      "page": 225,
+      "section": [
+        "800"
+      ],
+      "position": "IN",
+      "key": "2438_max",
+      "bounds": [
+        306.0574645996094,
+        431.6120147705078,
+        428.4712219238281,
+        443.7643585205078
+      ],
+      "raster_sha256": "3f0e8987658eb6508a842250ae4d60de3edfbd624bf401a0b739492bbac76805",
+      "value": "2028 (79.8 in.)",
+      "table_row": 4,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T026"
+    },
+    {
+      "page": 225,
+      "section": [
+        "800"
+      ],
+      "position": "IN",
+      "key": "3015_max",
+      "bounds": [
+        428.4712219238281,
+        431.6120147705078,
+        570.5407155354818,
+        443.7643585205078
+      ],
+      "raster_sha256": "03f9adeb948b83b84497523f5c1cdacdd7e10b42884ede3f6192d59e261cb4d2",
+      "value": "2602 mm (102.4 in.)",
+      "table_row": 4,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T027"
+    },
+    {
+      "page": 225,
+      "section": [
+        "800"
+      ],
+      "position": "OUT",
+      "key": "min",
+      "bounds": [
+        194.12542311350504,
+        443.7643585205078,
+        306.0574645996094,
+        456.38983154296875
+      ],
+      "raster_sha256": "0d02e332cf5b5afbff392be9f8925f34823488cc2b51702a9ccb5cf3c0eee224",
+      "value": "N/A",
+      "table_row": 5,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T028"
+    },
+    {
+      "page": 225,
+      "section": [
+        "800"
+      ],
+      "position": "OUT",
+      "key": "2438_max",
+      "bounds": [
+        306.0574645996094,
+        443.7643585205078,
+        428.4712219238281,
+        456.38983154296875
+      ],
+      "raster_sha256": "e64f5506e17aa3ad3381c38577d2e1856c583d467ab497647bcd04da76e786a8",
+      "value": "N/A",
+      "table_row": 5,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T029"
+    },
+    {
+      "page": 225,
+      "section": [
+        "800"
+      ],
+      "position": "OUT",
+      "key": "3015_max",
+      "bounds": [
+        428.4712219238281,
+        443.7643585205078,
+        570.5407155354818,
+        456.38983154296875
+      ],
+      "raster_sha256": "1c6a74d23a0883617b8b58bce1ea8853d397eb8359eeeb4d53fb0f30ad7387b6",
+      "value": "N/A",
+      "table_row": 5,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P225-T030"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 20,
+      "key": "drive",
+      "bounds": [
+        165.1767120361328,
+        113.37730026245117,
+        211.23067474365234,
+        125.45460891723633
+      ],
+      "raster_sha256": "fc30a0756cf0d5b7d9dc68b9decee7f1c69809f597cfa77d09004294436a5a39",
+      "value": "80",
+      "table_row": 3,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T031"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 40,
+      "key": "drive",
+      "bounds": [
+        489.1741027832031,
+        113.37730026245117,
+        537.376953125,
+        125.45460891723633
+      ],
+      "raster_sha256": "654a36a9dbfc036cca1589ff1a516d0ad64b051139db38f5db528ec36a56c708",
+      "value": "80",
+      "table_row": 3,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T031"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 22,
+      "key": "drive",
+      "bounds": [
+        211.23067474365234,
+        113.37730026245117,
+        256.21588134765625,
+        125.45460891723633
+      ],
+      "raster_sha256": "764ff869386775f77f136ab3272e4c5ff783f3593d7adc1e6072ff4ca9c1f2cd",
+      "value": "88",
+      "table_row": 3,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T032"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 30,
+      "key": "drive",
+      "bounds": [
+        256.21588134765625,
+        113.37730026245117,
+        302.2698211669922,
+        125.45460891723633
+      ],
+      "raster_sha256": "26e1459313d2c36b8cc8d2af0e0aa37b851443412834b875814c4b14db6288dd",
+      "value": "60",
+      "table_row": 3,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T033"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 32,
+      "key": "drive",
+      "bounds": [
+        302.2698211669922,
+        113.37730026245117,
+        348.8633728027344,
+        125.45460891723633
+      ],
+      "raster_sha256": "0c75378d02d7ed513bf28fd1cb2ff4ce08fd15ded8ea88f16c24aaff82589cbb",
+      "value": "64",
+      "table_row": 3,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T034"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 34,
+      "key": "drive",
+      "bounds": [
+        348.8633728027344,
+        113.37730026245117,
+        393.3089599609375,
+        125.45460891723633
+      ],
+      "raster_sha256": "8b89dd576221cfcc9b5feb086b3f01a76f09b56f2417fbff07abc6348d2f6669",
+      "value": "68",
+      "table_row": 3,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T035"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 36,
+      "key": "drive",
+      "bounds": [
+        393.3089599609375,
+        113.37730026245117,
+        442.58056640625,
+        125.45460891723633
+      ],
+      "raster_sha256": "1c6fe1871197e3a47760a6506bdd9a23de219257726718ec76ca62d961695a3b",
+      "value": "72",
+      "table_row": 3,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T036"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 38,
+      "key": "drive",
+      "bounds": [
+        442.58056640625,
+        113.37730026245117,
+        489.1741027832031,
+        125.45460891723633
+      ],
+      "raster_sha256": "5c512e82175136ff3cabdc5490e7eb3fdd6ed27d2200ab7da3abc0bc199a2259",
+      "value": "76",
+      "table_row": 3,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T037"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 20,
+      "key": "dual",
+      "bounds": [
+        165.1767120361328,
+        125.45460891723633,
+        211.23067474365234,
+        137.53097534179688
+      ],
+      "raster_sha256": "d452300483226609544746855305a9f023439ef6d494fb7d186d809641dee246",
+      "value": "120",
+      "table_row": 4,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T038"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 30,
+      "key": "dual",
+      "bounds": [
+        256.21588134765625,
+        125.45460891723633,
+        302.2698211669922,
+        137.53097534179688
+      ],
+      "raster_sha256": "45348630365af982645a36233787ee9297611c6264a47d35ece3d08c8e7952db",
+      "value": "120",
+      "table_row": 4,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T038"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 22,
+      "key": "dual",
+      "bounds": [
+        211.23067474365234,
+        125.45460891723633,
+        256.21588134765625,
+        137.53097534179688
+      ],
+      "raster_sha256": "cb720522104a54779179589590d8e8cf051b75dfc0bf3fa1392e1a6316166a93",
+      "value": "132",
+      "table_row": 4,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T039"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 32,
+      "key": "dual",
+      "bounds": [
+        302.2698211669922,
+        125.45460891723633,
+        348.8633728027344,
+        137.53097534179688
+      ],
+      "raster_sha256": "754a0bb079409d04709972dac855735af8cb2cebd6dbdd79368e0550228857e0",
+      "value": "128",
+      "table_row": 4,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T040"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 34,
+      "key": "dual",
+      "bounds": [
+        348.8633728027344,
+        125.45460891723633,
+        393.3089599609375,
+        137.53097534179688
+      ],
+      "raster_sha256": "6286ba6661d480dc5ea411c0208a5591cb64eaa9cb4c2879df502a5298f5684e",
+      "value": "136",
+      "table_row": 4,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T041"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 36,
+      "key": "dual",
+      "bounds": [
+        393.3089599609375,
+        125.45460891723633,
+        442.58056640625,
+        137.53097534179688
+      ],
+      "raster_sha256": "dafd2937640fc94090defb7a36c9ab263283c794e14dd866519e537a44ebe331",
+      "value": "144",
+      "table_row": 4,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T042"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 38,
+      "key": "dual",
+      "bounds": [
+        442.58056640625,
+        125.45460891723633,
+        489.1741027832031,
+        137.53097534179688
+      ],
+      "raster_sha256": "e9b702508fa2dba1e6a38d1c6e5602a7668394af33ff99fe7b3614f100905526",
+      "value": "152",
+      "table_row": 4,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T043"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 40,
+      "key": "dual",
+      "bounds": [
+        489.1741027832031,
+        125.45460891723633,
+        537.376953125,
+        137.53097534179688
+      ],
+      "raster_sha256": "0b6b3688f9be40d8eba80615680ce09e29ae3ed304a1337d8651163f130f977f",
+      "value": "160",
+      "table_row": 4,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T044"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 20,
+      "key": "extension110",
+      "bounds": [
+        165.1767120361328,
+        137.53097534179688,
+        211.23067474365234,
+        149.68333435058594
+      ],
+      "raster_sha256": "8e6c7b8193a2dcc18eb74658fcee071f15374b22c9a524a4abdfeb6d96d99285",
+      "value": "N/R",
+      "table_row": 5,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T045"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 30,
+      "key": "extension110",
+      "bounds": [
+        256.21588134765625,
+        137.53097534179688,
+        302.2698211669922,
+        149.68333435058594
+      ],
+      "raster_sha256": "61921876c5f930f0cbc4e6b074bc4fec1accbe12acf19cbafd992a6f30fa3b3c",
+      "value": "N/R",
+      "table_row": 5,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T045"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 22,
+      "key": "extension110",
+      "bounds": [
+        211.23067474365234,
+        137.53097534179688,
+        256.21588134765625,
+        149.68333435058594
+      ],
+      "raster_sha256": "68a890db673dca5bec34d288521479a5c5b97a1b49c73416f3328b436b34265a",
+      "value": "N/A",
+      "table_row": 5,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T046"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 40,
+      "key": "extension110",
+      "bounds": [
+        489.1741027832031,
+        137.53097534179688,
+        537.376953125,
+        149.68333435058594
+      ],
+      "raster_sha256": "259cce6dbdff6e69df485a786cc69e3d0b8d23e32984c63bdfb004ff12a33e58",
+      "value": "N/A",
+      "table_row": 5,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T046"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 32,
+      "key": "extension110",
+      "bounds": [
+        302.2698211669922,
+        137.53097534179688,
+        348.8633728027344,
+        149.68333435058594
+      ],
+      "raster_sha256": "aab3d9bf2e10905deddc7d2587e4a3d6359bedf7e1055350956c5270cb27a22a",
+      "value": "5”",
+      "table_row": 5,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T047"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 34,
+      "key": "extension110",
+      "bounds": [
+        348.8633728027344,
+        137.53097534179688,
+        393.3089599609375,
+        149.68333435058594
+      ],
+      "raster_sha256": "9114bd6ce49254aa90b19388377a4bc0efc66ad8df733553aa1b3d3896af8794",
+      "value": "10”",
+      "table_row": 5,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T048"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 36,
+      "key": "extension110",
+      "bounds": [
+        393.3089599609375,
+        137.53097534179688,
+        442.58056640625,
+        149.68333435058594
+      ],
+      "raster_sha256": "903d33f8654bb8146692640f6e550a1f5fd0445e2e227ede6fe0f26627787639",
+      "value": "10”",
+      "table_row": 5,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T048"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 38,
+      "key": "extension110",
+      "bounds": [
+        442.58056640625,
+        137.53097534179688,
+        489.1741027832031,
+        149.68333435058594
+      ],
+      "raster_sha256": "ef9bbc8fc5b47f56ca32994d5cdcc2f57e1e05303b1d35519e7beaa4345e47a3",
+      "value": "15”",
+      "table_row": 5,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T049"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 20,
+      "key": "extension118",
+      "bounds": [
+        165.1767120361328,
+        149.68333435058594,
+        211.23067474365234,
+        161.83568572998047
+      ],
+      "raster_sha256": "74f1ffba6cf9f4a1979ad557fdd451cd2eda7fd6e27de108e882d146743857a2",
+      "value": "N/R",
+      "table_row": 6,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T050"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 22,
+      "key": "extension118",
+      "bounds": [
+        211.23067474365234,
+        149.68333435058594,
+        256.21588134765625,
+        161.83568572998047
+      ],
+      "raster_sha256": "a0da05eaada86e6d6a0df54c43adaab9a7b3a18a3eaf3bf8bd4c8d105e680803",
+      "value": "N/R",
+      "table_row": 6,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T050"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 30,
+      "key": "extension118",
+      "bounds": [
+        256.21588134765625,
+        149.68333435058594,
+        302.2698211669922,
+        161.83568572998047
+      ],
+      "raster_sha256": "ac8acf7adb73e38c67e51f606b846f381b8a2bbcf3e9de7922462daf0eb4fcef",
+      "value": "N/R",
+      "table_row": 6,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T050"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 32,
+      "key": "extension118",
+      "bounds": [
+        302.2698211669922,
+        149.68333435058594,
+        348.8633728027344,
+        161.83568572998047
+      ],
+      "raster_sha256": "95d9648fbc504ac99f2280adfcd7633eb029a639519788ad61d370bfaf17e324",
+      "value": "N/R",
+      "table_row": 6,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T050"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 34,
+      "key": "extension118",
+      "bounds": [
+        348.8633728027344,
+        149.68333435058594,
+        393.3089599609375,
+        161.83568572998047
+      ],
+      "raster_sha256": "f0b73c70ffe6945fefa628070df763fbf6734ff018358471326b4ab538c907a0",
+      "value": "5”",
+      "table_row": 6,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T051"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 36,
+      "key": "extension118",
+      "bounds": [
+        393.3089599609375,
+        149.68333435058594,
+        442.58056640625,
+        161.83568572998047
+      ],
+      "raster_sha256": "b78d2b130db59e7a90e40f8bc0aadf4946fcfba9004c94e69ea67a91090cc0dd",
+      "value": "10”",
+      "table_row": 6,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T052"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 38,
+      "key": "extension118",
+      "bounds": [
+        442.58056640625,
+        149.68333435058594,
+        489.1741027832031,
+        161.83568572998047
+      ],
+      "raster_sha256": "54b007ee26f6416d8f6c784a26d10e8a633b44398e1b93fb319179751b68f72d",
+      "value": "10”",
+      "table_row": 6,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T052"
+    },
+    {
+      "page": 228,
+      "section": [
+        "320",
+        "14.9",
+        "380"
+      ],
+      "spacing": 40,
+      "key": "extension118",
+      "bounds": [
+        489.1741027832031,
+        149.68333435058594,
+        537.376953125,
+        161.83568572998047
+      ],
+      "raster_sha256": "590bb9b08260eaec143a1c120d32a611a61502c606e5008499de979d1e151727",
+      "value": "15”",
+      "table_row": 6,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T053"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 20,
+      "key": "drive",
+      "bounds": [
+        165.1767120361328,
+        186.14041900634766,
+        211.23067474365234,
+        198.29277801513672
+      ],
+      "raster_sha256": "c33332a6c33809c3a8b70b35178bf7853cdc690341983e84e58145cc1dd47051",
+      "value": "N/A",
+      "table_row": 9,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T054"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 22,
+      "key": "drive",
+      "bounds": [
+        211.23067474365234,
+        186.14041900634766,
+        256.21588134765625,
+        198.29277801513672
+      ],
+      "raster_sha256": "c304cb6edb0898b11dcc2cdb2fc46b520ecb4521ad18c96b3797578bdd69f418",
+      "value": "N/A",
+      "table_row": 9,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T054"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 30,
+      "key": "drive",
+      "bounds": [
+        256.21588134765625,
+        186.14041900634766,
+        302.2698211669922,
+        198.29277801513672
+      ],
+      "raster_sha256": "8dbecc50ecfd73bcda3cd38d9df3dc8e61aae2c2c1aa8ceb9fa653de57d6e70c",
+      "value": "60",
+      "table_row": 9,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T055"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 32,
+      "key": "drive",
+      "bounds": [
+        302.2698211669922,
+        186.14041900634766,
+        348.8633728027344,
+        198.29277801513672
+      ],
+      "raster_sha256": "8384dca0a09b9db0ecc3290ab65bdd6d10903d0f9dab0b427fc7c8f147fbe7e0",
+      "value": "64",
+      "table_row": 9,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T056"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 34,
+      "key": "drive",
+      "bounds": [
+        348.8633728027344,
+        186.14041900634766,
+        393.3089599609375,
+        198.29277801513672
+      ],
+      "raster_sha256": "1272cf1ecd15f7817992204ba9312cf5382998487708d42387aba83604b1e99d",
+      "value": "68",
+      "table_row": 9,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T057"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 36,
+      "key": "drive",
+      "bounds": [
+        393.3089599609375,
+        186.14041900634766,
+        442.58056640625,
+        198.29277801513672
+      ],
+      "raster_sha256": "dd96447637a94324a43e97f6ee7fea83acf9f9f93b98641fdef54967a40bbca8",
+      "value": "72",
+      "table_row": 9,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T058"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 38,
+      "key": "drive",
+      "bounds": [
+        442.58056640625,
+        186.14041900634766,
+        489.1741027832031,
+        198.29277801513672
+      ],
+      "raster_sha256": "cedacd4ffab9a44e386a225fa6f6b504ac7aa17d0aa6b2a0e85188444bfc9608",
+      "value": "76",
+      "table_row": 9,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T059"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 40,
+      "key": "drive",
+      "bounds": [
+        489.1741027832031,
+        186.14041900634766,
+        537.376953125,
+        198.29277801513672
+      ],
+      "raster_sha256": "fd24bf151e28fb2e3220c7d36971188acdb7dbfa3e1e39b030242dec398e8525",
+      "value": "80",
+      "table_row": 9,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T060"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 20,
+      "key": "dual",
+      "bounds": [
+        165.1767120361328,
+        198.29277801513672,
+        211.23067474365234,
+        210.44512939453125
+      ],
+      "raster_sha256": "c2cb39565ee1511073f9e7244532da684bdc880d70cfa7d30704be0ed47e8f41",
+      "value": "N/A",
+      "table_row": 10,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T061"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 22,
+      "key": "dual",
+      "bounds": [
+        211.23067474365234,
+        198.29277801513672,
+        256.21588134765625,
+        210.44512939453125
+      ],
+      "raster_sha256": "9c1f7d76058c463a964e2826f86eecd6b807229b4763d5d98092cf89fbf96e37",
+      "value": "N/A",
+      "table_row": 10,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T061"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 30,
+      "key": "dual",
+      "bounds": [
+        256.21588134765625,
+        198.29277801513672,
+        302.2698211669922,
+        210.44512939453125
+      ],
+      "raster_sha256": "e9b8aea6aeca8766f784d395298221c28cc19e6337dc73e6b5c28d7f2d10b907",
+      "value": "120",
+      "table_row": 10,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T062"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 32,
+      "key": "dual",
+      "bounds": [
+        302.2698211669922,
+        198.29277801513672,
+        348.8633728027344,
+        210.44512939453125
+      ],
+      "raster_sha256": "56f77faed78bc00abeade3b0e468b3157cae4e80d30f68e887baf67bdabd23a4",
+      "value": "128",
+      "table_row": 10,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T063"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 34,
+      "key": "dual",
+      "bounds": [
+        348.8633728027344,
+        198.29277801513672,
+        393.3089599609375,
+        210.44512939453125
+      ],
+      "raster_sha256": "fa3413d09d161878a032a042c097996874cd6bd5932db238c824c25d0aa0a8ce",
+      "value": "136",
+      "table_row": 10,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T064"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 36,
+      "key": "dual",
+      "bounds": [
+        393.3089599609375,
+        198.29277801513672,
+        442.58056640625,
+        210.44512939453125
+      ],
+      "raster_sha256": "b4a458ac4be851b968bcfc8d6035524cd754d741737f136bdf420b8e6dc0c7dc",
+      "value": "144",
+      "table_row": 10,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T065"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 38,
+      "key": "dual",
+      "bounds": [
+        442.58056640625,
+        198.29277801513672,
+        489.1741027832031,
+        210.44512939453125
+      ],
+      "raster_sha256": "c837700163b10633c5896aa247e0d4c1dc143fbaf504af767c6a691a1c33e8b6",
+      "value": "152",
+      "table_row": 10,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T066"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 40,
+      "key": "dual",
+      "bounds": [
+        489.1741027832031,
+        198.29277801513672,
+        537.376953125,
+        210.44512939453125
+      ],
+      "raster_sha256": "393dee3124cda9b0c7f0d90c0fe8ed4c7c9ec14c237e0848c232ac7a6fb87ab8",
+      "value": "160",
+      "table_row": 10,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T067"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 20,
+      "key": "extension110",
+      "bounds": [
+        165.1767120361328,
+        210.44512939453125,
+        211.23067474365234,
+        222.5974884033203
+      ],
+      "raster_sha256": "d743747f645182806e23a610a5ab27ea19f943196040815b610f07a43c1a96b4",
+      "value": "N/A",
+      "table_row": 11,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T068"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 22,
+      "key": "extension110",
+      "bounds": [
+        211.23067474365234,
+        210.44512939453125,
+        256.21588134765625,
+        222.5974884033203
+      ],
+      "raster_sha256": "1fad4f498a92068123ef7915c2ec2edb57d851f58c2fa0cae67cdb7bb33f9cc5",
+      "value": "N/A",
+      "table_row": 11,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T068"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 40,
+      "key": "extension110",
+      "bounds": [
+        489.1741027832031,
+        210.44512939453125,
+        537.376953125,
+        222.5974884033203
+      ],
+      "raster_sha256": "c39012bb686a4c2c54f9437939d08ddd38488eaa7d70477435008bfe1fd6968b",
+      "value": "N/A",
+      "table_row": 11,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T068"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 30,
+      "key": "extension110",
+      "bounds": [
+        256.21588134765625,
+        210.44512939453125,
+        302.2698211669922,
+        222.5974884033203
+      ],
+      "raster_sha256": "d16ff9b70ee9f1238155262691b73ad3632570e7320d9ac90906283265ee5eae",
+      "value": "N/R",
+      "table_row": 11,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T069"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 32,
+      "key": "extension110",
+      "bounds": [
+        302.2698211669922,
+        210.44512939453125,
+        348.8633728027344,
+        222.5974884033203
+      ],
+      "raster_sha256": "328245fce4327bee12359a8c143ee6cedbe1aa46852f515d72ff5031417bddd5",
+      "value": "5”",
+      "table_row": 11,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T070"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 34,
+      "key": "extension110",
+      "bounds": [
+        348.8633728027344,
+        210.44512939453125,
+        393.3089599609375,
+        222.5974884033203
+      ],
+      "raster_sha256": "4c1248fd867e96f8d11ca7c64203c492a747dce23c5c6dd407c700aca7105524",
+      "value": "10”",
+      "table_row": 11,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T071"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 36,
+      "key": "extension110",
+      "bounds": [
+        393.3089599609375,
+        210.44512939453125,
+        442.58056640625,
+        222.5974884033203
+      ],
+      "raster_sha256": "69e7027c9585c527f3d1c00c96d087dedd1691273ee7cf64a61cf45fece5931a",
+      "value": "10”",
+      "table_row": 11,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T071"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 38,
+      "key": "extension110",
+      "bounds": [
+        442.58056640625,
+        210.44512939453125,
+        489.1741027832031,
+        222.5974884033203
+      ],
+      "raster_sha256": "2700d71a5b99cbc36a2d8daf61ddc07635c566b31617573ca97833646a02cff0",
+      "value": "15”",
+      "table_row": 11,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T072"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 20,
+      "key": "extension118",
+      "bounds": [
+        165.1767120361328,
+        222.5974884033203,
+        211.23067474365234,
+        234.74984741210938
+      ],
+      "raster_sha256": "23dff28039e69db15cce783b1234eadf9a62f5e221b630ac06e7b8fbec54dd23",
+      "value": "N/A",
+      "table_row": 12,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T073"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 22,
+      "key": "extension118",
+      "bounds": [
+        211.23067474365234,
+        222.5974884033203,
+        256.21588134765625,
+        234.74984741210938
+      ],
+      "raster_sha256": "ba583cb9b17b7d7715dc422ea474e3900af45bbfbc646154917b14bdaa4dfa41",
+      "value": "N/A",
+      "table_row": 12,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T073"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 30,
+      "key": "extension118",
+      "bounds": [
+        256.21588134765625,
+        222.5974884033203,
+        302.2698211669922,
+        234.74984741210938
+      ],
+      "raster_sha256": "d36845fa17522e4f63bf2840248c320f77d9debfc03f03c0150c0abe66633698",
+      "value": "N/R",
+      "table_row": 12,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T074"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 32,
+      "key": "extension118",
+      "bounds": [
+        302.2698211669922,
+        222.5974884033203,
+        348.8633728027344,
+        234.74984741210938
+      ],
+      "raster_sha256": "00d100a1ce9a3cd2ffd94b2901baa12e23de38c5bd656b56730dc455c45dcfe8",
+      "value": "N/R",
+      "table_row": 12,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T074"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 34,
+      "key": "extension118",
+      "bounds": [
+        348.8633728027344,
+        222.5974884033203,
+        393.3089599609375,
+        234.74984741210938
+      ],
+      "raster_sha256": "c35c7588c66ed4636fbf7156d42f4df7da3326c009e3796de200a372367ff8e2",
+      "value": "5”",
+      "table_row": 12,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T075"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 36,
+      "key": "extension118",
+      "bounds": [
+        393.3089599609375,
+        222.5974884033203,
+        442.58056640625,
+        234.74984741210938
+      ],
+      "raster_sha256": "b27b7ced50e2c8cf01ab576930b548ce09e03da3dfbfef17dc61f7c96370ff69",
+      "value": "10”",
+      "table_row": 12,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T076"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 38,
+      "key": "extension118",
+      "bounds": [
+        442.58056640625,
+        222.5974884033203,
+        489.1741027832031,
+        234.74984741210938
+      ],
+      "raster_sha256": "44357da8081e1c9003fc5958a106f8661d0d8475ed82c30f5464d8ff8147e0f5",
+      "value": "10”",
+      "table_row": 12,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T076"
+    },
+    {
+      "page": 228,
+      "section": [
+        "420",
+        "18.4",
+        "480"
+      ],
+      "spacing": 40,
+      "key": "extension118",
+      "bounds": [
+        489.1741027832031,
+        222.5974884033203,
+        537.376953125,
+        234.74984741210938
+      ],
+      "raster_sha256": "52460c2f38d608d9ab2369703bad5f3086400060d521d28d72a27b4bf6248acb",
+      "value": "15”",
+      "table_row": 12,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T077"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 20,
+      "key": "drive",
+      "bounds": [
+        165.1767120361328,
+        279.64955139160156,
+        211.23067474365234,
+        291.8019104003906
+      ],
+      "raster_sha256": "cf990540dd7cfa091093bcb07a8a688c23a3ad63ee79bf92be6bae3009f1e768",
+      "value": "N/A",
+      "table_row": 16,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T078"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 22,
+      "key": "drive",
+      "bounds": [
+        211.23067474365234,
+        279.64955139160156,
+        256.21588134765625,
+        291.8019104003906
+      ],
+      "raster_sha256": "345feed37085da9e044051059ddb97d0a144a8a4dcaad57cb049ad023c2fce8d",
+      "value": "N/A",
+      "table_row": 16,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T078"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 30,
+      "key": "drive",
+      "bounds": [
+        256.21588134765625,
+        279.64955139160156,
+        302.2698211669922,
+        291.8019104003906
+      ],
+      "raster_sha256": "efc0baf31971823d4c0507afd2a88c83b805402c9cda2da3d4a46242c18cf0ee",
+      "value": "N/A",
+      "table_row": 16,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T078"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 32,
+      "key": "drive",
+      "bounds": [
+        302.2698211669922,
+        279.64955139160156,
+        348.8633728027344,
+        291.8019104003906
+      ],
+      "raster_sha256": "99db9efb95d305f2493aa8e853392b13a5dd43459914d35c60e8dc7c97b13914",
+      "value": "64",
+      "table_row": 16,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T079"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 34,
+      "key": "drive",
+      "bounds": [
+        348.8633728027344,
+        279.64955139160156,
+        393.3089599609375,
+        291.8019104003906
+      ],
+      "raster_sha256": "beda551dd77a1ddcc45eab787ba04b14fad6e215b7f54704180c5d4e9c1bc6bb",
+      "value": "68",
+      "table_row": 16,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T080"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 36,
+      "key": "drive",
+      "bounds": [
+        393.3089599609375,
+        279.64955139160156,
+        442.58056640625,
+        291.8019104003906
+      ],
+      "raster_sha256": "47feec12cd627f20794d5bc8b54ce588ee11f046eb63fbfcde864402bb22af7e",
+      "value": "72",
+      "table_row": 16,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T081"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 38,
+      "key": "drive",
+      "bounds": [
+        442.58056640625,
+        279.64955139160156,
+        489.1741027832031,
+        291.8019104003906
+      ],
+      "raster_sha256": "7259c5603fe47f4468240b9cf3acf3324f0cbb804d8bcd74162c85b8e974b860",
+      "value": "76",
+      "table_row": 16,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T082"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 40,
+      "key": "drive",
+      "bounds": [
+        489.1741027832031,
+        279.64955139160156,
+        537.376953125,
+        291.8019104003906
+      ],
+      "raster_sha256": "9e889804fe455f23f664a47ca5c3070b38f7444bd85be679ba5aa06d65e15e76",
+      "value": "80",
+      "table_row": 16,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T083"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 20,
+      "key": "dual",
+      "bounds": [
+        165.1767120361328,
+        291.8019104003906,
+        211.23067474365234,
+        303.9542694091797
+      ],
+      "raster_sha256": "0aaab99aa10ccaa317214b20186639ab76407deefa129ac1568b9c27621d8730",
+      "value": "N/A",
+      "table_row": 17,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T084"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 22,
+      "key": "dual",
+      "bounds": [
+        211.23067474365234,
+        291.8019104003906,
+        256.21588134765625,
+        303.9542694091797
+      ],
+      "raster_sha256": "dfaad0eb4d74791f37841b0e6325cb6768a097b43397d7ec2006bb2173e514f1",
+      "value": "N/A",
+      "table_row": 17,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T084"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 30,
+      "key": "dual",
+      "bounds": [
+        256.21588134765625,
+        291.8019104003906,
+        302.2698211669922,
+        303.9542694091797
+      ],
+      "raster_sha256": "d36a9bd532c4ad9646e2a54ec9693f590ef855d1e5c8f20bca3061d208d39f8c",
+      "value": "N/A",
+      "table_row": 17,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T084"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 32,
+      "key": "dual",
+      "bounds": [
+        302.2698211669922,
+        291.8019104003906,
+        348.8633728027344,
+        303.9542694091797
+      ],
+      "raster_sha256": "381dae8a5405b0e788b14fe3d3356479a87eb1a1755445ad1e8388873f60bd64",
+      "value": "128",
+      "table_row": 17,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T085"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 34,
+      "key": "dual",
+      "bounds": [
+        348.8633728027344,
+        291.8019104003906,
+        393.3089599609375,
+        303.9542694091797
+      ],
+      "raster_sha256": "9d85ed6dcb59adfb8e74b462a692cb28e0b005314ad773b642323d50dc171097",
+      "value": "136",
+      "table_row": 17,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T086"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 36,
+      "key": "dual",
+      "bounds": [
+        393.3089599609375,
+        291.8019104003906,
+        442.58056640625,
+        303.9542694091797
+      ],
+      "raster_sha256": "bf08deb4a33f22053717174355c13ce7156a35af5587c7ebba40ec4886d131b6",
+      "value": "144",
+      "table_row": 17,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T087"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 38,
+      "key": "dual",
+      "bounds": [
+        442.58056640625,
+        291.8019104003906,
+        489.1741027832031,
+        303.9542694091797
+      ],
+      "raster_sha256": "e71c685ad91ab22af7cdb1542d25239714a9659f31a57415721a563a04ecf7bd",
+      "value": "152",
+      "table_row": 17,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T088"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 40,
+      "key": "dual",
+      "bounds": [
+        489.1741027832031,
+        291.8019104003906,
+        537.376953125,
+        303.9542694091797
+      ],
+      "raster_sha256": "ae615119bd6da9ecb5905bdadf0637d8cd655fb07eeb605574bc620be842d216",
+      "value": "160",
+      "table_row": 17,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T089"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 20,
+      "key": "extension110",
+      "bounds": [
+        165.1767120361328,
+        303.9542694091797,
+        211.23067474365234,
+        316.1066436767578
+      ],
+      "raster_sha256": "c33332a6c33809c3a8b70b35178bf7853cdc690341983e84e58145cc1dd47051",
+      "value": "N/A",
+      "table_row": 18,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T090"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 22,
+      "key": "extension110",
+      "bounds": [
+        211.23067474365234,
+        303.9542694091797,
+        256.21588134765625,
+        316.1066436767578
+      ],
+      "raster_sha256": "c304cb6edb0898b11dcc2cdb2fc46b520ecb4521ad18c96b3797578bdd69f418",
+      "value": "N/A",
+      "table_row": 18,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T090"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 30,
+      "key": "extension110",
+      "bounds": [
+        256.21588134765625,
+        303.9542694091797,
+        302.2698211669922,
+        316.1066436767578
+      ],
+      "raster_sha256": "4cc67a1fa39eb1f255399443589d158a50f2949c01cb9bb7032e3349e6bf524a",
+      "value": "N/A",
+      "table_row": 18,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T090"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 40,
+      "key": "extension110",
+      "bounds": [
+        489.1741027832031,
+        303.9542694091797,
+        537.376953125,
+        316.1066436767578
+      ],
+      "raster_sha256": "858cb06e8af22dd104493c282fbc15a05840033e5429e1d5809faa9d1210f5c5",
+      "value": "N/A",
+      "table_row": 18,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T090"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 32,
+      "key": "extension110",
+      "bounds": [
+        302.2698211669922,
+        303.9542694091797,
+        348.8633728027344,
+        316.1066436767578
+      ],
+      "raster_sha256": "5e14dab75f0f1b70bbafbd8bb1f2df0c5b99eb0ea3e353c4f50c9be9708a2fd5",
+      "value": "5”",
+      "table_row": 18,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T091"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 34,
+      "key": "extension110",
+      "bounds": [
+        348.8633728027344,
+        303.9542694091797,
+        393.3089599609375,
+        316.1066436767578
+      ],
+      "raster_sha256": "d0008f522f01ff8439c08e7951c3c5e34b61f5e7ba0749ea87ef6be521b9185e",
+      "value": "10”",
+      "table_row": 18,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T092"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 36,
+      "key": "extension110",
+      "bounds": [
+        393.3089599609375,
+        303.9542694091797,
+        442.58056640625,
+        316.1066436767578
+      ],
+      "raster_sha256": "38a641ee4277b1282195651f5f17ee90451dab4563964b870a6666c49617c985",
+      "value": "10”",
+      "table_row": 18,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T092"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 38,
+      "key": "extension110",
+      "bounds": [
+        442.58056640625,
+        303.9542694091797,
+        489.1741027832031,
+        316.1066436767578
+      ],
+      "raster_sha256": "ea0920b67ab6a96501f4e1e93f4d571557f6db5e1690a3846e12805b84be6891",
+      "value": "15”",
+      "table_row": 18,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T093"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 20,
+      "key": "extension118",
+      "bounds": [
+        165.1767120361328,
+        316.1066436767578,
+        211.23067474365234,
+        328.2589874267578
+      ],
+      "raster_sha256": "ab4b425dbb07a6e694a566b98f0df4923f4be87cf965351b18c35f19b8d37224",
+      "value": "N/A",
+      "table_row": 19,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T094"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 22,
+      "key": "extension118",
+      "bounds": [
+        211.23067474365234,
+        316.1066436767578,
+        256.21588134765625,
+        328.2589874267578
+      ],
+      "raster_sha256": "9f35453698e33a42b9353e51ea79b9c537acff1adef6c1168bd59d715b94c1f5",
+      "value": "N/A",
+      "table_row": 19,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T094"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 30,
+      "key": "extension118",
+      "bounds": [
+        256.21588134765625,
+        316.1066436767578,
+        302.2698211669922,
+        328.2589874267578
+      ],
+      "raster_sha256": "3fa389e55e9704b7701d021233a822dce6528ac7830273208aabfab7bacfcc11",
+      "value": "N/A",
+      "table_row": 19,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T094"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 32,
+      "key": "extension118",
+      "bounds": [
+        302.2698211669922,
+        316.1066436767578,
+        348.8633728027344,
+        328.2589874267578
+      ],
+      "raster_sha256": "9fe85f5f9fb1160e5ea2a5b6d9efa2f1fb3cc6ac9196c0039fe52fc147a222e1",
+      "value": "N/A",
+      "table_row": 19,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T094"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 34,
+      "key": "extension118",
+      "bounds": [
+        348.8633728027344,
+        316.1066436767578,
+        393.3089599609375,
+        328.2589874267578
+      ],
+      "raster_sha256": "876f224715b52330f6348cc31b42a520cc8fb840e72e3234aba98e948dcc04dd",
+      "value": "5”",
+      "table_row": 19,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T095"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 36,
+      "key": "extension118",
+      "bounds": [
+        393.3089599609375,
+        316.1066436767578,
+        442.58056640625,
+        328.2589874267578
+      ],
+      "raster_sha256": "5491997567e11ffd20acb0afee6ec82e88b0b3bc3511506b110002e1aa936e2c",
+      "value": "10”",
+      "table_row": 19,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T096"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 38,
+      "key": "extension118",
+      "bounds": [
+        442.58056640625,
+        316.1066436767578,
+        489.1741027832031,
+        328.2589874267578
+      ],
+      "raster_sha256": "0771249bd8d8d3b550a57770c3dd94987ceb0d2183af7faee39cff9fe67c618e",
+      "value": "10”",
+      "table_row": 19,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T096"
+    },
+    {
+      "page": 228,
+      "section": [
+        "520",
+        "20.8"
+      ],
+      "spacing": 40,
+      "key": "extension118",
+      "bounds": [
+        489.1741027832031,
+        316.1066436767578,
+        537.376953125,
+        328.2589874267578
+      ],
+      "raster_sha256": "6a2bbe064713b8d786a4012ce163e7d7470e091edc57982a00f68df8aecc5495",
+      "value": "15”",
+      "table_row": 19,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T097"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 20,
+      "key": "drive",
+      "bounds": [
+        165.1767120361328,
+        352.56370544433594,
+        211.23067474365234,
+        364.716064453125
+      ],
+      "raster_sha256": "208840c30bfc4ea8b7b3f7603e46d492259a85239de8549167742c55290eff5c",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 22,
+      "key": "drive",
+      "bounds": [
+        211.23067474365234,
+        352.56370544433594,
+        256.21588134765625,
+        364.716064453125
+      ],
+      "raster_sha256": "5d556723a9907f044d3501b7dd5a0d1690e62b59949b007c25a8f8cdc5d60d83",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 30,
+      "key": "drive",
+      "bounds": [
+        256.21588134765625,
+        352.56370544433594,
+        302.2698211669922,
+        364.716064453125
+      ],
+      "raster_sha256": "fd93db08013cc263638d00de49eec4bbb8bffc6a6ab603bc983334dafe712aa2",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 32,
+      "key": "drive",
+      "bounds": [
+        302.2698211669922,
+        352.56370544433594,
+        348.8633728027344,
+        364.716064453125
+      ],
+      "raster_sha256": "492980c30c30197880236aa7f0027035211ac93e5d33e223926f9fc8b27d7d1b",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 34,
+      "key": "drive",
+      "bounds": [
+        348.8633728027344,
+        352.56370544433594,
+        393.3089599609375,
+        364.716064453125
+      ],
+      "raster_sha256": "8ae7da71d1c62fa42656a001a0b97cab2a6627df4b45785803a3c6c446b568ca",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 36,
+      "key": "drive",
+      "bounds": [
+        393.3089599609375,
+        352.56370544433594,
+        442.58056640625,
+        364.716064453125
+      ],
+      "raster_sha256": "2a98c9f515b955ad3ab4c949363ef5b66bb0add6d1053ab90e984c361194a1a4",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 38,
+      "key": "drive",
+      "bounds": [
+        442.58056640625,
+        352.56370544433594,
+        489.1741027832031,
+        364.716064453125
+      ],
+      "raster_sha256": "d4f65b98d54b616456635b4179cf14d57b49b7ce47bdb0a96108136531d523cb",
+      "value": "N/A",
+      "table_row": 22,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 40,
+      "key": "drive",
+      "bounds": [
+        489.1741027832031,
+        352.56370544433594,
+        537.376953125,
+        364.716064453125
+      ],
+      "raster_sha256": "17ada863436b7dcb343bfef02627d43a866a8de1894aa4fd1d745c442cc8bbf0",
+      "value": "80",
+      "table_row": 22,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T099"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 20,
+      "key": "dual",
+      "bounds": [
+        165.1767120361328,
+        364.716064453125,
+        211.23067474365234,
+        376.8684539794922
+      ],
+      "raster_sha256": "cf990540dd7cfa091093bcb07a8a688c23a3ad63ee79bf92be6bae3009f1e768",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 22,
+      "key": "dual",
+      "bounds": [
+        211.23067474365234,
+        364.716064453125,
+        256.21588134765625,
+        376.8684539794922
+      ],
+      "raster_sha256": "345feed37085da9e044051059ddb97d0a144a8a4dcaad57cb049ad023c2fce8d",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 30,
+      "key": "dual",
+      "bounds": [
+        256.21588134765625,
+        364.716064453125,
+        302.2698211669922,
+        376.8684539794922
+      ],
+      "raster_sha256": "efc0baf31971823d4c0507afd2a88c83b805402c9cda2da3d4a46242c18cf0ee",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 32,
+      "key": "dual",
+      "bounds": [
+        302.2698211669922,
+        364.716064453125,
+        348.8633728027344,
+        376.8684539794922
+      ],
+      "raster_sha256": "26c7378da3a57fac49ed19287fb687b21de3f52dd10f553b501fb2d0309e9a52",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 34,
+      "key": "dual",
+      "bounds": [
+        348.8633728027344,
+        364.716064453125,
+        393.3089599609375,
+        376.8684539794922
+      ],
+      "raster_sha256": "8473fd234a607c0d64dbaea69b45799cfa694162675b4d1198be92e123fa03e0",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 36,
+      "key": "dual",
+      "bounds": [
+        393.3089599609375,
+        364.716064453125,
+        442.58056640625,
+        376.8684539794922
+      ],
+      "raster_sha256": "0e159cff76bed90d9ac05a227c7497359f5e4c6042294ea115e2418c3e078938",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 38,
+      "key": "dual",
+      "bounds": [
+        442.58056640625,
+        364.716064453125,
+        489.1741027832031,
+        376.8684539794922
+      ],
+      "raster_sha256": "3c28c9c8cf12e1d99c4c2c16fd92ad227b924f25d1384fc7d29b9110d6468749",
+      "value": "N/A",
+      "table_row": 23,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 40,
+      "key": "dual",
+      "bounds": [
+        489.1741027832031,
+        364.716064453125,
+        537.376953125,
+        376.8684539794922
+      ],
+      "raster_sha256": "51cac51e6623fc3fbc34a461a87eb88c5663bfe8a13556f2a58a3fa90bffb088",
+      "value": "160",
+      "table_row": 23,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T101"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 20,
+      "key": "extension110",
+      "bounds": [
+        165.1767120361328,
+        376.8684539794922,
+        211.23067474365234,
+        389.02174377441406
+      ],
+      "raster_sha256": "a0fc9928c04e7ac5ce776040b8d150f96e6e6c3a22037055c5529b07eda638bc",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 22,
+      "key": "extension110",
+      "bounds": [
+        211.23067474365234,
+        376.8684539794922,
+        256.21588134765625,
+        389.02174377441406
+      ],
+      "raster_sha256": "705679370dd9786502b50511ce6473cf35a78733ed80fd693ac4d299b3cf771f",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 30,
+      "key": "extension110",
+      "bounds": [
+        256.21588134765625,
+        376.8684539794922,
+        302.2698211669922,
+        389.02174377441406
+      ],
+      "raster_sha256": "088795f90302122e111b9b5e2d071698c644e6dc5e6dfa63330bd58b8e10792f",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 32,
+      "key": "extension110",
+      "bounds": [
+        302.2698211669922,
+        376.8684539794922,
+        348.8633728027344,
+        389.02174377441406
+      ],
+      "raster_sha256": "ceec666a76d91400e27758bc4cf36acd987e9764a3415e6bea893aa3210a0997",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 34,
+      "key": "extension110",
+      "bounds": [
+        348.8633728027344,
+        376.8684539794922,
+        393.3089599609375,
+        389.02174377441406
+      ],
+      "raster_sha256": "5665e1433e5c468c3e4735407fdf66348fa77ee63cfade47b6fcfe6d6e81e19f",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 36,
+      "key": "extension110",
+      "bounds": [
+        393.3089599609375,
+        376.8684539794922,
+        442.58056640625,
+        389.02174377441406
+      ],
+      "raster_sha256": "c465f1940dc2b0f2a38e4d19e2f662097f13d6afbf45148b00a94829baa46846",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 38,
+      "key": "extension110",
+      "bounds": [
+        442.58056640625,
+        376.8684539794922,
+        489.1741027832031,
+        389.02174377441406
+      ],
+      "raster_sha256": "e0601013f685f2feee18fa7728de00e4ce1f4e39704fc990fddba6bca8520d86",
+      "value": "N/A",
+      "table_row": 24,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 40,
+      "key": "extension110",
+      "bounds": [
+        489.1741027832031,
+        376.8684539794922,
+        537.376953125,
+        389.02174377441406
+      ],
+      "raster_sha256": "25800f811234cda43cdda27fc0532ea9cccb469d24acee4d7bf031b71d854241",
+      "value": "15”",
+      "table_row": 24,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T103"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 20,
+      "key": "extension118",
+      "bounds": [
+        165.1767120361328,
+        389.02174377441406,
+        211.23067474365234,
+        401.1731414794922
+      ],
+      "raster_sha256": "044de14133d9b67ea3ccf3c0eece42f84c44a964ba5c246e7f0af88710bf4712",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 22,
+      "key": "extension118",
+      "bounds": [
+        211.23067474365234,
+        389.02174377441406,
+        256.21588134765625,
+        401.1731414794922
+      ],
+      "raster_sha256": "536429c0853ad7c879986549cfdf2e0ef5984dfa752382e4295aae41e6e1705a",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 30,
+      "key": "extension118",
+      "bounds": [
+        256.21588134765625,
+        389.02174377441406,
+        302.2698211669922,
+        401.1731414794922
+      ],
+      "raster_sha256": "3ccf1bcbf3b0611b8f508bfb7c43ae308a79b151512424b4ceada6eeece90fdb",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 32,
+      "key": "extension118",
+      "bounds": [
+        302.2698211669922,
+        389.02174377441406,
+        348.8633728027344,
+        401.1731414794922
+      ],
+      "raster_sha256": "51e461addecde7cdd00aa2133a2ab74e89b965dbc5a477f3f48c8267a4464a28",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 34,
+      "key": "extension118",
+      "bounds": [
+        348.8633728027344,
+        389.02174377441406,
+        393.3089599609375,
+        401.1731414794922
+      ],
+      "raster_sha256": "3fa7b66604cfcd3c22d1d5b192c2f58fe07ce345e77f3b7b74c6d9aae05efb58",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 36,
+      "key": "extension118",
+      "bounds": [
+        393.3089599609375,
+        389.02174377441406,
+        442.58056640625,
+        401.1731414794922
+      ],
+      "raster_sha256": "d800e6091ccf00bd24aac6a7341405bc9db7eb0ece7ecad7a6cad247fb71e920",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 38,
+      "key": "extension118",
+      "bounds": [
+        442.58056640625,
+        389.02174377441406,
+        489.1741027832031,
+        401.1731414794922
+      ],
+      "raster_sha256": "a8a67b6a1bdc1a809df94bd09a260224259e3de2ddef180bdab488a33575e5a7",
+      "value": "N/A",
+      "table_row": 25,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "page": 228,
+      "section": [
+        "620",
+        "650",
+        "710"
+      ],
+      "spacing": 40,
+      "key": "extension118",
+      "bounds": [
+        489.1741027832031,
+        389.02174377441406,
+        537.376953125,
+        401.1731414794922
+      ],
+      "raster_sha256": "d6efc0a7088f2a03ed891d327ebce474c5c96aff5b4647b30da02dc463f06456",
+      "value": "13”",
+      "table_row": 25,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T105"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 20,
+      "key": "drive",
+      "bounds": [
+        165.1767120361328,
+        425.4788055419922,
+        211.23067474365234,
+        437.6311950683594
+      ],
+      "raster_sha256": "b82641058ee8605c6baeb1b3338a0c8d05ab9095524c505ebcfdb61494bccd2f",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 22,
+      "key": "drive",
+      "bounds": [
+        211.23067474365234,
+        425.4788055419922,
+        256.21588134765625,
+        437.6311950683594
+      ],
+      "raster_sha256": "946102d2c0f430f03eaabf363cd72d5e34f590a2258354751bc236537addc513",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 30,
+      "key": "drive",
+      "bounds": [
+        256.21588134765625,
+        425.4788055419922,
+        302.2698211669922,
+        437.6311950683594
+      ],
+      "raster_sha256": "d43276ac6c30b64ee0cccbfe15b410d4c3ce6baa7437ac2a97ebb6228dcf05c3",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 32,
+      "key": "drive",
+      "bounds": [
+        302.2698211669922,
+        425.4788055419922,
+        348.8633728027344,
+        437.6311950683594
+      ],
+      "raster_sha256": "204e1a49404dbe4dde6979fd805f6553e461b153a3a216c3ee0dfc840c838ee9",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 34,
+      "key": "drive",
+      "bounds": [
+        348.8633728027344,
+        425.4788055419922,
+        393.3089599609375,
+        437.6311950683594
+      ],
+      "raster_sha256": "c36be630c9c1e0d8d0aa72242466c05a18d92e8c42620faa431b52fcf14565d2",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 36,
+      "key": "drive",
+      "bounds": [
+        393.3089599609375,
+        425.4788055419922,
+        442.58056640625,
+        437.6311950683594
+      ],
+      "raster_sha256": "37f59b09311a2c0ec2fd7aac44ffb17c5727cfe8ed626d996cf02e59f19bfa22",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 38,
+      "key": "drive",
+      "bounds": [
+        442.58056640625,
+        425.4788055419922,
+        489.1741027832031,
+        437.6311950683594
+      ],
+      "raster_sha256": "fa3e1c7b3d305ed7c236f5f6f9fa61d7165e2154a84a4235d783322973f9a5a4",
+      "value": "N/A",
+      "table_row": 28,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 40,
+      "key": "drive",
+      "bounds": [
+        489.1741027832031,
+        425.4788055419922,
+        537.376953125,
+        437.6311950683594
+      ],
+      "raster_sha256": "1c94bd0813e9edb07934dd74ff68e918019ba1eeca225de1ad0eef17e0f8bcc6",
+      "value": "80",
+      "table_row": 28,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T107"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 20,
+      "key": "dual",
+      "bounds": [
+        165.1767120361328,
+        437.6311950683594,
+        211.23067474365234,
+        449.78355407714844
+      ],
+      "raster_sha256": "c33332a6c33809c3a8b70b35178bf7853cdc690341983e84e58145cc1dd47051",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 22,
+      "key": "dual",
+      "bounds": [
+        211.23067474365234,
+        437.6311950683594,
+        256.21588134765625,
+        449.78355407714844
+      ],
+      "raster_sha256": "c304cb6edb0898b11dcc2cdb2fc46b520ecb4521ad18c96b3797578bdd69f418",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 30,
+      "key": "dual",
+      "bounds": [
+        256.21588134765625,
+        437.6311950683594,
+        302.2698211669922,
+        449.78355407714844
+      ],
+      "raster_sha256": "4cc67a1fa39eb1f255399443589d158a50f2949c01cb9bb7032e3349e6bf524a",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 32,
+      "key": "dual",
+      "bounds": [
+        302.2698211669922,
+        437.6311950683594,
+        348.8633728027344,
+        449.78355407714844
+      ],
+      "raster_sha256": "5d96482af2a73e14d15856187dc8b917c2b50208c667cdbb113b41f7fb549aa2",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 34,
+      "key": "dual",
+      "bounds": [
+        348.8633728027344,
+        437.6311950683594,
+        393.3089599609375,
+        449.78355407714844
+      ],
+      "raster_sha256": "54ba6f21d98cb4996ab84acf10670ea2b731b31c3a3b33ed48d1e9e59c96f13e",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 36,
+      "key": "dual",
+      "bounds": [
+        393.3089599609375,
+        437.6311950683594,
+        442.58056640625,
+        449.78355407714844
+      ],
+      "raster_sha256": "6e0149e4352b99f1adf570b60a35408b487c4d9450fbe5d5756bdd0834078ab1",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 38,
+      "key": "dual",
+      "bounds": [
+        442.58056640625,
+        437.6311950683594,
+        489.1741027832031,
+        449.78355407714844
+      ],
+      "raster_sha256": "3a1cafad8542c257489abdcdd4f6282fa074ad7ce748e5baeef74d756bac6ddb",
+      "value": "N/A",
+      "table_row": 29,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 40,
+      "key": "dual",
+      "bounds": [
+        489.1741027832031,
+        437.6311950683594,
+        537.376953125,
+        449.78355407714844
+      ],
+      "raster_sha256": "5fc0a5a69c6d366b553875f62f02265fb6eccc8c3ab3fc0a8c9202bb2bbee7a0",
+      "value": "160",
+      "table_row": 29,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T109"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 20,
+      "key": "extension110",
+      "bounds": [
+        165.1767120361328,
+        449.78355407714844,
+        211.23067474365234,
+        461.93589782714844
+      ],
+      "raster_sha256": "c2cb39565ee1511073f9e7244532da684bdc880d70cfa7d30704be0ed47e8f41",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 22,
+      "key": "extension110",
+      "bounds": [
+        211.23067474365234,
+        449.78355407714844,
+        256.21588134765625,
+        461.93589782714844
+      ],
+      "raster_sha256": "9c1f7d76058c463a964e2826f86eecd6b807229b4763d5d98092cf89fbf96e37",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 30,
+      "key": "extension110",
+      "bounds": [
+        256.21588134765625,
+        449.78355407714844,
+        302.2698211669922,
+        461.93589782714844
+      ],
+      "raster_sha256": "bcaed576b6b614a2a925f73c5f718f9e1ab47927406bf2502f71f85b756fd18f",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 32,
+      "key": "extension110",
+      "bounds": [
+        302.2698211669922,
+        449.78355407714844,
+        348.8633728027344,
+        461.93589782714844
+      ],
+      "raster_sha256": "c998cf3f90bfca9508d9588e2ee3e7af2d0b6b519761249c00b5fd28b49a185f",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 34,
+      "key": "extension110",
+      "bounds": [
+        348.8633728027344,
+        449.78355407714844,
+        393.3089599609375,
+        461.93589782714844
+      ],
+      "raster_sha256": "84d3837e93e01c5b720b66af5fe9f48d91c0ea0b8f52bf651db3a97c79bc6190",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 36,
+      "key": "extension110",
+      "bounds": [
+        393.3089599609375,
+        449.78355407714844,
+        442.58056640625,
+        461.93589782714844
+      ],
+      "raster_sha256": "b93ed503c80b9160292c8c058309bf5eb1be72aa42fadb4f4349e93d67b8a377",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 38,
+      "key": "extension110",
+      "bounds": [
+        442.58056640625,
+        449.78355407714844,
+        489.1741027832031,
+        461.93589782714844
+      ],
+      "raster_sha256": "1e7c523a0b4a468bdfa44c3551e10ceac1ac0ca0c4ba1a1741ab3848e4b94602",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 40,
+      "key": "extension110",
+      "bounds": [
+        489.1741027832031,
+        449.78355407714844,
+        537.376953125,
+        461.93589782714844
+      ],
+      "raster_sha256": "7fa11a8a4e7aceb5b50e8dc3b10c3b9505d02f8eda6bf9cf17e64bc75ec7bdea",
+      "value": "N/A",
+      "table_row": 30,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 20,
+      "key": "extension118",
+      "bounds": [
+        165.1767120361328,
+        461.93589782714844,
+        211.23067474365234,
+        474.08827209472656
+      ],
+      "raster_sha256": "e357a892af6551af964abc9a771ea3057ad2e322a1cfa2dfda51d90e02f95f38",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 2,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 22,
+      "key": "extension118",
+      "bounds": [
+        211.23067474365234,
+        461.93589782714844,
+        256.21588134765625,
+        474.08827209472656
+      ],
+      "raster_sha256": "ae696acc9b566d00e6b7fd59e291b082338787ece16dbd4782ab60945d42b3ca",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 3,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 30,
+      "key": "extension118",
+      "bounds": [
+        256.21588134765625,
+        461.93589782714844,
+        302.2698211669922,
+        474.08827209472656
+      ],
+      "raster_sha256": "b6d8aadc70c0dc44e301d84cd4a8f0b48a58d42bcb7a94be7a0722cd76acccc7",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 4,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 32,
+      "key": "extension118",
+      "bounds": [
+        302.2698211669922,
+        461.93589782714844,
+        348.8633728027344,
+        474.08827209472656
+      ],
+      "raster_sha256": "07f69d17ff067295f27b59971d37c4c34157d6f18d9175a1252851c222f40be8",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 5,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 34,
+      "key": "extension118",
+      "bounds": [
+        348.8633728027344,
+        461.93589782714844,
+        393.3089599609375,
+        474.08827209472656
+      ],
+      "raster_sha256": "2805c1868d35dfc9c4f7e57ffc3d692dc9a047ba8ed79fbe1e67e723b5a4e6ca",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 6,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 36,
+      "key": "extension118",
+      "bounds": [
+        393.3089599609375,
+        461.93589782714844,
+        442.58056640625,
+        474.08827209472656
+      ],
+      "raster_sha256": "c0a4f54ea489c447d932db9d3ab3649f6a4fdd5f9efd50eb5b971cee756d49bc",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 7,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 38,
+      "key": "extension118",
+      "bounds": [
+        442.58056640625,
+        461.93589782714844,
+        489.1741027832031,
+        474.08827209472656
+      ],
+      "raster_sha256": "ee3e3385994cd719a6c5a53597b05d54bf7a06701b677d6c384e5e9c677737f6",
+      "value": "N/A",
+      "table_row": 31,
+      "table_column": 8,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "page": 228,
+      "section": [
+        "800"
+      ],
+      "spacing": 40,
+      "key": "extension118",
+      "bounds": [
+        489.1741027832031,
+        461.93589782714844,
+        537.376953125,
+        474.08827209472656
+      ],
+      "raster_sha256": "e151531221ea27474c155f7b8b8629a5fc2644996a27b1ce9cd49755574032cc",
+      "value": "13”",
+      "table_row": 31,
+      "table_column": 9,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P228-T112"
+    }
+  ],
+  "review": "经授权自动复核，通过。",
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 115,
+    "locatedRows": 115,
+    "counts": {
+      "matchingEdition": 575,
+      "wrongBook": 575,
+      "wrongIssue": 575,
+      "wrongMarket": 575,
+      "wrongSerial": 575,
+      "missingSerial": 575,
+      "wrongModel": 115,
+      "retrieved": 115
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520轮胎，后单胎IN位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 520／20.8 轮胎、IN位置 的最小轮距原印为 1555 mm ( 61.2 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520轮胎，2438毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 520／20.8 轮胎、IN位置、2438 mm 后轴 的最大轮距原印为 1875 mm (73.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520轮胎，3015毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 520／20.8 轮胎、IN位置、3015 mm 后轴 的最大轮距原印为 2449 mm (96.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520轮胎，后单胎OUT位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 520／20.8 轮胎、OUT位置 的最小轮距原印为 1821 mm ( 71.7 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520轮胎，2438毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 520／20.8 轮胎、OUT位置、2438 mm 后轴 的最大轮距原印为 2180 mm (85.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520轮胎，3015毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 520／20.8 轮胎、OUT位置、3015 mm 后轴 的最大轮距原印为 2754 mm (108.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620轮胎，后单胎IN位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 620 轮胎、IN位置 的最小轮距原印为 1659 mm (65.3 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620轮胎，2438毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 620 轮胎、IN位置、2438 mm 后轴 的最大轮距原印为 1875 mm (73.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620轮胎，3015毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 620 轮胎、IN位置、3015 mm 后轴 的最大轮距原印为 2449 mm (96.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620轮胎，后单胎OUT位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 620 轮胎、OUT位置 的最小轮距原印为 1821 mm (71.7 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620轮胎，2438毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 620 轮胎、OUT位置、2438 mm 后轴 的最大轮距原印为 2180 mm (85.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620轮胎，3015毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 620 轮胎、OUT位置、3015 mm 后轴 的最大轮距原印为 2754 mm (108.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。650轮胎，后单胎IN位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 650 轮胎、IN位置 的最小轮距原印为 1690 mm (65.31 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。650轮胎，2438毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 650 轮胎、IN位置、2438 mm 后轴 的最大轮距原印为 1875 mm (73.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。650轮胎，3015毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 650 轮胎、IN位置、3015 mm 后轴 的最大轮距原印为 2449 mm (96.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。650轮胎，后单胎OUT位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 650 轮胎、OUT位置 的最小轮距原印为 1821 mm (71.1 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。650轮胎，2438毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 650 轮胎、OUT位置、2438 mm 后轴 的最大轮距原印为 2180 mm (85.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。650轮胎，3015毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 650 轮胎、OUT位置、3015 mm 后轴 的最大轮距原印为 2754 mm (108.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。710轮胎，后单胎IN位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 710 轮胎、IN位置 的最小轮距原印为 1752 mm ( 69 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。710轮胎，2438毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 710 轮胎、IN位置、2438 mm 后轴 的最大轮距原印为 1875 mm (73.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。710轮胎，3015毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 710 轮胎、IN位置、3015 mm 后轴 的最大轮距原印为 2449 mm (96.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。710轮胎，后单胎OUT位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 710 轮胎、OUT位置 的最小轮距原印为 1821 mm (81.7 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。710轮胎，2438毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 710 轮胎、OUT位置、2438 mm 后轴 的最大轮距原印为 2180 mm (85.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。710轮胎，3015毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 710 轮胎、OUT位置、3015 mm 后轴 的最大轮距原印为 2754 mm (108.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800轮胎，后单胎IN位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 800 轮胎、IN位置 的最小轮距原印为 1846 mm (72.7 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800轮胎，2438毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 800 轮胎、IN位置、2438 mm 后轴 的最大轮距原印为 2028 (79.8 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800轮胎，3015毫米后轴，后单胎IN位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 800 轮胎、IN位置、3015 mm 后轴 的最大轮距原印为 2602 mm (102.4 in.)。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800轮胎，后单胎OUT位置的最小轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 800 轮胎、OUT位置 的最小轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800轮胎，2438毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 800 轮胎、OUT位置、2438 mm 后轴 的最大轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P225-T030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800轮胎，3015毫米后轴，后单胎OUT位置的最大轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后单胎 800 轮胎、OUT位置、3015 mm 后轴 的最大轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限单胎与表列轮胎规格、位置及适用的后轴长度。原书的毫米和英寸数值按原印保留。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第225页，印刷第81-8页 KB-JD-8X30-OMAR287594-A9-P225-T030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，20英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、20、40 英寸行距 的驱动轮轮距原印为 80 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T032",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，22英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、22 英寸行距 的驱动轮轮距原印为 88 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，30英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、30 英寸行距 的驱动轮轮距原印为 60 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T034",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，32英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、32 英寸行距 的驱动轮轮距原印为 64 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，34英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、34 英寸行距 的驱动轮轮距原印为 68 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，36英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、36 英寸行距 的驱动轮轮距原印为 72 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，38英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、38 英寸行距 的驱动轮轮距原印为 76 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，20英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、20、30 英寸行距 的双轮轮距原印为 120 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，22英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、22 英寸行距 的双轮轮距原印为 132 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T040",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，32英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、32 英寸行距 的双轮轮距原印为 128 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T040"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T041",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，34英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、34 英寸行距 的双轮轮距原印为 136 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T041"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T042",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，36英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、36 英寸行距 的双轮轮距原印为 144 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T042"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T043",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，38英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、38 英寸行距 的双轮轮距原印为 152 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T043"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T044",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，40英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、40 英寸行距 的双轮轮距原印为 160 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T044"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T045",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，110.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、20、30 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/R。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T045"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T046",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，110.5英寸后轴，22英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、22、40 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T046"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T047",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，110.5英寸后轴，32英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、32 英寸行距、110.5 英寸后轴 的双胎加长件原印为 5”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T047"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T048",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，110.5英寸后轴，34英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、34、36 英寸行距、110.5 英寸后轴 的双胎加长件原印为 10”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T048"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T049",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，110.5英寸后轴，38英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、38 英寸行距、110.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T049"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T050",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，118.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、20、22、30、32 英寸行距、118.5 英寸后轴 的双胎加长件原印为 N/R。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T050"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T051",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，118.5英寸后轴，34英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、34 英寸行距、118.5 英寸后轴 的双胎加长件原印为 5”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T051"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T052",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，118.5英寸后轴，36英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、36、38 英寸行距、118.5 英寸后轴 的双胎加长件原印为 10”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T052"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T053",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。320毫米断面轮胎，后双胎，118.5英寸后轴，40英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 320／14.9／380 断面组、40 英寸行距、118.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T053"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T054",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，20英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、20、22 英寸行距 的驱动轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T054"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T055",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，30英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、30 英寸行距 的驱动轮轮距原印为 60 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T055"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T056",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，32英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、32 英寸行距 的驱动轮轮距原印为 64 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T056"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T057",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，34英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、34 英寸行距 的驱动轮轮距原印为 68 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T057"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T058",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，36英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、36 英寸行距 的驱动轮轮距原印为 72 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T058"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T059",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，38英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、38 英寸行距 的驱动轮轮距原印为 76 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T059"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T060",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，40英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、40 英寸行距 的驱动轮轮距原印为 80 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T060"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T061",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，20英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、20、22 英寸行距 的双轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T061"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T062",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，30英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、30 英寸行距 的双轮轮距原印为 120 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T062"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T063",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，32英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、32 英寸行距 的双轮轮距原印为 128 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T063"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T064",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，34英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、34 英寸行距 的双轮轮距原印为 136 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T064"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T065",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，36英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、36 英寸行距 的双轮轮距原印为 144 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T065"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T066",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，38英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、38 英寸行距 的双轮轮距原印为 152 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T066"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T067",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，40英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、40 英寸行距 的双轮轮距原印为 160 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T067"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T068",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，110.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、20、22、40 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T068"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T069",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，110.5英寸后轴，30英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、30 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/R。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T069"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T070",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，110.5英寸后轴，32英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、32 英寸行距、110.5 英寸后轴 的双胎加长件原印为 5”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T070"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T071",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，110.5英寸后轴，34英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、34、36 英寸行距、110.5 英寸后轴 的双胎加长件原印为 10”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T071"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T072",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，110.5英寸后轴，38英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、38 英寸行距、110.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T072"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T073",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，118.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、20、22 英寸行距、118.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T073"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T074",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，118.5英寸后轴，30英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、30、32 英寸行距、118.5 英寸后轴 的双胎加长件原印为 N/R。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T074"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T075",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，118.5英寸后轴，34英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、34 英寸行距、118.5 英寸后轴 的双胎加长件原印为 5”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T075"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T076",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，118.5英寸后轴，36英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、36、38 英寸行距、118.5 英寸后轴 的双胎加长件原印为 10”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T076"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T077",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。420毫米断面轮胎，后双胎，118.5英寸后轴，40英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 420／18.4／480 断面组、40 英寸行距、118.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T077"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T078",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，20英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、20、22、30 英寸行距 的驱动轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T078"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T079",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，32英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、32 英寸行距 的驱动轮轮距原印为 64 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T079"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T080",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，34英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、34 英寸行距 的驱动轮轮距原印为 68 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T080"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T081",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，36英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、36 英寸行距 的驱动轮轮距原印为 72 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T081"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T082",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，38英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、38 英寸行距 的驱动轮轮距原印为 76 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T082"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T083",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，40英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、40 英寸行距 的驱动轮轮距原印为 80 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T083"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T084",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，20英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、20、22、30 英寸行距 的双轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T084"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T085",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，32英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、32 英寸行距 的双轮轮距原印为 128 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T085"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T086",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，34英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、34 英寸行距 的双轮轮距原印为 136 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T086"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T087",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，36英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、36 英寸行距 的双轮轮距原印为 144 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T087"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T088",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，38英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、38 英寸行距 的双轮轮距原印为 152 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T088"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T089",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，40英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、40 英寸行距 的双轮轮距原印为 160 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T089"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T090",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，110.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、20、22、30、40 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T090"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T091",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，110.5英寸后轴，32英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、32 英寸行距、110.5 英寸后轴 的双胎加长件原印为 5”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T091"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T092",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，110.5英寸后轴，34英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、34、36 英寸行距、110.5 英寸后轴 的双胎加长件原印为 10”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T092"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T093",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，110.5英寸后轴，38英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、38 英寸行距、110.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T093"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T094",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，118.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、20、22、30、32 英寸行距、118.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T094"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T095",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，118.5英寸后轴，34英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、34 英寸行距、118.5 英寸后轴 的双胎加长件原印为 5”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T095"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T096",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，118.5英寸后轴，36英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、36、38 英寸行距、118.5 英寸后轴 的双胎加长件原印为 10”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T096"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T097",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。520毫米断面轮胎，后双胎，118.5英寸后轴，40英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 520／20.8 断面组、40 英寸行距、118.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T097"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T098",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，20英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、20、22、30、32、34、36、38 英寸行距 的驱动轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T098"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T099",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，40英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、40 英寸行距 的驱动轮轮距原印为 80 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T099"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T100",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，20英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、20、22、30、32、34、36、38 英寸行距 的双轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T100"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T101",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，40英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、40 英寸行距 的双轮轮距原印为 160 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T101"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T102",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，110.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、20、22、30、32、34、36、38 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T102"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T103",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，110.5英寸后轴，40英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、40 英寸行距、110.5 英寸后轴 的双胎加长件原印为 15”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T103"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T104",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，118.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、20、22、30、32、34、36、38 英寸行距、118.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T104"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T105",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。620毫米断面轮胎，后双胎，118.5英寸后轴，40英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 620／650／710 断面组、40 英寸行距、118.5 英寸后轴 的双胎加长件原印为 13”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T105"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T106",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，20英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、20、22、30、32、34、36、38 英寸行距 的驱动轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T106"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T107",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，40英寸行距的驱动轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、40 英寸行距 的驱动轮轮距原印为 80 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T107"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T108",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，20英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、20、22、30、32、34、36、38 英寸行距 的双轮轮距原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T108"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T109",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，40英寸行距的双轮轮距是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、40 英寸行距 的双轮轮距原印为 160 英寸。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T109"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T110",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，110.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、20、22、30、32、34、36、38、40 英寸行距、110.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T110"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T111",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，118.5英寸后轴，20英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、20、22、30、32、34、36、38 英寸行距、118.5 英寸后轴 的双胎加长件原印为 N/A。 这格没有数值。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T111"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T112",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。800毫米断面轮胎，后双胎，118.5英寸后轴，40英寸行距的双胎加长件是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表 后双胎 800 断面组、40 英寸行距、118.5 英寸后轴 的双胎加长件原印为 13”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限表列后双胎断面组、行距、车轴规格和所问字段。18.4R42 后双胎须核对原书专用说明。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T112"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T113",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。18.4R42 后双胎的加长件应查多长？",
+      "pass": true,
+      "answer": "这本手册的图表记载，18.4R42 后双胎的原书专用说明列使用 13 英寸加长件。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限原册 81-11 页的后双胎行栽表及其页下注。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T113"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T114",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。18.4R42 后双胎能否使用 40 英寸行距？",
+      "pass": true,
+      "answer": "这本手册的图表记载，18.4R42 后双胎的原书专用说明明确写明 40 英寸行距不可用。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限原册 81-11 页的后双胎行栽表及其页下注。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T114"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P228-T115",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。后双胎行栽表的 Ext 缩写是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原表以 Ext 表示加长件，表下注原印为“Ext is abbeviation for Extenstion in this table”。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限原册 81-11 页的后双胎行栽表及其页下注。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第228页，印刷第81-11页 KB-JD-8X30-OMAR287594-A9-P228-T115"
+    }
+  ],
+  "regression_pass": 56
+}
