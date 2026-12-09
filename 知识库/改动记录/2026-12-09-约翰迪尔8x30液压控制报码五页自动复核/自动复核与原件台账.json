@@ -1,0 +1,3149 @@
+{
+  "independent_new": 105,
+  "retained_page_citations": 12,
+  "fully_split_pages": 4,
+  "resulting_formal": 87096,
+  "page_proof": {
+    "446": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 446,
+      "printed_page": "130-29",
+      "printed_pn": 440,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "29d0bbee8feeb3a28af5177f61b09b5ad610758fc994234816b8d644ab1aff4d",
+      "raster_sha256": "0d7805284000cd45dbe773cd0c8ad5dde820753d035523ec7dc22f0be566c2ab",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P446-V001",
+        "KB-JD-8X30-OMAR259985-A8-P446-V002",
+        "KB-JD-8X30-OMAR259985-A8-P446-V003",
+        "KB-JD-8X30-OMAR259985-A8-P446-V004",
+        "KB-JD-8X30-OMAR259985-A8-P446-V005",
+        "KB-JD-8X30-OMAR259985-A8-P446-V006",
+        "KB-JD-8X30-OMAR259985-A8-P446-V007",
+        "KB-JD-8X30-OMAR259985-A8-P446-V008",
+        "KB-JD-8X30-OMAR259985-A8-P446-V009",
+        "KB-JD-8X30-OMAR259985-A8-P446-V010",
+        "KB-JD-8X30-OMAR259985-A8-P446-V011",
+        "KB-JD-8X30-OMAR259985-A8-P446-V012",
+        "KB-JD-8X30-OMAR259985-A8-P446-V013",
+        "KB-JD-8X30-OMAR259985-A8-P446-V014",
+        "KB-JD-8X30-OMAR259985-A8-P446-V015",
+        "KB-JD-8X30-OMAR259985-A8-P446-V016",
+        "KB-JD-8X30-OMAR259985-A8-P446-V017",
+        "KB-JD-8X30-OMAR259985-A8-P446-V018",
+        "KB-JD-8X30-OMAR259985-A8-P446-V019",
+        "KB-JD-8X30-OMAR259985-A8-P446-V020",
+        "KB-JD-8X30-OMAR259985-A8-P446-V021",
+        "KB-JD-8X30-OMAR259985-A8-P446-V022",
+        "KB-JD-8X30-OMAR259985-A8-P446-V023",
+        "KB-JD-8X30-OMAR259985-A8-P446-V024",
+        "KB-JD-8X30-OMAR259985-A8-P446-V025",
+        "KB-JD-8X30-OMAR259985-A8-P446-V026",
+        "KB-JD-8X30-OMAR259985-A8-P446-V027",
+        "KB-JD-8X30-OMAR259985-A8-P446-V028",
+        "KB-JD-8X30-OMAR259985-A8-P446-V029"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V001",
+          "original_code": "SCO 000158.04",
+          "code": "SCO 158.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Supply Voltage Problem. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F29. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "39fbe677513618628d815ae569eaae567be7ab5b18a76efe3f8efb486931d838",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V002",
+          "original_code": "SCO 000168.04",
+          "code": "SCO 168.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Supply Voltage Problem. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F29. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "39fbe677513618628d815ae569eaae567be7ab5b18a76efe3f8efb486931d838",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V003",
+          "original_code": "SCO 000629.12",
+          "code": "SCO 629.12",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            190.33233642578125,
+            532.9319458007812,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "d30e2603486e1fad35f285fa1b2a3febd23c39a666583a9769193e96e344a686",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V004",
+          "original_code": "SCO 000630.02",
+          "code": "SCO 630.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            226.30783081054688
+          ],
+          "row_raster_sha256": "e1556340d4b54ca40f7b4cbe1be7aa0e36158b6b1afbdf1c53835e5ab042498c",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V005",
+          "original_code": "SCO 000630.13",
+          "code": "SCO 630.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault/Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            226.30783081054688,
+            532.9319458007812,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "dfc733d02e74bb2a0cfad36d275f3e9736a2434cc0226499937a86e39b143c2f",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V006",
+          "original_code": "SCO 001638.02",
+          "code": "SCO 1638.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault/Hydraulic Oil Temperature Low. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            249.0284423828125,
+            532.9319458007812,
+            271.75
+          ],
+          "row_raster_sha256": "4c89856e98e29c8a7274c9a6881e794626f50723d9f7f5f52379778009727546",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V007",
+          "original_code": "SCO 001961.13",
+          "code": "SCO 1961.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault/SCV V Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            271.75,
+            532.9319458007812,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "e1e483de65cd5c47bc9abb2eb6c42d56db11300b0740d83839a0605e6b0586ef",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V008",
+          "original_code": "SCO 001962.13",
+          "code": "SCO 1962.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault/SCV V Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            271.75,
+            532.9319458007812,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "e1e483de65cd5c47bc9abb2eb6c42d56db11300b0740d83839a0605e6b0586ef",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V009",
+          "original_code": "SCO 001963.05",
+          "code": "SCO 1963.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V Flow Control Solenoid Current Low for Float Operation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            294.4706115722656,
+            532.9319458007812,
+            317.1921691894531
+          ],
+          "row_raster_sha256": "d0fc66d0547952b7ad2b7a841ec249e1e777076814b21b9af966963897e8e269",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V010",
+          "original_code": "SCO 001973.13",
+          "code": "SCO 1973.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault, Front Hitch Raise/Lower Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            317.1921691894531,
+            532.9319458007812,
+            339.91375732421875
+          ],
+          "row_raster_sha256": "f084909e85fcefdda1bf0b2bb5287462d44fe85eece0f30071b3911ab0b2feb4",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V011",
+          "original_code": "SCO 001974.13",
+          "code": "SCO 1974.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Calibration Fault, Front Hitch Raise/Lower Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            317.1921691894531,
+            532.9319458007812,
+            339.91375732421875
+          ],
+          "row_raster_sha256": "f084909e85fcefdda1bf0b2bb5287462d44fe85eece0f30071b3911ab0b2feb4",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V012",
+          "original_code": "SCO 001975.05",
+          "code": "SCO 1975.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch Valve Flow Control Solenoid Current Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            339.91375732421875,
+            532.9319458007812,
+            362.63433837890625
+          ],
+          "row_raster_sha256": "cd2de092b378724a9962499bdb141af0054c1882f3eccf1ca5e1022b830914e2",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V013",
+          "original_code": "SCO 002005.09",
+          "code": "SCO 2005.09",
+          "original_display": "Communication System",
+          "original_wording": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            362.63433837890625,
+            532.9319458007812,
+            375.8882751464844
+          ],
+          "row_raster_sha256": "5256aa4663e832abbb881ec6a4f71519cf2c52901911bf0ab6d9af63576a898b",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V014",
+          "original_code": "SCO 002071.09",
+          "code": "SCO 2071.09",
+          "original_display": "Communication System",
+          "original_wording": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            375.8882751464844,
+            532.9319458007812,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "ad5670b586a25a822ccd16fe014167acd08ea0312df762081b7900efc4449522",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V015",
+          "original_code": "SCO 521000.02",
+          "code": "SCO 521000.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch External Switch Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            389.1422119140625,
+            532.9319458007812,
+            411.86376953125
+          ],
+          "row_raster_sha256": "b2320eb344ade134566cf02ba7ccd162af80ee1a8f51d28c20e19ff6d2f65012",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V016",
+          "original_code": "SCO 522281.4",
+          "code": "SCO 522281.04",
+          "original_display": "Brake Cooling Electrical Malfunction",
+          "original_wording": "Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            444.0520324707031
+          ],
+          "row_raster_sha256": "a8b0017286a55423c69e5bf5a380c5b10a3024979c5c72c83a889285695ae466",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V017",
+          "original_code": "SCO 522281.5",
+          "code": "SCO 522281.05",
+          "original_display": "Brake Cooling Electrical Malfunction",
+          "original_wording": "Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            444.0520324707031
+          ],
+          "row_raster_sha256": "a8b0017286a55423c69e5bf5a380c5b10a3024979c5c72c83a889285695ae466",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V018",
+          "original_code": "SCO 522281.64",
+          "code": "SCO 522281.64",
+          "original_display": "Brake Cooling Electrical Malfunction",
+          "original_wording": "Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            444.0520324707031
+          ],
+          "row_raster_sha256": "a8b0017286a55423c69e5bf5a380c5b10a3024979c5c72c83a889285695ae466",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V019",
+          "original_code": "SCO 523652.02",
+          "code": "SCO 523652.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Wire Connector Fault. Incompatible connection. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            444.0520324707031,
+            532.9319458007812,
+            466.7735900878906
+          ],
+          "row_raster_sha256": "ce9d6888fba6b706d48e7fe08870eeeb16cf48e9212e68a97d5a49330fd92740",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V020",
+          "original_code": "SCO 523662.05",
+          "code": "SCO 523662.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "Auxiliary Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            466.7735900878906,
+            532.9319458007812,
+            508.42852783203125
+          ],
+          "row_raster_sha256": "5b50713cc008ebd55f381d7f24aef5d5b3d3a24098708daa5becadad84d1ec50",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V021",
+          "original_code": "SCO 523662.06",
+          "code": "SCO 523662.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "Auxiliary Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            466.7735900878906,
+            532.9319458007812,
+            508.42852783203125
+          ],
+          "row_raster_sha256": "5b50713cc008ebd55f381d7f24aef5d5b3d3a24098708daa5becadad84d1ec50",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V022",
+          "original_code": "SCO 523663.05",
+          "code": "SCO 523663.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "Auxiliary Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            466.7735900878906,
+            532.9319458007812,
+            508.42852783203125
+          ],
+          "row_raster_sha256": "5b50713cc008ebd55f381d7f24aef5d5b3d3a24098708daa5becadad84d1ec50",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V023",
+          "original_code": "SCO 523663.06",
+          "code": "SCO 523663.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "Auxiliary Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            466.7735900878906,
+            532.9319458007812,
+            508.42852783203125
+          ],
+          "row_raster_sha256": "5b50713cc008ebd55f381d7f24aef5d5b3d3a24098708daa5becadad84d1ec50",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V024",
+          "original_code": "SCO 523695.02",
+          "code": "SCO 523695.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing External Control Message for 10 Seconds. Check implement connections. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            508.42852783203125,
+            532.9319458007812,
+            531.1500854492188
+          ],
+          "row_raster_sha256": "e72302c0bde761456269bc4f5cef4452bcd9371f4bb3ed6c6b596e6747241014",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V025",
+          "original_code": "SCO 523696.02",
+          "code": "SCO 523696.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing External Control Message for 10 Seconds. Check implement connections. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            508.42852783203125,
+            532.9319458007812,
+            531.1500854492188
+          ],
+          "row_raster_sha256": "e72302c0bde761456269bc4f5cef4452bcd9371f4bb3ed6c6b596e6747241014",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V026",
+          "original_code": "SCO 523695.09",
+          "code": "SCO 523695.09",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V External Control Lever Message Rate Fault. Check implement connections. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            531.1500854492188,
+            532.9319458007812,
+            553.8706665039062
+          ],
+          "row_raster_sha256": "a0dba7b8fc64bfedd6eb9b12bb3f62af6ad74e974bf7d12143b75c53058bde62",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V027",
+          "original_code": "SCO 523695.19",
+          "code": "SCO 523695.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V External Control Lever Fault Message Received. Refer to implement documentation.",
+          "row_bbox": [
+            41.99745178222656,
+            553.8706665039062,
+            532.9319458007812,
+            576.59228515625
+          ],
+          "row_raster_sha256": "033e5e09b8fee035bdd4302f1faeddcfcbbcaedc8a6d1c80e6a7bf85bb75eaae",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V028",
+          "original_code": "SCO 523696.09",
+          "code": "SCO 523696.09",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch External Control Lever Message Rate Fault. Check implement connections. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            576.59228515625,
+            532.9319458007812,
+            599.3128662109375
+          ],
+          "row_raster_sha256": "651a715d311aa86be2755b03b052a4f206154e61e175d907dda289399ee40835",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P446-V029",
+          "original_code": "SCO 523696.19",
+          "code": "SCO 523696.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch External Control Lever Fault Message Received. Refer to implement documentation.",
+          "row_bbox": [
+            41.99745178222656,
+            599.3128662109375,
+            532.9319458007812,
+            622.034423828125
+          ],
+          "row_raster_sha256": "a03d1631aa46992a11e691edf39320dd64903fc9b646dbc90ab319cd42a8b053",
+          "configuration": null
+        }
+      ],
+      "fully_split": true
+    },
+    "447": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 447,
+      "printed_page": "130-30",
+      "printed_pn": 441,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "7c3ac73cf68a58bb63b38d6b8278ab60be8a3ae8e7879fe1a59b40e6031b88b4",
+      "raster_sha256": "d89f9fdc943692981d2b14acf2cf06768274b45c20fdaa61b1d2245caff6f869",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P447-V001",
+        "KB-JD-8X30-OMAR259985-A8-P447-V002",
+        "KB-JD-8X30-OMAR259985-A8-P447-V003",
+        "KB-JD-8X30-OMAR259985-A8-P447-V004",
+        "KB-JD-8X30-OMAR259985-A8-P447-V005",
+        "KB-JD-8X30-OMAR259985-A8-P447-V006",
+        "KB-JD-8X30-OMAR259985-A8-P447-V007",
+        "KB-JD-8X30-OMAR259985-A8-P447-V008",
+        "KB-JD-8X30-OMAR259985-A8-P447-V009",
+        "KB-JD-8X30-OMAR259985-A8-P447-V010",
+        "KB-JD-8X30-OMAR259985-A8-P447-V011",
+        "KB-JD-8X30-OMAR259985-A8-P447-V012",
+        "KB-JD-8X30-OMAR259985-A8-P447-V013",
+        "KB-JD-8X30-OMAR259985-A8-P447-V014",
+        "KB-JD-8X30-OMAR259985-A8-P447-V015",
+        "KB-JD-8X30-OMAR259985-A8-P447-V016",
+        "KB-JD-8X30-OMAR259985-A8-P447-V017"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V001",
+          "original_code": "SCO 523787.03",
+          "code": "SCO 523787.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Supply Voltage High/Auxiliary Valve Solenoid. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            154.3568115234375
+          ],
+          "row_raster_sha256": "56405a9304660a1f8b1f7ce827918becbb7e97b334f685b7318d75c3ad565ba4",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V002",
+          "original_code": "SCO 523787.04",
+          "code": "SCO 523787.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Switched Supply Voltage Low/Auxiliary Valve Solenoid. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F29. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            154.3568115234375,
+            566.74951171875,
+            196.0126953125
+          ],
+          "row_raster_sha256": "f549779bc799f01faa9a3817def04113e98b905b299442596ada95dc92919e61",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V003",
+          "original_code": "SCO 523910.02",
+          "code": "SCO 523910.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            196.0126953125,
+            566.74951171875,
+            209.26666259765625
+          ],
+          "row_raster_sha256": "642bce6680084347a06da4215d985c9e06afa3c1de31bf44f83a0926f9ebce91",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V004",
+          "original_code": "SCO 523930.05",
+          "code": "SCO 523930.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch Valve Extend Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            209.26666259765625,
+            566.74951171875,
+            231.98724365234375
+          ],
+          "row_raster_sha256": "965eba5aa7042e2390b5dfc168c880561ea7efae4a37490f63a5d434a44a48fd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V005",
+          "original_code": "SCO 523930.06",
+          "code": "SCO 523930.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch Valve Extend Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            209.26666259765625,
+            566.74951171875,
+            231.98724365234375
+          ],
+          "row_raster_sha256": "965eba5aa7042e2390b5dfc168c880561ea7efae4a37490f63a5d434a44a48fd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V006",
+          "original_code": "SCO 523931.05",
+          "code": "SCO 523931.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            231.98724365234375,
+            566.74951171875,
+            254.7088623046875
+          ],
+          "row_raster_sha256": "a3f5bfc563e6f2d3eccb4c37af4d0abeaf23e2a03c9a5fed8553aa0c491e5b30",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V007",
+          "original_code": "SCO 523931.06",
+          "code": "SCO 523931.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            231.98724365234375,
+            566.74951171875,
+            254.7088623046875
+          ],
+          "row_raster_sha256": "a3f5bfc563e6f2d3eccb4c37af4d0abeaf23e2a03c9a5fed8553aa0c491e5b30",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V008",
+          "original_code": "SCO 523936.05",
+          "code": "SCO 523936.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch Valve Retract Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            254.7088623046875,
+            566.74951171875,
+            277.430419921875
+          ],
+          "row_raster_sha256": "6a580b876abfb7fb3be8515c20ad36ef4faccdfd2355882291d8582b38e9e87e",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V009",
+          "original_code": "SCO 523936.06",
+          "code": "SCO 523936.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch Valve Retract Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            254.7088623046875,
+            566.74951171875,
+            277.430419921875
+          ],
+          "row_raster_sha256": "6a580b876abfb7fb3be8515c20ad36ef4faccdfd2355882291d8582b38e9e87e",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V010",
+          "original_code": "SCO 523937.05",
+          "code": "SCO 523937.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V Retract Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            277.430419921875,
+            566.74951171875,
+            300.1510009765625
+          ],
+          "row_raster_sha256": "88739cf4a2fa8c7492b9442a2d47f70df19601413242d7a9cf61cbb29151aca2",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V011",
+          "original_code": "SCO 523937.06",
+          "code": "SCO 523937.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V Retract Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            277.430419921875,
+            566.74951171875,
+            300.1510009765625
+          ],
+          "row_raster_sha256": "88739cf4a2fa8c7492b9442a2d47f70df19601413242d7a9cf61cbb29151aca2",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V012",
+          "original_code": "SCO 523942.31",
+          "code": "SCO 523942.31",
+          "original_display": "SCV VI On",
+          "original_wording": "Operator Out Of Seat With Front Hitch Valve On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "row_bbox": [
+            75.81504821777344,
+            300.1510009765625,
+            566.74951171875,
+            322.8725891113281
+          ],
+          "row_raster_sha256": "28bb93a9667b24331dc91ce308f3dcf9bc875d6996f851876b3ef62d8b412eaf",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V013",
+          "original_code": "SCO 523943.31",
+          "code": "SCO 523943.31",
+          "original_display": "SCV V On",
+          "original_wording": "Operator Out Of Seat With SCV V On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "row_bbox": [
+            75.81504821777344,
+            322.8725891113281,
+            566.74951171875,
+            345.5931701660156
+          ],
+          "row_raster_sha256": "04e33f17c1cf978cf6b1d3b31d0edc6359757f7f3e46aa7c748fafac412e156a",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V014",
+          "original_code": "SCO 524016.03",
+          "code": "SCO 524016.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Switched Supply Voltage Problem/SCV V and Front Hitch Valve Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F29. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            345.5931701660156,
+            566.74951171875,
+            387.24908447265625
+          ],
+          "row_raster_sha256": "ad62cd5ae3dfb4c881b3fda54919f5520ace28bab26c9cbfc5b99aafc3f7669e",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V015",
+          "original_code": "SCO 524016.04",
+          "code": "SCO 524016.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCO Switched Supply Voltage Problem/SCV V and Front Hitch Valve Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F29. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            345.5931701660156,
+            566.74951171875,
+            387.24908447265625
+          ],
+          "row_raster_sha256": "ad62cd5ae3dfb4c881b3fda54919f5520ace28bab26c9cbfc5b99aafc3f7669e",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V016",
+          "original_code": "SCO 524101.31",
+          "code": "SCO 524101.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "Front Hitch Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            387.24908447265625,
+            566.74951171875,
+            409.97064208984375
+          ],
+          "row_raster_sha256": "37492fb4f0a25c66647a37f6091729aca9676282e856c752fffb919f299c85c2",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P447-V017",
+          "original_code": "SCO 524102.31",
+          "code": "SCO 524102.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV V Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            409.97064208984375,
+            566.74951171875,
+            432.6912536621094
+          ],
+          "row_raster_sha256": "e85a06c5dadbfee71afcaa55cad49aa19a5a0262d8ef7e645157f63ee32cf128",
+          "configuration": null
+        }
+      ],
+      "fully_split": true
+    },
+    "448": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 448,
+      "printed_page": "130-31",
+      "printed_pn": 442,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "992d76fc7afe5da1dd46d8101b1cc9cdf63f60c8c1f283080a98117a80c64f28",
+      "raster_sha256": "2f2c3034d5c5e595b10ec075cabe4addcecd301010aba077a141bf3ff804230e",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P448-V001",
+        "KB-JD-8X30-OMAR259985-A8-P448-V002",
+        "KB-JD-8X30-OMAR259985-A8-P448-V003",
+        "KB-JD-8X30-OMAR259985-A8-P448-V004",
+        "KB-JD-8X30-OMAR259985-A8-P448-V005",
+        "KB-JD-8X30-OMAR259985-A8-P448-V006",
+        "KB-JD-8X30-OMAR259985-A8-P448-V007",
+        "KB-JD-8X30-OMAR259985-A8-P448-V008",
+        "KB-JD-8X30-OMAR259985-A8-P448-V009",
+        "KB-JD-8X30-OMAR259985-A8-P448-V010",
+        "KB-JD-8X30-OMAR259985-A8-P448-V011",
+        "KB-JD-8X30-OMAR259985-A8-P448-V012",
+        "KB-JD-8X30-OMAR259985-A8-P448-V013",
+        "KB-JD-8X30-OMAR259985-A8-P448-V014",
+        "KB-JD-8X30-OMAR259985-A8-P448-V015",
+        "KB-JD-8X30-OMAR259985-A8-P448-V016",
+        "KB-JD-8X30-OMAR259985-A8-P448-V017",
+        "KB-JD-8X30-OMAR259985-A8-P448-V018",
+        "KB-JD-8X30-OMAR259985-A8-P448-V019",
+        "KB-JD-8X30-OMAR259985-A8-P448-V020",
+        "KB-JD-8X30-OMAR259985-A8-P448-V021",
+        "KB-JD-8X30-OMAR259985-A8-P448-V022",
+        "KB-JD-8X30-OMAR259985-A8-P448-V023",
+        "KB-JD-8X30-OMAR259985-A8-P448-V024",
+        "KB-JD-8X30-OMAR259985-A8-P448-V025",
+        "KB-JD-8X30-OMAR259985-A8-P448-V026",
+        "KB-JD-8X30-OMAR259985-A8-P448-V027",
+        "KB-JD-8X30-OMAR259985-A8-P448-V028",
+        "KB-JD-8X30-OMAR259985-A8-P448-V029"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V001",
+          "original_code": "SCU 000158.04",
+          "code": "SCU 158.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Supply Voltage Problem. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "d89cabfbeddfdad9f238c7e3fcf50fa8c30146f82bd5680716da978afc000a27",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V002",
+          "original_code": "SCU 000168.04",
+          "code": "SCU 168.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Supply Voltage Problem. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "d89cabfbeddfdad9f238c7e3fcf50fa8c30146f82bd5680716da978afc000a27",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V003",
+          "original_code": "SCU 000629.12",
+          "code": "SCU 629.12",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            190.33233642578125,
+            532.9319458007812,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "834fc7070d670a0f09418e4e927f8d2010a08559a28526782b3183da11be0f73",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V004",
+          "original_code": "SCU 000630.02",
+          "code": "SCU 630.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            226.30783081054688
+          ],
+          "row_raster_sha256": "17244bd1eaad5719771e8ba76b842d082b2f14d8de8b0c78b701c6892c770763",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V005",
+          "original_code": "SCU 000630.13",
+          "code": "SCU 630.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            226.30783081054688
+          ],
+          "row_raster_sha256": "17244bd1eaad5719771e8ba76b842d082b2f14d8de8b0c78b701c6892c770763",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V006",
+          "original_code": "SCU 001079.03",
+          "code": "SCU 1079.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Option Connector Voltage Problem. Check implement documentation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            226.30783081054688,
+            532.9319458007812,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "ed4d8a965295c31e679b3b34ed4ac9be005f441e549d2417b7fba573e0b9ac69",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V007",
+          "original_code": "SCU 001079.04",
+          "code": "SCU 1079.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Option Connector Voltage Problem. Check implement documentation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            226.30783081054688,
+            532.9319458007812,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "ed4d8a965295c31e679b3b34ed4ac9be005f441e549d2417b7fba573e0b9ac69",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V008",
+          "original_code": "SCU 001638.02",
+          "code": "SCU 1638.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/Hydraulic Oil Temperature Low. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            249.0284423828125,
+            532.9319458007812,
+            271.75
+          ],
+          "row_raster_sha256": "b3ebcd637fd46a0ed1ab2c06810095fca93e351713eede0c98e3705a25ec7e65",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V009",
+          "original_code": "SCU 001913.13",
+          "code": "SCU 1913.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV I Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            271.75,
+            532.9319458007812,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "336afc2bf34317cf802b6e8f8b0989b8db1033dd090aa0c35cd6ed0be17ddf2a",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V010",
+          "original_code": "SCU 001914.13",
+          "code": "SCU 1914.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV I Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            271.75,
+            532.9319458007812,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "336afc2bf34317cf802b6e8f8b0989b8db1033dd090aa0c35cd6ed0be17ddf2a",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V011",
+          "original_code": "SCU 001915.05",
+          "code": "SCU 1915.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I Flow Control Solenoid Current Low for Float Operation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            294.4706115722656,
+            532.9319458007812,
+            317.1921691894531
+          ],
+          "row_raster_sha256": "532a05d4ae5ce88d79a4f1cb00869f50365a643a570cf7ceb406bf329524a384",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V012",
+          "original_code": "SCU 001925.13",
+          "code": "SCU 1925.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV II Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            317.1921691894531,
+            532.9319458007812,
+            339.91375732421875
+          ],
+          "row_raster_sha256": "f5ff2e1a704787f1d28a7b4d3b92d8c30efca561b17575d293c2e9c18828292c",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V013",
+          "original_code": "SCU 001926.13",
+          "code": "SCU 1926.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV II Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            317.1921691894531,
+            532.9319458007812,
+            339.91375732421875
+          ],
+          "row_raster_sha256": "f5ff2e1a704787f1d28a7b4d3b92d8c30efca561b17575d293c2e9c18828292c",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V014",
+          "original_code": "SCU 001927.05",
+          "code": "SCU 1927.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Flow Control Solenoid Current Low for Float Operation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            339.91375732421875,
+            532.9319458007812,
+            362.63433837890625
+          ],
+          "row_raster_sha256": "ee61dd45e3cdc00a5dc8cde72f914fd9ddff7f3fafd7b8a5dc94a81e33468966",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V015",
+          "original_code": "SCU 001937.13",
+          "code": "SCU 1937.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV III Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            362.63433837890625,
+            532.9319458007812,
+            385.3559265136719
+          ],
+          "row_raster_sha256": "375785b9c9380cd3e89dd4c3db668d7613363d0f70e4f3240ad47d964bea8548",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V016",
+          "original_code": "SCU 001938.13",
+          "code": "SCU 1938.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV III Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            362.63433837890625,
+            532.9319458007812,
+            385.3559265136719
+          ],
+          "row_raster_sha256": "375785b9c9380cd3e89dd4c3db668d7613363d0f70e4f3240ad47d964bea8548",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V017",
+          "original_code": "SCU 001939.05",
+          "code": "SCU 1939.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Flow Control Solenoid Current Low for Float Operation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            385.3559265136719,
+            532.9319458007812,
+            408.0765380859375
+          ],
+          "row_raster_sha256": "320ea968cb4cab097adf7f4c65cf5c52d0787b42ed11441ee0c57319132f4ea5",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V018",
+          "original_code": "SCU 001949.13",
+          "code": "SCU 1949.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV IV Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            408.0765380859375,
+            532.9319458007812,
+            430.798095703125
+          ],
+          "row_raster_sha256": "36d4be41a0b6ec4d8db8238def40557418e02dc3cd4ad63523d37ce5c36c6fb5",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V019",
+          "original_code": "SCU 001950.13",
+          "code": "SCU 1950.13",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Calibration Fault/SCV IV Not Calibrated. Have your John Deere dealer calibrate as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            408.0765380859375,
+            532.9319458007812,
+            430.798095703125
+          ],
+          "row_raster_sha256": "36d4be41a0b6ec4d8db8238def40557418e02dc3cd4ad63523d37ce5c36c6fb5",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V020",
+          "original_code": "SCU 001951.05",
+          "code": "SCU 1951.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Flow Control Solenoid Current Low for Float Operation. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            430.798095703125,
+            532.9319458007812,
+            453.5187072753906
+          ],
+          "row_raster_sha256": "6d12dca549efb141293cb78f07096ed314902f00b637f84cc888217db472ce0c",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V021",
+          "original_code": "SCU 002005.09",
+          "code": "SCU 2005.09",
+          "original_display": "Communication System",
+          "original_wording": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            453.5187072753906,
+            532.9319458007812,
+            466.7735900878906
+          ],
+          "row_raster_sha256": "c3033cb210b18f2bb24e1f0c2d12869b67e97457b0b587909fcbc9022b858c03",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V022",
+          "original_code": "SCU 002049.09",
+          "code": "SCU 2049.09",
+          "original_display": "Communication System",
+          "original_wording": "CAB Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            466.7735900878906,
+            532.9319458007812,
+            480.02752685546875
+          ],
+          "row_raster_sha256": "036473198c37850cb14f99b995485d09d85f90c1ade87884e02d7cdec10d3766",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V023",
+          "original_code": "SCU 002071.09",
+          "code": "SCU 2071.09",
+          "original_display": "Communication System",
+          "original_wording": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            480.02752685546875,
+            532.9319458007812,
+            493.2814636230469
+          ],
+          "row_raster_sha256": "ee9c2777886823bb6c933ca35fb7ce8ee867d7926c0e104dd96e3f64e603700a",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V024",
+          "original_code": "SCU 002602.18",
+          "code": "SCU 2602.18",
+          "original_display": "Hydraulic System",
+          "original_wording": "Hydraulic Oil Level Low. Check transmission/hydraulic oil level.",
+          "row_bbox": [
+            41.99745178222656,
+            493.2814636230469,
+            532.9319458007812,
+            506.535400390625
+          ],
+          "row_raster_sha256": "9ad8db2cd0e77299bd1c8300eadc3b700bf8ba1e65807e6fc56fbf365d23c6d3",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V025",
+          "original_code": "SCU 523652.02",
+          "code": "SCU 523652.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Wire Connector Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            506.535400390625,
+            532.9319458007812,
+            519.789306640625
+          ],
+          "row_raster_sha256": "07ad4e2e9427af15d689aa4495313b1ea643b040218690d55068314eee33e460",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V026",
+          "original_code": "SCU 523693.02",
+          "code": "SCU 523693.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing SCV I External Control Message. Refer to implement documentation. If code continues, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            519.789306640625,
+            532.9319458007812,
+            542.5099487304688
+          ],
+          "row_raster_sha256": "e03957113064f9b2060543a7b36583e68a57a97f33ed59c69897d0faaee781df",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V027",
+          "original_code": "SCU 523693.19",
+          "code": "SCU 523693.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I External Control Fault Message Received. Refer to implement documentation. If code continues, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            542.5099487304688,
+            532.9319458007812,
+            565.2315063476562
+          ],
+          "row_raster_sha256": "6291f1c051c3b0a3a66681e5ccfabf058e122bcbe85a43130c8b198f3e787316",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V028",
+          "original_code": "SCU 523694.02",
+          "code": "SCU 523694.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing SCV II External Control Message. Refer to implement documentation. If code continues, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            565.2315063476562,
+            532.9319458007812,
+            587.9530639648438
+          ],
+          "row_raster_sha256": "648fc7c6aeb627151df2b8ed363917f5b2f8c7eb691a8c97fd069b896164db25",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P448-V029",
+          "original_code": "SCU 523694.19",
+          "code": "SCU 523694.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II External Control Fault Message Received. Refer to implement documentation. If code continues, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            587.9530639648438,
+            532.9319458007812,
+            610.6736450195312
+          ],
+          "row_raster_sha256": "db6fb8a2548d95c0cb4f971c71345eb8e04284a109b3488394469eba96ce7862",
+          "configuration": null
+        }
+      ],
+      "fully_split": true
+    },
+    "449": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 449,
+      "printed_page": "130-32",
+      "printed_pn": 443,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "2536ebf38b59a746a94e8a42104bc0adde9c2517e66efb2d5fcafa14fb0a13d4",
+      "raster_sha256": "f588e834b353c16f842aaf40c414bab0424c0879279f4d4577208d1256a3ae5c",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P449-V001",
+        "KB-JD-8X30-OMAR259985-A8-P449-V002",
+        "KB-JD-8X30-OMAR259985-A8-P449-V003",
+        "KB-JD-8X30-OMAR259985-A8-P449-V004",
+        "KB-JD-8X30-OMAR259985-A8-P449-V005",
+        "KB-JD-8X30-OMAR259985-A8-P449-V006",
+        "KB-JD-8X30-OMAR259985-A8-P449-V007",
+        "KB-JD-8X30-OMAR259985-A8-P449-V008",
+        "KB-JD-8X30-OMAR259985-A8-P449-V009",
+        "KB-JD-8X30-OMAR259985-A8-P449-V010",
+        "KB-JD-8X30-OMAR259985-A8-P449-V011",
+        "KB-JD-8X30-OMAR259985-A8-P449-V012",
+        "KB-JD-8X30-OMAR259985-A8-P449-V013",
+        "KB-JD-8X30-OMAR259985-A8-P449-V014",
+        "KB-JD-8X30-OMAR259985-A8-P449-V015",
+        "KB-JD-8X30-OMAR259985-A8-P449-V016",
+        "KB-JD-8X30-OMAR259985-A8-P449-V017",
+        "KB-JD-8X30-OMAR259985-A8-P449-V018",
+        "KB-JD-8X30-OMAR259985-A8-P449-V019",
+        "KB-JD-8X30-OMAR259985-A8-P449-V020",
+        "KB-JD-8X30-OMAR259985-A8-P449-V021",
+        "KB-JD-8X30-OMAR259985-A8-P449-V022",
+        "KB-JD-8X30-OMAR259985-A8-P449-V023",
+        "KB-JD-8X30-OMAR259985-A8-P449-V024",
+        "KB-JD-8X30-OMAR259985-A8-P449-V025",
+        "KB-JD-8X30-OMAR259985-A8-P449-V026",
+        "KB-JD-8X30-OMAR259985-A8-P449-V027",
+        "KB-JD-8X30-OMAR259985-A8-P449-V028",
+        "KB-JD-8X30-OMAR259985-A8-P449-V029",
+        "KB-JD-8X30-OMAR259985-A8-P449-V030"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V001",
+          "original_code": "SCU 523785.01",
+          "code": "SCU 523785.01",
+          "original_display": "Hydraulic System",
+          "original_wording": "Lost Laser Signal Secondary Scraper (laser implement). Check laser adjustment. Operate in a more level part of the field. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            122.16857147216797,
+            566.74951171875,
+            154.3568115234375
+          ],
+          "row_raster_sha256": "c33ebb144010c7270b68b795d26a16e47c70cdc67f21e954526899df78063087",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V002",
+          "original_code": "SCU 523786.01",
+          "code": "SCU 523786.01",
+          "original_display": "Hydraulic System",
+          "original_wording": "Lost Laser Signal Primary Scraper (laser implement). Check laser adjustment. Operate in a more level part of the field. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            154.3568115234375,
+            566.74951171875,
+            186.54510498046875
+          ],
+          "row_raster_sha256": "ce57aea39d6e056a4ec16b79fe98e153a2e73691f8d85e1c0488d0100b7edcec",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V003",
+          "original_code": "SCU 523786.03",
+          "code": "SCU 523786.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCVs I - IV Remote Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            186.54510498046875,
+            566.74951171875,
+            209.26666259765625
+          ],
+          "row_raster_sha256": "a0ff931e92e38008a39c07a5a7c457a961e30697ff44495573d09835ee6152b5",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V004",
+          "original_code": "SCU 523786.04",
+          "code": "SCU 523786.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCVs I - IV Remote Position Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            186.54510498046875,
+            566.74951171875,
+            209.26666259765625
+          ],
+          "row_raster_sha256": "a0ff931e92e38008a39c07a5a7c457a961e30697ff44495573d09835ee6152b5",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V005",
+          "original_code": "SCU 523786.07",
+          "code": "SCU 523786.07",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCVs I - IV Remote Position Sensor 1 Fault/Unexpected Response. Insure SCV hoses are connected correctly and are not reversed. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            209.26666259765625,
+            566.74951171875,
+            241.45489501953125
+          ],
+          "row_raster_sha256": "6a7db20e54745ac760b4602fc369394c858ef68e7d8a6d129f81a95c00d9dedf",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V006",
+          "original_code": "SCU 523787.03",
+          "code": "SCU 523787.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Switched Supply Voltage Problem/SCVs III and IV Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            241.45489501953125,
+            566.74951171875,
+            283.1098327636719
+          ],
+          "row_raster_sha256": "b054dadf8253792a458c95aa5aaa96433cf57b000d46ee4a7713ca5e248d3128",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V007",
+          "original_code": "SCU 523787.04",
+          "code": "SCU 523787.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Switched Supply Voltage Problem/SCVs III and IV Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            241.45489501953125,
+            566.74951171875,
+            283.1098327636719
+          ],
+          "row_raster_sha256": "b054dadf8253792a458c95aa5aaa96433cf57b000d46ee4a7713ca5e248d3128",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V008",
+          "original_code": "SCU 523788.02",
+          "code": "SCU 523788.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Hydraulic Option Configuration Changed Since Power-Up. Refer to implement documentation.",
+          "row_bbox": [
+            75.81504821777344,
+            283.1098327636719,
+            566.74951171875,
+            305.8313903808594
+          ],
+          "row_raster_sha256": "eeb3a87492dec42b925ead36d1a2b1f0695b280e2e27023c462e529bd3533841",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V009",
+          "original_code": "SCU 523788.14",
+          "code": "SCU 523788.14",
+          "original_display": "Hydraulic System",
+          "original_wording": "Hydraulic Option Configuration Changed Without Disconnect. Refer to implement documentation.",
+          "row_bbox": [
+            75.81504821777344,
+            305.8313903808594,
+            566.74951171875,
+            328.5529479980469
+          ],
+          "row_raster_sha256": "410e44b022ca98afa1796601e2c8be22d28c95f81cbc8b6b631035a1b7b3b7b4",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V010",
+          "original_code": "SCU 523788.31",
+          "code": "SCU 523788.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "Hydraulic Option Configuration Invalid. Implement EHDC unhooked with key ON. Reconnect to implement with key ON. ALWAYS turn key OFF before disconnecting.",
+          "row_bbox": [
+            75.81504821777344,
+            328.5529479980469,
+            566.74951171875,
+            351.2735900878906
+          ],
+          "row_raster_sha256": "e3962f49bac989b03e9f11e665247f5fd10d6be04052dd33032b0f303c928ec3",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V011",
+          "original_code": "SCU 523923.31",
+          "code": "SCU 523923.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            351.2735900878906,
+            566.74951171875,
+            373.9951477050781
+          ],
+          "row_raster_sha256": "23288280b2db9e95d20cadd145f7ab1fa05e392157aa61ea0dae3927a3238ed7",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V012",
+          "original_code": "SCU 523932.05",
+          "code": "SCU 523932.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            373.9951477050781,
+            566.74951171875,
+            396.71575927734375
+          ],
+          "row_raster_sha256": "685084f0f4f0555cb5059768483d485d670b573a2f68d223b9e1f9ab6d7b2405",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V013",
+          "original_code": "SCU 523932.06",
+          "code": "SCU 523932.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            373.9951477050781,
+            566.74951171875,
+            396.71575927734375
+          ],
+          "row_raster_sha256": "685084f0f4f0555cb5059768483d485d670b573a2f68d223b9e1f9ab6d7b2405",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V014",
+          "original_code": "SCU 523933.05",
+          "code": "SCU 523933.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            396.71575927734375,
+            566.74951171875,
+            419.43731689453125
+          ],
+          "row_raster_sha256": "e2840c7d0a05d81b9c9046d20709cd47777cb650bd9f4b6939309f3bed12db75",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V015",
+          "original_code": "SCU 523933.06",
+          "code": "SCU 523933.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            396.71575927734375,
+            566.74951171875,
+            419.43731689453125
+          ],
+          "row_raster_sha256": "e2840c7d0a05d81b9c9046d20709cd47777cb650bd9f4b6939309f3bed12db75",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V016",
+          "original_code": "SCU 523934.05",
+          "code": "SCU 523934.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            419.43731689453125,
+            566.74951171875,
+            442.15887451171875
+          ],
+          "row_raster_sha256": "62d9589dc8c4b5449aef342463693b37a2b7d2db1f840298b34950eb9bbfeacd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V017",
+          "original_code": "SCU 523934.06",
+          "code": "SCU 523934.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            419.43731689453125,
+            566.74951171875,
+            442.15887451171875
+          ],
+          "row_raster_sha256": "62d9589dc8c4b5449aef342463693b37a2b7d2db1f840298b34950eb9bbfeacd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V018",
+          "original_code": "SCU 523935.05",
+          "code": "SCU 523935.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            442.15887451171875,
+            566.74951171875,
+            464.8794860839844
+          ],
+          "row_raster_sha256": "4237498037f759c50a172229688924cb69f176051d86ad444d230cfc727b44fd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V019",
+          "original_code": "SCU 523935.06",
+          "code": "SCU 523935.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I Extend Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            442.15887451171875,
+            566.74951171875,
+            464.8794860839844
+          ],
+          "row_raster_sha256": "4237498037f759c50a172229688924cb69f176051d86ad444d230cfc727b44fd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V020",
+          "original_code": "SCU 523938.05",
+          "code": "SCU 523938.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            464.8794860839844,
+            566.74951171875,
+            487.6010437011719
+          ],
+          "row_raster_sha256": "eb624a79dd3fc4be83d5914da4003a16d1eb86d3f344d23fd2ad8c854fb649f7",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V021",
+          "original_code": "SCU 523938.06",
+          "code": "SCU 523938.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            464.8794860839844,
+            566.74951171875,
+            487.6010437011719
+          ],
+          "row_raster_sha256": "eb624a79dd3fc4be83d5914da4003a16d1eb86d3f344d23fd2ad8c854fb649f7",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V022",
+          "original_code": "SCU 523939.05",
+          "code": "SCU 523939.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            487.6010437011719,
+            566.74951171875,
+            510.3216857910156
+          ],
+          "row_raster_sha256": "8785ebbbbaf9d0b43f642a3a3fa5b682ff81917e1774dc9abd5e12df1d8a846f",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V023",
+          "original_code": "SCU 523939.06",
+          "code": "SCU 523939.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            487.6010437011719,
+            566.74951171875,
+            510.3216857910156
+          ],
+          "row_raster_sha256": "8785ebbbbaf9d0b43f642a3a3fa5b682ff81917e1774dc9abd5e12df1d8a846f",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V024",
+          "original_code": "SCU 523940.05",
+          "code": "SCU 523940.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            510.3216857910156,
+            566.74951171875,
+            533.0432739257812
+          ],
+          "row_raster_sha256": "01104b869219c09780017e42af025576a028e055f20c1642a9c52be2273dab10",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V025",
+          "original_code": "SCU 523940.06",
+          "code": "SCU 523940.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            510.3216857910156,
+            566.74951171875,
+            533.0432739257812
+          ],
+          "row_raster_sha256": "01104b869219c09780017e42af025576a028e055f20c1642a9c52be2273dab10",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V026",
+          "original_code": "SCU 523941.05",
+          "code": "SCU 523941.05",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            533.0432739257812,
+            566.74951171875,
+            555.7648315429688
+          ],
+          "row_raster_sha256": "7f119ba3c2dce6f59b8413ab07d8dde81127d871671e8f794a12d61ff401967b",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V027",
+          "original_code": "SCU 523941.06",
+          "code": "SCU 523941.06",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV I Retract Valve Solenoid Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            533.0432739257812,
+            566.74951171875,
+            555.7648315429688
+          ],
+          "row_raster_sha256": "7f119ba3c2dce6f59b8413ab07d8dde81127d871671e8f794a12d61ff401967b",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V028",
+          "original_code": "SCU 523944.31",
+          "code": "SCU 523944.31",
+          "original_display": "SCV IV On",
+          "original_wording": "Operator Out Of Seat With SCV IV On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "row_bbox": [
+            75.81504821777344,
+            555.7648315429688,
+            566.74951171875,
+            578.4854125976562
+          ],
+          "row_raster_sha256": "c770ee704ad96bfab2df253fb5aa2a1736b7a39045cae1d35a7c4a7913d5532e",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V029",
+          "original_code": "SCU 523945.31",
+          "code": "SCU 523945.31",
+          "original_display": "SCV III On",
+          "original_wording": "Operator Out Of Seat With SCV III On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "row_bbox": [
+            75.81504821777344,
+            578.4854125976562,
+            566.74951171875,
+            601.2069702148438
+          ],
+          "row_raster_sha256": "71a3579c0e51c593287c001898c460017b1eab1b8b5e571509c887432c100017",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P449-V030",
+          "original_code": "SCU 523946.31",
+          "code": "SCU 523946.31",
+          "original_display": "SCV II On",
+          "original_wording": "Operator Out Of Seat With SCV II On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "row_bbox": [
+            75.81504821777344,
+            601.2069702148438,
+            566.74951171875,
+            623.9276123046875
+          ],
+          "row_raster_sha256": "39098c9bc003fd7777ac0b090aa6edb1dc26e0d3d09571bcb4cf3093e35ce428",
+          "configuration": null
+        }
+      ],
+      "fully_split": true
+    },
+    "450": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 450,
+      "printed_page": "130-33",
+      "printed_pn": 444,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "e4c9dc0ce910718b777efb29a0e44fb8d0378c1a2eb178c154dccdff14d5d88b",
+      "raster_sha256": "5c82b1969dcc3d479531668ca0a1ceb7e713fd12927694e23778556d0ddfb8ff",
+      "independent_entries": [],
+      "retained_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P450-001",
+        "KB-JD-8X30-OMAR259985-A8-P450-002",
+        "KB-JD-8X30-OMAR259985-A8-P450-003",
+        "KB-JD-8X30-OMAR259985-A8-P450-004",
+        "KB-JD-8X30-OMAR259985-A8-P450-005",
+        "KB-JD-8X30-OMAR259985-A8-P450-006",
+        "KB-JD-8X30-OMAR259985-A8-P450-007",
+        "KB-JD-8X30-OMAR259985-A8-P450-008",
+        "KB-JD-8X30-OMAR259985-A8-P450-009",
+        "KB-JD-8X30-OMAR259985-A8-P450-010",
+        "KB-JD-8X30-OMAR259985-A8-P450-011",
+        "KB-JD-8X30-OMAR259985-A8-P450-012"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-001",
+          "original_code": "SCU 523947.31",
+          "code": "SCU 523947.31",
+          "original_display": "SCV I On",
+          "original_wording": "Operator Out Of Seat With SCV I On. See Operator Presence Sensor in Hydraulics and Selective Control Valves section.",
+          "row_bbox": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            144.89013671875
+          ],
+          "row_raster_sha256": "93eb2af7f9cf335eb579082c62673e954780fc7cb95b670a4ba89171bfe31383",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-002",
+          "original_code": "SCU 524015.02",
+          "code": "SCU 524015.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing SCV III External Control Message for 10 Seconds. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            177.078369140625
+          ],
+          "row_raster_sha256": "107703a5696a6772cf4d261ac58c01255c5dc0a8e07ef296200c1f366010a258",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-003",
+          "original_code": "SCU 524015.09",
+          "code": "SCU 524015.09",
+          "original_display": "Communication System",
+          "original_wording": "Missing SCV III External Control Message for 1 Second. Refer to implement documentation.",
+          "row_bbox": [
+            41.99745178222656,
+            177.078369140625,
+            532.9319458007812,
+            199.79901123046875
+          ],
+          "row_raster_sha256": "95504499df560a2eb1cbfc9fb3a101e8850b113548fb9f6c2407204496f9324c",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-004",
+          "original_code": "SCU 524015.19",
+          "code": "SCU 524015.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III External Control Fault Message Received. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            199.79901123046875,
+            532.9319458007812,
+            222.52056884765625
+          ],
+          "row_raster_sha256": "2df64dc7ed2fe3f4d587388a67d3d816a786ab1dacb8d92068cd1a3b46254712",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-005",
+          "original_code": "SCU 524016.03",
+          "code": "SCU 524016.03",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Switched Supply Voltage Problem/SCVs I and II Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            222.52056884765625,
+            532.9319458007812,
+            254.7088623046875
+          ],
+          "row_raster_sha256": "a224954ab4976d7bec932249be94bafbb0d99372150d26dc40a60cea6170d5c0",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-006",
+          "original_code": "SCU 524016.04",
+          "code": "SCU 524016.04",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCU Switched Supply Voltage Problem/SCVs I and II Solenoids. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            222.52056884765625,
+            532.9319458007812,
+            254.7088623046875
+          ],
+          "row_raster_sha256": "a224954ab4976d7bec932249be94bafbb0d99372150d26dc40a60cea6170d5c0",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-007",
+          "original_code": "SCU 524038.02",
+          "code": "SCU 524038.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Missing SCV IV External Control Message for 10 Seconds. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            254.7088623046875,
+            532.9319458007812,
+            286.8970947265625
+          ],
+          "row_raster_sha256": "417505f99ecd131c75746cca5b71bee02fae492884589b66ac8b772f42ff968d",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-008",
+          "original_code": "SCU 524038.09",
+          "code": "SCU 524038.09",
+          "original_display": "Communication System",
+          "original_wording": "Missing SCV IV External Control Message for 1 Second. Refer to implement documentation.",
+          "row_bbox": [
+            41.99745178222656,
+            286.8970947265625,
+            532.9319458007812,
+            309.61865234375
+          ],
+          "row_raster_sha256": "23864552fcae35d43637ade68f660ba63da2ebad011c9fcdfa5fdf266d6f187f",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-009",
+          "original_code": "SCU 524038.19",
+          "code": "SCU 524038.19",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV External Control Lever Fault Message Received. Refer to implement documentation. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            309.61865234375,
+            532.9319458007812,
+            341.806884765625
+          ],
+          "row_raster_sha256": "cee394f7f845bf32c229154f27c1d3957a9e6e590cdccd66481ebf6d017500fd",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-010",
+          "original_code": "SCU 524103.31",
+          "code": "SCU 524103.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV IV Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            341.806884765625,
+            532.9319458007812,
+            364.5274963378906
+          ],
+          "row_raster_sha256": "68b780668da64da3e75bcd630a7d95b23ccbca35c6910c9b054ba01d2ec3d8b4",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-011",
+          "original_code": "SCU 524104.31",
+          "code": "SCU 524104.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV III Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            364.5274963378906,
+            532.9319458007812,
+            387.24908447265625
+          ],
+          "row_raster_sha256": "24b6e6be6088f85ef3ac6313c1acdc7c1f6e321425b9ee38eb6c25ebe65eec5f",
+          "configuration": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P450-012",
+          "original_code": "SCU 524105.31",
+          "code": "SCU 524105.31",
+          "original_display": "Hydraulic System",
+          "original_wording": "SCV II Control Lever Command Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            387.24908447265625,
+            532.9319458007812,
+            409.97064208984375
+          ],
+          "row_raster_sha256": "97edb4cf2ccee69643a1d623a98a4ef62f20a842f8961900d9355c7f4d1def55",
+          "configuration": null
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "independent": 117,
+    "locatedRows": 117,
+    "counts": {
+      "matchingEdition": 585,
+      "wrongBook": 585,
+      "wrongIssue": 585,
+      "wrongMarket": 585,
+      "wrongModel": 117,
+      "retrieved": 117,
+      "wrongController": 117
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V001",
+      "code": "SCO 158.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 000158.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 158.04。原表显示栏为液压系统。SCO 供电电压异常。目视检查蓄电池和交流发电机附近有无损伤或杂物积聚，检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V002",
+      "code": "SCO 168.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 000168.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 168.04。原表显示栏为液压系统。SCO 供电电压异常。目视检查蓄电池和交流发电机附近有无损伤或杂物积聚，检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V003",
+      "code": "SCO 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 629.12。原表显示栏为液压系统。SCO 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V004",
+      "code": "SCO 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 630.02。原表显示栏为液压系统。SCO 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V005",
+      "code": "SCO 630.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 000630.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 630.13。原表显示栏为液压系统。SCO 校准故障或未校准。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V006",
+      "code": "SCO 1638.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001638.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1638.02。原表显示栏为液压系统。SCO 校准故障，液压油温度低。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V007",
+      "code": "SCO 1961.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001961.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1961.13。原表显示栏为液压系统。SCO 校准故障，第 V 路选择控制阀 SCV V 未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V008",
+      "code": "SCO 1962.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001962.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1962.13。原表显示栏为液压系统。SCO 校准故障，第 V 路选择控制阀 SCV V 未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V009",
+      "code": "SCO 1963.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001963.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1963.05。原表显示栏为液压系统。执行浮动操作时，第 V 路选择控制阀流量控制电磁阀电流低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V010",
+      "code": "SCO 1973.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001973.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1973.13。原表显示栏为液压系统。SCO 校准故障，前悬挂升降未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V011",
+      "code": "SCO 1974.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001974.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1974.13。原表显示栏为液压系统。SCO 校准故障，前悬挂升降未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V012",
+      "code": "SCO 1975.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 001975.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 1975.05。原表显示栏为液压系统。前悬挂阀流量控制电磁阀电流低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V013",
+      "code": "SCO 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 2005.09。原表显示栏为通信系统。ACU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V014",
+      "code": "SCO 2071.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 002071.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 2071.09。原表显示栏为通信系统。CCU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V015",
+      "code": "SCO 521000.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 521000.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 521000.02。原表显示栏为液压系统。前悬挂外部操纵开关电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V016",
+      "code": "SCO 522281.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 522281.4，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 522281.04。原表显示栏为制动冷却电气故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V017",
+      "code": "SCO 522281.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 522281.5，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 522281.05。原表显示栏为制动冷却电气故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V018",
+      "code": "SCO 522281.64",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 522281.64，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 522281.64。原表显示栏为制动冷却电气故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V019",
+      "code": "SCO 523652.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523652.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523652.02。原表显示栏为液压系统。线束连接器故障，连接不兼容。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V020",
+      "code": "SCO 523662.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523662.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523662.05。原表显示栏为液压系统。辅助阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V021",
+      "code": "SCO 523662.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523662.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523662.06。原表显示栏为液压系统。辅助阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V022",
+      "code": "SCO 523663.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523663.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523663.05。原表显示栏为液压系统。辅助阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V023",
+      "code": "SCO 523663.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523663.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523663.06。原表显示栏为液压系统。辅助阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V024",
+      "code": "SCO 523695.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523695.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523695.02。原表显示栏为液压系统。外部控制报文已缺失 10 秒。原表列检查机具连接，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V025",
+      "code": "SCO 523696.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523696.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523696.02。原表显示栏为液压系统。外部控制报文已缺失 10 秒。原表列检查机具连接，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V026",
+      "code": "SCO 523695.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523695.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523695.09。原表显示栏为液压系统。第 V 路选择控制阀外部控制杆的报文频率异常。原表列检查机具连接，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V027",
+      "code": "SCO 523695.19",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523695.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523695.19。原表显示栏为液压系统。收到第 V 路选择控制阀外部控制杆故障报文。参考机具资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V028",
+      "code": "SCO 523696.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523696.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523696.09。原表显示栏为液压系统。前悬挂外部控制杆的报文频率异常。原表列检查机具连接，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P446-V029",
+      "code": "SCO 523696.19",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523696.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523696.19。原表显示栏为液压系统。收到前悬挂外部控制杆故障报文。参考机具资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第446页，印刷第130-29页，印刷页脚 PN=440。 KB-JD-8X30-OMAR259985-A8-P446-V029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V001",
+      "code": "SCO 523787.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523787.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523787.03。原表显示栏为液压系统。SCO 辅助阀电磁阀的供电电压高。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V002",
+      "code": "SCO 523787.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523787.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523787.04。原表显示栏为液压系统。SCO 辅助阀电磁阀的开关控制电源电压低。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚，检查 F29 熔丝。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V003",
+      "code": "SCO 523910.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523910.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523910.02。原表显示栏为液压系统。SCO 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V004",
+      "code": "SCO 523930.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523930.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523930.05。原表显示栏为液压系统。前悬挂阀伸出方向电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V005",
+      "code": "SCO 523930.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523930.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523930.06。原表显示栏为液压系统。前悬挂阀伸出方向电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V006",
+      "code": "SCO 523931.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523931.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523931.05。原表显示栏为液压系统。第 V 路选择控制阀电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V007",
+      "code": "SCO 523931.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523931.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523931.06。原表显示栏为液压系统。第 V 路选择控制阀电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V008",
+      "code": "SCO 523936.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523936.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523936.05。原表显示栏为液压系统。前悬挂阀回缩方向电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V009",
+      "code": "SCO 523936.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523936.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523936.06。原表显示栏为液压系统。前悬挂阀回缩方向电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V010",
+      "code": "SCO 523937.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523937.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523937.05。原表显示栏为液压系统。第 V 路选择控制阀回缩电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V011",
+      "code": "SCO 523937.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523937.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523937.06。原表显示栏为液压系统。第 V 路选择控制阀回缩电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V012",
+      "code": "SCO 523942.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523942.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523942.31。原表显示栏为第 VI 路选择控制阀已启用。前悬挂阀启用时驾驶员离位。查原册液压系统与选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V013",
+      "code": "SCO 523943.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 523943.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 523943.31。原表显示栏为第 V 路选择控制阀已启用。第 V 路选择控制阀启用时驾驶员离位。查原册液压系统与选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V014",
+      "code": "SCO 524016.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 524016.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 524016.03。原表显示栏为液压系统。SCO 开关控制电源电压异常，服务于第 V 路选择控制阀和前悬挂阀电磁阀。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚，检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V015",
+      "code": "SCO 524016.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 524016.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 524016.04。原表显示栏为液压系统。SCO 开关控制电源电压异常，服务于第 V 路选择控制阀和前悬挂阀电磁阀。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚，检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V016",
+      "code": "SCO 524101.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 524101.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 524101.31。原表显示栏为液压系统。前悬挂控制杆指令缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P447-V017",
+      "code": "SCO 524102.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCO 524102.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCO 524102.31。原表显示栏为液压系统。第 V 路选择控制阀控制杆指令缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCO 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第447页，印刷第130-30页，印刷页脚 PN=441。 KB-JD-8X30-OMAR259985-A8-P447-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V001",
+      "code": "SCU 158.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 000158.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 158.04。原表显示栏为液压系统。SCU 供电电压异常。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V002",
+      "code": "SCU 168.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 000168.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 168.04。原表显示栏为液压系统。SCU 供电电压异常。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V003",
+      "code": "SCU 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 629.12。原表显示栏为液压系统。SCU 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V004",
+      "code": "SCU 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 630.02。原表显示栏为液压系统。SCU 未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V005",
+      "code": "SCU 630.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 000630.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 630.13。原表显示栏为液压系统。SCU 未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V006",
+      "code": "SCU 1079.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001079.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1079.03。原表显示栏为液压系统。SCU 选装件连接器电压异常。查机具说明。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V007",
+      "code": "SCU 1079.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001079.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1079.04。原表显示栏为液压系统。SCU 选装件连接器电压异常。查机具说明。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V008",
+      "code": "SCU 1638.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001638.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1638.02。原表显示栏为液压系统。SCU 校准故障，液压油温度低。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V009",
+      "code": "SCU 1913.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001913.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1913.13。原表显示栏为液压系统。SCU 校准故障，第 I 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V010",
+      "code": "SCU 1914.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001914.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1914.13。原表显示栏为液压系统。SCU 校准故障，第 I 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V011",
+      "code": "SCU 1915.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001915.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1915.05。原表显示栏为液压系统。执行浮动操作时，第 I 路选择控制阀流量控制电磁阀电流低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V012",
+      "code": "SCU 1925.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001925.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1925.13。原表显示栏为液压系统。SCU 校准故障，第 II 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V013",
+      "code": "SCU 1926.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001926.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1926.13。原表显示栏为液压系统。SCU 校准故障，第 II 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V014",
+      "code": "SCU 1927.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001927.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1927.05。原表显示栏为液压系统。执行浮动操作时，第 II 路选择控制阀流量控制电磁阀电流低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V015",
+      "code": "SCU 1937.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001937.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1937.13。原表显示栏为液压系统。SCU 校准故障，第 III 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V016",
+      "code": "SCU 1938.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001938.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1938.13。原表显示栏为液压系统。SCU 校准故障，第 III 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V017",
+      "code": "SCU 1939.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001939.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1939.05。原表显示栏为液压系统。执行浮动操作时，第 III 路选择控制阀流量控制电磁阀电流低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V018",
+      "code": "SCU 1949.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001949.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1949.13。原表显示栏为液压系统。SCU 校准故障，第 IV 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V019",
+      "code": "SCU 1950.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001950.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1950.13。原表显示栏为液压系统。SCU 校准故障，第 IV 路选择控制阀未校准。尽快由约翰迪尔经销商校准。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V020",
+      "code": "SCU 1951.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 001951.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 1951.05。原表显示栏为液压系统。执行浮动操作时，第 IV 路选择控制阀流量控制电磁阀电流低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V021",
+      "code": "SCU 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 2005.09。原表显示栏为通信系统。ACU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V022",
+      "code": "SCU 2049.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 002049.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 2049.09。原表显示栏为通信系统。CAB 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V023",
+      "code": "SCU 2071.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 002071.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 2071.09。原表显示栏为通信系统。CCU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V024",
+      "code": "SCU 2602.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 002602.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 2602.18。原表显示栏为液压系统。液压油液位低。原表列检查传动／液压油液位。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V025",
+      "code": "SCU 523652.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523652.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523652.02。原表显示栏为液压系统。线束连接器故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V026",
+      "code": "SCU 523693.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523693.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523693.02。原表显示栏为液压系统。第 I 路选择控制阀外部控制报文缺失。参考机具资料；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V027",
+      "code": "SCU 523693.19",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523693.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523693.19。原表显示栏为液压系统。收到第 I 路选择控制阀外部控制故障报文。参考机具资料；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V028",
+      "code": "SCU 523694.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523694.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523694.02。原表显示栏为液压系统。第 II 路选择控制阀外部控制报文缺失。参考机具资料；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P448-V029",
+      "code": "SCU 523694.19",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523694.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523694.19。原表显示栏为液压系统。收到第 II 路选择控制阀外部控制故障报文。参考机具资料；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第448页，印刷第130-31页，印刷页脚 PN=442。 KB-JD-8X30-OMAR259985-A8-P448-V029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V001",
+      "code": "SCU 523785.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523785.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523785.01。原表显示栏为液压系统。激光机具的副刮土器失去激光信号。原表列核对激光调节、在较平坦地段运行。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V002",
+      "code": "SCU 523786.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523786.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523786.01。原表显示栏为液压系统。激光机具的主刮土器失去激光信号。原表列核对激光调节、在较平坦地段运行。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V003",
+      "code": "SCU 523786.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523786.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523786.03。原表显示栏为液压系统。第 I 至 IV 路选择控制阀远程位置传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V004",
+      "code": "SCU 523786.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523786.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523786.04。原表显示栏为液压系统。第 I 至 IV 路选择控制阀远程位置传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V005",
+      "code": "SCU 523786.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523786.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523786.07。原表显示栏为液压系统。第 I 至 IV 路选择控制阀的 1 号远程位置传感器故障或响应异常。原表列确认选择控制阀软管接对且未接反，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V006",
+      "code": "SCU 523787.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523787.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523787.03。原表显示栏为液压系统。SCU 开关控制电源电压异常，涉及第 III、IV 路选择控制阀电磁阀。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚，并检查 F30 熔丝。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V007",
+      "code": "SCU 523787.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523787.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523787.04。原表显示栏为液压系统。SCU 开关控制电源电压异常，涉及第 III、IV 路选择控制阀电磁阀。目视检查蓄电池、交流发电机周围有无损伤或杂物积聚，并检查 F30 熔丝。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V008",
+      "code": "SCU 523788.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523788.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523788.02。原表显示栏为液压系统。自上电后液压选装配置发生变化。参考机具资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V009",
+      "code": "SCU 523788.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523788.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523788.14。原表显示栏为液压系统。未断开连接时液压选装配置发生变化。参考机具资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V010",
+      "code": "SCU 523788.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523788.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523788.31。原表显示栏为液压系统。液压选装配置无效。原表说明机具 EHDC 在钥匙 ON 时断开，并给出 ON 位置复连机具的恢复条件，同时强调断开前始终先把钥匙转到 OFF。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V011",
+      "code": "SCU 523923.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523923.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523923.31。原表显示栏为液压系统。第 I 路选择控制阀控制杆指令缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V012",
+      "code": "SCU 523932.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523932.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523932.05。原表显示栏为液压系统。第 IV 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V013",
+      "code": "SCU 523932.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523932.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523932.06。原表显示栏为液压系统。第 IV 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V014",
+      "code": "SCU 523933.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523933.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523933.05。原表显示栏为液压系统。第 III 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V015",
+      "code": "SCU 523933.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523933.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523933.06。原表显示栏为液压系统。第 III 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V016",
+      "code": "SCU 523934.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523934.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523934.05。原表显示栏为液压系统。第 II 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V017",
+      "code": "SCU 523934.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523934.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523934.06。原表显示栏为液压系统。第 II 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V018",
+      "code": "SCU 523935.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523935.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523935.05。原表显示栏为液压系统。第 I 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V019",
+      "code": "SCU 523935.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523935.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523935.06。原表显示栏为液压系统。第 I 路选择控制阀伸出阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V020",
+      "code": "SCU 523938.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523938.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523938.05。原表显示栏为液压系统。第 IV 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V021",
+      "code": "SCU 523938.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523938.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523938.06。原表显示栏为液压系统。第 IV 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V022",
+      "code": "SCU 523939.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523939.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523939.05。原表显示栏为液压系统。第 III 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V023",
+      "code": "SCU 523939.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523939.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523939.06。原表显示栏为液压系统。第 III 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V024",
+      "code": "SCU 523940.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523940.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523940.05。原表显示栏为液压系统。第 II 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V025",
+      "code": "SCU 523940.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523940.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523940.06。原表显示栏为液压系统。第 II 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V026",
+      "code": "SCU 523941.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523941.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523941.05。原表显示栏为液压系统。第 I 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V027",
+      "code": "SCU 523941.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523941.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523941.06。原表显示栏为液压系统。第 I 路选择控制阀回缩阀电磁阀电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V028",
+      "code": "SCU 523944.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523944.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523944.31。原表显示栏为第 IV 路选择控制阀已启用。第 IV 路选择控制阀启用时驾驶员离位。查原册液压系统与选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V029",
+      "code": "SCU 523945.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523945.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523945.31。原表显示栏为第 III 路选择控制阀已启用。第 III 路选择控制阀启用时驾驶员离位。查原册液压系统与选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P449-V030",
+      "code": "SCU 523946.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523946.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523946.31。原表显示栏为第 II 路选择控制阀已启用。第 II 路选择控制阀启用时驾驶员离位。查原册液压系统与选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 仅引用实机配装的 SCU 液压控制器与附件对应条目。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第449页，印刷第130-32页，印刷页脚 PN=443。 KB-JD-8X30-OMAR259985-A8-P449-V030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-001",
+      "code": "SCU 523947.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 523947.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 523947.31。原表显示栏为第 I 路选择控制阀已启用。第 I 路选择控制阀 SCV 启用时驾驶员离开座椅，原表指向液压和选择控制阀章节的驾驶员在位传感器。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 523947.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-002",
+      "code": "SCU 524015.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524015.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524015.02。原表显示栏为液压系统。第 III 路 SCV 外部控制报文缺失 10 秒。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524015.02，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-003",
+      "code": "SCU 524015.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524015.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524015.09。原表显示栏为通信系统。第 III 路 SCV 外部控制报文缺失 1 秒。原表指向所用机具的资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524015.09，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-004",
+      "code": "SCU 524015.19",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524015.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524015.19。原表显示栏为液压系统。收到第 III 路 SCV 外部控制故障报文。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524015.19，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-005",
+      "code": "SCU 524016.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524016.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524016.03。原表显示栏为液压系统。SCU 经开关控制的供电电压异常，关联第 I、II 路 SCV 电磁阀。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物、核对保险丝 F30，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524016.03，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-006",
+      "code": "SCU 524016.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524016.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524016.04。原表显示栏为液压系统。SCU 经开关控制的供电电压异常，关联第 I、II 路 SCV 电磁阀。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物、核对保险丝 F30，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524016.04，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-007",
+      "code": "SCU 524038.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524038.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524038.02。原表显示栏为液压系统。第 IV 路 SCV 外部控制报文缺失 10 秒。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524038.02，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-008",
+      "code": "SCU 524038.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524038.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524038.09。原表显示栏为通信系统。第 IV 路 SCV 外部控制报文缺失 1 秒。原表指向所用机具的资料。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524038.09，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-009",
+      "code": "SCU 524038.19",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524038.19，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524038.19。原表显示栏为液压系统。收到第 IV 路 SCV 外部操纵杆故障报文。原表要求查所用机具资料，报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524038.19，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-010",
+      "code": "SCU 524103.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524103.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524103.31。原表显示栏为液压系统。缺少第 IV 路 SCV 操纵杆指令，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524103.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-011",
+      "code": "SCU 524104.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524104.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524104.31。原表显示栏为液压系统。缺少第 III 路 SCV 操纵杆指令，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524104.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P450-012",
+      "code": "SCU 524105.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SCU 524105.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SCU 524105.31。原表显示栏为液压系统。缺少第 II 路 SCV 操纵杆指令，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限与原册 Deluxe Hydraulic Control Unit（豪华液压控制单元）章节相符的实车配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第450页，印刷第130-33页，原印报码 SCU 524105.31，页脚 PN=444。 KB-JD-8X30-OMAR259985-A8-P450-012"
+    }
+  ],
+  "index_errors": 0,
+  "regression_checks": 54,
+  "dedup": "按原件的控制器、报码与印次核对。第 450 页 12 条原页引用沿用此前正式编号。"
+}
