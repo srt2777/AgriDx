@@ -1,0 +1,3268 @@
+{
+  "independent_new": 11,
+  "alternate_citations": 56,
+  "source_code_occurrences": 67,
+  "documentary_notes": 2,
+  "fully_split_pages": 2,
+  "resulting_formal": 88372,
+  "resulting_sources": 499,
+  "page_proof": {
+    "347": {
+      "physical_page": 347,
+      "printed_page": "130-13",
+      "printed_pn": 347,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "3e958885d2b376f5cd4f91c293a199afa5aa39d57dfaf50353b3ec996ccf594f",
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P347-E001",
+        "KB-JD-8X30-OMAR287594-A9-P347-E002",
+        "KB-JD-8X30-OMAR287594-A9-P347-E003",
+        "KB-JD-8X30-OMAR287594-A9-P347-E004",
+        "KB-JD-8X30-OMAR287594-A9-P347-E005",
+        "KB-JD-8X30-OMAR287594-A9-P347-E006",
+        "KB-JD-8X30-OMAR287594-A9-P347-E007"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU028",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU029",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU030",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU031",
+        "KB-JD-8X30-OMAR259985-A8-P434-ECU032",
+        "KB-JD-8X30-OMAR259985-A8-P435-001",
+        "KB-JD-8X30-OMAR259985-A8-P435-002",
+        "KB-JD-8X30-OMAR259985-A8-P435-003",
+        "KB-JD-8X30-OMAR259985-A8-P435-004",
+        "KB-JD-8X30-OMAR259985-A8-P435-005",
+        "KB-JD-8X30-OMAR259985-A8-P435-006",
+        "KB-JD-8X30-OMAR259985-A8-P435-007",
+        "KB-JD-8X30-OMAR259985-A8-P435-008",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU001",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU002",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU003",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU004",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU005",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU006",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU007",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU008",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU009",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU010",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU011",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU012",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU013",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU014",
+        "KB-JD-8X30-OMAR259985-A8-P435-009",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU015",
+        "KB-JD-8X30-OMAR259985-A8-P435-ECU016"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU028",
+          "code": "ECU 1180.00",
+          "raw": "ECU 001180.00",
+          "verified_rows": [
+            {
+              "raw": "ECU 001180.00",
+              "raw_cell": "ECU 001180.00 ECU 001209.02",
+              "display": "Engine System",
+              "solution": "Exhaust Pressure Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "fae3bff9e3b11993925963fd6dd60d1e724a77a9ac2381c93b0340d1144a2b8c",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  91.6850700378418,
+                  135.38481903076172,
+                  112.35510635375977
+                ],
+                [
+                  135.38481903076172,
+                  91.6850700378418,
+                  256.5293884277344,
+                  112.35510635375977
+                ],
+                [
+                  256.5293884277344,
+                  91.6850700378418,
+                  570.5328063964844,
+                  112.35510635375977
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P434-ECU028"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU029",
+          "code": "ECU 1209.02",
+          "raw": "ECU 001209.02",
+          "verified_rows": [
+            {
+              "raw": "ECU 001209.02",
+              "raw_cell": "ECU 001180.00 ECU 001209.02",
+              "display": "Engine System",
+              "solution": "Exhaust Pressure Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "fae3bff9e3b11993925963fd6dd60d1e724a77a9ac2381c93b0340d1144a2b8c",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  91.6850700378418,
+                  135.38481903076172,
+                  112.35510635375977
+                ],
+                [
+                  135.38481903076172,
+                  91.6850700378418,
+                  256.5293884277344,
+                  112.35510635375977
+                ],
+                [
+                  256.5293884277344,
+                  91.6850700378418,
+                  570.5328063964844,
+                  112.35510635375977
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P434-ECU029"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU030",
+          "code": "ECU 1180.16",
+          "raw": "ECU 001180.16",
+          "verified_rows": [
+            {
+              "raw": "ECU 001180.16",
+              "raw_cell": "ECU 001180.16",
+              "display": "Engine System",
+              "solution": "Exhaust Temperature High. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8e5c911bc9821a322716fdf373fd48a425375d2659a9e7c8def2555c93cba537",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  112.35510635375977,
+                  135.38481903076172,
+                  124.50746536254883
+                ],
+                [
+                  135.38481903076172,
+                  112.35510635375977,
+                  256.5293884277344,
+                  124.50746536254883
+                ],
+                [
+                  256.5293884277344,
+                  112.35510635375977,
+                  570.5328063964844,
+                  124.50746536254883
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P434-ECU030"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU031",
+          "code": "ECU 1209.03",
+          "raw": "ECU 001209.03",
+          "verified_rows": [
+            {
+              "raw": "ECU 001209.03",
+              "raw_cell": "ECU 001209.03 ECU 001209.04",
+              "display": "Engine System",
+              "solution": "Exhaust Pressure Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "172c04778f178edbf3c18e4a1c0f77d088d4d54ad0fdbd49be3ea6c9e484c6a1",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  124.50746536254883,
+                  135.38481903076172,
+                  145.17845153808594
+                ],
+                [
+                  135.38481903076172,
+                  124.50746536254883,
+                  256.5293884277344,
+                  145.17845153808594
+                ],
+                [
+                  256.5293884277344,
+                  124.50746536254883,
+                  570.5328063964844,
+                  145.17845153808594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P434-ECU031"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P434-ECU032",
+          "code": "ECU 1209.04",
+          "raw": "ECU 001209.04",
+          "verified_rows": [
+            {
+              "raw": "ECU 001209.04",
+              "raw_cell": "ECU 001209.03 ECU 001209.04",
+              "display": "Engine System",
+              "solution": "Exhaust Pressure Sensor Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "172c04778f178edbf3c18e4a1c0f77d088d4d54ad0fdbd49be3ea6c9e484c6a1",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  124.50746536254883,
+                  135.38481903076172,
+                  145.17845153808594
+                ],
+                [
+                  135.38481903076172,
+                  124.50746536254883,
+                  256.5293884277344,
+                  145.17845153808594
+                ],
+                [
+                  256.5293884277344,
+                  124.50746536254883,
+                  570.5328063964844,
+                  145.17845153808594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P434-ECU032"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-001",
+          "code": "ECU 1347.03",
+          "raw": "ECU 001347.03",
+          "verified_rows": [
+            {
+              "raw": "ECU 001347.03",
+              "raw_cell": "ECU 001347.03",
+              "display": "Engine System",
+              "solution": "Pump Return Shorted High. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "ed9d8ef6ba0f4f49ded40eb46251ed612fbd933e587d4219d510d69d22e122da",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  145.17845153808594,
+                  135.38481903076172,
+                  157.33080291748047
+                ],
+                [
+                  135.38481903076172,
+                  145.17845153808594,
+                  256.5293884277344,
+                  157.33080291748047
+                ],
+                [
+                  256.5293884277344,
+                  145.17845153808594,
+                  570.5328063964844,
+                  157.33080291748047
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-001"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-002",
+          "code": "ECU 1347.05",
+          "raw": "ECU 001347.05",
+          "verified_rows": [
+            {
+              "raw": "ECU 001347.05",
+              "raw_cell": "ECU 001347.05",
+              "display": "Engine System",
+              "solution": "Fuel Pump Control Valve 1 Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8eed4fac7e398f4cf4d3aa6d3e16693945bf7c61870dfed04902ace7637f49f7",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  157.33080291748047,
+                  135.38481903076172,
+                  169.48316955566406
+                ],
+                [
+                  135.38481903076172,
+                  157.33080291748047,
+                  256.5293884277344,
+                  169.48316955566406
+                ],
+                [
+                  256.5293884277344,
+                  157.33080291748047,
+                  570.5328063964844,
+                  169.48316955566406
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-002"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-003",
+          "code": "ECU 1347.07",
+          "raw": "ECU 001347.07",
+          "verified_rows": [
+            {
+              "raw": "ECU 001347.07",
+              "raw_cell": "ECU 001347.07",
+              "display": "Engine System",
+              "solution": "Fuel Rail Pressure Control Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "6ceddf3488d022b8c97420e855b4c019ff4cd83b574857c471097588024b1401",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  169.48316955566406,
+                  135.38481903076172,
+                  181.63552856445312
+                ],
+                [
+                  135.38481903076172,
+                  169.48316955566406,
+                  256.5293884277344,
+                  181.63552856445312
+                ],
+                [
+                  256.5293884277344,
+                  169.48316955566406,
+                  570.5328063964844,
+                  181.63552856445312
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-003"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-004",
+          "code": "ECU 1568.02",
+          "raw": "ECU 001568.02",
+          "verified_rows": [
+            {
+              "raw": "ECU 001568.02",
+              "raw_cell": "ECU 001568.02",
+              "display": "Engine System",
+              "solution": "Torque Curve Selection Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "e53e60cc0ea862b4c7e40d1b8ee447e256b269fcd2fa4cbf300988097f1eb51b",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  181.63552856445312,
+                  135.38481903076172,
+                  193.7878875732422
+                ],
+                [
+                  135.38481903076172,
+                  181.63552856445312,
+                  256.5293884277344,
+                  193.7878875732422
+                ],
+                [
+                  256.5293884277344,
+                  181.63552856445312,
+                  570.5328063964844,
+                  193.7878875732422
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-004"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-005",
+          "code": "ECU 1569.31",
+          "raw": "ECU 001569.31",
+          "verified_rows": [
+            {
+              "raw": "ECU 001569.31",
+              "raw_cell": "ECU 001569.31",
+              "display": "Engine Power Derated",
+              "solution": "Fuel Derate. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "1f0d5b9367a0847a06c54715c81abb691b978d341f011e5e632986ece8e24094",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  193.7878875732422,
+                  135.38481903076172,
+                  205.94025421142578
+                ],
+                [
+                  135.38481903076172,
+                  193.7878875732422,
+                  256.5293884277344,
+                  205.94025421142578
+                ],
+                [
+                  256.5293884277344,
+                  193.7878875732422,
+                  570.5328063964844,
+                  205.94025421142578
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-005"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-006",
+          "code": "ECU 1639.01",
+          "raw": "ECU 001639.01",
+          "verified_rows": [
+            {
+              "raw": "ECU 001639.01",
+              "raw_cell": "ECU 001639.01",
+              "display": "Fan System",
+              "solution": "Fan Speed Signal Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "a32909fbed883babd4f5ecceb25f3454b3f58eb8da8cf565aa892fdb755a9259",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  205.94025421142578,
+                  135.38481903076172,
+                  218.0926055908203
+                ],
+                [
+                  135.38481903076172,
+                  205.94025421142578,
+                  256.5293884277344,
+                  218.0926055908203
+                ],
+                [
+                  256.5293884277344,
+                  205.94025421142578,
+                  570.5328063964844,
+                  218.0926055908203
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-006"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-007",
+          "code": "ECU 1639.16",
+          "raw": "ECU 001639.16",
+          "verified_rows": [
+            {
+              "raw": "ECU 001639.16",
+              "raw_cell": "ECU 001639.16",
+              "display": "Fan Speed High",
+              "solution": "Fan Speed Higher Than Expected. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "ae5f4e0b8157528c1b5095070c278d558298f4e655d92d2086432bc90b0f6fde",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  218.0926055908203,
+                  135.38481903076172,
+                  230.2449722290039
+                ],
+                [
+                  135.38481903076172,
+                  218.0926055908203,
+                  256.5293884277344,
+                  230.2449722290039
+                ],
+                [
+                  256.5293884277344,
+                  218.0926055908203,
+                  570.5328063964844,
+                  230.2449722290039
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-007"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-008",
+          "code": "ECU 1639.18",
+          "raw": "ECU 001639.18",
+          "verified_rows": [
+            {
+              "raw": "ECU 001639.18",
+              "raw_cell": "ECU 001639.18",
+              "display": "Fan Speed Low",
+              "solution": "Fan Speed Lower Than Expected. Make sure bleed screw under fan drive is fully closed. See General Maintenance and Inspection section. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "db81545c5cc927a19534d11d257f114de4d7c35e8c226ae0d0831b71963370cc",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  230.2449722290039,
+                  135.38481903076172,
+                  259.4336242675781
+                ],
+                [
+                  135.38481903076172,
+                  230.2449722290039,
+                  256.5293884277344,
+                  259.4336242675781
+                ],
+                [
+                  256.5293884277344,
+                  230.2449722290039,
+                  570.5328063964844,
+                  259.4336242675781
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-008"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU001",
+          "code": "ECU 2005.09",
+          "raw": "ECU 002005.09",
+          "verified_rows": [
+            {
+              "raw": "ECU 002005.09",
+              "raw_cell": "ECU 002005.09",
+              "display": "Communication System",
+              "solution": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "ae6ee17a6ab67393e63d4ce38f783de05626f337e9159f534788a7d683e5e84d",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  259.4336242675781,
+                  135.38481903076172,
+                  271.5859832763672
+                ],
+                [
+                  135.38481903076172,
+                  259.4336242675781,
+                  256.5293884277344,
+                  271.5859832763672
+                ],
+                [
+                  256.5293884277344,
+                  259.4336242675781,
+                  570.5328063964844,
+                  271.5859832763672
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU001"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E002",
+          "code": "ECU 2005.19",
+          "raw": "ECU 002005.19",
+          "verified_rows": [
+            {
+              "raw": "ECU 002005.19",
+              "raw_cell": "ECU 00200514 ECU 002005.19",
+              "display": "Communication Error",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8437df79728cc7c2f6c7d171c9e1f3fa87458cddccb22be36f60811ebb3056fa",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  271.5859832763672,
+                  135.38481903076172,
+                  292.2560119628906
+                ],
+                [
+                  135.38481903076172,
+                  271.5859832763672,
+                  256.5293884277344,
+                  292.2560119628906
+                ],
+                [
+                  256.5293884277344,
+                  271.5859832763672,
+                  570.5328063964844,
+                  292.2560119628906
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU002",
+          "code": "ECU 2030.09",
+          "raw": "ECU 002030.09",
+          "verified_rows": [
+            {
+              "raw": "ECU 002030.09",
+              "raw_cell": "ECU 002030.09",
+              "display": "Communication System",
+              "solution": "CAB Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "dca7118e83032754281ea6af5c3f3a025d534a8bb842f6aff385ffa77936e46b",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  292.2560119628906,
+                  135.38481903076172,
+                  304.40838623046875
+                ],
+                [
+                  135.38481903076172,
+                  292.2560119628906,
+                  256.5293884277344,
+                  304.40838623046875
+                ],
+                [
+                  256.5293884277344,
+                  292.2560119628906,
+                  570.5328063964844,
+                  304.40838623046875
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU002"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU003",
+          "code": "ECU 2071.09",
+          "raw": "ECU 002071.09",
+          "verified_rows": [
+            {
+              "raw": "ECU 002071.09",
+              "raw_cell": "ECU 002071.09",
+              "display": "Communication System",
+              "solution": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "955f03e8f1459d7ae2dd944248af54c98b7c8cfea61d7c878132392ea8965b86",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  304.40838623046875,
+                  135.38481903076172,
+                  316.5616912841797
+                ],
+                [
+                  135.38481903076172,
+                  304.40838623046875,
+                  256.5293884277344,
+                  316.5616912841797
+                ],
+                [
+                  256.5293884277344,
+                  304.40838623046875,
+                  570.5328063964844,
+                  316.5616912841797
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU003"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU004",
+          "code": "ECU 2630.00",
+          "raw": "ECU 002630.00",
+          "verified_rows": [
+            {
+              "raw": "ECU 002630.00",
+              "raw_cell": "ECU 002630.00 ECU 002630.15 ECU 002630.16",
+              "display": "Engine System",
+              "solution": "Charge Air Outlet Temperature Higher than Expected. Have your John Deere dealer repair immediately.",
+              "row_sha256": "c51a54c5f4ce3086a99cc85d23848ec9eb2bea0a2df2ca9cc59245b788882577",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  316.5616912841797,
+                  135.38481903076172,
+                  345.74937438964844
+                ],
+                [
+                  135.38481903076172,
+                  316.5616912841797,
+                  256.5293884277344,
+                  345.74937438964844
+                ],
+                [
+                  256.5293884277344,
+                  316.5616912841797,
+                  570.5328063964844,
+                  345.74937438964844
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU004"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU005",
+          "code": "ECU 2630.15",
+          "raw": "ECU 002630.15",
+          "verified_rows": [
+            {
+              "raw": "ECU 002630.15",
+              "raw_cell": "ECU 002630.00 ECU 002630.15 ECU 002630.16",
+              "display": "Engine System",
+              "solution": "Charge Air Outlet Temperature Higher than Expected. Have your John Deere dealer repair immediately.",
+              "row_sha256": "c51a54c5f4ce3086a99cc85d23848ec9eb2bea0a2df2ca9cc59245b788882577",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  316.5616912841797,
+                  135.38481903076172,
+                  345.74937438964844
+                ],
+                [
+                  135.38481903076172,
+                  316.5616912841797,
+                  256.5293884277344,
+                  345.74937438964844
+                ],
+                [
+                  256.5293884277344,
+                  316.5616912841797,
+                  570.5328063964844,
+                  345.74937438964844
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU005"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU006",
+          "code": "ECU 2630.16",
+          "raw": "ECU 002630.16",
+          "verified_rows": [
+            {
+              "raw": "ECU 002630.16",
+              "raw_cell": "ECU 002630.00 ECU 002630.15 ECU 002630.16",
+              "display": "Engine System",
+              "solution": "Charge Air Outlet Temperature Higher than Expected. Have your John Deere dealer repair immediately.",
+              "row_sha256": "c51a54c5f4ce3086a99cc85d23848ec9eb2bea0a2df2ca9cc59245b788882577",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  316.5616912841797,
+                  135.38481903076172,
+                  345.74937438964844
+                ],
+                [
+                  135.38481903076172,
+                  316.5616912841797,
+                  256.5293884277344,
+                  345.74937438964844
+                ],
+                [
+                  256.5293884277344,
+                  316.5616912841797,
+                  570.5328063964844,
+                  345.74937438964844
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU006"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E003",
+          "code": "ECU 2659.02",
+          "raw": "ECU 002659.02",
+          "verified_rows": [
+            {
+              "raw": "ECU 002659.02",
+              "raw_cell": "ECU 002659.02 ECU 002659.15 ECU 002659.17",
+              "display": "EGR Mass Flow Rate",
+              "solution": "Have your John Deere dealer repair immediately.",
+              "row_sha256": "ae7d6d8dd150b348375b9c638ead2a694c17e18ae6a35eae76526d525ad4d7bd",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  345.74937438964844,
+                  135.38481903076172,
+                  374.9380340576172
+                ],
+                [
+                  135.38481903076172,
+                  345.74937438964844,
+                  256.5293884277344,
+                  374.9380340576172
+                ],
+                [
+                  256.5293884277344,
+                  345.74937438964844,
+                  570.5328063964844,
+                  374.9380340576172
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E004",
+          "code": "ECU 2659.15",
+          "raw": "ECU 002659.15",
+          "verified_rows": [
+            {
+              "raw": "ECU 002659.15",
+              "raw_cell": "ECU 002659.02 ECU 002659.15 ECU 002659.17",
+              "display": "EGR Mass Flow Rate",
+              "solution": "Have your John Deere dealer repair immediately.",
+              "row_sha256": "ae7d6d8dd150b348375b9c638ead2a694c17e18ae6a35eae76526d525ad4d7bd",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  345.74937438964844,
+                  135.38481903076172,
+                  374.9380340576172
+                ],
+                [
+                  135.38481903076172,
+                  345.74937438964844,
+                  256.5293884277344,
+                  374.9380340576172
+                ],
+                [
+                  256.5293884277344,
+                  345.74937438964844,
+                  570.5328063964844,
+                  374.9380340576172
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E005",
+          "code": "ECU 2659.17",
+          "raw": "ECU 002659.17",
+          "verified_rows": [
+            {
+              "raw": "ECU 002659.17",
+              "raw_cell": "ECU 002659.02 ECU 002659.15 ECU 002659.17",
+              "display": "EGR Mass Flow Rate",
+              "solution": "Have your John Deere dealer repair immediately.",
+              "row_sha256": "ae7d6d8dd150b348375b9c638ead2a694c17e18ae6a35eae76526d525ad4d7bd",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  345.74937438964844,
+                  135.38481903076172,
+                  374.9380340576172
+                ],
+                [
+                  135.38481903076172,
+                  345.74937438964844,
+                  256.5293884277344,
+                  374.9380340576172
+                ],
+                [
+                  256.5293884277344,
+                  345.74937438964844,
+                  570.5328063964844,
+                  374.9380340576172
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU007",
+          "code": "ECU 2630.03",
+          "raw": "ECU 002630.03",
+          "verified_rows": [
+            {
+              "raw": "ECU 002630.03",
+              "raw_cell": "ECU 002630.03 ECU 002630.04",
+              "display": "Engine System",
+              "solution": "Charge Air Outlet Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "a7c2e52db3681424c516802721efceba37d5ec39a37e23f47ecf6405c156b407",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  374.9380340576172,
+                  135.38481903076172,
+                  395.6080780029297
+                ],
+                [
+                  135.38481903076172,
+                  374.9380340576172,
+                  256.5293884277344,
+                  395.6080780029297
+                ],
+                [
+                  256.5293884277344,
+                  374.9380340576172,
+                  570.5328063964844,
+                  395.6080780029297
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU007"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU008",
+          "code": "ECU 2630.04",
+          "raw": "ECU 002630.04",
+          "verified_rows": [
+            {
+              "raw": "ECU 002630.04",
+              "raw_cell": "ECU 002630.03 ECU 002630.04",
+              "display": "Engine System",
+              "solution": "Charge Air Outlet Temperature Input Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "a7c2e52db3681424c516802721efceba37d5ec39a37e23f47ecf6405c156b407",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  374.9380340576172,
+                  135.38481903076172,
+                  395.6080780029297
+                ],
+                [
+                  135.38481903076172,
+                  374.9380340576172,
+                  256.5293884277344,
+                  395.6080780029297
+                ],
+                [
+                  256.5293884277344,
+                  374.9380340576172,
+                  570.5328063964844,
+                  395.6080780029297
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU008"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU009",
+          "code": "ECU 2790.16",
+          "raw": "ECU 002790.16",
+          "verified_rows": [
+            {
+              "raw": "ECU 002790.16",
+              "raw_cell": "ECU 002790.16",
+              "display": "Engine System",
+              "solution": "Compressor Outlet Temperature High. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "bb5aa0c48d4e456ab5227071acfe0238348e906ca8977c9734387ebefb2ef575",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  395.6080780029297,
+                  135.38481903076172,
+                  416.279052734375
+                ],
+                [
+                  135.38481903076172,
+                  395.6080780029297,
+                  256.5293884277344,
+                  416.279052734375
+                ],
+                [
+                  256.5293884277344,
+                  395.6080780029297,
+                  570.5328063964844,
+                  416.279052734375
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU009"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU010",
+          "code": "ECU 2791.02",
+          "raw": "ECU 002791.02",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.02",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU010"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU011",
+          "code": "ECU 2791.03",
+          "raw": "ECU 002791.03",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.03",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU011"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU012",
+          "code": "ECU 2791.04",
+          "raw": "ECU 002791.04",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.04",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU012"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU013",
+          "code": "ECU 2791.07",
+          "raw": "ECU 002791.07",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.07",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU013"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU014",
+          "code": "ECU 2791.13",
+          "raw": "ECU 002791.13",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.13",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU014"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-009",
+          "code": "ECU 2791.14",
+          "raw": "ECU 002791.14",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.14",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-009"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU015",
+          "code": "ECU 2791.31",
+          "raw": "ECU 002791.31",
+          "verified_rows": [
+            {
+              "raw": "ECU 002791.31",
+              "raw_cell": "ECU 002791.02 ECU 002791.03 ECU 002791.04 ECU 002791.07 ECU 002791.13 ECU 002791.14 ECU 002791.31",
+              "display": "Engine System",
+              "solution": "EGR Valve Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "4d1b1baf8fb8c2f826a8fe89ef0c93c27b1af76d60a63f6a8960b8f4f4dcfdda",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  416.279052734375,
+                  135.38481903076172,
+                  479.5393524169922
+                ],
+                [
+                  135.38481903076172,
+                  416.279052734375,
+                  256.5293884277344,
+                  479.5393524169922
+                ],
+                [
+                  256.5293884277344,
+                  416.279052734375,
+                  570.5328063964844,
+                  479.5393524169922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU015"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P435-ECU016",
+          "code": "ECU 2795.07",
+          "raw": "ECU 002795.07",
+          "verified_rows": [
+            {
+              "raw": "ECU 002795.07",
+              "raw_cell": "ECU 002795.07",
+              "display": "Engine System",
+              "solution": "Variable Geometry Turbo Control Error. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "c13dc633738e613467acff53c8b6424ac42f45e114d01cef985c285501ed8c0f",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  479.5393524169922,
+                  135.38481903076172,
+                  500.2103271484375
+                ],
+                [
+                  135.38481903076172,
+                  479.5393524169922,
+                  256.5293884277344,
+                  500.2103271484375
+                ],
+                [
+                  256.5293884277344,
+                  479.5393524169922,
+                  570.5328063964844,
+                  500.2103271484375
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P435-ECU016"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E006",
+          "code": "ECU 3509.03",
+          "raw": "ECU 003509.03",
+          "verified_rows": [
+            {
+              "raw": "ECU 003509.03",
+              "raw_cell": "ECU 003509.03 ECU 003509.04",
+              "display": "Sensor Supply #1 Voltage Out Of Range",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "6572e6e138ba9678671c90784bf16a416d71cecdeb166b5859ee9e6f9aff0af4",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  500.2103271484375,
+                  135.38481903076172,
+                  520.8803405761719
+                ],
+                [
+                  135.38481903076172,
+                  500.2103271484375,
+                  256.5293884277344,
+                  520.8803405761719
+                ],
+                [
+                  256.5293884277344,
+                  500.2103271484375,
+                  570.5328063964844,
+                  520.8803405761719
+                ]
+              ],
+              "existing": []
+            },
+            {
+              "raw": "ECU 003509.03",
+              "raw_cell": "ECU 003509.03 ECU 003509.04",
+              "display": "Sensor Supply #2 Voltage Out Of Range",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "0e0793162d189bea4ad2af2cedd347e2b02b8c63c36393fec365871e9099796a",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  520.8803405761719,
+                  135.38481903076172,
+                  541.5513305664062
+                ],
+                [
+                  135.38481903076172,
+                  520.8803405761719,
+                  256.5293884277344,
+                  541.5513305664062
+                ],
+                [
+                  256.5293884277344,
+                  520.8803405761719,
+                  570.5328063964844,
+                  541.5513305664062
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E007",
+          "code": "ECU 3509.04",
+          "raw": "ECU 003509.04",
+          "verified_rows": [
+            {
+              "raw": "ECU 003509.04",
+              "raw_cell": "ECU 003509.03 ECU 003509.04",
+              "display": "Sensor Supply #1 Voltage Out Of Range",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "6572e6e138ba9678671c90784bf16a416d71cecdeb166b5859ee9e6f9aff0af4",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  500.2103271484375,
+                  135.38481903076172,
+                  520.8803405761719
+                ],
+                [
+                  135.38481903076172,
+                  500.2103271484375,
+                  256.5293884277344,
+                  520.8803405761719
+                ],
+                [
+                  256.5293884277344,
+                  500.2103271484375,
+                  570.5328063964844,
+                  520.8803405761719
+                ]
+              ],
+              "existing": []
+            },
+            {
+              "raw": "ECU 003509.04",
+              "raw_cell": "ECU 003509.03 ECU 003509.04",
+              "display": "Sensor Supply #2 Voltage Out Of Range",
+              "solution": "Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "0e0793162d189bea4ad2af2cedd347e2b02b8c63c36393fec365871e9099796a",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  520.8803405761719,
+                  135.38481903076172,
+                  541.5513305664062
+                ],
+                [
+                  135.38481903076172,
+                  520.8803405761719,
+                  256.5293884277344,
+                  541.5513305664062
+                ],
+                [
+                  256.5293884277344,
+                  520.8803405761719,
+                  570.5328063964844,
+                  541.5513305664062
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        }
+      ],
+      "documentary_notes": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P347-E001",
+          "original": "ECU 00200514",
+          "co_printed": "ECU 002005.19",
+          "raster_sha256": "8437df79728cc7c2f6c7d171c9e1f3fa87458cddccb22be36f60811ebb3056fa",
+          "title": "ECU 00200514 原印缺少点号的报码记法",
+          "answer": "A9 物理第347页报码栏原印 ECU 00200514，同一格还印有 ECU 002005.19。前一个字符串缺少点号，应按原书保留并与实机显示及厂方资料核对。",
+          "component": "engine",
+          "terms": "00200514＋原印、打错、点号、怎么写、怎么看",
+          "question": "这本手册的 ECU 00200514 原印是否缺点号？",
+          "kind": "资料核验"
+        }
+      ],
+      "fully_split": true
+    },
+    "350": {
+      "physical_page": 350,
+      "printed_page": "130-16",
+      "printed_pn": 350,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "5904d6c4c925b5fed4163c382c51b2a4b74a25875904f5910b7d5424643c6a7e",
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P350-E001",
+        "KB-JD-8X30-OMAR287594-A9-P350-E002",
+        "KB-JD-8X30-OMAR287594-A9-P350-E003",
+        "KB-JD-8X30-OMAR287594-A9-P350-E004"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P438-T001",
+        "KB-JD-8X30-OMAR259985-A8-P438-T002",
+        "KB-JD-8X30-OMAR259985-A8-P438-T003",
+        "KB-JD-8X30-OMAR259985-A8-P438-T004",
+        "KB-JD-8X30-OMAR259985-A8-P438-T005",
+        "KB-JD-8X30-OMAR259985-A8-P438-T006",
+        "KB-JD-8X30-OMAR259985-A8-P438-T007",
+        "KB-JD-8X30-OMAR259985-A8-P438-T008",
+        "KB-JD-8X30-OMAR259985-A8-P438-T009",
+        "KB-JD-8X30-OMAR259985-A8-P438-T010",
+        "KB-JD-8X30-OMAR259985-A8-P438-T011",
+        "KB-JD-8X30-OMAR259985-A8-P438-T012",
+        "KB-JD-8X30-OMAR259985-A8-P438-T013",
+        "KB-JD-8X30-OMAR259985-A8-P438-T014",
+        "KB-JD-8X30-OMAR259985-A8-P438-T015",
+        "KB-JD-8X30-OMAR259985-A8-P438-T016",
+        "KB-JD-8X30-OMAR259985-A8-P438-T018",
+        "KB-JD-8X30-OMAR259985-A8-P438-T019",
+        "KB-JD-8X30-OMAR259985-A8-P438-T020",
+        "KB-JD-8X30-OMAR259985-A8-P438-T021",
+        "KB-JD-8X30-OMAR259985-A8-P438-T022",
+        "KB-JD-8X30-OMAR259985-A8-P438-T023",
+        "KB-JD-8X30-OMAR259985-A8-P438-T024",
+        "KB-JD-8X30-OMAR259985-A8-P438-T025",
+        "KB-JD-8X30-OMAR259985-A8-P439-001",
+        "KB-JD-8X30-OMAR259985-A8-P439-002"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T001",
+          "code": "ICU 237.02",
+          "raw": "ICU 000237.02",
+          "verified_rows": [
+            {
+              "raw": "ICU 000237.02",
+              "raw_cell": "ICU 000237.02 ICU 000237.14 ICU 000237.31",
+              "display": "Identification System",
+              "solution": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8028bb850156c9c18c97be78804c40b05af47d46da0449256c1d0cc0b8943105",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  125.68165969848633,
+                  103.04217529296875,
+                  154.8703155517578
+                ],
+                [
+                  103.04217529296875,
+                  125.68165969848633,
+                  223.96063232421875,
+                  154.8703155517578
+                ],
+                [
+                  223.96063232421875,
+                  125.68165969848633,
+                  537.376953125,
+                  154.8703155517578
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T001"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T002",
+          "code": "ICU 237.14",
+          "raw": "ICU 000237.14",
+          "verified_rows": [
+            {
+              "raw": "ICU 000237.14",
+              "raw_cell": "ICU 000237.02 ICU 000237.14 ICU 000237.31",
+              "display": "Identification System",
+              "solution": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8028bb850156c9c18c97be78804c40b05af47d46da0449256c1d0cc0b8943105",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  125.68165969848633,
+                  103.04217529296875,
+                  154.8703155517578
+                ],
+                [
+                  103.04217529296875,
+                  125.68165969848633,
+                  223.96063232421875,
+                  154.8703155517578
+                ],
+                [
+                  223.96063232421875,
+                  125.68165969848633,
+                  537.376953125,
+                  154.8703155517578
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T002"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T003",
+          "code": "ICU 237.31",
+          "raw": "ICU 000237.31",
+          "verified_rows": [
+            {
+              "raw": "ICU 000237.31",
+              "raw_cell": "ICU 000237.02 ICU 000237.14 ICU 000237.31",
+              "display": "Identification System",
+              "solution": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8028bb850156c9c18c97be78804c40b05af47d46da0449256c1d0cc0b8943105",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  125.68165969848633,
+                  103.04217529296875,
+                  154.8703155517578
+                ],
+                [
+                  103.04217529296875,
+                  125.68165969848633,
+                  223.96063232421875,
+                  154.8703155517578
+                ],
+                [
+                  223.96063232421875,
+                  125.68165969848633,
+                  537.376953125,
+                  154.8703155517578
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T003"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T004",
+          "code": "ICU 251.12",
+          "raw": "ICU 000251.12",
+          "verified_rows": [
+            {
+              "raw": "ICU 000251.12",
+              "raw_cell": "ICU 000251.12",
+              "display": "Electrical System",
+              "solution": "ICU Clock Fault. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "599ced6294f1d0f713477aa6224bec40469a974ddef118b8ba24d54b46466878",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  154.8703155517578,
+                  103.04217529296875,
+                  167.0226821899414
+                ],
+                [
+                  103.04217529296875,
+                  154.8703155517578,
+                  223.96063232421875,
+                  167.0226821899414
+                ],
+                [
+                  223.96063232421875,
+                  154.8703155517578,
+                  537.376953125,
+                  167.0226821899414
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T004"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T005",
+          "code": "ICU 628.12",
+          "raw": "ICU 000628.12",
+          "verified_rows": [
+            {
+              "raw": "ICU 000628.12",
+              "raw_cell": "ICU 000628.12",
+              "display": "Programming",
+              "solution": "ICU Programming. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "ac42f207996ec1656e624f56f059f2fb0045cc166120a06580aa56ad981d9c76",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  167.0226821899414,
+                  103.04217529296875,
+                  179.17503356933594
+                ],
+                [
+                  103.04217529296875,
+                  167.0226821899414,
+                  223.96063232421875,
+                  179.17503356933594
+                ],
+                [
+                  223.96063232421875,
+                  167.0226821899414,
+                  537.376953125,
+                  179.17503356933594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T005"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T006",
+          "code": "ICU 629.09",
+          "raw": "ICU 000629.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 000629.09",
+              "raw_cell": "ICU 000629.09",
+              "display": "Communication System",
+              "solution": "CPT Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "f1747d5997fb6129fa56e3f654e761c1f19c12ada8f19410ae92f0d37d60fe8f",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  179.17503356933594,
+                  103.04217529296875,
+                  191.32740020751953
+                ],
+                [
+                  103.04217529296875,
+                  179.17503356933594,
+                  223.96063232421875,
+                  191.32740020751953
+                ],
+                [
+                  223.96063232421875,
+                  179.17503356933594,
+                  537.376953125,
+                  191.32740020751953
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T006"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T007",
+          "code": "ICU 629.12",
+          "raw": "ICU 000629.12",
+          "verified_rows": [
+            {
+              "raw": "ICU 000629.12",
+              "raw_cell": "ICU 000629.12",
+              "display": "Electrical System",
+              "solution": "ICU Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "ead6ebfc0939910f13a3baf25520ebf10633ab38013d73b085e2d69752735d44",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  191.32740020751953,
+                  103.04217529296875,
+                  203.4797592163086
+                ],
+                [
+                  103.04217529296875,
+                  191.32740020751953,
+                  223.96063232421875,
+                  203.4797592163086
+                ],
+                [
+                  223.96063232421875,
+                  191.32740020751953,
+                  537.376953125,
+                  203.4797592163086
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T007"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T008",
+          "code": "ICU 630.02",
+          "raw": "ICU 000630.02",
+          "verified_rows": [
+            {
+              "raw": "ICU 000630.02",
+              "raw_cell": "ICU 000630.02",
+              "display": "Electrical System",
+              "solution": "ICU Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "060a2b6c14681d003b50a615d22c3265fda1f7fed9aeedfb15d6c4faa37c66a9",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  203.4797592163086,
+                  103.04217529296875,
+                  215.6321258544922
+                ],
+                [
+                  103.04217529296875,
+                  203.4797592163086,
+                  223.96063232421875,
+                  215.6321258544922
+                ],
+                [
+                  223.96063232421875,
+                  203.4797592163086,
+                  537.376953125,
+                  215.6321258544922
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T008"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T009",
+          "code": "ICU 2000.09",
+          "raw": "ICU 002000.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002000.09",
+              "raw_cell": "ICU 002000.09",
+              "display": "Communication System",
+              "solution": "ECU Message Missing. Check fuse F24. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "11c2ee2a5be70f8c37dd8ccaf6706388f23e1a2edc9356064ea5583bb66a81f1",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  215.6321258544922,
+                  103.04217529296875,
+                  236.30213928222656
+                ],
+                [
+                  103.04217529296875,
+                  215.6321258544922,
+                  223.96063232421875,
+                  236.30213928222656
+                ],
+                [
+                  223.96063232421875,
+                  215.6321258544922,
+                  537.376953125,
+                  236.30213928222656
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T009"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T010",
+          "code": "ICU 2003.09",
+          "raw": "ICU 002003.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002003.09",
+              "raw_cell": "ICU 002003.09",
+              "display": "Communication System",
+              "solution": "PTI or PTP Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "825004dd2a80d1f17904e50bf150bc414e0721d822d36c13b4ae6c0ad36c5c19",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  236.30213928222656,
+                  103.04217529296875,
+                  248.4545135498047
+                ],
+                [
+                  103.04217529296875,
+                  236.30213928222656,
+                  223.96063232421875,
+                  248.4545135498047
+                ],
+                [
+                  223.96063232421875,
+                  236.30213928222656,
+                  537.376953125,
+                  248.4545135498047
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T010"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T011",
+          "code": "ICU 2005.09",
+          "raw": "ICU 002005.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002005.09",
+              "raw_cell": "ICU 002005.09",
+              "display": "Communication System",
+              "solution": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "047d76b7570cdc79348ea329dbbc0d703d86054bbbceb03df9b21bad4a753709",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  248.4545135498047,
+                  103.04217529296875,
+                  260.6068572998047
+                ],
+                [
+                  103.04217529296875,
+                  248.4545135498047,
+                  223.96063232421875,
+                  260.6068572998047
+                ],
+                [
+                  223.96063232421875,
+                  248.4545135498047,
+                  537.376953125,
+                  260.6068572998047
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T011"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P350-E002",
+          "code": "ICU 2011.09",
+          "raw": "ICU 002011.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002011.09",
+              "raw_cell": "ICU 002011.09",
+              "display": "Communication System",
+              "solution": "BRC Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "b5cea64ce0594ed52494cb4d0df2fb593b07d8e6395d7db6615ef675f48aef2f",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  260.6068572998047,
+                  103.04217529296875,
+                  272.7592315673828
+                ],
+                [
+                  103.04217529296875,
+                  260.6068572998047,
+                  223.96063232421875,
+                  272.7592315673828
+                ],
+                [
+                  223.96063232421875,
+                  260.6068572998047,
+                  537.376953125,
+                  272.7592315673828
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T012",
+          "code": "ICU 2019.09",
+          "raw": "ICU 002019.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002019.09",
+              "raw_cell": "ICU 002019.09",
+              "display": "Communication System",
+              "solution": "SSU Message Missing. Check fuse F23. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "7f5a8b38e2ea10760808a16c8ed90503e5d9e68de1628846afd1d99a4c52dc36",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  272.7592315673828,
+                  103.04217529296875,
+                  293.4302062988281
+                ],
+                [
+                  103.04217529296875,
+                  272.7592315673828,
+                  223.96063232421875,
+                  293.4302062988281
+                ],
+                [
+                  223.96063232421875,
+                  272.7592315673828,
+                  537.376953125,
+                  293.4302062988281
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T012"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P350-E003",
+          "code": "ICU 2019.12",
+          "raw": "ICU 002019.12",
+          "verified_rows": [
+            {
+              "raw": "ICU 002019.12",
+              "raw_cell": "ICU 002019.12",
+              "display": "Communication System",
+              "solution": "SST Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "b79bbb4180865b44ec8c9ffc3f7937e9a18cfb72acfdc3452fcf25fca7bd4c63",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  293.4302062988281,
+                  103.04217529296875,
+                  305.5825653076172
+                ],
+                [
+                  103.04217529296875,
+                  293.4302062988281,
+                  223.96063232421875,
+                  305.5825653076172
+                ],
+                [
+                  223.96063232421875,
+                  293.4302062988281,
+                  537.376953125,
+                  305.5825653076172
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T013",
+          "code": "ICU 2020.09",
+          "raw": "ICU 002020.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002020.09",
+              "raw_cell": "ICU 002020.09",
+              "display": "Communication System",
+              "solution": "SFA Message Missing. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "0113df15450d21381e55de6030b2b5eb07afe689db0b187d5559a600b3863a10",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  305.5825653076172,
+                  103.04217529296875,
+                  326.2525939941406
+                ],
+                [
+                  103.04217529296875,
+                  305.5825653076172,
+                  223.96063232421875,
+                  326.2525939941406
+                ],
+                [
+                  223.96063232421875,
+                  305.5825653076172,
+                  537.376953125,
+                  326.2525939941406
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T013"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T014",
+          "code": "ICU 2025.09",
+          "raw": "ICU 002025.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002025.09",
+              "raw_cell": "ICU 002025.09",
+              "display": "Communication System",
+              "solution": "ATC Message Missing. Check fuse F6. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "9986b94014f2edee3c16ce7af18878e22c85eb80ef59219b9127d76582b4685d",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  326.2525939941406,
+                  103.04217529296875,
+                  346.92359924316406
+                ],
+                [
+                  103.04217529296875,
+                  326.2525939941406,
+                  223.96063232421875,
+                  346.92359924316406
+                ],
+                [
+                  223.96063232421875,
+                  326.2525939941406,
+                  537.376953125,
+                  346.92359924316406
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T014"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T015",
+          "code": "ICU 2030.09",
+          "raw": "ICU 002030.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002030.09",
+              "raw_cell": "ICU 002030.09",
+              "display": "Communication System",
+              "solution": "VLC Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "50a5314bb0e0331f6d809984c2f40b244872b842e6d8fe4f3227d2baea0507d3",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  346.92359924316406,
+                  103.04217529296875,
+                  359.07594299316406
+                ],
+                [
+                  103.04217529296875,
+                  346.92359924316406,
+                  223.96063232421875,
+                  359.07594299316406
+                ],
+                [
+                  223.96063232421875,
+                  346.92359924316406,
+                  537.376953125,
+                  359.07594299316406
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T015"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T016",
+          "code": "ICU 2034.09",
+          "raw": "ICU 002034.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002034.09",
+              "raw_cell": "ICU 002034.09",
+              "display": "Communication System",
+              "solution": "SCU Message Missing. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "8bafebdf514209cea1000dba7ced7bc756a6dd0ef0b715fb291b9b8b587a7d74",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  359.07594299316406,
+                  103.04217529296875,
+                  379.74598693847656
+                ],
+                [
+                  103.04217529296875,
+                  359.07594299316406,
+                  223.96063232421875,
+                  379.74598693847656
+                ],
+                [
+                  223.96063232421875,
+                  359.07594299316406,
+                  537.376953125,
+                  379.74598693847656
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T016"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P350-E004",
+          "code": "ICU 2035.09",
+          "raw": "ICU 002035.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002035.09",
+              "raw_cell": "ICU 002035.09",
+              "display": "Communication System",
+              "solution": "HV I Message Missing. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "7fa061ff5f12b34045aac596cdbd094709cfac33a8c2db7ef95e0ac7f9d998d1",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  379.74598693847656,
+                  103.04217529296875,
+                  400.41697692871094
+                ],
+                [
+                  103.04217529296875,
+                  379.74598693847656,
+                  223.96063232421875,
+                  400.41697692871094
+                ],
+                [
+                  223.96063232421875,
+                  379.74598693847656,
+                  537.376953125,
+                  400.41697692871094
+                ]
+              ],
+              "existing": []
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T018",
+          "code": "ICU 2049.09",
+          "raw": "ICU 002049.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002049.09",
+              "raw_cell": "ICU 002049.09",
+              "display": "Communication System",
+              "solution": "CAB Message Missing. Check fuse F22. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "c9b6bd398624dd1e2197f024f71f729b9679b2666896b98a516e9ce6d8f080aa",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  400.41697692871094,
+                  103.04217529296875,
+                  421.0869903564453
+                ],
+                [
+                  103.04217529296875,
+                  400.41697692871094,
+                  223.96063232421875,
+                  421.0869903564453
+                ],
+                [
+                  223.96063232421875,
+                  400.41697692871094,
+                  537.376953125,
+                  421.0869903564453
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T018"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T019",
+          "code": "ICU 2050.09",
+          "raw": "ICU 002050.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002050.09",
+              "raw_cell": "ICU 002050.09",
+              "display": "Communication System",
+              "solution": "CLC Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "1e920964271d83873f10c43b80da4a681ca740738fe4b6fb395a969cdd0f4d15",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  421.0869903564453,
+                  103.04217529296875,
+                  433.2393341064453
+                ],
+                [
+                  103.04217529296875,
+                  421.0869903564453,
+                  223.96063232421875,
+                  433.2393341064453
+                ],
+                [
+                  223.96063232421875,
+                  421.0869903564453,
+                  537.376953125,
+                  433.2393341064453
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T019"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T020",
+          "code": "ICU 2054.09",
+          "raw": "ICU 002054.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002054.09",
+              "raw_cell": "ICU 002054.09",
+              "display": "Communication System",
+              "solution": "ASU Message Missing. Check fuse F22. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "5a5b8894579a7b56f8f76f97f9837e14df786eab18aed8c6a0789c7b85fa8c56",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  433.2393341064453,
+                  103.04217529296875,
+                  453.9093780517578
+                ],
+                [
+                  103.04217529296875,
+                  433.2393341064453,
+                  223.96063232421875,
+                  453.9093780517578
+                ],
+                [
+                  223.96063232421875,
+                  433.2393341064453,
+                  537.376953125,
+                  453.9093780517578
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T020"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T021",
+          "code": "ICU 2071.09",
+          "raw": "ICU 002071.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002071.09",
+              "raw_cell": "ICU 002071.09",
+              "display": "Communication System",
+              "solution": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "3101bf97cbff121d7a6e6cef0eab1d76969afead399b80b20181f8b8b00477bf",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  453.9093780517578,
+                  103.04217529296875,
+                  466.06175231933594
+                ],
+                [
+                  103.04217529296875,
+                  453.9093780517578,
+                  223.96063232421875,
+                  466.06175231933594
+                ],
+                [
+                  223.96063232421875,
+                  453.9093780517578,
+                  537.376953125,
+                  466.06175231933594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T021"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T022",
+          "code": "ICU 2129.09",
+          "raw": "ICU 002129.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002129.09",
+              "raw_cell": "ICU 002129.09",
+              "display": "Communication System",
+              "solution": "ICU Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "e388ac18496f847e3d5ad3aaae237e66a8f0215354d67ad84b7b2ef3e72b0971",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  466.06175231933594,
+                  103.04217529296875,
+                  478.21507263183594
+                ],
+                [
+                  103.04217529296875,
+                  466.06175231933594,
+                  223.96063232421875,
+                  478.21507263183594
+                ],
+                [
+                  223.96063232421875,
+                  466.06175231933594,
+                  537.376953125,
+                  478.21507263183594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T022"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T023",
+          "code": "ICU 2213.09",
+          "raw": "ICU 002213.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002213.09",
+              "raw_cell": "ICU 002213.09",
+              "display": "Communication System",
+              "solution": "SCO Message Missing. Check fuse F29. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "125caea3420a93563b92f0e170582b97ab4ab67fb729d2db656ddab961c00054",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  478.21507263183594,
+                  103.04217529296875,
+                  498.8850860595703
+                ],
+                [
+                  103.04217529296875,
+                  478.21507263183594,
+                  223.96063232421875,
+                  498.8850860595703
+                ],
+                [
+                  223.96063232421875,
+                  478.21507263183594,
+                  537.376953125,
+                  498.8850860595703
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T023"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T024",
+          "code": "ICU 2227.09",
+          "raw": "ICU 002227.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002227.09",
+              "raw_cell": "ICU 002227.09",
+              "display": "Communication System",
+              "solution": "SUP Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "822563dfbf1756a3f3582b27afcee34b8ac79a89b00a2174d7deee11cdb1a123",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  498.8850860595703,
+                  103.04217529296875,
+                  511.0374450683594
+                ],
+                [
+                  103.04217529296875,
+                  498.8850860595703,
+                  223.96063232421875,
+                  511.0374450683594
+                ],
+                [
+                  223.96063232421875,
+                  498.8850860595703,
+                  537.376953125,
+                  511.0374450683594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T024"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T025",
+          "code": "ICU 2240.09",
+          "raw": "ICU 002240.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002240.09",
+              "raw_cell": "ICU 002240.09",
+              "display": "Communication System",
+              "solution": "TEC Message Missing. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "235628349b204cf0e5634530f9a417268fb6804f9495a7392395a03255725ee5",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  511.0374450683594,
+                  103.04217529296875,
+                  523.1897888183594
+                ],
+                [
+                  103.04217529296875,
+                  511.0374450683594,
+                  223.96063232421875,
+                  523.1897888183594
+                ],
+                [
+                  223.96063232421875,
+                  511.0374450683594,
+                  537.376953125,
+                  523.1897888183594
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P438-T025"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P439-001",
+          "code": "ICU 2255.09",
+          "raw": "ICU 002255.09",
+          "verified_rows": [
+            {
+              "raw": "ICU 002255.09",
+              "raw_cell": "ICU 002255.09",
+              "display": "Communication System",
+              "solution": "CAN Bus Fault. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "7b0a1788153fb2ba12f801c1a60efd8dbd0dc5fcd4e3cb9a65e9e9fa565cbc5c",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  523.1897888183594,
+                  103.04217529296875,
+                  535.3421936035156
+                ],
+                [
+                  103.04217529296875,
+                  523.1897888183594,
+                  223.96063232421875,
+                  535.3421936035156
+                ],
+                [
+                  223.96063232421875,
+                  523.1897888183594,
+                  537.376953125,
+                  535.3421936035156
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P439-001"
+              ]
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P439-002",
+          "code": "ICU 524013.03",
+          "raw": "ICU 524013.03",
+          "verified_rows": [
+            {
+              "raw": "ICU 524013.03",
+              "raw_cell": "ICU 524013.03",
+              "display": "Electrical System",
+              "solution": "ICU Switch Fault. Verify CommandCenter is clear of all equipment and personal items. Have your John Deere dealer repair as soon as possible.",
+              "row_sha256": "0a702c877f5f4a9d445e3d26914137c0b9c79fcc0a198594bf4a9832ccd64996",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  535.3421936035156,
+                  103.04217529296875,
+                  556.01220703125
+                ],
+                [
+                  103.04217529296875,
+                  535.3421936035156,
+                  223.96063232421875,
+                  556.01220703125
+                ],
+                [
+                  223.96063232421875,
+                  535.3421936035156,
+                  537.376953125,
+                  556.01220703125
+                ]
+              ],
+              "existing": [
+                "KB-JD-8X30-OMAR259985-A8-P439-002"
+              ]
+            }
+          ]
+        }
+      ],
+      "documentary_notes": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P350-E001",
+          "original": "IMPORTANT: Contact your John Deere dealer for ICU codes not listed below.",
+          "raster_sha256": "4eaf8b8e65e483004696d630bd4c71d647ae8c72010eb12821654846d9bc3f02",
+          "title": "本表未列的 ICU 报码联系经销商",
+          "answer": "本册 ICU 表表头明确要求，未列出的 ICU 报码应联系约翰迪尔经销商。",
+          "component": "electrical",
+          "terms": "ICU、仪表控制单元＋未列出的、未列出、没有列出、没有写、未收录＋联系谁、找谁、如何查询",
+          "question": "ICU 表没有列出的报码应联系谁？",
+          "kind": "机型资料"
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 67,
+    "locatedRows": 67,
+    "counts": {
+      "matchingEdition": 335,
+      "wrongBook": 335,
+      "wrongIssue": 335,
+      "wrongMarket": 335,
+      "wrongSerial": 335,
+      "missingSerial": 335,
+      "wrongModel": 67,
+      "retrieved": 67,
+      "wrongController": 65
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。这本手册的 ECU 00200514 原印是否缺点号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，A9 物理第347页报码栏原印 ECU 00200514，同一格还印有 ECU 002005.19。前一个字符串缺少点号，应按原书保留并与实机显示及厂方资料核对。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 KB-JD-8X30-OMAR287594-A9-P347-E001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU028",
+      "code": "ECU 1180.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001180.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1180.00。原表显示栏为发动机系统。排气压力传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P434-ECU028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU029",
+      "code": "ECU 1209.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001209.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1209.02。原表显示栏为发动机系统。排气压力传感器异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P434-ECU029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU030",
+      "code": "ECU 1180.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001180.16 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1180.16。原表显示栏为发动机系统。排气温度高。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P434-ECU030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU031",
+      "code": "ECU 1209.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001209.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1209.03。原表显示栏为发动机系统。排气压力传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P434-ECU031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P434-ECU032",
+      "code": "ECU 1209.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001209.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1209.04。原表显示栏为发动机系统。排气压力传感器输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P434-ECU032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-001",
+      "code": "ECU 1347.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001347.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1347.03。原表显示栏为发动机系统。泵回路的返回线对高电位短路，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-002",
+      "code": "ECU 1347.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001347.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1347.05。原表显示栏为发动机系统。供油泵控制阀 1 异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-003",
+      "code": "ECU 1347.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001347.07 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1347.07。原表显示栏为发动机系统。燃油共轨压力控制异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-004",
+      "code": "ECU 1568.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001568.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1568.02。原表显示栏为发动机系统。扭矩曲线选择异常，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-005",
+      "code": "ECU 1569.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001569.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1569.31。原表显示栏为发动机功率降额。原表列燃油降额，并要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-006",
+      "code": "ECU 1639.01",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001639.01 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1639.01。原表显示栏为风扇系统。风扇转速信号缺失，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-007",
+      "code": "ECU 1639.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001639.16 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1639.16。原表显示栏为风扇转速高。风扇转速高于预期，原表要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-008",
+      "code": "ECU 1639.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 001639.18 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 1639.18。原表显示栏为风扇转速低。风扇转速低于预期。原表列风扇驱动下方排气螺钉完全关闭作为核对项，指向一般保养与检查章节，并要求由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU001",
+      "code": "ECU 2005.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002005.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2005.09。原表显示栏为通信系统。未收到 ACU 报文。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E002",
+      "code": "ECU 2005.19",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002005.19 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2005.19。原表显示栏为通信错误。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 原印报码 ECU 002005.19。 KB-JD-8X30-OMAR287594-A9-P347-E002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU002",
+      "code": "ECU 2030.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002030.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2030.09。原表显示栏为通信系统。未收到 CAB 报文。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU003",
+      "code": "ECU 2071.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002071.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2071.09。原表显示栏为通信系统。未收到 CCU 报文。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU004",
+      "code": "ECU 2630.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002630.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2630.00。原表显示栏为发动机系统。增压空气出口温度高于预期。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU005",
+      "code": "ECU 2630.15",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002630.15 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2630.15。原表显示栏为发动机系统。增压空气出口温度高于预期。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU006",
+      "code": "ECU 2630.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002630.16 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2630.16。原表显示栏为发动机系统。增压空气出口温度高于预期。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E003",
+      "code": "ECU 2659.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002659.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2659.02。原表显示栏为EGR 质量流量。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 原印报码 ECU 002659.02。 KB-JD-8X30-OMAR287594-A9-P347-E003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E004",
+      "code": "ECU 2659.15",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002659.15 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2659.15。原表显示栏为EGR 质量流量。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 原印报码 ECU 002659.15。 KB-JD-8X30-OMAR287594-A9-P347-E004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E005",
+      "code": "ECU 2659.17",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002659.17 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2659.17。原表显示栏为EGR 质量流量。原表要求立即由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 原印报码 ECU 002659.17。 KB-JD-8X30-OMAR287594-A9-P347-E005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU007",
+      "code": "ECU 2630.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002630.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2630.03。原表显示栏为发动机系统。增压空气出口温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU008",
+      "code": "ECU 2630.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002630.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2630.04。原表显示栏为发动机系统。增压空气出口温度输入电压异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU009",
+      "code": "ECU 2790.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002790.16 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2790.16。原表显示栏为发动机系统。压气机出口温度高。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU010",
+      "code": "ECU 2791.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.02。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU011",
+      "code": "ECU 2791.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.03。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU012",
+      "code": "ECU 2791.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.04。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU013",
+      "code": "ECU 2791.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.07 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.07。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU014",
+      "code": "ECU 2791.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.13 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.13。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-009",
+      "code": "ECU 2791.14",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.14 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.14。原表显示栏为发动机系统。废气再循环 EGR 阀异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU015",
+      "code": "ECU 2791.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002791.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2791.31。原表显示栏为发动机系统。废气再循环（EGR）阀异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P435-ECU016",
+      "code": "ECU 2795.07",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 002795.07 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 2795.07。原表显示栏为发动机系统。可变截面涡轮增压器控制异常。原表要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页 KB-JD-8X30-OMAR259985-A8-P435-ECU016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E006",
+      "code": "ECU 3509.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 003509.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 3509.03。原表显示栏为传感器供电电压超范围。同一报码在本版原页分别列作传感器 1 号供电电压超范围、传感器 2 号供电电压超范围，两行均要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 原印报码 ECU 003509.03。 KB-JD-8X30-OMAR287594-A9-P347-E006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P347-E007",
+      "code": "ECU 3509.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ECU 003509.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ECU 3509.04。原表显示栏为传感器供电电压超范围。同一报码在本版原页分别列作传感器 1 号供电电压超范围、传感器 2 号供电电压超范围，两行均要求尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第347页，印刷第130-13页，页脚 PN=347。 原印报码 ECU 003509.04。 KB-JD-8X30-OMAR287594-A9-P347-E007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P350-E001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。ICU 表没有列出的报码应联系谁？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册 ICU 表表头明确要求，未列出的 ICU 报码应联系约翰迪尔经销商。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页，页脚 PN=350。 KB-JD-8X30-OMAR287594-A9-P350-E001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T001",
+      "code": "ICU 237.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000237.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.02。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T002",
+      "code": "ICU 237.14",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000237.14 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.14。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T003",
+      "code": "ICU 237.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000237.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.31。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T004",
+      "code": "ICU 251.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000251.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 251.12。原表显示栏为电气系统。ICU 时钟故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T005",
+      "code": "ICU 628.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000628.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 628.12。原表显示栏为编程。ICU 编程。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T006",
+      "code": "ICU 629.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000629.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 629.09。原表显示栏为通信系统。CPT 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T007",
+      "code": "ICU 629.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000629.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 629.12。原表显示栏为电气系统。ICU 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T008",
+      "code": "ICU 630.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 000630.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 630.02。原表显示栏为电气系统。ICU 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T009",
+      "code": "ICU 2000.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002000.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2000.09。原表显示栏为通信系统。ECU 报文缺失。检查 F24 熔丝。报码仍存在时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T010",
+      "code": "ICU 2003.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002003.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2003.09。原表显示栏为通信系统。PTI 或 PTP 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T011",
+      "code": "ICU 2005.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002005.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2005.09。原表显示栏为通信系统。ACU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P350-E002",
+      "code": "ICU 2011.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002011.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2011.09。原表显示栏为通信系统。未收到 BRC 消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页，页脚 PN=350。 原印报码 ICU 002011.09。 KB-JD-8X30-OMAR287594-A9-P350-E002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T012",
+      "code": "ICU 2019.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002019.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2019.09。原表显示栏为通信系统。SSU 报文缺失。检查 F23 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P350-E003",
+      "code": "ICU 2019.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002019.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2019.12。原表显示栏为通信系统。未收到 SST 消息。尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页，页脚 PN=350。 原印报码 ICU 002019.12。 KB-JD-8X30-OMAR287594-A9-P350-E003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T013",
+      "code": "ICU 2020.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002020.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2020.09。原表显示栏为通信系统。SFA 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T014",
+      "code": "ICU 2025.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002025.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2025.09。原表显示栏为通信系统。ATC 报文缺失。检查 F6 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T015",
+      "code": "ICU 2030.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002030.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2030.09。原表显示栏为通信系统。VLC 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T016",
+      "code": "ICU 2034.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002034.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2034.09。原表显示栏为通信系统。SCU 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P350-E004",
+      "code": "ICU 2035.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002035.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2035.09。原表显示栏为通信系统。未收到本册所写 HV I 消息。原表列检查 F30 熔断器，尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页，页脚 PN=350。 原印报码 ICU 002035.09。 KB-JD-8X30-OMAR287594-A9-P350-E004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T018",
+      "code": "ICU 2049.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002049.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2049.09。原表显示栏为通信系统。CAB 报文缺失。检查 F22 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T019",
+      "code": "ICU 2050.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002050.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2050.09。原表显示栏为通信系统。CLC 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T020",
+      "code": "ICU 2054.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002054.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2054.09。原表显示栏为通信系统。ASU 报文缺失。检查 F22 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T021",
+      "code": "ICU 2071.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002071.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2071.09。原表显示栏为通信系统。CCU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T022",
+      "code": "ICU 2129.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002129.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2129.09。原表显示栏为通信系统。ICU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T023",
+      "code": "ICU 2213.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002213.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2213.09。原表显示栏为通信系统。SCO 报文缺失。检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T024",
+      "code": "ICU 2227.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002227.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2227.09。原表显示栏为通信系统。SUP 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T025",
+      "code": "ICU 2240.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002240.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2240.09。原表显示栏为通信系统。TEC 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P438-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P439-001",
+      "code": "ICU 2255.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 002255.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 2255.09。CAN 总线故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P439-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P439-002",
+      "code": "ICU 524013.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 ICU 524013.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "ICU 524013.03。ICU 开关故障。原表列核对 CommandCenter 上无设备或个人物品，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第350页，印刷第130-16页 KB-JD-8X30-OMAR259985-A8-P439-002"
+    }
+  ],
+  "review_method": "目视核对两页原厂表、控制器、原印字符及警示，逐条验证 Agent 引文。"
+}
