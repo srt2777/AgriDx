@@ -3395,6 +3395,13 @@
       "base": "4.1.338",
       "version": "4.1.339",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8rg4-speed-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.339",
+      "version": "4.1.340",
+      "date": "2026-12-09"
     }
   ]
 }
