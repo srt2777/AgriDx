@@ -743,6 +743,8 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
     const suffix = text.slice(label.index + label[0].length);
     if (/^PIN$/i.test(label[0]) && /^[ \t]*[)）]?[ \t]*的?[ \t]*(?:手册[ \t]*)?(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义|缩略语|缩写|术语|全称|定义|是什么意思|代表什么)/.test(suffix)) return false;
     const preceding = text.slice(0, label.index);
+    if (/^pin$/i.test(label[0]) && /\b(?:lock(?:ing)?|cotter|pivot|drawbar)[ \t]+$/i.test(preceding) &&
+        !/^[ \t]*(?:[:：=#]|[A-Z0-9]{17}\b)/i.test(suffix)) return false;
     if (/(?:封面|手册|原册|原文)(?:上(?:的)?|的)?\s*$/.test(preceding) &&
       /^[ \t]*(?:(?:起点|下限|起始号|范围)(?=[\s，,。？?]|是(?:多少|什么|哪)|怎么|怎样|在哪里|$)|从(?:哪|什么))/.test(suffix)) return false;
     if (label[0] !== '序列号') return true;
