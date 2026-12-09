@@ -3255,6 +3255,13 @@
       "base": "4.1.318",
       "version": "4.1.319",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-final-controller-pages-20261209",
+      "kind": "knowledge",
+      "base": "4.1.319",
+      "version": "4.1.320",
+      "date": "2026-12-09"
     }
   ]
 }
