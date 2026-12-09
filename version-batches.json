@@ -3241,6 +3241,27 @@
       "base": "4.1.316",
       "version": "4.1.317",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-a8-regional-hcu-20261209",
+      "kind": "knowledge",
+      "base": "4.1.317",
+      "version": "4.1.318",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-ecu-icu-20261209",
+      "kind": "knowledge",
+      "base": "4.1.318",
+      "version": "4.1.319",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-final-controller-pages-20261209",
+      "kind": "knowledge",
+      "base": "4.1.319",
+      "version": "4.1.320",
+      "date": "2026-12-09"
     }
   ]
 }
