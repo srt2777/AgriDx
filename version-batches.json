@@ -3297,6 +3297,13 @@
       "base": "4.1.324",
       "version": "4.1.325",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-dual-tread-20261209",
+      "kind": "knowledge",
+      "base": "4.1.325",
+      "version": "4.1.326",
+      "date": "2026-12-09"
     }
   ]
 }
