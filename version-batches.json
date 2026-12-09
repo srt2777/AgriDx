@@ -3178,6 +3178,13 @@
       "base": "4.1.307",
       "version": "4.1.308",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8230t-na-acu-cover-85-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.308",
+      "version": "4.1.309",
+      "date": "2026-12-09"
     }
   ]
 }
