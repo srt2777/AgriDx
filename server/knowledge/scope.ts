@@ -738,9 +738,9 @@ function serialIsInEdition(serial: string, minimum: string): boolean {
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
 function explicitMachineSerial(text: string, identifier = machineIdentifier): string | undefined {
   const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
-    // A reference to the PIN field itself is commonly a handbook lookup.
+    // Questions about the field or the abbreviation can accompany an actual machine ID.
     const suffix = text.slice(label.index + label[0].length);
-    if (/^PIN$/i.test(label[0]) && /^[ \t]*(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义)/.test(suffix)) return false;
+    if (/^PIN$/i.test(label[0]) && /^[ \t]*[)）]?[ \t]*的?[ \t]*(?:手册[ \t]*)?(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义|缩略语|缩写|术语|全称|定义|是什么意思|代表什么)/.test(suffix)) return false;
     const preceding = text.slice(0, label.index);
     if (/(?:封面|手册|原册|原文)(?:上(?:的)?|的)?\s*$/.test(preceding) &&
       /^[ \t]*(?:(?:起点|下限|起始号|范围)(?=[\s，,。？?]|是(?:多少|什么|哪)|怎么|怎样|在哪里|$)|从(?:哪|什么))/.test(suffix)) return false;

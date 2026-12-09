@@ -386,12 +386,17 @@ test('MF300 shuttle shim numbers select the published thickness row', async () =
   assert.doesNotMatch((await ask('194 229 M1')).sourceNote ?? '', /PDF物理第152页/);
 });
 
-test('asking where the handbook records the PIN does not replace the tractor serial', () => {
+test('PIN field and glossary questions keep the tractor serial', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '2032R' };
   const question = '北美版 OMTR112402 C1，整机序列号 KL100001。想查手册的 PIN 登记段。';
   assert.equal(resolveScope(question, machine).machineSerial, 'KL100001');
   assert.equal(resolveScope(question.replace('整机序列号 KL100001。',''), machine).machineSerial, undefined);
   assert.equal(resolveScope(question.replace('PIN 登记段','PIN KL100002'), machine).machineSerial, undefined);
+  const glossaryHeader = '欧洲版 OMAR287594 A9，整机序列号 040001。';
+  for (const glossaryQuestion of ['术语表中的 PIN 缩略语是什么意思？', 'PIN 全称是什么？', '（PIN）的手册术语定义是什么？']) {
+    assert.equal(resolveScope(glossaryHeader + glossaryQuestion, { ...machine, model: '8130' }).machineSerial, '040001');
+    assert.equal(resolveScope(glossaryQuestion, { ...machine, model: '8130' }).machineSerial, undefined);
+  }
   const serialHeader = '英文出口手册 OMTR123270 F2，整机序列号 NP000001。';
   const coverQuestion = '手册封面整机序列号起点是多少？';
   const exportMachine = { ...machine, model: '3025E' };
