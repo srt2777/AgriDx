@@ -3045,6 +3045,48 @@
       "base": "4.1.288",
       "version": "4.1.289",
       "date": "2026-12-08"
+    },
+    {
+      "id": "kubota-l2501-engine-checks-80-six-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.289",
+      "version": "4.1.290",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8x30-brc-cab-ccu-clc-138-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.290",
+      "version": "4.1.291",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8x30-atc-icu-68-auto-20261208",
+      "kind": "knowledge",
+      "base": "4.1.291",
+      "version": "4.1.292",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-8x30-pti-ptp-124-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.292",
+      "version": "4.1.293",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-sco-scu-105-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.293",
+      "version": "4.1.294",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-dtc-chapter-close-106-auto-20261209",
+      "kind": "knowledge",
+      "base": "4.1.294",
+      "version": "4.1.295",
+      "date": "2026-12-09"
     }
   ]
 }

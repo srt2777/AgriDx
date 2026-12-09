@@ -1,0 +1,3044 @@
+{
+  "independent_new": 106,
+  "retained_page_citations": 2,
+  "fully_split_pages": 5,
+  "resulting_formal": 87202,
+  "page_proof": {
+    "451": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 451,
+      "printed_page": "130-34",
+      "printed_pn": 445,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "007e42a8fe9415272d2e90d13e3251087c588c42aa881a25d2be3796c4b31388",
+      "raster_sha256": "8f2a4e5914dc34980bbdea1c483acb2e79b03e359b5f00b1d0743e73dff14fe2",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P451-V001",
+        "KB-JD-8X30-OMAR259985-A8-P451-V002",
+        "KB-JD-8X30-OMAR259985-A8-P451-V003",
+        "KB-JD-8X30-OMAR259985-A8-P451-V004",
+        "KB-JD-8X30-OMAR259985-A8-P451-V005",
+        "KB-JD-8X30-OMAR259985-A8-P451-V006",
+        "KB-JD-8X30-OMAR259985-A8-P451-V007",
+        "KB-JD-8X30-OMAR259985-A8-P451-V008",
+        "KB-JD-8X30-OMAR259985-A8-P451-V009",
+        "KB-JD-8X30-OMAR259985-A8-P451-V010",
+        "KB-JD-8X30-OMAR259985-A8-P451-V011",
+        "KB-JD-8X30-OMAR259985-A8-P451-V012",
+        "KB-JD-8X30-OMAR259985-A8-P451-V013",
+        "KB-JD-8X30-OMAR259985-A8-P451-V014",
+        "KB-JD-8X30-OMAR259985-A8-P451-V015",
+        "KB-JD-8X30-OMAR259985-A8-P451-V016",
+        "KB-JD-8X30-OMAR259985-A8-P451-V017",
+        "KB-JD-8X30-OMAR259985-A8-P451-V018",
+        "KB-JD-8X30-OMAR259985-A8-P451-V019",
+        "KB-JD-8X30-OMAR259985-A8-P451-V020",
+        "KB-JD-8X30-OMAR259985-A8-P451-V021",
+        "KB-JD-8X30-OMAR259985-A8-P451-V022",
+        "KB-JD-8X30-OMAR259985-A8-P451-V023",
+        "KB-JD-8X30-OMAR259985-A8-P451-V024",
+        "KB-JD-8X30-OMAR259985-A8-P451-V025",
+        "KB-JD-8X30-OMAR259985-A8-P451-V026",
+        "KB-JD-8X30-OMAR259985-A8-P451-V027",
+        "KB-JD-8X30-OMAR259985-A8-P451-V028",
+        "KB-JD-8X30-OMAR259985-A8-P451-V029"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V001",
+          "original_code": "SFA 000158.04",
+          "code": "SFA 158.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Supply Voltage Problem. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            158.14410400390625,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "68ddfb7805c4500cb9363939f9d5982610b4aaab9879c03841c647b6a11c875d",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V002",
+          "original_code": "SFA 000168.04",
+          "code": "SFA 168.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Supply Voltage Problem. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            158.14410400390625,
+            566.74951171875,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "68ddfb7805c4500cb9363939f9d5982610b4aaab9879c03841c647b6a11c875d",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V003",
+          "original_code": "SFA 000629.12",
+          "code": "SFA 629.12",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            190.33233642578125,
+            566.74951171875,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "37009caef33217dc38b7f93d28d8980c0ff65ce906899de25f10fd519dd2510c",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V004",
+          "original_code": "SFA 000630.02",
+          "code": "SFA 630.02",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            203.58624267578125,
+            566.74951171875,
+            226.30783081054688
+          ],
+          "row_raster_sha256": "90a1cb578ed0cb5072b4c5980656634cfd87a3ee2d7e214a91872d5d94db6ddd",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V005",
+          "original_code": "SFA 000630.13",
+          "code": "SFA 630.13",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Calibration Fault/Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            226.30783081054688,
+            566.74951171875,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "7701c0d4a48c7bc1fc04d78039dd55c04e29d69d4313224f2e8b54547eb53a61",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V006",
+          "original_code": "SFA 001079.03",
+          "code": "SFA 1079.03",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Sensor Supply Voltage Problem. Suspension may not pressurize. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            249.0284423828125,
+            566.74951171875,
+            271.75
+          ],
+          "row_raster_sha256": "b989e297a1dc7ec236382434ef37e6ff5b7cfa8e1e913eab55edbad5fced5d9e",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V007",
+          "original_code": "SFA 001079.04",
+          "code": "SFA 1079.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Sensor Supply Voltage Problem. Suspension may not pressurize. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            249.0284423828125,
+            566.74951171875,
+            271.75
+          ],
+          "row_raster_sha256": "b989e297a1dc7ec236382434ef37e6ff5b7cfa8e1e913eab55edbad5fced5d9e",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V008",
+          "original_code": "SFA 002003.09",
+          "code": "SFA 2003.09",
+          "original_display": "Communication System",
+          "original_wording": "PTI or PTP Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            271.75,
+            566.74951171875,
+            294.4706115722656
+          ],
+          "row_raster_sha256": "e4945aea491d6440625243fe2aaca196205ed90906a821116cb943c73d3f3645",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V009",
+          "original_code": "SFA 002005.09",
+          "code": "SFA 2005.09",
+          "original_display": "Communication System",
+          "original_wording": "ACU Message Missing. Restart vehicle, if code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            294.4706115722656,
+            566.74951171875,
+            317.1921691894531
+          ],
+          "row_raster_sha256": "d67ce06491099f991f93ea28a6d2c4511fda5f570b7cf0020664db412fc4f61c",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V010",
+          "original_code": "SFA 002049.09",
+          "code": "SFA 2049.09",
+          "original_display": "Communication System",
+          "original_wording": "CAB Message Missing (Left-hand reverser IVT only). Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            317.1921691894531,
+            566.74951171875,
+            339.91375732421875
+          ],
+          "row_raster_sha256": "439efb3d95faa09611ea6f7d0c7ca02aea33f142501a9643144e818fedd55dae",
+          "configuration": "deere_ivt",
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V011",
+          "original_code": "SFA 002602.18",
+          "code": "SFA 2602.18",
+          "original_display": "Front Suspension System",
+          "original_wording": "Hydraulic Oil Level Low. Check transmission/hydraulic oil level.",
+          "row_bbox": [
+            75.81504821777344,
+            339.91375732421875,
+            566.74951171875,
+            353.16766357421875
+          ],
+          "row_raster_sha256": "e24c02d6a2af56fc02eeca9116cec29d88ea3910480c74f7f48878d341e4bc48",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V012",
+          "original_code": "SFA 522287.05",
+          "code": "SFA 522287.05",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Unlocking Solenoid Circuit Current Problem. Remove debris and clean Independent Link Suspension manifold. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            353.16766357421875,
+            566.74951171875,
+            385.3559265136719
+          ],
+          "row_raster_sha256": "b30184fe1ebad0b86f8c2b54222edf3f5bde3cf216f75a8c377fbb1c77a6d758",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V013",
+          "original_code": "SFA 522287.06",
+          "code": "SFA 522287.06",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Unlocking Solenoid Circuit Current Problem. Remove debris and clean Independent Link Suspension manifold. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            353.16766357421875,
+            566.74951171875,
+            385.3559265136719
+          ],
+          "row_raster_sha256": "b30184fe1ebad0b86f8c2b54222edf3f5bde3cf216f75a8c377fbb1c77a6d758",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V014",
+          "original_code": "SFA 522288.05",
+          "code": "SFA 522288.05",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Locking Solenoid Circuit Current problem. Remove debris and clean Independent Link Suspension manifold. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            385.3559265136719,
+            566.74951171875,
+            417.544189453125
+          ],
+          "row_raster_sha256": "0456dab0eda05e244c109fc3cd2571ba184e06db0e54fa4f8a6d625dc0e056d5",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V015",
+          "original_code": "SFA 522288.06",
+          "code": "SFA 522288.06",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Locking Solenoid Circuit Current problem. Remove debris and clean Independent Link Suspension manifold. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            385.3559265136719,
+            566.74951171875,
+            417.544189453125
+          ],
+          "row_raster_sha256": "0456dab0eda05e244c109fc3cd2571ba184e06db0e54fa4f8a6d625dc0e056d5",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V016",
+          "original_code": "SFA 522290.02",
+          "code": "SFA 522290.02",
+          "original_display": "Front Suspension System",
+          "original_wording": "Right-Hand Front Axle Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            417.544189453125,
+            566.74951171875,
+            449.732421875
+          ],
+          "row_raster_sha256": "fa7a76757224dd64ad4de8f55eb41f976a27bf7ae239fcc77a5b2d0a5079378c",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V017",
+          "original_code": "SFA 522290.03",
+          "code": "SFA 522290.03",
+          "original_display": "Front Suspension System",
+          "original_wording": "Right-Hand Front Axle Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            417.544189453125,
+            566.74951171875,
+            449.732421875
+          ],
+          "row_raster_sha256": "fa7a76757224dd64ad4de8f55eb41f976a27bf7ae239fcc77a5b2d0a5079378c",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V018",
+          "original_code": "SFA 522290.04",
+          "code": "SFA 522290.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "Right-Hand Front Axle Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            417.544189453125,
+            566.74951171875,
+            449.732421875
+          ],
+          "row_raster_sha256": "fa7a76757224dd64ad4de8f55eb41f976a27bf7ae239fcc77a5b2d0a5079378c",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V019",
+          "original_code": "SFA 523652.02",
+          "code": "SFA 523652.02",
+          "original_display": "Hydraulic System",
+          "original_wording": "Controller connected to wrong harness. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            449.732421875,
+            566.74951171875,
+            472.4530334472656
+          ],
+          "row_raster_sha256": "bb740c8c194c6535abaff56967ce162b5969f57911bb6745049d0c50215c33d0",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V020",
+          "original_code": "SFA 523902.07",
+          "code": "SFA 523902.07",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Not Responding To Raise Command. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            472.4530334472656,
+            566.74951171875,
+            495.17462158203125
+          ],
+          "row_raster_sha256": "9de4cf23cd17b04c55aa9e2ea6d2ec374cd801ac00c75bba70f8e2566cd48981",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V021",
+          "original_code": "SFA 523903.07",
+          "code": "SFA 523903.07",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Not Responding To Lower Command. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            495.17462158203125,
+            566.74951171875,
+            517.8961791992188
+          ],
+          "row_raster_sha256": "d57fa6eeea58a20174f447a43a02040a77afbb9f99313004b8b70cd62eea75dc",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V022",
+          "original_code": "SFA 523910.02",
+          "code": "SFA 523910.02",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            517.8961791992188,
+            566.74951171875,
+            531.1500854492188
+          ],
+          "row_raster_sha256": "a24fa6209e6194eaee0209100c1aac963db78dcc59a887577e958cafa63e9030",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V023",
+          "original_code": "SFA 523948.05",
+          "code": "SFA 523948.05",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Direction Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            531.1500854492188,
+            566.74951171875,
+            553.8706665039062
+          ],
+          "row_raster_sha256": "543c4a49412e97c5f597c532bc128f650c65f9e936723ae85d3355ad2646269f",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V024",
+          "original_code": "SFA 523948.06",
+          "code": "SFA 523948.06",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Direction Solenoid Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            531.1500854492188,
+            566.74951171875,
+            553.8706665039062
+          ],
+          "row_raster_sha256": "543c4a49412e97c5f597c532bc128f650c65f9e936723ae85d3355ad2646269f",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V025",
+          "original_code": "SFA 523949.05",
+          "code": "SFA 523949.05",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Flow Control Solenoid Circuit Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            553.8706665039062,
+            566.74951171875,
+            576.59228515625
+          ],
+          "row_raster_sha256": "90106e7369e1d37cf17189c22daf8e7af307f0b6606c1b5630e65c90998d38b2",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V026",
+          "original_code": "SFA 523949.06",
+          "code": "SFA 523949.06",
+          "original_display": "Front Suspension System",
+          "original_wording": "Front Axle Flow Control Solenoid Circuit Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            553.8706665039062,
+            566.74951171875,
+            576.59228515625
+          ],
+          "row_raster_sha256": "90106e7369e1d37cf17189c22daf8e7af307f0b6606c1b5630e65c90998d38b2",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V027",
+          "original_code": "SFA 523950.02",
+          "code": "SFA 523950.02",
+          "original_display": "Front Suspension System",
+          "original_wording": "Left-hand Front Axle Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            576.59228515625,
+            566.74951171875,
+            608.780517578125
+          ],
+          "row_raster_sha256": "ed81c2c11a73fe9b9d23a1abd7b8de84a865a8e1943232a450e34f937e46b737",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V028",
+          "original_code": "SFA 523950.03",
+          "code": "SFA 523950.03",
+          "original_display": "Front Suspension System",
+          "original_wording": "Left-hand Front Axle Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            576.59228515625,
+            566.74951171875,
+            608.780517578125
+          ],
+          "row_raster_sha256": "ed81c2c11a73fe9b9d23a1abd7b8de84a865a8e1943232a450e34f937e46b737",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P451-V029",
+          "original_code": "SFA 523950.04",
+          "code": "SFA 523950.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "Left-hand Front Axle Position Sensor Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            576.59228515625,
+            566.74951171875,
+            608.780517578125
+          ],
+          "row_raster_sha256": "ed81c2c11a73fe9b9d23a1abd7b8de84a865a8e1943232a450e34f937e46b737",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        }
+      ],
+      "fully_split": true
+    },
+    "452": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 452,
+      "printed_page": "130-35",
+      "printed_pn": 446,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "78e81c49c861857ee2b72784dd47600d23381825e528753ea678cac29b4871bb",
+      "raster_sha256": "fb2408b2aae1abeebe7662af8cafea6f6a2f40b86e6f099167ace25dce65383f",
+      "independent_entries": [],
+      "retained_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P452-001",
+        "KB-JD-8X30-OMAR259985-A8-P452-002"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P452-001",
+          "original_code": "SFA 523950.13",
+          "code": "SFA 523950.13",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Calibration Fault/Front Axle Position Sensor Circuit Voltage. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            144.89013671875
+          ],
+          "row_raster_sha256": "1be3e25d1018b321bcdb6e0ebeeed4d4a2a1afa146c183ec1de39c46fa880448",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P452-002",
+          "original_code": "SFA 524016.04",
+          "code": "SFA 524016.04",
+          "original_display": "Front Suspension System",
+          "original_wording": "SFA Switched Supply Voltage Low/Front Axle Direction Solenoid. Visually inspect around the batteries and alternator for any visual signs of damage or accumulated debris. Check fuse F30. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            186.54510498046875
+          ],
+          "row_raster_sha256": "91e76406403999b28f548f2a07c5059966e1c37de67999664cf68e65c2a0510e",
+          "configuration": null,
+          "attachment": "front_axle_suspension"
+        }
+      ],
+      "fully_split": true
+    },
+    "453": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 453,
+      "printed_page": "130-36",
+      "printed_pn": 447,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "6f99adaa12ecb1f81a2357b7601467f0234af040252ae2d38d75ecc399d10358",
+      "raster_sha256": "6ec6c80f78141e89ed07e9ee61f28ad00500622e7a0537d71c236fc3c1c63898",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P453-V001",
+        "KB-JD-8X30-OMAR259985-A8-P453-V002",
+        "KB-JD-8X30-OMAR259985-A8-P453-V003",
+        "KB-JD-8X30-OMAR259985-A8-P453-V004",
+        "KB-JD-8X30-OMAR259985-A8-P453-V005",
+        "KB-JD-8X30-OMAR259985-A8-P453-V006",
+        "KB-JD-8X30-OMAR259985-A8-P453-V007",
+        "KB-JD-8X30-OMAR259985-A8-P453-V008",
+        "KB-JD-8X30-OMAR259985-A8-P453-V009",
+        "KB-JD-8X30-OMAR259985-A8-P453-V010",
+        "KB-JD-8X30-OMAR259985-A8-P453-V011",
+        "KB-JD-8X30-OMAR259985-A8-P453-V012",
+        "KB-JD-8X30-OMAR259985-A8-P453-V013",
+        "KB-JD-8X30-OMAR259985-A8-P453-V014",
+        "KB-JD-8X30-OMAR259985-A8-P453-V015",
+        "KB-JD-8X30-OMAR259985-A8-P453-V016",
+        "KB-JD-8X30-OMAR259985-A8-P453-V017",
+        "KB-JD-8X30-OMAR259985-A8-P453-V018",
+        "KB-JD-8X30-OMAR259985-A8-P453-V019",
+        "KB-JD-8X30-OMAR259985-A8-P453-V020",
+        "KB-JD-8X30-OMAR259985-A8-P453-V021",
+        "KB-JD-8X30-OMAR259985-A8-P453-V022",
+        "KB-JD-8X30-OMAR259985-A8-P453-V023",
+        "KB-JD-8X30-OMAR259985-A8-P453-V024",
+        "KB-JD-8X30-OMAR259985-A8-P453-V025",
+        "KB-JD-8X30-OMAR259985-A8-P453-V026",
+        "KB-JD-8X30-OMAR259985-A8-P453-V027",
+        "KB-JD-8X30-OMAR259985-A8-P453-V028"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V001",
+          "original_code": "SSU 000084.09",
+          "code": "SSU 84.09",
+          "original_display": "Communication System",
+          "original_wording": "Wheel Speed Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            158.14410400390625,
+            566.74951171875,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "531e2cfb07d30c71ccce89136f8642d471a8d0c49bca225ce52076bb45fd87da",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V002",
+          "original_code": "SSU 000168.03",
+          "code": "SSU 168.03",
+          "original_display": "Steering System",
+          "original_wording": "SSU Unswitched Supply Voltage Problem. Check fuse F23. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            180.86468505859375,
+            566.74951171875,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "98e8dbc17083a86cce85d3333d096ec16f5ef15df4a595b2ee2a956135c4b55d",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V003",
+          "original_code": "SSU 000168.04",
+          "code": "SSU 168.04",
+          "original_display": "Steering System",
+          "original_wording": "SSU Unswitched Supply Voltage Problem. Check fuse F23. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            180.86468505859375,
+            566.74951171875,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "98e8dbc17083a86cce85d3333d096ec16f5ef15df4a595b2ee2a956135c4b55d",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V004",
+          "original_code": "SSU 000177.09",
+          "code": "SSU 177.09",
+          "original_display": "Communication System",
+          "original_wording": "Hydraulic Oil Temperature Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            203.58624267578125,
+            566.74951171875,
+            226.30783081054688
+          ],
+          "row_raster_sha256": "8330f34ca08cfb6d38ad6755c2a203ab41e6de5d2227531fb71daae9c2759e3d",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V005",
+          "original_code": "SSU 000517.09",
+          "code": "SSU 517.09",
+          "original_display": "Communication System",
+          "original_wording": "GPS Speed Message Missing. Check StarFire connector. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            226.30783081054688,
+            566.74951171875,
+            249.0284423828125
+          ],
+          "row_raster_sha256": "348d77974f37446e8274e21ebbb9f1a05d60d7c1601dcf9dd4bae390f09976f5",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V006",
+          "original_code": "SSU 000524.09",
+          "code": "SSU 524.09",
+          "original_display": "Communication System",
+          "original_wording": "Selected Gear Message Missing. Restart vehicle. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            249.0284423828125,
+            566.74951171875,
+            271.75
+          ],
+          "row_raster_sha256": "f4fe1ef19979f8ecb85e56fed4d94874cfa4d8a9bcc1045b8bae3c785071f4a7",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V007",
+          "original_code": "SSU 000628.02",
+          "code": "SSU 628.02",
+          "original_display": "Steering System",
+          "original_wording": "SSU EOL Data Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            271.75,
+            566.74951171875,
+            285.0039367675781
+          ],
+          "row_raster_sha256": "40e5fd4b0a0e12650971ca30f799d6dc93a936d938c7f727938d3d89c7397168",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V008",
+          "original_code": "SSU 000628.12",
+          "code": "SSU 628.12",
+          "original_display": "Programming",
+          "original_wording": "SSU Programming.",
+          "row_bbox": [
+            75.81504821777344,
+            285.0039367675781,
+            566.74951171875,
+            298.25787353515625
+          ],
+          "row_raster_sha256": "8bf56e98c14294e5e74fa9cde2c82b9618e4916faa96f22da56111dd9b784405",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V009",
+          "original_code": "SSU 000629.12",
+          "code": "SSU 629.12",
+          "original_display": "Steering System",
+          "original_wording": "SSU Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            298.25787353515625,
+            566.74951171875,
+            311.51177978515625
+          ],
+          "row_raster_sha256": "decf7390fd5c7e65dca257622be4113ec83d3c485e92b630e4ade5de78399cae",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V010",
+          "original_code": "SSU 000630.13",
+          "code": "SSU 630.13",
+          "original_display": "AutoTrac System",
+          "original_wording": "SSU Calibration Fault/Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            311.51177978515625,
+            566.74951171875,
+            334.23333740234375
+          ],
+          "row_raster_sha256": "d33ab99002a4667c8cdead07c6a16b6c3df41d7f6a628e541f74b11d599511ac",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V011",
+          "original_code": "SSU 001079.03",
+          "code": "SSU 1079.03",
+          "original_display": "Steering System",
+          "original_wording": "SSU Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            334.23333740234375,
+            566.74951171875,
+            356.9539794921875
+          ],
+          "row_raster_sha256": "43b7802a9afbea143f1e8812e80241cada7f90ac1c2c4b56b99c7c4a44661d06",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V012",
+          "original_code": "SSU 001079.04",
+          "code": "SSU 1079.04",
+          "original_display": "Steering System",
+          "original_wording": "SSU Sensor Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            334.23333740234375,
+            566.74951171875,
+            356.9539794921875
+          ],
+          "row_raster_sha256": "43b7802a9afbea143f1e8812e80241cada7f90ac1c2c4b56b99c7c4a44661d06",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V013",
+          "original_code": "SSU 001504.09",
+          "code": "SSU 1504.09",
+          "original_display": "Communication System",
+          "original_wording": "Operator Presence Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            356.9539794921875,
+            566.74951171875,
+            379.675537109375
+          ],
+          "row_raster_sha256": "33deb84649b2dfbdecebc21cfd4dcf684fe2cbfa213b631e1d84fb7464f92e93",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V014",
+          "original_code": "SSU 001504.14",
+          "code": "SSU 1504.14",
+          "original_display": "AutoTrac System",
+          "original_wording": "Operator Not Seated While AutoTrac Active.",
+          "row_bbox": [
+            75.81504821777344,
+            379.675537109375,
+            566.74951171875,
+            392.9294738769531
+          ],
+          "row_raster_sha256": "109357343b205b45f8b56d42e5bd68925e8b98c9a42d40c083a4b6e435a6cd7b",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V015",
+          "original_code": "SSU 001807.02",
+          "code": "SSU 1807.02",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor Conflict. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            392.9294738769531,
+            566.74951171875,
+            415.65008544921875
+          ],
+          "row_raster_sha256": "135c15facc991bfdef2be582b9e8d7538c7640681b25ff25a4e138c47038c302",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V016",
+          "original_code": "SSU 001807.03",
+          "code": "SSU 1807.03",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 1 Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            415.65008544921875,
+            566.74951171875,
+            438.37164306640625
+          ],
+          "row_raster_sha256": "d89900c3b1eaf745d349b7f3b13d027f4cf445bd47e5f9caa8b51f8bd415714f",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V017",
+          "original_code": "SSU 001807.04",
+          "code": "SSU 1807.04",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 1 Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            415.65008544921875,
+            566.74951171875,
+            438.37164306640625
+          ],
+          "row_raster_sha256": "d89900c3b1eaf745d349b7f3b13d027f4cf445bd47e5f9caa8b51f8bd415714f",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V018",
+          "original_code": "SSU 001807.05",
+          "code": "SSU 1807.05",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 1 Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            438.37164306640625,
+            566.74951171875,
+            461.09320068359375
+          ],
+          "row_raster_sha256": "5296169dc4db2290ffdccf03069e2c0dbe7bf38c1ccd835afacc96035d1b3ae1",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V019",
+          "original_code": "SSU 001807.06",
+          "code": "SSU 1807.06",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 1 Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            438.37164306640625,
+            566.74951171875,
+            461.09320068359375
+          ],
+          "row_raster_sha256": "5296169dc4db2290ffdccf03069e2c0dbe7bf38c1ccd835afacc96035d1b3ae1",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V020",
+          "original_code": "SSU 001807.10",
+          "code": "SSU 1807.10",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 1 Signal Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            461.09320068359375,
+            566.74951171875,
+            483.8138122558594
+          ],
+          "row_raster_sha256": "b04bc9e3bc4aef281cecab11ccd94944c7d48b9b4a9e5c90698db05ef9f97f2b",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V021",
+          "original_code": "SSU 001807.14",
+          "code": "SSU 1807.14",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 1 Signal Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            461.09320068359375,
+            566.74951171875,
+            483.8138122558594
+          ],
+          "row_raster_sha256": "b04bc9e3bc4aef281cecab11ccd94944c7d48b9b4a9e5c90698db05ef9f97f2b",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V022",
+          "original_code": "SSU 001865.09",
+          "code": "SSU 1865.09",
+          "original_display": "Communication System",
+          "original_wording": "ELX Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            483.8138122558594,
+            566.74951171875,
+            497.0677490234375
+          ],
+          "row_raster_sha256": "20964c9cba7d49d2331a81c108ead505f2c47fee32d7fd6916b38c692ef4e346",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V023",
+          "original_code": "SSU 522273.00",
+          "code": "SSU 522273.00",
+          "original_display": "Steering System",
+          "original_wording": "SSU Steering Valve Control Circuit Command High. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            497.0677490234375,
+            566.74951171875,
+            519.789306640625
+          ],
+          "row_raster_sha256": "19589fb7e67cdeed364da7e43dd01d157e73b5fa314c2510b483bb8bf37a41f4",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V024",
+          "original_code": "SSU 522273.01",
+          "code": "SSU 522273.01",
+          "original_display": "Steering System",
+          "original_wording": "SSU Steering Valve Control Circuit Command Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            519.789306640625,
+            566.74951171875,
+            542.5099487304688
+          ],
+          "row_raster_sha256": "00593dc45c510329b4bb290fcc747921f3662ef4c0c79e49482073f954d1951e",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V025",
+          "original_code": "SSU 522387.07",
+          "code": "SSU 522387.07",
+          "original_display": "Steering System",
+          "original_wording": "AutoTrac Wheel Angle Sensor or Steering Valve Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            542.5099487304688,
+            566.74951171875,
+            565.2315063476562
+          ],
+          "row_raster_sha256": "237c3d16036acd6cf15491f540c37a71372d6446b5c35b89da6424279094bcd8",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V026",
+          "original_code": "SSU 522394.09",
+          "code": "SSU 522394.09",
+          "original_display": "Communication System",
+          "original_wording": "TCM Messages Missing. Check StarFire connector. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            565.2315063476562,
+            566.74951171875,
+            587.9530639648438
+          ],
+          "row_raster_sha256": "5ca3db047ce82bde8423dfbca98a895702ff47bf2932f3c6f656bb8e664e473c",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V027",
+          "original_code": "SSU 523651.02",
+          "code": "SSU 523651.02",
+          "original_display": "Steering System",
+          "original_wording": "SSU Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            587.9530639648438,
+            566.74951171875,
+            601.2069702148438
+          ],
+          "row_raster_sha256": "63e8180a3d6c7a5836ab71d5c8c74da731678ba59bf670798d172d95ecb972b5",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P453-V028",
+          "original_code": "SSU 523698.09",
+          "code": "SSU 523698.09",
+          "original_display": "Communication System",
+          "original_wording": "AMS Display Message Missing. Check GPS/Mobile Processor connector. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            601.2069702148438,
+            566.74951171875,
+            623.9276123046875
+          ],
+          "row_raster_sha256": "5b4e2c890f3a021058e2a0cfa0590f7b033affb3507fbbad7c7b17c0b33f1fef",
+          "configuration": null,
+          "attachment": null
+        }
+      ],
+      "fully_split": true
+    },
+    "454": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 454,
+      "printed_page": "130-37",
+      "printed_pn": 448,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "e21180d5dfe96d494f52ad5287a6ea55de1235e93a0c9ec188fb394d8455f79f",
+      "raster_sha256": "87896739edaa861df9bd3fb23e0352833b0a02ed45827690baba3679ce732511",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P454-V001",
+        "KB-JD-8X30-OMAR259985-A8-P454-V002",
+        "KB-JD-8X30-OMAR259985-A8-P454-V003",
+        "KB-JD-8X30-OMAR259985-A8-P454-V004",
+        "KB-JD-8X30-OMAR259985-A8-P454-V005",
+        "KB-JD-8X30-OMAR259985-A8-P454-V006",
+        "KB-JD-8X30-OMAR259985-A8-P454-V007",
+        "KB-JD-8X30-OMAR259985-A8-P454-V008",
+        "KB-JD-8X30-OMAR259985-A8-P454-V009",
+        "KB-JD-8X30-OMAR259985-A8-P454-V010",
+        "KB-JD-8X30-OMAR259985-A8-P454-V011",
+        "KB-JD-8X30-OMAR259985-A8-P454-V012",
+        "KB-JD-8X30-OMAR259985-A8-P454-V013",
+        "KB-JD-8X30-OMAR259985-A8-P454-V014",
+        "KB-JD-8X30-OMAR259985-A8-P454-V015",
+        "KB-JD-8X30-OMAR259985-A8-P454-V016",
+        "KB-JD-8X30-OMAR259985-A8-P454-V017",
+        "KB-JD-8X30-OMAR259985-A8-P454-V018",
+        "KB-JD-8X30-OMAR259985-A8-P454-V019",
+        "KB-JD-8X30-OMAR259985-A8-P454-V020",
+        "KB-JD-8X30-OMAR259985-A8-P454-V021",
+        "KB-JD-8X30-OMAR259985-A8-P454-V022",
+        "KB-JD-8X30-OMAR259985-A8-P454-V023",
+        "KB-JD-8X30-OMAR259985-A8-P454-V024"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V001",
+          "original_code": "SSU 523766.02",
+          "code": "SSU 523766.02",
+          "original_display": "AutoTrac System",
+          "original_wording": "AutoTrac Activation Code Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            122.16857147216797,
+            532.9319458007812,
+            144.89013671875
+          ],
+          "row_raster_sha256": "7500aa2104f8e63b38656809d9e315e09611b9403eefe00e6539ff670acb4197",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V002",
+          "original_code": "SSU 523767.09",
+          "code": "SSU 523767.09",
+          "original_display": "Communication System",
+          "original_wording": "Resume Switch Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            144.89013671875,
+            532.9319458007812,
+            167.61077880859375
+          ],
+          "row_raster_sha256": "2b81f368ffd7f5b31608daea08579d1ef76f6b745801c14cc01f0ae50ab83ce5",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V003",
+          "original_code": "SSU 523768.02",
+          "code": "SSU 523768.02",
+          "original_display": "Steering System",
+          "original_wording": "Axle Detection Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            167.61077880859375,
+            532.9319458007812,
+            180.86468505859375
+          ],
+          "row_raster_sha256": "73fe9bf8ca7e3e8d72dfbb5433b29918993b1ec3053f51d77feade137e556f49",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V004",
+          "original_code": "SSU 523768.09",
+          "code": "SSU 523768.09",
+          "original_display": "Communication System",
+          "original_wording": "Axle Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            180.86468505859375,
+            532.9319458007812,
+            194.11865234375
+          ],
+          "row_raster_sha256": "b564086c7a3f1db716ea82f107628ed90ffef64cf62d9eabe5ad5b40d4004a23",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V005",
+          "original_code": "SSU 523795.02",
+          "code": "SSU 523795.02",
+          "original_display": "Steering System",
+          "original_wording": "AutoTrac Steering Valve Workport Connections Backwards. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            194.11865234375,
+            532.9319458007812,
+            216.8402099609375
+          ],
+          "row_raster_sha256": "de11a74ed340f66fc9d19b54807525124df4ed8d34698a4ad6fe95ed99892144",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V006",
+          "original_code": "SSU 523795.12",
+          "code": "SSU 523795.12",
+          "original_display": "Steering System",
+          "original_wording": "AutoTrac Steering Valve Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            216.8402099609375,
+            532.9319458007812,
+            239.561767578125
+          ],
+          "row_raster_sha256": "cf31a222549eee342d7d8695c5ff37350bf70dc392207b4a6ffcc1abf229255c",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V007",
+          "original_code": "SSU 523795.13",
+          "code": "SSU 523795.13",
+          "original_display": "Steering System",
+          "original_wording": "SSU Calibration Fault/Steering Valve. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            239.561767578125,
+            532.9319458007812,
+            262.2823486328125
+          ],
+          "row_raster_sha256": "486d072458ca337da97b1d2c3bfeccbafb5f66992e4f6457fed7235b7e306125",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V008",
+          "original_code": "SSU 523810.00",
+          "code": "SSU 523810.00",
+          "original_display": "Steering System",
+          "original_wording": "SSU Steering Valve Power Status Incorrect. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            262.2823486328125,
+            532.9319458007812,
+            285.0039367675781
+          ],
+          "row_raster_sha256": "c5ef16d28948509d05ebd3a050e7e542e05889092d8843f8d8e78c77c9112931",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V009",
+          "original_code": "SSU 523810.01",
+          "code": "SSU 523810.01",
+          "original_display": "Steering System",
+          "original_wording": "SSU Steering Valve Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            285.0039367675781,
+            532.9319458007812,
+            307.72454833984375
+          ],
+          "row_raster_sha256": "26e233fa94522a7c1a2e1c48c69246e410f83db31bdafefb941d22888007a6e5",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V010",
+          "original_code": "SSU 523821.02",
+          "code": "SSU 523821.02",
+          "original_display": "Steering System",
+          "original_wording": "Vehicle Mismatch. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            307.72454833984375,
+            532.9319458007812,
+            320.97845458984375
+          ],
+          "row_raster_sha256": "aa28acb6e41542500d90b2d81ed1382d23a4e1732a033512ed359c1491df0bcb",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V011",
+          "original_code": "SSU 523822.02",
+          "code": "SSU 523822.02",
+          "original_display": "Steering System",
+          "original_wording": "AutoTrac Wheel Angle Sensor Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            320.97845458984375,
+            532.9319458007812,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "24a4a29d4d5f7bb5432e64ddd7760851dd0eaa46b18accfa7a5f56d496fc99bb",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V012",
+          "original_code": "SSU 523822.05",
+          "code": "SSU 523822.05",
+          "original_display": "Steering System",
+          "original_wording": "Steering Angle Position Sensor Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            343.7000427246094,
+            532.9319458007812,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "596eaf9ca37d9729114586450dc74f8beedc9d8cd839f9a779abaafbbc9d943d",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V013",
+          "original_code": "SSU 523822.06",
+          "code": "SSU 523822.06",
+          "original_display": "Steering System",
+          "original_wording": "Steering Angle Position Sensor Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            343.7000427246094,
+            532.9319458007812,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "596eaf9ca37d9729114586450dc74f8beedc9d8cd839f9a779abaafbbc9d943d",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V014",
+          "original_code": "SSU 523822.07",
+          "code": "SSU 523822.07",
+          "original_display": "Steering System",
+          "original_wording": "SSU Calibration Fault/AutoTrac Wheel Angle Sensor. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            366.4216003417969,
+            532.9319458007812,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "f4e75ec21df77fbeb5e3aef14ed5e2d3fbf0a3362e31def41fd65463a9889a96",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V015",
+          "original_code": "SSU 523822.08",
+          "code": "SSU 523822.08",
+          "original_display": "Steering System",
+          "original_wording": "AutoTrac Wheel Angle Signal Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            389.1422119140625,
+            532.9319458007812,
+            411.86376953125
+          ],
+          "row_raster_sha256": "886afd12717e284ed895234cc3fdf9692604c1abbea360aca1eddb7f28ce5f7e",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V016",
+          "original_code": "SSU 523822.10",
+          "code": "SSU 523822.10",
+          "original_display": "Steering System",
+          "original_wording": "Steering Movement Detected Without Steering Wheel Motion. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            434.58441162109375
+          ],
+          "row_raster_sha256": "79943bfae934074a389242898c4fa1ee7cb3369cd5440e1134dc4bb57172a668",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V017",
+          "original_code": "SSU 523822.14",
+          "code": "SSU 523822.14",
+          "original_display": "Steering System",
+          "original_wording": "AutoTrac Wheel Angle Low or No Motion. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            434.58441162109375,
+            532.9319458007812,
+            457.30596923828125
+          ],
+          "row_raster_sha256": "d97d863b9facc1cbad5e473bf2cb4756d00710ee55175df98c001efcec39be0a",
+          "configuration": "deere_autotrac",
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V018",
+          "original_code": "SSU 523824.03",
+          "code": "SSU 523824.03",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 2 Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            457.30596923828125,
+            532.9319458007812,
+            480.02752685546875
+          ],
+          "row_raster_sha256": "8031ab846109857fbd28a7b57bd2816089d2e2a696c03227009bf5e1d72d218f",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V019",
+          "original_code": "SSU 523824.04",
+          "code": "SSU 523824.04",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 2 Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            457.30596923828125,
+            532.9319458007812,
+            480.02752685546875
+          ],
+          "row_raster_sha256": "8031ab846109857fbd28a7b57bd2816089d2e2a696c03227009bf5e1d72d218f",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V020",
+          "original_code": "SSU 523824.05",
+          "code": "SSU 523824.05",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 2 Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            480.02752685546875,
+            532.9319458007812,
+            502.7481384277344
+          ],
+          "row_raster_sha256": "58781e1880a79dcc4a1154b3f5ea363b98a444d7dc711bcca6d0f588c3261b33",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V021",
+          "original_code": "SSU 523824.06",
+          "code": "SSU 523824.06",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 2 Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            480.02752685546875,
+            532.9319458007812,
+            502.7481384277344
+          ],
+          "row_raster_sha256": "58781e1880a79dcc4a1154b3f5ea363b98a444d7dc711bcca6d0f588c3261b33",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V022",
+          "original_code": "SSU 523824.10",
+          "code": "SSU 523824.10",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 2 Signal Mismatch. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            502.7481384277344,
+            532.9319458007812,
+            525.4696655273438
+          ],
+          "row_raster_sha256": "e55350e27718c77faf4820f6fa73fb3dffdabd9113d9a43c10e7c29f5e7ce3f9",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V023",
+          "original_code": "SSU 523824.14",
+          "code": "SSU 523824.14",
+          "original_display": "Steering System",
+          "original_wording": "Steering Wheel Position Sensor 2 Signal Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            525.4696655273438,
+            532.9319458007812,
+            548.1903076171875
+          ],
+          "row_raster_sha256": "05145d7949ae9f2f0da8cf8bd326258c36d55bb47f7f3dd8e728f4bb090c7668",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P454-V024",
+          "original_code": "SSU 524221.09",
+          "code": "SSU 524221.09",
+          "original_display": "Communication System",
+          "original_wording": "Vehicle Yaw Rate Message Missing. Check connection at GPS receiver. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            548.1903076171875,
+            532.9319458007812,
+            570.911865234375
+          ],
+          "row_raster_sha256": "4b45e5ee5bb4e6a117610ef97f98dd5fff09deceede557f81a69fbece60deb30",
+          "configuration": null,
+          "attachment": null
+        }
+      ],
+      "fully_split": true
+    },
+    "455": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 455,
+      "printed_page": "130-38",
+      "printed_pn": 449,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "895ff62edd4e671521d1dc8feb052697a4d021fd1d3e4aed7d6128c0644432ba",
+      "raster_sha256": "8983722792036c0b6ecbabd2af0089c2edadfb39d8086ad1f9261ab561bac2cd",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P455-V001",
+        "KB-JD-8X30-OMAR259985-A8-P455-V002",
+        "KB-JD-8X30-OMAR259985-A8-P455-V003",
+        "KB-JD-8X30-OMAR259985-A8-P455-V004",
+        "KB-JD-8X30-OMAR259985-A8-P455-V005",
+        "KB-JD-8X30-OMAR259985-A8-P455-V006",
+        "KB-JD-8X30-OMAR259985-A8-P455-V007",
+        "KB-JD-8X30-OMAR259985-A8-P455-V008",
+        "KB-JD-8X30-OMAR259985-A8-P455-V009"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V001",
+          "original_code": "SUP 000628.12",
+          "code": "SUP 628.12",
+          "original_display": "Programming",
+          "original_wording": "SUP Programming.",
+          "row_bbox": [
+            75.81504821777344,
+            171.39801025390625,
+            566.74951171875,
+            184.65191650390625
+          ],
+          "row_raster_sha256": "b4ca1a1e3cbd2073dbf11cc39dde33e5ba2b4fc08e0e4cb0d634bfeac904a8e6",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V002",
+          "original_code": "SUP 000629.12",
+          "code": "SUP 629.12",
+          "original_display": "Electrical System",
+          "original_wording": "SUP Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            184.65191650390625,
+            566.74951171875,
+            197.9058837890625
+          ],
+          "row_raster_sha256": "61c0d9d40100666f72137dfa21226181f9f8deaa22ae0182a5ebc0ec7425ead8",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V003",
+          "original_code": "SUP 524013.03",
+          "code": "SUP 524013.03",
+          "original_display": "Electrical System",
+          "original_wording": "SUP Switch Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            197.9058837890625,
+            566.74951171875,
+            211.1597900390625
+          ],
+          "row_raster_sha256": "66249c87184902ae7bfb4a4ee50df3295ba6df73f2e5ab8b2a7e55b01c488fb7",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V004",
+          "original_code": "TEC 000628.12",
+          "code": "TEC 628.12",
+          "original_display": "Electrical System",
+          "original_wording": "TEC Programming.",
+          "row_bbox": [
+            75.81504821777344,
+            224.4136962890625,
+            566.74951171875,
+            237.66766357421875
+          ],
+          "row_raster_sha256": "bcb33e3ed7e9325242d88ed60546d0ca4bc3c0ef96382bf3cd9c2fd60069198b",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V005",
+          "original_code": "TEC 000630.02",
+          "code": "TEC 630.02",
+          "original_display": "Electrical System",
+          "original_wording": "TEC Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            237.66766357421875,
+            566.74951171875,
+            260.38922119140625
+          ],
+          "row_raster_sha256": "b693dc13872823384a87e2b654466569441794b02e3993edb6485c888084becb",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V006",
+          "original_code": "TEC 522550.14",
+          "code": "TEC 522550.14",
+          "original_display": "Incompatible Device",
+          "original_wording": "ISO Compliant and Non-ISO Compliant Devices on Implement Bus. Remove devices. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            260.38922119140625,
+            566.74951171875,
+            283.1098327636719
+          ],
+          "row_raster_sha256": "d1ed1bc3557b6c4cb1fe400aab3f3b2102744429d0d0e52b03f4bc3fec4821ef",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V007",
+          "original_code": "TEI 000628.12",
+          "code": "TEI 628.12",
+          "original_display": "Electrical System",
+          "original_wording": "TEI Programming.",
+          "row_bbox": [
+            75.81504821777344,
+            309.61865234375,
+            566.74951171875,
+            322.8725891113281
+          ],
+          "row_raster_sha256": "445876f65e199094f748611c0ab188cc24653231c809e41de80e75c1b9c040cf",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V008",
+          "original_code": "TEI 000630.02",
+          "code": "TEI 630.02",
+          "original_display": "Electrical System",
+          "original_wording": "TEI Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            322.8725891113281,
+            566.74951171875,
+            345.5931701660156
+          ],
+          "row_raster_sha256": "292ba5479565afff415e017217283646b1194c4e441ba1c10c50817ebed5ad86",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P455-V009",
+          "original_code": "TEI 522550.14",
+          "code": "TEI 522550.14",
+          "original_display": "Incompatible Device",
+          "original_wording": "ISO Compliant and Non-ISO Compliant Devices on Implement Bus. Remove devices. If code returns, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            345.5931701660156,
+            566.74951171875,
+            368.31475830078125
+          ],
+          "row_raster_sha256": "0180f44c52b6be3e225a4bfface28550a6ac65c0ab5fa2bd71ea6b041c0e4a84",
+          "configuration": null,
+          "attachment": null
+        }
+      ],
+      "fully_split": true,
+      "reviewed_grid_exception": "原表控制器小节之间的一处空行。"
+    },
+    "456": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 456,
+      "printed_page": "130-39",
+      "printed_pn": 450,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "f399ecb2624f5c09598b9caf7ff1bca5651082929b1c13819c234c3aadcbb6a0",
+      "raster_sha256": "08eeceee4db5cf8695f267f782af901b1edcbcea7539bf373474781fa5a19277",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P456-V001",
+        "KB-JD-8X30-OMAR259985-A8-P456-V002",
+        "KB-JD-8X30-OMAR259985-A8-P456-V003",
+        "KB-JD-8X30-OMAR259985-A8-P456-V004",
+        "KB-JD-8X30-OMAR259985-A8-P456-V005",
+        "KB-JD-8X30-OMAR259985-A8-P456-V006",
+        "KB-JD-8X30-OMAR259985-A8-P456-V007",
+        "KB-JD-8X30-OMAR259985-A8-P456-V008",
+        "KB-JD-8X30-OMAR259985-A8-P456-V009",
+        "KB-JD-8X30-OMAR259985-A8-P456-V010",
+        "KB-JD-8X30-OMAR259985-A8-P456-V011",
+        "KB-JD-8X30-OMAR259985-A8-P456-V012",
+        "KB-JD-8X30-OMAR259985-A8-P456-V013",
+        "KB-JD-8X30-OMAR259985-A8-P456-V014",
+        "KB-JD-8X30-OMAR259985-A8-P456-V015",
+        "KB-JD-8X30-OMAR259985-A8-P456-V016"
+      ],
+      "retained_existing_entries": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V001",
+          "original_code": "VLC 000628.02",
+          "code": "VLC 628.02",
+          "original_display": "Electrical System",
+          "original_wording": "VLC EOL Data Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14410400390625,
+            532.9319458007812,
+            171.39801025390625
+          ],
+          "row_raster_sha256": "416e1456b11110589e0fe5e0f8f907365749854d35ff9b15c20f9c0d3b703fdc",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V002",
+          "original_code": "VLC 000628.12",
+          "code": "VLC 628.12",
+          "original_display": "Electrical System",
+          "original_wording": "VLC Programming.",
+          "row_bbox": [
+            41.99745178222656,
+            171.39801025390625,
+            532.9319458007812,
+            184.65191650390625
+          ],
+          "row_raster_sha256": "fb70d8ef192fca0f56c089d545037200ff1e867f7d7cbdd5a978f15b82951de1",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V003",
+          "original_code": "VLC 000629.12",
+          "code": "VLC 629.12",
+          "original_display": "Electrical System",
+          "original_wording": "VLC Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            184.65191650390625,
+            532.9319458007812,
+            197.9058837890625
+          ],
+          "row_raster_sha256": "97dfe64354f94317a3611592f838643eb56f82aad1ab37c7655b194b77e60362",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V004",
+          "original_code": "VLC 001542.04",
+          "code": "VLC 1542.04",
+          "original_display": "Electrical System",
+          "original_wording": "Wake Up Signal Voltage Low. Likely an open circuit. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            197.9058837890625,
+            532.9319458007812,
+            220.62744140625
+          ],
+          "row_raster_sha256": "3c23433f70da31b10837efd2e8608613a4b6b7d842041c6251b65d88c947a7b0",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V005",
+          "original_code": "VLC 001550.05",
+          "code": "VLC 1550.05",
+          "original_display": "A/C System",
+          "original_wording": "A/C Compressor Clutch Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            220.62744140625,
+            532.9319458007812,
+            243.3480224609375
+          ],
+          "row_raster_sha256": "cb3e0e8cb5f6848444bcbc63d8538ccee2622888f794090a57dd9f5334b279d5",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V006",
+          "original_code": "VLC 001550.06",
+          "code": "VLC 1550.06",
+          "original_display": "A/C System",
+          "original_wording": "A/C Compressor Clutch Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            220.62744140625,
+            532.9319458007812,
+            243.3480224609375
+          ],
+          "row_raster_sha256": "cb3e0e8cb5f6848444bcbc63d8538ccee2622888f794090a57dd9f5334b279d5",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V007",
+          "original_code": "VLC 002030.06",
+          "code": "VLC 2030.06",
+          "original_display": "Electrical System",
+          "original_wording": "VLC Circuit Current High. Remove all operator customized accessories such as flood lights, hazard lights and window wipers. Total output excessive. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            243.3480224609375,
+            532.9319458007812,
+            275.53631591796875
+          ],
+          "row_raster_sha256": "127e5ea9aec94d109dfaf7803338a8ec37fd67231cabcf32ccbfa71fdd81e5f0",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V008",
+          "original_code": "VLC 002348.06",
+          "code": "VLC 2348.06",
+          "original_display": "Lighting System",
+          "original_wording": "High Beam Light Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            275.53631591796875,
+            532.9319458007812,
+            298.25787353515625
+          ],
+          "row_raster_sha256": "9d8c92c5fc5e36451a80f970d465a81154d277bb1d375be098e73508bd993df2",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V009",
+          "original_code": "VLC 002350.06",
+          "code": "VLC 2350.06",
+          "original_display": "Lighting System",
+          "original_wording": "Low Beam Light Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            298.25787353515625,
+            532.9319458007812,
+            320.97845458984375
+          ],
+          "row_raster_sha256": "4cd0b232d6569563ea31318146e497e4577c71db2e14426765358d0d908b6ebe",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V010",
+          "original_code": "VLC 002354.06",
+          "code": "VLC 2354.06",
+          "original_display": "Lighting System",
+          "original_wording": "Front Outer Flood Light Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            320.97845458984375,
+            532.9319458007812,
+            343.7000427246094
+          ],
+          "row_raster_sha256": "6f46cc7f35c033c3f7e282a58a6b0f581d49f2727ccee74736f03001eea7e3c0",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V011",
+          "original_code": "VLC 002356.06",
+          "code": "VLC 2356.06",
+          "original_display": "Lighting System",
+          "original_wording": "Front Inner Flood Light Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            343.7000427246094,
+            532.9319458007812,
+            366.4216003417969
+          ],
+          "row_raster_sha256": "79c9e7f84c494c24887b207a3f38077a7125c3a5b486a5f90d2577b2dd6cab8b",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V012",
+          "original_code": "VLC 002388.06",
+          "code": "VLC 2388.06",
+          "original_display": "Lighting System",
+          "original_wording": "Center Spot Light Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            366.4216003417969,
+            532.9319458007812,
+            389.1422119140625
+          ],
+          "row_raster_sha256": "0052b88e86040dd237820f228d720555fa1401aa2e841d1cd1928b54fb95c054",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V013",
+          "original_code": "VLC 522310.06",
+          "code": "VLC 522310.06",
+          "original_display": "Electrical System",
+          "original_wording": "ELX Output Circuit Current High. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            389.1422119140625,
+            532.9319458007812,
+            411.86376953125
+          ],
+          "row_raster_sha256": "7fa2738c8783f0e79be0fdf0ec9604fac6c64c50e2dfb18c541c705d38849b6b",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V014",
+          "original_code": "VLC 522311.06",
+          "code": "VLC 522311.06",
+          "original_display": "Washer System",
+          "original_wording": "Rear Washer Pump Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            411.86376953125,
+            532.9319458007812,
+            434.58441162109375
+          ],
+          "row_raster_sha256": "cec01908993810718a63911a60e50d7159e2f243d483b54f22e45391cadc8a5f",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V015",
+          "original_code": "VLC 522312.06",
+          "code": "VLC 522312.06",
+          "original_display": "Washer System",
+          "original_wording": "Front Washer Pump Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            434.58441162109375,
+            532.9319458007812,
+            457.30596923828125
+          ],
+          "row_raster_sha256": "4e6e6abdecde9e73172eb3e98ac62bc9a891bb9e21a27407345dbb3cfaadd9f0",
+          "configuration": null,
+          "attachment": null
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P456-V016",
+          "original_code": "VLC 522620.06",
+          "code": "VLC 522620.06",
+          "original_display": "Electrical System",
+          "original_wording": "Horn Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            457.30596923828125,
+            532.9319458007812,
+            480.02752685546875
+          ],
+          "row_raster_sha256": "2f123018aa02c30d14239f049523b5c6db297674a704f224c81b3a748bab3e13",
+          "configuration": null,
+          "attachment": null
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "independent": 108,
+    "locatedRows": 108,
+    "counts": {
+      "matchingEdition": 540,
+      "wrongBook": 540,
+      "wrongIssue": 540,
+      "wrongMarket": 540,
+      "missingAttachment": 155,
+      "wrongAttachment": 155,
+      "wrongModel": 108,
+      "retrieved": 108,
+      "wrongController": 108,
+      "wrongTransmission": 55,
+      "missingTransmission": 55
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V001",
+      "code": "SFA 158.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 000158.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 158.04。原表显示栏为前悬挂系统。SFA 供电电压异常。目视检查蓄电池、交流发电机附近是否有损伤或杂物积聚，检查 F30 熔丝。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V002",
+      "code": "SFA 168.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 000168.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 168.04。原表显示栏为前悬挂系统。SFA 供电电压异常。目视检查蓄电池、交流发电机附近是否有损伤或杂物积聚，检查 F30 熔丝。报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V003",
+      "code": "SFA 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 629.12。原表显示栏为前悬挂系统。SFA 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V004",
+      "code": "SFA 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 630.02。原表显示栏为前悬挂系统。SFA 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V005",
+      "code": "SFA 630.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 000630.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 630.13。原表显示栏为前悬挂系统。SFA 校准故障或未校准。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V006",
+      "code": "SFA 1079.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 001079.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 1079.03。原表显示栏为前悬挂系统。SFA 传感器供电电压异常，前悬挂可能无法建立压力。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V007",
+      "code": "SFA 1079.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 001079.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 1079.04。原表显示栏为前悬挂系统。SFA 传感器供电电压异常，前悬挂可能无法建立压力。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V008",
+      "code": "SFA 2003.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 002003.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 2003.09。原表显示栏为通信系统。PTI 或 PTP 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V009",
+      "code": "SFA 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 2005.09。原表显示栏为通信系统。ACU 报文缺失。原表列按安全规程重新起动，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V010",
+      "code": "SFA 2049.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有左手换向器及 IVT 无级变速箱，实车配备悬浮前桥。仪表报码 SFA 002049.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 2049.09。原表显示栏为通信系统。CAB 报文缺失，仅适用于采用左手换向器的 IVT 机型。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 仅适用装有左手换向器的 IVT 无级变速实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V011",
+      "code": "SFA 2602.18",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 002602.18，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 2602.18。原表显示栏为前悬挂系统。液压油液位低。原表列检查传动／液压油液位。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V012",
+      "code": "SFA 522287.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522287.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522287.05。原表显示栏为前悬挂系统。前桥解锁电磁阀电路电流异常。由维修人员按原厂规程清除杂物并清洁独立连杆悬挂阀块。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V013",
+      "code": "SFA 522287.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522287.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522287.06。原表显示栏为前悬挂系统。前桥解锁电磁阀电路电流异常。由维修人员按原厂规程清除杂物并清洁独立连杆悬挂阀块。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V014",
+      "code": "SFA 522288.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522288.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522288.05。原表显示栏为前悬挂系统。前桥锁定电磁阀电路电流异常。由维修人员按原厂规程清除杂物并清洁独立连杆悬挂阀块。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V015",
+      "code": "SFA 522288.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522288.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522288.06。原表显示栏为前悬挂系统。前桥锁定电磁阀电路电流异常。由维修人员按原厂规程清除杂物并清洁独立连杆悬挂阀块。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V016",
+      "code": "SFA 522290.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522290.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522290.02。原表显示栏为前悬挂系统。右侧前桥位置传感器异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V017",
+      "code": "SFA 522290.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522290.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522290.03。原表显示栏为前悬挂系统。右侧前桥位置传感器异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V018",
+      "code": "SFA 522290.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 522290.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 522290.04。原表显示栏为前悬挂系统。右侧前桥位置传感器异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V019",
+      "code": "SFA 523652.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523652.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523652.02。原表显示栏为液压系统。控制器接入了错误的线束。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V020",
+      "code": "SFA 523902.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523902.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523902.07。原表显示栏为前悬挂系统。SFA 对提升指令无响应。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V021",
+      "code": "SFA 523903.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523903.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523903.07。原表显示栏为前悬挂系统。SFA 对下降指令无响应。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V022",
+      "code": "SFA 523910.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523910.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523910.02。原表显示栏为前悬挂系统。SFA 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V023",
+      "code": "SFA 523948.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523948.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523948.05。原表显示栏为前悬挂系统。前桥方向控制电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V024",
+      "code": "SFA 523948.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523948.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523948.06。原表显示栏为前悬挂系统。前桥方向控制电磁阀电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V025",
+      "code": "SFA 523949.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523949.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523949.05。原表显示栏为前悬挂系统。前桥流量控制电磁阀电路异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V026",
+      "code": "SFA 523949.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523949.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523949.06。原表显示栏为前悬挂系统。前桥流量控制电磁阀电路异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V027",
+      "code": "SFA 523950.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523950.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523950.02。原表显示栏为前悬挂系统。左侧前桥位置传感器异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V028",
+      "code": "SFA 523950.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523950.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523950.03。原表显示栏为前悬挂系统。左侧前桥位置传感器异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P451-V029",
+      "code": "SFA 523950.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523950.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523950.04。原表显示栏为前悬挂系统。左侧前桥位置传感器异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SFA 的原表。 限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第451页，印刷第130-34页，印刷页脚 PN=445。 KB-JD-8X30-OMAR259985-A8-P451-V029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P452-001",
+      "code": "SFA 523950.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 523950.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 523950.13。原表显示栏为前悬挂系统。SFA 校准故障涉及前桥位置传感器电路电压，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第452页，印刷第130-35页，原印报码 SFA 523950.13，页脚 PN=446。 KB-JD-8X30-OMAR259985-A8-P452-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P452-002",
+      "code": "SFA 524016.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车配备悬浮前桥。仪表报码 SFA 524016.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SFA 524016.04。原表显示栏为前悬挂系统。SFA 经开关控制的供电电压低，关联前桥方向电磁阀。原表列目视检查蓄电池和交流发电机周围是否有损伤或堆积杂物、核对保险丝 F30。报码重现时由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。限实车装有悬浮前桥。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第452页，印刷第130-35页，原印报码 SFA 524016.04，页脚 PN=446。 KB-JD-8X30-OMAR259985-A8-P452-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V001",
+      "code": "SSU 84.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000084.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 84.09。原表显示栏为通信系统。车轮速度报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V002",
+      "code": "SSU 168.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000168.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 168.03。原表显示栏为转向系统。SSU 常供电电压异常。检查 F23 熔丝，报码再现时尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V003",
+      "code": "SSU 168.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000168.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 168.04。原表显示栏为转向系统。SSU 常供电电压异常。检查 F23 熔丝，报码再现时尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V004",
+      "code": "SSU 177.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000177.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 177.09。原表显示栏为通信系统。液压油温报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V005",
+      "code": "SSU 517.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000517.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 517.09。原表显示栏为通信系统。GPS 速度报文缺失。检查 StarFire 连接器，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V006",
+      "code": "SSU 524.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000524.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 524.09。原表显示栏为通信系统。已选挡位报文缺失。按安全规程重新起动，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V007",
+      "code": "SSU 628.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000628.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 628.02。原表显示栏为转向系统。SSU EOL 数据故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V008",
+      "code": "SSU 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 628.12。原表显示栏为编程。SSU 编程。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V009",
+      "code": "SSU 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 629.12。原表显示栏为转向系统。SSU 控制单元故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V010",
+      "code": "SSU 630.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 000630.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 630.13。原表显示栏为AutoTrac 自动转向系统。SSU 校准故障或未校准。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V011",
+      "code": "SSU 1079.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001079.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1079.03。原表显示栏为转向系统。SSU 传感器供电电压异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V012",
+      "code": "SSU 1079.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001079.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1079.04。原表显示栏为转向系统。SSU 传感器供电电压异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V013",
+      "code": "SSU 1504.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001504.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1504.09。原表显示栏为通信系统。驾驶员在位报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V014",
+      "code": "SSU 1504.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 001504.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1504.14。原表显示栏为AutoTrac 自动转向系统。AutoTrac 工作时驾驶员未在座。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V015",
+      "code": "SSU 1807.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.02。原表显示栏为转向系统。方向盘位置传感器信号冲突。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V016",
+      "code": "SSU 1807.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.03。原表显示栏为转向系统。1 号方向盘位置传感器供电电压异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V017",
+      "code": "SSU 1807.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.04。原表显示栏为转向系统。1 号方向盘位置传感器供电电压异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V018",
+      "code": "SSU 1807.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.05。原表显示栏为转向系统。1 号方向盘位置传感器电路电流异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V019",
+      "code": "SSU 1807.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.06。原表显示栏为转向系统。1 号方向盘位置传感器电路电流异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V020",
+      "code": "SSU 1807.10",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.10，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.10。原表显示栏为转向系统。1 号方向盘位置传感器信号异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V021",
+      "code": "SSU 1807.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001807.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1807.14。原表显示栏为转向系统。1 号方向盘位置传感器信号异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V022",
+      "code": "SSU 1865.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 001865.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 1865.09。原表显示栏为通信系统。ELX 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V023",
+      "code": "SSU 522273.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 522273.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 522273.00。原表显示栏为转向系统。SSU 转向阀控制电路指令偏高。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V024",
+      "code": "SSU 522273.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 522273.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 522273.01。原表显示栏为转向系统。SSU 转向阀控制电路指令偏低。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V025",
+      "code": "SSU 522387.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 522387.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 522387.07。原表显示栏为转向系统。AutoTrac 车轮转角传感器或转向阀故障。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V026",
+      "code": "SSU 522394.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 522394.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 522394.09。原表显示栏为通信系统。TCM 报文缺失。检查 StarFire 连接器，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V027",
+      "code": "SSU 523651.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523651.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523651.02。原表显示栏为转向系统。SSU 控制单元故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P453-V028",
+      "code": "SSU 523698.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523698.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523698.09。原表显示栏为通信系统。AMS 显示器报文缺失。检查 GPS／移动处理器连接器，报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第453页，印刷第130-36页，印刷页脚 PN=447。 KB-JD-8X30-OMAR259985-A8-P453-V028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V001",
+      "code": "SSU 523766.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523766.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523766.02。原表显示栏为AutoTrac 自动转向系统。AutoTrac 激活码无效。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V002",
+      "code": "SSU 523767.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523767.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523767.09。原表显示栏为通信系统。恢复开关报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V003",
+      "code": "SSU 523768.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523768.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523768.02。原表显示栏为转向系统。车桥检测无效。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V004",
+      "code": "SSU 523768.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523768.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523768.09。原表显示栏为通信系统。车桥报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V005",
+      "code": "SSU 523795.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523795.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523795.02。原表显示栏为转向系统。AutoTrac 转向阀的工作油口接反。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V006",
+      "code": "SSU 523795.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523795.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523795.12。原表显示栏为转向系统。AutoTrac 转向阀故障。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V007",
+      "code": "SSU 523795.13",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523795.13，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523795.13。原表显示栏为转向系统。SSU 校准故障，涉及转向阀。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V008",
+      "code": "SSU 523810.00",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523810.00，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523810.00。原表显示栏为转向系统。SSU 转向阀供电状态不正确。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V009",
+      "code": "SSU 523810.01",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523810.01，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523810.01。原表显示栏为转向系统。SSU 转向阀供电电压低。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V010",
+      "code": "SSU 523821.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523821.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523821.02。原表显示栏为转向系统。车辆不匹配。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V011",
+      "code": "SSU 523822.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523822.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.02。原表显示栏为转向系统。AutoTrac 车轮转角传感器故障。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V012",
+      "code": "SSU 523822.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523822.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.05。原表显示栏为转向系统。转向角位置传感器电路故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V013",
+      "code": "SSU 523822.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523822.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.06。原表显示栏为转向系统。转向角位置传感器电路故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V014",
+      "code": "SSU 523822.07",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523822.07，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.07。原表显示栏为转向系统。SSU 校准故障，涉及 AutoTrac 车轮转角传感器。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V015",
+      "code": "SSU 523822.08",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523822.08，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.08。原表显示栏为转向系统。AutoTrac 车轮转角信号故障。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V016",
+      "code": "SSU 523822.10",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523822.10，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.10。原表显示栏为转向系统。方向盘未动时检测到转向运动。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V017",
+      "code": "SSU 523822.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8，实车装有 AutoTrac 自动转向系统。仪表报码 SSU 523822.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523822.14。原表显示栏为转向系统。AutoTrac 车轮转向角变化偏小或无动作。尽快由约翰迪尔经销商维修。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 仅适用装有 AutoTrac 自动转向的配置。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V018",
+      "code": "SSU 523824.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523824.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523824.03。原表显示栏为转向系统。2 号方向盘位置传感器供电电压异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V019",
+      "code": "SSU 523824.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523824.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523824.04。原表显示栏为转向系统。2 号方向盘位置传感器供电电压异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V020",
+      "code": "SSU 523824.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523824.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523824.05。原表显示栏为转向系统。2 号方向盘位置传感器电路电流异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V021",
+      "code": "SSU 523824.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523824.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523824.06。原表显示栏为转向系统。2 号方向盘位置传感器电路电流异常。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V022",
+      "code": "SSU 523824.10",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523824.10，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523824.10。原表显示栏为转向系统。2 号方向盘位置传感器信号不匹配。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V023",
+      "code": "SSU 523824.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 523824.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 523824.14。原表显示栏为转向系统。2 号方向盘位置传感器信号故障。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P454-V024",
+      "code": "SSU 524221.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SSU 524221.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SSU 524221.09。原表显示栏为通信系统。车辆横摆角速度报文缺失。检查 GPS 接收器的连接。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SSU 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第454页，印刷第130-37页，印刷页脚 PN=448。 KB-JD-8X30-OMAR259985-A8-P454-V024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V001",
+      "code": "SUP 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SUP 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SUP 628.12。原表显示栏为编程。SUP 编程。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SUP 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V002",
+      "code": "SUP 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SUP 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SUP 629.12。原表显示栏为电气系统。SUP 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SUP 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V003",
+      "code": "SUP 524013.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 SUP 524013.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "SUP 524013.03。原表显示栏为电气系统。SUP 开关故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 SUP 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V004",
+      "code": "TEC 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 TEC 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "TEC 628.12。原表显示栏为电气系统。TEC 编程。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 TEC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V005",
+      "code": "TEC 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 TEC 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "TEC 630.02。原表显示栏为电气系统。TEC 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 TEC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V006",
+      "code": "TEC 522550.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 TEC 522550.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "TEC 522550.14。原表显示栏为设备不兼容。机具总线上同时存在符合 ISO 与不符合 ISO 的设备。原表列移除设备；报码再次出现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 TEC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V007",
+      "code": "TEI 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 TEI 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "TEI 628.12。原表显示栏为电气系统。TEI 编程。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 TEI 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V008",
+      "code": "TEI 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 TEI 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "TEI 630.02。原表显示栏为电气系统。TEI 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 TEI 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P455-V009",
+      "code": "TEI 522550.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 TEI 522550.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "TEI 522550.14。原表显示栏为设备不兼容。机具总线上同时存在符合 ISO 与不符合 ISO 的设备。原表列移除设备；报码再次出现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 TEI 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第455页，印刷第130-38页，印刷页脚 PN=449。 KB-JD-8X30-OMAR259985-A8-P455-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V001",
+      "code": "VLC 628.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 000628.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 628.02。原表显示栏为电气系统。VLC EOL 数据故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V002",
+      "code": "VLC 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 628.12。原表显示栏为电气系统。VLC 编程。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V003",
+      "code": "VLC 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 629.12。原表显示栏为电气系统。VLC 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V004",
+      "code": "VLC 1542.04",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 001542.04，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 1542.04。原表显示栏为电气系统。唤醒信号电压低，原表提示可能为开路。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V005",
+      "code": "VLC 1550.05",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 001550.05，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 1550.05。原表显示栏为空调系统。空调压缩机离合器电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V006",
+      "code": "VLC 1550.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 001550.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 1550.06。原表显示栏为空调系统。空调压缩机离合器电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V007",
+      "code": "VLC 2030.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 002030.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 2030.06。原表显示栏为电气系统。VLC 电路电流过高，输出总量过大。原表列移除驾驶员加装的附件，如工作灯、危险警示灯和雨刷。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V008",
+      "code": "VLC 2348.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 002348.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 2348.06。原表显示栏为照明系统。远光灯电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V009",
+      "code": "VLC 2350.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 002350.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 2350.06。原表显示栏为照明系统。近光灯电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V010",
+      "code": "VLC 2354.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 002354.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 2354.06。原表显示栏为照明系统。前外侧工作灯电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V011",
+      "code": "VLC 2356.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 002356.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 2356.06。原表显示栏为照明系统。前内侧工作灯电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V012",
+      "code": "VLC 2388.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 002388.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 2388.06。原表显示栏为照明系统。中间聚光灯电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V013",
+      "code": "VLC 522310.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 522310.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 522310.06。原表显示栏为电气系统。ELX 输出电路电流高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V014",
+      "code": "VLC 522311.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 522311.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 522311.06。原表显示栏为玻璃清洗系统。后挡风玻璃清洗泵电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V015",
+      "code": "VLC 522312.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 522312.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 522312.06。原表显示栏为玻璃清洗系统。前挡风玻璃清洗泵电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P456-V016",
+      "code": "VLC 522620.06",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 VLC 522620.06，原厂表是什么意思？",
+      "pass": true,
+      "answer": "VLC 522620.06。原表显示栏为电气系统。喇叭电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 按实机配装查阅 VLC 的原表。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第456页，印刷第130-39页，印刷页脚 PN=450。 KB-JD-8X30-OMAR259985-A8-P456-V016"
+    }
+  ],
+  "index_errors": 0,
+  "regression_checks": 54,
+  "dedup": "不同控制器及报码保留独立检索证据。第 452 页两个原页引用沿用既有编号。第 455 页小节间的空行经原图对照。"
+}

@@ -1,0 +1,1860 @@
+{
+  "independent_new": 68,
+  "same_page_duplicates": 1,
+  "retained_page_citations": 2,
+  "fully_split_pages": 3,
+  "resulting_formal": 86867,
+  "page_proof": {
+    "423": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 423,
+      "printed_page": "130-6",
+      "printed_pn": 417,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "0a3fcde2de3ec104dec95830aa88ef07caa75db3c1c72d2c4d357eec066abda9",
+      "raster_sha256": "1ee6ec3b6a8346b15d08e5d6929a3e751ab88bf5d1385e4cf7becf3c26ea85f9",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P423-T001",
+        "KB-JD-8X30-OMAR259985-A8-P423-T002",
+        "KB-JD-8X30-OMAR259985-A8-P423-T003",
+        "KB-JD-8X30-OMAR259985-A8-P423-T004",
+        "KB-JD-8X30-OMAR259985-A8-P423-T005",
+        "KB-JD-8X30-OMAR259985-A8-P423-T006",
+        "KB-JD-8X30-OMAR259985-A8-P423-T007",
+        "KB-JD-8X30-OMAR259985-A8-P423-T008",
+        "KB-JD-8X30-OMAR259985-A8-P423-T009",
+        "KB-JD-8X30-OMAR259985-A8-P423-T010",
+        "KB-JD-8X30-OMAR259985-A8-P423-T011",
+        "KB-JD-8X30-OMAR259985-A8-P423-T012",
+        "KB-JD-8X30-OMAR259985-A8-P423-T013",
+        "KB-JD-8X30-OMAR259985-A8-P423-T014",
+        "KB-JD-8X30-OMAR259985-A8-P423-T015",
+        "KB-JD-8X30-OMAR259985-A8-P423-T016",
+        "KB-JD-8X30-OMAR259985-A8-P423-T017",
+        "KB-JD-8X30-OMAR259985-A8-P423-T018",
+        "KB-JD-8X30-OMAR259985-A8-P423-T019",
+        "KB-JD-8X30-OMAR259985-A8-P423-T020",
+        "KB-JD-8X30-OMAR259985-A8-P423-T021",
+        "KB-JD-8X30-OMAR259985-A8-P423-T022",
+        "KB-JD-8X30-OMAR259985-A8-P423-T023",
+        "KB-JD-8X30-OMAR259985-A8-P423-T024",
+        "KB-JD-8X30-OMAR259985-A8-P423-T025",
+        "KB-JD-8X30-OMAR259985-A8-P423-T026",
+        "KB-JD-8X30-OMAR259985-A8-P423-T027",
+        "KB-JD-8X30-OMAR259985-A8-P423-T028"
+      ],
+      "retained_existing_entries": [],
+      "same_page_duplicates": [],
+      "source_rows": [
+        {
+          "raw_code": "01.3",
+          "display": "Cab temperature sensor circuit voltage high.",
+          "meaning": "驾驶室温度传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            177.0428009033203,
+            612.0,
+            188.6097412109375
+          ],
+          "row_raster_sha256": "a6c96fe9dbe769d6c62a0b472e8cc34e7c76a0b4194b1dc47428fe0d694de173",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T001"
+        },
+        {
+          "raw_code": "01.4",
+          "display": "Cab temperature sensor circuit voltage low.",
+          "meaning": "驾驶室温度传感器电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            195.9762725830078,
+            612.0,
+            207.543212890625
+          ],
+          "row_raster_sha256": "71218dad900449093757ada6653ce61c4c13e8be2b26e4b914c9148a01132ce7",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T002"
+        },
+        {
+          "raw_code": "03.3",
+          "display": "Ambient temperature sensor circuit voltage high",
+          "meaning": "环境温度传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            214.9097442626953,
+            612.0,
+            226.4766845703125
+          ],
+          "row_raster_sha256": "0c60bb54a722f575a95b3b80541291a52708c53fb13bb4fb790266065ab3cd75",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T003"
+        },
+        {
+          "raw_code": "03.4",
+          "display": "Ambient temperature sensor circuit voltage Low",
+          "meaning": "环境温度传感器电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            233.8432159423828,
+            612.0,
+            245.41015625
+          ],
+          "row_raster_sha256": "c5bb3bf225db55fb0cc3abc08051c0434f1043b89bcb657db549d8f9ed6688a7",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T004"
+        },
+        {
+          "raw_code": "07.3",
+          "display": "Duct air temperature sensor circuit voltage high",
+          "meaning": "风道空气温度传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            252.7766876220703,
+            612.0,
+            264.3436279296875
+          ],
+          "row_raster_sha256": "15dd655ecf399d4cb5a6b7cd08a42456ad60e69e1997b7e1b278c70e2548a0d8",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T005"
+        },
+        {
+          "raw_code": "07.4",
+          "display": "Duct air temperaturesSensor circuit voltage low",
+          "meaning": "风道空气温度传感器电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            271.71014404296875,
+            612.0,
+            283.277099609375
+          ],
+          "row_raster_sha256": "a2dc66205ffbcf77b311c36391915458693b743c3da566bee947363bc50fed0e",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T006"
+        },
+        {
+          "raw_code": "08.3",
+          "display": "Evaporator temperature sensor circuit voltage high",
+          "meaning": "蒸发器温度传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            290.6436462402344,
+            612.0,
+            302.2106018066406
+          ],
+          "row_raster_sha256": "3ccd1b005f1a3a142e48a60f5446bef1989523eb06b2a8c8220360313454c13b",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T007"
+        },
+        {
+          "raw_code": "08.4",
+          "display": "Evaporator temperature sensor circuit voltage high",
+          "meaning": "蒸发器温度传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            309.5771484375,
+            612.0,
+            321.14410400390625
+          ],
+          "row_raster_sha256": "12dae54f14b9c1851946bc7a1ef06bf3b2008d7d3ddaa3b5cc7edf6bac5de9f5",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T008"
+        },
+        {
+          "raw_code": "09.1",
+          "display": "Excessive A/C clutch cycling",
+          "meaning": "空调压缩机离合器接合循环过于频繁",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            328.5106506347656,
+            612.0,
+            340.0776062011719
+          ],
+          "row_raster_sha256": "a2dc5f60a7139969cf385b30664d7f2275815f3f8186293d10319b5c2b56d577",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T009"
+        },
+        {
+          "raw_code": "10.3",
+          "display": "Temperature control circuit voltage high",
+          "meaning": "温度控制电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            347.44415283203125,
+            612.0,
+            359.0111083984375
+          ],
+          "row_raster_sha256": "ea4748a76eea40c6d0ae0688334e00fc3f388a943d65d3c5250b68e717c092a9",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T010"
+        },
+        {
+          "raw_code": "10.4",
+          "display": "Temperature control circuit voltage low",
+          "meaning": "温度控制电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            366.3776550292969,
+            612.0,
+            377.9446105957031
+          ],
+          "row_raster_sha256": "5c8824f4118dc2499bf0ab7f0fc7989ddd53440a25d1a28e7f4bbcaca0b67fde",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T011"
+        },
+        {
+          "raw_code": "11.3",
+          "display": "Blower control circuit voltage high",
+          "meaning": "鼓风机控制电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            385.3111572265625,
+            612.0,
+            396.87811279296875
+          ],
+          "row_raster_sha256": "4080f3f64c5e3d7f4c32483256cd043a4bcf502adff6b53e4143120be3af39e9",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T012"
+        },
+        {
+          "raw_code": "11.4",
+          "display": "Blower control circuit voltage low",
+          "meaning": "鼓风机控制电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            404.2446594238281,
+            612.0,
+            415.8116149902344
+          ],
+          "row_raster_sha256": "30dbe4ef63032496280f034492ddfb1bb5d07f62c1f8d9050d81e2bf3aa9ad60",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T013"
+        },
+        {
+          "raw_code": "12.3",
+          "display": "Water valve position sensor circuit voltage high",
+          "meaning": "水阀位置传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            423.17816162109375,
+            612.0,
+            434.7451171875
+          ],
+          "row_raster_sha256": "3380781c3887a63833106945913ea7a8eb65dff6a680e842ae38f3da2e20c07f",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T014"
+        },
+        {
+          "raw_code": "12.4",
+          "display": "Water valve position sensor circuit voltage low",
+          "meaning": "水阀位置传感器电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            442.1116638183594,
+            612.0,
+            453.6786193847656
+          ],
+          "row_raster_sha256": "f8bc3e2f34f3cd3d3a1a886b1e9c94deb4dd91cf7018ce758e549c699cf04f4d",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T015"
+        },
+        {
+          "raw_code": "13.1",
+          "display": "Water valve motor not calibrated",
+          "meaning": "水阀电机未校准",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            461.045166015625,
+            612.0,
+            472.61212158203125
+          ],
+          "row_raster_sha256": "fd6bc86f6a5bc0ac236cfc28469d2efdd78ce9e8b8741954cb8b476a6ada4443",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T016"
+        },
+        {
+          "raw_code": "13.3",
+          "display": "Water valve motor voltage high",
+          "meaning": "水阀电机电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            479.9786682128906,
+            612.0,
+            491.5456237792969
+          ],
+          "row_raster_sha256": "2f2573fbc7c15288f9dae99b2df43a561127afdf51fc9274536c74b0992cda9c",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T017"
+        },
+        {
+          "raw_code": "13.4",
+          "display": "Water valve motor voltage low",
+          "meaning": "水阀电机电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            498.91217041015625,
+            612.0,
+            510.4791259765625
+          ],
+          "row_raster_sha256": "c0814cbf73a0119d040ddee8512447ef2677c621c1890cb4887c65009ce5ac96",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T018"
+        },
+        {
+          "raw_code": "14.3",
+          "display": "Air flow mode control circuit voltage high",
+          "meaning": "气流模式控制电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            517.8456420898438,
+            612.0,
+            529.41259765625
+          ],
+          "row_raster_sha256": "2eb458042b0fe91199cde4fad30cd31c682e03a9b086392ebc5bfdc3bea6fe2f",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T019"
+        },
+        {
+          "raw_code": "14.4",
+          "display": "Air flow mode control circuit voltage low",
+          "meaning": "气流模式控制电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            536.7791748046875,
+            612.0,
+            548.3461303710938
+          ],
+          "row_raster_sha256": "23b0033a1b8fa70953052bf48f2e6fa2b92155a15cfa362a51f1466cf4bdbd94",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T020"
+        },
+        {
+          "raw_code": "15.1",
+          "display": "Air flow control motor not calibrated",
+          "meaning": "气流控制电机未校准",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            555.7127075195312,
+            612.0,
+            567.2796630859375
+          ],
+          "row_raster_sha256": "3e74e061d20f1c9c780e5094c103fa633f5d361f31327e841460e844afa76295",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T021"
+        },
+        {
+          "raw_code": "15.3",
+          "display": "Air flow control motor circuit voltage high",
+          "meaning": "气流控制电机电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            574.6461791992188,
+            612.0,
+            586.213134765625
+          ],
+          "row_raster_sha256": "ca3cbe534fdd3fa0fd00a563ff07bfca870092a121fe2030dbfa40ec5093bd49",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T022"
+        },
+        {
+          "raw_code": "15.4",
+          "display": "Air flow control motor circuit voltage low",
+          "meaning": "气流控制电机电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            593.5796508789062,
+            612.0,
+            605.1466064453125
+          ],
+          "row_raster_sha256": "409ab430b1f7e208bb6be609e78a9999ad0ebc375510f75018f678adf20de8e5",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T023"
+        },
+        {
+          "raw_code": "15.7",
+          "display": "Air flow control motor mechanical fault",
+          "meaning": "气流控制电机机械故障",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            612.51318359375,
+            612.0,
+            624.0801391601562
+          ],
+          "row_raster_sha256": "14b0abd552b87f2ef8e4541d9ac2da45e3f3727b0f1ef29bce03873f89171051",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T024"
+        },
+        {
+          "raw_code": "16.3",
+          "display": "Compressor clutch circuit voltage high",
+          "meaning": "压缩机离合器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            631.4467163085938,
+            612.0,
+            643.013671875
+          ],
+          "row_raster_sha256": "7fc2647a494780f9bc38b10e045da2177082adae85dc432587de8fd07bdd91f8",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P423-T025"
+        }
+      ],
+      "fully_split": true
+    },
+    "424": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 424,
+      "printed_page": "130-7",
+      "printed_pn": 418,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "31d358700757d1786a6ad74c3175a9975c44d7f19de50618b7cc280215216a63",
+      "raster_sha256": "3e5321c744839f4e3bb350d14d89c6d8b2a06317fcdb092b2c023e13055ca1e2",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P424-T001",
+        "KB-JD-8X30-OMAR259985-A8-P424-T002",
+        "KB-JD-8X30-OMAR259985-A8-P424-T003",
+        "KB-JD-8X30-OMAR259985-A8-P424-T004",
+        "KB-JD-8X30-OMAR259985-A8-P424-T005",
+        "KB-JD-8X30-OMAR259985-A8-P424-T006",
+        "KB-JD-8X30-OMAR259985-A8-P424-T007",
+        "KB-JD-8X30-OMAR259985-A8-P424-T008",
+        "KB-JD-8X30-OMAR259985-A8-P424-T009",
+        "KB-JD-8X30-OMAR259985-A8-P424-T010",
+        "KB-JD-8X30-OMAR259985-A8-P424-T011",
+        "KB-JD-8X30-OMAR259985-A8-P424-T012",
+        "KB-JD-8X30-OMAR259985-A8-P424-T013",
+        "KB-JD-8X30-OMAR259985-A8-P424-T014"
+      ],
+      "retained_existing_entries": [],
+      "same_page_duplicates": [
+        "KB-JD-8X30-OMAR259985-A8-P424-T013"
+      ],
+      "source_rows": [
+        {
+          "raw_code": "16.4",
+          "display": "Compressor clutch circuit voltage low",
+          "meaning": "压缩机离合器电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            88.05548858642578,
+            612.0,
+            99.6224365234375
+          ],
+          "row_raster_sha256": "96562e159c63628485536aa028c4579b400df4e7621477f9c9a29b6bf37be546",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T001"
+        },
+        {
+          "raw_code": "17.3",
+          "display": "Pressurizer blower motor circuit voltage high",
+          "meaning": "增压鼓风机电机电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            106.98896026611328,
+            612.0,
+            118.555908203125
+          ],
+          "row_raster_sha256": "76eac440d88f92645f70a79255a10b22917c115c40710ff84b43a72c80511c50",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T002"
+        },
+        {
+          "raw_code": "17.4",
+          "display": "Pressurizer blower motor circuit voltage low",
+          "meaning": "增压鼓风机电机电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            125.92243194580078,
+            612.0,
+            137.4893798828125
+          ],
+          "row_raster_sha256": "473b1f20c2c5cb7e4fde076a45da3f63c8e13c3cdb17639c7ab41fbfe4b7ad27",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T003"
+        },
+        {
+          "raw_code": "18.3",
+          "display": "Recirculation blower motor circuit voltage high",
+          "meaning": "循环鼓风机电机电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            144.8559112548828,
+            612.0,
+            156.4228515625
+          ],
+          "row_raster_sha256": "c93d27281762a29777fb61e52f48241bdc6bda3c2bfbd8f352707e76947d6c8d",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T004"
+        },
+        {
+          "raw_code": "18.4",
+          "display": "Recirculation blower motor circuit voltage low",
+          "meaning": "循环鼓风机电机电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            163.7893829345703,
+            612.0,
+            175.3563232421875
+          ],
+          "row_raster_sha256": "a4ca4d2b344d31c47e04f8b63cb06645f7a5103ffe7365206eb14ab0935e5313",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T005"
+        },
+        {
+          "raw_code": "19.1",
+          "display": "Recirculation blower motor fault",
+          "meaning": "循环鼓风机电机故障",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            182.7228546142578,
+            612.0,
+            194.289794921875
+          ],
+          "row_raster_sha256": "7fba9a56812a69cbc50f1c7082cda9d0de2f91e94a8e6bf93f44b10137f45f36",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T006"
+        },
+        {
+          "raw_code": "20.3",
+          "display": "ATC supply voltage high",
+          "meaning": "ATC 供电电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            201.6563262939453,
+            612.0,
+            213.2232666015625
+          ],
+          "row_raster_sha256": "884d738535d6be8930cc21489a042c6b140a84ee392577c62feea42bdab5cde5",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T007"
+        },
+        {
+          "raw_code": "20.4",
+          "display": "ATC supply voltage low",
+          "meaning": "ATC 供电电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            220.5897979736328,
+            612.0,
+            232.15673828125
+          ],
+          "row_raster_sha256": "9842c249126245572bcfe28305a48f0cc7b4e2060f7068a2b447ec4d23eb07d3",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T008"
+        },
+        {
+          "raw_code": "22.1",
+          "display": "ATC memory fault",
+          "meaning": "ATC 存储器故障",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            239.5232696533203,
+            612.0,
+            251.0902099609375
+          ],
+          "row_raster_sha256": "86169d2d5b171ae275c7ee12fb6eee627099cd4b15981fc14e26c6d90288b55a",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T009"
+        },
+        {
+          "raw_code": "23.1",
+          "display": "ATC control unit fault",
+          "meaning": "ATC 控制单元故障",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            258.45672607421875,
+            612.0,
+            270.023681640625
+          ],
+          "row_raster_sha256": "0c7707ca3bfbd76141daa9792132c006aa724abfbe4651bb0d370ee2df2c71b9",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T010"
+        },
+        {
+          "raw_code": "24.2",
+          "display": "ATC CAN bus fault",
+          "meaning": "ATC CAN 总线故障",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            277.3902282714844,
+            612.0,
+            288.9571838378906
+          ],
+          "row_raster_sha256": "0552505184dad9d045adf7bef96b50f55cb85f63b3a03d3568da40b658f9b47c",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T011"
+        },
+        {
+          "raw_code": "25.1",
+          "display": "compressor shutoff due to engine overheat",
+          "meaning": "发动机过热导致压缩机关闭",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            296.32373046875,
+            612.0,
+            307.89068603515625
+          ],
+          "row_raster_sha256": "cd87278ba6e9b60bc7c5015d7ff63f48074b831239a0d408421635fb3bf8ec63",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T012"
+        },
+        {
+          "raw_code": "26.3",
+          "display": "Air flow mode position sensor circuit voltage high",
+          "meaning": "气流模式位置传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            315.2572326660156,
+            612.0,
+            326.8241882324219
+          ],
+          "row_raster_sha256": "7f6d21fa992c09c63e5271bb6d9ec5405c6761a85ddb7e4f2554e8c4def0164e",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T013"
+        },
+        {
+          "raw_code": "26.3",
+          "display": "Air flow mode position sensor circuit voltage high",
+          "meaning": "气流模式位置传感器电路电压高",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            334.19073486328125,
+            612.0,
+            345.7576904296875
+          ],
+          "row_raster_sha256": "7f6d21fa992c09c63e5271bb6d9ec5405c6761a85ddb7e4f2554e8c4def0164e",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T013"
+        },
+        {
+          "raw_code": "26.4",
+          "display": "Air flow mode position sensor circuit voltage low",
+          "meaning": "气流模式位置传感器电路电压低",
+          "solution": "See your John Deere Dealer.",
+          "row_bbox": [
+            0.0,
+            353.1242370605469,
+            612.0,
+            364.6911926269531
+          ],
+          "row_raster_sha256": "97017ab05135910f8d3aa846749b5f7c4522a1e113763b4de26b9287d6960173",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P424-T014"
+        }
+      ],
+      "fully_split": true
+    },
+    "438": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 438,
+      "printed_page": "130-21",
+      "printed_pn": 432,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "4e32b06238d29073ca9dcde4a3c7cdb61a86ef0ac7d9f8b5e1ec99f7bfbde021",
+      "raster_sha256": "0797bc59c6eb18f1345aee7616949581b57f53cbeeeed10c930c381a67098982",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P438-T001",
+        "KB-JD-8X30-OMAR259985-A8-P438-T002",
+        "KB-JD-8X30-OMAR259985-A8-P438-T003",
+        "KB-JD-8X30-OMAR259985-A8-P438-T004",
+        "KB-JD-8X30-OMAR259985-A8-P438-T005",
+        "KB-JD-8X30-OMAR259985-A8-P438-T006",
+        "KB-JD-8X30-OMAR259985-A8-P438-T007",
+        "KB-JD-8X30-OMAR259985-A8-P438-T008",
+        "KB-JD-8X30-OMAR259985-A8-P438-T009",
+        "KB-JD-8X30-OMAR259985-A8-P438-T010",
+        "KB-JD-8X30-OMAR259985-A8-P438-T011",
+        "KB-JD-8X30-OMAR259985-A8-P438-T012",
+        "KB-JD-8X30-OMAR259985-A8-P438-T013",
+        "KB-JD-8X30-OMAR259985-A8-P438-T014",
+        "KB-JD-8X30-OMAR259985-A8-P438-T015",
+        "KB-JD-8X30-OMAR259985-A8-P438-T016",
+        "KB-JD-8X30-OMAR259985-A8-P438-T017",
+        "KB-JD-8X30-OMAR259985-A8-P438-T018",
+        "KB-JD-8X30-OMAR259985-A8-P438-T019",
+        "KB-JD-8X30-OMAR259985-A8-P438-T020",
+        "KB-JD-8X30-OMAR259985-A8-P438-T021",
+        "KB-JD-8X30-OMAR259985-A8-P438-T022",
+        "KB-JD-8X30-OMAR259985-A8-P438-T023",
+        "KB-JD-8X30-OMAR259985-A8-P438-T024",
+        "KB-JD-8X30-OMAR259985-A8-P438-T025",
+        "KB-JD-8X30-OMAR259985-A8-P438-T026"
+      ],
+      "retained_existing_entries": [],
+      "same_page_duplicates": [],
+      "source_rows": [
+        {
+          "raw_code": "ICU 000237.02",
+          "code": "ICU 237.02",
+          "display": "Identification System",
+          "heading": "识别系统",
+          "meaning": "车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+          "solution": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14404296875,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "fc18ef288354d76cefb522f90a5a03040dfd3a241e24c4131c305ca2b7d7081a",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T001"
+        },
+        {
+          "raw_code": "ICU 000237.14",
+          "code": "ICU 237.14",
+          "display": "Identification System",
+          "heading": "识别系统",
+          "meaning": "车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+          "solution": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14404296875,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "fc18ef288354d76cefb522f90a5a03040dfd3a241e24c4131c305ca2b7d7081a",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T002"
+        },
+        {
+          "raw_code": "ICU 000237.31",
+          "code": "ICU 237.31",
+          "display": "Identification System",
+          "heading": "识别系统",
+          "meaning": "车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+          "solution": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            158.14404296875,
+            532.9319458007812,
+            190.33233642578125
+          ],
+          "row_raster_sha256": "fc18ef288354d76cefb522f90a5a03040dfd3a241e24c4131c305ca2b7d7081a",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T003"
+        },
+        {
+          "raw_code": "ICU 000251.12",
+          "code": "ICU 251.12",
+          "display": "Electrical System",
+          "heading": "电气系统",
+          "meaning": "ICU 时钟故障。尽快由约翰迪尔经销商维修。",
+          "solution": "ICU Clock Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            190.33233642578125,
+            532.9319458007812,
+            203.58624267578125
+          ],
+          "row_raster_sha256": "8df97eb6477def333ad02952a081c3202a92fc0a4603cba79ca15517ec8d27c1",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T004"
+        },
+        {
+          "raw_code": "ICU 000628.12",
+          "code": "ICU 628.12",
+          "display": "Programming",
+          "heading": "编程",
+          "meaning": "ICU 编程。尽快由约翰迪尔经销商维修。",
+          "solution": "ICU Programming. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            203.58624267578125,
+            532.9319458007812,
+            216.8402099609375
+          ],
+          "row_raster_sha256": "c742a0bd756defcfce9f502958b4fd488663ab35ca05fe94927f446b49489763",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T005"
+        },
+        {
+          "raw_code": "ICU 000629.09",
+          "code": "ICU 629.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "CPT 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "CPT Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            216.8402099609375,
+            532.9319458007812,
+            230.0941162109375
+          ],
+          "row_raster_sha256": "80150331f3727e146aa3b8aa2c4ce8fbe897b13734bff565f0c1cc67d4198782",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T006"
+        },
+        {
+          "raw_code": "ICU 000629.12",
+          "code": "ICU 629.12",
+          "display": "Electrical System",
+          "heading": "电气系统",
+          "meaning": "ICU 控制单元故障。尽快由约翰迪尔经销商维修。",
+          "solution": "ICU Control Unit Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            230.0941162109375,
+            532.9319458007812,
+            243.3480224609375
+          ],
+          "row_raster_sha256": "f1455c9efaf31e17653c33e5057cccabcaa43155297f42c85a1777705d2fa752",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T007"
+        },
+        {
+          "raw_code": "ICU 000630.02",
+          "code": "ICU 630.02",
+          "display": "Electrical System",
+          "heading": "电气系统",
+          "meaning": "ICU 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+          "solution": "ICU Calibration Fault/Data Invalid. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            243.3480224609375,
+            532.9319458007812,
+            266.06964111328125
+          ],
+          "row_raster_sha256": "a34e57de7af306e1eb9e242e31a941a878233581372f9d2c627698a104baafb4",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T008"
+        },
+        {
+          "raw_code": "ICU 002000.09",
+          "code": "ICU 2000.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "ECU 报文缺失。检查 F24 熔丝。报码仍存在时尽快由约翰迪尔经销商维修。",
+          "solution": "ECU Message Missing. Check fuse F24. If code still exists, have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            266.06964111328125,
+            532.9319458007812,
+            288.79022216796875
+          ],
+          "row_raster_sha256": "0de38eac198bed3a8177fc2b0b5a31f9f41b7872dfb44097738dc1e552dd6678",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T009"
+        },
+        {
+          "raw_code": "ICU 002003.09",
+          "code": "ICU 2003.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "PTI 或 PTP 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "PTI or PTP Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            288.79022216796875,
+            532.9319458007812,
+            311.51177978515625
+          ],
+          "row_raster_sha256": "326418ddc44a837312a8d6d43e0996d28b0e7ab978c7fda696f374f97436cdd8",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T010"
+        },
+        {
+          "raw_code": "ICU 002005.09",
+          "code": "ICU 2005.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "ACU 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "ACU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            311.51177978515625,
+            532.9319458007812,
+            324.7657165527344
+          ],
+          "row_raster_sha256": "92b0cce01729e9df51bfed19587f024b62ab19e920b5e782ba7abf4e81ad6e91",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T011"
+        },
+        {
+          "raw_code": "ICU 002019.09",
+          "code": "ICU 2019.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "SSU 报文缺失。检查 F23 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "SSU Message Missing. Check fuse F23. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            324.7657165527344,
+            532.9319458007812,
+            347.4872741699219
+          ],
+          "row_raster_sha256": "4e08e0114e774fdc6217a6b930ebf1ede424aefa6e737f6a3a955646d4674293",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T012"
+        },
+        {
+          "raw_code": "ICU 002020.09",
+          "code": "ICU 2020.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "SFA 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "SFA Message Missing. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            347.4872741699219,
+            532.9319458007812,
+            370.2078857421875
+          ],
+          "row_raster_sha256": "7286b05cb79ce6f29462df88cc9c008047b551d0d2198468cfc27c6403be2ffa",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T013"
+        },
+        {
+          "raw_code": "ICU 002025.09",
+          "code": "ICU 2025.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "ATC 报文缺失。检查 F6 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "ATC Message Missing. Check fuse F6. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            370.2078857421875,
+            532.9319458007812,
+            392.9294738769531
+          ],
+          "row_raster_sha256": "842dce059212321f505511394cef5b6416ab0897b8fa2e8f765aef2b88c1546c",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T014"
+        },
+        {
+          "raw_code": "ICU 002030.09",
+          "code": "ICU 2030.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "VLC 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "VLC Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            392.9294738769531,
+            532.9319458007812,
+            406.1833801269531
+          ],
+          "row_raster_sha256": "5ebab8fe2cc67fdf28a0b3ffee9955c48a5b1823240a93c9dbfe7a58630868e6",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T015"
+        },
+        {
+          "raw_code": "ICU 002034.09",
+          "code": "ICU 2034.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "SCU 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "SCU Message Missing. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            406.1833801269531,
+            532.9319458007812,
+            428.9049377441406
+          ],
+          "row_raster_sha256": "cdd4dc4e62d76be053b2e80bf05a3b111d154515f588f76f047cfce5dd8ee194",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T016"
+        },
+        {
+          "raw_code": "ICU 002035.09",
+          "code": "ICU 2035.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "HCU 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "HCU Message Missing. Check fuse F30. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            428.9049377441406,
+            532.9319458007812,
+            451.6255798339844
+          ],
+          "row_raster_sha256": "97a9d0fdbbab150b3883ef3f5cddaac606171caed59868180d002a18f1d2fcc4",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T017"
+        },
+        {
+          "raw_code": "ICU 002049.09",
+          "code": "ICU 2049.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "CAB 报文缺失。检查 F22 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "CAB Message Missing. Check fuse F22. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            451.6255798339844,
+            532.9319458007812,
+            474.3471374511719
+          ],
+          "row_raster_sha256": "561ac1d3694744009a5adf6e1aac2a19d5a6638cf5c26e2aa7963de257dc1020",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T018"
+        },
+        {
+          "raw_code": "ICU 002050.09",
+          "code": "ICU 2050.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "CLC 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "CLC Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            474.3471374511719,
+            532.9319458007812,
+            487.6010437011719
+          ],
+          "row_raster_sha256": "a73510a639c558cbae51df7c7793561694814214d7d032882cbcaeea0ccc70e2",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T019"
+        },
+        {
+          "raw_code": "ICU 002054.09",
+          "code": "ICU 2054.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "ASU 报文缺失。检查 F22 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "ASU Message Missing. Check fuse F22. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            487.6010437011719,
+            532.9319458007812,
+            510.3216857910156
+          ],
+          "row_raster_sha256": "d2a4ef132de8b9e2c9aeb7ccf2615b51a7ba7456c459e1f6a17f3a3512ac529e",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T020"
+        },
+        {
+          "raw_code": "ICU 002071.09",
+          "code": "ICU 2071.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "CCU 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "CCU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            510.3216857910156,
+            532.9319458007812,
+            523.5765380859375
+          ],
+          "row_raster_sha256": "c8c336060055a17111c8786da6e27b7d6be79747fc06feee3a010184f671459f",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T021"
+        },
+        {
+          "raw_code": "ICU 002129.09",
+          "code": "ICU 2129.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "ICU 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "ICU Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            523.5765380859375,
+            532.9319458007812,
+            536.8304443359375
+          ],
+          "row_raster_sha256": "b09fca97a8cb9d6101a57a40ae7c06fe91d96f8f2af951685d4d9f7c234f4cb0",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T022"
+        },
+        {
+          "raw_code": "ICU 002213.09",
+          "code": "ICU 2213.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "SCO 报文缺失。检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+          "solution": "SCO Message Missing. Check fuse F29. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            536.8304443359375,
+            532.9319458007812,
+            559.5510864257812
+          ],
+          "row_raster_sha256": "a1c8443495f94ee762dfef41a70a82ee2df0415825ded83e26c39f47621e4850",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T023"
+        },
+        {
+          "raw_code": "ICU 002227.09",
+          "code": "ICU 2227.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "SUP 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "SUP Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            559.5510864257812,
+            532.9319458007812,
+            572.8049926757812
+          ],
+          "row_raster_sha256": "940b3ebc9da88a9bd0b063a68aa782fcd6265c470ada985baaddaa29c1f45311",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T024"
+        },
+        {
+          "raw_code": "ICU 002240.09",
+          "code": "ICU 2240.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "TEC 报文缺失。尽快由约翰迪尔经销商维修。",
+          "solution": "TEC Message Missing. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            41.99745178222656,
+            572.8049926757812,
+            532.9319458007812,
+            586.0589599609375
+          ],
+          "row_raster_sha256": "0420348ee42a9fb0dd921cfc3f6c8df10c8b2bf61e620dcff96c9d4ff8c93713",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P438-T025"
+        }
+      ],
+      "fully_split": true
+    },
+    "439": {
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "book": "OMAR259985",
+      "physical_page": 439,
+      "printed_page": "130-22",
+      "printed_pn": 433,
+      "manual_sha256": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "native_sha256": "73a88c8147f7b2b2e06fe9b9b58f5dfcf9990cc9b1622997746e462f9edb9449",
+      "raster_sha256": "312bfb877ab90fd19c06aa2508f0b7c8f16a16e48d7f2de41d722ccbd45fa7a1",
+      "independent_entries": [],
+      "retained_existing_entries": [
+        "KB-JD-8X30-OMAR259985-A8-P439-001",
+        "KB-JD-8X30-OMAR259985-A8-P439-002"
+      ],
+      "same_page_duplicates": [],
+      "source_rows": [
+        {
+          "raw_code": "ICU 002255.09",
+          "code": "ICU 2255.09",
+          "display": "Communication System",
+          "heading": "通信系统",
+          "meaning": "CAN 总线故障。尽快由约翰迪尔经销商维修。",
+          "solution": "CAN Bus Fault. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            99.44701385498047,
+            566.74951171875,
+            112.70187377929688
+          ],
+          "row_raster_sha256": "d3d798ccbc357b0dbc1cfd58b45375ae02d0dee6dcc0820360067faa4547315b",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P439-001"
+        },
+        {
+          "raw_code": "ICU 524013.03",
+          "code": "ICU 524013.03",
+          "display": "Electrical System",
+          "heading": "电气系统",
+          "meaning": "ICU 开关故障。核对 CommandCenter 周围未摆放设备或个人物品。尽快由约翰迪尔经销商维修。",
+          "solution": "ICU Switch Fault. Verify CommandCenter is clear of all equipment and personal items. Have your John Deere dealer repair as soon as possible.",
+          "row_bbox": [
+            75.81504821777344,
+            112.70187377929688,
+            566.74951171875,
+            135.4224853515625
+          ],
+          "row_raster_sha256": "36806e4b79f6d2e9f410b5c03ee8bc3ec3734805536a26134046ad9816cc3ef5",
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P439-002"
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_checks": {
+    "independent": 70,
+    "locatedRows": 70,
+    "counts": {
+      "matchingEdition": 350,
+      "wrongBook": 350,
+      "wrongIssue": 350,
+      "wrongMarket": 350,
+      "wrongModel": 70,
+      "retrieved": 70,
+      "wrongController": 27
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示了 01.3a，原表怎么解释这个空调显示码？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 01.3 的原表释义是驾驶室温度传感器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 01.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 01.4 的原表释义是驾驶室温度传感器电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 03.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 03.3 的原表释义是环境温度传感器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 03.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 03.4 的原表释义是环境温度传感器电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 07.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 07.3 的原表释义是风道空气温度传感器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 07.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 07.4 的原表释义是风道空气温度传感器电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 08.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 08.3 的原表释义是蒸发器温度传感器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 08.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 08.4 的原表释义是蒸发器温度传感器电路电压高。原表指向约翰迪尔经销商。 本版将 08.3 和 08.4 都印为电压高。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 09.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 09.1 的原表释义是空调压缩机离合器接合循环过于频繁。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 10.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 10.3 的原表释义是温度控制电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 10.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 10.4 的原表释义是温度控制电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 11.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 11.3 的原表释义是鼓风机控制电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 11.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 11.4 的原表释义是鼓风机控制电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 12.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 12.3 的原表释义是水阀位置传感器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 12.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 12.4 的原表释义是水阀位置传感器电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 13.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 13.1 的原表释义是水阀电机未校准。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 13.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 13.3 的原表释义是水阀电机电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 13.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 13.4 的原表释义是水阀电机电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 14.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 14.3 的原表释义是气流模式控制电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 14.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 14.4 的原表释义是气流模式控制电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 15.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 15.1 的原表释义是气流控制电机未校准。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 15.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 15.3 的原表释义是气流控制电机电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 15.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 15.4 的原表释义是气流控制电机电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 15.7 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 15.7 的原表释义是气流控制电机机械故障。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 16.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 16.3 的原表释义是压缩机离合器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 16.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 16.4 的原表释义是压缩机离合器电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 17.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 17.3 的原表释义是增压鼓风机电机电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示了 17.4S，原表怎么解释这个空调显示码？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 17.4 的原表释义是增压鼓风机电机电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 18.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 18.3 的原表释义是循环鼓风机电机电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 18.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 18.4 的原表释义是循环鼓风机电机电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 19.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 19.1 的原表释义是循环鼓风机电机故障。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 20.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 20.3 的原表释义是ATC 供电电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 20.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 20.4 的原表释义是ATC 供电电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 22.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 22.1 的原表释义是ATC 存储器故障。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 23.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 23.1 的原表释义是ATC 控制单元故障。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 24.2 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 24.2 的原表释义是ATC CAN 总线故障。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 25.1 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 25.1 的原表释义是发动机过热导致压缩机关闭。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 26.3 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 26.3 的原表释义是气流模式位置传感器电路电压高。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P424-T014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码 26.4 的原表含义是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，在安装 ClimaTrak 的机型上，ATC 显示码 26.4 的原表释义是气流模式位置传感器电路电压低。原表指向约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第424页，印刷第130-7页，印刷页脚 PN=418。 KB-JD-8X30-OMAR259985-A8-P424-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 报码后缀 a 表示什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，ClimaTrak 表的后缀小写 a 表示当前活动的报码。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 报码后缀 S 表示什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，ClimaTrak 表的后缀大写 S 表示储存的报码。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P423-T028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ClimaTrak 显示码表的配装条件是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册的 ClimaTrak 显示码表只用于配有该系统的拖拉机。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 空调显示表适用于装有 ClimaTrak 的实机。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第423页，印刷第130-6页，印刷页脚 PN=417。 KB-JD-8X30-OMAR259985-A8-P423-T028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T001",
+      "code": "ICU 237.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000237.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.02。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T002",
+      "code": "ICU 237.14",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000237.14，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.14。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T003",
+      "code": "ICU 237.31",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000237.31，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 237.31。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T004",
+      "code": "ICU 251.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000251.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 251.12。原表显示栏为电气系统。ICU 时钟故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T005",
+      "code": "ICU 628.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000628.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 628.12。原表显示栏为编程。ICU 编程。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T006",
+      "code": "ICU 629.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000629.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 629.09。原表显示栏为通信系统。CPT 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T007",
+      "code": "ICU 629.12",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000629.12，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 629.12。原表显示栏为电气系统。ICU 控制单元故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T008",
+      "code": "ICU 630.02",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 000630.02，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 630.02。原表显示栏为电气系统。ICU 校准故障或数据无效。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T009",
+      "code": "ICU 2000.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002000.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2000.09。原表显示栏为通信系统。ECU 报文缺失。检查 F24 熔丝。报码仍存在时尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T010",
+      "code": "ICU 2003.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002003.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2003.09。原表显示栏为通信系统。PTI 或 PTP 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T011",
+      "code": "ICU 2005.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002005.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2005.09。原表显示栏为通信系统。ACU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T012",
+      "code": "ICU 2019.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002019.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2019.09。原表显示栏为通信系统。SSU 报文缺失。检查 F23 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T013",
+      "code": "ICU 2020.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002020.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2020.09。原表显示栏为通信系统。SFA 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T014",
+      "code": "ICU 2025.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002025.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2025.09。原表显示栏为通信系统。ATC 报文缺失。检查 F6 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T015",
+      "code": "ICU 2030.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002030.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2030.09。原表显示栏为通信系统。VLC 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T016",
+      "code": "ICU 2034.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002034.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2034.09。原表显示栏为通信系统。SCU 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T017",
+      "code": "ICU 2035.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002035.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2035.09。原表显示栏为通信系统。HCU 报文缺失。检查 F30 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T018",
+      "code": "ICU 2049.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002049.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2049.09。原表显示栏为通信系统。CAB 报文缺失。检查 F22 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T019",
+      "code": "ICU 2050.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002050.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2050.09。原表显示栏为通信系统。CLC 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T020",
+      "code": "ICU 2054.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002054.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2054.09。原表显示栏为通信系统。ASU 报文缺失。检查 F22 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T021",
+      "code": "ICU 2071.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002071.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2071.09。原表显示栏为通信系统。CCU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T022",
+      "code": "ICU 2129.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002129.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2129.09。原表显示栏为通信系统。ICU 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T023",
+      "code": "ICU 2213.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002213.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2213.09。原表显示栏为通信系统。SCO 报文缺失。检查 F29 熔丝。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T024",
+      "code": "ICU 2227.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002227.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2227.09。原表显示栏为通信系统。SUP 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T025",
+      "code": "ICU 2240.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002240.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2240.09。原表显示栏为通信系统。TEC 报文缺失。尽快由约翰迪尔经销商维修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P439-001",
+      "code": "ICU 2255.09",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 002255.09，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 2255.09。原表显示栏为通信系统。CAN 总线故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第439页，印刷第130-22页，原印报码 ICU 002255.09，页脚 PN=433。 KB-JD-8X30-OMAR259985-A8-P439-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P439-002",
+      "code": "ICU 524013.03",
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。仪表报码 ICU 524013.03，原厂表是什么意思？",
+      "pass": true,
+      "answer": "ICU 524013.03。原表显示栏为电气系统。ICU 开关故障。原表列核对 CommandCenter 上无设备或个人物品，并由约翰迪尔经销商尽快检修。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第439页，印刷第130-22页，原印报码 ICU 524013.03，页脚 PN=433。 KB-JD-8X30-OMAR259985-A8-P439-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P438-T026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR259985",
+      "question": "英文出口版，随车手册 OMAR259985 A8。ICU 原厂表中未列报码应该找谁核对？",
+      "pass": true,
+      "answer": "这本手册的图表记载，仪表控制单元 ICU 表首注明，遇到表中未列出的 ICU 报码应联系约翰迪尔经销商。",
+      "source": "限封面所列约翰迪尔 8130、8230、8330、8430、8530 的英文出口版原厂操作手册 OMAR259985 A8。报码释义按本印次原表及实际配置查阅。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR259985 A8 PDF物理第438页，印刷第130-21页，印刷页脚 PN=432。 KB-JD-8X30-OMAR259985-A8-P438-T026"
+    }
+  ],
+  "index_errors": 0,
+  "regression_checks": 54,
+  "dedup": "ClimaTrak 显示码 26.3 原表同页重复一次，两个出处保留，共用一条知识。不同报码沿用各自原印。第 439 页两条保留正式编号。"
+}
