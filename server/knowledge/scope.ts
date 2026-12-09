@@ -381,10 +381,11 @@ function withoutFusePositionLabels(text: string): string {
   return text.replace(/(?<![a-z0-9_.-])(?:[FK]\d{1,2}|[A-E](?:1[0-2]|[1-9]))(?![a-z0-9_.-])/gi, (label, index: number) => {
     const left = text.slice(Math.max(0, index - 60), index).split(/[。；！？\n]/).at(-1) ?? '';
     const right = text.slice(index + label.length, index + label.length + 24).split(/[。；！？\n]/)[0];
-    if (/(?:芬特|\bfendt|型号|机型)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(left)) return label;
+    if (/(?:芬特|\bfendt|洋马|井关|型号|机型|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(left) ||
+        /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(right)) return label;
     const position = left + right;
-    const context = /^F/i.test(label) ? /保险(?:丝|盒)|熔断(?:器|丝)|\bfuses?\b|负载中心|TR128524/i
-      : /保险盒|负载中心|TR128524|熔断器(?:盒|座)|\bfuse box\b/i;
+    const context = /^F/i.test(label) ? /保险(?:丝|盒)|熔断(?:器|丝)|\bfuses?\b|负载中心|AutoPowr\s*驻车制动图|RXA008(?:0187|2292)|TR128524/i
+      : /保险盒|继电器|负载中心|RXA008(?:0187|2292)|TR128524|熔断器(?:盒|座)|\bfuse box\b/i;
     return context.test(position) ? ' '.repeat(label.length) : label;
   });
 }
