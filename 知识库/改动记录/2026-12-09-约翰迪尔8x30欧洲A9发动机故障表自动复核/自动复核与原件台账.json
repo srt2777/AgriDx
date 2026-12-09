@@ -1,0 +1,1386 @@
+{
+  "independent_new": 67,
+  "resulting_formal": 89313,
+  "resulting_sources": 501,
+  "fully_split_pages": 3,
+  "page_proof": {
+    "321": {
+      "physical_page": 321,
+      "printed_page": "125-1",
+      "printed_pn": 321,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "1982c6403b67bf395f6f36fd3c0178b236fac2a4c1e9d05570a548f3495cd797",
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P321-D001",
+        "KB-JD-8X30-OMAR287594-A9-P321-D002",
+        "KB-JD-8X30-OMAR287594-A9-P321-D003",
+        "KB-JD-8X30-OMAR287594-A9-P321-D004",
+        "KB-JD-8X30-OMAR287594-A9-P321-D005",
+        "KB-JD-8X30-OMAR287594-A9-P321-D006",
+        "KB-JD-8X30-OMAR287594-A9-P321-D007",
+        "KB-JD-8X30-OMAR287594-A9-P321-D008",
+        "KB-JD-8X30-OMAR287594-A9-P321-D009",
+        "KB-JD-8X30-OMAR287594-A9-P321-D010",
+        "KB-JD-8X30-OMAR287594-A9-P321-D011",
+        "KB-JD-8X30-OMAR287594-A9-P321-D012",
+        "KB-JD-8X30-OMAR287594-A9-P321-D013",
+        "KB-JD-8X30-OMAR287594-A9-P321-D014",
+        "KB-JD-8X30-OMAR287594-A9-P321-D015",
+        "KB-JD-8X30-OMAR287594-A9-P321-D016",
+        "KB-JD-8X30-OMAR287594-A9-P321-D017",
+        "KB-JD-8X30-OMAR287594-A9-P321-D018",
+        "KB-JD-8X30-OMAR287594-A9-P321-D019",
+        "KB-JD-8X30-OMAR287594-A9-P321-D020",
+        "KB-JD-8X30-OMAR287594-A9-P321-D021",
+        "KB-JD-8X30-OMAR287594-A9-P321-D022",
+        "KB-JD-8X30-OMAR287594-A9-P321-D023"
+      ],
+      "alternate_citations": []
+    },
+    "322": {
+      "physical_page": 322,
+      "printed_page": "125-2",
+      "printed_pn": 322,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "84c5595d864331c40df7d3252f3a526e61f57cd0da62d5c4a5191a4d84bf944c",
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P322-D001",
+        "KB-JD-8X30-OMAR287594-A9-P322-D002",
+        "KB-JD-8X30-OMAR287594-A9-P322-D003",
+        "KB-JD-8X30-OMAR287594-A9-P322-D004",
+        "KB-JD-8X30-OMAR287594-A9-P322-D005",
+        "KB-JD-8X30-OMAR287594-A9-P322-D006",
+        "KB-JD-8X30-OMAR287594-A9-P322-D007",
+        "KB-JD-8X30-OMAR287594-A9-P322-D008",
+        "KB-JD-8X30-OMAR287594-A9-P322-D009",
+        "KB-JD-8X30-OMAR287594-A9-P322-D010",
+        "KB-JD-8X30-OMAR287594-A9-P322-D011",
+        "KB-JD-8X30-OMAR287594-A9-P322-D012",
+        "KB-JD-8X30-OMAR287594-A9-P322-D013",
+        "KB-JD-8X30-OMAR287594-A9-P322-D014",
+        "KB-JD-8X30-OMAR287594-A9-P322-D015",
+        "KB-JD-8X30-OMAR287594-A9-P322-D016",
+        "KB-JD-8X30-OMAR287594-A9-P322-D017",
+        "KB-JD-8X30-OMAR287594-A9-P322-D018",
+        "KB-JD-8X30-OMAR287594-A9-P322-D019",
+        "KB-JD-8X30-OMAR287594-A9-P322-D020",
+        "KB-JD-8X30-OMAR287594-A9-P322-D021"
+      ],
+      "alternate_citations": []
+    },
+    "323": {
+      "physical_page": 323,
+      "printed_page": "125-3",
+      "printed_pn": 323,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "bc7605bc97aa476367a23ab6cbde1a5a603957928574074f9d6a8c4e8f94fb13",
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P323-D001",
+        "KB-JD-8X30-OMAR287594-A9-P323-D002",
+        "KB-JD-8X30-OMAR287594-A9-P323-D003",
+        "KB-JD-8X30-OMAR287594-A9-P323-D004",
+        "KB-JD-8X30-OMAR287594-A9-P323-D005",
+        "KB-JD-8X30-OMAR287594-A9-P323-D006",
+        "KB-JD-8X30-OMAR287594-A9-P323-D007",
+        "KB-JD-8X30-OMAR287594-A9-P323-D008",
+        "KB-JD-8X30-OMAR287594-A9-P323-D009",
+        "KB-JD-8X30-OMAR287594-A9-P323-D010",
+        "KB-JD-8X30-OMAR287594-A9-P323-D011",
+        "KB-JD-8X30-OMAR287594-A9-P323-D012",
+        "KB-JD-8X30-OMAR287594-A9-P323-D013",
+        "KB-JD-8X30-OMAR287594-A9-P323-D014",
+        "KB-JD-8X30-OMAR287594-A9-P323-D015",
+        "KB-JD-8X30-OMAR287594-A9-P323-D016",
+        "KB-JD-8X30-OMAR287594-A9-P323-D017",
+        "KB-JD-8X30-OMAR287594-A9-P323-D018",
+        "KB-JD-8X30-OMAR287594-A9-P323-D019",
+        "KB-JD-8X30-OMAR287594-A9-P323-D020",
+        "KB-JD-8X30-OMAR287594-A9-P323-D021",
+        "KB-JD-8X30-OMAR287594-A9-P323-D022",
+        "KB-JD-8X30-OMAR287594-A9-P323-D023"
+      ],
+      "alternate_citations": []
+    }
+  },
+  "source_witnesses": [
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 1,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Incorrect starting procedure",
+      "action": "Review starting procedure",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        111.1,
+        519.3704833984375,
+        122.515869140625
+      ],
+      "row_raster_sha256": "0384aff812895e66c3c0496827ec665844351f943534f0762731698f18523f23",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D001"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 2,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "No fuel",
+      "action": "Check fuel tank",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        135.0,
+        474.991943359375,
+        146.4608154296875
+      ],
+      "row_raster_sha256": "b45c861cc1fd91a82e3b4ab59aac94cb19643c9442fee6321e8cb2136d64e022",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D002"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 3,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Air in fuel line",
+      "action": "Bleed fuel line (Turn key to ”RUN” for 60 seconds with engine off)",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        158.9,
+        565.2162475585938,
+        180.81658935546875
+      ],
+      "row_raster_sha256": "ea6e68122df716fac0f8a01cbc22c09bd44fa300b194a486e838550822c670da",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D003"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 4,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Cold weather",
+      "action": "Use cold weather starting aids",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        193.2,
+        536.3212280273438,
+        204.76153564453125
+      ],
+      "row_raster_sha256": "1b6b4b2a2632fa350825be87eff452ed2e91e1ce51d34f47893c99e70e18afc1",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D004"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 5,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Slow starter speed",
+      "action": "See Starter Cranks Slowly",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        217.1,
+        520.0707397460938,
+        228.61181640625
+      ],
+      "row_raster_sha256": "e901fdd003610ac450785b7dd15136ae04a6618503d6d6e08a432d823c1315c9",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D005"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 6,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Crankcase oil too heavy",
+      "action": "Use correct oil viscosity",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        241.0,
+        508.6000671386719,
+        252.5567626953125
+      ],
+      "row_raster_sha256": "b01b9181b1639b178f2d359f83788c63c4abc59e13637315f1d6474ccfd6e22d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D006"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 7,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Incorrect type of fuel",
+      "action": "Consult fuel supplier; use correct fuel type for operating conditions",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        264.9,
+        565.3959350585938,
+        286.81787109375
+      ],
+      "row_raster_sha256": "cdf1f304868b381f46ec3ca8f9fb5268f3c7eb6ccdbff69c616ebed1bdfe1f13",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D007"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 8,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Water, dirt, or air in fuel system",
+      "action": "Drain, flush, fill and bleed system",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        299.3,
+        548.3599853515625,
+        310.7628173828125
+      ],
+      "row_raster_sha256": "8e211ff336214f8efbb33747cb3f1674a4c8557f9708ec2a7246b10b343d344e",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D008"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 9,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Clogged fuel filter",
+      "action": "Replace filter elements",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        323.2,
+        505.7890930175781,
+        334.707763671875
+      ],
+      "row_raster_sha256": "e902eef539e8a527ac575a13a5653093c0f70397d366abc0a74f576cae6fd248",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D009"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 10,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Dirty or faulty injectors",
+      "action": "Have your John Deere dealer check injectors",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        347.1,
+        561.2787475585938,
+        368.9689025878906
+      ],
+      "row_raster_sha256": "6692869545128929b4bf091c2764478a7a8190f5baba179727c6dd582ea94543",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D010"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 11,
+      "section": "Engine",
+      "syndrome": "Engine hard to start or will not start",
+      "cause": "Injection pump shut-off not reset",
+      "action": "Turn key switch to OFF then to ON",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        381.4,
+        555.2785034179688,
+        392.9138488769531
+      ],
+      "row_raster_sha256": "66fed96f53ddb733ec52098b18ddb922ae9cdda7abc16d38c95dc8050b0fc91d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D011"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 12,
+      "section": "Engine",
+      "syndrome": "Engine knocks",
+      "cause": "Insufficient oil",
+      "action": "Add oil",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        405.3,
+        438.4877014160156,
+        416.8587646484375
+      ],
+      "row_raster_sha256": "0f12be23d753b3271006bc2df4f78091a469635e7468f28bf950f6398435e13d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D012"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 13,
+      "section": "Engine",
+      "syndrome": "Engine knocks",
+      "cause": "Low coolant temperature",
+      "action": "Replace thermostats",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        429.2,
+        496.1354064941406,
+        440.6144104003906
+      ],
+      "row_raster_sha256": "224c37af0be5100e301b13957d48b3b6dbf00bf3299ada3022ef8cdb62696e92",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D013"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 14,
+      "section": "Engine",
+      "syndrome": "Engine knocks",
+      "cause": "Engine overheating",
+      "action": "See Engine Overheats",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        453.0,
+        504.7763671875,
+        464.559326171875
+      ],
+      "row_raster_sha256": "bbd4405e24116f09b35172e8f6651407c0e5294e4c69057a5789037d50cc9a8e",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D014"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 15,
+      "section": "Engine",
+      "syndrome": "Engine runs irregularly or stalls frequently",
+      "cause": "Low coolant temperature",
+      "action": "Replace thermostats",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        476.9,
+        496.1354064941406,
+        498.8204345703125
+      ],
+      "row_raster_sha256": "7ba075166d405c51ccb6c1f7d4b8f3a909db60a982b704be23c483fc3ba3509e",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D015"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 16,
+      "section": "Engine",
+      "syndrome": "Engine runs irregularly or stalls frequently",
+      "cause": "Clogged fuel filters",
+      "action": "Replace filter elements",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        500.9,
+        505.7890930175781,
+        512.3545532226562
+      ],
+      "row_raster_sha256": "f5887e93e1cfcfced8d7f376bbfbd4268c4831f46cebf1065ceabef3d0ce40b6",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D016"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 17,
+      "section": "Engine",
+      "syndrome": "Engine runs irregularly or stalls frequently",
+      "cause": "Water, dirt, or air in fuel system",
+      "action": "Drain, flush, fill and bleed system",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        524.8,
+        548.3599853515625,
+        536.2994995117188
+      ],
+      "row_raster_sha256": "8e211ff336214f8efbb33747cb3f1674a4c8557f9708ec2a7246b10b343d344e",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D017"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 18,
+      "section": "Engine",
+      "syndrome": "Engine runs irregularly or stalls frequently",
+      "cause": "Vent on fuel tank obstructed",
+      "action": "Clean vent under rear cab panel",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        548.8,
+        544.7066650390625,
+        560.2444458007812
+      ],
+      "row_raster_sha256": "3f2e603c076b8fe422bc6aed6cbeb8ae3f6bea80f5a451a41ce45d7775151c85",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D018"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 19,
+      "section": "Engine",
+      "syndrome": "Engine runs irregularly or stalls frequently",
+      "cause": "Dirty or faulty injectors",
+      "action": "Have your John Deere dealer check injectors",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        572.6,
+        561.2787475585938,
+        594.5055541992188
+      ],
+      "row_raster_sha256": "6ae8c24ebe847b1c8a0c4153627311b30ead707179f3dfcc10a184224f9ac63c",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D019"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 20,
+      "section": "Engine",
+      "syndrome": "Below normal engine temperature",
+      "cause": "Defective thermostat",
+      "action": "Replace thermostats",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        606.9,
+        496.1354064941406,
+        618.4505004882812
+      ],
+      "row_raster_sha256": "92ec292c087f0bbed43c1d4e70bdba501daa3de5811fad9c1453b82b639e2671",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D020"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 21,
+      "section": "Engine",
+      "syndrome": "Below normal engine temperature",
+      "cause": "Defective temperature gauge or sender",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        630.8,
+        528.0493774414062,
+        652.7116088867188
+      ],
+      "row_raster_sha256": "1afb5de4db3b029fa57c7cfdc1ad4220226b8a38d60bf4729edf1041bef58783",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D021"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 22,
+      "section": "Engine",
+      "syndrome": "Below normal engine temperature",
+      "cause": "Variable speed fan running too fast",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        654.8,
+        528.0399780273438,
+        666.2457275390625
+      ],
+      "row_raster_sha256": "0810fac6d816b64a0dc1cb060698a1d88133095a0bb085ca2688bd53fdb5021d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D022"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 321,
+      "printed": "125-1",
+      "row": 23,
+      "section": "Engine",
+      "syndrome": "Throttle does not allow full engine rpm",
+      "cause": "AutoPowr load control knob may not be set properly",
+      "action": "See section 42, Operating AutoPowr transmission",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        678.6,
+        562.9730224609375,
+        700.6014404296875
+      ],
+      "row_raster_sha256": "d00d0573a8e3c8a225a01dee38adf0b7dcd772e73b049122d9ee258130f52730",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P321-D023"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 1,
+      "section": "Engine",
+      "syndrome": "Throttle does not allow full engine rpm",
+      "cause": "Field Cruise may be on and limiting max engine rpm",
+      "action": "Check the settings for Field Cruise in the CommandCenter. Insure full rpm has been selected on the display",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        93.2,
+        531.3612670898438,
+        125.44964599609375
+      ],
+      "row_raster_sha256": "4f19e13fcfb8660853ce85f5b6574927b244aece24eaffcfa3866a7ce40ece62",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D001"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 2,
+      "section": "Engine",
+      "syndrome": "Throttle does not allow full engine rpm",
+      "cause": "Cold oil can limit engine speed to 1500 rpm",
+      "action": "Warm up transmission/hydraulic oil. Contact your John Deere dealer if problem persists",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        137.9,
+        525.9002685546875,
+        170.21624755859375
+      ],
+      "row_raster_sha256": "ee2b48571ab17b856b7d1a8c5cf3fa28bf35d9936f776f9dd7624fccefcacf1f",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D002"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 3,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Engine overloaded",
+      "action": "Reduce load or shift to lower gear",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        182.6,
+        517.8177490234375,
+        194.16119384765625
+      ],
+      "row_raster_sha256": "a5c603e83779e76387baecba50939ce55afbe93ea5744425b8b89e5558442651",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D003"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 4,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Low fast idle speed",
+      "action": "Insure Field Cruise is set to max rpm",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        206.6,
+        530.1498413085938,
+        218.10614013671875
+      ],
+      "row_raster_sha256": "f2a4b02b91e2a86fe9fbc6f02c695cdc8af1b5f67265b7a894da547720819921",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D004"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 5,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Low fast idle speed",
+      "action": "Insure AutoPowr selector is set correctly",
+      "continuing_cause": true,
+      "row_bounds": [
+        43.305999755859375,
+        230.5,
+        509.77301025390625,
+        252.36724853515625
+      ],
+      "row_raster_sha256": "d68621f5306004be581f0ab9d88576f3562c07311513f11890e70492e652939c",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D005"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 6,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Low fast idle speed",
+      "action": "See your John Deere dealer if problem persists",
+      "continuing_cause": true,
+      "row_bounds": [
+        43.305999755859375,
+        264.8,
+        535.5633544921875,
+        286.7230224609375
+      ],
+      "row_raster_sha256": "4bc990443509122d0ef65a7deb34e2020404e58ca75b6159d05b393f64c0b77f",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D006"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 7,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Intake air restriction",
+      "action": "Service air cleaner",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        299.1,
+        454.8699645996094,
+        310.6679382324219
+      ],
+      "row_raster_sha256": "ee0957c6f35baeff25459a3dede6afb2260d9a127dee409d41769492b15f7a9d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D007"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 8,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Clogged fuel filters",
+      "action": "Replace fuel filter elements",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        323.1,
+        490.54132080078125,
+        334.6128845214844
+      ],
+      "row_raster_sha256": "7fb252b2c4abca5b1448805514b183a522921b76ae5d3ea4e2e1e23bea74bdff",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D008"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 9,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Incorrect type of fuel",
+      "action": "Use correct fuel",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        347.1,
+        442.869140625,
+        358.5578308105469
+      ],
+      "row_raster_sha256": "4ec13cc98c07a4b3b60790c75232e1ff033d0090a277d39f38cd2175b7a7681e",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D009"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 10,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Overheated engine",
+      "action": "See Engine Overheats",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        371.0,
+        471.6124572753906,
+        382.5027770996094
+      ],
+      "row_raster_sha256": "c77553d06cd1a6275834cf990974b8f28f4c3dbbd5ec07d4ae828d4617b4dfb6",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D010"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 11,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Below normal engine temperature",
+      "action": "Remove and check thermostats",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        394.9,
+        509.290283203125,
+        406.3530578613281
+      ],
+      "row_raster_sha256": "75e9ea75782d29d834a7afc522048eedc7d4e1d08331d5217debc42956b9058e",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D011"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 12,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Incorrect valve clearance",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        418.7,
+        494.8854064941406,
+        430.2979736328125
+      ],
+      "row_raster_sha256": "3d604517527df8ddce38ffdb164a34a04ced730ecac26646f1aa4cd5ad7e45ad",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D012"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 13,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Dirty or faulty injectors",
+      "action": "Have your John Deere dealer check injectors",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        442.7,
+        528.1148681640625,
+        464.5591125488281
+      ],
+      "row_raster_sha256": "c495d76ef3a9c83d85630d2cd7873e3af66c1a6215be72b3f96d5329846d7378",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D013"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 14,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Turbocharger not functioning",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        477.0,
+        494.8854675292969,
+        488.5040588378906
+      ],
+      "row_raster_sha256": "e653b35d3b251db34a33b04fd976e68de7d77718911288f2491b9139317ed6ba",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D014"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 15,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Leaking exhaust manifold gasket",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        501.0,
+        494.8760070800781,
+        512.4490051269531
+      ],
+      "row_raster_sha256": "5c4f6a58334bc8756faaddb490757a3806667cd7d6c0f05e01e537b5cf3329ac",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D015"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 16,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Implement incorrectly adjusted",
+      "action": "See implement operator’s manual",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        524.8,
+        517.7987670898438,
+        536.3939208984375
+      ],
+      "row_raster_sha256": "a7094baa85bb994671d2c4d6654a1d45169ad064699b2c012fe5a96860102585",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D016"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 17,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Restricted inlet on tank",
+      "action": "Clean or replace fuel line",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        548.8,
+        481.3892822265625,
+        560.3388671875
+      ],
+      "row_raster_sha256": "f369eed598cfd2d63fe1fe22b8c9296ecb4a9f5e3ef605a86a726a3cb5be7268",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D017"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 18,
+      "section": "Engine",
+      "syndrome": "Lack of power",
+      "cause": "Incorrect ballast",
+      "action": "Adjust ballast to load. See section 75, Performance Ballasting",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        572.7,
+        534.8062744140625,
+        594.6946411132812
+      ],
+      "row_raster_sha256": "82e527de0e31b554be948fe70dd4b247e51d6a6f597dc39e2aa1d7625c9739f2",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D018"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 19,
+      "section": "Engine",
+      "syndrome": "Low oil pressure",
+      "cause": "Low oil level",
+      "action": "Add oil",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        607.1,
+        405.32379150390625,
+        618.544921875
+      ],
+      "row_raster_sha256": "4ec6340133e22ba8373c1ee3b7bbdf6943056b05d64dc1cc2cc97b66777f685a",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D019"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 20,
+      "section": "Engine",
+      "syndrome": "Low oil pressure",
+      "cause": "Incorrect type of oil",
+      "action": "Drain, fill crankcase with correct quality and viscosity of oil",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        631.0,
+        512.6974792480469,
+        652.9006958007812
+      ],
+      "row_raster_sha256": "94a9b22fdbb274341b9fd4d2d222af5c7d9ea1a18685daae1ee9d77f3eea460f",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D020"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 322,
+      "printed": "125-2",
+      "row": 21,
+      "section": "Engine",
+      "syndrome": "High oil consumption",
+      "cause": "Crankcase oil too light",
+      "action": "Use correct viscosity oil",
+      "continuing_cause": false,
+      "row_bounds": [
+        43.305999755859375,
+        665.3,
+        475.4361877441406,
+        676.8456420898438
+      ],
+      "row_raster_sha256": "5132794fe4eaa598a5d9d97c09746f05f140d94a735bb4f38c3e9d53f837967a",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P322-D021"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 1,
+      "section": "Engine",
+      "syndrome": "High oil consumption",
+      "cause": "Oil leaks",
+      "action": "Check for leaks in lines, around gaskets and drain plug",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        93.2,
+        545.1814575195312,
+        115.038818359375
+      ],
+      "row_raster_sha256": "e6cc6e7e9df1feed1f55c2a5c747259d3281b72165d6b0c725172771a4bedcbc",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D001"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 2,
+      "section": "Engine",
+      "syndrome": "High oil consumption",
+      "cause": "Defective turbocharger",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        127.5,
+        528.0507202148438,
+        138.9837646484375
+      ],
+      "row_raster_sha256": "8c77502dedf899da665f78acf4b96eb7b726858f1d646a1c646de3a4a492745c",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D002"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 3,
+      "section": "Engine",
+      "syndrome": "High oil consumption",
+      "cause": "Restricted engine breather tube",
+      "action": "Unclog engine breather tube",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        151.4,
+        528.9215087890625,
+        162.83404541015625
+      ],
+      "row_raster_sha256": "166091552f77565bff062c8d1a0aeca4affae1a6407d5da5b1f77e7ae433137c",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D003"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 4,
+      "section": "Engine",
+      "syndrome": "Engine emits smoke",
+      "cause": "Incorrect type of fuel",
+      "action": "Use correct fuel",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        175.2,
+        476.034423828125,
+        186.77899169921875
+      ],
+      "row_raster_sha256": "6a8262525ad7b3895ba96c19bbaa4b0d0bedf0881042cba42fc2795ab894d970",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D004"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 5,
+      "section": "Engine",
+      "syndrome": "Engine emits smoke",
+      "cause": "Clogged or dirty air cleaner",
+      "action": "Service air cleaner",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        199.3,
+        488.0352478027344,
+        210.72393798828125
+      ],
+      "row_raster_sha256": "cb8049f329f8a7d2efe0b7ede198bb6a694b2bd88d51051d97667c5a8c3401b8",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D005"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 6,
+      "section": "Engine",
+      "syndrome": "Engine emits smoke",
+      "cause": "Engine overloaded",
+      "action": "Reduce load or shift to a low gear",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        223.1,
+        550.5286865234375,
+        234.66888427734375
+      ],
+      "row_raster_sha256": "131cd64f3458ef558502402b02533167b145e26df9832b113fcedc4b253173eb",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D006"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 7,
+      "section": "Engine",
+      "syndrome": "Engine emits smoke",
+      "cause": "Injection nozzles dirty",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        247.1,
+        528.0507202148438,
+        258.61383056640625
+      ],
+      "row_raster_sha256": "a301ca0464734b2891fa19b6a7a51405cdeb8b5f091104f9820b99c42d21d2ae",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D007"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 8,
+      "section": "Engine",
+      "syndrome": "Engine emits smoke",
+      "cause": "Turbocharger not functioning",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        271.1,
+        528.0507202148438,
+        282.55877685546875
+      ],
+      "row_raster_sha256": "7abbccc9c147c0a0d185ff1b166e682cd75c6cbddc9457cbf75c9d6d98f5b01f",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D008"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 9,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Dirty radiator core, oil cooler, or grille screens",
+      "action": "Remove all trash and clean coolers",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        294.9,
+        557.0780639648438,
+        316.81988525390625
+      ],
+      "row_raster_sha256": "6bfdefb808f5ef88cf8cdbe4a2c9cec9b1e5056ee2625fe079b364211696fbdf",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D009"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 10,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Engine overloaded",
+      "action": "Shift to lower gear or reduce load",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        318.8,
+        548.9386596679688,
+        330.3539733886719
+      ],
+      "row_raster_sha256": "de12e67734864813454dc2ffe566f7d60ba1319a8bc770aa1ed8547db7e4cb33",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D010"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 11,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Low engine oil level",
+      "action": "Check oil level. Add oil as required",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        342.7,
+        555.5165405273438,
+        354.29888916015625
+      ],
+      "row_raster_sha256": "4b6e78cc214fd562f9b562eece27f4648805e383f220346d637b6d72264e699b",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D011"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 12,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Low coolant level",
+      "action": "Fill de-aeration tank and recovery tank to correct level. Check radiator and hoses for loose connections or leaks",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        366.7,
+        568.7191772460938,
+        398.9708251953125
+      ],
+      "row_raster_sha256": "6711826896b057aaafc3cf11989e3160a9421334107c68a25cc7d3880f55df4d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D012"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 13,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Faulty radiator cap",
+      "action": "Replace radiator cap",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        411.4,
+        496.93182373046875,
+        422.82110595703125
+      ],
+      "row_raster_sha256": "ce6217a29a4436d01763db63a30dfcf43537b6823a9e8385ce5200e6aea3e213",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D013"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 14,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Loose or defective fan belt",
+      "action": "Check and replace belt as needed",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        435.3,
+        552.9894409179688,
+        446.76605224609375
+      ],
+      "row_raster_sha256": "846937da633921035e3915645b822f6fdefc8fd34be485b6b086aa332193ef12",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D014"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 15,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Fan drive running too slow",
+      "action": "Make sure bleed screw under fan drive is fully closed",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        459.2,
+        551.7969970703125,
+        481.1217956542969
+      ],
+      "row_raster_sha256": "9a07eb5dedcb215f2e4633d349cdeedd10af5b0a41bc0a9a6f572a28ecf2b3a4",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D015"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 16,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Cooling system needs flushing",
+      "action": "Flush cooling system",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        493.5,
+        497.9539489746094,
+        505.0667419433594
+      ],
+      "row_raster_sha256": "226180ad7c152c85c5e05a12723af18a4e1b24666dc0e83fef7a0f3b4e3d45e8",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D016"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 17,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Defective thermostat",
+      "action": "Replace thermostats",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        517.4,
+        496.1368103027344,
+        528.9170532226562
+      ],
+      "row_raster_sha256": "a649d013a6f94ddf00645ec3aab95bd648b892bbbc4fa64d9c29aadabd87b174",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D017"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 18,
+      "section": "Engine",
+      "syndrome": "Engine overheats",
+      "cause": "Defective temperature gauge or sender",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        541.3,
+        528.0507202148438,
+        563.17822265625
+      ],
+      "row_raster_sha256": "1afb5de4db3b029fa57c7cfdc1ad4220226b8a38d60bf4729edf1041bef58783",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D018"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 19,
+      "section": "Engine",
+      "syndrome": "High fuel consumption",
+      "cause": "Clogged or dirty air cleaner",
+      "action": "Service air cleaner",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        565.2,
+        488.0352478027344,
+        576.7122802734375
+      ],
+      "row_raster_sha256": "e6f6d4dd0cc59ac70092494ab64576953e3bd585a3211f76dfc6f0d442d8a7c9",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D019"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 20,
+      "section": "Engine",
+      "syndrome": "High fuel consumption",
+      "cause": "Engine overloaded",
+      "action": "Reduce load or shift to lower gear",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        589.1,
+        550.9830322265625,
+        600.6572265625
+      ],
+      "row_raster_sha256": "5a0f25291048826b44c28d27c4adc528903df17bfbf94a605efc9f168e9a7518",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D020"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 21,
+      "section": "Engine",
+      "syndrome": "High fuel consumption",
+      "cause": "Injection nozzles dirty",
+      "action": "See your John Deere dealer",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        613.0,
+        528.0507202148438,
+        624.6021728515625
+      ],
+      "row_raster_sha256": "a301ca0464734b2891fa19b6a7a51405cdeb8b5f091104f9820b99c42d21d2ae",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D021"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 22,
+      "section": "Engine",
+      "syndrome": "High fuel consumption",
+      "cause": "Implement incorrectly adjusted",
+      "action": "See implement operator’s manual",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        637.0,
+        550.9639892578125,
+        648.547119140625
+      ],
+      "row_raster_sha256": "85eb2847249e68589e2e391084ab680b8431442879015946539ea4114773bc12",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D022"
+    },
+    {
+      "book": "OMAR287594",
+      "physical": 323,
+      "printed": "125-3",
+      "row": 23,
+      "section": "Engine",
+      "syndrome": "High fuel consumption",
+      "cause": "Excessive ballast",
+      "action": "Adjust ballast to load, see section 75, Performance Ballasting",
+      "continuing_cause": false,
+      "row_bounds": [
+        76.47139739990234,
+        660.9,
+        565.9177856445312,
+        682.8082275390625
+      ],
+      "row_raster_sha256": "e566661d5526cbe305bff5e8a1cfd02d797c47bb776118a8dc92f834c8e04c7d",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P323-D023"
+    }
+  ]
+}
