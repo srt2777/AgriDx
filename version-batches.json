@@ -3402,6 +3402,55 @@
       "base": "4.1.339",
       "version": "4.1.340",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8rg4-specification-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.340",
+      "version": "4.1.341",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-directdrive-50-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.341",
+      "version": "4.1.342",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-directdrive-large-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.342",
+      "version": "4.1.343",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-powrquad-40-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.343",
+      "version": "4.1.344",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-autoquad-large-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.344",
+      "version": "4.1.345",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-two-glossaries-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.345",
+      "version": "4.1.346",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8rg4-dimension-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.346",
+      "version": "4.1.347",
+      "date": "2026-12-09"
     }
   ]
 }
