@@ -3283,6 +3283,13 @@
       "base": "4.1.322",
       "version": "4.1.323",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-8x30-eu-a9-identity-records-20261209",
+      "kind": "knowledge",
+      "base": "4.1.323",
+      "version": "4.1.324",
+      "date": "2026-12-09"
     }
   ]
 }
