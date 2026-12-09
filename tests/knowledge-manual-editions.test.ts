@@ -28,6 +28,26 @@ test('Deere road transport observation questions cite the relevant handbook page
   assert.match(diagnosticReply.sourceNote ?? '', /OMAR287594 A9.*PDF物理第230页/);
 });
 
+test('Deere AutoPowr document lookups distinguish fuse labels and the two key positions', async () => {
+  const machine = { brand: '约翰迪尔', model: '8530', machineType: '拖拉机' };
+  const heading = '欧洲版随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({ ...machine,
+    diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: heading + text }] }))).diagnosticReply;
+  const fuseLabels = 'AutoPowr 驻车制动图的 F18 和 F24 对应什么标号？';
+  assert.equal(resolveScope(heading + fuseLabels, machine).identityConflict, false);
+  assert.equal(resolveScope(heading + '型号 F18 的保险丝在哪里？', machine).identityConflict, true);
+  const labels = await ask(fuseLabels);
+  assert.match(labels.understanding, /D 是 F18 位置，E 是 F24 位置/);
+  assert.match(labels.sourceNote ?? '', /OMAR287594 A9.*PDF物理第233页/);
+  const towing = await ask('AutoPowr 拖行钥匙应该保持在哪个位置？');
+  assert.match(towing.understanding, /钥匙保持 RUN/);
+  const arrival = await ask('AutoPowr 拖行抵达维修区后何时才能把钥匙转到 OFF？');
+  assert.match(arrival.understanding, /完全停住，然后才能把钥匙置 OFF/);
+  assert.match(arrival.sourceNote ?? '', /OMAR287594 A9.*PDF物理第234页/);
+});
+
 test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {
   const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
   const header = '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。';

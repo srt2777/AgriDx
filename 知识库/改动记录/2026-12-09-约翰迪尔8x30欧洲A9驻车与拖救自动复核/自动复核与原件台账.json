@@ -1,0 +1,1213 @@
+{
+  "independent_new": 39,
+  "alternate_citations": 0,
+  "retained_same_source": 3,
+  "fully_split_pages": 3,
+  "resulting_formal": 88908,
+  "resulting_sources": 499,
+  "page_proof": {
+    "234": {
+      "physical_page": 234,
+      "printed_page": "85-5",
+      "printed_pn": 234,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "d84a2d65a3e5c9b2182142c839fa5e156d9b2d73f91f0b1f420f6f23ecfe1287",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P234-T015",
+        "KB-JD-8X30-OMAR287594-A9-P234-T016",
+        "KB-JD-8X30-OMAR287594-A9-P234-T017",
+        "KB-JD-8X30-OMAR287594-A9-P234-T018",
+        "KB-JD-8X30-OMAR287594-A9-P234-T019",
+        "KB-JD-8X30-OMAR287594-A9-P234-T020"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "retained_existing_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P230-T017",
+        "KB-JD-8X30-OMAR287594-A9-P230-T018",
+        "KB-JD-8X30-OMAR287594-A9-P230-T019"
+      ]
+    },
+    "235": {
+      "physical_page": 235,
+      "printed_page": "85-6",
+      "printed_pn": 235,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "c6fdb4d9f63d34b185dd6a340658cb747f6c36a984e18a18c5d7699270e7a4be",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P235-T021",
+        "KB-JD-8X30-OMAR287594-A9-P235-T022",
+        "KB-JD-8X30-OMAR287594-A9-P235-T023",
+        "KB-JD-8X30-OMAR287594-A9-P235-T024",
+        "KB-JD-8X30-OMAR287594-A9-P235-T025",
+        "KB-JD-8X30-OMAR287594-A9-P235-T026",
+        "KB-JD-8X30-OMAR287594-A9-P235-T027",
+        "KB-JD-8X30-OMAR287594-A9-P235-T028",
+        "KB-JD-8X30-OMAR287594-A9-P235-T029",
+        "KB-JD-8X30-OMAR287594-A9-P235-T030",
+        "KB-JD-8X30-OMAR287594-A9-P235-T031",
+        "KB-JD-8X30-OMAR287594-A9-P235-T032"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    },
+    "236": {
+      "physical_page": 236,
+      "printed_page": "85-7",
+      "printed_pn": 236,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "e179cd4938b565c6c88916a94da315d9383a070af2ed4019d444708a783b4e7e",
+      "fully_split": true,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P236-T033",
+        "KB-JD-8X30-OMAR287594-A9-P236-T034",
+        "KB-JD-8X30-OMAR287594-A9-P236-T035",
+        "KB-JD-8X30-OMAR287594-A9-P236-T036",
+        "KB-JD-8X30-OMAR287594-A9-P236-T037",
+        "KB-JD-8X30-OMAR287594-A9-P236-T038",
+        "KB-JD-8X30-OMAR287594-A9-P236-T039"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    }
+  },
+  "partial_pages": {
+    "233": {
+      "physical_page": 233,
+      "printed_page": "85-4",
+      "printed_pn": 233,
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "9945615b7e54fdb10fdabf92314f867a2d39296dfee3cec4eec3c64a46768111",
+      "fully_split": false,
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P233-T001",
+        "KB-JD-8X30-OMAR287594-A9-P233-T002",
+        "KB-JD-8X30-OMAR287594-A9-P233-T003",
+        "KB-JD-8X30-OMAR287594-A9-P233-T004",
+        "KB-JD-8X30-OMAR287594-A9-P233-T005",
+        "KB-JD-8X30-OMAR287594-A9-P233-T006",
+        "KB-JD-8X30-OMAR287594-A9-P233-T007",
+        "KB-JD-8X30-OMAR287594-A9-P233-T008",
+        "KB-JD-8X30-OMAR287594-A9-P233-T009",
+        "KB-JD-8X30-OMAR287594-A9-P233-T010",
+        "KB-JD-8X30-OMAR287594-A9-P233-T011",
+        "KB-JD-8X30-OMAR287594-A9-P233-T012",
+        "KB-JD-8X30-OMAR287594-A9-P233-T013",
+        "KB-JD-8X30-OMAR287594-A9-P233-T014"
+      ],
+      "alternate_citations": [],
+      "source_id": "SRC-JD-OMAR287594-A9-EU"
+    }
+  },
+  "source_witnesses": [
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "止轮并由就座驾驶员监控",
+      "terms": "AutoPowr、无级变速＋驻车制动释放、释放驻车制动＋止轮、驾驶员、监控",
+      "answer": "AutoPowr 驻车制动释放前须给车轮设止块，驾驶座上须有人监控释放，防止意外移动。",
+      "question": "AutoPowr 驻车制动释放前怎样止轮和安排监控？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "an operator seated in the tractor to monitor park brake release procedure."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T001"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "取用保险丝前钥匙在 OFF",
+      "terms": "AutoPowr、无级变速＋驻车制动释放、释放驻车制动＋保险丝＋钥匙、OFF",
+      "answer": "AutoPowr 原书要求准备接触保险丝前，确认钥匙在 OFF 并已止住车轮。",
+      "question": "AutoPowr 驻车制动释放准备取用保险丝前钥匙在哪个位置？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Make sure key switch is in OFF position."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T002"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "F10 与 F11 原图隔片标号",
+      "terms": "AutoPowr、无级变速＋驻车制动、拖行＋塑料保险丝隔片、保险丝隔片＋图A、标号、位置",
+      "answer": "图 RXA0078768 和 RXA0080187 指出 A 是塑料保险丝隔片，B 和 C 分别是 F10、F11 的位置。",
+      "question": "AutoPowr 拖行原图 A 的塑料保险丝隔片和 F10、F11 位置如何标号？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "A—Plastic Fuse Isolator B—Fuse 10 (Location) C—Fuse 11 (Location)"
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T003"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "驻车制动释放前的短时起动机工作",
+      "terms": "AutoPowr、无级变速＋驻车制动释放、释放驻车制动＋起动机、转动发动机＋秒、多久",
+      "answer": "按本册准备完成后，钥匙置 START，使起动机工作 10–15 秒，再回到 RUN。",
+      "question": "AutoPowr 驻车制动释放程序里起动机要转动发动机多久？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "crank engine 10 — 15 seconds. Release key and make sure it is in RUN position."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T004"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "RUN 灯号与 STOP 的初始时间",
+      "terms": "AutoPowr、无级变速＋驻车制动释放、释放驻车制动＋SERVICE ALERT、STOP＋指示灯、灯号",
+      "answer": "原书第 6 步列钥匙置 RUN，SERVICE ALERT 闪动，五秒后 STOP 指示灯也闪动。",
+      "question": "AutoPowr 释放驻车制动第六步的 SERVICE ALERT 和 STOP 指示灯何时闪动？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "ALERT indicator light will flash. After five seconds, STOP indicator light will also flash."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T005"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "再次尝试限制和经销商联系条件",
+      "terms": "AutoPowr、无级变速＋驻车制动释放、释放驻车制动＋重试、再次尝试、经销商",
+      "answer": "若按程序 STOP 灯仍表示液压不足，可依原书把第 6 步再做最多两次。SERVICE ALERT 仍不闪动时联系约翰迪尔经销商。",
+      "question": "AutoPowr 驻车制动释放时原册允许重试第六步几次？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Repeat Step 6 up to two more times. If SERVICE ALERT light does not flash, contact your John Deere dealer."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T006"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "AutoPowr 拖行保持钥匙 RUN",
+      "terms": "AutoPowr、无级变速＋拖行、牵引＋钥匙＋保持、RUN、OFF、锁止",
+      "answer": "AutoPowr 拖行时钥匙保持 RUN。转到 OFF 会突然接合驻车制动并锁住后轮，原书仅列紧急停车为例外。",
+      "question": "AutoPowr 拖行钥匙应该保持在哪个位置？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "sure the key switch remains in the RUN position anytime tractor is towed"
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T007"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "在驾驶座拖行时始终使用安全带",
+      "terms": "AutoPowr、无级变速＋拖行、牵引＋安全带、座椅安全带",
+      "answer": "被拖的 AutoPowr 拖拉机操作员须佩戴安全带。",
+      "question": "AutoPowr 拖行被拖车里的操作员是否佩戴安全带？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Always use seat belts when operating the tractor."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T008"
+    },
+    {
+      "section": "AutoPowr 驻车制动释放的安全条件",
+      "numbers": [
+        233
+      ],
+      "title": "助手撤止块时保持踩下制动",
+      "terms": "AutoPowr、无级变速＋拖行、牵引＋撤止块、移除止块＋制动踏板、刹车踏板",
+      "answer": "由助手撤去轮胎止块时，车内操作员踩住制动踏板，随后按原书拖行条件进行。",
+      "question": "AutoPowr 拖行前助手撤止块时制动踏板怎样操作？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Depress brake pedals while an assistant removes tire blocks."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T009"
+    },
+    {
+      "section": "AutoPowr 驻车制动厂家图表",
+      "numbers": [
+        233
+      ],
+      "title": "F18 和 F24 是何标号",
+      "terms": "AutoPowr、无级变速＋驻车制动、拖行＋F18、18号＋F24、24号＋图号、标号",
+      "answer": "本册驻车制动段图表的 D 是 F18 位置，E 是 F24 位置。",
+      "question": "AutoPowr 驻车制动图的 F18 和 F24 对应什么标号？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "D—Fuse 18 (Location) E—Fuse 24 (Location)"
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T010"
+    },
+    {
+      "section": "AutoPowr 驻车制动厂家图表",
+      "numbers": [
+        233
+      ],
+      "title": "原书所列接触保险丝盖板",
+      "terms": "AutoPowr、无级变速＋驻车制动、拖行＋保险丝盒、保险丝盖＋章节、指向、盖板",
+      "answer": "原书要求拆下盖板，指向电气系统保养章节的 Accessing Fuses and Relays。",
+      "question": "AutoPowr 驻车制动段如何查保险丝盒盖板章节？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "Remove cover to access fuses. (See ACCESSING FUSES AND RELAYS"
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T011"
+    },
+    {
+      "section": "AutoPowr 驻车制动厂家图表",
+      "numbers": [
+        233
+      ],
+      "title": "临时调换前取下并暂存塑料隔片",
+      "terms": "AutoPowr、无级变速＋驻车制动、拖行＋塑料保险丝隔片、隔片＋暂存、保留、取下",
+      "answer": "按 AutoPowr 专用驻车制动释放程序，先从 F10/F11 的位置取下塑料隔片 A 并妥善暂存。",
+      "question": "AutoPowr 拖行前取下的塑料保险丝隔片怎样保留？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "Remove and save plastic fuse isolator (A)"
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T012"
+    },
+    {
+      "section": "AutoPowr 驻车制动厂家图表",
+      "numbers": [
+        233
+      ],
+      "title": "原图列出的临时保险丝位置关系",
+      "terms": "AutoPowr、无级变速＋驻车制动、拖行＋保险丝位置关系、保险丝调换＋F18、18号＋F24、24号",
+      "answer": "原书 AutoPowr 拖行准备图标出 F18 转至 F10、F24 转至 F11 的临时位置关系。按同册止轮、监控及到达后复位程序使用。",
+      "question": "AutoPowr 驻车制动原图中 F18、F24 的保险丝位置关系是什么？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "Move fuse # 18 (D) to fuse # 10 location and move fuse # 24 (E) to fuse # 11 location."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T013"
+    },
+    {
+      "section": "AutoPowr 驻车制动厂家图表",
+      "numbers": [
+        233
+      ],
+      "title": "临时位置供起动机转动而发动机不启动",
+      "terms": "AutoPowr、无级变速＋驻车制动、拖行＋保险丝调换、移动保险丝＋目的、用途",
+      "answer": "同册注释说明准备步骤中的临时保险丝位置用来使起动机可转动发动机，但发动机不启动。",
+      "question": "AutoPowr 拖行准备的保险丝调换用途是什么？",
+      "entry_type": "机型资料",
+      "original_lines": [
+        "Moving fuses allows engine to be cranked without starting."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P233-T014"
+    },
+    {
+      "section": "AutoPowr 拖行中的停车和拖行结束复位",
+      "numbers": [
+        234
+      ],
+      "title": "反复拖滞须立即协调停车",
+      "terms": "AutoPowr、无级变速＋拖行、牵引＋反复拖滞、制动拖滞＋停车、驻车制动",
+      "answer": "驻车制动反复拖滞表示压力无法维持。原书要求示意牵引车立即停下，并让被拖车辆的操作员同时使用行车制动。",
+      "question": "AutoPowr 拖行中的制动反复拖滞时怎样停车？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Signal tow vehicle driver to stop immediately, as park brake may engage suddenly."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P234-T015"
+    },
+    {
+      "section": "AutoPowr 拖行中的停车和拖行结束复位",
+      "numbers": [
+        234
+      ],
+      "title": "定时与警告时的停车条件",
+      "terms": "AutoPowr、无级变速＋拖行、牵引＋每30分钟、STOP灯、连续蜂鸣＋停车、检查",
+      "answer": "原书第 10 步规定每 30 分钟，或 STOP 灯闪动并连续鸣响且有 CommandCenter 消息，或感到制动拖滞时，立即协调两车停车。",
+      "question": "AutoPowr 拖行时原书第十步有哪些 STOP灯停车条件？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Every 30 minutes, or if STOP light starts flashing and warning horn sounds continuously"
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P234-T016"
+    },
+    {
+      "section": "AutoPowr 拖行中的停车和拖行结束复位",
+      "numbers": [
+        234
+      ],
+      "title": "停车补压原册给的起动机工作时长",
+      "terms": "AutoPowr、无级变速＋拖行、牵引＋停车补压、停车后补压＋起动机、多少秒",
+      "answer": "按本册第 10 步协调停车后，钥匙置 START，使起动机工作 10–15 秒，随后回 RUN。",
+      "question": "AutoPowr 拖行停车补压时起动机工作多少秒？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "cranking engine for 10-15 seconds, then release to ”RUN” position."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P234-T017"
+    },
+    {
+      "section": "AutoPowr 拖行中的停车和拖行结束复位",
+      "numbers": [
+        234
+      ],
+      "title": "停车完全停稳后才能关钥匙",
+      "terms": "AutoPowr、无级变速＋抵达维修区、到达维修区、服务区、拖行结束＋停稳、OFF、关钥匙＋钥匙",
+      "answer": "到达维修区后，踩制动使拖拉机完全停住，然后才能把钥匙置 OFF。",
+      "question": "AutoPowr 拖行抵达维修区后何时才能把钥匙转到 OFF？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "bring tractor to a complete stop before switching key to ”OFF” position."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P234-T018"
+    },
+    {
+      "section": "AutoPowr 拖行中的停车和拖行结束复位",
+      "numbers": [
+        234
+      ],
+      "title": "到达后恢复保险丝原位置",
+      "terms": "AutoPowr、无级变速＋拖行结束、拖行完成＋保险丝、F18、F24＋原位置、复位",
+      "answer": "完全停稳且钥匙置 OFF 后，按本册把保险丝从 F10 恢复至 F18，从 F11 恢复至 F24。",
+      "question": "AutoPowr 拖行结束后保险丝应怎样复位到原位置？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Move fuses from fuse # 10 location back to fuse #18 location and from fuse #11 location back to fuse # 24 location."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P234-T019"
+    },
+    {
+      "section": "AutoPowr 拖行中的停车和拖行结束复位",
+      "numbers": [
+        234
+      ],
+      "title": "结束后恢复隔片和盖板",
+      "terms": "AutoPowr、无级变速＋拖行结束、拖行完成＋塑料保险丝隔片、隔片＋盖板、装回",
+      "answer": "恢复保险丝后，将塑料隔片装回 F10/F11，再装回电气室盖板。",
+      "question": "AutoPowr 拖行结束后塑料保险丝隔片和盖板怎样装回？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Re-install plastic fuse isolator to F10 and F11 fuse locations. Install access panel."
+      ],
+      "option": "deere_ivt",
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P234-T020"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "泥陷救援的翻覆与回弹危险",
+      "terms": "泥陷、陷车＋救援、拖救＋翻覆、回弹",
+      "answer": "原书警告泥陷救援可能使陷车后翻、牵引车翻覆，牵引链或杆断裂时也可能回弹。",
+      "question": "泥陷救援有哪几种翻覆和回弹风险？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "towing tractor overturning, and the tow chain or tow bar (a cable is not recommended) failing and recoiling"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T021"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "先解除拖曳农具后慢慢倒出",
+      "terms": "泥陷、陷车＋农具、拖挂机具＋解除、倒出",
+      "answer": "原书要求先脱开拖挂农具，清除后轮后的泥土，原书列用板材提供坚实基础，再缓慢尝试倒出。",
+      "question": "泥陷拖拉机怎样脱开拖挂农具再倒出？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Unhitch any towed implements. Dig mud from behind the rear wheels."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T022"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "必要时清除轮前泥土",
+      "terms": "泥陷、陷车＋向前、前进＋轮前、前方泥土",
+      "answer": "必要时把所有车轮前方的泥土挖开，缓慢向前驶出。",
+      "question": "陷车必要时向前开，哪些车轮前方的泥土要清除？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "dig mud from the front of all wheels and drive slowly ahead."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T023"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "泥陷拖救使用牵引杆或长链",
+      "terms": "泥陷、陷车＋拖救、牵引＋牵引杆、长链、钢丝绳",
+      "answer": "需另一台设备牵引时，原书要求用牵引杆或长链，原书不建议使用钢丝绳。",
+      "question": "泥陷拖救原书列哪种牵引杆或长链？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "use a tow bar or long chain (a cable is not recommended)."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T024"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "检查拖救链条及额定承载",
+      "terms": "泥陷、陷车＋链条、拖救设备＋检查、承载能力",
+      "answer": "使用拖救链条前检查缺陷，并确认所有牵引器件尺寸和强度足以承担载荷。",
+      "question": "泥陷拖救链条要预先检查哪些缺陷和承载能力？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Inspect the chain for flaws. Make sure all parts of towing devices are of adequate size and strong enough to handle the load."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T025"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "拖救设备接在牵引车牵引杆",
+      "terms": "泥陷、陷车＋牵引车、救援车＋牵引杆、连接点",
+      "answer": "原书要求将拖救器具接于牵引车辆的牵引杆。",
+      "question": "泥陷拖救的牵引车连接点应该在哪里？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Always hitch to the drawbar of the towing unit."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T026"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "拖救前清场并平缓拉紧",
+      "terms": "泥陷、陷车＋拖救、牵引＋清场、人员、平缓",
+      "answer": "拖动前让旁人离开现场，平缓施力绷紧松弛段。突然拉动可能导致牵引装置断裂、甩动或回弹。",
+      "question": "泥陷拖救开始前怎样清场并平缓拉紧？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Before moving, clear the area of people. Apply power smoothly to take up the slack:"
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T027"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "1300 和 1500 MFWD 向前拖救的 A 点",
+      "terms": "泥陷、陷车＋MFWD、机械前驱＋1300、1500＋A点、两个环、连接环",
+      "answer": "对装 1300 或 1500 MFWD 车桥且水平向前施力的实车，把链条接在两个 A 环上。",
+      "question": "1300 MFWD 陷车向前拖救时原图 A 点需要接几个连接环？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "For 1300 and 1500 MFWD axles, connect chain to both loops (A) when pulling horizonally."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T028"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "前配重支架横梁 C 是备用位置",
+      "terms": "泥陷、陷车＋向前、前部拖救＋配重支架、横梁C",
+      "answer": "原书的备选前拖位置是前配重支架横梁 C，可将牵引链绕在该横梁上。",
+      "question": "泥陷拖车向前拖救时配重支架横梁 C 有什么用途？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "place chain around the cross member (C) of the front weight support bracket."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T029"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "向前拖救保护转向件并直线拉",
+      "terms": "泥陷、陷车＋向前、前部拖救＋转向油缸、拉杆、直线",
+      "answer": "原书要求保护转向油缸和拉杆，按指定前桥壳连接部位连接并直向前拉。",
+      "question": "泥陷向前拖救时怎样保护转向油缸和拉杆？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Avoid damage to steering cylinders or tie rods. Attach chain to front axle housing. Pull tractor straight forward."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T030"
+    },
+    {
+      "section": "泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "从后部拖救用牵引杆",
+      "terms": "泥陷、陷车＋后部拖救、从后方拉＋牵引杆、连接点",
+      "answer": "从拖拉机后方把泥陷车辆拉出时，原书规定用该车牵引杆。",
+      "question": "泥陷拖拉机从后部拖救时连接点是什么？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Use drawbar to tow tractor out of mired condition if pulling tractor from the rear."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T031"
+    },
+    {
+      "section": "独立连杆悬挂泥陷救援",
+      "numbers": [
+        235
+      ],
+      "title": "向前拖救接两侧下 A 臂",
+      "terms": "泥陷、陷车＋独立连杆悬挂、ILS＋下A臂、两个下臂",
+      "answer": "独立连杆悬挂实车从前方拖救时，原书规定连接两侧下 A 臂 B。",
+      "question": "独立连杆悬挂陷车向前拖救时应连接哪两个下 A 臂？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "For Independent Link Suspension axles, connect chain to both lower A arms (B)."
+      ],
+      "option": null,
+      "attachment": "front_axle_suspension",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P235-T032"
+    },
+    {
+      "section": "平板运输",
+      "numbers": [
+        236
+      ],
+      "title": "发生故障的拖拉机用平板运载",
+      "terms": "平板运输、平板车＋故障拖拉机、失效拖拉机＋运载、运输方式",
+      "answer": "原书规定故障拖拉机应装上平板运载车。",
+      "question": "故障拖拉机的平板运输方式怎样规定？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "A disabled tractor should be hauled on a flat-bed carrier."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T033"
+    },
+    {
+      "section": "平板运输",
+      "numbers": [
+        236
+      ],
+      "title": "仅可用原书指定绑链位置",
+      "terms": "平板运输、平板车＋链条、绑链＋指定位置、绑点",
+      "answer": "用链条牢固固定拖拉机，仅使用原书按前桥配置列出的绑点。",
+      "question": "平板运输的绑链有哪些指定位置限制？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "DO NOT chain to tractor components other than those areas listed."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T034"
+    },
+    {
+      "section": "平板运输",
+      "numbers": [
+        236
+      ],
+      "title": "装载后恢复驻车制动",
+      "terms": "平板运输、平板车＋PARK、驻车制动＋恢复、启用、接合",
+      "answer": "装上平板后置 PARK。若之前已释放驻车制动，原书要求重新接合。",
+      "question": "平板运输装车时要恢复驻车制动吗？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "If park brake has been disengaged, engage park brake."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T035"
+    },
+    {
+      "section": "平板运输",
+      "numbers": [
+        236
+      ],
+      "title": "标准 MFWD 两侧绑链环",
+      "terms": "平板运输、平板车＋MFWD、机械前驱＋两侧、绑链环、绑点",
+      "answer": "装有标准 MFWD 的前桥使用车桥两侧的绑链环与平板运载车固定。",
+      "question": "MFWD 平板运输时链条应固定在车桥两侧的什么位置？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Attach chain to tie-down loops on each side of the axle and secure to carrier."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T036"
+    },
+    {
+      "section": "平板运输原书的两驱配置条件",
+      "numbers": [
+        236
+      ],
+      "title": "原书两驱前桥的平板绑点",
+      "terms": "平板运输、平板车＋两轮驱动、两驱＋原书、绑点、绑链",
+      "answer": "原书在两轮驱动配置段给出的绑链位置是前桥下部支撑件。引用时应确认实车确为该配置。",
+      "question": "平板运输原书对两驱拖拉机列了什么绑链点？",
+      "entry_type": "资料核验",
+      "original_lines": [
+        "Two-Wheel Drive Tractors: Wrap chain around front axle bottom support and secure to carrier."
+      ],
+      "option": null,
+      "attachment": null,
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T037"
+    },
+    {
+      "section": "独立连杆悬挂前桥平板运输",
+      "numbers": [
+        236
+      ],
+      "title": "保持两侧外下支撑臂为唯一绑点",
+      "terms": "平板运输、平板车＋独立连杆悬挂、ILS＋外侧下支撑臂、绑点、绑链",
+      "answer": "原书要求只在独立连杆悬挂前桥左右两侧外下支撑臂绑链，其他绑点可造成部件损伤。",
+      "question": "独立连杆悬挂平板运输绑点在哪里？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Attach chain to the outer lower support arm on each side of the axle and secure to carrier."
+      ],
+      "option": null,
+      "attachment": "front_axle_suspension",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T038"
+    },
+    {
+      "section": "独立连杆悬挂前桥平板运输",
+      "numbers": [
+        236
+      ],
+      "title": "平板运输无需收拢独立连杆悬挂",
+      "terms": "平板运输、平板车＋独立连杆悬挂、ILS＋收拢、压缩、缩起",
+      "answer": "原书注明用平板车运输时不必压缩独立连杆悬挂。",
+      "question": "独立连杆悬挂平板运输时是否要收拢？",
+      "entry_type": "安全操作",
+      "original_lines": [
+        "Suspension does NOT have to be collapsed for transporting tractor."
+      ],
+      "option": null,
+      "attachment": "front_axle_suspension",
+      "entry_id": "KB-JD-8X30-OMAR287594-A9-P236-T039"
+    }
+  ],
+  "review": "自动复核通过，核对原件、适用配置、既有同页知识与实际问答。",
+  "index_errors": 0,
+  "regression_pass": 58,
+  "agent_checks": {
+    "independent": 42,
+    "locatedRows": 42,
+    "counts": {
+      "matchingEdition": 210,
+      "wrongBook": 210,
+      "wrongIssue": 210,
+      "wrongMarket": 210,
+      "wrongSerial": 210,
+      "missingSerial": 210,
+      "wrongTransmission": 100,
+      "missingTransmission": 100,
+      "wrongModel": 42,
+      "retrieved": 42,
+      "wrongAttachment": 15,
+      "missingAttachment": 15
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T001",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动释放前怎样止轮和安排监控？",
+      "pass": true,
+      "answer": "AutoPowr 驻车制动释放前须给车轮设止块，驾驶座上须有人监控释放，防止意外移动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T002",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动释放准备取用保险丝前钥匙在哪个位置？",
+      "pass": true,
+      "answer": "AutoPowr 原书要求准备接触保险丝前，确认钥匙在 OFF 并已止住车轮。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T003",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行原图 A 的塑料保险丝隔片和 F10、F11 位置如何标号？",
+      "pass": true,
+      "answer": "图 RXA0078768 和 RXA0080187 指出 A 是塑料保险丝隔片，B 和 C 分别是 F10、F11 的位置。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T004",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动释放程序里起动机要转动发动机多久？",
+      "pass": true,
+      "answer": "按本册准备完成后，钥匙置 START，使起动机工作 10–15 秒，再回到 RUN。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T005",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 释放驻车制动第六步的 SERVICE ALERT 和 STOP 指示灯何时闪动？",
+      "pass": true,
+      "answer": "原书第 6 步列钥匙置 RUN，SERVICE ALERT 闪动，五秒后 STOP 指示灯也闪动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T006",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动释放时原册允许重试第六步几次？",
+      "pass": true,
+      "answer": "若按程序 STOP 灯仍表示液压不足，可依原书把第 6 步再做最多两次。SERVICE ALERT 仍不闪动时联系约翰迪尔经销商。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T007",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行钥匙应该保持在哪个位置？",
+      "pass": true,
+      "answer": "AutoPowr 拖行时钥匙保持 RUN。转到 OFF 会突然接合驻车制动并锁住后轮，原书仅列紧急停车为例外。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T008",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行被拖车里的操作员是否佩戴安全带？",
+      "pass": true,
+      "answer": "被拖的 AutoPowr 拖拉机操作员须佩戴安全带。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T009",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行前助手撤止块时制动踏板怎样操作？",
+      "pass": true,
+      "answer": "由助手撤去轮胎止块时，车内操作员踩住制动踏板，随后按原书拖行条件进行。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动释放的安全条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T010",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动图的 F18 和 F24 对应什么标号？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册驻车制动段图表的 D 是 F18 位置，E 是 F24 位置。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动厂家图表”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T011",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动段如何查保险丝盒盖板章节？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书要求拆下盖板，指向电气系统保养章节的 Accessing Fuses and Relays。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动厂家图表”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T012",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行前取下的塑料保险丝隔片怎样保留？",
+      "pass": true,
+      "answer": "这本手册的图表记载，按 AutoPowr 专用驻车制动释放程序，先从 F10/F11 的位置取下塑料隔片 A 并妥善暂存。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动厂家图表”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T013",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 驻车制动原图中 F18、F24 的保险丝位置关系是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书 AutoPowr 拖行准备图标出 F18 转至 F10、F24 转至 F11 的临时位置关系。按同册止轮、监控及到达后复位程序使用。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动厂家图表”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P233-T014",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行准备的保险丝调换用途是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，同册注释说明准备步骤中的临时保险丝位置用来使起动机可转动发动机，但发动机不启动。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 驻车制动厂家图表”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第233页，印刷第85-4页 KB-JD-8X30-OMAR287594-A9-P233-T014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P234-T015",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行中的制动反复拖滞时怎样停车？",
+      "pass": true,
+      "answer": "驻车制动反复拖滞表示压力无法维持。原书要求示意牵引车立即停下，并让被拖车辆的操作员同时使用行车制动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 拖行中的停车和拖行结束复位”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第234页，印刷第85-5页 KB-JD-8X30-OMAR287594-A9-P234-T015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P234-T016",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行时原书第十步有哪些 STOP灯停车条件？",
+      "pass": true,
+      "answer": "原书第 10 步规定每 30 分钟，或 STOP 灯闪动并连续鸣响且有 CommandCenter 消息，或感到制动拖滞时，立即协调两车停车。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 拖行中的停车和拖行结束复位”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第234页，印刷第85-5页 KB-JD-8X30-OMAR287594-A9-P234-T016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P234-T017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行停车补压时起动机工作多少秒？",
+      "pass": true,
+      "answer": "按本册第 10 步协调停车后，钥匙置 START，使起动机工作 10–15 秒，随后回 RUN。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 拖行中的停车和拖行结束复位”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第234页，印刷第85-5页 KB-JD-8X30-OMAR287594-A9-P234-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P234-T018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行抵达维修区后何时才能把钥匙转到 OFF？",
+      "pass": true,
+      "answer": "到达维修区后，踩制动使拖拉机完全停住，然后才能把钥匙置 OFF。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 拖行中的停车和拖行结束复位”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第234页，印刷第85-5页 KB-JD-8X30-OMAR287594-A9-P234-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P234-T019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行结束后保险丝应怎样复位到原位置？",
+      "pass": true,
+      "answer": "完全停稳且钥匙置 OFF 后，按本册把保险丝从 F10 恢复至 F18，从 F11 恢复至 F24。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 拖行中的停车和拖行结束复位”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第234页，印刷第85-5页 KB-JD-8X30-OMAR287594-A9-P234-T019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P234-T020",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 AutoPowr 无级变速箱。AutoPowr 拖行结束后塑料保险丝隔片和盖板怎样装回？",
+      "pass": true,
+      "answer": "恢复保险丝后，将塑料隔片装回 F10/F11，再装回电气室盖板。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“AutoPowr 拖行中的停车和拖行结束复位”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第234页，印刷第85-5页 KB-JD-8X30-OMAR287594-A9-P234-T020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T021",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷救援有哪几种翻覆和回弹风险？",
+      "pass": true,
+      "answer": "原书警告泥陷救援可能使陷车后翻、牵引车翻覆，牵引链或杆断裂时也可能回弹。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T022",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖拉机怎样脱开拖挂农具再倒出？",
+      "pass": true,
+      "answer": "原书要求先脱开拖挂农具，清除后轮后的泥土，原书列用板材提供坚实基础，再缓慢尝试倒出。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T023",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。陷车必要时向前开，哪些车轮前方的泥土要清除？",
+      "pass": true,
+      "answer": "必要时把所有车轮前方的泥土挖开，缓慢向前驶出。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T024",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖救原书列哪种牵引杆或长链？",
+      "pass": true,
+      "answer": "需另一台设备牵引时，原书要求用牵引杆或长链，原书不建议使用钢丝绳。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T025",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖救链条要预先检查哪些缺陷和承载能力？",
+      "pass": true,
+      "answer": "使用拖救链条前检查缺陷，并确认所有牵引器件尺寸和强度足以承担载荷。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T026",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖救的牵引车连接点应该在哪里？",
+      "pass": true,
+      "answer": "原书要求将拖救器具接于牵引车辆的牵引杆。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T027",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖救开始前怎样清场并平缓拉紧？",
+      "pass": true,
+      "answer": "拖动前让旁人离开现场，平缓施力绷紧松弛段。突然拉动可能导致牵引装置断裂、甩动或回弹。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T028",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。1300 MFWD 陷车向前拖救时原图 A 点需要接几个连接环？",
+      "pass": true,
+      "answer": "对装 1300 或 1500 MFWD 车桥且水平向前施力的实车，把链条接在两个 A 环上。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T029",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖车向前拖救时配重支架横梁 C 有什么用途？",
+      "pass": true,
+      "answer": "原书的备选前拖位置是前配重支架横梁 C，可将牵引链绕在该横梁上。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T030",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷向前拖救时怎样保护转向油缸和拉杆？",
+      "pass": true,
+      "answer": "原书要求保护转向油缸和拉杆，按指定前桥壳连接部位连接并直向前拉。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T031",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。泥陷拖拉机从后部拖救时连接点是什么？",
+      "pass": true,
+      "answer": "从拖拉机后方把泥陷车辆拉出时，原书规定用该车牵引杆。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P235-T032",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有独立连杆悬挂。独立连杆悬挂陷车向前拖救时应连接哪两个下 A 臂？",
+      "pass": true,
+      "answer": "独立连杆悬挂实车从前方拖救时，原书规定连接两侧下 A 臂 B。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“独立连杆悬挂泥陷救援”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第235页，印刷第85-6页 KB-JD-8X30-OMAR287594-A9-P235-T032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T033",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。故障拖拉机的平板运输方式怎样规定？",
+      "pass": true,
+      "answer": "原书规定故障拖拉机应装上平板运载车。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“平板运输”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T033"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T034",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。平板运输的绑链有哪些指定位置限制？",
+      "pass": true,
+      "answer": "用链条牢固固定拖拉机，仅使用原书按前桥配置列出的绑点。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“平板运输”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T034"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T035",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。平板运输装车时要恢复驻车制动吗？",
+      "pass": true,
+      "answer": "装上平板后置 PARK。若之前已释放驻车制动，原书要求重新接合。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“平板运输”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T035"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T036",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。MFWD 平板运输时链条应固定在车桥两侧的什么位置？",
+      "pass": true,
+      "answer": "装有标准 MFWD 的前桥使用车桥两侧的绑链环与平板运载车固定。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“平板运输”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T036"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T037",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。平板运输原书对两驱拖拉机列了什么绑链点？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书在两轮驱动配置段给出的绑链位置是前桥下部支撑件。引用时应确认实车确为该配置。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“平板运输原书的两驱配置条件”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T037"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T038",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有独立连杆悬挂。独立连杆悬挂平板运输绑点在哪里？",
+      "pass": true,
+      "answer": "原书要求只在独立连杆悬挂前桥左右两侧外下支撑臂绑链，其他绑点可造成部件损伤。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“独立连杆悬挂前桥平板运输”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T038"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P236-T039",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有独立连杆悬挂。独立连杆悬挂平板运输时是否要收拢？",
+      "pass": true,
+      "answer": "原书注明用平板车运输时不必压缩独立连杆悬挂。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“独立连杆悬挂前桥平板运输”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第236页，印刷第85-7页 KB-JD-8X30-OMAR287594-A9-P236-T039"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T017",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。运输重型后置农具通过粗糙地面时对速度有什么要求？",
+      "pass": true,
+      "answer": "运输重型后置农具通过粗糙地面要慢行，已加配重时仍适用。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230、234页，印刷第85-1、85-5页 KB-JD-8X30-OMAR287594-A9-P230-T017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T018",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。运输重型后置农具的前端配重用于什么？",
+      "pass": true,
+      "answer": "重拉或重型后置农具可能抬起前轮，需要时按农具手册增加前配重以维持稳定与转向。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230、234页，印刷第85-1、85-5页 KB-JD-8X30-OMAR287594-A9-P230-T018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P230-T019",
+      "code": null,
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。运输重型后置农具的最少前配重块数怎么查？",
+      "pass": true,
+      "answer": "最少需要的前配重块数用农具操作手册中的农具代码确定。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 按原册“道路行驶”章节及实机和拖行配置引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第230、234页，印刷第85-1、85-5页 KB-JD-8X30-OMAR287594-A9-P230-T019"
+    }
+  ]
+}
