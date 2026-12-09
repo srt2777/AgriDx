@@ -48,6 +48,26 @@ test('Deere AutoPowr document lookups distinguish fuse labels and the two key po
   assert.match(arrival.sourceNote ?? '', /OMAR287594 A9.*PDF物理第234页/);
 });
 
+test('Deere A9 load center lookups keep slot numbers, figure values and circuit functions distinct', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (text: string, issue = 'A9') => (await diagnose(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '8530', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: `欧洲版随车手册 OMAR287594 ${issue}，整机序列号 040001，实车装有 AutoPowr 无级变速箱。${text}` }],
+  }))).diagnosticReply;
+  const unused = await ask('负载中心回路表中 F1 的用途是什么？');
+  assert.match(unused.understanding, /F1 列为未使用/);
+  assert.match(unused.sourceNote ?? '', /PDF物理第313页/);
+  const reserved = await ask('AutoPowr 配置的负载中心回路表中 F10 的用途是什么？');
+  assert.match(reserved.understanding, /F10 列为预留，仅用于 AutoPowr/);
+  const question = '保险丝 F18 在两张原图 RXA0080187 和 RXA0082292 上的额定值有什么差异？';
+  const ratings = await ask(question);
+  assert.match(ratings.understanding, /RXA0080187 标为10 A.*RXA0082292 标为无安培额定值标注/);
+  assert.match(ratings.sourceNote ?? '', /OMAR287594 A9.*PDF物理第233、312页/);
+  const otherIssue = await ask(question, 'B9');
+  assert.doesNotMatch(otherIssue.sourceNote ?? '', /OMAR287594 A9.*PDF物理第233、312页/);
+});
+
 test('2025R E3 lookup keeps fastener sizes and diagram numbers out of machine identity', async () => {
   const machine = { brand: '约翰迪尔', model: '2025R', machineType: '拖拉机' };
   const header = '北美版随车手册 OMTR135773 E3，整机序列号 NP000001。';

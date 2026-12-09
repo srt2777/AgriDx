@@ -3,7 +3,7 @@ import type { DiagnosticCoverageKey, ReferenceVerification } from '../../shared/
 
 /** Deere component illustrations carry a distinct family number in the handbook. */
 export function deereFigureNumbers(text: string): string[] {
-  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:(?:LVAL|LVP|LV)\d{5}|R\d{4})(?![a-z0-9-])/gi)]
+  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:(?:LVAL|LVP|LV)\d{5}|RXA\d{7}|R\d{4})(?![a-z0-9-])/gi)]
     .map(match => match[0].toUpperCase()))];
 }
 
@@ -103,6 +103,14 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   const wiringColour = /^线色码([A-Z]{1,4})$/i.exec(term);
   if (wiringColour && /线色|线码|线束|线缆|电线|图例|导线|线路图|电路图|配线图/.test(query)) {
     return new RegExp(`(?<![a-z0-9-])${wiringColour[1]}(?![a-z0-9-])`, 'i').test(query);
+  }
+  const fuseOrRelay = /^([FK])(\d{1,2})$/i.exec(term);
+  if (fuseOrRelay && /保险丝|熔断器|继电器|负载中心|AutoPowr\s*驻车制动图|\bRXA\d{7}\b/i.test(query)) {
+    return new RegExp(`(?<![a-z0-9.-])${fuseOrRelay[1]}\\s*${fuseOrRelay[2]}(?![a-z0-9.-])`, 'i').test(query);
+  }
+  const numberedSlot = /^(\d{1,2})号$/.exec(term);
+  if (numberedSlot && /保险丝|熔断器|继电器|负载中心|\bRXA\d{7}\b/i.test(query)) {
+    return new RegExp(`(?<![\\d.])${numberedSlot[1]}\\s*号`).test(query);
   }
   const trailerTerminal = /^拖车端子([A-Z]|\d{2}[A-Z]?)$/i.exec(term);
   if (trailerTerminal && /拖车|挂车/.test(query)) {
