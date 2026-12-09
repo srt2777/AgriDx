@@ -3437,6 +3437,13 @@
       "base": "4.1.344",
       "version": "4.1.345",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-two-glossaries-refinement-20261209",
+      "kind": "knowledge",
+      "base": "4.1.345",
+      "version": "4.1.346",
+      "date": "2026-12-09"
     }
   ]
 }

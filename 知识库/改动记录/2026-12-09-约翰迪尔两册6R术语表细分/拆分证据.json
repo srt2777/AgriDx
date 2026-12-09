@@ -1,0 +1,3843 @@
+{
+  "independently_queryable": 49,
+  "split_parents": 2,
+  "newly_split_pages": 2,
+  "resulting_formal": 90140,
+  "book_proof": {
+    "OMAL225936": {
+      "manual_sha256": "f137886cc2b2c301d03f9335fb51ae2d3c3dbc512501d95d5f606a11a7ae6edd",
+      "page": 16,
+      "printed": "00-1",
+      "page_image_sha256": "1f77efa7a0e2b89bd6b78e8226212af9909aa82d80c40b801ed03437ce5feaf8",
+      "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+      "independent": 48,
+      "alternate_citations": 0
+    },
+    "OMAL234820": {
+      "manual_sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+      "page": 19,
+      "printed": "00-1",
+      "page_image_sha256": "e809b8b28208d8e8f1658aaa0c8e9760139fe9c72b7b5feb4c30a71287d9360d",
+      "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+      "independent": 1,
+      "alternate_citations": 48
+    }
+  },
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G01",
+      "abbreviation": "O",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "手册把符号 O 标为中速（Medium speed）。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "O",
+            "original_heading": "",
+            "original_definition": "Medium speed",
+            "baseline": 101.93402099609375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "手册把符号 O 标为中速（Medium speed）。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "O",
+            "original_heading": "",
+            "original_definition": "Medium speed",
+            "baseline": 101.93402099609375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G02",
+      "abbreviation": "++",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "手册把双加号 ++ 标为最快速度（Fastest speed）。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "++",
+            "original_heading": "",
+            "original_definition": "Fastest speed",
+            "baseline": 113.89554595947266,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "手册把双加号 ++ 标为最快速度（Fastest speed）。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "++",
+            "original_heading": "",
+            "original_definition": "Fastest speed",
+            "baseline": 113.89554595947266,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G03",
+      "abbreviation": "rpm",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "rpm 是 Revolutions per Minute 的缩写，表示每分钟转数。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "rpm",
+            "original_heading": "Revolutions per Minute",
+            "original_definition": "Abbreviation",
+            "baseline": 125.85787200927734,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "rpm 是 Revolutions per Minute 的缩写，表示每分钟转数。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "rpm",
+            "original_heading": "Revolutions per Minute",
+            "original_definition": "Abbreviation",
+            "baseline": 125.85787200927734,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G04",
+      "abbreviation": "A/C",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "A/C 是 Air-Conditioning System，指调节驾驶室内空气的空调系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "A/C",
+            "original_heading": "Air-Conditioning System",
+            "original_definition": "System used for conditioning the air in the operator's cab",
+            "baseline": 137.76361083984375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "A/C 是 Air-Conditioning System，指调节驾驶室内空气的空调系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "A/C",
+            "original_heading": "Air-Conditioning System",
+            "original_definition": "System used for conditioning the air in the operator's cab",
+            "baseline": 137.76361083984375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G05",
+      "abbreviation": "AC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "AC 表示 Alternating Current，即方向按规律反转的电流。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "AC",
+            "original_heading": "Alternating Current",
+            "original_definition": "Electrical current that reverses its direction at regularly recurring intervals",
+            "baseline": 149.72512817382812,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "AC 表示 Alternating Current，即方向按规律反转的电流。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "AC",
+            "original_heading": "Alternating Current",
+            "original_definition": "Electrical current that reverses its direction at regularly recurring intervals",
+            "baseline": 149.72512817382812,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G06",
+      "abbreviation": "ACC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ACC 是 Accessories，手册说明为辅助电气系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ACC",
+            "original_heading": "Accessories",
+            "original_definition": "Secondary electrical system",
+            "baseline": 161.6874542236328,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ACC 是 Accessories，手册说明为辅助电气系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ACC",
+            "original_heading": "Accessories",
+            "original_definition": "Secondary electrical system",
+            "baseline": 161.6874542236328,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G07",
+      "abbreviation": "ACU",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ACU 是 Armrest Control Unit，用于在扶手上控制拖拉机功能。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ACU",
+            "original_heading": "Armrest Control Unit",
+            "original_definition": "Armrest control for operating the tractor functions",
+            "baseline": 173.6497802734375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ACU 是 Armrest Control Unit，用于在扶手上控制拖拉机功能。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ACU",
+            "original_heading": "Armrest Control Unit",
+            "original_definition": "Armrest control for operating the tractor functions",
+            "baseline": 173.6497802734375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G08",
+      "abbreviation": "AQ+",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "AQ+ 代表 AutoQuad Plus 变速箱。原表将它列为部分动力换挡变速箱。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "AQ+",
+            "original_heading": "AutoQuad Plus Transmission",
+            "original_definition": "Partial power-shiftable transmission",
+            "baseline": 185.61129760742188,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "AQ+ 代表 AutoQuad Plus 变速箱。原表将它列为部分动力换挡变速箱。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "AQ+",
+            "original_heading": "AutoQuad Plus Transmission",
+            "original_definition": "Partial power-shiftable transmission",
+            "baseline": 185.61129760742188,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G09",
+      "abbreviation": "AQS",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "AQS 是 Air Quality System，用来控制驾驶室内经过调节的空气。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "AQS",
+            "original_heading": "Air Quality System",
+            "original_definition": "System used to control conditioned air in the operator's cab",
+            "baseline": 197.57363891601562,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "AQS 是 Air Quality System，用来控制驾驶室内经过调节的空气。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "AQS",
+            "original_heading": "Air Quality System",
+            "original_definition": "System used to control conditioned air in the operator's cab",
+            "baseline": 197.57363891601562,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G10",
+      "abbreviation": "ATC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ATC 是 Automatic Temperature Control，表示自动温度控制。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ATC",
+            "original_heading": "Automatic Temperature Control",
+            "original_definition": "Abbreviation",
+            "baseline": 209.53594970703125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ATC 是 Automatic Temperature Control，表示自动温度控制。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ATC",
+            "original_heading": "Automatic Temperature Control",
+            "original_definition": "Abbreviation",
+            "baseline": 209.53594970703125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G11",
+      "abbreviation": "CCA",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "CCA 是 Cold Cranking Amperes，原表用它描述电瓶在寒冷天气下的启动能力。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "CCA",
+            "original_heading": "Cold Cranking Amperes",
+            "original_definition": "Refers to a battery's capability to perform during cold weather operation",
+            "baseline": 221.498291015625,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "CCA 是 Cold Cranking Amperes，原表释义为蓄电池低温下的电流安培数。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "CCA",
+            "original_heading": "Cold Cranking Amperes",
+            "original_definition": "Amperage of a battery at low temperatures",
+            "baseline": 242.4174041748047,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G12",
+      "abbreviation": "CC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "CC 指 CommandCenter，即用于拖拉机监控的计算机系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "CC",
+            "original_heading": "CommandCenter ™",
+            "original_definition": "Computerized system for tractor monitoring",
+            "baseline": 233.40321350097656,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "CC 指 CommandCenter，即用于拖拉机监控的计算机系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "CC",
+            "original_heading": "CommandCenter ™",
+            "original_definition": "Computerized system for tractor monitoring",
+            "baseline": 254.32313537597656,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G13",
+      "abbreviation": "CTM",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "CTM 是 Component Technical Manual，指用于部件维护的技术手册。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "CTM",
+            "original_heading": "Component Technical Manual",
+            "original_definition": "Technical manual for component maintenance",
+            "baseline": 245.36553955078125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "CTM 是 Component Technical Manual，指用于部件维护的技术手册。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "CTM",
+            "original_heading": "Component Technical Manual",
+            "original_definition": "Technical manual for component maintenance",
+            "baseline": 266.28466796875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G14",
+      "abbreviation": "DEF",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "DEF 是 Diesel Exhaust Fluid，指柴油机尾气处理液。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "DEF",
+            "original_heading": "Diesel Exhaust Fluid",
+            "original_definition": "D iesel  E xhaust  F luid",
+            "baseline": 257.327880859375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "DEF 是 Diesel Exhaust Fluid，指柴油机尾气处理液。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "DEF",
+            "original_heading": "Diesel Exhaust Fluid",
+            "original_definition": "D iesel  E xhaust  F luid",
+            "baseline": 278.2469787597656,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G15",
+      "abbreviation": "DC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "DC 指 Direct Current，即只沿一个方向流动的电流。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "DC",
+            "original_heading": "Direct Current",
+            "original_definition": "Electrical current flowing in one direction only",
+            "baseline": 269.28936767578125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "DC 指 Direct Current，即只沿一个方向流动的电流。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "DC",
+            "original_heading": "Direct Current",
+            "original_definition": "Electrical current flowing in one direction only",
+            "baseline": 290.20928955078125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G16",
+      "abbreviation": "DPF",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "DPF 是 Diesel Particulate Filter，指柴油颗粒过滤器。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "DPF",
+            "original_heading": "Diesel particulate filter",
+            "original_definition": "Abbreviation",
+            "baseline": 281.251708984375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "DPF 是 Diesel Particulate Filter，指柴油颗粒过滤器。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "DPF",
+            "original_heading": "Diesel particulate filter",
+            "original_definition": "Abbreviation",
+            "baseline": 302.17083740234375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G17",
+      "abbreviation": "DWS",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "DWS 是 Dynamic Weighing System，用于记录前装载机的重量和数量。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "DWS",
+            "original_heading": "Dynamic Weighing System",
+            "original_definition": "System for recording weights and quantities (front loader)",
+            "baseline": 293.21405029296875,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "DWS 是 Dynamic Weighing System，用于记录前装载机的重量和数量。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "DWS",
+            "original_heading": "Dynamic Weighing System",
+            "original_definition": "System for recording weights and quantities (front loader)",
+            "baseline": 314.1331481933594,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G18",
+      "abbreviation": "ECU",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ECU 是 Engine Control Unit，手册说明它是用于管理发动机转速的计算机系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ECU",
+            "original_heading": "Engine control unit",
+            "original_definition": "Computerized system used to govern engine speed",
+            "baseline": 305.175537109375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ECU 是 Engine Control Unit，手册说明它是用于管理发动机转速的计算机系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ECU",
+            "original_heading": "Engine Control Unit",
+            "original_definition": "Computerized system used to govern engine speed",
+            "baseline": 326.095458984375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G19",
+      "abbreviation": "EH",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "EH 在原厂术语表写作 Electric-Hydraulic，指电控液压阀功能。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "EH",
+            "original_heading": "Electric-Hydraulic:",
+            "original_definition": "Electrically controlled hydraulic valve functions",
+            "baseline": 317.13787841796875,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "EH 在原厂术语表写作 Electric-Hydraulic，指电控液压阀功能。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "EH",
+            "original_heading": "Electric-Hydraulic:",
+            "original_definition": "Electrically controlled hydraulic valve functions",
+            "baseline": 338.05780029296875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G20",
+      "abbreviation": "EHDC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "EHDC 是 Electrohydraulic Depth Control，即电液深度控制。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "EHDC",
+            "original_heading": "Electrohydraulic Depth Control",
+            "original_definition": "Abbreviation",
+            "baseline": 329.0436096191406,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "EHDC 是 Electrohydraulic Depth Control，即电液深度控制。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "EHDC",
+            "original_heading": "Electro-Hydraulic Depth Control",
+            "original_definition": "Abbreviation",
+            "baseline": 349.9627380371094,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G21",
+      "abbreviation": "EH-SCV",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "EH-SCV 指电液选择控制阀，手册说明它由电磁开关驱动。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "EH-SCV",
+            "original_heading": "Electro-Hydraulic Selective Control Valve",
+            "original_definition": "Selective control valve driven with electrical magnetic switches",
+            "baseline": 341.005126953125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "EH-SCV 指电液选择控制阀，手册说明它由电磁开关驱动。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "EH-SCV",
+            "original_heading": "Electro-Hydraulic Selective Control Valve",
+            "original_definition": "Selective control valve driven with electrical magnetic switches",
+            "baseline": 361.925048828125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G22",
+      "abbreviation": "ELX",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ELX 是 Electronics 的缩写，表示电子设备。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ELX",
+            "original_heading": "Electronics",
+            "original_definition": "Abbreviation",
+            "baseline": 361.925048828125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ELX 是 Electronics 的缩写，表示电子设备。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ELX",
+            "original_heading": "Electronics",
+            "original_definition": "Abbreviation",
+            "baseline": 382.84417724609375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G23",
+      "abbreviation": "ESL",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ESL 是 Electronic Self-Leveling，指前装载机工具的电子自动调平。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ESL",
+            "original_heading": "Electronic Self-Leveling",
+            "original_definition": "Electronic self-leveling of the loader tool (front loader)",
+            "baseline": 373.88739013671875,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ESL 是 Electronic Self-Leveling，指前装载机工具的电子自动调平。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ESL",
+            "original_heading": "Electronic Self-Leveling",
+            "original_definition": "Electronic self-leveling of the loader tool (front loader)",
+            "baseline": 394.8064880371094,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G24",
+      "abbreviation": "FSS",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "FSS 是 Forward Set Speed，属于无级变速箱的速度控制。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "FSS",
+            "original_heading": "Forward Set Speed",
+            "original_definition": "Speed control for Infinitely Variable Transmission",
+            "baseline": 385.8489074707031,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "FSS 是 Forward Set Speed，属于无级变速箱的速度控制。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "FSS",
+            "original_heading": "Forward Set Speed",
+            "original_definition": "Speed control for Infinitely Variable Transmission",
+            "baseline": 406.7688293457031,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G25",
+      "abbreviation": "gpm",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "gpm 是 Gallons per Minute，用加仑每分钟表示体积流量。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "gpm",
+            "original_heading": "Gallons per Minute",
+            "original_definition": "Volume flow, measured for the period of one minute",
+            "baseline": 397.8112487792969,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "gpm 是 Gallons per Minute，用加仑每分钟表示体积流量。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "gpm",
+            "original_heading": "Gallons per Minute",
+            "original_definition": "Volume flow, measured for the period of one minute",
+            "baseline": 418.7303466796875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G26",
+      "abbreviation": "HCU",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "此手册将 HCU 展开为 Hitch Control Center，指控制悬挂功能的计算机系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "HCU",
+            "original_heading": "Hitch Control Center",
+            "original_definition": "Computerized system used to control hitch functions",
+            "baseline": 409.7735595703125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "此手册将 HCU 展开为 Hitch Control Unit，指控制悬挂功能的计算机系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "HCU",
+            "original_heading": "Hitch Control Unit",
+            "original_definition": "Computerized system used to control hitch functions",
+            "baseline": 430.69268798828125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G27",
+      "abbreviation": "HD",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "HD 表示 Heavy-Duty Type，指重型。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "HD",
+            "original_heading": "Heavy-Duty Type",
+            "original_definition": "Abbreviation",
+            "baseline": 421.735107421875,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "HD 表示 Heavy-Duty Type，指重型。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "HD",
+            "original_heading": "Heavy-Duty Type",
+            "original_definition": "Abbreviation",
+            "baseline": 442.6549987792969,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G28",
+      "abbreviation": "HID",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "HID 是 High Intensity Discharge。本册术语表指用于前部照明的一类氙气工作灯。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "HID",
+            "original_heading": "High Intensity Discharge",
+            "original_definition": "A specific type of Xenon worklights that are used for front lighting",
+            "baseline": 433.6974182128906,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "HID 是 High Intensity Discharge。本册术语表指用于前部照明的一类氙气工作灯。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "HID",
+            "original_heading": "High Intensity Discharge",
+            "original_definition": "A specific type of Xenon worklights that are used for front lighting",
+            "baseline": 454.6173400878906,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G29",
+      "abbreviation": "HSC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "HSC 是 Hitch Slip Command，指支持悬挂牵引阻力响应控制的计算机系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "HSC",
+            "original_heading": "Hitch Slip Command",
+            "original_definition": "Computer supported system for supporting the draft response control of the hitch",
+            "baseline": 445.6031799316406,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "HSC 是 Hitch Slip Command，指支持悬挂牵引阻力响应控制的计算机系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "HSC",
+            "original_heading": "Hitch Slip Command",
+            "original_definition": "Computer supported system for supporting the draft response control of the hitch",
+            "baseline": 466.5222473144531,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G30",
+      "abbreviation": "ICU",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ICU 是 Instrument Control Unit，用于控制拖拉机的警告功能。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ICU",
+            "original_heading": "Instrument Control Unit",
+            "original_definition": "Computerized system controlling tractor warning functions",
+            "baseline": 466.5223083496094,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ICU 是 Instrument Control Unit，用于控制拖拉机的警告功能。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ICU",
+            "original_heading": "Instrument Control Unit",
+            "original_definition": "Computerized system controlling tractor warning functions",
+            "baseline": 487.4987487792969,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G31",
+      "abbreviation": "IGN",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "IGN 代表 Ignition，即用于启动和停止发动机的点火控制。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "IGN",
+            "original_heading": "Ignition",
+            "original_definition": "Control for starting and stopping the engine",
+            "baseline": 478.4846496582031,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "IGN 代表 Ignition，即用于启动和停止发动机的点火控制。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "IGN",
+            "original_heading": "Ignition",
+            "original_definition": "Control for starting and stopping the engine",
+            "baseline": 499.4037170410156,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G32",
+      "abbreviation": "IMS",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "此手册将 IMS 展开为 Implement System，用来控制田块尽头转弯时的功能。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "IMS",
+            "original_heading": "Implement System",
+            "original_definition": "System used to control functions when turning at end of a field",
+            "baseline": 490.44696044921875,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "此手册将 IMS 展开为 Implement Management System，用来控制田块尽头转弯时的功能。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "IMS",
+            "original_heading": "Implement Management System",
+            "original_definition": "System used to control functions when turning at end of a field",
+            "baseline": 511.36602783203125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G33",
+      "abbreviation": "ISO",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "ISO 在本册术语表代表 International Standards Organization，即国际标准化组织。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "ISO",
+            "original_heading": "International Standards Organization",
+            "original_definition": "Abbreviation",
+            "baseline": 502.40850830078125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "ISO 在本册术语表代表 International Standards Organization，即国际标准化组织。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "ISO",
+            "original_heading": "International Standards Organization",
+            "original_definition": "Abbreviation",
+            "baseline": 523.328369140625,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G34",
+      "abbreviation": "iTEC",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "iTEC 是 Intelligent Total Equipment Control 的缩写，原表列为电子操作员辅助。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "iTEC",
+            "original_heading": "Electronic Operator Support",
+            "original_definition": "Abbreviation for  I ntelligent  T otal  E quipment  C ontrol",
+            "baseline": 514.370849609375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "iTEC 是 Intelligent Total Equipment Control 的缩写，原表列为电子操作员辅助。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "iTEC",
+            "original_heading": "Electronic Operator Support",
+            "original_definition": "Abbreviation for  I ntelligent  T otal  E quipment  C ontrol",
+            "baseline": 535.2899169921875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G35",
+      "abbreviation": "l/min",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "l/min 表示每分钟多少升，是体积流量单位。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "l/min",
+            "original_heading": "Liters per Minute",
+            "original_definition": "Volume flow, measured for the period of one minute",
+            "baseline": 526.3331298828125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "l/min 表示每分钟多少升，是体积流量单位。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "l/min",
+            "original_heading": "Liters per Minute",
+            "original_definition": "Volume flow, measured for the period of one minute",
+            "baseline": 547.252197265625,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G36",
+      "abbreviation": "LTH",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "LTH 是 Leveling to Horizon，用于前装载机行驶条件改变时自动对齐装载机工具。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "LTH",
+            "original_heading": "Leveling to Horizon",
+            "original_definition": "Automatic alignment of the loader tool when changing driving conditions (inclination/slope), (front loader)",
+            "baseline": 538.294677734375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "LTH 是 Leveling to Horizon，用于前装载机行驶条件改变时自动对齐装载机工具。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "LTH",
+            "original_heading": "Leveling to Horizon",
+            "original_definition": "Automatic alignment of the loader tool when changing the driving conditions (tilt/inclination), (front loader)",
+            "baseline": 559.2145385742188,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G37",
+      "abbreviation": "MFWD",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "MFWD 是 Mechanical Front-Wheel Drive，表示机械动力前桥。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "MFWD",
+            "original_heading": "Mechanical front-wheel drive",
+            "original_definition": "Mechanically powered front axle",
+            "baseline": 559.214599609375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "MFWD 是 Mechanical Front-Wheel Drive，表示机械动力前桥。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "MFWD",
+            "original_heading": "Mechanical front-wheel drive",
+            "original_definition": "Mechanically powered front axle",
+            "baseline": 580.1336669921875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G38",
+      "abbreviation": "PQ+",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "PQ+ 表示 PowrQuad-Plus 变速箱，原表列为部分动力换挡变速箱。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "PQ+",
+            "original_heading": "PowrQuad-Plus Transmission",
+            "original_definition": "Partial power-shiftable transmission",
+            "baseline": 571.1769409179688,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "PQ+ 表示 PowrQuad-Plus 变速箱，原表列为部分动力换挡变速箱。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "PQ+",
+            "original_heading": "PowrQuad-Plus Transmission",
+            "original_definition": "Partial power-shiftable transmission",
+            "baseline": 592.0960083007812,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G39",
+      "abbreviation": "PCV",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "PCV 是 Pressure Control Valve，用于调节系统压力。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "PCV",
+            "original_heading": "Pressure Control Valve",
+            "original_definition": "Device to regulate pressure in a system",
+            "baseline": 583.138427734375,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "PCV 是 Pressure Control Valve，用于调节系统压力。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "PCV",
+            "original_heading": "Pressure Control Valve",
+            "original_definition": "Device to regulate pressure in a system",
+            "baseline": 604.058349609375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G40",
+      "abbreviation": "PIN",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "PIN 表示产品识别号，是用于识别产品的序列号。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "PIN",
+            "original_heading": "Product ID number",
+            "original_definition": "Serial number for product identification",
+            "baseline": 595.044189453125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "PIN 表示产品识别号，是用于识别产品的序列号。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "PIN",
+            "original_heading": "Product identification number",
+            "original_definition": "Serial number for product identification",
+            "baseline": 615.9632568359375,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G41",
+      "abbreviation": "PTO",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "PTO 是 Power Take-Off，表示动力输出轴。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "PTO",
+            "original_heading": "Power Take-Off",
+            "original_definition": "Abbreviation",
+            "baseline": 607.0065307617188,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "PTO 是 Power Take-Off，表示动力输出轴。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "PTO",
+            "original_heading": "Power Take-Off",
+            "original_definition": "Abbreviation",
+            "baseline": 627.9255981445312,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G42",
+      "abbreviation": "RTP",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "RTP 是 Return-to-Position，将前装载机动臂和工具自动带到预选位置。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "RTP",
+            "original_heading": "Return-to-Position",
+            "original_definition": "Bring loader boom and loader tool automatically to preselected position (front loader)",
+            "baseline": 618.968017578125,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "RTP 是 Return-to-Position，将前装载机动臂和工具自动带到预选位置。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "RTP",
+            "original_heading": "Return-to-Position",
+            "original_definition": "Bring loader boom and loader tool automatically to preselected position (front loader)",
+            "baseline": 639.887939453125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G43",
+      "abbreviation": "SCU",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "此手册把 SCU 的全称列作 SCV Controller，指控制选择控制阀功能的计算机系统。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "SCU",
+            "original_heading": "SCV Controller",
+            "original_definition": "Computerized system used to control selective control valve functions",
+            "baseline": 639.8880004882812,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "此手册把 SCU 的全称列作 Control Unit for SCV Valve，指控制选择控制阀功能的计算机系统。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "SCU",
+            "original_heading": "Control Unit for SCV Valve",
+            "original_definition": "Computerized system used to control selective control valve functions",
+            "baseline": 660.8070678710938,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G44",
+      "abbreviation": "SCV",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "SCV 是 Selective Control Valve，用于控制远程液压功能。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "SCV",
+            "original_heading": "Selective Control Valve",
+            "original_definition": "Device used to control remote hydraulic functions",
+            "baseline": 651.8502807617188,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "SCV 是 Selective Control Valve，用于控制远程液压功能。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "SCV",
+            "original_heading": "Selective Control Valve",
+            "original_definition": "Device used to control remote hydraulic functions",
+            "baseline": 672.7694091796875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G45",
+      "abbreviation": "SMV",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "SMV 是 Slow Moving Vehicle，在本册指拖拉机后方的慢行车辆警告标志。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "SMV",
+            "original_heading": "Slow Moving Vehicle",
+            "original_definition": "Warning sign on the rear of the tractor",
+            "baseline": 663.8118286132812,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "SMV 是 Slow Moving Vehicle，在本册指拖拉机后方的慢行车辆警告标志。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "SMV",
+            "original_heading": "Slow Moving Vehicle",
+            "original_definition": "Warning sign on the rear of the tractor",
+            "baseline": 684.731689453125,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G46",
+      "abbreviation": "TIA",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "TIA 是 Tractor-Implement Automation。手册注明它包含在 TIM 中。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "TIA",
+            "original_heading": "Tractor-Implement Automation",
+            "original_definition": "Abbreviation for  T ractor  I mplement  A utomation Included in TIM.",
+            "baseline": 675.774169921875,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "TIA 是 Tractor-Implement Automation。手册注明它包含在 TIM 中。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "TIA",
+            "original_heading": "Tractor-Implement Automation",
+            "original_definition": "Abbreviation for  T ractor  I mplement  A utomation Included in TIM.",
+            "baseline": 696.6932373046875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G47",
+      "abbreviation": "TIM",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "TIM 是 Tractor Implement Management，手册将其列为 ISOBUS 应用。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "TIM",
+            "original_heading": "Tractor Implement Management",
+            "original_definition": "Abbreviation for  T ractor  I mplement  M anagement ISOBUS application",
+            "baseline": 696.6932983398438,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "TIM 是 Tractor Implement Management，手册将其列为 ISOBUS 应用。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "TIM",
+            "original_heading": "Tractor Implement Management",
+            "original_definition": "Abbreviation for  T ractor  I mplement  M anagement ISOBUS application",
+            "baseline": 717.6131591796875,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-P016-G48",
+      "abbreviation": "TLS",
+      "source_witnesses": [
+        {
+          "manual": "OMAL225936",
+          "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
+          "answer": "TLS 是 Triple Link Suspension 的缩写，本册将其列为前桥悬挂。",
+          "locator": "PDF物理第16页，印刷第00-1页",
+          "models": [
+            "6145R",
+            "6155R",
+            "6175R",
+            "6195R",
+            "6215R"
+          ],
+          "original": {
+            "abbr": "TLS",
+            "original_heading": "Front axle suspension",
+            "original_definition": "Abbreviation for  T riple  L ink  S uspension",
+            "baseline": 717.6132202148438,
+            "physical": 16,
+            "printed": "00-1"
+          }
+        },
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "TLS 是 Triple Link Suspension 的缩写，本册将其列为前桥悬挂。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "TLS",
+            "original_heading": "Front axle suspension",
+            "original_definition": "Abbreviation for  T riple  L ink  S uspension",
+            "baseline": 738.5322875976562,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-P019-G49",
+      "abbreviation": "CAT 4",
+      "source_witnesses": [
+        {
+          "manual": "OMAL234820",
+          "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+          "answer": "此手册的 CAT 4 指按 EN 15695-1 对用于施用作物保护化学品和液体肥料的驾驶室进行的第 4 类评级。",
+          "locator": "PDF物理第19页，印刷第00-1页",
+          "models": [
+            "6R 110",
+            "6R 120",
+            "6R 130",
+            "6R 140",
+            "6R 150"
+          ],
+          "original": {
+            "abbr": "CAT 4",
+            "original_heading": "Category 4",
+            "original_definition": "Cab classification according to EN 15695-1 , for application of crop protection chemicals and liquid fertilizer",
+            "baseline": 221.498291015625,
+            "physical": 19,
+            "printed": "00-1"
+          }
+        }
+      ]
+    }
+  ],
+  "hierarchy_corrections": [
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P373-S06",
+      "old_component": "navigation",
+      "new_component": "steering",
+      "proof": "8R G4 OMTA30801 G3，PDF物理第373页，印刷第500A-3页。集成技术表。"
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P373-S07",
+      "old_component": "navigation",
+      "new_component": "steering",
+      "proof": "8R G4 OMTA30801 G3，PDF物理第373页，印刷第500A-3页。集成技术表。"
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P373-S08",
+      "old_component": "navigation",
+      "new_component": "cab",
+      "proof": "8R G4 OMTA30801 G3，PDF物理第373页，印刷第500A-3页。集成技术表。"
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-P373-S09",
+      "old_component": "navigation",
+      "new_component": "cab",
+      "proof": "8R G4 OMTA30801 G3，PDF物理第373页，印刷第500A-3页。集成技术表。"
+    }
+  ],
+  "agent_answers": [
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G01",
+      "abbr": "O",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的大写字母 O是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G01",
+      "abbr": "O",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的大写字母 O是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G02",
+      "abbr": "++",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的双加号 ++是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G02",
+      "abbr": "++",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的双加号 ++是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G03",
+      "abbr": "rpm",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的rpm是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G03",
+      "abbr": "rpm",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的rpm是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G04",
+      "abbr": "A/C",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的A/C是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G04",
+      "abbr": "A/C",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的A/C是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G05",
+      "abbr": "AC",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的AC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G05",
+      "abbr": "AC",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的AC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G06",
+      "abbr": "ACC",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ACC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G06",
+      "abbr": "ACC",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ACC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G07",
+      "abbr": "ACU",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ACU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G07",
+      "abbr": "ACU",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ACU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G08",
+      "abbr": "AQ+",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的AQ+是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G08",
+      "abbr": "AQ+",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的AQ+是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G09",
+      "abbr": "AQS",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的AQS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G09",
+      "abbr": "AQS",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的AQS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G10",
+      "abbr": "ATC",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ATC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G10",
+      "abbr": "ATC",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ATC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G11",
+      "abbr": "CCA",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的CCA是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G11",
+      "abbr": "CCA",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的CCA是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G12",
+      "abbr": "CC",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的CC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G12",
+      "abbr": "CC",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的CC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G13",
+      "abbr": "CTM",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的CTM是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G13",
+      "abbr": "CTM",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的CTM是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G14",
+      "abbr": "DEF",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的DEF是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G14",
+      "abbr": "DEF",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的DEF是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G15",
+      "abbr": "DC",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的DC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G15",
+      "abbr": "DC",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的DC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G16",
+      "abbr": "DPF",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的DPF是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G16",
+      "abbr": "DPF",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的DPF是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G17",
+      "abbr": "DWS",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的DWS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G17",
+      "abbr": "DWS",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的DWS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G18",
+      "abbr": "ECU",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ECU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G18",
+      "abbr": "ECU",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ECU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G19",
+      "abbr": "EH",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的EH是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G19",
+      "abbr": "EH",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的EH是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G20",
+      "abbr": "EHDC",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的EHDC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G20",
+      "abbr": "EHDC",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的EHDC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G21",
+      "abbr": "EH-SCV",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的EH-SCV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G21",
+      "abbr": "EH-SCV",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的EH-SCV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G22",
+      "abbr": "ELX",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ELX是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G22",
+      "abbr": "ELX",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ELX是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G23",
+      "abbr": "ESL",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ESL是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G23",
+      "abbr": "ESL",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ESL是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G24",
+      "abbr": "FSS",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的FSS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G24",
+      "abbr": "FSS",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的FSS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G25",
+      "abbr": "gpm",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的gpm是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G25",
+      "abbr": "gpm",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的gpm是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G26",
+      "abbr": "HCU",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的HCU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G26",
+      "abbr": "HCU",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的HCU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G27",
+      "abbr": "HD",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的HD是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G27",
+      "abbr": "HD",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的HD是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G28",
+      "abbr": "HID",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的HID是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G28",
+      "abbr": "HID",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的HID是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G29",
+      "abbr": "HSC",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的HSC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G29",
+      "abbr": "HSC",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的HSC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G30",
+      "abbr": "ICU",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ICU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G30",
+      "abbr": "ICU",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ICU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G31",
+      "abbr": "IGN",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的IGN是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G31",
+      "abbr": "IGN",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的IGN是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G32",
+      "abbr": "IMS",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的IMS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G32",
+      "abbr": "IMS",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的IMS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G33",
+      "abbr": "ISO",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的ISO是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G33",
+      "abbr": "ISO",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的ISO是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G34",
+      "abbr": "iTEC",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的iTEC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G34",
+      "abbr": "iTEC",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的iTEC是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G35",
+      "abbr": "l/min",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的l/min是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G35",
+      "abbr": "l/min",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的l/min是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G36",
+      "abbr": "LTH",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的LTH是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G36",
+      "abbr": "LTH",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的LTH是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G37",
+      "abbr": "MFWD",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的MFWD是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G37",
+      "abbr": "MFWD",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的MFWD是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G38",
+      "abbr": "PQ+",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的PQ+是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G38",
+      "abbr": "PQ+",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的PQ+是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G39",
+      "abbr": "PCV",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的PCV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G39",
+      "abbr": "PCV",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的PCV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G40",
+      "abbr": "PIN",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的PIN是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G40",
+      "abbr": "PIN",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的PIN是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G41",
+      "abbr": "PTO",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的PTO是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G41",
+      "abbr": "PTO",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的PTO是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G42",
+      "abbr": "RTP",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的RTP是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G42",
+      "abbr": "RTP",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的RTP是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G43",
+      "abbr": "SCU",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的SCU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G43",
+      "abbr": "SCU",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的SCU是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G44",
+      "abbr": "SCV",
+      "book": "OMAL225936",
+      "model": "6155R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的SCV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G44",
+      "abbr": "SCV",
+      "book": "OMAL234820",
+      "model": "6R 130",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的SCV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G45",
+      "abbr": "SMV",
+      "book": "OMAL225936",
+      "model": "6195R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的SMV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G45",
+      "abbr": "SMV",
+      "book": "OMAL234820",
+      "model": "6R 150",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的SMV是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G46",
+      "abbr": "TIA",
+      "book": "OMAL225936",
+      "model": "6145R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的TIA是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G46",
+      "abbr": "TIA",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的TIA是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G47",
+      "abbr": "TIM",
+      "book": "OMAL225936",
+      "model": "6175R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的TIM是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G47",
+      "abbr": "TIM",
+      "book": "OMAL234820",
+      "model": "6R 140",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的TIM是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G48",
+      "abbr": "TLS",
+      "book": "OMAL225936",
+      "model": "6215R",
+      "query": "欧洲版随车手册 OMAL225936 L1。术语表里的TLS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL225936-P016-G48",
+      "abbr": "TLS",
+      "book": "OMAL234820",
+      "model": "6R 110",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的TLS是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    },
+    {
+      "id": "KB-JD-6R-OMAL234820-P019-G49",
+      "abbr": "CAT 4",
+      "book": "OMAL234820",
+      "model": "6R 120",
+      "query": "欧洲版随车手册 OMAL234820。术语表里的CAT 4是什么意思？",
+      "pass": true,
+      "positive": true,
+      "other": false,
+      "wrongModel": true,
+      "wrongManual": true,
+      "retrieved": true,
+      "citation": true,
+      "answer": true
+    }
+  ],
+  "automatic_review": "通过"
+}
