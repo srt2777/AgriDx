@@ -1,0 +1,3929 @@
+{
+  "independent_new": 6,
+  "alternate_citations": 72,
+  "physical_rows": 80,
+  "fully_split_pages": 3,
+  "resulting_formal": 88361,
+  "resulting_sources": 499,
+  "page_proof": {
+    "341": {
+      "physical_page": 341,
+      "printed_page": "130-7",
+      "printed_pn": 341,
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "3758833fc4c0bd928a931838aa66dce137ba98c34c7ead03098ea824889f86ae",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P341-C001"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P428-D001",
+        "KB-JD-8X30-OMAR259985-A8-P428-D002",
+        "KB-JD-8X30-OMAR259985-A8-P428-D003",
+        "KB-JD-8X30-OMAR259985-A8-P428-D004",
+        "KB-JD-8X30-OMAR259985-A8-P428-D005",
+        "KB-JD-8X30-OMAR259985-A8-P428-D006",
+        "KB-JD-8X30-OMAR259985-A8-P428-D007",
+        "KB-JD-8X30-OMAR259985-A8-P428-D008",
+        "KB-JD-8X30-OMAR259985-A8-P428-D009",
+        "KB-JD-8X30-OMAR259985-A8-P428-D010",
+        "KB-JD-8X30-OMAR259985-A8-P428-D011",
+        "KB-JD-8X30-OMAR259985-A8-P428-D012",
+        "KB-JD-8X30-OMAR259985-A8-P428-D013",
+        "KB-JD-8X30-OMAR259985-A8-P428-D014",
+        "KB-JD-8X30-OMAR259985-A8-P428-D015",
+        "KB-JD-8X30-OMAR259985-A8-P428-D016",
+        "KB-JD-8X30-OMAR259985-A8-P428-D017",
+        "KB-JD-8X30-OMAR259985-A8-P428-D018",
+        "KB-JD-8X30-OMAR259985-A8-P428-D019",
+        "KB-JD-8X30-OMAR259985-A8-P428-D020",
+        "KB-JD-8X30-OMAR259985-A8-P428-D021",
+        "KB-JD-8X30-OMAR259985-A8-P429-D001",
+        "KB-JD-8X30-OMAR259985-A8-P429-D002",
+        "KB-JD-8X30-OMAR259985-A8-P429-D003",
+        "KB-JD-8X30-OMAR259985-A8-P429-D004",
+        "KB-JD-8X30-OMAR259985-A8-P429-D005",
+        "KB-JD-8X30-OMAR259985-A8-P429-D006",
+        "KB-JD-8X30-OMAR259985-A8-P429-D007",
+        "KB-JD-8X30-OMAR259985-A8-P429-D008",
+        "KB-JD-8X30-OMAR259985-A8-P429-D009",
+        "KB-JD-8X30-OMAR259985-A8-P429-D010",
+        "KB-JD-8X30-OMAR259985-A8-P429-D011",
+        "KB-JD-8X30-OMAR259985-A8-P429-D012"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D001",
+          "code": "CCU 96.03",
+          "raw": "CCU 000096.03",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000096.03",
+              "source_group": [
+                "CCU 000096.03"
+              ],
+              "display": "Fuel Level System",
+              "treatment": "Fuel Level Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  134.1233367919922,
+                  136.9181137084961,
+                  154.79431915283203
+                ],
+                [
+                  136.9181137084961,
+                  134.1233367919922,
+                  257.5420684814453,
+                  154.79431915283203
+                ],
+                [
+                  257.5420684814453,
+                  134.1233367919922,
+                  570.5422973632812,
+                  154.79431915283203
+                ]
+              ],
+              "full_row_sha256": "feac922fdf9622f360917853f635232b26a9f655deae95f68a0590fa5dd98192",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D001"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D002",
+          "code": "CCU 96.17",
+          "raw": "CCU 000096.17",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000096.17",
+              "source_group": [
+                "CCU 000096.17"
+              ],
+              "display": "Fuel Level Low",
+              "treatment": "Fuel Level Low. Check fuel level.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  154.79431915283203,
+                  136.9181137084961,
+                  166.9466781616211
+                ],
+                [
+                  136.9181137084961,
+                  154.79431915283203,
+                  257.5420684814453,
+                  166.9466781616211
+                ],
+                [
+                  257.5420684814453,
+                  154.79431915283203,
+                  570.5422973632812,
+                  166.9466781616211
+                ]
+              ],
+              "full_row_sha256": "f9150cc759558ab22ba3382b9516fc770f748c7350e98f98f784b7f33e8a11d7",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D002"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D003",
+          "code": "CCU 237.02",
+          "raw": "CCU 000237.02",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000237.02",
+              "source_group": [
+                "CCU 000237.02",
+                "CCU 000237.14",
+                "CCU 000237.31"
+              ],
+              "display": "Identification System",
+              "treatment": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  166.9466781616211,
+                  136.9181137084961,
+                  196.1353302001953
+                ],
+                [
+                  136.9181137084961,
+                  166.9466781616211,
+                  257.5420684814453,
+                  196.1353302001953
+                ],
+                [
+                  257.5420684814453,
+                  166.9466781616211,
+                  570.5422973632812,
+                  196.1353302001953
+                ]
+              ],
+              "full_row_sha256": "f852c06e8e5932095254474d016bed66ffa7636b560a34c2e222487cbfeab9d6",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D003"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D004",
+          "code": "CCU 237.14",
+          "raw": "CCU 000237.14",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000237.14",
+              "source_group": [
+                "CCU 000237.02",
+                "CCU 000237.14",
+                "CCU 000237.31"
+              ],
+              "display": "Identification System",
+              "treatment": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  166.9466781616211,
+                  136.9181137084961,
+                  196.1353302001953
+                ],
+                [
+                  136.9181137084961,
+                  166.9466781616211,
+                  257.5420684814453,
+                  196.1353302001953
+                ],
+                [
+                  257.5420684814453,
+                  166.9466781616211,
+                  570.5422973632812,
+                  196.1353302001953
+                ]
+              ],
+              "full_row_sha256": "f852c06e8e5932095254474d016bed66ffa7636b560a34c2e222487cbfeab9d6",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D004"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D005",
+          "code": "CCU 237.31",
+          "raw": "CCU 000237.31",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000237.31",
+              "source_group": [
+                "CCU 000237.02",
+                "CCU 000237.14",
+                "CCU 000237.31"
+              ],
+              "display": "Identification System",
+              "treatment": "VIN Security Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  166.9466781616211,
+                  136.9181137084961,
+                  196.1353302001953
+                ],
+                [
+                  136.9181137084961,
+                  166.9466781616211,
+                  257.5420684814453,
+                  196.1353302001953
+                ],
+                [
+                  257.5420684814453,
+                  166.9466781616211,
+                  570.5422973632812,
+                  196.1353302001953
+                ]
+              ],
+              "full_row_sha256": "f852c06e8e5932095254474d016bed66ffa7636b560a34c2e222487cbfeab9d6",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D005"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D006",
+          "code": "CCU 567.05",
+          "raw": "CCU 000567.05",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000567.05",
+              "source_group": [
+                "CCU 000567.05"
+              ],
+              "display": "Differential lock system",
+              "treatment": "Front Differential Lock Circuit Current Low. Cycle switch. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  196.1353302001953,
+                  136.9181137084961,
+                  216.80535888671875
+                ],
+                [
+                  136.9181137084961,
+                  196.1353302001953,
+                  257.5420684814453,
+                  216.80535888671875
+                ],
+                [
+                  257.5420684814453,
+                  196.1353302001953,
+                  570.5422973632812,
+                  216.80535888671875
+                ]
+              ],
+              "full_row_sha256": "c1172e71a85d483b6f62d0d3944d0df48df5d530c6428c6d9443cbb2c60e711d",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D006"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D007",
+          "code": "CCU 569.05",
+          "raw": "CCU 000569.05",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000569.05",
+              "source_group": [
+                "CCU 000569.05"
+              ],
+              "display": "Differential Lock System",
+              "treatment": "Rear Differential Lock Solenoid Circuit Fault. Cycle switch. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  216.80535888671875,
+                  136.9181137084961,
+                  237.47634887695312
+                ],
+                [
+                  136.9181137084961,
+                  216.80535888671875,
+                  257.5420684814453,
+                  237.47634887695312
+                ],
+                [
+                  257.5420684814453,
+                  216.80535888671875,
+                  570.5422973632812,
+                  237.47634887695312
+                ]
+              ],
+              "full_row_sha256": "1540e3e5fa805c9fbf860c703076aa000818f3ad4a38563679ca61d80e10e75a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D007"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D008",
+          "code": "CCU 630.14",
+          "raw": "CCU 000630.14",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 000630.14",
+              "source_group": [
+                "CCU 000630.14"
+              ],
+              "display": "Rear PTO System",
+              "treatment": "Rear PTO Configuration Invalid. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  237.47634887695312,
+                  136.9181137084961,
+                  249.62870025634766
+                ],
+                [
+                  136.9181137084961,
+                  237.47634887695312,
+                  257.5420684814453,
+                  249.62870025634766
+                ],
+                [
+                  257.5420684814453,
+                  237.47634887695312,
+                  570.5422973632812,
+                  249.62870025634766
+                ]
+              ],
+              "full_row_sha256": "d18c49f1242773339fd70b9c1b82c62f10c0c940e1db0f61105a0b571db19f67",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D008"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D009",
+          "code": "CCU 1079.03",
+          "raw": "CCU 001079.03",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001079.03",
+              "source_group": [
+                "CCU 001079.03",
+                "CCU 001079.04"
+              ],
+              "display": "Electrical system",
+              "treatment": "CCU Sensor Supply Voltage Problem (PTP Only). Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  249.62870025634766,
+                  136.9181137084961,
+                  270.2987365722656
+                ],
+                [
+                  136.9181137084961,
+                  249.62870025634766,
+                  257.5420684814453,
+                  270.2987365722656
+                ],
+                [
+                  257.5420684814453,
+                  249.62870025634766,
+                  570.5422973632812,
+                  270.2987365722656
+                ]
+              ],
+              "full_row_sha256": "11deb9fabb20c773f2c7a2edd3bff512d6973cc6b91907476de77a0206f18c9a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D009"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D010",
+          "code": "CCU 1079.04",
+          "raw": "CCU 001079.04",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001079.04",
+              "source_group": [
+                "CCU 001079.03",
+                "CCU 001079.04"
+              ],
+              "display": "Electrical system",
+              "treatment": "CCU Sensor Supply Voltage Problem (PTP Only). Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  249.62870025634766,
+                  136.9181137084961,
+                  270.2987365722656
+                ],
+                [
+                  136.9181137084961,
+                  249.62870025634766,
+                  257.5420684814453,
+                  270.2987365722656
+                ],
+                [
+                  257.5420684814453,
+                  249.62870025634766,
+                  570.5422973632812,
+                  270.2987365722656
+                ]
+              ],
+              "full_row_sha256": "11deb9fabb20c773f2c7a2edd3bff512d6973cc6b91907476de77a0206f18c9a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D010"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D011",
+          "code": "CCU 1086.18",
+          "raw": "CCU 001086.18",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001086.18",
+              "source_group": [
+                "CCU 001086.18"
+              ],
+              "display": "Air Brake Pressure Low",
+              "treatment": "Air Brake Pressure Low. This code will generate when vehicle is started and air brake pressure is insufficient to disengage trailer brakes. It may be necessary to wait over 1 minute for brakes to release. Bleed excess moisture from air brake reservoir.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  270.2987365722656,
+                  136.9181137084961,
+                  299.41139221191406
+                ],
+                [
+                  136.9181137084961,
+                  270.2987365722656,
+                  257.5420684814453,
+                  299.41139221191406
+                ],
+                [
+                  257.5420684814453,
+                  270.2987365722656,
+                  570.5422973632812,
+                  299.41139221191406
+                ]
+              ],
+              "full_row_sha256": "375104d4c8a2e9e2af7d9c4785aded73ea86b649962de0c3ea7c7ca6b32d254f",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D011"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D012",
+          "code": "CCU 1638.00",
+          "raw": "CCU 001638.00",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001638.00",
+              "source_group": [
+                "CCU 001638.00"
+              ],
+              "display": "Hydraulic Oil Temperature Very High",
+              "treatment": "Hydraulic Oil Temperature Very Hot. Check hydraulic oil level. Inspect transmission/hydraulic cooler and front grill for debris. If code returns, have your John Deere dealer repair immediately.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  299.41139221191406,
+                  136.9181137084961,
+                  328.6000518798828
+                ],
+                [
+                  136.9181137084961,
+                  299.41139221191406,
+                  257.5420684814453,
+                  328.6000518798828
+                ],
+                [
+                  257.5420684814453,
+                  299.41139221191406,
+                  570.5422973632812,
+                  328.6000518798828
+                ]
+              ],
+              "full_row_sha256": "70866999b38840e5edde8dbdc9a2df79d202a2a18655395cfe05d47bf3e480b2",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D012"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D013",
+          "code": "CCU 1638.03",
+          "raw": "CCU 001638.03",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001638.03",
+              "source_group": [
+                "CCU 001638.03",
+                "CCU 001638.04"
+              ],
+              "display": "Hydraulic System",
+              "treatment": "Hydraulic Oil Temperature Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  328.6000518798828,
+                  136.9181137084961,
+                  349.2700958251953
+                ],
+                [
+                  136.9181137084961,
+                  328.6000518798828,
+                  257.5420684814453,
+                  349.2700958251953
+                ],
+                [
+                  257.5420684814453,
+                  328.6000518798828,
+                  570.5422973632812,
+                  349.2700958251953
+                ]
+              ],
+              "full_row_sha256": "9fff81c48678a0fd56a824912a688ca128f59574c721d5acd33774e7abe4275a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D013"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D014",
+          "code": "CCU 1638.04",
+          "raw": "CCU 001638.04",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001638.04",
+              "source_group": [
+                "CCU 001638.03",
+                "CCU 001638.04"
+              ],
+              "display": "Hydraulic System",
+              "treatment": "Hydraulic Oil Temperature Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  328.6000518798828,
+                  136.9181137084961,
+                  349.2700958251953
+                ],
+                [
+                  136.9181137084961,
+                  328.6000518798828,
+                  257.5420684814453,
+                  349.2700958251953
+                ],
+                [
+                  257.5420684814453,
+                  328.6000518798828,
+                  570.5422973632812,
+                  349.2700958251953
+                ]
+              ],
+              "full_row_sha256": "9fff81c48678a0fd56a824912a688ca128f59574c721d5acd33774e7abe4275a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D014"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D015",
+          "code": "CCU 1638.16",
+          "raw": "CCU 001638.16",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001638.16",
+              "source_group": [
+                "CCU 001638.16"
+              ],
+              "display": "Hydraulic Oil Temperature High",
+              "treatment": "Hydraulic Oil Temperature Hot. Check hydraulic oil level. Inspect transmission/hydraulic cooler. Restart vehicle and operate at rated speed for 1-2 minutes and if code returns, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  349.2700958251953,
+                  136.9181137084961,
+                  378.45872497558594
+                ],
+                [
+                  136.9181137084961,
+                  349.2700958251953,
+                  257.5420684814453,
+                  378.45872497558594
+                ],
+                [
+                  257.5420684814453,
+                  349.2700958251953,
+                  570.5422973632812,
+                  378.45872497558594
+                ]
+              ],
+              "full_row_sha256": "a92d299f6f384f9324ab8c970f016b9a7cb6d9119f89d4d3217102e2631f8bf0",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D015"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D016",
+          "code": "CCU 1713.00",
+          "raw": "CCU 1713.0",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 1713.0",
+              "source_group": [
+                "CCU 1713.0"
+              ],
+              "display": "PowerShift Hydraulic Oil Filter Restricted",
+              "treatment": "Replace Hydraulic oil filters. If problem continues, see your John Deere dealer.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  378.45872497558594,
+                  136.9181137084961,
+                  399.1297149658203
+                ],
+                [
+                  136.9181137084961,
+                  378.45872497558594,
+                  257.5420684814453,
+                  399.1297149658203
+                ],
+                [
+                  257.5420684814453,
+                  378.45872497558594,
+                  570.5422973632812,
+                  399.1297149658203
+                ]
+              ],
+              "full_row_sha256": "b262c4636b93ff329bf6bd8412aaa074e75a0e13b906eab84454d5415dc75370",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D016"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D017",
+          "code": "CCU 1883.00",
+          "raw": "CCU 001883.00",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001883.00",
+              "source_group": [
+                "CCU 001883.00"
+              ],
+              "display": "Rear PTO Speed High",
+              "treatment": "Rear PTO Overspeed. Check throttle setting and make sure the correct shaft is installed. Restart vehicle. If code returns, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  399.1297149658203,
+                  136.9181137084961,
+                  419.7997283935547
+                ],
+                [
+                  136.9181137084961,
+                  399.1297149658203,
+                  257.5420684814453,
+                  419.7997283935547
+                ],
+                [
+                  257.5420684814453,
+                  399.1297149658203,
+                  570.5422973632812,
+                  419.7997283935547
+                ]
+              ],
+              "full_row_sha256": "a545191e884ab7c091e2a673a565373aab5ae8b7f24a9824051d7f9797c42287",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D017"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D018",
+          "code": "CCU 1883.01",
+          "raw": "CCU 001883.01",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001883.01",
+              "source_group": [
+                "CCU 001883.01"
+              ],
+              "display": "Rear PTO System",
+              "treatment": "Rear PTO Underspeed. Make sure correct shaft is installed. Restart vehicle and select proper PTO engagement rate in the CommandCenter. If code returns, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  419.7997283935547,
+                  136.9181137084961,
+                  448.98838806152344
+                ],
+                [
+                  136.9181137084961,
+                  419.7997283935547,
+                  257.5420684814453,
+                  448.98838806152344
+                ],
+                [
+                  257.5420684814453,
+                  419.7997283935547,
+                  570.5422973632812,
+                  448.98838806152344
+                ]
+              ],
+              "full_row_sha256": "470d223338d97c861ac7709e6a552a3bad44e91e21db5bf010c2ed15d84531e0",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D018"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D019",
+          "code": "CCU 1883.13",
+          "raw": "CCU 001883.13",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 001883.13",
+              "source_group": [
+                "CCU 001883.13"
+              ],
+              "display": "Rear PTO System",
+              "treatment": "Rear PTO Not Calibrated. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  448.98838806152344,
+                  136.9181137084961,
+                  461.1407470703125
+                ],
+                [
+                  136.9181137084961,
+                  448.98838806152344,
+                  257.5420684814453,
+                  461.1407470703125
+                ],
+                [
+                  257.5420684814453,
+                  448.98838806152344,
+                  570.5422973632812,
+                  461.1407470703125
+                ]
+              ],
+              "full_row_sha256": "8e84b853b007ee7a8e838a5ff4aac6c4320f1c33d62cfc62cc335c989b79f411",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D019"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D020",
+          "code": "CCU 2392.05",
+          "raw": "CCU 002392.05",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 002392.05",
+              "source_group": [
+                "CCU 002392.05"
+              ],
+              "display": "Backup alarm system",
+              "treatment": "Back Up Alarm Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  461.1407470703125,
+                  136.9181137084961,
+                  473.2931365966797
+                ],
+                [
+                  136.9181137084961,
+                  461.1407470703125,
+                  257.5420684814453,
+                  473.2931365966797
+                ],
+                [
+                  257.5420684814453,
+                  461.1407470703125,
+                  570.5422973632812,
+                  473.2931365966797
+                ]
+              ],
+              "full_row_sha256": "1ad813b6d466de93cd6e4882cca0d9c96e023062a2ef028621adf72c3f925007",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D020"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P428-D021",
+          "code": "CCU 2602.01",
+          "raw": "CCU 002602.01",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 002602.01",
+              "source_group": [
+                "CCU 002602.01"
+              ],
+              "display": "Hydraulic oil level low",
+              "treatment": "Hydraulic Oil Level Very Low. Check hydraulic oil level.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  473.2931365966797,
+                  136.9181137084961,
+                  485.4454803466797
+                ],
+                [
+                  136.9181137084961,
+                  473.2931365966797,
+                  257.5420684814453,
+                  485.4454803466797
+                ],
+                [
+                  257.5420684814453,
+                  473.2931365966797,
+                  570.5422973632812,
+                  485.4454803466797
+                ]
+              ],
+              "full_row_sha256": "a8c94db440778469e407ffecaa3acf7089cc159e25348a7a7758304a1c4abd92",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P428-D021"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D001",
+          "code": "CCU 2602.02",
+          "raw": "CCU 002602.02",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 002602.02",
+              "source_group": [
+                "CCU 002602.02"
+              ],
+              "display": "Hydraulic System",
+              "treatment": "Hydraulic Oil Level Sensor Fault. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  485.4454803466797,
+                  136.9181137084961,
+                  497.5978240966797
+                ],
+                [
+                  136.9181137084961,
+                  485.4454803466797,
+                  257.5420684814453,
+                  497.5978240966797
+                ],
+                [
+                  257.5420684814453,
+                  485.4454803466797,
+                  570.5422973632812,
+                  497.5978240966797
+                ]
+              ],
+              "full_row_sha256": "f1e204118178b0bdf5ba41866cd52781135cac76eac8553a2214ef4c439d49e5",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D001"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D002",
+          "code": "CCU 2602.18",
+          "raw": "CCU 002602.18",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 002602.18",
+              "source_group": [
+                "CCU 002602.18"
+              ],
+              "display": "Hydraulic oil level low",
+              "treatment": "Hydraulic Oil Level Low. Check hydraulic oil level.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  497.5978240966797,
+                  136.9181137084961,
+                  509.7501983642578
+                ],
+                [
+                  136.9181137084961,
+                  497.5978240966797,
+                  257.5420684814453,
+                  509.7501983642578
+                ],
+                [
+                  257.5420684814453,
+                  497.5978240966797,
+                  570.5422973632812,
+                  509.7501983642578
+                ]
+              ],
+              "full_row_sha256": "6cf3bc5a560f22406ebdd7e9744df02707a3ef85ecb2f283b519f8cdc65ef0a7",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D002"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D003",
+          "code": "CCU 522260.02",
+          "raw": "CCU 522260.02",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 522260.02",
+              "source_group": [
+                "CCU 522260.02"
+              ],
+              "display": "Park System",
+              "treatment": "Wheel Speed Sensor Mismatch (PTP Only). Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  509.7501983642578,
+                  136.9181137084961,
+                  530.4202270507812
+                ],
+                [
+                  136.9181137084961,
+                  509.7501983642578,
+                  257.5420684814453,
+                  530.4202270507812
+                ],
+                [
+                  257.5420684814453,
+                  509.7501983642578,
+                  570.5422973632812,
+                  530.4202270507812
+                ]
+              ],
+              "full_row_sha256": "f9f4a2425b30405fe9e6a544caafd4936c950fbe8a47ebd913cae042f8c0cd81",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D003"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D004",
+          "code": "CCU 522384.14",
+          "raw": "CCU 522384.14",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 522384.14",
+              "source_group": [
+                "CCU 522384.14"
+              ],
+              "display": "Rear PTO System",
+              "treatment": "4R PTO Inhibited (PTP Only). Vehicle is in a high reverse gear and is attempting to turn PTO ON. Slow engine and shift to a lower gear.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  530.4202270507812,
+                  136.9181137084961,
+                  551.0912475585938
+                ],
+                [
+                  136.9181137084961,
+                  530.4202270507812,
+                  257.5420684814453,
+                  551.0912475585938
+                ],
+                [
+                  257.5420684814453,
+                  530.4202270507812,
+                  570.5422973632812,
+                  551.0912475585938
+                ]
+              ],
+              "full_row_sha256": "5b7439242ce77b341f75ad8c42fbf179f5cbefbce9b8f25156e3c4ec0d10bf46",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D004"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D005",
+          "code": "CCU 523698.09",
+          "raw": "CCU 523698.09",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523698.09",
+              "source_group": [
+                "CCU 523698.09"
+              ],
+              "display": "IMS Message Missing",
+              "treatment": "Have your John deere dealer repair.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  551.0912475585938,
+                  136.9181137084961,
+                  563.2435913085938
+                ],
+                [
+                  136.9181137084961,
+                  551.0912475585938,
+                  257.5420684814453,
+                  563.2435913085938
+                ],
+                [
+                  257.5420684814453,
+                  551.0912475585938,
+                  570.5422973632812,
+                  563.2435913085938
+                ]
+              ],
+              "full_row_sha256": "386e81909f891c60a2cf12157bba7a6bb91569aedba710850271f821a20a65a3",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D005"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P341-C001",
+          "code": "CCU 523749.16",
+          "raw": "523749.16",
+          "physical_rows": [
+            {
+              "printed_code": "523749.16",
+              "source_group": [
+                "523749.16"
+              ],
+              "display": "Electrical System",
+              "treatment": "PTO overload. Cycle PTO off, then back on.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  563.2435913085938,
+                  136.9181137084961,
+                  575.3959655761719
+                ],
+                [
+                  136.9181137084961,
+                  563.2435913085938,
+                  257.5420684814453,
+                  575.3959655761719
+                ],
+                [
+                  257.5420684814453,
+                  563.2435913085938,
+                  570.5422973632812,
+                  575.3959655761719
+                ]
+              ],
+              "full_row_sha256": "adb8ca7ab366f3987ad947e6c36d0804af519acf2a02f55102e2ed7c740668af",
+              "existing_id": null
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D006",
+          "code": "CCU 523851.02",
+          "raw": "CCU 523851.02",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523851.02",
+              "source_group": [
+                "CCU 523851.02"
+              ],
+              "display": "Implement Mgmt System",
+              "treatment": "IMS Disabled Due to HCC. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  575.3959655761719,
+                  136.9181137084961,
+                  587.54833984375
+                ],
+                [
+                  136.9181137084961,
+                  575.3959655761719,
+                  257.5420684814453,
+                  587.54833984375
+                ],
+                [
+                  257.5420684814453,
+                  575.3959655761719,
+                  570.5422973632812,
+                  587.54833984375
+                ]
+              ],
+              "full_row_sha256": "4358edc0193e7116a4a37669fe12927e9823c137b30ce7740f77585af3aa433d",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D006"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D007",
+          "code": "CCU 523916.00",
+          "raw": "CCU 523916.00",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523916.00",
+              "source_group": [
+                "CCU 523916.00"
+              ],
+              "display": "Hydraulic oil filter bypassed",
+              "treatment": "Hydraulic Oil Filter Bypassed Under 1500 rpm. Engine will go to low idle. Check/replace both hydraulic filters. If code returns, have your John Deere dealer repair immediately.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  587.54833984375,
+                  136.9181137084961,
+                  608.2183532714844
+                ],
+                [
+                  136.9181137084961,
+                  587.54833984375,
+                  257.5420684814453,
+                  608.2183532714844
+                ],
+                [
+                  257.5420684814453,
+                  587.54833984375,
+                  570.5422973632812,
+                  608.2183532714844
+                ]
+              ],
+              "full_row_sha256": "e7a34376a6c170e80a385d71da26c2088d98096de09445d63d5ac91582e7d382",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D007"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D008",
+          "code": "CCU 523916.03",
+          "raw": "CCU 523916.03",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523916.03",
+              "source_group": [
+                "CCU 523916.03",
+                "CCU 523916.04"
+              ],
+              "display": "Hydraulic oil filter system",
+              "treatment": "Hydraulic Oil Filter Restriction Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  608.2183532714844,
+                  136.9181137084961,
+                  628.8893127441406
+                ],
+                [
+                  136.9181137084961,
+                  608.2183532714844,
+                  257.5420684814453,
+                  628.8893127441406
+                ],
+                [
+                  257.5420684814453,
+                  608.2183532714844,
+                  570.5422973632812,
+                  628.8893127441406
+                ]
+              ],
+              "full_row_sha256": "36eda42b9c64ba4a88f8dc08942c0443bbdb6c53ea3558507ec220e20e40e7e5",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D008"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D009",
+          "code": "CCU 523916.04",
+          "raw": "CCU 523916.04",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523916.04",
+              "source_group": [
+                "CCU 523916.03",
+                "CCU 523916.04"
+              ],
+              "display": "Hydraulic oil filter system",
+              "treatment": "Hydraulic Oil Filter Restriction Sensor Circuit Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  608.2183532714844,
+                  136.9181137084961,
+                  628.8893127441406
+                ],
+                [
+                  136.9181137084961,
+                  608.2183532714844,
+                  257.5420684814453,
+                  628.8893127441406
+                ],
+                [
+                  257.5420684814453,
+                  608.2183532714844,
+                  570.5422973632812,
+                  628.8893127441406
+                ]
+              ],
+              "full_row_sha256": "36eda42b9c64ba4a88f8dc08942c0443bbdb6c53ea3558507ec220e20e40e7e5",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D009"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D010",
+          "code": "CCU 523916.15",
+          "raw": "CCU 523916.15",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523916.15",
+              "source_group": [
+                "CCU 523916.15"
+              ],
+              "display": "Hydraulic oil filter restricted",
+              "treatment": "Hydraulic Oil Filter Restricted. Check/replace both hydraulic filters. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  628.8893127441406,
+                  136.9181137084961,
+                  649.5593566894531
+                ],
+                [
+                  136.9181137084961,
+                  628.8893127441406,
+                  257.5420684814453,
+                  649.5593566894531
+                ],
+                [
+                  257.5420684814453,
+                  628.8893127441406,
+                  570.5422973632812,
+                  649.5593566894531
+                ]
+              ],
+              "full_row_sha256": "bf23ddccf003f4e0f3f3200cdc0811229766d3de8c727021073cbad86b427112",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D010"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D011",
+          "code": "CCU 523916.16",
+          "raw": "CCU 523916.16",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 523916.16",
+              "source_group": [
+                "CCU 523916.16"
+              ],
+              "display": "Hydraulic oil filter bypassed",
+              "treatment": "Hydraulic Oil Filter Bypassed Over 1500 rpm. Engine will be limited to 1500 rpm. Check/replace both hydraulic filters. If code returns, have your John Deere dealer repair immediately.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  649.5593566894531,
+                  136.9181137084961,
+                  678.7480163574219
+                ],
+                [
+                  136.9181137084961,
+                  649.5593566894531,
+                  257.5420684814453,
+                  678.7480163574219
+                ],
+                [
+                  257.5420684814453,
+                  649.5593566894531,
+                  570.5422973632812,
+                  678.7480163574219
+                ]
+              ],
+              "full_row_sha256": "472ed8c80538a0766cd6e21e45687adc8b831c1faab986185b063f5090df6a7f",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D011"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P429-D012",
+          "code": "CCU 524016.04",
+          "raw": "CCU 524016.04",
+          "physical_rows": [
+            {
+              "printed_code": "CCU 524016.04",
+              "source_group": [
+                "CCU 524016.04"
+              ],
+              "display": "Electrical system",
+              "treatment": "CCU Switched Supply Voltage Low. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  678.7480163574219,
+                  136.9181137084961,
+                  699.4180603027344
+                ],
+                [
+                  136.9181137084961,
+                  678.7480163574219,
+                  257.5420684814453,
+                  699.4180603027344
+                ],
+                [
+                  257.5420684814453,
+                  678.7480163574219,
+                  570.5422973632812,
+                  699.4180603027344
+                ]
+              ],
+              "full_row_sha256": "6c0bfc3778420f266ab65eafb1f1d077381797dcb9b340f6abc9e14a1304c6c3",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P429-D012"
+            }
+          ]
+        }
+      ],
+      "fully_split": true
+    },
+    "343": {
+      "physical_page": 343,
+      "printed_page": "130-9",
+      "printed_pn": 343,
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "e5855a7cc88e29fc64e928310a98b72717d197315c17a3e4f885079968c92447",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P343-C001",
+        "KB-JD-8X30-OMAR287594-A9-P343-C002",
+        "KB-JD-8X30-OMAR287594-A9-P343-C003",
+        "KB-JD-8X30-OMAR287594-A9-P343-C004"
+      ],
+      "alternate_citations": [
+        "KB-JD-8X30-OMAR259985-A8-P430-D001",
+        "KB-JD-8X30-OMAR259985-A8-P430-D002",
+        "KB-JD-8X30-OMAR259985-A8-P430-D003",
+        "KB-JD-8X30-OMAR259985-A8-P430-D004",
+        "KB-JD-8X30-OMAR259985-A8-P430-D005",
+        "KB-JD-8X30-OMAR259985-A8-P430-D006",
+        "KB-JD-8X30-OMAR259985-A8-P430-D007",
+        "KB-JD-8X30-OMAR259985-A8-P430-D008",
+        "KB-JD-8X30-OMAR259985-A8-P430-D009",
+        "KB-JD-8X30-OMAR259985-A8-P430-D010",
+        "KB-JD-8X30-OMAR259985-A8-P430-D011",
+        "KB-JD-8X30-OMAR259985-A8-P430-D012",
+        "KB-JD-8X30-OMAR259985-A8-P430-D013",
+        "KB-JD-8X30-OMAR259985-A8-P430-D014",
+        "KB-JD-8X30-OMAR259985-A8-P430-D015",
+        "KB-JD-8X30-OMAR259985-A8-P430-D016",
+        "KB-JD-8X30-OMAR259985-A8-P430-D017",
+        "KB-JD-8X30-OMAR259985-A8-P430-D018",
+        "KB-JD-8X30-OMAR259985-A8-P430-D019",
+        "KB-JD-8X30-OMAR259985-A8-P430-D020",
+        "KB-JD-8X30-OMAR259985-A8-P430-D021",
+        "KB-JD-8X30-OMAR259985-A8-P430-D022",
+        "KB-JD-8X30-OMAR259985-A8-P430-D023",
+        "KB-JD-8X30-OMAR259985-A8-P430-D024",
+        "KB-JD-8X30-OMAR259985-A8-P430-D025",
+        "KB-JD-8X30-OMAR259985-A8-P430-D026",
+        "KB-JD-8X30-OMAR259985-A8-P430-D027",
+        "KB-JD-8X30-OMAR259985-A8-P430-D028",
+        "KB-JD-8X30-OMAR259985-A8-P430-D029",
+        "KB-JD-8X30-OMAR259985-A8-P430-D030",
+        "KB-JD-8X30-OMAR259985-A8-P430-D031",
+        "KB-JD-8X30-OMAR259985-A8-P430-D032",
+        "KB-JD-8X30-OMAR259985-A8-P431-001",
+        "KB-JD-8X30-OMAR259985-A8-P431-002",
+        "KB-JD-8X30-OMAR259985-A8-P431-003",
+        "KB-JD-8X30-OMAR259985-A8-P431-004",
+        "KB-JD-8X30-OMAR259985-A8-P431-005",
+        "KB-JD-8X30-OMAR259985-A8-P431-006",
+        "KB-JD-8X30-OMAR259985-A8-P431-007"
+      ],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D001",
+          "code": "CLC 158.00",
+          "raw": "CLC 000158.00",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000158.00",
+              "source_group": [
+                "CLC 000158.00",
+                "CLC 000158.01",
+                "CLC 000158.17",
+                "CLC 000158.18"
+              ],
+              "display": "Electrical System",
+              "treatment": "CAB Switched Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  134.1233367919922,
+                  136.9181137084961,
+                  171.8306121826172
+                ],
+                [
+                  136.9181137084961,
+                  134.1233367919922,
+                  257.5420684814453,
+                  171.8306121826172
+                ],
+                [
+                  257.5420684814453,
+                  134.1233367919922,
+                  570.5422973632812,
+                  171.8306121826172
+                ]
+              ],
+              "full_row_sha256": "f53fdb7f4bf6204d38a1a486fa73836a21c8cf8bed0fcf3f9449f82ced0d53ca",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D001"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D002",
+          "code": "CLC 158.01",
+          "raw": "CLC 000158.01",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000158.01",
+              "source_group": [
+                "CLC 000158.00",
+                "CLC 000158.01",
+                "CLC 000158.17",
+                "CLC 000158.18"
+              ],
+              "display": "Electrical System",
+              "treatment": "CAB Switched Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  134.1233367919922,
+                  136.9181137084961,
+                  171.8306121826172
+                ],
+                [
+                  136.9181137084961,
+                  134.1233367919922,
+                  257.5420684814453,
+                  171.8306121826172
+                ],
+                [
+                  257.5420684814453,
+                  134.1233367919922,
+                  570.5422973632812,
+                  171.8306121826172
+                ]
+              ],
+              "full_row_sha256": "f53fdb7f4bf6204d38a1a486fa73836a21c8cf8bed0fcf3f9449f82ced0d53ca",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D002"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D003",
+          "code": "CLC 158.17",
+          "raw": "CLC 000158.17",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000158.17",
+              "source_group": [
+                "CLC 000158.00",
+                "CLC 000158.01",
+                "CLC 000158.17",
+                "CLC 000158.18"
+              ],
+              "display": "Electrical System",
+              "treatment": "CAB Switched Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  134.1233367919922,
+                  136.9181137084961,
+                  171.8306121826172
+                ],
+                [
+                  136.9181137084961,
+                  134.1233367919922,
+                  257.5420684814453,
+                  171.8306121826172
+                ],
+                [
+                  257.5420684814453,
+                  134.1233367919922,
+                  570.5422973632812,
+                  171.8306121826172
+                ]
+              ],
+              "full_row_sha256": "f53fdb7f4bf6204d38a1a486fa73836a21c8cf8bed0fcf3f9449f82ced0d53ca",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D003"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D004",
+          "code": "CLC 158.18",
+          "raw": "CLC 000158.18",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000158.18",
+              "source_group": [
+                "CLC 000158.00",
+                "CLC 000158.01",
+                "CLC 000158.17",
+                "CLC 000158.18"
+              ],
+              "display": "Electrical System",
+              "treatment": "CAB Switched Supply Voltage Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  134.1233367919922,
+                  136.9181137084961,
+                  171.8306121826172
+                ],
+                [
+                  136.9181137084961,
+                  134.1233367919922,
+                  257.5420684814453,
+                  171.8306121826172
+                ],
+                [
+                  257.5420684814453,
+                  134.1233367919922,
+                  570.5422973632812,
+                  171.8306121826172
+                ]
+              ],
+              "full_row_sha256": "f53fdb7f4bf6204d38a1a486fa73836a21c8cf8bed0fcf3f9449f82ced0d53ca",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D004"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D005",
+          "code": "CLC 628.02",
+          "raw": "CLC 000628.02",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000628.02",
+              "source_group": [
+                "CLC 000628.02"
+              ],
+              "display": "Operator Controls",
+              "treatment": "CAB EOL Data Fault. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  171.8306121826172,
+                  136.9181137084961,
+                  183.98297119140625
+                ],
+                [
+                  136.9181137084961,
+                  171.8306121826172,
+                  257.5420684814453,
+                  183.98297119140625
+                ],
+                [
+                  257.5420684814453,
+                  171.8306121826172,
+                  570.5422973632812,
+                  183.98297119140625
+                ]
+              ],
+              "full_row_sha256": "b44c4cabf7cdcd8e3e6465b58f749acd477e26f579039d3798c483b1edb3c37d",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D005"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D006",
+          "code": "CLC 628.12",
+          "raw": "CLC 000628.12",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000628.12",
+              "source_group": [
+                "CLC 000628.12"
+              ],
+              "display": "Programming",
+              "treatment": "CLC Programming. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  183.98297119140625,
+                  136.9181137084961,
+                  196.1353302001953
+                ],
+                [
+                  136.9181137084961,
+                  183.98297119140625,
+                  257.5420684814453,
+                  196.1353302001953
+                ],
+                [
+                  257.5420684814453,
+                  183.98297119140625,
+                  570.5422973632812,
+                  196.1353302001953
+                ]
+              ],
+              "full_row_sha256": "0de1c580eb42f1cfcd07cb88ab0960217caa4b8d5e13ec3cdf7a9321aba96544",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D006"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D007",
+          "code": "CLC 629.11",
+          "raw": "CLC 000629.11",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000629.11",
+              "source_group": [
+                "CLC 000629.11",
+                "CLC 000629.12"
+              ],
+              "display": "Operator Controls",
+              "treatment": "CAB Control Unit Fault. Shift to PARK. If code returns, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  196.1353302001953,
+                  136.9181137084961,
+                  216.80535888671875
+                ],
+                [
+                  136.9181137084961,
+                  196.1353302001953,
+                  257.5420684814453,
+                  216.80535888671875
+                ],
+                [
+                  257.5420684814453,
+                  196.1353302001953,
+                  570.5422973632812,
+                  216.80535888671875
+                ]
+              ],
+              "full_row_sha256": "37fc8aa05735606a1caac2bd71a2ca35030c7b1e2ee7dd05d4f9770a0cd8c77a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D007"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D008",
+          "code": "CLC 629.12",
+          "raw": "CLC 000629.12",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 000629.12",
+              "source_group": [
+                "CLC 000629.11",
+                "CLC 000629.12"
+              ],
+              "display": "Operator Controls",
+              "treatment": "CAB Control Unit Fault. Shift to PARK. If code returns, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  196.1353302001953,
+                  136.9181137084961,
+                  216.80535888671875
+                ],
+                [
+                  136.9181137084961,
+                  196.1353302001953,
+                  257.5420684814453,
+                  216.80535888671875
+                ],
+                [
+                  257.5420684814453,
+                  196.1353302001953,
+                  570.5422973632812,
+                  216.80535888671875
+                ]
+              ],
+              "full_row_sha256": "37fc8aa05735606a1caac2bd71a2ca35030c7b1e2ee7dd05d4f9770a0cd8c77a",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D008"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P343-C001",
+          "code": "CLC 1079.03",
+          "raw": "CLC 001079.03",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 001079.03",
+              "source_group": [
+                "CLC 001079.03",
+                "CLC 001079.04"
+              ],
+              "display": "Electrical System",
+              "treatment": "CLC Sensor Supply Fault. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  216.80535888671875,
+                  136.9181137084961,
+                  237.47634887695312
+                ],
+                [
+                  136.9181137084961,
+                  216.80535888671875,
+                  257.5420684814453,
+                  237.47634887695312
+                ],
+                [
+                  257.5420684814453,
+                  216.80535888671875,
+                  570.5422973632812,
+                  237.47634887695312
+                ]
+              ],
+              "full_row_sha256": "6034017b582fdc8bcf7a0169db96b86689249ce6baf35f6920a2338c19ead944",
+              "existing_id": null
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P343-C002",
+          "code": "CLC 1079.04",
+          "raw": "CLC 001079.04",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 001079.04",
+              "source_group": [
+                "CLC 001079.03",
+                "CLC 001079.04"
+              ],
+              "display": "Electrical System",
+              "treatment": "CLC Sensor Supply Fault. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  216.80535888671875,
+                  136.9181137084961,
+                  237.47634887695312
+                ],
+                [
+                  136.9181137084961,
+                  216.80535888671875,
+                  257.5420684814453,
+                  237.47634887695312
+                ],
+                [
+                  257.5420684814453,
+                  216.80535888671875,
+                  570.5422973632812,
+                  237.47634887695312
+                ]
+              ],
+              "full_row_sha256": "6034017b582fdc8bcf7a0169db96b86689249ce6baf35f6920a2338c19ead944",
+              "existing_id": null
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D009",
+          "code": "CLC 2050.06",
+          "raw": "CLC 002050.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002050.06",
+              "source_group": [
+                "CLC 002050.06"
+              ],
+              "display": "Electrical System",
+              "treatment": "CLC Circuit Current High. Remove all operator customized accessories such as flood lights, hazard lights and window wipers. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  237.47634887695312,
+                  136.9181137084961,
+                  258.14637756347656
+                ],
+                [
+                  136.9181137084961,
+                  237.47634887695312,
+                  257.5420684814453,
+                  258.14637756347656
+                ],
+                [
+                  257.5420684814453,
+                  237.47634887695312,
+                  570.5422973632812,
+                  258.14637756347656
+                ]
+              ],
+              "full_row_sha256": "85716e13b2eb3027545b90b723167fe97bc3a40bef783ec730db06ae194adbcf",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D009"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D010",
+          "code": "CLC 2360.05",
+          "raw": "CLC 002360.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002360.05",
+              "source_group": [
+                "CLC 002360.05",
+                "CLC 002360.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Rear Fender Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  258.14637756347656,
+                  136.9181137084961,
+                  278.81640625
+                ],
+                [
+                  136.9181137084961,
+                  258.14637756347656,
+                  257.5420684814453,
+                  278.81640625
+                ],
+                [
+                  257.5420684814453,
+                  258.14637756347656,
+                  570.5422973632812,
+                  278.81640625
+                ]
+              ],
+              "full_row_sha256": "6899350c2c351a91d3381d01d9abf041d23fcb815f21569ede4d8611fa2a9676",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D010"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D011",
+          "code": "CLC 2360.06",
+          "raw": "CLC 002360.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002360.06",
+              "source_group": [
+                "CLC 002360.05",
+                "CLC 002360.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Rear Fender Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  258.14637756347656,
+                  136.9181137084961,
+                  278.81640625
+                ],
+                [
+                  136.9181137084961,
+                  258.14637756347656,
+                  257.5420684814453,
+                  278.81640625
+                ],
+                [
+                  257.5420684814453,
+                  258.14637756347656,
+                  570.5422973632812,
+                  278.81640625
+                ]
+              ],
+              "full_row_sha256": "6899350c2c351a91d3381d01d9abf041d23fcb815f21569ede4d8611fa2a9676",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D011"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D012",
+          "code": "CLC 2362.05",
+          "raw": "CLC 002362.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002362.05",
+              "source_group": [
+                "CLC 002362.05",
+                "CLC 002362.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Rear Roof Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  278.81640625,
+                  136.9181137084961,
+                  299.4873962402344
+                ],
+                [
+                  136.9181137084961,
+                  278.81640625,
+                  257.5420684814453,
+                  299.4873962402344
+                ],
+                [
+                  257.5420684814453,
+                  278.81640625,
+                  570.5422973632812,
+                  299.4873962402344
+                ]
+              ],
+              "full_row_sha256": "09cdd3d77ec753fcbea3a52b07266b6b21deda0a4dc5fae2dc3b9a0693733479",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D012"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D013",
+          "code": "CLC 2362.06",
+          "raw": "CLC 002362.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002362.06",
+              "source_group": [
+                "CLC 002362.05",
+                "CLC 002362.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Rear Roof Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  278.81640625,
+                  136.9181137084961,
+                  299.4873962402344
+                ],
+                [
+                  136.9181137084961,
+                  278.81640625,
+                  257.5420684814453,
+                  299.4873962402344
+                ],
+                [
+                  257.5420684814453,
+                  278.81640625,
+                  570.5422973632812,
+                  299.4873962402344
+                ]
+              ],
+              "full_row_sha256": "09cdd3d77ec753fcbea3a52b07266b6b21deda0a4dc5fae2dc3b9a0693733479",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D013"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D014",
+          "code": "CLC 2364.05",
+          "raw": "CLC 002364.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002364.05",
+              "source_group": [
+                "CLC 002364.05",
+                "CLC 002364.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Mid Body Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  299.4873962402344,
+                  136.9181137084961,
+                  320.1574249267578
+                ],
+                [
+                  136.9181137084961,
+                  299.4873962402344,
+                  257.5420684814453,
+                  320.1574249267578
+                ],
+                [
+                  257.5420684814453,
+                  299.4873962402344,
+                  570.5422973632812,
+                  320.1574249267578
+                ]
+              ],
+              "full_row_sha256": "8442c09a9c45fb46cf4f634c17eb00987e43925a03926b93caf69e9030368341",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D014"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D015",
+          "code": "CLC 2364.06",
+          "raw": "CLC 002364.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002364.06",
+              "source_group": [
+                "CLC 002364.05",
+                "CLC 002364.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Mid Body Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  299.4873962402344,
+                  136.9181137084961,
+                  320.1574249267578
+                ],
+                [
+                  136.9181137084961,
+                  299.4873962402344,
+                  257.5420684814453,
+                  320.1574249267578
+                ],
+                [
+                  257.5420684814453,
+                  299.4873962402344,
+                  570.5422973632812,
+                  320.1574249267578
+                ]
+              ],
+              "full_row_sha256": "8442c09a9c45fb46cf4f634c17eb00987e43925a03926b93caf69e9030368341",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D015"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D016",
+          "code": "CLC 2366.05",
+          "raw": "CLC 002366.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002366.05",
+              "source_group": [
+                "CLC 002366.05",
+                "CLC 002366.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Side Roof Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  320.1574249267578,
+                  136.9181137084961,
+                  340.8283996582031
+                ],
+                [
+                  136.9181137084961,
+                  320.1574249267578,
+                  257.5420684814453,
+                  340.8283996582031
+                ],
+                [
+                  257.5420684814453,
+                  320.1574249267578,
+                  570.5422973632812,
+                  340.8283996582031
+                ]
+              ],
+              "full_row_sha256": "29c51703de3763e9f217dc5e8974013ab0f5af330567fa55499d83387d5be455",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D016"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D017",
+          "code": "CLC 2366.06",
+          "raw": "CLC 002366.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002366.06",
+              "source_group": [
+                "CLC 002366.05",
+                "CLC 002366.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Side Roof Flood Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  320.1574249267578,
+                  136.9181137084961,
+                  340.8283996582031
+                ],
+                [
+                  136.9181137084961,
+                  320.1574249267578,
+                  257.5420684814453,
+                  340.8283996582031
+                ],
+                [
+                  257.5420684814453,
+                  320.1574249267578,
+                  570.5422973632812,
+                  340.8283996582031
+                ]
+              ],
+              "full_row_sha256": "29c51703de3763e9f217dc5e8974013ab0f5af330567fa55499d83387d5be455",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D017"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D018",
+          "code": "CLC 2368.05",
+          "raw": "CLC 002368.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002368.05",
+              "source_group": [
+                "CLC 002368.05",
+                "CLC 002368.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Left Turn Signal Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  340.8283996582031,
+                  136.9181137084961,
+                  361.49842834472656
+                ],
+                [
+                  136.9181137084961,
+                  340.8283996582031,
+                  257.5420684814453,
+                  361.49842834472656
+                ],
+                [
+                  257.5420684814453,
+                  340.8283996582031,
+                  570.5422973632812,
+                  361.49842834472656
+                ]
+              ],
+              "full_row_sha256": "be56e5e505ed9a7eaa68c4750226d0eeb75fac5905aeedf8e3bb5800538aa724",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D018"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D019",
+          "code": "CLC 2368.06",
+          "raw": "CLC 002368.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002368.06",
+              "source_group": [
+                "CLC 002368.05",
+                "CLC 002368.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Left Turn Signal Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  340.8283996582031,
+                  136.9181137084961,
+                  361.49842834472656
+                ],
+                [
+                  136.9181137084961,
+                  340.8283996582031,
+                  257.5420684814453,
+                  361.49842834472656
+                ],
+                [
+                  257.5420684814453,
+                  340.8283996582031,
+                  570.5422973632812,
+                  361.49842834472656
+                ]
+              ],
+              "full_row_sha256": "be56e5e505ed9a7eaa68c4750226d0eeb75fac5905aeedf8e3bb5800538aa724",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D019"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D020",
+          "code": "CLC 2370.05",
+          "raw": "CLC 002370.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002370.05",
+              "source_group": [
+                "CLC 002370.05",
+                "CLC 002370.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Right Turn Signal Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  361.49842834472656,
+                  136.9181137084961,
+                  382.16941833496094
+                ],
+                [
+                  136.9181137084961,
+                  361.49842834472656,
+                  257.5420684814453,
+                  382.16941833496094
+                ],
+                [
+                  257.5420684814453,
+                  361.49842834472656,
+                  570.5422973632812,
+                  382.16941833496094
+                ]
+              ],
+              "full_row_sha256": "86d48d6f365179f1a3dd05d3441cf6776bb68d96ec4dbe47c4bf448e41c6bac0",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D020"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D021",
+          "code": "CLC 2370.06",
+          "raw": "CLC 002370.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002370.06",
+              "source_group": [
+                "CLC 002370.05",
+                "CLC 002370.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Right Turn Signal Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  361.49842834472656,
+                  136.9181137084961,
+                  382.16941833496094
+                ],
+                [
+                  136.9181137084961,
+                  361.49842834472656,
+                  257.5420684814453,
+                  382.16941833496094
+                ],
+                [
+                  257.5420684814453,
+                  361.49842834472656,
+                  570.5422973632812,
+                  382.16941833496094
+                ]
+              ],
+              "full_row_sha256": "86d48d6f365179f1a3dd05d3441cf6776bb68d96ec4dbe47c4bf448e41c6bac0",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D021"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D022",
+          "code": "CLC 2372.06",
+          "raw": "CLC 002372.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002372.06",
+              "source_group": [
+                "CLC 002372.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Brake Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  382.16941833496094,
+                  136.9181137084961,
+                  402.8394317626953
+                ],
+                [
+                  136.9181137084961,
+                  382.16941833496094,
+                  257.5420684814453,
+                  402.8394317626953
+                ],
+                [
+                  257.5420684814453,
+                  382.16941833496094,
+                  570.5422973632812,
+                  402.8394317626953
+                ]
+              ],
+              "full_row_sha256": "38b37a5b68061d34a75e70834c8c90a12ea01fd9bf8ab99bab8568c5e42ccbe0",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D022"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D023",
+          "code": "CLC 2378.05",
+          "raw": "CLC 002378.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002378.05",
+              "source_group": [
+                "CLC 002378.05",
+                "CLC 002378.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Tail Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  402.8394317626953,
+                  136.9181137084961,
+                  423.5094757080078
+                ],
+                [
+                  136.9181137084961,
+                  402.8394317626953,
+                  257.5420684814453,
+                  423.5094757080078
+                ],
+                [
+                  257.5420684814453,
+                  402.8394317626953,
+                  570.5422973632812,
+                  423.5094757080078
+                ]
+              ],
+              "full_row_sha256": "c6582a467fb92084139e1f909cb3ce2c72136fd220dc23a255f58b40b9e948b1",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D023"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D024",
+          "code": "CLC 2378.06",
+          "raw": "CLC 002378.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002378.06",
+              "source_group": [
+                "CLC 002378.05",
+                "CLC 002378.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Tail Light Circuit Current Problem. Check condition of light bulb. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  402.8394317626953,
+                  136.9181137084961,
+                  423.5094757080078
+                ],
+                [
+                  136.9181137084961,
+                  402.8394317626953,
+                  257.5420684814453,
+                  423.5094757080078
+                ],
+                [
+                  257.5420684814453,
+                  402.8394317626953,
+                  570.5422973632812,
+                  423.5094757080078
+                ]
+              ],
+              "full_row_sha256": "c6582a467fb92084139e1f909cb3ce2c72136fd220dc23a255f58b40b9e948b1",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D024"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D025",
+          "code": "CLC 2386.06",
+          "raw": "CLC 002386.6",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002386.6",
+              "source_group": [
+                "CLC 002386.6"
+              ],
+              "display": "Roof Beacon Circuit Fault",
+              "treatment": "Have your John Deere dealer repair.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  423.5094757080078,
+                  136.9181137084961,
+                  435.66184997558594
+                ],
+                [
+                  136.9181137084961,
+                  423.5094757080078,
+                  257.5420684814453,
+                  435.66184997558594
+                ],
+                [
+                  257.5420684814453,
+                  423.5094757080078,
+                  570.5422973632812,
+                  435.66184997558594
+                ]
+              ],
+              "full_row_sha256": "d0078d4b84488e8d913062b7cc78fb4604708c38119e628a99c61182d5c9940e",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D025"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D026",
+          "code": "CLC 2394.06",
+          "raw": "CLC 002394.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002394.06",
+              "source_group": [
+                "CLC 002394.06"
+              ],
+              "display": "Lighting System",
+              "treatment": "Trailer Flood Light Circuit Overload or Short Circuit. Unplug 7-pin connector to verify code still exists. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  435.66184997558594,
+                  136.9181137084961,
+                  456.3328399658203
+                ],
+                [
+                  136.9181137084961,
+                  435.66184997558594,
+                  257.5420684814453,
+                  456.3328399658203
+                ],
+                [
+                  257.5420684814453,
+                  435.66184997558594,
+                  570.5422973632812,
+                  456.3328399658203
+                ]
+              ],
+              "full_row_sha256": "03f037a178ebb128d8b17b94ee796c4ec77dd8f90bd79e15c8847484d27f090e",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D026"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D027",
+          "code": "CLC 2863.02",
+          "raw": "CLC 002863.02",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002863.02",
+              "source_group": [
+                "CLC 002863.02"
+              ],
+              "display": "Wiper System",
+              "treatment": "Front Wiper Switch Circuit Fault. Cycle switch ON and OFF. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  456.3328399658203,
+                  136.9181137084961,
+                  477.0028533935547
+                ],
+                [
+                  136.9181137084961,
+                  456.3328399658203,
+                  257.5420684814453,
+                  477.0028533935547
+                ],
+                [
+                  257.5420684814453,
+                  456.3328399658203,
+                  570.5422973632812,
+                  477.0028533935547
+                ]
+              ],
+              "full_row_sha256": "5bbda4f4a7762efb20e3219adf4db2ab90c4466622186033f90bd64889c26170",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D027"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D028",
+          "code": "CLC 2865.02",
+          "raw": "CLC 002865.02",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002865.02",
+              "source_group": [
+                "CLC 002865.02"
+              ],
+              "display": "Wiper System",
+              "treatment": "Rear Wiper Switch Circuit Fault. Cycle switch ON and OFF. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  477.0028533935547,
+                  136.9181137084961,
+                  497.67384338378906
+                ],
+                [
+                  136.9181137084961,
+                  477.0028533935547,
+                  257.5420684814453,
+                  497.67384338378906
+                ],
+                [
+                  257.5420684814453,
+                  477.0028533935547,
+                  570.5422973632812,
+                  497.67384338378906
+                ]
+              ],
+              "full_row_sha256": "d36a5fc7bf9d1c7f873d982a3921519b58ac36985846bd053d82d63a4aeffe3b",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D028"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D029",
+          "code": "CLC 2872.02",
+          "raw": "CLC 002872.02",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 002872.02",
+              "source_group": [
+                "CLC 002872.02"
+              ],
+              "display": "Lighting System",
+              "treatment": "Main Light Switch Circuit Fault. Cycle switch ON and OFF. If code still exists, have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  497.67384338378906,
+                  136.9181137084961,
+                  518.3439025878906
+                ],
+                [
+                  136.9181137084961,
+                  497.67384338378906,
+                  257.5420684814453,
+                  518.3439025878906
+                ],
+                [
+                  257.5420684814453,
+                  497.67384338378906,
+                  570.5422973632812,
+                  518.3439025878906
+                ]
+              ],
+              "full_row_sha256": "5e1a8278cbfaecc66710b405d04bab7faf7ff5b029ae26f7dc33c8186fd728d7",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D029"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D030",
+          "code": "CLC 522310.06",
+          "raw": "CLC 522310.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522310.06",
+              "source_group": [
+                "CLC 522310.06"
+              ],
+              "display": "Electrical System",
+              "treatment": "ELX Output Circuit Current High. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  518.3439025878906,
+                  136.9181137084961,
+                  530.4962463378906
+                ],
+                [
+                  136.9181137084961,
+                  518.3439025878906,
+                  257.5420684814453,
+                  530.4962463378906
+                ],
+                [
+                  257.5420684814453,
+                  518.3439025878906,
+                  570.5422973632812,
+                  530.4962463378906
+                ]
+              ],
+              "full_row_sha256": "b01ac3460058b9b09b4304180b43f8a31b4adce9617375bf46b2fba1c37d314d",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D030"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D031",
+          "code": "CLC 522433.05",
+          "raw": "CLC 522433.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522433.05",
+              "source_group": [
+                "CLC 522433.05",
+                "CLC 522433.06"
+              ],
+              "display": "Wiper System",
+              "treatment": "Rear Wiper Motor Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  530.4962463378906,
+                  136.9181137084961,
+                  551.1672058105469
+                ],
+                [
+                  136.9181137084961,
+                  530.4962463378906,
+                  257.5420684814453,
+                  551.1672058105469
+                ],
+                [
+                  257.5420684814453,
+                  530.4962463378906,
+                  570.5422973632812,
+                  551.1672058105469
+                ]
+              ],
+              "full_row_sha256": "3f9bb1f8d3d7bc75f8d99d3137333db6db1ef81f38c565e17387956a6cc58bcb",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D031"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P430-D032",
+          "code": "CLC 522433.06",
+          "raw": "CLC 522433.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522433.06",
+              "source_group": [
+                "CLC 522433.05",
+                "CLC 522433.06"
+              ],
+              "display": "Wiper System",
+              "treatment": "Rear Wiper Motor Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  530.4962463378906,
+                  136.9181137084961,
+                  551.1672058105469
+                ],
+                [
+                  136.9181137084961,
+                  530.4962463378906,
+                  257.5420684814453,
+                  551.1672058105469
+                ],
+                [
+                  257.5420684814453,
+                  530.4962463378906,
+                  570.5422973632812,
+                  551.1672058105469
+                ]
+              ],
+              "full_row_sha256": "3f9bb1f8d3d7bc75f8d99d3137333db6db1ef81f38c565e17387956a6cc58bcb",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P430-D032"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P343-C003",
+          "code": "CLC 523907.02",
+          "raw": "CLC 523907.2",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 523907.2",
+              "source_group": [
+                "CLC 523907.2"
+              ],
+              "display": "PTO Remote Enable Fault",
+              "treatment": "Have your John Deere dealer repair.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  551.1672058105469,
+                  136.9181137084961,
+                  563.3195495605469
+                ],
+                [
+                  136.9181137084961,
+                  551.1672058105469,
+                  257.5420684814453,
+                  563.3195495605469
+                ],
+                [
+                  257.5420684814453,
+                  551.1672058105469,
+                  570.5422973632812,
+                  563.3195495605469
+                ]
+              ],
+              "full_row_sha256": "30e730945b79c38bd411209f140b873b8177e6c5c8edcfbfd8cfeccf1276da4c",
+              "existing_id": null
+            },
+            {
+              "printed_code": "CLC 523907.2",
+              "source_group": [
+                "CLC 523907.2"
+              ],
+              "display": "PTO Remote Enable Switch Conflict",
+              "treatment": "PTO Remote Enable Switch. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  604.6606140136719,
+                  136.9181137084961,
+                  625.3306579589844
+                ],
+                [
+                  136.9181137084961,
+                  604.6606140136719,
+                  257.5420684814453,
+                  625.3306579589844
+                ],
+                [
+                  257.5420684814453,
+                  604.6606140136719,
+                  570.5422973632812,
+                  625.3306579589844
+                ]
+              ],
+              "full_row_sha256": "70f415c34ce6c2bdc522984f014c98f0f11cb5d860876d7086563552d84229fb",
+              "existing_id": null
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-001",
+          "code": "CLC 522434.05",
+          "raw": "CLC 522434.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522434.05",
+              "source_group": [
+                "CLC 522434.05",
+                "CLC 522434.06"
+              ],
+              "display": "Wiper System",
+              "treatment": "Front Wiper Motor Low Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  563.3195495605469,
+                  136.9181137084961,
+                  583.9896240234375
+                ],
+                [
+                  136.9181137084961,
+                  563.3195495605469,
+                  257.5420684814453,
+                  583.9896240234375
+                ],
+                [
+                  257.5420684814453,
+                  563.3195495605469,
+                  570.5422973632812,
+                  583.9896240234375
+                ]
+              ],
+              "full_row_sha256": "b113e4b3d348421332cd26f0508b3c6f43890ed322bd28e6d12d92b0ddad7414",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-001"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-002",
+          "code": "CLC 522434.06",
+          "raw": "CLC 522434.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522434.06",
+              "source_group": [
+                "CLC 522434.05",
+                "CLC 522434.06"
+              ],
+              "display": "Wiper System",
+              "treatment": "Front Wiper Motor Low Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  563.3195495605469,
+                  136.9181137084961,
+                  583.9896240234375
+                ],
+                [
+                  136.9181137084961,
+                  563.3195495605469,
+                  257.5420684814453,
+                  583.9896240234375
+                ],
+                [
+                  257.5420684814453,
+                  563.3195495605469,
+                  570.5422973632812,
+                  583.9896240234375
+                ]
+              ],
+              "full_row_sha256": "b113e4b3d348421332cd26f0508b3c6f43890ed322bd28e6d12d92b0ddad7414",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-002"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-003",
+          "code": "CLC 522435.05",
+          "raw": "CLC 522435.05",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522435.05",
+              "source_group": [
+                "CLC 522435.05",
+                "CLC 522435.06"
+              ],
+              "display": "Wiper System",
+              "treatment": "Front Wiper Motor High Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  583.9896240234375,
+                  136.9181137084961,
+                  604.6606140136719
+                ],
+                [
+                  136.9181137084961,
+                  583.9896240234375,
+                  257.5420684814453,
+                  604.6606140136719
+                ],
+                [
+                  257.5420684814453,
+                  583.9896240234375,
+                  570.5422973632812,
+                  604.6606140136719
+                ]
+              ],
+              "full_row_sha256": "fac5f73ff5ea59de5ebc9e986aced9e2f645e99821e98be0fcaa2141a5e5e2e5",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-003"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-004",
+          "code": "CLC 522435.06",
+          "raw": "CLC 522435.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 522435.06",
+              "source_group": [
+                "CLC 522435.05",
+                "CLC 522435.06"
+              ],
+              "display": "Wiper System",
+              "treatment": "Front Wiper Motor High Speed Circuit Current Problem. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  583.9896240234375,
+                  136.9181137084961,
+                  604.6606140136719
+                ],
+                [
+                  136.9181137084961,
+                  583.9896240234375,
+                  257.5420684814453,
+                  604.6606140136719
+                ],
+                [
+                  257.5420684814453,
+                  583.9896240234375,
+                  570.5422973632812,
+                  604.6606140136719
+                ]
+              ],
+              "full_row_sha256": "fac5f73ff5ea59de5ebc9e986aced9e2f645e99821e98be0fcaa2141a5e5e2e5",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-004"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-005",
+          "code": "CLC 524016.06",
+          "raw": "CLC 524016.06",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 524016.06",
+              "source_group": [
+                "CLC 524016.06"
+              ],
+              "display": "Electrical System",
+              "treatment": "Communication Bus or Vehicle Load Center Wakeup Circuit Current High. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  625.3306579589844,
+                  136.9181137084961,
+                  646.0007019042969
+                ],
+                [
+                  136.9181137084961,
+                  625.3306579589844,
+                  257.5420684814453,
+                  646.0007019042969
+                ],
+                [
+                  257.5420684814453,
+                  625.3306579589844,
+                  570.5422973632812,
+                  646.0007019042969
+                ]
+              ],
+              "full_row_sha256": "723549f1fc590e9f11478b023c467fa1fe35f1717d604027b64f070a697fd361",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-005"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-006",
+          "code": "CLC 524035.02",
+          "raw": "CLC 524035.02",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 524035.02",
+              "source_group": [
+                "CLC 524035.02"
+              ],
+              "display": "Operator Controls",
+              "treatment": "Transmission Selector Circuit Fault. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  646.0007019042969,
+                  136.9181137084961,
+                  666.6716613769531
+                ],
+                [
+                  136.9181137084961,
+                  646.0007019042969,
+                  257.5420684814453,
+                  666.6716613769531
+                ],
+                [
+                  257.5420684814453,
+                  646.0007019042969,
+                  570.5422973632812,
+                  666.6716613769531
+                ]
+              ],
+              "full_row_sha256": "b40f98655cdc227f10625b2566f72b655c6fd511d80a02278bcef0b29a218577",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-006"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR259985-A8-P431-007",
+          "code": "CLC 524037.02",
+          "raw": "CLC 524037.02",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 524037.02",
+              "source_group": [
+                "CLC 524037.02"
+              ],
+              "display": "Operator Controls",
+              "treatment": "Auto Mode and Brake Assist Mode High. Have your John Deere dealer repair as soon as possible.",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  666.6716613769531,
+                  136.9181137084961,
+                  687.2657165527344
+                ],
+                [
+                  136.9181137084961,
+                  666.6716613769531,
+                  257.5420684814453,
+                  687.2657165527344
+                ],
+                [
+                  257.5420684814453,
+                  666.6716613769531,
+                  570.5422973632812,
+                  687.2657165527344
+                ]
+              ],
+              "full_row_sha256": "18b826097e73ecb03e32bf49ba98e73539007c42f966b7871cd072008b76afd3",
+              "existing_id": "KB-JD-8X30-OMAR259985-A8-P431-007"
+            }
+          ]
+        },
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P343-C004",
+          "code": "CLC 524259.00",
+          "raw": "CLC 524259.00",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 524259.00",
+              "source_group": [
+                "CLC 524259.00"
+              ],
+              "display": "Temperature High",
+              "treatment": "",
+              "cell_bounds": [
+                [
+                  74.63157272338867,
+                  687.2657165527344,
+                  136.9181137084961,
+                  699.4189758300781
+                ],
+                [
+                  136.9181137084961,
+                  687.2657165527344,
+                  257.5420684814453,
+                  699.4189758300781
+                ],
+                [
+                  257.5420684814453,
+                  687.2657165527344,
+                  570.5422973632812,
+                  699.4189758300781
+                ]
+              ],
+              "full_row_sha256": "2d3bfe7bc22e023c5e935f521b70efb2be5b0a9483c1b3c78543aef8e6685302",
+              "existing_id": null
+            }
+          ]
+        }
+      ],
+      "fully_split": true
+    },
+    "344": {
+      "physical_page": 344,
+      "printed_page": "130-10",
+      "printed_pn": 344,
+      "source_id": "SRC-JD-OMAR287594-A9-EU",
+      "manual_sha256": "8e29e51b47355b84f625459e6ed459b71575bbe61b3180863281b90cb0cfaf8c",
+      "page_render_sha256": "0fc6982c05afdfcf380f724f8d843690ebbefc1eb956fb44548cdcf84a1a27a4",
+      "independent_entries": [
+        "KB-JD-8X30-OMAR287594-A9-P344-C001"
+      ],
+      "alternate_citations": [],
+      "source_rows": [
+        {
+          "entry_id": "KB-JD-8X30-OMAR287594-A9-P344-C001",
+          "code": "CLC 524259.15",
+          "raw": "CLC 524259.15",
+          "physical_rows": [
+            {
+              "printed_code": "CLC 524259.15",
+              "source_group": [
+                "CLC 524259.15"
+              ],
+              "display": "Temperature High",
+              "treatment": "",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  103.83743286132812,
+                  103.75277328491211,
+                  115.98979568481445
+                ],
+                [
+                  103.75277328491211,
+                  103.83743286132812,
+                  224.37672424316406,
+                  115.98979568481445
+                ],
+                [
+                  224.37672424316406,
+                  103.83743286132812,
+                  537.376953125,
+                  115.98979568481445
+                ]
+              ],
+              "full_row_sha256": "0111fba3fa7bbee8cc812e310a37c99f4c7afb44792c43d163a6ecfde7173c35",
+              "existing_id": null
+            },
+            {
+              "printed_code": "CLC 524259.15",
+              "source_group": [
+                "CLC 524259.15"
+              ],
+              "display": "Temperature High",
+              "treatment": "",
+              "cell_bounds": [
+                [
+                  41.46622848510742,
+                  115.98979568481445,
+                  103.75277328491211,
+                  128.14215850830078
+                ],
+                [
+                  103.75277328491211,
+                  115.98979568481445,
+                  224.37672424316406,
+                  128.14215850830078
+                ],
+                [
+                  224.37672424316406,
+                  115.98979568481445,
+                  537.376953125,
+                  128.14215850830078
+                ]
+              ],
+              "full_row_sha256": "dcc6eb256fe5cb8fb712240fa55dd79e15b8a3847c5202d7a13aae98e363ebd5",
+              "existing_id": null
+            }
+          ]
+        }
+      ],
+      "fully_split": true
+    }
+  },
+  "index_errors": 0,
+  "agent_checks": {
+    "independent": 78,
+    "locatedRows": 78,
+    "counts": {
+      "matchingEdition": 390,
+      "wrongBook": 390,
+      "wrongIssue": 390,
+      "wrongMarket": 390,
+      "wrongSerial": 390,
+      "missingSerial": 390,
+      "wrongModel": 78,
+      "retrieved": 78,
+      "wrongController": 78,
+      "wrongTransmission": 25,
+      "missingTransmission": 25,
+      "wrongCab": 220
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D001",
+      "code": "CCU 96.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000096.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 96.03。原表显示栏为燃油液位系统。燃油液位传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D002",
+      "code": "CCU 96.17",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000096.17 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 96.17。原表显示栏为燃油液位低。燃油液位低。检查燃油液位。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D003",
+      "code": "CCU 237.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000237.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 237.02。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D004",
+      "code": "CCU 237.14",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000237.14 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 237.14。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D005",
+      "code": "CCU 237.31",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000237.31 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 237.31。原表显示栏为识别系统。车辆识别号 VIN 安全校验异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D006",
+      "code": "CCU 567.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000567.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 567.05。原表显示栏为差速锁系统。前差速锁电路电流低。原表列将开关切换一个周期。报码持续时尽快联系约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D007",
+      "code": "CCU 569.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000569.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 569.05。原表显示栏为差速锁系统。后差速锁电磁阀电路故障。原表列将开关切换一个周期。报码持续时尽快联系约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D008",
+      "code": "CCU 630.14",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 000630.14 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 630.14。原表显示栏为后动力输出轴系统。后动力输出轴配置无效。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D009",
+      "code": "CCU 1079.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。仪表报码 CCU 001079.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1079.03。原表显示栏为电气系统。CCU 传感器供电电压异常，仅限 PTP。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D010",
+      "code": "CCU 1079.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。仪表报码 CCU 001079.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1079.04。原表显示栏为电气系统。CCU 传感器供电电压异常，仅限 PTP。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D011",
+      "code": "CCU 1086.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001086.18 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1086.18。原表显示栏为气制动压力低。气制动压力低。车辆起动时，如果气压不足以释放拖车制动，就会产生报码。原表说制动释放可能需要等待超过 1 分钟，并列排出储气筒多余积水。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D012",
+      "code": "CCU 1638.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001638.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1638.00。原表显示栏为液压油温度过高。液压油温度过高。检查液压油液位和传动／液压冷却器及前格栅有无杂物。报码再次出现时立即由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D013",
+      "code": "CCU 1638.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001638.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1638.03。原表显示栏为液压系统。液压油温度传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D014",
+      "code": "CCU 1638.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001638.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1638.04。原表显示栏为液压系统。液压油温度传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D015",
+      "code": "CCU 1638.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001638.16 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1638.16。原表显示栏为液压油温度高。液压油温度高。原表列检查液压油液位和传动／液压冷却器。合格维修人员依规复查，原表规定再起动后的复查工况为额定转速 1–2 分钟；报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D016",
+      "code": "CCU 1713.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。仪表报码 CCU 1713.0 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1713.00。原表显示栏为PowerShift 液压油滤芯堵塞。原表列更换液压油滤芯。问题仍存在时联系约翰迪尔经销商。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D017",
+      "code": "CCU 1883.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001883.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1883.00。原表显示栏为后动力输出轴转速高。后动力输出轴超速。原表列核对油门设定和已装输出轴，按安全程序重新起动后如再报码，尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D018",
+      "code": "CCU 1883.01",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001883.01 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1883.01。原表显示栏为后动力输出轴系统。后动力输出轴转速过低。原表列核对输出轴，重新起动后在 CommandCenter 选适合的动力输出轴接合速率；报码再现时尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D019",
+      "code": "CCU 1883.13",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 001883.13 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 1883.13。原表显示栏为后动力输出轴系统。后动力输出轴未校准。尽快由约翰迪尔经销商维修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D020",
+      "code": "CCU 2392.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 002392.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 2392.05。原表显示栏为倒车报警系统。倒车报警电路故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P428-D021",
+      "code": "CCU 2602.01",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 002602.01 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 2602.01。原表显示栏为液压油液位低。液压油液位过低。检查液压油液位。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P428-D021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D001",
+      "code": "CCU 2602.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 002602.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 2602.02。原表显示栏为液压系统。液压油液位传感器故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D002",
+      "code": "CCU 2602.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 002602.18 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 2602.18。原表显示栏为液压油液位低。液压油液位低。检查液压油液位。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D003",
+      "code": "CCU 522260.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。仪表报码 CCU 522260.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 522260.02。原表显示栏为驻车系统。车轮转速传感器读数不匹配，仅限 PTP。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D004",
+      "code": "CCU 522384.14",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有 PowerShift 动力换挡变速箱。仪表报码 CCU 522384.14 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 522384.14。原表显示栏为后动力输出轴系统。PTP 的 4R 倒挡动力输出轴接合被禁止。机器处于高倒挡并尝试接合动力输出轴时触发。原表处理方向为降低发动机转速并换到较低挡。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D005",
+      "code": "CCU 523698.09",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523698.09 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523698.09。原表显示栏为IMS 报文缺失。由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P341-C001",
+      "code": "CCU 523749.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。本册 CCU 表里原印只写 523749.16，这个 CCU 523749.16 报码是什么意思？",
+      "pass": true,
+      "answer": "CCU 523749.16。原表显示栏为电气系统。CCU 表中这行报码栏只印 523749.16，原表说明动力输出轴负载过大。原表处理是将动力输出轴切断后重新接合；检查时按安全程序操作。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页，原印报码 523749.16，页脚 PN=341。 KB-JD-8X30-OMAR287594-A9-P341-C001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D006",
+      "code": "CCU 523851.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523851.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523851.02。原表显示栏为机具管理系统。悬挂控制器 HCC 导致机具管理系统 IMS 被禁用。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D007",
+      "code": "CCU 523916.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523916.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523916.00。原表显示栏为液压油滤芯旁通。液压油滤芯在低于 1500 r/min 时旁通，发动机转至低怠速。原表列检查或更换两个液压滤芯；报码再现时立即由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D008",
+      "code": "CCU 523916.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523916.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523916.03。原表显示栏为液压油滤芯系统。液压油滤芯堵塞传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D009",
+      "code": "CCU 523916.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523916.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523916.04。原表显示栏为液压油滤芯系统。液压油滤芯堵塞传感器电路电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D010",
+      "code": "CCU 523916.15",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523916.15 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523916.15。原表显示栏为液压油滤芯堵塞。液压油滤芯堵塞。原表列检查或更换两个液压滤芯，并尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D011",
+      "code": "CCU 523916.16",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 523916.16 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 523916.16。原表显示栏为液压油滤芯旁通。液压油滤芯在高于 1500 r/min 时旁通，发动机限制在 1500 r/min。原表列检查或更换两个液压滤芯；报码再现时立即由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P429-D012",
+      "code": "CCU 524016.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001。仪表报码 CCU 524016.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CCU 524016.04。原表显示栏为电气系统。CCU 开关控制电源电压低。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第341页，印刷第130-7页 KB-JD-8X30-OMAR259985-A8-P429-D012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D001",
+      "code": "CLC 158.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000158.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 158.00。原表显示栏为电气系统。CAB 开关控制电源电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D002",
+      "code": "CLC 158.01",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000158.01 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 158.01。原表显示栏为电气系统。CAB 开关控制电源电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D003",
+      "code": "CLC 158.17",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000158.17 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 158.17。原表显示栏为电气系统。CAB 开关控制电源电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D004",
+      "code": "CLC 158.18",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000158.18 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 158.18。原表显示栏为电气系统。CAB 开关控制电源电压异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D005",
+      "code": "CLC 628.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000628.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 628.02。原表显示栏为驾驶员操纵件。CAB EOL 数据故障。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D006",
+      "code": "CLC 628.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000628.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 628.12。原表显示栏为编程。CLC 编程。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D007",
+      "code": "CLC 629.11",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000629.11 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 629.11。原表显示栏为驾驶员操纵件。CAB 控制单元故障。原表列将操纵置于驻车挡 PARK；报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D008",
+      "code": "CLC 629.12",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 000629.12 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 629.12。原表显示栏为驾驶员操纵件。CAB 控制单元故障。原表列将操纵置于驻车挡 PARK；报码再现时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D008"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P343-C001",
+      "code": "CLC 1079.03",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 001079.03 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 1079.03。原表显示栏为电气系统。CLC 传感器供电故障，请尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页，原印报码 CLC 001079.03，页脚 PN=343。 KB-JD-8X30-OMAR287594-A9-P343-C001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P343-C002",
+      "code": "CLC 1079.04",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 001079.04 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 1079.04。原表显示栏为电气系统。CLC 传感器供电故障，请尽快由约翰迪尔经销商检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页，原印报码 CLC 001079.04，页脚 PN=343。 KB-JD-8X30-OMAR287594-A9-P343-C002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D009",
+      "code": "CLC 2050.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002050.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2050.06。原表显示栏为电气系统。CLC 电路电流高。原表列拆除驾驶员自行加装的附件，如工作灯、危险警示灯和雨刷，尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D009"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D010",
+      "code": "CLC 2360.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002360.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2360.05。原表显示栏为照明系统。后挡泥板工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D010"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D011",
+      "code": "CLC 2360.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002360.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2360.06。原表显示栏为照明系统。后挡泥板工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D011"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D012",
+      "code": "CLC 2362.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002362.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2362.05。原表显示栏为照明系统。后顶棚工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D012"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D013",
+      "code": "CLC 2362.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002362.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2362.06。原表显示栏为照明系统。后顶棚工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D013"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D014",
+      "code": "CLC 2364.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002364.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2364.05。原表显示栏为照明系统。车身中部工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D014"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D015",
+      "code": "CLC 2364.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002364.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2364.06。原表显示栏为照明系统。车身中部工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D015"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D016",
+      "code": "CLC 2366.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002366.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2366.05。原表显示栏为照明系统。顶棚侧工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D016"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D017",
+      "code": "CLC 2366.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002366.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2366.06。原表显示栏为照明系统。顶棚侧工作灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D017"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D018",
+      "code": "CLC 2368.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002368.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2368.05。原表显示栏为照明系统。左转向信号灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D018"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D019",
+      "code": "CLC 2368.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002368.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2368.06。原表显示栏为照明系统。左转向信号灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D019"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D020",
+      "code": "CLC 2370.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002370.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2370.05。原表显示栏为照明系统。右转向信号灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D020"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D021",
+      "code": "CLC 2370.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002370.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2370.06。原表显示栏为照明系统。右转向信号灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D021"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D022",
+      "code": "CLC 2372.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002372.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2372.06。原表显示栏为照明系统。制动灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D022"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D023",
+      "code": "CLC 2378.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002378.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2378.05。原表显示栏为照明系统。尾灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D023"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D024",
+      "code": "CLC 2378.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002378.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2378.06。原表显示栏为照明系统。尾灯电路电流异常。检查灯泡状况；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D024"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D025",
+      "code": "CLC 2386.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002386.6 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2386.06。原表显示栏为顶棚警示灯电路故障。由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D025"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D026",
+      "code": "CLC 2394.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002394.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2394.06。原表显示栏为照明系统。拖车工作灯电路过载或短路。原表列断开七针接头验证报码是否继续，尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D026"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D027",
+      "code": "CLC 2863.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002863.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2863.02。原表显示栏为雨刷系统。前雨刷开关电路故障。原表列将开关接通和关闭一次；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D027"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D028",
+      "code": "CLC 2865.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002865.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2865.02。原表显示栏为雨刷系统。后雨刷开关电路故障。原表列将开关接通和关闭一次；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D028"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D029",
+      "code": "CLC 2872.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 002872.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 2872.02。原表显示栏为照明系统。主灯开关电路故障。原表列将开关接通和关闭一次；报码持续时尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D029"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D030",
+      "code": "CLC 522310.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522310.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522310.06。原表显示栏为电气系统。ELX 输出电路电流高。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D030"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D031",
+      "code": "CLC 522433.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522433.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522433.05。原表显示栏为雨刷系统。后雨刷电机电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D031"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P430-D032",
+      "code": "CLC 522433.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522433.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522433.06。原表显示栏为雨刷系统。后雨刷电机电路电流异常。尽快由约翰迪尔经销商维修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P430-D032"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P343-C003",
+      "code": "CLC 523907.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 523907.2 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 523907.02。原表显示栏为动力输出轴远程启用。原书用 523907.2 写在同页两行。一行的显示栏为动力输出轴远程启用故障，要求由经销商检修；另一行的显示栏为动力输出轴远程启用开关冲突，处理栏指出远程启用开关并要求尽快由经销商检修。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页，原印报码 CLC 523907.2，页脚 PN=343。 KB-JD-8X30-OMAR287594-A9-P343-C003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-001",
+      "code": "CLC 522434.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522434.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522434.05。前挡风玻璃雨刷电机低速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-001"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-002",
+      "code": "CLC 522434.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522434.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522434.06。前挡风玻璃雨刷电机低速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-002"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-003",
+      "code": "CLC 522435.05",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522435.05 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522435.05。前挡风玻璃雨刷电机高速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-003"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-004",
+      "code": "CLC 522435.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 522435.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 522435.06。前挡风玻璃雨刷电机高速电路电流异常，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-005",
+      "code": "CLC 524016.06",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 524016.06 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 524016.06。通信总线或整车电源分配中心唤醒电路电流过高，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-005"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-006",
+      "code": "CLC 524035.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 524035.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 524035.02。变速箱选择器电路故障，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-006"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR259985-A8-P431-007",
+      "code": "CLC 524037.02",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 524037.02 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 524037.02。自动模式和制动辅助模式信号偏高，原表列由约翰迪尔经销商尽快检修。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页 KB-JD-8X30-OMAR259985-A8-P431-007"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P343-C004",
+      "code": "CLC 524259.00",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 524259.00 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 524259.00。原表显示栏为温度高。本册显示栏写温度高，解决方法栏原印为空。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第343页，印刷第130-9页，原印报码 CLC 524259.00，页脚 PN=343。 KB-JD-8X30-OMAR287594-A9-P343-C004"
+    },
+    {
+      "id": "KB-JD-8X30-OMAR287594-A9-P344-C001",
+      "code": "CLC 524259.15",
+      "model": "8530",
+      "book": "OMAR287594",
+      "question": "欧洲版，随车手册 OMAR287594 A9，整机序列号 040001，实车装有驾驶室 CAB。仪表报码 CLC 524259.15 在本册原表里是什么意思？",
+      "pass": true,
+      "answer": "CLC 524259.15。原表显示栏为温度高。本册同页两行均显示温度高，解决方法栏均原印为空。",
+      "source": "限封面列出的约翰迪尔 8130、8230、8330、8430、8530 欧洲版英文手册 OMAR287594 A9，整机序列号 040000 起（含）。按实车和随车版本引用。 限实车装有本册所列驾驶室负载中心 CLC。 John Deere 8130, 8230, 8330, 8430, 8530 Operator’s Manual OMAR287594 A9 PDF物理第344页，印刷第130-10页，原印报码 CLC 524259.15，页脚 PN=344。 KB-JD-8X30-OMAR287594-A9-P344-C001"
+    }
+  ],
+  "review_method": "目视核对 3 页原厂表、原印控制器、重复显示及原印空白，并逐个验证 Agent 证据。"
+}
