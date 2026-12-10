@@ -520,8 +520,11 @@ function modelMentions(text: string): ModelMention[] {
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
   const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(machineText))))
     // In a gear label such as 前进B3挡, B3 names the ratio rather than the machine.
-    .replace(/((?:前进|倒车|倒退)\s*)([A-D]\s*[1-9])(?=\s*(?:挡|档))/gi,
+    .replace(/((?:前进|倒车|倒退)\s*)((?:[LH]\s*[-‐–]\s*)?[A-D]\s*(?:[1-9]|R))(?=\s*(?:挡|档))/gi,
       (_match, direction: string, gear: string) => direction + ' '.repeat(gear.length))
+    // In a labeled tire size, the radial notation can overlap a tractor family.
+    .replace(/((?:(?:前|后)(?:轮)?胎|轮胎)\s*(?:规格)?\s*[:：]?\s*)(\d{2}\.\d\s*R\s*\d{2})(?![a-z0-9.])/gi,
+      (_match, label: string, size: string) => label + ' '.repeat(size.length))
     // A complete military lubricant specification is an oil standard, not a tractor model.
     .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
@@ -1010,6 +1013,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const deereAutoTrac = /\bAuto\s*Trac\b|自动转向(?:系统)?/i;
   const premiumFrontHitch = /增强型前(?:部|置)?悬挂|\bPremium Front Hitch\b/i;
   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
+  const deereNineSpeed = /\b9\s*F\s*[×x]\s*3\s*R\b|(?:前进\s*9\s*[挡档]\s*[、,，／/]?\s*倒车\s*3\s*[挡档]|9\s*前\s*3\s*后)/i;
+  const deereEighteenSpeed = /\b18\s*F\s*[×x]\s*6\s*R\b|(?:前进\s*18\s*[挡档]\s*[、,，／/]?\s*倒车\s*6\s*[挡档]|18\s*前\s*6\s*后)/i;
+  const travelEngineSpeeds = [...configurationText.matchAll(/发动机(?:转速)?\s*(?:为|是|在)?\s*(\d{4})\s*(?:转(?:\s*[/／]\s*分)?|rpm\b|r\s*[/／]\s*min\b)/gi)]
+    .map(match => match[1]);
+  const deereL4TravelTable = manualNumbers.includes('OMSJ16422') &&
+    travelEngineSpeeds.length > 0 && travelEngineSpeeds.every(speed => speed === '2200');
   const deereInstalledAccessory = (option: RegExp) => brand === '约翰迪尔' &&
     equipmentMentioned(configurationText, option) && !deniedOption(option) &&
     new RegExp('(?:已确认(?:配备|装有)?|已(?:经)?(?:安装|装有|配备|选装)|实机(?:带有|装有|配有)|\\bequipped with)\\s*(?:' + option.source + ')', 'i').test(configurationText);
@@ -1387,6 +1396,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
     ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_l4_9f_3r', deereL4TravelTable && equipmentMentioned(configurationText, deereNineSpeed) &&
+      !deniedOption(deereNineSpeed) && !deereEighteenSpeed.test(configurationText)],
+    ['deere_l4_18f_6r', deereL4TravelTable && equipmentMentioned(configurationText, deereEighteenSpeed) &&
+      !deniedOption(deereEighteenSpeed) && !deereNineSpeed.test(configurationText)],
     ['deere_powershift', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePowerShift) &&
       !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
     ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&

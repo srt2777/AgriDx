@@ -3479,6 +3479,13 @@
       "base": "4.1.350",
       "version": "4.1.351",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-904-1354-gear-refinement-20261210",
+      "kind": "knowledge",
+      "base": "4.1.351",
+      "version": "4.1.352",
+      "date": "2026-12-10"
     }
   ]
 }
