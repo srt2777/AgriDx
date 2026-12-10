@@ -3605,6 +3605,13 @@
       "base": "4.1.368",
       "version": "4.1.369",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-7630-l7-ccu-clc-diagnostics-20261210",
+      "kind": "knowledge",
+      "base": "4.1.369",
+      "version": "4.1.370",
+      "date": "2026-12-10"
     }
   ]
 }
