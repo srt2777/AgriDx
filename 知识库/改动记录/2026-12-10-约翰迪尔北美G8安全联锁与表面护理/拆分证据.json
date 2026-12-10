@@ -1,0 +1,689 @@
+{
+  "source_id": "SRC-JD-OMLVU34111-G8-NA",
+  "manual_sha256": "86d026900f45e6a7ebba5fc1e0ed87c29bef2bf9d15a7199d663526b798fdbfe",
+  "resulting_formal": 90678,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S01",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "后 PTO 联锁测试时起动机的正常反应",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S02",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 后 PTO 开关联锁检查的空挡条件",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S03",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "HST 后 PTO 开关联锁检查的空挡手柄",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S04",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅开关检查的变速箱条件和应答",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S05",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅联锁原图 LV21292 的标记 A",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S06",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅联锁原图 LV21292 的标记 B",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S07",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅联锁原图 LV21292 的标记 C",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S08",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅联锁原图 LV21292 的标记 D",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S09",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅联锁原图 LV21292 的标记 E",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S10",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "PRT 座椅联锁原图 LV21292 的标记 F",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S11",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "HST 座椅联锁原图 LV20972 的标记 A",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P110-S12",
+      "page": 110,
+      "printed": "200-3",
+      "topic": "HST 座椅联锁原图 LV20972 的标记 B",
+      "extra_evidence": []
+    }
+  ],
+  "page_counts": {
+    "110": 12
+  },
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P092-002",
+      "physical_pages": [
+        109
+      ],
+      "locator": "PDF物理第109页，印刷第200-2页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P092-003",
+      "physical_pages": [
+        109,
+        110
+      ],
+      "locator": "PDF物理第109、110页，印刷第200-2、200-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P092-004",
+      "physical_pages": [
+        109,
+        110
+      ],
+      "locator": "PDF物理第109、110页，印刷第200-2、200-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P092-006",
+      "physical_pages": [
+        110
+      ],
+      "locator": "PDF物理第110页，印刷第200-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P093-007",
+      "physical_pages": [
+        110,
+        111
+      ],
+      "locator": "PDF物理第110、111页，印刷第200-3、200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P093-008",
+      "physical_pages": [
+        110
+      ],
+      "locator": "PDF物理第110页，印刷第200-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P093-009",
+      "physical_pages": [
+        110
+      ],
+      "locator": "PDF物理第110页，印刷第200-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P093-010",
+      "physical_pages": [
+        110
+      ],
+      "locator": "PDF物理第110页，印刷第200-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P093-011",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P093-012",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P094-001",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P094-002",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P094-003",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P094-004",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P094-005",
+      "physical_pages": [
+        111
+      ],
+      "locator": "PDF物理第111页，印刷第200-4页"
+    }
+  ],
+  "unique_evidence_pairs": 18,
+  "completed_pages": {
+    "109": {
+      "physical": 109,
+      "printed": "200-2",
+      "page_image_sha256": "834a0639e1b040e35e87e0c2b32d29219c811c062221fb4dbfc6f67d8bd86741",
+      "coverage": "原页正文、图号和铭牌逐项核对。第109页的保养表已有独立条目与原印冲突记录。"
+    },
+    "110": {
+      "physical": 110,
+      "printed": "200-3",
+      "page_image_sha256": "903b89987cfb9c86b96da65bb878f7c91375095ba10a2c93436f6f0858a245ec",
+      "coverage": "原页正文、图号和铭牌逐项核对。第109页的保养表已有独立条目与原印冲突记录。"
+    },
+    "111": {
+      "physical": 111,
+      "printed": "200-4",
+      "page_image_sha256": "08c0ba892c0b36a48237aa81079e9adec405d6e92bb17c3be6ab65b879717a93",
+      "coverage": "原页正文、图号和铭牌逐项核对。第109页的保养表已有独立条目与原印冲突记录。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 12,
+  "newly_split_pages": 3,
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S01",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。后 PTO 联锁测试的起动机正常结果是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原册后 PTO 开关试验在操作员就座、锁住驻车制动和传动空挡的前提下检查开关接合状态。合格结果是发动机不应被起动机带转。出现异常应停用并由授权经销商处理。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S01"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S02",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 后 PTO 开关联锁检查的空挡条件是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，PRT 的原厂后 PTO 开关检查段规定操作员入座并锁驻车制动，完全踩下离合器，范围与挡位操纵杆置 N 空挡。该段的预期结果另有原表记录。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S02"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S03",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。HST 后 PTO 开关联锁检查用哪个空挡手柄？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，HST 的原厂后 PTO 开关检查段注明就座并锁定驻车制动，范围操纵杆置 N 空挡。检查只在手册规定的安全前提下进行。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S03"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S04",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅开关联锁的变速箱条件和正常结果是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原册 PRT 座椅开关段要求就座、驻车制动锁定、起动前脱开 PTO，并把范围、挡位和换向杆全部置空挡。就地测试轻微抬离座位时保持在机器上，正常结果为发动机停机。异常应停用并联系授权网点。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S04"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S05",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅联锁的 LV21292 图 A 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21292 原图标注 A 对应驻车制动。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S05"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S06",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅联锁的 LV21292 图 B 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21292 原图标注 B 对应PTO 开关。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S06"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S07",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅联锁的 LV21292 图 C 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21292 原图标注 C 对应离合器踏板。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S07"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S08",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅联锁的 LV21292 图 D 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21292 原图标注 D 对应变速箱范围操纵杆。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S08"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S09",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅联锁的 LV21292 图 E 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21292 原图标注 E 对应变速箱挡位操纵杆。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S09"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S10",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。PRT 座椅联锁的 LV21292 图 F 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21292 原图标注 F 对应换向操纵杆。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S10"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S11",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。HST 座椅联锁的 LV20972 图 A 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV20972 原图标注 A 对应驻车制动。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S11"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P110-S12",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。HST 座椅联锁的 LV20972 图 B 对应什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV20972 原图标注 B 对应PTO 开关。此项是座椅开关检查图的部件识别。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。限对应变速箱配置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-OMLVU34111-G8-P110-S12"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P092-002",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。联锁测试的一氧化碳废气怎么防护？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原页告知发动机排气含有一氧化碳，应优先移到室外。在封闭区域需要充分通风，把排气引出区域并补充新鲜空气。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页 KB-JD-2025R-OMTR153282-K5-P092-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P092-003",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。每次使用前需要检查什么安全联锁？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原册说明每次使用机器前检查已装安全系统，操作人应熟悉本机。测试要在开阔空地进行，旁观人员应远离。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、110页，印刷第200-2、200-3页 KB-JD-2025R-OMTR153282-K5-P092-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P092-004",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。安全联锁测试异常时如何处理？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "安全系统检查出现异常时，按原书停用机器并联系约翰迪尔授权经销商检修。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、110页，印刷第200-2、200-3页 KB-JD-2025R-OMTR153282-K5-P092-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P092-006",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。HST 座椅开关联锁测试的正常结果是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原厂 HST 段要求就座、锁驻车制动、不踩行驶踏板，起动前脱开 PTO。在手册指定的检查状态下轻微抬离座位并保持在机器上，正常结果是发动机停机。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-2025R-OMTR153282-K5-P092-006"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P093-007",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。擦拭塑料件前怎么先冲洗？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "塑料件应先用清水冲去污物再擦拭，带灰尘干擦会划伤表面。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110、111页，印刷第200-3、200-4页 KB-JD-2025R-OMTR153282-K5-P093-007"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P093-008",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。驱虫喷雾对机身塑料和漆面有什么影响？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原册提示驱虫喷雾会损伤塑料和漆面，使用时应远离机器。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-2025R-OMTR153282-K5-P093-008"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P093-009",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。机身表面溢出燃油时如何处理？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原厂说明燃油会损伤机身表面，溅洒后应及时擦净。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-2025R-OMTR153282-K5-P093-009"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P093-010",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。长时间日晒对机罩表面有什么影响？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "手册指出长时间日晒可能损坏机罩表面。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第110页，印刷第200-3页 KB-JD-2025R-OMTR153282-K5-P093-010"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P093-011",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。塑料外表的清洗材料怎么选？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "先用清水冲去灰尘，可用清水、温和的液体汽车清洁皂和干净软布清洗。彻底擦干能避免水斑。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P093-011"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P093-012",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。塑料表面使用的车蜡要选哪种？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原册要求选择明确标示不含研磨剂的液体汽车蜡。研磨材料会损坏塑料表面。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P093-012"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P094-001",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。塑料表面打蜡后怎么收光？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原册要求用干净软布手工收光，禁止用动力抛光机去除蜡层。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P094-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P094-002",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。喷漆金属表面的日常保养怎么做？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "按手册采用汽车车身同类养护方式，定期用优质汽车蜡护理漆面金属。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P094-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P094-003",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。金属漆面的轻微划痕怎么处理？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "手册要求先彻底清洁，再用汽车抛光剂处理表层擦痕，之后对整片表面打蜡。原件另提醒避免使用粗研磨膏。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P094-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P094-004",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。金属深划痕的修补漆怎么选？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "露出底漆或金属时，原书用擦洗酒精或矿物油精清洁，再使用由授权经销商供应的厂家配色修补漆，按修补漆说明使用并干燥。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P094-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P094-005",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。金属深划痕修补漆干燥后怎么收光？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "修补漆干燥后，原册用汽车抛光剂磨平并对表面打蜡，禁止用动力抛光机。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 北美 OMLVU34111 G8，适用 4049M/4049R/4066M/4066R。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第111页，印刷第200-4页 KB-JD-2025R-OMTR153282-K5-P094-005"
+    }
+  ]
+}
