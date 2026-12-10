@@ -3486,6 +3486,13 @@
       "base": "4.1.351",
       "version": "4.1.352",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-l4-fasteners-and-fill-discrepancies-20261210",
+      "kind": "knowledge",
+      "base": "4.1.352",
+      "version": "4.1.353",
+      "date": "2026-12-10"
     }
   ]
 }

@@ -87,6 +87,28 @@ test('Deere L4 travel speeds require the printed tire, gearbox and engine speed'
   }
 });
 
+test('Deere L4 1054 oil capacities cite both conflicting original pages', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, content: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const header = '随车手册 OMSJ16422 L4。';
+  for (const [subject, id, original, spec] of [
+    ['前桥壳体加注量', 'B01', /PDF 159.*5\.5 升.*PDF 129.*5\.0 升/, 'S112'],
+    ['单侧前轮轮毂加注量', 'B02', /PDF 159.*1\.1 升.*PDF 129.*0\.8 升/, 'S114'],
+  ] as const) {
+    const q = (model: string) => `${model} ${subject}是多少？`;
+    const conflict = await ask('1054', header + q('1054'));
+    assert.match(conflict.understanding, original);
+    assert.match(conflict.sourceNote ?? '', new RegExp(`KB-JD-OMSJ16422-L4-P159-${id}`));
+    assert.match(conflict.sourceNote ?? '', /PDF物理第159页，印刷第125-3页.*PDF物理第129页，印刷第95-8页/);
+    assert.doesNotMatch((await ask('1054', q('1054'))).sourceNote ?? '', /L4-P159-S11[24]|L4-CN-18[45]/);
+    assert.match((await ask('904', header + q('904'))).sourceNote ?? '', new RegExp(`KB-JD-OMSJ16422-L4-P159-${spec}`));
+  }
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
