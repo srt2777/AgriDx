@@ -736,12 +736,12 @@ const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
 export const isManualMinimumSerial = (value: unknown): value is string =>
   typeof value === 'string' && manualSerialPattern.test(value);
 
-function serialIsInEdition(serial: string, minimum: string): boolean {
+export function serialIsInEdition(serial: string, minimum: string, maximum?: string): boolean {
   if (serial.length !== minimum.length) return false;
   // A full 17-character PIN identifies its family before the production sequence.
   if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
   if ((serial.length === 7 || serial.length === 8) && serial.slice(0, -6) !== minimum.slice(0, -6)) return false;
-  return serial >= minimum;
+  return serial >= minimum && (maximum === undefined || serial <= maximum);
 }
 
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
@@ -749,7 +749,10 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
   const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
     // Questions about the field or the abbreviation can accompany an actual machine ID.
     const suffix = text.slice(label.index + label[0].length);
+    if (/^[ \t]*的?[ \t]*(?:填写栏|栏位|字段)[^。！？?]{0,24}(?:什么|哪些|是否|如何|怎么|含义|哪一页)/.test(suffix)) return false;
     if (/^PIN$/i.test(label[0]) && /^[ \t]*[)）]?[ \t]*的?[ \t]*(?:手册[ \t]*)?(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义|缩略语|缩写|术语|全称|定义|是什么意思|代表什么)/.test(suffix)) return false;
+    if (/^PIN$/i.test(label[0]) &&
+      /^[ \t]*(?:的[ \t]*)?(?:WMC\b|Build Factory\b|Machine Series\b|Engine Hp\b|Machine Family\b|Check Letter\b|Calendar Year\b|Model (?:Year|Number)\b|Operator Station\b|Build Sequence\b|Serial Number\b|校验字母|制造日历年|型号年|型号码段|序列号段|(?:制造工厂|机器系列|拖拉机系列|发动机马力|机型家族|驾驶位|生产顺序)(?:字段|代码))[^。！？?]{0,24}(?:什么|哪些|如何|怎么|含义|哪一页)/i.test(suffix)) return false;
     const preceding = text.slice(0, label.index);
     if (/^pin$/i.test(label[0]) && /\b(?:lock(?:ing)?|cotter|pivot|drawbar)[ \t]+$/i.test(preceding) &&
         !/^[ \t]*(?:[:：=#]|[A-Z0-9]{17}\b)/i.test(suffix)) return false;
@@ -941,7 +944,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     /\bX\d{3}[A-Z]\b|\b\d{4}、\s*\d{4}\b/.test(configurationText);
   const frontLoader = (loader.test(configurationText) || loaderConnector) && !absentLoader.test(configurationText) &&
     !/(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|带|装|挂)?(?:该|任何)?装载机|后(?:置|部)?装载机|后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
-  const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出轴|\s*PTO)|\bfront[ -]PTO\b/i);
+  const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出(?:轴|箱)|\s*PTO)|\bfront[ -]PTO\b/i);
   const frontAxleSuspension = equipmentMentioned(configurationText,
     /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
   const frontHitch = equipmentMentioned(configurationText, /前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
@@ -1500,7 +1503,8 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
-  if (chunk.minimumMachineSerial && scope.machineSerial && !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial)) return undefined;
+  if (chunk.minimumMachineSerial && scope.machineSerial &&
+    !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial, chunk.maximumMachineSerial)) return undefined;
   const allowed = archiveModelKeys(chunk);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined
     : chunk.model === '国三拖拉机' ? '国三'

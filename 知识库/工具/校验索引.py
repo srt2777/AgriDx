@@ -561,13 +561,21 @@ class ArchiveAudit:
                     identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
                 require(identifiable and check_models(source.get('models')),
                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
+            serial_format = r'(?:[0-9]{5,6}|[A-Z]{1,2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
-                serial_format = r'(?:[0-9]{5,6}|[A-Z]{1,2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
                 require(isinstance(serial, str) and bool(re.fullmatch(serial_format, serial)) and
                         check_models(source.get('models')),
                         'scope.serial', '起始整机序列号须匹配五至六位纯数字、一到两字母加六位数字短编号或十七位 PIN，并声明精确机型',
                         'minimum_machine_serial')
+            if 'maximum_machine_serial' in source:
+                first, last = source.get('minimum_machine_serial'), source['maximum_machine_serial']
+                valid = isinstance(first, str) and isinstance(last, str) and len(first) == len(last)
+                if valid:
+                    prefix = 10 if len(first) == 17 else max(0, len(first) - 6)
+                    valid = bool(re.fullmatch(serial_format, last)) and first[:prefix] == last[:prefix] and first <= last
+                require(valid, 'scope.serial', '终止整机序列号须与起始号同一格式和系列，并且不早于起始号',
+                        'maximum_machine_serial')
             path = self.resolved(source['path'], '知识库/原始农机说明书')
             require(bool(re.fullmatch(r'[a-f0-9]{64}', source['sha256'])) and self.track(path) == source['sha256'],
                     'source.file', '本地文件SHA256不符', 'sha256')

@@ -1,0 +1,1530 @@
+{
+  "source_id": "SRC-JD-OMLVU34111-G8-NA",
+  "manual_sha256": "86d026900f45e6a7ebba5fc1e0ed87c29bef2bf9d15a7199d663526b798fdbfe",
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M01",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "驾驶室防翻结构安装件首次扭矩检查",
+      "table_row": {
+        "item": "Check cab rollover protection system mounting hardware torque.",
+        "columns": [
+          "After First 10 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            245.25100708007812,
+            227.68000030517578,
+            266.6700134277344
+          ],
+          [
+            227.68000030517578,
+            245.25100708007812,
+            280.3209991455078,
+            266.6700134277344
+          ]
+        ]
+      },
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M02",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "驾驶室雨刮臂安装紧固件首次扭矩检查",
+      "table_row": {
+        "item": "Check windshield wiper arm mounting hardware torque.",
+        "columns": [
+          "After First 10 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            266.6700134277344,
+            227.68000030517578,
+            288.08900451660156
+          ],
+          [
+            227.68000030517578,
+            266.6700134277344,
+            280.3209991455078,
+            288.08900451660156
+          ]
+        ]
+      },
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M03",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "车轮螺栓扭矩首次检查",
+      "table_row": {
+        "item": "Check wheel bolt torque.",
+        "columns": [
+          "After First 10 Hours",
+          "Every 200 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            288.08900451660156,
+            227.68000030517578,
+            300.5429992675781
+          ],
+          [
+            227.68000030517578,
+            288.08900451660156,
+            280.3209991455078,
+            300.5429992675781
+          ],
+          [
+            439.6260070800781,
+            288.08900451660156,
+            493.6479949951172,
+            300.5429992675781
+          ]
+        ]
+      },
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M11",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "整机定期润滑的 50 小时记录",
+      "table_row": {
+        "item": "Lubricate machine.",
+        "columns": [
+          "Every 50 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            396.6809997558594,
+            227.68000030517578,
+            409.1340026855469
+          ],
+          [
+            332.96299743652344,
+            396.6809997558594,
+            385.60499572753906,
+            409.1340026855469
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 187,
+          "printed": "500-1"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M12",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "驾驶室防翻装置安装件定期扭矩检查",
+      "table_row": {
+        "item": "Check cab protection system mounting hardware torque.",
+        "columns": [
+          "Every 50 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            409.1340026855469,
+            227.68000030517578,
+            430.5540008544922
+          ],
+          [
+            332.96299743652344,
+            409.1340026855469,
+            385.60499572753906,
+            430.5540008544922
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 187,
+          "printed": "500-1"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M14",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "前置悬挂紧固件扭矩检查",
+      "table_row": {
+        "item": "Check hardware torque on front hitch (If equipped).",
+        "columns": [
+          "Every 50 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            443.0070037841797,
+            227.68000030517578,
+            455.4600067138672
+          ],
+          [
+            332.96299743652344,
+            443.0070037841797,
+            385.60499572753906,
+            455.4600067138672
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 187,
+          "printed": "500-1"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M15",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "前置悬挂液压连接的泄漏检查",
+      "table_row": {
+        "item": "Check front hitch hydraulic connections for leaks.",
+        "columns": [
+          "Every 100 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            455.4600067138672,
+            227.68000030517578,
+            467.9129943847656
+          ],
+          [
+            385.60499572753906,
+            455.4600067138672,
+            439.6260070800781,
+            467.9129943847656
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 187,
+          "printed": "500-1"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M16",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "发动机机油与滤芯更换时点",
+      "table_row": {
+        "item": "Change engine oil and filters.",
+        "columns": [
+          "Every 200 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            467.9129943847656,
+            227.68000030517578,
+            480.3659973144531
+          ],
+          [
+            439.6260070800781,
+            467.9129943847656,
+            493.6479949951172,
+            480.3659973144531
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 109,
+          "printed": "200-2"
+        },
+        {
+          "physical": 188,
+          "printed": "500-2"
+        },
+        {
+          "physical": 189,
+          "printed": "500-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M17",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "交流发电机与风扇皮带检查调整",
+      "table_row": {
+        "item": "Check and adjust alternator belt/fan.",
+        "columns": [
+          "Every 200 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            480.3659973144531,
+            227.68000030517578,
+            492.8190002441406
+          ],
+          [
+            439.6260070800781,
+            480.3659973144531,
+            493.6479949951172,
+            492.8190002441406
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M18",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "空调压缩机皮带的检查和调整",
+      "table_row": {
+        "item": "Check and adjust air conditioner compressor belt (if equipped).",
+        "columns": [
+          "Every 200 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            492.8190002441406,
+            227.68000030517578,
+            514.239013671875
+          ],
+          [
+            439.6260070800781,
+            492.8190002441406,
+            493.6479949951172,
+            514.239013671875
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M19",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "空气阻力指示灯的定期检查",
+      "table_row": {
+        "item": "Check air restriction indicator light.",
+        "columns": [
+          "Every 200 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            514.239013671875,
+            227.68000030517578,
+            526.6920166015625
+          ],
+          [
+            439.6260070800781,
+            514.239013671875,
+            493.6479949951172,
+            526.6920166015625
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M20",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "变速箱换油及滤清器的原表周期",
+      "table_row": {
+        "item": "Change transmission oil and filters.a",
+        "columns": [
+          "Every 400 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            526.6920166015625,
+            227.68000030517578,
+            539.1449890136719
+          ],
+          [
+            493.6479949951172,
+            526.6920166015625,
+            547.9190063476562,
+            539.1449890136719
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 150,
+          "printed": "250A-2"
+        },
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P108-M21",
+      "page": 108,
+      "printed": "200-1",
+      "topic": "前置动力输出箱油液和滤芯更换",
+      "table_row": {
+        "item": "Replace front PTO gearbox oil (JD20D) and oil filter, if equipped.",
+        "columns": [
+          "Every 400 Hours"
+        ],
+        "bboxes": [
+          [
+            29.520000457763672,
+            539.1449890136719,
+            227.68000030517578,
+            560.3159790039062
+          ],
+          [
+            493.6479949951172,
+            539.1449890136719,
+            547.9190063476562,
+            560.3159790039062
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P150-M22",
+      "page": 150,
+      "printed": "250A-2",
+      "topic": "变速箱换油可以延长的原页条件",
+      "table_row": null,
+      "extra_evidence": [
+        {
+          "physical": 108,
+          "printed": "200-1"
+        },
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M23",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "初级燃油滤清器和油水分离器的保养记录",
+      "table_row": {
+        "item": "Check primary fuel filter. Drain water and sediment from fuel sediment bowl, and service water separator.",
+        "columns": [
+          "Every 400 Hours or Annually"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            120.82998657226562,
+            235.7750015258789,
+            151.21600341796875
+          ],
+          [
+            235.7750015258789,
+            120.82998657226562,
+            292.8139953613281,
+            151.21600341796875
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M24",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "最终燃油滤清器更换的记录周期",
+      "table_row": {
+        "item": "Replace final fuel filter.",
+        "columns": [
+          "Every 400 Hours or Annually"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            151.21600341796875,
+            235.7750015258789,
+            163.66900634765625
+          ],
+          [
+            235.7750015258789,
+            151.21600341796875,
+            292.8139953613281,
+            163.66900634765625
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 188,
+          "printed": "500-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M26",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "前桥油液 600 小时项目的原印差异",
+      "table_row": {
+        "item": "Change front axle oil",
+        "columns": [
+          "Every 600 Hours"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            185.08798217773438,
+            235.7750015258789,
+            197.54150390625
+          ],
+          [
+            292.8139953613281,
+            185.08798217773438,
+            349.8529968261719,
+            197.54150390625
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 151,
+          "printed": "250B-1"
+        },
+        {
+          "physical": 189,
+          "printed": "500-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M27",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "车桥止推螺栓扭矩检查",
+      "table_row": {
+        "item": "Check axle thrust bolt torque",
+        "columns": [
+          "Every 600 Hours"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            197.54150390625,
+            235.7750015258789,
+            209.9949951171875
+          ],
+          [
+            292.8139953613281,
+            197.54150390625,
+            349.8529968261719,
+            209.9949951171875
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 189,
+          "printed": "500-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M29",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "燃油箱排水与燃油滤芯的年度项目",
+      "table_row": {
+        "item": "Drain water from fuel tank and replace fuel filter",
+        "columns": [
+          "Yearly"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            243.86700439453125,
+            235.7750015258789,
+            256.3199768066406
+          ],
+          [
+            349.8529968261719,
+            243.86700439453125,
+            408.2480010986328,
+            256.3199768066406
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 189,
+          "printed": "500-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M31",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "随空气滤清器处理检查进气软管的两处原印",
+      "table_row": {
+        "item": "Inspect air intake system hoses and connections each time the air filter is changed.",
+        "columns": [
+          "Yearly"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            268.7740173339844,
+            235.7750015258789,
+            290.1929931640625
+          ],
+          [
+            349.8529968261719,
+            268.7740173339844,
+            408.2480010986328,
+            290.1929931640625
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 189,
+          "printed": "500-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P109-M33",
+      "page": 109,
+      "printed": "200-2",
+      "topic": "非延长冷却液周期的原表差异",
+      "table_row": {
+        "item": "Drain, Flush and Refill Engine Cooling System b when coolant is NOT checked annually or NOT serviced with the pre-diluted John Deere COOL-GARD II™c",
+        "columns": [
+          "Every 2000 Hours or Annually a"
+        ],
+        "bboxes": [
+          [
+            64.24600219726562,
+            324.0659942626953,
+            235.7750015258789,
+            372.3840026855469
+          ],
+          [
+            466.64300537109375,
+            324.0659942626953,
+            525.0379943847656,
+            372.3840026855469
+          ]
+        ]
+      },
+      "extra_evidence": [
+        {
+          "physical": 190,
+          "printed": "500-4"
+        }
+      ]
+    }
+  ],
+  "page_counts": {
+    "108": 13,
+    "150": 1,
+    "109": 7
+  },
+  "auxiliary_page_counts": {
+    "187": 4,
+    "109": 1,
+    "188": 9,
+    "189": 5,
+    "150": 1,
+    "108": 1,
+    "151": 1,
+    "190": 1
+  },
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-001",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-002",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-003",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-004",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-006",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-008",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-010",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-012",
+      "physical_pages": [
+        108,
+        187
+      ],
+      "locator": "PDF物理第108、187页，印刷第200-1、500-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-017",
+      "physical_pages": [
+        108,
+        188
+      ],
+      "locator": "PDF物理第108、188页，印刷第200-1、500-2页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-020",
+      "physical_pages": [
+        109,
+        189
+      ],
+      "locator": "PDF物理第109、189页，印刷第200-2、500-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-022",
+      "physical_pages": [
+        109,
+        189
+      ],
+      "locator": "PDF物理第109、189页，印刷第200-2、500-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-023",
+      "physical_pages": [
+        109,
+        189
+      ],
+      "locator": "PDF物理第109、189页，印刷第200-2、500-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-026",
+      "physical_pages": [
+        109,
+        189
+      ],
+      "locator": "PDF物理第109、189页，印刷第200-2、500-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-027",
+      "physical_pages": [
+        109,
+        189
+      ],
+      "locator": "PDF物理第109、189页，印刷第200-2、500-3页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-029",
+      "physical_pages": [
+        108
+      ],
+      "locator": "PDF物理第108页，印刷第200-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-030",
+      "physical_pages": [
+        108
+      ],
+      "locator": "PDF物理第108页，印刷第200-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-031",
+      "physical_pages": [
+        108
+      ],
+      "locator": "PDF物理第108页，印刷第200-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P092-001",
+      "physical_pages": [
+        109,
+        190
+      ],
+      "locator": "PDF物理第109、190页，印刷第200-2、500-4页"
+    }
+  ],
+  "unique_evidence_pairs": 56,
+  "completed_pages": {
+    "108": {
+      "physical": 108,
+      "printed": "200-1",
+      "page_image_sha256": "cea172690938072b93617d31585a0414aec630f3aafa8e6106228d95f619b96f",
+      "coverage": "与同手册的记录表或保养总表逐项对照。空白维护日期和签章仅作为原表表格结构保留。"
+    },
+    "187": {
+      "physical": 187,
+      "printed": "500-1",
+      "page_image_sha256": "2113ef750f20ac475b3d0c97068f1904fb50f131a9a49e88f016cf9eff27992f",
+      "coverage": "与同手册的记录表或保养总表逐项对照。空白维护日期和签章仅作为原表表格结构保留。"
+    },
+    "188": {
+      "physical": 188,
+      "printed": "500-2",
+      "page_image_sha256": "eeff1067a101ca2226173d4519c37ae7b482b92fa4ede9ee856de96d8dde8075",
+      "coverage": "与同手册的记录表或保养总表逐项对照。空白维护日期和签章仅作为原表表格结构保留。"
+    },
+    "189": {
+      "physical": 189,
+      "printed": "500-3",
+      "page_image_sha256": "ef165d4a9f864f8551d84df2dbdb9e8423967479677176df2fc049a3b9001711",
+      "coverage": "与同手册的记录表或保养总表逐项对照。空白维护日期和签章仅作为原表表格结构保留。"
+    }
+  },
+  "incomplete_pages": {
+    "109": "保养表逐项拆分，页面下方的安全系统检查及续页另核。",
+    "190": "冷却周期已拆，页下所有权转让空表另核。",
+    "150": "本批引用变速箱保养延期条件，拆装步骤另核。"
+  },
+  "resulting_formal": 90666,
+  "automatic_review": "通过",
+  "independently_queryable": 21,
+  "newly_split_pages": 4,
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M01",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室防翻结构安装件首次扭矩检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 把驾驶室防翻结构安装紧固件的首次扭矩检查列在最初 10 个工作小时之后。该行仅给检查时点。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页 KB-JD-OMLVU34111-G8-P108-M01"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M02",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室雨刮臂安装紧固件首次扭矩检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 列初始 10 个工作小时后核查挡风玻璃雨刮臂安装紧固件扭矩。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页 KB-JD-OMLVU34111-G8-P108-M02"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M03",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。车轮螺栓扭矩首次检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 将车轮螺栓扭矩的初始检查列在最初 10 个工作小时之后。具体车轮紧固值查部件原厂规定。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页 KB-JD-OMLVU34111-G8-P108-M03"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-001",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。安全联锁系统的日常检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 将安全系统测试列为每 10 个工作小时或每日，500-1 对应记录项为安全联锁检查。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-006",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。发动机冷却液液位的日常检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 把冷却液液位检查列在每 10 个工作小时或每日。需要补充时按原册使用正确的冷却液和添加剂。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-006"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-008",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。湿地使用时枢轴与润滑点的保养在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 把湿地应用时给枢轴加脂写在每 10 个工作小时或每日。500-1 同一记录栏称湿工况下润滑脂加注点。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。适用湿地或原表所述湿工况。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-008"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-002",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。发动机机油油位的日常检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂保养间隔表将发动机机油油位检查写在每 10 个工作小时或每日，记录表也把该项列入 10 小时。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-003",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。变速箱油位的日常检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂保养间隔表将变速箱油位检查列在每 10 个工作小时或每日，记录表也列在 10 小时。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-004",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。空气滤清器橡胶排尘阀保养在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 把橡胶排尘阀检查列入每 10 个工作小时或每日。500-1 同栏记录清洁橡胶排尘阀。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-010",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。前桥油液液位的 50 小时检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 和 500-1 均把前桥油液液位检查列在每 50 个工作小时。前桥油的 600 小时行另见原册相关页。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-010"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M11",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。整机定期润滑的 50 小时记录在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 和 500-1 均在每 50 个工作小时栏列整机润滑。各润滑点及润滑剂按部件专节。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第187页，印刷第500-1页 KB-JD-OMLVU34111-G8-P108-M11"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M12",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室防翻装置安装件定期扭矩检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 的定期项目及 500-1 记录表列每 50 个工作小时检查驾驶室防翻结构安装紧固件扭矩。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第187页，印刷第500-1页 KB-JD-OMLVU34111-G8-P108-M12"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-012",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室空气滤清器清洁或更换在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 和 500-1 把驾驶室空气滤清器的清洁或更换列在每 50 个工作小时。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、187页，印刷第200-1、500-1页 KB-JD-2025R-OMTR153282-K5-P091-012"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M14",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。前置悬挂紧固件扭矩检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，机器装有前置悬挂时，原厂 200-1 和 500-1 列每 50 个工作小时检查其紧固件扭矩。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第187页，印刷第500-1页 KB-JD-OMLVU34111-G8-P108-M14"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M15",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。前置悬挂液压连接的泄漏检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 和 500-1 把检查前置悬挂液压连接是否漏油列在每 100 个工作小时。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第187页，印刷第500-1页 KB-JD-OMLVU34111-G8-P108-M15"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M16",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。发动机机油与滤芯更换时点在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 在每 200 个工作小时栏列更换发动机机油及滤清器。500-2 栏题为每 200 个工作小时或每年，年度表另说明当运营不足 200 小时时更换。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第109页，印刷第200-2页；PDF物理第188页，印刷第500-2页；PDF物理第189页，印刷第500-3页 KB-JD-OMLVU34111-G8-P108-M16"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M17",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。交流发电机与风扇皮带检查调整在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 把交流发电机／风扇皮带检查和调整写在每 200 工作小时栏。500-2 列入每 200 工作小时或年度记录。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P108-M17"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M18",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。空调压缩机皮带的检查和调整在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，装有空调时，200-1 把检查和调整空调压缩机皮带列在每 200 工作小时栏。500-2 归入每 200 工作小时或每年记录。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P108-M18"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M19",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。空气阻力指示灯的定期检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 在每 200 工作小时一栏列检查进气阻力指示灯。500-2 把相同动作列入每 200 工作小时或每年。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P108-M19"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M20",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。变速箱换油及滤清器的原表周期在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 与 500-2 把更换变速箱油和滤清器列在每 400 工作小时栏。250A-2 另列延长换油的专用前提，滤清器周期按原要求。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第150页，印刷第250A-2页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P108-M20"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P108-M21",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。前置动力输出箱油液和滤芯更换在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，配装前置动力输出装置时，原表每 400 个工作小时列更换前置 PTO 齿轮箱油（JD20D）和滤清器。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P108-M21"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P150-M22",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。变速箱换油延长到1200小时或3年的条件是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，250A-2 允许用符合条件的变速箱油更换间隔延长至 1200 工作小时或 3 年。须同时使用 Hy-Gard 或 Lo-Vis Hy-Gard，每 400 小时更换吸油与变速箱滤清器，并每 400 小时或每年分析一次变速箱油。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。同时符合三项原厂前提时才适用延长周期。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第150页，印刷第250A-2页；PDF物理第108页，印刷第200-1页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P150-M22"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M23",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。初级燃油滤清器和油水分离器的保养记录在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 在每 400 小时或每年栏写检查初级燃油滤清器、排掉沉淀杯的水和沉积物并保养油水分离器。500-2 在同周期记录中写更换初级滤清器／油水分离器。两处原印分开核对。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P109-M23"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M24",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。最终燃油滤清器更换的记录周期在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-2 均将更换最终燃油滤清器列入每 400 工作小时或每年。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第188页，印刷第500-2页 KB-JD-OMLVU34111-G8-P109-M24"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-020",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。空气滤清器滤芯及进气管路的定期保养在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 及 500-3 写每 600 工作小时保养空气滤芯、进气口、软管和卡箍，并按需要更换。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、189页，印刷第200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P091-020"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M26",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。前桥油液 600 小时项目的原印差异在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 的 600 小时栏写更换前桥油。500-3 的相同周期记录写检查前桥油。250B-1 分载液位检查和换油程序。应核对本机适用的厂方修订。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第151页，印刷第250B-1页；PDF物理第189页，印刷第500-3页 KB-JD-OMLVU34111-G8-P109-M26"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M27",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。车桥止推螺栓扭矩检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-3 均将车桥止推螺栓扭矩检查列入每 600 个工作小时。实际扭矩查原册部件要求。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第189页，印刷第500-3页 KB-JD-OMLVU34111-G8-P109-M27"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-022",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。检查制动调整状态的定期记录在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-3 将检查制动调整状态列入每 600 个工作小时。该表给出定期核对项目。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、189页，印刷第200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P091-022"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M29",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。燃油箱排水与燃油滤芯的年度项目在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-3 的年度项目列燃油箱排水并更换燃油滤清器。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第189页，印刷第500-3页 KB-JD-OMLVU34111-G8-P109-M29"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-026",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。全部软管及卡箍的年度检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-3 均在年度项目列检查所有软管和卡箍。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、189页，印刷第200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P091-026"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M31",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。随空气滤清器处理检查进气软管的两处原印在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 写每次更换空气滤清器时检查进气软管及连接。500-3 写每次空气滤清器堵塞时检查进气软管及连接。按本机对应的原厂章节核对两处条件。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第189页，印刷第500-3页 KB-JD-OMLVU34111-G8-P109-M31"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-027",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。经销商检查发动机气门间隙在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-3 把气门间隙检查列在每 1000 工作小时栏，注明找约翰迪尔经销商。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、189页，印刷第200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P091-027"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P109-M33",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。非延长冷却液周期的原表差异在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 保养表的短周期标题及脚注写每 2000 小时或每年。500-4 在未年度检查冷却液或未用预混 COOL-GARD II 的记录栏写每 2000 小时或两年。两处的历年表述不同，实际更换时点按对应机器的厂家资料确认。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。按原表所列项目与条件引用。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109页，印刷第200-2页；PDF物理第190页，印刷第500-4页 KB-JD-OMLVU34111-G8-P109-M33"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P092-001",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。预混 COOL-GARD II 的冷却液延长周期在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，冷却液每年检查且使用预混 John Deere COOL-GARD II 保养时，200-2 与 500-4 列发动机冷却系统排放、冲洗、重新加注周期为 6000 工作小时或六年。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。须同时具备年度检查和指定预混冷却液。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、190页，印刷第200-2、500-4页 KB-JD-2025R-OMTR153282-K5-P092-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-029",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。极端热尘条件下的保养频率有什么要求？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "保养总则说明极热、粉尘和其他恶劣条件更易使发动机部件变脏或堵塞，应缩短保养间隔。原文未给统一缩短倍数。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页 KB-JD-2025R-OMTR153282-K5-P091-029"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-030",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。低发动机转速或短时运行对机油有什么影响？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "保养总则提醒，长期以较低发动机转速运行或频繁短时运行时，发动机机油可能劣化。根据本机使用条件和原厂维护要求核对。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页 KB-JD-2025R-OMTR153282-K5-P091-030"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-017",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。车轮螺栓扭矩 200 小时检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-1 把车轮螺栓扭矩检查列在每 200 个工作小时栏。500-2 归入每 200 个工作小时或年度记录。具体数值以部件专节为准。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108、188页，印刷第200-1、500-2页 KB-JD-2025R-OMTR153282-K5-P091-017"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-023",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。车轮螺栓扭矩年度检查在原表的保养周期是多少？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，200-2 和 500-3 的年度项目都列车轮螺栓扭矩检查。具体数值以部件专节为准。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第109、189页，印刷第200-2、500-3页 KB-JD-2025R-OMTR153282-K5-P091-023"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P091-031",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。例行保养前对安全停车有什么要求？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原厂保养总则要求先把车辆安全停放，按本机安全停车章节和相应维护步骤进行。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 北美 OMLVU34111 G8。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第108页，印刷第200-1页 KB-JD-2025R-OMTR153282-K5-P091-031"
+    }
+  ]
+}

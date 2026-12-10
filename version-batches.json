@@ -3521,6 +3521,83 @@
       "base": "4.1.356",
       "version": "4.1.357",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-identification-20261210",
+      "kind": "knowledge",
+      "base": "4.1.357",
+      "version": "4.1.358",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-service-intervals-20261210",
+      "kind": "knowledge",
+      "base": "4.1.358",
+      "version": "4.1.359",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-safety-care-20261210",
+      "kind": "knowledge",
+      "base": "4.1.359",
+      "version": "4.1.360",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-export-20261210",
+      "kind": "knowledge",
+      "base": "4.1.360",
+      "version": "4.1.361",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-shared-specs-20261210",
+      "kind": "knowledge",
+      "base": "4.1.361",
+      "version": "4.1.362",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-engine-hydraulic-specs-20261210",
+      "kind": "knowledge",
+      "base": "4.1.362",
+      "version": "4.1.363",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-fastener-tables-20261210",
+      "kind": "knowledge",
+      "base": "4.1.363",
+      "version": "4.1.364",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-identification-warranty-20261210",
+      "kind": "knowledge",
+      "base": "4.1.364",
+      "version": "4.1.365",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-service-records-20261210",
+      "kind": "knowledge",
+      "base": "4.1.365",
+      "version": "4.1.366",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-7630-l7-first-diagnostics-20261210",
+      "kind": "knowledge",
+      "base": "4.1.366",
+      "version": "4.1.367",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-7630-l7-acu-asu-brc-diagnostics-20261210",
+      "kind": "knowledge",
+      "base": "4.1.367",
+      "version": "4.1.368",
+      "date": "2026-12-10"
     }
   ]
 }

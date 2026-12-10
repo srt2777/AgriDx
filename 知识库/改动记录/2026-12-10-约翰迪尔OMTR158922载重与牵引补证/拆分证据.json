@@ -1,0 +1,2994 @@
+{
+  "source_id": "SRC-JD-OMTR158922-27OCT2026-EXPORT",
+  "manual_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+  "resulting_formal": 90693,
+  "witnesses": [],
+  "page_counts": {},
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-001",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-002",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-003",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-004",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-005",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-006",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-007",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-008",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-009",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-010",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-011",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-012",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-013",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-014",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-015",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-016",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-017",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-018",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-019",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-020",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-021",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-022",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-023",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-024",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-025",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-026",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-027",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-028",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-029",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-030",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-031",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-032",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-033",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-034",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-035",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-036",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-037",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-038",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-039",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-040",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-041",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-042",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-043",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-044",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-045",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-046",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-047",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-048",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-049",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-050",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-051",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-052",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-053",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-054",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-055",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-056",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-057",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-058",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-059",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-060",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-061",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-062",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-063",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-064",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-065",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-066",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-067",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-068",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-069",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-070",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-071",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-072",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-073",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-074",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-075",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-076",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-077",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-078",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-079",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-080",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-081",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-082",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-083",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-084",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-085",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-086",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-087",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-088",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-089",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-090",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-091",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-092",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-093",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-094",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-095",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-096",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-097",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-098",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-099",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-100",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-101",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-102",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC4-103",
+      "locator": "PDF物理第130页，印刷第400-4页",
+      "physical_pages": [
+        130
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-001",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-002",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-003",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-004",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-005",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-006",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-007",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-008",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-009",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-010",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-011",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-012",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-013",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-014",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-015",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-016",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-017",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-018",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-019",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-020",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC5-021",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P150-117",
+      "locator": "PDF物理第131页，印刷第400-5页",
+      "physical_pages": [
+        131
+      ]
+    }
+  ],
+  "unique_evidence_pairs": 125,
+  "completed_pages": {
+    "130": {
+      "physical": 130,
+      "printed": "400-4",
+      "page_image_sha256": "076df870c928032d14cc8a1d339f0da924d33bee59c19b3e1091ed64a52cb4fd",
+      "coverage": "原始页面和已核 I0 版本图文完全一致，逐项补充分册引用。"
+    },
+    "131": {
+      "physical": 131,
+      "printed": "400-5",
+      "page_image_sha256": "f731585b680a824f5714c0f8c791c39e3891b8ce672a52a69bbe99048f284a33",
+      "coverage": "原始页面和已核 I0 版本图文完全一致，逐项补充分册引用。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 0,
+  "newly_split_pages": 2,
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-001",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。开放式驾驶位高怠速空载噪声，原表关于开放式驾驶位高怠速空载噪声怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "开放式驾驶位机型在高怠速、空载测试下，原表最大噪声为 85.8 dB(A)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-002",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。开放式驾驶位声级测量方法，原表关于开放式驾驶位声级测量方法怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "开放式驾驶位噪声表依据 (EU) 1322/2014 附件 XIII 的测试方法 2 进行测量。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-003",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。座椅测得的振动规范，原表关于座椅测得的振动规范怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "座椅振动测量项 awS 表述为 ≤ 1.25 m/s²，以原册所列座椅与测量条件为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-004",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。普通座椅上较重驾驶员的振动，原表关于普通座椅上较重驾驶员的振动怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原表的普通座椅测试使用 95 kg（210 lb）驾驶员时，测得 1.06 m/s²。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-005",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。普通座椅上较轻驾驶员的振动，原表关于普通座椅上较轻驾驶员的振动怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原表的普通座椅测试使用 59 kg（130 lb）驾驶员时，测得 1.24 m/s²。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-006",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。空气悬浮座椅上较重驾驶员的振动，原表关于空气悬浮座椅上较重驾驶员的振动怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原表的空气悬浮座椅测试使用 95 kg（210 lb）驾驶员时，测得 1.00 m/s²。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-007",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。空气悬浮座椅上较轻驾驶员的振动，原表关于空气悬浮座椅上较轻驾驶员的振动怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原表的空气悬浮座椅测试使用 59 kg（130 lb）驾驶员时，测得 1.14 m/s²。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-008",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。满足原表振动规范的座椅条件，原表关于满足原表振动规范的座椅条件怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "为满足本册列出的振动规范，应使用约翰迪尔批准且与本拖拉机兼容的座椅。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-009",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。轮胎载重指数 LI 的标记位置，原表关于轮胎载重指数 LI 的标记位置怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，轮胎载重指数 LI 可从轮胎侧壁读取。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-010",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。轮胎侧壁未标载重指数时的查证方法，原表关于轮胎侧壁未标载重指数时的查证方法怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "如轮胎侧壁未给载重指数，应向所用轮胎的制造商查该轮胎的承载能力。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-011",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 与速度级别 SI 并列标识，原表关于载重指数 LI 与速度级别 SI 并列标识怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "轮胎的载重指数 LI 与速度指数 SI 一起标示，应同时查阅。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-012",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数表列的是单条轮胎质量，原表关于载重指数表列的是单条轮胎质量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "按本册载重指数表可查单条轮胎对应的负荷质量，表列单位为 kg。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-013",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。速度指数 A8 在本册的对照速度，原表关于速度指数 A8 在本册的对照速度怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册给出的速度指数 SI A8 通常对应 40 km/h（25 mph），实车速度按车辆与轮胎的对应额定条件核对。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-014",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。速度指数 B 在本册的对照速度，原表关于速度指数 B 在本册的对照速度怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册给出的速度指数 SI B 通常对应 50 km/h（31 mph），实车速度按车辆与轮胎的对应额定条件核对。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-015",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。其他轮胎速度指数的查证来源，原表关于其他轮胎速度指数的查证来源怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "轮胎速度指数有别于表述中的 A8 或 B 时，按该轮胎制造商的说明查证。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-016",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。牵引点垂直下载荷的原册公式，原表关于牵引点垂直下载荷的原册公式怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册图表列出的静态公式为 S = (Hmax − LGH) × a ÷ (a + b)。须合并核对实车制造商规定的挂接限值与轮胎条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-017",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。计算式中的 Hmax 定义，原表关于计算式中的 Hmax 定义怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "Hmax 取后桥单条轮胎载重能力的两倍与后桥允许载荷之间的较小值，单位 kg。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-018",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。计算式中的 LGH 定义，原表关于计算式中的 LGH 定义怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，LGH 是通过后轮作用于地面的质量，单位 kg，需由称重取得。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-018",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-019",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。计算式中的轴距 a 定义，原表关于计算式中的轴距 a 定义怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，a 是轴距，即前桥与后桥轴线之间的水平距离。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-019",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-020",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 90 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 90 对应单条轮胎 600 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-020",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-021",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 91 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 91 对应单条轮胎 615 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-021",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-022",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 92 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 92 对应单条轮胎 630 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-022",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-023",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 93 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 93 对应单条轮胎 650 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-023",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-024",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 94 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 94 对应单条轮胎 670 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-024",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-025",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 95 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 95 对应单条轮胎 690 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-025",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-026",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 96 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 96 对应单条轮胎 710 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-026",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-027",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 97 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 97 对应单条轮胎 730 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-027",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-028",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 98 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 98 对应单条轮胎 750 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-028",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-029",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 99 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 99 对应单条轮胎 775 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-029",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-030",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 100 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 100 对应单条轮胎 800 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-030",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-031",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 101 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 101 对应单条轮胎 825 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-031",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-032",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 102 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 102 对应单条轮胎 850 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-032",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-033",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 103 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 103 对应单条轮胎 875 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-033",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-034",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 104 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 104 对应单条轮胎 900 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-034",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-035",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 105 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 105 对应单条轮胎 925 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-035",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-036",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 106 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 106 对应单条轮胎 950 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-036",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-037",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 107 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 107 对应单条轮胎 975 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-037",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-038",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 108 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 108 对应单条轮胎 1000 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-038",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-039",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 109 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 109 对应单条轮胎 1030 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-039",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-040",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 110 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 110 对应单条轮胎 1060 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-040",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-041",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 111 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 111 对应单条轮胎 1090 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-041",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-042",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 112 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 112 对应单条轮胎 1120 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-042",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-043",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 113 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 113 对应单条轮胎 1150 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-043",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-044",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 114 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 114 对应单条轮胎 1180 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-044",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-045",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 115 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 115 对应单条轮胎 1215 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-045",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-046",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 116 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 116 对应单条轮胎 1250 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-046",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-047",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 117 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 117 对应单条轮胎 1285 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-047",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-048",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 118 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 118 对应单条轮胎 1320 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-048",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-049",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 119 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 119 对应单条轮胎 1360 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-049",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-050",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 120 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 120 对应单条轮胎 1400 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-050",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-051",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 121 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 121 对应单条轮胎 1450 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-051",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-052",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 122 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 122 对应单条轮胎 1500 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-052",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-053",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 123 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 123 对应单条轮胎 1550 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-053",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-054",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 124 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 124 对应单条轮胎 1600 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-054",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-055",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 125 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 125 对应单条轮胎 1650 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-055",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-056",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 126 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 126 对应单条轮胎 1700 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-056",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-057",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 127 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 127 对应单条轮胎 1750 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-057",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-058",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 128 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 128 对应单条轮胎 1800 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-058",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-059",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 129 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 129 对应单条轮胎 1850 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-059",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-060",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 130 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 130 对应单条轮胎 1900 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-060",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-061",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 131 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 131 对应单条轮胎 1950 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-061",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-062",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 132 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 132 对应单条轮胎 2000 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-062",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-063",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 133 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 133 对应单条轮胎 2060 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-063",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-064",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 134 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 134 对应单条轮胎 2120 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-064",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-065",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 135 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 135 对应单条轮胎 2180 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-065",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-066",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 136 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 136 对应单条轮胎 2240 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-066",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-067",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 137 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 137 对应单条轮胎 2300 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-067",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-068",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 138 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 138 对应单条轮胎 2360 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-068",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-069",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 139 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 139 对应单条轮胎 2430 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-069",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-070",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 140 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 140 对应单条轮胎 2500 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-070",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-071",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 141 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 141 对应单条轮胎 2575 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-071",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-072",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 142 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 142 对应单条轮胎 2650 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-072",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-073",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 143 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 143 对应单条轮胎 2725 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-073",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-074",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 144 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 144 对应单条轮胎 2800 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-074",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-075",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 145 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 145 对应单条轮胎 2900 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-075",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-076",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 146 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 146 对应单条轮胎 3000 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-076",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-077",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 147 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 147 对应单条轮胎 3075 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-077",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-078",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 148 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 148 对应单条轮胎 3150 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-078",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-079",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 149 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 149 对应单条轮胎 3250 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-079",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-080",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 150 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 150 对应单条轮胎 3350 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-080",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-081",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 151 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 151 对应单条轮胎 3450 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-081",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-082",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 152 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 152 对应单条轮胎 3550 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-082",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-083",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 153 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 153 对应单条轮胎 3650 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-083",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-084",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 154 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 154 对应单条轮胎 3750 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-084",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-085",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 155 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 155 对应单条轮胎 3875 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-085",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-086",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 156 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 156 对应单条轮胎 4000 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-086",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-087",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 157 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 157 对应单条轮胎 4125 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-087",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-088",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 158 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 158 对应单条轮胎 4250 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-088",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-089",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 159 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 159 对应单条轮胎 4375 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-089",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-090",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 160 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 160 对应单条轮胎 4500 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-090",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-091",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 161 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 161 对应单条轮胎 4625 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-091",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-092",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 162 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 162 对应单条轮胎 4750 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-092",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-093",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 163 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 163 对应单条轮胎 4875 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-093",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-094",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 164 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 164 对应单条轮胎 5000 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-094",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-095",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 165 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 165 对应单条轮胎 5150 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-095",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-096",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 166 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 166 对应单条轮胎 5300 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-096",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-097",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 167 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 167 对应单条轮胎 5450 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-097",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-098",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 168 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 168 对应单条轮胎 5600 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-098",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-099",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 169 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 169 对应单条轮胎 5800 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-099",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-100",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 170 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 170 对应单条轮胎 6000 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-100",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-101",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 171 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 171 对应单条轮胎 6150 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-101",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-102",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 172 对应单条轮胎的载荷是多少公斤？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 172 对应单条轮胎 6300 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-102",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC4-103",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。载重指数 LI 173 对应单条轮胎的载荷是多少公斤？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册载重指数表中，LI 173 对应单条轮胎 6500 kg。按使用轮胎的速度指数核对适用条件。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第130页，印刷第400-4页 KB-JD-OMTR111966-I0-SPEC4-103",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-001",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。后悬距 b，原表关于后悬距 b怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，后桥中心到挂接点中心的水平距离。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-002",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例的后桥空载质量，原表关于算例的后桥空载质量怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例采用后桥空载质量 LGH = 1,800 kg。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-003",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例的轴距，原表关于算例的轴距怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例采用轴距 a = 2,100 mm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-004",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例的后悬距，原表关于算例的后悬距怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例采用后悬距 b = 600 mm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-005",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例轮胎标记，原表关于算例轮胎标记怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例采用轮胎标记 130A8。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-006",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例允许车速，原表关于算例允许车速怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例最大允许速度为 40 km/h（25 mph）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-007",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例采用的后桥允许载荷，原表关于算例采用的后桥允许载荷怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例中，后桥允许载荷为 3,500 kg。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-008",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例中的 Hmax 取值，原表关于算例中的 Hmax 取值怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "后轮胎载重合计 3,800 kg，后桥允许载荷 3,500 kg，Hmax 取 3,500 kg。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-009",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。算例的垂直下载荷计算结果，原表关于算例的垂直下载荷计算结果怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "按该算例的 1,800 kg、2,100 mm、600 mm 和 Hmax 3,500 kg，手册计算结果为 1,322 kg。示例条件与实车规格各查对应资料。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-010",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。前桥最低空载质量占比，原表关于前桥最低空载质量占比怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原册要求至少 20% 的车辆总空载质量由前桥承担。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-011",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。挂接点的垂直下载荷限值，原表关于挂接点的垂直下载荷限值怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "挂接点垂直下载荷须在该装置的制造商规定值以内。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-012",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。通过欧共体批准动态测试的装置标有 D 值，原表关于通过欧共体批准动态测试的装置标有 D 值怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原册写明经欧共体批准并动态试验的挂接装置有 D 值标识。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-013",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。挂接装置 D 值的计算式，原表关于挂接装置 D 值的计算式怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原表公式为 D = G × A × B ÷ (A + B)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-014",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。重力加速度 G，原表关于重力加速度 G怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，算式取 G = 9.81 m/s²。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-015",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。质量参数 A，原表关于质量参数 A怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，A 表示拖拉机质量。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-016",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。质量参数 B，原表关于质量参数 B怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，B 表示挂车质量。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-017",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。拖拉机质量 A 的计算式，原表关于拖拉机质量 A 的计算式怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "给定 D 与挂车质量 B 时，原式为 A = D × B ÷ (G × B − D)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-018",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。挂车质量 B 的计算式，原表关于挂车质量 B 的计算式怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "给定 D 与拖拉机质量 A 时，原式为 B = D × A ÷ (G × A − D)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-018",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-019",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。D 值计算出现负结果时的解释，原表关于D 值计算出现负结果时的解释怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "对应的 G×A 或 G×B 小于 D 时，算式得出负数。手册认为 D 值对该项计算条件充足，另须核对车辆允许牵引质量与拖拉机质量。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-019",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-020",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。已知 D 的挂车质量算例，原表关于已知 D 的挂车质量算例怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "算例采用 D = 55 kN（55,000 N）、拖拉机质量 7,000 kg，得到 28,163 kg。实际允许车辆质量需由车辆资料另行确认。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。算例只说明原件演算。实际牵引限值须核对车辆与装置的原厂要求。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-020",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC5-021",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。挂接计算须核对的车辆限值，原表关于挂接计算须核对的车辆限值怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "手册提醒同时核对允许牵引质量及拖拉机质量。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-OMTR111966-I0-SPEC5-021",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P150-117",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。TS1671 原图的英制螺栓等级与头型怎么区分，六角头和法兰头怎么查？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，图 TS1671 上方是紧固件头部标记示意。表格分别按 SAE Grade 1、2、5系列、8系列及六角头与法兰头查相应列，列对后按螺纹尺寸取值。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第131页，印刷第400-5页 KB-JD-2025R-OMTR153282-K5-P150-117",
+      "pass": true
+    }
+  ],
+  "configuration_corrections": {
+    "KB-JD-OMTR158922-P128-S09": {
+      "old_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。",
+      "new_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。"
+    },
+    "KB-JD-OMTR158922-P128-S10": {
+      "old_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。含三点悬挂。",
+      "new_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。含三点悬挂。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。"
+    },
+    "KB-JD-OMTR158922-P129-S13": {
+      "old_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。原表测量至防翻架顶部。",
+      "new_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。顶高按 R4 轮胎配置，测量至防翻架顶部。"
+    },
+    "KB-JD-OMTR158922-P129-S15": {
+      "old_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。限原表 Base tractor 行。",
+      "new_scope": "英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。基础拖拉机重量包含防翻架、三点悬挂、标准 R4 轮胎和全部油液。"
+    }
+  },
+  "corrected_agent_answers": [
+    {
+      "id": "KB-JD-OMTR158922-P128-S09",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。轴距是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，轴距在本册原表列 1593 mm (62.7 in)。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S09",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S10",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。带三点悬挂总长度是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册带三点悬挂总长度原印 2934 mm (115.95 in)。两种单位的数值换算不一致，实车尺寸以实测及原厂核对结果为准。含三点悬挂。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。含三点悬挂。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S10",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P129-S13",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。防翻架顶部距地高度是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，防翻架顶部距地高度在本册原表列 2426 mm (95.5 in)。顶高按 R4 轮胎配置，测量至防翻架顶部。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。顶高按 R4 轮胎配置，测量至防翻架顶部。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR158922-P129-S13",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P129-S15",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。基础拖拉机重量是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，基础拖拉机重量在本册原表列 1015 kg (2237 lb)。基础拖拉机重量包含防翻架、三点悬挂、标准 R4 轮胎和全部油液。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。基础拖拉机重量包含防翻架、三点悬挂、标准 R4 轮胎和全部油液。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR158922-P129-S15",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 90693,
+    "errors": 0,
+    "warnings": 1161,
+    "added_body_format_warnings": 2
+  }
+}

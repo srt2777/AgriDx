@@ -169,6 +169,40 @@ test('Deere G8 fastener lookup keeps a named figure distinct from the machine an
   assert.doesNotMatch((await ask(header + question.replace('TS1742', 'TS1671'))).sourceNote ?? '', /KB-JD-2025R-OMTR153282-K5-P151-124/);
 });
 
+test('Deere K5 and G8 identify five build-sequence positions and cite each original', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, content: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [model, manual, physical] of [['2025R', 'OMTR153282 K5', '153'], ['4066R', 'OMLVU34111 G8', '184']]) {
+    const header = `北美版随车手册 ${manual}。`;
+    const buildSequence = await ask(model, header + 'PIN 生产流水号是哪几位？');
+    assert.match(buildSequence.understanding, /第 13 位到第 17 位，共五个字符位/);
+    assert.match(buildSequence.sourceNote ?? '', new RegExp(`PDF物理第${physical}页，印刷第400A-1页.*KB-JD-2025R-OMTR153282-K5-P153-012`));
+    const serial = await ask(model, header + 'PIN 序列号段由哪些字段组成？');
+    assert.match(serial.understanding, /Model Year.*Operator Station.*Build Sequence.*图与文字的边界有差异/);
+  }
+  const reference = await ask('4066R', '北美版随车手册 OMLVU34111 G8。联系授权服务中心应该提供什么？');
+  assert.match(reference.sourceNote ?? '', /OMLVU34111 G8.*PDF物理第184页，印刷第400A-1页.*KB-JD-2025R-OMTR153282-K5-P153-015/);
+});
+
+test('Deere G8 maintenance cites discrepant printings and scopes front PTO schedules', async () => {
+  const machine = { brand: '约翰迪尔', model: '4066R', machineType: '拖拉机' };
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const header = '北美版随车手册 OMLVU34111 G8。';
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  const coolant = await ask('非延长冷却液周期的原表差异在原表的保养周期是多少？');
+  assert.match(coolant.understanding, /2000 小时或每年.*2000 小时或两年/);
+  assert.match(coolant.sourceNote ?? '', /PDF物理第109页，印刷第200-2页.*PDF物理第190页，印刷第500-4页/);
+  const pto = '前置动力输出箱油液和滤芯更换在原表的保养周期是多少？';
+  assert.match((await ask(pto)).sourceNote ?? '', /KB-JD-OMLVU34111-G8-P108-M21/);
+  assert.doesNotMatch((await ask('没有前置动力输出箱。' + pto)).sourceNote ?? '', /KB-JD-OMLVU34111-G8-P108-M21/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
@@ -637,6 +671,28 @@ test('PIN field and glossary questions keep the tractor serial', () => {
   const exportMachine = { ...machine, model: '3025E' };
   assert.equal(resolveScope(serialHeader + coverQuestion, exportMachine).machineSerial, 'NP000001');
   assert.equal(resolveScope(coverQuestion, exportMachine).machineSerial, undefined);
+  for (const fieldQuestion of ['PIN 的 WMC 表示什么？', 'PIN 型号年 Model Year 表示什么？', 'PIN 的 Serial Number 序列号段由哪些字段组成？']) {
+    assert.equal(resolveScope(serialHeader + fieldQuestion, exportMachine).machineSerial, 'NP000001');
+    assert.equal(resolveScope(fieldQuestion, exportMachine).machineSerial, undefined);
+  }
+  const ownershipQuestion = '过户记录表的整机序列号栏位和发动机号栏位是否分别登记？';
+  assert.equal(resolveScope(serialHeader + ownershipQuestion, exportMachine).machineSerial, 'NP000001');
+  assert.equal(resolveScope(ownershipQuestion, exportMachine).machineSerial, undefined);
+});
+
+test('the L7 diagnostic row honours both tractor serial endpoints', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (serial: string, code = 'ACU 000158.04') => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model: '7930', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: `欧洲版随车手册 OMAR232114 L7，整机序列号 ${serial}。报码 ${code} 的含义是什么？` }],
+  }))).diagnosticReply;
+  for (const valid of ['000001', '019999']) {
+    assert.match((await ask(valid)).sourceNote ?? '', /KB-JD-7630-L7-P421-001/);
+    assert.match((await ask(valid, 'ACU 000974.03')).sourceNote ?? '', /KB-JD-7630-L7-P421-004/);
+  }
+  for (const outside of ['000000', '020000']) {
+    assert.doesNotMatch((await ask(outside)).sourceNote ?? '', /KB-JD-7630-L7-P421/);
+  }
 });
 
 test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {
