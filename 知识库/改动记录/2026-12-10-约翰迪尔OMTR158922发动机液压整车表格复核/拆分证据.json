@@ -417,8 +417,6 @@
     "127": {
       "printed": "400-1",
       "native_text_sha256": "3f4ddcf14c49d55beb76c249a08f8aa7ffbbde0db618e333a0ec2ad9693a1f18",
-      "render_rgb_144dpi_sha256": "41aeb5b833aaf30928c5cbec5cfa19749b5d9fcc87c537dcda7a4394a1b19157",
-      "physical_page": 127,
       "new_fact_ids": [
         "KB-JD-OMTR158922-P127-S01",
         "KB-JD-OMTR158922-P127-S02",
@@ -470,13 +468,13 @@
         "KB-JD-OMTR111966-I0-SPEC1-044",
         "KB-JD-OMTR111966-I0-SPEC1-045"
       ],
-      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。"
+      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。",
+      "physical": 127,
+      "page_image_sha256": "41aeb5b833aaf30928c5cbec5cfa19749b5d9fcc87c537dcda7a4394a1b19157"
     },
     "128": {
       "printed": "400-2",
       "native_text_sha256": "c7d17b1a9b893f2b22cfe872faa070112a3785a10106c85ba9e80d42c9f83f86",
-      "render_rgb_144dpi_sha256": "83063a5920c5c88ba3c7c853fc363d163f0fa42bd6a8ec3817244d9cec6ecb12",
-      "physical_page": 128,
       "new_fact_ids": [
         "KB-JD-OMTR158922-P128-S07",
         "KB-JD-OMTR158922-P128-S08",
@@ -496,13 +494,13 @@
         "KB-JD-OMTR111966-I0-SPEC2-010",
         "KB-JD-OMTR111966-I0-SPEC2-011"
       ],
-      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。"
+      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。",
+      "physical": 128,
+      "page_image_sha256": "83063a5920c5c88ba3c7c853fc363d163f0fa42bd6a8ec3817244d9cec6ecb12"
     },
     "129": {
       "printed": "400-3",
       "native_text_sha256": "72a448ee09e5f534038f672b15ba27ee4fb0dacaf0578e811cef7dd9bfc7c8bf",
-      "render_rgb_144dpi_sha256": "79b400ef30b51e9e249f3d1386eb53192e10a823ba88c462263ab0e558673d24",
-      "physical_page": 129,
       "new_fact_ids": [
         "KB-JD-OMTR158922-P129-S13",
         "KB-JD-OMTR158922-P129-S14",
@@ -518,7 +516,9 @@
         "KB-JD-OMTR111966-I0-SPEC3-010",
         "KB-JD-OMTR111966-I0-SPEC3-011"
       ],
-      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。"
+      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。",
+      "physical": 129,
+      "page_image_sha256": "79b400ef30b51e9e249f3d1386eb53192e10a823ba88c462263ab0e558673d24"
     }
   },
   "automatic_review": "通过",
