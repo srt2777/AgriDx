@@ -1,0 +1,1704 @@
+{
+  "source_id": "SRC-JD-OMTR158922-27OCT2026-EXPORT",
+  "manual_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+  "resulting_formal": 90693,
+  "witnesses": [],
+  "page_counts": {},
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-001",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-002",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-003",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-005",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-006",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-008",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-009",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-010",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC2-011",
+      "locator": "PDF物理第128页，印刷第400-2页",
+      "physical_pages": [
+        128
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-004",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-005",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-006",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-007",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-008",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-009",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-010",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC3-011",
+      "locator": "PDF物理第129页，印刷第400-3页",
+      "physical_pages": [
+        129
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-001",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-003",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-004",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-006",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-008",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-009",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-010",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-011",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-012",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-013",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-014",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-015",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-016",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-018",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-019",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-020",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-021",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-022",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-023",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-024",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-025",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-026",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-027",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-028",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-029",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-030",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-031",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-032",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-033",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-034",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-035",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-036",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-037",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-038",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-039",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-040",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-041",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-042",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-043",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-044",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-SPEC1-045",
+      "locator": "PDF物理第127页，印刷第400-1页",
+      "physical_pages": [
+        127
+      ]
+    }
+  ],
+  "unique_evidence_pairs": 58,
+  "completed_pages": {
+    "127": {
+      "printed": "400-1",
+      "native_text_sha256": "3f4ddcf14c49d55beb76c249a08f8aa7ffbbde0db618e333a0ec2ad9693a1f18",
+      "render_rgb_144dpi_sha256": "41aeb5b833aaf30928c5cbec5cfa19749b5d9fcc87c537dcda7a4394a1b19157",
+      "physical_page": 127,
+      "new_fact_ids": [
+        "KB-JD-OMTR158922-P127-S01",
+        "KB-JD-OMTR158922-P127-S02",
+        "KB-JD-OMTR158922-P127-S03",
+        "KB-JD-OMTR158922-P127-S04",
+        "KB-JD-OMTR158922-P127-S05",
+        "KB-JD-OMTR158922-P127-S06"
+      ],
+      "reused_fact_ids": [
+        "KB-JD-OMTR111966-I0-SPEC1-001",
+        "KB-JD-OMTR111966-I0-SPEC1-003",
+        "KB-JD-OMTR111966-I0-SPEC1-004",
+        "KB-JD-OMTR111966-I0-SPEC1-006",
+        "KB-JD-OMTR111966-I0-SPEC1-008",
+        "KB-JD-OMTR111966-I0-SPEC1-009",
+        "KB-JD-OMTR111966-I0-SPEC1-010",
+        "KB-JD-OMTR111966-I0-SPEC1-011",
+        "KB-JD-OMTR111966-I0-SPEC1-012",
+        "KB-JD-OMTR111966-I0-SPEC1-013",
+        "KB-JD-OMTR111966-I0-SPEC1-014",
+        "KB-JD-OMTR111966-I0-SPEC1-015",
+        "KB-JD-OMTR111966-I0-SPEC1-016",
+        "KB-JD-OMTR111966-I0-SPEC1-018",
+        "KB-JD-OMTR111966-I0-SPEC1-019",
+        "KB-JD-OMTR111966-I0-SPEC1-020",
+        "KB-JD-OMTR111966-I0-SPEC1-021",
+        "KB-JD-OMTR111966-I0-SPEC1-022",
+        "KB-JD-OMTR111966-I0-SPEC1-023",
+        "KB-JD-OMTR111966-I0-SPEC1-024",
+        "KB-JD-OMTR111966-I0-SPEC1-025",
+        "KB-JD-OMTR111966-I0-SPEC1-026",
+        "KB-JD-OMTR111966-I0-SPEC1-027",
+        "KB-JD-OMTR111966-I0-SPEC1-028",
+        "KB-JD-OMTR111966-I0-SPEC1-029",
+        "KB-JD-OMTR111966-I0-SPEC1-030",
+        "KB-JD-OMTR111966-I0-SPEC1-031",
+        "KB-JD-OMTR111966-I0-SPEC1-032",
+        "KB-JD-OMTR111966-I0-SPEC1-033",
+        "KB-JD-OMTR111966-I0-SPEC1-034",
+        "KB-JD-OMTR111966-I0-SPEC1-035",
+        "KB-JD-OMTR111966-I0-SPEC1-036",
+        "KB-JD-OMTR111966-I0-SPEC1-037",
+        "KB-JD-OMTR111966-I0-SPEC1-038",
+        "KB-JD-OMTR111966-I0-SPEC1-039",
+        "KB-JD-OMTR111966-I0-SPEC1-040",
+        "KB-JD-OMTR111966-I0-SPEC1-041",
+        "KB-JD-OMTR111966-I0-SPEC1-042",
+        "KB-JD-OMTR111966-I0-SPEC1-043",
+        "KB-JD-OMTR111966-I0-SPEC1-044",
+        "KB-JD-OMTR111966-I0-SPEC1-045"
+      ],
+      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。"
+    },
+    "128": {
+      "printed": "400-2",
+      "native_text_sha256": "c7d17b1a9b893f2b22cfe872faa070112a3785a10106c85ba9e80d42c9f83f86",
+      "render_rgb_144dpi_sha256": "83063a5920c5c88ba3c7c853fc363d163f0fa42bd6a8ec3817244d9cec6ecb12",
+      "physical_page": 128,
+      "new_fact_ids": [
+        "KB-JD-OMTR158922-P128-S07",
+        "KB-JD-OMTR158922-P128-S08",
+        "KB-JD-OMTR158922-P128-S09",
+        "KB-JD-OMTR158922-P128-S10",
+        "KB-JD-OMTR158922-P128-S11",
+        "KB-JD-OMTR158922-P128-S12"
+      ],
+      "reused_fact_ids": [
+        "KB-JD-OMTR111966-I0-SPEC2-001",
+        "KB-JD-OMTR111966-I0-SPEC2-002",
+        "KB-JD-OMTR111966-I0-SPEC2-003",
+        "KB-JD-OMTR111966-I0-SPEC2-005",
+        "KB-JD-OMTR111966-I0-SPEC2-006",
+        "KB-JD-OMTR111966-I0-SPEC2-008",
+        "KB-JD-OMTR111966-I0-SPEC2-009",
+        "KB-JD-OMTR111966-I0-SPEC2-010",
+        "KB-JD-OMTR111966-I0-SPEC2-011"
+      ],
+      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。"
+    },
+    "129": {
+      "printed": "400-3",
+      "native_text_sha256": "72a448ee09e5f534038f672b15ba27ee4fb0dacaf0578e811cef7dd9bfc7c8bf",
+      "render_rgb_144dpi_sha256": "79b400ef30b51e9e249f3d1386eb53192e10a823ba88c462263ab0e558673d24",
+      "physical_page": 129,
+      "new_fact_ids": [
+        "KB-JD-OMTR158922-P129-S13",
+        "KB-JD-OMTR158922-P129-S14",
+        "KB-JD-OMTR158922-P129-S15"
+      ],
+      "reused_fact_ids": [
+        "KB-JD-OMTR111966-I0-SPEC3-004",
+        "KB-JD-OMTR111966-I0-SPEC3-005",
+        "KB-JD-OMTR111966-I0-SPEC3-006",
+        "KB-JD-OMTR111966-I0-SPEC3-007",
+        "KB-JD-OMTR111966-I0-SPEC3-008",
+        "KB-JD-OMTR111966-I0-SPEC3-009",
+        "KB-JD-OMTR111966-I0-SPEC3-010",
+        "KB-JD-OMTR111966-I0-SPEC3-011"
+      ],
+      "coverage": "对照本册逐行目视复核表格和说明。差异性质、采用的单位精度和配装条件保留在相应事实中。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 0,
+  "newly_split_pages": 3,
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-001",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。整车电气系统标称电压，原表关于电气系统、标称电压、整车电压怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "电气系统的标称电压为 12 V。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-002",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。蓄电池冷启动电流额定值，原表关于蓄电池、冷启动电流、冷起动电流、CCA怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "蓄电池的额定冷启动电流为 500 CCA，测试温度为 −18 °C（0 °F）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-003",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。交流发电机额定电流，原表关于交流发电机、额定电流怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "交流发电机的额定电流为 55 A。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-005",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。冷却系统容量，原表关于冷却系统、冷却液容量、防冻液用量怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的冷却系统容量为 4.9 L（5.2 qt）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-006",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。冷却系统容量，原表关于冷却系统、冷却液容量、防冻液用量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的冷却系统容量为 5.2 L（5.5 qt）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-008",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。传动与液压系统合计容量，原表关于传动与液压系统、合计容量、变速箱液压油、液压油容量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "传动系统与液压系统的合计容量为 20.8 L（5.5 gal）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-009",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。前桥油液容量，原表关于前桥油液、前桥油容量、前桥多少升怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "前桥油液容量为 3.8 L（4.0 qt）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-010",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。R4 后胎在 2500 rpm 时的低挡前进和倒车速度，原表关于低挡前进和倒车速度、低速范围、低挡速度、行驶地速怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "标准 15.00-19.5 4PR R4 后胎、发动机 2500 rpm 的条件下，低挡前进与倒车标示速度均为 9.7 km/h（6.0 mph）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC2-011",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。R4 后胎在 2500 rpm 时的高挡前进和倒车速度，原表关于高挡前进和倒车速度、高速范围、高挡速度、行驶地速怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "标准 15.00-19.5 4PR R4 后胎、发动机 2500 rpm 的条件下，高挡前进与倒车标示速度均为 20.8 km/h（12.9 mph）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR111966-I0-SPEC2-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-004",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。带前装载机的整机质量，原表关于带前装载机、整机质量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "配置 ROPS、三点悬挂、标准 R4 轮胎、全部工作液及装载机的机器质量为 1,348 kg（2,972 lb）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-005",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。三点悬挂接口类别，原表关于三点悬挂、类别怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "三点悬挂接口是 Category 1（第 1 类）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-006",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。下连杆后方 61 cm 处的三点悬挂举升能力，原表关于三点悬挂举升能力、下连杆后方、提升能力、额定举升怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "在下连杆后方 61 cm（24 in）的规定测点，三点悬挂的表列举升能力为 615 kg（1,356 lb）。此数值绑定测点。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-007",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。无制动挂接设备的手册牵引质量，原表关于无制动、牵引质量怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册牵引杆规格表列无制动挂接设备的牵引质量为 1,300 kg。实际使用须同时核对车辆铭牌、拖挂配置及当地规定。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-008",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。独立制动挂接设备的手册牵引质量，原表关于独立制动、牵引质量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册牵引杆规格表列独立制动挂接设备的牵引质量为 1,350 kg。实际使用须同时核对车辆铭牌、拖挂配置及当地规定。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-009",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。惯性制动挂接设备的手册牵引质量，原表关于惯性制动、牵引质量怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "本册牵引杆规格表列惯性制动挂接设备的牵引质量为 2,000 kg。实际使用须同时核对车辆铭牌、拖挂配置及当地规定。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-010",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。辅助制动牵引质量一栏未填写，原表关于辅助制动、牵引质量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "辅助制动（Assisted braked）一栏只印有横线，手册未给出牵引质量。应查该配置的原厂额定资料。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC3-011",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。牵引杆最大垂直载荷表格单位矛盾，原表关于最大垂直载荷、牵引杆、单位怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "牵引杆最大垂直载荷的表头标 daN，数据格却印 400 kg，原件单位不一致。使用前需向厂商核实，经确认的额定值才可用于选配或加载。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR111966-I0-SPEC3-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-001",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机制造商，原表关于发动机制造商、哪家怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "发动机由 洋马（Yanmar） 制造。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-003",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机型号，原表关于发动机型号、什么怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机型号为 3TNV84T-BXJT4。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-004",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机燃料类别，原表关于发动机燃料、什么怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "发动机类型为 柴油发动机。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-006",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机总功率，原表关于发动机总功率、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机的总功率为 27.7 kW (37.1 hp)，功率按 SAE J1995 标定。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-008",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。厂家估算动力输出轴功率，原表关于动力输出轴功率、厂家估算怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的手册给出的厂家估算动力输出轴（PTO）功率为 22.0 kW (29.5 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-009",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机低怠速，原表关于低怠速、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机的低怠速为 1200 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-010",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机低怠速，原表关于低怠速、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机的低怠速为 950 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-011",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机额定转速，原表关于额定转速、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机额定转速为 2400 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-012",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机额定转速，原表关于额定转速、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机额定转速为 2600 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-013",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机高怠速，原表关于高怠速、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机的高怠速为 2550 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-014",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机高怠速，原表关于高怠速、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机的高怠速为 2810 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-015",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机工作转速范围，原表关于工作转速范围、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的手册列出的发动机工作转速范围为 1200–2550 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-016",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机工作转速范围，原表关于工作转速范围、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的手册列出的发动机工作转速范围为 950–2810 rpm。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-018",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。额定转速时的发动机扭矩，原表关于额定转速、发动机扭矩怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的额定转速发动机扭矩原印 102 N·m（75 lb·ft）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-018",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-019",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。手册 Maximum Torque @ Rated Speed 行的扭矩，原表关于最大扭矩、额定转速怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的额定转速时最大扭矩原印 88 N·m（65 lb·ft）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-019",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-020",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。手册 Maximum Torque @ Rated Speed 行的扭矩，原表关于最大扭矩、额定转速怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的额定转速时最大扭矩原印 120 N·m（89 lb·ft）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-020",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-021",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机排量，原表关于发动机排量、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机排量为 1.6 L (100.2 in³)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-021",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-022",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机排量，原表关于发动机排量、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机排量为 1.5 L (91.3 in³)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-022",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-023",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机气缸数，原表关于气缸数、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "发动机有 3 个气缸。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-023",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-024",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机缸径与行程，原表关于缸径、行程怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机缸径 × 活塞行程为 88 × 90 mm (3.46 × 3.54 in)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-024",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-025",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机缸径与行程，原表关于缸径、行程怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3038E 的发动机缸径 × 活塞行程为 84 × 90 mm (3.30 × 3.54 in)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-025",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-026",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机压缩比，原表关于压缩比、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机压缩比原表列为 19.1:1。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-026",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-027",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机冷却系统装置，原表关于发动机冷却系统、用什么怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "发动机规格表列出的冷却系统装置为 水泵（Water Pump）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-027",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-028",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机机油滤清器结构，原表关于机油滤清器、什么结构怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "发动机机油滤清器为 单滤芯式（Single Element）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-028",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-029",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机空气滤清器结构，原表关于空气滤清器、什么结构怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "发动机空气滤清器为 带安全滤芯的干式结构。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-029",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-030",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机辅助起动装置，原表关于辅助起动、什么怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "3025E 的发动机辅助起动装置为预热塞（Glow Plug）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-030",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-031",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。传动型式，原表关于传动型式、什么怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "传动型式为静液压传动和四轮驱动。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-031",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-032",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。变速箱速度范围挡数，原表关于变速箱、速度范围、几怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "变速箱有 2 个速度范围挡。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-032",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-033",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。机械前轮驱动是否为标配，原表关于机械前轮驱动、标配怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "传动规格表列机械前轮驱动为标配。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-033",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-034",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。终传动齿轮型式，原表关于终传动、齿轮怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "终传动采用直齿轮（Spur Gear）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-034",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-035",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。后桥持续承载质量，原表关于后桥、持续承载怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "手册把后桥持续承载质量列为 1,200 kg（2,640 lb）。该行描述后桥，整车和挂接限制另见对应的规格。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-035",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-036",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。前桥持续承载原表双单位待核对，原表关于前桥、持续承载、双单位怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "前桥持续承载一行并列 880 kg 和 1760 lb，两值的单位换算不一致。需向厂商核实额定值后再用于载荷判断。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-036",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-037",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。液压泵型式，原表关于液压泵、什么型式怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "液压系统规格表的 Pump Type（泵型）列为串联齿轮泵（Tandem Gear）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-037",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-038",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。静液压传动泵型式，原表关于静液压传动泵、什么型式怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "静液压传动泵的型式为 PV 轴向柱塞泵。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-038",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-039",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。农具与转向泵型式，原表关于农具、转向泵、什么型式怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "农具与转向泵为双联齿轮泵（Dual Gear）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-039",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-040",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。液压系统规格表工作压力，原表关于液压系统、工作压力怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原厂规格表的 Working Pressure 一行为 17,238 kPa（2,500 psi）。这是手册规格，请按相应部件的维修资料核对实车。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-040",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-041",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。液压系统规格表补油压力，原表关于补油压力、多少怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原厂规格表的 Charge Pressure（补油压力）为 800 kPa（116 psi）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-041",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-042",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。液压回路规格表压力，原表关于回路压力、多少怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "原厂规格表的 Loop Pressure（回路压力）为 34.5 MPa（5,000 psi）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-042",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-043",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。最高转速下的农具液压流量，原表关于农具液压流量、最高转速怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "最高转速时，农具液压流量为 20.2 L/min（5.3 gpm）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-043",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-044",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。最高转速下的转向液压流量，原表关于转向液压流量、最高转速怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "最高转速时，转向液压流量为 15 L/min（4 gpm）。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-044",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-SPEC1-045",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。液压泵合计流量，原表关于液压泵、合计流量怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "液压泵的合计流量为 35.2 L/min（9.3 gpm）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 适用于 3025E、3038E 英文出口版 OMTR158922 27OCT2026，封面整机序列号从 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR111966-I0-SPEC1-045",
+      "pass": true
+    }
+  ],
+  "previous_changed_facts_regression": [
+    {
+      "id": "KB-JD-OMTR158922-P127-S01",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机型号是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，3025E 发动机型号在本册原表列 3TNV88F-EPJT3。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR158922-P127-S01",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P127-S02",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机总功率是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，3025E 发动机总功率在本册原表列 17.8 kW (23.9 hp)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR158922-P127-S02",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P127-S03",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。厂家估算的 PTO 功率是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，3025E 厂家估算的 PTO 功率在本册原表列 14.2 kW (19.0 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR158922-P127-S03",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P127-S04",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机额定转速下扭矩是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，3025E 发动机额定转速下扭矩在本册原表列 71 N·m (52 lb·ft)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR158922-P127-S04",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P127-S05",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机压缩比是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，3038E 发动机压缩比在本册原表列 19.0:1。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3038E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR158922-P127-S05",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P127-S06",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。发动机辅助起动方式是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，3038E 列的发动机辅助起动装置写 Air Heater，即空气加热装置。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3038E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第127页，印刷第400-1页 KB-JD-OMTR158922-P127-S06",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S07",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。含滤芯的发动机曲轴箱容量是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，含滤芯的发动机曲轴箱容量在本册原表列 4.5 L (4.7 qt)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S07",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S08",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。燃油箱容量是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，燃油箱容量在本册原表列 26.6 L (7.0 gal)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S08",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S09",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。轴距是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，轴距在本册原表列 1593 mm (62.7 in)。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S09",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S10",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。带三点悬挂总长度是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册带三点悬挂总长度原印 2934 mm (115.95 in)。两种单位的数值换算不一致，实车尺寸以实测及原厂核对结果为准。含三点悬挂。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。含三点悬挂。尺寸表使用标准 15.00-19.5 4PR R4 后胎和 25×8.50-14 4PR R4 前胎。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S10",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S11",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。较大 R4 轮胎最大后轮距时总宽是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，较大 R4 轮胎最大后轮距时总宽在本册原表列 1575 mm (62 in)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。限较大 R4 轮胎与最大后轮距。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S11",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P128-S12",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。标准 R1 轮胎最小后轮距时总宽是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，标准 R1 轮胎最小后轮距时总宽在本册原表列 1432 mm (56.3 in)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。限标准 R1 轮胎与最小后轮距。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第128页，印刷第400-2页 KB-JD-OMTR158922-P128-S12",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P129-S13",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。防翻架顶部距地高度是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，防翻架顶部距地高度在本册原表列 2426 mm (95.5 in)。顶高按 R4 轮胎配置，测量至防翻架顶部。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。顶高按 R4 轮胎配置，测量至防翻架顶部。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR158922-P129-S13",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P129-S14",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。R4 轮胎条件下前桥离地间隙是多少或是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，R4 轮胎条件下前桥离地间隙在本册原表列 333 mm (13.1 in)。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。限原表 R4 轮胎条件。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR158922-P129-S14",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P129-S15",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。基础拖拉机重量是多少或是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，基础拖拉机重量在本册原表列 1015 kg (2237 lb)。基础拖拉机重量包含防翻架、三点悬挂、标准 R4 轮胎和全部油液。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 英文出口 OMTR158922 27OCT2026，适用 3025E/3038E，封面序列号 V000001 起。基础拖拉机重量包含防翻架、三点悬挂、标准 R4 轮胎和全部油液。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第129页，印刷第400-3页 KB-JD-OMTR158922-P129-S15",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 90693,
+    "errors": 0,
+    "warnings": 1161
+  }
+}

@@ -3556,6 +3556,13 @@
       "base": "4.1.361",
       "version": "4.1.362",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-engine-hydraulic-specs-20261210",
+      "kind": "knowledge",
+      "base": "4.1.362",
+      "version": "4.1.363",
+      "date": "2026-12-10"
     }
   ]
 }
