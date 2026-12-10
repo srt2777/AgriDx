@@ -152,6 +152,23 @@ test('Deere G8 specification citations retain transmission, hitch and market sco
   }
 });
 
+test('Deere G8 fastener lookup keeps a named figure distinct from the machine and other drawings', async () => {
+  const machine = { brand: '约翰迪尔', model: '4066R', machineType: '拖拉机' };
+  const header = '北美版随车手册 OMLVU34111 G8。';
+  const question = '公制 TS1742 图的性能等级 10.9 识别标记是什么？';
+  assert.equal(resolveScope(header + question, machine).identityConflict, false);
+  assert.equal(resolveScope(header + '另一台机型是 TS1742。', machine).identityConflict, true);
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const reply = await ask(header + question);
+  assert.match(reply.understanding, /TS1742.*10\.9/);
+  assert.match(reply.sourceNote ?? '', /PDF物理第182页，印刷第400-7页.*KB-JD-2025R-OMTR153282-K5-P151-124/);
+  assert.doesNotMatch((await ask(header + question.replace('TS1742', 'TS1671'))).sourceNote ?? '', /KB-JD-2025R-OMTR153282-K5-P151-124/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
