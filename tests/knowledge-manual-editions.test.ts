@@ -671,6 +671,10 @@ test('PIN field and glossary questions keep the tractor serial', () => {
   const exportMachine = { ...machine, model: '3025E' };
   assert.equal(resolveScope(serialHeader + coverQuestion, exportMachine).machineSerial, 'NP000001');
   assert.equal(resolveScope(coverQuestion, exportMachine).machineSerial, undefined);
+  for (const fieldQuestion of ['PIN 的 WMC 表示什么？', 'PIN 型号年 Model Year 表示什么？', 'PIN 的 Serial Number 序列号段由哪些字段组成？']) {
+    assert.equal(resolveScope(serialHeader + fieldQuestion, exportMachine).machineSerial, 'NP000001');
+    assert.equal(resolveScope(fieldQuestion, exportMachine).machineSerial, undefined);
+  }
 });
 
 test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {

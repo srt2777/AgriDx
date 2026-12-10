@@ -1,0 +1,662 @@
+{
+  "source_id": "SRC-JD-OMTR158922-27OCT2026-EXPORT",
+  "manual_sha256": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538",
+  "resulting_formal": 90701,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-OMTR158922-P134-01",
+      "page": 134,
+      "printed": "400A-1",
+      "source_value": "represents number of years manufactured",
+      "topic": "Model Year"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P134-02",
+      "page": 134,
+      "printed": "400A-1",
+      "source_value": "LVP11381—UN—14MAY21",
+      "topic": "发动机序列号图 B"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P135-01",
+      "page": 135,
+      "printed": "400B-1",
+      "source_value": "http://www.deere.com/en_US/services_and_support/warranty/warranty.page",
+      "topic": "美国保修网页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P135-02",
+      "page": 135,
+      "printed": "400B-1",
+      "source_value": "http://dealerlocator.deere.com/servlet/country=US",
+      "topic": "美国经销商定位入口"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P135-03",
+      "page": 135,
+      "printed": "400B-1",
+      "source_value": "http://www.deere.ca/en_CA/services_and_support/service_plans_warranties/service_plans_warranties.page",
+      "topic": "加拿大英语保修网页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P135-04",
+      "page": 135,
+      "printed": "400B-1",
+      "source_value": "http://fr.deere.ca/en_CA/services_and_support/service_plans_warranties/service_plans_warranties.page",
+      "topic": "加拿大法语保修网页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P135-05",
+      "page": 135,
+      "printed": "400B-1",
+      "source_value": "http://dealerlocator.deere.com/servlet/country=CA",
+      "topic": "加拿大经销商定位入口"
+    },
+    {
+      "entry_id": "KB-JD-OMTR158922-P135-06",
+      "page": 135,
+      "printed": "400B-1",
+      "source_value": "1-800-537-8233",
+      "topic": "美国和加拿大保修页的原印免费电话"
+    }
+  ],
+  "page_counts": {
+    "134": 2,
+    "135": 6
+  },
+  "completed_pages": {
+    "134": {
+      "physical": 134,
+      "printed": "400A-1",
+      "page_image_sha256": "96dff1549f153d1b439574a7f71fafdf5a3cdb067578a227c3bccf02be6fcb52",
+      "native_text_sha256": "65fa647a423aaaacd6f5018d66afca636f72707b0e60965acda5686b18f52e22",
+      "coverage": "逐项复核原文、栏目结构、配图标号、适用范围和出处。"
+    },
+    "135": {
+      "physical": 135,
+      "printed": "400B-1",
+      "page_image_sha256": "b457777ca91040428df5a3f9250e571cb0978f5469160d0b7639a840fd20c48a",
+      "native_text_sha256": "2ff85dcf7d865a094fa1947bc88bd6a3a107d9098260b075e9111372f6656a72",
+      "coverage": "逐项复核原文、栏目结构、配图标号、适用范围和出处。"
+    }
+  },
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-001",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-002",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-003",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-004",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-005",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-006",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-007",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-008",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-010",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-011",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-012",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-013",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-014",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-016",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMTR111966-I0-P134-017",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P154-001",
+      "locator": "PDF物理第135页，印刷第400B-1页",
+      "physical_pages": [
+        135
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P154-003",
+      "locator": "PDF物理第135页，印刷第400B-1页",
+      "physical_pages": [
+        135
+      ]
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P154-004",
+      "locator": "PDF物理第135页，印刷第400B-1页",
+      "physical_pages": [
+        135
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P184-I01",
+      "locator": "PDF物理第134页，印刷第400A-1页",
+      "physical_pages": [
+        134
+      ]
+    }
+  ],
+  "unique_evidence_pairs": 19,
+  "automatic_review": "通过",
+  "independently_queryable": 8,
+  "newly_split_pages": 2,
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-001",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN定义、定义在识别登记表里的含义是什么，原页索引在哪一页？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册写明每台机器有各自唯一的产品识别号（PIN）。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-002",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 WMC 字段含义是什么，手册哪一页可以查看？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，WMC 是 World Manufacturing Code，指厂家使用的世界制造商代码。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-003",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Build Factory 字段含义是什么，手册哪一页可以查看？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Build Factory 表示制造地点。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-004",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Machine Series 字段含义是什么，手册哪一页可以查看？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Machine Series 表示拖拉机系列。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-005",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Engine Hp 字段含义是什么，手册哪一页可以查看？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Engine Hp 表示发动机的近似马力；这一编码不代替规格页上的额定功率。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-006",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Machine Family 字段含义是什么，手册哪一页可以查看？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Machine Family 表示整机总体配置。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-007",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Check Letter 字段含义是什么，手册哪一页可以查看？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Check Letter 按 PIN 中其他字符的值及其位置计算。本段未给出完整算法。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-008",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Calendar Year 字段含义是什么，手册哪一页可以查看？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Calendar Year 表示制造的日历年。原文举例 2010 和 2041 均用 A，2031 用 1；只凭 A 无法唯一判断年份。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-010",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Operator Station 字段含义是什么，手册哪一页可以查看？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Operator Station 识别驾驶室或开放式驾驶位的样式。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-011",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Build Sequence 字段含义是什么，手册哪一页可以查看？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，Build Sequence 表示从系列至驾驶位字段相同的机器的连续生产序号。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-012",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Model Number 字段含义是什么，手册哪一页可以查看？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，型号段由系列、近似马力和机型家族组成。图内用 3046R 演示字段排列；适用机型来自本册封面。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-013",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 的 Serial Number 字段含义是什么，手册哪一页可以查看？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，序列号段由型号年、驾驶位标识、生产顺序组成。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-014",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。LV29161 整机识别铭牌图 A 的位置在哪一页，图中指在哪里？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，记录整机产品识别号时核对图 LV29161 的 A，铭牌位于图示机罩下侧前轮上方区域。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-016",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。授权服务中心、需要提供在识别登记表里的含义是什么，原页索引在哪一页？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册要求向授权服务中心咨询保养时，始终提供产品型号和识别号。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR111966-I0-P134-017",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。识别登记表、购机日期在识别登记表里的含义是什么，原页索引在哪一页？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，识别号记录页为购机日期、经销商名称、经销商联系电话保留独立空栏。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR111966-I0-P134-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P154-001",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。新机保修、去哪查，保修原表怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册记载约翰迪尔新产品提供标准保修。在美国或加拿大购买的产品，可向当地经销商索取保证书或核对条款。实际适用条款以购买地、产品和原厂保证书为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-2025R-OMTR153282-K5-P154-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P154-003",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。美加以外、整机保修，保修原表怎么写？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册将美国和加拿大以外购买的产品指向当地约翰迪尔经销商查询保修。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-2025R-OMTR153282-K5-P154-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P154-004",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。排放保证、法律，保修原表怎么写？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册记载排放相关保证列入操作手册，按适用法律或法规的要求执行。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-2025R-OMTR153282-K5-P154-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P134-01",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 型号年 Model Year 表示什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本版称 Model Year 表示制造年数，Calendar Year 则是制造日历年。图中两个字段分开标列。此定义仅用于解读本册原文。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR158922-P134-01",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P134-02",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。LVP11381 发动机序列号图 B 的位置在哪，图中指的是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，图 LVP11381 的 B 指向机罩内图示发动机编号区域。此页发动机序列号有独立字段 A 为整机产品识别号。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMTR158922-P134-02",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P135-01",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。保修原表的美国保修、官网是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册保修页在美国栏目原印网址为 http://www.deere.com/en_US/services_and_support/warranty/warranty.page。现行入口或服务条款以厂商当期公告为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。限原页美国购买地区栏目。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-OMTR158922-P135-01",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P135-02",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。保修原表的美国经销商定位、网址是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册保修页在美国栏目原印网址为 http://dealerlocator.deere.com/servlet/country=US。现行入口或服务条款以厂商当期公告为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。限原页美国购买地区栏目。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-OMTR158922-P135-02",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P135-03",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。保修原表的加拿大保修、英语、官网是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册保修页在加拿大栏目原印网址为 http://www.deere.ca/en_CA/services_and_support/service_plans_warranties/service_plans_warranties.page。现行入口或服务条款以厂商当期公告为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。限原页加拿大购买地区栏目。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-OMTR158922-P135-03",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P135-04",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。保修原表的加拿大保修、法语、官网是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册保修页在加拿大栏目原印网址为 http://fr.deere.ca/en_CA/services_and_support/service_plans_warranties/service_plans_warranties.page。现行入口或服务条款以厂商当期公告为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。限原页加拿大购买地区栏目。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-OMTR158922-P135-04",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P135-05",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。保修原表的加拿大经销商定位、网址是什么？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册保修页在加拿大栏目原印网址为 http://dealerlocator.deere.com/servlet/country=CA。现行入口或服务条款以厂商当期公告为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。限原页加拿大购买地区栏目。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-OMTR158922-P135-05",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMTR158922-P135-06",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。保修原表的北美保修、原印电话是什么？",
+      "model": "3038E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册保修页在美国和加拿大栏目原印免费电话为 1-800-537-8233。现行入口或服务条款以厂商当期公告为准。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。限原页美国和加拿大购买地区栏目。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第135页，印刷第400B-1页 KB-JD-OMTR158922-P135-06",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P184-I01",
+      "query": "英文出口版随车手册 OMTR158922 27OCT2026，整机序列号 V000001。PIN 字段示意图有多少位？",
+      "model": "3025E",
+      "modelMatches": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "wrongSerial": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "actual": "这本手册的图表记载，本册 PIN 字段图从 WMC 到生产顺序共绘出 17 个字符位。图中包含示意字符，实车编号按铭牌。",
+      "note": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限 3025E、3038E 英文出口版 OMTR158922 27OCT2026 原厂操作手册。封面整机序列号 V000001 起。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第134页，印刷第400A-1页 KB-JD-OMLVU34111-G8-P184-I01",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 90701,
+    "errors": 0,
+    "warnings": 1267
+  },
+  "serial_lookup_regression": "PIN 字段和术语问法保留明确给出的真机序列号。非法或无序列号的请求仍通过原有适用性约束。"
+}

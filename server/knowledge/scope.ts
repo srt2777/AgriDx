@@ -750,6 +750,8 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
     // Questions about the field or the abbreviation can accompany an actual machine ID.
     const suffix = text.slice(label.index + label[0].length);
     if (/^PIN$/i.test(label[0]) && /^[ \t]*[)）]?[ \t]*的?[ \t]*(?:手册[ \t]*)?(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义|缩略语|缩写|术语|全称|定义|是什么意思|代表什么)/.test(suffix)) return false;
+    if (/^PIN$/i.test(label[0]) &&
+      /^[ \t]*(?:的[ \t]*)?(?:WMC\b|Build Factory\b|Machine Series\b|Engine Hp\b|Machine Family\b|Check Letter\b|Calendar Year\b|Model (?:Year|Number)\b|Operator Station\b|Build Sequence\b|Serial Number\b|校验字母|制造日历年|型号年|型号码段|序列号段|(?:制造工厂|机器系列|拖拉机系列|发动机马力|机型家族|驾驶位|生产顺序)(?:字段|代码))[^。！？?]{0,24}(?:什么|哪些|如何|怎么|含义|哪一页)/i.test(suffix)) return false;
     const preceding = text.slice(0, label.index);
     if (/^pin$/i.test(label[0]) && /\b(?:lock(?:ing)?|cotter|pivot|drawbar)[ \t]+$/i.test(preceding) &&
         !/^[ \t]*(?:[:：=#]|[A-Z0-9]{17}\b)/i.test(suffix)) return false;
