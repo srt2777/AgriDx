@@ -3528,6 +3528,13 @@
       "base": "4.1.357",
       "version": "4.1.358",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-service-intervals-20261210",
+      "kind": "knowledge",
+      "base": "4.1.358",
+      "version": "4.1.359",
+      "date": "2026-12-10"
     }
   ]
 }

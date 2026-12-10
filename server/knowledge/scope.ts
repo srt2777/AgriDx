@@ -941,7 +941,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     /\bX\d{3}[A-Z]\b|\b\d{4}、\s*\d{4}\b/.test(configurationText);
   const frontLoader = (loader.test(configurationText) || loaderConnector) && !absentLoader.test(configurationText) &&
     !/(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|带|装|挂)?(?:该|任何)?装载机|后(?:置|部)?装载机|后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
-  const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出轴|\s*PTO)|\bfront[ -]PTO\b/i);
+  const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出(?:轴|箱)|\s*PTO)|\bfront[ -]PTO\b/i);
   const frontAxleSuspension = equipmentMentioned(configurationText,
     /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
   const frontHitch = equipmentMentioned(configurationText, /前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);

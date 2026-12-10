@@ -187,6 +187,22 @@ test('Deere K5 and G8 identify five build-sequence positions and cite each origi
   assert.match(reference.sourceNote ?? '', /OMLVU34111 G8.*PDF物理第184页，印刷第400A-1页.*KB-JD-2025R-OMTR153282-K5-P153-015/);
 });
 
+test('Deere G8 maintenance cites discrepant printings and scopes front PTO schedules', async () => {
+  const machine = { brand: '约翰迪尔', model: '4066R', machineType: '拖拉机' };
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const header = '北美版随车手册 OMLVU34111 G8。';
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  const coolant = await ask('非延长冷却液周期的原表差异在原表的保养周期是多少？');
+  assert.match(coolant.understanding, /2000 小时或每年.*2000 小时或两年/);
+  assert.match(coolant.sourceNote ?? '', /PDF物理第109页，印刷第200-2页.*PDF物理第190页，印刷第500-4页/);
+  const pto = '前置动力输出箱油液和滤芯更换在原表的保养周期是多少？';
+  assert.match((await ask(pto)).sourceNote ?? '', /KB-JD-OMLVU34111-G8-P108-M21/);
+  assert.doesNotMatch((await ask('没有前置动力输出箱。' + pto)).sourceNote ?? '', /KB-JD-OMLVU34111-G8-P108-M21/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
