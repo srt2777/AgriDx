@@ -675,6 +675,9 @@ test('PIN field and glossary questions keep the tractor serial', () => {
     assert.equal(resolveScope(serialHeader + fieldQuestion, exportMachine).machineSerial, 'NP000001');
     assert.equal(resolveScope(fieldQuestion, exportMachine).machineSerial, undefined);
   }
+  const ownershipQuestion = '过户记录表的整机序列号栏位和发动机号栏位是否分别登记？';
+  assert.equal(resolveScope(serialHeader + ownershipQuestion, exportMachine).machineSerial, 'NP000001');
+  assert.equal(resolveScope(ownershipQuestion, exportMachine).machineSerial, undefined);
 });
 
 test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {

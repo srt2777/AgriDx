@@ -749,6 +749,7 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
   const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
     // Questions about the field or the abbreviation can accompany an actual machine ID.
     const suffix = text.slice(label.index + label[0].length);
+    if (/^[ \t]*的?[ \t]*(?:填写栏|栏位|字段)[^。！？?]{0,24}(?:什么|哪些|是否|如何|怎么|含义|哪一页)/.test(suffix)) return false;
     if (/^PIN$/i.test(label[0]) && /^[ \t]*[)）]?[ \t]*的?[ \t]*(?:手册[ \t]*)?(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义|缩略语|缩写|术语|全称|定义|是什么意思|代表什么)/.test(suffix)) return false;
     if (/^PIN$/i.test(label[0]) &&
       /^[ \t]*(?:的[ \t]*)?(?:WMC\b|Build Factory\b|Machine Series\b|Engine Hp\b|Machine Family\b|Check Letter\b|Calendar Year\b|Model (?:Year|Number)\b|Operator Station\b|Build Sequence\b|Serial Number\b|校验字母|制造日历年|型号年|型号码段|序列号段|(?:制造工厂|机器系列|拖拉机系列|发动机马力|机型家族|驾驶位|生产顺序)(?:字段|代码))[^。！？?]{0,24}(?:什么|哪些|如何|怎么|含义|哪一页)/i.test(suffix)) return false;

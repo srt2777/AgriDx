@@ -3577,6 +3577,13 @@
       "base": "4.1.364",
       "version": "4.1.365",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-service-records-20261210",
+      "kind": "knowledge",
+      "base": "4.1.365",
+      "version": "4.1.366",
+      "date": "2026-12-10"
     }
   ]
 }
