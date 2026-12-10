@@ -3451,6 +3451,13 @@
       "base": "4.1.346",
       "version": "4.1.347",
       "date": "2026-12-09"
+    },
+    {
+      "id": "deere-6r-autoquad-small-refinement-20261210",
+      "kind": "knowledge",
+      "base": "4.1.347",
+      "version": "4.1.348",
+      "date": "2026-12-10"
     }
   ]
 }
