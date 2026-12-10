@@ -3563,6 +3563,13 @@
       "base": "4.1.362",
       "version": "4.1.363",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-fastener-tables-20261210",
+      "kind": "knowledge",
+      "base": "4.1.363",
+      "version": "4.1.364",
+      "date": "2026-12-10"
     }
   ]
 }
