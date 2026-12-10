@@ -1,0 +1,1109 @@
+{
+  "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+  "manual_sha256": "51734a26edc79ca39679cbaba09f298c06b81f577a972033bdc25e7f38435c8d",
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P164-M01",
+      "page": 164,
+      "printed": "130-1",
+      "topic": "订购零件时需提供标识牌完整字母和数字",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P164-M02",
+      "page": 164,
+      "printed": "130-1",
+      "topic": "联系产品技术支持时使用标识牌完整字符",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P164-M03",
+      "page": 164,
+      "printed": "130-1",
+      "topic": "拖拉机整机序列号标牌在前支架右侧",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P164-M04",
+      "page": 164,
+      "printed": "130-1",
+      "topic": "拖拉机整机序列号压印在前支架右后侧",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P165-M05",
+      "page": 165,
+      "printed": "130-2",
+      "topic": "1054 发动机序列号的进气歧管侧图示",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M06",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "保养记录表的 50 小时电瓶清洁与检查",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M07",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "保养记录表的转向联动装置润滑周期",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M08",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "排空燃油箱中积水的记录表周期",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M09",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "检查并清洁燃油箱通气滤清器的记录表周期",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M10",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "ROPS 紧固件扭矩核查在记录表的栏目",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M11",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "离合器踏板自由行程在记录表和正文的周期差异",
+      "extra_evidence": [
+        {
+          "physical": 115,
+          "printed": "90-8"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M12",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "原件保养表的初级和最终燃油滤清器更换",
+      "extra_evidence": [
+        {
+          "physical": 136,
+          "printed": "105-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M13",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "机油及滤清器在 L4 的多处更换周期",
+      "extra_evidence": [
+        {
+          "physical": 123,
+          "printed": "95-2"
+        },
+        {
+          "physical": 168,
+          "printed": "135-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M14",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "L4 换油记录表的指定油品例外",
+      "extra_evidence": [
+        {
+          "physical": 123,
+          "printed": "95-2"
+        },
+        {
+          "physical": 168,
+          "printed": "135-3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P169-M15",
+      "page": 169,
+      "printed": "135-4",
+      "topic": "气门间隙的经销商检查与专项调整间隔",
+      "extra_evidence": [
+        {
+          "physical": 116,
+          "printed": "90-9"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P170-M16",
+      "page": 170,
+      "printed": "135-5",
+      "topic": "按需保养表列出的三个换灯类别",
+      "extra_evidence": []
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P166-M17",
+      "page": 166,
+      "printed": "135-1",
+      "topic": "发电机及风扇皮带在维护记录表的周期",
+      "extra_evidence": [
+        {
+          "physical": 106,
+          "printed": "85-2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P167-M18",
+      "page": 167,
+      "printed": "135-2",
+      "topic": "1054 前桥壳体换油的原表周期",
+      "extra_evidence": [
+        {
+          "physical": 129,
+          "printed": "95-8"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-OMSJ16422-L4-P167-M19",
+      "page": 167,
+      "printed": "135-2",
+      "topic": "1054 单侧前轮轮毂换油的原表周期",
+      "extra_evidence": [
+        {
+          "physical": 129,
+          "printed": "95-8"
+        }
+      ]
+    }
+  ],
+  "page_counts": {
+    "164": 4,
+    "165": 1,
+    "166": 10,
+    "169": 1,
+    "170": 1,
+    "167": 2
+  },
+  "auxiliary_page_counts": {
+    "115": 1,
+    "136": 1,
+    "123": 2,
+    "168": 2,
+    "116": 1,
+    "106": 1,
+    "129": 2
+  },
+  "resulting_formal": 90584,
+  "automatic_review": "通过",
+  "independently_queryable": 19,
+  "newly_split_pages": 6,
+  "completed_pages": {
+    "164": {
+      "physical": 164,
+      "printed": "130-1",
+      "page_image_sha256": "7728ff361845e7cdb4256f28fb34ca8e49b11f0442f6c923549e28f79b7669c3",
+      "coverage": "逐项核对原页、拆出独立识别或保养事实、对同义内容补证或保留原有明细。记录表中的日期和工作小时空栏按原件保留。"
+    },
+    "165": {
+      "physical": 165,
+      "printed": "130-2",
+      "page_image_sha256": "3e9a9e6b38a509f201671ac94991c4bdcdda40a9377d8184bf30d5f33ccff3e7",
+      "coverage": "逐项核对原页、拆出独立识别或保养事实、对同义内容补证或保留原有明细。记录表中的日期和工作小时空栏按原件保留。"
+    },
+    "167": {
+      "physical": 167,
+      "printed": "135-2",
+      "page_image_sha256": "12bdee986c29362779e4d544549ef9d9a9c31c6a9864a9d79a9f30c228858742",
+      "coverage": "逐项核对原页、拆出独立识别或保养事实、对同义内容补证或保留原有明细。记录表中的日期和工作小时空栏按原件保留。"
+    },
+    "168": {
+      "physical": 168,
+      "printed": "135-3",
+      "page_image_sha256": "c5df0de56e0306966e0b9f35fa727818f17bbf03ef14f695c35dee377c3e1d89",
+      "coverage": "逐项核对原页、拆出独立识别或保养事实、对同义内容补证或保留原有明细。记录表中的日期和工作小时空栏按原件保留。"
+    },
+    "169": {
+      "physical": 169,
+      "printed": "135-4",
+      "page_image_sha256": "3514dce8aadbda786fc7b2f4b3dc80f8b4ae7a24e1ed080c31bdcf1255d5f7b7",
+      "coverage": "逐项核对原页、拆出独立识别或保养事实、对同义内容补证或保留原有明细。记录表中的日期和工作小时空栏按原件保留。"
+    },
+    "170": {
+      "physical": 170,
+      "printed": "135-5",
+      "page_image_sha256": "3460def5f7348eb3f53e8f7dc7a83ea3dea0efbddbbe12780c00a512830995c5",
+      "coverage": "逐项核对原页、拆出独立识别或保养事实、对同义内容补证或保留原有明细。记录表中的日期和工作小时空栏按原件保留。"
+    }
+  },
+  "unique_evidence_pairs": 41,
+  "supplemented_same_source": [
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-173",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-170",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-177",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-178",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-165",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-182",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-179",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-180",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-181",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-166",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-158",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-161",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-174",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-160",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-164",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-189",
+      "physical": 166,
+      "printed": "135-1"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-183",
+      "physical": 167,
+      "printed": "135-2"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-153",
+      "physical": 168,
+      "printed": "135-3"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-167",
+      "physical": 168,
+      "printed": "135-3"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-190",
+      "physical": 169,
+      "printed": "135-4"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-169",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-187",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-191",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-199",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-206",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-184",
+      "physical": 167,
+      "printed": "135-2"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-185",
+      "physical": 167,
+      "printed": "135-2"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-153",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-156",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-157",
+      "physical": 170,
+      "printed": "135-5"
+    },
+    {
+      "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-204",
+      "physical": 170,
+      "printed": "135-5"
+    }
+  ],
+  "incomplete_pages": {
+    "166": "给两轮驱动拖拉机前轮轴承加润滑脂的原印条款未获本册登记型号的两驱实证。"
+  },
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMSJ16422-L4-P164-M01",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。订购零件要提供标识牌上的哪些字符？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，本册订购零件要求提供标识牌打刻的全部字母和数字，用于识别零部件或总成。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第164页，印刷第130-1页 KB-JD-OMSJ16422-L4-P164-M01"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P164-M02",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。联系产品技术支持时需要提供标识牌的哪些字符？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，联系约翰迪尔产品技术支持时，原册要求提供标识牌上所有字符，以标识拖拉机或零部件。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第164页，印刷第130-1页 KB-JD-OMSJ16422-L4-P164-M02"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P164-M03",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。拖拉机序列号标牌位于哪里？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 原图说明拖拉机整机序列号标牌位于前支架右侧。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第164页，印刷第130-1页 KB-JD-OMSJ16422-L4-P164-M03"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P164-M04",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。拖拉机序列号压印位于哪里？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原件将整机序列号压印位置标在前支架右后侧，位于整机序列号标牌之后。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第164页，印刷第130-1页 KB-JD-OMSJ16422-L4-P164-M04"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P165-M05",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。发动机序列号图示的标牌在进气歧管哪一侧？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，图中 1054 的发动机序列号标牌在发动机左侧的进气歧管上。图例的示范车型为 1054。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限1054。限原页注明的1054图示，照本机铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第165页，印刷第130-2页 KB-JD-OMSJ16422-L4-P165-M05"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M06",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的清洁并检查电瓶列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 保养记录表在每 50 个工作小时栏列出清洁并检查电瓶。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页 KB-JD-OMSJ16422-L4-P166-M06"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M07",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。转向联动装置的润滑周期在原表列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 保养记录表在 50 个工作小时栏列出润滑转向联动装置。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页 KB-JD-OMSJ16422-L4-P166-M07"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M08",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。燃油箱排水在维护记录表列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原件维护记录表在 250 个工作小时栏列出排空燃油箱里的水。此行所指部件是燃油箱。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页 KB-JD-OMSJ16422-L4-P166-M08"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M09",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。燃油箱通气滤清器多久检查和清洁？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原件维护记录表把检查并清洁燃油箱通气滤清器列在每 250 个工作小时一栏。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页 KB-JD-OMSJ16422-L4-P166-M09"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M10",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。原表的 ROPS 紧固件扭矩核查列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 维护记录表把 ROPS 紧固件扭矩核查列入 250 个工作小时。该行仅列检查项目，扭矩值须核对实际防护结构与对应专用要求。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页 KB-JD-OMSJ16422-L4-P166-M10"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M11",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。离合器踏板自由行程的两个维护周期为什么不同？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 物理第 166 页的记录表将离合器踏板自由行程检查与调整列在 50 小时栏。物理第 115 页的专项章节写保养间隔 250 小时。两处按原文保留，实际工作按确认的厂家资料核对。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页；PDF物理第115页，印刷第90-8页 KB-JD-OMSJ16422-L4-P166-M11"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M12",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。初级和最终燃油滤清器更换列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 保养记录表在 500 个工作小时栏列更换燃油滤清器／油水分离器和最终燃油滤清器。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。此处回答记录表周期，拆装和排气条件见同册燃油维护章节。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页；PDF物理第136页，印刷第105-3页 KB-JD-OMSJ16422-L4-P166-M12"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M13",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。更换机油和滤清器的保养间隔多久？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 润滑正文（物理 123）写 150 小时，维护记录表（物理 166）列 500 小时并附油品例外，年度记录表（物理 168）也列更换机油和滤清器。请以实际发动机、用油和厂家对应修订确认周期。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页；PDF物理第123页，印刷第95-2页；PDF物理第168页，印刷第135-3页 KB-JD-OMSJ16422-L4-P166-M13"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M14",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。使用指定油品之外的机油时，机油保养周期脚注说要缩短到多少小时？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，物理第 166 页的脚注写，用 TorqGARD 和 PLUS 50 以外的润滑油时，表中的机油更换间隔需缩短到 200 小时。同册另有正文和年度条款，实际应用须核对对应厂家资料。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页；PDF物理第123页，印刷第95-2页；PDF物理第168页，印刷第135-3页 KB-JD-OMSJ16422-L4-P166-M14"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P169-M15",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。发动机气门间隙的经销商检查和保养间隔为什么不同？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，物理第 169 页的记录项目是每 2 年或 2000 小时，以先到为准，由经销商检查发动机气门间隙。物理第 116 页的专项调整章节另列 150 小时。两个原页分别描述检查和调整。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第169页，印刷第135-4页；PDF物理第116页，印刷第90-9页 KB-JD-OMSJ16422-L4-P169-M15"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P170-M16",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。按需保养表更换灯泡有哪些类别？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 按需保养表列出更换泛光灯、前大灯和尾灯／报警灯灯泡。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第170页，印刷第135-5页 KB-JD-OMSJ16422-L4-P170-M16"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P166-M17",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的交流发电机/风扇皮带检查周期是多久？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，维护记录表第 166 页列 250 小时检查并调整交流发电机／风扇皮带。第 106 页的保养间隔表另列每 50 小时检查风扇皮带张紧度。按两个项目的原文核对。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限904/1054/1204/1354。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第166页，印刷第135-1页；PDF物理第106页，印刷第85-2页 KB-JD-OMSJ16422-L4-P166-M17"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P167-M18",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。1054 前桥壳体换油周期是多少小时？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 维护记录表将机械前轮驱动前桥壳体换油列在 1000 个工作小时。润滑正文还列首次 100 小时。1054 的加注量须另按两处原印差异核对。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限1054。只查保养项目的周期。1054 前桥实际用油量需核对本机资料。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第167页，印刷第135-2页；PDF物理第129页，印刷第95-8页 KB-JD-OMSJ16422-L4-P167-M18"
+    },
+    {
+      "id": "KB-JD-OMSJ16422-L4-P167-M19",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。1054 前轮轮毂换油周期是多少小时？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，L4 维护记录表在 1000 个工作小时栏列机械前轮驱动轮毂换油。润滑正文还列首次 100 小时。1054 的每侧加注量须另按两处原印差异核对。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 OMSJ16422 L4 中文手册，限1054。只查保养项目的周期。1054 轮毂实际用油量需核对本机资料。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 PDF物理第167页，印刷第135-2页；PDF物理第129页，印刷第95-8页 KB-JD-OMSJ16422-L4-P167-M19"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-173",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的变速箱/液压系统油位列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "记录表把检查变速箱／液压系统油位放在每 50 个工作小时一栏。润滑章节还列日常油位检查。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，检查变速箱/液压系统油位；PDF物理第123页；印刷页脚 95-2；检查变速箱/液压系统油位；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-173"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-170",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查所有轮胎列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "检查所有轮胎位于每 50 个工作小时记录栏。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查轮胎；PDF物理第121页；印刷页脚 90-14；检查轮胎；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-170"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-177",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的前桥枢轴销润滑列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "机械前轮驱动前桥枢轴销润滑列在每 50 个工作小时。润滑正文另外给极度潮湿或泥泞时的 10 小时要求。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，润滑机械前轮驱动前桥枢轴销；PDF物理第125页；印刷页脚 95-4；润滑机械前轮驱动前桥枢轴销；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-177"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-178",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的机械前轮驱动轴润滑列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "记录表列每 50 个工作小时润滑机械前轮驱动轴。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，润滑机械前轮驱动轴；PDF物理第126页；印刷页脚 95-5；润滑机械前轮驱动轴；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-178"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-165",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的拖拉机固定件检查列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "发现固定件有无松动的检查项目在 50 个工作小时栏。具体紧固扭矩以部件规格为准。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，松开紧固件检查；PDF物理第119页；印刷页脚 90-12；松开紧固件检查；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-165"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-182",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的后桥轴承润滑列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "记录表的 50 小时和 500 小时栏均列后桥轴承润滑。润滑正文给出一般 500 小时和极度潮湿或泥泞时 50 小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，润滑后桥轴承；PDF物理第127页；印刷页脚 95-6；润滑后桥轴承；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-182"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-179",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的润滑三点悬挂架提升拉杆列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "三点悬挂架提升拉杆润滑列在 250 个工作小时记录栏。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，润滑三点悬挂架拉杆；PDF物理第126页；印刷页脚 95-5；润滑三点悬挂架拉杆；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-179"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-180",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的机械前轮驱动车桥油位列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "机械前轮驱动车桥油位检查记录在每 250 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，机械前轮驱动车桥壳体油位；PDF物理第127页；印刷页脚 95-6；机械前轮驱动车桥壳体油位；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-180"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-181",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的机械前轮驱动轮毂油位列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "机械前轮驱动轮毂油位检查记录在每 250 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，检查机械前轮驱动车轮轮毂油位；PDF物理第127页；印刷页脚 95-6；检查机械前轮驱动车轮轮毂油位；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-181"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-166",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的空挡起动系统检查列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "按原保养记录表，空挡起动系统检查列在每 250 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查空挡起动系统；PDF物理第120页；印刷页脚 90-13；检查空挡起动系统；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-166"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-158",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的制动踏板自由行程检查列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原表把制动踏板自由行程的检查和调整列在每 250 个工作小时。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，调节制动踏板的自由行程；PDF物理第114页；印刷页脚 90-7；调节制动踏板的自由行程；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-158"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-161",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查发动机怠速列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原表把发动机怠速检查列在每 500 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查发动机怠速；PDF物理第116页；印刷页脚 90-9；检查发动机怠速；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-161"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-174",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的更换变速箱油/液压油滤清器列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "保养记录表列每 500 个工作小时更换变速箱／液压油滤清器。专节另规定首次 100 个工作小时的保养。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，保养变速箱油/液压油滤清器；PDF物理第124页；印刷页脚 95-3；保养变速箱油/液压油滤清器；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-174"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-160",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的清洁发动机曲轴箱通气管列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "保养记录表列每 500 个工作小时清洁发动机曲轴通气管。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，清洁发动机曲轴箱通气管；PDF物理第115页；印刷页脚 90-8；清洁发动机曲轴箱通气管；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-160"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-164",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的软管和软管卡箍检查列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "检查并紧固软管和卡箍列在每 500 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查软管和软管卡箍是否紧固；PDF物理第118–119页；印刷页脚 90-11–90-12；检查软管和软管卡箍是否紧固；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-164"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-189",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查冷却系统是否泄漏列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "冷却系统泄漏检查在每 500 个工作小时栏。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §100 维护—冷却系统，检查冷却系统是否泄漏；PDF物理第132页；印刷页脚 100-3；检查冷却系统是否泄漏；PDF物理第166页，印刷第135-1页 KB-JD-904105412041354-OMSJ16422-L4-CN-189"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-183",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的更换传动油/液压油列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "保养记录表在每 1000 个工作小时栏列出排空变速箱并更换传动油和液压系统用油。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，更换变速箱/液压系统油；PDF物理第128页；印刷页脚 95-7；更换变速箱/液压系统油；PDF物理第167页，印刷第135-2页 KB-JD-904105412041354-OMSJ16422-L4-CN-183"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-153",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的更换双级空气滤芯列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "年度保养表列同时更换空气滤清器的初级和次级滤芯。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，保养空气滤清器；PDF物理第108页；印刷页脚 90-1；保养空气滤清器；PDF物理第168页，印刷第135-3页；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-153"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-167",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查座椅安全带列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "检查座椅安全带是年度保养表所列的项目。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查座椅安全带；PDF物理第120页；印刷页脚 90-13；检查座椅安全带；PDF物理第168页，印刷第135-3页 KB-JD-904105412041354-OMSJ16422-L4-CN-167"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-190",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的冲洗冷却系统列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "记录表规定每两年或 2000 个工作小时冲洗冷却系统，以先到为准。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §100 维护—冷却系统，冲洗冷却系统；PDF物理第133页；印刷页脚 100-4；冲洗冷却系统；PDF物理第169页，印刷第135-4页 KB-JD-904105412041354-OMSJ16422-L4-CN-190"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-169",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的调节油门摩擦片列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "按需保养表列调节油门摩擦片。手册正文说明油门控制杆过松而不能保持转速时进行核对。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，调节手油门摩擦；PDF物理第121页；印刷页脚 90-14；调节手油门摩擦；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-169"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-187",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的清洁前护栅列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "前护栅、侧网板、散热器和油冷却器的清洁列为按需保养。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §100 维护—冷却系统，清洁前护栅、侧网板、散热器和油冷却器；PDF物理第131页；印刷页脚 100-2；清洁前护栅、侧网板、散热器和油冷却器；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-187"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-191",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的燃油系统放气列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "燃油系统放气列为按需保养。同册章说明燃油系统打开检修后应排气。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §105 维护—燃油系统，给燃油系统放气；PDF物理第134–135页；印刷页脚 105-1–105-2；给燃油系统放气；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-191"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-199",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的给电瓶充电列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "电瓶充电列在按需保养表。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §110 维护—电气系统，给电瓶充电；PDF物理第139页；印刷页脚 110-3；给电瓶充电；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-199"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-206",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的调节前大灯列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "调节前大灯列在按需保养表。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §110 维护—电气系统，前大灯对光；PDF物理第142页；印刷页脚 110-6；前大灯对光；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-206"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-184",
+      "model": "1354",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的更换机械前轮驱动车桥油列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原册 1000 个工作小时记录表列更换机械前轮驱动车桥油，专项章节另列首次 100 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 限原件中两处容量数值一致的904、1204、1354。1054 的两处原印参见同册容量核对条目。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，更换机械前轮驱动前桥壳体油；PDF物理第129页；印刷页脚 95-8；更换机械前轮驱动前桥壳体油；PDF物理第167页，印刷第135-2页 KB-JD-904105412041354-OMSJ16422-L4-CN-184"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-185",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的更换机械前轮驱动轮毂油列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "原册 1000 个工作小时记录表列更换机械前轮驱动轮毂油，专项章节另列首次 100 个工作小时。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 限原件中两处容量数值一致的904、1204、1354。1054 的两处原印参见同册容量核对条目。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §95 润滑，更换机械前轮驱动轮毂油；PDF物理第129页；印刷页脚 95-8；更换机械前轮驱动轮毂油；PDF物理第167页，印刷第135-2页 KB-JD-904105412041354-OMSJ16422-L4-CN-185"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-153",
+      "model": "1204",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查空气滤清器滤芯列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "检查空气滤清器滤芯列为按需保养。日常清洁和年度更换分别按原册对应项目核对。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，保养空气滤清器；PDF物理第108页；印刷页脚 90-1；保养空气滤清器；PDF物理第168页，印刷第135-3页；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-153"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-156",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查进气系统列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "按需保养表列检查进气系统。1054 的自然吸气式发动机另有适用的检查章节。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查进气系统；PDF物理第112页；印刷页脚 90-5；检查进气系统（1054型自然吸气式发动机）；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-156"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-157",
+      "model": "904",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的检查进气系统列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "按需保养表列检查进气系统。904、1204 和 1354 的涡轮增压进气系统按对应章节核对。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §90 一般维护和检查，检查进气系统；PDF物理第113页；印刷页脚 90-6；检查进气系统（904、1204和1354型涡轮增压式发动机）；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-157"
+    },
+    {
+      "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-204",
+      "model": "1054",
+      "query": "随车手册 OMSJ16422 L4。维护记录表的保养电瓶列在哪一栏？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "执行电瓶保养或清洁列在按需保养表。50 小时记录表亦列清洁并检查电瓶。",
+      "note": "仅约翰迪尔天津制造、OMSJ16422 L4 所列完整型号，按目录型号和实车铭牌核对。 约翰迪尔 904、1054、1204 和 1354 型拖拉机操作手册，OMSJ16422 L4 §110 维护—电气系统，保养电瓶；PDF物理第141页；印刷页脚 110-5；保养电瓶；PDF物理第170页，印刷第135-5页 KB-JD-904105412041354-OMSJ16422-L4-CN-204"
+    }
+  ]
+}

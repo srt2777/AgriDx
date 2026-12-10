@@ -109,6 +109,24 @@ test('Deere L4 1054 oil capacities cite both conflicting original pages', async 
   }
 });
 
+test('The L4 maintenance log adds a page citation without substituting a different manual issue', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (edition: string, query: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '1054', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: `随车手册 OMSJ16422 ${edition}。${query}` }],
+  }))).diagnosticReply;
+  const query = '维护记录表的检查所有轮胎列在哪一栏？';
+  const correct = await ask('L4', query);
+  assert.match(correct.understanding, /50 个工作小时/);
+  assert.match(correct.sourceNote ?? '', /KB-JD-904105412041354-OMSJ16422-L4-CN-170/);
+  assert.match(correct.sourceNote ?? '', /PDF物理第166页，印刷第135-1页/);
+  assert.doesNotMatch((await ask('Z8', query)).sourceNote ?? '', /OMSJ16422 L4/);
+  const interval = await ask('L4', '更换机油和滤清器的保养间隔多久？');
+  assert.match(interval.understanding, /150 小时.*500 小时.*年度记录表/);
+  assert.match(interval.sourceNote ?? '', /PDF物理第166页.*PDF物理第123页.*PDF物理第168页/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });

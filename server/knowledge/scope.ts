@@ -1454,11 +1454,15 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
       !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (chunk.requiredManualNumber && !scope.manualNumbers?.includes(chunk.requiredManualNumber)) return undefined;
   // One publication can have revised editions with different table values.
-  if (chunk.requiredManualNumber && scope.manualIssues?.length) {
-    const publication = escapeRegex(chunk.requiredManualNumber);
-    const pattern = new RegExp(`\\b${publication}\\s*[,，(（-]?\\s*(?:ISSUE\\s+|EDITION\\s+|版次\\s*)?(${manualRevisionToken})(?![A-Z0-9])`, 'i');
-    const issue = chunk.version?.match(pattern)?.[1].toUpperCase();
-    if (issue && scope.manualIssues.some(requested => requested !== issue)) return undefined;
+  const namedManuals = scope.manualNumbers;
+  if (namedManuals?.length && scope.manualIssues?.length) {
+    const publication = chunk.requiredManualNumber ??
+      manualNumbersIn(chunk.version ?? '').find(number => namedManuals.includes(number));
+    if (publication) {
+      const pattern = new RegExp(`\\b${escapeRegex(publication)}\\s*[,，(（-]?\\s*(?:ISSUE\\s+|EDITION\\s+|版次\\s*)?(${manualRevisionToken})(?![A-Z0-9])`, 'i');
+      const issue = chunk.version?.match(pattern)?.[1].toUpperCase();
+      if (issue && scope.manualIssues.some(requested => requested !== issue)) return undefined;
+    }
   }
   if (scope.manualNumbers?.length && !scope.manualNumbers.every(number => publicationIdsIn(chunk.version ?? '').includes(number))) return undefined;
   // An English export table verifies its publication, not a separately named national edition.
