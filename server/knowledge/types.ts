@@ -122,6 +122,7 @@ export interface KnowledgeChunk {
   requiredManualIssue?: string;
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;
+  maximumMachineSerial?: string;
   allowReferenceWithoutMachineSerial?: boolean;
   emissionStage?: '国三' | '国四';
   /** Unresolved source evidence forbids inferring emissions from a model suffix. */

@@ -680,6 +680,21 @@ test('PIN field and glossary questions keep the tractor serial', () => {
   assert.equal(resolveScope(ownershipQuestion, exportMachine).machineSerial, undefined);
 });
 
+test('the L7 diagnostic row honours both tractor serial endpoints', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (serial: string, code = 'ACU 000158.04') => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model: '7930', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: `欧洲版随车手册 OMAR232114 L7，整机序列号 ${serial}。报码 ${code} 的含义是什么？` }],
+  }))).diagnosticReply;
+  for (const valid of ['000001', '019999']) {
+    assert.match((await ask(valid)).sourceNote ?? '', /KB-JD-7630-L7-P421-001/);
+    assert.match((await ask(valid, 'ACU 000974.03')).sourceNote ?? '', /KB-JD-7630-L7-P421-004/);
+  }
+  for (const outside of ['000000', '020000']) {
+    assert.doesNotMatch((await ask(outside)).sourceNote ?? '', /KB-JD-7630-L7-P421/);
+  }
+});
+
 test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
   const ask = async (serial: string, question: string) => (await diagnose(parseDiagnosticRequest({

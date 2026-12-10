@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { readArchiveEntries } from './archive-index.mjs';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
-import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn } from './scope';
+import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn, serialIsInEdition } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
 import { trialSampleFor } from './trial-reports';
@@ -149,6 +149,7 @@ export interface ArchiveSource {
   powershift_edition?: KnowledgeChunk['powershiftEdition'];
   model_drive_types?: Record<string, '2WD' | '4WD'>;
   minimum_machine_serial?: string;
+  maximum_machine_serial?: string;
   required_market?: KnowledgeChunk['requiredMarket'];
   required_manual_issue?: string;
   allow_reference_without_machine_serial?: boolean;
@@ -288,6 +289,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     requiredManualNumber: entry.required_manual_number,
     requiredServiceOption: entry.required_service_option,
     minimumMachineSerial: source.minimum_machine_serial,
+    maximumMachineSerial: source.maximum_machine_serial,
     requiredMarket: entry.required_market ?? source.required_market,
     requiredManualIssue: entry.required_manual_issue ?? source.required_manual_issue,
     allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
@@ -502,6 +504,11 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.minimum_machine_serial !== undefined &&
         (!isManualMinimumSerial(source.minimum_machine_serial) || !source.models?.length)) {
       throw new Error(`知识来源整机序列号范围无效：${source.source_id}`);
+    }
+    if (source.maximum_machine_serial !== undefined &&
+        (!source.minimum_machine_serial || !isManualMinimumSerial(source.maximum_machine_serial) ||
+         !serialIsInEdition(source.maximum_machine_serial, source.minimum_machine_serial))) {
+      throw new Error(`知识来源终止整机序列号无效：${source.source_id}`);
     }
     if (sourceMap.has(source.source_id)) throw new Error(`来源编号重复：${source.source_id}`);
     sourceMap.set(source.source_id, source);

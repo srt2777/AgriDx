@@ -3584,6 +3584,13 @@
       "base": "4.1.365",
       "version": "4.1.366",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-7630-l7-first-diagnostics-20261210",
+      "kind": "knowledge",
+      "base": "4.1.366",
+      "version": "4.1.367",
+      "date": "2026-12-10"
     }
   ]
 }

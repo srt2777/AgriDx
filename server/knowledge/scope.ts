@@ -736,12 +736,12 @@ const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
 export const isManualMinimumSerial = (value: unknown): value is string =>
   typeof value === 'string' && manualSerialPattern.test(value);
 
-function serialIsInEdition(serial: string, minimum: string): boolean {
+export function serialIsInEdition(serial: string, minimum: string, maximum?: string): boolean {
   if (serial.length !== minimum.length) return false;
   // A full 17-character PIN identifies its family before the production sequence.
   if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
   if ((serial.length === 7 || serial.length === 8) && serial.slice(0, -6) !== minimum.slice(0, -6)) return false;
-  return serial >= minimum;
+  return serial >= minimum && (maximum === undefined || serial <= maximum);
 }
 
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
@@ -1503,7 +1503,8 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
-  if (chunk.minimumMachineSerial && scope.machineSerial && !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial)) return undefined;
+  if (chunk.minimumMachineSerial && scope.machineSerial &&
+    !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial, chunk.maximumMachineSerial)) return undefined;
   const allowed = archiveModelKeys(chunk);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined
     : chunk.model === '国三拖拉机' ? '国三'

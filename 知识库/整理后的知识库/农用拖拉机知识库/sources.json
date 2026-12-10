@@ -27622,5 +27622,50 @@
       "379": "印刷第130-26页，页脚 PN=379。独立核对原件正文、字形及表格线坐标。除装订边的平移，内容与已拆分的对应欧洲 A9 原页一致。"
     },
     "status": "已目视核对证据页原图及原厂封面。"
+  },
+  {
+    "source_id": "SRC-JD-OMAR232114-L7-EU",
+    "brand": "约翰迪尔",
+    "model": "7630 / 7730 / 7830 / 7930",
+    "models": [
+      "7630",
+      "7730",
+      "7830",
+      "7930"
+    ],
+    "model_ids": [
+      "7630",
+      "7730",
+      "7830",
+      "7930"
+    ],
+    "title": "John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "version": "OMAR232114 L7 欧洲版英文操作手册",
+    "language": "英语",
+    "title_status": "已核对",
+    "title_evidence": "核对原厂封面列出的四个型号、欧洲市场、英语、OMAR232114 及 L7 印次。",
+    "path": "知识库/原始农机说明书/约翰迪尔/OMAR232114-L7/来源记录.md",
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=7930",
+    "download_url": "https://techpubs.deere.com/api/download/free",
+    "scope_boundary": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。",
+    "storage_type": "link_and_source_record",
+    "sha256": "1640c12feedd4166c186880e2916324ffe40cc8d2b6d8cd2ad24d833745fc0ce",
+    "bytes": 767,
+    "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+    "manual_bytes": 24784378,
+    "manual_pdf_pages": 482,
+    "required_manual_issue": "L7",
+    "required_market": "EU",
+    "minimum_machine_serial": "000001",
+    "maximum_machine_serial": "019999",
+    "require_explicit_brand": true,
+    "verified_pdf_pages": {
+      "1": "核对原厂封面列出的四个型号、欧洲市场、英语、OMAR232114 及 L7 印次。",
+      "421": "核对印刷第112-2页的报码、显示和处置栏，保留同一印刷行的报码组。",
+      "422": "核对印刷第112-3页的报码、显示和处置栏，保留同一印刷行的报码组。"
+    },
+    "status": "原件封面和已登记故障码页核对。"
   }
 ]
