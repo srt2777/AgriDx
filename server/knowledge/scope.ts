@@ -1019,6 +1019,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     .map(match => match[1]);
   const deereL4TravelTable = manualNumbers.includes('OMSJ16422') &&
     travelEngineSpeeds.length > 0 && travelEngineSpeeds.every(speed => speed === '2200');
+  const deereG8Hst = /\bHST\b|静液压(?:变速箱|传动)/i;
+  const deereG8Prt = /\b(?:PRT|PowrReverser)\b/i;
+  const deereG8Handbook = manualNumbers.includes('OMLVU34111');
+  const deereG8Cab = /\bcab\b|驾驶室/i;
+  const deereG8Oos = /\bOOS\b|开放式(?:操作台|驾驶台)|开放驾驶平台|敞开式驾驶台/i;
   const deereInstalledAccessory = (option: RegExp) => brand === '约翰迪尔' &&
     equipmentMentioned(configurationText, option) && !deniedOption(option) &&
     new RegExp('(?:已确认(?:配备|装有)?|已(?:经)?(?:安装|装有|配备|选装)|实机(?:带有|装有|配有)|\\bequipped with)\\s*(?:' + option.source + ')', 'i').test(configurationText);
@@ -1400,6 +1405,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deniedOption(deereNineSpeed) && !deereEighteenSpeed.test(configurationText)],
     ['deere_l4_18f_6r', deereL4TravelTable && equipmentMentioned(configurationText, deereEighteenSpeed) &&
       !deniedOption(deereEighteenSpeed) && !deereNineSpeed.test(configurationText)],
+    ['deere_g8_hst', deereG8Handbook && equipmentMentioned(configurationText, deereG8Hst) &&
+      !deniedOption(deereG8Hst) && !deereG8Prt.test(configurationText)],
+    ['deere_g8_prt', deereG8Handbook && equipmentMentioned(configurationText, deereG8Prt) &&
+      !deniedOption(deereG8Prt) && !deereG8Hst.test(configurationText)],
+    ['deere_g8_cab', deereG8Handbook && configurations.includes('CAB') &&
+      !deereG8Oos.test(configurationText) && !deniedOption(deereG8Cab)],
+    ['deere_g8_oos', deereG8Handbook && equipmentMentioned(configurationText, deereG8Oos) &&
+      !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
     ['deere_powershift', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePowerShift) &&
       !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
     ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&

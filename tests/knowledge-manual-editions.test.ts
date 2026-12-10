@@ -127,6 +127,31 @@ test('The L4 maintenance log adds a page citation without substituting a differe
   assert.match(interval.sourceNote ?? '', /PDF物理第166页.*PDF物理第123页.*PDF物理第168页/);
 });
 
+test('Deere G8 specification citations retain transmission, hitch and market scope', async () => {
+  const machine = { brand: '约翰迪尔', model: '4066R', machineType: '拖拉机' };
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const header = '北美版随车手册 OMLVU34111 G8。';
+  const ask = async (question: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  const front = await ask(header + '前置三点悬挂是几类？');
+  assert.match(front.understanding, /前置三点悬挂.*1 类（Category 1）/);
+  assert.match(front.sourceNote ?? '', /PDF物理第179页，印刷第400-4页.*KB-JD-OMLVU34111-G8-P179-D49/);
+  const rear = await ask(header + '后置三点悬挂是几类？');
+  assert.match(rear.understanding, /后置三点悬挂.*限制型 1 类/);
+  assert.match(rear.sourceNote ?? '', /KB-JD-OMLVU34111-G8-P179-D45/);
+
+  const speed = 'PRT C 区 3 挡表列车速是多少？';
+  const original = await ask(header + speed);
+  assert.match(original.understanding, /23\.7 km\/h \(15\.0 mph\).*换算存在差异/);
+  assert.match(original.sourceNote ?? '', /PDF物理第178页，印刷第400-3页.*KB-JD-OMLVU34111-G8-P178-D29/);
+  for (const query of [header + speed.replace('PRT', 'HST'), header + speed.replace('PRT', 'PRT 还是 HST'),
+    header.replace('北美版', '欧洲版') + speed, header.replace('G8', 'Z8') + speed]) {
+    assert.doesNotMatch((await ask(query)).sourceNote ?? '', /KB-JD-OMLVU34111-G8-P178-D29/, query);
+  }
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
