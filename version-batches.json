@@ -3507,6 +3507,20 @@
       "base": "4.1.354",
       "version": "4.1.355",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-load-index-20261210",
+      "kind": "knowledge",
+      "base": "4.1.355",
+      "version": "4.1.356",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-fasteners-20261210",
+      "kind": "knowledge",
+      "base": "4.1.356",
+      "version": "4.1.357",
+      "date": "2026-12-10"
     }
   ]
 }
