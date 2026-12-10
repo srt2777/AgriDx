@@ -3458,6 +3458,13 @@
       "base": "4.1.347",
       "version": "4.1.348",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-jd5-gear-speed-refinement-20261210",
+      "kind": "knowledge",
+      "base": "4.1.348",
+      "version": "4.1.349",
+      "date": "2026-12-10"
     }
   ]
 }

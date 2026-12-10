@@ -519,6 +519,9 @@ function modelMentions(text: string): ModelMention[] {
       /安装(?:点|图)|图号|平面图|示意图|图\s*TL108[01]/i.test(query) &&
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
   const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(machineText))))
+    // In a gear label such as 前进B3挡, B3 names the ratio rather than the machine.
+    .replace(/((?:前进|倒车|倒退)\s*)([A-D]\s*[1-9])(?=\s*(?:挡|档))/gi,
+      (_match, direction: string, gear: string) => direction + ' '.repeat(gear.length))
     // A complete military lubricant specification is an oil standard, not a tractor model.
     .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
@@ -857,7 +860,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const configurations: ('CAB' | 'ROPS')[] = [];
   const cabExcluded = /(?:没有|没装|未装|不带|无|拆除)\s*(?:封闭式)?驾驶室|\b(?:no|without)\s+(?:a\s+)?cab\b/i.test(configurationText);
   if (!cabExcluded && /\bcab\b|驾驶室/i.test(configurationText)) configurations.push('CAB');
-  if (/\brops\b|防翻架|防翻滚架/i.test(configurationText)) configurations.push('ROPS');
+  if (/\brops\b|防翻架|防翻滚架|翻车防护架/i.test(configurationText)) configurations.push('ROPS');
   const excludedPowershiftEditions = new Set<'full' | 'partial'>();
   for (const match of configurationText.matchAll(/(不是|并非|并不是|非)?(全|半)动力换[挡档]/g)) {
     const excludeFull = match[1] ? match[2] === '全' : match[2] === '半';
@@ -865,7 +868,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   }
   const driveConfigurations: ('2WD' | '4WD')[] = [];
   if (/\b2wd\b|两驱|二驱|两轮驱动|二轮驱动/i.test(configurationText)) driveConfigurations.push('2WD');
-  if (/\b4wd\b|四驱|四轮驱动/i.test(configurationText)) driveConfigurations.push('4WD');
+  if (/\b4wd\b|四驱|四轮驱动/i.test(configurationText) ||
+      equipmentMentioned(configurationText, /\bmfwd\b|机械前轮驱动/i)) driveConfigurations.push('4WD');
   const type = context.machineType?.trim();
   const tractorContext = Boolean(type && /^(拖拉机|tractor|新能源农机|new-energy|无人农机|autonomous)$/i.test(type));
   // “联合收获机 / 收获机”是用户对联合收割机的常用说法，与“收割机”同指一类机型；

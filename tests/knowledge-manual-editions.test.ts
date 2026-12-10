@@ -17,6 +17,30 @@ test('Deere independent link suspension identifies the equipped front axle', () 
   assert.equal(resolveScope('实车未装独立连杆悬挂。', machine).frontAxleSuspension, false);
 });
 
+test('JD5 speed table separates gear labels from model names and cites the specified drive', async () => {
+  const machine = { brand: '约翰迪尔', model: 'JD5-804-2', machineType: '拖拉机' };
+  const query = '随车手册 OMSJ16405 E5。实车是机械前轮驱动，驾驶室，后轮轮胎 15.5-38。规格表的前进B3挡理论车速是多少？';
+  assert.equal(resolveScope(query, machine).identityConflict, false);
+  assert.equal(resolveScope(query + ' 另一台型号 B3。', machine).identityConflict, true);
+  assert.deepEqual(resolveScope('实车是 MFWD。', machine).driveConfigurations, ['4WD']);
+  assert.deepEqual(resolveScope('实车装有翻车防护架。', machine).configurations, ['ROPS']);
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const correct = await ask(query);
+  const entry = /KB-JD-OMSJ16405-E5-P203-G50/;
+  assert.match(correct.understanding, /2300 转\/分.*8\.0 km\/h/);
+  assert.match(correct.sourceNote ?? '', entry);
+  assert.match(correct.sourceNote ?? '', /PDF物理第203页，印刷第125-9页/);
+  assert.match(correct.sourceNote ?? '', /PDF物理第202页，印刷第125-8页/);
+  for (const wrong of [query.replace('机械前轮驱动', '两轮驱动'), query.replace('驾驶室', '翻车防护架'),
+    query.replace('E5', 'Z8'), query.replace('15.5-38', '16.9-30')]) {
+    assert.doesNotMatch((await ask(wrong)).sourceNote ?? '', entry, wrong);
+  }
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
