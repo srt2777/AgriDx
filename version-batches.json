@@ -3472,6 +3472,13 @@
       "base": "4.1.349",
       "version": "4.1.350",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-904-1354-specification-refinement-20261210",
+      "kind": "knowledge",
+      "base": "4.1.350",
+      "version": "4.1.351",
+      "date": "2026-12-10"
     }
   ]
 }
