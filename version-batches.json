@@ -3549,6 +3549,13 @@
       "base": "4.1.360",
       "version": "4.1.361",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-omtr158922-shared-specs-20261210",
+      "kind": "knowledge",
+      "base": "4.1.361",
+      "version": "4.1.362",
+      "date": "2026-12-10"
     }
   ]
 }
