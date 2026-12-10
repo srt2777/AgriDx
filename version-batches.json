@@ -3465,6 +3465,13 @@
       "base": "4.1.348",
       "version": "4.1.349",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-jd5-fastener-proof-20261210",
+      "kind": "knowledge",
+      "base": "4.1.349",
+      "version": "4.1.350",
+      "date": "2026-12-10"
     }
   ]
 }

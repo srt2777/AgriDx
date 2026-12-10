@@ -551,8 +551,10 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/((?:图(?:号)?\s*|\bfig(?:ure)?\.?\s+))([RTX]\s*\d{4,6})(?![a-z0-9])/gi,
       (_match, label: string, number: string) => label + ' '.repeat(number.length))
     .replace(/\bLX1048547\b(?=\s*(?:图|的?\s*(?:轴距|后悬)))/gi, label => ' '.repeat(label.length))
-    .replace(/\bTS(?:1671|1741|1742)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
+    .replace(/\bTS(?:1670|1671|1741|1742)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
       label => ' '.repeat(label.length))
+    // A labeled JDM F13 coating code describes the fastener finish.
+    .replace(/\bJDM[ \t]+F13[BCEFHJ]\b/gi, label => ' '.repeat(label.length))
     // The label between a tire size and its ply rating describes the tread pattern.
     .replace(/(?<![a-z0-9_.-])(\d{1,2}(?:\.\d{1,2})?L?[-‐‑–]\d{1,2}(?:\.\d)?[ \t、，,]+(?:胎型[ \t]*)?)(F-?[123])(?=[ \t]*\d{1,2}[ \t]*(?:PR(?![a-z0-9])|层级|层))/gi,
       (_match, tyre: string, pattern: string) => tyre + ' '.repeat(pattern.length))

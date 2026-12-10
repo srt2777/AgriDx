@@ -41,6 +41,30 @@ test('JD5 speed table separates gear labels from model names and cites the speci
   }
 });
 
+test('JD5 fastener questions keep the original figure and coating code apart from vehicle models', async () => {
+  const machine = { brand: '约翰迪尔', model: 'JD5-750-1', machineType: '拖拉机' };
+  const header = '随车手册 OMSJ16405 E5。';
+  const diagram = 'TS1670 原图的等级10.9识别标记是什么？';
+  const coating = '公制扭矩表的干式列，JDM F13E 涂层的尺寸条件是什么？';
+  for (const question of [diagram, coating]) {
+    assert.equal(resolveScope(header + question, machine).identityConflict, false);
+  }
+  assert.equal(resolveScope('另外一台机型是 TS1670。', machine).identityConflict, true);
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const figure = await ask(header + diagram);
+  assert.match(figure.understanding, /六角头和侧视标出 10\.9/);
+  assert.match(figure.sourceNote ?? '', /KB-JD-OMSJ16405-E5-P204-F04/);
+  const finish = await ask(header + coating);
+  assert.match(finish.understanding, /M6 至 M18.*F13E/);
+  assert.match(finish.sourceNote ?? '', /OMSJ16405 E5.*PDF物理第204页，印刷第125-10页/);
+  assert.doesNotMatch((await ask(header.replace('E5', 'Z8') + coating)).sourceNote ?? '',
+    /KB-JD-8X30-OMAR259985-A8-P465-F121/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
