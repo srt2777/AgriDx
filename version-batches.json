@@ -3591,6 +3591,13 @@
       "base": "4.1.366",
       "version": "4.1.367",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-7630-l7-acu-asu-brc-diagnostics-20261210",
+      "kind": "knowledge",
+      "base": "4.1.367",
+      "version": "4.1.368",
+      "date": "2026-12-10"
     }
   ]
 }
