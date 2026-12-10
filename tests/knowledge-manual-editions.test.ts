@@ -65,6 +65,93 @@ test('JD5 fastener questions keep the original figure and coating code apart fro
     /KB-JD-8X30-OMAR259985-A8-P465-F121/);
 });
 
+test('Deere L4 travel speeds require the printed tire, gearbox and engine speed', async () => {
+  const machine = { brand: '约翰迪尔', model: '904', machineType: '拖拉机' };
+  const query = '随车手册 OMSJ16422 L4。发动机 2200 转/分，9F×3R 变速箱，后轮胎 16.9R34。前进A1挡的原表车速是多少？';
+  assert.equal(resolveScope(query, machine).identityConflict, false);
+  assert.ok(resolveScope(query, machine).serviceOptions?.includes('deere_l4_9f_3r'));
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const point = /KB-JD-OMSJ16422-L4-P161-T01/;
+  const reply = await ask(query);
+  assert.match(reply.understanding, /2200 转\/分.*16\.9R34.*3 km\/h/);
+  assert.match(reply.sourceNote ?? '', point);
+  assert.match(reply.sourceNote ?? '', /PDF物理第161页，印刷第125-5页/);
+  assert.match(reply.sourceNote ?? '', /PDF物理第160页，印刷第125-4页/);
+  for (const wrong of [query.replace('2200', '2100'), query.replace('9F×3R', '18F×6R'),
+    query.replace('16.9R34', '18.4R34'), query.replace('发动机 2200 转/分，', '')]) {
+    assert.doesNotMatch((await ask(wrong)).sourceNote ?? '', point, wrong);
+  }
+});
+
+test('Deere L4 1054 oil capacities cite both conflicting original pages', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, content: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const header = '随车手册 OMSJ16422 L4。';
+  for (const [subject, id, original, spec] of [
+    ['前桥壳体加注量', 'B01', /PDF 159.*5\.5 升.*PDF 129.*5\.0 升/, 'S112'],
+    ['单侧前轮轮毂加注量', 'B02', /PDF 159.*1\.1 升.*PDF 129.*0\.8 升/, 'S114'],
+  ] as const) {
+    const q = (model: string) => `${model} ${subject}是多少？`;
+    const conflict = await ask('1054', header + q('1054'));
+    assert.match(conflict.understanding, original);
+    assert.match(conflict.sourceNote ?? '', new RegExp(`KB-JD-OMSJ16422-L4-P159-${id}`));
+    assert.match(conflict.sourceNote ?? '', /PDF物理第159页，印刷第125-3页.*PDF物理第129页，印刷第95-8页/);
+    assert.doesNotMatch((await ask('1054', q('1054'))).sourceNote ?? '', /L4-P159-S11[24]|L4-CN-18[45]/);
+    assert.match((await ask('904', header + q('904'))).sourceNote ?? '', new RegExp(`KB-JD-OMSJ16422-L4-P159-${spec}`));
+  }
+});
+
+test('The L4 maintenance log adds a page citation without substituting a different manual issue', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (edition: string, query: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model: '1054', machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: `随车手册 OMSJ16422 ${edition}。${query}` }],
+  }))).diagnosticReply;
+  const query = '维护记录表的检查所有轮胎列在哪一栏？';
+  const correct = await ask('L4', query);
+  assert.match(correct.understanding, /50 个工作小时/);
+  assert.match(correct.sourceNote ?? '', /KB-JD-904105412041354-OMSJ16422-L4-CN-170/);
+  assert.match(correct.sourceNote ?? '', /PDF物理第166页，印刷第135-1页/);
+  assert.doesNotMatch((await ask('Z8', query)).sourceNote ?? '', /OMSJ16422 L4/);
+  const interval = await ask('L4', '更换机油和滤清器的保养间隔多久？');
+  assert.match(interval.understanding, /150 小时.*500 小时.*年度记录表/);
+  assert.match(interval.sourceNote ?? '', /PDF物理第166页.*PDF物理第123页.*PDF物理第168页/);
+});
+
+test('Deere G8 specification citations retain transmission, hitch and market scope', async () => {
+  const machine = { brand: '约翰迪尔', model: '4066R', machineType: '拖拉机' };
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const header = '北美版随车手册 OMLVU34111 G8。';
+  const ask = async (question: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  const front = await ask(header + '前置三点悬挂是几类？');
+  assert.match(front.understanding, /前置三点悬挂.*1 类（Category 1）/);
+  assert.match(front.sourceNote ?? '', /PDF物理第179页，印刷第400-4页.*KB-JD-OMLVU34111-G8-P179-D49/);
+  const rear = await ask(header + '后置三点悬挂是几类？');
+  assert.match(rear.understanding, /后置三点悬挂.*限制型 1 类/);
+  assert.match(rear.sourceNote ?? '', /KB-JD-OMLVU34111-G8-P179-D45/);
+
+  const speed = 'PRT C 区 3 挡表列车速是多少？';
+  const original = await ask(header + speed);
+  assert.match(original.understanding, /23\.7 km\/h \(15\.0 mph\).*换算存在差异/);
+  assert.match(original.sourceNote ?? '', /PDF物理第178页，印刷第400-3页.*KB-JD-OMLVU34111-G8-P178-D29/);
+  for (const query of [header + speed.replace('PRT', 'HST'), header + speed.replace('PRT', 'PRT 还是 HST'),
+    header.replace('北美版', '欧洲版') + speed, header.replace('G8', 'Z8') + speed]) {
+    assert.doesNotMatch((await ask(query)).sourceNote ?? '', /KB-JD-OMLVU34111-G8-P178-D29/, query);
+  }
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });

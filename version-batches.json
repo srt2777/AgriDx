@@ -3472,6 +3472,41 @@
       "base": "4.1.349",
       "version": "4.1.350",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-904-1354-specification-refinement-20261210",
+      "kind": "knowledge",
+      "base": "4.1.350",
+      "version": "4.1.351",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-904-1354-gear-refinement-20261210",
+      "kind": "knowledge",
+      "base": "4.1.351",
+      "version": "4.1.352",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-l4-fasteners-and-fill-discrepancies-20261210",
+      "kind": "knowledge",
+      "base": "4.1.352",
+      "version": "4.1.353",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-l4-identification-service-20261210",
+      "kind": "knowledge",
+      "base": "4.1.353",
+      "version": "4.1.354",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "deere-g8-specifications-20261210",
+      "kind": "knowledge",
+      "base": "4.1.354",
+      "version": "4.1.355",
+      "date": "2026-12-10"
     }
   ]
 }
