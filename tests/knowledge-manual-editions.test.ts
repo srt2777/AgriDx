@@ -17,6 +17,54 @@ test('Deere independent link suspension identifies the equipped front axle', () 
   assert.equal(resolveScope('实车未装独立连杆悬挂。', machine).frontAxleSuspension, false);
 });
 
+test('JD5 speed table separates gear labels from model names and cites the specified drive', async () => {
+  const machine = { brand: '约翰迪尔', model: 'JD5-804-2', machineType: '拖拉机' };
+  const query = '随车手册 OMSJ16405 E5。实车是机械前轮驱动，驾驶室，后轮轮胎 15.5-38。规格表的前进B3挡理论车速是多少？';
+  assert.equal(resolveScope(query, machine).identityConflict, false);
+  assert.equal(resolveScope(query + ' 另一台型号 B3。', machine).identityConflict, true);
+  assert.deepEqual(resolveScope('实车是 MFWD。', machine).driveConfigurations, ['4WD']);
+  assert.deepEqual(resolveScope('实车装有翻车防护架。', machine).configurations, ['ROPS']);
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const correct = await ask(query);
+  const entry = /KB-JD-OMSJ16405-E5-P203-G50/;
+  assert.match(correct.understanding, /2300 转\/分.*8\.0 km\/h/);
+  assert.match(correct.sourceNote ?? '', entry);
+  assert.match(correct.sourceNote ?? '', /PDF物理第203页，印刷第125-9页/);
+  assert.match(correct.sourceNote ?? '', /PDF物理第202页，印刷第125-8页/);
+  for (const wrong of [query.replace('机械前轮驱动', '两轮驱动'), query.replace('驾驶室', '翻车防护架'),
+    query.replace('E5', 'Z8'), query.replace('15.5-38', '16.9-30')]) {
+    assert.doesNotMatch((await ask(wrong)).sourceNote ?? '', entry, wrong);
+  }
+});
+
+test('JD5 fastener questions keep the original figure and coating code apart from vehicle models', async () => {
+  const machine = { brand: '约翰迪尔', model: 'JD5-750-1', machineType: '拖拉机' };
+  const header = '随车手册 OMSJ16405 E5。';
+  const diagram = 'TS1670 原图的等级10.9识别标记是什么？';
+  const coating = '公制扭矩表的干式列，JDM F13E 涂层的尺寸条件是什么？';
+  for (const question of [diagram, coating]) {
+    assert.equal(resolveScope(header + question, machine).identityConflict, false);
+  }
+  assert.equal(resolveScope('另外一台机型是 TS1670。', machine).identityConflict, true);
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const figure = await ask(header + diagram);
+  assert.match(figure.understanding, /六角头和侧视标出 10\.9/);
+  assert.match(figure.sourceNote ?? '', /KB-JD-OMSJ16405-E5-P204-F04/);
+  const finish = await ask(header + coating);
+  assert.match(finish.understanding, /M6 至 M18.*F13E/);
+  assert.match(finish.sourceNote ?? '', /OMSJ16405 E5.*PDF物理第204页，印刷第125-10页/);
+  assert.doesNotMatch((await ask(header.replace('E5', 'Z8') + coating)).sourceNote ?? '',
+    /KB-JD-8X30-OMAR259985-A8-P465-F121/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
