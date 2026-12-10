@@ -478,7 +478,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     !/故障|漏油|泄漏|冒烟|烧坏|异响|现在|正在|失灵|损坏|怎么办|继续(?:开|作业|行驶)|怎么拆|如何拆/.test(question);
   const manualIndexReferences = scope.model && (coordination.route === 'local' || coordination.route === 'safe' && documentPageLookup) &&
     !scope.engineModel && !scope.faultCodes?.length &&
-    (isManualDirectoryLookup(question) || /索引|目录|订购号|出版号|\bR\d{4}\b|(?:保修|保证)(?:条款|范围|原表)|保养记录(?:表|单)|(?:过户|转让)(?:记录|登记)(?:表|单)|按需保养(?:清单|记录)|(?:手册|说明书)[^，。！？?]{0,10}哪本|(?:技术|维修)手册(?:编号|书号)|(?:哪本|哪份|哪个)(?:原厂)?(?:使用|操作|维修)?(?:说明书|手册)/.test(question))
+    (isManualDirectoryLookup(question) || namedManuals.length === 1 && /识别登记表|编号记录表|授权服务中心/.test(question) ||
+      /索引|目录|订购号|出版号|\bR\d{4}\b|(?:保修|保证)(?:条款|范围|原表)|保养记录(?:表|单)|(?:过户|转让)(?:记录|登记)(?:表|单)|按需保养(?:清单|记录)|(?:手册|说明书)[^，。！？?]{0,10}哪本|(?:技术|维修)手册(?:编号|书号)|(?:哪本|哪份|哪个)(?:原厂)?(?:使用|操作|维修)?(?:说明书|手册)/.test(question))
     ? chunks.filter(chunk => chunk.entryType === '资料索引' && chunk.applicability === 'matched' &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&

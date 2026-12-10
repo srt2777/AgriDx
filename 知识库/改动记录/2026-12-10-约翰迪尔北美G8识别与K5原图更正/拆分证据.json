@@ -1,0 +1,732 @@
+{
+  "source_id": "SRC-JD-OMLVU34111-G8-NA",
+  "manual_sha256": "86d026900f45e6a7ebba5fc1e0ed87c29bef2bf9d15a7199d663526b798fdbfe",
+  "resulting_formal": 90645,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P184-I01",
+      "page": 184,
+      "printed": "400A-1",
+      "topic": "PIN 原图的完整字段位数"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P184-I02",
+      "page": 184,
+      "printed": "400A-1",
+      "topic": "开放式操作台的 HJ 编号标题"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P184-I03",
+      "page": 184,
+      "printed": "400A-1",
+      "topic": "驾驶室的 HJ 编号标题"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P184-I04",
+      "page": 184,
+      "printed": "400A-1",
+      "topic": "LV29056 图 A 对应整机产品识别号铭牌"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P184-I05",
+      "page": 184,
+      "printed": "400A-1",
+      "topic": "LV21056 图 B 对应发动机序列号"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P185-I06",
+      "page": 185,
+      "printed": "400A-2",
+      "topic": "OOS 开放式操作台的 ROPS 序列号图 C"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P185-I07",
+      "page": 185,
+      "printed": "400A-2",
+      "topic": "驾驶室的 ROPS 序列号图 D"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P185-I08",
+      "page": 185,
+      "printed": "400A-2",
+      "topic": "OOS 开放式操作台 ROPS 标牌的示意代码"
+    },
+    {
+      "entry_id": "KB-JD-OMLVU34111-G8-P185-I09",
+      "page": 185,
+      "printed": "400A-2",
+      "topic": "驾驶室 ROPS 标牌的示意代码"
+    }
+  ],
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-001",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-002",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-003",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-004",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-005",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-006",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-007",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-008",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-009",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-010",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-011",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-012",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-013",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-014",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-015",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P153-016",
+      "physical_pages": [
+        184
+      ],
+      "locator": "PDF物理第184页，印刷第400A-1页"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P154-001",
+      "physical_pages": [
+        186
+      ],
+      "locator": "PDF物理第186页，印刷第400B-1页"
+    }
+  ],
+  "unique_evidence_pairs": 17,
+  "page_counts": {
+    "184": 5,
+    "185": 4
+  },
+  "completed_pages": {
+    "184": {
+      "physical": 184,
+      "printed": "400A-1",
+      "page_image_sha256": "c81b10cfeb53ead02c2785c4d35c9ff46432d269e0b93e237612a35c510bc250",
+      "coverage": "原印字段、图例及适用条件已逐项核对。"
+    },
+    "185": {
+      "physical": 185,
+      "printed": "400A-2",
+      "page_image_sha256": "072b58710eb22695bd8e66fba11909ccefb23d276f02ebd86fd1338740ac6052",
+      "coverage": "原印字段、图例及适用条件已逐项核对。"
+    },
+    "186": {
+      "physical": 186,
+      "printed": "400B-1",
+      "page_image_sha256": "f74535440b300c1be08727ddaa42c69d5b6a6d13ea8019c78117edf2be078057",
+      "coverage": "原印字段、图例及适用条件已逐项核对。"
+    }
+  },
+  "corrected_existing": [
+    "KB-JD-2025R-OMTR153282-K5-P153-012",
+    "KB-JD-2025R-OMTR153282-K5-P153-014"
+  ],
+  "pin_layout_proof": [
+    [
+      "WMC",
+      "Build\nFactory",
+      null,
+      "Machine\nSeries",
+      "Engine Hp",
+      null,
+      null,
+      "Machine\nFamily",
+      "Check\nLetter",
+      "Calendar\nYear",
+      "Model Year",
+      "Operator\nStation\nIdentifier",
+      "Build Sequence",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "Model Number",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Serial Number",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "automatic_review": "通过",
+  "independently_queryable": 9,
+  "newly_split_pages": 3,
+  "agent_answers": [
+    {
+      "id": "KB-JD-OMLVU34111-G8-P184-I01",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 原图示意的是多少位？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原件 PIN 字段图从 WMC 到生产流水号合计画出 17 个字符位。图中使用示意字符，实车以标牌为准。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限本册字段图所示格式。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-OMLVU34111-G8-P184-I01"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P184-I02",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。OOS 开放式操作台识别号记录的编号标题是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原件识别号记录在开放式操作台一行印有 HJ300001 起。登记或查询仍以对应实车铭牌和随车手册为准。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限开放式操作台原表标题。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-OMLVU34111-G8-P184-I02"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P184-I03",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室识别号记录的编号标题是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原件识别号记录在驾驶室一行印有 HJ600001 起。登记或查询仍以对应实车铭牌和随车手册为准。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限驾驶室原表标题。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-OMLVU34111-G8-P184-I03"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P184-I04",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。LV29056 图 A 指什么铭牌？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV29056 图 A 指整机产品识别号铭牌。原件右栏把 A 记入 Product Identification Number。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限图中标示位置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-OMLVU34111-G8-P184-I04"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P184-I05",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。LV21056 图 B 指什么编号？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV21056 图 B 指发动机序列号位置。原件右栏把 B 记入 Engine Serial Number。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限图中标示位置。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-OMLVU34111-G8-P184-I05"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P185-I06",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。OOS 开放式操作台 ROPS 序列号标在哪张图？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，此配置的 ROPS 序列号区域由 LV29360 图 C 指出，对照同页的 LV29362 牌面示意。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限开放式操作台。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第185页，印刷第400A-2页 KB-JD-OMLVU34111-G8-P185-I06"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P185-I07",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室 ROPS 序列号标在哪张图？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，驾驶室配置的 ROPS 序列号区域由 LV29359 图 D 指出，对照同页的 LV29363 牌面示意。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限驾驶室。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第185页，印刷第400A-2页 KB-JD-OMLVU34111-G8-P185-I07"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P185-I08",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。OOS 开放式操作台的 ROPS 标牌示意代码是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV29362 牌面示意印有 LVA23591。此代码用于识别原图，零件实际适配另核对本机标牌与目录。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限开放式操作台的牌面示意。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第185页，印刷第400A-2页 KB-JD-OMLVU34111-G8-P185-I08"
+    },
+    {
+      "id": "KB-JD-OMLVU34111-G8-P185-I09",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。驾驶室的 ROPS 标牌示意代码是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，LV29363 牌面示意印有 LVA23600。此代码用于识别原图，零件实际适配另核对本机标牌与目录。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。限驾驶室的牌面示意。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第185页，印刷第400A-2页 KB-JD-OMLVU34111-G8-P185-I09"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-001",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。整机产品识别号 PIN 是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂把 PIN 定义为 Product Identification Number，即整机产品识别号。不同机器各有自己的 PIN。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-001"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-002",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 格式图的机型示例是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，该页以包含 3046R 的演示序列解释 PIN 的字段位置。这是本册的 PIN 格式说明，机器自己的序列以实机铭牌为准。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-002"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-003",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的 WMC 是什么意思？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂把 WMC 释为 World Manufacturing Code。示例整行最左字位对应这个字段。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-003"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-004",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的 Build Factory 制造工厂字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原书用 Build Factory 指代制造地点。示例中紧随 WMC 的两个字位按同一工厂字段读取。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-004"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-005",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的 Machine Series 拖拉机系列字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂把 Machine Series 用于标识拖拉机系列，为图中型号段的一部分。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-005"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-006",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的发动机马力字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂说明 Engine Hp 在 PIN 中表示发动机近似马力。准确额定性能须查本机规格。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-006"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-007",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的 Machine Family 整机家族字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂把 Machine Family 用于总体机器配置。同一字段的含义须按厂商编码核对。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-007"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-008",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的校验位是什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂把 Check Letter 解释为基于 PIN 其余字符的值和位置计算所得。该页给出字段说明。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-008"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-009",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 日历年字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂 Calendar Year 栏表示制造日历年，并举 2010 为 A、2031 为 1、2041 再为 A。须结合实机已知生产年代核对。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-009"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-010",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 型号年字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂对 Model Year 的说明为该型的生产年次。该字段位于示例 Calendar Year 后、Operator Station 前。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-010"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-011",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 驾驶位字段表示什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂说明 Operator Station Identifier 代表驾驶室或开放操作台样式。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-011"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-012",
+      "model": "2025R",
+      "query": "北美版随车手册 OMTR153282 K5。PIN 生产流水号是哪几位？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原书的 Build Sequence 为相同系列至驾驶位字段条件下的顺序号。原图中 Build Sequence 从第 13 位到第 17 位，共五个字符位。",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第153页，印刷第400A-1页，UP00731,0000203 Build Sequence 字段。 KB-JD-2025R-OMTR153282-K5-P153-012"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-012",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 生产流水号是哪几位？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原书的 Build Sequence 为相同系列至驾驶位字段条件下的顺序号。原图中 Build Sequence 从第 13 位到第 17 位，共五个字符位。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-012"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-013",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 的型号号段由哪些字段组成？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂示例把 Machine Series、Engine Hp、Machine Family 的字符合为型号号段，图中演示为 3046R。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-013"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-014",
+      "model": "2025R",
+      "query": "北美版随车手册 OMTR153282 K5。PIN 序列号段由哪些字段组成？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原册正文写序列号段由 Model Year、Operator Station 和 Build Sequence 组成。同页图中 Serial Number 合并栏从 Operator Station 下方开始，图与文字的边界有差异。订件或服务请核对实机铭牌与厂家资料。",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第153页，印刷第400A-1页，UP00731,0000203 Serial Number 合并字段。 KB-JD-2025R-OMTR153282-K5-P153-014"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-014",
+      "model": "4049M",
+      "query": "北美版随车手册 OMLVU34111 G8。PIN 序列号段由哪些字段组成？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原册正文写序列号段由 Model Year、Operator Station 和 Build Sequence 组成。同页图中 Serial Number 合并栏从 Operator Station 下方开始，图与文字的边界有差异。订件或服务请核对实机铭牌与厂家资料。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-014"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-015",
+      "model": "4049R",
+      "query": "北美版随车手册 OMLVU34111 G8。联系授权服务中心应该提供什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原书建议联系授权中心咨询保养维修时备好整机型号和相应产品识别编号，先核对各自铭牌。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-015"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P153-016",
+      "model": "4066M",
+      "query": "北美版随车手册 OMLVU34111 G8。识别登记表的经销商联系方式包括什么？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，原厂空表留有购买日期、经销商名称和电话栏，右列另有整机 PIN 和发动机序列号栏。这里只记录空白表字段。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第184页，印刷第400A-1页 KB-JD-2025R-OMTR153282-K5-P153-016"
+    },
+    {
+      "id": "KB-JD-2025R-OMTR153282-K5-P154-001",
+      "model": "4066R",
+      "query": "北美版随车手册 OMLVU34111 G8。整机保修条款在哪里查？",
+      "modelMatches": true,
+      "located": true,
+      "wrongIssue": true,
+      "wrongModel": true,
+      "wrongMarket": true,
+      "wrongOption": true,
+      "wrongLocation": true,
+      "cited": true,
+      "matched": true,
+      "pass": true,
+      "actual": "这本手册的图表记载，G8 在保证页把保修资料的查询指向当地约翰迪尔经销商。原页未列期限和合同细则。",
+      "note": "限约翰迪尔 4049M、4049R、4066M、4066R 的 北美版英文操作手册 OMLVU34111 G8。封面未列序列号。封面另明确为 North American Export。 约翰迪尔 4049M/4049R/4066M/4066R 的北美 OMLVU34111 G8。型号及编号取实车标牌。 John Deere 4049M, 4049R, 4066M, 4066R Operator’s Manual, OMLVU34111 G8 PDF物理第186页，印刷第400B-1页 KB-JD-2025R-OMTR153282-K5-P154-001"
+    }
+  ]
+}

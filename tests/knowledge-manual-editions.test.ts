@@ -169,6 +169,24 @@ test('Deere G8 fastener lookup keeps a named figure distinct from the machine an
   assert.doesNotMatch((await ask(header + question.replace('TS1742', 'TS1671'))).sourceNote ?? '', /KB-JD-2025R-OMTR153282-K5-P151-124/);
 });
 
+test('Deere K5 and G8 identify five build-sequence positions and cite each original', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, content: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [model, manual, physical] of [['2025R', 'OMTR153282 K5', '153'], ['4066R', 'OMLVU34111 G8', '184']]) {
+    const header = `北美版随车手册 ${manual}。`;
+    const buildSequence = await ask(model, header + 'PIN 生产流水号是哪几位？');
+    assert.match(buildSequence.understanding, /第 13 位到第 17 位，共五个字符位/);
+    assert.match(buildSequence.sourceNote ?? '', new RegExp(`PDF物理第${physical}页，印刷第400A-1页.*KB-JD-2025R-OMTR153282-K5-P153-012`));
+    const serial = await ask(model, header + 'PIN 序列号段由哪些字段组成？');
+    assert.match(serial.understanding, /Model Year.*Operator Station.*Build Sequence.*图与文字的边界有差异/);
+  }
+  const reference = await ask('4066R', '北美版随车手册 OMLVU34111 G8。联系授权服务中心应该提供什么？');
+  assert.match(reference.sourceNote ?? '', /OMLVU34111 G8.*PDF物理第184页，印刷第400A-1页.*KB-JD-2025R-OMTR153282-K5-P153-015/);
+});
+
 test('Deere road transport observation questions cite the relevant handbook page', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
