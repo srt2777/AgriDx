@@ -37,28 +37,16 @@
   },
   "unique_evidence_pairs": 0,
   "completed_pages": {
-    "480": {
-      "physical": 480,
-      "printed": "Index-10",
-      "page_image_sha256": "2a24f27f012a75d8ecfc855dd8a03d4eaf8ca14874bf324bae93aecbbf215e57",
-      "coverage": "索引末页只有页眉、边框和页脚，无词目。"
-    },
     "481": {
       "physical": 481,
       "printed": "-1",
       "page_image_sha256": "9358da07276666756c389b8bf4b586b1d1a602b400c7e20eb254c0a7e29cf265",
       "coverage": "服务说明四栏，页脚 PN=469。"
-    },
-    "482": {
-      "physical": 482,
-      "printed": "-2",
-      "page_image_sha256": "c6cb7f5e38a044547fba2cdde63ae8ee59de17e9b60941f658bf15be980d5b63",
-      "coverage": "仅页眉与页脚，无服务项目。"
     }
   },
   "automatic_review": "通过",
   "independently_queryable": 4,
-  "newly_split_pages": 3,
+  "newly_split_pages": 1,
   "agent_answers": [
     {
       "id": "KB-JD-7630-L7-P481-001",
@@ -160,5 +148,23 @@
     "newPoints": 4,
     "snapshotSha256": "d69c6e8ffba732c8f92036ad8f0ec4932d4224020ca6b44edd8b9af390192b40",
     "kbVersion": "2026.12.266"
+  },
+  "footer_only_pages": {
+    "480": {
+      "physical": 480,
+      "printed": "Index-10",
+      "page_image_sha256": "2a24f27f012a75d8ecfc855dd8a03d4eaf8ca14874bf324bae93aecbbf215e57",
+      "coverage": "索引末页只有页眉、边框和页脚，无词目。",
+      "page_state": "仅有页边标记",
+      "text": "Index\nIndex-10\n120707\nPN=10\n"
+    },
+    "482": {
+      "physical": 482,
+      "printed": "-2",
+      "page_image_sha256": "c6cb7f5e38a044547fba2cdde63ae8ee59de17e9b60941f658bf15be980d5b63",
+      "coverage": "仅页眉与页脚，无服务项目。",
+      "page_state": "仅有页边标记",
+      "text": "John Deere Service Keeps You On The Job\n-2\n120707\nPN=470\n"
+    }
   }
 }
