@@ -1355,3 +1355,12 @@ test('L7 economy PTO speed pair does not identify a second tractor', () => {
   assert.equal(resolveScope(query, machine).identityConflict, false);
   assert.equal(resolveScope(query + ' 另一台型号 7830。', machine).identityConflict, true);
 });
+
+test('Deere radial size before the tire label preserves the tractor identity', () => {
+  const machine = { brand: '约翰迪尔', model: '7930', machineType: '拖拉机' };
+  for (const tire of ['16.9R30轮胎', '轮胎16.9R30', '16.9 R 30 前轮胎']) {
+    const question = 'MFWD前桥' + tire + '，1576毫米轮距的转弯半径是多少？';
+    assert.equal(resolveScope(question, machine).identityConflict, false, tire);
+    assert.equal(resolveScope(question + ' 另一台型号 8330。', machine).identityConflict, true);
+  }
+});
