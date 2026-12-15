@@ -147,7 +147,7 @@ for await (const line of currentIndexLines()) {
   const market = marketContext({ ...serialPolicy, required_market: entry.required_market ?? serialPolicy?.required_market });
   const equipment = equipmentContext(title, detail.content);
   const brakes = entry.required_brake_system === 'air' ? '实车装有气制动，' : '';
-  const option = serviceOptionContext(entry.required_service_option);
+  const option = serviceOptionContext(entry.required_service_option, entry.required_manual_number);
   const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + brakes +
     (option ? option + '，' : '') + equipment;
   for (const model of models) {
@@ -202,7 +202,7 @@ for await (const line of currentIndexLines()) {
     const alternativePolicy = serialPolicies.get(alternative.source_id);
     const serial = alternativePolicy?.minimum_machine_serial;
     const query = marketContext({ ...alternativePolicy, required_market: alternative.required_market ?? alternativePolicy?.required_market }) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
-      serial && '整机序列号 ' + serial, serviceOptionContext(alternative.required_service_option), alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
+      serial && '整机序列号 ' + serial, serviceOptionContext(alternative.required_service_option, alternative.required_manual_number), alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
     for (const model of alternative.models) {
       const hits = await search(query, brand, model);
       assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === alternative.source_id && hit.locator === alternative.locator),

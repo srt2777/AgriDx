@@ -1019,6 +1019,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|(?:没有|无)(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
   const directDrive = /\bDirect\s*Drive\b/i;
+  const powrQuad = /\bPowrQuad\s*(?:Plus\b|\+)/i;
   const autoQuad = /\bAutoQuad\s*(?:Plus\b|\+)/i;
   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
   const deereIvt = /\b(?:AutoPowr|IVT)\b|无级变速(?:箱|器)?/i;
@@ -1422,7 +1423,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
-    ['autoquad_plus', !incompatibleQuad && !(omar232114 && /\bPowrQuad\s*(?:Plus\b|\+)/i.test(configurationText)) &&
+    ['powrquad_plus', omar232114 && !incompatibleQuad && !autoQuad.test(configurationText) &&
+      equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
+    ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
     ['deere_l4_9f_3r', deereL4TravelTable && equipmentMentioned(configurationText, deereNineSpeed) &&
       !deniedOption(deereNineSpeed) && !deereEighteenSpeed.test(configurationText)],

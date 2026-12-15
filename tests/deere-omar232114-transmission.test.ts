@@ -8,6 +8,10 @@ test('OMAR232114 分开处理两种 Plus 变速箱和其他换挡系统', () => 
     { brand: '约翰迪尔', model: '7630' },
   ).serviceOptions ?? [];
   assert.ok(options('PowrQuad Plus').includes('deere_ptq'));
+  assert.ok(options('PowrQuad Plus').includes('powrquad_plus'));
+  for (const name of ['AutoQuad Plus', 'AutoQuad Plus 或 PowrQuad Plus', '未配备 PowrQuad Plus', 'CommandQuad', 'AutoPowr', '']) {
+    assert.ok(!options(name).includes('powrquad_plus'), name);
+  }
   assert.ok(!options('PowrQuad Plus').includes('autoquad_plus'));
   assert.ok(options('AutoQuad Plus').includes('deere_ptq'));
   assert.ok(options('AutoQuad Plus').includes('autoquad_plus'));

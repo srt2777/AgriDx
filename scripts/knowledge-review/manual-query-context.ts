@@ -31,6 +31,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_1_family_beacon: '驾驶室已装有旋转警示灯',
   deere_1_family_cruise: '已装有巡航控制',
   direct_drive: 'Direct Drive',
+  powrquad_plus: 'PowrQuad Plus',
   autoquad_plus: 'AutoQuad Plus',
   rated_50_kmh: '额定50 km/h',
   rear_hitch: '后部悬挂',
@@ -158,6 +159,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_battery_hiline_temperate_or_cold: '实车装有HiLine驾驶室，实车用于寒冷气候',
 };
 
-export function serviceOptionContext(option: ServiceOption | undefined): string {
+export function serviceOptionContext(option: ServiceOption | undefined, manualNumber?: string): string {
+  if (option === 'deere_ptq' && manualNumber === 'OMAR232114') return '实车配备 PowrQuad Plus 变速箱';
   return option ? serviceOptions[option] : '';
 }

@@ -1,0 +1,1253 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 93908,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P128-001",
+      "page": 128,
+      "printed": "40-1",
+      "group": "PowrQuad Plus",
+      "field": "版本30K挡位数量",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-002",
+      "page": 128,
+      "printed": "40-1",
+      "group": "PowrQuad Plus",
+      "field": "同步挡组配置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-003",
+      "page": 128,
+      "printed": "40-1",
+      "group": "AutoQuad Plus",
+      "field": "运输速度版本挡位数量",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-004",
+      "page": 128,
+      "printed": "40-1",
+      "group": "AutoQuad Plus",
+      "field": "同步挡组数量",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-005",
+      "page": 128,
+      "printed": "40-1",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "换向器标号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-006",
+      "page": 128,
+      "printed": "40-1",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "组内手动换挡开关",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-007",
+      "page": 128,
+      "printed": "40-1",
+      "group": "AutoQuad Plus",
+      "field": "自动换挡开关图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-008",
+      "page": 128,
+      "printed": "40-1",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "速度匹配原理",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P128-009",
+      "page": 128,
+      "printed": "40-1",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "快速跳挡功能",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-001",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "启动电路异常判据",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-002",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "下坡滑行离合器限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-003",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "拖推启动限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-004",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "配重限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-005",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus",
+      "field": "全负荷转速限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-006",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "离合器完全分离条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-007",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "启动位置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-008",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "停机顺序",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-009",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "熄火后换向杆状态",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-010",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "驻车转入行驶挡组",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-011",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "换挡组与组内换挡区别",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-012",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "兔龟图标含义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-013",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "角柱监视器读数",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P129-014",
+      "page": 129,
+      "printed": "40-2",
+      "group": "PowrQuad Plus与AutoQuad Plus",
+      "field": "油门图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-001",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "自动换挡速度挡范围",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-002",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "自动换挡恢复标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-003",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "离合器暂停条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-004",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "换向杆空挡暂停条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-005",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "倒车时自动换挡",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-006",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "开关取消条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P130-007",
+      "page": 130,
+      "printed": "40-3",
+      "group": "AutoQuad Plus",
+      "field": "自动模式手动开关图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    }
+  ],
+  "page_counts": {
+    "128": 9,
+    "129": 14,
+    "130": 7
+  },
+  "empty_cells": [],
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "128": {
+      "physical": 128,
+      "printed": "40-1",
+      "page_image_sha256": "640f8d87752bda07498d9d652aa9ebbdc5511580d8da1ecc5982dbd517567384",
+      "coverage": "分级变速箱结构与控制"
+    },
+    "129": {
+      "physical": 129,
+      "printed": "40-2",
+      "page_image_sha256": "8a6c160f4c8c70ab1cf15dd24b5eae82e1a45918e2816675584e34a041a0a15e",
+      "coverage": "分级变速箱起停与换挡"
+    },
+    "130": {
+      "physical": 130,
+      "printed": "40-3",
+      "page_image_sha256": "8626f9e4454b81d78279396a77723a71b88ce96c44aa2ecb53078c46921d89dd",
+      "coverage": "自动换挡控制"
+    }
+  },
+  "transmission_checks": [
+    {
+      "id": "KB-JD-7630-L7-P128-001",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-002",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-003",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-004",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-005",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-006",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-007",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-008",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-009",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-001",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-002",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-003",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-004",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-005",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-006",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-007",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-008",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-009",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-010",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-011",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-012",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-013",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-014",
+      "pass": true,
+      "common": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-001",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-002",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-003",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-004",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-005",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-006",
+      "pass": true,
+      "common": false
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-007",
+      "pass": true,
+      "common": false
+    }
+  ],
+  "automatic_review": "通过",
+  "independently_queryable": 30,
+  "newly_split_pages": 3,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P128-001",
+      "code": "PowrQuad Plus版本30K挡位数量",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus版本30K挡位数量有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus，30K版本提供16个前进挡和16个倒车挡。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-002",
+      "code": "PowrQuad Plus同步挡组配置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus同步挡组配置有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus，原文列出A至D四个或A至E五个全同步挡组，可在行驶中切换，换挡组必须踩下离合器，具体挡组数按实车版本核对。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-003",
+      "code": "AutoQuad Plus运输速度版本挡位数量",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus运输速度版本挡位数量有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，40K或50K版本提供20个前进挡和20个倒车挡。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-004",
+      "code": "AutoQuad Plus同步挡组数量",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus同步挡组数量有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，40K或50K版本有五个全同步挡组，可在行驶中切换，换挡组必须踩下离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-005",
+      "code": "PowrQuad Plus与AutoQuad Plus换向器标号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus换向器标号有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，本页图中E是左手换向杆，用于前进与倒车之间的调制换向。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-006",
+      "code": "PowrQuad Plus与AutoQuad Plus组内手动换挡开关",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus组内手动换挡开关有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，本页图中A为挡组杆，控制台开关B或挡组杆开关C可手动切换组内四个动力换挡挡位。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-007",
+      "code": "AutoQuad Plus自动换挡开关图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus自动换挡开关图号有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，本页图中D为自动换挡启用恢复开关，仅AutoQuad Plus配备。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-008",
+      "code": "PowrQuad Plus与AutoQuad Plus速度匹配原理",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus速度匹配原理有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，换挡组时踩下离合器踏板，变速箱会自动选择与实际地速匹配的挡位。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P128-009",
+      "code": "PowrQuad Plus与AutoQuad Plus快速跳挡功能",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus快速跳挡功能有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，快速连续按挡组杆顶部换挡按钮，可在同一挡组内从1挡跳至4挡或从4挡跳至1挡。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第128页，印刷第40-1页 KB-JD-7630-L7-P128-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-001",
+      "code": "PowrQuad Plus与AutoQuad Plus启动电路异常判据",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus启动电路异常判据有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，左手换向杆处于前进或倒车位时若发动机能启动，说明启动电路故障，应立即由约翰迪尔经销商检修。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-002",
+      "code": "PowrQuad Plus与AutoQuad Plus下坡滑行离合器限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus下坡滑行离合器限制有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，下坡滚行或滑行时严禁踩下离合器踏板，否则可能严重损坏变速箱。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-003",
+      "code": "PowrQuad Plus与AutoQuad Plus拖推启动限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus拖推启动限制有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，禁止用牵引或推动拖拉机的方式启动发动机，以免损坏变速箱或离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-004",
+      "code": "PowrQuad Plus与AutoQuad Plus配重限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus配重限制有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，应避免配重过量，以防损坏变速箱或离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-005",
+      "code": "PowrQuad Plus全负荷转速限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus全负荷转速限制有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus，仅PowrQuad Plus应避免在发动机转速低于1800 rpm、全油门且满负荷的条件下连续运行。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-006",
+      "code": "PowrQuad Plus与AutoQuad Plus离合器完全分离条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus离合器完全分离条件有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，离合器踏板必须踩到底才能完全分离，行驶时不要把脚搁在离合器踏板上，下坡滚行或滑行时禁止踩离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-007",
+      "code": "PowrQuad Plus与AutoQuad Plus启动位置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus启动位置有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，启动前挡组杆A应在PARK，左手换向杆D应在空挡，车辆须完全停稳后才能挂PARK。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-008",
+      "code": "PowrQuad Plus与AutoQuad Plus停机顺序",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus停机顺序有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，踩离合器和制动踏板直至完全停稳，将左手换向杆D置空挡、挡组杆A置PARK，缓慢松开制动后关闭发动机。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-009",
+      "code": "PowrQuad Plus与AutoQuad Plus熄火后换向杆状态",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus熄火后换向杆状态有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，熄火后左手换向杆保留原位置，变速箱则转入空挡，再启动前须将换向杆置空挡、挡组杆置PARK。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-010",
+      "code": "PowrQuad Plus与AutoQuad Plus驻车转入行驶挡组",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus驻车转入行驶挡组有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，踩下离合器和制动踏板，将挡组杆A从PARK移至所需挡组，再将左手换向杆D从空挡移到前进或倒车位。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-011",
+      "code": "PowrQuad Plus与AutoQuad Plus换挡组与组内换挡区别",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus换挡组与组内换挡区别有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，切换挡组必须踩下离合器踏板，同一挡组内切换速度挡可以不踩离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-012",
+      "code": "PowrQuad Plus与AutoQuad Plus兔龟图标含义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus兔龟图标含义有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，本页挡组杆开关B或控制台开关C上，兔形位置用于升挡，龟形位置用于降挡。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-013",
+      "code": "PowrQuad Plus与AutoQuad Plus角柱监视器读数",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus角柱监视器读数有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，角柱监视器显示左手换向杆位置N、F或R及所选速度挡1至4，具体挡组地速查规格章节。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P129-014",
+      "code": "PowrQuad Plus与AutoQuad Plus油门图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中PowrQuad Plus与AutoQuad Plus油门图号有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，PowrQuad Plus与AutoQuad Plus，本页换挡杆图中E标示发动机油门。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限PowrQuad Plus与AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第129页，印刷第40-2页 KB-JD-7630-L7-P129-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-001",
+      "code": "AutoQuad Plus自动换挡速度挡范围",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus自动换挡速度挡范围有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，启用自动换挡后，系统根据发动机转速和油门位置在已选挡组内自动切换速度挡。另见物理第128页印刷第40-1页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-002",
+      "code": "AutoQuad Plus自动换挡恢复标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus自动换挡恢复标识有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，手动换挡取消自动模式后，可按本页启用恢复开关C恢复自动换挡，指示灯D随即点亮。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-003",
+      "code": "AutoQuad Plus离合器暂停条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus离合器暂停条件有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，自动换挡启用时踩下离合器踏板会暂停自动换挡，松开踏板后自动恢复。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-004",
+      "code": "AutoQuad Plus换向杆空挡暂停条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus换向杆空挡暂停条件有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，左手换向杆置空挡会暂停自动换挡，移到前进或倒车位后自动恢复。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-005",
+      "code": "AutoQuad Plus倒车时自动换挡",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus倒车时自动换挡有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，自动换挡功能在倒车时也可工作。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-006",
+      "code": "AutoQuad Plus开关取消条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus开关取消条件有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，自动换挡已经启用时，再按启用恢复开关C会取消自动换挡。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P130-007",
+      "code": "AutoQuad Plus自动模式手动开关图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoQuad Plus自动模式手动开关图号有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoQuad Plus，本页A标示挡组杆换挡开关，B标示控制台换挡开关，手动切换速度挡会取消自动换挡。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoQuad Plus。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第130页，印刷第40-3页 KB-JD-7630-L7-P130-007",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 93908,
+    "errors": 0,
+    "warnings": 1458
+  },
+  "point_snapshot": {
+    "archive": 93908,
+    "learning": 6875,
+    "newPoints": 30,
+    "snapshotSha256": "607236fa83fad541b8bec5882197df8d3a9ad57ef0be24f9c504042250056083",
+    "kbVersion": "2026.12.303"
+  }
+}
