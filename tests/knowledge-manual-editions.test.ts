@@ -1373,3 +1373,12 @@ test('MFWD wheel position torque labels identify fasteners while explicit models
     assert.equal(resolveScope(q + ' 另一台型号 8330。', machine).identityConflict, true);
   }
 });
+
+test('front and rear wheel radial sizes preserve explicit tractor model conflicts', () => {
+  const machine = { brand: '约翰迪尔', model: '7930', machineType: '拖拉机' };
+  for (const label of ['前轮16.9R30', '后轮20.8R42']) {
+    const q = label + '单轮最大载荷是多少？';
+    assert.equal(resolveScope(q, machine).identityConflict, false);
+    assert.equal(resolveScope(q + ' 另一台型号 8330。', machine).identityConflict, true);
+  }
+});
