@@ -81,6 +81,11 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // a different tractor, such as K5. Keep both in the publication parser.
   clean = clean.replace(/\bOM[A-Z]+\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
     reference => ' '.repeat(reference.length));
+  // In a transmission speed question B1–B4 identify gears, even when a
+  // short tractor model has the same name. Keep unrelated model tokens.
+  if (/车速|地面速度|行驶速度/.test(text) && /PowrQuad|AutoQuad/i.test(text)) {
+    clean = clean.replace(/(?<![a-z0-9-])B[1-4](?=\s*[挡档])/gi, '  ');
+  }
   // A repeated explicit issue label still describes the Deere publication.
   if (/\bOM[A-Z]+\d+[A-Z]?\b/i.test(text)) {
     clean = clean.replace(/(?:版次|版本|\bISSUE|\bEDITION)\s*[:：]?\s*[A-Z]\d{1,2}(?![A-Z0-9]|[.-][A-Z0-9])/gi,

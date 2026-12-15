@@ -150,6 +150,18 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     const unit = packageSize[2].toLowerCase() as keyof typeof units;
     return new RegExp(`(?<![a-z0-9.])${packageSize[1].replace('.', '\\.')}\\s*(?:${units[unit]})(?![a-z0-9])`, 'i').test(query);
   }
+  if (/^(?:40|50)K(?:POWR|AUTO)QUADPLUS(?:ECOSHIFT)?$/i.test(term)) {
+    const variants = compactQuery.toUpperCase().match(/(?<!\d)\d+K(?:POWR|AUTO)QUADPLUS(?:ECOSHIFT)?/g);
+    return !!variants?.length && variants.every(v => v === term.toUpperCase());
+  }
+  if (/^(?:第?4[78]组|RC(?:6008|6330))$/i.test(term) && /(?:Powr|Auto)Quad/i.test(query)) {
+    const group = /47组|6008/.test(term) ? '47' : '48';
+    const rc = group === '47' ? '6008' : '6330';
+    const groups = [...compactQuery.matchAll(/(\d+)组/g)];
+    const circumferences = [...compactQuery.matchAll(/RC[=＝]?(\d+(?:\.\d+)?)/gi)];
+    return (groups.length > 0 || circumferences.length > 0)
+      && groups.every(m => m[1] === group) && circumferences.every(m => m[1] === rc);
+  }
   if (!compactQuery.includes(term)) return false;
   if (term === '油箱') return /(?<!液压|传动|转向|变速|齿轮|机|尿素)(?<!液压的|变速箱|液压储|液压用)油箱/.test(compactQuery);
   if (/^2[ab](?:-0[1-5])?$/i.test(term)) {

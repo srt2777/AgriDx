@@ -1320,3 +1320,31 @@ test('ClimaTrak display codes keep their suffixes and cite the named tractor man
   const other = await ask(manual.replace('OMAR259985', 'OMAR259982') + 'ClimaTrak 01.3a 原表怎么解释？');
   assert.doesNotMatch(other.sourceNote ?? '', /P423-T001/);
 });
+
+test('L7 travel speeds distinguish a B gear, the tire group and the Eco Shift version', async () => {
+  const machine = { brand: '约翰迪尔', model: '7630', machineType: '拖拉机' };
+  const query = '欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表中 40K PowrQuad Plus 二十挡变速箱，47 组轮胎，B1 挡前进车速是多少？';
+  assert.equal(resolveScope(query, machine).identityConflict, false);
+  assert.equal(resolveScope(query + ' 另一台型号 B3。', machine).identityConflict, true);
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const answer = await ask(query);
+  assert.match(answer.understanding, /5\.62 km\/h/);
+  assert.match(answer.sourceNote ?? '', /455页.*120-6/);
+  for (const model of ['7830', '7930']) {
+    const excluded = await service(parseDiagnosticRequest({
+      ...machine, model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: query }],
+    }));
+    assert.doesNotMatch(excluded.diagnosticReply.sourceNote ?? '', /KB-JD-7630-L7-P45[567]/);
+  }
+  for (const invalid of [
+    query.replace('47 组', '147 组'),
+    query.replace('47 组', '48 组 RC6008'),
+    query.replace('40K PowrQuad Plus', '50K AutoQuad Plus Eco Shift'),
+  ]) {
+    assert.doesNotMatch((await ask(invalid)).sourceNote ?? '', /KB-JD-7630-L7-P45[567]/);
+  }
+});
