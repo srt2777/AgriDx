@@ -487,6 +487,8 @@ function modelMentions(text: string): ModelMention[] {
       return tool && !namedModel ? ' '.repeat(number.length) : number;
     })
     // Printed PTO speed sets and a guidance receiver identify parts, not tractor models.
+    .replace(/((?:动力输出轴?|\bPTO\b)\s*)540E\s*[/／]\s*1000E\b/gi,
+      (value, prefix: string) => prefix + ' '.repeat(value.length - prefix.length))
     .replace(/\b540\s*[/／]\s*540E\s*[/／]\s*1000\b/gi, (value, _offset: number, query: string) =>
       /动力输出|\bPTO\b/i.test(query) ? ' '.repeat(value.length) : value)
     .replace(/\bSF3000\b/gi, (id, _offset: number, query: string) =>

@@ -1,0 +1,2085 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 91439,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P452-001",
+      "page": 452,
+      "printed": "120-3",
+      "table": 0,
+      "row": 2,
+      "raw": [
+        "Type",
+        "Hydro-mechanical, hydrostatic module, wet disk clutches and brakes",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "98d8d20056d67072b6d768d0e328ac3dbd4302ce9fee98f2a19aeaaf55a67bb7",
+      "row_bbox": [
+        41.997451685651946,
+        112.70187377929688,
+        532.9319458007812,
+        125.95580291748047
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-002",
+      "page": 452,
+      "printed": "120-3",
+      "table": 0,
+      "row": 3,
+      "raw": [
+        "Shifting",
+        "Automatic shifting under load, left-hand reverser or right-hand reverser",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "00076fa46c96b96932685ea8cccdafb34f7c628a06d946207cd9f34220cb1a45",
+      "row_bbox": [
+        41.997451685651946,
+        125.95580291748047,
+        532.9319458007812,
+        139.20977783203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-003",
+      "page": 452,
+      "printed": "120-3",
+      "table": 0,
+      "row": 4,
+      "raw": [
+        "Speed Selections",
+        "40K or 50K, Infinitely variable speed",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "87cc4eabe3bf41142838188003eb1f75ec8d59bcd987b9c233958cda138d73b1",
+      "row_bbox": [
+        41.997451685651946,
+        139.20977783203125,
+        532.9319458007812,
+        152.46368408203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-004",
+      "page": 452,
+      "printed": "120-3",
+      "raw": [
+        "71.5 dBa maximum sound level at operator’s ear, measured in accordance with Directive 77/311 EEC, Annex II, with cab closed.",
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_image_sha256": "d58bf46f22dc261b8a14310ade37196444b4ec7ee6ea998ad92428d3e3aac8df"
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-005",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 2,
+      "raw": [
+        "Type",
+        "Fully independent, Type 1 or 2 shiftable two or three\nspeed",
+        null,
+        "Fully independent, Type 3\nsingle or shiftable two\nspeed (kit)",
+        "Fully independent, Type 3\nsingle or shiftable two\nspeed (kit)"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "afd74c2f32ad2c49a4fd0ef962baf17dc85f65141ea9e3a42d6e06b8519df923",
+      "row_bbox": [
+        41.997451685651946,
+        214.947021484375,
+        532.9319458007812,
+        247.13525390625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-006",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 2,
+      "raw": [
+        "Type",
+        "Fully independent, Type 1 or 2 shiftable two or three\nspeed",
+        null,
+        "Fully independent, Type 3\nsingle or shiftable two\nspeed (kit)",
+        "Fully independent, Type 3\nsingle or shiftable two\nspeed (kit)"
+      ],
+      "models": [
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "afd74c2f32ad2c49a4fd0ef962baf17dc85f65141ea9e3a42d6e06b8519df923",
+      "row_bbox": [
+        41.997451685651946,
+        214.947021484375,
+        532.9319458007812,
+        247.13525390625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-007",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 3,
+      "raw": [
+        "Speed—540/1000 rpm",
+        "1950 engine rpm",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "e20c9d2c73f89ad3a168cef51bd8addb37001191a5854534cab085a2987b9b95",
+      "row_bbox": [
+        41.997451685651946,
+        247.13525390625,
+        532.9319458007812,
+        260.38922119140625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-008",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 4,
+      "raw": [
+        "Speed—540E/1000E",
+        "1750 engine rpm",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "6d9806aaf4ba71e246e916649167804f0907175ad360fc7f2557c9bb6fd69e94",
+      "row_bbox": [
+        41.997451685651946,
+        260.38922119140625,
+        532.9319458007812,
+        273.64312744140625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-009",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 5,
+      "raw": [
+        "Size",
+        "35 mm (1-3/8 in.)",
+        null,
+        "45 mm (1-3/4 in.)",
+        "45 mm (1-3/4 in.)"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "0f7b1e115d673ca1c2edd3b88c5b9dcb3d8560f5340a31c3f28d7e6db1a33112",
+      "row_bbox": [
+        41.997451685651946,
+        273.64312744140625,
+        532.9319458007812,
+        286.8970947265625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-010",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 5,
+      "raw": [
+        "Size",
+        "35 mm (1-3/8 in.)",
+        null,
+        "45 mm (1-3/4 in.)",
+        "45 mm (1-3/4 in.)"
+      ],
+      "models": [
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "0f7b1e115d673ca1c2edd3b88c5b9dcb3d8560f5340a31c3f28d7e6db1a33112",
+      "row_bbox": [
+        41.997451685651946,
+        273.64312744140625,
+        532.9319458007812,
+        286.8970947265625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-011",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 6,
+      "raw": [
+        "Clutch",
+        "Multiple wet-disk hydraulically operated",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "ebcdc5ba0f920c08dfd5f439325f9c94185fe986eb88cbb84c63f53758d1cab1",
+      "row_bbox": [
+        41.997451685651946,
+        286.8970947265625,
+        532.9319458007812,
+        300.1510009765625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-012",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 8,
+      "raw": [
+        "MFWD axle, PowrQuad\nPlus or AutoQuad Plus,\nand 600/65R28 and\n710/70R38 Size Tires",
+        "7850 kg (17,309 lb)",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "d9164d8a1562e827ca7d4473ca8320f976addf5cb87ded9dd9643603d277ba1d",
+      "row_bbox": [
+        41.997451685651946,
+        313.4049377441406,
+        532.9319458007812,
+        355.0608215332031
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-013",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 9,
+      "raw": [
+        "MFWD axle, AutoPowr,\nand 600/65R38 and\n710/70R38 Size Tires",
+        "8050 kg (17,750 lb)",
+        null,
+        "8130 kg (17,927 lb)",
+        "8130 kg (17,927 lb)"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "9a9acd2effa8eb2107906983b010998ba4fac491f6dcaa815ce0bba234047ec9",
+      "row_bbox": [
+        41.997451685651946,
+        355.0608215332031,
+        532.9319458007812,
+        387.24908447265625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-014",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 9,
+      "raw": [
+        "MFWD axle, AutoPowr,\nand 600/65R38 and\n710/70R38 Size Tires",
+        "8050 kg (17,750 lb)",
+        null,
+        "8130 kg (17,927 lb)",
+        "8130 kg (17,927 lb)"
+      ],
+      "models": [
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "9a9acd2effa8eb2107906983b010998ba4fac491f6dcaa815ce0bba234047ec9",
+      "row_bbox": [
+        41.997451685651946,
+        355.0608215332031,
+        532.9319458007812,
+        387.24908447265625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-015",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 11,
+      "raw": [
+        "Drawbar (Extended\nPosition)",
+        "1430 kg (3150 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "5535c5fa551701bd182adf815983a18fb521ce4c47599ffa0641f9cc36320fc9",
+      "row_bbox": [
+        41.997451685651946,
+        400.50299072265625,
+        532.9319458007812,
+        423.22454833984375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-016",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 12,
+      "raw": [
+        "Drawbar (Fully Retracted)",
+        "2800 kg (6174 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "42aed0d0f2ba2212359f7bfc21d33b7fb6c37e8ca64d71fd8a16af97c1d245b6",
+      "row_bbox": [
+        41.997451685651946,
+        423.22454833984375,
+        532.9319458007812,
+        436.4784851074219
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-017",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 13,
+      "raw": [
+        "Pickup Hitch (Hook)",
+        "3000 kg (6600 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "b251537281930c606bae38d4f451ebb18a68dfb77d3d9698685633885496a706",
+      "row_bbox": [
+        41.997451685651946,
+        436.4784851074219,
+        532.9319458007812,
+        449.732421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-018",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 14,
+      "raw": [
+        "3 In 1 Hitch, Wagon\nCoupling",
+        "2000 kg (4400 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "f1006d04375f6f07cc8360a29b3ec3feb2eb4bf83179fbf3c86b8726f1e5328a",
+      "row_bbox": [
+        41.997451685651946,
+        449.732421875,
+        532.9319458007812,
+        472.4530334472656
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-019",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 15,
+      "raw": [
+        "3 In 1 Hitch, Ball\nCoupling",
+        "3000 kg (6600 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "c8447e04fc7becd9bba306bbf483f5a7759012b10ec33eada554954d3c5f5339",
+      "row_bbox": [
+        41.997451685651946,
+        472.4530334472656,
+        532.9319458007812,
+        495.17462158203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-020",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 16,
+      "raw": [
+        "3 In 1 Hitch, Piton\nCoupling",
+        "3000 kg (6600 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "512c1c01217ff868052452c3ff6530f8f96fc5cd8321b0de35ec2b9f97f00091",
+      "row_bbox": [
+        41.997451685651946,
+        495.17462158203125,
+        532.9319458007812,
+        517.8961791992188
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-021",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 17,
+      "raw": [
+        "Front Axle (MFWD)",
+        "5500 kg (12,128 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "2e3d711d5676d25f86653c751d92ddee9ce8a7572a40cf87658322b96eac058c",
+      "row_bbox": [
+        41.997451685651946,
+        517.8961791992188,
+        532.9319458007812,
+        531.1500854492188
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-022",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 18,
+      "raw": [
+        "Rear Axle",
+        "10,000 kg (22,050 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "86aec969af184b079fc2def6587c9f29883aca060177fc4d7dae0f02bc923652",
+      "row_bbox": [
+        41.997451685651946,
+        531.1500854492188,
+        532.9319458007812,
+        544.4039916992188
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-023",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 19,
+      "raw": [
+        "Maximum Permissible\nTractor Weight",
+        "13,100 kg (28,886 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "6fd3e69ea00378c11e08c783e97af71536a461833f1c831ec185b485410b48fc",
+      "row_bbox": [
+        41.997451685651946,
+        544.4039916992188,
+        532.9319458007812,
+        567.1246337890625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P452-024",
+      "page": 452,
+      "printed": "120-3",
+      "table": 1,
+      "row": 20,
+      "raw": [
+        "Maximum Total Weight\n(Tractor and Trailer)",
+        "40,000 kg (88,200 lb)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "b8be6d148462f53185c02f4690784bdde713ec9b4d1ccb67a8e147d492884882",
+      "row_bbox": [
+        41.997451685651946,
+        567.1246337890625,
+        532.9319458007812,
+        589.84619140625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-001",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "A",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-002",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "B",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-003",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "C",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-004",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "D",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-005",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "E",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-006",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "F",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P453-007",
+      "page": 453,
+      "printed": "120-4",
+      "letter": "G",
+      "legend_page": 454
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-001",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 1,
+      "raw": [
+        "A - Wheelbase",
+        "2860 mm (112.6 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "226d9e5d235f378bd295310f53c5020f98058df4f561054e78d148ec2e045240",
+      "row_bbox": [
+        41.99745163263059,
+        99.44701385498047,
+        532.9319458007812,
+        112.70187377929688
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-002",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 3,
+      "raw": [
+        "Without Front Weights and Weight Bracket, with Rear Hitch",
+        "4027 mm (158.5 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "9abca332be5a14ad883dfa11e55b52f6f4c720e0d3b5e93b0a53622ae08bcdb9",
+      "row_bbox": [
+        41.99745163263059,
+        125.95580291748047,
+        532.9319458007812,
+        139.20977783203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-003",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 4,
+      "raw": [
+        "With Front Weights, with Rear Hitch",
+        "5711 mm (224.8 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "f2ca9e2a5c0cd62b9d533534f0c910f9e38e40d5fd8561f32aefa22780ea2d76",
+      "row_bbox": [
+        41.99745163263059,
+        139.20977783203125,
+        532.9319458007812,
+        152.46368408203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-004",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 6,
+      "raw": [
+        "Group 47 Rear Tires",
+        "3110 mm (122.4 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "4815b535da691694547bf7334f7f1b462b085281e5f9cbe49ac29cdfb5559936",
+      "row_bbox": [
+        41.99745163263059,
+        165.71759033203125,
+        532.9319458007812,
+        178.9715576171875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-005",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 7,
+      "raw": [
+        "Group 48 Rear Tires",
+        "3184 mm (125.4 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "16d530811a2853cd7576320c9cd2ac22d6e79162dd0e195a47421f0bc9001eb0",
+      "row_bbox": [
+        41.99745163263059,
+        178.9715576171875,
+        532.9319458007812,
+        192.2254638671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-006",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 8,
+      "raw": [
+        "D - Width (Axle Length)",
+        "2438 mm (96 in.)\n2800 mm (110.3 in.)\n3010 mm (118.5 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "757f770c5ab479653ad3a08990f32e98e8eaaac7353968efa250ea4cbf4595fb",
+      "row_bbox": [
+        41.99745163263059,
+        192.2254638671875,
+        532.9319458007812,
+        224.4136962890625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-007",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 9,
+      "raw": [
+        "Rear Axle Diameter",
+        "100 mm (3-15/16 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "8a7e3e5fbb4f859575bc596b825453ed76f236b7f2a4737fddc0c92a6d484d12",
+      "row_bbox": [
+        41.99745163263059,
+        224.4136962890625,
+        532.9319458007812,
+        237.66766357421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-008",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 11,
+      "raw": [
+        "Group 42 Front Tires",
+        "697.5 mm (27.4.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "86a65232a8168dd8350c5de593bba21a4eb51669233f1aad9a85ef1edf2246a4",
+      "row_bbox": [
+        41.99745163263059,
+        250.92156982421875,
+        532.9319458007812,
+        264.1764221191406
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-009",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 13,
+      "raw": [
+        "Group 47 Rear Tires",
+        "825.5 mm (32.5 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "03afd4569bc42d7ebb7dc46d86c459b19c8bb73ee764303f561172410896d7c8",
+      "row_bbox": [
+        41.99745163263059,
+        277.430419921875,
+        532.9319458007812,
+        290.684326171875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-010",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 14,
+      "raw": [
+        "Group 48 Rear Tires",
+        "863.6 mm (34 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "d72cae31164848e94ead8f77860c8a0a9c0c9e96deaf024ce4d6a6238de5d99d",
+      "row_bbox": [
+        41.99745163263059,
+        290.684326171875,
+        532.9319458007812,
+        303.938232421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-011",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 16,
+      "raw": [
+        "Group 47 Rear Tires",
+        "463.5 mm (18.25 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "d98f82b9bbdbbd305908d84559cb82a65a832b77a5360e512b020420942a884f",
+      "row_bbox": [
+        41.99745163263059,
+        317.1921691894531,
+        532.9319458007812,
+        330.44610595703125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-012",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 17,
+      "raw": [
+        "Group 48 Rear Tires",
+        "476.3 mm (18.75 in.)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "28c96719254cad65c3b07e679cc51b51469a05561069c94d2224e21fd70ac826",
+      "row_bbox": [
+        41.99745163263059,
+        330.44610595703125,
+        532.9319458007812,
+        343.7000427246094
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-013",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 19,
+      "raw": [
+        "MFWD Axle—1525 mm (60 in.) Tread Setting (16.9-30\nTires)a",
+        "6005 mm (236.4 in.), 38° turn angle",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "4cefe7334eed51b9700370d50eaaa4a9d1f8448f63926cb210c063d58fb6c20c",
+      "row_bbox": [
+        41.99745163263059,
+        356.9539794921875,
+        532.9319458007812,
+        379.675537109375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P454-014",
+      "page": 454,
+      "printed": "120-5",
+      "table": 0,
+      "row": 20,
+      "raw": [
+        "MFWD Axle (Disengaged)—1825 mm (72 in.) Tread Setting\n(16.9 R30 Tires)a",
+        "5283 mm (208 in.), 52° turn angle",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "cae29857a847c5b7309d2825b7b6710986c512cd2d12c022cc28cd903855eb0c",
+      "row_bbox": [
+        41.99745163263059,
+        379.675537109375,
+        532.9319458007812,
+        402.3961486816406
+      ]
+    }
+  ],
+  "page_counts": {
+    "452": 24,
+    "453": 7,
+    "454": 14
+  },
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "452": {
+      "physical": 452,
+      "printed": "120-3",
+      "page_image_sha256": "da1a1c9c9d45081b04db1a42d7b61adf93f29ad16cf9582e0a8fca57142bac1d",
+      "coverage": "核对配置与运输重量、尺寸图及转弯半径脚注。"
+    },
+    "453": {
+      "physical": 453,
+      "printed": "120-4",
+      "page_image_sha256": "c2547936da09a69dc980b8337a76d78f9c4395169600a671c6a59453ccc9e5f0",
+      "coverage": "核对配置与运输重量、尺寸图及转弯半径脚注。"
+    },
+    "454": {
+      "physical": 454,
+      "printed": "120-5",
+      "page_image_sha256": "2e4e46e627c82bdfb31646b2ab3de8c22a93723f98756b1a25e5151799dbc213",
+      "coverage": "核对配置与运输重量、尺寸图及转弯半径脚注。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 45,
+  "newly_split_pages": 3,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P452-001",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里AutoPowr 变速箱类型是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr 变速箱类型为液压机械式，带静液压模块、湿式盘式离合器和制动器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-002",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里AutoPowr 换挡方式是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr 换挡方式为负载下自动换挡，可配左手或右手换向器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-003",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里AutoPowr 速度选择是什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr 速度选择为40K 或 50K，无级变速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-004",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里驾驶室关闭时驾驶员耳旁最大声级是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，驾驶室关闭时驾驶员耳旁最大声级为71.5 dBa，按 77/311 EEC 指令附件 II 测量。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-005",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴类型是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴类型为全独立式，1 型或 2 型，可切换两速或三速。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-006",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴类型是什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴类型为全独立式，3 型，单速或配套件切换两速。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-007",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴 540/1000 转对应的发动机转速是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴 540/1000 转对应的发动机转速为1950 转/分。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-008",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴 540E/1000E 对应的发动机转速是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴 540E/1000E 对应的发动机转速为1750 转/分。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-009",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴直径是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴直径为35 mm (1-3/8 in.)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-010",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴直径是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴直径为45 mm (1-3/4 in.)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-011",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴离合器类型是什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，动力输出轴离合器类型为液压操纵多片湿式离合器。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-012",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动配 PowrQuad Plus 或 AutoQuad Plus 的平均运输重量是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，机械前轮驱动配 PowrQuad Plus 或 AutoQuad Plus 的平均运输重量为7850 kg (17,309 lb)，原表轮胎组合为 600/65R28 和 710/70R38。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-013",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动配 AutoPowr 的平均运输重量是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，机械前轮驱动配 AutoPowr 的平均运输重量为8050 kg (17,750 lb)，原表轮胎组合为 600/65R38 和 710/70R38。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-014",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动配 AutoPowr 的平均运输重量是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，机械前轮驱动配 AutoPowr 的平均运输重量为8130 kg (17,927 lb)，原表轮胎组合为 600/65R38 和 710/70R38。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-015",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里牵引杆伸出时最大允许垂直静载荷是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，牵引杆伸出时最大允许垂直静载荷为1430 kg (3150 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-016",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里牵引杆完全缩回时最大允许垂直静载荷是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，牵引杆完全缩回时最大允许垂直静载荷为2800 kg (6174 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-017",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里拾取式挂钩最大允许垂直静载荷是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，拾取式挂钩最大允许垂直静载荷为3000 kg (6600 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-018",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里三合一牵引装置的挂车联接器最大允许垂直静载荷是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，三合一牵引装置的挂车联接器最大允许垂直静载荷为2000 kg (4400 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-018",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-019",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里三合一牵引装置的球形联接器最大允许垂直静载荷是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，三合一牵引装置的球形联接器最大允许垂直静载荷为3000 kg (6600 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-019",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-020",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里三合一牵引装置的 Piton 联接器最大允许垂直静载荷是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，三合一牵引装置的 Piton 联接器最大允许垂直静载荷为3000 kg (6600 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-020",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-021",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动前桥最大允许垂直静载荷是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，机械前轮驱动前桥最大允许垂直静载荷为5500 kg (12,128 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-021",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-022",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里后桥最大允许垂直静载荷是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，后桥最大允许垂直静载荷为10,000 kg (22,050 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-022",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-023",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里拖拉机最大允许重量是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，拖拉机最大允许重量为13,100 kg (28,886 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-023",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P452-024",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里拖拉机与挂车最大总重量是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，拖拉机与挂车最大总重量为40,000 kg (88,200 lb)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第452页，印刷第120-3页 KB-JD-7630-L7-P452-024",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-001",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 A表示什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 A为轴距，数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-002",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 B表示什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 B为整机总长，数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-003",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 C表示什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 C为至驾驶室顶部的总高，数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-004",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 D表示什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 D为宽度（车轴长度），数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-005",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 E表示什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 E为前部作物通过间隙，数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-006",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 F表示什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 F为后桥壳处作物通过间隙，数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P453-007",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册外形尺寸图的尺寸标记 G表示什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，尺寸标记 G为牵引杆离地间隙，数值见下一页物理第454页（120-5）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第453页，印刷第120-4页 KB-JD-7630-L7-P453-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-001",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里轴距是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，轴距为2860 mm (112.6 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-002",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里带后悬挂且无前配重及配重支架的整机总长是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，带后悬挂且无前配重及配重支架的整机总长为4027 mm (158.5 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-003",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里带后悬挂和前配重的整机总长是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，带后悬挂和前配重的整机总长为5711 mm (224.8 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-004",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里47 组后轮胎至驾驶室顶部的总高是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，47 组后轮胎至驾驶室顶部的总高为3110 mm (122.4 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-005",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里48 组后轮胎至驾驶室顶部的总高是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，48 组后轮胎至驾驶室顶部的总高为3184 mm (125.4 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-006",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里车轴长度对应的宽度选项是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，车轴长度对应的宽度选项为2438 mm (96 in.) 2800 mm (110.3 in.) 3010 mm (118.5 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-007",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里后桥直径是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，后桥直径为100 mm (3-15/16 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-008",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里42 组前轮胎的作物通过间隙是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，42 组前轮胎的作物通过间隙为697.5 mm，括号原印为 27.4.，未标单位。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-009",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里47 组后轮胎的后桥壳通过间隙是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，47 组后轮胎的后桥壳通过间隙为825.5 mm (32.5 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-010",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里48 组后轮胎的后桥壳通过间隙是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，48 组后轮胎的后桥壳通过间隙为863.6 mm (34 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-011",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里47 组后轮胎的牵引杆离地间隙是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，47 组后轮胎的牵引杆离地间隙为463.5 mm (18.25 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-012",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里48 组后轮胎的牵引杆离地间隙是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，48 组后轮胎的牵引杆离地间隙为476.3 mm (18.75 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-013",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动桥轮距 1525 mm 的转弯半径是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，机械前轮驱动桥轮距 1525 mm 的转弯半径为6005 mm（236.4 in.），转角 38°，轮胎 16.9-30，均按无挡泥板、外侧前轮中心线计。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P454-014",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动断开且轮距 1825 mm 的转弯半径是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，机械前轮驱动断开且轮距 1825 mm 的转弯半径为5283 mm（208 in.），转角 52°，轮胎 16.9 R30，均按无挡泥板、外侧前轮中心线计。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。限上述配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第454页，印刷第120-5页 KB-JD-7630-L7-P454-014",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 91439,
+    "errors": 0,
+    "warnings": 1267
+  },
+  "point_snapshot": {
+    "archive": 91439,
+    "learning": 6875,
+    "newPoints": 45,
+    "snapshotSha256": "2e357f2f8f19a03ba035413f147c05fac1d08b4bbfe476e2d41782ca58acc17c",
+    "kbVersion": "2026.12.261"
+  }
+}
