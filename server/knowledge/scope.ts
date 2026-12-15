@@ -1026,6 +1026,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const deereRearPto = /后(?:部|置)?(?:动力输出(?:轴)?|PTO)|\brear\s+PTO\b/i;
   const deereStarFire = /\bStarFire\b/i;
   const deerePowerShift = /\bPowerShift\b|全动力换挡变速箱/i;
+  // OMAR232114 chapter 40 covers only PowrQuad Plus and AutoQuad Plus.
+  const omar232114 = manualNumbers.includes('OMAR232114');
+  const incompatibleQuad = omar232114 && (/\bCommandQuad\b/i.test(configurationText) ||
+    deereIvt.test(configurationText) || deerePowerShift.test(configurationText));
   const deereActiveSeat = /\bActive[ -]?Seat\b|主动座椅/i;
   const deereJdLink = /\bJD\s*Link\b|JDLink远程信息系统/i;
   const deereAutoTrac = /\bAuto\s*Trac\b|自动转向(?:系统)?/i;
@@ -1418,7 +1422,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
-    ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['autoquad_plus', !incompatibleQuad && !(omar232114 && /\bPowrQuad\s*(?:Plus\b|\+)/i.test(configurationText)) &&
+      equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
     ['deere_l4_9f_3r', deereL4TravelTable && equipmentMentioned(configurationText, deereNineSpeed) &&
       !deniedOption(deereNineSpeed) && !deereEighteenSpeed.test(configurationText)],
     ['deere_l4_18f_6r', deereL4TravelTable && equipmentMentioned(configurationText, deereEighteenSpeed) &&
@@ -1435,7 +1440,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
     ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
-    ['deere_ptq', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
+    ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
       !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     ['deere_rear_pto', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereRearPto) &&
       !deniedOption(deereRearPto)],
