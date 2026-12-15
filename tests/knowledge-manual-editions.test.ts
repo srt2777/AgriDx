@@ -1382,3 +1382,12 @@ test('front and rear wheel radial sizes preserve explicit tractor model conflict
     assert.equal(resolveScope(q + ' 另一台型号 8330。', machine).identityConflict, true);
   }
 });
+
+test('PTO mode before engine speed does not replace an explicit tractor model', () => {
+  const machine = { brand: '约翰迪尔', model: '7630', machineType: '拖拉机' };
+  for (const mode of ['540E', '1000E', '1000标准档']) {
+    const query = '选装三速后动力输出' + mode + '发动机转速是多少？';
+    assert.equal(resolveScope(query, machine).identityConflict, false);
+    assert.equal(resolveScope(query + ' 另一台型号 8330。', machine).identityConflict, true);
+  }
+});
