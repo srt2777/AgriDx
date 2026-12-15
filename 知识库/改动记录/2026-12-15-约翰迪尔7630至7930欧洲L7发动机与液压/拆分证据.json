@@ -1,0 +1,2791 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 91394,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P450-001",
+      "page": 450,
+      "printed": "120-1",
+      "row": 2,
+      "raw": [
+        "ECE-R24 at Rated Speed",
+        "127 kW (170 hp)",
+        "138 kW (185 hp)",
+        "149 kW (200 hp)",
+        "160 kW (215 hp)"
+      ],
+      "models": [
+        "7630"
+      ],
+      "row_image_sha256": "1553d11245c1942049290d77acf9f05b90a2ce05feeca2c8ec19ae7d66c598f3",
+      "row_bbox": [
+        41.997451679126634,
+        135.4224853515625,
+        532.9319458007812,
+        148.67645263671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-002",
+      "page": 450,
+      "printed": "120-1",
+      "row": 2,
+      "raw": [
+        "ECE-R24 at Rated Speed",
+        "127 kW (170 hp)",
+        "138 kW (185 hp)",
+        "149 kW (200 hp)",
+        "160 kW (215 hp)"
+      ],
+      "models": [
+        "7730"
+      ],
+      "row_image_sha256": "1553d11245c1942049290d77acf9f05b90a2ce05feeca2c8ec19ae7d66c598f3",
+      "row_bbox": [
+        41.997451679126634,
+        135.4224853515625,
+        532.9319458007812,
+        148.67645263671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-003",
+      "page": 450,
+      "printed": "120-1",
+      "row": 2,
+      "raw": [
+        "ECE-R24 at Rated Speed",
+        "127 kW (170 hp)",
+        "138 kW (185 hp)",
+        "149 kW (200 hp)",
+        "160 kW (215 hp)"
+      ],
+      "models": [
+        "7830"
+      ],
+      "row_image_sha256": "1553d11245c1942049290d77acf9f05b90a2ce05feeca2c8ec19ae7d66c598f3",
+      "row_bbox": [
+        41.997451679126634,
+        135.4224853515625,
+        532.9319458007812,
+        148.67645263671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-004",
+      "page": 450,
+      "printed": "120-1",
+      "row": 2,
+      "raw": [
+        "ECE-R24 at Rated Speed",
+        "127 kW (170 hp)",
+        "138 kW (185 hp)",
+        "149 kW (200 hp)",
+        "160 kW (215 hp)"
+      ],
+      "models": [
+        "7930"
+      ],
+      "row_image_sha256": "1553d11245c1942049290d77acf9f05b90a2ce05feeca2c8ec19ae7d66c598f3",
+      "row_bbox": [
+        41.997451679126634,
+        135.4224853515625,
+        532.9319458007812,
+        148.67645263671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-005",
+      "page": 450,
+      "printed": "120-1",
+      "row": 3,
+      "raw": [
+        "PTO (Factory Observed)",
+        "104 kW (140 hp)",
+        "113 kW (152 hp)",
+        "123 kW (165 hp)",
+        "134 kW (180 hp)"
+      ],
+      "models": [
+        "7630"
+      ],
+      "row_image_sha256": "69c4581aa5df3b0334edd67160304e838c67087324494b9dbfdbf3d69b56b45f",
+      "row_bbox": [
+        41.997451679126634,
+        148.67645263671875,
+        532.9319458007812,
+        161.93035888671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-006",
+      "page": 450,
+      "printed": "120-1",
+      "row": 3,
+      "raw": [
+        "PTO (Factory Observed)",
+        "104 kW (140 hp)",
+        "113 kW (152 hp)",
+        "123 kW (165 hp)",
+        "134 kW (180 hp)"
+      ],
+      "models": [
+        "7730"
+      ],
+      "row_image_sha256": "69c4581aa5df3b0334edd67160304e838c67087324494b9dbfdbf3d69b56b45f",
+      "row_bbox": [
+        41.997451679126634,
+        148.67645263671875,
+        532.9319458007812,
+        161.93035888671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-007",
+      "page": 450,
+      "printed": "120-1",
+      "row": 3,
+      "raw": [
+        "PTO (Factory Observed)",
+        "104 kW (140 hp)",
+        "113 kW (152 hp)",
+        "123 kW (165 hp)",
+        "134 kW (180 hp)"
+      ],
+      "models": [
+        "7830"
+      ],
+      "row_image_sha256": "69c4581aa5df3b0334edd67160304e838c67087324494b9dbfdbf3d69b56b45f",
+      "row_bbox": [
+        41.997451679126634,
+        148.67645263671875,
+        532.9319458007812,
+        161.93035888671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-008",
+      "page": 450,
+      "printed": "120-1",
+      "row": 3,
+      "raw": [
+        "PTO (Factory Observed)",
+        "104 kW (140 hp)",
+        "113 kW (152 hp)",
+        "123 kW (165 hp)",
+        "134 kW (180 hp)"
+      ],
+      "models": [
+        "7930"
+      ],
+      "row_image_sha256": "69c4581aa5df3b0334edd67160304e838c67087324494b9dbfdbf3d69b56b45f",
+      "row_bbox": [
+        41.997451679126634,
+        148.67645263671875,
+        532.9319458007812,
+        161.93035888671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-009",
+      "page": 450,
+      "printed": "120-1",
+      "row": 4,
+      "raw": [
+        "Rated Speed",
+        "2100",
+        "2100",
+        "2100",
+        "2100"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "b36a52e0ae73da3d02dcbb1ca5c5a8b8be63e4933a9ccb5a49d738c8ea74022d",
+      "row_bbox": [
+        41.997451679126634,
+        161.93035888671875,
+        532.9319458007812,
+        175.18426513671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-010",
+      "page": 450,
+      "printed": "120-1",
+      "row": 6,
+      "raw": [
+        "Type",
+        "Diesel",
+        "Diesel",
+        "Diesel",
+        "Diesel"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "87f9ba84253adf7308764e49c337a745adb4adc28184599c0e7030a737d028c4",
+      "row_bbox": [
+        41.997451679126634,
+        188.43917846679688,
+        532.9319458007812,
+        201.693115234375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-011",
+      "page": 450,
+      "printed": "120-1",
+      "row": 7,
+      "raw": [
+        "Cylinders",
+        "In-line 6",
+        "In-line 6",
+        "In-line 6",
+        "In-line 6"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "871808bfadd668d37ca3159d714aa490567cf35bd534982d33e9aa7032d63735",
+      "row_bbox": [
+        41.997451679126634,
+        201.693115234375,
+        532.9319458007812,
+        214.947021484375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-012",
+      "page": 450,
+      "printed": "120-1",
+      "row": 8,
+      "raw": [
+        "Aspiration",
+        "Turbocharged, Intercooled",
+        "Turbocharged, Intercooled",
+        "Turbocharged,\nIntercooled",
+        "Turbocharged,\nIntercooled"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "e78ab066d4d2d713c78698709e0064fdb3253933dab8c4278a9c670c2078c4ee",
+      "row_bbox": [
+        41.997451679126634,
+        214.947021484375,
+        532.9319458007812,
+        237.66766357421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-013",
+      "page": 450,
+      "printed": "120-1",
+      "row": 9,
+      "raw": [
+        "Lubrication",
+        "Full pressure, full flow\nfiltration",
+        "Full pressure, full flow\nfiltration",
+        "Full pressure, full flow\nfiltration",
+        "Full pressure, full flow\nfiltration"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "d0f399e8b34fdae3b81d24822f9df173100b07212c29857ff18e2129220de1f6",
+      "row_bbox": [
+        41.997451679126634,
+        237.66766357421875,
+        532.9319458007812,
+        260.38922119140625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-014",
+      "page": 450,
+      "printed": "120-1",
+      "row": 10,
+      "raw": [
+        "Displacement",
+        "6.8 L (414 in3)",
+        "6.8 L (414 in3)",
+        "6.8 L (414 in3)",
+        "6.8 L (414 in3)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "139f9de0b0723cfa8576ef1d85571543a7230dca18ce82801a245db48b2ca4d9",
+      "row_bbox": [
+        41.997451679126634,
+        260.38922119140625,
+        532.9319458007812,
+        273.64312744140625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-015",
+      "page": 450,
+      "printed": "120-1",
+      "row": 11,
+      "raw": [
+        "Bore",
+        "106.5 mm (4.2 in.)",
+        "106.5 mm (4.2 in.)",
+        "106.5 mm (4.2 in.)",
+        "106.5 mm (4.2 in.)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "977661823ec3029e075b8c3783a28ea17a27837497c2d0ff16189cc7823ec14c",
+      "row_bbox": [
+        41.997451679126634,
+        273.64312744140625,
+        532.9319458007812,
+        286.8970947265625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-016",
+      "page": 450,
+      "printed": "120-1",
+      "row": 12,
+      "raw": [
+        "Stroke",
+        "127 mm (5.00 in.)",
+        "127 mm (5.00 in.)",
+        "127 mm (5.00 in.)",
+        "127 mm (5.00 in.)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "b62a443dbf34ee3e5c50aeb62b0c0bfb6550b81defe63967ddd540c086665335",
+      "row_bbox": [
+        41.997451679126634,
+        286.8970947265625,
+        532.9319458007812,
+        300.1510009765625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-017",
+      "page": 450,
+      "printed": "120-1",
+      "row": 13,
+      "raw": [
+        "Compression Ratio",
+        "17.0:1",
+        "17.0:1",
+        "17.0:1",
+        "17.0:1"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "cdb62fbe6d0e3832abedc91d7a839ff3f1ce3fc18582cf9f1b37de5b53a99f01",
+      "row_bbox": [
+        41.997451679126634,
+        300.1510009765625,
+        532.9319458007812,
+        313.4049377441406
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-018",
+      "page": 450,
+      "printed": "120-1",
+      "row": 14,
+      "raw": [
+        "Slow Idle Speed",
+        "875±10 rpm",
+        "875±10 rpm",
+        "875±10 rpm",
+        "875±10 rpm"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "e36e7257d636fb9ccfc19bc076a26cc7b728f4affd116d1332d1e05ddccba592",
+      "row_bbox": [
+        41.997451679126634,
+        313.4049377441406,
+        532.9319458007812,
+        326.65887451171875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-019",
+      "page": 450,
+      "printed": "120-1",
+      "row": 15,
+      "raw": [
+        "Fast Idle Speed",
+        "2200±25 rpm",
+        "2200±25 rpm",
+        "2200±25 rpm",
+        "2200±25 rpm"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "07991cdb877c37421eb4cf3c5730e2e582222a01d06548105fc88b0d7f76cab8",
+      "row_bbox": [
+        41.997451679126634,
+        326.65887451171875,
+        532.9319458007812,
+        339.91375732421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-020",
+      "page": 450,
+      "printed": "120-1",
+      "row": 18,
+      "raw": [
+        "Without Right-Hand Step",
+        "390 L (103 gal)",
+        "390 L (103 gal)",
+        "390 L (103 gal)",
+        "390 L (103 gal)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "a96224283b90969e15fc3e9448b84b15081f3b34d89463aa42bf601cf4fb0058",
+      "row_bbox": [
+        41.997451679126634,
+        366.4216003417969,
+        532.9319458007812,
+        379.675537109375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-021",
+      "page": 450,
+      "printed": "120-1",
+      "row": 19,
+      "raw": [
+        "With Right-Hand Step",
+        "356 L (94 gal)",
+        "356 L (94 gal)",
+        "356 L (94 gal)",
+        "356 L (94 gal)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "cb50c3b9b835595954c960d21aab9078f104f011d8c15c709a99397f4101f6ed",
+      "row_bbox": [
+        41.997451679126634,
+        379.675537109375,
+        532.9319458007812,
+        392.9294738769531
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-022",
+      "page": 450,
+      "printed": "120-1",
+      "row": 20,
+      "raw": [
+        "Cooling System",
+        "29.3 L (31.1 qt)",
+        "29.3 L (31.1 qt)",
+        "29.3 L (31.1 qt)",
+        "29.3 L (31.1 qt)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "dc838a503054fa216b51a945e9cf2ad45b1f6e9f8a2fece714b8e8f4f41d8cd6",
+      "row_bbox": [
+        41.997451679126634,
+        392.9294738769531,
+        532.9319458007812,
+        406.1833801269531
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-023",
+      "page": 450,
+      "printed": "120-1",
+      "row": 21,
+      "raw": [
+        "Crankcase, including Filter",
+        "26 L (27.5 qt)",
+        "26 L (27.5 qt)",
+        "26 L (27.5 qt)",
+        "26 L (27.5 qt)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "f81fdcc5f87d5dac74ee49dbfb38a0bb5d1dd1a68655a1067eb41840bea113be",
+      "row_bbox": [
+        41.997451679126634,
+        406.1833801269531,
+        532.9319458007812,
+        419.43731689453125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-024",
+      "page": 450,
+      "printed": "120-1",
+      "row": 22,
+      "raw": [
+        "Transmission-Hydraulic\nSystem",
+        "108 L (28.5 gal)",
+        "108 L (28.5 gal)",
+        "108 L (28.5 gal)",
+        "108 L (28.5 gal)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "5ef494256e9e1efeba339818cc0657e3d87f0bd187b05257f3911b92b9a7b7df",
+      "row_bbox": [
+        41.997451679126634,
+        419.43731689453125,
+        532.9319458007812,
+        442.15887451171875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-025",
+      "page": 450,
+      "printed": "120-1",
+      "row": 23,
+      "raw": [
+        "Front PTO Oil",
+        "8 L (8.5 qt)",
+        "8 L (8.5 qt)",
+        "8 L (8.5 qt)",
+        "8 L (8.5 qt)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "ba1d2a64c8ab836834b81126af6d3c5153ad89a52f0d6b9f89f8d636d2532a3f",
+      "row_bbox": [
+        41.997451679126634,
+        442.15887451171875,
+        532.9319458007812,
+        455.4128112792969
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-026",
+      "page": 450,
+      "printed": "120-1",
+      "row": 25,
+      "raw": [
+        "Regular Axle Housing",
+        "14.4 L (15.2 qt)",
+        "14.4 L (15.2 qt)",
+        "14.4 L (15.2 qt)",
+        "14.4 L (15.2 qt)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "10c94a13e6a83ef186b101dbdc32cdfde7d799c5403386e9ce6ca4110049b6e6",
+      "row_bbox": [
+        41.997451679126634,
+        468.666748046875,
+        532.9319458007812,
+        481.9206848144531
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-027",
+      "page": 450,
+      "printed": "120-1",
+      "row": 26,
+      "raw": [
+        "Standard Wheel Hubs",
+        "1.9 L (2 qt)",
+        "1.9 L (2 qt)",
+        "1.9 L (2 qt)",
+        "1.9 L (2 qt)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "d179de0ef81e6f7af9f5355be0e1ed5112b5f1ecfb5b86f871cdf41df21e9c95",
+      "row_bbox": [
+        41.997451679126634,
+        481.9206848144531,
+        532.9319458007812,
+        495.17462158203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-028",
+      "page": 450,
+      "printed": "120-1",
+      "row": 27,
+      "raw": [
+        "Wheel Hubs for HD Axle",
+        "3.8 L (4 qt)",
+        "3.8 L (4 qt)",
+        "3.8 L (4 qt)",
+        "3.8 L (4 qt)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "58b6368bd54f59700d54251c1fb8376be2e1e2a2dfd232ba4f238235185d9c29",
+      "row_bbox": [
+        41.997451679126634,
+        495.17462158203125,
+        532.9319458007812,
+        508.42852783203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-029",
+      "page": 450,
+      "printed": "120-1",
+      "row": 29,
+      "raw": [
+        "Fuel Injection Type",
+        "High Pressure Common\nRail (HPCR)",
+        "High Pressure Common\nRail (HPCR)",
+        "High Pressure Common\nRail (HPCR)",
+        "High Pressure Common\nRail (HPCR)"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "14f2ab8d64d45f2dec6667bf0f40fade277c30ce720dfdb39ddc03d9c8013336",
+      "row_bbox": [
+        41.997451679126634,
+        521.6824340820312,
+        532.9319458007812,
+        544.4039916992188
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-030",
+      "page": 450,
+      "printed": "120-1",
+      "row": 30,
+      "raw": [
+        "Injection Pump",
+        "HP3",
+        "HP3",
+        "HP3",
+        "HP3"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "bd685e1b284f5e6cbf93da6bc66cb27f52f4229c35cf14ce0958ddf821321447",
+      "row_bbox": [
+        41.997451679126634,
+        544.4039916992188,
+        532.9319458007812,
+        557.657958984375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P450-031",
+      "page": 450,
+      "printed": "120-1",
+      "row": 31,
+      "raw": [
+        "Air Cleaner",
+        "Dry type with safety\nelement and pre-cleaner",
+        "Dry type with safety\nelement and pre-cleaner",
+        "Dry type with safety\nelement and pre-cleaner",
+        "Dry type with safety\nelement and pre-cleaner"
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "61c01059ba63e729c1a14dd4df5ace18c9f2273640c3265e9e8e0dd38ffaedac",
+      "row_bbox": [
+        41.997451679126634,
+        557.657958984375,
+        532.9319458007812,
+        580.3786010742188
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-001",
+      "page": 451,
+      "printed": "120-2",
+      "row": 2,
+      "raw": [
+        "Type",
+        "69 kPa (0.7 bar) (10 psi) Centrifugal Pump",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "3867371039ac3c9fbceba08d7d064783fed2a7bc34b19298cd44bae61d409e40",
+      "row_bbox": [
+        75.81504812905955,
+        112.70187377929688,
+        566.74951171875,
+        125.95580291748047
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-002",
+      "page": 451,
+      "printed": "120-2",
+      "row": 3,
+      "raw": [
+        "Fan",
+        "Viscous Drive",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "4af836f71fb1a721f82f7060e8cd1e8f99817f84173630aca63e693a3b33f5de",
+      "row_bbox": [
+        75.81504812905955,
+        125.95580291748047,
+        566.74951171875,
+        139.20977783203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-003",
+      "page": 451,
+      "printed": "120-2",
+      "row": 4,
+      "raw": [
+        "Thermostats",
+        "Three, Heavy Duty",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "d98d7f9df05d95f40e3f7d72399d434a4070e0da51078c8e5e12c5fa67022d1b",
+      "row_bbox": [
+        75.81504812905955,
+        139.20977783203125,
+        566.74951171875,
+        152.46368408203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-004",
+      "page": 451,
+      "printed": "120-2",
+      "row": 6,
+      "raw": [
+        "Type",
+        "Closed-center, power on demand, load sensing pump",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "287bdd996f19d393b962cc356aca4e8a5aab086a299a03e14baf75724f0aaa42",
+      "row_bbox": [
+        75.81504812905955,
+        165.71759033203125,
+        566.74951171875,
+        178.9715576171875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-005",
+      "page": 451,
+      "printed": "120-2",
+      "row": 7,
+      "raw": [
+        "Pump",
+        "High pressure, axial piston, pressure/flow compensation",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "ce8268bae5777d58848effe92d61165d5f21579de323dc9f6cf5ce44e5a39450",
+      "row_bbox": [
+        75.81504812905955,
+        178.9715576171875,
+        566.74951171875,
+        192.2254638671875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-006",
+      "page": 451,
+      "printed": "120-2",
+      "row": 8,
+      "raw": [
+        "Pump Displacement",
+        "45 cm3 (2.75 in.3) Standard\n63 cm3 (3.85 in.3) Optional",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "18469a67b3af70c6878ed14c99e2c7966fc473286528b0bbb444c6e8caf8715a",
+      "row_bbox": [
+        75.81504812905955,
+        192.2254638671875,
+        566.74951171875,
+        214.947021484375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-007",
+      "page": 451,
+      "printed": "120-2",
+      "row": 8,
+      "raw": [
+        "Pump Displacement",
+        "45 cm3 (2.75 in.3) Standard\n63 cm3 (3.85 in.3) Optional",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "18469a67b3af70c6878ed14c99e2c7966fc473286528b0bbb444c6e8caf8715a",
+      "row_bbox": [
+        75.81504812905955,
+        192.2254638671875,
+        566.74951171875,
+        214.947021484375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-008",
+      "page": 451,
+      "printed": "120-2",
+      "row": 9,
+      "raw": [
+        "Maximum Pressure",
+        "20000 kPa (200 bar) (2900 psi)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "f5d220e9153a9cbd84297d38a8ef6ba4bb24d01707c8952fc04715569281276e",
+      "row_bbox": [
+        75.81504812905955,
+        214.947021484375,
+        566.74951171875,
+        228.20098876953125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-009",
+      "page": 451,
+      "printed": "120-2",
+      "row": 10,
+      "raw": [
+        "Pump output",
+        "121 L/min (32 gpm) Standard\n174 L/min (45 gpm) Optional",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "6552794c47a46e67693a80b186b46575bae5ac6318ae8ed39041a160b87cb6c2",
+      "row_bbox": [
+        75.81504812905955,
+        228.20098876953125,
+        566.74951171875,
+        250.92156982421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-010",
+      "page": 451,
+      "printed": "120-2",
+      "row": 10,
+      "raw": [
+        "Pump output",
+        "121 L/min (32 gpm) Standard\n174 L/min (45 gpm) Optional",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "6552794c47a46e67693a80b186b46575bae5ac6318ae8ed39041a160b87cb6c2",
+      "row_bbox": [
+        75.81504812905955,
+        228.20098876953125,
+        566.74951171875,
+        250.92156982421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-011",
+      "page": 451,
+      "printed": "120-2",
+      "row": 11,
+      "raw": [
+        "Steering",
+        "Load sensing, hydrostatic, flow metering",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "a2af1085933ea961d172bee200e9f697c610f97450c987e229534dea8d5b740b",
+      "row_bbox": [
+        75.81504812905955,
+        250.92156982421875,
+        566.74951171875,
+        264.1764221191406
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-012",
+      "page": 451,
+      "printed": "120-2",
+      "row": 12,
+      "raw": [
+        "Available Flow at One\nSCV",
+        "114 L/min (30 gpm)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "0840e7754f2734e9b01320270b856b1c759c40e82e256d79aa35947711ba02b5",
+      "row_bbox": [
+        75.81504812905955,
+        264.1764221191406,
+        566.74951171875,
+        286.8970947265625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-013",
+      "page": 451,
+      "printed": "120-2",
+      "row": 14,
+      "raw": [
+        "Base",
+        "4559 kg (10,050 lbs)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "c054acedebd3dee0013edf72211015cca9281482961f7dd7cd82f1e7938f8d6b",
+      "row_bbox": [
+        75.81504812905955,
+        300.1510009765625,
+        566.74951171875,
+        313.4049377441406
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-014",
+      "page": 451,
+      "printed": "120-2",
+      "row": 15,
+      "raw": [
+        "High Capacity",
+        "6350 kg (14,000 lbs)",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "04a4ccbcd03eaff73076a49d97c429c2c63fcc2f3bae7bf8f63a953da2231292",
+      "row_bbox": [
+        75.81504812905955,
+        313.4049377441406,
+        566.74951171875,
+        326.65887451171875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-015",
+      "page": 451,
+      "printed": "120-2",
+      "row": 17,
+      "raw": [
+        "Type",
+        "12 volt, negative ground",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "d4eae81233eb3d310236451b981a9084a90c60989202ab13c00e8c683fde219a",
+      "row_bbox": [
+        75.81504812905955,
+        339.91375732421875,
+        566.74951171875,
+        353.16766357421875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-016",
+      "page": 451,
+      "printed": "120-2",
+      "row": 18,
+      "raw": [
+        "Alternator",
+        "200 amp",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "4c38137b94297c7c3933f19a1024ac92ec24098456f91ec5a7223098511b1a66",
+      "row_bbox": [
+        75.81504812905955,
+        353.16766357421875,
+        566.74951171875,
+        366.4216003417969
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-017",
+      "page": 451,
+      "printed": "120-2",
+      "row": 19,
+      "raw": [
+        "Batteries (Group 31)",
+        "Two, 12 volt in parallel",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "c0bae1ffa3abac1613c4cec4ab64a53c9302bdaaee6f9c05c4b63b75796b9572",
+      "row_bbox": [
+        75.81504812905955,
+        366.4216003417969,
+        566.74951171875,
+        379.675537109375
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-018",
+      "page": 451,
+      "printed": "120-2",
+      "row": 20,
+      "raw": [
+        "Cold Cranking Amps",
+        "925 each battery",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "5dcc60b65f8e79bf5a134495cdbd70e27536d13240eeaee6a4e3533c8a1a4350",
+      "row_bbox": [
+        75.81504812905955,
+        379.675537109375,
+        566.74951171875,
+        392.9294738769531
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-019",
+      "page": 451,
+      "printed": "120-2",
+      "row": 21,
+      "raw": [
+        "Capacity (approximate\nminutes)",
+        "190",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "4f93b7c413a4fffff69c0b9056db9a89bc811272436baec5fcdf3c3cf98b6300",
+      "row_bbox": [
+        75.81504812905955,
+        392.9294738769531,
+        566.74951171875,
+        415.65008544921875
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-020",
+      "page": 451,
+      "printed": "120-2",
+      "row": 22,
+      "raw": [
+        "Terminals and outlets",
+        "Battery boost, seven-terminal electrical outlet socket, GreenStar ready",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "30f0e83f001c826f64c7796d69c0f488ba72b0f59f94b5317e429fee6266c02c",
+      "row_bbox": [
+        75.81504812905955,
+        415.65008544921875,
+        566.74951171875,
+        428.9049377441406
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-021",
+      "page": 451,
+      "printed": "120-2",
+      "row": 24,
+      "raw": [
+        "Type",
+        "Hydraulically operated wet disk",
+        null,
+        null,
+        null
+      ],
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ],
+      "row_image_sha256": "41fe0ef63f3114023f49a2d358972713605c219789cd842a2aaca405a8ec0785",
+      "row_bbox": [
+        75.81504812905955,
+        442.15887451171875,
+        566.74951171875,
+        455.4128112792969
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-022",
+      "page": 451,
+      "printed": "120-2",
+      "row": 27,
+      "raw": [
+        "Type",
+        "Electro-hydraulic speed shifting, traction clutch",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "d69f0cedfcce4aabdd8defc91e3080fd3ffaacd1b6d52f5719231da2550890a0",
+      "row_bbox": [
+        75.81504812905955,
+        481.9206848144531,
+        566.74951171875,
+        495.17462158203125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-023",
+      "page": 451,
+      "printed": "120-2",
+      "row": 28,
+      "raw": [
+        "Shifting",
+        "Mechanical-hydraulic, single lever full power shift\non-the-go, and under load in each range, left-hand\nreverser",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "ce7da148342941d476411a395aef7c0274345ea0c34494d82208529639096f40",
+      "row_bbox": [
+        75.81504812905955,
+        495.17462158203125,
+        566.74951171875,
+        527.3628540039062
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-024",
+      "page": 451,
+      "printed": "120-2",
+      "row": 29,
+      "raw": [
+        "Gear Selections",
+        "40K, 20 forward/20 reverse speeds",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "3d21269e763327904c075981e9bd37c4d1c43cc05781aeec2b5719d03e4762ca",
+      "row_bbox": [
+        75.81504812905955,
+        527.3628540039062,
+        566.74951171875,
+        540.6167602539062
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-025",
+      "page": 451,
+      "printed": "120-2",
+      "row": 31,
+      "raw": [
+        "Type",
+        "Electro-hydraulic speed shifting,AUTO/ECO mode\nswitch and FieldCruise",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "ec8312ac6aa7c210bbde658c0d1dbe4805f18fca765ec871b52ce083e6ffd14b",
+      "row_bbox": [
+        75.81504812905955,
+        553.8706665039062,
+        566.74951171875,
+        576.59228515625
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-026",
+      "page": 451,
+      "printed": "120-2",
+      "row": 32,
+      "raw": [
+        "Shifting",
+        "Mechanical-hydraulic, single lever full power shift\non-the-go, and under load in each range, left-hand\nreverser",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "7e0abbd28a879323fe291c95fdf1b27377e56d182225329f60d2c08a5fdaced0",
+      "row_bbox": [
+        75.81504812905955,
+        576.59228515625,
+        566.74951171875,
+        608.780517578125
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P451-027",
+      "page": 451,
+      "printed": "120-2",
+      "row": 33,
+      "raw": [
+        "Options",
+        "40K, 20 forward/20 reverse speeds\n50K, 20 forward/20 reverse speeds",
+        null,
+        "—",
+        "—"
+      ],
+      "models": [
+        "7630",
+        "7730"
+      ],
+      "row_image_sha256": "2149ab86e78395cdcc5e63ecc543b912f8837ba717cf84f2c649dc7b69422a30",
+      "row_bbox": [
+        75.81504812905955,
+        608.780517578125,
+        566.74951171875,
+        631.5020751953125
+      ]
+    }
+  ],
+  "page_counts": {
+    "450": 31,
+    "451": 27
+  },
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "450": {
+      "physical": 450,
+      "printed": "120-1",
+      "page_image_sha256": "d22dcddeba0e854878fa21edc84fdae490bafd73fc38092c74bc79adebeea6b8",
+      "coverage": "逐行核对配置、单位和适用机型。"
+    },
+    "451": {
+      "physical": 451,
+      "printed": "120-2",
+      "page_image_sha256": "4d209894c31b4aca02d23830df77b55f1d391b3d341aa87a414816584238521e",
+      "coverage": "逐行核对配置、单位和适用机型。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 58,
+  "newly_split_pages": 2,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P450-001",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里ECE-R24 额定功率是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630 的ECE-R24 额定功率为 127 kW (170 hp)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-002",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里ECE-R24 额定功率是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7730 的ECE-R24 额定功率为 138 kW (185 hp)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-003",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里ECE-R24 额定功率是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7830 的ECE-R24 额定功率为 149 kW (200 hp)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7830 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-004",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里ECE-R24 额定功率是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7930 的ECE-R24 额定功率为 160 kW (215 hp)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-005",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴出厂实测功率是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630 的动力输出轴出厂实测功率为 104 kW (140 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-006",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴出厂实测功率是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7730 的动力输出轴出厂实测功率为 113 kW (152 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-007",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴出厂实测功率是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7830 的动力输出轴出厂实测功率为 123 kW (165 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7830 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-008",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里动力输出轴出厂实测功率是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7930 的动力输出轴出厂实测功率为 134 kW (180 hp)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-009",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里发动机额定转速是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的发动机额定转速为 2100 转/分。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-010",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里发动机类型是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的发动机类型为 柴油机。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-011",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里气缸排列和数量是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的气缸排列和数量为 直列六缸。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-012",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里发动机进气方式是什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的发动机进气方式为 涡轮增压并配中冷。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-013",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里发动机润滑方式是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的发动机润滑方式为 全压力润滑、全流过滤。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-014",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里发动机排量是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的发动机排量为 6.8 L（414 立方英寸）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-015",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里气缸缸径是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的气缸缸径为 106.5 mm (4.2 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-016",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里活塞行程是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的活塞行程为 127 mm (5.00 in.)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-017",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里发动机压缩比是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的发动机压缩比为 17.0:1。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-018",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里低怠速转速是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的低怠速转速为 875±10 rpm。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-018",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-019",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里高怠速转速是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的高怠速转速为 2200±25 rpm。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-019",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-020",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里无右侧踏板的燃油箱容量是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的无右侧踏板的燃油箱容量为 390 L (103 gal)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-020",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-021",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里带右侧踏板的燃油箱容量是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的带右侧踏板的燃油箱容量为 356 L (94 gal)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-021",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-022",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里冷却系统容量是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的冷却系统容量为 29.3 L (31.1 qt)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-022",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-023",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里含滤清器的曲轴箱容量是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的含滤清器的曲轴箱容量为 26 L (27.5 qt)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-023",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-024",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里变速箱液压系统容量是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的变速箱液压系统容量为 108 L (28.5 gal)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-024",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-025",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里前动力输出油容量是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的前动力输出油容量为 8 L (8.5 qt)。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-025",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-026",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动普通桥壳容量是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的机械前轮驱动普通桥壳容量为 14.4 L (15.2 qt)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-026",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-027",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动标准轮毂容量是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的机械前轮驱动标准轮毂容量为 1.9 L (2 qt)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-027",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-028",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里机械前轮驱动重型桥轮毂容量是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的机械前轮驱动重型桥轮毂容量为 3.8 L (4 qt)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-028",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-029",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里燃油喷射类型是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的燃油喷射类型为 高压共轨（HPCR）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-029",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-030",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里喷油泵型号是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的喷油泵型号为 HP3。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-030",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P450-031",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里空气滤清器类型是什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的空气滤清器类型为 干式，配安全滤芯和预滤器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第450页，印刷第120-1页 KB-JD-7630-L7-P450-031",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-001",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里冷却系统类型是什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的冷却系统类型为 离心泵，原表列 69 kPa（0.7 bar，10 psi）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-002",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里冷却风扇驱动方式是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的冷却风扇驱动方式为 黏性驱动。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-003",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里节温器数量和规格是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的节温器数量和规格为 三个重型节温器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-004",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里液压系统类型是什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的液压系统类型为 闭心式，按需供能，使用负载感应泵。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-005",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里液压泵类型是什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的液压泵类型为 高压轴向柱塞泵，带压力和流量补偿。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-006",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里标准液压泵排量是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的标准液压泵排量为 45 cm³ (2.75 in.³)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-007",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里选装液压泵排量是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的选装液压泵排量为 63 cm³ (3.85 in.³)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-008",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里液压系统最高压力是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的液压系统最高压力为 20000 kPa (200 bar) (2900 psi)。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-009",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里标准液压泵流量是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的标准液压泵流量为 121 L/min (32 gpm)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-010",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里选装液压泵流量是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的选装液压泵流量为 174 L/min (45 gpm)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-011",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里转向系统类型是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的转向系统类型为 负载感应、静液压转向，流量计量。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-012",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里单个选择控制阀可用流量是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的单个选择控制阀可用流量为 114 L/min (30 gpm)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-013",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里三类或三类窄型基础悬挂提升能力是多少？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的三类或三类窄型基础悬挂提升能力为 4559 kg (10,050 lbs)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-014",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里三类或三类窄型大容量悬挂提升能力是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的三类或三类窄型大容量悬挂提升能力为 6350 kg (14,000 lbs)。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-015",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里电气系统电压与接地方式是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的电气系统电压与接地方式为 12 V，负极搭铁。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-016",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里交流发电机电流是多少？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的交流发电机电流为 200 A。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-017",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里31 组蓄电池接法是什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的31 组蓄电池接法为 两只 12 V 电池并联。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-018",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里单只蓄电池冷起动电流是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的单只蓄电池冷起动电流为 每只 925 A。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-018",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-019",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里蓄电池储备时间是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的蓄电池储备时间为 约 190 分钟。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-019",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-020",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里电气端子及插座是什么？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的电气端子及插座为 蓄电池辅助起动端子、七端子电源插座及 GreenStar 预留配置。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-020",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-021",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里制动器类型是什么？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730、7830、7930 的制动器类型为 液压操纵湿式盘式制动器。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-021",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-022",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里PowrQuad Plus 变速箱类型是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730 的PowrQuad Plus 变速箱类型为 电液换挡，牵引离合器。同表 7830 和 7930 栏为横线。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-022",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-023",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里PowrQuad Plus 换挡方式是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730 的PowrQuad Plus 换挡方式为 机械液压式，单杆全动力换挡，各范围内行进中可带载换挡，左手换向。同表 7830 和 7930 栏为横线。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-023",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-024",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里PowrQuad Plus 挡位数量是多少？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730 的PowrQuad Plus 挡位数量为 40K，前进 20 挡、后退 20 挡。同表 7830 和 7930 栏为横线。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-024",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-025",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里AutoQuad Plus 变速箱类型是什么？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730 的AutoQuad Plus 变速箱类型为 电液换挡，配 AUTO/ECO 模式开关和 FieldCruise。同表 7830 和 7930 栏为横线。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-025",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-026",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里AutoQuad Plus 换挡方式是什么？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730 的AutoQuad Plus 换挡方式为 机械液压式，单杆全动力换挡，各范围内行进中可带载换挡，左手换向。同表 7830 和 7930 栏为横线。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-026",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P451-027",
+      "code": null,
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。规格表里AutoQuad Plus 挡位数量是多少？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，7630、7730 的AutoQuad Plus 挡位数量为 40K 和 50K 两种选项均为前进 20 挡、后退 20 挡。同表 7830 和 7930 栏为横线。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限所列配置。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第451页，印刷第120-2页 KB-JD-7630-L7-P451-027",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 91394,
+    "errors": 0,
+    "warnings": 1267
+  },
+  "point_snapshot": {
+    "archive": 91394,
+    "learning": 6875,
+    "newPoints": 58,
+    "snapshotSha256": "cdb22aa360f034bb7bad0b5e4ba98e982d72cf4c18f04d0f0cfe09ead66a55ae",
+    "kbVersion": "2026.12.260"
+  }
+}
