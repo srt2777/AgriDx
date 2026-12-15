@@ -208,6 +208,9 @@ test('a verified matching index can return a manual number and its cited page', 
   });
   const result = run('约翰迪尔 2030 原册技术维修手册的订购号是什么？');
   assert.match(result.understanding, /TM-1051B/);
+  const ruleQuery = '约翰迪尔 2030 原册技术维修手册的订购号有何规定？';
+  assert.match(run(ruleQuery).understanding, /TM-1051B/);
+  assert.doesNotMatch(run(ruleQuery, 'conflict').understanding, /TM-1051B/);
   assert.match(result.sourceNote, /PDF物理第81页.*TEST-001/);
   assert.equal(result.supportLevel, 'reference_only');
   assert.doesNotMatch(run('约翰迪尔 2030 OML31484 维修手册的订购号是什么？').understanding, /TM-1051B/);
