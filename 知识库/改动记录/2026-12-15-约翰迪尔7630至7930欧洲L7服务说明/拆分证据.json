@@ -1,0 +1,164 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 91543,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P481-001",
+      "page": 481,
+      "printed": "-1",
+      "section": "DX,IBC,A",
+      "summary": "原册介绍通过储备多种原厂零件来缩短停机时间，具体库存需向经销商确认。"
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P481-002",
+      "page": 481,
+      "printed": "-1",
+      "section": "DX,IBC,B",
+      "summary": "原册列明服务部门使用精密工具和测试设备定位并处理故障。"
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P481-003",
+      "page": 481,
+      "printed": "-1",
+      "section": "DX,IBC,C",
+      "summary": "原册介绍定期开展服务技术人员培训，内容包括熟悉设备及其保养。"
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P481-004",
+      "page": 481,
+      "printed": "-1",
+      "section": "DX,IBC,D",
+      "summary": "原册说明可视情况在用户所在地或服务方场所维修，上门安排需与经销商确认。"
+    }
+  ],
+  "page_counts": {
+    "481": 4
+  },
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "480": {
+      "physical": 480,
+      "printed": "Index-10",
+      "page_image_sha256": "2a24f27f012a75d8ecfc855dd8a03d4eaf8ca14874bf324bae93aecbbf215e57",
+      "coverage": "索引末页只有页眉、边框和页脚，无词目。"
+    },
+    "481": {
+      "physical": 481,
+      "printed": "-1",
+      "page_image_sha256": "9358da07276666756c389b8bf4b586b1d1a602b400c7e20eb254c0a7e29cf265",
+      "coverage": "服务说明四栏，页脚 PN=469。"
+    },
+    "482": {
+      "physical": 482,
+      "printed": "-2",
+      "page_image_sha256": "c6cb7f5e38a044547fba2cdde63ae8ee59de17e9b60941f658bf15be980d5b63",
+      "coverage": "仅页眉与页脚，无服务项目。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 4,
+  "newly_split_pages": 3,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P481-001",
+      "code": "原厂零件供应",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中经销商服务说明的原厂零件供应有什么规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，原册介绍通过储备多种原厂零件来缩短停机时间，具体库存需向经销商确认。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅据原手册说明经销商服务内容，当前库存、上门范围与费用须向当地经销商确认。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第481页，印刷第-1页 KB-JD-7630-L7-P481-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P481-002",
+      "code": "故障检测设备",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中经销商服务说明的故障检测设备有什么规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，原册列明服务部门使用精密工具和测试设备定位并处理故障。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅据原手册说明经销商服务内容，当前库存、上门范围与费用须向当地经销商确认。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第481页，印刷第-1页 KB-JD-7630-L7-P481-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P481-003",
+      "code": "技术人员培训",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中经销商服务说明的技术人员培训有什么规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，原册介绍定期开展服务技术人员培训，内容包括熟悉设备及其保养。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅据原手册说明经销商服务内容，当前库存、上门范围与费用须向当地经销商确认。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第481页，印刷第-1页 KB-JD-7630-L7-P481-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P481-004",
+      "code": "维修地点",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中经销商服务说明的维修地点有什么规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，原册说明可视情况在用户所在地或服务方场所维修，上门安排需与经销商确认。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅据原手册说明经销商服务内容，当前库存、上门范围与费用须向当地经销商确认。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第481页，印刷第-1页 KB-JD-7630-L7-P481-004",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 91543,
+    "errors": 0,
+    "warnings": 1458
+  },
+  "point_snapshot": {
+    "archive": 91543,
+    "learning": 6875,
+    "newPoints": 4,
+    "snapshotSha256": "d69c6e8ffba732c8f92036ad8f0ec4932d4224020ca6b44edd8b9af390192b40",
+    "kbVersion": "2026.12.266"
+  }
+}
