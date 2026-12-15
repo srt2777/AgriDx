@@ -1,0 +1,1466 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 93841,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P137-001",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "前进无级速度范围",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-002",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "倒车无级速度范围",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-003",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "左手换向双杆分工",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-004",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "右手换向单杆分工",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-005",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "左手型速度区端点",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-006",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "右手型速度区数量",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-007",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "设定速度调节器图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-008",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "往复换向特性",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P137-009",
+      "page": 137,
+      "printed": "42-1",
+      "group": "AutoPowr变速箱概览",
+      "field": "模式选择器图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-001",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左右手换向器通用",
+      "field": "驻车位置指示",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-002",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左右手换向器通用",
+      "field": "空挡滚动条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-003",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左手换向器",
+      "field": "轮显速度项目",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-004",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左右手换向器通用",
+      "field": "轮显与驻车之间停杆",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-005",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左右手换向器通用",
+      "field": "临时静止位置限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-006",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左手换向器",
+      "field": "前进位置标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-007",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左手换向器",
+      "field": "倒车位置标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-008",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左手换向器",
+      "field": "第一速度区标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-009",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左手换向器",
+      "field": "第二速度区标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P138-010",
+      "page": 138,
+      "printed": "42-2",
+      "group": "AutoPowr左手换向器",
+      "field": "角柱显示屏图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P139-001",
+      "page": 139,
+      "printed": "42-3",
+      "group": "AutoPowr右手换向器",
+      "field": "轮显速度项目",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P139-002",
+      "page": 139,
+      "printed": "42-3",
+      "group": "AutoPowr右手换向器",
+      "field": "倒车速度区标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P139-003",
+      "page": 139,
+      "printed": "42-3",
+      "group": "AutoPowr右手换向器",
+      "field": "倒车设定速度定义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P139-004",
+      "page": 139,
+      "printed": "42-3",
+      "group": "AutoPowr右手换向器",
+      "field": "第一前进速度区标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P139-005",
+      "page": 139,
+      "printed": "42-3",
+      "group": "AutoPowr右手换向器",
+      "field": "第二前进速度区标识",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P139-006",
+      "page": 139,
+      "printed": "42-3",
+      "group": "AutoPowr右手换向器",
+      "field": "角柱显示屏图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-001",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "设定速度窗口",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-002",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "地速窗口含义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-003",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "车轮滑转时的地速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-004",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "指令速度菜单位置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-005",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "指令速度决定因素",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-006",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "前进指令速度等于设定值的条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-007",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "前进条形图标号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-008",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "倒车条形图标号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P140-009",
+      "page": 140,
+      "printed": "42-4",
+      "group": "AutoPowr角柱与指令中心显示",
+      "field": "满载图标位置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    }
+  ],
+  "page_counts": {
+    "137": 9,
+    "138": 10,
+    "139": 6,
+    "140": 9
+  },
+  "empty_cells": [],
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "137": {
+      "physical": 137,
+      "printed": "42-1",
+      "page_image_sha256": "62dc995648b69a36f85189a4b24ee7868f281324bda9a682087df3baca065f02",
+      "coverage": "AutoPowr变速箱概览"
+    },
+    "138": {
+      "physical": 138,
+      "printed": "42-2",
+      "page_image_sha256": "923f565cfc447b4ea2f5455e5679b7192201e621da04cb6d8b69b96b6c555814",
+      "coverage": "AutoPowr左手换向器"
+    },
+    "139": {
+      "physical": 139,
+      "printed": "42-3",
+      "page_image_sha256": "cf9cdb177e03b98280f829831682efd0e9b466e0ccae6b2fd40d57c80a77ec5c",
+      "coverage": "AutoPowr右手换向器"
+    },
+    "140": {
+      "physical": 140,
+      "printed": "42-4",
+      "page_image_sha256": "7d1ba0addc45c0abf29a830dfe7ad16ea866556901538d7c50ed6c5ae3727da0",
+      "coverage": "AutoPowr角柱与指令中心显示"
+    }
+  },
+  "transmission_checks": [
+    {
+      "id": "KB-JD-7630-L7-P137-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-010",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    }
+  ],
+  "alternate_questions": [
+    {
+      "id": "KB-JD-7630-L7-P138-003",
+      "code": "AutoPowr左手换向器轮显速度项目",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器轮显速度项目有哪些？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，Scroll位置C轮显前进F1、F2和倒车R1、R2四个设定速度，每项停留2秒。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-001",
+      "code": "AutoPowr右手换向器轮显速度项目",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器轮显速度项目有哪些？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，Scroll位置C轮显前进F1、F2和倒车R1三个设定速度，每项停留2秒。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-001",
+      "pass": true
+    }
+  ],
+  "automatic_review": "通过",
+  "independently_queryable": 34,
+  "newly_split_pages": 4,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P137-001",
+      "code": "AutoPowr变速箱概览前进无级速度范围",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览前进无级速度范围有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，本页列出的前进无级地速范围从每小时50米（164英尺/小时）至50 km/h（31 mph），最高速度随轮胎尺寸略有变化。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-002",
+      "code": "AutoPowr变速箱概览倒车无级速度范围",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览倒车无级速度范围有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，本页列出的倒车无级地速范围从每小时50米（164英尺/小时）至17 km/h（11 mph），最高速度随轮胎尺寸略有变化。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-003",
+      "code": "AutoPowr变速箱概览左手换向双杆分工",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览左手换向双杆分工有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，左手型A用两根杆，左杆C控制方向、驻车、PowerZero和空挡，CommandARM上的右杆D调节变速比。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-004",
+      "code": "AutoPowr变速箱概览右手换向单杆分工",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览右手换向单杆分工有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，右手型B仅用CommandARM上的右杆D控制方向、驻车、PowerZero、空挡及变速比。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-005",
+      "code": "AutoPowr变速箱概览左手型速度区端点",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览左手型速度区端点有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，左手换向型有两个可变速度区，速度控制杆在各区最前端对应最大速度，最后端对应最小速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-006",
+      "code": "AutoPowr变速箱概览右手型速度区数量",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览右手型速度区数量有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，右手换向型有两个前进可变速度区和一个倒车可变速度区。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-007",
+      "code": "AutoPowr变速箱概览设定速度调节器图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览设定速度调节器图号有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，两种配置均由右侧操纵杆D配合设定速度调节器E调节行驶速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-008",
+      "code": "AutoPowr变速箱概览往复换向特性",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览往复换向特性有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，左手和右手换向器均支持正常作业时在前进与倒车之间往复换向，无需踩离合器或先完全停车。起步前须核对设定速度和油门。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P137-009",
+      "code": "AutoPowr变速箱概览模式选择器图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变速箱概览模式选择器图号有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变速箱概览，两种配置均配四位模式选择开关F，按作业类型选择控制模式。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变速箱概览。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第137页，印刷第42-1页 KB-JD-7630-L7-P137-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-001",
+      "code": "AutoPowr左右手换向器通用驻车位置指示",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左右手换向器通用驻车位置指示有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左右手换向器通用，车辆完全停稳后置驻车位A，驻车制动接合，角柱显示P。右手型同见物理第139页印刷第42-3页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左右手换向器通用。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-002",
+      "code": "AutoPowr左右手换向器通用空挡滚动条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左右手换向器通用空挡滚动条件有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左右手换向器通用，发动机运行时空挡B解除驻车制动，车辆可自由滚动，角柱显示N。右手型同见物理第139页印刷第42-3页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左右手换向器通用。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-003",
+      "code": "AutoPowr左手换向器轮显速度项目",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器轮显速度项目有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，Scroll位置C轮显前进F1、F2和倒车R1、R2四个设定速度，每项停留2秒。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-004",
+      "code": "AutoPowr左右手换向器通用轮显与驻车之间停杆",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左右手换向器通用轮显与驻车之间停杆有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左右手换向器通用，若操纵杆停在Scroll和PARK之间，须先回到PARK才可行驶。右手型同见物理第139页印刷第42-3页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左右手换向器通用。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-005",
+      "code": "AutoPowr左右手换向器通用临时静止位置限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左右手换向器通用临时静止位置限制有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左右手换向器通用，手持Power Zero位置D用于暂时保持车辆静止，车辆已在移动时受速度与载荷影响可能无法停车。右手型同见物理第139页印刷第42-3页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左右手换向器通用。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-006",
+      "code": "AutoPowr左手换向器前进位置标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器前进位置标识有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，左手杆位置E向车轮传递前进动力，角柱显示F。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-007",
+      "code": "AutoPowr左手换向器倒车位置标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器倒车位置标识有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，左手杆位置F向车轮传递倒车动力，角柱显示R。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-008",
+      "code": "AutoPowr左手换向器第一速度区标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器第一速度区标识有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，可变速度区1在图中标为G，角柱按方向显示F1或R1。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-009",
+      "code": "AutoPowr左手换向器第二速度区标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器第二速度区标识有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，可变速度区2在图中标为H，角柱按方向显示F2或R2。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P138-010",
+      "code": "AutoPowr左手换向器角柱显示屏图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr左手换向器角柱显示屏图号有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr左手换向器，左手型本页图中I为显示变速箱功能的角柱显示屏。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr左手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第138页，印刷第42-2页 KB-JD-7630-L7-P138-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-001",
+      "code": "AutoPowr右手换向器轮显速度项目",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器轮显速度项目有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，Scroll位置C轮显前进F1、F2和倒车R1三个设定速度，每项停留2秒。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-002",
+      "code": "AutoPowr右手换向器倒车速度区标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器倒车速度区标识有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，图中E是倒车速度区，向车轮传递倒车动力，角柱显示R。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-003",
+      "code": "AutoPowr右手换向器倒车设定速度定义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器倒车设定速度定义有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，右手型倒车速度区内控制杆完全向后且油门完全向前时可达到的最大地速为倒车设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-004",
+      "code": "AutoPowr右手换向器第一前进速度区标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器第一前进速度区标识有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，图中F为前进可变速度区1，角柱显示F1。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-005",
+      "code": "AutoPowr右手换向器第二前进速度区标识",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器第二前进速度区标识有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，图中G为前进可变速度区2，角柱显示F2。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P139-006",
+      "code": "AutoPowr右手换向器角柱显示屏图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr右手换向器角柱显示屏图号有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr右手换向器，右手型本页图中H为显示变速箱功能的角柱显示屏。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr右手换向器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第139页，印刷第42-3页 KB-JD-7630-L7-P139-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-001",
+      "code": "AutoPowr角柱与指令中心显示设定速度窗口",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示设定速度窗口有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，角柱图中A显示各可变速度区的设定速度，须在Scroll位置查看。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-002",
+      "code": "AutoPowr角柱与指令中心显示地速窗口含义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示地速窗口含义有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，图中B为拖拉机计算或实际地速，因车轮滑转或发动机负载影响可能与设定速度不同。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-003",
+      "code": "AutoPowr角柱与指令中心显示车轮滑转时的地速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示车轮滑转时的地速有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，出现车轮滑转时，地速始终低于设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-004",
+      "code": "AutoPowr角柱与指令中心显示指令速度菜单位置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示指令速度菜单位置有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，图中C为指令速度，位于CommandCenter显示屏下半部，旋转指令旋钮查找该菜单项。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-005",
+      "code": "AutoPowr角柱与指令中心显示指令速度决定因素",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示指令速度决定因素有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，发动机全速时，指令速度由速度控制杆在速度区中的位置决定。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-006",
+      "code": "AutoPowr角柱与指令中心显示前进指令速度等于设定值的条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示前进指令速度等于设定值的条件有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，发动机全速且控制杆推至前进速度区槽最前端时，指令速度等于设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-007",
+      "code": "AutoPowr角柱与指令中心显示前进条形图标号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示前进条形图标号有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，条形图上半部用相对位置显示前进设定速度，D代表第二前进设定速度FSS2，E代表第一前进设定速度FSS1。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-008",
+      "code": "AutoPowr角柱与指令中心显示倒车条形图标号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示倒车条形图标号有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，条形图下半部F代表第一倒车设定速度RSS1，G代表仅左手换向型具备的第二倒车设定速度RSS2。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P140-009",
+      "code": "AutoPowr角柱与指令中心显示满载图标位置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr角柱与指令中心显示满载图标位置有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr角柱与指令中心显示，本页角柱图中H为满载符号，发动机满载时变速箱会调节地速，指令速度与实际速度可能不同。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr角柱与指令中心显示。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第140页，印刷第42-4页 KB-JD-7630-L7-P140-009",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 93841,
+    "errors": 0,
+    "warnings": 1458
+  },
+  "point_snapshot": {
+    "archive": 93841,
+    "learning": 6875,
+    "newPoints": 34,
+    "snapshotSha256": "72aaf8c982fcb73ce0ded74c419fdab0ac729c1c3eba02aa8b709550f866be46",
+    "kbVersion": "2026.12.301"
+  }
+}

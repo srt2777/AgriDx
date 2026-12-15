@@ -1,0 +1,1900 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 93752,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P148-001",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "四位开关图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-002",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "OFF调速特性",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-003",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "意外自动换挡处理",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-004",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "陡坡下行设置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-005",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "位置一用途",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-006",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "位置二用途",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-007",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "位置三用途",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-008",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "负载增加时的调节",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P148-009",
+      "page": 148,
+      "printed": "42-12",
+      "group": "AutoPowr模式选择器",
+      "field": "最低转速可调范围",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-001",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr选项",
+      "field": "变速箱菜单入口",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-002",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr选项",
+      "field": "控制面板档位图号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-003",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr选项",
+      "field": "带动力输出的降速设置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-004",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr选项",
+      "field": "不带动力输出的降速设置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-005",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr选项",
+      "field": "无动力输出设置影响范围",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-006",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "低转速默认档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-007",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "低转速默认档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-008",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "低转速默认档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-009",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "中低转速档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-010",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "中低转速档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-011",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "中低转速档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-012",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "中高转速档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-013",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "中高转速档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-014",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "中高转速档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-015",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "高转速档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-016",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "高转速档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P149-017",
+      "page": 149,
+      "printed": "42-13",
+      "group": "AutoPowr动力输出轴关闭",
+      "field": "高转速档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-001",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr选项",
+      "field": "位置二节油最低转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-002",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr选项",
+      "field": "位置三节油最低转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-003",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr选项",
+      "field": "湿滑下坡制动特性",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-004",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "低转速默认档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-005",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "低转速默认档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-006",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "低转速默认档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-007",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "中低转速档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-008",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "中低转速档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-009",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "中低转速档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-010",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "中高转速档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-011",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "中高转速档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-012",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "中高转速档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-013",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "高转速档轻载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-014",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "高转速档重载发动机转速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P150-015",
+      "page": 150,
+      "printed": "42-14",
+      "group": "AutoPowr动力输出轴开启",
+      "field": "高转速档发动机转速降幅",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P151-001",
+      "page": 151,
+      "printed": "42-15",
+      "group": "AutoPowr应急返程模式",
+      "field": "前进最高速度",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P151-002",
+      "page": 151,
+      "printed": "42-15",
+      "group": "AutoPowr应急返程模式",
+      "field": "倒车最高速度",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P151-003",
+      "page": 151,
+      "printed": "42-15",
+      "group": "AutoPowr应急返程模式",
+      "field": "功能限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P151-004",
+      "page": 151,
+      "printed": "42-15",
+      "group": "AutoPowr应急返程模式",
+      "field": "图示位置说明",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P151-005",
+      "page": 151,
+      "printed": "42-15",
+      "group": "AutoPowr应急返程模式",
+      "field": "行驶方向选择顺序",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    }
+  ],
+  "page_counts": {
+    "148": 9,
+    "149": 17,
+    "150": 15,
+    "151": 5
+  },
+  "empty_cells": [],
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "148": {
+      "physical": 148,
+      "printed": "42-12",
+      "page_image_sha256": "e3a6f65dea449b93029df34be113827e7deaa61e1bd2304cc1d92a6ea65eea02",
+      "coverage": "AutoPowr模式选择器"
+    },
+    "149": {
+      "physical": 149,
+      "printed": "42-13",
+      "page_image_sha256": "1e1620e8db15cf503e62413b8ecb3a1b0a6e61b45bd44535cf50e5fbd668626f",
+      "coverage": "AutoPowr选项"
+    },
+    "150": {
+      "physical": 150,
+      "printed": "42-14",
+      "page_image_sha256": "2577df43d085efd3d81a7472072cd26d402923236e656f1b8a8b113109a80337",
+      "coverage": "AutoPowr选项"
+    },
+    "151": {
+      "physical": 151,
+      "printed": "42-15",
+      "page_image_sha256": "ba0e4291a26c628c7c1c316853e614e23a8b867831625d6a4d63ec89c47838bc",
+      "coverage": "AutoPowr应急返程模式"
+    }
+  },
+  "transmission_checks": [
+    {
+      "id": "KB-JD-7630-L7-P148-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-010",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-011",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-012",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-013",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-014",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-015",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-016",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-017",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-010",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-011",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-012",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-013",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-014",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-015",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    }
+  ],
+  "automatic_review": "通过",
+  "independently_queryable": 46,
+  "newly_split_pages": 4,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P148-001",
+      "code": "AutoPowr模式选择器四位开关图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器四位开关图号有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，图中A为四位开关，B为OFF，C为位置1，D为位置2，E为位置3。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-002",
+      "code": "AutoPowr模式选择器OFF调速特性",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器OFF调速特性有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，OFF时变速箱不会随负载变化自动调节车速来保持发动机转速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-003",
+      "code": "AutoPowr模式选择器意外自动换挡处理",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器意外自动换挡处理有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，作业中发生非预期自动换挡时，手册建议选择OFF。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-004",
+      "code": "AutoPowr模式选择器陡坡下行设置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器陡坡下行设置有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，陡坡或湿滑下坡选择OFF，预设安全下坡速度，避免用速度控制杆大幅减速，详见物理第150页印刷第42-14页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-005",
+      "code": "AutoPowr模式选择器位置一用途",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器位置一用途有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，位置1为PTO负载控制模式，使用全油门，可按作业调整允许的发动机转速降幅。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-006",
+      "code": "AutoPowr模式选择器位置二用途",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器位置二用途有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，位置2为犁耕和重耕模式，使用全油门并按作业调整Auto 2设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-007",
+      "code": "AutoPowr模式选择器位置三用途",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器位置三用途有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，位置3用于运输或轻耕，使用全油门并按作业调整Auto 3设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-008",
+      "code": "AutoPowr模式选择器负载增加时的调节",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器负载增加时的调节有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，位置1、2、3在负载下自动调节行驶速度以维持所选发动机转速降幅。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P148-009",
+      "code": "AutoPowr模式选择器最低转速可调范围",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr模式选择器最低转速可调范围有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr模式选择器，位置1、2、3的最低发动机转速值均可调整，具体选项见本章AutoPowr设置。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr模式选择器。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第148页，印刷第42-12页 KB-JD-7630-L7-P148-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-001",
+      "code": "AutoPowr选项变速箱菜单入口",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项变速箱菜单入口有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，按设置开关A，用指令旋钮B在显示屏D高亮Transmission Options，按选择开关C确认，再旋转选项并按C确认。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-002",
+      "code": "AutoPowr选项控制面板档位图号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项控制面板档位图号有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，本页选择器图中E为OFF，F为位置1，G为位置2，H为位置3。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-003",
+      "code": "AutoPowr选项带动力输出的降速设置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项带动力输出的降速设置有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，Auto with PTO控制使用动力输出轴时自动降挡前允许的发动机转速降幅，出厂负载下转速低于1950 rpm时自动降低车速。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-004",
+      "code": "AutoPowr选项不带动力输出的降速设置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项不带动力输出的降速设置有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，Auto no PTO控制动力输出轴未启用时自动降挡前允许的发动机转速降幅，出厂负载下转速低于1900 rpm时自动降低车速。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-005",
+      "code": "AutoPowr选项无动力输出设置影响范围",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项无动力输出设置影响范围有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，更改Auto no PTO会影响模式选择器位置1、2、3。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-006",
+      "code": "AutoPowr动力输出轴关闭低转速默认档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭低转速默认档轻载发动机转速有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，低转速默认档的轻载发动机转速为2000 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-007",
+      "code": "AutoPowr动力输出轴关闭低转速默认档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭低转速默认档重载发动机转速有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，低转速默认档的重载发动机转速为1900 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-008",
+      "code": "AutoPowr动力输出轴关闭低转速默认档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭低转速默认档发动机转速降幅有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，低转速默认档的发动机转速降幅为100 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-009",
+      "code": "AutoPowr动力输出轴关闭中低转速档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭中低转速档轻载发动机转速有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，中低转速档的轻载发动机转速为2100 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-010",
+      "code": "AutoPowr动力输出轴关闭中低转速档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭中低转速档重载发动机转速有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，中低转速档的重载发动机转速为1900 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-011",
+      "code": "AutoPowr动力输出轴关闭中低转速档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭中低转速档发动机转速降幅有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，中低转速档的发动机转速降幅为200 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-012",
+      "code": "AutoPowr动力输出轴关闭中高转速档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭中高转速档轻载发动机转速有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，中高转速档的轻载发动机转速为2100 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-013",
+      "code": "AutoPowr动力输出轴关闭中高转速档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭中高转速档重载发动机转速有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，中高转速档的重载发动机转速为1800 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-014",
+      "code": "AutoPowr动力输出轴关闭中高转速档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭中高转速档发动机转速降幅有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，中高转速档的发动机转速降幅为300 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-015",
+      "code": "AutoPowr动力输出轴关闭高转速档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭高转速档轻载发动机转速有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，高转速档的轻载发动机转速为2150 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-016",
+      "code": "AutoPowr动力输出轴关闭高转速档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭高转速档重载发动机转速有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，高转速档的重载发动机转速为1800 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P149-017",
+      "code": "AutoPowr动力输出轴关闭高转速档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴关闭高转速档发动机转速降幅有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴关闭，高转速档的发动机转速降幅为350 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴关闭。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第149页，印刷第42-13页 KB-JD-7630-L7-P149-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-001",
+      "code": "AutoPowr选项位置二节油最低转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项位置二节油最低转速有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，Auto 2与位置2配用，设置重负载工况最低发动机转速，可选1500、1600、1700、1800 rpm，默认1500 rpm。物理第148页印刷第42-12页轻载示例也列1500 rpm。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-002",
+      "code": "AutoPowr选项位置三节油最低转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项位置三节油最低转速有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，Auto 3与位置3配用，设置轻负载工况最低发动机转速，可选1200、1300、1400、1500 rpm，默认1200 rpm。另见物理第148页印刷第42-12页。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-003",
+      "code": "AutoPowr选项湿滑下坡制动特性",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选项湿滑下坡制动特性有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选项，湿滑下坡车轮可能抱死打滑，OFF位置需要较大的制动踏板力，有助于减少抱死打滑。应预设安全下坡速度并避免用速度控制杆大幅减速。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选项。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-004",
+      "code": "AutoPowr动力输出轴开启低转速默认档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启低转速默认档轻载发动机转速有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，低转速默认档的轻载发动机转速为2000 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-005",
+      "code": "AutoPowr动力输出轴开启低转速默认档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启低转速默认档重载发动机转速有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，低转速默认档的重载发动机转速为1950 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-006",
+      "code": "AutoPowr动力输出轴开启低转速默认档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启低转速默认档发动机转速降幅有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，低转速默认档的发动机转速降幅为50 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-007",
+      "code": "AutoPowr动力输出轴开启中低转速档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启中低转速档轻载发动机转速有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，中低转速档的轻载发动机转速为2000 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-008",
+      "code": "AutoPowr动力输出轴开启中低转速档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启中低转速档重载发动机转速有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，中低转速档的重载发动机转速为1800 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-009",
+      "code": "AutoPowr动力输出轴开启中低转速档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启中低转速档发动机转速降幅有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，中低转速档的发动机转速降幅为200 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-010",
+      "code": "AutoPowr动力输出轴开启中高转速档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启中高转速档轻载发动机转速有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，中高转速档的轻载发动机转速为2100 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-011",
+      "code": "AutoPowr动力输出轴开启中高转速档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启中高转速档重载发动机转速有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，中高转速档的重载发动机转速为1900 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-012",
+      "code": "AutoPowr动力输出轴开启中高转速档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启中高转速档发动机转速降幅有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，中高转速档的发动机转速降幅为200 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-013",
+      "code": "AutoPowr动力输出轴开启高转速档轻载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启高转速档轻载发动机转速有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，高转速档的轻载发动机转速为2200 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-014",
+      "code": "AutoPowr动力输出轴开启高转速档重载发动机转速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启高转速档重载发动机转速有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，高转速档的重载发动机转速为1800 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P150-015",
+      "code": "AutoPowr动力输出轴开启高转速档发动机转速降幅",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr动力输出轴开启高转速档发动机转速降幅有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr动力输出轴开启，高转速档的发动机转速降幅为400 rpm。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr动力输出轴开启。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第150页，印刷第42-14页 KB-JD-7630-L7-P150-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-001",
+      "code": "AutoPowr应急返程模式前进最高速度",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr应急返程模式前进最高速度有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr应急返程模式，仅部分变速箱故障可用Come Home模式，全油门时前进最高8 km/h（5 mph），AutoClutch和模式选择器功能不可用。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr应急返程模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第151页，印刷第42-15页 KB-JD-7630-L7-P151-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-002",
+      "code": "AutoPowr应急返程模式倒车最高速度",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr应急返程模式倒车最高速度有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr应急返程模式，仅部分变速箱故障可用Come Home模式，全油门时倒车最高3 km/h（1.9 mph），AutoClutch和模式选择器功能不可用。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr应急返程模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第151页，印刷第42-15页 KB-JD-7630-L7-P151-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-003",
+      "code": "AutoPowr应急返程模式功能限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr应急返程模式功能限制有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr应急返程模式，启用应急返程模式时，AutoClutch自动离合及AutoPowr选择器功能均不可用。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr应急返程模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第151页，印刷第42-15页 KB-JD-7630-L7-P151-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-004",
+      "code": "AutoPowr应急返程模式图示位置说明",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr应急返程模式图示位置说明有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr应急返程模式，仅限手册指定故障的应急返程模式，图RXA0080660中A标示18号保险丝，B标示17号位置，须核对原车配置和完整手册。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr应急返程模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第151页，印刷第42-15页 KB-JD-7630-L7-P151-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P151-005",
+      "code": "AutoPowr应急返程模式行驶方向选择顺序",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr应急返程模式行驶方向选择顺序有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr应急返程模式，仅限手册指定故障且已按手册启用应急返程模式，启动后须踩下离合器踏板再选前进或倒车，松开踏板车辆即会移动，自动离合不可用。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr应急返程模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第151页，印刷第42-15页 KB-JD-7630-L7-P151-005",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 93752,
+    "errors": 0,
+    "warnings": 1458
+  },
+  "point_snapshot": {
+    "archive": 93752,
+    "learning": 6875,
+    "newPoints": 46,
+    "snapshotSha256": "2850fbbd78c6e08d52d7f79999a9d52e87536ead8ae3a859be2a18d9dde0a0f5",
+    "kbVersion": "2026.12.299"
+  }
+}
