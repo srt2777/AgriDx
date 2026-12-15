@@ -158,6 +158,9 @@ test('a reviewed blank cell or discrepancy can cite its named manual as a docume
   assert.equal(reply.supportLevel, 'reference_only');
   assert.ok(reply.understanding.includes(point));
   assert.match(reply.sourceNote, /133页.*400-7页.*TEST-001/);
+  const printQuery = query.replace('是多少？', '原表是怎么印的？');
+  assert.ok(buildDiagnosticReply({ ...input, query: printQuery }).understanding.includes(point));
+  assert.ok(!buildDiagnosticReply({ ...input, query: printQuery.replace('M12', 'M20') }).understanding.includes(point));
   assert.deepEqual(reply.causes, []);
   for (const [question, candidate] of [
     [query.replace('OMTR111966', 'OMTR111965'), chunk],
