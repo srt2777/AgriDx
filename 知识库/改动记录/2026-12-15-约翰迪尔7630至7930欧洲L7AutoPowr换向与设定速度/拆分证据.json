@@ -1,0 +1,2281 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 93807,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P141-001",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "带挡启动异常",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-002",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "左手换向器空挡特性",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-003",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "右手换向器空挡异常",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-004",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "下坡滑行离合器限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-005",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "拖推启动限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-006",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "驻车挡显示",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-007",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "离合器完全分离条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-008",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "发动机停机顺序",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-009",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "AutoClutch停车方式",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P141-010",
+      "page": 141,
+      "printed": "42-5",
+      "group": "AutoPowr起停",
+      "field": "高转速制动力要求",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-001",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "松开制动后的车速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-002",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "起步前检查",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-003",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "正常起步换向离合器要求",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-004",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "左手型方向选择",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-005",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "左手型速度控制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-006",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "右手型前进速度区",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-007",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "右手型倒车速度区",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P142-008",
+      "page": 142,
+      "printed": "42-6",
+      "group": "AutoPowr换向操纵",
+      "field": "调速旋钮作用",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-001",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "设定速度定义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-002",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "静止编程入口",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-003",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "角柱显示轮播间隔",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-004",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "静止调节方向",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-005",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "条形图含义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-006",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "反向速度联动",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P143-007",
+      "page": 143,
+      "printed": "42-7",
+      "group": "AutoPowr设定速度编程",
+      "field": "行驶中调节效果",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-001",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "图表符号含义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-002",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "两区过渡原则",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-003",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "示例一最大设定值",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-004",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "示例二下限联动",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-005",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "示例三低速联动",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-006",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "示例四高速联动",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P144-007",
+      "page": 144,
+      "printed": "42-8",
+      "group": "AutoPowr前进速度区",
+      "field": "示例联动幅度",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-001",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr变负载作业",
+      "field": "地速显示标号",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-002",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr变负载作业",
+      "field": "犁耕速度余量",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-003",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr变负载作业",
+      "field": "满载符号含义",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-004",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr爬行模式",
+      "field": "爬行进入条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-005",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr爬行模式",
+      "field": "爬行两区默认比值",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-006",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr爬行模式",
+      "field": "爬行百米每小时示例",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-007",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr爬行模式",
+      "field": "爬行地头临时调整",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-008",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr爬行模式",
+      "field": "爬行退出条件",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P145-009",
+      "page": 145,
+      "printed": "42-9",
+      "group": "AutoPowr爬行模式",
+      "field": "爬行倒车速度恢复",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-001",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "菜单位置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-002",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "比例设定范围",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-003",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "等速设定",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-004",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "比例零点三示例",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-005",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "比例零点五示例",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-006",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "比例一点零示例",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-007",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "比例一点三示例",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-008",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "独立模式差值限制",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-009",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "独立模式降速示例",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P146-010",
+      "page": 146,
+      "printed": "42-10",
+      "group": "AutoPowr倒车前进速度比",
+      "field": "第二倒车设定配置",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P147-001",
+      "page": 147,
+      "printed": "42-11",
+      "group": "AutoPowr选择器功能",
+      "field": "负载控制目标",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P147-002",
+      "page": 147,
+      "printed": "42-11",
+      "group": "AutoPowr选择器功能",
+      "field": "节油功能原理",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P147-003",
+      "page": 147,
+      "printed": "42-11",
+      "group": "AutoPowr选择器功能",
+      "field": "负载减轻时车速",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P147-004",
+      "page": 147,
+      "printed": "42-11",
+      "group": "AutoPowr选择器功能",
+      "field": "常用位置建议",
+      "models": [
+        "7630",
+        "7730",
+        "7830",
+        "7930"
+      ]
+    }
+  ],
+  "page_counts": {
+    "141": 10,
+    "142": 8,
+    "143": 7,
+    "144": 7,
+    "145": 9,
+    "146": 10,
+    "147": 4
+  },
+  "empty_cells": [],
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "141": {
+      "physical": 141,
+      "printed": "42-5",
+      "page_image_sha256": "4352d93752dccc1286855f67f9aa2f2a2b51cc792ba7b06eb0a97961114a5b85",
+      "coverage": "AutoPowr起停"
+    },
+    "142": {
+      "physical": 142,
+      "printed": "42-6",
+      "page_image_sha256": "621cce68c5c285b2234ec62ac918b0bbb0667b5b0581d3d9fdecc2b53e826777",
+      "coverage": "AutoPowr换向操纵"
+    },
+    "143": {
+      "physical": 143,
+      "printed": "42-7",
+      "page_image_sha256": "49a748b5380ad1f61a6d5019d183e59b932123b2e80291146e4d118602019344",
+      "coverage": "AutoPowr设定速度编程"
+    },
+    "144": {
+      "physical": 144,
+      "printed": "42-8",
+      "page_image_sha256": "e656db765270a6bc0fcb1763340ec9b52d60643b4597a5514acc4599d526179a",
+      "coverage": "AutoPowr前进速度区"
+    },
+    "145": {
+      "physical": 145,
+      "printed": "42-9",
+      "page_image_sha256": "00121c23226d35b523c54ab4d3b248b4cca9e44b1a591617c7fe6444a408cd0a",
+      "coverage": "变负载与爬行模式"
+    },
+    "146": {
+      "physical": 146,
+      "printed": "42-10",
+      "page_image_sha256": "136540dc416cad608bdad45e4d73398c19fd7aee40d5899835cd548b573bb54b",
+      "coverage": "AutoPowr倒车前进速度比"
+    },
+    "147": {
+      "physical": 147,
+      "printed": "42-11",
+      "page_image_sha256": "6f1fd9f45e5b33497b406289ebcd42d67d5a7bca82e1e0855f6e584f31db2358",
+      "coverage": "AutoPowr选择器功能"
+    }
+  },
+  "transmission_checks": [
+    {
+      "id": "KB-JD-7630-L7-P141-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-010",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-005",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-006",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-007",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-008",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-009",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-010",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-001",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-002",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-003",
+      "otherTransmission": true,
+      "absentTransmission": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-004",
+      "otherTransmission": true,
+      "absentTransmission": true
+    }
+  ],
+  "automatic_review": "通过",
+  "independently_queryable": 55,
+  "newly_split_pages": 7,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P141-001",
+      "code": "AutoPowr起停带挡启动异常",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停带挡启动异常有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，发动机若能在行驶挡启动，表明启动电路有故障，存在人身伤害或车辆损坏风险。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-002",
+      "code": "AutoPowr起停左手换向器空挡特性",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停左手换向器空挡特性有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，左手换向器允许空挡启动，但手册规定启动和关闭发动机均应在PARK位。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-003",
+      "code": "AutoPowr起停右手换向器空挡异常",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停右手换向器空挡异常有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，右手换向器不应能在空挡启动，如能启动须联系约翰迪尔经销商检修，正常启动应在PARK位。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-004",
+      "code": "AutoPowr起停下坡滑行离合器限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停下坡滑行离合器限制有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，下坡滚行或滑行时切勿踩下离合器踏板，以免严重损坏变速箱。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-005",
+      "code": "AutoPowr起停拖推启动限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停拖推启动限制有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，切勿通过牵引或推动拖拉机启动发动机，以免损坏变速箱或离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-006",
+      "code": "AutoPowr起停驻车挡显示",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停驻车挡显示有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，启动前确认变速箱在PARK位置，角柱显示器应显示P，车辆完全停稳后才可挂PARK。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-007",
+      "code": "AutoPowr起停离合器完全分离条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停离合器完全分离条件有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，完全踩下离合器踏板才能彻底分离离合器，行驶时不可将脚搁在踏板上，下坡滚行或滑行时禁止踩离合器。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-008",
+      "code": "AutoPowr起停发动机停机顺序",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停发动机停机顺序有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，降低发动机转速，踩下离合器并踩两只制动踏板，完全停稳后将所配的左手或右手换向杆置PARK，降下机具后熄火拔钥匙。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-009",
+      "code": "AutoPowr起停AutoClutch停车方式",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停AutoClutch停车方式有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，先降低发动机转速，再同时踩下两只制动踏板使变速箱离合器和制动系统配合停车，无需踩离合器，松开制动会自动加速到指令车速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P141-010",
+      "code": "AutoPowr起停高转速制动力要求",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr起停高转速制动力要求有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr起停，发动机转速高时制动需要更大的踏板力，使用AutoClutch前应降低发动机转速。另见物理第142、147页印刷第42-6、42-11页。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr起停。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第141页，印刷第42-5页 KB-JD-7630-L7-P141-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-001",
+      "code": "AutoPowr换向操纵松开制动后的车速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵松开制动后的车速有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，松开制动踏板后车辆自动加速至油门与速度控制杆当前指令的车速，注意突然加速风险。另见物理第141、147页印刷第42-5、42-11页。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-002",
+      "code": "AutoPowr换向操纵起步前检查",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵起步前检查有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，起步前须核对设定速度与油门位置，以防意外快速加速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-003",
+      "code": "AutoPowr换向操纵正常起步换向离合器要求",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵正常起步换向离合器要求有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，正常模式起步和改变方向不必踩离合器，不适用于应急返程模式。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-004",
+      "code": "AutoPowr换向操纵左手型方向选择",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵左手型方向选择有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，左手换向型用换向杆A选择前进或倒车，起步前先确认设定速度和油门位置。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-005",
+      "code": "AutoPowr换向操纵左手型速度控制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵左手型速度控制有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，左手换向型在可变速区C内向前推速度控制杆B加速，向后拉减速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-006",
+      "code": "AutoPowr换向操纵右手型前进速度区",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵右手型前进速度区有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，右手换向型在前进速度区C内将操纵杆D向前推加速，向后拉减速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-007",
+      "code": "AutoPowr换向操纵右手型倒车速度区",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵右手型倒车速度区有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，右手换向型在倒车速度区内向后拉操纵杆D增加倒车速度，向前推降低倒车速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P142-008",
+      "code": "AutoPowr换向操纵调速旋钮作用",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr换向操纵调速旋钮作用有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr换向操纵，旋转速度控制杆上的调节旋钮调整行驶速度，油门用于加速，起步前核对设定速度及油门位置。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr换向操纵。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第142页，印刷第42-6页 KB-JD-7630-L7-P142-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-001",
+      "code": "AutoPowr设定速度编程设定速度定义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程设定速度定义有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，速度控制杆在速度区槽内完全向前且油门完全向前时，可获得的最大指令地速称为设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-002",
+      "code": "AutoPowr设定速度编程静止编程入口",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程静止编程入口有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，拖拉机静止时将钥匙开关置RUN，将操纵杆A或B移到Scroll位置，起步前检查并调整设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-003",
+      "code": "AutoPowr设定速度编程角柱显示轮播间隔",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程角柱显示轮播间隔有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，静止编程时前进和倒车设定速度在角柱显示屏C依次轮显，每个数值停留2秒。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-004",
+      "code": "AutoPowr设定速度编程静止调节方向",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程静止调节方向有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，静止编程时在目标速度显示期间向前转动调节器B增大设定值，向后转动减小设定值。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-005",
+      "code": "AutoPowr设定速度编程条形图含义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程条形图含义有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，角柱显示器条形图D表示各前进及倒车速度区的大致设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-006",
+      "code": "AutoPowr设定速度编程反向速度联动",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程反向速度联动有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，修改一个方向的设定速度可能影响相反方向的对应设定速度，须核对倒车与前进速度比设置。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P143-007",
+      "code": "AutoPowr设定速度编程行驶中调节效果",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr设定速度编程行驶中调节效果有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr设定速度编程，行驶中旋转调节器B可修改当前速度区的设定速度，调高或调低会相应改变实际地速，显示屏C显示新设定值。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr设定速度编程。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第143页，印刷第42-7页 KB-JD-7630-L7-P143-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-001",
+      "code": "AutoPowr前进速度区图表符号含义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区图表符号含义有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，F1为前进速度区1的设定速度，F2为前进速度区2的设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-002",
+      "code": "AutoPowr前进速度区两区过渡原则",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区两区过渡原则有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，手册规定设定速度1至少比设定速度2低10%，用于使两个速度区平顺过渡，各示例按原表数值理解。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-003",
+      "code": "AutoPowr前进速度区示例一最大设定值",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区示例一最大设定值有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，示例一图中两区均选择最大前进设定速度，F1为20 km/h，F2为50 km/h，仅为图示配置。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-004",
+      "code": "AutoPowr前进速度区示例二下限联动",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区示例二下限联动有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，示例二将F1降至10 km/h时F2仍为50 km/h，速度区2的下限自动降至速度区1的上端。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-005",
+      "code": "AutoPowr前进速度区示例三低速联动",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区示例三低速联动有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，示例三将F2降至5 km/h，F1自动降低，图示4.5 km/h，正文原列4.5至4.3 km/h，数值为示例近似值。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-006",
+      "code": "AutoPowr前进速度区示例四高速联动",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区示例四高速联动有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，示例四将F1提高到20 km/h并超过原F2时，F2自动增加至22至22.5 km/h，图示22 km/h。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P144-007",
+      "code": "AutoPowr前进速度区示例联动幅度",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr前进速度区示例联动幅度有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr前进速度区，示例三和四的图按10%绘制，手册给出的实际联动调整幅度为10%至12.5%，图示数值可能相差2.5%。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr前进速度区。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第144页，印刷第42-8页 KB-JD-7630-L7-P144-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-001",
+      "code": "AutoPowr变负载作业地速显示标号",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变负载作业地速显示标号有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变负载作业，图中A为实际地速，B为设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变负载作业。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-002",
+      "code": "AutoPowr变负载作业犁耕速度余量",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变负载作业犁耕速度余量有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变负载作业，仅在犁耕等无需精确前进速度的作业中，手册建议设定速度比目标作业速度高约3.2 km/h（2 mph），轻载或空载时会达到较高的设定速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变负载作业。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-003",
+      "code": "AutoPowr变负载作业满载符号含义",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr变负载作业满载符号含义有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr变负载作业，符号C表示发动机满载，变速箱正在调节以保持最佳性能，此时实际地速可能与指令速度不同。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr变负载作业。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-004",
+      "code": "AutoPowr爬行模式爬行进入条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr爬行模式爬行进入条件有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr爬行模式，速度区1设定速度低于2 km/h时自动进入爬行模式，原印1.0 mph与公制换算不一致，须核实。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr爬行模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-005",
+      "code": "AutoPowr爬行模式爬行两区默认比值",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr爬行模式爬行两区默认比值有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr爬行模式，速度区2与速度区1的默认比值为2.5，以减少切入速度区2时的突然加速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr爬行模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-006",
+      "code": "AutoPowr爬行模式爬行百米每小时示例",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr爬行模式爬行百米每小时示例有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr爬行模式，速度区1设为100米/小时时，按默认比值速度区2的对应最高速度为250米/小时。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr爬行模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-007",
+      "code": "AutoPowr爬行模式爬行地头临时调整",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr爬行模式爬行地头临时调整有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr爬行模式，地头转向等情况下可临时把速度区2提高至最多10 km/h，操纵杆回到速度区1后恢复先前作业速度。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr爬行模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-008",
+      "code": "AutoPowr爬行模式爬行退出条件",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr爬行模式爬行退出条件有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr爬行模式，设定速度1高于2 km/h或设定速度2高于10 km/h时退出爬行模式。原印2 km/h并列1.0 mph，单位换算不一致，须核实。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr爬行模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P145-009",
+      "code": "AutoPowr爬行模式爬行倒车速度恢复",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr爬行模式爬行倒车速度恢复有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr爬行模式，倒车与前进设定速度默认相等，可临时提高倒车速度区设定，换向杆回到前进时恢复原先匹配速度及一比一关系。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr爬行模式。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第145页，印刷第42-9页 KB-JD-7630-L7-P145-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-001",
+      "code": "AutoPowr倒车前进速度比菜单位置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比菜单位置有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，在CommandCenter按设置开关A，旋钮B选Transmission并按选择开关C，再选Rev/Fwd Ratio并确认，用旋钮修改后按C确认。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-002",
+      "code": "AutoPowr倒车前进速度比比例设定范围",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比比例设定范围有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，可独立设置或将倒车速度设为对应前进速度的0.3至1.3倍，步长0.1，达到最大前进速度后比例关系不再适用。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-003",
+      "code": "AutoPowr倒车前进速度比等速设定",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比等速设定有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，比例设为1.0时对应的前进和倒车设定速度相同，达到最大前进速度后比例关系不再适用。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-004",
+      "code": "AutoPowr倒车前进速度比比例零点三示例",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比比例零点三示例有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，前进设定速度4 km/h、比例0.3时，倒车设定速度为1.2 km/h（0.75 mph）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-005",
+      "code": "AutoPowr倒车前进速度比比例零点五示例",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比比例零点五示例有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，前进设定速度4 km/h、比例0.5时，倒车设定速度为2.0 km/h（1.2 mph）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-006",
+      "code": "AutoPowr倒车前进速度比比例一点零示例",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比比例一点零示例有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，前进设定速度4 km/h、比例1.0时，倒车设定速度为4.0 km/h（2.5 mph）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-007",
+      "code": "AutoPowr倒车前进速度比比例一点三示例",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比比例一点三示例有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，前进设定速度4 km/h、比例1.3时，倒车设定速度为5.2 km/h（3.2 mph）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-008",
+      "code": "AutoPowr倒车前进速度比独立模式差值限制",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比独立模式差值限制有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，仅在独立设置时，倒车设定速度最多比前进设定速度快5 km/h（3.1 mph）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-009",
+      "code": "AutoPowr倒车前进速度比独立模式降速示例",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比独立模式降速示例有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，独立设置示例中FSS2为10 km/h时倒车限至15 km/h，FSS2降至3 km/h后倒车调至8 km/h，仅左手换向型有RSS2。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P146-010",
+      "code": "AutoPowr倒车前进速度比第二倒车设定配置",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr倒车前进速度比第二倒车设定配置有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr倒车前进速度比，仅配左手换向器的拖拉机有第二倒车设定速度RSS2。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr倒车前进速度比。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第146页，印刷第42-10页 KB-JD-7630-L7-P146-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-001",
+      "code": "AutoPowr选择器功能负载控制目标",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选择器功能负载控制目标有何规定？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选择器功能，负载控制通过在负载下自动调节地速，维持峰值功率和作业效率。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选择器功能。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第147页，印刷第42-11页 KB-JD-7630-L7-P147-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-002",
+      "code": "AutoPowr选择器功能节油功能原理",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选择器功能节油功能原理有何规定？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选择器功能，轻载或空载时，节油功能以较低发动机转速维持恒定车速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选择器功能。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第147页，印刷第42-11页 KB-JD-7630-L7-P147-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-003",
+      "code": "AutoPowr选择器功能负载减轻时车速",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选择器功能负载减轻时车速有何规定？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选择器功能，负载减轻时车辆将恢复所选设定速度，须防范意外加速。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选择器功能。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第147页，印刷第42-11页 KB-JD-7630-L7-P147-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P147-004",
+      "code": "AutoPowr选择器功能常用位置建议",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中AutoPowr选择器功能常用位置建议有何规定？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，AutoPowr选择器功能，多数作业使用选择器位置1、2或3有利于兼顾作业效率和燃油经济性。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅限AutoPowr选择器功能。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第147页，印刷第42-11页 KB-JD-7630-L7-P147-004",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 93807,
+    "errors": 0,
+    "warnings": 1458
+  },
+  "point_snapshot": {
+    "archive": 93807,
+    "learning": 6875,
+    "newPoints": 55,
+    "snapshotSha256": "ebbf9c18a80f267ea5ae38d226c176701682f751f8e490e7b87316deab2f56d1",
+    "kbVersion": "2026.12.300"
+  }
+}
