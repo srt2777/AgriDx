@@ -3682,6 +3682,48 @@
       "base": "4.1.379",
       "version": "4.1.380",
       "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-storage-autopowr-20261215",
+      "kind": "knowledge",
+      "base": "4.1.380",
+      "version": "4.1.381",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-torque-20261215",
+      "kind": "knowledge",
+      "base": "4.1.381",
+      "version": "4.1.382",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-469-470-20261215",
+      "kind": "knowledge",
+      "base": "4.1.382",
+      "version": "4.1.383",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-465-468-20261215",
+      "kind": "knowledge",
+      "base": "4.1.383",
+      "version": "4.1.384",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-461-464-20261215",
+      "kind": "knowledge",
+      "base": "4.1.384",
+      "version": "4.1.385",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-480-482-20261215",
+      "kind": "knowledge",
+      "base": "4.1.385",
+      "version": "4.1.386",
+      "date": "2026-12-15"
     }
   ]
 }
