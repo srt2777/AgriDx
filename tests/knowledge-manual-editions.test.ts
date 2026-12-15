@@ -1364,3 +1364,12 @@ test('Deere radial size before the tire label preserves the tractor identity', (
     assert.equal(resolveScope(question + ' 另一台型号 8330。', machine).identityConflict, true);
   }
 });
+
+test('MFWD wheel position torque labels identify fasteners while explicit models still conflict', () => {
+  const machine = { brand: '约翰迪尔', model: '7930', machineType: '拖拉机' };
+  for (const size of ['八位置M16', '十六位置M22']) {
+    const q = 'MFWD前轮' + size + '扭矩是多少？';
+    assert.equal(resolveScope(q, machine).identityConflict, false);
+    assert.equal(resolveScope(q + ' 另一台型号 8330。', machine).identityConflict, true);
+  }
+});

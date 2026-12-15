@@ -353,7 +353,9 @@ function withoutFastenerSizes(text: string): string {
     // An independently printed pressure-test fitting uses the same notation as a short tractor model.
     const testFitting = /压力试验|测压|压力测试|9C-01/i.test(sentenceBefore + sentenceAfter) &&
       /快接|公头|母头|[阳阴]接头|\bquick coupling\b/i.test(sentenceBefore + sentenceAfter);
-    return part || tableCell || torqueTable || torqueContext || assemblyTorque || namedTorqueRow || testFitting ?
+    const wheelTorque = /(?:前轮|轮辋|轮盘)\s*(?:八|十六|8|16)位置\s*$/.test(sentenceBefore) &&
+      /^\s*(?:的)?(?:紧固)?(?:扭矩|力矩)/.test(sentenceAfter);
+    return part || wheelTorque || tableCell || torqueTable || torqueContext || assemblyTorque || namedTorqueRow || testFitting ?
       ' '.repeat(size.length) : size;
   });
 }
