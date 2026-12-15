@@ -1410,5 +1410,7 @@
     "linkedPoints": 42,
     "snapshotSha256": "746ab6b05b9c06c642b6843231c0341fbb5b49a010afcb5a8c68f7dd7d74af80",
     "kbVersion": "2026.12.263"
-  }
+  },
+  "independently_queryable": 5,
+  "newly_split_pages": 2
 }
