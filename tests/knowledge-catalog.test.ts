@@ -112,6 +112,9 @@ test('series ranges, missing manuals and navigation systems remain distinct from
   assert.equal(t70.entries.filter((entry) => entry.entryType === '维护/故障知识').length, 0);
   assert.ok(t70.gaps.some((line) => line.includes('不提供对应维修事实')));
   const navigation = catalog.brands.find((brand) => brand.name === '华测')!.models.find((model) => model.name === 'NX510')!;
+  const tractor = catalog.brands.find((brand) => brand.name === '约翰迪尔')!.models.find((model) => model.name === '7630')!;
+  assert.equal(tractor.machineType, '拖拉机');
+  assert.ok(tractor.components.some((component) => component.id === 'navigation' && component.entryCount > 0));
   assert.equal(navigation.machineType, '配套导航系统');
   assert.ok(navigation.components.every((component) => ['navigation', 'documents'].includes(component.id)));
   assert.throws(() => getKnowledgeCatalog({ brand: '鸿鹄', model: 'NX510' }), RangeError);

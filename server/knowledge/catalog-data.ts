@@ -249,7 +249,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
       const components: CatalogComponent[] = index.components
         .filter((definition) => navigation
           ? ['navigation', 'documents'].includes(definition.id)
-          : definition.id !== 'navigation')
+          : definition.id !== 'navigation' || byComponent.has(definition.id))
         .map((definition) => {
           const group = byComponent.get(definition.id);
           const componentCounts = counts(group?.chunks ?? []);
