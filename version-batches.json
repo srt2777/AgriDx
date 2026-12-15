@@ -3612,6 +3612,27 @@
       "base": "4.1.369",
       "version": "4.1.370",
       "date": "2026-12-10"
+    },
+    {
+      "id": "deere-7630-l7-clc-ecu-diagnostics-20261210",
+      "kind": "knowledge",
+      "base": "4.1.370",
+      "version": "4.1.371",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-ecu-431-432-20261215",
+      "kind": "knowledge",
+      "base": "4.1.371",
+      "version": "4.1.372",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-ecu-hcu-433-434-20261215",
+      "kind": "knowledge",
+      "base": "4.1.372",
+      "version": "4.1.373",
+      "date": "2026-12-15"
     }
   ]
 }
