@@ -488,6 +488,9 @@ function modelMentions(text: string): ModelMention[] {
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return tool && !namedModel ? ' '.repeat(number.length) : number;
     })
+    // A single PTO mode can precede an engine-speed question.
+    .replace(/((?:动力输出轴?|\bPTO)\s*)(?:540E|1000E|1000标准[档挡])(?=\s*(?:[档挡]位?)?\s*的?\s*发动机转速)/gi,
+      (value, prefix: string) => prefix + ' '.repeat(value.length - prefix.length))
     // Printed PTO speed sets and a guidance receiver identify parts, not tractor models.
     .replace(/((?:动力输出轴?|\bPTO\b)\s*)540E\s*[/／]\s*1000E\b/gi,
       (value, prefix: string) => prefix + ' '.repeat(value.length - prefix.length))
