@@ -1,0 +1,4064 @@
+{
+  "source_id": "SRC-JD-OMAR232114-L7-EU",
+  "manual_sha256": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+  "resulting_formal": 91629,
+  "witnesses": [
+    {
+      "entry_id": "KB-JD-7630-L7-P291-001",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮IN外轮IN",
+      "table_row": 1,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "N/A",
+        "1770 mm\n(69.7 in.)\nmm",
+        "1508 mm\n(59.4 in.)",
+        "1974 mm\n(77.7 in.)",
+        "IN",
+        "2918 mm\n(114.9 in.)a",
+        "3164 mm\n(124.6 in.)a",
+        "2606 mm\n(102.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          180.86468505859375,
+          156.89744567871094,
+          213.05291748046875
+        ],
+        [
+          156.89744567871094,
+          180.86468505859375,
+          207.7194035847982,
+          213.05291748046875
+        ],
+        [
+          207.7194035847982,
+          180.86468505859375,
+          259.51567445952315,
+          213.05291748046875
+        ],
+        [
+          259.51567445952315,
+          180.86468505859375,
+          311.19449615478516,
+          213.05291748046875
+        ],
+        [
+          311.19449615478516,
+          180.86468505859375,
+          361.5414812641759,
+          213.05291748046875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-002",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮IN外轮IN",
+      "table_row": 1,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "N/A",
+        "1770 mm\n(69.7 in.)\nmm",
+        "1508 mm\n(59.4 in.)",
+        "1974 mm\n(77.7 in.)",
+        "IN",
+        "2918 mm\n(114.9 in.)a",
+        "3164 mm\n(124.6 in.)a",
+        "2606 mm\n(102.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          402.033447265625,
+          180.86468505859375,
+          449.52702805091593,
+          213.05291748046875
+        ],
+        [
+          449.52702805091593,
+          180.86468505859375,
+          510.71026611328125,
+          213.05291748046875
+        ],
+        [
+          510.71026611328125,
+          180.86468505859375,
+          566.74951171875,
+          213.05291748046875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-003",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮IN外轮IN",
+      "table_row": 2,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "N/A",
+        "1770 mm\n(69.7 in.)\nmm",
+        "1508 mm\n(59.4 in.)",
+        "1974 mm\n(77.7 in.)",
+        "IN",
+        "2622 mm\n(103.2 in.)",
+        "3164 mm\n(124.6 in.)a",
+        "2606 mm\n(102.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          402.033447265625,
+          213.05291748046875,
+          449.52702805091593,
+          245.24215698242188
+        ],
+        [
+          449.52702805091593,
+          213.05291748046875,
+          510.71026611328125,
+          245.24215698242188
+        ],
+        [
+          510.71026611328125,
+          213.05291748046875,
+          566.74951171875,
+          245.24215698242188
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-004",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮OUT外轮IN",
+      "table_row": 3,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "N/A",
+        "2066 mm\n(81.3 in.)",
+        "N/A",
+        "2270 mm\n(89.4 in.)",
+        "IN",
+        "2622 mm\n(103.2 in.)",
+        "3164 mm\n(124.6 in.)a",
+        "3368 mm\n(132.6 in.) a"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          245.24215698242188,
+          156.89744567871094,
+          267.9627685546875
+        ],
+        [
+          156.89744567871094,
+          245.24215698242188,
+          207.7194035847982,
+          267.9627685546875
+        ],
+        [
+          207.7194035847982,
+          245.24215698242188,
+          259.51567445952315,
+          267.9627685546875
+        ],
+        [
+          259.51567445952315,
+          245.24215698242188,
+          311.19449615478516,
+          267.9627685546875
+        ],
+        [
+          311.19449615478516,
+          245.24215698242188,
+          361.5414812641759,
+          267.9627685546875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-005",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮OUT外轮IN",
+      "table_row": 3,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "N/A",
+        "2066 mm\n(81.3 in.)",
+        "N/A",
+        "2270 mm\n(89.4 in.)",
+        "IN",
+        "2622 mm\n(103.2 in.)",
+        "3164 mm\n(124.6 in.)a",
+        "3368 mm\n(132.6 in.) a"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          402.033447265625,
+          245.24215698242188,
+          449.52702805091593,
+          267.9627685546875
+        ],
+        [
+          449.52702805091593,
+          245.24215698242188,
+          510.71026611328125,
+          267.9627685546875
+        ],
+        [
+          510.71026611328125,
+          245.24215698242188,
+          566.74951171875,
+          267.9627685546875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-006",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮IN外轮OUT",
+      "table_row": 4,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "2822 mm\n(111.1 in.)",
+        "3068 mm\n(120.8 in.)",
+        "3272 mm\n(128.9 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          267.9627685546875,
+          156.89744567871094,
+          290.684326171875
+        ],
+        [
+          156.89744567871094,
+          267.9627685546875,
+          207.7194035847982,
+          290.684326171875
+        ],
+        [
+          207.7194035847982,
+          267.9627685546875,
+          259.51567445952315,
+          290.684326171875
+        ],
+        [
+          259.51567445952315,
+          267.9627685546875,
+          311.19449615478516,
+          290.684326171875
+        ],
+        [
+          311.19449615478516,
+          267.9627685546875,
+          361.5414812641759,
+          290.684326171875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-007",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮IN外轮OUT",
+      "table_row": 4,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "2822 mm\n(111.1 in.)",
+        "3068 mm\n(120.8 in.)",
+        "3272 mm\n(128.9 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          402.033447265625,
+          267.9627685546875,
+          449.52702805091593,
+          290.684326171875
+        ],
+        [
+          449.52702805091593,
+          267.9627685546875,
+          510.71026611328125,
+          290.684326171875
+        ],
+        [
+          510.71026611328125,
+          267.9627685546875,
+          566.74951171875,
+          290.684326171875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-008",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 5,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "1970 mm\n(77.5 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2174 mm\n(85.6 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "2906 mm\n(114.4 in.)",
+        "3068 mm\n(120.8 in.)",
+        "3272 mm\n(128.9 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          290.684326171875,
+          156.89744567871094,
+          313.4049377441406
+        ],
+        [
+          156.89744567871094,
+          290.684326171875,
+          207.7194035847982,
+          313.4049377441406
+        ],
+        [
+          207.7194035847982,
+          290.684326171875,
+          259.51567445952315,
+          313.4049377441406
+        ],
+        [
+          259.51567445952315,
+          290.684326171875,
+          311.19449615478516,
+          313.4049377441406
+        ],
+        [
+          311.19449615478516,
+          290.684326171875,
+          361.5414812641759,
+          313.4049377441406
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-009",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "18.4或480",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 5,
+      "headers": [
+        [
+          "18.4 and 480 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "1970 mm\n(77.5 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2174 mm\n(85.6 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "2906 mm\n(114.4 in.)",
+        "3068 mm\n(120.8 in.)",
+        "3272 mm\n(128.9 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          402.033447265625,
+          290.684326171875,
+          449.52702805091593,
+          313.4049377441406
+        ],
+        [
+          449.52702805091593,
+          290.684326171875,
+          510.71026611328125,
+          313.4049377441406
+        ],
+        [
+          510.71026611328125,
+          290.684326171875,
+          566.74951171875,
+          313.4049377441406
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-010",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮IN外轮IN",
+      "table_row": 1,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "N/A",
+        "1770 mm\n(69.7 in.)",
+        "N/A",
+        "1974 mm\n(77.7 in.)",
+        "IN",
+        "2826 mm\n(111.3 in.)a",
+        "3062 mm\n(120.6 in.)a",
+        "3266 mm\n(128.6 in.)a"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          408.0765380859375,
+          153.2119140625,
+          430.798095703125
+        ],
+        [
+          153.2119140625,
+          408.0765380859375,
+          207.7194035847982,
+          430.798095703125
+        ],
+        [
+          207.7194035847982,
+          408.0765380859375,
+          259.51567445952315,
+          430.798095703125
+        ],
+        [
+          259.51567445952315,
+          408.0765380859375,
+          311.19449615478516,
+          430.798095703125
+        ],
+        [
+          311.19449615478516,
+          408.0765380859375,
+          361.5414812641759,
+          430.798095703125
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-011",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮IN外轮IN",
+      "table_row": 1,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "N/A",
+        "1770 mm\n(69.7 in.)",
+        "N/A",
+        "1974 mm\n(77.7 in.)",
+        "IN",
+        "2826 mm\n(111.3 in.)a",
+        "3062 mm\n(120.6 in.)a",
+        "3266 mm\n(128.6 in.)a"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          396.36328125,
+          408.0765380859375,
+          449.52702805091593,
+          430.798095703125
+        ],
+        [
+          449.52702805091593,
+          408.0765380859375,
+          507.49737548828125,
+          430.798095703125
+        ],
+        [
+          507.49737548828125,
+          408.0765380859375,
+          566.74951171875,
+          430.798095703125
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-012",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮OUT外轮IN",
+      "table_row": 2,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18\nin.)",
+        "N/A",
+        "1880 mm\n(74 in.)",
+        "N/A",
+        "2084 mm\n(82 in.)",
+        "IN",
+        "2988 mm\n(117.6 in.)a",
+        "3062 mm\n(120.6 in.)",
+        "3266 mm\n(128.6 in.) a"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          430.798095703125,
+          153.2119140625,
+          462.9863586425781
+        ],
+        [
+          153.2119140625,
+          430.798095703125,
+          207.7194035847982,
+          462.9863586425781
+        ],
+        [
+          207.7194035847982,
+          430.798095703125,
+          259.51567445952315,
+          462.9863586425781
+        ],
+        [
+          259.51567445952315,
+          430.798095703125,
+          311.19449615478516,
+          462.9863586425781
+        ],
+        [
+          311.19449615478516,
+          430.798095703125,
+          361.5414812641759,
+          462.9863586425781
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-013",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮OUT外轮IN",
+      "table_row": 2,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18\nin.)",
+        "N/A",
+        "1880 mm\n(74 in.)",
+        "N/A",
+        "2084 mm\n(82 in.)",
+        "IN",
+        "2988 mm\n(117.6 in.)a",
+        "3062 mm\n(120.6 in.)",
+        "3266 mm\n(128.6 in.) a"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          396.36328125,
+          430.798095703125,
+          449.52702805091593,
+          462.9863586425781
+        ],
+        [
+          449.52702805091593,
+          430.798095703125,
+          507.49737548828125,
+          462.9863586425781
+        ],
+        [
+          507.49737548828125,
+          430.798095703125,
+          566.74951171875,
+          462.9863586425781
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-014",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮IN外轮OUT",
+      "table_row": 3,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "2932 mm\n(115.3 in.)",
+        "3170 mm\n(124.8 in.)",
+        "3374 mm\n(132.8 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          462.9863586425781,
+          153.2119140625,
+          485.7079162597656
+        ],
+        [
+          153.2119140625,
+          462.9863586425781,
+          207.7194035847982,
+          485.7079162597656
+        ],
+        [
+          207.7194035847982,
+          462.9863586425781,
+          259.51567445952315,
+          485.7079162597656
+        ],
+        [
+          259.51567445952315,
+          462.9863586425781,
+          311.19449615478516,
+          485.7079162597656
+        ],
+        [
+          311.19449615478516,
+          462.9863586425781,
+          361.5414812641759,
+          485.7079162597656
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-015",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮IN外轮OUT",
+      "table_row": 3,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1524 mm\n(60 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "2932 mm\n(115.3 in.)",
+        "3170 mm\n(124.8 in.)",
+        "3374 mm\n(132.8 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          396.36328125,
+          462.9863586425781,
+          449.52702805091593,
+          485.7079162597656
+        ],
+        [
+          449.52702805091593,
+          462.9863586425781,
+          507.49737548828125,
+          485.7079162597656
+        ],
+        [
+          507.49737548828125,
+          462.9863586425781,
+          566.74951171875,
+          485.7079162597656
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-016",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 4,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18\nin.)",
+        "1952 mm\n(76.9 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2192 mm\n(86.3 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "2988 mm\n(117.6 in.)",
+        "3170 mm\n(124.8 in.)",
+        "3374 mm\n(132.8 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          110.69573894299958,
+          485.7079162597656,
+          153.2119140625,
+          517.8961791992188
+        ],
+        [
+          153.2119140625,
+          485.7079162597656,
+          207.7194035847982,
+          517.8961791992188
+        ],
+        [
+          207.7194035847982,
+          485.7079162597656,
+          259.51567445952315,
+          517.8961791992188
+        ],
+        [
+          259.51567445952315,
+          485.7079162597656,
+          311.19449615478516,
+          517.8961791992188
+        ],
+        [
+          311.19449615478516,
+          485.7079162597656,
+          361.5414812641759,
+          517.8961791992188
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P291-017",
+      "page": 291,
+      "printed": "75-34",
+      "tire": "20.8或520",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 4,
+      "headers": [
+        [
+          "20.8 and 520 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          null,
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.)\nAxle",
+          "3015 mm\n(118.5 in.)\nAxle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18\nin.)",
+        "1952 mm\n(76.9 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2192 mm\n(86.3 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "2988 mm\n(117.6 in.)",
+        "3170 mm\n(124.8 in.)",
+        "3374 mm\n(132.8 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          396.36328125,
+          485.7079162597656,
+          449.52702805091593,
+          517.8961791992188
+        ],
+        [
+          449.52702805091593,
+          485.7079162597656,
+          507.49737548828125,
+          517.8961791992188
+        ],
+        [
+          507.49737548828125,
+          485.7079162597656,
+          566.74951171875,
+          517.8961791992188
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-001",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮IN外轮IN",
+      "table_row": 1,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1638 mm\n(64.5 in.)",
+        "N/A",
+        "N/A",
+        "N/A",
+        "1718 mm\n(67.6 in.)",
+        "IN",
+        "3028 mm\n(119.2 in.)",
+        "N/A",
+        "3148 mm\n(123.9 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          148.67645263671875,
+          121.50817503752532,
+          171.39801025390625
+        ],
+        [
+          121.50817503752532,
+          148.67645263671875,
+          173.07080078125,
+          171.39801025390625
+        ],
+        [
+          173.07080078125,
+          148.67645263671875,
+          224.7529833758319,
+          171.39801025390625
+        ],
+        [
+          224.7529833758319,
+          148.67645263671875,
+          275.123095703125,
+          171.39801025390625
+        ],
+        [
+          275.123095703125,
+          148.67645263671875,
+          324.3452962239583,
+          171.39801025390625
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-002",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮IN外轮IN",
+      "table_row": 1,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1638 mm\n(64.5 in.)",
+        "N/A",
+        "N/A",
+        "N/A",
+        "1718 mm\n(67.6 in.)",
+        "IN",
+        "3028 mm\n(119.2 in.)",
+        "N/A",
+        "3148 mm\n(123.9 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          362.39772251674106,
+          148.67645263671875,
+          409.8910183376736,
+          171.39801025390625
+        ],
+        [
+          409.8910183376736,
+          148.67645263671875,
+          471.52671305338544,
+          171.39801025390625
+        ],
+        [
+          471.52671305338544,
+          148.67645263671875,
+          532.9319458007812,
+          171.39801025390625
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-003",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮OUT外轮IN",
+      "table_row": 2,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "IN",
+        "N/A",
+        "N/A",
+        "N/A"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          171.39801025390625,
+          121.50817503752532,
+          184.65191650390625
+        ],
+        [
+          121.50817503752532,
+          171.39801025390625,
+          173.07080078125,
+          184.65191650390625
+        ],
+        [
+          173.07080078125,
+          171.39801025390625,
+          224.7529833758319,
+          184.65191650390625
+        ],
+        [
+          224.7529833758319,
+          171.39801025390625,
+          275.123095703125,
+          184.65191650390625
+        ],
+        [
+          275.123095703125,
+          171.39801025390625,
+          324.3452962239583,
+          184.65191650390625
+        ],
+        [
+          362.39772251674106,
+          171.39801025390625,
+          409.8910183376736,
+          184.65191650390625
+        ],
+        [
+          409.8910183376736,
+          171.39801025390625,
+          471.52671305338544,
+          184.65191650390625
+        ],
+        [
+          471.52671305338544,
+          171.39801025390625,
+          532.9319458007812,
+          184.65191650390625
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-004",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮IN外轮OUT",
+      "table_row": 3,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1638 mm\n(64.5 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "3210 mm\n(126.4 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          184.65191650390625,
+          121.50817503752532,
+          207.37350463867188
+        ],
+        [
+          121.50817503752532,
+          184.65191650390625,
+          173.07080078125,
+          207.37350463867188
+        ],
+        [
+          173.07080078125,
+          184.65191650390625,
+          224.7529833758319,
+          207.37350463867188
+        ],
+        [
+          224.7529833758319,
+          184.65191650390625,
+          275.123095703125,
+          207.37350463867188
+        ],
+        [
+          275.123095703125,
+          184.65191650390625,
+          324.3452962239583,
+          207.37350463867188
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-005",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮IN外轮OUT",
+      "table_row": 3,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1638 mm\n(64.5 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "3210 mm\n(126.4 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          362.39772251674106,
+          184.65191650390625,
+          409.8910183376736,
+          207.37350463867188
+        ],
+        [
+          409.8910183376736,
+          184.65191650390625,
+          471.52671305338544,
+          207.37350463867188
+        ],
+        [
+          471.52671305338544,
+          184.65191650390625,
+          532.9319458007812,
+          207.37350463867188
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-006",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 4,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "1952 mm\n(76.9 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2156 mm\n(84.9 in.)",
+        "2278 mm\n89.7 in.)",
+        "OUT",
+        "3196 mm\n(125.8 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          207.37350463867188,
+          121.50817503752532,
+          230.0941162109375
+        ],
+        [
+          121.50817503752532,
+          207.37350463867188,
+          173.07080078125,
+          230.0941162109375
+        ],
+        [
+          173.07080078125,
+          207.37350463867188,
+          224.7529833758319,
+          230.0941162109375
+        ],
+        [
+          224.7529833758319,
+          207.37350463867188,
+          275.123095703125,
+          230.0941162109375
+        ],
+        [
+          275.123095703125,
+          207.37350463867188,
+          324.3452962239583,
+          230.0941162109375
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-007",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "620/70R42",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 4,
+      "headers": [
+        [
+          "620/70R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "1952 mm\n(76.9 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2156 mm\n(84.9 in.)",
+        "2278 mm\n89.7 in.)",
+        "OUT",
+        "3196 mm\n(125.8 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          362.39772251674106,
+          207.37350463867188,
+          409.8910183376736,
+          230.0941162109375
+        ],
+        [
+          409.8910183376736,
+          207.37350463867188,
+          471.52671305338544,
+          230.0941162109375
+        ],
+        [
+          471.52671305338544,
+          207.37350463867188,
+          532.9319458007812,
+          230.0941162109375
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-008",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "650/65R42",
+      "position": "单胎栏IN外轮OUT",
+      "table_row": 1,
+      "headers": [
+        [
+          "650/65R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Single Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum\na",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1670 mm\n(65.8 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "3242 mm\n(127.6 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          334.23333740234375,
+          121.50817503752532,
+          356.9539794921875
+        ],
+        [
+          121.50817503752532,
+          334.23333740234375,
+          173.07080078125,
+          356.9539794921875
+        ],
+        [
+          173.07080078125,
+          334.23333740234375,
+          224.7529833758319,
+          356.9539794921875
+        ],
+        [
+          224.7529833758319,
+          334.23333740234375,
+          275.123095703125,
+          356.9539794921875
+        ],
+        [
+          275.123095703125,
+          334.23333740234375,
+          324.3452962239583,
+          356.9539794921875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-009",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "650/65R42",
+      "position": "单胎栏IN外轮OUT",
+      "table_row": 1,
+      "headers": [
+        [
+          "650/65R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Single Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum\na",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1670 mm\n(65.8 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1770 mm\n(69.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "3242 mm\n(127.6 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          374.2637939453125,
+          334.23333740234375,
+          425.57818603515625,
+          356.9539794921875
+        ],
+        [
+          425.57818603515625,
+          334.23333740234375,
+          478.30975341796875,
+          356.9539794921875
+        ],
+        [
+          478.30975341796875,
+          334.23333740234375,
+          532.9319458007812,
+          356.9539794921875
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-010",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "650/65R42",
+      "position": "单胎栏OUT外轮OUT",
+      "table_row": 2,
+      "headers": [
+        [
+          "650/65R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Single Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum\na",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "1890 mm\n(74.4 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2094 mm\n(82.4 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "3258 mm\n(128.3 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          356.9539794921875,
+          121.50817503752532,
+          379.675537109375
+        ],
+        [
+          121.50817503752532,
+          356.9539794921875,
+          173.07080078125,
+          379.675537109375
+        ],
+        [
+          173.07080078125,
+          356.9539794921875,
+          224.7529833758319,
+          379.675537109375
+        ],
+        [
+          224.7529833758319,
+          356.9539794921875,
+          275.123095703125,
+          379.675537109375
+        ],
+        [
+          275.123095703125,
+          356.9539794921875,
+          324.3452962239583,
+          379.675537109375
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-011",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "650/65R42",
+      "position": "单胎栏OUT外轮OUT",
+      "table_row": 2,
+      "headers": [
+        [
+          "650/65R42 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Single Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          null,
+          "3015 mm\n(118.5 in.)\nAxle",
+          null
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum\na",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18 in.)",
+        "1890 mm\n(74.4 in.)",
+        "2074 mm\n(81.7 in.)",
+        "2094 mm\n(82.4 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "3258 mm\n(128.3 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          374.2637939453125,
+          356.9539794921875,
+          425.57818603515625,
+          379.675537109375
+        ],
+        [
+          425.57818603515625,
+          356.9539794921875,
+          478.30975341796875,
+          379.675537109375
+        ],
+        [
+          478.30975341796875,
+          356.9539794921875,
+          532.9319458007812,
+          379.675537109375
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-012",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "710/70R38",
+      "position": "内轮IN外轮OUT",
+      "table_row": 1,
+      "headers": [
+        [
+          "710/70R38 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1732 mm\n(68.1 in.)",
+        "1764 mm\n(69.4 in.)",
+        "1770 mm\n69.7 in.)",
+        "1968 mm\n(77.5 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "3310 mm\n(130.3 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          464.8794860839844,
+          121.50817503752532,
+          487.6010437011719
+        ],
+        [
+          121.50817503752532,
+          464.8794860839844,
+          173.07080078125,
+          487.6010437011719
+        ],
+        [
+          173.07080078125,
+          464.8794860839844,
+          224.7529833758319,
+          487.6010437011719
+        ],
+        [
+          224.7529833758319,
+          464.8794860839844,
+          275.123095703125,
+          487.6010437011719
+        ],
+        [
+          275.123095703125,
+          464.8794860839844,
+          324.3452962239583,
+          487.6010437011719
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-013",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "710/70R38",
+      "position": "内轮IN外轮OUT",
+      "table_row": 1,
+      "headers": [
+        [
+          "710/70R38 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "IN",
+        "1732 mm\n(68.1 in.)",
+        "1764 mm\n(69.4 in.)",
+        "1770 mm\n69.7 in.)",
+        "1968 mm\n(77.5 in.)",
+        "1974 mm\n(77.7 in.)",
+        "OUT",
+        "3310 mm\n(130.3 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          362.39772251674106,
+          464.8794860839844,
+          409.8910183376736,
+          487.6010437011719
+        ],
+        [
+          409.8910183376736,
+          464.8794860839844,
+          471.52671305338544,
+          487.6010437011719
+        ],
+        [
+          471.52671305338544,
+          464.8794860839844,
+          532.9319458007812,
+          487.6010437011719
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-014",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "710/70R38",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 2,
+      "headers": [
+        [
+          "710/70R38 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18\nin.)",
+        "N/A",
+        "2074 mm\n(81.7 in.)",
+        "1968 mm\n(77.5 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "3384 mm\n(133.2 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "boxes": [
+        [
+          76.9629135131836,
+          487.6010437011719,
+          121.50817503752532,
+          519.789306640625
+        ],
+        [
+          121.50817503752532,
+          487.6010437011719,
+          173.07080078125,
+          519.789306640625
+        ],
+        [
+          173.07080078125,
+          487.6010437011719,
+          224.7529833758319,
+          519.789306640625
+        ],
+        [
+          224.7529833758319,
+          487.6010437011719,
+          275.123095703125,
+          519.789306640625
+        ],
+        [
+          275.123095703125,
+          487.6010437011719,
+          324.3452962239583,
+          519.789306640625
+        ]
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7630-L7-P292-015",
+      "page": 292,
+      "printed": "75-35",
+      "tire": "710/70R38",
+      "position": "内轮OUT外轮OUT",
+      "table_row": 2,
+      "headers": [
+        [
+          "710/70R38 Tire",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "Inner Tire",
+          null,
+          null,
+          null,
+          null,
+          "Dual Tire",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "2807 mm (110.5 in.) Axle",
+          null,
+          "3015 mm (118.5 in.) Axle",
+          null,
+          "",
+          null,
+          "2807 mm\n(110.5 in.) Axle",
+          "3015 mm\n(118.5 in.) Axle"
+        ],
+        [
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximuma",
+          "Maximum",
+          "Maximuma",
+          "Position",
+          "Minimum",
+          "Maximum",
+          "Maximum"
+        ]
+      ],
+      "row": [
+        "OUT",
+        "1806 mm\n(71.18\nin.)",
+        "N/A",
+        "2074 mm\n(81.7 in.)",
+        "1968 mm\n(77.5 in.)",
+        "2278 mm\n(89.7 in.)",
+        "OUT",
+        "3384 mm\n(133.2 in.)",
+        "3342 mm\n(131.6 in.)",
+        "3342 mm\n(139.6 in.)"
+      ],
+      "footnote": "awith 15 in. extension on dual",
+      "columns": [
+        7,
+        8,
+        9
+      ],
+      "boxes": [
+        [
+          362.39772251674106,
+          487.6010437011719,
+          409.8910183376736,
+          519.789306640625
+        ],
+        [
+          409.8910183376736,
+          487.6010437011719,
+          471.52671305338544,
+          519.789306640625
+        ],
+        [
+          471.52671305338544,
+          487.6010437011719,
+          532.9319458007812,
+          519.789306640625
+        ]
+      ]
+    }
+  ],
+  "page_counts": {
+    "291": 17,
+    "292": 15
+  },
+  "unique_evidence_pairs": 0,
+  "completed_pages": {
+    "291": {
+      "physical": 291,
+      "printed": "75-34",
+      "page_image_sha256": "eccfb7567c64d3770c97a3334a0f12819f43e5fdf04bccda7d0d24f945b40ce6",
+      "coverage": "铸造驱动轮双轮表，核对内外栏、延长件和不适用格。"
+    },
+    "292": {
+      "physical": 292,
+      "printed": "75-35",
+      "page_image_sha256": "12c6fc3f168a5b905dab5dab03380b61f5bc262eea68a1d59ae7bf5792785a52",
+      "coverage": "铸造驱动轮双轮表，核对内外栏、延长件和不适用格。"
+    }
+  },
+  "automatic_review": "通过",
+  "independently_queryable": 32,
+  "newly_split_pages": 2,
+  "agent_answers": [
+    {
+      "id": "KB-JD-7630-L7-P291-001",
+      "code": "铸造双轮表18.4或480轮胎内轮IN外轮IN第一行左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮IN外轮IN第一行左栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮IN外轮IN第一行，内轮最小值1524毫米（60英寸），2807毫米轴最大值依次为N/A、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为1508毫米（59.4英寸）、1974毫米（77.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。该行存在最大值小于最小值的情况。须先核实，不能直接据此调整。同轮位第二行左栏相同。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-002",
+      "code": "铸造双轮表18.4或480轮胎内轮IN外轮IN第一行右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮IN外轮IN第一行右栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮IN外轮IN第一行，外轮最小值2918毫米（114.9英寸）〔a〕，2807毫米轴最大值3164毫米（124.6英寸）〔a〕，3015毫米轴最大值2606毫米（102.6英寸）。〔a〕为外轮使用15英寸延长件的条件。该行存在最大值小于最小值的情况。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-003",
+      "code": "铸造双轮表18.4或480轮胎内轮IN外轮IN第二行右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮IN外轮IN第二行右栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮IN外轮IN第二行，外轮最小值2622毫米（103.2英寸），2807毫米轴最大值3164毫米（124.6英寸）〔a〕，3015毫米轴最大值2606毫米（102.6英寸）。〔a〕为外轮使用15英寸延长件的条件。该行存在最大值小于最小值的情况。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-004",
+      "code": "铸造双轮表18.4或480轮胎内轮OUT外轮IN左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮OUT外轮IN左栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮OUT外轮IN，内轮最小值1806毫米（71.18英寸），2807毫米轴最大值依次为N/A、2066毫米（81.3英寸）〔a〕，3015毫米轴最大值依次为N/A、2270毫米（89.4英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-005",
+      "code": "铸造双轮表18.4或480轮胎内轮OUT外轮IN右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮OUT外轮IN右栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮OUT外轮IN，外轮最小值2622毫米（103.2英寸），2807毫米轴最大值3164毫米（124.6英寸）〔a〕，3015毫米轴最大值3368毫米（132.6英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-006",
+      "code": "铸造双轮表18.4或480轮胎内轮IN外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮IN外轮OUT左栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮IN外轮OUT，内轮最小值1524毫米（60英寸），2807毫米轴最大值依次为1770毫米（69.7英寸）、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为1974毫米（77.7英寸）、1974毫米（77.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-007",
+      "code": "铸造双轮表18.4或480轮胎内轮IN外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮IN外轮OUT右栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮IN外轮OUT，外轮最小值2822毫米（111.1英寸），2807毫米轴最大值3068毫米（120.8英寸），3015毫米轴最大值3272毫米（128.9英寸）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-008",
+      "code": "铸造双轮表18.4或480轮胎内轮OUT外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮OUT外轮OUT左栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮OUT外轮OUT，内轮最小值1806毫米（71.18英寸），2807毫米轴最大值依次为1970毫米（77.5英寸）、2074毫米（81.7英寸）〔a〕，3015毫米轴最大值依次为2174毫米（85.6英寸）、2278毫米（89.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-009",
+      "code": "铸造双轮表18.4或480轮胎内轮OUT外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表18.4或480轮胎内轮OUT外轮OUT右栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表18.4或480轮胎内轮OUT外轮OUT，外轮最小值2906毫米（114.4英寸），2807毫米轴最大值3068毫米（120.8英寸），3015毫米轴最大值3272毫米（128.9英寸）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-010",
+      "code": "铸造双轮表20.8或520轮胎内轮IN外轮IN左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮IN外轮IN左栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮IN外轮IN，内轮最小值1524毫米（60英寸），2807毫米轴最大值依次为N/A、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为N/A、1974毫米（77.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-011",
+      "code": "铸造双轮表20.8或520轮胎内轮IN外轮IN右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮IN外轮IN右栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮IN外轮IN，外轮最小值2826毫米（111.3英寸）〔a〕，2807毫米轴最大值3062毫米（120.6英寸）〔a〕，3015毫米轴最大值3266毫米（128.6英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-012",
+      "code": "铸造双轮表20.8或520轮胎内轮OUT外轮IN左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮OUT外轮IN左栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮OUT外轮IN，内轮最小值1806毫米（71.18英寸），2807毫米轴最大值依次为N/A、1880毫米（74英寸）〔a〕，3015毫米轴最大值依次为N/A、2084毫米（82英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-013",
+      "code": "铸造双轮表20.8或520轮胎内轮OUT外轮IN右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮OUT外轮IN右栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮OUT外轮IN，外轮最小值2988毫米（117.6英寸）〔a〕，2807毫米轴最大值3062毫米（120.6英寸），3015毫米轴最大值3266毫米（128.6英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-014",
+      "code": "铸造双轮表20.8或520轮胎内轮IN外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮IN外轮OUT左栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮IN外轮OUT，内轮最小值1524毫米（60英寸），2807毫米轴最大值依次为1770毫米（69.7英寸）、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为1974毫米（77.7英寸）、1974毫米（77.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-015",
+      "code": "铸造双轮表20.8或520轮胎内轮IN外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮IN外轮OUT右栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮IN外轮OUT，外轮最小值2932毫米（115.3英寸），2807毫米轴最大值3170毫米（124.8英寸），3015毫米轴最大值3374毫米（132.8英寸）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-015",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-016",
+      "code": "铸造双轮表20.8或520轮胎内轮OUT外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮OUT外轮OUT左栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮OUT外轮OUT，内轮最小值1806毫米（71.18英寸），2807毫米轴最大值依次为1952毫米（76.9英寸）、2074毫米（81.7英寸）〔a〕，3015毫米轴最大值依次为2192毫米（86.3英寸）、2278毫米（89.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-016",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P291-017",
+      "code": "铸造双轮表20.8或520轮胎内轮OUT外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表20.8或520轮胎内轮OUT外轮OUT右栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表20.8或520轮胎内轮OUT外轮OUT，外轮最小值2988毫米（117.6英寸），2807毫米轴最大值3170毫米（124.8英寸），3015毫米轴最大值3374毫米（132.8英寸）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第291页，印刷第75-34页 KB-JD-7630-L7-P291-017",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-001",
+      "code": "铸造双轮表620/70R42轮胎内轮IN外轮IN左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮IN外轮IN左栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮IN外轮IN，内轮最小值1638毫米（64.5英寸），2807毫米轴最大值依次为N/A、N/A，3015毫米轴最大值依次为N/A、1718毫米（67.6英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-001",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-002",
+      "code": "铸造双轮表620/70R42轮胎内轮IN外轮IN右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮IN外轮IN右栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮IN外轮IN，外轮最小值3028毫米（119.2英寸），2807毫米轴最大值N/A，3015毫米轴最大值3148毫米（123.9英寸）。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-002",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-003",
+      "code": "铸造双轮表620/70R42轮胎内轮OUT外轮IN轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮OUT外轮IN轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮OUT外轮IN，该组合所有轮距栏均为N/A，无适用读数。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-003",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-004",
+      "code": "铸造双轮表620/70R42轮胎内轮IN外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮IN外轮OUT左栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮IN外轮OUT，内轮最小值1638毫米（64.5英寸），2807毫米轴最大值依次为1770毫米（69.7英寸）、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为1974毫米（77.7英寸）、1974毫米（77.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-004",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-005",
+      "code": "铸造双轮表620/70R42轮胎内轮IN外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮IN外轮OUT右栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮IN外轮OUT，外轮最小值3210毫米（126.4英寸），2807毫米轴最大值3342毫米（131.6英寸），3015毫米轴最大值3342毫米（139.6英寸）。原印公英制数值不一致。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-005",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-006",
+      "code": "铸造双轮表620/70R42轮胎内轮OUT外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮OUT外轮OUT左栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮OUT外轮OUT，内轮最小值1806毫米（71.18英寸），2807毫米轴最大值依次为1952毫米（76.9英寸）、2074毫米（81.7英寸）〔a〕，3015毫米轴最大值依次为2156毫米（84.9英寸）、2278毫米（89.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-006",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-007",
+      "code": "铸造双轮表620/70R42轮胎内轮OUT外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表620/70R42轮胎内轮OUT外轮OUT右栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表620/70R42轮胎内轮OUT外轮OUT，外轮最小值3196毫米（125.8英寸），2807毫米轴最大值3342毫米（131.6英寸），3015毫米轴最大值3342毫米（139.6英寸）。原印公英制数值不一致。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-007",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-008",
+      "code": "铸造双轮表650/65R42轮胎单胎栏IN外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表650/65R42轮胎单胎栏IN外轮OUT左栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表650/65R42轮胎单胎栏IN外轮OUT，单胎栏最小值1670毫米（65.8英寸），2807毫米轴最大值依次为1770毫米（69.7英寸）、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为1974毫米（77.7英寸）、1974毫米（77.7英寸）〔a〕。〔a〕为使用15英寸延长件的条件。原表右侧轴长标题跨列，不能按相邻表推定对应轴长。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-008",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-009",
+      "code": "铸造双轮表650/65R42轮胎单胎栏IN外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表650/65R42轮胎单胎栏IN外轮OUT右栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表650/65R42轮胎单胎栏IN外轮OUT，外轮最小值3242毫米（127.6英寸），两列最大值按原印顺序为3342毫米（131.6英寸）、3342毫米（139.6英寸）。原表右侧轴长标题跨列，不能按相邻表推定对应轴长。原印公英制数值不一致。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-009",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-010",
+      "code": "铸造双轮表650/65R42轮胎单胎栏OUT外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表650/65R42轮胎单胎栏OUT外轮OUT左栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表650/65R42轮胎单胎栏OUT外轮OUT，单胎栏最小值1806毫米（71.18英寸），2807毫米轴最大值依次为1890毫米（74.4英寸）、2074毫米（81.7英寸）〔a〕，3015毫米轴最大值依次为2094毫米（82.4英寸）、2278毫米（89.7英寸）〔a〕。〔a〕为使用15英寸延长件的条件。原表右侧轴长标题跨列，不能按相邻表推定对应轴长。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-010",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-011",
+      "code": "铸造双轮表650/65R42轮胎单胎栏OUT外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表650/65R42轮胎单胎栏OUT外轮OUT右栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表650/65R42轮胎单胎栏OUT外轮OUT，外轮最小值3258毫米（128.3英寸），两列最大值按原印顺序为3342毫米（131.6英寸）、3342毫米（139.6英寸）。原表右侧轴长标题跨列，不能按相邻表推定对应轴长。原印公英制数值不一致。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-011",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-012",
+      "code": "铸造双轮表710/70R38轮胎内轮IN外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表710/70R38轮胎内轮IN外轮OUT左栏轮距如何列明？",
+      "model": "7630",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表710/70R38轮胎内轮IN外轮OUT，内轮最小值1732毫米（68.1英寸），2807毫米轴最大值依次为1764毫米（69.4英寸）、1770毫米（69.7英寸）〔a〕，3015毫米轴最大值依次为1968毫米（77.5英寸）、1974毫米（77.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-012",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-013",
+      "code": "铸造双轮表710/70R38轮胎内轮IN外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表710/70R38轮胎内轮IN外轮OUT右栏轮距如何列明？",
+      "model": "7730",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表710/70R38轮胎内轮IN外轮OUT，外轮最小值3310毫米（130.3英寸），2807毫米轴最大值3342毫米（131.6英寸），3015毫米轴最大值3342毫米（139.6英寸）。原印公英制数值不一致。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-013",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-014",
+      "code": "铸造双轮表710/70R38轮胎内轮OUT外轮OUT左栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表710/70R38轮胎内轮OUT外轮OUT左栏轮距如何列明？",
+      "model": "7830",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表710/70R38轮胎内轮OUT外轮OUT，内轮最小值1806毫米（71.18英寸），2807毫米轴最大值依次为N/A、2074毫米（81.7英寸）〔a〕，3015毫米轴最大值依次为1968毫米（77.5英寸）、2278毫米（89.7英寸）〔a〕。〔a〕为外轮使用15英寸延长件的条件。该行存在最大值小于最小值的情况。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-014",
+      "pass": true
+    },
+    {
+      "id": "KB-JD-7630-L7-P292-015",
+      "code": "铸造双轮表710/70R38轮胎内轮OUT外轮OUT右栏轮距",
+      "query": "欧洲版随车手册 OMAR232114 L7，整机序列号 000001。手册中铸造双轮表710/70R38轮胎内轮OUT外轮OUT右栏轮距如何列明？",
+      "model": "7930",
+      "excluded": true,
+      "matched": true,
+      "max": true,
+      "tooHigh": true,
+      "tooLow": true,
+      "missing": true,
+      "wrongModel": true,
+      "wrongEdition": true,
+      "wrongMarket": true,
+      "located": true,
+      "cited": true,
+      "answered": true,
+      "rejectedHigh": true,
+      "actual": "这本手册的图表记载，铸造双轮表710/70R38轮胎内轮OUT外轮OUT，外轮最小值3384毫米（133.2英寸），2807毫米轴最大值3342毫米（131.6英寸），3015毫米轴最大值3342毫米（139.6英寸）。原印公英制数值不一致。该行存在最大值小于最小值的情况。须先核实，不能直接据此调整。",
+      "note": "限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。 限约翰迪尔 7630、7730、7830、7930 欧洲版 OMAR232114 L7 原厂英文操作手册。官方目录登记整机序列号 000001–019999，型号和分册以随车原件为准。仅核对历史表格，原表冲突和不适用组合不得用作调整依据。 John Deere 7630, 7730, 7830 and 7930 Tractors Operator’s Manual OMAR232114 L7 PDF物理第292页，印刷第75-35页 KB-JD-7630-L7-P292-015",
+      "pass": true
+    }
+  ],
+  "index_validation": {
+    "entries": 91629,
+    "errors": 0,
+    "warnings": 1458
+  },
+  "point_snapshot": {
+    "archive": 91629,
+    "learning": 6875,
+    "newPoints": 32,
+    "snapshotSha256": "effc47c457844844d3b639dc49bc7c3c291a5f3ac60f5e6ed31692ded3f0ea77",
+    "kbVersion": "2026.12.268"
+  }
+}
