@@ -1334,6 +1334,12 @@ test('L7 travel speeds distinguish a B gear, the tire group and the Eco Shift ve
   const answer = await ask(query);
   assert.match(answer.understanding, /5\.62 km\/h/);
   assert.match(answer.sourceNote ?? '', /455页.*120-6/);
+  for (const model of ['7830', '7930']) {
+    const excluded = await service(parseDiagnosticRequest({
+      ...machine, model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: query }],
+    }));
+    assert.doesNotMatch(excluded.diagnosticReply.sourceNote ?? '', /KB-JD-7630-L7-P45[567]/);
+  }
   for (const invalid of [
     query.replace('47 组', '147 组'),
     query.replace('47 组', '48 组 RC6008'),
