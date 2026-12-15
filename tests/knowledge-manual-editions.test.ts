@@ -1348,3 +1348,10 @@ test('L7 travel speeds distinguish a B gear, the tire group and the Eco Shift ve
     assert.doesNotMatch((await ask(invalid)).sourceNote ?? '', /KB-JD-7630-L7-P45[567]/);
   }
 });
+
+test('L7 economy PTO speed pair does not identify a second tractor', () => {
+  const machine = { brand: '约翰迪尔', model: '7730', machineType: '拖拉机' };
+  const query = '欧洲版随车手册 OMAR232114 L7，整机序列号 000001。动力输出轴 540E/1000E 对应的发动机转速是多少？';
+  assert.equal(resolveScope(query, machine).identityConflict, false);
+  assert.equal(resolveScope(query + ' 另一台型号 7830。', machine).identityConflict, true);
+});
