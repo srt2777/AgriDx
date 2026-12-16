@@ -1,0 +1,26 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -635,6 +635,7 @@
+   // misread as an electric-tractor question).
+   const queryPowerIdentity = queryIdentity.replace(/电动(?:工具|扳手|螺丝刀)|\belectric\s+(?:tools?|wrenches?|screwdrivers?)\b/gi, ' ')
+     .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
++    .replace(/电动(?=(?:燃油|供油|汽油)(?:截止阀|截止件|切断阀))|\belectric(?:al)?\s+(?=(?:fuel\s+)?shut[- ]?off\s+solenoid\b)/gi, '')
+     // Manual steering becoming unavailable does not identify an autonomous tractor.
+     .replace(/无人力转向/g, '人力转向')
+     .replace(/有无(?=人员|人在场|人经过|人靠近)/g, '是否有')
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -751,3 +751,11 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('electrical fuel shutoff components do not identify electric propulsion', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  for (const text of ['电动燃油截止件', '电动供油切断阀', 'electrical shut-off solenoid', 'electric fuel shutoff solenoid']) {
++    assert.equal(resolveScope(`2030 汽油机的化油器 ${text}`, context).electric, false);
++  }
++  assert.equal(resolveScope('电动拖拉机', { machineType: '拖拉机' }).electric, true);
++});

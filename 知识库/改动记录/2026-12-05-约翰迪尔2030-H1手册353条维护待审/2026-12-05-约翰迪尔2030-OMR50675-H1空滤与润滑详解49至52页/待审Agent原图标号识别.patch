@@ -1,0 +1,27 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -362,6 +362,9 @@
+   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
++    // Keep a named handbook illustration number out of machine identity resolution.
++    .replace(/((?:图(?:号)?\s*|\bfig(?:ure)?\.?\s+))([RTX]\s*\d{4,6})(?![a-z0-9])/gi,
++      (_match, label: string, number: string) => label + ' '.repeat(number.length))
+     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
+       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -751,3 +751,10 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('named original figures do not conflict with the actual tractor identity', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  assert.equal(resolveScope('2030 皮带轮油位的图 T12005 在哪里？', context).identityConflict, false);
++  assert.equal(resolveScope('2030 皮带轮油位见 Figure T12005 吗？', context).identityConflict, false);
++  assert.equal(resolveScope('机型 T12005 的皮带轮油位', context).identityConflict, true);
++});

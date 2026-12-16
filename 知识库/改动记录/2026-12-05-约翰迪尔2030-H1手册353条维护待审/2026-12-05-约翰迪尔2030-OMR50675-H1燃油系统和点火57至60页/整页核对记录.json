@@ -1,0 +1,78 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 57,
+    "printed_page": "印刷第55页",
+    "original_render_sha256": "303c7d024d01e31da2bac156c0889b55607bd0f3114a236cf18d594b923268e2",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P057-10"
+    ],
+    "review_note": "核对双滤日检、截止阀图、污染处置、换芯及后滤提前更换。下部安全标语无独立事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 58,
+    "printed_page": "印刷第56页",
+    "original_render_sha256": "a896a55cb820be8d6af052e98723142c2ec533c1f99a18a6dd6b50c87819a39f",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P058-10"
+    ],
+    "review_note": "分别核对柴油低压排气、高压服务边界、喷油嘴图，及汽油化油器与管路滤图。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 59,
+    "printed_page": "印刷第57页",
+    "original_render_sha256": "6a810ac876a8a16b2a51270d9504b7f362988954480cad58b1c73962c962449e",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P059-10"
+    ],
+    "review_note": "核对化油器型号与两种混合气、点火电路图、触点标准量取及排查边界。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 60,
+    "printed_page": "印刷第58页",
+    "original_render_sha256": "b9e4773ff58ed7ab2033d8f18b8d70f33e2447fe5ba228cc3f18c02ff00ae803",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P060-10"
+    ],
+    "review_note": "核对分电器正时、正时灯接线、火花塞间隙复用、力矩和线缆。"
+  }
+]

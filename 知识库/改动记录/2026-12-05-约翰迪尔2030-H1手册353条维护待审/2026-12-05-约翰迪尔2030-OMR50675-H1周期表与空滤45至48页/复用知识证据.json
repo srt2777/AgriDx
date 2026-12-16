@@ -1,0 +1,26 @@
+[
+  {
+    "physical_page": 45,
+    "earlier_physical_page": 44,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P044-04",
+    "explanation": "表11复用首次50小时换合用滤芯"
+  },
+  {
+    "physical_page": 46,
+    "earlier_physical_page": 45,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P045-02",
+    "explanation": "表20指向表1，无指示器的干式空滤200小时清洁"
+  },
+  {
+    "physical_page": 47,
+    "earlier_physical_page": 44,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P044-05",
+    "explanation": "表31复用每500小时换合用滤芯"
+  },
+  {
+    "physical_page": 48,
+    "earlier_physical_page": 45,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P045-02",
+    "explanation": "无阻塞指示器时每200小时或按需清洁干式滤芯"
+  }
+]
