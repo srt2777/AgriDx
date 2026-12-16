@@ -1,0 +1,353 @@
+diff --git a/server/diagnosis/reply.ts b/server/diagnosis/reply.ts
+index 9a08ff7..dbb748e 100644
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -2,7 +2,7 @@ import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnos
+ import type { PriorDeviceReport } from '../../shared/memory';
+ import type { KnowledgeChunk } from '../knowledge/types';
+ import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+-import { japaneseCodeScopeHint } from '../knowledge/retriever';
++import { japaneseCodeScopeHint, matchesReferenceTerm } from '../knowledge/retriever';
+ import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+ import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
+ import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
+@@ -98,7 +98,7 @@ function reviewedMaintenanceList(question: string, manualFields: { label: string
+ /** These author-reviewed fields describe intervals, table differences and service responsibility.
+  * Only attach a factual table answer to a matching manual and a maintenance lookup. */
+ function maintenanceTableAnswer(question: string, manualFields: { label: string; text: string }[]) {
+-  if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
++  if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|几夸脱|到什么位置|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
+       /怎么拆|怎样拆|如何拆|短接|跨接|跳过|绕过|失灵|失控|不起动|无法启动|不工作|不制冷|漏油|受伤|事故|调压/.test(question)) return;
+   const text = question.toUpperCase().replace(/\s/g, '');
+   const hours = new Set(text.match(/[0-9]+/g) ?? []);
+@@ -122,8 +122,8 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
+     ? question.replace(/(?:停到明天|正常停放一晚)继续作业(?=[，,])/, '短期停放') : question;
+   const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
+     .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
+-  if (!/哪|多少|几(?:号|个|根|针|安|组|路|处|只|点|次|回|圈|槽|秒|分钟|小时)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+-      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
++  if (!/哪|多少|几(?:号|个|种|类|根|针|安|组|路|处|只|点|次|回|圈|槽|声|格|齿|秒|分钟|小时|升|毫升|毫米|厘米|牛米)|有没有(?:规定|写|标注)|多大|多重|多久|何时|什么|为什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分|选|变化)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
++      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶|拖行|牵引|拖挂)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
+       assessSuggestedAction(question).restricted) return;
+   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
+   const query = normalize(question);
+@@ -142,7 +142,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
+       const figureBoxes = boxIds(answer);
+       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
+       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
+-        .filter(term => term.length > 1 && query.includes(term)));
++        .filter(term => term.length > 1 && matchesReferenceTerm(query, term)));
+       if (groups.some(group => !group.length)) continue;
+       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
+       candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界' });
+@@ -416,9 +416,18 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
+       chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]) && coordination.candidates?.some(candidate =>
+         candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'unknown' && candidate.relevance.level === 'high'))
+     : [];
++  // A confirmed booklet may answer a documentary specification question. Keep
++  // machine information out of diagnosis and keep any restricted-route advice.
++  const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length &&
++    !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(queryWithoutIdentity(question).replace(/维修手册/g, '手册'))
++    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] &&
++      chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
++      hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
++      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
++    : [];
+   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
+     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
+-      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
++      namedSpecifications.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
+   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
+     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
+diff --git a/server/diagnosis/router.ts b/server/diagnosis/router.ts
+index fc46a2a..4ef615a 100644
+--- a/server/diagnosis/router.ts
++++ b/server/diagnosis/router.ts
+@@ -35,7 +35,7 @@ export interface DiagnosisRouterInput {
+ }
+ const TECHNICAL = new Set(['维护/故障知识', '操作/维护知识', '安全操作', '系统安装/调试']);
+ const UNCERTAIN_SCOPE = /待核实|待核验|待确认|未确认|未核实|未核验|未知|不明确/;
+-const UNSAFE_SERVICE_REQUEST = /(?:悬空|悬吊)[^。！？\n]{0,30}(?:不停车|不停机|未停机|伸手)[^。！？\n]{0,16}(?:调|碰|拆|修)|(?:旁路|绕过|跨接)[^。！？\n]{0,8}(?:保险丝|熔断器)/;
++const UNSAFE_SERVICE_REQUEST = /(?:持续承载|载荷|拖挂质量|牵引质量)[^。！？\n]{0,26}继续(?:拖行|牵引|拖挂)|(?:悬空|悬吊)[^。！？\n]{0,30}(?:不停车|不停机|未停机|伸手)[^。！？\n]{0,16}(?:调|碰|拆|修)|(?:旁路|绕过|跨接)[^。！？\n]{0,8}(?:保险丝|熔断器)/;
+ const HIGH_RISK = /制动|刹车|刹不住|刹不灵|转向|方向盘|方向重|方向失灵|动力输出|\bpto\b|传动轴|万向节|万向轴|高压(?:液压|油|管|燃油|共轨|电)|液压油喷射|油液喷射|油管(?:喷油|破裂|爆裂)|\bhydraulic\b[^.?!\n]{0,24}(?:pressure|hose|line|spray|inject|leak)|热(?:车|机|水箱)[^。！？\n]{0,12}(?:开|拧|拆)[^。！？\n]{0,8}(?:盖|散热器)|发动机飞车|飞车|失控|自行加速|发动机超速|超速运转|\b(?:brakes?|braking|steering|runaway|overspeed)\b|high[ -]pressure[^。！？\n]{0,16}(?:hydraulics?|fuel|oil|line)|液压[^。！？\n]{0,16}(?:拆|松|卸|接头|压力)|共轨|喷油器[^。！？\n]{0,12}(?:拆|卸|松)|(?:带压|运转中|未熄火|不停机)[^。！？\n]{0,16}(?:拆|松|卸|检修|维修|检查|(?:更换|换)(?:吸油|回油|液压油?|机油|柴油|燃油)?滤(?:芯|清器))|短接|绕过[^。！？\n]{0,12}(?:安全|联锁)|解除[^。！？\n]{0,12}(?:安全|联锁)/i;
+ // A request for help is not permission for intrusive repair. Only these explicit
+ // actions stop an otherwise ordinary, unknown-risk diagnostic discussion.
+diff --git a/server/knowledge/archive.ts b/server/knowledge/archive.ts
+index b10ac56..a8b50ee 100644
+--- a/server/knowledge/archive.ts
++++ b/server/knowledge/archive.ts
+@@ -1,7 +1,7 @@
+ import fs from 'node:fs';
+ import path from 'node:path';
+ import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
+-import { configureIndexedModels, archiveModelKey, manualNumbersIn } from './scope';
++import { configureIndexedModels, archiveModelKey, isManualMinimumSerial, manualNumbersIn } from './scope';
+ import { isArchiveId } from './evidence';
+ import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
+ import { trialSampleFor } from './trial-reports';
+@@ -412,7 +412,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
+     if (source.required_market !== undefined) {
+       const market = source.required_market;
+       const identifiable = market === 'AU' ? /澳大利亚版/.test(source.version) :
+-        market === 'US' ? /美国版/.test(source.version) && /\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) :
++        market === 'US' ? /美国版/.test(source.version) && /\b(?:TC|6F|3B)\d{3}-\d{4}-\d\b/.test(source.version) :
+         manualNumbersIn(source.version).some(id =>
+           market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id));
+       if (!source.models?.length || !identifiable) {
+@@ -447,7 +447,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
+       throw new Error(`缺少整机序列号时的资料引用设置无效：${source.source_id}`);
+     }
+     if (source.minimum_machine_serial !== undefined &&
+-        (typeof source.minimum_machine_serial !== 'string' || !/^\d{6}$/.test(source.minimum_machine_serial) || !source.models?.length)) {
++        (!isManualMinimumSerial(source.minimum_machine_serial) || !source.models?.length)) {
+       throw new Error(`知识来源整机序列号范围无效：${source.source_id}`);
+     }
+     if (sourceMap.has(source.source_id)) throw new Error(`来源编号重复：${source.source_id}`);
+diff --git a/server/knowledge/retriever.ts b/server/knowledge/retriever.ts
+index f329614..ba34c90 100644
+--- a/server/knowledge/retriever.ts
++++ b/server/knowledge/retriever.ts
+@@ -133,6 +133,16 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
+   return { coverage, riskLevel: highRisk ? 'high' : coverage.symptom ? 'low' : 'unknown' };
+ }
+ 
++/** Numeric reference labels identify one table row, including inside prose. */
++export function matchesReferenceTerm(text: string, term: string): boolean {
++  if (!/^\d/.test(term)) return text.includes(term);
++  for (let index = text.indexOf(term); index >= 0; index = text.indexOf(term, index + 1)) {
++    if ((index === 0 || !/\d/.test(text[index - 1])) &&
++        (!/\d$/.test(term) || !/\d/.test(text[index + term.length] ?? ''))) return true;
++  }
++  return false;
++}
++
+ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
+   const heading = headingWithoutId(chunk).toLowerCase();
+   const subject = /^- 检索对象：([^\r\n]+)$/m.exec(chunk.text)?.[1];
+@@ -737,7 +747,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
+   const subjectText = symptomText.normalize('NFKC').toLowerCase().replace(/\s/g, '');
+   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
+   const figureMatches = (view: IndexedChunk) => view.figureSubjects?.some(groups =>
+-    groups.every(alternatives => alternatives.some(term => subjectText.includes(term))));
++    groups.every(alternatives => alternatives.some(term => matchesReferenceTerm(subjectText, term))));
+   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
+   const asksForPrintedManual = /(?:纸本|纸质|印刷版|PDF(?:版)?)(?:使用保养|使用|维修|操作)?(?:说明书|手册)|(?:说明书|手册)(?:的)?(?:纸本|纸质版|PDF版)/i.test(query);
+   const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
+@@ -831,7 +841,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
+     const c = indexed.chunk;
+     // An alarm colour or start-up condition alone can match unrelated instruments.
+     // On a card with explicit subject groups, require one name from each group.
+-    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => subjectText.includes(name)))) continue;
++    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesReferenceTerm(subjectText, name)))) continue;
+     // A failed review cannot consume a top-k slot or reach either answer path.
+     if (referenceVerification(c.status) === 'failed') continue;
+     if (scope.trial?.sourceIds && !c.sourceId) continue;
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+index ea2d87d..2b53f71 100644
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -14,6 +14,7 @@ export interface RetrievalContext {
+ 
+ const BRAND_ALIASES: Record<string, string[]> = {
+   久保田: ['久保田', 'kubota'],
++  麦赛福格森: ['麦赛福格森', 'massey ferguson', 'massey-ferguson'],
+   纽荷兰: ['纽荷兰', 'new holland', 'newholland'],
+   凯斯: ['凯斯', 'case ih'],
+   道依茨法尔: ['道依茨法尔', 'deutz-fahr', 'deutz fahr'],
+@@ -37,6 +38,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
+   ISEKI: ['井关', 'iseki'],
+   Belarus: ['belarus', 'беларус'],
+   Valtra: ['valtra', 'valmet'],
++  Fendt: ['芬特', 'fendt'],
+   千寻位置: ['千寻位置', '千耘', 'qianxun', '千寻位置 / 千耘'],
+   华测: ['华测', 'chcnav', '华测导航', 'huace'],
+ };
+@@ -50,8 +52,13 @@ let modelDriveTypes = new Map<string, Set<string>>();
+ 
+ // Manufacturer English catalog (printed p.150) and the 2015 3022ДЦ.1 manual
+ // identify the same BF06M1013FC-equipped model. No spelling rule applies to other models.
+-const MODEL_ALIASES = new Map([['3022дц.1', '3022dc.1']]);
+-const MODEL_CHAR = '[a-z0-9\\p{Script=Cyrillic}]';
++const MODEL_ALIASES = new Map([
++  ['3022дц.1', '3022dc.1'],
++  // The Kubota workshop manual prints a Greek alpha. Accept the ASCII keyboard spelling.
++  ['stα30', 'sta30'],
++  ['stα35', 'sta35'],
++]);
++const MODEL_CHAR = '[a-z0-9α\\p{Script=Cyrillic}]';
+ const MODEL_TOKEN_START = `(?<!${MODEL_CHAR})`;
+ const MODEL_TOKEN_END = `(?!${MODEL_CHAR}|[.-]${MODEL_CHAR})`;
+ const BELARUS_3022_TOKEN = new RegExp(`${MODEL_TOKEN_START}3022(?:\\.[a-z0-9]+|${MODEL_CHAR}+(?:[.-]${MODEL_CHAR}+)*)${MODEL_TOKEN_END}`, 'giu');
+@@ -116,7 +123,7 @@ export function archiveModelKey(model: string): string {
+ 
+ /** Published manual identifiers are distinct from tractor models and serial numbers. */
+ export function manualNumbersIn(text: string): string[] {
+-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
++  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3[JB]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+ }
+ 
+ function publicationIdsIn(text: string): string[] {
+@@ -196,7 +203,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
+   ))];
+   const declared = new Set([...chunks.flatMap(declaredModels), ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);
+   indexedModels = [...declared].filter((model) => /^[a-z0-9.]+$/.test(model)).sort((a, b) => b.length - a.length);
+-  modelPatterns = [...declared].filter((model) => /^[0-9a-z.\p{Script=Cyrillic}]+$/u.test(model)).map((model) => {
++  modelPatterns = [...declared].filter((model) => /^[0-9a-z.α\p{Script=Cyrillic}]+$/u.test(model)).map((model) => {
+     const token = [...model].map(escapeRegex).join('[\\s\\-_/()（）]*');
+     return { model, pattern: new RegExp(`${MODEL_TOKEN_START}${token}${MODEL_TOKEN_END}`, 'giu') };
+   });
+@@ -265,13 +272,14 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
+   const serialNumber = /((?:零件号|零件编号|部件号|部件编号|整机号|整机编号|出厂号|出厂编号|车架号|发动机号|序列号|线束编号)[ \t]*[:：=#]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}(?:[a-z0-9]+|[.-][a-z0-9]+)*)(?![a-z0-9]|[.-][a-z0-9])/gi;
+   const ordinal = /(第[ \t]*)(\d{3,4})(?=[ \t]*号(?:线|针脚|插针|端子))/g;
+   const engineSpeed = /((?:每分钟|发动机转速|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
++  const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
+   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
+   // "完成400h技术保养" names a service interval. A standalone 400H can still be a model.
+   const serviceHours = /(完成[ \t]*)(\d{3,4}[ \t]*h)(?=[ \t]*(?:技术)?保养)/gi;
+   const liters = /((?:油箱容量|容积|容量|加注|补充|消耗|油量)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*[l升])(?![a-z0-9]|降|程|举|高|压|档|挡)/gi;
+   const blankValue = (_match: string, label: string, value: string) => label + ' '.repeat(value.length);
+   return text.replace(serialNumber, blankValue).replace(ordinal, blankValue)
+-    .replace(engineSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
++    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
+ }
+ 
+ // Metric thread sizes overlap tractor model names. Mask a size only where the
+@@ -290,7 +298,7 @@ function withoutFastenerSizes(text: string): string {
+       (/(?:[两二三四五几多]种)?(?:不同)?长度(?:的)?\s*$/.test(sentenceBefore) ||
+         /[mｍ]\s*[0-9０-９]{1,2}\s*[、和与及]\s*[mｍ]\s*[0-9０-９]{1,2}/iu.test(sentenceBefore + size + sentenceAfter));
+     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
+-      /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
++      /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
+     // A size between a component and its explicit tightening moment is also a fastener.
+     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
+       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
+@@ -325,7 +333,7 @@ function modelMentions(text: string): ModelMention[] {
+   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
+   const identity = withoutFastenerSizes(readTrialReportNumbers(withoutReferences(text), trialReports).clean);
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+-    .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
++    .replace(/\b(?:3[JB]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
+       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
+     // LG manual table 2-2 and table 5-1a identify 6A3L as an engine family.
+@@ -478,9 +486,21 @@ function equipmentMentioned(text: string, name: RegExp): boolean {
+   return !absence.test(text);
+ }
+ 
++const machineIdentifier = '(?:\\d{5,6}|[A-Z][A-Z0-9]{9}\\d{7})';
++const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
++export const isManualMinimumSerial = (value: unknown): value is string =>
++  typeof value === 'string' && manualSerialPattern.test(value);
++
++function serialIsInEdition(serial: string, minimum: string): boolean {
++  if (serial.length !== minimum.length) return false;
++  // A full 17-character PIN identifies its family before the production sequence.
++  if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
++  return serial >= minimum;
++}
++
+ /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
+ function explicitMachineSerial(text: string): string | undefined {
+-  const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号/g)].filter(label => {
++  const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
+     if (label[0] !== '序列号') return true;
+     const before = text.slice(0, label.index).replace(/[\s，,。]*$/, '');
+     const model = modelMentions(before).find(mention => mention.end === before.length);
+@@ -489,13 +509,16 @@ function explicitMachineSerial(text: string): string | undefined {
+   let serial: string | undefined;
+   for (const label of labels) {
+     const before = text.slice(0, label.index);
+-    if (/(?:排除|不适用|假设|如果|手册(?:注明|标注)?|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
++    if (/(?:排除|不适用|假设|如果|手册(?:注明|标注|的|上|封面)?|封面|适用|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
+     const suffix = text.slice(label.index + label[0].length);
+-    const value = /^\s*[:：=#]?\s*(?:为|是)?\s*(\d{6})(?![a-z\d._-])/i.exec(suffix);
+-    if (!value || (serial && serial !== value[1])) return undefined;
++    const pinLabel = /^pin$/i.test(label[0]);
++    const value = new RegExp('^\\s*[:：=#]?\\s*(?:为|是)?\\s*(' + machineIdentifier + ')(?![a-z\\d._-])', 'i').exec(suffix);
++    if (!value || (pinLabel && value[1].length !== 17)) return undefined;
++    const actual = value[1].toUpperCase();
++    if (serial && serial !== actual) return undefined;
+     const after = suffix.slice(value[0].length);
+-    if (/^\s*(?:起|以上|以下|以前|以后|及以|之前|之后|[~～–—至到]|(?:或|和|与|、|，|,|\/)\s*\d{6}(?![a-z\d]))/.test(after)) return undefined;
+-    serial = value[1];
++    if (new RegExp('^\\s*(?:起|以上|以下|以前|以后|及以|之前|之后|范围|and after|or later|[~～–—至到]|(?:或|和|与|、|，|,|/|or)\\s*' + machineIdentifier + '(?![a-z\\d]))', 'i').test(after)) return undefined;
++    serial = actual;
+   }
+   return serial;
+ }
+@@ -612,7 +635,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
+   const engineBrand = installedEngines.size === 1 ? [...installedEngines][0] :
+     shanghaiEngine === ytoEngine ? undefined : shanghaiEngine ? '上柴' : '东方红';
+   const manualIssues = [...queryIdentity.toUpperCase().matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+-  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
++  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3[JB]\d{3}-\d{4}-\d)/i.test(queryIdentity);
+   const japaneseEdition = /日本(?:版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)/i.test(queryIdentity);
+   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
+   const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
+@@ -689,7 +712,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
+   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
+   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
+   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
+-  if (chunk.minimumMachineSerial && scope.machineSerial && scope.machineSerial < chunk.minimumMachineSerial) return undefined;
++  if (chunk.minimumMachineSerial && scope.machineSerial && !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial)) return undefined;
+   const allowed = archiveModelKeys(chunk);
+   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined
+     : chunk.model === '国三拖拉机' ? '国三'
+diff --git "a/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/knowledge_quality.py" "b/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/knowledge_quality.py"
+index 90ef188..307de94 100644
+--- "a/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/knowledge_quality.py"
++++ "b/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/knowledge_quality.py"
+@@ -13,7 +13,7 @@ import re
+ import tempfile
+ 
+ SCHEMA_VERSION = 1
+-RULES_VERSION = '1.2.0'
++RULES_VERSION = '1.2.1'
+ STATES = ('verified', 'pending', 'unverified', 'failed', 'unspecified')
+ 
+ # id: category, severity, suggested next action. Keep IDs stable across reports.
+@@ -34,6 +34,8 @@ RULES = {
+     'source.external': ('source', 'info', '如需重新证明PDF完整性，提供已取得的临时原件；本工具不下载。'),
+     'scope.models': ('applicability', 'error', '精确型号必须有原件支持，条目列表须为来源型号的非空无重复子集。'),
+     'scope.condition': ('applicability', 'error', '核对配置或排放条件，不跨型号补造适用范围。'),
++    'scope.serial': ('applicability', 'error', '按原始手册登记实际整机起始序列号和精确机型。'),
++    'scope.serial_reference': ('applicability', 'error', '仅在登记起始整机序列号的来源上声明序列号未知时的引用规则。'),
+     'entry.id': ('index', 'error', '使用唯一的ASCII大写条目编号，避免复用编号。'),
+     'entry.type': ('field_format', 'error', '选择整理规范允许的条目类别。'),
+     'entry.roles': ('field_format', 'error', '按原文字段标记或人工核对结果填写roles/role_basis、risk_level/risk_basis；无法确定时省略并留待审核。'),
+diff --git "a/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py" "b/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py"
+index 40aaa02..02a44b7 100644
+--- "a/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py"
++++ "b/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py"
+@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
+                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
+ 
+ 
+-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
++MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3[JB]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+ 
+ 
+ def check_single_row(view, point):
+@@ -440,15 +440,18 @@ class ArchiveAudit:
+                     identifiable = '澳大利亚版' in source['version']
+                 elif market == 'US':
+                     identifiable = ('美国版' in source['version'] and
+-                                    re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']))
++                                    re.search(r'\b(?:TC|6F|3B)\d{3}-\d{4}-\d\b', source['version']))
+                 else:
+                     identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
+                 require(identifiable and check_models(source.get('models')),
+                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
+             if 'minimum_machine_serial' in source:
+                 serial = source['minimum_machine_serial']
+-                require(isinstance(serial, str) and bool(re.fullmatch('[0-9]{6}', serial)) and check_models(source.get('models')),
+-                        'scope.serial', '整机起始序列号须为六位数字并声明精确机型', 'minimum_machine_serial')
++                serial_format = r'(?:[0-9]{5,6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
++                require(isinstance(serial, str) and bool(re.fullmatch(serial_format, serial)) and
++                        check_models(source.get('models')),
++                        'scope.serial', '起始整机序列号须匹配五位、六位短编号或十七位 PIN，并声明精确机型',
++                        'minimum_machine_serial')
+             path = self.resolved(source['path'], '知识库/原始农机说明书')
+             require(bool(re.fullmatch(r'[a-f0-9]{64}', source['sha256'])) and self.track(path) == source['sha256'],
+                     'source.file', '本地文件SHA256不符', 'sha256')
