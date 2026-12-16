@@ -1,0 +1,52 @@
+[
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 20,
+    "printed_page": "16",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-OP-P020-01",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-02",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-03",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-04",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-05",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-06",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-07",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-08",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-09",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-10",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-11",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-12",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-13",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-14",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-15",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-16",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-17",
+      "KB-JD-4105-OM-OMLV19126-OP-P020-18"
+    ],
+    "original_render_sha256": "dcddde8bdeecc9381b35a73d03cd8d28b142da1c2d088f38335a23c0a3b4c0f6",
+    "review_note": "核对起动时的低温分界、暖机、警示灯与怠速。尾气警告和钥匙运行挡两灯亮的重复内容沿用第 18、17 页条目。"
+  },
+  {
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "physical_page": 21,
+    "printed_page": "17",
+    "draft_entry_ids": [
+      "KB-JD-4105-OM-OMLV19126-OP-P021-01",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-02",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-03",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-04",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-05",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-06",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-07",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-08",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-09",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-10",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-11",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-12",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-13",
+      "KB-JD-4105-OM-OMLV19126-OP-P021-14"
+    ],
+    "original_render_sha256": "4ebcc9246e30744e6c043bd02af4ce62cd8ffd6dc0a906772a72394e90681b24",
+    "review_note": "核对负荷熄火续页、正常和应急停车、变速范围与驾驶。离车驻车警告沿用第 19 页条目。"
+  }
+]
