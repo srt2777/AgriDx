@@ -1,0 +1,86 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 29,
+    "printed_page": "印刷第27页",
+    "original_render_sha256": "4277588f0efb353e2565b00979d838a2171e4bccde69ff3c2bddde5ce4e82f86",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P029-13"
+    ],
+    "review_note": "核对左右与前后调平、三点快挂各接合与释放位置、牵引载荷和 P 停车安全警告。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 30,
+    "printed_page": "印刷第28页",
+    "original_render_sha256": "313eae6f452557ecc3e44276e59f834708ddb1ab2202530dd00f288f69d0a4ff",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P030-11"
+    ],
+    "review_note": "核对通用三点悬挂拆除图、三处销与固定件、双作用远程缸和操纵杆。通用安全标语无独立设备事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 31,
+    "printed_page": "印刷第29页",
+    "original_render_sha256": "002b8df4c70f9215083963d201652ac294b51520d1ee85044e11ae5b3f6b8ea3",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P031-11"
+    ],
+    "review_note": "核对五种控制位置（中位见前页）、手柄移位、计量阀增减方向和两秒安全限值。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 32,
+    "printed_page": "印刷第30页",
+    "original_render_sha256": "1470b10130d52321849a4db154718db1bd8b8f6cc0a84feaffce6352d5cfed27",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P032-13"
+    ],
+    "review_note": "核对脱离式与普通快断接头、三幅安装图、左右口、动作及卸压要求。"
+  }
+]
