@@ -1,0 +1,317 @@
+[
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-01",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-02",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-03",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-04",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-05",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-06",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-07",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-08",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-09",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-10",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-11",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-12",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-13",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-14",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-15",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-16",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-17",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P005-18",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-01",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-02",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-03",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-04",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-05",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-06",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-07",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-08",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-09",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-10",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-11",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-12",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-13",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-14",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-15",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-16",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P006-17",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  }
+]
