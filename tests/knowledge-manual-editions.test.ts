@@ -1456,3 +1456,37 @@ test('5075EN K5 specifications keep the operator station, transmission and PTO r
     assert.equal(hits.some(hit => /^KB-JD-5075EN-K5-P26[789]-/.test(hit.entryId ?? '')), false, q);
   }
 });
+
+test('5075EN dimensions, restricted front load, towing and tires retain their printed limits', async () => {
+  const machine = { brand: '约翰迪尔', model: '5075EN', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMTR150096 K5，整机序列号 001600。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  const load = '10.5/80-18 轮胎，最大轮距 1200 毫米，车速 8 公里/小时，表中前轴质量是多少？';
+  for (const [q, id, fact] of [
+    ['驾驶室版标准轮胎，整车总长是多少？', 'P273-001', '换算不一致'],
+    ['OOS 标准轮胎整机总长多少？', 'P271-008', '4031 毫米'],
+    [load, 'P273-013', '2500 千克'],
+    ['无制动挂车允许牵引质量是多少？', 'P273-015', '1700 千克'],
+    ['MFWD 前轮胎表是否列有 280/70R16？', 'P274-020', '原表两行重复'],
+    ['牵引杆完全缩回时的最大静垂直载荷是多少？', 'P274-027', '1120 千克'],
+  ]) {
+    const reply = await ask(q);
+    assert.ok(reply.sourceNote?.includes('KB-JD-5075EN-K5-' + id), q);
+    assert.ok(reply.understanding?.includes(fact), q);
+  }
+  for (const q of [
+    load.replace('1200', '1400'), load.replace('8 公里', '18 公里'), load.replace('10.5/80-18', '9.5-16'),
+    load.replace('车速 8 公里/小时，', ''), load + '另一个速度是 1200 公里/小时。',
+    '驾驶室或者 OOS，标准轮胎整机总长是多少？', 'OOS 非标准轮胎整机总长是多少？',
+    '没有独立制动的挂车允许牵引质量是多少？', '独立制动或惯性制动的挂车允许牵引质量是多少？',
+    '牵引杆未完全伸出时的最大静垂直载荷是多少？', 'MFWD 前轮胎表是否列有 1280/70R16？',
+    'MFWD 前轮胎 280/70R16 配对 14.9-28 可以吗？',
+  ]) {
+    const hits = retrieve(header + q, 5, machine);
+    assert.equal(hits.some(hit => /^KB-JD-5075EN-K5-P27[1-4]-/.test(hit.entryId ?? '')), false, q);
+  }
+});

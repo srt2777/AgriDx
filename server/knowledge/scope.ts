@@ -1080,6 +1080,24 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const deereG8Handbook = manualNumbers.includes('OMLVU34111');
   const deereG8Cab = /\bcab\b|驾驶室/i;
   const deereG8Oos = /\bOOS\b|开放式(?:操作台|驾驶台)|开放驾驶平台|敞开式驾驶台/i;
+  const k5Cab = k5 && configurations.includes('CAB') && !deereG8Oos.test(configurationText) &&
+    !deniedOption(deereG8Cab) && !/\bROPS\b/i.test(configurationText);
+  const k5Oos = k5 && equipmentMentioned(configurationText, deereG8Oos) &&
+    !configurations.includes('CAB') && !deniedOption(deereG8Oos);
+  const k5Tires = k5 ? [...configurationText.matchAll(
+    /(?<![\d.])(?:\d{1,2}\.\d(?:\/\d{2})?[-R]\d{2}|\d{3}\/\d{2}\/?R\d{2})(?![\d.])/gi)].map(match => match[0]) : [];
+  // These dimensions start at the rear axle centreline and assume standard tires.
+  const k5StandardTires = k5 && !/(?:非|不是|没有|不用|改装|改用|加宽|更换了|不确定是否|并非|未确认)(?:原厂|标配|标准|原配)?(?:轮胎|胎)/.test(configurationText) &&
+    (/(?:标准|标配|原配)(?:轮胎|胎)/.test(configurationText) ||
+      k5Tires.includes('9.5-16') && k5Tires.includes('14.9-24')) &&
+    k5Tires.every(tire => tire === '9.5-16' || tire === '14.9-24');
+  // The restricted front-axle mass row is not the general 4WD axle rating.
+  const k5FrontLoad = k5 && !driveConfigurations.includes('2WD') && k5Tires.length > 0 && k5Tires.every(tire => tire === '10.5/80-18') &&
+    !/(?:不是|并非|不确定|不清楚|超过|大于|低于|高于|否定|未确认)/.test(configurationText) &&
+    /最大轮距\s*(?:为|是)?\s*1200\s*(?:毫米|mm)/i.test(configurationText) &&
+    /(?<![\d.])8\s*(?:公里\s*[/／]\s*小时|km\s*[/／]\s*h|kmph)/i.test(configurationText) &&
+    [...configurationText.matchAll(/([\d.]+)\s*(毫米|mm|公里\s*[/／]\s*小时|km\s*[/／]\s*h|kmph)/gi)]
+      .every(([, value, unit]) => value === (/^(?:毫米|mm)$/i.test(unit) ? '1200' : '8'));
   const deereInstalledAccessory = (option: RegExp) => brand === '约翰迪尔' &&
     equipmentMentioned(configurationText, option) && !deniedOption(option) &&
     new RegExp('(?:已确认(?:配备|装有)?|已(?:经)?(?:安装|装有|配备|选装)|实机(?:带有|装有|配有)|\\bequipped with)\\s*(?:' + option.source + ')', 'i').test(configurationText);
@@ -1460,10 +1478,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
-    ['deere_k5_cab', k5 && configurations.includes('CAB') && !deereG8Oos.test(configurationText) &&
-      !deniedOption(deereG8Cab) && !/\bROPS\b/i.test(configurationText)],
-    ['deere_k5_oos', k5 && equipmentMentioned(configurationText, deereG8Oos) &&
-      !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
+    ['deere_k5_cab', k5Cab],
+    ['deere_k5_oos', k5Oos],
+    ['deere_k5_standard_tires', k5StandardTires],
+    ['deere_k5_cab_dimensions', k5StandardTires && k5Cab],
+    ['deere_k5_oos_dimensions', k5StandardTires && k5Oos],
+    ['deere_k5_front_load', k5FrontLoad],
     ['deere_k5_mfwd', k5 && equipmentMentioned(configurationText, /\bMFWD\b|机械前轮驱动/i) &&
       !driveConfigurations.includes('2WD') && !deniedOption(/\bMFWD\b|机械前轮驱动/i)],
     ['deere_k5_12_12', k5Standard && k5Transmission(k5Twelve, k5TwentyFour)],
