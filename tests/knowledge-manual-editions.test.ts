@@ -1391,3 +1391,68 @@ test('PTO mode before engine speed does not replace an explicit tractor model', 
     assert.equal(resolveScope(query + ' 另一台型号 8330。', machine).identityConflict, true);
   }
 });
+
+test('5075EN FT4 export table matches exact transmission, gear, direction, and printed estimate', async () => {
+  const machine = { brand: '约翰迪尔', model: '5075EN', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMTR150096 K5，整机序列号 001600。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  for (const [question, id, expected, print] of [
+    ['12/12 PowrReverser 的 A1R 速比是多少？', 'P275-003', '309.7', '400-9'],
+    ['24/12 PowrReverser 倒车 A1R，传动比多少？', 'P276-005', '308.6', '400-10'],
+    ['24×12 PowrReverser 前进高速 B3 挡车速是多少？', 'P276-038', '9.6 km/h', '400-10'],
+    ['24/12 PowrReverser Lo B3 时速多少？', 'P276-040', '8.0 km/h', '400-10'],
+    ['24/12 PowrReverser 爬行挡 HiCr1 的车速是多少？', 'P276-074', '0.32 km/h', '400-10'],
+  ]) {
+    const reply = await ask(question);
+    assert.ok(reply.sourceNote?.includes('KB-JD-5075EN-K5-' + id) && reply.sourceNote.includes(print), question);
+    assert.ok(reply.understanding?.includes(expected) && reply.understanding.includes('2100 转/分') &&
+      reply.understanding.includes('650 毫米'), question);
+  }
+  const check = (question: string) => retrieve(question, 5, machine).some(chunk => chunk.sourceId === 'SRC-JD-OMTR150096-K5-EXPORT');
+  const query = header + '24/12 PowrReverser 前进高速 B3 挡车速是多少？';
+  assert.ok(check(query));
+  for (const rejected of [
+    query.replace('001600', '001599'), query.replace('K5', 'D6'), query.replace('英文出口版', '欧洲版'),
+    query.replace('24/12', '12/12'), query.replace('24/12', '12/12 或 24/12'), query.replace('24/12', ''),
+    query.replace('高速', ''), query.replace('B3', 'B3R'), query.replace('B3', 'B30'), query.replace('B3', 'Lo B3'),
+    query + '另一台型号 B3。', query + ' Stage V', query + ' 发动机 1900 转/分', query + ' 滚动半径 700 毫米',
+    header + '无驾驶室，空调制冷剂类型是什么？',
+  ]) assert.equal(check(rejected), false, rejected);
+});
+
+test('5075EN K5 specifications keep the operator station, transmission and PTO ratios separate', async () => {
+  const machine = { brand: '约翰迪尔', model: '5075EN', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMTR150096 K5，整机序列号 001600。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  for (const [q, id, fact, printed] of [
+    ['发动机调速器怎么控制？', 'P267-002', '电子控制', '400-1'],
+    ['发动机是几缸的？', 'P267-006', '3 个气缸', '400-1'],
+    ['驾驶室版发电机多少安？', 'P267-025', '110 安', '400-1'],
+    ['OOS 的发电机电流是多少？', 'P267-027', '70 安', '400-1'],
+    ['动力输出轴 540 挡对应发动机转速多少？', 'P268-007', '2100 转/分', '400-2'],
+    ['PTO 540E 挡对应发动机转速多少？', 'P268-008', '1588 转/分', '400-2'],
+    ['12/12 PowrReverser 变速箱油量是多少？', 'P269-008', '39 升', '400-3'],
+    ['24/12 PowrReverser 变速箱油量是多少？', 'P269-009', '45 升', '400-3'],
+    ['MFWD 桥壳容量是多少？', 'P269-011', '5 升', '400-3'],
+  ]) {
+    const reply = await ask(q);
+    assert.ok(reply.sourceNote?.includes('KB-JD-5075EN-K5-' + id) && reply.sourceNote.includes(printed), q);
+    assert.ok(reply.understanding?.includes(fact), q);
+  }
+  for (const q of [
+    '发电机是多少安？', '没有驾驶室，发电机多少安？', '驾驶室或者 OOS，发电机多少安？',
+    'PTO 540 和 540E 挡对应发动机转速多少？', 'PTO 1540 挡对应发动机转速多少？',
+    '12/12 还是 24/12 PowrReverser，变速箱油量是多少？', '两驱 MFWD 桥壳容量是多少？',
+  ]) {
+    const hits = retrieve(header + q, 5, machine);
+    assert.equal(hits.some(hit => /^KB-JD-5075EN-K5-P26[789]-/.test(hit.entryId ?? '')), false, q);
+  }
+});

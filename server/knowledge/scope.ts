@@ -432,6 +432,15 @@ function modelMentions(text: string): ModelMention[] {
     number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
+    // A 12/12 or 24/12 PowrReverser table uses B1–B4 as gear labels.
+    // Retain explicitly named machines and keep scan offsets for queryWithoutIdentity.
+    .replace(/(?<![a-z0-9.-])(?:hi|lo)?(?:[abc]|cr)[1-4]r?(?![a-z0-9.-])/gi, (label, offset: number, query: string) => {
+      if (!/\bPowr\s*Reverser\b/i.test(query) || !/(?<!\d)(?:12|24)\s*(?:F\s*)?[/／×x]\s*12R?(?!\d)/i.test(query) ||
+          !/传动比|速比|车速|行驶速度|行进速度|时速|跑多快|速度/.test(query)) return label;
+      if (/(?:机型|型号|车型|另一台|拖拉机|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(query.slice(0, offset)) ||
+          /^\s*(?:型号|机型|车型|拖拉机|系列|tractors?\b)/i.test(query.slice(offset + label.length))) return label;
+      return ' '.repeat(label.length);
+    })
     .replace(/\bM-?F[ \t]*(?:295B|366|265A|267A|367A|267-[12])(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const before = query.slice(0, offset);
       const after = query.slice(offset + number.length);
@@ -926,7 +935,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       /前驱桥|前驱动桥/.test(configurationText)) driveConfigurations.push('4WD');
   const driveConflict = hardwareDrive && driveConfigurations.length === 1 && knownDrives?.size === 1 &&
     !knownDrives.has(driveConfigurations[0]);
-  const identityConflict = brandConflict || modelConflict || typeConflict || Boolean(driveConflict);
+  // The export FT4 and European Stage V books both list 5075EN and the same starting serial.
+  const incompatibleFt4 = manualNumbers.includes('OMTR150096') &&
+    /(?:Stage|fase|阶段)\s*(?:V|5|IV|4)\b|欧[五四]|欧洲第五阶段|(?:并非|不是|非|不确定|未确认)\s*FT4\b/i.test(queryIdentity);
+  const identityConflict = incompatibleFt4 || brandConflict || modelConflict || typeConflict || Boolean(driveConflict);
   // Powered accessories and service tools do not identify the tractor's propulsion system.
   // Electric mirrors are accessories too: 电动(手动)伸缩/折叠/加热/调节后视镜
   // (KB-JD-8RG4-OMTA30801-G3-CN-274《调整后视镜：电动手动伸缩与加热》was
@@ -1019,6 +1031,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|(?:没有|无)(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
   const directDrive = /\bDirect\s*Drive\b/i;
+  const powrQuad = /\bPowrQuad\s*(?:Plus\b|\+)/i;
   const autoQuad = /\bAutoQuad\s*(?:Plus\b|\+)/i;
   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
   const deereIvt = /\b(?:AutoPowr|IVT)\b|无级变速(?:箱|器)?/i;
@@ -1026,6 +1039,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const deereRearPto = /后(?:部|置)?(?:动力输出(?:轴)?|PTO)|\brear\s+PTO\b/i;
   const deereStarFire = /\bStarFire\b/i;
   const deerePowerShift = /\bPowerShift\b|全动力换挡变速箱/i;
+  // OMAR232114 chapter 40 covers only PowrQuad Plus and AutoQuad Plus.
+  const omar232114 = manualNumbers.includes('OMAR232114');
+  const incompatibleQuad = omar232114 && (/\bCommandQuad\b/i.test(configurationText) ||
+    deereIvt.test(configurationText) || deerePowerShift.test(configurationText));
   const deereActiveSeat = /\bActive[ -]?Seat\b|主动座椅/i;
   const deereJdLink = /\bJD\s*Link\b|JDLink远程信息系统/i;
   const deereAutoTrac = /\bAuto\s*Trac\b|自动转向(?:系统)?/i;
@@ -1037,6 +1054,27 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     .map(match => match[1]);
   const deereL4TravelTable = manualNumbers.includes('OMSJ16422') &&
     travelEngineSpeeds.length > 0 && travelEngineSpeeds.every(speed => speed === '2200');
+  // OMTR150096 uses the same reverse labels for two different transmissions.
+  // The query may ask for the printed estimate without repeating its assumptions.
+  // Never apply that estimate to a different stated speed or rolling radius.
+  const k5 = manualNumbers.includes('OMTR150096');
+  const k5Table = k5 && equipmentMentioned(configurationText, /\bPowr\s*Reverser\b/i) &&
+    !deniedOption(/\bPowr\s*Reverser\b/i) && !deereIvt.test(configurationText) &&
+    !/\b(?:HST|PowrQuad|AutoQuad|PowerShift)\b/i.test(configurationText) &&
+    [...configurationText.matchAll(/(?<![\d.])(\d+(?:\.\d+)?)\s*(?:转(?:\s*[/／]\s*分)?|rpm\b|r\s*[/／]\s*min\b)/gi)]
+      .every(([, speed]) => Number(speed) === 2100) &&
+    [...configurationText.matchAll(/(?:滚动半径|滚行半径|ISO\s*RR|rolling radius)\s*(?:为|是|[=:：])?\s*(\d+(?:\.\d+)?)\s*(mm|毫米|米|m\b|英寸|in\b)?/gi)]
+      .every(([, radius, unit]) => Number(radius) === (/^(?:米|m)$/i.test(unit) ? 0.65 : /^(?:英寸|in)$/i.test(unit) ? 25.6 : 650));
+  const k5Twelve = /(?<!\d)12\s*(?:F\s*)?[/／×x]\s*12R?(?!\d)/i;
+  const k5TwentyFour = /(?<!\d)24\s*(?:F\s*)?[/／×x]\s*12R?(?!\d)/i;
+  const k5Creeper = /爬行[挡档]|超低速[挡档]|\bcreeper\b/i;
+  const k5CreepGear = /(?<![a-z0-9])(?:Hi|Lo)?\s*Cr[1-4]R?(?![a-z0-9])/i;
+  const k5Creep = k5Table && (k5Creeper.test(configurationText) || k5CreepGear.test(configurationText)) &&
+    !/(?:常规|普通|标准)[挡档]/.test(configurationText) && !deniedOption(k5Creeper) &&
+    (!k5Creeper.test(configurationText) || equipmentMentioned(configurationText, k5Creeper));
+  const k5Standard = k5Table && !k5Creeper.test(configurationText) && !k5CreepGear.test(configurationText);
+  const k5Transmission = (expected: RegExp, other: RegExp) => k5Table &&
+    equipmentMentioned(configurationText, expected) && !deniedOption(expected) && !other.test(configurationText);
   const deereG8Hst = /\bHST\b|静液压(?:变速箱|传动)/i;
   const deereG8Prt = /\b(?:PRT|PowrReverser)\b/i;
   const deereG8Handbook = manualNumbers.includes('OMLVU34111');
@@ -1418,7 +1456,20 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
-    ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['powrquad_plus', omar232114 && !incompatibleQuad && !autoQuad.test(configurationText) &&
+      equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
+    ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
+      equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_k5_cab', k5 && configurations.includes('CAB') && !deereG8Oos.test(configurationText) &&
+      !deniedOption(deereG8Cab) && !/\bROPS\b/i.test(configurationText)],
+    ['deere_k5_oos', k5 && equipmentMentioned(configurationText, deereG8Oos) &&
+      !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
+    ['deere_k5_mfwd', k5 && equipmentMentioned(configurationText, /\bMFWD\b|机械前轮驱动/i) &&
+      !driveConfigurations.includes('2WD') && !deniedOption(/\bMFWD\b|机械前轮驱动/i)],
+    ['deere_k5_12_12', k5Standard && k5Transmission(k5Twelve, k5TwentyFour)],
+    ['deere_k5_12_12_creeper', k5Creep && k5Transmission(k5Twelve, k5TwentyFour)],
+    ['deere_k5_24_12', k5Standard && k5Transmission(k5TwentyFour, k5Twelve)],
+    ['deere_k5_24_12_creeper', k5Creep && k5Transmission(k5TwentyFour, k5Twelve)],
     ['deere_l4_9f_3r', deereL4TravelTable && equipmentMentioned(configurationText, deereNineSpeed) &&
       !deniedOption(deereNineSpeed) && !deereEighteenSpeed.test(configurationText)],
     ['deere_l4_18f_6r', deereL4TravelTable && equipmentMentioned(configurationText, deereEighteenSpeed) &&
@@ -1435,7 +1486,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
     ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
-    ['deere_ptq', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
+    ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
       !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     ['deere_rear_pto', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereRearPto) &&
       !deniedOption(deereRearPto)],

@@ -31,6 +31,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_1_family_beacon: '驾驶室已装有旋转警示灯',
   deere_1_family_cruise: '已装有巡航控制',
   direct_drive: 'Direct Drive',
+  powrquad_plus: 'PowrQuad Plus',
   autoquad_plus: 'AutoQuad Plus',
   rated_50_kmh: '额定50 km/h',
   rear_hitch: '后部悬挂',
@@ -42,6 +43,13 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_starfire: '实车装有 StarFire 接收器',
   deere_active_seat: '实车配备 ActiveSeat 主动座椅',
   deere_jdlink: '实车配备 JDLink 远程信息系统',
+  deere_k5_cab: '实车配备驾驶室',
+  deere_k5_oos: '实车配备 OOS 开放式操作台',
+  deere_k5_mfwd: '实车配备 MFWD 机械前轮驱动',
+  deere_k5_12_12: '实车配备 12/12 PowrReverser 变速箱，常规挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
+  deere_k5_12_12_creeper: '实车配备 12/12 PowrReverser 变速箱，爬行挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
+  deere_k5_24_12: '实车配备 24/12 PowrReverser 变速箱，常规挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
+  deere_k5_24_12_creeper: '实车配备 24/12 PowrReverser 变速箱，爬行挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
   deere_l4_9f_3r: '发动机 2200 转/分，实车配备 9F×3R 变速箱',
   deere_l4_18f_6r: '发动机 2200 转/分，实车配备 18F×6R 变速箱',
   deere_g8_hst: '实车配备 HST 变速箱',
@@ -158,6 +166,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_battery_hiline_temperate_or_cold: '实车装有HiLine驾驶室，实车用于寒冷气候',
 };
 
-export function serviceOptionContext(option: ServiceOption | undefined): string {
+export function serviceOptionContext(option: ServiceOption | undefined, manualNumber?: string): string {
+  if (option === 'deere_ptq' && manualNumber === 'OMAR232114') return '实车配备 PowrQuad Plus 变速箱';
   return option ? serviceOptions[option] : '';
 }

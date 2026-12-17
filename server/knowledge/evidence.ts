@@ -42,6 +42,29 @@ export function masseyPtoProcedureMatches(question: string, citation: string): b
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  // A trailing E selects the economy PTO ratio. Do not infer the ratio
+  // when both are mentioned or accept 540 as part of a different number.
+  if (/^动力挡位540e?$/i.test(term)) {
+    const speeds = [...query.matchAll(/(?<![0-9.])540(\s*e)?(?![0-9.a-z])/gi)];
+    return speeds.length > 0 && speeds.every(([, economy]) => Boolean(economy) === /e$/i.test(term));
+  }
+  // Do not match A1 inside A1R, Hi A1, Lo A1 or a longer code. Reject
+  // contradictory directions and ranges instead of guessing a column.
+  const gear = /^换向挡位((?:hi|lo)?(?:[abc]|cr)[1-4]r?)$/i.exec(term);
+  if (gear) {
+    const labels = [...query.matchAll(/(?<![a-z0-9])(?:(hi|lo)\s*)?((?:[abc]|cr)[1-4]r?)(?![a-z0-9])/gi)];
+    const reverse = /倒退|倒车|后退|\breverse\b/i.test(query);
+    const forward = /前进|\bforward\b/i.test(query);
+    const high = /前进高速|高速[挡档]|高区/.test(query);
+    const low = /前进低速|(?<!超)低速[挡档]|低区/.test(query);
+    if ((reverse && forward) || (high && low)) return false;
+    return labels.length > 0 && labels.every(([, range, label]) => {
+      if (reverse && !/r$/i.test(label) || forward && /r$/i.test(label)) return false;
+      if (range && (high && /^lo$/i.test(range) || low && /^hi$/i.test(range))) return false;
+      const selector = range || (high ? 'hi' : low ? 'lo' : '');
+      return (selector + label).toLowerCase() === gear[1].toLowerCase();
+    });
+  }
   const kitPartNumber = /^零件号(\d{3,4})(\d{3})([mgx])(\d{1,2})$/i.exec(term);
   if (kitPartNumber) {
     const part = kitPartNumber.slice(1).join('\\s*');
@@ -222,7 +245,7 @@ export function isMasseyLightingLookup(question: string): boolean {
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:只|个|种|支|根|颗|枚|片|面|段|针|(?:整)?圈|升|毫升|毫米|厘米|度|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
+    /多少|几(?:缸|只|个|种|支|根|颗|枚|片|面|段|针|(?:整)?圈|升|毫升|毫米|厘米|度|分钟|安|瓦|伏)|多大|多高|多长|多厚|拧多紧|调速器(?:是)?(?:怎么|如何)控制|什么|哪|范围|数值|上限|下限|多久|多长时间|有何[^。！？?]{0,12}要求|是否|能否|(?:负极还是正极|正极还是负极)(?:搭铁|接地)|(?:能在|可以用|允许安装)[^。！？?]{1,28}吗/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&

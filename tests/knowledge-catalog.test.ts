@@ -112,6 +112,9 @@ test('series ranges, missing manuals and navigation systems remain distinct from
   assert.equal(t70.entries.filter((entry) => entry.entryType === '维护/故障知识').length, 0);
   assert.ok(t70.gaps.some((line) => line.includes('不提供对应维修事实')));
   const navigation = catalog.brands.find((brand) => brand.name === '华测')!.models.find((model) => model.name === 'NX510')!;
+  const tractor = catalog.brands.find((brand) => brand.name === '约翰迪尔')!.models.find((model) => model.name === '7630')!;
+  assert.equal(tractor.machineType, '拖拉机');
+  assert.ok(tractor.components.some((component) => component.id === 'navigation' && component.entryCount > 0));
   assert.equal(navigation.machineType, '配套导航系统');
   assert.ok(navigation.components.every((component) => ['navigation', 'documents'].includes(component.id)));
   assert.throws(() => getKnowledgeCatalog({ brand: '鸿鹄', model: 'NX510' }), RangeError);
@@ -258,4 +261,25 @@ test('catalog API reports the knowledge-base version from kb-version.json', asyn
   assert.equal(response.status, 200);
   const body = await response.json() as KnowledgeCatalog;
   assert.match(String(body.kbVersion), /^20\d{2}\.\d{2}\.\d+$/);
+});
+
+test('pasted knowledge IDs preserve substring matches, ordering and mixed edition search', () => {
+  const sample = archive.find(chunk => chunk.entryId?.startsWith('KB-JD-5075EN-K5-P267-'))!;
+  const prefix = sample.entryId!.slice(0, -3);
+  // The short token forces an ordinary scan, using the same brand and model.
+  const broad = getKnowledgeCatalog({ brand: sample.brand, model: '5075EN', collection: 'archive', q: 'KB-JD' }).library!;
+  const reference: string[] = [];
+  for (let page = 1; page <= Math.ceil(broad.total / broad.pageSize); page++) {
+    const library = getKnowledgeCatalog({ brand: sample.brand, model: '5075EN', collection: 'archive', q: 'KB-JD', page: String(page) }).library!;
+    for (const entry of library.entries) {
+      if ([entry.entryId, entry.title, entry.content].some(text => text.includes(prefix))) reference.push(entry.entryId);
+    }
+  }
+  assert.ok(reference.length > 20);
+  for (const page of [1, 2]) {
+    const result = getKnowledgeCatalog({ brand: sample.brand, model: '5075EN', collection: 'archive',
+      q: prefix.toLowerCase() + ' OMTR150096', page: String(page) }).library!;
+    assert.equal(result.total, reference.length);
+    assert.deepEqual(result.entries.map(entry => entry.entryId), reference.slice((page - 1) * 20, page * 20));
+  }
 });

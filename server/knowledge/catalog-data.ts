@@ -249,7 +249,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
       const components: CatalogComponent[] = index.components
         .filter((definition) => navigation
           ? ['navigation', 'documents'].includes(definition.id)
-          : definition.id !== 'navigation')
+          : definition.id !== 'navigation' || byComponent.has(definition.id))
         .map((definition) => {
           const group = byComponent.get(definition.id);
           const componentCounts = counts(group?.chunks ?? []);
@@ -347,6 +347,44 @@ function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?:
   return candidates;
 }
 
+// A pasted knowledge ID is also a substring search. Index every occurrence,
+// including references in the body and alternate editions, not just the row ID.
+// The array identity ties the index to the current immutable snapshot and model.
+const idOccurrences = new WeakMap<readonly LibraryRow[], { token: string; position: number }[]>();
+
+function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string[]): readonly LibraryRow[] {
+  const prefix = terms.find(term => /^kb-[a-z0-9-]{4,120}$/.test(term));
+  if (!prefix || rows.length < 64) return rows;
+  let sorted = idOccurrences.get(rows);
+  if (!sorted) {
+    const occurrences: { token: string; position: number }[] = [];
+    for (let position = 0; position < rows.length; position++) {
+      const row = rows[position];
+      const add = ({ searchable }: SearchableLibraryEntry) => {
+        // Advance by one to keep embedded IDs, even inside other hyphenated IDs.
+        for (let at = searchable.indexOf('kb-'); at >= 0; at = searchable.indexOf('kb-', at + 1)) {
+          const token = /^kb-[a-z0-9-]{4,120}/.exec(searchable.slice(at, at + 123))?.[0];
+          if (token) occurrences.push({ token, position });
+        }
+      };
+      add(row);
+      row.editions?.forEach(add);
+    }
+    sorted = occurrences.sort((a, b) => a.token < b.token ? -1 : a.token > b.token ? 1 : 0);
+    idOccurrences.set(rows, sorted);
+  }
+  let lo = 0;
+  let hi = sorted.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (sorted[mid].token < prefix) lo = mid + 1;
+    else hi = mid;
+  }
+  const positions = new Set<number>();
+  while (lo < sorted.length && sorted[lo].token.startsWith(prefix)) positions.add(sorted[lo++].position);
+  return [...positions].sort((a, b) => a - b).map(position => rows[position]);
+}
+
 function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeLibrary {
   const collection = filters.collection ?? 'all';
   const query = filters.q?.trim() ?? '';
@@ -364,7 +402,7 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   const matches = unfiltered ? state.library : [];
   if (!unfiltered) {
-    for (const row of libraryCandidates(state, filters, brand)) {
+    for (const row of narrowByKnowledgeId(libraryCandidates(state, filters, brand), terms)) {
       const match = matchesView(row) ? row : row.editions?.find(matchesView);
       if (match) matches.push(match);
     }

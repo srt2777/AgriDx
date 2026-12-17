@@ -12,9 +12,8 @@
  * 跨主题误撞）。不引入向量库 / ES / Redis / LangChain，不调用外部 embedding
  * 服务：诊断服务离线可用，且向量结果永远只是候选。
  *
- * 特征以 32 位 FNV-1a 哈希存，不存原文：建索引不产生数百万个子串，倒排表
- * 常驻约 2.2M 条目。以当前 42 万去重特征估算，哈希碰撞约 20 对，只会把两
- * 个极罕见字串的权重合并，永不凭空造出事实（召回路本身也只产生参考候选）。
+ * 特征保留完整 32 位 FNV-1a 哈希。遇到哈希碰撞时两个字串共用权重。
+ * 倒排表只补充参考候选，保留原有的关键词和适用性规则。
  *
  * 不变量（调用方 retriever.ts 负责，见该文件）：
  * - 向量候选只取通过型号 / 排放 / 配置 / 身份冲突 / 核验失败硬过滤的条目。
@@ -53,7 +52,7 @@ export interface VectorCandidate {
 export interface VectorIndex {
   /** 特征哈希 -> 倒排表（文档下标升序，权重已 L2 归一化；at 为构建游标，建成后等于长度）。 */
   postings: Map<number, { docs: Int32Array; weights: Float32Array; at: number }>;
-  /** 仅保留 df ≥ 2 的特征；df = 1 的特征不建倒排表（见 buildVectorIndex）。 */
+  /** 保留所有特征的文档频率。只为 df ≥ 2 的特征建立倒排表。 */
   documentFrequency: Map<number, number>;
   documents: number;
   stats: VectorIndexStats;
@@ -72,11 +71,14 @@ function fnv1a(code: number, hash: number): number {
  * 返回 特征哈希 -> 出现次数。
  */
 export function vectorFeatureHashes(text: string): Map<number, number> {
-  const lower = text.toLowerCase();
   const counts = new Map<number, number>();
-  const bump = (hash: number): void => {
-    counts.set(hash, (counts.get(hash) ?? 0) + 1);
-  };
+  visitFeatures(text, hash => counts.set(hash, (counts.get(hash) ?? 0) + 1));
+  return counts;
+}
+
+// Both query and corpus indexing must use the same token boundaries and hash order.
+function visitFeatures(text: string, bump: (feature: number) => void): void {
+  const lower = text.toLowerCase();
   let cjkRun = 0;
   let latinStart = -1;
   let latinHash = FNV_OFFSET;
@@ -104,67 +106,118 @@ export function vectorFeatureHashes(text: string): Map<number, number> {
       latinStart = -1;
     }
   }
-  return counts;
 }
 
 /**
- * 为一批已按检索 haystack（标题 + 正文，小写）准备好的文本建索引。
- * 只建一次，调用方按快照 generation 缓存；文本内容变化必须重建。
- *
- * 两遍完成：第一遍分词并统计 df（每篇只留定长数组，不留 Map）；第二遍按
- * df 一次性分配倒排表并填权重，不产生逐特征对象。df = 1 的特征不建倒排表：
- * 全库 42 万去重特征里 26.5 万只出现一次，占词表六成以上，却只贡献单篇
- * 的边际排序（同一篇仍可通过其余共有特征被召回）；剪掉它们把构建从约
- * 11s 降到约 3s，常驻内存也随之下降。单篇特征数受正文长度限制（最长约
- * 1.2k 字），不另设截断上限。
+ * Assign a dense ordinal to each unsigned hash in first-occurrence order.
+ * Reuse the per-feature counts between documents and touch only populated
+ * slots. The second pass uses integer offsets instead of repeating map
+ * lookups and logarithms for every posting.
  */
 export function buildVectorIndex(texts: readonly string[]): VectorIndex {
   const started = Date.now();
   const total = Math.max(1, texts.length);
-  const documentFeatures: { hashes: Uint32Array; counts: Uint16Array }[] = new Array(texts.length);
-  const documentFrequency = new Map<number, number>();
-  for (let doc = 0; doc < texts.length; doc++) {
-    const counts = vectorFeatureHashes(texts[doc]);
-    // 哈希是无符号 32 位：必须用 Uint32Array，Int32Array 会把 ≥2^31 的哈希
-    // 变成负数，导致 documentFrequency 查不到、该特征被静默丢掉。
-    const hashes = new Uint32Array(counts.size);
-    const occurrences = new Uint16Array(counts.size);
-    let i = 0;
-    for (const [feature, count] of counts) {
-      hashes[i] = feature;
-      occurrences[i] = count > 65535 ? 65535 : count;
-      documentFrequency.set(feature, (documentFrequency.get(feature) ?? 0) + 1);
-      i++;
+  // A zero slot is empty. Store ordinal + 1 so hash 0 is also a valid key.
+  // Resolve slot collisions using the full hash, with load factor at most 1/2.
+  let slots = new Uint32Array(2048);
+  let hashes = new Uint32Array(1024);
+  let used = 0;
+  let frequency = new Uint32Array(1024);
+  let occurrences = new Uint16Array(1024);
+  const touched: number[] = [];
+  const documents: { ids: Uint32Array; counts: Uint16Array }[] = [];
+  let longest = 0;
+  function locate(hash: number): number {
+    const mask = slots.length - 1;
+    let slot = hash & mask;
+    while (slots[slot] && hashes[slots[slot] - 1] !== hash) slot = (slot + 1) & mask;
+    return slot;
+  }
+  function grow(): void {
+    const nextHashes = new Uint32Array(used * 2);
+    nextHashes.set(hashes);
+    hashes = nextHashes;
+    const nextFrequency = new Uint32Array(used * 2);
+    nextFrequency.set(frequency);
+    frequency = nextFrequency;
+    const nextCounts = new Uint16Array(used * 2);
+    nextCounts.set(occurrences);
+    occurrences = nextCounts;
+    slots = new Uint32Array(used * 4);
+    for (let i = 0; i < used; i++) slots[locate(hashes[i])] = i + 1;
+  }
+  const record = (hash: number): void => {
+    let slot = locate(hash);
+    let id = slots[slot] - 1;
+    if (id < 0) {
+      if (used === hashes.length) {
+        grow();
+        slot = locate(hash);
+      }
+      id = used++;
+      hashes[id] = hash;
+      slots[slot] = id + 1;
     }
-    documentFeatures[doc] = { hashes, counts: occurrences };
+    if (occurrences[id] === 0) {
+      touched.push(id);
+      frequency[id]++;
+    }
+    // Retain the previous term frequency cap even for unusually long cards.
+    if (occurrences[id] < 65535) occurrences[id]++;
+  };
+  for (const text of texts) {
+    visitFeatures(text, record);
+    const ids = new Uint32Array(touched);
+    const counts = new Uint16Array(ids.length);
+    for (let i = 0; i < ids.length; i++) {
+      counts[i] = occurrences[ids[i]];
+      occurrences[ids[i]] = 0;
+    }
+    documents.push({ ids, counts });
+    longest = Math.max(longest, ids.length);
+    touched.length = 0;
   }
-  // 倒排表长度就是 df：每篇对同一特征最多贡献一条。
-  const postings = new Map<number, { docs: Int32Array; weights: Float32Array; at: number }>();
-  for (const [feature, df] of documentFrequency) {
-    if (df <= 1) continue;
-    postings.set(feature, { docs: new Int32Array(df), weights: new Float32Array(df), at: 0 });
+
+  const idf = new Float64Array(used);
+  const cursor = new Uint32Array(used);
+  const documentFrequency = new Map<number, number>();
+  let size = 0;
+  for (let id = 0; id < used; id++) {
+    const hash = hashes[id];
+    const df = frequency[id];
+    documentFrequency.set(hash, df);
+    if (df < 2) continue;
+    idf[id] = Math.log((total + 1) / (df + 1)) + 1;
+    cursor[id] = size;
+    size += df;
   }
-  const idf = (df: number): number => Math.log((total + 1) / (df + 1)) + 1;
-  for (let doc = 0; doc < documentFeatures.length; doc++) {
-    const { hashes, counts } = documentFeatures[doc];
-    const weights = new Float64Array(hashes.length);
+  // Consecutive, disjoint ranges preserve ascending document order per term.
+  const docIds = new Int32Array(size);
+  const weights = new Float32Array(size);
+  const scratch = new Float64Array(longest);
+  for (let doc = 0; doc < documents.length; doc++) {
+    const { ids, counts } = documents[doc];
     let norm = 0;
-    for (let i = 0; i < hashes.length; i++) {
-      const df = documentFrequency.get(hashes[i]) ?? 0;
-      if (df <= 1) continue;
-      // 1 + ln(tf)：同一词重复出现只给对数级加权，避免长文靠堆词取胜。
-      const weight = (1 + Math.log(counts[i])) * idf(df);
-      weights[i] = weight;
+    for (let i = 0; i < ids.length; i++) {
+      const weight = (1 + Math.log(counts[i])) * idf[ids[i]];
+      scratch[i] = weight;
       norm += weight * weight;
     }
     norm = Math.sqrt(norm) || 1;
-    for (let i = 0; i < hashes.length; i++) {
-      if (weights[i] === 0) continue;
-      const posting = postings.get(hashes[i])!;
-      posting.docs[posting.at] = doc;
-      posting.weights[posting.at] = weights[i] / norm;
-      posting.at++;
+    for (let i = 0; i < ids.length; i++) {
+      if (scratch[i] === 0) continue;
+      const at = cursor[ids[i]]++;
+      docIds[at] = doc;
+      weights[at] = scratch[i] / norm;
     }
+  }
+  const postings: VectorIndex['postings'] = new Map();
+  for (let id = 0; id < used; id++) {
+    const hash = hashes[id];
+    const df = frequency[id];
+    if (df < 2) continue;
+    const end = cursor[id];
+    postings.set(hash, { docs: docIds.subarray(end - df, end), weights: weights.subarray(end - df, end), at: df });
   }
   return { postings, documentFrequency, documents: texts.length,
     stats: { documents: texts.length, features: postings.size, buildMs: Date.now() - started } };

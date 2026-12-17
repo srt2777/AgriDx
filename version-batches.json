@@ -3962,6 +3962,118 @@
       "base": "4.1.419",
       "version": "4.1.420",
       "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-131-136-20261215",
+      "kind": "knowledge",
+      "base": "4.1.420",
+      "version": "4.1.421",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-128-130-20261215",
+      "kind": "knowledge",
+      "base": "4.1.421",
+      "version": "4.1.422",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-123-127-20261215",
+      "kind": "knowledge",
+      "base": "4.1.422",
+      "version": "4.1.423",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-120-122-20261215",
+      "kind": "knowledge",
+      "base": "4.1.423",
+      "version": "4.1.424",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-115-119-20261215",
+      "kind": "knowledge",
+      "base": "4.1.424",
+      "version": "4.1.425",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-110-114-20261215",
+      "kind": "knowledge",
+      "base": "4.1.425",
+      "version": "4.1.426",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-105-109-20261215",
+      "kind": "knowledge",
+      "base": "4.1.426",
+      "version": "4.1.427",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-100-104-20261215",
+      "kind": "knowledge",
+      "base": "4.1.427",
+      "version": "4.1.428",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-95-99-20261215",
+      "kind": "knowledge",
+      "base": "4.1.428",
+      "version": "4.1.429",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-90-94-20261215",
+      "kind": "knowledge",
+      "base": "4.1.429",
+      "version": "4.1.430",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-84-89-20261215",
+      "kind": "knowledge",
+      "base": "4.1.430",
+      "version": "4.1.431",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-82-83-20261215",
+      "kind": "knowledge",
+      "base": "4.1.431",
+      "version": "4.1.432",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "deere-7630-l7-78-81-20261217",
+      "kind": "knowledge",
+      "base": "4.1.432",
+      "version": "4.1.433",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "deere-7630-l7-73-77-20261217",
+      "kind": "knowledge",
+      "base": "4.1.433",
+      "version": "4.1.434",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "deere-5075en-k5-20261217",
+      "kind": "knowledge",
+      "base": "4.1.434",
+      "version": "4.1.435",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "tractor-knowledge-retrieval-20261217",
+      "kind": "knowledge",
+      "base": "4.1.435",
+      "version": "4.1.436",
+      "date": "2026-12-17"
     }
   ]
 }
