@@ -49,7 +49,8 @@ let seriesPendingPositions: number[] = [];
 let learningPositions: number[] = [];
 let generation = 0;
 let preparedSnapshot: KnowledgeSnapshot | undefined;
-let manualScopes: KnowledgeChunk[] = [];
+let manualScopesByModel = new Map<string, KnowledgeChunk[]>();
+let manualSeriesScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
 let faultRangeViews: { range: NonNullable<ReturnType<typeof documentedFaultCodeRange>>; chunk: KnowledgeChunk }[] = [];
 let singleRowViews: KnowledgeChunk[] = [];
@@ -189,8 +190,23 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   const manualIds = new Set(snapshot.manualSourceIds);
   const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
   singleRowViews = allViews.map(item => item.chunk).filter(chunk => chunk.singleFaultRow && referenceVerification(chunk.status) === 'verified');
-  manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
+  const manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
     .map(item => [item.applicabilityKey, item.chunk])).values()];
+  // Limit manual availability checks to scopes which could match the first
+  // named model. archiveApplicability still verifies every model and condition.
+  manualScopesByModel = new Map();
+  manualSeriesScopes = [];
+  for (const chunk of manualScopes) {
+    if (chunk.model === '具体系列待核实') {
+      manualSeriesScopes.push(chunk);
+      continue;
+    }
+    for (const model of new Set(archiveModelKeys(chunk))) {
+      const scopes = manualScopesByModel.get(model) ?? [];
+      scopes.push(chunk);
+      manualScopesByModel.set(model, scopes);
+    }
+  }
   chunksByFaultNumber = new Map();
   faultRangeViews = [];
   spnFmiTables = [];
@@ -278,9 +294,10 @@ function availabilityKey(query: string, context: RetrievalContext): string | und
 }
 
 function rememberManualAvailability(query: string, context: RetrievalContext, scope: ReturnType<typeof resolveScope>): boolean | undefined {
-  const available = scope.identityConflict || scope.ambiguous || !scope.tractorArchive ||
-    !scope.models.some(model => !['国三', '国四'].includes(model))
-    ? undefined : manualScopes.some(chunk => archiveApplicability(chunk, scope) !== undefined);
+  const model = scope.models.find(name => name !== '国三' && name !== '国四');
+  const applies = (chunk: KnowledgeChunk) => archiveApplicability(chunk, scope) !== undefined;
+  const available = scope.identityConflict || scope.ambiguous || !scope.tractorArchive || !model
+    ? undefined : Boolean(manualScopesByModel.get(model)?.some(applies) || manualSeriesScopes.some(applies));
   const key = availabilityKey(query, context);
   if (key) {
     if (manualAvailabilityCache.size >= CACHE_MAX_ENTRIES) manualAvailabilityCache.delete(manualAvailabilityCache.keys().next().value!);
@@ -398,9 +415,9 @@ function spnFmiTableGap(requests: readonly FaultCodeQuery[], scope: ResolvedScop
   return { text, question: '请按仪表逐条抄录成对的 SPN 和 FMI，并核对随车手册编号。' };
 }
 
-function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: ResolvedScope) {
+function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: ResolvedScope, topic = queryWithoutIdentity(query)) {
   if (!chunksByFaultNumber.size) return undefined;
-  const requests = requestedFaultCodes(queryWithoutIdentity(query), context.faultCodes ?? []);
+  const requests = requestedFaultCodes(topic, context.faultCodes ?? []);
   const compareOriginal = scope.manualNumbers?.length === 1 && asksForPrintedFaultCodeComparison(query);
   const ambiguity: { number: string; controllers: string[] }[] = [];
   const resolved = new Map<KnowledgeChunk, KnowledgeChunk['applicability']>();
@@ -515,7 +532,7 @@ export function loadKnowledgeBase(): { fileCount: number; chunkCount: number } {
  * - 结构引用（componentCandidates）里的条目不重复补。
  */
 function applyVectorRecall(args: {
-  query: string;
+  vectorQuery: string;
   scope: ResolvedScope;
   scored: KnowledgeChunk[];
   eligiblePositions: number[];
@@ -525,11 +542,10 @@ function applyVectorRecall(args: {
   componentSources: Set<KnowledgeChunk>;
   selectedEditions: Map<number, IndexedChunk>;
 }): void {
-  const { query, scope, scored, eligiblePositions, keywordScoreByPosition, scoredByPosition, scoredSources, componentSources } = args;
+  const { vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition, scoredByPosition, scoredSources, componentSources } = args;
   // 身份词（品牌/型号）与机型通用词已在主路用掉，这里去掉，避免它们主导相似度：
   // 服务层传给检索的 query 自带“东方红 LF1504 拖拉机”前缀，只剩通用词时
   // （如“量子纠缠”），短篇只要含“拖拉机”就能过阈值，造成无中生有的召回。
-  const vectorQuery = queryWithoutIdentity(query).replace(GENERIC_QUERY_WORDS, ' ');
   // 多取一些候选再按上限截断：前排被关键词命中占满时，后排的仅向量命中仍有机会。
   const ranked = rankVectorCandidates(getVectorIndex(), vectorQuery, eligiblePositions, 40);
   let archiveAdded = 0;
@@ -617,8 +633,7 @@ const SERVICE_ALIASES = [
   ['变速箱油', '变速器油', '传动油', '变速箱里的油', '变速箱的油', '变速器里的油'],
 ] as const;
 
-function symptomTokens(query: string): { tokens: Map<string, number>; groups: readonly (readonly string[])[] } {
-  const text = queryWithoutIdentity(query).replace(GENERIC_QUERY_WORDS, ' ');
+function symptomTokens(text: string): { tokens: Map<string, number>; groups: readonly (readonly string[])[] } {
   const tokens = new Map(tokenize(text).map((token) => [token, 1]));
   // “启动前” describes when to do a procedure, not a starting fault.
   const symptomText = text.replace(/(?:启动|起动)(?:之)?前/g, ' ');
@@ -752,11 +767,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     return cached.chunks.map(cloneChunk);
   }
   if (cached) retrievalCache.delete(cacheKey!);
-  const { tokens: qTokens, groups } = symptomTokens(query);
+  // Compute the identity-free text once for keyword, code and vector recall.
+  const symptomText = queryWithoutIdentity(query);
+  const vectorQuery = symptomText.replace(GENERIC_QUERY_WORDS, ' ');
+  const { tokens: qTokens, groups } = symptomTokens(vectorQuery);
   const scope = resolveScope(query, context);
   const namedScope = Boolean(scope.brand || scope.models.some(model => !['国三', '国四'].includes(model)));
   const organization = snapshot.retrievalOrganization;
-  const symptomText = queryWithoutIdentity(query);
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
   const mountingFigures = masseyMountingFigures(query);
@@ -784,7 +801,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const requestedIds = new Set(lookup ? lookupText.match(idPattern)?.map(id => id.toUpperCase()) ?? [] : []);
   const commonRailService = !requestedIds.size && COMMON_RAIL.test(symptomText)
     && /拆|松开|拧松|断开|卸压|放气|排气|disconnect|loosen|disassembl|remov|bleed|depressuri/i.test(symptomText);
-  const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope);
+  const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope, symptomText);
   if (faultCodeEvidence) {
     const exactMatches: KnowledgeChunk[] = [];
     const requests = faultCodeEvidence.requests.filter(request => request.controller)
@@ -946,7 +963,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const hasSingleManualHit = namedScope && limit === 1 &&
     scored.some(chunk => chunk.entryId && chunk.entryType !== '通识学习');
   if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit) {
-    applyVectorRecall({ query, scope, scored, eligiblePositions, keywordScoreByPosition,
+    applyVectorRecall({ vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
   }
   // Manual-specific hits take precedence; sample parameters must not contradict their instructions.

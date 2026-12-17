@@ -1460,6 +1460,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_k5_cab', k5 && configurations.includes('CAB') && !deereG8Oos.test(configurationText) &&
+      !deniedOption(deereG8Cab) && !/\bROPS\b/i.test(configurationText)],
+    ['deere_k5_oos', k5 && equipmentMentioned(configurationText, deereG8Oos) &&
+      !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
+    ['deere_k5_mfwd', k5 && equipmentMentioned(configurationText, /\bMFWD\b|机械前轮驱动/i) &&
+      !driveConfigurations.includes('2WD') && !deniedOption(/\bMFWD\b|机械前轮驱动/i)],
     ['deere_k5_12_12', k5Standard && k5Transmission(k5Twelve, k5TwentyFour)],
     ['deere_k5_12_12_creeper', k5Creep && k5Transmission(k5Twelve, k5TwentyFour)],
     ['deere_k5_24_12', k5Standard && k5Transmission(k5TwentyFour, k5Twelve)],

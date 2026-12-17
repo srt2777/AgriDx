@@ -1423,3 +1423,36 @@ test('5075EN FT4 export table matches exact transmission, gear, direction, and p
     header + '无驾驶室，空调制冷剂类型是什么？',
   ]) assert.equal(check(rejected), false, rejected);
 });
+
+test('5075EN K5 specifications keep the operator station, transmission and PTO ratios separate', async () => {
+  const machine = { brand: '约翰迪尔', model: '5075EN', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMTR150096 K5，整机序列号 001600。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  for (const [q, id, fact, printed] of [
+    ['发动机调速器怎么控制？', 'P267-002', '电子控制', '400-1'],
+    ['发动机是几缸的？', 'P267-006', '3 个气缸', '400-1'],
+    ['驾驶室版发电机多少安？', 'P267-025', '110 安', '400-1'],
+    ['OOS 的发电机电流是多少？', 'P267-027', '70 安', '400-1'],
+    ['动力输出轴 540 挡对应发动机转速多少？', 'P268-007', '2100 转/分', '400-2'],
+    ['PTO 540E 挡对应发动机转速多少？', 'P268-008', '1588 转/分', '400-2'],
+    ['12/12 PowrReverser 变速箱油量是多少？', 'P269-008', '39 升', '400-3'],
+    ['24/12 PowrReverser 变速箱油量是多少？', 'P269-009', '45 升', '400-3'],
+    ['MFWD 桥壳容量是多少？', 'P269-011', '5 升', '400-3'],
+  ]) {
+    const reply = await ask(q);
+    assert.ok(reply.sourceNote?.includes('KB-JD-5075EN-K5-' + id) && reply.sourceNote.includes(printed), q);
+    assert.ok(reply.understanding?.includes(fact), q);
+  }
+  for (const q of [
+    '发电机是多少安？', '没有驾驶室，发电机多少安？', '驾驶室或者 OOS，发电机多少安？',
+    'PTO 540 和 540E 挡对应发动机转速多少？', 'PTO 1540 挡对应发动机转速多少？',
+    '12/12 还是 24/12 PowrReverser，变速箱油量是多少？', '两驱 MFWD 桥壳容量是多少？',
+  ]) {
+    const hits = retrieve(header + q, 5, machine);
+    assert.equal(hits.some(hit => /^KB-JD-5075EN-K5-P26[789]-/.test(hit.entryId ?? '')), false, q);
+  }
+});

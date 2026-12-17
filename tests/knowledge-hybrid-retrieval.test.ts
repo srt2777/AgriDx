@@ -228,3 +228,43 @@ test('混合检索：仅向量命中的条目只作参考，路由器永不把�
   assert.notEqual(decision.evidenceLevel, 'direct_reference');
   assert.equal(decision.retrievalOutcome, 'insufficient_evidence');
 });
+
+test('倒排表扩容、冲突、单次出现及长文词频上限均与逐文档统计一致', () => {
+  const tokens = Array.from({ length: 5000 }, (_, i) => 'part' + i.toString(36));
+  const texts = ['', tokens.join(' ') + ' 独有词', tokens.reverse().join(' ') + ' 转向器',
+    '转向器 转向器 OVERFLOW ' + 'valve '.repeat(70000), '转向器 valve valve OVERFLOW'];
+  const rows = texts.map(vectorFeatureHashes);
+  const expected = new Map<number, number>();
+  for (const counts of rows) {
+    for (const hash of counts.keys()) expected.set(hash, (expected.get(hash) ?? 0) + 1);
+  }
+  assert.ok(expected.size > 4096 && [...expected.keys()].some(hash => hash >= 0x80000000));
+  const { documentFrequency, postings } = buildVectorIndex(texts);
+  assert.deepEqual([...documentFrequency], [...expected]);
+  const output = new Map<number, { docs: number[]; weights: number[] }>();
+  for (const [hash, df] of expected) if (df > 1) output.set(hash, { docs: [], weights: [] });
+  rows.forEach((counts, i) => {
+    const weights = new Map<number, number>();
+    let sum = 0;
+    for (const [hash, count] of counts) {
+      const df = expected.get(hash)!;
+      if (df < 2) continue;
+      const weight = (1 + Math.log(Math.min(65535, count))) * (1 + Math.log((texts.length + 1) / (df + 1)));
+      weights.set(hash, weight);
+      sum += weight ** 2;
+    }
+    for (const [hash, weight] of weights) {
+      const posting = output.get(hash)!;
+      posting.docs.push(i);
+      posting.weights.push(Math.fround(weight / Math.sqrt(sum)));
+    }
+  });
+  assert.deepEqual([...postings.keys()], [...output.keys()]);
+  for (const [hash, { docs, weights }] of output) {
+    const posting = postings.get(hash)!;
+    assert.equal(posting.at, docs.length);
+    assert.deepEqual([...posting.docs], docs);
+    assert.deepEqual([...posting.weights], weights);
+  }
+  assert.equal(buildVectorIndex([]).postings.size, 0);
+});
