@@ -1391,3 +1391,35 @@ test('PTO mode before engine speed does not replace an explicit tractor model', 
     assert.equal(resolveScope(query + ' 另一台型号 8330。', machine).identityConflict, true);
   }
 });
+
+test('5075EN FT4 export table matches exact transmission, gear, direction, and printed estimate', async () => {
+  const machine = { brand: '约翰迪尔', model: '5075EN', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMTR150096 K5，整机序列号 001600。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  for (const [question, id, expected, print] of [
+    ['12/12 PowrReverser 的 A1R 速比是多少？', 'P275-003', '309.7', '400-9'],
+    ['24/12 PowrReverser 倒车 A1R，传动比多少？', 'P276-005', '308.6', '400-10'],
+    ['24×12 PowrReverser 前进高速 B3 挡车速是多少？', 'P276-038', '9.6 km/h', '400-10'],
+    ['24/12 PowrReverser Lo B3 时速多少？', 'P276-040', '8.0 km/h', '400-10'],
+    ['24/12 PowrReverser 爬行挡 HiCr1 的车速是多少？', 'P276-074', '0.32 km/h', '400-10'],
+  ]) {
+    const reply = await ask(question);
+    assert.ok(reply.sourceNote?.includes('KB-JD-5075EN-K5-' + id) && reply.sourceNote.includes(print), question);
+    assert.ok(reply.understanding?.includes(expected) && reply.understanding.includes('2100 转/分') &&
+      reply.understanding.includes('650 毫米'), question);
+  }
+  const check = (question: string) => retrieve(question, 5, machine).some(chunk => chunk.sourceId === 'SRC-JD-OMTR150096-K5-EXPORT');
+  const query = header + '24/12 PowrReverser 前进高速 B3 挡车速是多少？';
+  assert.ok(check(query));
+  for (const rejected of [
+    query.replace('001600', '001599'), query.replace('K5', 'D6'), query.replace('英文出口版', '欧洲版'),
+    query.replace('24/12', '12/12'), query.replace('24/12', '12/12 或 24/12'), query.replace('24/12', ''),
+    query.replace('高速', ''), query.replace('B3', 'B3R'), query.replace('B3', 'B30'), query.replace('B3', 'Lo B3'),
+    query + '另一台型号 B3。', query + ' Stage V', query + ' 发动机 1900 转/分', query + ' 滚动半径 700 毫米',
+    header + '无驾驶室，空调制冷剂类型是什么？',
+  ]) assert.equal(check(rejected), false, rejected);
+});

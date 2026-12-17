@@ -42,6 +42,23 @@ export function masseyPtoProcedureMatches(question: string, citation: string): b
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  // Do not match A1 inside A1R, Hi A1, Lo A1 or a longer code. Reject
+  // contradictory directions and ranges instead of guessing a column.
+  const gear = /^换向挡位((?:hi|lo)?(?:[abc]|cr)[1-4]r?)$/i.exec(term);
+  if (gear) {
+    const labels = [...query.matchAll(/(?<![a-z0-9])(?:(hi|lo)\s*)?((?:[abc]|cr)[1-4]r?)(?![a-z0-9])/gi)];
+    const reverse = /倒退|倒车|后退|\breverse\b/i.test(query);
+    const forward = /前进|\bforward\b/i.test(query);
+    const high = /前进高速|高速[挡档]|高区/.test(query);
+    const low = /前进低速|(?<!超)低速[挡档]|低区/.test(query);
+    if ((reverse && forward) || (high && low)) return false;
+    return labels.length > 0 && labels.every(([, range, label]) => {
+      if (reverse && !/r$/i.test(label) || forward && /r$/i.test(label)) return false;
+      if (range && (high && /^lo$/i.test(range) || low && /^hi$/i.test(range))) return false;
+      const selector = range || (high ? 'hi' : low ? 'lo' : '');
+      return (selector + label).toLowerCase() === gear[1].toLowerCase();
+    });
+  }
   const kitPartNumber = /^零件号(\d{3,4})(\d{3})([mgx])(\d{1,2})$/i.exec(term);
   if (kitPartNumber) {
     const part = kitPartNumber.slice(1).join('\\s*');

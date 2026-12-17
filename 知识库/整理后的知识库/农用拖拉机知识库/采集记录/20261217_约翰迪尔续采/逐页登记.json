@@ -1,0 +1,176 @@
+{
+  "manuals": [
+    [
+      "798f0417fe94e866b474026903244365f796b29013ab1328c98e0b63e82562f7",
+      "约翰迪尔",
+      "1023E, 1026R",
+      "OMLVU25252",
+      "E2",
+      [
+        [
+          101,
+          0,
+          0,
+          0
+        ],
+        [
+          102,
+          2,
+          0,
+          0
+        ],
+        [
+          104,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "fb51e94fd57db5984bcf44a3d2481ba3b8077fdf8c2fff9faa5b55d84b388617",
+      "约翰迪尔",
+      "1023E, 1026R",
+      "OMLVU25253",
+      "E2",
+      [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          102,
+          2,
+          0,
+          0
+        ],
+        [
+          104,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "239d78fd9b393dd0c20eccfd3aad477a536767244109bbc0b61448f8e4de3a5d",
+      "约翰迪尔",
+      "5075EN",
+      "OMTR150086",
+      "D6",
+      [
+        [
+          317,
+          0,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "cfd79652499fcea16feee2045d8e4f37f3b38a07e34906740cf0501466a6d8e2",
+      "约翰迪尔",
+      "5075EN",
+      "OMTR150096",
+      "K5",
+      [
+        [
+          297,
+          0,
+          0,
+          0
+        ],
+        [
+          300,
+          2,
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "page_states": {
+    "0": 819,
+    "2": 9
+  },
+  "candidate_blocks": {
+    "完整操作项目待核": 21,
+    "完整语句候选": 8532,
+    "术语或明示关系候选": 475
+  },
+  "distinct_blocks": 9028,
+  "distinct_single_line": 1933,
+  "verification_sha256": "11f659543e2f2df7d3f4bcbb8b57cc8b04ab4fb156da1a77b1fc559b7af024aa",
+  "margin_only_pages": {
+    "798f0417fe94e866b474026903244365f796b29013ab1328c98e0b63e82562f7": [
+      {
+        "page": 102,
+        "mark": "Notas\nNotas\nNotes",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "89f140d3d3d74fefdac17278a99f6377208868886a0dda4e8ec60c2a855a752f"
+      }
+    ],
+    "fb51e94fd57db5984bcf44a3d2481ba3b8077fdf8c2fff9faa5b55d84b388617": [
+      {
+        "page": 101,
+        "mark": "Notes\nNotes\nNotes",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "4bc36a76d6144444d3a47e09218e852ef966a55c3fd3c6555c82ad95837c4716"
+      },
+      {
+        "page": 102,
+        "mark": "Notes\nNotes\nNotes",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "4bc36a76d6144444d3a47e09218e852ef966a55c3fd3c6555c82ad95837c4716"
+      }
+    ],
+    "239d78fd9b393dd0c20eccfd3aad477a536767244109bbc0b61448f8e4de3a5d": [
+      {
+        "page": 318,
+        "mark": "Opmerkingen",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "61f215e9d6746810757d80cbcd29c7bf135fa2bcdbe7f441cca639e98b09aa31"
+      },
+      {
+        "page": 319,
+        "mark": "Opmerkingen",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "1564d90a2d9f745adfb29086976ca12d7fe0d7692a2f0dd8e1c69f9963535508"
+      },
+      {
+        "page": 320,
+        "mark": "Opmerkingen",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "61f215e9d6746810757d80cbcd29c7bf135fa2bcdbe7f441cca639e98b09aa31"
+      }
+    ],
+    "cfd79652499fcea16feee2045d8e4f37f3b38a07e34906740cf0501466a6d8e2": [
+      {
+        "page": 298,
+        "mark": "Notes",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "72fce05abd51ac26899d068a8758fdfe904d8759e8bb98d63624bc14615fc503"
+      },
+      {
+        "page": 299,
+        "mark": "Notes",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "77bea4bd0bf08e4b7c483c5a4e5dccbee91de0b3a21fa23df3225c84bd7a9e1d"
+      },
+      {
+        "page": 300,
+        "mark": "Notes",
+        "body": "已目视核对，仅有备注页眉、页脚或边线，无正文或表格。",
+        "render_144dpi": "72fce05abd51ac26899d068a8758fdfe904d8759e8bb98d63624bc14615fc503"
+      }
+    ]
+  }
+}
