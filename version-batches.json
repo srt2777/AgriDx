@@ -4074,6 +4074,13 @@
       "base": "4.1.435",
       "version": "4.1.436",
       "date": "2026-12-17"
+    },
+    {
+      "id": "deere-5075en-k5-dimensions-20261217",
+      "kind": "knowledge",
+      "base": "4.1.436",
+      "version": "4.1.437",
+      "date": "2026-12-17"
     }
   ]
 }

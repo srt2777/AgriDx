@@ -70,6 +70,31 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     const part = kitPartNumber.slice(1).join('\\s*');
     return new RegExp(`(?<![a-z0-9])${part}(?![a-z0-9])`, 'i').test(query);
   }
+  if (/^牵引制动形式(?:无制动|独立制动|惯性制动|液压助力制动)$/.test(term)) {
+    if (/并非|不是|不确定|未确认|不清楚|无独立|无惯性|无液压|(?:没有|未装|不带)(?:独立|惯性|液压)/.test(query)) return false;
+    const kinds = [
+      ['无制动', /无(?:制动|刹车)|(?:没有|不带)制动/],
+      ['独立制动', /独立(?:制动|刹车)/],
+      ['惯性制动', /惯性(?:制动|刹车)/],
+      ['液压助力制动', /液压(?:助力|辅助)(?:制动|刹车)/],
+    ] as const;
+    const matches = kinds.filter(([, pattern]) => pattern.test(query));
+    return matches.length === 1 && term === '牵引制动形式' + matches[0][0];
+  }
+  if (/^牵引杆位置(?:完全伸出|完全缩回)$/.test(term)) {
+    if (/并非|不是|不确定|未确认|不清楚|没有|并未|未完全|部分伸出|部分缩回|中间位置/.test(query)) return false;
+    const out = /完全伸出|全部伸出|伸到最长|全伸出/.test(query);
+    const back = /完全缩回|全部缩回|缩到最短|全缩回/.test(query);
+    return out !== back && term === '牵引杆位置' + (out ? '完全伸出' : '完全缩回');
+  }
+  // Match a single documented tire size. A list does not prove that a front
+  // and rear tire form an approved combination, or that a pressure is safe.
+  if (term.startsWith('轮胎规格码')) {
+    const sizes = [...query.matchAll(/(?<![\d.])(?:\d{1,2}\.\d(?:\/\d{2})?[-R]\d{2}|\d{3}\/\d{2}\/?R\d{2})(?![\d.])/gi)];
+    const key = (value: string) => value.toLowerCase().replace('/r', 'r');
+    return sizes.length === 1 && key(sizes[0][0]) === key(term.slice('轮胎规格码'.length)) &&
+      !/胎压|气压|配对|适配|换装|替代|载荷/.test(query);
+  }
   const tyreSize = /^(\d{2}\.\d)×(\d{2}(?:\.\d)?)$/.exec(term);
   if (tyreSize) {
     const size = tyreSize.slice(1).map(value => value.replace('.', '\\.')).join('\\s*[×x-]\\s*');
