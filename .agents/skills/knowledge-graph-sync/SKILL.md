@@ -12,12 +12,13 @@ description: 同步司稼 AgriDx 的知识库与实时点云图谱。新增、�
 1. 核对本批已获准归档的条目编号、出处、适用条件和分层关联。按治理流程处理知识变更。原件页、在审记录、同一事实的多个机型和分册引用不增加点数。保留通识与术语的非诊断标记。
 2. 变更知识后运行 `python3 知识库/工具/校验索引.py`，按项目规则维护知识版本。仅修复图谱显示时沿用已有知识版本。
 3. 运行 `npm run knowledge:graph:check`。记录输出的版本、快照摘要、归档数和学习数。校验器按实际分页逐条比对编号、标题、类别及顺序。出现重复、缺项、数量不合或来源版本不一致，先修正索引或生成过程。禁止手填点数、另建知识库或按页复制记录。
-4. 运行 `node --import tsx --test tests/knowledge-view.test.ts tests/knowledge-snapshot-version.test.ts`、`npm test` 和 `npm run build:server`。知识变更还要用 Agent 测试正确机型和不适用场景，核对命中条目与原页。
+4. 运行 `node --import tsx --test tests/knowledge-view.test.ts tests/knowledge-snapshot-version.test.ts tests/compiled-retrieval.test.ts tests/dev-preview-worker.test.ts`、`npm test` 和 `npm run build:server`。知识变更还要用 Agent 测试正确机型和不适用场景，核对命中条目与原页。
 5. 运行 `npm run build:dev-preview`。构建自动生成版本清单、压缩图谱、目录及分片。核对 `dist-preview/assets/knowledge-view.json` 中的快照与第 3 步一致。生成文件随构建交付，无需提交到源码分支。
 
 ## 验证读者看到的结果
 
 - 新版和旧版共用 `/#/knowledge?view=graph`。两版分别查看 `[data-knowledge-point-count]` 和 `data-snapshot`，确认只有一张点云画布。图谱总点数等于正式归档数加学习数。查找新编号并打开来源，抽查手册、机型、页码和适用条件。
 - 保留已打开的前台标签页，切换到更新的已发布快照，等待一次 15 秒轮询或切回标签页。检查新条目出现、已移除编号消失、搜索和暂停状态保留。模拟清单异常或分片损坏时确认保留原图，并在恢复后重试。发布与网络传播耗时另计。
-- 从新会话依次打开首页、知识库、图谱、返回首页。记录相同视口和浏览器下的渲染进程常驻内存、回收后 JS 堆和网络请求。普通浏览不应预载 `knowledge-snapshot-*.bin`，版本未变不应反复下载点云。诊断首次使用完整索引时另测。
+- 从新会话依次打开首页、知识库、图谱、返回首页。记录相同视口和浏览器下的渲染进程常驻内存、回收后 JS 堆和网络请求。普通浏览不应预载 `knowledge-snapshot-*.bin` 或 `knowledge-retrieval-*.bin`，版本未变不应反复下载点云。
+- 另测一条带机型和页码的实际提问，核对引用原文、序列号和印次。换用相邻机型或不适用序列号检查误引。记录首次提问峰值、追问时分片复用情况及退出后约 10 秒的常驻内存。查看工作线程的 JS 堆，验证正常退出和取消后线程释放。空闲 90 秒后再核对线程是否退出、恢复提问是否仍引用原页。浏览器只能在页面内检索时，单独记录缓存释放结果。
 - 分别报告本地校验、PR 检查、主线合并和开发站发布结果。沿仓库既有授权边界交付，不能把生成清单等同于网页已更新。

@@ -1,11 +1,7 @@
 /// <reference types="node" />
 import { catalogJsonParts } from '../../shared/catalog-json';
 import { relationJsonChunks } from '../../shared/relation-json';
-import { relatedCardLinks } from '../../shared/card-reference';
-import { previewTractorCards } from './reference-cards';
-import { requestLiterature } from '../features/knowledge/literature-api';
-import { createDiagnosticService } from '../../server/diagnosis/service';
-import { previewAiProvider, readPreviewAiStatus } from './ai-gateway';
+import { readPreviewAiStatus } from './ai-gateway';
 import { recordQuestion } from './telemetry';
 import { PreviewMemoryStore, previewMemoryRoute } from './memory';
 import { MemoryError, summarizeReports } from '../../shared/memory-validation';
@@ -15,30 +11,14 @@ import { getKnowledgeCatalog } from '../../server/knowledge/catalog';
 import { getCausalEdges } from '../../server/knowledge/causal';
 import { readCatalogRelations } from '../../server/knowledge/relations';
 import { knowledgePointsJson } from '../../server/knowledge/points';
-import { renderDiagnosticReply } from '../../server/diagnosis/reply';
-import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } from '../../server/diagnosis/request';
-import type { ChatResponse } from '../../shared/chat';
-import type { SessionDetail, PriorDeviceReport } from '../../shared/memory';
+import { DiagnosticInputError, parseDiagnosticRequest } from '../../server/diagnosis/request';
 import { readCatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import { offlineViewIsCurrent, previewManifest, readPreviewPoints, publishedCatalog } from '../features/knowledge/view-assets';
+import { runDiagnosis } from './diagnosis';
+import { readCompiledCausal } from './compiled-retrieval';
 import { prepareKnowledgeSnapshot } from './filesystem.mjs';
 
 let initialization: Promise<void> | undefined;
-/** Reuse canonical retrieval, coordination and output checks with a same-origin AI proxy. */
-async function diagnose(request: DiagnosticRequest, memory?: { session: SessionDetail; priorReports: PriorDeviceReport[] }, signal?: AbortSignal): Promise<ChatResponse> {
-  const status = await readPreviewAiStatus(signal);
-  const service = createDiagnosticService(previewAiProvider(status, signal), { config: { logDecisions: false }, cardArchive: previewTractorCards, literatureSearch: (params, signal) => requestLiterature(params, signal ?? new AbortController().signal) });
-  const payload = await service(status.enabled ? request : { ...request, diagnosisMode: 'knowledge_only' }, memory, signal);
-  signal?.throwIfAborted();
-  if (!status.enabled && payload.diagnosticReply) {
-    payload.diagnosticReply.understanding += '当前为仅本地检索的开发预览，本次没有调用外部 AI。';
-    const content = renderDiagnosticReply(payload.diagnosticReply) + relatedCardLinks(payload.knowledgeSources);
-    payload.choices[0].message.content = content;
-    payload.localSummary = content;
-  }
-  return payload;
-}
-
 function initialize() {
   initialization ??= prepareKnowledgeSnapshot().then(release => {
     // Retrieval prepares its search indexes on the first actual query.
@@ -131,10 +111,12 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       catch (error) { if (error instanceof RangeError) return json({ error: error.message, code: 'bad_request' }, 400); throw error; }
     } else if (url.pathname === '/api/knowledge/causal-edges' && method === 'GET') {
       if (!offlineViewIsCurrent()) return refreshRequired();
-      await initialize();
+      const edges = typeof __AGRIDX_RETRIEVAL__ !== 'undefined'
+        ? await readCompiledCausal(signal)
+        : await initialize().then(() => getCausalEdges());
       signal.throwIfAborted();
       if (!offlineViewIsCurrent()) return refreshRequired();
-      response = json(getCausalEdges());
+      response = json(edges);
     } else if (url.pathname.startsWith('/api/memory')) {
       const body = options.body ? JSON.parse(String(options.body)) : {};
       response = json(previewMemoryRoute(new PreviewMemoryStore(), url.pathname, method, body));
@@ -144,7 +126,7 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       catch { return json({ error: '请求体必须为有效的 JSON 对象', code: 'bad_request' }, 400); }
       const request = parseDiagnosticRequest(body);
       if (!offlineViewIsCurrent()) return refreshRequired();
-      await initialize();
+      if (typeof __AGRIDX_RETRIEVAL__ === 'undefined') await initialize();
       options.signal?.throwIfAborted();
       if (!offlineViewIsCurrent()) return refreshRequired();
       const started = performance.now();
@@ -164,7 +146,11 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
         if (session.messages.length) request.history = [...session.messages.map(({ role, content }) => ({ role, content })), user];
       }
       const priorReports = session ? store!.priorReports(session.deviceId, session.id, user.content) : [];
-      const payload = await diagnose(request, session ? { session: { ...session, summary: summarizeReports(request.history) }, priorReports } : undefined, options.signal ?? undefined);
+      const memory = session ? { session: { ...session, summary: summarizeReports(request.history) }, priorReports } : undefined;
+      const status = await readPreviewAiStatus(options.signal ?? undefined);
+      options.signal?.throwIfAborted();
+      if (!offlineViewIsCurrent()) return refreshRequired();
+      const payload = await runDiagnosis({ request, memory, status }, options.signal ?? undefined);
       options.signal?.throwIfAborted();
       if (!offlineViewIsCurrent()) return refreshRequired();
       if (session) {

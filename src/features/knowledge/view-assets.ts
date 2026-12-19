@@ -19,10 +19,12 @@ export function subscribeKnowledgeGeneration(callback: () => void) {
 export const knowledgeGeneration = () => generation;
 export const previewManifest = () => current;
 
-const assetUrl = (name: string) => new URL('assets/' + name, document.baseURI).href;
-async function loadAsset(sha: string, signal: AbortSignal) {
+const assetUrl = (name: string) => typeof document === 'undefined'
+  ? new URL('/assets/' + name, globalThis.location.href).href
+  : new URL('assets/' + name, document.baseURI).href;
+export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
   if (!/^[a-f0-9]{64}$/.test(sha)) throw new Error('Invalid knowledge asset name');
-  const response = await fetch(assetUrl('knowledge-view-' + sha + '.bin'), { signal, redirect: 'error', credentials: 'omit' });
+  const response = await fetch(assetUrl(prefix + sha + '.bin'), { signal, redirect: 'error', credentials: 'omit' });
   if (!response.ok) throw new Error('Missing knowledge asset');
   const bytes = await response.arrayBuffer();
   const hash = await crypto.subtle.digest('SHA-256', bytes);

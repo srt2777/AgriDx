@@ -4116,6 +4116,13 @@
       "base": "4.1.441",
       "version": "4.1.442",
       "date": "2026-12-19"
+    },
+    {
+      "id": "knowledge-preview-diagnosis-memory-20261219",
+      "kind": "maintenance",
+      "base": "4.1.442",
+      "version": "4.1.443",
+      "date": "2026-12-20"
     }
   ]
 }

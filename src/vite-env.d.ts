@@ -21,6 +21,7 @@ declare global {
       setTheme: (theme: 'light' | 'dark') => void;
     };
   }
+  const __AGRIDX_RETRIEVAL__: string;
   const __AGRIDX_DEV_PREVIEW__: boolean;
   const __AGRIDX_KNOWLEDGE_VIEW__: import('../shared/knowledge-view').KnowledgeViewManifest;
   const __AGRIDX_BUILD_COMMIT__: string;

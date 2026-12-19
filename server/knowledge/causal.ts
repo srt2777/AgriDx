@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { CausalEdge, KnowledgeCausalEdges } from '../../shared/knowledge-causal';
 import type { KnowledgeChunk } from './types';
-import { peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
+import { peekRetrievalData, type RetrievalData } from './retrieval-data';
 
 const INDEX_ROOT = path.resolve(process.cwd(), '知识库/整理后的知识库/农用拖拉机知识库');
 const CAUSAL_FILE = path.join(INDEX_ROOT, 'causal-edges.json');
@@ -115,9 +115,10 @@ export function buildCausalEdges(chunks: readonly KnowledgeChunk[], kbVersion: s
   return Object.freeze({ kbVersion, snapshotSha256, edges, degraded, limitations: LIMITATIONS });
 }
 
-const cache = new WeakMap<KnowledgeSnapshot, KnowledgeCausalEdges>();
+const cache = new WeakMap<RetrievalData, KnowledgeCausalEdges>();
 
-export function causalEdgesForSnapshot(snapshot: KnowledgeSnapshot): KnowledgeCausalEdges {
+export function causalEdgesForSnapshot(snapshot: RetrievalData): KnowledgeCausalEdges {
+  if (snapshot.causal) return snapshot.causal;
   const existing = cache.get(snapshot);
   if (existing) return existing;
   const result = buildCausalEdges(snapshot.chunks, snapshot.kbVersion, snapshot.snapshotSha256);
@@ -126,7 +127,7 @@ export function causalEdgesForSnapshot(snapshot: KnowledgeSnapshot): KnowledgeCa
 }
 
 export function getCausalEdges(): KnowledgeCausalEdges {
-  const snapshot = peekKnowledgeSnapshot();
+  const snapshot = peekRetrievalData();
   if (!snapshot) {
     return { kbVersion: null, snapshotSha256: null, edges: [], degraded: ['知识快照尚未加载。'], limitations: LIMITATIONS };
   }

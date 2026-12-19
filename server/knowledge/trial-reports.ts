@@ -6,7 +6,7 @@ function hasIdentifier(text: string, id: string) {
 }
 
 /** A secondary appraisal can identify its underlying trial without becoming the source of a fault row. */
-export function indexTrialReports(sources: readonly ArchiveSource[], chunks: readonly KnowledgeChunk[] = []) {
+export function indexTrialReports(sources: readonly ArchiveSource[], chunks: readonly Pick<KnowledgeChunk, 'trialSample'>[] = []) {
   const byId = new Map(sources.map(source => [source.source_id, source]));
   const byNumber = new Map<string, Set<string>>();
   const serials = new Set<string>();
@@ -153,7 +153,7 @@ export function trialSampleFor(source: ArchiveSource, number: number | undefined
   return Object.freeze({ number, serial, event: Object.freeze({ hours: Number(event.hours), fault: event.fault }) });
 }
 
-export function matchesTrialScope(chunk: KnowledgeChunk, trial: TrialScope): boolean {
+export function matchesTrialScope(chunk: Pick<KnowledgeChunk, 'trialSample' | 'sourceId'>, trial: TrialScope): boolean {
   if (trial.sourceIds && (!chunk.sourceId || !trial.sourceIds.includes(chunk.sourceId))) return false;
   const sample = chunk.trialSample;
   if (!sample) return true;

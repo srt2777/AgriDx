@@ -1,0 +1,176 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { gunzipSync } from 'node:zlib';
+import { exportCompiledRetrieval } from '../scripts/lib/export-compiled-retrieval';
+import test from 'node:test';
+import { buildVectorIndex, compileVectorStatistics, rankVectorCandidates } from '../server/knowledge/vectorRecall';
+import { collectIndexedModels } from '../server/knowledge/scope';
+import { prepareChunk } from '../server/knowledge/retriever';
+import { compiledReader, packView, relevantParts, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
+import type { KnowledgeViewManifest } from '../shared/knowledge-view';
+import type { KnowledgeChunk } from '../server/knowledge/types';
+
+const revision = { kbVersion: '2026.12.1', snapshotSha256: '1'.repeat(64), archivedEntries: 1, learningEntries: 1 };
+const view: KnowledgeViewManifest = { ...revision, schema: 1, builtAt: '2026-12-19T00:00:00.000Z', chunks: 3,
+  points: '2'.repeat(64), catalog: '3'.repeat(64) };
+const fact: KnowledgeChunk = { heading: 'KB-A｜故障现象', source: 'a.md', text: '- 检索对象：胎压＋轮胎、前轮\n- 故障现象：转向过重。\n- 可能原因：胎压过低。',
+  entryId: 'KB-A', sourceId: 'SRC-A', locator: '第 7 页', pages: { pdf: '7' }, models: ['A'], brand: '甲',
+  requiredMarket: 'EXPORT', minimumMachineSerial: '080001', entryType: '维护/故障知识', roles: ['symptom', 'cause'] };
+const alternate: KnowledgeChunk = { ...fact, sourceId: 'SRC-B', text: '另一印次', locator: '第 9 页', pages: { pdf: '9' },
+  models: ['B'], requiredMarket: 'EU' };
+const learning: KnowledgeChunk = { source: 'learn.md', heading: '术语', text: '通识解释', entryId: 'TK-1234',
+  diagnosticEvidence: false, entryType: '通识学习', learningKind: 'terminology' };
+const hint: KnowledgeChunk = { source: 'collect.md', heading: '采集提示', text: '询问品牌。' };
+const roundTrip = <T>(data: T): T => JSON.parse(JSON.stringify(data));
+
+function fixture() {
+  const profiles: RetrievalProfile[] = [], ids = new Map<string, number>();
+  const pack = (chunk: KnowledgeChunk) => packView(prepareChunk(chunk), profiles, ids);
+  const first = [pack(fact), pack(alternate)], second = [pack(learning)], third = [pack(hint)];
+  const files = new Map<string, PackedFact[]>([['first', [first, second]], ['last', [third]]]);
+  const data: CompiledRetrieval = { ...revision, schema: 1, count: 3, perPart: 2, ordinals: [0, 1, 2], profiles, parts: [...files.keys()], sources: [],
+    vocabulary: collectIndexedModels([fact, alternate]), locationsById: [0, -1, -1],
+    ranges: [{ profiles: [0, 1, 2], global: true, archived: 1, learning: 1, brands: ['甲'], models: ['a', 'b'] },
+      { profiles: [3], global: true, archived: 0, learning: 0, brands: [], models: [] }],
+    vectors: compileVectorStatistics([first[0][2].heading, second[0][2].haystack, third[0][2].haystack]),
+    retrievalOrganization: { entryComponents: { 'KB-A': ['front'] }, symptoms: [] }, manualSourceIds: ['SRC-A', 'SRC-B'], fileCount: 4,
+    causal: { kbVersion: revision.kbVersion, snapshotSha256: revision.snapshotSha256, edges: [], degraded: [], limitations: [] } };
+  return { data: roundTrip(data), files, read: async (key: string) => roundTrip(files.get(key)!) };
+}
+
+test('编译后的检索行保留正文、术语界限、机型、分册、定位和全套评分字段', async () => {
+  const { data, read } = fixture();
+  const loaded = await compiledReader(data, view)(read);
+  assert.deepEqual(roundTrip(loaded.prepared), roundTrip([[prepareChunk(fact), prepareChunk(alternate)], prepareChunk(learning), prepareChunk(hint)]));
+  assert.deepEqual(loaded.chunks.map(row => row.entryId), ['KB-A', 'TK-1234', undefined]);
+  assert.equal(loaded.chunks[1].diagnosticEvidence, false);
+  assert.equal(loaded.chunks[1].learningKind, 'terminology');
+  assert.deepEqual(loaded.retrievalOrganization, data.retrievalOrganization);
+});
+
+test('相同范围可复用检索元数据，独立编号、原文、页码和来源限制仍各自保留', () => {
+  const profiles: RetrievalProfile[] = [], ids = new Map<string, number>();
+  const other = { ...fact, entryId: 'KB-C', locator: '第 8 页', pages: { pdf: '8' }, text: fact.text + '另行核对。' };
+  for (const chunk of [fact, other, alternate]) {
+    const indexed = prepareChunk(chunk);
+    const packed = packView(indexed, profiles, ids);
+    assert.deepEqual(roundTrip(unpackView(roundTrip(packed), roundTrip(profiles))), roundTrip(indexed));
+  }
+  assert.equal(profiles.length, 2);
+});
+
+test('同数异版、分片缺损、混入其他编号、错误的诊断标记均不能作为完整检索索引', async () => {
+  const { data, files, read } = fixture();
+  for (const bad of [{ ...data, vectors: { hashes: [], frequencies: [], norms: [] } }, { ...data, snapshotSha256: '4'.repeat(64) }, { ...data, parts: ['first'] },
+    { ...data, causal: { ...data.causal, kbVersion: '2026.12.8' } }, { ...data, count: 2 }, { ...data, profiles: [] }]) {
+    await assert.rejects(async () => compiledReader(bad, view)(read));
+  }
+  await assert.rejects(compiledReader(data, view)(async key => key === 'last' ? [] : read(key)));
+  const first = files.get('first')!;
+  first[0][1][1].entryId = 'KB-MIX';
+  await assert.rejects(compiledReader(data, view)(read), /Unrelated/);
+  first[0][1][1].entryId = 'KB-A';
+  delete data.profiles[first[1][0][0]][0].diagnosticEvidence;
+  await assert.rejects(compiledReader(data, view)(read), /counts/);
+});
+
+test('按候选正文扫描的余弦分与完整倒排表逐位一致，保留标题、原始顺序和分数精度', async () => {
+  const { data, read } = fixture();
+  const loaded = await compiledReader(data, view)(read);
+  assert.equal(loaded.vectorScan!.textAt(0), prepareChunk(fact).heading);
+  assert.equal(loaded.vectorScan!.textAt(2), prepareChunk(hint).haystack);
+  const texts = ['胎压 胎压 380/85R34', '胎压 7210R 380/85R34', '低胎压 7210R 的转向问题',
+    '转向问题 转向问题', '轴荷胎压', '', '转向问题', '55 kPa '.repeat(66000)];
+  const reference = buildVectorIndex(texts);
+  const statistics = roundTrip(compileVectorStatistics(texts));
+  const scan = { documentFrequency: vectorDictionary(statistics), norms: statistics.norms, documents: texts.length, textAt: (index: number) => texts[index] };
+  for (const query of ['转向问题 胎压 7210r', '380/85R34', '轴荷', '', '转向转向', '55 kPa']) {
+    for (const eligible of [[], [-1, 1, 0, 7, 10], [3, 6, 5, 2, 3], [...texts.keys()]]) {
+      for (const threshold of [0, 0.12, 0.9]) {
+        assert.deepEqual(rankVectorCandidates(scan, query, eligible, 8, threshold),
+          rankVectorCandidates(reference, query, eligible, 8, threshold));
+      }
+    }
+  }
+});
+
+test('按原文机型、其他分册或精确编号加载分片，缺少机型时保留完整检索范围', () => {
+  const { data } = fixture();
+  data.ranges[0].global = false;
+  assert.deepEqual(relevantParts(data, { models: ['a'] }, new Set()), [0, 1]);
+  assert.deepEqual(relevantParts(data, { models: ['b'] }, new Set()), [0, 1]);
+  assert.deepEqual(relevantParts(data, { models: [], brand: '甲' }, new Set()), [0, 1]);
+  assert.deepEqual(relevantParts(data, { models: ['c'] }, new Set()), [1]);
+  assert.deepEqual(relevantParts(data, { models: ['c'] }, new Set(['KB-A'])), [0, 1]);
+  assert.deepEqual(relevantParts(data, { models: [] }, new Set()), [0, 1]);
+  assert.deepEqual(relevantParts(data, { models: [] }, new Set(), c => c.requiredMarket === 'EU'), [0, 1]);
+  assert.deepEqual(relevantParts(data, { models: [] }, new Set(), () => false), [1]);
+  assert.deepEqual(relevantParts(data, { models: [] }, new Set(['KB-A']), () => false), [0, 1]);
+});
+
+test('切换查询保留全库词频、文档归一化长度和原件次序，按需重用，失败不覆盖上一轮', async () => {
+  const { data, read } = fixture();
+  const called: string[] = [];
+  const trace = (key: string) => { called.push(key); return read(key); };
+  const activate = compiledReader(data, view);
+  const one = await activate(trace, [1]);
+  assert.equal(one.vectorScan?.documents, 3);
+  assert.deepEqual(one.vectorScan?.norms, data.vectors.norms.slice(2));
+  assert.equal(one.chunks[0].text, hint.text);
+  await assert.rejects(activate(async () => { throw new Error('Missing part'); }, [0, 1]));
+  assert.equal(await activate(trace, [1]), one);
+  const all = await activate(trace, [0, 1]);
+  assert.equal(all.chunks[2], one.chunks[0]);
+  assert.deepEqual(called, ['last', 'first']);
+  await assert.rejects(activate(trace, [1, 0]));
+  await assert.rejects(activate(trace, [0, 0]));
+  await assert.rejects(activate(trace, [0, 4]));
+});
+
+test('传输分组还原原件顺序和向量归一化长度，拒绝重复、越界和遗漏位置', async () => {
+  const { data, read } = fixture();
+  data.ordinals = [2, 0, 1];
+  data.vectors.norms = [2, 3, 4];
+  const activate = compiledReader(data, view);
+  const one = await activate(read, [0]);
+  assert.deepEqual(one.chunks.map(chunk => chunk.entryId), ['TK-1234', 'KB-A']);
+  assert.deepEqual(one.vectorScan?.norms, [2, 4]);
+  const all = await activate(read);
+  assert.deepEqual(all.chunks.map(chunk => chunk.entryId), ['TK-1234', undefined, 'KB-A']);
+  assert.deepEqual(all.vectorScan?.norms, [2, 3, 4]);
+  for (const ordinals of [[0, 0, 2], [1, 2, 3], [1, 2], [-1, 1, 2]]) {
+    assert.throws(() => compiledReader({ ...data, ordinals }, view), /order/);
+  }
+});
+
+test('从同一快照生成实际压缩分片，复核摘要、机型、分册、精确编号及原始顺序', async t => {
+  const dir = mkdtempSync(join(tmpdir(), 'knowledge-compiled-test-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const { data } = fixture();
+  const other = Array.from({ length: 1200 }, (_, i) => ({ ...fact, entryId: 'KB-OTHER-' + i, models: ['Z1100'] }));
+  const chunks = [other[0], { ...fact, editionEvidence: [alternate] }, ...other.slice(1), hint, learning];
+  const { fileCount, manualSourceIds, retrievalOrganization, causal } = data;
+  const archive = { ...revision, chunks, archivedEntries: other.length + 1, fileCount, manualSourceIds, retrievalOrganization, causal };
+  const root = exportCompiledRetrieval(archive, [], dir);
+  const read = async (sha: string) => {
+    const bytes = readFileSync(join(dir, 'knowledge-retrieval-' + sha + '.bin'));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), sha);
+    return JSON.parse(gunzipSync(bytes).toString());
+  };
+  const published = await read(root) as CompiledRetrieval;
+  const load = compiledReader(published, { ...view, archivedEntries: other.length + 1, chunks: chunks.length });
+  const selection = relevantParts(published, { models: ['b'] }, new Set());
+  assert.ok(selection.length < published.parts.length);
+  const limited = await load(read, selection);
+  const evidence = limited.prepared![limited.chunks.findIndex(row => row.entryId === fact.entryId)];
+  assert.deepEqual(roundTrip(evidence), roundTrip([prepareChunk(fact), prepareChunk(alternate)]));
+  assert.ok(limited.chunks.some(row => row.entryId === learning.entryId));
+  assert.ok(limited.chunks.some(row => row.source === hint.source));
+  const exact = relevantParts(published, { models: ['b'] }, new Set(['KB-OTHER-1199']));
+  assert.ok((await load(read, exact)).chunks.some(row => row.entryId === 'KB-OTHER-1199'));
+  const all = await load(read);
+  assert.deepEqual(all.chunks.map(row => row.entryId), chunks.map(row => row.entryId));
+});

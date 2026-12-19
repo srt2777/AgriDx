@@ -11,24 +11,13 @@
 import crypto from 'node:crypto';
 import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
-import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
-import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
+import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedFaultCodeRange, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
 import { componentsForEvidence } from './common';
-
-interface IndexedChunk {
-  chunk: KnowledgeChunk;
-  heading: string;
-  haystack: string;
-  tableSymptom?: string;
-  requiredSubjects?: string[][];
-  figureSubjects?: string[][][];
-  tableBoxes?: string[];
-  applicabilityKey: string;
-}
 
 const MAX_CHUNKS_IN_PROMPT = 6;
 export const DEFAULT_PROMPT_CONTEXT_MAX_CHARS = 8000;
@@ -48,7 +37,7 @@ let positionsByModel = new Map<string, number[]>();
 let seriesPendingPositions: number[] = [];
 let learningPositions: number[] = [];
 let generation = 0;
-let preparedSnapshot: KnowledgeSnapshot | undefined;
+let preparedSnapshot: RetrievalData | undefined;
 let manualScopesByModel = new Map<string, KnowledgeChunk[]>();
 let manualSeriesScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
@@ -135,7 +124,7 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
   return { coverage, riskLevel: highRisk ? 'high' : coverage.symptom ? 'low' : 'unknown' };
 }
 
-function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
+export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const subject = /^- 检索对象：([^\r\n]+)$/m.exec(chunk.text)?.[1];
   const figures = [...chunk.text.matchAll(/^- 图表(?:查值|边界)：([^｜\r\n]+)｜/gm)]
@@ -174,20 +163,26 @@ function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
 }
 
 /** Prepare scoring metadata once for each successfully published immutable snapshot. */
-function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
+function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   if (preparedSnapshot === snapshot) return;
   const editions = new Map<number, IndexedChunk[]>();
-  const nextIndex = snapshot.chunks.map((chunk, position) => {
+  const nextIndex = snapshot?.chunks.map((chunk, position) => {
+    const prepared = snapshot.prepared?.[position];
+    if (prepared) {
+      if (!Array.isArray(prepared)) return prepared;
+      editions.set(position, prepared);
+      return prepared[0];
+    }
     if (!chunk.editionEvidence) return prepareChunk(chunk);
     const views = evidenceEditions(chunk).map(prepareChunk);
     editions.set(position, views);
     return views[0];
-  });
+  }) ?? [];
   editionsByPosition = editions;
   index = nextIndex;
   chunks = nextIndex.map(item => item.chunk);
   preparedSnapshot = snapshot;
-  const manualIds = new Set(snapshot.manualSourceIds);
+  const manualIds = new Set(snapshot?.manualSourceIds);
   const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
   singleRowViews = allViews.map(item => item.chunk).filter(chunk => chunk.singleFaultRow && referenceVerification(chunk.status) === 'verified');
   const manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
@@ -288,6 +283,14 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   manualAvailabilityCache.clear();
 }
 
+/** Browsers without module workers share the page with a compiled reader.
+ * Drop its derived maps on exit, without touching a server snapshot. */
+export function releaseCompiledIndex() {
+  if (!preparedSnapshot?.prepared) return;
+  prepareSnapshot(undefined);
+  vectorIndex = undefined;
+}
+
 function availabilityKey(query: string, context: RetrievalContext): string | undefined {
   return typeof crypto.createHash === 'function'
     ? crypto.createHash('sha256').update(JSON.stringify([query, context])).digest('hex') : undefined;
@@ -308,7 +311,7 @@ function rememberManualAvailability(query: string, context: RetrievalContext, sc
 
 /** Source availability is independent of topic ranking; never infer "no manual" from zero hits. */
 export function hasApplicableManual(query: string, context: RetrievalContext = {}): boolean | undefined {
-  const snapshot = peekKnowledgeSnapshot();
+  const snapshot = peekRetrievalData();
   if (!snapshot) return undefined;
   prepareSnapshot(snapshot);
   const key = availabilityKey(query, context);
@@ -515,7 +518,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
 
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
 export function loadKnowledgeBase(): { fileCount: number; chunkCount: number } {
-  const snapshot = loadKnowledgeSnapshot();
+  const snapshot = loadRetrievalData();
   prepareSnapshot(snapshot);
   return { fileCount: snapshot.fileCount, chunkCount: snapshot.chunks.length };
 }
@@ -547,7 +550,7 @@ function applyVectorRecall(args: {
   // 服务层传给检索的 query 自带“东方红 LF1504 拖拉机”前缀，只剩通用词时
   // （如“量子纠缠”），短篇只要含“拖拉机”就能过阈值，造成无中生有的召回。
   // 多取一些候选再按上限截断：前排被关键词命中占满时，后排的仅向量命中仍有机会。
-  const ranked = rankVectorCandidates(getVectorIndex(), vectorQuery, eligiblePositions, 40);
+  const ranked = rankVectorCandidates(preparedSnapshot?.vectorScan ?? getVectorIndex(), vectorQuery, eligiblePositions, 40);
   let archiveAdded = 0;
   let learningAdded = 0;
   for (const candidate of ranked) {
@@ -741,7 +744,7 @@ function headingSharesTopic(indexed: IndexedChunk, queryTokens: Map<string, numb
  */
 export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: RetrievalContext = {}, options: RetrieveOptions = {}): KnowledgeChunk[] {
   retrievalRequests++;
-  const snapshot = peekKnowledgeSnapshot();
+  const snapshot = peekRetrievalData();
   if (!snapshot) return [];
   prepareSnapshot(snapshot);
   if (chunks.length === 0) return [];
@@ -797,10 +800,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
-  const lookupText = query.replace(/\[[^\]]*\]\([^)]+\)|https?:\/\/\S+/gi, ' ');
-  const idPattern = /(?<![a-z0-9_-])(?:TK-\d{4}|(?:KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+)(?![a-z0-9_-])/gi;
-  const lookup = /查阅|查找|查看|查询|摘录|解释|解读|学习/.test(lookupText) || !lookupText.replace(idPattern, '').replace(/[\s\p{P}]/gu, '');
-  const requestedIds = new Set(lookup ? lookupText.match(idPattern)?.map(id => id.toUpperCase()) ?? [] : []);
+  const requestedIds = requestedEntryIds(query);
   const commonRailService = !requestedIds.size && COMMON_RAIL.test(symptomText)
     && /拆|松开|拧松|断开|卸压|放气|排气|disconnect|loosen|disassembl|remov|bleed|depressuri/i.test(symptomText);
   const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope, symptomText);
@@ -1056,7 +1056,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
 
 /** 当前知识条目数（供 /api/health 或前端展示） */
 export function stats() {
-  const snapshot = peekKnowledgeSnapshot();
+  const snapshot = peekRetrievalData();
   const archivedEntries = snapshot?.archivedEntries ?? 0;
   const learningEntries = snapshot?.learningEntries ?? 0;
   return { chunks: snapshot?.chunks.length ?? 0, archivedEntries, learningEntries, totalEntries: archivedEntries + learningEntries };

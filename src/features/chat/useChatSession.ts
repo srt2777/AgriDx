@@ -53,6 +53,9 @@ export function useChatSession({ handoff, translate: t, focusInput, minLoadingMs
   useEffect(() => () => {
     requestRef.current?.abort();
     requestRef.current = null;
+    if (typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__) {
+      window.dispatchEvent(new Event('agridx:release-diagnosis'));
+    }
   }, []);
   useEffect(() => saveHistory(messages), [messages]);
   useEffect(() => {
