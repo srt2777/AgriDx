@@ -248,6 +248,26 @@ export function validCatalogCondition(key: typeof CATALOG_FILTER_KEYS[number], v
   return true;
 }
 
+/** Parse the same finite set of filters in Express and the static preview.
+ * Cache-busting and other unrelated parameters must not trigger a full snapshot. */
+export function readCatalogFilters(params: URLSearchParams): CatalogFilters {
+  const filters: CatalogFilters = {};
+  for (const key of CATALOG_FILTER_KEYS) {
+    const values = params.getAll(key);
+    if (!values.length) continue;
+    const value = values[0].trim();
+    if (values.length > 1 || !value || values[0].length > 100) {
+      throw new RangeError('目录筛选须为非空文本（各上限100字符）');
+    }
+    if (!validCatalogCondition(key, value)) throw new RangeError('配置或排放筛选值无效');
+    Object.assign(filters, { [key]: value });
+  }
+  if ((filters.model && !filters.brand) || (filters.component && !filters.model) || (filters.part && !filters.component)) {
+    throw new RangeError('请依次选择品牌、完整型号、组件和零部件');
+  }
+  return filters;
+}
+
 /** 3.5.10起来源品牌统一为主品牌，子品牌/产品线另存；旧标签筛选仍映射到主品牌。 */
 export const LEGACY_BRAND_LABELS: Readonly<Record<string, string>> = {
   雷沃欧豹: '雷沃',

@@ -9,8 +9,9 @@ import { previewAiProvider, readPreviewAiStatus } from './ai-gateway';
 import { recordQuestion } from './telemetry';
 import { PreviewMemoryStore, previewMemoryRoute } from './memory';
 import { MemoryError, summarizeReports } from '../../shared/memory-validation';
-import { loadKnowledgeBase, stats } from '../../server/knowledge/retriever';
-import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../../server/knowledge/catalog';
+import { stats } from '../../server/knowledge/retriever';
+import { loadKnowledgeSnapshot } from '../../server/knowledge/snapshot';
+import { getKnowledgeCatalog } from '../../server/knowledge/catalog';
 import { getCausalEdges } from '../../server/knowledge/causal';
 import { readCatalogRelations } from '../../server/knowledge/relations';
 import { knowledgePointsJson } from '../../server/knowledge/points';
@@ -18,7 +19,8 @@ import { renderDiagnosticReply } from '../../server/diagnosis/reply';
 import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } from '../../server/diagnosis/request';
 import type { ChatResponse } from '../../shared/chat';
 import type { SessionDetail, PriorDeviceReport } from '../../shared/memory';
-import { CATALOG_FILTER_KEYS, validCatalogCondition, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
+import { readCatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
+import { offlineViewIsCurrent, previewManifest, readPreviewPoints, publishedCatalog } from '../features/knowledge/view-assets';
 import { prepareKnowledgeSnapshot } from './filesystem.mjs';
 
 let initialization: Promise<void> | undefined;
@@ -38,9 +40,11 @@ async function diagnose(request: DiagnosticRequest, memory?: { session: SessionD
 }
 
 function initialize() {
-  initialization ??= prepareKnowledgeSnapshot().then(() => {
-    loadKnowledgeBase();
-    loadKnowledgeCatalog();
+  initialization ??= prepareKnowledgeSnapshot().then(release => {
+    // Retrieval prepares its search indexes on the first actual query.
+    // A filtered catalog does not need to allocate the ranking index.
+    loadKnowledgeSnapshot();
+    release?.();
   }).catch(error => {
     initialization = undefined;
     throw error;
@@ -48,6 +52,7 @@ function initialize() {
   return initialization;
 }
 const json = (payload: unknown, status = 200) => Response.json(payload, { status });
+const refreshRequired = () => json({ error: '知识库已有新版本，请刷新页面后重新提问。', code: 'knowledge_version_changed' }, 409);
 
 // Every selection shares the immutable brand tree of its snapshot. Keep its UTF-8
 // bytes once, keyed by that tree so a reloaded snapshot always gets fresh data.
@@ -65,26 +70,53 @@ function catalogResponse(catalog: KnowledgeCatalog): Response {
 /** Reuse the actual catalog and local RAG without sending preview traffic to production. */
 async function dispatchPreviewFetch(input: string, options: RequestInit = {}): Promise<Response> {
   options.signal?.throwIfAborted();
-  await initialize();
-  options.signal?.throwIfAborted();
   const url = new URL(input, 'https://dev-preview.invalid');
   const method = options.method?.toUpperCase() ?? 'GET';
+  const view = previewManifest();
+  const read = method === 'GET';
+  const signal = options.signal ?? AbortSignal.timeout(45_000);
   try {
+    // The development site stores private memory locally. Neither a session list
+    // nor the connection badge should initialize the full offline diagnosis engine.
+    if (read && view && url.pathname === '/api/knowledge/graph-version') {
+      const { kbVersion, snapshotSha256, archivedEntries, learningEntries } = view;
+      return json({ kbVersion, snapshotSha256, archivedEntries, learningEntries });
+    }
+    if (read && view && url.pathname === '/api/knowledge/graph-points') return json(await readPreviewPoints(view, signal));
+    if (read && url.pathname === '/api/knowledge/catalog') {
+      let filters;
+      try { filters = readCatalogFilters(url.searchParams); }
+      catch (error) {
+        if (!(error instanceof RangeError)) throw error;
+        return json({ error: error.message, code: 'bad_request' }, 400);
+      }
+      const compact = await publishedCatalog(filters, signal, view);
+      if (compact) return catalogResponse(compact);
+      await initialize();
+      signal.throwIfAborted();
+      return catalogResponse(getKnowledgeCatalog(filters));
+    }
     let response: Response;
     if (url.pathname === '/api/health' && method === 'GET') {
+      if (!view) await initialize();
       const aiStatus = await readPreviewAiStatus(options.signal ?? undefined);
       response = json({
         ok: true,
         ...(typeof __AGRIDX_PREVIEW_RELEASE__ === 'undefined' ? {} : __AGRIDX_PREVIEW_RELEASE__),
         environment: 'development-preview', timestamp: new Date().toISOString(),
-        knowledge: stats(), llm: { configured: aiStatus.enabled, primary: aiStatus.provider },
+        knowledge: view ? { chunks: view.chunks, archivedEntries: view.archivedEntries, learningEntries: view.learningEntries,
+          totalEntries: view.archivedEntries + view.learningEntries } : stats(), llm: { configured: aiStatus.enabled, primary: aiStatus.provider },
         coordination: { defaultMode: aiStatus.enabled ? 'auto' : 'knowledge_only', allowExternalAi: aiStatus.enabled, configValid: true },
       });
     } else if (url.pathname === '/api/knowledge/graph-points' && method === 'GET') {
+      await initialize();
       response = new Response(knowledgePointsJson(), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
     } else if (url.pathname === '/api/knowledge/relations' && method === 'GET') {
       try {
-        const chunks = relationJsonChunks(readCatalogRelations(getKnowledgeCatalog(), url.searchParams));
+        const compact = await publishedCatalog('', signal, view);
+        if (!compact) await initialize();
+        signal.throwIfAborted();
+        const chunks = relationJsonChunks(readCatalogRelations(compact ?? getKnowledgeCatalog(), url.searchParams));
         const encoder = new TextEncoder();
         const body = new ReadableStream<Uint8Array>({
           pull(controller) {
@@ -98,23 +130,11 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       }
       catch (error) { if (error instanceof RangeError) return json({ error: error.message, code: 'bad_request' }, 400); throw error; }
     } else if (url.pathname === '/api/knowledge/causal-edges' && method === 'GET') {
+      if (!offlineViewIsCurrent()) return refreshRequired();
+      await initialize();
+      signal.throwIfAborted();
+      if (!offlineViewIsCurrent()) return refreshRequired();
       response = json(getCausalEdges());
-    } else if (url.pathname === '/api/knowledge/catalog' && method === 'GET') {
-      const filters: CatalogFilters = {};
-      for (const key of CATALOG_FILTER_KEYS) {
-        const values = url.searchParams.getAll(key);
-        if (values.length > 1 || (values.length && (!values[0].trim() || values[0].length > 100))) {
-          return json({ error: '目录筛选须为非空文本（各上限100字符）', code: 'bad_request' }, 400);
-        }
-        if (values.length) {
-          if (!validCatalogCondition(key, values[0].trim())) return json({ error: '配置或排放筛选值无效', code: 'bad_request' }, 400);
-          Object.assign(filters, { [key]: values[0].trim() });
-        }
-      }
-      if ((filters.model && !filters.brand) || (filters.component && !filters.model) || (filters.part && !filters.component)) {
-        return json({ error: '请依次选择品牌、完整型号、组件和零部件', code: 'bad_request' }, 400);
-      }
-      response = catalogResponse(getKnowledgeCatalog(filters));
     } else if (url.pathname.startsWith('/api/memory')) {
       const body = options.body ? JSON.parse(String(options.body)) : {};
       response = json(previewMemoryRoute(new PreviewMemoryStore(), url.pathname, method, body));
@@ -123,6 +143,10 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       try { body = JSON.parse(String(options.body ?? '')); }
       catch { return json({ error: '请求体必须为有效的 JSON 对象', code: 'bad_request' }, 400); }
       const request = parseDiagnosticRequest(body);
+      if (!offlineViewIsCurrent()) return refreshRequired();
+      await initialize();
+      options.signal?.throwIfAborted();
+      if (!offlineViewIsCurrent()) return refreshRequired();
       const started = performance.now();
       const question = { question: request.history.at(-1)!.content, machineType: request.machineType, brand: request.brand, model: request.model };
       try {
@@ -142,6 +166,7 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       const priorReports = session ? store!.priorReports(session.deviceId, session.id, user.content) : [];
       const payload = await diagnose(request, session ? { session: { ...session, summary: summarizeReports(request.history) }, priorReports } : undefined, options.signal ?? undefined);
       options.signal?.throwIfAborted();
+      if (!offlineViewIsCurrent()) return refreshRequired();
       if (session) {
         const { model, provider, localSummary, coordinationMessage, answerMode, fallbackReason, knowledgeChunks,
           diagnosticReply, knowledgeSources, coordination, diagnosisTrace, roleFlow } = payload;

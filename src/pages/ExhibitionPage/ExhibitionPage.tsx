@@ -134,7 +134,6 @@ export default function ExhibitionPage() {
     media.addEventListener('change', apply);
     return () => media.removeEventListener('change', apply);
   }, []);
-  const { catalog, loading, failed, retry } = useKnowledgeCatalog();
   const [mode, setMode] = useState<WorldMode>('overview');
   const [selected, setSelected] = useState<ZoneId | null>(null);
   const [focus, setFocus] = useState<ZoneId | null>(null);
@@ -143,6 +142,7 @@ export default function ExhibitionPage() {
   const [reset, setReset] = useState(0);
   const [position, setPosition] = useState(initialDriveState);
   const [catalogOpen, setCatalogOpen] = useState(false);
+  const { catalog, loading, failed, retry } = useKnowledgeCatalog('', catalogOpen);
   const [tractorOpen, setTractorOpen] = useState(false);
   const [equipmentId, setEquipmentId] = useState<string | null>(null);
   const [equipmentMoving, setEquipmentMoving] = useState(false);
@@ -354,7 +354,7 @@ export default function ExhibitionPage() {
   const detail = selected ? ZONE_DETAILS[selected] : null;
   const ActiveIcon = selected ? ZONE_ICONS[selected] : Compass;
   const totals = !failed ? catalog?.totals : undefined;
-  const models = (catalog?.brands ?? []).flatMap((brand) =>
+  const models = (catalogOpen ? catalog?.brands ?? [] : []).flatMap((brand) =>
     brand.models.map((model) => ({ ...model, brandId: brand.id, brandName: brand.name })),
   );
   const filtered = models.filter((model) =>

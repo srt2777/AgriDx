@@ -3,7 +3,7 @@ import { useUiCopy } from '@/ui/useUiCopy';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, Layers, Loader2, Search, TriangleAlert } from 'lucide-react';
 import KnowledgeGraph from './KnowledgeGraph';
-import EvidenceEntry from './EvidenceEntry';
+import MachineEvidenceList from './MachineEvidenceList';
 import CommonFrameworkBrowser from './CommonFrameworkBrowser';
 import KnowledgeLibraryBrowser from './KnowledgeLibraryBrowser';
 import ManualCollectionProgress from './ManualCollectionProgress';
@@ -201,7 +201,7 @@ export default function KnowledgePage() {
         {selected?.gaps.length ? <aside className="catalog-gaps"><TriangleAlert size={18} /><div><strong>{t('当前层级的资料缺口', 'Evidence gaps at this level')}</strong><ul>{selected.gaps.map(gap => <li key={gap}>{gap}</li>)}</ul></div></aside> : null}
 
         <section className="catalog-evidence" aria-labelledby="catalog-evidence-heading"><div className="catalog-evidence-heading"><h2 id="catalog-evidence-heading">{selected?.entries.length && selected.entries.every(entry => INFORMATION_TYPES.has(entry.entryType)) ? t('资料状态与适用范围', 'Document status & applicability') : t('故障、维护与安全资料', 'Fault, maintenance & safety evidence')}</h2><span>{t('按原始资料呈现 · 保留适用边界', 'From archived documents · scope preserved')}</span></div>
-          {selected?.entries.length ? selected.entries.map(entry => <EvidenceEntry key={JSON.stringify([entry.entryId, entry.sourceId])} entry={entry} diagnosisState={machineState(entry)} />) : <div className="catalog-empty"><BookOpen size={25} /><p>{t('这一层级暂无已归档资料，请换一个组件或零部件查看。', 'No archived evidence at this level. Try another component or part.')}</p></div>}
+          {selected?.entries.length ? <MachineEvidenceList key={query.toString()} entries={selected.entries} diagnosisStateFor={machineState} /> : <div className="catalog-empty"><BookOpen size={25} /><p>{t('这一层级暂无已归档资料，请换一个组件或零部件查看。', 'No archived evidence at this level. Try another component or part.')}</p></div>}
         </section>
       </>}
 

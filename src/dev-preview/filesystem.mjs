@@ -24,6 +24,11 @@ export function createReadOnlyFileSystem(snapshot) {
   }
   const missing = (file) => Object.assign(new Error(`Knowledge snapshot has no file: ${file}`), { code: 'ENOENT' });
   return {
+    releaseSources() {
+      for (const file of files.keys()) {
+        if (/\.(?:md|jsonl)$|\/hierarchy\.json$/u.test(file)) files.delete(file);
+      }
+    },
     readFileSync(file) {
       const value = files.get(resolve(file));
       if (value === undefined) throw missing(file);

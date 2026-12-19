@@ -1,4 +1,7 @@
-import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { useLocation } from 'react-router-dom';
+import { useUiVersion } from '../../hooks/useUiVersion';
+import { knowledgeGeneration, subscribeKnowledgeGeneration } from '../knowledge/view-assets';
 import type { KnowledgeCatalog } from '../../../shared/knowledge-catalog';
 import { requestKnowledgeCatalog, clearCachedKnowledgeCatalog } from '../knowledge/catalog-api';
 import { WORKBENCH_KEY, downloadFile, type Activity, type Dataset, type WorkbenchData } from './data';
@@ -15,6 +18,10 @@ import {
   type WorkbenchOperation,
 } from './store';
 function useWorkbenchState() {
+  const { pathname } = useLocation();
+  const uiVersion = useUiVersion();
+  const needsCatalog = (uiVersion === 'old' && pathname === '/') || pathname.startsWith('/workspace/');
+  const generation = useSyncExternalStore(subscribeKnowledgeGeneration, knowledgeGeneration, knowledgeGeneration);
   const [catalog, setCatalog] = useState<KnowledgeCatalog | null>(null);
   const [catalogStatus, setCatalogStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const [revision, setRevision] = useState(0);
@@ -30,12 +37,17 @@ function useWorkbenchState() {
   const [migrationCorruptRaw, setMigrationCorruptRaw] = useState<string | null>(null);
   const [legacyWriteDetected, setLegacyWriteDetected] = useState(false);
   useEffect(() => {
+    if (!needsCatalog) {
+      setCatalog(null);
+      setCatalogStatus('loading');
+      return;
+    }
     const controller = new AbortController(); let disposed = false;
     const timer = setTimeout(() => controller.abort(), 20000); setCatalogStatus('loading');
     requestKnowledgeCatalog('', controller.signal).then(result => { if (!disposed) { setCatalog(result); setCatalogStatus('ready'); } })
       .catch(() => { if (!disposed) setCatalogStatus('error'); }).finally(() => clearTimeout(timer));
     return () => { disposed = true; controller.abort(); clearTimeout(timer); };
-  }, [revision]);
+  }, [revision, needsCatalog, generation]);
   const reload = useCallback(async () => {
     const db = dbRef.current;
     if (!db || busyRef.current) return;
