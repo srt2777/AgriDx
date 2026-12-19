@@ -1578,3 +1578,52 @@ test('7R J5 keeps Quik-Tatch, wheel weights, flanged axles and implement codes s
     assert.doesNotMatch(reply.sourceNote ?? '', /J5-P402-/, q);
   }
 });
+
+test('7R J5 mass tables preserve mounting, tyre suffix, axle, transmission and model column', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, text: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: header + text }],
+  }))).diagnosticReply;
+  const small = '实车配备 1150 MFWD 前桥，CommandQuad，后胎 320/90R50 单胎，未加配重原表的';
+  const tls = '实车配备 TLS 前桥，IVT，前胎 420/85R38，后胎 IF710/75R42 双胎，未加配重原表的';
+  for (const [model, prefix, label, id, value] of [
+    ['7210R', small, '前桥质量', '365-001', '3428 千克'],
+    ['7210R', small.replace('单胎', '双胎'), '前桥质量', '365-001', '3428 千克'],
+    ['7210R', small, '后桥重量', '365-002', '5669 千克'],
+    ['7210R', small, '总重', '365-003', '9097 千克'],
+    ['7210R', small.replace('单胎', '双胎'), '后桥重量', '365-019', '6449 千克'],
+    ['7210R', small, '每马力质量', '365-005', '96 lb/hp'],
+    ['7230R', small.replace('1150', '1300'), '每马力质量', '365-006', '88 lb/hp'],
+    ['7250R', '1300 MFWD，e23，后胎 650/65R42 单胎，未加配重原表的', '整机总质量', '378-022', '10181 千克'],
+    ['7250R', 'TLS，e23，后胎 650/65R42 单胎，未加配重原表的', '整机总质量', '378-026', '10332 千克'],
+    ['7310R', tls, '整机总质量', '395-093', '10998 千克'],
+  ]) {
+    const reply = await ask(model, prefix + label + '是多少？');
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-J5-P' + id), model + prefix + label);
+    assert.ok(reply.understanding?.includes(value), prefix + label);
+    assert.ok(reply.understanding?.includes('称重'));
+    if (id === '365-006') assert.match(reply.understanding ?? '', /7230R.*75 千克/);
+    if (id === '378-026') assert.match(reply.understanding ?? '', /前制动.*94 千克/);
+    if (id === '395-093') assert.doesNotMatch(reply.understanding ?? '', /94 千克/);
+  }
+  const question = small + '总重是多少？';
+  const restricted = tls + '整机总质量是多少？';
+  for (const [model, q] of [
+    ['7210R', question.replace('1150', '1300')], ['7230R', question], ['7210R', question.replace('1150', '')],
+    ['7210R', question.replace('实车配备', '未配备')], ['7210R', question.replace('单胎', '单胎或双胎')],
+    ['7210R', question.replace('单胎', '')], ['7210R', question.replace('CommandQuad', 'CommandQuad 和 e23')],
+    ['7210R', question.replace('320/90R50', '320/90R500')], ['7210R', question.replace('未加配重', '已加配重')],
+    ['7310R', restricted.replace('双胎', '单胎')], ['7310R', restricted.replace('IF710', 'VF710')],
+    ['7310R', restricted.replace('420/85R38', '420/85R34')], ['7310R', restricted.replace('TLS', 'TLS 和 1300 MFWD')],
+    ['7250R', 'TLS，IVT，后胎 320/90R50 双胎，未加配重原表的整机总质量是多少？'],
+    ['7270R', '1300 MFWD，IVT，后胎 800/70R38 双胎，未加配重原表的前后桥质量分配是多少？'],
+    ['7310R', 'TLS，e23，后胎 650/85R38 双胎，未加配重原表的每马力质量是多少？'],
+  ]) {
+    const reply = await ask(model, q);
+    assert.doesNotMatch(reply.sourceNote ?? '', /KB-JD-7R-J5-P(?:36[5-9]|37\d|38\d|39[0-5])-/u, q);
+    assert.doesNotMatch(reply.understanding ?? '', /\d+\s*(?:千克|%|lb\/hp)/u, q);
+  }
+});
