@@ -1627,3 +1627,40 @@ test('7R J5 mass tables preserve mounting, tyre suffix, axle, transmission and m
     assert.doesNotMatch(reply.understanding ?? '', /\d+\s*(?:千克|%|lb\/hp)/u, q);
   }
 });
+
+test('7R J5 tyre tables require the measured axle load and exact tyre, index, speed and mounting', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, text: string) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: header + text }],
+  }))).diagnosticReply;
+  const front = '前轮 42 组 380/85R34 单胎，载荷指数 145，速度级别 A8，实测轴荷 1814 kg，原表基准胎压是多少？';
+  const rear = '后轮 49 组 480/95R50 双胎，载荷指数 164，速度级别 A8，实测轴荷 7938 kg，原表基准胎压是多少？';
+  for (const [model, question, id, kpa] of [
+    ['7250R', front, '409-003', '55'],
+    ['7250R', front.replace('1814 kg', '2268 公斤'), '409-003', '55'],
+    ['7210R', '前轮 44 组 600/65R34 单胎，载荷指数 157，速度级别 D，实测轴荷 6350 kg，原表基准胎压是多少？', '414-058', '131'],
+    ['7290R', rear, '469-007', '65'],
+    ['7290R', rear.replace('A8', 'B').replace('7938', '8165'), '469-007', '65'],
+  ]) {
+    const reply = await ask(model, question);
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-J5-P' + id), question);
+    assert.ok(reply.understanding?.includes(kpa + ' kPa'), question);
+    assert.match(reply.understanding ?? '', /整桥轴荷/);
+  }
+  for (const question of [
+    front.replace('380/85R34', '420/90R30').replace('1814', '2041'), // conflicting units
+    front.replace('380/85R34', '420/90R30').replace('145', '147').replace('1814', '6577'), // dash
+    front.replace('1814', '1900'), front.replace('单胎', ''), front.replace('单胎', '单胎或双胎'),
+    front.replace('载荷指数 145', ''), front.replace('速度级别 A8', ''), front.replace('前轮', '前后轮'),
+    front.replace('实测轴荷', '每个轮胎载荷'), front.replace('实测轴荷', '估计轴荷'),
+    front.replace('原表基准', '装载机作业修正'), front.replace('380/85R34', '380/85R340'),
+    rear.replace('实测轴荷', '整车总重'), rear.replace('双胎', '三联胎'), rear.replace('后轮', '前轮'),
+  ]) {
+    const reply = await ask('7250R', question);
+    assert.doesNotMatch(reply.sourceNote ?? '', /KB-JD-7R-J5-P(?:409|41[0-5]|45[7-9]|46\d|470)-/u, question);
+    assert.doesNotMatch(reply.understanding ?? '', /原表基准胎压为\s*\d/u, question);
+  }
+});

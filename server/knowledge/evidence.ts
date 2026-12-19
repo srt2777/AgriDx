@@ -171,8 +171,42 @@ export function weightChartSubjects(text: string): Set<string> {
   return answer;
 }
 
+/** Pressure tables use a *whole axle* reading and an exact specification.
+ * A speed rating shared by several columns never determines the load index.
+ * Keep these base values out of working-pressure and correction questions. */
+export function pressureChartSubjects(text: string): Set<string> {
+  const selectors = new Set<string>();
+  if (!/胎压|轮胎(?:的)?(?:充气)?压力|充气压力/.test(text)) return selectors;
+  const q = text.normalize('NFKC').toLowerCase();
+  if (/不确定|不清楚|未确认|不知|可能|不是|并非|不装|非单|非双|没有|无论|大约|左右|估计|大概|以上|以下|多于|少于|低于|高于|超过|不足|[或至~]|还是|约\s*\d|[<>≤≥]|每(?:个|条)?(?:轮|胎)|单(?:个|条)(?:轮|胎)|整车|整机质量|总重|空载|未加配重|最大|额定|装载|铲斗|坡|犁|沟|牵引|牵挂|拖挂|悬挂|加压|减压|调压|充到|打到|能打|该打|实际胎压|修正|热胎|故障|漏气|爆胎|前后(?:轮|胎|桥|轴)|单双胎|三联胎|三胎|单轮载荷|每个轮胎|轮载|载重上限|不含|未装|不带|选装|\d\s*(?:k?pa|bar|psi|千帕|兆帕|磅|lb|吨|%)/.test(q)) return selectors;
+  const front = /前(?:车)?(?:轮|胎|桥|轴)/.test(q);
+  const rear = /后(?:车)?(?:轮|胎|桥|轴)/.test(q);
+  if (front === rear) return selectors;
+  const tyres = [...q.matchAll(/(?<![a-z0-9.])((?:if\s*)?\d{3}\s*\/\s*\d{2,3}\s*r\s*\d{2})(?![a-z0-9.])/g)];
+  const modes = [...q.matchAll(/([单双])(?:轮)?胎/g)];
+  const grades = [...q.matchAll(/(?:载荷指数|载重指数|负载指数|负荷指数|(?<![a-z])li)\s*(?:为|是|[=:])?\s*(\d{3})(?![\da-z.]|\s*[-、/]\s*\d)/g)];
+  const ratings = [...q.matchAll(/(?:速度(?:级别|等级|符号|代号|级)|speed\s*rating)\s*(?:为|是|[=:])?\s*(a8|b|d)(?![a-z0-9/]|\s*[-、/]\s*[a-z])/g)];
+  const weights = [...q.matchAll(/(?:轴荷|轴载荷?|桥荷|(?:前|后|车)(?:车)?桥(?:的)?(?:载荷|负荷|重量|质量))\s*(?:是|为|[=:])?\s*(\d{4,5})\s*(?:kg(?![a-z])|千克|公斤)/g)];
+  if ([tyres, modes, grades, ratings, weights].some(matches => matches.length !== 1) ||
+      (q.match(/\d+\s*\/\s*\d+/g) ?? []).length !== 1 || (q.match(/\d\s*(?:kg|千克|公斤)/g) ?? []).length !== 1 ||
+      /(?:\d|kg|千克|公斤)\s*(?:[-、]|到|与|和|及)\s*\d|\b(?:vf|hd)\b|\bif\b(?!\s*\d{3}\/)/.test(q)) return selectors;
+  const groups = [...q.matchAll(/(?:第\s*)?(\d+)\s*组|(?:组别|group)\s*(\d+)/g)];
+  if (groups.length > 1) return selectors;
+  const group = groups[0]?.[1] ?? groups[0]?.[2];
+  selectors.add('胎压规格' + (front ? '前' : '后') + tyres[0][1].replace(/\s/g, '') + modes[0][1] + '胎');
+  selectors.add('胎压等级' + grades[0][1] + ratings[0][1]);
+  selectors.add('胎压组别' + (group ?? '*'));
+  selectors.add('胎压轴荷' + weights[0][1]);
+  return selectors;
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
-export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>): boolean {
+export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>, pressures?: ReadonlySet<string>): boolean {
+  if (/^胎压(?:规格|等级|组别|轴荷)/.test(term)) {
+    const selectors = pressures ?? pressureChartSubjects(query);
+    if (term.startsWith('胎压轴荷')) return term.slice(4).split(',').some(kg => selectors.has('胎压轴荷' + kg));
+    return selectors.has(term.toLowerCase()) || term.startsWith('胎压组别') && selectors.has('胎压组别*');
+  }
   if (term.startsWith('查表后胎') || term.startsWith('查表前胎') || term.startsWith('查表变速') || term.startsWith('查表项目')) {
     const selectors = weights ?? weightChartSubjects(query);
     return selectors.has(term.toLowerCase()) || term.startsWith('查表前胎') && selectors.has('查表前胎*');
