@@ -1,24 +1,24 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
-import { requestJson } from '@/lib/api-client';
+import { requestJson, requestResponse } from '@/lib/api-client';
+import { readPointStream } from '@/features/knowledge/point-stream';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
-import { announceGraphRevision, fetchPreviewRevision, previewManifest, readPreviewPoints } from '@/features/knowledge/view-assets';
-import { checkedPoints, isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
+import { announceGraphRevision, fetchPreviewRevision, previewManifest, readPreviewPointIndex } from '@/features/knowledge/view-assets';
+import { isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
-import type { KnowledgePoints } from '@shared/knowledge-points';
+import { findPoints, type PointIndex } from '@/features/knowledge/point-index';
 import { LibraryCard } from './KnowledgeLibraryBrowser';
 import { createKnowledgePointCloud } from './knowledge-point-cloud';
 import './knowledge-graph-3d.css';
 
 const PAGE_SIZE = 10;
 const REVISION_INTERVAL = 15_000;
-const normalize = (text: string) => text.normalize('NFKC').toLowerCase();
 function usePoints() {
-  const [data, setData] = useState<KnowledgePoints>();
+  const [data, setData] = useState<PointIndex>();
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
-  const displayed = useRef<GraphRevision | undefined>(undefined);
+  const displayed = useRef<{ revision: GraphRevision; points: PointIndex } | undefined>(undefined);
   useEffect(() => {
     let pending: AbortController | undefined;
     let active = true;
@@ -32,7 +32,7 @@ function usePoints() {
       try {
         const previous = displayed.current;
         const bundled = previewManifest();
-        let next: KnowledgePoints;
+        let next: PointIndex;
         let target: GraphRevision;
         if (bundled) {
           // The initial pointer travels with the application. Later probes only read
@@ -45,19 +45,20 @@ function usePoints() {
           }
           const manifest = isNewerView(bundled, candidate) ? candidate : bundled;
           target = manifest;
-          next = await readPreviewPoints(manifest, signal);
+          next = await readPreviewPointIndex(manifest, signal, previous?.points);
         } else {
           const version = await requestJson('/api/knowledge/graph-version', { signal, cache: 'no-store' });
           if (!isGraphRevision(version)) throw new Error('Invalid knowledge revision');
-          if (previous && sameRevision(version, previous) && version.snapshotSha256 && version.kbVersion) {
+          if (previous && sameRevision(version, previous.revision) && version.snapshotSha256 && version.kbVersion) {
             if (active) setFailed(false);
             return;
           }
           target = version;
-          next = checkedPoints(await requestJson('/api/knowledge/graph-points', { signal, cache: 'no-cache' }), target);
+          const response = await requestResponse('/api/knowledge/graph-points', { signal, cache: 'no-cache' });
+          next = await readPointStream(response, target, signal, previous?.points);
         }
         if (!active || signal.aborted) return;
-        displayed.current = target;
+        displayed.current = { revision: target, points: next };
         setData(next);
         if (previous || (bundled && target !== bundled)) announceGraphRevision(target);
         setFailed(false);
@@ -83,7 +84,7 @@ function usePoints() {
   return { data, failed, retry: () => setAttempt(value => value + 1) };
 }
 
-function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: KnowledgePoints }) {
+function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: PointIndex }) {
   const { t } = useUiCopy(lang);
   const query = new URLSearchParams({ entry: id });
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
@@ -116,24 +117,11 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     requestAnimationFrame(() => detail.current?.scrollIntoView({ block: 'nearest' }));
   };
   const groups = useMemo(() => data?.groups.filter(group => filter !== 'archive' && filter !== 'learning' || group.collection === filter), [data, filter]);
-  const count = groups?.reduce((total, group) => total + group.entries.length, 0);
+  const count = groups?.reduce((total, group) => total + group.ids.length, 0);
   const [search, setSearch] = useState('');
   const [page, setPage] = useState(0);
-  const needle = normalize(search.trim());
-  const matches = useMemo(() => {
-    if (!needle || !groups) return { total: 0, rows: [] };
-    const rows: { id: string; title: string; label: string }[] = [];
-    let total = 0;
-    for (const group of groups) {
-      const groupMatches = normalize(group.label).includes(needle);
-      for (const [id, title] of group.entries) {
-        if (!groupMatches && !normalize(id).includes(needle) && !normalize(title).includes(needle)) continue;
-        if (total >= page * PAGE_SIZE && rows.length < PAGE_SIZE) rows.push({ id, title, label: group.label });
-        total++;
-      }
-    }
-    return { total, rows };
-  }, [groups, needle, page]);
+  const needle = search.trim();
+  const matches = useMemo(() => findPoints(groups, needle, page, PAGE_SIZE), [groups, needle, page]);
 
   const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   // Recheck pending application updates when the graph unmounts, even if

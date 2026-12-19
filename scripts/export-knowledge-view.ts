@@ -27,15 +27,17 @@ const snapshot = loadKnowledgeSnapshot();
 const catalog = snapshot.getCatalog();
 const { archivedEntries, learningEntries, entries } = catalog.totals;
 const revision = { kbVersion: snapshot.kbVersion, snapshotSha256: snapshot.snapshotSha256, archivedEntries, learningEntries };
-const points = checkedPoints(JSON.parse(knowledgePointsJson()), revision);
+const graphText = knowledgePointsJson();
+const points = checkedPoints(JSON.parse(graphText), revision);
 const titles = new Map<string, [string, string]>();
 for (const group of points.groups) for (const [id, title] of group.entries) titles.set(id, [title, group.collection]);
-const emit = (value: unknown) => {
-  const compressed = gzipSync(JSON.stringify(value));
+const emit = (value: unknown) => emitJson(JSON.stringify(value));
+function emitJson(text: string) {
+  const compressed = gzipSync(text);
   const sha = createHash('sha256').update(compressed).digest('hex');
   if (directory) writeFileSync(join(directory, 'knowledge-view-' + sha + '.bin'), compressed);
   return sha;
-};
+}
 const pageSize = snapshot.getCatalog({ collection: 'all' }).library!.pageSize;
 const rowsPerShard = pageSize * 25;
 const ids: string[] = [], shards: string[] = [];
@@ -107,7 +109,7 @@ if (sourceText !== readFileSync(join(root, 'sources.json'), 'utf8') ||
 if (titles.size || ids.length !== entries) throw new Error('Incomplete graph index');
 const published = { catalog, pageSize, rowsPerShard, directory: emit(ids), shards, filters: emit(filters), search, rowsPerSearchBlock };
 const manifest: KnowledgeViewManifest = { schema: 1, builtAt, ...revision, chunks: snapshot.chunks.length,
-  catalog: emit(published), points: emit(points) };
+  catalog: emit(published), points: emitJson(graphText) };
 if (!isViewManifest(manifest)) throw new Error('Cannot publish an unidentified knowledge generation');
 assertCatalogGeneration(published, manifest);
 if (directory && process.argv[4] === '--diagnosis') {

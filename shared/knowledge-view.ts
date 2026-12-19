@@ -1,7 +1,7 @@
 import type { LibraryFiltersRow } from './catalog-selection';
 import type { CommonFrameworkDefinition } from './common-knowledge';
 import type { CatalogEntry, KnowledgeCatalog, LibraryEntry } from './knowledge-catalog';
-import type { KnowledgePoints } from './knowledge-points';
+import type { KnowledgePointGroup, KnowledgePoints } from './knowledge-points';
 
 export interface GraphRevision {
   kbVersion: string | null;
@@ -78,25 +78,42 @@ export function isNewerView(current: KnowledgeViewManifest, next: KnowledgeViewM
     (!sameRevision(current, next) || current.catalog !== next.catalog || current.points !== next.points);
 }
 
-export function checkedPoints(data: unknown, expected: GraphRevision): KnowledgePoints {
-  const points = data as KnowledgePoints;
-  if (!points || !Array.isArray(points.groups) || points.kbVersion !== expected.kbVersion ||
-      points.snapshotSha256 !== expected.snapshotSha256) throw new Error('Knowledge graph generation mismatch');
+/** Accept complete groups or small runs from the same group. Both the
+ * static build and the streaming client check every public ID exactly once. */
+export function checkPointBlocks(expected: GraphRevision) {
   const ids = new Set<string>();
   let archived = 0;
-  for (const group of points.groups) {
-    if (!group || (group.collection !== 'archive' && group.collection !== 'learning') ||
-        typeof group.label !== 'string' || !Array.isArray(group.entries)) throw new Error('Invalid knowledge point group');
-    for (const row of group.entries) {
-      if (!Array.isArray(row) || row.length !== 2 || !row[0] || typeof row[0] !== 'string' ||
-          typeof row[1] !== 'string' || !row[1].trim() || ids.has(row[0])) throw new Error('Invalid or repeated knowledge point');
-      ids.add(row[0]);
-    }
-    if (group.collection === 'archive') archived += group.entries.length;
-  }
-  if (archived !== expected.archivedEntries || ids.size - archived !== expected.learningEntries) {
-    throw new Error('Knowledge point totals disagree with the catalog');
-  }
+  return {
+    add(group: KnowledgePointGroup) {
+      if (!group || (group.collection !== 'archive' && group.collection !== 'learning') ||
+          typeof group.label !== 'string' || !Array.isArray(group.entries)) throw new Error('Invalid knowledge point group');
+      for (const row of group.entries) {
+        if (!Array.isArray(row) || row.length !== 2 || !row[0] || typeof row[0] !== 'string' ||
+            typeof row[1] !== 'string' || !row[1].trim() || ids.has(row[0])) throw new Error('Invalid or repeated knowledge point');
+        ids.add(row[0]);
+      }
+      if (group.collection === 'archive') archived += group.entries.length;
+      if (archived > expected.archivedEntries || ids.size - archived > expected.learningEntries) {
+        throw new Error('Too many knowledge points');
+      }
+    },
+    finish(points: Pick<KnowledgePoints, 'kbVersion' | 'snapshotSha256'>) {
+      if (points.kbVersion !== expected.kbVersion || points.snapshotSha256 !== expected.snapshotSha256) {
+        throw new Error('Knowledge graph generation mismatch');
+      }
+      if (archived !== expected.archivedEntries || ids.size - archived !== expected.learningEntries) {
+        throw new Error('Knowledge point totals disagree with the catalog');
+      }
+    },
+  };
+}
+
+export function checkedPoints(data: unknown, expected: GraphRevision): KnowledgePoints {
+  const points = data as KnowledgePoints;
+  if (!points || !Array.isArray(points.groups)) throw new Error('Invalid knowledge graph');
+  const check = checkPointBlocks(expected);
+  for (const group of points.groups) check.add(group);
+  check.finish(points);
   return points;
 }
 

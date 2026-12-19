@@ -1,4 +1,4 @@
-import type { KnowledgePointGroup, KnowledgePoints } from '../../shared/knowledge-points';
+import { encodeKnowledgePoints, type KnowledgePointGroup, type KnowledgePoints } from '../../shared/knowledge-points';
 import { loadKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 
 const encodedPoints = new WeakMap<KnowledgeSnapshot, string>();
@@ -32,7 +32,7 @@ export function knowledgePointsJson(): string {
     snapshotSha256: snapshot.snapshotSha256,
     groups: [...groups.values()],
   };
-  const json = JSON.stringify(payload);
+  const json = encodeKnowledgePoints(payload);
   encodedPoints.set(snapshot, json);
   return json;
 }

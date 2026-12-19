@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { findPoints, indexPoints, pointIdAt, pointIndexOf } from '../src/features/knowledge/point-index';
+import type { KnowledgePoints } from '../shared/knowledge-points';
+
+const points: KnowledgePoints = {
+  kbVersion: '2026.12.1', snapshotSha256: 'e'.repeat(64),
+  groups: [
+    { collection: 'archive', label: '约翰迪尔', entries: [
+      ['KB-001', '发动机 ７２１０Ｒ'], ['KB-102', '参看 KB－001'], ['KB-300', '手册 kb﹣001'],
+      ['KB-103', '手册 kb-001'], ['KB-105', '温度 ０℃'], ['KB-106', 'Ⅰ、Ⅱ 两档'],
+    ] },
+    { collection: 'learning', label: '通识', entries: [['Mixed-Id', '英文 Starter'], ['ＫＢ－００１', '发动机']] },
+    { collection: 'archive', label: '没有记录', entries: [] },
+  ],
+};
+
+test('每个点的搜索结果和拾取编号与原始索引一一对应，过滤后重新编号', () => {
+  const index = indexPoints(points);
+  for (const collection of ['all', 'archive', 'learning']) {
+    const groups = index.groups.filter(group => collection === 'all' || group.collection === collection);
+    const expected = points.groups.filter(group => collection === 'all' || group.collection === collection)
+      .flatMap(group => group.entries.map(([id, title]) => ({ id, title, label: group.label })));
+    expected.forEach(({ id }, i) => {
+      assert.equal(pointIndexOf(groups, id), i);
+      assert.equal(pointIdAt(groups, i), id);
+    });
+    assert.equal(pointIndexOf(groups, 'missing'), -1);
+    assert.equal(pointIdAt(groups, expected.length), undefined);
+    const normalize = (text: string) => text.normalize('NFKC').toLowerCase();
+    for (const query of ['Kb-001', 'kb－001', 'kB-', 'ＫＢ', 'K', 'kb﹣', '0001', 'ＥN', '约翰迪尔', '发动机',
+      ' 7210r ', '0°C', 'Ⅱ', 'mixed-id', 'start', '手册', '通识', 'KB-10', '−', 'İ', 'ß', '  ']) {
+      const needle = normalize(query.trim());
+      const matches = expected.filter(row => needle && Object.values(row).some(text => normalize(text).includes(needle)));
+      for (let page = 0; page <= Math.ceil(matches.length / 2); page++) {
+        assert.deepEqual(findPoints(groups, query, page, 2), {
+          total: matches.length, rows: matches.slice(2 * page, 2 * page + 2),
+        }, collection + ' ' + query);
+      }
+    }
+  }
+});

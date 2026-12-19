@@ -2,7 +2,7 @@ import {
   AdditiveBlending, BufferAttribute, BufferGeometry, Color, type Intersection, PerspectiveCamera,
   Points, Raycaster, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer,
 } from 'three';
-import type { KnowledgePointGroup } from '@shared/knowledge-points';
+import { pointIdAt, pointIndexOf, type PointColumns } from '@/features/knowledge/point-index';
 import { createCanvasPointPainter } from './knowledge-point-cloud-canvas';
 
 const vertexShader = /* glsl */ `
@@ -31,44 +31,47 @@ const fragmentShader = /* glsl */ `
   }
 `;
 
-function hash(value: string) {
-  let result = 2166136261;
+function hash(value: string, result = 2166136261) {
   for (let i = 0; i < value.length; i++) result = Math.imul(result ^ value.charCodeAt(i), 16777619);
   return result >>> 0;
 }
 
-export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly KnowledgePointGroup[], animate: () => boolean, mode: 'gpu' | 'canvas') {
+export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas') {
   const renderer = mode === 'gpu' ? new WebGLRenderer({
     canvas, alpha: true, antialias: false, failIfMajorPerformanceCaveat: true,
   }) : undefined;
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
   camera.position.z = 3.1;
-  const ids = groups.flatMap(group => group.entries.map(([id]) => id));
-  const position = new Float32Array(ids.length * 3);
-  const tints = new Float32Array(ids.length * 3);
+  const count = groups.reduce((n, group) => n + group.ids.length, 0);
+  const position = new Float32Array(count * 3);
+  const tints = new Uint8Array(count * 3);
   const color = new Color();
   let index = 0;
   for (const group of groups) {
     const cluster = hash(`${group.collection}/${group.label}`) / 2 ** 32;
     color.setHSL(group.collection === 'archive' ? .075 + .075 * cluster : .35 + .10 * cluster, .82, .66);
-    for (const [id] of group.entries) {
-      const polar = 2 * (hash(`${id}:polar`) / 2 ** 32) - 1;
-      const phase = 2 * Math.PI * (cluster + .48 * (hash(`${id}:angle`) / 2 ** 32 - .5));
-      const radius = .17 + .94 * Math.sqrt(hash(`${id}:radius`) / 2 ** 32);
+    const red = Math.round(color.r * 255), green = Math.round(color.g * 255), blue = Math.round(color.b * 255);
+    for (const id of group.ids) {
+      const seed = hash(id);
+      const polar = 2 * (hash(':polar', seed) / 2 ** 32) - 1;
+      const phase = 2 * Math.PI * (cluster + .48 * (hash(':angle', seed) / 2 ** 32 - .5));
+      const radius = .17 + .94 * Math.sqrt(hash(':radius', seed) / 2 ** 32);
       const equator = Math.sqrt(1 - polar * polar);
       position[index] = Math.cos(phase) * equator * radius * 1.21;
       position[index + 1] = polar * radius * .88;
       position[index + 2] = Math.sin(phase) * equator * radius;
-      color.toArray(tints, index);
+      tints[index] = red;
+      tints[index + 1] = green;
+      tints[index + 2] = blue;
       index += 3;
     }
   }
   // In dense software-rendered clouds each unselected point paints one pixel.
-  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, ids.length > 240_000 ? 0 : 1);
+  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 240_000 ? 0 : 1);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
-  geometry.setAttribute('tint', new BufferAttribute(tints, 3));
+  geometry.setAttribute('tint', new BufferAttribute(tints, 3, true));
   const material = new ShaderMaterial({
     vertexShader, fragmentShader, transparent: true, depthWrite: false, blending: AdditiveBlending,
     uniforms: { time: { value: 0 }, size: { value: 1 }, selectedPosition: { value: new Vector3(10, 10, 10) } },
@@ -131,7 +134,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   return {
     wake,
     highlight(id: string) {
-      selectedIndex = id ? ids.indexOf(id) : -1;
+      selectedIndex = id ? pointIndexOf(groups, id) : -1;
       const index = selectedIndex * 3;
       const selected = material.uniforms.selectedPosition.value;
       if (index >= 0) selected.fromArray(position, index);
@@ -157,7 +160,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       // Choose the particle closest to the pointer; depth resolves coincident hits.
       const hit = ray.intersectObject(points).reduce<Intersection | undefined>(
         (best, next) => !best || next.distanceToRay! < best.distanceToRay! ? next : best, undefined);
-      return hit?.index === undefined ? undefined : ids[hit.index];
+      return hit?.index === undefined ? undefined : pointIdAt(groups, hit.index);
     },
     dispose() {
       cancelAnimationFrame(frame);
