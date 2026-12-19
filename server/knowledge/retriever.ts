@@ -14,6 +14,7 @@ export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { frontTreadSubjects } from './front-tread';
+import { groundSpeedSubjects } from './ground-speed';
 import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
@@ -785,11 +786,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const pressureSubjects = pressureChartSubjects(subjectQuery);
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
   const treadSubjects = rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
+  const speeds = groundSpeedSubjects(subjectQuery);
   const mountingFigures = masseyMountingFigures(query);
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
   const scopedMasseyFigure = /\bTL\d{3,4}\b/i.test(subjectQuery);
   const figureMatches = (view: IndexedChunk, subject = subjectText) => view.figureSubjects?.some(groups =>
-    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term, weightSubjects, pressureSubjects, treadSubjects))) &&
+    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term, weightSubjects, pressureSubjects, treadSubjects, speeds))) &&
     (!scopedMasseyFigure || masseyFigureReferenceMatches(symptomText, `${groups.flat().join(' ')} ${view.chunk.locator ?? ''}`)) &&
     masseyPtoProcedureMatches(symptomText, view.chunk.locator ?? ''));
   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
@@ -805,8 +807,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
   const requestedIds = requestedEntryIds(query);
-  const isolatedRearCell = tableOnly && !requestedIds.size &&
-    scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770';
+  const isolatedCell = !requestedIds.size && scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770'
+    ? tableOnly ? rearTread : speeds.size ? speeds : undefined : undefined;
   const commonRailService = !requestedIds.size && COMMON_RAIL.test(symptomText)
     && /拆|松开|拧松|断开|卸压|放气|排气|disconnect|loosen|disassembl|remov|bleed|depressuri/i.test(symptomText);
   const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope, symptomText);
@@ -889,12 +891,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const c = indexed.chunk;
     if (mountingFigures.length && !requestedIds.size &&
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
-    // A precise rear-wheel table lookup must not pick up unrelated fuel
-    // capacities or front steering-stop instructions in the same manual.
-    if (isolatedRearCell && !indexed.requiredSubjects?.some(group => group.some(name => rearTread.has(name)))) continue;
+    // A standalone rear-wheel or ground-speed cell request must not pick
+    // up unrelated repair instructions elsewhere in the same manual.
+    if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
-    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name, weightSubjects, pressureSubjects, treadSubjects)))) continue;
+    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name, weightSubjects, pressureSubjects, treadSubjects, speeds)))) continue;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
     if (scope.trial?.sourceIds && !c.sourceId) continue;

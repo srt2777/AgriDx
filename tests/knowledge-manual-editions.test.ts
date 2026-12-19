@@ -1743,3 +1743,57 @@ test('7R J5 后轮查表不夹带前轮转向、油箱规格或争议栏位，�
     assert.match(response.diagnosticReply?.understanding ?? '', /安全停机/);
   }
 });
+
+test('7R J5 速度查表分辨同名轮胎组、两组机型、前后挡和服务渠道，原印有疑点时不给数值', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local only'); } },
+    { config: { logDecisions: false } });
+  const ask = (model: string, details: string, manual = header) => service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: manual + details }],
+  }));
+  const electronic = '实车配备 e23 变速箱，40 km/h 版，G47 轮胎，R8 挡，地面速度表里是多少？';
+  const command = '实车配备 CommandQuad ECO 变速箱，40 km/h 版，G47 轮胎，前进 B1 挡，地面速度表里是多少？';
+  const continuous = '实车配备 IVT 变速箱，G48 轮胎，维持 50 km/h 的最低发动机转速是多少？';
+  const circumference = '实车配备 e23 变速箱，40 km/h 版，G49 轮胎组的滚动圆周和轮胎规格有哪些？';
+  const warranty = '排放相关保修、召回的承办方是谁？';
+  for (const [model, question, id, expected] of [
+    ['7230R', electronic, '679-061', '13.8 km/h（8.6 mph）'],
+    ['7210R', electronic.replace('40 km/h', '50 km/h'), '679-061', '13.8 km/h（8.6 mph）'],
+    ['7210R', command, '677-019', '5.9 km/h（3.7 mph）'],
+    ['7230R', command.replace('前进 B1 挡', 'B1 倒挡'), '677-020', '6.2 km/h（3.8 mph）'],
+    ['7210R', continuous, '684-009', '1664 rpm'],
+    ['7310R', continuous.replace('IVT', 'AutoPowr'), '684-014', '1703 rpm'],
+    ['7270R', continuous.replace('G48 轮胎', '轮胎规格 710/75R42'), '684-015', '1616 rpm'],
+    ['7250R', circumference, '680-001', '6495 mm'],
+    ['7290R', circumference.replace('e23', 'IVT/AutoPowr'), '684-001', '6497 mm'],
+    ['7290R', warranty, '684-005', '约翰迪尔授权服务中心执行'],
+  ]) {
+    const response = await ask(model, question);
+    const reply = response.diagnosticReply!;
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-J5-P' + id), question);
+    assert.ok(reply.sourceNote.includes('PDF物理第' + id.slice(0, 3) + '页'), question);
+    assert.ok(reply.understanding?.includes(expected), question);
+    if (question.includes('速度表') || question.includes('最低发动机转速')) {
+      assert.deepEqual(response.knowledgeSources?.map(item => item.entryId), ['KB-JD-7R-J5-P' + id]);
+      assert.doesNotMatch(reply.understanding ?? '', /当前情况还涉及未排除的操作风险/);
+    }
+  }
+  for (const [model, question, manual = header] of [
+    ['7210R', electronic.replace('R8 挡', '')], ['7210R', electronic.replace('R8', 'R80')],
+    ['7210R', electronic.replace('40 km/h', '40 mph')], ['7230R', electronic.replace('G47', 'G49')],
+    ['7230R', command.replace('前进 ', '')], ['7210R', command + '，或 IVT'],
+    ['7210R', continuous.replace('G48', 'G49')], ['7210R', continuous, header.replace('080001', '080000')],
+    ['7290R', continuous, header.replace('J5', 'J6')], ['7210R', continuous + ' 还有 G47'],
+    ['7250R', electronic.replace('G47', 'G48').replace('R8', '前进 21')],
+    ['7210R', electronic.replace('40', '50').replace('G47', 'G48').replace('R8', '前进 19')],
+    ['7310R', electronic.replace('40', '50').replace('G47', 'G49').replace('R8', '前进 23')],
+    ['7290R', warranty + '高压油管怎么修？'],
+  ]) {
+    const response = await ask(model, question, manual);
+    assert.doesNotMatch(response.diagnosticReply?.sourceNote ?? '', /KB-JD-7R-J5-P(?:67[7-9]|68[0-4])-/, question);
+  }
+  const hazard = await ask('7230R', electronic + '现在刹不住车');
+  assert.equal(hazard.coordination?.route, 'safe');
+  assert.match(hazard.diagnosticReply?.understanding ?? '', /安全停机/);
+});

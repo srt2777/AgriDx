@@ -140,7 +140,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     isManualDirectoryLookup(question);
   const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
     .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
-  if ((!isMasseyLiftMechanismLookup(question) && !isMasseyLightingLookup(question) && !/(?:喇叭怎么按|方向盘怎么伸缩)[?？]?$|哪|多少|调速器(?:是)?怎么控制|几(?:缸|倍|号|个|种|类|根|块|片|面|段|颗|枚|针|安|组|路|处|页|章|节|只|支|点|次|回|(?:整)?圈|槽|声|格|齿|孔|秒|分钟|小时|升|毫升|毫米|厘米|度|牛米)|有没有规定|有何规定|拧多紧|(?:高度|尺寸|厚度)范围|多高|多长|多大|多厚|多重|多久|何时|什么|为何|为什么|由谁|找谁|联系谁|向谁(?:咨询|了解|询问)|谁(?:检查|控深)|怎么(?:安排|排列|处理|处置|防护|关闭|取电|插销|核对|复核|观察|查|对(?:应|照)?|操作|看|说|写|印的|分|选|变化|解释)|怎样|如何|有何(?:不同|[^。！？?]{0,12}要求)|是否|是不是|会不会|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中|(?:扭矩|力矩|间隙)[?？]\s*$/.test(question)) ||
+  if ((!isMasseyLiftMechanismLookup(question) && !isMasseyLightingLookup(question) && !/(?:喇叭怎么按|方向盘怎么伸缩)[?？]?$|哪|多少|调速器(?:是)?怎么控制|几(?:缸|倍|号|个|种|类|根|块|片|面|段|颗|枚|针|安|组|路|处|页|章|节|只|支|点|次|回|(?:整)?圈|槽|声|格|齿|孔|秒|分钟|小时|升|毫升|毫米|厘米|度|牛米)|有没有规定|有何规定|拧多紧|(?:高度|尺寸|厚度)范围|多高|多长|多大|多厚|多重|多久|何时|什么|为何|为什么|由谁|承办方是谁|找谁|联系谁|向谁(?:咨询|了解|询问)|谁(?:检查|控深)|怎么(?:安排|排列|处理|处置|防护|关闭|取电|插销|核对|复核|观察|查|对(?:应|照)?|操作|看|说|写|印的|分|选|变化|解释)|怎样|如何|有何(?:不同|[^。！？?]{0,12}要求)|是否|是不是|会不会|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中|(?:扭矩|力矩|间隙)[?？]\s*$/.test(question)) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       (!directoryOnly && assessSuggestedAction(question).restricted)) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
@@ -467,7 +467,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // machine information out of diagnosis and keep any restricted-route advice.
   const glossaryLookup = /缩略语|缩写|术语|简称/.test(question) && /意思|定义|什么/.test(question);
   const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.faultCodes?.length &&
-    !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(queryWithoutIdentity(question).replace(/维修手册/g, '手册'))
+    !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(
+      queryWithoutIdentity(question).replace(/维修手册/g, '手册').replace(/保修(?=[、和及与]召回|的?承办方)/g, '质保'))
     ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] && matchingDocumentEngine(chunk) &&
       chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
