@@ -4088,6 +4088,13 @@
       "base": "4.1.437",
       "version": "4.1.438",
       "date": "2026-12-19"
+    },
+    {
+      "id": "deere-7r-j5-ballast-fasteners-20261219",
+      "kind": "knowledge",
+      "base": "4.1.438",
+      "version": "4.1.439",
+      "date": "2026-12-19"
     }
   ]
 }

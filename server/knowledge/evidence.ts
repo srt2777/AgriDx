@@ -79,8 +79,63 @@ function matchesTireChartTerm(query: string, term: string): boolean {
     !/酒精|氯化钠|盐水|每升溶液/.test(query);
 }
 
+/** The same page has separate fastening diagrams for front ballast, rear weights and wheels. */
+function matchesBallastHardware(query: string, term: string): boolean {
+  if (/并非|不是|不确定|未确认|不清楚|未安装|未配备|[或、]|还是|另一种|可能是|[非无]法兰|非[八两2]|并未|无配重/.test(query)) return false;
+  const quick = /\bquik[-\s‑–]?tatch\b/i.test(query);
+  const front = /前(?:车)?轮/.test(query);
+  const rear = /后(?:车)?轮/.test(query);
+  const flanged = /法兰(?:式)?(?:车桥|后桥|轴)/.test(query);
+  if (quick && (rear || front || flanged) || rear && front) return false;
+  if (term === '配重快装系统') return quick;
+  if (term === '配重紧固件待核') return rear && !quick && !flanged && /配重/.test(query) &&
+    /螺栓|螺钉|紧固件/.test(query) && /扭矩|力矩|拧多紧/.test(query) && !/m\s*\d/i.test(query);
+  if (term.startsWith('快装块数')) {
+    const count = [...query.matchAll(/(?<![.\d])(\d{1,2})\s*块/g)];
+    if (!quick || count.length !== 1 || /超过|不到|少于|大于|[~\-—到至]\s*\d+\s*块/.test(query)) return false;
+    const blocks = Number(count[0][1]);
+    return term.endsWith('少') ? blocks >= 2 && blocks <= 6 : blocks >= 8 && blocks <= 24;
+  }
+  if (!/螺栓|螺钉|螺丝|紧固件/.test(query) || /螺母|螺帽|润滑|强度等级|干式|干燥|涂油|螺距|[0-9][.][0-9]/.test(query)) return false;
+  const metrics = [...query.matchAll(/(?<![a-z])m\s*(\d+)(?![a-z])/gi)];
+  const size = metrics.length === 1 && !/m\s*\d+\s*[x×*/.-]\s*\d/i.test(query) ? metrics[0][1] : '';
+  const fasteners = [...query.matchAll(/(?:螺栓|螺钉|螺丝|紧固件)\s*([a-z])(?![a-z0-9])|(?<![a-z0-9])([a-z])\s*(?:固定|连接|紧固)?(?:螺栓|螺钉|螺丝)/gi)];
+  const marked = (letter: string) => fasteners.every(m => (m[1] ?? m[2]).toUpperCase() === letter);
+  if (term.endsWith('快装')) return quick && !metrics.length && /(?:固定|紧固|锁紧)(?:螺栓|螺钉|螺丝|件)/.test(query) && marked('B') && !/中央销/.test(query);
+  if (quick) return false;
+  const rim = /轮辋|轮圈/.test(query);
+  const hub = /轮毂|轮芯/.test(query);
+  if (front) {
+    if (rim === hub || !/轮盘|轮辐/.test(query) || /配重|法兰/.test(query)) return false;
+    const positions = [...query.matchAll(/(\d+|[一二两三四五六七八九十]+)\s*(?:个)?位置/g)];
+    if (positions.length !== 1) return false;
+    const eight = /^(?:8|八)$/.test(positions[0][1]);
+    if (rim) return term.endsWith('前轮辋') && eight && size === '16' && marked('A');
+    return term.endsWith('前轮毂') && (eight || /^(?:2|两|二)$/.test(positions[0][1])) && !metrics.length && marked('B');
+  }
+  if (!rear || !/配重/.test(query) || rim || hub || /轮盘|轮辐|套筒/.test(query)) return false;
+  if (flanged) return term.endsWith('法兰') && !metrics.length && /螺钉|螺丝/.test(query) && marked('A');
+  return !fasteners.length && !/法兰/.test(query) && size !== '' && term.toUpperCase() === '配重紧固件M' + size;
+}
+
+function matchesHitchTable(query: string, term: string): boolean {
+  if (/不确定|未确认|不是|并非|或|[~～—]|\d\s*[-至到、/]\s*\d|小于|超过|大于|低于|不足/.test(query)) return false;
+  if (term.startsWith('悬挂表质量')) {
+    const weights = [...query.matchAll(/(?<![\d.])(\d+(?:\.\d+)?)\s*(?:kg(?![a-z])|公斤|千克)/gi)];
+    return weights.length === 1 && term === '悬挂表质量' + weights[0][1] && !/空载|未满载|不满载|空机|机具代码/.test(query);
+  }
+  // Query the printed intervals only after the coupler and liquid corrections.
+  const codes = [...query.matchAll(/(?:修正后|已修正|校正后)(?:的)?机具代码\s*(?:为|是|[:=])?\s*(\d+)(?![.a-z\d])/gi)];
+  if (codes.length !== 1 || /未修正|修正前|原始代码|未校正|未加|另加|代码\s*\d+\s*(?:和|及|与)\s*\d+/.test(query)) return false;
+  const [lower, upper] = term.slice('机具代码段'.length).split('-').map(Number);
+  return Number(codes[0][1]) >= lower && Number(codes[0][1]) <= upper;
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  if (term === '后轮配重总览') return /后(?:车)?轮配重/.test(query) && !/内侧|外侧|内外|法兰|螺栓|螺钉/.test(query);
+  if (/^(?:配重紧固件|配重快装系统|快装块数)/.test(term)) return matchesBallastHardware(query, term);
+  if (/^(?:悬挂表质量|机具代码段)/.test(term)) return matchesHitchTable(query, term);
   if (/^(?:载荷档|载荷轮位|轮胎布置|配重轮位|配重胎号|充液比例|配重浓度|配重示例)/.test(term)) {
     return matchesTireChartTerm(query, term);
   }
