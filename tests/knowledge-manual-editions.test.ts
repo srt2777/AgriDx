@@ -1664,3 +1664,43 @@ test('7R J5 tyre tables require the measured axle load and exact tyre, index, sp
     assert.doesNotMatch(reply.understanding ?? '', /原表基准胎压为\s*\d/u, question);
   }
 });
+
+test('7R J5 前轮距表区分前桥、摆动限位、机具与两位置车轮，同标冲突栏不读数', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, details: string, manual = header) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: manual + details + '，转向止动与挡泥板原表列了什么？' }],
+  }))).diagnosticReply;
+  const basic = '1150 MFWD 前桥，摆动限位 9°，基本表，前轮 320/80R42，轮距 1524 mm';
+  const hitch = basic.replace('基本表', '前悬挂');
+  const two = '1300 MFWD 前桥，摆动限位 9°，基本表，前胎 600/65R28，两位置车轮，前轮距 77 英寸';
+  for (const [model, question, id, expected, extra] of [
+    ['7210R', basic, '425-005', '8A5A', '7210 mm'],
+    ['7210R', hitch, '433-002', '8A6A', '8327 mm'],
+    ['7210R', hitch.replace('9°', '5 度'), '434-001', '8A5A', '7210 mm'],
+    ['7230R', two, '427-001', '2C3C', '6406 mm'],
+    ['7310R', 'TLS Plus 前桥，基本表，前胎 380/80R42，轮距 2235 毫米', '431-029', '8H1Z-', '宽挡泥板不可用'],
+    ['7210R', basic.replace('320/80R42', '16.9R-30'), '425-036', '不可用', 'Not Available'],
+    ['7250R', '1300 MFWD 前桥，摆动限位 5°，前装载机，前胎 IF600/70R30 常规行，轮距 2032 mm', '442-013', '不适用', 'Not applicable'],
+    ['7270R', 'TLS Plus 前桥，前端装载机，前轮 IF600/70R-30 两位置车轮，轮距 1955 mm', '445-011', '2C5-', '7607 mm'],
+  ]) {
+    const reply = await ask(model, question);
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-J5-P' + id), question);
+    assert.ok(reply.sourceNote.includes('PDF物理第' + id.slice(0, 3) + '页'), question);
+    assert.ok(reply.understanding?.includes(expected) && reply.understanding.includes(extra), question);
+  }
+  for (const [model, question, manual = header] of [
+    ['7210R', basic.replace('1150', '1300')], ['7230R', basic], ['7210R', basic.replace('9°', '5° 或 9°')],
+    ['7210R', basic.replace('基本表', '')], ['7210R', basic.replace('9°', '')], ['7210R', basic.replace('1524', '约 1524')],
+    ['7210R', basic.replace('1524 mm', '1524 至 1727 mm')], ['7210R', basic + '，轮距 1626 mm'],
+    ['7210R', hitch.replace('1524', '1930')], ['7210R', hitch.replace('9°', '5°').replace('1524', '1930')],
+    ['7230R', two.replace('两位置车轮', '')], ['7230R', two.replace('600/65R28', 'VF600/65R28')],
+    ['7210R', basic, header.replace('080001', '080000')], ['7210R', basic, header.replace('J5', 'J3')],
+    ['7210R', basic, header.replace('英文出口版', '欧洲版')], ['7210R', basic + '，需要设置的螺栓长度是多少'],
+  ]) {
+    const reply = await ask(model, question, manual);
+    assert.doesNotMatch(reply.sourceNote ?? '', /KB-JD-7R-J5-P(?:42[5-9]|43\d|44[0-5])-/, question);
+  }
+});

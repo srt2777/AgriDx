@@ -55,6 +55,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_j5_flanged: '实车配备法兰式车桥',
   deere_j5_light_mfwd: '实车配备 MFWD',
   deere_j5_heavy_tls: '实车配备 TLS',
+  deere_j5_tread_rigid: '实车配备 1300 MFWD 前桥',
+  deere_j5_tread_tls_plus: '实车配备 TLS Plus 前桥',
   deere_j5_weight_mfwd: '实车配备 1300 MFWD',
   deere_j5_weight_pair_mfwd: '实车配备 1150 MFWD',
   deere_j5_weight_tls: '实车配备 TLS',
@@ -179,6 +181,7 @@ const serviceOptions: Record<ServiceOption, string> = {
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined, manualNumber?: string, model?: string): string {
+  if (option === 'deere_j5_tread_rigid' && model?.toUpperCase() === '7210R') return '实车配备 1150 MFWD 前桥';
   if (option === 'deere_j5_weight_pair_mfwd' && model?.toUpperCase() === '7230R') return serviceOptions.deere_j5_weight_mfwd;
   if (option === 'deere_ptq' && manualNumber === 'OMAR232114') return '实车配备 PowrQuad Plus 变速箱';
   return option ? serviceOptions[option] : '';

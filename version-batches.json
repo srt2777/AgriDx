@@ -4123,6 +4123,13 @@
       "base": "4.1.442",
       "version": "4.1.443",
       "date": "2026-12-20"
+    },
+    {
+      "id": "deere-7r-j5-front-tread-20261220",
+      "kind": "knowledge",
+      "base": "4.1.443",
+      "version": "4.1.444",
+      "date": "2026-12-20"
     }
   ]
 }
