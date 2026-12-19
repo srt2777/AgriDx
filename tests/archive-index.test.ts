@@ -57,7 +57,7 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     const manualNumber = required_manual_number ?? record.requiredManualNumber;
     const issue = record.requiredManualIssue;
     const attachment = record.requiredAttachment && attachmentQuestions[record.requiredAttachment];
-    const configuration = serviceOptionContext(record.requiredServiceOption, manualNumber);
+    const configuration = serviceOptionContext(record.requiredServiceOption, manualNumber, exactModel);
     const engineSerial = record.requiredEngineSerialRange?.first ?? record.requiredEngineSerialRange?.last;
     const equipment = [
       manualNumber && '随车手册 ' + [manualNumber, issue].filter(Boolean).join(' '),

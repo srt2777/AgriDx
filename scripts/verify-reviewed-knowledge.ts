@@ -147,10 +147,13 @@ for await (const line of currentIndexLines()) {
   const market = marketContext({ ...serialPolicy, required_market: entry.required_market ?? serialPolicy?.required_market });
   const equipment = equipmentContext(title, detail.content);
   const brakes = entry.required_brake_system === 'air' ? '实车装有气制动，' : '';
-  const option = serviceOptionContext(entry.required_service_option, entry.required_manual_number);
-  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + brakes +
-    (option ? option + '，' : '') + equipment;
+  const prefixFor = (model: string) => {
+    const option = serviceOptionContext(entry.required_service_option, entry.required_manual_number, model);
+    return market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + brakes +
+      (option ? option + '，' : '') + equipment;
+  };
   for (const model of models) {
+    const prefix = prefixFor(model);
     const hits = await search(prefix + title, brand, model);
     if (brakes) {
       const without = await search(market + edition + '实车未装气制动，' + title, brand, model);
@@ -201,9 +204,9 @@ for await (const line of currentIndexLines()) {
     }
     const alternativePolicy = serialPolicies.get(alternative.source_id);
     const serial = alternativePolicy?.minimum_machine_serial;
-    const query = marketContext({ ...alternativePolicy, required_market: alternative.required_market ?? alternativePolicy?.required_market }) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
-      serial && '整机序列号 ' + serial, serviceOptionContext(alternative.required_service_option, alternative.required_manual_number), alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
     for (const model of alternative.models) {
+      const query = marketContext({ ...alternativePolicy, required_market: alternative.required_market ?? alternativePolicy?.required_market }) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
+        serial && '整机序列号 ' + serial, serviceOptionContext(alternative.required_service_option, alternative.required_manual_number, model), alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
       const hits = await search(query, brand, model);
       assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === alternative.source_id && hit.locator === alternative.locator),
         id + ' 缺少该车型的分册正文：' + model);
@@ -212,7 +215,7 @@ for await (const line of currentIndexLines()) {
   }
   const wrong = /\(G4\)$/i.test(models[0]) ? models[0].replace(/\(G4\)$/i, '') : `${models[0]}(G4A)`;
   if (!models.includes(wrong)) {
-    const unexpected = await search(prefix + id, brand, wrong);
+    const unexpected = await search(prefixFor(models[0]) + id, brand, wrong);
     assert.ok(unexpected.every(hit => hit.entryId !== id), `${id}: 错型号 ${wrong} 召回了条目`);
     rejectedModels++;
   }
