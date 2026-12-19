@@ -25,7 +25,7 @@
     "candidateSections": 380060,
     "distinctTextSegments": 176246,
     "pageLedger": {
-      "observedAt": "2026-12-19T22:01:54+08:00",
+      "observedAt": "2026-12-19T22:27:42+08:00",
       "pagesWithCandidates": 632026,
       "pagesAwaitingRecognition": 12610,
       "pagesAwaitingTextRepair": 2905,

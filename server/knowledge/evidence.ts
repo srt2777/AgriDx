@@ -131,8 +131,52 @@ function matchesHitchTable(query: string, term: string): boolean {
   return Number(codes[0][1]) >= lower && Number(codes[0][1]) <= upper;
 }
 
+/** Exact selectors for unballasted mass charts. A rear size, mounting and
+ * transmission select one front tyre within each model/axle range. If the
+ * question states the front tyre too, it must agree with that same column. */
+export function weightChartSubjects(text: string): Set<string> {
+  const answer = new Set<string>();
+  if (!/(?:未加装?|未装|无|不加|不装)配重|空载/.test(text)) return answer;
+  const query = text.normalize('NFKC').toLowerCase();
+  if (/不确定|不清楚|未确认|不知|可能是|并非|不是|没有|[或、]|还是|估计|最大|允许|限载|额定|实际|实测|满载|作业|液体|加重|前制动|前刹|前悬挂|前置|pto|半箱|空油箱|配重后|powrquad|autoquad|powershift|手动挡|爬行挡/.test(query) ||
+      /配重/.test(query.replace(/(?:未加装?|未装|不加|不装|无)配重/g, ''))) return answer;
+  const gears = [...query.matchAll(/\b(command\s*quad|e23|ivt|autopowr)\b/g)];
+  if (gears.length !== 1) return answer;
+  const gear = gears[0][1].replace(/\s/g, '').replace('autopowr', 'ivt');
+  const modes = [...query.matchAll(/([单双])(?:轮)?胎/g)];
+  if (modes.length !== 1 || /单双胎|单胎和双|双胎和单|两种轮胎|三联胎|三胎/.test(query)) return answer;
+  const tyres = [...query.matchAll(/(?:(前|后)(?:车)?(?:轮胎|轮|胎)(?:规格|尺寸|胎号)?(?:为|是|:)?\s*)?(?<![a-z0-9.])((?:if\s*)?\d{3}\s*\/\s*\d{2}\s*r\s*\d{2}(?:\s*hd)?)(?![a-z0-9.])/g)];
+  if (tyres.length < 1 || tyres.length > 2 || (query.match(/\d+\s*\/\s*\d+/g) ?? []).length !== tyres.length ||
+      /\b(?:vf|if|hd)\b(?!\s*\d{3}\/)/.test(query.replace(/\d{2}\s+hd\b/g, ''))) return answer;
+  const fronts = tyres.filter(t => t[1] === '前');
+  const rears = tyres.filter(t => t[1] !== '前');
+  if (rears.length !== 1 || fronts.length > 1 || (!fronts.length && /前(?:轮胎|胎)/.test(query))) return answer;
+  const metricText = query.replace(/前后桥(?:的)?(?:质量|重量)?(?:分配|分布|占比)|(?:质量|重量)(?:分配|分布)|前后(?:轴|桥)比例/g, '分配')
+    .replace(/每马力(?:的)?(?:质量|重量)|磅\s*\/\s*马力|lb\.?\s*\/\s*hp/g, '比重');
+  const fields = [
+    ['前桥', /前(?:桥|轴)(?:的)?(?:质量|重量|多重|有多重|重多少)/],
+    ['后桥', /后(?:桥|轴)(?:的)?(?:质量|重量|多重|有多重|重多少)/],
+    ['总重', /整机(?:的)?(?:总?质量|总?重量|多重|有多重|重多少)|总重|总质量|全车重量/],
+    ['分配', /分配/],
+    ['比重', /比重/],
+  ] as const;
+  const metric = fields.filter(([, pattern]) => pattern.test(metricText));
+  if (metric.length !== 1) return answer;
+  answer.add('查表项目' + metric[0][0]);
+  answer.add('查表变速' + gear);
+  answer.add('查表前胎' + (fronts[0]?.[2].replace(/\s/g, '') ?? '*'));
+  const rear = '查表后胎' + rears[0][2].replace(/\s/g, '');
+  answer.add(rear + modes[0][1] + '胎');
+  answer.add(rear + '单双');
+  return answer;
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
-export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>): boolean {
+  if (term.startsWith('查表后胎') || term.startsWith('查表前胎') || term.startsWith('查表变速') || term.startsWith('查表项目')) {
+    const selectors = weights ?? weightChartSubjects(query);
+    return selectors.has(term.toLowerCase()) || term.startsWith('查表前胎') && selectors.has('查表前胎*');
+  }
   if (term === '后轮配重总览') return /后(?:车)?轮配重/.test(query) && !/内侧|外侧|内外|法兰|螺栓|螺钉/.test(query);
   if (/^(?:配重紧固件|配重快装系统|快装块数)/.test(term)) return matchesBallastHardware(query, term);
   if (/^(?:悬挂表质量|机具代码段)/.test(term)) return matchesHitchTable(query, term);

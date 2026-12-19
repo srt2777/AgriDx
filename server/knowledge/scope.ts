@@ -1062,6 +1062,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const j5Tls = /\bTLS\b|三连杆悬挂/i;
   const j5LightingB = /B\s*版(?:照明|灯光)|(?:照明|灯光)\s*B\s*版/i;
   const j5Mfwd = /\bMFWD\b|机械前轮驱动/i;
+  const weightAxle = /\b(1150|1300)\s*(?:MFWD|机械前轮驱动)/i;
+  const specifiedAxle = j5 && models.length === 1 && !driveConfigurations.includes('2WD') &&
+    !/不确定|未确认|未知|并非|不是|不清楚|可能是|还是|或|未配备|未安装|没有|不带|\b2wd\b/i.test(configurationText);
+  const axleSeries = configurationText.match(/\b(?:1150|1300)\b/g) ?? [];
+  const weightMfwd = specifiedAxle && axleSeries.length === 1 && !j5Tls.test(configurationText) &&
+    equipmentMentioned(configurationText, weightAxle) && !deniedOption(weightAxle) && !deniedOption(j5Mfwd);
   const k5 = manualNumbers.includes('OMTR150096');
   const k5Table = k5 && equipmentMentioned(configurationText, /\bPowr\s*Reverser\b/i) &&
     !deniedOption(/\bPowr\s*Reverser\b/i) && !deereIvt.test(configurationText) &&
@@ -1483,6 +1489,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_j5_weight_pair_mfwd', weightMfwd &&
+      (models[0] === '7210r' && axleSeries[0] === '1150' || models[0] === '7230r' && axleSeries[0] === '1300')],
+    ['deere_j5_weight_mfwd', weightMfwd && axleSeries[0] === '1300' && /^7(?:250|270|290|310)r$/.test(models[0])],
+    ['deere_j5_weight_tls', specifiedAxle && !axleSeries.length && !j5Mfwd.test(configurationText) &&
+      equipmentMentioned(configurationText, j5Tls) && !deniedOption(j5Tls)],
     ['deere_j5_flanged', j5 && equipmentMentioned(configurationText, j5Flange) &&
       !deniedOption(j5Flange) && !/非法兰|非(?:法兰式)?车桥|齿条式车桥/.test(configurationText)],
     ['deere_j5_light_mfwd', j5 && equipmentMentioned(configurationText, j5Mfwd) &&

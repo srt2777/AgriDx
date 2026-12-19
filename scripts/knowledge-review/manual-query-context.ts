@@ -55,6 +55,9 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_j5_flanged: '实车配备法兰式车桥',
   deere_j5_light_mfwd: '实车配备 MFWD',
   deere_j5_heavy_tls: '实车配备 TLS',
+  deere_j5_weight_mfwd: '实车配备 1300 MFWD',
+  deere_j5_weight_pair_mfwd: '实车配备 1150 MFWD',
+  deere_j5_weight_tls: '实车配备 TLS',
   deere_k5_12_12: '实车配备 12/12 PowrReverser 变速箱，常规挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
   deere_k5_12_12_creeper: '实车配备 12/12 PowrReverser 变速箱，爬行挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
   deere_k5_24_12: '实车配备 24/12 PowrReverser 变速箱，常规挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
@@ -175,7 +178,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_battery_hiline_temperate_or_cold: '实车装有HiLine驾驶室，实车用于寒冷气候',
 };
 
-export function serviceOptionContext(option: ServiceOption | undefined, manualNumber?: string): string {
+export function serviceOptionContext(option: ServiceOption | undefined, manualNumber?: string, model?: string): string {
+  if (option === 'deere_j5_weight_pair_mfwd' && model?.toUpperCase() === '7230R') return serviceOptions.deere_j5_weight_mfwd;
   if (option === 'deere_ptq' && manualNumber === 'OMAR232114') return '实车配备 PowrQuad Plus 变速箱';
   return option ? serviceOptions[option] : '';
 }
