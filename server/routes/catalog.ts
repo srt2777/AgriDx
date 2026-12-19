@@ -15,6 +15,16 @@ import { getCommunityReports, pageCommunityReports } from '../knowledge/communit
 export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Router {
   const router = Router();
   const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Buffer>();
+  // Check the generation before transferring a potentially multi-megabyte point set.
+  router.get('/knowledge/graph-version', (_req, res) => {
+    try {
+      const { kbVersion, snapshotSha256, totals } = getCatalog();
+      res.set('Cache-Control', 'no-store').json({ kbVersion: kbVersion ?? null, snapshotSha256: snapshotSha256 ?? null,
+        archivedEntries: totals.archivedEntries, learningEntries: totals.learningEntries });
+    } catch {
+      res.status(503).json({ error: '知识版本暂时无法读取。', code: 'graph_version_unavailable' });
+    }
+  });
   router.get('/knowledge/graph-points', (_req, res) => {
     try {
       res.set('Cache-Control', 'no-cache').type('application/json').send(knowledgePointsJson());

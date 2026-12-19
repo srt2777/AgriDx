@@ -9,8 +9,9 @@ import { previewAiProvider, readPreviewAiStatus } from './ai-gateway';
 import { recordQuestion } from './telemetry';
 import { PreviewMemoryStore, previewMemoryRoute } from './memory';
 import { MemoryError, summarizeReports } from '../../shared/memory-validation';
-import { loadKnowledgeBase, stats } from '../../server/knowledge/retriever';
-import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../../server/knowledge/catalog';
+import { stats } from '../../server/knowledge/retriever';
+import { loadKnowledgeSnapshot } from '../../server/knowledge/snapshot';
+import { getKnowledgeCatalog } from '../../server/knowledge/catalog';
 import { getCausalEdges } from '../../server/knowledge/causal';
 import { readCatalogRelations } from '../../server/knowledge/relations';
 import { knowledgePointsJson } from '../../server/knowledge/points';
@@ -19,6 +20,7 @@ import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } 
 import type { ChatResponse } from '../../shared/chat';
 import type { SessionDetail, PriorDeviceReport } from '../../shared/memory';
 import { CATALOG_FILTER_KEYS, validCatalogCondition, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
+import { previewManifest, readPreviewPoints, publishedCatalog } from '../features/knowledge/view-assets';
 import { prepareKnowledgeSnapshot } from './filesystem.mjs';
 
 let initialization: Promise<void> | undefined;
@@ -39,8 +41,9 @@ async function diagnose(request: DiagnosticRequest, memory?: { session: SessionD
 
 function initialize() {
   initialization ??= prepareKnowledgeSnapshot().then(() => {
-    loadKnowledgeBase();
-    loadKnowledgeCatalog();
+    // Retrieval prepares its search indexes on the first actual query.
+    // A filtered catalog does not need to allocate the ranking index.
+    loadKnowledgeSnapshot();
   }).catch(error => {
     initialization = undefined;
     throw error;
@@ -65,11 +68,26 @@ function catalogResponse(catalog: KnowledgeCatalog): Response {
 /** Reuse the actual catalog and local RAG without sending preview traffic to production. */
 async function dispatchPreviewFetch(input: string, options: RequestInit = {}): Promise<Response> {
   options.signal?.throwIfAborted();
-  await initialize();
-  options.signal?.throwIfAborted();
   const url = new URL(input, 'https://dev-preview.invalid');
   const method = options.method?.toUpperCase() ?? 'GET';
+  const view = previewManifest();
+  const read = method === 'GET';
+  const signal = options.signal ?? AbortSignal.timeout(45_000);
   try {
+    // The development site stores private memory locally. Neither a session list
+    // nor the connection badge should initialize the full offline diagnosis engine.
+    if (read && view && url.pathname === '/api/knowledge/graph-version') {
+      const { kbVersion, snapshotSha256, archivedEntries, learningEntries } = view;
+      return json({ kbVersion, snapshotSha256, archivedEntries, learningEntries });
+    }
+    if (read && view && url.pathname === '/api/knowledge/graph-points') return json(await readPreviewPoints(view, signal));
+    if (read && view && url.pathname === '/api/knowledge/catalog') {
+      const compact = await publishedCatalog(url.search, signal);
+      if (compact) return catalogResponse(compact);
+    }
+    const lightweight = url.pathname.startsWith('/api/memory') || (read && view && url.pathname === '/api/health');
+    if (!lightweight) await initialize();
+    options.signal?.throwIfAborted();
     let response: Response;
     if (url.pathname === '/api/health' && method === 'GET') {
       const aiStatus = await readPreviewAiStatus(options.signal ?? undefined);
@@ -77,7 +95,8 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
         ok: true,
         ...(typeof __AGRIDX_PREVIEW_RELEASE__ === 'undefined' ? {} : __AGRIDX_PREVIEW_RELEASE__),
         environment: 'development-preview', timestamp: new Date().toISOString(),
-        knowledge: stats(), llm: { configured: aiStatus.enabled, primary: aiStatus.provider },
+        knowledge: view ? { chunks: view.chunks, archivedEntries: view.archivedEntries, learningEntries: view.learningEntries,
+          totalEntries: view.archivedEntries + view.learningEntries } : stats(), llm: { configured: aiStatus.enabled, primary: aiStatus.provider },
         coordination: { defaultMode: aiStatus.enabled ? 'auto' : 'knowledge_only', allowExternalAi: aiStatus.enabled, configValid: true },
       });
     } else if (url.pathname === '/api/knowledge/graph-points' && method === 'GET') {

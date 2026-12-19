@@ -54,6 +54,8 @@
 
 界面设计、参考与验收截图统一见 **[UI 专区](ui/README.md)**；旧版公共界面实现位于 [`src/ui/`](src/ui/)。
 
+[知识图谱同步技能](.agents/skills/knowledge-graph-sync/SKILL.md) 可核对每个条目与光点。开发站构建自动导出图谱，已打开的前台图谱每 15 秒检查新版本。运行 `npm run knowledge:graph:check` 可独立校验。
+
 知识库新增[图谱工作台](docs/knowledge-graph.md)：按品牌、机型、系统和零件探索现有归档，联动原始知识卡、来源与核验状态。入口 `/#/knowledge?view=graph`。
 
 

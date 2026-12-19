@@ -22,6 +22,7 @@ declare global {
     };
   }
   const __AGRIDX_DEV_PREVIEW__: boolean;
+  const __AGRIDX_KNOWLEDGE_VIEW__: import('../shared/knowledge-view').KnowledgeViewManifest;
   const __AGRIDX_BUILD_COMMIT__: string;
   const __AGRIDX_GATEWAY_REQUIRED__: { minimumSchema: number; capabilities: string[]; sourceHash: string };
   const __AGRIDX_PREVIEW_RELEASE__: { version: string; commit: string; branch: string; repository: string; builtAt: string };

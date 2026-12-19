@@ -46,6 +46,13 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
     assert.deepEqual(catalog.manualCollection, manualCollection);
   }
   const rootUrl = 'http://127.0.0.1:' + address.port + '/api/knowledge';
+  const version = await fetch(rootUrl + '/graph-version');
+  assert.equal(version.status, 200);
+  assert.equal(version.headers.get('cache-control'), 'no-store');
+  assert.deepEqual(await version.json(), {
+    kbVersion: snapshot.kbVersion, snapshotSha256: snapshot.snapshotSha256,
+    archivedEntries: snapshot.archivedEntries, learningEntries: snapshot.learningEntries,
+  });
   const response = await fetch(rootUrl + '/graph-points');
   assert.equal(response.status, 200);
   const graph: KnowledgePoints = await response.json();

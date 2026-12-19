@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { knowledgeGeneration, subscribeKnowledgeGeneration } from '../features/knowledge/view-assets';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import type { KnowledgeCatalog } from '@shared/knowledge-catalog';
 import { clearCachedKnowledgeCatalog, getCachedKnowledgeCatalog, requestKnowledgeCatalog } from '@/features/knowledge/catalog-api';
 
@@ -15,10 +16,13 @@ function initialResult(query: string, revision: number): CatalogResult {
   return { query, revision, catalog, loading: !catalog, failed: false };
 }
 
-export function useKnowledgeCatalog(query = '') {
-  const [revision, setRevision] = useState(0);
+export function useKnowledgeCatalog(query = '', enabled = true) {
+  const generation = useSyncExternalStore(subscribeKnowledgeGeneration, knowledgeGeneration, knowledgeGeneration);
+  const [attempt, setRevision] = useState(0);
+  const revision = generation + attempt;
   const [result, setResult] = useState(() => initialResult(query, 0));
   useEffect(() => {
+    if (!enabled) return;
     const cached = initialResult(query, revision);
     setResult(cached);
     if (cached.catalog) return;
@@ -38,7 +42,7 @@ export function useKnowledgeCatalog(query = '') {
     };
     void load();
     return () => { active = false; controller.abort(); window.clearTimeout(timeout); };
-  }, [query, revision]);
+  }, [query, revision, enabled]);
   // A changed URL must never display the preceding model's evidence, even for one render.
   const current = result.query === query && result.revision === revision ? result : initialResult(query, revision);
   return { catalog: current.catalog, loading: current.loading, failed: current.failed, retry: () => {

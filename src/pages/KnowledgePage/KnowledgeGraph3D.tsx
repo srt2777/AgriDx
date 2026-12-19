@@ -1,7 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
-import { isRecord, requestJson } from '@/lib/api-client';
+import { requestJson } from '@/lib/api-client';
+import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
+import { announceGraphRevision, fetchPreviewRevision, previewManifest, readPreviewPoints } from '@/features/knowledge/view-assets';
+import { checkedPoints, isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { KnowledgePoints } from '@shared/knowledge-points';
 import { LibraryCard } from './KnowledgeLibraryBrowser';
@@ -9,42 +12,54 @@ import { createKnowledgePointCloud } from './knowledge-point-cloud';
 import './knowledge-graph-3d.css';
 
 const PAGE_SIZE = 10;
-const preview = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__;
+const REVISION_INTERVAL = 15_000;
 const normalize = (text: string) => text.normalize('NFKC').toLowerCase();
-let cachedPoints: KnowledgePoints | undefined;
-
-function parsePoints(value: unknown): KnowledgePoints {
-  if (!isRecord(value) || !Array.isArray(value.groups) ||
-      (value.kbVersion !== null && typeof value.kbVersion !== 'string') ||
-      (value.snapshotSha256 !== null && typeof value.snapshotSha256 !== 'string')) throw new Error('Invalid knowledge point index');
-  for (const group of value.groups) {
-    if (!isRecord(group) || (group.collection !== 'archive' && group.collection !== 'learning') ||
-        typeof group.label !== 'string' || !Array.isArray(group.entries) || !group.entries.every(entry =>
-          Array.isArray(entry) && entry.length === 2 && entry.every(item => typeof item === 'string'))) {
-      throw new Error('Invalid knowledge point group');
-    }
-  }
-  return value as unknown as KnowledgePoints;
-}
-
 function usePoints() {
-  const [data, setData] = useState(cachedPoints);
+  const [data, setData] = useState<KnowledgePoints>();
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const displayed = useRef<GraphRevision | undefined>(undefined);
   useEffect(() => {
-    if (preview && cachedPoints) return;
     let pending: AbortController | undefined;
     let active = true;
+    let useBundled = !attempt && !displayed.current;
     async function refresh() {
       if (pending || document.hidden) return;
       const controller = new AbortController();
+      const { signal } = controller;
       pending = controller;
       const timeout = window.setTimeout(() => controller.abort(), 45_000);
       try {
-        const next = parsePoints(await requestJson('/api/knowledge/graph-points', { signal: controller.signal, cache: 'no-cache' }));
-        if (!active) return;
-        if (!cachedPoints || next.kbVersion !== cachedPoints.kbVersion || next.snapshotSha256 !== cachedPoints.snapshotSha256) cachedPoints = next;
-        setData(cachedPoints);
+        const previous = displayed.current;
+        const bundled = previewManifest();
+        let next: KnowledgePoints;
+        let target: GraphRevision;
+        if (bundled) {
+          // The initial pointer travels with the application. Later probes only read
+          // the tiny manifest. Never replace active data with an older CDN copy.
+          const candidate = useBundled ? bundled : await fetchPreviewRevision(signal);
+          useBundled = false;
+          if (previous && !isNewerView(bundled, candidate)) {
+            if (active) setFailed(false);
+            return;
+          }
+          const manifest = isNewerView(bundled, candidate) ? candidate : bundled;
+          target = manifest;
+          next = await readPreviewPoints(manifest, signal);
+        } else {
+          const version = await requestJson('/api/knowledge/graph-version', { signal, cache: 'no-store' });
+          if (!isGraphRevision(version)) throw new Error('Invalid knowledge revision');
+          if (previous && sameRevision(version, previous) && version.snapshotSha256 && version.kbVersion) {
+            if (active) setFailed(false);
+            return;
+          }
+          target = version;
+          next = checkedPoints(await requestJson('/api/knowledge/graph-points', { signal, cache: 'no-cache' }), target);
+        }
+        if (!active || signal.aborted) return;
+        displayed.current = target;
+        setData(next);
+        if (previous || (bundled && target !== bundled)) announceGraphRevision(target);
         setFailed(false);
       } catch {
         if (active) setFailed(true);
@@ -54,29 +69,33 @@ function usePoints() {
       }
     }
     void refresh();
-    const timer = preview ? undefined : window.setInterval(() => void refresh(), 60_000);
+    const timer = window.setInterval(() => void refresh(), REVISION_INTERVAL);
     document.addEventListener('visibilitychange', refresh);
+    window.addEventListener('online', refresh);
     return () => {
       active = false;
       pending?.abort();
       window.clearInterval(timer);
       document.removeEventListener('visibilitychange', refresh);
+      window.removeEventListener('online', refresh);
     };
   }, [attempt]);
   return { data, failed, retry: () => setAttempt(value => value + 1) };
 }
 
-function PointDetail({ id, lang }: { id: string; lang: string }) {
+function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: KnowledgePoints }) {
   const { t } = useUiCopy(lang);
   const query = new URLSearchParams({ entry: id });
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
-  const entry = catalog?.library?.entries[0];
+  const sameSource = catalog?.kbVersion === graph.kbVersion && catalog?.snapshotSha256 === graph.snapshotSha256;
+  const entry = sameSource ? catalog?.library?.entries[0] : undefined;
   return <section className="point-cloud-detail" aria-label={t('所选知识条目', 'Selected knowledge entry')}>
     {loading && <p role="status">{t('正在读取知识条目…', 'Loading knowledge entry…')}</p>}
     {failed && <p role="alert">{t('知识条目加载失败。', 'Could not load the knowledge entry.')} <button type="button" className="catalog-action" onClick={retry}>{t('重试', 'Retry')}</button></p>}
     {entry && <><LibraryCard entry={entry} lang={lang} initiallyOpen />
       <Link className="catalog-action" to={`/knowledge?${query}`}>{t('在知识库中打开', 'Open in the knowledge base')}</Link></>}
-    {!loading && !failed && !entry && <p role="status">{t('此条目已不在当前索引中。', 'This entry is no longer in the current index.')}</p>}
+    {catalog && !sameSource && <p role="status">{t('正在同步知识版本，暂不展示不同版本的出处。', 'Waiting for evidence from the same graph version.')}</p>}
+    {!loading && !failed && sameSource && !entry && <p role="status">{t('此条目已不在当前索引中。', 'This entry is no longer in the current index.')}</p>}
   </section>;
 }
 
@@ -117,6 +136,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   }, [groups, needle, page]);
 
   const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const [motionChanged, setMotionChanged] = useState(false);
+  useUpdateBlocker('/knowledge', Boolean(search || pointId || motionChanged));
   const [graphicsFailed, setGraphicsFailed] = useState(false);
   const [renderMode, setRenderMode] = useState<'gpu' | 'canvas'>('gpu');
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -168,7 +189,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   return <section className="point-cloud" aria-labelledby="point-cloud-heading">
     <header className="point-cloud-heading">
       <div><h1 id="point-cloud-heading">{t('知识图谱', 'Knowledge graph')}</h1><p>{t('每个光点对应一条知识。点击光点，或按标题、条目编号查找原文和出处。', 'Each point represents one entry. Select a point or search by title or ID to see the text and source.')}</p></div>
-      <div aria-live="polite"><strong data-knowledge-point-count={count}>{count?.toLocaleString() ?? '—'}</strong> {t('个知识点', 'knowledge points')}</div>
+      <div aria-live="polite"><strong data-knowledge-point-count={count} data-kb-version={data?.kbVersion} data-snapshot={data?.snapshotSha256}>{count?.toLocaleString() ?? '—'}</strong> {t('个知识点', 'knowledge points')}</div>
     </header>
     {failed && <p role="alert">{data ? t('暂时无法刷新，当前显示最近一次读取的图谱。', 'Refresh failed. Showing the last loaded graph.') : t('知识点云加载失败。', 'The point cloud failed to load.')} <button type="button" className="catalog-action" onClick={retry}>{t('重试', 'Retry')}</button></p>}
     {!data && !failed && <p role="status">{t('正在读取知识索引…', 'Loading the knowledge index…')}</p>}
@@ -185,7 +206,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
             return next;
           }, { replace: true, preventScrollReset: true });
         }}>{label}</button>)}
-      <button type="button" disabled={graphicsFailed} aria-pressed={playing} onClick={() => setPlaying(value => !value)}>{playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}</button>
+      <button type="button" disabled={graphicsFailed} aria-pressed={playing} onClick={() => { setMotionChanged(true); setPlaying(value => !value); }}>{playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}</button>
       <button type="button" disabled={graphicsFailed} onClick={() => cloud.current?.zoom(.8)} aria-label={t('放大点云', 'Zoom in')}>+</button>
       <button type="button" disabled={graphicsFailed} onClick={() => cloud.current?.zoom(1.25)} aria-label={t('缩小点云', 'Zoom out')}>−</button>
     </div>
@@ -234,7 +255,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
         </nav>}
       </>}
     </div>
-    <div ref={detail}>{pointId && <PointDetail key={pointId} id={pointId} lang={lang} />}</div>
+    <div ref={detail}>{pointId && <PointDetail key={pointId} id={pointId} lang={lang} graph={data} />}</div>
     </>}
   </section>;
 }
