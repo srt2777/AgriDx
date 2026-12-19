@@ -4081,6 +4081,13 @@
       "base": "4.1.436",
       "version": "4.1.437",
       "date": "2026-12-17"
+    },
+    {
+      "id": "deere-7r-j5-load-charts-20261219",
+      "kind": "knowledge",
+      "base": "4.1.437",
+      "version": "4.1.438",
+      "date": "2026-12-19"
     }
   ]
 }

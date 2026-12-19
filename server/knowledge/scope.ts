@@ -1057,6 +1057,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // OMTR150096 uses the same reverse labels for two different transmissions.
   // The query may ask for the printed estimate without repeating its assumptions.
   // Never apply that estimate to a different stated speed or rolling radius.
+  const j5 = manualNumbers.includes('OMRE579770');
+  const j5LightingB = /B\s*版(?:照明|灯光)|(?:照明|灯光)\s*B\s*版/i;
+  const j5Mfwd = /\bMFWD\b|机械前轮驱动/i;
   const k5 = manualNumbers.includes('OMTR150096');
   const k5Table = k5 && equipmentMentioned(configurationText, /\bPowr\s*Reverser\b/i) &&
     !deniedOption(/\bPowr\s*Reverser\b/i) && !deereIvt.test(configurationText) &&
@@ -1478,6 +1481,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_j5_mfwd', j5 && equipmentMentioned(configurationText, j5Mfwd) &&
+      !driveConfigurations.includes('2WD') && !deniedOption(j5Mfwd)],
+    ['deere_j5_lighting_b', j5 && equipmentMentioned(configurationText, j5LightingB) &&
+      !deniedOption(j5LightingB) && !/[AC-Z]\s*版(?:照明|灯光)|(?:照明|灯光)\s*[AC-Z]\s*版/i.test(configurationText)],
     ['deere_k5_cab', k5Cab],
     ['deere_k5_oos', k5Oos],
     ['deere_k5_standard_tires', k5StandardTires],

@@ -50,6 +50,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_k5_cab: '实车配备驾驶室',
   deere_k5_oos: '实车配备 OOS 开放式操作台',
   deere_k5_mfwd: '实车配备 MFWD 机械前轮驱动',
+  deere_j5_mfwd: '实车配备 MFWD 机械前轮驱动',
+  deere_j5_lighting_b: '实车配备 B 版照明',
   deere_k5_12_12: '实车配备 12/12 PowrReverser 变速箱，常规挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
   deere_k5_12_12_creeper: '实车配备 12/12 PowrReverser 变速箱，爬行挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
   deere_k5_24_12: '实车配备 24/12 PowrReverser 变速箱，常规挡，发动机 2100 转/分，轮胎滚动半径 650 毫米',
