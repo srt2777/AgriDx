@@ -1,35 +1,35 @@
 {
   "asOf": "2026-12-20",
-  "wholeManuals": 2317,
-  "wholePhysicalPages": 656056,
+  "wholeManuals": 2341,
+  "wholePhysicalPages": 663218,
   "completeSplitManuals": 6,
   "splitPhysicalPages": 599,
   "reviewedDrafts": 0,
   "byType": {
     "operator": {
-      "manuals": 2288,
-      "physicalPages": 648382
+      "manuals": 2311,
+      "physicalPages": 655392
     },
     "repair": {
       "manuals": 24,
       "physicalPages": 7015
     },
     "operatorMaintenance": {
-      "manuals": 11,
-      "physicalPages": 1258
+      "manuals": 12,
+      "physicalPages": 1410
     }
   },
   "processing": {
-    "preparedPages": 656655,
-    "ocrPages": 56516,
+    "preparedPages": 663817,
+    "ocrPages": 57582,
     "candidateSections": 380060,
     "distinctTextSegments": 176246,
     "pageLedger": {
-      "observedAt": "2026-12-20T01:52:30+08:00",
-      "pagesWithCandidates": 641107,
-      "pagesAwaitingRecognition": 12643,
+      "observedAt": "2026-12-20T02:34:10+08:00",
+      "pagesWithCandidates": 648238,
+      "pagesAwaitingRecognition": 12674,
       "pagesAwaitingTextRepair": 2905,
-      "pagesWithFormalCitations": 20709,
+      "pagesWithFormalCitations": 20713,
       "pagesWithDraftCitations": 0
     }
   }

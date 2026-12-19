@@ -1,3 +1,4 @@
+import { groundSpeedConfiguration } from './ground-speed';
 import { configureCompactControllerCodes, displayFaultCodePattern, readCompactControllerCodes, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
 import type { EngineSerialRange, ServiceOption } from './types';
@@ -456,6 +457,13 @@ function modelMentions(text: string): ModelMention[] {
     number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
+    // B1 can identify another tractor. In a CommandQuad ECO speed row
+    // "B1 前进挡" labels a ratio. Preserve explicitly named equipment.
+    .replace(/(?<![a-z0-9.-])[a-e][1-4](?=\s*(?:前进|倒车?|后退|倒退|反向)[挡档])/gi, (gear, offset: number, query: string) => {
+      if (!/\bCommandQuad\s+ECO\b/i.test(query) || !/(?:车速|地面速度|行驶速度|挡速)/.test(query) ||
+          /(?:机型|车型|型号|拖拉机|另一台|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(query.slice(0, offset))) return gear;
+      return ' '.repeat(gear.length);
+    })
     // A 12/12 or 24/12 PowrReverser table uses B1–B4 as gear labels.
     // Retain explicitly named machines and keep scan offsets for queryWithoutIdentity.
     .replace(/(?<![a-z0-9.-])(?:hi|lo)?(?:[abc]|cr)[1-4]r?(?![a-z0-9.-])/gi, (label, offset: number, query: string) => {
@@ -1082,6 +1090,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // The query may ask for the printed estimate without repeating its assumptions.
   // Never apply that estimate to a different stated speed or rolling radius.
   const j5 = manualNumbers.includes('OMRE579770');
+  const j5Speed = j5 && models.length === 1 ? groundSpeedConfiguration(configurationText) : undefined;
   const j5Flange = /法兰(?:式)?(?:车桥|后桥|轴)/;
   const j5Tls = /\bTLS\b|三连杆悬挂/i;
   const j5LightingB = /B\s*版(?:照明|灯光)|(?:照明|灯光)\s*B\s*版/i;
@@ -1514,6 +1523,15 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_j5_speed_cq', j5Speed?.kind === 'cq'],
+    ['deere_j5_speed_cq40', j5Speed?.kind === 'cq' && j5Speed.rating === '40'],
+    ['deere_j5_speed_cq50', j5Speed?.kind === 'cq' && j5Speed.rating === '50'],
+    ['deere_j5_speed_e23', j5Speed?.kind === 'e23'],
+    ['deere_j5_speed_e2340', j5Speed?.kind === 'e23' && j5Speed.rating === '40'],
+    ['deere_j5_speed_e2350', j5Speed?.kind === 'e23' && j5Speed.rating === '50'],
+    ['deere_j5_speed_iv40', j5Speed?.kind === 'iv' && j5Speed.rating === '40'],
+    ['deere_j5_speed_iv50', j5Speed?.kind === 'iv' && j5Speed.rating === '50'],
+    ['deere_j5_speed_iv', j5Speed?.kind === 'iv'],
     ['deere_j5_air_trailer', equipmentMentioned(configurationText, j5AirTrailer) && !deniedOption(j5AirTrailer) &&
       !noAirBrakes && !mfHydraulicTrailerBrake.test(configurationText) &&
       !/(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|是否|不详|不明)/.test(configurationText)],
