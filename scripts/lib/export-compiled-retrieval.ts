@@ -1,3 +1,4 @@
+import { exportRetrievalManifest } from '../../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -77,5 +78,5 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     archivedEntries, learningEntries, retrievalOrganization, manualSourceIds, sources,
     profiles, parts, perPart, vocabulary, locationsById, ranges, ordinals: order.map(row => row.position),
     vectors: compileVectorStatistics(texts), causal: causalEdgesForSnapshot(snapshot) };
-  return emit(data);
+  return exportRetrievalManifest(data, emit);
 }

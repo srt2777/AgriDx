@@ -4144,6 +4144,13 @@
       "base": "4.1.445",
       "version": "4.1.446",
       "date": "2026-12-20"
+    },
+    {
+      "id": "knowledge-preview-index-memory-20261220",
+      "kind": "fix",
+      "base": "4.1.446",
+      "version": "4.1.447",
+      "date": "2026-12-20"
     }
   ]
 }

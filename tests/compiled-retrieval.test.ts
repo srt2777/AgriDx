@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { exportRetrievalManifest, readRetrievalIndex, readRetrievalManifest } from '../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -160,8 +161,9 @@ test('从同一快照生成实际压缩分片，复核摘要、机型、分册�
     assert.equal(createHash('sha256').update(bytes).digest('hex'), sha);
     return JSON.parse(gunzipSync(bytes).toString());
   };
-  const published = await read(root) as CompiledRetrieval;
-  const load = compiledReader(published, { ...view, archivedEntries: other.length + 1, chunks: chunks.length });
+  const expected = { ...view, archivedEntries: other.length + 1, chunks: chunks.length };
+  const published = await readRetrievalIndex(root, expected, read);
+  const load = compiledReader(published, expected);
   const selection = relevantParts(published, { models: ['b'] }, new Set());
   assert.ok(selection.length < published.parts.length);
   const limited = await load(read, selection);
@@ -173,4 +175,67 @@ test('从同一快照生成实际压缩分片，复核摘要、机型、分册�
   assert.ok((await load(read, exact)).chunks.some(row => row.entryId === 'KB-OTHER-1199'));
   const all = await load(read);
   assert.deepEqual(all.chunks.map(row => row.entryId), chunks.map(row => row.entryId));
+});
+
+function packedManifest() {
+  const { data } = fixture();
+  const [source, key] = data.profiles[0];
+  data.profiles.push([{ ...source, scopeBoundary: '只适用于驾驶室' }, key],
+    [{ ...source, scopeBoundary: '只适用于防翻架' }, key],
+    [{ ...source, scopeBoundary: '', status: '待核实' }, key],
+    [{ ...source, scopeBoundary: '只适用于驾驶室' }, 'other-scope']);
+  const serialized = new Map<string, string>();
+  const id = exportRetrievalManifest(data, value => {
+    const raw = JSON.stringify(value);
+    const sha = createHash('sha256').update(raw).digest('hex');
+    serialized.set(sha, raw);
+    return sha;
+  });
+  const calls: string[] = [];
+  const read = async (sha: string) => {
+    calls.push(sha);
+    return JSON.parse(serialized.get(sha)!);
+  };
+  return { data, id, calls, read };
+}
+
+test('查看因果关系只读取清单，问答再载入去重后的机型、组件、向量及不同适用范围', async () => {
+  const { data, id, calls, read } = packedManifest();
+  const root = await readRetrievalManifest(id, view, read);
+  assert.deepEqual(calls, [id]);
+  assert.deepEqual(root.causal, data.causal);
+  const profiles = await read(root.profiles);
+  assert.equal(profiles.templates.length, data.profiles.length - 3);
+  assert.deepEqual(profiles.boundaries.slice(-3), ['只适用于驾驶室', '只适用于防翻架', '']);
+  assert.notEqual(profiles.rows.at(-2)[1], profiles.rows.at(-1)[1]);
+  calls.length = 0;
+  const restored = await readRetrievalIndex(id, view, read);
+  assert.deepEqual(calls, [id, root.directory, root.vectors, root.profiles]);
+  assert.deepEqual(restored, data);
+  compiledReader(restored, view);
+});
+
+test('拒绝同数异版、组件错位及机型模板损坏，任一字典缺失后可重新读取', async () => {
+  const { data, id, read, calls } = packedManifest();
+  await assert.rejects(readRetrievalIndex(id, { ...view, snapshotSha256: 'd'.repeat(64) }, read));
+  assert.deepEqual(calls, [id]);
+  const root = await read(id);
+  for (const broken of [root.profiles, root.directory, root.vectors]) {
+    await assert.rejects(readRetrievalIndex(id, view, sha => sha === broken ? Promise.reject(Error('missing')) : read(sha)), /missing/);
+  }
+  for (const invalid of ['template', 'boundary', 'metadata', 'overwrite', 'row', 'component', 'directory', 'digest']) {
+    await assert.rejects(readRetrievalIndex(id, view, async sha => {
+      const value = await read(sha);
+      if (invalid === 'digest' && sha === id) value.directory = 'bad-path';
+      if (invalid === 'template' && sha === root.profiles) value.rows[0][0] = value.templates.length;
+      if (invalid === 'boundary' && sha === root.profiles) value.rows[0][2] = value.boundaries.length;
+      if (invalid === 'metadata' && sha === root.profiles) value.rows[0][1] = -1;
+      if (invalid === 'overwrite' && sha === root.profiles) value.metadata[0].source = '错误的出处';
+      if (invalid === 'row' && sha === root.profiles) value.rows[0].pop();
+      if (invalid === 'directory' && sha === root.directory) value.byReference.pop();
+      if (invalid === 'component' && sha === root.directory) value.byReference[0] = -2;
+      return value;
+    }), /Invalid/);
+  }
+  assert.deepEqual(await readRetrievalIndex(id, view, read), data);
 });

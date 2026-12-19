@@ -1,3 +1,4 @@
+import { readRetrievalIndex, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { compiledReader, relevantParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
@@ -18,8 +19,10 @@ let registry: { data: CompiledRetrieval; activate: ReturnType<typeof compiledRea
 export async function prepareCompiledRetrieval(signal?: AbortSignal) {
   if (registry) return;
   const timeout = AbortSignal.timeout(45_000);
-  const data = await loadAsset(__AGRIDX_RETRIEVAL__, signal ? AbortSignal.any([signal, timeout]) : timeout, 'knowledge-retrieval-') as CompiledRetrieval;
-  signal?.throwIfAborted();
+  const deadline = signal ? AbortSignal.any([signal, timeout]) : timeout;
+  const data = await readRetrievalIndex(__AGRIDX_RETRIEVAL__, __AGRIDX_KNOWLEDGE_VIEW__,
+    sha => loadAsset(sha, deadline, 'knowledge-retrieval-'));
+  deadline.throwIfAborted();
   const activate = compiledReader(data, __AGRIDX_KNOWLEDGE_VIEW__);
   configureModelVocabulary(data.vocabulary, data.sources);
   registry = { data, activate };
@@ -51,8 +54,7 @@ export function releaseCompiledRetrieval() {
 
 /** A causal graph request does not need any of the diagnostic evidence parts. */
 export async function readCompiledCausal(signal: AbortSignal) {
-  const { causal } = await loadAsset(__AGRIDX_RETRIEVAL__, signal, 'knowledge-retrieval-') as CompiledRetrieval;
-  if (causal?.kbVersion !== __AGRIDX_KNOWLEDGE_VIEW__.kbVersion ||
-      causal.snapshotSha256 !== __AGRIDX_KNOWLEDGE_VIEW__.snapshotSha256) throw new Error('Invalid causal generation');
+  const { causal } = await readRetrievalManifest(__AGRIDX_RETRIEVAL__, __AGRIDX_KNOWLEDGE_VIEW__,
+    sha => loadAsset(sha, signal, 'knowledge-retrieval-'));
   return causal;
 }
