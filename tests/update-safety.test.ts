@@ -25,6 +25,10 @@ test('unsaved and busy page guards defer updates until cleared, then notify with
 
 test('live hash routing protects navigation into a not-yet-mounted diagnosis or model page', () => {
   assert.equal(canAutoReloadUrl('https://agridx.test/?__agridx_build=x#/knowledge?model=LX1004'), true);
+  assert.equal(canAutoReloadUrl('https://agridx.test/#/knowledge?view=graph'), false);
+  assert.equal(canAutoReloadUrl('https://agridx.test/#/knowledge?point=KB-1&view=%67raph'), false);
+  assert.equal(canAutoReloadUrl('https://agridx.test/#/knowledge?view=machine&q=graph'), true);
+  assert.equal(canAutoReloadUrl('https://agridx.test/?view=graph#/knowledge'), true);
   assert.equal(canAutoReloadUrl('https://agridx.test/#/chat'), false);
   assert.equal(canAutoReloadUrl('https://agridx.test/#/models'), false);
   assert.equal(canAutoReloadUrl('not a URL'), false);

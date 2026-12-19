@@ -136,8 +136,9 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   }, [groups, needle, page]);
 
   const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  const [motionChanged, setMotionChanged] = useState(false);
-  useUpdateBlocker('/knowledge', Boolean(search || pointId || motionChanged));
+  // Recheck pending application updates when the graph unmounts, even if
+  // the reader only watched the live points without interacting.
+  useUpdateBlocker('/knowledge', true);
   const [graphicsFailed, setGraphicsFailed] = useState(false);
   const [renderMode, setRenderMode] = useState<'gpu' | 'canvas'>('gpu');
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -206,7 +207,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
             return next;
           }, { replace: true, preventScrollReset: true });
         }}>{label}</button>)}
-      <button type="button" disabled={graphicsFailed} aria-pressed={playing} onClick={() => { setMotionChanged(true); setPlaying(value => !value); }}>{playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}</button>
+      <button type="button" disabled={graphicsFailed} aria-pressed={playing} onClick={() => setPlaying(value => !value)}>{playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}</button>
       <button type="button" disabled={graphicsFailed} onClick={() => cloud.current?.zoom(.8)} aria-label={t('放大点云', 'Zoom in')}>+</button>
       <button type="button" disabled={graphicsFailed} onClick={() => cloud.current?.zoom(1.25)} aria-label={t('缩小点云', 'Zoom out')}>−</button>
     </div>

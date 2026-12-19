@@ -23,10 +23,21 @@ export function canAutoReload(route: string) {
   return (route === '/chat' || route === '/models' || route === '/fault-detection') && active.length > 0;
 }
 
+export function isLiveGraph(path: string, search: string) {
+  return path === '/knowledge' && new URLSearchParams(search).get('view') === 'graph';
+}
+
 /** Read the live hash, not an effect's previous route during a navigation commit. */
 export function canAutoReloadUrl(href: string) {
-  try { return canAutoReload(new URL(href).hash.slice(1).split('?')[0] || '/'); }
-  catch { return false; }
+  try {
+    const hash = new URL(href).hash.slice(1);
+    const separator = hash.indexOf('?');
+    const path = separator === -1 ? hash : hash.slice(0, separator);
+    // The graph owns its live snapshot, including before the lazy canvas mounts.
+    // A simultaneous application upgrade would fetch and draw the same points twice.
+    if (separator !== -1 && isLiveGraph(path, hash.slice(separator))) return false;
+    return canAutoReload(path || '/');
+  } catch { return false; }
 }
 
 const emptyProfile: DeviceProfile = { name: '我的设备', machineType: '', brand: '', model: '', hours: null, notes: '' };

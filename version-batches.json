@@ -4130,6 +4130,13 @@
       "base": "4.1.443",
       "version": "4.1.444",
       "date": "2026-12-20"
+    },
+    {
+      "id": "knowledge-graph-session-continuity-20261220",
+      "kind": "fix",
+      "base": "4.1.444",
+      "version": "4.1.445",
+      "date": "2026-12-20"
     }
   ]
 }

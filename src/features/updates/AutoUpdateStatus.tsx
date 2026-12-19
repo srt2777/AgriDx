@@ -3,11 +3,11 @@ import { useLocation } from 'react-router-dom';
 import { version } from '../../../package.json';
 import { useLang } from '../../hooks/useLang';
 import { startReleaseUpdater } from './release-updater';
-import { canAutoReloadUrl, subscribeUpdateSafety } from './update-safety';
+import { canAutoReloadUrl, isLiveGraph, subscribeUpdateSafety } from './update-safety';
 import './auto-update.css';
 
 export default function AutoUpdateStatus() {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   const lang = useLang();
   const [pending, setPending] = useState<string | null>(null);
   const preview = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__;
@@ -22,7 +22,9 @@ export default function AutoUpdateStatus() {
     return () => { unsubscribe(); updater.stop(); };
   }, [pathname, preview]);
   if (!pending) return null;
-  return <aside role="status" className={`auto-update-status${preview ? ' is-preview' : ''}`}>
-    {lang === 'zh' ? '检测到新版，安全时将自动更新；当前输入和操作优先保留。' : 'Update detected. It will load automatically when your current work is safe.'}
-  </aside>;
+  const graph = isLiveGraph(pathname, search);
+  const message = graph
+    ? (lang === 'zh' ? '图谱继续同步。离开图谱后再更新应用。' : 'The graph stays live. The app update will wait until you leave the graph.')
+    : (lang === 'zh' ? '检测到新版，安全时将自动更新；当前输入和操作优先保留。' : 'Update detected. It will load automatically when your current work is safe.');
+  return <aside role="status" className={`auto-update-status${preview ? ' is-preview' : ''}`}>{message}</aside>;
 }
