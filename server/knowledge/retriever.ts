@@ -14,6 +14,7 @@ export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { frontTreadSubjects } from './front-tread';
+import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedFaultCodeRange, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
@@ -782,7 +783,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const subjectText = subjectQuery.replace(/\s/g, '');
   const weightSubjects = weightChartSubjects(subjectQuery);
   const pressureSubjects = pressureChartSubjects(subjectQuery);
-  const treadSubjects = frontTreadSubjects(subjectQuery);
+  const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
+  const treadSubjects = rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
   const mountingFigures = masseyMountingFigures(query);
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
   const scopedMasseyFigure = /\bTL\d{3,4}\b/i.test(subjectQuery);
@@ -803,6 +805,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
   const requestedIds = requestedEntryIds(query);
+  const isolatedRearCell = tableOnly && !requestedIds.size &&
+    scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770';
   const commonRailService = !requestedIds.size && COMMON_RAIL.test(symptomText)
     && /拆|松开|拧松|断开|卸压|放气|排气|disconnect|loosen|disassembl|remov|bleed|depressuri/i.test(symptomText);
   const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope, symptomText);
@@ -885,6 +889,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const c = indexed.chunk;
     if (mountingFigures.length && !requestedIds.size &&
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
+    // A precise rear-wheel table lookup must not pick up unrelated fuel
+    // capacities or front steering-stop instructions in the same manual.
+    if (isolatedRearCell && !indexed.requiredSubjects?.some(group => group.some(name => rearTread.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
     if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name, weightSubjects, pressureSubjects, treadSubjects)))) continue;

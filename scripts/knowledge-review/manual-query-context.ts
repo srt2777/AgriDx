@@ -55,6 +55,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   deere_j5_flanged: '实车配备法兰式车桥',
   deere_j5_light_mfwd: '实车配备 MFWD',
   deere_j5_heavy_tls: '实车配备 TLS',
+  deere_j5_air_trailer: '实车配备挂车气制动',
   deere_j5_tread_rigid: '实车配备 1300 MFWD 前桥',
   deere_j5_tread_tls_plus: '实车配备 TLS Plus 前桥',
   deere_j5_weight_mfwd: '实车配备 1300 MFWD',

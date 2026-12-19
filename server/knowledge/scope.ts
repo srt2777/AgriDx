@@ -1186,6 +1186,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     brand === '麦赛福格森' && !uncertainRearAxle.test(configurationText) && !other.test(configurationText) &&
     !deniedOption(option) && (equipmentMentioned(configurationText, option) ||
       models.length === 1 && catalogModels.test(archiveModelKey(models[0])));
+  const j5AirTrailer = /(?:拖车|挂车)(?:的)?气(?:压)?制动|气(?:压)?制动挂车|\bair trailer brakes?\b/i;
   const mfHydraulicTrailerBrake = /(?:液压(?:拖车|挂车)|(?:拖车|挂车)(?:的)?液压)(?:制动|刹车)|(?:拖车|挂车)(?:的)?制动分配阀|\b(?:hydraulic trailer brake|trailer brake valve)\b/i;
   const uncertainMfTrailerBrake = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:拖车|挂车|\btrailer brake)/i;
   const liftAssistCylinder = /(?:液压)?辅助提升(?:油)?缸|(?:液压)?提升助力(?:油)?缸|\blift[ -]assist (?:hydraulic )?cylinder\b/i;
@@ -1513,6 +1514,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_j5_air_trailer', equipmentMentioned(configurationText, j5AirTrailer) && !deniedOption(j5AirTrailer) &&
+      !noAirBrakes && !mfHydraulicTrailerBrake.test(configurationText) &&
+      !/(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|是否|不详|不明)/.test(configurationText)],
     // J5 75-10 and 180-4 disagree on some axle options. Require the
     // installed axle and accept only a combination supported by both.
     ['deere_j5_tread_rigid', weightMfwd &&

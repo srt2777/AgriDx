@@ -4137,6 +4137,13 @@
       "base": "4.1.444",
       "version": "4.1.445",
       "date": "2026-12-20"
+    },
+    {
+      "id": "deere-7r-j5-rear-wheel-20261220",
+      "kind": "knowledge",
+      "base": "4.1.445",
+      "version": "4.1.446",
+      "date": "2026-12-20"
     }
   ]
 }

@@ -1704,3 +1704,42 @@ test('7R J5 前轮距表区分前桥、摆动限位、机具与两位置车轮�
     assert.doesNotMatch(reply.sourceNote ?? '', /KB-JD-7R-J5-P(?:42[5-9]|43\d|44[0-5])-/, question);
   }
 });
+
+test('7R J5 后轮查表不夹带前轮转向、油箱规格或争议栏位，复合故障仍受安全限制', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const machine = { brand: '约翰迪尔', model: '7210R', machineType: '拖拉机' };
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local only'); } },
+    { config: { logDecisions: false } });
+  const ask = (details: string, manual = header) => service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: manual + details }],
+  }));
+  const single = '后轮距表，钢轮单胎，后胎规格 320，轮位 O，2808 mm 车桥最大轮距，原表数值是什么？';
+  const air = '实车配备挂车气制动，铸轮 Dish Out，胎宽小于 800 mm，内配重方案 1，最小轮距原表标注什么？';
+  const crop = '铸驱动轮后双胎行距表，后胎规格 480，行距 30 英寸，110.5 英寸车桥双胎轮毂加长栏的原表标注是什么？';
+  for (const [question, id, value] of [
+    [single, '479-009', '2882 mm'],
+    [single.replace('2808 mm', '110.5 英寸').replace('320', '380'), '479-009', '2882 mm'],
+    [air, '478-014', '2134 mm'],
+    [crop, '488-029', 'NR'],
+    ['后双胎间距，断面 520 mm，最小值是多少？', '477-012', '591 mm'],
+  ]) {
+    const response = await ask(question);
+    const reply = response.diagnosticReply!;
+    assert.deepEqual(response.knowledgeSources?.map(item => item.entryId), ['KB-JD-7R-J5-P' + id]);
+    assert.ok(reply.sourceNote?.includes('PDF物理第' + id.slice(0, 3) + '页'));
+    assert.ok(reply.understanding?.includes(value), question);
+    if (question === air) assert.equal(response.coordination?.route, 'safe');
+    else assert.doesNotMatch(reply.understanding ?? '', /当前情况还涉及未排除的操作风险/);
+  }
+  const held = '后轮距表，铸驱动轮双胎，后胎规格 710，左列位置 IN，右列位置 OUT，右列3012 mm 车桥最大轮距，无上标栏，原表数值是什么？';
+  for (const [q, manual] of [[held, header], [single, header.replace('080001', '080000')],
+    [single, header.replace(' J5', ' K5')], [air.replace('实车配备', '实车未装'), header]]) {
+    const response = await ask(q, manual);
+    assert.doesNotMatch(response.diagnosticReply?.sourceNote ?? '', /KB-JD-7R-J5-P(?:47[89]|48[0-8])-/);
+  }
+  for (const extra of ['现在刹不住车', '同时转向失灵，怎么修？', '高压油管正在喷油']) {
+    const response = await ask(single + extra);
+    assert.equal(response.coordination?.route, 'safe', extra);
+    assert.match(response.diagnosticReply?.understanding ?? '', /安全停机/);
+  }
+});
