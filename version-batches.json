@@ -4102,6 +4102,13 @@
       "base": "4.1.439",
       "version": "4.1.440",
       "date": "2026-12-19"
+    },
+    {
+      "id": "deere-7r-j5-tire-pressure-20261219",
+      "kind": "knowledge",
+      "base": "4.1.440",
+      "version": "4.1.441",
+      "date": "2026-12-19"
     }
   ]
 }
