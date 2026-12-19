@@ -2,6 +2,8 @@ import { filteredCatalog, materialize } from './published-filters';
 import { parseKnowledgeCatalog } from './catalog-validation';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
 import { readCatalogFilters } from '../../../shared/knowledge-catalog';
+import type { PointIndex } from './point-index';
+import { readPointStream } from './point-stream';
 import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
   type GraphRevision, type KnowledgeViewManifest, type PublishedCatalog } from '../../../shared/knowledge-view';
 
@@ -22,7 +24,7 @@ export const previewManifest = () => current;
 const assetUrl = (name: string) => typeof document === 'undefined'
   ? new URL('/assets/' + name, globalThis.location.href).href
   : new URL('assets/' + name, document.baseURI).href;
-export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
+async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
   if (!/^[a-f0-9]{64}$/.test(sha)) throw new Error('Invalid knowledge asset name');
   const response = await fetch(assetUrl(prefix + sha + '.bin'), { signal, redirect: 'error', credentials: 'omit' });
   if (!response.ok) throw new Error('Missing knowledge asset');
@@ -32,8 +34,23 @@ export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'know
   if (Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('') !== sha) {
     throw new Error('Knowledge asset digest mismatch');
   }
-  const stream = new Response(bytes).body!.pipeThrough(new DecompressionStream('gzip'), { signal });
-  return new Response(stream).json() as Promise<unknown>;
+  // Verify the compressed file before parsing. Feeding bounded views into
+  // gzip lets the reader consume a block before more output is allocated.
+  const packed = new Uint8Array(bytes);
+  let start = 0;
+  const compressed = new ReadableStream<BufferSource>({
+    pull(controller) {
+      const block = packed.subarray(start, start + 64 * 1024);
+      controller.enqueue(block);
+      start += block.length;
+      if (start === packed.length) controller.close();
+    },
+  });
+  return new Response(compressed.pipeThrough(new DecompressionStream('gzip'), { signal }));
+}
+
+export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
+  return (await openAsset(sha, signal, prefix)).json() as Promise<unknown>;
 }
 
 // One immutable catalog is shared by the workbench, library and graph. Only the current
@@ -112,6 +129,25 @@ export async function readPreviewPoints(view: KnowledgeViewManifest, signal: Abo
   const [data] = await Promise.all([loadAsset(view.points, signal), readCatalog(view)]);
   signal.throwIfAborted();
   return checkedPoints(data, view);
+}
+
+/** The graph reads straight into its display columns. The JSON API above
+ * continues to expose ordinary [id, title] pairs for other callers. */
+export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
+  const decoding = new AbortController();
+  const input = AbortSignal.any([signal, decoding.signal]);
+  try {
+    const [data] = await Promise.all([
+      openAsset(view.points, input).then(response => readPointStream(response, view, input, previous)),
+      readCatalog(view),
+    ]);
+    signal.throwIfAborted();
+    return data;
+  } finally {
+    // A catalog failure must also stop an in-flight download or decode.
+    // Other readers can still finish the shared catalog request.
+    decoding.abort();
+  }
 }
 
 /** Commit a generation only after its complete point set and matching catalog validate. */

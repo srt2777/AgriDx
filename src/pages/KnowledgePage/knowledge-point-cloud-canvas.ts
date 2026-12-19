@@ -1,6 +1,6 @@
 import { Matrix4, type Object3D, type PerspectiveCamera } from 'three';
 
-export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: Float32Array, tints: Float32Array, pointExtent: 0 | 1 = 1) {
+export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: Float32Array, tints: Uint8Array, pointExtent: 0 | 1 = 1) {
   const context = canvas.getContext('2d', { alpha: true });
   if (!context) throw new Error('Canvas 2D is unavailable');
 
@@ -56,9 +56,9 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
         const light = .18 + .45 * wave + .22 * glint;
         const extent = selectedPoint ? 4 : pointExtent;
         const radiusSquared = selectedPoint ? 16 : 1;
-        const red = selectedPoint ? 255 : tints[offset] * 255;
-        const green = selectedPoint ? 245 : tints[offset + 1] * 255;
-        const blue = selectedPoint ? 219 : tints[offset + 2] * 255;
+        const red = selectedPoint ? 255 : tints[offset];
+        const green = selectedPoint ? 245 : tints[offset + 1];
+        const blue = selectedPoint ? 219 : tints[offset + 2];
         for (let dy = -extent; dy <= extent; dy++) {
           const row = py + dy;
           if (row < 0 || row >= height) continue;

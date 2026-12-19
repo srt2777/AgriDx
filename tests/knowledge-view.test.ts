@@ -8,11 +8,13 @@ import type { CatalogFilters } from '../shared/knowledge-catalog';
 import { test } from 'node:test';
 import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, isViewManifest, libraryPosition,
   type KnowledgeViewManifest, type PublishedCatalog } from '../shared/knowledge-view';
-import { fetchPreviewRevision, publishedCatalog, readPreviewPoints } from '../src/features/knowledge/view-assets';
+import { encodeKnowledgePoints, type KnowledgePoints } from '../shared/knowledge-points';
+import { indexPoints } from '../src/features/knowledge/point-index';
+import { fetchPreviewRevision, publishedCatalog, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
 import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
 
 const revision = { kbVersion: '2026.12.1', snapshotSha256: '1'.repeat(64), archivedEntries: 2, learningEntries: 1 };
-const points = { kbVersion: revision.kbVersion, snapshotSha256: revision.snapshotSha256, groups: [
+const points: KnowledgePoints = { kbVersion: revision.kbVersion, snapshotSha256: revision.snapshotSha256, groups: [
   { collection: 'archive', label: '手册', entries: [['A', '前桥'], ['B', '后桥']] },
   { collection: 'learning', label: '通识', entries: [['C', '术语']] },
 ] };
@@ -45,7 +47,7 @@ test('归档和学习分页均可还原到交错目录，覆盖空库和数量�
 function fixture() {
   const files = new Map<string, Uint8Array>();
   const save = (input: unknown) => {
-    const data = gzipSync(JSON.stringify(input));
+    const data = gzipSync(typeof input === 'string' ? input : JSON.stringify(input));
     const sha = createHash('sha256').update(data).digest('hex');
     files.set(sha, data);
     return sha;
@@ -132,6 +134,23 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   await assert.rejects(readPreviewPoints(retry, signal), /digest mismatch/);
   corrupt = '';
   assert.deepEqual(await readPreviewPoints(retry, signal), points);
+  const streamed = { ...view, points: save(encodeKnowledgePoints(points)) };
+  const before = await readPreviewPointIndex(streamed, signal);
+  assert.deepEqual(before, indexPoints(points));
+  assert.deepEqual(await readPreviewPoints(streamed, signal), points);
+  assert.deepEqual(await readPreviewPointIndex(view, signal, before), before);
+  const edited = structuredClone(points);
+  edited.groups[0].entries = [['A', '前桥润滑 🔧'], ['D', '后桥维护']];
+  edited.groups[1].entries[0][1] = '液压术语';
+  const revised = { ...streamed, points: save(encodeKnowledgePoints(edited)) };
+  assert.deepEqual(await readPreviewPointIndex(revised, signal, before), indexPoints(edited));
+  assert.deepEqual(before, indexPoints(points));
+  await assert.rejects(readPreviewPointIndex(streamed, AbortSignal.abort(), before), { name: 'AbortError' });
+  corrupt = revised.points;
+  await assert.rejects(readPreviewPointIndex(revised, signal, before), /digest mismatch/);
+  corrupt = revised.catalog;
+  await assert.rejects(readPreviewPointIndex({ ...revised }, signal, before), /digest mismatch/);
+  corrupt = '';
   const invalid = save({ ...published, catalog: { ...published.catalog, brands: [null] } });
   await assert.rejects(readPreviewPoints({ ...view, catalog: invalid }, signal), /Invalid knowledge catalog/);
   const broken = save({ ...published, directory: save(['B', 'C', 'A']) });

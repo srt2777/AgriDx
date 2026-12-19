@@ -17,6 +17,16 @@ export async function requestJson(
   options: RequestInit = {},
   fetchImplementation: FetchImplementation = fetch,
 ): Promise<unknown> {
+  const response = await requestResponse(path, options, fetchImplementation);
+  const payload: unknown = await response.json();
+  options.signal?.throwIfAborted();
+  return payload;
+}
+
+/** The graph can parse its body incrementally using the same transport and HTTP error handling. */
+export async function requestResponse(
+  path: string, options: RequestInit, fetchImplementation: FetchImplementation = fetch,
+): Promise<Response> {
   options.signal?.throwIfAborted();
   let requestPath = path;
   let requestOptions = options;
@@ -40,7 +50,5 @@ export async function requestJson(
     options.signal?.throwIfAborted();
     throw new ApiError(response.status, payload);
   }
-  const payload: unknown = await response.json();
-  options.signal?.throwIfAborted();
-  return payload;
+  return response;
 }
