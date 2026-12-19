@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { canAutoReloadUrl } from '../src/features/updates/update-safety';
 import { startReleaseUpdater, type ReleaseUpdaterRuntime } from '../src/features/updates/release-updater';
 
 const A = 'a'.repeat(40), B = 'b'.repeat(40), C = 'c'.repeat(40);
@@ -337,5 +338,41 @@ test('保护解除后 manifest 已撤回当前构建，清除 pending 且不载�
   assert.deepEqual(h.pending, [B, null]);
   assert.equal(h.calls.length, 2);
   assert.equal(h.replacements.length, 0);
+  updater.stop();
+});
+
+test('只观看点云时保留当前页面，离开后重新核对待更新的应用版本', async () => {
+  const h = harness();
+  const root = 'https://agridx.test/?theme=dark#/knowledge';
+  h.state.href = root + '?pointsCollection=all&view=graph';
+  h.replies.push(manifest(), manifest());
+  const updater = h.start({ canReload: () => canAutoReloadUrl(h.state.href) });
+  await updater.check();
+  h.tick('interval');
+  await updater.check();
+  assert.equal(h.calls.length, 2);
+  assert.deepEqual(h.pending, [B]);
+  assert.deepEqual(h.replacements, []);
+  h.state.href = root + '?entry=KB-JD-7R-J5-P425-005';
+  h.replies.push(manifest(C, '3.5.2'), html(C), manifest(C, '3.5.2'));
+  await updater.retryPending();
+  assert.deepEqual(h.pending, [B, C]);
+  assert.equal(h.replacements.length, 1);
+  const to = new URL(h.replacements[0]);
+  assert.equal(to.searchParams.get('__agridx_build'), C);
+  assert.equal(to.hash, '#/knowledge?entry=KB-JD-7R-J5-P425-005');
+  updater.stop();
+});
+
+test('验证应用 HTML 期间进入图谱也不会重新加载', async () => {
+  const h = harness();
+  h.replies.push(manifest(), () => {
+    h.state.href = 'https://agridx.test/#/knowledge?view=graph';
+    return html();
+  });
+  const updater = h.start({ canReload: () => canAutoReloadUrl(h.state.href) });
+  await updater.check();
+  assert.deepEqual(h.replacements, []);
+  assert.equal(h.calls.length, 2);
   updater.stop();
 });
