@@ -108,13 +108,35 @@ function visitFeatures(text: string, bump: (feature: number) => void): void {
   }
 }
 
+export interface VectorStatistics {
+  hashes: number[];
+  frequencies: number[];
+  norms: number[];
+}
+export interface VectorScan {
+  documents: number;
+  documentFrequency: Pick<ReadonlyMap<number, number>, 'get'>;
+  norms: readonly number[];
+  textAt: (position: number) => string;
+}
+
+/** Keep one term dictionary and the L2 length of each document for the static
+ * preview. It never needs a second, corpus-sized copy of all the postings. */
+export function compileVectorStatistics(texts: readonly string[]): VectorStatistics {
+  return buildVectors(texts, true);
+}
+export function buildVectorIndex(texts: readonly string[]): VectorIndex {
+  return buildVectors(texts, false);
+}
 /**
  * Assign a dense ordinal to each unsigned hash in first-occurrence order.
  * Reuse the per-feature counts between documents and touch only populated
  * slots. The second pass uses integer offsets instead of repeating map
  * lookups and logarithms for every posting.
  */
-export function buildVectorIndex(texts: readonly string[]): VectorIndex {
+function buildVectors(texts: readonly string[], lengthsOnly: true): VectorStatistics;
+function buildVectors(texts: readonly string[], lengthsOnly: false): VectorIndex;
+function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorIndex | VectorStatistics {
   const started = Date.now();
   const total = Math.max(1, texts.length);
   // A zero slot is empty. Store ordinal + 1 so hash 0 is also a valid key.
@@ -192,8 +214,9 @@ export function buildVectorIndex(texts: readonly string[]): VectorIndex {
     size += df;
   }
   // Consecutive, disjoint ranges preserve ascending document order per term.
-  const docIds = new Int32Array(size);
-  const weights = new Float32Array(size);
+  const norms: number[] = [];
+  const docIds = new Int32Array(lengthsOnly ? 0 : size);
+  const weights = new Float32Array(lengthsOnly ? 0 : size);
   const scratch = new Float64Array(longest);
   for (let doc = 0; doc < documents.length; doc++) {
     const { ids, counts } = documents[doc];
@@ -204,12 +227,22 @@ export function buildVectorIndex(texts: readonly string[]): VectorIndex {
       norm += weight * weight;
     }
     norm = Math.sqrt(norm) || 1;
+    if (lengthsOnly) {
+      norms.push(norm);
+      continue;
+    }
     for (let i = 0; i < ids.length; i++) {
       if (scratch[i] === 0) continue;
       const at = cursor[ids[i]]++;
       docIds[at] = doc;
       weights[at] = scratch[i] / norm;
     }
+  }
+  if (lengthsOnly) {
+    // Sorted parallel arrays keep the browser from allocating a Map and a
+    // separate pair object for every vocabulary item. Only query terms look up DF.
+    const keys = [...documentFrequency.keys()].filter(key => documentFrequency.get(key)! >= 2).sort((a, b) => a - b);
+    return { norms, hashes: keys, frequencies: keys.map(key => documentFrequency.get(key)!) };
   }
   const postings: VectorIndex['postings'] = new Map();
   for (let id = 0; id < used; id++) {
@@ -229,7 +262,7 @@ export function buildVectorIndex(texts: readonly string[]): VectorIndex {
  * queryText 应先去掉品牌/型号等身份词与机型通用词（调用方用 queryWithoutIdentity
  * 再去掉 GENERIC_QUERY_WORDS），避免身份词主导相似度。
  */
-export function rankVectorCandidates(index: VectorIndex, queryText: string,
+export function rankVectorCandidates(index: VectorIndex | VectorScan, queryText: string,
   eligible: readonly number[], topN: number, threshold = VECTOR_RECALL_THRESHOLD): VectorCandidate[] {
   const queryCounts = vectorFeatureHashes(queryText);
   const queryItems: { feature: number; weight: number }[] = [];
@@ -246,18 +279,41 @@ export function rankVectorCandidates(index: VectorIndex, queryText: string,
   for (const item of queryItems) item.weight /= queryNorm;
   const limit = Number.isFinite(topN) ? Math.max(0, Math.floor(topN)) : 0;
   if (!limit) return [];
-  // 倒排表累加：只碰含查询特征的文档，不用全量 13k 篇逐篇二分查找。
-  const eligibleMarks = new Uint8Array(index.documents);
-  for (const doc of eligible) {
-    if (doc >= 0 && doc < index.documents) eligibleMarks[doc] = 1;
-  }
   const scores = new Float32Array(index.documents);
-  for (const item of queryItems) {
-    const posting = index.postings.get(item.feature);
-    if (!posting) continue;
-    for (let j = 0; j < posting.docs.length; j++) {
-      const doc = posting.docs[j];
-      if (eligibleMarks[doc]) scores[doc] += item.weight * posting.weights[j];
+  if ('textAt' in index) {
+    // Scan only eligible records. Preserve the build-time DF and document
+    // normalization, Float32 posting precision and query accumulation order.
+    const slots = new Map(queryItems.map((item, i) => [item.feature, i]));
+    const counts = new Uint16Array(queryItems.length);
+    const factors = queryItems.map(({ feature }) => Math.log((index.documents + 1) / (index.documentFrequency.get(feature)! + 1)) + 1);
+    const count = (hash: number) => {
+      const slot = slots.get(hash);
+      if (slot !== undefined && counts[slot] < 65535) counts[slot]++;
+    };
+    for (const doc of eligible) {
+      if (doc < 0 || doc >= index.documents) continue;
+      counts.fill(0);
+      visitFeatures(index.textAt(doc), count);
+      scores[doc] = 0;
+      for (let i = 0; i < counts.length; i++) {
+        if (!counts[i]) continue;
+        const weight = (1 + Math.log(counts[i])) * factors[i];
+        scores[doc] += queryItems[i].weight * Math.fround(weight / index.norms[doc]);
+      }
+    }
+  } else {
+    // 倒排表累加：只碰含查询特征的文档，不用全量 13k 篇逐篇二分查找。
+    const eligibleMarks = new Uint8Array(index.documents);
+    for (const doc of eligible) {
+      if (doc >= 0 && doc < index.documents) eligibleMarks[doc] = 1;
+    }
+    for (const item of queryItems) {
+      const posting = index.postings.get(item.feature);
+      if (!posting) continue;
+      for (let j = 0; j < posting.docs.length; j++) {
+        const doc = posting.docs[j];
+        if (eligibleMarks[doc]) scores[doc] += item.weight * posting.weights[j];
+      }
     }
   }
   const ranked: VectorCandidate[] = [];

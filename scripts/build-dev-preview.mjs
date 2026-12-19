@@ -15,14 +15,20 @@ const release = { version, commit, branch, repository, builtAt: new Date().toISO
 runPackageBin('typescript', 'tsc', ['-b', 'tsconfig.app.json']);
 const directory = mkdtempSync(path.join(tmpdir(), 'agridx-knowledge-view-'));
 try {
-  execFileSync(process.execPath, ['--import', 'tsx', 'scripts/export-knowledge-view.ts', directory, release.builtAt],
+  const receipt = path.join(directory, 'retrieval-digest');
+  execFileSync(process.execPath, ['--import', 'tsx', 'scripts/export-knowledge-view.ts', directory, release.builtAt, '--diagnosis'],
     { cwd: rootDir, stdio: 'inherit' });
   const manifest = JSON.parse(readFileSync(path.join(directory, 'knowledge-view.json'), 'utf8'));
+  const retrieval = readFileSync(receipt, 'utf8');
+  rmSync(receipt);
+  if (!/^[a-f0-9]{64}$/.test(retrieval)) throw new Error('Missing compiled retrieval digest');
   await build({
     root: rootDir, configFile: path.join(rootDir, 'vite.config.ts'), base: '/',
-    plugins: [knowledgeSnapshotPlugin(), previewCardAssets(rootDir)],
+    worker: { format: 'es', plugins: () => [knowledgeSnapshotPlugin({}, { compiled: true })] },
+    plugins: [knowledgeSnapshotPlugin({}, { compiled: true }), previewCardAssets(rootDir)],
     define: {
       __AGRIDX_KNOWLEDGE_VIEW__: JSON.stringify(manifest),
+      __AGRIDX_RETRIEVAL__: JSON.stringify(retrieval),
       __AGRIDX_DEV_PREVIEW__: 'true',
       __AGRIDX_PREVIEW_RELEASE__: JSON.stringify(release),
     },

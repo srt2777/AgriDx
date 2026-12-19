@@ -12,6 +12,13 @@ export interface RetrievalContext {
   faultCodes?: string[];
 }
 
+export function requestedEntryIds(query: string) {
+  const lookupText = query.replace(/\[[^\]]*\]\([^)]+\)|https?:\/\/\S+/gi, ' ');
+  const idPattern = /(?<![a-z0-9_-])(?:TK-\d{4}|(?:KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+)(?![a-z0-9_-])/gi;
+  const lookup = /查阅|查找|查看|查询|摘录|解释|解读|学习/.test(lookupText) || !lookupText.replace(idPattern, '').replace(/[\s\p{P}]/gu, '');
+  return new Set(lookup ? lookupText.match(idPattern)?.map(id => id.toUpperCase()) ?? [] : []);
+}
+
 const BRAND_ALIASES: Record<string, string[]> = {
   久保田: ['久保田', 'kubota'],
   麦赛福格森: ['麦赛福格森', 'massey ferguson', 'massey-ferguson'],
@@ -156,14 +163,14 @@ function normalizeNationalEmissions(text: string): string {
 }
 
 /** Explicit lists and parenthetical product names are aliases, never inferred submodels. */
-function declaredModels(chunk: KnowledgeChunk): string[] {
+function declaredModels(chunk: Pick<KnowledgeChunk, 'model' | 'models'>): string[] {
   if (chunk.models?.length) return chunk.models.map(normalizeModel);
   const model = chunk.model || '';
   if (model === 'QYBD-2.5SD（QY210 Pro）') return ['qybd2.5sd', 'qy210pro'];
   return model.split(/[/、,，]|-(?=lx)/i).map(normalizeModel);
 }
 
-export function archiveModelKeys(chunk: KnowledgeChunk): string[] {
+export function archiveModelKeys(chunk: Pick<KnowledgeChunk, 'model' | 'models'>): string[] {
   return declaredModels(chunk).map(canonicalModel);
 }
 
@@ -187,10 +194,32 @@ const numericMeasurementUnits = [
 ].join('|');
 const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+[shvalw])(?![a-z0-9])`;
 
+/** Compute the complete identity vocabulary once, independent of which body
+ * parts a preview query requests. Order matters for equal-length model names. */
+export function collectIndexedModels(chunks: KnowledgeChunk[]) {
+  // Only registered manual numbers are references; dotted model suffixes remain identities.
+  const manualReferences = [...new Set(chunks.flatMap((chunk) => [
+    ...manualNumbersIn(chunk.version ?? ''),
+    ...(chunk.version?.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
+  ]))];
+  return {
+    manualReferences,
+    engineNames: [...new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] : []))],
+    referenceIds: [...new Set(chunks.flatMap(chunk => [chunk.entryId, chunk.sourceId]).filter((id): id is string => Boolean(id)))],
+    models: [...new Set(chunks.flatMap(declaredModels))],
+    faultCodes: [...new Set(chunks.flatMap(chunk => chunk.faultCodes ?? []))],
+    trials: chunks.flatMap(({ trialSample }) => trialSample ? [{ trialSample }] : []),
+  };
+}
+
 /** Rebuilt on reload so source model lists drive recognition as the archive grows. */
 export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readonly ArchiveSource[] = []): void {
-  const nextReportIndex = indexTrialReports(sources, chunks);
-  indexedEngineNames = new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] : []));
+  configureModelVocabulary(collectIndexedModels(chunks), sources);
+}
+
+export function configureModelVocabulary(data: ReturnType<typeof collectIndexedModels>, sources: readonly ArchiveSource[]): void {
+  const nextReportIndex = indexTrialReports(sources, data.trials);
+  indexedEngineNames = new Set(data.engineNames);
   const numericBrands = new Map<string, Set<string>>();
   for (const source of sources) {
     const brand = source.brand && canonicalBrand(source.brand);
@@ -211,18 +240,13 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
       modelDriveTypes.get(key)!.add(drive);
     }
   }
-  indexedReferenceIds = new Set(chunks.flatMap((chunk) => [chunk.entryId, chunk.sourceId])
-    .filter((id): id is string => Boolean(id)));
-  // Only registered manual numbers are references; dotted model suffixes remain identities.
-  const manualReferences = [...new Set(chunks.flatMap((chunk) => [
-    ...manualNumbersIn(chunk.version ?? ''),
-    ...(chunk.version?.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
-  ]))];
+  indexedReferenceIds = new Set(data.referenceIds);
+  const manualReferences = [...data.manualReferences];
   const alternatives = manualReferences.sort((a, b) => b.length - a.length).map(number =>
     /^1856-\d{3}-M\d{1,2}$/.test(number) ? escapeRegex(number).replace(/-/g, '[ \\t-]+') : escapeRegex(number)
   ).join('|');
   indexedManualReference = alternatives ? new RegExp(`${MODEL_TOKEN_START}(?:${alternatives})(?![a-z0-9.\\p{Script=Cyrillic}-])`, 'giu') : undefined;
-  const declared = new Set([...chunks.flatMap(declaredModels), ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);
+  const declared = new Set([...data.models, ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);
   indexedModels = [...declared].filter((model) => /^[a-z0-9.]+$/.test(model)).sort((a, b) => b.length - a.length);
   modelPatterns = [...declared].filter((model) => /^[0-9a-z.α\p{Script=Cyrillic}]+$/u.test(model)).map((model) => {
     const token = [...model].map(escapeRegex).join('[\\s\\-_/()（）]*');
@@ -245,7 +269,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
   // MF alone names the manufacturer, even where an imported index lists it as a model.
   modelPatterns = modelPatterns.filter(({ model }) => model !== 'mf' && !/^(?:\d{3}(?:g\d+)?|\d{4})$/.test(model));
   const modelNames = new Set(indexedModels);
-  const faultCodes = chunks.flatMap(chunk => chunk.faultCodes ?? []);
+  const faultCodes = data.faultCodes;
   configureCompactControllerCodes(faultCodes, modelNames);
   indexedVehicleReferenceCodes = new Set(faultCodes
     .map(code => code.toLowerCase()).filter(code => /^(?:p[a-f0-9]{4}|u[0-3][a-f0-9]{3})$/.test(code) && !modelNames.has(code)));
@@ -874,7 +898,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const brand = explicitBrand ? canonicalBrand(explicitBrand) : queryBrands.length === 1 ? queryBrands[0] : undefined;
   const explicitModel = context.model?.trim();
   // Remove only recognized emission labels; undocumented model suffixes remain distinct identities.
-  const contextModels = explicitModel ? [...new Set(declaredModels({ source: '', heading: '', text: '',
+  const contextModels = explicitModel ? [...new Set(declaredModels({
     model: normalizeNationalEmissions(explicitModel).replace(/国三|国四/g, ''),
   }).filter(Boolean).map(canonicalModel))] : [];
   const queryModels = modelsIn(queryIdentity);
@@ -1558,7 +1582,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
 }
 
 /** Matching is identity selection, not proof of market, configuration or version applicability. */
-export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope): 'matched' | 'pending' | undefined {
+export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'text'>, scope: ResolvedScope): 'matched' | 'pending' | undefined {
   if (scope.trial && !matchesTrialScope(chunk, scope.trial)) return undefined;
   const brand = canonicalBrand(chunk.brand);
   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;

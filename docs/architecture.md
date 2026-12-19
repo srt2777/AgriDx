@@ -4,6 +4,8 @@
 
 当前 V4 主线延续 React、Vite 和 Express。浏览器经 API 进入服务端；诊断服务组织会话、来源检索、规则决策和外部模型或本地答复。
 
+静态开发预览通过 `scripts/build-dev-preview.mjs` 把已验证快照编译为按摘要寻址的目录、点云和检索分片。构建插件只为开发预览接入浏览器工作线程及分片读取器，常规服务端照常加载完整快照。两条路径共用诊断服务、机型适用性检查、评分与证据引用逻辑。参见[开发预览](deployment/dev-preview.md)。
+
 ## 模块职责
 
 Agent 的设计口径见[共同指南](agent-development.md)。LLM 供应商在 `server/llm/`，诊断记忆在 `server/memory/`，规划内核在 `agent/planner/`。有设备会话的 Node 聊天请求可经 `server/diagnosis/plannerIntegration.ts` 恢复检查点并处理用户观察。工具注册与执行位于 `agent/`；主答复走普通生成或本地证据路径，`AGENT_LOOP=shadow` 才会在答复后运行可选的只读影子循环。默认不运行工具循环，`AGENT_LOOP=main` 也不会接管主答复。

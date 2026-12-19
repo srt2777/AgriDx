@@ -71,7 +71,7 @@ export function partitionKnowledgeSnapshot(snapshot, byteBudget = 40 * 1024 * 10
   parts.push(part);
   return parts;
 }
-export function knowledgeSnapshotPlugin(snapshot) {
+export function knowledgeSnapshotPlugin(snapshot, { compiled = false } = {}) {
   const before = readSemanticReport(rootDir);
   snapshot ??= createKnowledgeSnapshot();
   const fsModule = '\0agridx-preview-filesystem';
@@ -80,7 +80,13 @@ export function knowledgeSnapshotPlugin(snapshot) {
   const semantic = JSON.stringify(before) === JSON.stringify(after) ? after : { reason: '构建知识快照期间语义审核报告或来源发生变化。' };
   return {
     name: 'agridx-development-knowledge', enforce: 'pre',
-    resolveId(id) {
+    resolveId(id, importer) {
+      if (compiled && id === './diagnosis' && /[\\/]src[\\/]dev-preview[\\/]api\.ts$/.test(importer ?? '')) {
+        return path.join(rootDir, 'src/dev-preview/diagnosis-client.ts');
+      }
+      if (compiled && id === './retrieval-data' && /[\\/]server[\\/]knowledge[\\/](retriever|causal)\.ts$/.test(importer ?? '')) {
+        return path.join(rootDir, 'src/dev-preview/compiled-retrieval.ts');
+      }
       if (id === '../../scripts/lib/semantic-report.mjs') return semanticModule;
       if (id === 'node:fs' || id === './filesystem.mjs') return fsModule;
       if (id === 'node:path') return path.join(rootDir, 'src/dev-preview/path.mjs');
@@ -88,7 +94,7 @@ export function knowledgeSnapshotPlugin(snapshot) {
     load(id) {
       if (id === semanticModule) return `export function readSemanticReport() { return ${JSON.stringify(semantic)}; }`;
       if (id === fsModule) {
-        const parts = partitionKnowledgeSnapshot(snapshot);
+        const parts = compiled ? [] : partitionKnowledgeSnapshot(snapshot);
         const assets = parts.map((part, index) => this.emitFile({
           type: 'asset', name: parts.length === 1 ? 'knowledge-snapshot.bin' : `knowledge-snapshot-${index + 1}.bin`,
           source: gzipSync(JSON.stringify(part)),

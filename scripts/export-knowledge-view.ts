@@ -1,3 +1,4 @@
+import { exportCompiledRetrieval } from './lib/export-compiled-retrieval';
 import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -16,6 +17,7 @@ import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition
 const directory = process.argv[2];
 const builtAt = process.argv[3] ?? new Date().toISOString();
 const root = '知识库/整理后的知识库/农用拖拉机知识库';
+const sourceText = readFileSync(join(root, 'sources.json'), 'utf8');
 const hierarchy = readFileSync(join(root, 'hierarchy.json'), 'utf8');
 const definition = readFileSync(join(root, '通用框架.json'), 'utf8');
 const byId = new Map((JSON.parse(hierarchy).entries as HierarchyRecord[]).map(row => [row.entry_id, row]));
@@ -99,7 +101,8 @@ for (let page = 1; (page - 1) * pageSize < entries; page++) {
 }
 if (records.length) shards.push(emit(records));
 if (terms.length) search.push(emit(terms));
-if (hierarchy !== readFileSync(join(root, 'hierarchy.json'), 'utf8') ||
+if (sourceText !== readFileSync(join(root, 'sources.json'), 'utf8') ||
+    hierarchy !== readFileSync(join(root, 'hierarchy.json'), 'utf8') ||
     definition !== readFileSync(join(root, '通用框架.json'), 'utf8')) throw new Error('Catalog inputs changed during export');
 if (titles.size || ids.length !== entries) throw new Error('Incomplete graph index');
 const published = { catalog, pageSize, rowsPerShard, directory: emit(ids), shards, filters: emit(filters), search, rowsPerSearchBlock };
@@ -107,5 +110,9 @@ const manifest: KnowledgeViewManifest = { schema: 1, builtAt, ...revision, chunk
   catalog: emit(published), points: emit(points) };
 if (!isViewManifest(manifest)) throw new Error('Cannot publish an unidentified knowledge generation');
 assertCatalogGeneration(published, manifest);
+if (directory && process.argv[4] === '--diagnosis') {
+  const digest = exportCompiledRetrieval(snapshot, JSON.parse(sourceText), directory);
+  writeFileSync(join(directory, 'retrieval-digest'), digest);
+}
 if (directory) writeFileSync(join(directory, 'knowledge-view.json'), JSON.stringify(manifest) + '\n');
 console.log(JSON.stringify(manifest));

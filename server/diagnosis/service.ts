@@ -4,6 +4,7 @@ import { literatureChatReply, type LiteratureSearch } from '../../shared/literat
 import type { ChatResponse, DiagnosisTrace } from '../../shared/chat';
 import type { DiagnosisCandidateAssessment } from '../../shared/diagnosis';
 import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shared/memory';
+import type { RetrievalContext } from '../knowledge/scope';
 import { resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
 import { buildDiagnosticReply, renderDiagnosticReply } from './reply';
@@ -59,6 +60,9 @@ export interface DiagnosticDependencies {
   literatureSearch?: LiteratureSearch;
   cardArchive?: CardArchive;
   retrieve?: typeof retrieve;
+  /** Static previews can fetch evidence after identity and history resolution.
+   * The regular server already has its complete immutable snapshot in memory. */
+  prepareRetrieval?: (query: string, context: RetrievalContext, signal?: AbortSignal) => Promise<void>;
   now?: () => number;
   config?: Partial<DiagnosticRuntimeConfig>;
   onDecision?: (event: DiagnosticDecisionLog) => void | Promise<void>;
@@ -200,6 +204,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const scope = { ...context.scope, engineModel: engineModel === undefined ? carry?.engineModel : engineModel || undefined,
       faultCodes: faultCodes === undefined ? carry?.faultCodes : faultCodes };
     const retrievalStart = now();
+    if (dependencies.prepareRetrieval && !clarificationNeeded) {
+      await dependencies.prepareRetrieval(query, scope, signal);
+      signal?.throwIfAborted();
+    }
     // A denied identity is an explicit exception: do not query or cite the old machine.
     const retrieved = clarificationNeeded ? [] : search(query, config.topK, scope);
     const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || clarificationNeeded
