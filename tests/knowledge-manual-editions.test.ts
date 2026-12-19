@@ -1535,3 +1535,46 @@ test('7R J5 tire tables distinguish axle, sidewall, concentration, fill and moun
     assert.equal(retrieve(context + load, 5, machine).some(hit => hit.entryId?.startsWith('KB-JD-7R-J5-')), false, context);
   }
 });
+
+test('7R J5 keeps Quik-Tatch, wheel weights, flanged axles and implement codes separate', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string, model = '7210R') => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  const pending = '后轮配重连接螺栓扭矩是多少？';
+  for (const [q, part, fact, model] of [
+    ['Quik-Tatch 装 8 块配重，固定螺栓 B 的扭矩是多少？', 'J5-P396-004', '170 N·m'],
+    ['后轮配重 M16 连接螺栓的扭矩是多少？', 'J5-P397-006', '310 N·m'],
+    ['后轮配重 M20 连接螺栓的扭矩是多少？', 'J5-P397-007', '610 N·m'],
+    ['八位置前轮轮盘至轮辋的 M16 螺栓扭矩是多少？', 'J5-P568-001', '300 N·m'],
+    ['两位置前轮轮盘至轮毂的螺栓扭矩是多少？', 'J5-P568-002', '600 N·m'],
+    ['法兰式车桥后轮配重连接螺钉 A 的扭矩是多少？', 'J5-P398-005', '610 N·m'],
+    ['后轮配重有哪些规格列作内外侧均可安装？', 'J5-P397-002', '70、72、205、900'],
+    [pending, '371', '不能确定扭矩'],
+    ['悬挂机具满载约 2104 千克，后桥增荷是多少？', 'J5-P398-017', '3509 千克'],
+    ['MFWD 修正后机具代码 373，前配重要求是什么？', 'J5-P402-010', '6 块'],
+    ['TLS 修正后机具代码 373，前配重要求是什么？', 'J5-P402-022', '无需前配重支架', '7290R'],
+  ]) {
+    const reply = await ask(q, model);
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-' + part), q);
+    assert.ok(reply.understanding?.includes(fact), q);
+  }
+  for (const q of [
+    pending, '后轮配重 M16 或 M20 螺栓扭矩是多少？', '后轮配重 M160 连接螺栓扭矩是多少？',
+    '八位置前轮轮盘至轮辋的 M20 螺栓扭矩是多少？', '前轮轮盘至轮毂的螺栓扭矩是多少？',
+    'Quik-Tatch 装 7 块配重，固定螺栓 B 的扭矩是多少？', 'Quik-Tatch 装 8 块后轮配重，固定螺栓扭矩是多少？',
+    '法兰式车桥后轮配重 M16 连接螺栓扭矩是多少？',
+    '法兰式车桥后轮配重连接螺钉 C 的扭矩是多少？', 'Quik-Tatch 装 8 块配重，A 固定螺栓的扭矩是多少？',
+    '八位置前轮轮盘至轮辋的 M16 螺栓 C 扭矩是多少？', '后轮配重 M16 连接螺栓 B 扭矩是多少？',
+  ]) {
+    const reply = await ask(q);
+    assert.doesNotMatch(reply.understanding ?? '', /\b(?:170|300|310|600|610)\s*N·m/, q);
+  }
+  for (const q of ['MFWD 修正前机具代码 373', 'MFWD 或 TLS 修正后机具代码 373', 'TLS 修正后机具代码 373',
+    'MFWD 修正后机具代码 373.1', 'MFWD 修正后机具代码 373 和 390']) {
+    const reply = await ask(q + '，前配重要求是什么？');
+    assert.doesNotMatch(reply.sourceNote ?? '', /J5-P402-/, q);
+  }
+});

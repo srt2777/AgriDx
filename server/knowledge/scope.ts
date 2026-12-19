@@ -1058,6 +1058,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // The query may ask for the printed estimate without repeating its assumptions.
   // Never apply that estimate to a different stated speed or rolling radius.
   const j5 = manualNumbers.includes('OMRE579770');
+  const j5Flange = /法兰(?:式)?(?:车桥|后桥|轴)/;
+  const j5Tls = /\bTLS\b|三连杆悬挂/i;
   const j5LightingB = /B\s*版(?:照明|灯光)|(?:照明|灯光)\s*B\s*版/i;
   const j5Mfwd = /\bMFWD\b|机械前轮驱动/i;
   const k5 = manualNumbers.includes('OMTR150096');
@@ -1481,6 +1483,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    ['deere_j5_flanged', j5 && equipmentMentioned(configurationText, j5Flange) &&
+      !deniedOption(j5Flange) && !/非法兰|非(?:法兰式)?车桥|齿条式车桥/.test(configurationText)],
+    ['deere_j5_light_mfwd', j5 && equipmentMentioned(configurationText, j5Mfwd) &&
+      !driveConfigurations.includes('2WD') && !deniedOption(j5Mfwd) && !j5Tls.test(configurationText)],
+    ['deere_j5_heavy_tls', j5 && equipmentMentioned(configurationText, j5Tls) && !deniedOption(j5Tls) &&
+      !driveConfigurations.includes('2WD') && !j5Mfwd.test(configurationText)],
     ['deere_j5_mfwd', j5 && equipmentMentioned(configurationText, j5Mfwd) &&
       !driveConfigurations.includes('2WD') && !deniedOption(j5Mfwd)],
     ['deere_j5_lighting_b', j5 && equipmentMentioned(configurationText, j5LightingB) &&

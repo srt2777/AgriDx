@@ -3,6 +3,7 @@ import type { RetrievalBasis } from '../../shared/diagnosis';
 export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_rear_pto', 'deere_starfire', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
   'deere_k5_standard_tires', 'deere_k5_cab_dimensions', 'deere_k5_oos_dimensions', 'deere_k5_front_load',
   'deere_k5_cab', 'deere_k5_oos', 'deere_k5_mfwd', 'deere_j5_mfwd', 'deere_j5_lighting_b',
+  'deere_j5_flanged', 'deere_j5_light_mfwd', 'deere_j5_heavy_tls',
   'deere_k5_12_12', 'deere_k5_12_12_creeper', 'deere_k5_24_12', 'deere_k5_24_12_creeper',
   'deere_l4_9f_3r', 'deere_l4_18f_6r', 'deere_g8_hst', 'deere_g8_prt', 'deere_g8_cab', 'deere_g8_oos',
   'deere_1_family_beacon', 'deere_1_family_cruise', 'mf300_heated_cab',
