@@ -40,8 +40,50 @@ export function masseyPtoProcedureMatches(question: string, citation: string): b
   return expected.every(id => documented.has(id.toUpperCase()));
 }
 
+/** Each tire chart cell needs one unambiguous row, column and axle. */
+function matchesTireChartTerm(query: string, term: string): boolean {
+  if (/并非|不是|不确定|未确认|不清楚|没有|不装|不含|未装|不带|无氯化钙|非单胎|非双胎|还是|[或至到]|(?:小于|大于|超过|不足|约)\s*\d/.test(query)) return false;
+  if (term.startsWith('配重示例')) {
+    const mass = [...query.matchAll(/(?<![\d.])(\d+(?:\.\d+)?)\s*(?:kg(?![a-z])|千克|公斤)/gi)];
+    return mass.length === 1 && term === '配重示例' + mass[0][1];
+  }
+  const front = /前(?:轮|胎|桥|轴)/.test(query.replace(/机械前轮驱动/g, ''));
+  const rear = /后(?:轮|胎|桥|轴)/.test(query);
+  if (term.startsWith('配重轮位') || term.startsWith('载荷轮位')) {
+    if (front === rear || /前后(?:轮|胎|桥|轴)/.test(query)) return false;
+    if (term.startsWith('配重轮位')) return term.endsWith(front ? '前' : '后');
+    return term === '载荷轮位前后轮' || front && term === '载荷轮位前轮';
+  }
+  if (term.startsWith('轮胎布置')) {
+    const single = /单(?:轮胎|胎|轮)/.test(query);
+    const dual = /双(?:轮胎|胎|轮)/.test(query);
+    return single !== dual && term === (single ? '轮胎布置单胎' : '轮胎布置双胎');
+  }
+  if (term.startsWith('载荷档')) {
+    // A numeric inflation pressure does not establish the tire maker's rated maximum.
+    if (/(?:\d\s*(?:k?pa|bar|psi|兆帕|千帕|公斤压)|低压|降压|低于|非额定|非最大|未达|不足|半压|胎压.{0,5}%|整桥|合计|总载荷|两胎共)/i.test(query)) return false;
+    const indices = [...query.matchAll(/(?:载荷指数|载重指数|负荷指数|负载指数|(?<![a-z])li)\s*(?:为|是|[=:])?\s*(\d{3})(?![\da-z.]|\s*[-~、/]\s*\d)/gi)];
+    return indices.length === 1 && term === '载荷档' + indices[0][1];
+  }
+  if (term.startsWith('配重胎号')) {
+    const sizes = [...query.matchAll(/(?<![a-z0-9.])(?:[a-z]{1,3}\s*)?(?:\d{2,3}\/\d{2,3}|\d{1,2}\.\d)\s*\/?r\s*\d{2}(?![a-z0-9.])/gi)];
+    const normalize = (value: string) => value.toUpperCase().replace(/\s/g, '').replace('/R', 'R');
+    return sizes.length === 1 && normalize(term.slice('配重胎号'.length)) === normalize(sizes[0][0]);
+  }
+  if (term.startsWith('充液比例')) {
+    const ratios = [...query.matchAll(/(?<![.\d])(\d+(?:\.\d+)?)\s*%/g)];
+    return ratios.length === 1 && term === '充液比例' + ratios[0][1] && !/液位不明|轮胎自重|整桥|两胎合计/.test(query);
+  }
+  const concentrations = [...query.matchAll(/(?<![\d.])(\d+(?:\.\d+)?)\s*(?:g|克)\s*(?:\/|每)\s*(?:l(?![a-z])|升)|每升水\s*(?:加|含)?\s*(?:氯化钙)?\s*(\d+(?:\.\d+)?)\s*克/gi)];
+  return concentrations.length === 1 && term === '配重浓度' + (concentrations[0][1] ?? concentrations[0][2]) &&
+    !/酒精|氯化钠|盐水|每升溶液/.test(query);
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  if (/^(?:载荷档|载荷轮位|轮胎布置|配重轮位|配重胎号|充液比例|配重浓度|配重示例)/.test(term)) {
+    return matchesTireChartTerm(query, term);
+  }
   // A trailing E selects the economy PTO ratio. Do not infer the ratio
   // when both are mentioned or accept 540 as part of a different number.
   if (/^动力挡位540e?$/i.test(term)) {

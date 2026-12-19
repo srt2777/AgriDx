@@ -1490,3 +1490,48 @@ test('5075EN dimensions, restricted front load, towing and tires retain their pr
     assert.equal(hits.some(hit => /^KB-JD-5075EN-K5-P27[1-4]-/.test(hit.entryId ?? '')), false, q);
   }
 });
+
+test('7R J5 tire tables distinguish axle, sidewall, concentration, fill and mounting', async () => {
+  const machine = { brand: '约翰迪尔', model: '7310R', machineType: '拖拉机' };
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (content: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + content }],
+  }))).diagnosticReply;
+  const ballast = '后轮 IF710/70R42 充液 40%，氯化钙 600 g/L，每胎液体配重是多少？';
+  const front = 'MFWD 前轮 600/65R28 充液 75%，氯化钙 420 g/L，每胎增重多少？';
+  const load = '后轮载荷指数 152，双胎时每胎最大载荷是多少？';
+  for (const [question, id, fact, page] of [
+    [ballast, 'P401-032', '597 千克', '75-46'],
+    [ballast.replace('IF', ''), 'P401-032', '1316 磅', '75-45'],
+    [front, 'P401-091', '只供查证', '75-46'],
+    [load, 'P407-033', '原表数据冲突', '81-4'],
+    [load.replace('后轮载荷指数 152', '前轮 LI 145'), 'P407-019', '3927 磅', '80-4'],
+    ['前轮负荷指数为 180，单胎最大载荷是多少？', 'P407-088', '8000 千克', '80-4'],
+    ['实车配备 B 版照明，手提箱式配重备件每块多重？', 'P358-007', '50 千克', '75-3'],
+  ]) {
+    const reply = await ask(question);
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-J5-' + id), question);
+    assert.ok(reply.understanding?.includes(fact), question);
+    assert.ok(reply.sourceNote?.includes('印刷第' + page + '页'), question);
+  }
+  for (const q of [
+    front.replace('MFWD', '两驱'), front.replace('MFWD', '未配备 MFWD'), front.replace('MFWD', ''),
+    front.replace('75%', '75% 或 40%'), front.replace('前轮', '后轮'), front.replace('420 g/L', '420 mg/L'),
+    ballast.replace('IF', 'VF'), ballast.replace('IF710', '1710'), ballast.replace('600 g/L', '600 g/L 或 420 g/L'),
+    ballast.replace('600 g/L', ''), ballast.replace('40%', '140%'), ballast.replace('充液 40%', '充液'),
+    load.replace('152', '138'), load.replace('152', '1520'), load.replace('双胎', '单胎或双胎'),
+    load.replace('后轮', '前后轮'), load.replace('后轮', ''), load.replace('双胎', ''), load + '胎压 140 kPa',
+    load + '实际胎压低于额定上限', '实车配备 A 版照明，手提箱式配重备件每块多重？',
+    '1124 千克的标准前配重支架使前桥和后桥各变化多少？',
+  ]) {
+    assert.equal(retrieve(header + q, 5, machine).some(hit => hit.entryId?.startsWith('KB-JD-7R-J5-')), false, q);
+  }
+  for (const context of [
+    header.replace('080001', '080000'), header.replace('，整机序列号 080001', ''), header.replace('J5', 'K5'),
+    header.replace('英文出口版', '欧洲版'), header.replace('OMRE579770', 'OMRE579771'),
+  ]) {
+    assert.equal(retrieve(context + load, 5, machine).some(hit => hit.entryId?.startsWith('KB-JD-7R-J5-')), false, context);
+  }
+});
