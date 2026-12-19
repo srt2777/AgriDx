@@ -13,6 +13,7 @@ import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from '
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { frontTreadSubjects } from './front-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedFaultCodeRange, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
@@ -781,11 +782,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const subjectText = subjectQuery.replace(/\s/g, '');
   const weightSubjects = weightChartSubjects(subjectQuery);
   const pressureSubjects = pressureChartSubjects(subjectQuery);
+  const treadSubjects = frontTreadSubjects(subjectQuery);
   const mountingFigures = masseyMountingFigures(query);
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
   const scopedMasseyFigure = /\bTL\d{3,4}\b/i.test(subjectQuery);
   const figureMatches = (view: IndexedChunk, subject = subjectText) => view.figureSubjects?.some(groups =>
-    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term, weightSubjects, pressureSubjects))) &&
+    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term, weightSubjects, pressureSubjects, treadSubjects))) &&
     (!scopedMasseyFigure || masseyFigureReferenceMatches(symptomText, `${groups.flat().join(' ')} ${view.chunk.locator ?? ''}`)) &&
     masseyPtoProcedureMatches(symptomText, view.chunk.locator ?? ''));
   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
@@ -885,7 +887,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
-    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name, weightSubjects, pressureSubjects)))) continue;
+    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name, weightSubjects, pressureSubjects, treadSubjects)))) continue;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
     if (scope.trial?.sourceIds && !c.sourceId) continue;

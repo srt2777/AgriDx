@@ -568,10 +568,10 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/((?:前进|倒车|倒退)\s*)((?:[LH]\s*[-‐–]\s*)?[A-D]\s*(?:[1-9]|R))(?=\s*(?:挡|档))/gi,
       (_match, direction: string, gear: string) => direction + ' '.repeat(gear.length))
     // In a labeled tire size, the radial notation can overlap a tractor family.
-    .replace(/((?:(?:前|后)(?:轮)?胎|轮胎|[前后]轮)\s*(?:规格)?\s*[:：]?\s*)(\d{2}\.\d\s*R\s*\d{2})(?![a-z0-9.])/gi,
+    .replace(/((?:(?:前|后)(?:轮)?胎|轮胎|[前后]轮)\s*(?:规格)?\s*[:：]?\s*)(\d{2}\.\d\s*R\s*[-‐‑–]?\s*\d{2})(?![a-z0-9.])/gi,
       (_match, label: string, size: string) => label + ' '.repeat(size.length))
     // Also accept the size before its tire label, as in 16.9R30轮胎.
-    .replace(/(?<![a-z0-9.])\d{2}\.\d\s*R\s*\d{2}(?=\s*(?:(?:前|后)(?:轮)?胎|轮胎))/gi,
+    .replace(/(?<![a-z0-9.])\d{2}\.\d\s*R\s*[-‐‑–]?\s*\d{2}(?=\s*(?:(?:前|后)(?:轮)?胎|轮胎))/gi,
       size => ' '.repeat(size.length))
     // A complete military lubricant specification is an oil standard, not a tractor model.
     .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
@@ -1513,6 +1513,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, powrQuad) && !directDrive.test(configurationText) && !deniedOption(powrQuad)],
     ['autoquad_plus', !incompatibleQuad && !(omar232114 && powrQuad.test(configurationText)) &&
       equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+    // J5 75-10 and 180-4 disagree on some axle options. Require the
+    // installed axle and accept only a combination supported by both.
+    ['deere_j5_tread_rigid', weightMfwd &&
+      (models[0] === '7210r' && axleSeries[0] === '1150' ||
+        /^7(?:230|250|270|290|310)r$/.test(models[0]) && axleSeries[0] === '1300')],
+    ['deere_j5_tread_tls_plus', specifiedAxle && !axleSeries.length && !j5Mfwd.test(configurationText) &&
+      equipmentMentioned(configurationText, /\bTLS\s*(?:Plus\b|\+)/i) && !deniedOption(j5Tls)],
     ['deere_j5_weight_pair_mfwd', weightMfwd &&
       (models[0] === '7210r' && axleSeries[0] === '1150' || models[0] === '7230r' && axleSeries[0] === '1300')],
     ['deere_j5_weight_mfwd', weightMfwd && axleSeries[0] === '1300' && /^7(?:250|270|290|310)r$/.test(models[0])],

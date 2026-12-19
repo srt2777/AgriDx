@@ -1,3 +1,4 @@
+import { frontTreadSubjects, matchesTreadCell } from './front-tread';
 import type { KnowledgeChunk } from './retriever';
 import type { DiagnosticCoverageKey, ReferenceVerification } from '../../shared/diagnosis';
 
@@ -201,7 +202,9 @@ export function pressureChartSubjects(text: string): Set<string> {
 }
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
-export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>, pressures?: ReadonlySet<string>): boolean {
+export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>, pressures?: ReadonlySet<string>,
+  tread?: ReadonlySet<string>): boolean {
+  if (/^轮距(?:表型|胎号|胎行|档)/.test(term)) return matchesTreadCell(term, tread ?? frontTreadSubjects(query));
   if (/^胎压(?:规格|等级|组别|轴荷)/.test(term)) {
     const selectors = pressures ?? pressureChartSubjects(query);
     if (term.startsWith('胎压轴荷')) return term.slice(4).split(',').some(kg => selectors.has('胎压轴荷' + kg));

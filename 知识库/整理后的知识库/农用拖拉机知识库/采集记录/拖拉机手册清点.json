@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "wholeManuals": 2317,
   "wholePhysicalPages": 656056,
   "completeSplitManuals": 6,
@@ -25,7 +25,7 @@
     "candidateSections": 380060,
     "distinctTextSegments": 176246,
     "pageLedger": {
-      "observedAt": "2026-12-19T22:56:15+08:00",
+      "observedAt": "2026-12-20T00:56:57+08:00",
       "pagesWithCandidates": 641107,
       "pagesAwaitingRecognition": 12643,
       "pagesAwaitingTextRepair": 2905,
