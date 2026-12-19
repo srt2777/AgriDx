@@ -7,6 +7,7 @@ export { parseKnowledgeCatalog };
 
 const CACHE_TTL = 5 * 60_000;
 const CACHE_LIMIT = 32;
+const MACHINE_ROWS_LIMIT = 5_000;
 const catalogCache = new Map<string, { catalog: KnowledgeCatalog; expires: number }>();
 
 subscribeKnowledgeGeneration(() => catalogCache.clear());
@@ -47,6 +48,14 @@ export async function requestKnowledgeCatalog(query: string, signal: AbortSignal
   const key = cacheKey(query);
   catalogCache.delete(key);
   catalogCache.set(key, { catalog, expires: Date.now() + CACHE_TTL });
+  // One large model can contain several thousand full evidence texts. Keep the
+  // most recent selection, but do not retain dozens of other large selections.
+  let rows = 0;
+  for (const [cachedKey, item] of [...catalogCache].reverse()) {
+    const length = item.catalog.selected?.entries.length ?? 0;
+    if (length && cachedKey !== key && rows + length > MACHINE_ROWS_LIMIT) catalogCache.delete(cachedKey);
+    else rows += length;
+  }
   if (catalogCache.size > CACHE_LIMIT) catalogCache.delete(catalogCache.keys().next().value!);
   return catalog;
 }

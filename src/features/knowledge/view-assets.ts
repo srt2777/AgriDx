@@ -1,10 +1,15 @@
+import { filteredCatalog, materialize } from './published-filters';
 import { parseKnowledgeCatalog } from './catalog-validation';
-import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary, LibraryEntry } from '../../../shared/knowledge-catalog';
-import { validCatalogCondition } from '../../../shared/knowledge-catalog';
-import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition, isNewerView,
+import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
+import { readCatalogFilters } from '../../../shared/knowledge-catalog';
+import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
   type GraphRevision, type KnowledgeViewManifest, type PublishedCatalog } from '../../../shared/knowledge-view';
 
-let current = typeof __AGRIDX_KNOWLEDGE_VIEW__ === 'undefined' ? undefined : __AGRIDX_KNOWLEDGE_VIEW__;
+const bundledView = typeof __AGRIDX_KNOWLEDGE_VIEW__ === 'undefined' ? undefined : __AGRIDX_KNOWLEDGE_VIEW__;
+let current = bundledView;
+/** The full offline diagnosis snapshot is pinned to the application build. */
+export const offlineViewIsCurrent = () => !bundledView || (!!current && sameRevision(current, bundledView) &&
+  current.catalog === bundledView.catalog && current.points === bundledView.points);
 let generation = 0;
 const subscribers = new Set<() => void>();
 export function subscribeKnowledgeGeneration(callback: () => void) {
@@ -47,7 +52,7 @@ function readCatalog(view: KnowledgeViewManifest) {
 }
 
 const indexes = new WeakMap<PublishedCatalog, string[]>();
-async function rowFor(data: PublishedCatalog, id: string, signal: AbortSignal) {
+async function readIds(data: PublishedCatalog, signal: AbortSignal) {
   let ids = indexes.get(data);
   if (!ids) {
     const array = await loadAsset(data.directory, signal);
@@ -56,42 +61,29 @@ async function rowFor(data: PublishedCatalog, id: string, signal: AbortSignal) {
     ids = array as string[];
     indexes.set(data, ids);
   }
-  return ids.indexOf(id);
+  return ids;
 }
 
-// Other filters (in particular a model, an edition, a role or a full-text query)
-// still go through the canonical selector and retain its original scope checks.
-export async function publishedCatalog(query: string, signal: AbortSignal, view = current): Promise<KnowledgeCatalog | undefined> {
+// Keep direct opens and unfiltered pagination independent of the search index.
+export async function publishedCatalog(query: string | CatalogFilters, signal: AbortSignal, view = current): Promise<KnowledgeCatalog | undefined> {
   if (!view) return;
-  const params = new URLSearchParams(query);
-  params.delete('__agridx_check');
-  const filters: CatalogFilters = {};
-  for (const [key, value] of params) {
-    if ((key !== 'collection' && key !== 'entry' && key !== 'page') || params.getAll(key).length !== 1 ||
-        value.trim() !== value || !value || value.length > 100 || !validCatalogCondition(key, value)) return;
-    Object.assign(filters, { [key]: value });
-  }
+  const filters = typeof query === 'string' ? readCatalogFilters(new URLSearchParams(query)) : query;
+  const fields = Object.keys(filters);
+  const advanced = fields.some(key => key !== 'collection' && key !== 'entry' && key !== 'page');
   const data = await readCatalog(view);
   signal.throwIfAborted();
-  if (!params.size) return data.catalog;
+  if (!fields.length) return data.catalog;
+  if (advanced) return filteredCatalog(data, await readIds(data, signal), filters, loadAsset, signal);
   const collection = filters.collection ?? 'all';
-  const { pageSize, rowsPerShard } = data;
+  const { pageSize } = data;
   let total = collection === 'archive' ? view.archivedEntries :
     collection === 'learning' ? view.learningEntries : data.catalog.totals.entries;
   const page = filters.entry ? 1 : Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(total / pageSize)));
   const start = (page - 1) * pageSize;
-  const positions = filters.entry ? [await rowFor(data, filters.entry, signal)].filter(index => index >= 0)
+  const ids = filters.entry ? await readIds(data, signal) : undefined;
+  const positions = filters.entry && ids ? [ids.indexOf(filters.entry)].filter(index => index >= 0)
     : Array.from({ length: Math.min(pageSize, total - start) }, (_, i) => libraryPosition(start + i, collection, view));
-  const shards = new Map<number, LibraryEntry[]>();
-  await Promise.all([...new Set(positions.map(i => Math.floor(i / rowsPerShard)))].map(async index => {
-    const rows = await loadAsset(data.shards[index], signal);
-    if (!Array.isArray(rows) || rows.length !== Math.min(rowsPerShard, data.catalog.totals.entries - index * rowsPerShard)) {
-      throw new Error('Incomplete library shard');
-    }
-    shards.set(index, rows);
-  }));
-  signal.throwIfAborted();
-  const entries = positions.map(i => shards.get(Math.floor(i / rowsPerShard))![i % rowsPerShard]);
+  const entries = await materialize(data, positions.map(position => ({ position, edition: 0 })), loadAsset, signal, ids);
   if (filters.entry) {
     if (entries.length && entries[0].entryId !== filters.entry) throw new Error('Knowledge point and evidence differ');
     if (collection !== 'all' && entries[0]?.collection !== collection) entries.length = 0;

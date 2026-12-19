@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { gzipSync } from 'node:zlib';
+import { gunzipSync, gzipSync } from 'node:zlib';
+import { filteredCatalog } from '../src/features/knowledge/published-filters';
+import { librarySearchText } from '../shared/catalog-selection';
+import { KNOWLEDGE_STAGES } from '../shared/common-knowledge';
+import type { CatalogFilters } from '../shared/knowledge-catalog';
 import { test } from 'node:test';
 import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, isViewManifest, libraryPosition,
   type KnowledgeViewManifest, type PublishedCatalog } from '../shared/knowledge-view';
@@ -56,7 +60,8 @@ function fixture() {
     kbVersion: revision.kbVersion, snapshotSha256: revision.snapshotSha256,
     totals: { entries: 3, archivedEntries: 2, learningEntries: 1, sources: 1, brands: 0, models: 0, faultEntries: 0, mappedEntries: 0 },
     expansion: { targetLabel: '1w+', countingUnit: 'indexed-entry', status: 'planned' }, brands: [], limitations: [],
-  }, directory, shards, pageSize: 20, rowsPerShard: 500 };
+  }, directory, shards, pageSize: 20, rowsPerShard: 500,
+    filters: save({}), search: [save([])], rowsPerSearchBlock: 5000 };
   const view: KnowledgeViewManifest = { ...revision, schema: 1, chunks: 5, builtAt: '2026-12-18T00:00:00Z',
     catalog: save(published), points: save(points) };
   return { files, published, view, save };
@@ -106,9 +111,10 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   assert.deepEqual(reads.sort(), [view.points, view.catalog].sort());
   reads.length = 0;
   assert.equal((await publishedCatalog('', signal, view))?.totals.entries, 3);
-  assert.equal(await publishedCatalog('brand=test&model=M', signal, view), undefined);
-  assert.equal(await publishedCatalog('page=0', signal, view), undefined);
-  assert.equal(await publishedCatalog('entry=A&entry=B', signal, view), undefined);
+  for (const query of ['invalid=test&model=M', 'component=P', 'brand=A&part=B', 'page=0', 'entry=A&entry=B', 'q=%20']) {
+    await assert.rejects(publishedCatalog(query, signal, view), RangeError);
+  }
+  assert.equal((await publishedCatalog('unknown=test&__agridx_check=1', signal, view))?.totals.entries, 3);
   assert.deepEqual(reads, []);
   const one = parseKnowledgeCatalog(await publishedCatalog('entry=B', signal, view));
   assert.equal(one.library?.entries[0].title, '后桥');
@@ -131,4 +137,47 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   const broken = save({ ...published, directory: save(['B', 'C', 'A']) });
   await assert.rejects(publishedCatalog('entry=B', signal, { ...view, catalog: broken }), /differ/);
   await assert.rejects(publishedCatalog('entry=A', AbortSignal.abort(), view), /abort/i);
+});
+
+test('紧凑筛选按分册选择型号和出处，搜索正文仍按编号去重', async () => {
+  const { files, published, save } = fixture();
+  const read = async (key: string) => JSON.parse(gunzipSync(files.get(key)!).toString());
+  const [primary, learning, other] = await read(published.shards[0]);
+  const second = { ...primary, sourceId: 'second', models: ['X'], locator: '第 71 页', content: '分册专用证据，另见 KB-TEST-001', configuration: 'CAB' };
+  const model = (name: string) => ({ name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
+    entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
+      sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
+  published.catalog.brands = [{ name: '测试', id: 'test', entryCount: 2, sourceCount: 2, faultCount: 0,
+    models: [model('M'), model('X')] }];
+  published.shards = [save([[primary, second], learning, other])];
+  published.search = [save([[librarySearchText(primary), librarySearchText(second)], librarySearchText(learning), librarySearchText(other)])];
+  const common = {
+    schemaVersion: 1, purpose: '检索测试', questions: [], links: [],
+    stages: KNOWLEDGE_STAGES.map(id => ({ id, name: id })),
+    systems: [{ id: 'system', name: '系统', performanceTargets: [{ id: 'run', name: '运行' }],
+      componentIds: ['front'], configurationNotes: '限手册列明的型号' }],
+    symptoms: [{ id: 'noise', name: '异响', aliases: [], systemIds: ['system'], performanceIds: ['run'], questions: ['何时发生'] }],
+  };
+  const archive = { collection: 'archive', brand: '测试', models: ['M'], entryType: '机型资料', links: [] };
+  published.filters = save({ primary: [0, 1, 0], alternatives: { 0: [2] }, mentions: [[0, 1, 'kb-test-001']], common, profiles: [
+    archive, { collection: 'learning', topic: '通识' },
+    { ...archive, models: ['X'], configuration: 'CAB', links: [{ component_id: 'front', part_ids: [] }] },
+  ] });
+  const queries: string[] = [];
+  const lookup = async (conditions: CatalogFilters) => parseKnowledgeCatalog(await filteredCatalog(
+    published, ['A', 'C', 'B'], conditions, key => { queries.push(key); return read(key); }, new AbortController().signal));
+  const selected = await lookup({ brand: '测试', model: 'X', component: 'front', configuration: 'CAB' });
+  assert.deepEqual(selected.selected?.entries.map(x => [x.entryId, x.sourceId, x.locator]), [['A', 'second', '第 71 页']]);
+  assert.equal((await lookup({ q: 'KB-TEST-00' })).library?.entries[0].content, second.content);
+  assert.equal((await lookup({ q: 'KB-TEST-001', model: 'M', brand: '测试' })).library?.total, 0);
+  assert.ok(!queries.includes(published.search[0]));
+  assert.equal((await lookup({ brand: '测试', model: 'X', configuration: 'ROPS' })).selected?.entries.length, 0);
+  assert.equal((await lookup({ brand: '测试', model: 'M', component: 'front' })).selected?.entries.length, 0);
+  assert.equal((await lookup({ brand: '测试', model: 'M', q: '分册' })).library?.total, 0);
+  assert.equal((await lookup({ q: '分册 SECOND' })).library?.entries[0].content, second.content);
+  assert.equal((await lookup({ q: '前桥' })).library?.total, 1);
+  assert.equal((await lookup({ q: '前桥', collection: 'learning' })).library?.total, 0);
+  assert.equal((await lookup({ kind: 'general' })).library?.entries[0].entryId, 'C');
+  await assert.rejects(lookup({ brand: '测试', model: 'M1' }), /没有归档/);
+  await assert.rejects(lookup({ brand: '测试', model: 'X', component: 'front', part: 'wrong' }), /零部件/);
 });

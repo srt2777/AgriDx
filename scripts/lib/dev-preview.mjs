@@ -100,7 +100,7 @@ export function knowledgeSnapshotPlugin(snapshot) {
           let filesystem;
           let preparation;
           export async function prepareKnowledgeSnapshot() {
-            if (filesystem) return;
+            if (filesystem) return releaseSources;
             if (!preparation) {
               preparation = (async () => {
                 const snapshot = {};
@@ -109,6 +109,12 @@ export function knowledgeSnapshotPlugin(snapshot) {
               })().finally(() => { preparation = undefined; });
             }
             await preparation;
+            return releaseSources;
+          }
+          // A successful immutable snapshot owns all parsed text. Drop the source
+          // documents only after validation, retaining files needed by lazy readers.
+          function releaseSources() {
+            filesystem.releaseSources();
           }
           export default {
             readFileSync: (...args) => filesystem.readFileSync(...args),

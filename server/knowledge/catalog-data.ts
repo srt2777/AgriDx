@@ -1,16 +1,16 @@
 import type {
   CatalogBrand, CatalogComponent, CatalogCounts, CatalogEntry, CatalogFilters,
   CatalogModel, CatalogPart, KnowledgeCatalog,
-  KnowledgeLibrary, KnowledgeOrganization, LearningEntry, LibraryEntry, LibraryKind, RoleCoverage, RiskCoverage,
+  KnowledgeLibrary, KnowledgeOrganization, LearningEntry, LibraryEntry, RoleCoverage, RiskCoverage,
 } from '../../shared/knowledge-catalog';
 import { canonicalCatalogBrand, KNOWLEDGE_ROLES } from '../../shared/knowledge-catalog';
 import type { ArchiveSource } from './archive';
 import { evidenceEditions, type KnowledgeChunk } from './types';
-import { buildCommonFramework, commonEntryIds, distinctFactCount, linksForSource, validateCommonDefinition,
+import { buildCommonFramework, distinctFactCount, linksForSource, validateCommonDefinition,
   type HierarchyLink, type HierarchyRecord } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
-const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
+import { INFORMATION_TYPES, isKnowledgeIdTerm, knowledgeIdTokens, librarySearchText, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../shared/catalog-selection';
 
 interface PartDefinition { id: string; name: string; evidence_terms: string[] }
 interface ComponentDefinition { id: string; name: string; parts: PartDefinition[] }
@@ -56,10 +56,6 @@ function organizeLibrary(archived: LibraryEntry[], learning: LearningEntry[]): K
     archiveTypes: [...archiveTypes].map(([name, count]) => ({ name, count })).sort((a, b) => a.name.localeCompare(b.name, 'zh-CN')),
     topics: [...topics.values()].sort((a, b) => a.kind.localeCompare(b.kind) || a.name.localeCompare(b.name, 'zh-CN')),
   };
-}
-
-function libraryKind(entry: LibraryEntry): LibraryKind {
-  return entry.collection === 'archive' ? 'archive' : entry.learningKind === 'terminology' ? 'terminology' : 'general';
 }
 
 function roleCoverage(chunks: KnowledgeChunk[]): RoleCoverage {
@@ -300,10 +296,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     if (archived[index]) combined.push(archived[index]);
     if (learning[index]) combined.push(learning[index]);
   }
-  const searchable = (entry: LibraryEntry): SearchableLibraryEntry => ({ entry, searchable: normalizeSearch([
-    entry.entryId, entry.title, entry.entryType, entry.content,
-    ...(entry.collection === 'archive' ? [entry.brand, ...entry.models, entry.sourceId] : [entry.topic]),
-  ].join('\n')) });
+  const searchable = (entry: LibraryEntry): SearchableLibraryEntry => ({ entry, searchable: librarySearchText(entry) });
   const editions = new Map(chunks.filter(chunk => chunk.editionEvidence).map(chunk =>
     [chunk.entryId, chunk.editionEvidence!.map(view => searchable(archiveEntry(view)))]));
   const library = combined.map(entry => ({ ...searchable(entry), editions: editions.get(entry.entryId) }));
@@ -328,8 +321,6 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   };
 }
 
-function normalizeSearch(value: string): string { return value.normalize('NFKC').toLocaleLowerCase(); }
-
 function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?: string): readonly LibraryRow[] {
   if (filters.entry) {
     const row = state.libraryById.get(filters.entry);
@@ -353,7 +344,7 @@ function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?:
 const idOccurrences = new WeakMap<readonly LibraryRow[], { token: string; position: number }[]>();
 
 function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string[]): readonly LibraryRow[] {
-  const prefix = terms.find(term => /^kb-[a-z0-9-]{4,120}$/.test(term));
+  const prefix = terms.find(isKnowledgeIdTerm);
   if (!prefix || rows.length < 64) return rows;
   let sorted = idOccurrences.get(rows);
   if (!sorted) {
@@ -361,11 +352,7 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
     for (let position = 0; position < rows.length; position++) {
       const row = rows[position];
       const add = ({ searchable }: SearchableLibraryEntry) => {
-        // Advance by one to keep embedded IDs, even inside other hyphenated IDs.
-        for (let at = searchable.indexOf('kb-'); at >= 0; at = searchable.indexOf('kb-', at + 1)) {
-          const token = /^kb-[a-z0-9-]{4,120}/.exec(searchable.slice(at, at + 123))?.[0];
-          if (token) occurrences.push({ token, position });
-        }
+        for (const token of knowledgeIdTokens(searchable)) occurrences.push({ token, position });
       };
       add(row);
       row.editions?.forEach(add);
@@ -388,16 +375,11 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
 function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeLibrary {
   const collection = filters.collection ?? 'all';
   const query = filters.q?.trim() ?? '';
-  const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
+  const terms = libraryTerms(query);
   const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
   const matchesView = ({ entry, searchable }: SearchableLibraryEntry) =>
-    (collection === 'all' || entry.collection === collection) &&
-    (!filters.entry || entry.entryId === filters.entry) &&
-    (!filters.model || (entry.collection === 'archive' && entry.models.includes(filters.model) && entry.brand === brand)) &&
-    (!filters.kind || libraryKind(entry) === filters.kind) &&
-    (!filters.topic || (entry.collection === 'learning' && entry.topic === filters.topic)) &&
-    (!filters.entryType || (entry.collection === 'archive' && entry.entryType === filters.entryType)) &&
-    (!filters.role || (entry.collection === 'archive' && Boolean(entry.roles?.includes(filters.role)))) && terms.every(term => searchable.includes(term));
+    (!filters.entry || entry.entryId === filters.entry) && matchesLibraryFilters(entry, filters, brand) &&
+    terms.every(term => searchable.includes(term));
   const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   const matches = unfiltered ? state.library : [];
@@ -414,7 +396,7 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
     entries: matches.slice((page - 1) * pageSize, page * pageSize).map(item => item.entry) };
 }
 
-function asEntry(chunk: KnowledgeChunk): CatalogEntry {
+export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
   return {
     entryId: chunk.entryId!, title: chunk.heading.split('｜').slice(1).join('｜'),
     entryType: chunk.entryType!, content: chunk.text, sourceId: chunk.sourceId!,
@@ -428,50 +410,10 @@ function asEntry(chunk: KnowledgeChunk): CatalogEntry {
   };
 }
 
-/** Exact strings identify archive nodes; an unknown model never falls back to a nearby model. */
-function selectKnowledgeCatalog(current: CatalogState, requested: CatalogFilters): KnowledgeCatalog {
-  const filters: CatalogFilters = requested.brand ? { ...requested, brand: canonicalCatalogBrand(requested.brand) } : requested;
-  // An explicit condition requires matching metadata; unknown conditions stay a collection gap.
-  const applicable = (chunk: KnowledgeChunk) =>
-    (!filters.configuration || chunk.configuration === filters.configuration) &&
-    (!filters.driveConfiguration || chunk.driveConfiguration === filters.driveConfiguration) &&
-    (!filters.emissionStage || chunk.emissionStage === filters.emissionStage);
-  const symptomIds = filters.symptom ? commonEntryIds(current.commonDefinition, filters.symptom) : undefined;
-  if (!filters.model) return filters.symptom || filters.brand || filters.configuration || filters.driveConfiguration || filters.emissionStage ? {
-    ...current.catalog,
-    common: buildCommonFramework(current.commonDefinition,
-      current.chunks.filter(x => (!filters.brand || x.brand === filters.brand) && applicable(x)), 'archive', filters.symptom),
-  } : current.catalog;
-  const brand = current.catalog.brands.find((item) => item.name === filters.brand);
-  const model = brand?.models.find((item) => item.name === filters.model);
-  if (!brand || !model) throw new RangeError('该品牌和型号没有归档资料，请按目录选择并核对完整型号。');
-  const component = filters.component ? model.components.find((item) => item.id === filters.component) : undefined;
-  if (filters.component && !component) throw new RangeError('组件不属于所选资料目录。');
-  if (filters.part && !component?.parts.some((part) => part.id === filters.part)) {
-    throw new RangeError('零部件没有该型号的关联证据，请重新选择。');
-  }
-  const selectedChunks = current.chunksByModel.get(brand.name)!.get(model.name)!.filter((chunk) => applicable(chunk) && (!filters.component ||
-      includesLink(linksForSource(current.links.get(chunk.entryId!)!, chunk.sourceId!), filters.component, filters.part)));
-  const symptomChunks = selectedChunks.filter(chunk => !symptomIds || symptomIds.has(chunk.entryId!));
-  const missing = model.components.filter((item) => !['documents', 'machine'].includes(item.id) && item.faultCount === 0);
-  const gaps = [
-    ...missing.map((item) => `${item.name}：当前没有归档的维护/故障类别条目，待补匹配资料。`),
-    ...(model.scope !== 'exact' ? ['本目录仅有系列、平台或待核实范围，须确认完整型号后才可用作本机维修依据。'] : []),
-    ...(selectedChunks.length && selectedChunks.every((chunk) => INFORMATION_TYPES.has(chunk.entryType!))
-      ? ['当前选择仅有资料范围、核验或背景信息，不提供对应维修事实。'] : []),
-    ...(component?.unresolvedPartCount ? ['部分证据只定位到组件，具体零件尚待核实；未补造件号或兼容性。'] : []),
-    ...(!selectedChunks.length ? ['当前选择没有归档条目；不得据此判断机器正常或生成维修策略。'] : []),
-    ...(symptomIds && !symptomChunks.length ? ['该运行表现暂无本目录的关联证据；通用分类不提供其他机型的维修策略。'] : []),
-    ...(filters.configuration || filters.driveConfiguration || filters.emissionStage
-      ? ['已按明确的配置/驱动/排放元数据筛选；未登记这些条件的条目保留待核实，未作为匹配证据返回。'] : []),
-  ];
-  return {
-    ...current.catalog,
-    common: buildCommonFramework(current.commonDefinition, selectedChunks, 'model', filters.symptom),
-    selected: {
-      brand: brand.name, model: model.name, component: filters.component, part: filters.part,
-      entries: symptomChunks.map(asEntry), gaps,
-      configuration: filters.configuration, driveConfiguration: filters.driveConfiguration, emissionStage: filters.emissionStage,
-    },
-  };
+function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters): KnowledgeCatalog {
+  const { result, selectedRows } = selectCatalogScope(current.catalog, current.commonDefinition, filters,
+    (brand, model) => brand && model ? current.chunksByModel.get(brand)!.get(model)! : current.chunks,
+    (row, component, part) => includesLink(linksForSource(current.links.get(row.entryId!)!, row.sourceId!), component, part));
+  if (result.selected) result.selected.entries = selectedRows.map(asEntry);
+  return result;
 }

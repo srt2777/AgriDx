@@ -1,4 +1,6 @@
-import type { KnowledgeCatalog, LibraryEntry } from './knowledge-catalog';
+import type { LibraryFiltersRow } from './catalog-selection';
+import type { CommonFrameworkDefinition } from './common-knowledge';
+import type { CatalogEntry, KnowledgeCatalog, LibraryEntry } from './knowledge-catalog';
 import type { KnowledgePoints } from './knowledge-points';
 
 export interface GraphRevision {
@@ -23,7 +25,29 @@ export interface PublishedCatalog {
   // ID order follows the unfiltered public library, including the interleaved learning rows.
   directory: string;
   shards: string[];
+  filters: string;
+  search: string[];
+  rowsPerSearchBlock: number;
 }
+
+export type ArchiveProfile = Extract<LibraryFiltersRow, { collection: 'archive' }> &
+  Pick<CatalogEntry, 'configuration' | 'driveConfiguration' | 'emissionStage'> & {
+    links: { component_id: string; part_ids: string[] }[];
+  };
+export type CatalogProfile = ArchiveProfile | Extract<LibraryFiltersRow, { collection: 'learning' }>;
+
+/** Small reusable descriptors. Keep the edition of each match until reading the evidence. */
+export interface PublishedFilters {
+  common: CommonFrameworkDefinition;
+  profiles: CatalogProfile[];
+  primary: number[];
+  alternatives: Record<number, number[]>;
+  // Most IDs only occur in their own entry. Keep just the cross-references.
+  mentions: [position: number, edition: number, token: string][];
+}
+
+export type LibraryRecord = LibraryEntry | LibraryEntry[];
+export type LibraryText = string | string[];
 
 const digest = (v: unknown): v is string => typeof v === 'string' && /^[a-f0-9]{64}$/.test(v);
 const count = (v: unknown): v is number => typeof v === 'number' && Number.isSafeInteger(v) && v >= 0;
@@ -81,7 +105,10 @@ export function assertCatalogGeneration(data: PublishedCatalog, expected: Knowle
   if (!base?.totals || !sameRevision(expected, { ...base.totals, kbVersion: base.kbVersion ?? null, snapshotSha256: base.snapshotSha256 ?? null }) ||
       base.totals.entries !== expected.archivedEntries + expected.learningEntries ||
       !count(data.pageSize) || !data.pageSize || !count(data.rowsPerShard) || !data.rowsPerShard ||
-      data.rowsPerShard % data.pageSize !== 0 || !digest(data.directory) || !Array.isArray(data.shards) ||
+      data.rowsPerShard % data.pageSize !== 0 || !digest(data.filters) ||
+      !count(data.rowsPerSearchBlock) || !data.rowsPerSearchBlock || !Array.isArray(data.search) ||
+      data.search.length !== Math.ceil(base.totals.entries / data.rowsPerSearchBlock) || !data.search.every(digest) ||
+      !digest(data.directory) || !Array.isArray(data.shards) ||
       data.shards.length !== Math.ceil(base.totals.entries / data.rowsPerShard) || !data.shards.every(digest)) {
     throw new Error('Knowledge catalog generation mismatch');
   }

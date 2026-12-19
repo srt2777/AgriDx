@@ -62,3 +62,16 @@
   .learning-graph-summary { padding-inline: 18px; }
   .library-organizer label { width: 100%; }
 }
+
+.machine-evidence-tools { scroll-margin-top: 7rem; }
+.machine-evidence-tools .library-search { margin-bottom: .75rem; }
+.machine-evidence-tools select {
+  min-height: 38px;
+  padding: .4rem .75rem;
+  border: 1px solid var(--input);
+  border-radius: .7rem;
+  background: var(--background);
+  color: inherit;
+  font: inherit;
+}
+.machine-evidence-tools .catalog-evidence-heading { margin-bottom: .75rem; }

@@ -136,6 +136,10 @@ test('开发快照只包含已索引资料，路径不会暴露本机文件或�
     assert.equal(browserPath.relative('/知识库/整理后的知识库', file), path.posix.relative('/知识库/整理后的知识库', file));
   }
   assert.equal(browserPath.relative('/知识库/整理后的知识库', '/etc/agridx.env'), '../../etc/agridx.env');
+  fs.releaseSources();
+  assert.throws(() => fs.readFileSync('/docs/tractor-knowledge/01.md'));
+  assert.throws(() => fs.readFileSync('/知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json'));
+  assert.equal(fs.readFileSync(collectionsFile), snapshot[collectionsFile]);
 });
 
 test('实际浏览器构建保持完整知识目录、诊断来源与型号隔离，且无需生产接口', async (t) => {
@@ -157,11 +161,16 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       if (++snapshotRequests === 1) return new Response(null, { status: 503 });
       return new Response(readFileSync(fileURLToPath(url)));
     });
-    const catalogRequest = '/api/knowledge/catalog?page=0';
+    const catalogRequest = '/api/knowledge/catalog?brand=unknown-brand&model=missing';
     try {
+      for (const query of ['page=0', 'model=M', 'component=F', 'entry=A&entry=B', 'part=P', 'brand=a&brand=b']) {
+        assert.equal((await previewFetch('/api/knowledge/catalog?' + query)).status, 400);
+      }
+      assert.equal((await previewFetch('/api/chat', { method: 'POST', body: '{' })).status, 400);
+      assert.equal(snapshotRequests, 0, 'invalid requests do not fetch diagnostic data');
       await assert.rejects(previewFetch(catalogRequest), /Cannot load the knowledge snapshot/);
       const responses = await Promise.all([previewFetch(catalogRequest), previewFetch(catalogRequest)]);
-      assert.deepEqual(responses.map(response => response.status), [400, 400]);
+      assert.deepEqual(responses.map(response => response.status), [404, 404]);
       assert.equal(snapshotRequests, parts.length + 1, 'concurrent retries share one snapshot load');
     } finally {
       snapshotFetch.mock.restore();

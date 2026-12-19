@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { isCommonDefinition, KNOWLEDGE_STAGES, type CommonFrameworkDefinition, type CommonKnowledgeFramework } from '../../shared/common-knowledge';
+import { isCommonDefinition, type CommonFrameworkDefinition } from '../../shared/common-knowledge';
 import type { KnowledgeChunk } from './retriever';
+export { buildCommonFramework, commonEntryIds } from '../../shared/catalog-selection';
 
 export interface HierarchyLink { component_id: string; part_ids: string[] }
 export interface HierarchyRecord {
@@ -85,11 +86,6 @@ export function loadCommonDefinition(chunks: KnowledgeChunk[], hierarchy: Hierar
   return validateCommonDefinition(JSON.parse(fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8')), chunks, hierarchy, componentIds);
 }
 
-export function commonEntryIds(definition: CommonFrameworkDefinition, symptomId: string): Set<string> {
-  if (!definition.symptoms.some(x => x.id === symptomId)) throw new RangeError('当前通用框架没有该运行表现');
-  return new Set(definition.links.filter(x => x.symptomIds.includes(symptomId)).map(x => x.entryId));
-}
-
 /** Called only after the catalog has validated these same hierarchy/framework inputs. */
 export function buildRetrievalOrganization(hierarchy: HierarchyRecord[], definition: CommonFrameworkDefinition): RetrievalOrganization {
   const systems = new Map(definition.systems.map(system => [system.id, system]));
@@ -106,22 +102,5 @@ export function buildRetrievalOrganization(hierarchy: HierarchyRecord[], definit
       terms: [symptom.name, ...symptom.aliases],
       componentIds: [...new Set(symptom.systemIds.flatMap(id => systems.get(id)!.componentIds))],
     })),
-  };
-}
-
-/** Reference presence is a collection gap measure, never an accuracy or performance coverage score. */
-export function buildCommonFramework(definition: CommonFrameworkDefinition, chunks: KnowledgeChunk[], scope: 'archive' | 'model', symptomId?: string): CommonKnowledgeFramework {
-  const allowedIds = new Set(chunks.map(x => x.entryId));
-  const symptom = symptomId ? definition.symptoms.find(x => x.id === symptomId) : undefined;
-  if (symptomId && !symptom) throw new RangeError('当前通用框架没有该运行表现');
-  const links = definition.links.filter(x => allowedIds.has(x.entryId) && (!symptomId || x.symptomIds.includes(symptomId)));
-  const cells = definition.systems.flatMap(system => system.performanceTargets.flatMap(target => KNOWLEDGE_STAGES.map(stageId => {
-    const entryIds = links.filter(link => link.performanceIds.includes(target.id) && link.stages.some(s => s.id === stageId)).map(x => x.entryId);
-    return { performanceId: target.id, stageId, status: entryIds.length ? 'references' as const : 'gap' as const, entryIds };
-  })));
-  return {
-    schemaVersion: 1, scope, ...(symptomId ? { selectedSymptom: symptomId } : {}), systems: definition.systems, symptoms: definition.symptoms,
-    questions: [...definition.questions, ...(symptom?.questions ?? [])], stages: definition.stages,
-    cells, linkedEntries: links.length, gapCells: cells.filter(x => x.status === 'gap').length,
   };
 }
