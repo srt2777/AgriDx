@@ -156,7 +156,11 @@ function recognize(t: string): Family | undefined {
       rotationStopped(t)) return 'rotation';
   if (looseStart.test(t)) return 'start';
   if (drop.test(t) || slowLift.test(t)) return 'lift';
-  if (/带不动|拉不动/.test(t) && /农具|旋耕机|挂的东西|挂的犁/.test(t)) return 'power';
+  // “带犁没劲” is a load observation. “抬犁没劲” is a lift observation.
+  if (!/(?:提升|升降|抬|举|提犁|提农具|升起|农具下降|下沉)/.test(t) &&
+      /农具|旋耕机|挂的东西|犁|耙|播种机|深松机/.test(t) &&
+      (/带不动|拉不动/.test(t) || /(?:带|拉|拖|挂|干活|耕地|犁地|作业|下地)/.test(t.replaceAll('拖拉机', '')) &&
+        /没(?:有)?(?:啥|什么)?(?:劲|力气)|走不动|憋车|掉转速|不出力/.test(t))) return 'power';
   if (rearTool.test(t) && /不(?:太|大|咋|怎么)?好(?:使|用)|不正常|不太对|有毛病|不对劲/.test(t) &&
       !/升降|提不起|升不起|抬不起|抬不动|带不动|怪响|漏油/.test(t)) return 'rear';
   if (sinking.test(t) || /(?:农具|犁|悬挂|提升器|提升臂|装载机|铲斗).{0,12}(?:提不起|升不起|抬不起|不动|下沉|抬不动|没劲|问题|升得慢|升降不正常|跟以前不一样|没(?:有)?反应|慢吞吞|咋回事)|(?:提|抬|升)不起来|(?:后边|后面|后头).{0,5}(?:提|抬|升)不动/.test(t)) return 'lift';
@@ -417,15 +421,19 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
 
 // Only symptoms explicitly reported; no guessed controller, configuration,
 // failure cause, pressure or repair action is added to retrieval.
-export function observedTerms(s: FieldReport) {
+export function observationTopic(s: FieldReport) {
   const symptoms: Record<Family, string> = {
     rear: '后方农具异常', rotation: '农具转动异常', temperature: '温度偏高', stall: '意外熄火', hot: '水温偏高', pressure: '液压压力异常', unclear: '', hydraulics: '液压', power: '动力不足', lift: '提升', start: '起动困难', noise: '异响',
     leak: '液体泄漏', display: '仪表', heat: '冷却系统高温风险', brakes: '制动失灵', steering: '转向异常',
     spray: '油液喷射', injury: '油液喷射', suspended: '农具无法下降', oilLight: '仪表报警',
     steeringUncertain: '抖动', steeringShake: '方向盘抖动', vibration: '抖动', smoke: '排烟',
   };
+  return symptoms[s.family];
+}
+
+export function observedTerms(s: FieldReport) {
   const o = s.observed;
-  return [symptoms[s.family], (o.speed === '转速下降' || o.speed === '转速有波动' || o.speed === '转速提不上去') && o.speed, o.grip && !o.grip.startsWith('未见') && o.grip, o.crank,
+  return [observationTopic(s), (o.speed === '转速下降' || o.speed === '转速有波动' || o.speed === '转速提不上去') && o.speed, o.grip && !o.grip.startsWith('未见') && o.grip, o.crank,
     o.motion, o.implement, o.tool, o.engineSound, o.exhaust?.startsWith('冒') && o.exhaust, o.where, o.when].filter(Boolean).join(' ');
 }
 

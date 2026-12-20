@@ -1,6 +1,6 @@
 import { controllerDetailAnswer } from './controller-details';
 import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
-import { observeTurn, type FieldReport } from '../diagnosis/field-observations';
+import { fieldDanger, observationTopic, observeTurn, type FieldReport } from '../diagnosis/field-observations';
 import { requestedFaultCodes } from './fault-codes';
 
 export interface DiagnosticHistoryMessage {
@@ -349,13 +349,19 @@ export function resolveDiagnosticContext(
     if (detected.driveConfigurations.length) drives = detected.driveConfigurations;
 
     const body = withoutSelection(text);
-    // “换成 X” can correct a selector on an existing fault. Keep that
-    // question for a new search, never an old code, hazard or intake state.
-    if (replacedMachine && (!/换成/.test(message.content) || /另(?:外)?一台|换一台/.test(message.content) ||
-        fieldReport || symptoms.some(value => !!controllerReport(value)))) symptoms = [];
+    const identity = !body || identityOnly(text, model);
+    // A selector-only “换成 X” can request the same lookup for a different
+    // model. Transfer just the search topic, never the previous observations,
+    // serial, codes, configuration or hazard to the other machine.
+    if (replacedMachine) {
+      const sameLookup = identity && /换成/.test(message.content) && !/另(?:外)?一台|换一台/.test(message.content);
+      const codeOrManual = symptoms.some(value => requestedFaultCodes(value, []).length ||
+        /故障码|报码|报警码|手册|说明书|序列号|\b(?:SPN|FMI|DTC)\b/i.test(value));
+      if (!sameLookup || fieldDanger(fieldReport) || codeOrManual) symptoms = [];
+      else if (fieldReport) symptoms = [observationTopic(fieldReport)].filter(Boolean);
+    }
     if (changed || pendingIdentity.size) fieldReport = undefined;
     const prior = fieldReport;
-    const identity = !body || identityOnly(text, model);
     // A short answer to an observation question (including “不清楚”) is
     // distinct from a device selector. Only an ordinal needs a matching prompt.
     if (!identity || prior && /不清楚/.test(body)) {

@@ -498,3 +498,32 @@ test('点击带有“补充”的机型条件也能接续报码，否认后清�
     assert.ok(no.unavailableLookupTurns);
   }
 });
+
+test('只换查询型号可以保留普通问题，另一台车不带走旧车的现场情况、危险或报码', () => {
+  const swap = (first: string, next = '换成纽荷兰 WORKMASTER25') =>
+    resolveDiagnosticContext([user(first), user(next)]);
+  const same = swap('沃得 WF1404-3 国三 两驱 驾驶室 发动机不能起动');
+  assert.equal(same.symptomQuery, '起动困难');
+  assert.equal(same.fieldReport, undefined);
+  assert.doesNotMatch(same.query, /WF1404|国三|驾驶室|两驱|2WD|CAB/i);
+  assert.equal(swap('拖拉机一带犁干活就没劲，冒黑烟').symptomQuery, '动力不足');
+  assert.equal(swap('拖拉机一带犁干活就没劲，冒黑烟', '另一台纽荷兰 WORKMASTER25').symptomQuery, '');
+  assert.equal(swap('水箱在冒蒸汽').symptomQuery, '');
+  assert.equal(swap('约翰迪尔 9230 报 PTP 000126.16').symptomQuery, '');
+  assert.equal(swap('9230 PTP 000126.16 和 ECU 000100.03').symptomQuery, '');
+  assert.equal(swap('我查的 OMRE312193 L3 整机序列号 016000 的滤清器手册').symptomQuery, '');
+  const fresh = swap('起动机不转', '换成纽荷兰 WORKMASTER25，干活没劲');
+  assert.match(fresh.symptomQuery, /没劲/);
+  assert.doesNotMatch(fresh.query, /起动/);
+});
+
+test('带犁没劲和抬犁没劲先分清，负荷与烟色一起说时无需重新询问', () => {
+  const power = observeTurn(undefined, '拖拉机一带犁干活就没劲，冒黑烟')!;
+  assert.equal(power.family, 'power');
+  assert.match(fieldReply(power).questions[0].text, /转速/);
+  assert.match(power.observed.exhaust ?? '', /黑烟/);
+  const next = observeTurn(power, '转速也掉')!;
+  assert.doesNotMatch(fieldReply(next).questions[0]?.text ?? '', /排气|农具干活|转速/);
+  assert.equal(observeTurn(undefined, '挂上犁后抬起来没劲')?.family, 'lift');
+  assert.equal(observeTurn(undefined, '这个犁在半空放不下，一挂犁也没劲')?.family, 'suspended');
+});
