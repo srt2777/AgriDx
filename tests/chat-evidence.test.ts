@@ -21,6 +21,8 @@ test('local observation questions do not claim to be source answers', () => {
   const local = { route: 'local' as const, requestedMode: 'auto' as const, effectiveMode: 'auto' as const,
     reason: 'planner_clarify' as const, evidenceLevel: 'none' as const, llmConfigured: false };
   assert.equal(chatPathBadge(local), 'clarify');
+  assert.equal(chatPathBadge(local, undefined, 'knowledge-base', { ...observed, questions: [] }), 'observation');
+  assert.equal(chatPathBadge(undefined, undefined, 'knowledge-base', { ...observed, questions: [] }), 'observation');
   assert.equal(chatPathBadge(undefined, undefined, 'knowledge-base', observed), 'clarify');
   assert.equal(chatPathBadge({ ...local, route: 'safe' }, undefined, 'knowledge-base', observed), 'safety-fallback');
   assert.equal(chatPathBadge(undefined, undefined, 'knowledge-base', { ...observed, supportLevel: 'manual' }), 'source-answer');

@@ -1,5 +1,6 @@
+import { controllerDetailAnswer } from './controller-details';
 import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
-import { observeTurn, type FieldReport } from '../diagnosis/field-observations';
+import { fieldDanger, observationTopic, observeTurn, type FieldReport } from '../diagnosis/field-observations';
 import { requestedFaultCodes } from './fault-codes';
 
 export interface DiagnosticHistoryMessage {
@@ -131,7 +132,7 @@ export function controllerReport(value: string) {
  * equipment-specific evidence. Reject compound questions or extra numbers. */
 export function isBareControllerQuestion(text: string) {
   const value = text.replace(/[\s，,：:。？?!！]/g, '');
-  return /^(?:另一个问题|再问一个|请问)?(?:故障码|报码|报警码|仪表显示)?[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗)?$/i.test(value);
+  return /^(?:另一个问题|再问一个|请问)?(?:我这个|我这|那个|这个|的)?(?:故障码|报码|报警码|仪表(?:盘)?(?:显示|说是|报了|上写的|上是))?[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(value);
 }
 
 // A user can read the cover in several short turns. A standalone "F5"
@@ -146,7 +147,7 @@ function coverFragment(text: string, previous: string) {
 
 // No device name, symptom or publication is inferred from an absent detail.
 function unavailableDetail(text: string) {
-  return /^(?:我|我这|手头|暂时|现在|也|还|真|没法|目前)*(?:手册|型号|机型|说明书|印次|版本|编号)?(?:没有|没有带|没带|找不到|不知道|不晓得|不清楚|没看清|看不清|没留意|没注意|说不上来|不在手边|不在身边|没法看|没)(?:手册|型号|机型|说明书|印次|版本|编号|带手册|带说明书)?(?:啊|了|呢|呀)?[。！!？?]*$/.test(text.trim());
+  return /^(?:我|我这|手头|暂时|现在|也|还|真|没法|目前)*(?:手册|型号|机型|说明书|印次|版本|整机序列号|序列号|配置|编号)?(?:没有|没有带|没带|找不到|不知道|不晓得|不清楚|不确定|说不准|记不清|没看清|看不清|没留意|没注意|说不上来|不在手边|不在身边|没法看|没)(?:手册|型号|机型|说明书|印次|版本|整机序列号|序列号|配置|编号|带手册|带说明书)?(?:啊|了|呢|呀)?[。！!？?]*$/.test(text.trim());
 }
 
 function editionAnswer(text: string) {
@@ -233,6 +234,7 @@ export function resolveDiagnosticContext(
   let fieldReport: FieldReport | undefined;
   let completedLookup: string | undefined;
   let unavailableLookupTurns = 0;
+  let details: { base: string; serial?: string; option?: string; full: string } | undefined;
   for (const [index, message] of history.entries()) {
     if (message.role !== 'user') continue;
     completedLookup = undefined;
@@ -257,20 +259,46 @@ export function resolveDiagnosticContext(
       configurations = [];
       drives = [];
     }
-    if (!pendingIdentity.size && symptoms.length === 1 && controllerReport(symptoms[0])) {
-      if (unavailableDetail(text)) {
+    const code = !pendingIdentity.size && symptoms.length === 1 ? controllerReport(symptoms[0]) : undefined;
+    if (code) {
+      const knownModel = scope.model || explicitScope.model;
+      const last = history[index - 1];
+      const prompt = last?.role === 'assistant' ? last.content : undefined;
+      const reading = symptoms[0];
+      // Chat option buttons send the same short answer with a UI prefix.
+      // Strip it only for the pending code's literal field parsers.
+      const detail = text.replace(/^补充[：:]\s*/, '');
+      const followup = knownModel && manualNumbersIn(reading).length === 1
+        ? controllerDetailAnswer(detail, code.controller + ' ' + code.number, prompt) : undefined;
+      if (followup) {
+        if (!details || details.full !== reading) details = { base: reading, full: reading };
+        details[followup.field] = followup.value;
+        details.full = [details.base, details.serial, details.option].filter(Boolean).join('。');
+        symptoms[0] = completedLookup = details.full;
+        currentDeclaration = '';
+        if (followup.declined) unavailableLookupTurns = previousUnknown + 1;
+        continue;
+      }
+      if (unavailableDetail(detail)) {
         unavailableLookupTurns = previousUnknown + 1;
+        if (details && details.full === reading) {
+          if (/序列号/.test(text)) delete details.serial;
+          else delete details.option;
+          details.full = [details.base, details.serial, details.option].filter(Boolean).join('。');
+          symptoms[0] = details.full;
+        }
         completedLookup = symptoms[0];
         continue;
       }
-      const fragment = (scope.model || explicitScope.model) && coverFragment(text, symptoms[0]);
+      const fragment = knownModel && coverFragment(detail, reading);
       if (fragment) {
-        completedLookup = [symptoms[0], fragment].join(' ');
+        completedLookup = [reading, fragment].join(' ');
         symptoms[0] = completedLookup;
-        currentDeclaration = fragment;
+        currentDeclaration = '';
         continue;
       }
     }
+    details = undefined;
     const detected = resolveScope(text, {});
     const brand = detected.brand ?? text.match(/(?:品牌|牌子)\s*(?:是|为|[:：])\s*([^\s，,。；;]{1,30})/)?.[1];
     const model = modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
@@ -321,13 +349,19 @@ export function resolveDiagnosticContext(
     if (detected.driveConfigurations.length) drives = detected.driveConfigurations;
 
     const body = withoutSelection(text);
-    // “换成 X” can correct a selector on an existing fault. Keep that
-    // question for a new search, never an old code, hazard or intake state.
-    if (replacedMachine && (!/换成/.test(message.content) || /另(?:外)?一台|换一台/.test(message.content) ||
-        fieldReport || symptoms.some(value => !!controllerReport(value)))) symptoms = [];
+    const identity = !body || identityOnly(text, model);
+    // A selector-only “换成 X” can request the same lookup for a different
+    // model. Transfer just the search topic, never the previous observations,
+    // serial, codes, configuration or hazard to the other machine.
+    if (replacedMachine) {
+      const sameLookup = identity && /换成/.test(message.content) && !/另(?:外)?一台|换一台/.test(message.content);
+      const codeOrManual = symptoms.some(value => requestedFaultCodes(value, []).length ||
+        /故障码|报码|报警码|手册|说明书|序列号|\b(?:SPN|FMI|DTC)\b/i.test(value));
+      if (!sameLookup || fieldDanger(fieldReport) || codeOrManual) symptoms = [];
+      else if (fieldReport) symptoms = [observationTopic(fieldReport)].filter(Boolean);
+    }
     if (changed || pendingIdentity.size) fieldReport = undefined;
     const prior = fieldReport;
-    const identity = !body || identityOnly(text, model);
     // A short answer to an observation question (including “不清楚”) is
     // distinct from a device selector. Only an ordinal needs a matching prompt.
     if (!identity || prior && /不清楚/.test(body)) {
@@ -342,7 +376,7 @@ export function resolveDiagnosticContext(
     if (!changed && !pendingIdentity.size && symptoms.length === 1 && controllerReport(symptoms[0]) &&
         (identity || editionAnswer(text))) {
       completedLookup = [symptoms[0], text].join(' ');
-      if (!identity) symptoms[0] = completedLookup;
+      if (!identity) { symptoms[0] = completedLookup; currentDeclaration = ''; }
       continue;
     }
     if (identity) continue;

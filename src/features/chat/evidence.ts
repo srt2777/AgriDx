@@ -20,12 +20,13 @@ export function evidenceRows(flow: ChatRoleFlow | undefined, sources: readonly C
   }));
 }
 
-export type ChatPathBadge = 'source-answer' | 'clarify' | 'ai-assist' | 'safety-fallback';
+export type ChatPathBadge = 'source-answer' | 'observation' | 'clarify' | 'ai-assist' | 'safety-fallback';
 export function chatPathBadge(coordination?: CoordinationDecision, fallbackReason?: FallbackReason, provider?: string,
   reply?: Pick<DiagnosticReply, 'supportLevel' | 'questions'>): ChatPathBadge {
   if (fallbackReason || coordination?.route === 'safe') return 'safety-fallback';
   if (coordination?.route === 'clarify') return 'clarify';
   if (coordination?.route === 'ai' || provider === 'gemini' || provider === 'deepseek' || provider === 'openai') return 'ai-assist';
+  if (reply?.supportLevel === 'none' && !reply.questions.length) return 'observation';
   if (coordination?.reason === 'planner_clarify' || reply?.supportLevel === 'none' && reply.questions.length) return 'clarify';
   return 'source-answer';
 }
