@@ -1,0 +1,56 @@
+import type { KnowledgeChunk } from './types';
+import type { RetrievalContext } from './scope';
+
+export type TyreField = 'outerSize' | 'outerTread' | 'pressure';
+
+export function tyreFailure(question: string): boolean {
+  return /爆胎|(?:轮胎|车胎|外胎|内胎|前胎|后胎|双胎|单胎|胎侧|胎壁|胎面)[^。！？\n]{0,10}(?:爆(?:了|开|裂)|炸了|撕裂|鼓包|脱层|露出帘线)|\b(?:tyre|tire)\s+(?:burst|blowout)\b/i.test(question);
+}
+
+/** Only classify a direct 7R lookup. Never interpret a wheel spacing, the
+ * sidewall size and the maximum load per tyre as interchangeable answers. */
+export function sevenRTyreField(question: string, scope: RetrievalContext): TyreField | undefined {
+  const q = question.normalize('NFKC').replace(/\s+/g, '');
+  if (scope.faultCodes?.length || scope.engineModel || tyreFailure(question.normalize('NFKC')) ||
+      /故障|报码|报警|坏了|损坏|漏气|漏油|抖动|异响|跑偏|振动|发热|冒烟|制动|刹车|转向|行驶|还能|继续|带压|危险|怎么修|怎么换|怎么拆|分析|对比|比较|为何|为什么|原因|顺便|另外|同时/.test(q)) return;
+  if (scope.brand && !/约翰迪尔|john\s*deere|^jd$|^迪尔$/i.test(scope.brand)) return;
+  if (!/(?:^|[^a-z0-9])7(?:210|230|250|270|290|310)?r(?![a-z0-9])|OMRE579770\b/i.test(question) &&
+      !/^7(?:210|230|250|270|290|310)?r$/i.test(scope.model?.trim() ?? '')) return;
+  const outerSize = /(?:外侧|外边|外面的?|外层|外)的?(?:轮胎|车胎|双胎|胎)|轮胎外侧/.test(q) &&
+    /规格|尺寸|型号|多大|多宽|什么胎|胎号/.test(q);
+  const pressure = /胎压|充气压力|轮胎(?:的)?压力/.test(q) &&
+    /轴荷|轴载|桥荷|桥(?:的)?(?:载荷|质量|重量)|基准胎压/.test(q);
+  const tread = /外侧?轮距/.test(q) && /上限|最大|多宽|限值|最多|不得超过/.test(q);
+  if (outerSize) return 'outerSize';
+  if (pressure) return 'pressure';
+  if (tread) return 'outerTread';
+}
+
+/** Select the field only. Table selectors must still match the complete
+ * question, and the Router independently checks applicability and risk. */
+export function tyreFieldMatches(field: TyreField, chunk: KnowledgeChunk, question: string): boolean {
+  if (chunk.requiredManualNumber !== 'OMRE579770' || chunk.requiredManualIssue !== 'J5') return false;
+  const row = chunk.text.match(/^- 图表查值：([^｜\n]+)｜/m)?.[1];
+  if (!row) return false;
+  if (field === 'pressure') return row.startsWith('胎压规格') && row.includes('＋胎压轴荷');
+  if (field === 'outerTread') {
+    const steel = /钢(?:制)?(?:后)?轮/.test(question);
+    const cast = /铸(?:铁|造)?(?:后)?轮/.test(question);
+    if (steel === cast || /或|还是|不确定|未确认|可能|不是|不装|没有|并非|不清楚|不带|非夹|前轮/.test(question)) return false;
+    return row.includes('夹式双胎') && row.includes('外轮距') && row.includes(steel ? '钢后轮' : '铸后轮');
+  }
+  return /外侧轮胎规格|外侧轮胎尺寸/.test(row);
+}
+
+/** Narrow only a single table lookup. Unknown words keep the full set
+ * of diagnostic candidates for the normal safety assessment. */
+export function standaloneTyreField(text: string, scope: RetrievalContext): TyreField | undefined {
+  const field = sevenRTyreField(text, scope);
+  if (!field || field === 'outerSize') return;
+  const rest = text.toLowerCase()
+    .replace(/\b7(?:210|230|250|270|290|310)r\b|拖拉机|英文出口版|实车|随车手册|说明书|手册|原表|查表|请问|请查|多少|哪一档|的|是|为|[\s.,，。?？、:]/g, '');
+  if (field === 'outerTread') {
+    return /^(?:夹式|夹装|夹紧式)双胎(?:钢制?|铸铁|铸造|铸)后?轮(?:外侧?轮距(?:上限|最大值)|最大外侧?轮距)$/.test(rest) ? field : undefined;
+  }
+  return !rest.replace(/前轮|后轮|前胎|后胎|组|第|单胎|双胎|载荷指数|速度级别|实测|轴荷|轴载|基准胎压|胎压|[0-9/]|if|r|kg|千克|公斤|a8|b|d/g, '') ? field : undefined;
+}

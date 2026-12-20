@@ -36,6 +36,7 @@ export const ROUTE_MESSAGES: Record<RouteReason, string> = {
   output_rejected: '外部生成未通过来源或安全检查，已退回本地依据与追问。',
   llm_config_invalid: '模型供应商配置无效，暂时返回本地资料，请管理员检查配置。',
   identity_conflict: '机型信息有冲突，先确认设备，本次不调用外部 AI。',
+  tyre_details: '需要核对轮胎配置和手册适用范围，本次先补充查表条件。',
   identity_required: '解释专用故障码或参数需要品牌和完整型号，本次先追问。',
   server_local_only: '网站当前设置为仅使用本地知识库，不调用外部 AI。',
   invalid_config: '回答模式配置有误，已安全切换为仅本地资料。',

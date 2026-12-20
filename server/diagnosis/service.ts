@@ -8,6 +8,7 @@ import type { RetrievalContext } from '../knowledge/scope';
 import { resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
 import { buildDiagnosticReply, renderDiagnosticReply } from './reply';
+import { sevenRTyreField, tyreFailure } from '../knowledge/tyre-lookup';
 import { filterDiagnosticAnswer } from './answerGuard';
 import { decideCoordination, coordinationConfig, ROUTE_MESSAGES } from '../knowledge/coordination';
 import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegration';
@@ -203,6 +204,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // Planner cannot disagree with the evidence or AI prompt about applicability.
     const scope = { ...context.scope, engineModel: engineModel === undefined ? carry?.engineModel : engineModel || undefined,
       faultCodes: faultCodes === undefined ? carry?.faultCodes : faultCodes };
+    const tyreField = sevenRTyreField(currentQuery, scope);
     const retrievalStart = now();
     if (dependencies.prepareRetrieval && !clarificationNeeded) {
       await dependencies.prepareRetrieval(query, scope, signal);
@@ -280,6 +282,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       payload.diagnosisTrace = trace;
       const usedIds = new Set([...(payload.diagnosticReply?.background ?? []), ...(payload.diagnosticReply?.causes ?? []), ...(payload.diagnosticReply?.suggestions ?? [])]
         .flatMap(item => item.evidenceIds));
+      if (tyreField && payload.provider === 'knowledge-base' && displayed.length === 1 && displayed[0].entryId &&
+          payload.diagnosticReply?.sourceNote.endsWith(' ' + displayed[0].entryId)) usedIds.add(displayed[0].entryId);
       const promptIds = new Set(trace.sentKnowledgeIds);
       for (const source of payload.knowledgeSources) source.usage = source.entryId && usedIds.has(source.entryId)
         ? 'answer-evidence' : source.entryId && promptIds.has(source.entryId) && payload.provider !== 'knowledge-base'
@@ -362,11 +366,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         reason: rejected ? 'output_rejected' as const : 'provider_unavailable' as const,
         aiRequired: false, ...(rejected ? { outputIssues } : {}) } : coordination;
       const fallbackReason = failed ? 'provider_unavailable' as const : route.reason === 'llm_not_configured' ? 'not_configured' as const : undefined;
-      if (route.reason === 'direct_reference') {
+      if (route.reason === 'direct_reference' || tyreField && route.effectiveMode !== 'ai_assisted') {
         const directIds = new Set(route.directEligibleIds ?? []);
         displayed = admissible.filter(chunk => chunk.entryId && directIds.has(chunk.entryId));
       }
       const diagnosticReply = replyPlan(route);
+      if (tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'

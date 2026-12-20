@@ -3,7 +3,8 @@ import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
 import { hasIndexedReference, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
 import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
-import { diagramReference } from './reply';
+import { diagramReference, hasReliableManualEvidence } from './reply';
+import { sevenRTyreField, tyreFailure, tyreFieldMatches } from '../knowledge/tyre-lookup';
 export { requiredDiagnosticCoverage } from '../knowledge/evidence';
 
 export interface DiagnosisRouterConfig {
@@ -111,7 +112,11 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const requiredCoverage = requiredDiagnosticCoverage(input.currentQuery);
   const validThresholds = Number.isFinite(config.highRelevanceThreshold) && Number.isFinite(config.mediumRelevanceThreshold) && config.mediumRelevanceThreshold > 0 && config.highRelevanceThreshold >= config.mediumRelevanceThreshold;
   const isAssisted = effectiveMode === 'ai_assisted';
-  const exact = isAssisted ? undefined : exactLookup(input.currentQuery, input.retrieved, input.scope, resolved, input.query);
+  const tyreField = sevenRTyreField(input.currentQuery, input.scope);
+  const exact = isAssisted ? undefined : tyreField
+    ? diagramReference(input.currentQuery, input.retrieved.filter(chunk => tyreFieldMatches(tyreField, chunk, input.currentQuery) &&
+      hasReliableManualEvidence([chunk]) && archiveApplicability(chunk, resolved) === 'matched'))?.chunk
+    : exactLookup(input.currentQuery, input.retrieved, input.scope, resolved, input.query);
   const indexedDocuments = new Map<string, string>();
   const conflictingEntryIds = new Set<string>();
   const candidates: DiagnosisCandidateAssessment[] = input.retrieved.map(chunk => {
@@ -136,7 +141,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     const excluded = invalidScore || verification === 'failed' || modelMatch === 'conflict' || level === 'low' && !structuralReference || Boolean(chunk.entryId && !sourceIndexed && !learningReference);
     const directEligible = !isAssisted && !excluded && !chunk.retrieval?.referenceOnly &&
       !['component', 'general'].includes(chunk.retrieval?.tier ?? '') && sourceIndexed && TECHNICAL.has(chunk.entryType ?? '') && modelMatch === 'exact' && verification === 'verified' &&
-      [chunk.locator, chunk.version, chunk.scopeBoundary].every(v => v?.trim()) && (chunk === exact || level === 'high' && coverageSufficient && chunk.diagnosticMetadata?.riskLevel === 'low');
+      [chunk.locator, chunk.version, chunk.scopeBoundary].every(v => v?.trim()) && (chunk === exact || !tyreField && level === 'high' && coverageSufficient && chunk.diagnosticMetadata?.riskLevel === 'low');
     return { entryId: chunk.entryId, sourceId: chunk.sourceId, relevance: { score, method: score === null ? 'unavailable' : 'keyword-weighted-overlap', calibrated: false, level },
       coverage, coverageSufficient, modelMatch, referenceVerification: verification, verificationBasis: verification === 'verified' ? 'document-review' : 'none',
       sourceIndexed, riskLevel: chunk.diagnosticMetadata?.riskLevel ?? 'unknown', directEligible, excluded,
@@ -163,7 +168,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     candidate.retrieval?.recall !== 'vector' &&
     (!candidate.retrieval?.referenceOnly || candidate.relevance.level === 'high') &&
     TECHNICAL.has(input.retrieved[index].entryType ?? '') && candidate.riskLevel === 'high');
-  const riskLevel: DiagnosticRiskLevel = (HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
+  const riskLevel: DiagnosticRiskLevel = (HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
     : usable.length && usable.every(candidate => candidate.riskLevel === 'low') ? 'low' : 'unknown';
   const reliable = usable.some(candidate => candidate.sourceIndexed && candidate.referenceVerification === 'verified' && candidate.modelMatch === 'exact' && candidate.relevance.level === 'high');
   // 2026-10-22: for an open question (no brand/model) 通识 entries count as partial, never direct, evidence.
@@ -190,6 +195,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   if (input.clarificationNeeded || resolved.identityConflict || resolved.ambiguous) return result('clarify', 'identity_conflict');
   if (evidenceConflict) return result('clarify', 'knowledge_conflict');
   if (input.faultCodeClarification) return result('clarify', 'insufficient_evidence');
+  if (tyreField && !isAssisted && !direct.length) return result('clarify', 'tyre_details');
   if (resolved.trial?.sourceIds && !usable.some(candidate => candidate.sourceIndexed)) return result('local', 'insufficient_evidence');
   if ((!resolved.brand || !resolved.models.length) && PARAMETER_REQUEST.test(input.currentQuery)) return result('clarify', 'identity_required');
   if (!config.configValid || !validThresholds) return result('local', 'invalid_config');

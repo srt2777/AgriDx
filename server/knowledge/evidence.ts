@@ -64,7 +64,7 @@ function matchesTireChartTerm(query: string, term: string): boolean {
   }
   if (term.startsWith('载荷档')) {
     // A numeric inflation pressure does not establish the tire maker's rated maximum.
-    if (/(?:\d\s*(?:k?pa|bar|psi|兆帕|千帕|公斤压)|低压|降压|低于|非额定|非最大|未达|不足|半压|胎压.{0,5}%|整桥|合计|总载荷|两胎共)/i.test(query)) return false;
+    if (/(?:\d\s*(?:k?pa|bar|psi|兆帕|千帕|公斤压)|低压|降压|低于|非额定|非最大|未达|不足|半压|胎压.{0,5}%|整桥|合计|总载荷|两胎共|轴荷|轴载|桥荷|基准胎压|充气压力|轮胎压力)/i.test(query)) return false;
     const indices = [...query.matchAll(/(?:载荷指数|载重指数|负荷指数|负载指数|(?<![a-z])li)\s*(?:为|是|[=:])?\s*(\d{3})(?![\da-z.]|\s*[-~、/]\s*\d)/gi)];
     return indices.length === 1 && term === '载荷档' + indices[0][1];
   }

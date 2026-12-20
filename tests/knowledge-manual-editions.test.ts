@@ -1850,3 +1850,46 @@ test('7R J5 规格与保养查表按原印页、机型、选装和脚注作答�
     assert.match(reply.understanding ?? '', /停止|停机|安全|危险|不得|禁止|切勿|不能继续/u, question);
   }
 });
+
+test('7R 外侧轮胎问答在新会话和旧话题后均按原表字段核对，缺配置不回退通用诊断', async () => {
+  let calls = 0;
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { calls++; throw new Error('provider unavailable'); },
+  }, { config: { logDecisions: false } });
+  const ask = (content: string, model = '7210R', previous = false) => service(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: 'auto',
+    messages: [...(previous ? [{ role: 'user', content: '发动机启动困难' }, { role: 'assistant', content: '请确认蓄电池。' }] : []),
+      { role: 'user', content }],
+  }));
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const outer = header + '夹式双胎，钢后轮的外侧轮距上限是多少？';
+  const pressure = header + '前轮 42 组 380/85R34 单胎，载荷指数 145，速度级别 A8，实测轴荷 1814 kg，原表基准胎压是多少？';
+  for (const [q, model, previous] of [
+    ['约翰迪尔 7R 外侧轮胎规格是多少？', '7R', false],
+    ['7R 外侧轮胎规格是多少？', '7210R', true],
+    [outer.replace('钢后轮', '钢后轮或铸造后轮'), '7210R', false],
+    [outer.replace('080001', '080000'), '7210R', false],
+    [outer.replace('J5', 'I0'), '7210R', false],
+    [outer, '7230', false],
+    [pressure.replace('1814', '1815'), '7210R', false],
+  ] as const) {
+    const res = await ask(q, model, previous);
+    assert.equal(res.knowledgeSources?.length, 0, q);
+    assert.match(res.diagnosticReply!.questions[0].text, /序列号/);
+    assert.doesNotMatch(res.choices[0].message.content, /服务暂不可用|目前还不能只凭|3404|3860|2900|55 kPa|蓄电池/);
+  }
+  for (const [q, id, value] of [
+    [outer, '489-003', '3404 mm'], [outer.replace('钢后轮', '铸造后轮'), '489-006', '3860 mm'], [pressure, '409-003', '55 kPa'],
+  ]) {
+    const res = await ask(q, '7210R', true);
+    assert.deepEqual(res.knowledgeSources?.map(s => s.entryId), ['KB-JD-7R-J5-P' + id]);
+    assert.equal(res.knowledgeSources?.[0].usage, 'answer-evidence');
+    assert.ok(res.diagnosticReply!.sourceNote.includes('PDF物理第' + id.split('-')[0] + '页'));
+    assert.ok(res.diagnosticReply!.understanding.includes(value));
+  }
+  const danger = await ask('7R 外侧轮胎爆裂了还能继续开吗？');
+  assert.equal(danger.coordination?.route, 'safe');
+  assert.match(danger.diagnosticReply!.understanding, /不得继续行驶/);
+  assert.equal((await ask(pressure + '同时转向失灵')).coordination?.route, 'safe');
+  assert.equal(calls, 0);
+});

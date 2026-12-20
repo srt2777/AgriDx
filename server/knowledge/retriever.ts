@@ -15,6 +15,7 @@ import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedC
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { frontTreadSubjects } from './front-tread';
 import { groundSpeedSubjects } from './ground-speed';
+import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
 import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
@@ -807,6 +808,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
   const requestedIds = requestedEntryIds(query);
+  const tyreCell = !requestedIds.size && scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770'
+    ? standaloneTyreField(subjectQuery, context) : undefined;
   const isolatedCell = !requestedIds.size && scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770'
     ? tableOnly ? rearTread : speeds.size ? speeds : undefined : undefined;
   const commonRailService = !requestedIds.size && COMMON_RAIL.test(symptomText)
@@ -893,6 +896,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // A standalone rear-wheel or ground-speed cell request must not pick
     // up unrelated repair instructions elsewhere in the same manual.
+    if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
