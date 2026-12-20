@@ -7,6 +7,7 @@ import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirF
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, asksForPrintedFaultCodeComparison, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
+import { sevenRTyreField, tyreFailure, tyreFieldMatches, type TyreField } from '../knowledge/tyre-lookup';
 
 const BACKGROUND = new Set(['机型资料', '资料缺口', '资料索引', '资料核验', '系统适用边界', '通识学习']);
 const UNCERTAIN = /待核实|待核验|待确认|未确认|未知|不明确/;
@@ -357,6 +358,17 @@ function observedQuestion(query: string, progress: string): DiagnosticReply['que
   return { text: '异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。' };
 }
 
+export function tyreDetails(field: TyreField, scope: RetrievalContext): Pick<DiagnosticReply, 'understanding' | 'questions' | 'sourceNote'> {
+  const model = /^7(?:210|230|250|270|290|310)r$/i.test(scope.model ?? '') ? '' : '完整型号、';
+  const identity = '请核对' + model + '整机序列号、随车手册编号和印次。';
+  const [understanding, detail] = {
+    outerSize: ['外侧轮胎的尺寸要按实车配置核对。外轮距是两轮的间距，不能当作轮胎规格。', '请提供前轮或后轮、单胎或双胎，以及外侧胎壁上的完整规格标记。'],
+    outerTread: ['还不能确定这台车的外轮距上限。钢制和铸造后轮要分开查。', '请确认是否为夹式双胎，以及后轮是钢制还是铸造。'],
+    pressure: ['没有匹配到这组条件的原表基准胎压。不能用每胎最大载荷替代胎压，也不能套用相邻轴荷档。', '请核对前后轮位置、单胎或双胎、胎侧规格、载荷指数、速度级别和实测整桥轴荷（kg）。'],
+  }[field];
+  return { understanding, questions: [{ text: identity + detail }], sourceNote: '本次没有引用未匹配的手册参数。' };
+}
+
 /** Deterministic, read-only answer plan; no new cause or parameter is invented. */
 export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticReply {
   const { coordination, scope } = input;
@@ -391,6 +403,25 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : coordination.retrievalOutcome === 'no_results' ? '本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。'
       : '目前没有能直接支持本次机型诊断的匹配手册依据，不能据此确定部件故障或专用参数。',
   };
+  const current = input.currentQuery || input.query;
+  if (coordination.route === 'safe' && tyreFailure(current)) {
+    reply.understanding = '轮胎爆裂、鼓包或结构破损有失控和伤人风险。请按安全规程停止作业并安全停车，不得继续行驶、充气或自行拆装。';
+    reply.supportLevel = 'none';
+    reply.sourceNote = '这是现场安全提示，未据此判定故障原因或给出轮胎参数。';
+    reply.suggestions.push({ text: '让人员远离轮胎和轮辋，请具备资质的轮胎维修人员现场处理。', kind: 'professional', evidenceIds: [], priority: 1 });
+    return reply;
+  }
+  const tyreField = sevenRTyreField(current, scope);
+  if (tyreField && !input.faultCodeClarification && (coordination.reason === 'tyre_details' ||
+      (coordination.route === 'safe' || coordination.route === 'local') &&
+      !diagramReference(current, exact.filter(chunk => tyreFieldMatches(tyreField, chunk, current))))) {
+    Object.assign(reply, tyreDetails(tyreField, scope), { supportLevel: 'none' });
+    if (coordination.route === 'safe') {
+      reply.understanding += '涉及操作风险时先按规程安全停机，切勿据此调整或试车。';
+      reply.suggestions.push({ text: '请具备资质的人员现场核实轮胎和轮辋状况。', kind: 'professional', evidenceIds: [], priority: 1 });
+    }
+    return reply;
+  }
   const codeHint = !exact.length && (coordination.route === 'local' || coordination.route === 'clarify') &&
     (input.faultCodeClarification ?? japaneseCodeScopeHint(input.query, scope));
   if (codeHint) {
