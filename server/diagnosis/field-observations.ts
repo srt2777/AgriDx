@@ -6,7 +6,7 @@ import type { DiagnosticReply } from '../../shared/diagnosis';
  * No extra persistence, provider call or lookup. A different machine resets it.
  */
 type Family = 'unclear' | 'hydraulics' | 'power' | 'lift' | 'start' | 'noise' | 'leak' | 'display' | 'heat' |
-  'brakes' | 'steering' | 'spray' | 'injury' | 'suspended' | 'oilLight' | 'vibration' | 'steeringUncertain' | 'steeringShake' | 'smoke' | 'stall' | 'hot' | 'pressure';
+  'brakes' | 'steering' | 'spray' | 'injury' | 'suspended' | 'oilLight' | 'vibration' | 'steeringUncertain' | 'steeringShake' | 'smoke' | 'stall' | 'hot' | 'temperature' | 'pressure';
 type Slot = 'symptom' | 'speed' | 'grip' | 'motion' | 'crank' | 'where' | 'when' | 'liquid' |
   'engineSound' | 'gauge' | 'warning' | 'change' | 'exhaust' | 'parked' | 'implement' | 'tool';
 export interface FieldReport {
@@ -32,7 +32,7 @@ const change = ask('change', '第一次出现前，有没有刚做过保养、�
 const position = ask('where', '按当时看到或听到的，大概在车头、驾驶位置附近，还是车后面？',
   '在车头', '驾驶位置附近', '在车后面', '说不准');
 const seen = (s: FieldReport, key: Slot) => !!s.observed[key] || s.skipped.includes(key);
-const urgent = new Set<Family>(['stall', 'hot', 'pressure', 'brakes', 'steering', 'spray', 'injury', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
+const urgent = new Set<Family>(['stall', 'hot', 'temperature', 'pressure', 'brakes', 'steering', 'spray', 'injury', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
 export const fieldDanger = (s?: FieldReport) => !!s && urgent.has(s.family);
 
 function next(s: FieldReport): Question | undefined {
@@ -88,6 +88,13 @@ function next(s: FieldReport): Question | undefined {
       if (o.gauge === '仪表指示异常') return pick(warning, change);
       return pick(ask('symptom', '当时是水温表进红区，还是有指示灯亮了？记得图标或文字也可以直接说。',
         '水温表到红区', '亮了灯', '不清楚'), warning);
+    case 'temperature':
+      if (o.parked === '已停稳' && o.symptom === '有其他报警') {
+        return pick(ask('gauge', '记得报警的图标、文字或代码吗？想不起来就先不用找。', '像个油壶', '像个电池', '没留意'));
+      }
+      return o.parked === '已停稳'
+        ? pick(ask('symptom', '你是看到水温表偏高、别的报警，还是发现有地方冒热气？只说已经看到的。', '水温表偏高', '有别的报警', '冒热气', '不清楚'), warning)
+        : pick(parked);
     case 'stall': case 'hot': case 'pressure':
       if (o.parked === '已停稳') {
         if (s.family === 'stall') return pick(ask('when', '当时是行驶中、原地怠速，还是带着农具干活时熄火的？', '行驶时', '怠速时', '干活时', '没留意'), warning, change);
@@ -117,6 +124,9 @@ const delayed = /(?:过|跑|用|干|工作|开|耕|走|热).{0,5}(?:分钟|小�
 const red = /红格|红区|到顶|爆表|开锅|冒汽|冒蒸汽/;
 const hasRed = (text: string) => red.test(text.replace(
   /(?:没(?:有)?|未|还差.{0,3}|差点|快要?|接近|不到|尚未)(?:到达?|进(?:到|入)?|上|在)?(?:红格|红区|到顶|爆表|开锅|冒汽|冒蒸汽)/g, ''));
+// Steam at the radiator is urgent even if no gauge reading was given.
+const steam = (text: string) => /(?:冒|喷)(?:出来|出|着|了|起)?(?:一股|很多)?(?:白|热|蒸|水蒸)?[气汽]/.test(
+  text.replace(/(?:不再|并未|没(?:有)?|未|不是)(?:在|往外)?(?:冒|喷)(?:出|着|了)?(?:白|热|蒸|水蒸)?[气汽]/g, ''));
 const looseStart = /(?:不(?:太)?好|很难|不能)(?:起动|启动|着火)|(?:发动|起动|启动)不起(?:来)?|(?:起动|启动).{0,4}困难|(?:打火|点火|钥匙|起动机|启动机|马达).{0,12}(?:不响|没反应|着不了|没着|打不燃|转不动)|(?:转了?|点火).{0,6}着不了/;
 function recognize(t: string): Family | undefined {
   if (/制动.{0,4}(?:失灵|失效)|刹不住|刹(?:车)?不灵|没(?:有)?刹车|刹车.{0,6}(?:不灵|刹不住|不管用|没用|失灵|失效|踩到底|踩不动)|停不住车/.test(t)) return 'brakes';
@@ -126,7 +136,10 @@ function recognize(t: string): Family | undefined {
   if (/(?:快|马上|突然|行驶|干活|开着|走着|跑着|发动机|柴油机|拖拉机).{0,10}(?:熄火了|自己熄火|突然熄火|老是熄火|无故熄火|自动熄火|突然灭火|突然停转)/.test(t) &&
       !/(?:已|我|手动|主动|我把车|停车|停稳|钥匙|怎么|需要|应该|让它|要求).{0,5}熄火/.test(t)) return 'stall';
   if (/液压.{0,5}(?:没(?:有)?压力|压力.{0,3}(?:没了|低了|上不去))/.test(t)) return 'pressure';
-  if (hasRed(t) && /开锅了|水温.{0,10}(?:红格|红区|到顶|爆表|冒汽|冒蒸汽)/.test(t)) return 'heat';
+  if (/冷却液|水箱|散热器|水温/.test(t) && steam(t) ||
+      hasRed(t) && /开锅了|(?:水温|冷却液温度).{0,10}(?:红格|红区|到顶|爆表)/.test(t)) return 'heat';
+  if (/(?:^|这车|这个车|机器|现在|就是|感觉|表上|仪表上)温度(?:好像|有点儿?|挺|很|太|一直|特别|偏|有些|有一点)?高/.test(t) &&
+      !/水温|油温|气温|环境|天气|空调|室内|室外|冷却液/.test(t) && !explicitLookup.test(t)) return 'temperature';
   if (/水温.{0,6}(?:高了|太高|过高|有点高|很高|一直高|偏高|往上窜|快到红区|接近红区|差点进红区)/.test(t) && !explicitLookup.test(t)) return 'hot';
   if (/方向盘.{0,4}(?:发抖|抖动|抖得|一抖一抖|抖$|震动)/.test(t)) return 'steeringShake';
   if (/(?:农具|犁|铲斗|悬挂|提升器).{0,12}(?:放不下|降不下|落不下|掉不下|卡在半空|悬在上面)/.test(t)) return 'suspended';
@@ -174,6 +187,7 @@ function capture(s: FieldReport, t: string) {
   if (/没停稳|没停车|还在(?:走|开)|还没(?:有)?停/.test(t) && fieldDanger(s)) o.parked = '尚未确认停稳';
   else if (/已(?:经)?(?:安全)?停(?:车|稳|好|了)|停稳了|人和?车都停好了|人车都安全/.test(t)) o.parked = '已停稳';
 
+  if (s.family === 'temperature' && /^(?:有|是)?(?:其他|别的)(?:报警|提示)/.test(t)) o.symptom = '有其他报警';
   if (s.family === 'hot' && !hasRed(t) && /(?:没(?:有)?|未)(?:到达?|进(?:到|入)?)红[格区]/.test(t)) o.gauge = '未到红区';
   if (s.family === 'pressure' && /压力表|表上/.test(t)) o.symptom = '压力指示变化';
   if (s.family === 'stall') {
@@ -310,7 +324,14 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
     else if (!/(?:不是|不在|并非).{0,3}方向盘|方向盘.{0,3}(?:没抖|不抖|没事)/.test(t)) family = 'steeringShake';
   }
   if (last === 'steering' && /有点重|发卡|卡一下|沉/.test(t) && !family) family = 'steering';
-  if (last === 'hot' && hasRed(t) && (!family || !urgent.has(family))) family = 'heat';
+  if ((last === 'hot' || last === 'temperature') &&
+      (steam(t) && !/排气管|尾气/.test(t) || last === 'hot' && hasRed(t)) &&
+      (!family || family === 'hot' || !urgent.has(family))) family = 'heat';
+  if (last === 'temperature' && prior?.observed.symptom === '有其他报警' && !family) {
+    if (oilSymbol.test(t) && !/不像|不是/.test(t)) family = 'oilLight';
+    else if (/像.{0,4}电池/.test(t) && !/不像/.test(t)) family = 'display';
+  }
+  if (last === 'temperature' && !family && /水温表|冷却液温度/.test(t) && !/不是|没看清|正常/.test(t)) family = 'hot';
   if (last === 'display' && /像.{0,4}小壶/.test(t) && !/不像/.test(t) && (!family || !urgent.has(family))) family = 'oilLight';
   if ((last === 'hydraulics' || last === 'unclear' || last === 'pressure') && /(?:提|升|抬)不动|升降失常|农具.{0,8}慢/.test(reported) && !family) family = 'lift';
   if (last === 'display' && (!family || !urgent.has(family)) && oilSymbol.test(t) && !/不是油壶|不是机油|油壶.{0,2}没亮/.test(t)) family = 'oilLight';
@@ -381,8 +402,8 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
 // failure cause, pressure or repair action is added to retrieval.
 export function observedTerms(s: FieldReport) {
   const symptoms: Record<Family, string> = {
-    stall: '意外熄火', hot: '水温偏高', pressure: '液压压力异常', unclear: '', hydraulics: '液压', power: '动力不足', lift: '提升', start: '起动困难', noise: '异响',
-    leak: '液体泄漏', display: '仪表', heat: '水温过高', brakes: '制动失灵', steering: '转向异常',
+    temperature: '温度偏高', stall: '意外熄火', hot: '水温偏高', pressure: '液压压力异常', unclear: '', hydraulics: '液压', power: '动力不足', lift: '提升', start: '起动困难', noise: '异响',
+    leak: '液体泄漏', display: '仪表', heat: '冷却系统高温风险', brakes: '制动失灵', steering: '转向异常',
     spray: '油液喷射', injury: '油液喷射', suspended: '农具无法下降', oilLight: '仪表报警',
     steeringUncertain: '抖动', steeringShake: '方向盘抖动', vibration: '抖动', smoke: '排烟',
   };
@@ -393,6 +414,7 @@ export function observedTerms(s: FieldReport) {
 
 const reminders: Record<Family, string> = {
   stall: '意外熄火可能影响操控。提醒周围人避让，按本机应急规程安全停车，停稳后不要重启试车，联系现场救援。',
+  temperature: '先停止作业，按本机规程安全停车、停机。远离高温和带压部件，不要靠近摸温度或开盖。',
   hot: '水温偏高时先停止作业，按本机规程安全停车、停机。远离蒸汽和风扇，热机或带压时不要开盖。请合格人员检查。',
   pressure: '先停止作业，按本机规程安全停车、停机。远离悬起的农具，不要用手查漏、松接头或自行测压。请合格人员检查。',
   oilLight: '油壶形的灯可能是机油压力警告。先按本机规程在安全位置停车、关闭发动机，不要再启动。请合格人员核对图标和原因。仅凭图标不能断定缺油。',
@@ -409,7 +431,7 @@ const reminders: Record<Family, string> = {
   noise: '先按声音出现的位置和时机缩小范围。不要为听声音再开车或靠近运动部件。',
   leak: '先停止作业，按本机规程安全停机。不要用手摸、凑近闻或带压找漏点。',
   display: '先停止作业，在安全位置按本机规程停机。不要为了看仪表重新启动。',
-  heat: '水温进入红区有烫伤风险。先停止作业，按本机规程安全停机。不要在热机或带压时开盖，远离蒸汽和风扇，请合格人员检查。',
+  heat: '高温冷却液或蒸汽有烫伤风险。先停止作业，按本机规程安全停机。不要在热机或带压时开盖，远离蒸汽和风扇，请合格人员检查。',
   brakes: '刹不住就不要继续开，也不要试刹。提醒周围人避让，按本机应急规程在安全位置停车，停稳后再安全停机。联系现场救援，请合格人员检查。',
   steering: '转向异常有碰撞风险。不要继续行驶或试车，提醒周围人避让，按本机应急规程安全停车，停稳后再安全停机。联系现场救援。',
   spray: '有压力的液体能穿透皮肤。马上远离喷射区域，警示旁人，不要用手找漏点或松管接头。按本机规程安全停机，请专业人员处理。若可能喷入皮肤，立即急诊。',

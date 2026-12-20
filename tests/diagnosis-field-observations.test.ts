@@ -431,3 +431,31 @@ test('只说犁、不知道烟色、没看表和没换过农具都能接着问�
   assert.doesNotMatch(unknown.r.understanding, /没看到报警|冒黑烟/);
   assert.equal(unknown.ask, '');
 });
+
+test('温度偏高先分清仪表和现场，水箱冒气无需等红区读数，已知型号也不例外', async () => {
+  for (const fields of [{}, { machineType: '拖拉机', brand: '东方红', model: 'LF1504' }]) {
+    const { send } = dialog(fields);
+    const vague = await send('我这车温度有点高');
+    assert.match(vague.r.understanding, /安全停车/);
+    assert.doesNotMatch(vague.r.understanding, /水温|红区/);
+    assert.match((await send('人和车都停好了')).ask, /水温表.*别的报警/);
+    const urgent = await send('水箱那个地方它在往外冒白气');
+    assert.equal(urgent.result.coordination?.route, 'safe');
+    assert.match(urgent.r.understanding, /烫伤.*不要.*开盖/);
+    assert.doesNotMatch(urgent.r.understanding, /红区/);
+    assert.equal(urgent.ask, '');
+    assert.match((await send('那还能继续干活吗')).r.understanding, /烫伤/);
+  }
+  for (const [answer, pattern] of [['第一个', /红区/], ['第二个', /图标/], ['第三个', /烫伤/]] as const) {
+    const { send } = dialog();
+    await send('温度偏高');
+    await send('已经停稳了');
+    const next = await send(answer);
+    assert.match(next.r.understanding + next.ask, pattern);
+    if (answer === '第二个') assert.match((await send('像个油壶')).r.understanding, /不要再启动/);
+  }
+  assert.notEqual(observeTurn(undefined, '水箱没冒气')?.family, 'heat');
+  assert.notEqual(observeTurn(undefined, '室外温度有点高')?.family, 'temperature');
+  assert.equal(observeTurn(undefined, '水箱盖那冒蒸汽')?.family, 'heat');
+  assert.equal(observeTurn(undefined, '冷却液温度已经到红格')?.family, 'heat');
+});

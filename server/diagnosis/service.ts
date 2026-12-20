@@ -211,7 +211,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         query: [context.scope.brand, context.scope.model, context.scope.machineType, ...context.conditions, prior.topicRoot, currentQuery].filter(Boolean).join(' ') };
     }
     const { symptomQuery, clarificationNeeded } = context;
-    const report = pendingReturn ? undefined : context.fieldReport;
+    // A model-specific temperature complaint already has a cooling-system
+    // path with safety guidance and scoped evidence. Keep informal intake
+    // for an unidentified machine. Red-zone or steam reports always win.
+    const scopedCooling = context.fieldReport?.family === 'hot' && !!context.scope.model;
+    const report = pendingReturn || scopedCooling ? undefined : context.fieldReport;
     const query = [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
     const activeTopic = pendingReturn ? prior!.topicKey : identifyPlannerTopic(context.topicRoot) ?? (prior && !prior.topicPending && plannerConversationHints(prior).isFeedback(currentQuery) ? prior.topicKey : undefined);
     const sameTopic = prior && activeTopic === prior.topicKey && !/(?:换(?:个|一个)|另(?:一个|外一个|一)?|新的?)(?:故障|问题)/.test(currentQuery);
