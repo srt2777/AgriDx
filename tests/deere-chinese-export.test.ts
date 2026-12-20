@@ -53,3 +53,31 @@ test('选装件与控制器名称分开识别，不能仅凭报码确认配备',
     assert.equal(applies('OMAR194992 F5 ' + opt, { ...fixture, requiredServiceOption: 'deere_f5_powrquad' }), undefined, opt);
   }
 });
+
+test('L3 在确认设备后才匹配，不能把提问、回忆不清或手册题头当作实装', () => {
+  const doc: KnowledgeChunk = { ...fixture, models: ['9360R'], version: 'OMRE346368 L3，简体中文出口版',
+    requiredManualNumber: 'OMRE346368', requiredManualIssue: 'L3' };
+  configureIndexedModels([fixture, doc]);
+  try {
+    const match = (text: string, item: KnowledgeChunk) => archiveApplicability(item,
+      resolveScope('约翰迪尔 9360R，随车手册 OMRE346368 L3。' + text + '。报码是什么意思？', { brand: '约翰迪尔', model: '9360R' }));
+    for (const [key, name] of [
+      ['deere_l3_front_brakes', '前制动器'], ['deere_l3_trailer_brakes', '拖车制动器'],
+      ['deere_l3_itec', 'iTEC'], ['deere_l3_joystick', '单手柄控制'], ['deere_l3_filter', '排气滤清器'],
+      ['deere_l3_manual', '手动换挡变速箱'], ['deere_powershift', 'PowerShift 动力换挡变速箱'],
+      ['deere_l3_scv', '选择控制阀'], ['deere_l3_rtk', 'StarFire RTK'], ['deere_l3_ims', '农具管理系统 IMS'],
+      ['deere_l3_trailer_lights', '拖车灯具'], ['deere_active_seat', '主动座椅'], ['deere_rear_pto', '后动力输出轴'],
+      ['deere_jdlink', 'JDLink'], ['deere_starfire', 'StarFire'], ['deere_autotrac', 'AutoTrac'],
+      ['rear_hitch', '后部悬挂'], ['front_hitch', '前置三点悬挂'],
+    ] as const) {
+      const item: KnowledgeChunk = key === 'front_hitch' ? { ...doc, requiredAttachment: key } : { ...doc, requiredServiceOption: key };
+      assert.equal(match('实车配备' + name, item), 'matched', name);
+      for (const prefix of ['我不确定是不是', '没有配备', '可能有', '假设有', '我记不清有没有', '是否配备', '说明书上写着']) {
+        assert.equal(match(prefix + name, item), undefined, prefix + name);
+      }
+    }
+    assert.equal(match('前制动器没反应', { ...doc, requiredServiceOption: 'deere_l3_front_brakes' }), 'matched');
+    assert.equal(match('配备 StarFire', { ...doc, requiredServiceOption: 'deere_l3_rtk' }), undefined);
+    assert.equal(match('配备 PowerShift 还是 IVT', { ...doc, requiredServiceOption: 'deere_powershift' }), undefined);
+  } finally { configureIndexedModels([fixture]); }
+});

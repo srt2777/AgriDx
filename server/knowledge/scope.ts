@@ -1014,7 +1014,20 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出(?:轴|箱)|\s*PTO)|\bfront[ -]PTO\b/i);
   const frontAxleSuspension = equipmentMentioned(configurationText,
     /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
-  const frontHitch = equipmentMentioned(configurationText, /前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
+  const l3Book = brand === '约翰迪尔' && manualNumbers.length === 1 &&
+    (manualNumbers[0] === 'OMRE312193' || manualNumbers[0] === 'OMRE346368');
+  // A guess, a question about an option, or a quoted manual heading does
+  // not establish that an L3 tractor has the assembly. The fault attached
+  // to a confirmed assembly (e.g. "前制动器没反应") is not a denial.
+  const installed = (name: RegExp) => {
+    if (!equipmentMentioned(configurationText, name)) return false;
+    if (!l3Book) return true;
+    const option = '(?:' + name.source + ')';
+    return !new RegExp('(?:不清楚|不确定|不太确定|可能|也许|大概|好像|似乎|不知道|不晓得|记不清|没看清|未确认|无法确认|未核对|假设|如果|是不是|不是|并非|是否|有没有|装没装|配没配|(?:说明书|手册)(?:上|里)?(?:写|提|列|注明))[^，,。！？?!；;]{0,16}' + option +
+      '|' + option + '\\s*(?:吗|么|呢[？?]|有没有|装没装|配没配|是否配备|不确定|不清楚|记不清|未确认|没装|没配|[?？])', 'i').test(configurationText);
+  };
+  const onL3 = (name: RegExp) => l3Book && installed(name);
+  const frontHitch = installed(/前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
   const categoryThreeDrawbar = equipmentMentioned(configurationText, /(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)\s*(?:的)?牵引(?:杆|板)|牵引(?:杆|板)\s*(?:是|为|属|类别)?\s*(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)/i);
   const shanghaiEngine = equipmentMentioned(configurationText, /上柴(?:柴油机|发动机|机型)?/);
   const ytoEngine = equipmentMentioned(configurationText, /(?:东方红(?:牌)?|一拖)(?:柴油机|发动机)|(?:发动机|柴油机)(?:品牌)?(?:为|是|用|装|配)?(?:东方红|一拖)/);
@@ -1602,8 +1615,21 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deereG8Oos.test(configurationText) && !deniedOption(deereG8Cab)],
     ['deere_g8_oos', deereG8Handbook && equipmentMentioned(configurationText, deereG8Oos) &&
       !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
-    ['deere_powershift', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePowerShift) &&
-      !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
+    ['deere_powershift', brand === '约翰迪尔' &&
+      (l3Book ? onL3(/\bPowerShift\b|(?:全)?动力换[挡档]变速箱/i) &&
+        !/手动换[档挡]变速箱|\b(?:e23|e[ -]?19|PowrQuad|AutoQuad|CommandQuad)\b/i.test(configurationText) :
+        equipmentMentioned(configurationText, deerePowerShift) && !deniedOption(deerePowerShift)) &&
+      !deereIvt.test(configurationText)],
+    ['deere_l3_front_brakes', onL3(/前(?:轮|桥)?制动器|前(?:轮|桥)?刹车|\bfront brakes?\b/i)],
+    ['deere_l3_trailer_brakes', onL3(/(?:挂车|拖车)(?:气压|气|液压)?制动(?:器|系统)?|\btrailer brakes?\b/i)],
+    ['deere_l3_trailer_lights', onL3(/(?:挂车|拖车)(?:照明|灯具|灯光|泛光灯|制动灯)|\btrailer lights?\b/i)],
+    ['deere_l3_itec', onL3(/\biTEC\b/i)],
+    ['deere_l3_joystick', onL3(/单手柄控制|\bjoystick\b/i)],
+    ['deere_l3_filter', onL3(/排气滤清器|\bexhaust filter\b/i)],
+    ['deere_l3_rtk', onL3(/\bRTK\b/i) && onL3(deereStarFire)],
+    ['deere_l3_manual', onL3(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
+    ['deere_l3_scv', onL3(/选择控制阀|\bSCV\b/i)],
+    ['deere_l3_ims', onL3(/农具管理系统|\bIMS\b/i)],
     ['deere_f5_powrquad', deereF5 && equipmentMentioned(configurationText, f5PowrQuad) &&
       !deniedOption(f5PowrQuad) && !f5OtherQuad.test(configurationText) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     ['deere_f5_climatrak', deereF5 && equipmentMentioned(configurationText, f5ClimaTrak) && !deniedOption(f5ClimaTrak)],
@@ -1614,21 +1640,21 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
     ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
       !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
-    ['deere_rear_pto', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereRearPto) &&
+    ['deere_rear_pto', brand === '约翰迪尔' && installed(deereRearPto) &&
       !deniedOption(deereRearPto)],
-    ['deere_starfire', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereStarFire) &&
+    ['deere_starfire', brand === '约翰迪尔' && installed(deereStarFire) &&
       !deniedOption(deereStarFire)],
-    ['deere_active_seat', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereActiveSeat) &&
+    ['deere_active_seat', brand === '约翰迪尔' && installed(deereActiveSeat) &&
       !deniedOption(deereActiveSeat)],
-    ['deere_autotrac', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereAutoTrac) &&
+    ['deere_autotrac', brand === '约翰迪尔' && installed(deereAutoTrac) &&
       !deniedOption(deereAutoTrac)],
-    ['deere_jdlink', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereJdLink) &&
+    ['deere_jdlink', brand === '约翰迪尔' && installed(deereJdLink) &&
       !deniedOption(deereJdLink)],
     ['rated_50_kmh', equipmentMentioned(configurationText, /(?:额定|标称|最高车速|是)\s*50\s*(?:km\/h|公里\/小时)|50\s*(?:km\/h|公里\/小时)\s*(?:配置|版)|rated(?: speed)?\s*50\s*km\/h/i) &&
       !/(?:额定|标称|最高车速)\s*40\s*(?:km\/h|公里\/小时)/i.test(configurationText) && !deniedOption(/50\s*(?:km\/h|公里\/小时)/i)],
     ['e19_powershift', equipmentMentioned(configurationText, e19PowerShift) && !deniedOption(e19PowerShift) &&
       !/\b(?:AutoPowr|IVT)\b|无级变速/i.test(configurationText)],
-    ['rear_hitch', equipmentMentioned(configurationText, /后(?:部|置)?悬挂|\brear hitch\b/i) && !frontHitch],
+    ['rear_hitch', installed(/后(?:部|置)?悬挂|\brear hitch\b/i) && !frontHitch],
     ['premium_front_hitch', equipmentMentioned(configurationText, premiumFrontHitch) && !deniedOption(premiumFrontHitch) &&
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
