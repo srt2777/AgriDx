@@ -7,8 +7,9 @@ import { literatureChatReply, type LiteratureSearch } from '../../shared/literat
 import type { ChatResponse, DiagnosisTrace } from '../../shared/chat';
 import type { DiagnosisCandidateAssessment } from '../../shared/diagnosis';
 import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shared/memory';
-import { resolveScope, type RetrievalContext } from '../knowledge/scope';
+import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../knowledge/scope';
 import { requestedFaultCodes } from '../knowledge/fault-codes';
+import { detailLead } from '../knowledge/controller-details';
 import { fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
@@ -20,7 +21,7 @@ import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegrati
 import { identifyPlannerTopic, isPlannerTopic, plannerStepAliases } from './plannerPlans';
 import type { PlannerCheckpoint, PlannerCheckpointCommit } from '../memory/store';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, type KnowledgeChunk } from '../knowledge/retriever';
+import { retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, type KnowledgeChunk } from '../knowledge/retriever';
 import { buildRoleFlow } from '../knowledge/roles';
 import { memoryPrompt, recentMessages } from '../memory/context';
 import type { LlmRouter } from '../llm/router';
@@ -234,7 +235,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const askFirst = askModel || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query) &&
       !requestedFaultCodes(currentQuery, []).length;
-    const skipRetrieval = clarificationNeeded || askFirst;
+    const skipRetrieval = clarificationNeeded || askFirst || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(query, scope, signal);
       signal?.throwIfAborted();
@@ -273,9 +274,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const guided = intake && (fieldDanger(intake) || !stopReason && !planner?.questions?.length &&
       (coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
     if (askFirst) delete coordination.retrievalOutcome;
-    const missingCodeScope = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
-      !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow) &&
-      (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery));
+    const needsCodeDetail = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
+      !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow);
+    const codeDetail = needsCodeDetail && !skipRetrieval && !dependencies.retrieve
+      ? nextControllerQuestion(controller, query, scope) : undefined;
+    const missingCodeScope = needsCodeDetail &&
+      (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery) ||
+        !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
     if (canClarify && (missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
@@ -435,13 +440,24 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
             sourceNote: '报码是你提供的线索，具体含义仍要结合机型和版本核对。',
           };
         }
+        if (codeDetail) {
+          return {
+            ...reply, topic: code, supportLevel: 'none' as const, background: undefined, suggestions: [],
+            understanding: detailLead(code),
+            questions: [codeDetail],
+            sourceNote: '报码来自你的描述。设备条件未确认，暂不引用具体释义。',
+          };
+        }
+        const lastTurn = history.at(-2);
+        const changeQuestion = '报码那会儿车有什么变化，还是只有仪表提示？';
+        const askedForChange = lastTurn?.role === 'assistant' && lastTurn.content.includes(code) && lastTurn.content.includes(changeQuestion);
         return {
           ...reply, topic: code, supportLevel: 'none' as const, background: undefined, suggestions: [],
           understanding: '已记下 ' + code + '。' + (hasBook && hasIssue
             ? '当前机型、版本或配置还没有匹配的已核验释义，先按车的表现缩小范围。'
             : '同一报码在不同机型或版本上的含义可能不同。'),
           questions: [{ text: !scope.model ? '这台车的品牌和完整型号是什么？说车身上标的就行，不用找章节。'
-            : hasBook && hasIssue ? '报码那会儿车有什么变化，还是只有仪表提示？'
+            : hasBook && hasIssue ? (askedForChange ? '当时还亮了什么灯，或者有什么提示文字？记不清也可以。' : changeQuestion)
               : hasBook ? '编号已经记下，封面上“版本”或“版次”旁边写的是什么？看不清也可以直接说。'
                 : '能看到随车手册封面上的编号、语言或印次吗？只说已有信息就行。' }],
           sourceNote: '报码来自你的描述，尚未匹配到适用于这台车的已核验代码行。',

@@ -21,6 +21,7 @@ import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, i
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedFaultCodeRange, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
+import { equipmentQuestion, serialQuestion } from './controller-details';
 import { componentsForEvidence } from './common';
 
 const MAX_CHUNKS_IN_PROMPT = 6;
@@ -340,6 +341,38 @@ export function getFaultCodeAmbiguity(query: string, context: RetrievalContext) 
 export function getFaultCodeDiagnostics(query: string, context: RetrievalContext) {
   const evidence = chunksByFaultNumber.size ? findFaultCodeEvidence(query, context, resolveScope(query, context)) : undefined;
   return { ambiguity: evidence?.ambiguity ?? [], clarification: evidence?.clarification };
+}
+
+/** Look up the missing field only. No code meaning, limit or source is
+ * returned. A subsequent answer must still pass the normal retrieval gate. */
+export function nextControllerQuestion(request: FaultCodeQuery, query: string, context: RetrievalContext) {
+  const candidates = chunksByFaultNumber.get(faultCodeKey(request.number));
+  if (!request.controller || !candidates || !context.model || !context.brand || context.faultCodes?.length) return;
+  const scope = resolveScope(query, context);
+  if (scope.models.length !== 1 || scope.manualNumbers?.length !== 1 || new Set(scope.manualIssues).size !== 1 ||
+      scope.incompatibleChineseExport || scope.regionalManualMarket || scope.electric) return;
+  const questions = new Map<string, { text: string; options?: string[] }>();
+  for (const { chunk, controller } of candidates) {
+    if (!chunk.singleFaultRow || controller !== request.controller || !chunk.faultCodes ||
+        !matchesSingleFaultRow(chunk.faultCodes, request) || chunk.entryType === '资料核验' ||
+        chunk.requiredMarket !== 'EXPORT' || !chunk.version?.includes('简体中文出口版') ||
+        chunk.requiredManualNumber !== scope.manualNumbers[0] || chunk.requiredManualIssue !== scope.manualIssues?.[0] ||
+        !chunk.status?.startsWith('自动复核通过')) continue;
+    // Compare only the identity fields when deciding what to ask. Preserve
+    // every supplied constraint, in particular an out-of-range serial.
+    const identity = { ...chunk, requiredServiceOption: undefined, requiredAttachment: undefined };
+    const missingSerial = !!identity.minimumMachineSerial && !scope.machineSerial;
+    if (missingSerial) {
+      if (!/^\d{6}$/.test(identity.minimumMachineSerial!) || /(?:序列号|整机号|整机编号|\bPIN\b)/i.test(query)) continue;
+      delete identity.minimumMachineSerial;
+      delete identity.maximumMachineSerial;
+    }
+    if (archiveApplicability(identity, scope) !== 'matched') continue;
+    const option = chunk.requiredAttachment === 'front_hitch' ? 'front_hitch' : chunk.requiredServiceOption;
+    const q = missingSerial ? { text: serialQuestion } : option && equipmentQuestion(option, query);
+    if (q) questions.set(q.text, q);
+  }
+  if (questions.size === 1) return questions.values().next().value;
 }
 
 /** Explain a missing identity field without returning an inapplicable row's condition or action. */

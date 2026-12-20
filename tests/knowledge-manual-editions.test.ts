@@ -1893,3 +1893,66 @@ test('7R 外侧轮胎问答在新会话和旧话题后均按原表字段核对�
   assert.equal((await ask(pressure + '同时转向失灵')).coordination?.route, 'safe');
   assert.equal(calls, 0);
 });
+
+test('分轮读码只问缺少的实车条件，改口、猜测和换车立即撤回旧依据', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('不得调用外部服务'); },
+  }, { config: { logDecisions: false } });
+  const dialog = () => {
+    const messages: { role: string; content: string }[] = [];
+    return async (content: string) => {
+      messages.push({ role: 'user', content });
+      const result = await service(parseDiagnosticRequest({ messages, diagnosisMode: 'knowledge_only' }));
+      messages.push({ role: 'assistant', content: result.choices[0].message.content });
+      const r = result.diagnosticReply!;
+      assert.ok(r.questions.length <= 1, content);
+      assert.notEqual(result.coordination?.route, 'ai');
+      return { text: r.understanding, ask: r.questions[0]?.text ?? '', source: r.sourceNote ?? '',
+        route: result.coordination?.route, citations: result.knowledgeSources };
+    };
+  };
+  const ask = dialog();
+  assert.match((await ask('PTP 000126.16 是什么意思')).ask, /型号/);
+  assert.match((await ask('约翰迪尔 9230')).ask, /封面/);
+  assert.match((await ask('随车手册 OMRE312193')).ask, /版次/);
+  const serial = await ask('L3');
+  assert.match(serial.ask, /整机序列号/);
+  assert.doesNotMatch(JSON.stringify(serial), /016000|021999|KB-JD|SRC-JD/);
+  assert.equal(serial.citations.length, 0);
+  const option = await ask('016000');
+  assert.match(option.ask, /PowerShift/);
+  assert.equal(option.citations.length, 0);
+  assert.match((await ask('有的，PowerShift')).source, /KB-JD-9230-L3-P388-001/);
+  const uncertain = await ask('我不确定是不是PowerShift');
+  assert.doesNotMatch(uncertain.source, /KB-|SRC-/);
+  assert.match(uncertain.ask, /车有什么变化/);
+  const field = await ask('就是感觉没力气');
+  assert.match(field.ask, /转速/);
+  assert.doesNotMatch(field.source, /KB-JD-9230-L3/);
+
+  const seat = dialog();
+  await seat('ASU 524002.31 是什么意思');
+  await seat('约翰迪尔 9230');
+  await seat('随车手册 OMRE312193 L3');
+  assert.match((await seat('整机序列号是016000')).ask, /主动座椅/);
+  assert.match((await seat('实车配备主动座椅')).source, /KB-JD-9230-L3-P372-011/);
+  assert.doesNotMatch((await seat('未装主动座椅')).source, /KB-JD-9230-L3/);
+  const report = dialog();
+  assert.match((await report('约翰迪尔9230那个仪表说是ECU 000110.17，啥意思呀')).ask, /封面/);
+  assert.match((await report('手册是 OMRE312193 L3')).ask, /整机序列号/);
+  const hit = await report('016000');
+  assert.match(hit.source, /KB-JD-9230-L3-P381-001/);
+  assert.match(hit.source, /物理第381页/);
+  assert.doesNotMatch((await report('说错了，整机序列号 022000')).source, /KB-JD-9230-L3/);
+  assert.doesNotMatch((await report('另一台车呢')).source, /KB-JD-9230-L3/);
+
+  const second = dialog();
+  await second('PTP 000126.00 什么意思');
+  await second('约翰迪尔 9360R');
+  const missing = await second('随车手册 OMRE346368 L3');
+  assert.match(missing.ask, /PowerShift/);
+  assert.doesNotMatch(missing.ask, /序列号/);
+  assert.match((await second('有')).source, /KB-JD-9360R-L3-P455-001/);
+  assert.doesNotMatch((await second('说错了，是 IVT')).source, /KB-JD-9360R-L3/);
+  assert.equal((await second('刹不住了')).route, 'safe');
+});

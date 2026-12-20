@@ -281,3 +281,153 @@ test('补充封面编号后只问缺失的版次，版本不符时改问表现�
   assert.match(unsupported.ask, /车有什么变化/);
   assert.doesNotMatch(unsupported.ask, /手册|完整型号/);
 });
+
+test('口述从挂的东西不好使细化，知道位置和时机后不重复询问', async () => {
+  const { send } = dialog();
+  const q = await send('车后面它那个挂的东西，怎么说呢，不好使了');
+  assert.match(q.ask, /完全不动/);
+  const drop = await send('升是能升，就是五六分钟后它自己落下去');
+  assert.match(drop.r.understanding, /自行下沉/);
+  assert.match(drop.ask, /冷车/);
+  const later = await send('干活一小时之后才出现');
+  assert.match(later.r.understanding, /使用一段时间后/);
+  const attachment = await send('后面挂的犁');
+  assert.match(attachment.ask, /报警/);
+  const again = await send('我说错了，不是自己下沉，是一点点往上抬');
+  assert.match(again.r.understanding, /提升缓慢/);
+  assert.doesNotMatch(again.r.understanding, /自行下沉/);
+  assert.doesNotMatch(again.ask, /挂着的农具|冷车/);
+});
+
+test('转速下降、没怎么降、发闷和没看表走不同的追问路径', async () => {
+  for (const short of ['降了', '转速它往下降了', '转数低了']) {
+    const { send } = dialog();
+    assert.match((await send('这个拖拉机吧，最近不怎么得劲儿')).ask, /转速/);
+    const drop = await send(short);
+    assert.match(drop.r.understanding, /转速下降/);
+    assert.match(drop.ask, /空车/);
+    assert.match((await send('挂上犁以后')).ask, /排气/);
+  }
+  const { send } = dialog();
+  await send('我的拖拉机不走了');
+  assert.match((await send('没怎么降')).ask, /驱动轮/);
+  const grip = await send('轮子也不怎么转');
+  assert.match(grip.r.understanding, /没怎么转/);
+  assert.doesNotMatch(grip.r.understanding, /打滑|转速下降/);
+  const guess = await send('会不会就是离合器坏了');
+  assert.doesNotMatch(guess.r.understanding, /离合器坏/);
+  const noise = dialog();
+  const symptom = await noise.send('我那台机器一干活声音就闷了，有点没劲');
+  assert.match(symptom.ask, /转速/);
+  const sound = await noise.send('听着发动机声音闷下去，没看转速表');
+  assert.match(sound.r.understanding, /发闷/);
+  assert.doesNotMatch(sound.r.understanding, /转速下降|转速或声音平稳/);
+  assert.doesNotMatch(sound.ask, /转速/);
+  assert.equal(observeTurn(undefined, '降了'), undefined);
+});
+
+test('按实际观察澄清起动和仪表变化，短答不能推断部件损坏', async () => {
+  const { send } = dialog();
+  const key = await send('那个机器啊，就一打火它就没反应');
+  assert.match(key.ask, /马达/);
+  assert.doesNotMatch(key.r.understanding, /没有转动迹象/);
+  const crank = await send('马达我不知道');
+  assert.match(crank.ask, /仪表/);
+  const light = await send('另一个问题，我这个车仪表盘一直叫');
+  assert.match(light.ask, /指示灯/);
+  const symbol = await send('有个灯长得像电池');
+  assert.match(symbol.ask, /通电/);
+  assert.doesNotMatch(symbol.r.understanding, /电池坏|发电机坏|缺电/);
+  const time = await send('发动机运转后还亮');
+  assert.match(time.r.understanding, /起动后还亮/);
+  assert.doesNotMatch(time.ask, /通电/);
+});
+
+test('日常用语中途出现喷射伤、意外熄火、转向异常、油灯和高温时先处理危险', async () => {
+  for (const [opening, detail, pattern] of [
+    ['后边有油往下滴', '手上刚才被喷了一下', /立即联系当地急救/],
+    ['车就一抖一抖的', '从方向盘那儿传过来的', /不要继续行驶/],
+    ['转向感觉有点不正常', '我等会还要开', /不要继续行驶/],
+    ['我这车开着开着就熄火了', '热了以后才出现', /不要重启/],
+    ['我的拖拉机没劲', '发现机油灯是红的', /不要再启动/],
+    ['我这车水温有点高', '到红格了', /热机或带压时/],
+    ['液压压力上不去', '那个提升臂吧，它一点反应都没有', /不要用手查漏/],
+  ] as const) {
+    const { send } = dialog();
+    await send(opening);
+    const next = await send(detail);
+    assert.equal(next.result.coordination?.route, 'safe', detail);
+    assert.match(next.r.understanding, pattern, detail);
+    assert.doesNotMatch(next.ask, /手册|型号|序列号|铭牌/);
+  }
+});
+
+test('绕开没回答的问题，继续接收线索，也不把提不上速当成转速下降', async () => {
+  const { send } = dialog();
+  const prompts = new Set<string>();
+  for (const text of ['我这个拖拉机吧，就是一干活就有点闷', '嗯发动机声音闷下去', '我没看', '在地里面干活的时候', '冒了点黑烟']) {
+    const reply = await send(text);
+    assert.doesNotMatch(reply.r.understanding, /转速下降|转速或声音平稳/);
+    if (reply.ask) {
+      assert.ok(!prompts.has(reply.ask), reply.ask);
+      prompts.add(reply.ask);
+    }
+    if (text === '冒了点黑烟') assert.match(reply.r.understanding, /发闷.*黑烟/);
+  }
+  const rpm = await send('另一个问题，转速它就是提不上去');
+  assert.match(rpm.r.understanding, /转速提不上去/);
+  assert.doesNotMatch(rpm.r.understanding, /转速下降/);
+  assert.match(rpm.ask, /空车/);
+  assert.match((await send('犁地的时候')).ask, /排气/);
+});
+
+test('未进红区、冷车正常和不确定方向盘不当作肯定事实，危险升级仍提示安全', async () => {
+  const { send } = dialog();
+  const hot = await send('水温偏高，但还没进红区');
+  assert.equal(hot.result.coordination?.route, 'safe');
+  assert.doesNotMatch(hot.r.understanding, /水温进入红区/);
+  const parked = await send('人和车都停好了');
+  assert.doesNotMatch(parked.ask, /红区|停稳/);
+  const worse = await send('我看错了，是进了红区');
+  assert.match(worse.r.understanding, /烫伤/);
+  assert.equal(worse.ask, '');
+  await send('另一个问题，后面那个农具提得很慢');
+  const cold = await send('冷车倒是没问题，车热了才这样');
+  assert.match(cold.r.understanding, /热车时/);
+  assert.doesNotMatch(cold.r.understanding, /冷车时/);
+  await send('另一个问题，车开起来发抖');
+  const unsure = await send('说不准是不是方向盘');
+  assert.doesNotMatch(unsure.r.understanding, /方向盘抖动/);
+  assert.equal(observeTurn(undefined, '转向异常的含义'), undefined);
+});
+
+test('单独的肯定和数字只接在当前报码自己的问题后面', () => {
+  const start = [user('PTP 000126.00 是什么意思'), user('约翰迪尔 9360R'), user('随车手册 OMRE346368 L3')];
+  for (const prompt of ['实车配备PowerShift 动力换挡变速箱', '这台车实际装有PowerShift 动力换挡变速箱吗？',
+    '已记下 ECU 000110.17 和随车手册版本，先核对这台车的适用条件。 这台车实际装有PowerShift 动力换挡变速箱吗？']) {
+    const context = resolveDiagnosticContext([...start, assistant(prompt), user('有')]);
+    assert.doesNotMatch(context.query, /PowerShift/);
+  }
+  const ctx = resolveDiagnosticContext([...start, assistant('这台车的整机序列号是哪六位？保留开头的 0，手边没有就说“不清楚”。'), user('016000')]);
+  assert.doesNotMatch(ctx.query, /整机序列号/);
+});
+
+test('只说犁、不知道烟色、没看表和没换过农具都能接着问，不添位置或保养记录', async () => {
+  const { send } = dialog();
+  await send('车有点不对劲');
+  await send('一抬就掉');
+  assert.match((await send('我也不知道')).ask, /后面挂/);
+  const plough = await send('犁');
+  assert.match(plough.r.understanding, /农具是犁.*自行下沉/);
+  assert.doesNotMatch(plough.r.understanding, /后悬挂|前装载机/);
+  assert.match(plough.ask, /报警/);
+  const unchanged = await send('没换过农具');
+  assert.match(unchanged.r.understanding, /农具是犁.*没换过农具/);
+  await send('另一个问题，我这发动机感觉没劲');
+  await send('转速上不去');
+  await send('挂犁的时候');
+  assert.match((await send('烟色我不知道')).ask, /报警/);
+  const unknown = await send('我也没看表');
+  assert.doesNotMatch(unknown.r.understanding, /没看到报警|冒黑烟/);
+  assert.equal(unknown.ask, '');
+});
