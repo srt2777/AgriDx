@@ -1,3 +1,4 @@
+import { j5SpecificationOptions } from './j5-specifications';
 import { groundSpeedConfiguration } from './ground-speed';
 import { configureCompactControllerCodes, displayFaultCodePattern, readCompactControllerCodes, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
@@ -1606,6 +1607,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
+  if (j5 && models.length === 1) serviceOptions.push(...j5SpecificationOptions(configurationText, models[0]));
   return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }

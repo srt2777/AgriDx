@@ -1797,3 +1797,56 @@ test('7R J5 速度查表分辨同名轮胎组、两组机型、前后挡和服�
   assert.equal(hazard.coordination?.route, 'safe');
   assert.match(hazard.diagnosticReply?.understanding ?? '', /安全停机/);
 });
+
+test('7R J5 规格与保养查表按原印页、机型、选装和脚注作答，混合风险仍按安全路线处理', async () => {
+  const header = '英文出口版随车手册 OMRE579770 J5，整机序列号 080001。';
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, details: string, manual = header) => (await service(parseDiagnosticRequest({
+    brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: manual + details }],
+  }))).diagnosticReply;
+  const e23 = '实车配备 e23 变速箱，排放为 EPA Final Tier 4，G48 轮胎的燃油箱容量是多少？';
+  const oil = '实车 CommandQuad 无辅助储油箱，变速箱液压油从加油线到正常上沿补油量是多少？';
+  const guard = '牵引杆短位，PTO 为 1000 rpm、20 花键，尺寸 C 是多少？';
+  for (const [model, question, id, page, expected, extra] of [
+    ['7210R', '按 97/68/EC 的发动机额定功率是多少？', 'J5-P665-001', '180-1', '155 kW', '2100 rpm'],
+    ['7210R', '按 ECE-R24 的发动机额定功率是多少？', 'J5-P665-007', '180-1', '148 kW', '2100 rpm'],
+    ['7210R', '发动机空气滤清是几级？', 'J5-P665-037', '180-1', '双级', '空气滤清'],
+    ['7310R', '发动机缸盖为几气门？', 'J5-P665-039', '180-1', '四气门', '缸盖'],
+    ['7210R', e23, 'J5-P666-003', '180-2', '465 L', 'G48'],
+    ['7310R', e23.replace('G48', 'G49'), 'J5-P666-005', '180-2', '488 L', 'G49'],
+    ['7250R', '含滤清器的曲轴箱容量是多少？', '009', '180-2', '分栏不一致', '不能'],
+    ['7230R', oil, 'J5-P546-006', '105-2', '20 L', '差量'],
+    ['7230R', oil.replace('无辅助', '带辅助'), 'J5-P546-007', '105-2', '22 L', '差量'],
+    ['7250R', guard, 'J5-P338-002', '70-3', '348 mm', '禁止用于 PTO 作业'],
+    ['7290R', '实车装有前 PTO，壳体首次换油的时间如何核对？', 'J5-P607-001', '95-3', '100 小时', '250 小时'],
+    ['7290R', '实车装有前 PTO，壳体常规换油周期是多少？', 'J5-P607-002', '135-11', '1500 小时', '首换'],
+    ['7230R', '实车排放为 Tier 2，气门间隙调整周期是多少？', 'J5-P612-002', '140-1', '2000 小时', '经销商'],
+    ['7270R', '实车排放为 Final Tier 4，气门间隙调整周期是多少？', 'J5-P613-002', '142-1', '3000 小时', '经销商'],
+    ['7210R', '1500 小时保养还要做哪些下级项目？', '501', '95-1', '10、50、250、500', '1500 小时'],
+    ['7250R', '年度和长周期保养时间表有哪些分栏？', '442', '95-3', '冷却系统', '滤清器'],
+  ]) {
+    const reply = await ask(model, question);
+    assert.ok(reply.sourceNote?.includes('KB-JD-7R-' + id) && reply.sourceNote.includes('印刷第' + page + '页'), question);
+    assert.ok(reply.understanding?.includes(expected) && reply.understanding.includes(extra), question);
+    if (id === '009') assert.doesNotMatch(reply.understanding, /(?:26|23)\s*L/iu);
+    if (id === 'J5-P607-001') assert.ok(reply.sourceNote.includes('印刷第135-11页'));
+  }
+  for (const [model, question, manual = header] of [
+    ['7210R', e23.replace('G48', 'G47')], ['7210R', e23.replace('配备', '没有配备')],
+    ['7210R', e23.replace('e23', 'e23 或 IVT')], ['7210R', e23.replace('G48', 'G49')],
+    ['7250R', e23.replace('G48', 'G49')], ['7250R', e23.replace('Final Tier 4', 'Tier 2')],
+    ['7210R', e23, header.replace('080001', '080000')], ['7210R', e23, header.replace('J5', 'K5')],
+    ['7210R', e23, header.replace('英文出口版', '澳大利亚版')], ['7210', e23],
+  ]) {
+    const reply = await ask(model, question, manual);
+    assert.doesNotMatch(reply.sourceNote ?? '', /KB-JD-7R-J5-P666-00[1-8]/u, question);
+    assert.doesNotMatch(reply.understanding ?? '', /(?:465|488|503|520|537|543|572|589)\s*L/iu, question);
+  }
+  for (const question of ['发动机额定转速是多少？另外发动机漏油，能不能继续作业？',
+    '按 97/68/EC，发动机额定功率是多少？刹车失灵还能继续行驶吗？', '实车配备 63 cc 主泵，额定流量是多少？能带压拆检吗？']) {
+    const reply = await ask('7210R', question);
+    assert.match(reply.understanding ?? '', /停止|停机|安全|危险|不得|禁止|切勿|不能继续/u, question);
+  }
+});

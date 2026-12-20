@@ -4165,6 +4165,13 @@
       "base": "4.1.448",
       "version": "4.1.449",
       "date": "2026-12-20"
+    },
+    {
+      "id": "deere-7r-j5-technicals-20261220",
+      "kind": "knowledge",
+      "base": "4.1.449",
+      "version": "4.1.450",
+      "date": "2026-12-20"
     }
   ]
 }
