@@ -4179,6 +4179,13 @@
       "base": "4.1.450",
       "version": "4.1.451",
       "date": "2026-12-20"
+    },
+    {
+      "id": "knowledge-evidence-handoff-20261220",
+      "kind": "feature",
+      "base": "4.1.451",
+      "version": "4.1.452",
+      "date": "2026-12-20"
     }
   ]
 }

@@ -1,0 +1,60 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import type { KnowledgeChunk } from '../server/knowledge/types';
+import { pageReferences, projectView, retrievalFields, sha, type Catalog } from '../scripts/knowledge-handoff/records';
+
+const view: KnowledgeChunk = {
+  source: '知识库/卡片.md', heading: 'KB-Q1｜检查条件', entryType: '操作/维护知识',
+  entryId: 'KB-Q1', sourceId: 'SRC-Q1', indexedReference: { entryId: 'KB-Q1', sourceId: 'SRC-Q1' },
+  text: '- 手册要点：扭矩为 15 ± 2 N·m，仅限随附支架。\n- 检索对象：锁紧、紧固＋支架、托架',
+  models: ['7M-2204'], scopeBoundary: '只限带支架的车辆', minimumMachineSerial: '000001',
+  requiredMarket: 'EXPORT', requiredManualIssue: 'J5', version: 'OMRE579770 J5',
+  status: '已核验。', locator: 'PDF物理第618页，印刷第150-1页；PDF物理第520页，印刷第95-3页',
+};
+
+function catalog(status?: string): Catalog {
+  return new Map([['SRC-Q1', { digest: sha('source'), source: {
+    status, source_id: 'SRC-Q1', url: 'https://example.org/manual.pdf', path: '登记.md',
+    version: view.version!, scope_boundary: view.scopeBoundary!,
+  } }]]);
+}
+
+test('handoff retains separate physical/printed locators, literals, serial, market and term alternatives', () => {
+  const row = projectView(view, catalog(), true);
+  assert.equal(row.lane, 'evidence');
+  assert.equal(row.text, view.text);
+  assert.equal(row.citation.originalSha256, null);
+  assert.equal(row.scope.minimumMachineSerial, '000001');
+  assert.equal(row.scope.requiredMarket, 'EXPORT');
+  assert.deepEqual(row.lookup.models, ['7m2204']);
+  assert.deepEqual(row.lookup.manuals, ['OMRE579770']);
+  assert.deepEqual(row.lookup.allOfAny, [[['锁紧', '紧固'], ['支架', '托架']]]);
+  assert.deepEqual(row.citation.pages.map(p => [p.pdf, p.printed]), [['618','150-1'], ['520','95-3']]);
+  assert.equal(pageReferences('PDF物理第3页，原件未印页码')[0].unnumbered, true);
+  assert.deepEqual(pageReferences('网页第三节'), []);
+});
+
+test('handoff distinguishes entry, edition and source review, no inferred approval or inherited body', () => {
+  for (const status of ['已审核通过', '计划已核验', '核验失败', '已核验；待核实', '未核对']) {
+    assert.equal(projectView({ ...view, status }, catalog(), true).lane, 'quarantine');
+  }
+  assert.equal(projectView(view, catalog('核验失败'), true).lane, 'quarantine');
+  assert.equal(projectView({ ...view, entryType: '资料索引' }, catalog(), true).lane, 'reference');
+  const a = projectView(view, catalog(), true);
+  const b = projectView({ ...view, requiredManualIssue: 'K5' }, catalog(), true);
+  assert.equal(a.id, b.id);
+  assert.notEqual(a.revision, b.revision);
+  assert.throws(() => projectView({ ...view, sourceId: 'SRC-2' }, catalog(), false));
+});
+
+test('exact fault strings precede looser recall, keep zero padding and suffixes', () => {
+  const fields = retrievalFields({ ...view, faultCodes: ['ECU 000027.03', 'P0041', '001/002/03'] });
+  assert.deepEqual(fields.faultCodes, ['001/002/03','ECU 000027.03','P0041']);
+  assert.ok(!fields.faultCodes.includes('ECU 27.3'));
+});
+
+test('offline index, verification, scope, and split isolation use only Python stdlib', () => {
+  const python = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
+  execFileSync(python, ['-B', 'tests/handoff_reader.py'], { encoding: 'utf8' });
+});
