@@ -3,10 +3,10 @@ import type { ServiceOption } from '../../server/knowledge/types';
 import { faultCodeKey, requestedFaultCodes } from '../../server/knowledge/fault-codes';
 
 // A positive retrieval fixture must supply the market and installed configuration printed in the manual.
-export function marketContext(source?: { required_market?: string; required_manual_issue?: string }): string {
+export function marketContext(source?: { version?: string; required_market?: string; required_manual_issue?: string }): string {
   if (!source?.required_market) return '';
   const markets: Record<string, string> = { EU: '欧洲版', JP: '日本版', AU: '澳大利亚版', US: '美国版', NA: '北美版', CN: '中国版',
-    AR: '阿根廷版', MX: '墨西哥及出口版', SA: '南美洲版', EXPORT: '英文出口版' };
+    AR: '阿根廷版', MX: '墨西哥及出口版', SA: '南美洲版', EXPORT: source.version?.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版' };
   const region = markets[source.required_market];
   assert.ok(region, '未登记检索核验地区：' + source.required_market);
   return region + '，' + (source.required_manual_issue ? '版次 ' + source.required_manual_issue + '，' : '');
@@ -37,6 +37,11 @@ const serviceOptions: Record<ServiceOption, string> = {
   rear_hitch: '后部悬挂',
   premium_front_hitch: '增强型前悬挂',
   e19_powershift: 'e19 PowerShift',
+  deere_f5_climatrak: '实车配备 ClimaTrak',
+  deere_f5_powrquad: '实车配备 PowrQuad 变速箱',
+  deere_f5_tls: '实车配备三连杆悬架',
+  deere_f5_front_brakes: '实车配备前制动器',
+  deere_f5_optional_scv: '实车配备选装的选择控制阀',
   deere_ivt: '实车配备 IVT 无级变速箱',
   deere_ptq: '实车配备 CommandQuad 变速箱',
   deere_rear_pto: '实车配备后动力输出轴',
