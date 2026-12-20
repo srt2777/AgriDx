@@ -631,9 +631,10 @@ function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
   const badge = chatPathBadge(message.coordination, message.fallbackReason, message.provider, reply);
   const badgeLabel = {
     'source-answer': t('来源回答', 'Source answer'),
+    observation: t('现象整理', 'Reported observations'),
     clarify: t('需补充信息', 'Needs clarification'),
     'ai-assist': t('AI 辅助', 'AI assisted'),
-    'safety-fallback': t('安全降级', 'Safety fallback'),
+    'safety-fallback': message.coordination?.route === 'safe' ? t('安全提醒', 'Safety advice') : t('安全降级', 'Safety fallback'),
   }[badge];
   const alreadyDisclosed = /未配置外部 AI|已尝试外部 AI|当前环境只启用本地|本次没有调用外部/.test(reply?.understanding ?? '');
   const badgeReason = alreadyDisclosed ? undefined : message.fallbackReason === 'not_configured'
@@ -668,7 +669,7 @@ function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
       {reply.causes.length > 0 && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('可能原因，仍需核实', 'Possible causes to verify')}</h3><ul className="space-y-2 pl-4 list-disc">{reply.causes.map((cause, index) => <li key={index}>{cause.text}{cause.basis === 'general_hypothesis' && <span className="ml-1 text-xs text-muted-foreground">{t('（通用分析，非本机结论）', ' (general analysis, not a vehicle diagnosis)')}</span>}</li>)}</ul></section>}
       {reply.aiSupplement && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('AI 补充分析（推断，需核对）', 'AI analysis (inference, verify before use)')}</h3><div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{reply.aiSupplement}</DeferredMarkdown></div></section>}
       {!instructionsFirst && steps}
-      {reply.questions.length > 0 && <section className="chat-follow-up mt-4"><h3 className="mb-2 font-semibold">{t('再确认一下', 'A couple of questions')}</h3>{reply.questions.map((question, index) => <div key={index} className="mt-3"><p>{question.text}</p>{question.options?.length ? <div className="mt-2 flex flex-wrap gap-2">{question.options.map((option, optionIndex) => <button key={optionIndex} type="button" disabled={disabled} className="chat-follow-up-option rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div> : null}</div>)}</section>}
+      {reply.questions.length > 0 && <section className="chat-follow-up mt-4"><h3 className="mb-2 font-semibold">{t('再确认一下', 'Follow-up')}</h3>{reply.questions.map((question, index) => <div key={index} className="mt-3"><p>{question.text}</p>{question.options?.length ? <div className="mt-2 flex flex-wrap gap-2">{question.options.map((option, optionIndex) => <button key={optionIndex} type="button" disabled={disabled} className="chat-follow-up-option rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div> : null}</div>)}</section>}
       {(reply.questions.length > 0 || style === 'conditions' && !boundaries.length) && <details className="chat-answer-extra chat-follow-up mt-4"><summary>{t('补充适用条件', 'Add applicability')}</summary><div className="mt-2 flex flex-wrap gap-2">{contextFollowups.map(option => <button key={option} type="button" disabled={disabled} className="chat-follow-up-option min-h-11 rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div></details>}
     </> : <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.localSummary || message.content}</DeferredMarkdown></div>}
     {message.role === 'assistant' && <details className="chat-evidence mt-4 border-t border-border/50 pt-3">

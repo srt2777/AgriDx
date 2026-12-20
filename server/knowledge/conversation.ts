@@ -265,8 +265,11 @@ export function resolveDiagnosticContext(
       const last = history[index - 1];
       const prompt = last?.role === 'assistant' ? last.content : undefined;
       const reading = symptoms[0];
+      // Chat option buttons send the same short answer with a UI prefix.
+      // Strip it only for the pending code's literal field parsers.
+      const detail = text.replace(/^补充[：:]\s*/, '');
       const followup = knownModel && manualNumbersIn(reading).length === 1
-        ? controllerDetailAnswer(text, code.controller + ' ' + code.number, prompt) : undefined;
+        ? controllerDetailAnswer(detail, code.controller + ' ' + code.number, prompt) : undefined;
       if (followup) {
         if (!details || details.full !== reading) details = { base: reading, full: reading };
         details[followup.field] = followup.value;
@@ -276,7 +279,7 @@ export function resolveDiagnosticContext(
         if (followup.declined) unavailableLookupTurns = previousUnknown + 1;
         continue;
       }
-      if (unavailableDetail(text)) {
+      if (unavailableDetail(detail)) {
         unavailableLookupTurns = previousUnknown + 1;
         if (details && details.full === reading) {
           if (/序列号/.test(text)) delete details.serial;
@@ -287,7 +290,7 @@ export function resolveDiagnosticContext(
         completedLookup = symptoms[0];
         continue;
       }
-      const fragment = knownModel && coverFragment(text, reading);
+      const fragment = knownModel && coverFragment(detail, reading);
       if (fragment) {
         completedLookup = [reading, fragment].join(' ');
         symptoms[0] = completedLookup;

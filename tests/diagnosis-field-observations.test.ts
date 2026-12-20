@@ -291,8 +291,10 @@ test('口述从挂的东西不好使细化，知道位置和时机后不重复�
   assert.match(drop.ask, /冷车/);
   const later = await send('干活一小时之后才出现');
   assert.match(later.r.understanding, /使用一段时间后/);
+  assert.match(later.ask, /报警/);
+  assert.doesNotMatch(later.ask, /后面挂|装载机/);
   const attachment = await send('后面挂的犁');
-  assert.match(attachment.ask, /报警/);
+  assert.doesNotMatch(attachment.ask, /后面挂|装载机|报警/);
   const again = await send('我说错了，不是自己下沉，是一点点往上抬');
   assert.match(again.r.understanding, /提升缓慢/);
   assert.doesNotMatch(again.r.understanding, /自行下沉/);
@@ -458,4 +460,41 @@ test('温度偏高先分清仪表和现场，水箱冒气无需等红区读数�
   assert.notEqual(observeTurn(undefined, '室外温度有点高')?.family, 'temperature');
   assert.equal(observeTurn(undefined, '水箱盖那冒蒸汽')?.family, 'heat');
   assert.equal(observeTurn(undefined, '冷却液温度已经到红格')?.family, 'heat');
+});
+
+test('车后挂的东西不太好使，先分清升降和带负荷，别补造故障部件', async () => {
+  assert.equal(observeTurn(undefined, '后边挂着农具，起动机转不动')?.family, 'start');
+  assert.equal(observeTurn(undefined, '旋耕机的刀轴不转了')?.family, 'rotation');
+  for (const [answer, expected] of [
+    ['第一个', /完全不动/], ['第二个', /提升缓慢/], ['第三个', /自行下沉/], ['第四个', /转速/],
+    ['是那个旋耕机的刀轴不转了', /卷入风险/], ['放不下了', /突然落下/],
+  ] as const) {
+    const { send } = dialog();
+    await send('我这车怎么说呢，反正感觉有点不对劲');
+    const rear = await send('就是后面挂的东西，不太好使了');
+    assert.match(rear.ask, /完全不动.*带不动/);
+    assert.doesNotMatch(rear.r.understanding, /三点悬挂|液压故障|动力输出轴损坏/);
+    const next = await send(answer);
+    assert.match(next.r.understanding + next.ask, expected);
+    if (/刀轴|放不下/.test(answer)) assert.equal(next.result.coordination?.route, 'safe');
+    if (answer === '第三个') assert.doesNotMatch((await send('热车才这样')).ask, /后面挂|装载机/);
+  }
+});
+
+test('点击带有“补充”的机型条件也能接续报码，否认后清除实装条件', () => {
+  configureIndexedModels([{ source: 'fixture', text: 'fixture', heading: 'fixture', brand: '约翰迪尔', models: ['9230', '7720', '7820'] }]);
+  const transcript = [
+    user('另一个问题，PTP 000126.16 是什么意思'), assistant('品牌和型号？'), user('约翰迪尔 9230'),
+    assistant('手册编号？'), user('随车手册 OMRE312193'), assistant('版次？'), user('L3'),
+    user('整机序列号 016000'), assistant('这台车实际装有PowerShift 动力换挡变速箱吗？'),
+  ];
+  for (const prefix of ['', '补充：', '补充: ']) {
+    const yes = user(prefix + '实车配备PowerShift 动力换挡变速箱');
+    const value = resolveDiagnosticContext([...transcript, yes], {});
+    assert.match(value.completedLookup ?? '', /PTP 000126\.16.*016000.*实车配备PowerShift/);
+    assert.doesNotMatch(value.completedLookup ?? '', /补充/);
+    const no = resolveDiagnosticContext([...transcript, yes, assistant('已按配置核对'), user('说错了，实车没装 PowerShift')], {});
+    assert.doesNotMatch(no.completedLookup ?? '', /PowerShift/);
+    assert.ok(no.unavailableLookupTurns);
+  }
 });
