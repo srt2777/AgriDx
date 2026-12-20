@@ -1,0 +1,102 @@
+import gzip
+import json
+from pathlib import Path
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts/knowledge-handoff'))
+from reader import digest, encode, group_plan, make_index, match, sha256
+
+
+def example(key, source, model, lane='evidence'):
+    scope = {'entryId': key, 'sourceId': source['source_id'], 'locator': 'PDF 1', 'scopeBoundary': model,
+             'models': [model], 'minimumMachineSerial': '080001', 'requiredManualIssue': 'J5'}
+    citation = {**scope, 'card': 'a.md', 'originalSha256': None, 'url': source['url'],
+                'sourceSha256': sha256(encode(source)).hexdigest(), 'version': 'J5'}
+    return {'entryId': key, 'title': 'topic-' + key, 'index': {'entry_id': key, 'knowledge_path': 'a.md',
+            'source_id': source['source_id']}, 'brand': '测试', 'lineage': {'reviewPaths': []},
+            'entryType': '安全操作', 'views': [{
+                'id': key + '@' + source['source_id'], 'primary': True, 'revision': 'v1',
+                'scope': scope, 'text': key, 'textSha256': sha256(key.encode()).hexdigest(), 'lane': lane,
+                'citation': citation, 'lookup': {'models': [model], 'manuals': [], 'keywords': ['制动器'],
+                                                 'faultCodes': ['ECU 000027.03']},
+                'review': {'verification': 'verified' if lane == 'evidence' else 'unspecified',
+                           'sourceCheck': 'unspecified'}}]}
+
+
+class HandoffTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        base = Path(tmp.name)
+        root = self.root = base / 'data'
+        root.mkdir()
+        self.dbpath = base / 'test.sqlite'
+        sources = [{'source_id': k, 'version': 'J5', 'url': 'https://example.org/' + k} for k in 'abcd']
+        items = [example('a', sources[0], 'a30'), example('b', sources[0], 'b30'),
+                 example('c', sources[1], 'b30'), example('d', sources[2], 'd30'),
+                 example('e', sources[3], 'e30', 'quarantine')]
+        books = [{'source': s, 'digest': sha256(encode(s)).hexdigest()} for s in sources]
+        files = {}
+        for name, rows in [('entries.jsonl.gz', items), ('sources.jsonl.gz', books)]:
+            path = root / name
+            path.write_bytes(gzip.compress(b''.join(encode(row) + b'\n' for row in rows)))
+            files[name] = {'sha256': digest(path), 'rows': len(rows)}
+        self.manifest = {'schema': 'agridx-evidence-v1', 'git': {'commit': 'a' * 40}, 'snapshotSha256': 'b' * 64,
+                         'counts': {'formal': 5, 'views': 5, 'sources': 4, 'entriesWithVerifiedEvidence': 4,
+                                    'byLane': {'quarantine': 1, 'evidence': 4}, 'codedViews': 5,
+                                    'byVerification': {'verified': 4, 'unspecified': 1}}, 'files': files}
+        (root / 'manifest.json').write_bytes(encode(self.manifest))
+        self.pin = digest(root / 'manifest.json')
+        make_index(root, self.pin, self.dbpath)
+        self.db = sqlite3.connect(self.dbpath)
+        self.addCleanup(self.db.close)
+
+    def plan(self, items, prior=()):
+        requests = [{'id': k, 'evidence': [row], 'scenario': scene, 'split': split}
+                    for k, row, scene, split in items]
+        return list(group_plan(self.db, requests, self.manifest, self.pin, prior))
+
+    def test_selection(self):
+        self.assertEqual(len(list(match(self.db, model='A-30', keyword='制动器', code='ECU 000027.03',
+                                        serial='080001', issue='J5'))), 1)
+        for kwargs in [{'model': 'A-3'}, {'model': 'A-30', 'serial': '080000'}, {'model': 'A-30', 'issue': 'J6'},
+                       {'model': 'a30', 'configuration': 'CAB'}, {'code': 'ECU 27.3'}, {'code': 'ECU 000027.30'},
+                       {'keyword': '制动'}, {'model': 'E30'}]:
+            self.assertEqual(list(match(self.db, **kwargs)), [])
+        self.assertEqual(len(list(match(self.db, model='E30', lane='quarantine'))), 1)
+
+    def test_connected_components_and_freeze(self):
+        # a-b share source, b-c share model, c-d share scenario.
+        rows = [('1', 'a@a', 'A', 'train'), ('2', 'b@a', 'B', 'auto'),
+                ('3', 'c@b', 'C', 'auto'), ('4', 'd@c', 'C', 'auto')]
+        plan = self.plan(rows)
+        self.assertEqual(len({r['group'] for r in plan}), 1)
+        self.assertEqual({r['split'] for r in plan}, {'train'})
+        self.assertEqual(self.plan(rows[::-1])[0]['group'], plan[0]['group'])
+        with self.assertRaisesRegex(ValueError, '泄漏'):
+            self.plan(rows[:-1] + [('5', 'd@c', 'C', 'test')])
+        with self.assertRaisesRegex(ValueError, '泄漏'):
+            self.plan([('6', 'd@c', 'new', 'validation')], plan)
+        self.assertEqual(len(self.plan([rows[0], ('7', 'd@c', 'D', 'test')])), 2)
+
+    def test_reject_missing_scope_review_pin_and_duplicate_request(self):
+        for items in [[('1', 'e@d', 'X', 'train')], [('1', 'a@a', '', 'auto')], [('1', 'a@a', 'X', 'auto')] * 2]:
+            with self.assertRaises(ValueError):
+                self.plan(items)
+        with self.assertRaises(FileExistsError):
+            make_index(self.root, self.pin, self.dbpath)
+        target = self.dbpath.with_suffix('.other')
+        with self.assertRaises(ValueError):
+            make_index(self.root, '0' * 64, target)
+        with (self.root / 'entries.jsonl.gz').open('ab') as stream:
+            stream.write(b'bad')
+        with self.assertRaises(ValueError):
+            make_index(self.root, self.pin, target)
+        self.assertFalse(target.exists())
+
+
+if __name__ == '__main__':
+    unittest.main()
