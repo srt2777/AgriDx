@@ -19,6 +19,7 @@ from semantic_embedding import LocalEmbedder
 validator = importlib.import_module('校验索引')
 SCHEMA_VERSION = 1
 RULES_VERSION = '1.0.0'
+DEFAULT_TOP_K = 12
 
 
 def implementation_hash():
@@ -52,9 +53,9 @@ class SemanticCache(IncrementalCache):
         }, ensure_ascii=False) + '\n')
 
 
-def lexical_candidates(features, top_k):
+def lexical_candidates(features, top_k, *, pairs_only=False):
     """Stream candidate scores for each record without storing a second pair matrix."""
-    pairs = collections.defaultdict(set)
+    pairs = set() if pairs_only else collections.defaultdict(set)
     buckets = collections.defaultdict(list)
     postings = collections.defaultdict(list)
     for identity, feature in features.items():
@@ -66,7 +67,10 @@ def lexical_candidates(features, top_k):
             postings[token].append(identity)
     for (kind, _), ids in buckets.items():
         for pair in itertools.combinations(sorted(ids), 2):
-            pairs[pair].add(kind)
+            if pairs_only:
+                pairs.add(pair)
+            else:
+                pairs[pair].add(kind)
 
     # Traverse terms in the same order for every record. Floating-point additions
     # and the deterministic score/ID tie-break then match the inverted pair scan.
@@ -82,9 +86,15 @@ def lexical_candidates(features, top_k):
             for neighbour in ids:
                 scores[neighbour] += weight
         scores.pop(identity, None)
-        for neighbour in heapq.nsmallest(top_k, scores, key=lambda other: (-scores[other], other)):
+        # All neighbours qualify if there are at most top_k of them.
+        neighbours = scores if pairs_only and len(scores) <= top_k else heapq.nsmallest(
+            top_k, scores, key=lambda other: (-scores[other], other))
+        for neighbour in neighbours:
             pair = (identity, neighbour) if identity < neighbour else (neighbour, identity)
-            pairs[pair].add('lexical_top_k')
+            if pairs_only:
+                pairs.add(pair)
+            else:
+                pairs[pair].add('lexical_top_k')
     return pairs
 
 def embedding_candidates(vectors, pairs, top_k, threshold):
@@ -132,6 +142,8 @@ def cosine(a, b):
 
 
 def assert_stable(audit, hash_content=False):
+    if any(audit.changed_paths()):
+        raise ValueError('snapshot.changed：索引路径在语义扫描期间变化')
     for path, before in audit.file_stats.items():
         if not path.exists() or audit.stat(path) != before:
             raise ValueError('snapshot.changed：输入在语义扫描期间变化；未发布完成报告')
@@ -156,7 +168,7 @@ def provenance(entry, source, section, index_location, features):
 
 
 def scan(repo=validator.REPO, cache_path=None, quality_cache_path=None, full=False,
-         embedder=None, checkpoint_every=100, top_k=12, threshold=0.75):
+         embedder=None, checkpoint_every=100, top_k=DEFAULT_TOP_K, threshold=0.75):
     started = time.perf_counter()
     if checkpoint_every < 1 or top_k < 1 or not -1 <= threshold <= 1:
         raise ValueError('checkpoint_every/top_k须为正整数，threshold须在[-1,1]')

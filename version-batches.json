@@ -4228,6 +4228,13 @@
       "base": "4.1.457",
       "version": "4.1.458",
       "date": "2026-12-20"
+    },
+    {
+      "id": "knowledge-review-speed-20261220",
+      "kind": "maintenance",
+      "base": "4.1.458",
+      "version": "4.1.459",
+      "date": "2026-12-20"
     }
   ]
 }

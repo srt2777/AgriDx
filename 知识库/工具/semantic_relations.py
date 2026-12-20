@@ -101,7 +101,7 @@ def _title_conditions(title):
     return sorted({normalize(condition) for condition in conditions})
 
 
-def extract_features(entry, source, section):
+def extract_features(entry, source, section, *, recall_only=False):
     """Adapt labelled cards and legacy prose without inventing missing fields.
 
     ``section`` is the existing validator's {body, heading, line} object. Scope
@@ -127,7 +127,21 @@ def extract_features(entry, source, section):
         if not matched and line.strip():
             residual.append(line)
     raw_fields = {field: '\n'.join(values) for field, values in raw.items()}
-    fields = {field: normalize(value) for field, value in raw_fields.items()}
+    content = '\n'.join(retained)
+    normalized = normalize(content)
+    # Used by the warning-only precheck. These are the same bucket keys
+    # and token inputs as a full semantic scan. Defer the (much larger)
+    # scope, safety and relation structures until a pair reaches review.
+    recall = {
+        'case_key': entry.get('case_key'), 'title': entry.get('title', ''),
+        'normalized': normalized,
+        'normalized_hash': hashlib.sha256(normalized.encode('utf8')).hexdigest(),
+        'symptom': normalize(raw_fields['symptom']), 'raw_fields': raw_fields,
+    }
+    if recall_only:
+        return recall
+    fields = {field: recall['symptom'] if field == 'symptom' else normalize(value)
+              for field, value in raw_fields.items()}
     models = entry.get('models') or source.get('models')
     if not models:
         model = entry.get('model') or source.get('model')
@@ -146,16 +160,9 @@ def extract_features(entry, source, section):
         'title_conditions': _title_conditions(entry.get('title', '')),
         'conditions': sorted({normalize(value) for value in conditions}),
     }
-    content = '\n'.join(retained)
-    normalized = normalize(content)
     return {
-        'entry_id': entry.get('entry_id'), 'source_id': entry.get('source_id'),
-        'title': entry.get('title', ''), 'body': body,
-        'case_key': entry.get('case_key'), 'models': models,
-        'normalized': normalized,
-        'normalized_hash': hashlib.sha256(normalized.encode('utf8')).hexdigest(),
-        'canonical': canonical(content),
-        **fields, 'raw_fields': raw_fields,
+        **recall, 'entry_id': entry.get('entry_id'), 'source_id': entry.get('source_id'),
+        'body': body, 'models': models, 'canonical': canonical(content), **fields,
         'semantic_fields': {field: canonical(value) for field, value in raw_fields.items()},
         'missing_fields': [field for field, value in fields.items() if not value],
         'scope': scope, 'residual': canonical('\n'.join(residual)),
