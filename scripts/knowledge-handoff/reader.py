@@ -154,15 +154,20 @@ def view_by_id(db, key, lane='evidence'):
 
 def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, source=None,
           evidence=None, lane='evidence', limit=10, issue=None, market=None, serial=None,
-          configuration=None, drive=None, service=None, engine=None, emission=None, contains=None):
+          configuration=None, drive=None, service=None, attachment=None, engine=None, emission=None, contains=None):
     require(1 <= limit <= 100 and any((brand, model, code, keyword, manual, source, evidence)), '需要检索条件和有效上限')
     require(all(x is None or x.strip() for x in (brand, model, code, keyword, manual, source, evidence,
-            issue, market, serial, configuration, drive, service, engine, emission, contains)), '空过滤条件')
+            issue, market, serial, configuration, drive, service, attachment, engine, emission, contains)), '空过滤条件')
     checks = ['lane=?']
     values = [lane]
     # Start from the most selective posting list and probe the other
     # dimensions by (kind, term, row) instead of materialising every model.
     table, order = 'views', 'views.rowid'
+    # Match whole identifiers. Retain every digit, prefix, separator and suffix.
+    if manual:
+        manual = re.sub(r'^(om[a-z]{1,5}) (\d{5,7}[a-z]?)$', r'\1\2', folded(manual))
+    if code:
+        code = re.sub(r'^([a-z]{2,8})(\d{1,7}\.\d{1,2})$', r'\1 \2', folded(code))
     for name, term in [('faultCodes', code), ('keywords', keyword), ('models', model), ('manuals', manual)]:
         if term is not None:
             if table == 'views':
@@ -177,7 +182,7 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
             checks.append(name + '=?')
             values.append(term)
     attributes = dict(requiredManualIssue=issue, requiredMarket=market, configuration=configuration,
-                      requiredServiceOption=service, engineModel=engine,
+                      requiredServiceOption=service, requiredAttachment=attachment, engineModel=engine,
                       emissionStage=emission)
     if serial is not None:
         serial = serial.upper()
@@ -318,7 +323,7 @@ def main():
     check.add_argument('snapshot', type=Path)
     query = sub.add_parser('lookup')
     for name in ('model', 'brand', 'manual', 'source', 'code', 'keyword', 'evidence', 'serial', 'issue',
-                 'market', 'configuration', 'drive', 'service', 'engine', 'emission', 'contains'):
+                 'market', 'configuration', 'drive', 'service', 'attachment', 'engine', 'emission', 'contains'):
         query.add_argument('--' + name)
     query.add_argument('--lane', choices=['evidence', 'reference', 'quarantine'], default='evidence')
     query.add_argument('--limit', type=int, default=10)

@@ -38,6 +38,8 @@ class HandoffTests(unittest.TestCase):
         items = [example('a', sources[0], 'a30'), example('b', sources[0], 'b30'),
                  example('c', sources[1], 'b30'), example('d', sources[2], 'd30'),
                  example('e', sources[3], 'e30', 'quarantine')]
+        items[0]['views'][0]['lookup']['manuals'] = ['OMAR194992']
+        items[0]['views'][0]['scope']['requiredAttachment'] = 'front_pto'
         books = [{'source': s, 'digest': sha256(encode(s)).hexdigest()} for s in sources]
         files = {}
         for name, rows in [('entries.jsonl.gz', items), ('sources.jsonl.gz', books)]:
@@ -62,7 +64,9 @@ class HandoffTests(unittest.TestCase):
     def test_selection(self):
         self.assertEqual(len(list(match(self.db, model='A-30', keyword='制动器', code='ECU 000027.03',
                                         serial='080001', issue='J5'))), 1)
-        for kwargs in [{'model': 'A-3'}, {'model': 'A-30', 'serial': '080000'}, {'model': 'A-30', 'issue': 'J6'},
+        self.assertEqual(len(list(match(self.db, manual='OMAR 194992', code='ecu000027.03',
+                                        attachment='front_pto'))), 1)
+        for kwargs in [{'model': 'A-3'}, {'manual': 'OMAR 19499'}, {'manual': 'OMAR 194992', 'attachment': 'front_hitch'}, {'model': 'A-30', 'serial': '080000'}, {'model': 'A-30', 'issue': 'J6'},
                        {'model': 'a30', 'configuration': 'CAB'}, {'code': 'ECU 27.3'}, {'code': 'ECU 000027.30'},
                        {'keyword': '制动'}, {'model': 'E30'}]:
             self.assertEqual(list(match(self.db, **kwargs)), [])

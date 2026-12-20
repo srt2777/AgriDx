@@ -127,7 +127,7 @@ def require(condition, rule, message, field=''):
 
 def check_conditions(record):
     if 'required_service_option' in record:
-        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_rear_pto', 'deere_starfire', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
+        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv', 'deere_rear_pto', 'deere_starfire', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
                 'deere_k5_standard_tires', 'deere_k5_cab_dimensions', 'deere_k5_oos_dimensions', 'deere_k5_front_load',
                 'deere_k5_cab', 'deere_k5_oos', 'deere_k5_mfwd', 'deere_j5_mfwd', 'deere_j5_lighting_b',
                 'deere_j5_flanged', 'deere_j5_light_mfwd', 'deere_j5_heavy_tls',
@@ -593,7 +593,7 @@ class ArchiveAudit:
                 if market == 'AU':
                     identifiable = '澳大利亚版' in source['version']
                 elif market in ('AR', 'MX', 'SA', 'EXPORT'):
-                    label = {'AR': '阿根廷版', 'MX': '墨西哥及出口版', 'SA': '南美洲版', 'EXPORT': '英文出口版'}[market]
+                    label = {'AR': '阿根廷版', 'MX': '墨西哥及出口版', 'SA': '南美洲版', 'EXPORT': '简体中文出口版' if '简体中文出口版' in source['version'] else '英文出口版'}[market]
                     identifiable = label in source['version'] and any(re.fullmatch(r'OM[A-Z]+[0-9]+', n) for n in manual_numbers(source))
                 elif market == 'NA':
                     identifiable = (re.search(r'北美(?:出口)?版', source['version']) and

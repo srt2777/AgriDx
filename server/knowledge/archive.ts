@@ -460,7 +460,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.required_manual_issue !== undefined && (!/^[A-Z][0-9]{1,2}$/.test(source.required_manual_issue) || !source.version.includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
     if (source.required_market !== undefined) {
       const market = source.required_market;
-      const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : market === 'EXPORT' ? '英文出口版' : undefined;
+      const exportLabel = source.version.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版';
+      const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : market === 'EXPORT' ? exportLabel : undefined;
       const identifiable = regionalLabel ? source.version.includes(regionalLabel) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'AU' ? /澳大利亚版/.test(source.version) :
         market === 'NA' ? /北美(?:出口)?版/.test(source.version) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :

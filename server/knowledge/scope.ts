@@ -78,6 +78,12 @@ function escapeRegex(text: string): string {
 }
 
 /** References identify documents, not the equipment being diagnosed. Keep scan offsets intact. */
+// Some Deere covers separate the publication prefix and the catalog number.
+// Do not consume an issue token, a machine serial number or an unrelated model.
+function joinPublicationNumber(text: string): string {
+  return text.replace(/\b(OM[A-Z]{1,5})[ \t]+(?=\d{5,7}[A-Z]?\b)/gi, '$1');
+}
+
 function withoutReferences(text: string, keepManualNumbers = false): string {
   let clean = text.replace(/\[[^\]\r\n]*\]\((?:https?:\/\/|\/)[^)\r\n]*\)|https?:\/\/[^\s<>，；。！？、：,;!:]+?\.(?:pdf|md)(?=\.[\u4e00-\u9fff])|https?:\/\/[^\s<>，；。！？、：,;!:]+|\b(?:SRC|KB|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b|\bTK-\d+\b|(?:\/|知识库\/|server\/)[^\s<>，；。！？、：,;:!]+?\.(?:pdf|md)\b|(?<![a-z0-9])[a-z0-9][a-z0-9_.-]*?\.(?:pdf|md)\b/gi,
     (reference) => ' '.repeat(reference.length));
@@ -85,10 +91,10 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // Only registered complete IDs are removed; similar unknown models remain visible.
   clean = clean.replace(/(?<![a-z0-9_-])[a-z0-9]+(?:-[a-z0-9]+)+(?![a-z0-9_-])/gi,
     (reference) => indexedReferenceIds.has(reference.toUpperCase()) ? ' '.repeat(reference.length) : reference);
-  if (keepManualNumbers) return clean;
+  if (keepManualNumbers) return joinPublicationNumber(clean);
   // A Deere catalog number can be followed by an issue name that also names
   // a different tractor, such as K5. Keep both in the publication parser.
-  clean = clean.replace(/\bOM[A-Z]+\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
+  clean = clean.replace(/\bOM[A-Z]+(?:[ \t]+(?=\d{5,7}[A-Z]?\b))?\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
     reference => ' '.repeat(reference.length));
   // In a transmission speed question B1–B4 identify gears, even when a
   // short tractor model has the same name. Keep unrelated model tokens.
@@ -96,7 +102,7 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
     clean = clean.replace(/(?<![a-z0-9-])B[1-4](?=\s*[挡档])/gi, '  ');
   }
   // A repeated explicit issue label still describes the Deere publication.
-  if (/\bOM[A-Z]+\d+[A-Z]?\b/i.test(text)) {
+  if (/\bOM[A-Z]+\d+[A-Z]?\b/i.test(joinPublicationNumber(text))) {
     clean = clean.replace(/(?:版次|版本|\bISSUE|\bEDITION)\s*[:：]?\s*[A-Z]\d{1,2}(?![A-Z0-9]|[.-][A-Z0-9])/gi,
       reference => ' '.repeat(reference.length));
   }
@@ -146,7 +152,7 @@ export function archiveModelKey(model: string): string {
 
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
-  const normalized = text.normalize('NFKC').toUpperCase()
+  const normalized = joinPublicationNumber(text.normalize('NFKC')).toUpperCase()
     .replace(/\b(1856)[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b/g, '$1-$2-$3');
   return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
@@ -768,6 +774,7 @@ export interface ResolvedScope {
   otherMarketEdition?: boolean;
   regionalManualMarket?: keyof typeof regionalManualLabels | 'conflict';
   nonEnglishManual?: boolean;
+  incompatibleChineseExport?: boolean;
   ambiguous: boolean;
   identityConflict: boolean;
   tractorArchive: boolean;
@@ -1032,7 +1039,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const genericEnglishExportEdition = /(?<!北美)英文(?:通用)?出口版|\bEnglish\s+(?:general\s+)?export\s+edition\b/i.test(queryIdentity);
   const otherMarketEdition = (genericEnglishExportEdition && !europeanEdition) ||
     /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚|新西兰)版|国行|美版|非欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|(?:并非|不是|不是按|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|\b(?:North American|US|Chinese)\s+edition|\b(?:not|possibly)\s+(?:an?\s+)?(?:EU|European)\s*(?:(?:\/\s*)?Export\s+)?edition/i.test(queryIdentity);
-  const nonEnglishManual = /(?:中文|日文|日语|德文|法文|俄文)(?:版|手册|说明书)|\b(?:Chinese|Japanese|German|French|Russian)[ -]language\s+manual\b/i.test(queryIdentity);
+  // Language is not a market. A Simplified Chinese export manual is
+  // distinct from a China-market edition and from an English translation.
+  const chineseManual = /(?:简体)?中文(?:通用)?(?:出口)?(?:版|手册|说明书)|\bChinese[ -](?:language\s+manual|export\s+edition)\b/i.test(queryIdentity);
+  const thirdLanguage = /(?:繁体中文|日文|日语|德文|法文|俄文|西班牙文|葡萄牙文)(?:出口)?(?:版|手册|说明书)|\b(?:Japanese|German|French|Russian|Spanish|Portuguese)[ -]language\s+manual\b/i.test(queryIdentity);
+  const nonEnglishManual = chineseManual || thirdLanguage;
+  const incompatibleChineseExport = thirdLanguage || genericEnglishExportEdition ||
+    /英文(?:版|手册|说明书)|英语版|\bEnglish[ -](?:language\s+manual|edition)\b|(?:不是|并非|不确定|未核对|未确认|可能|假设)\s*(?:是|是否是|是否)?\s*(?:随车手册|(?:简体)?中文(?:出口)?版|OM[A-Z]+\s*\d+|[A-Z]\d{1,2}版)/i.test(documentQuery);
   const australianMarket = /(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版|\bAustralian\s+(?:edition|market)\b/i;
   const uncertainAustralianMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?(?:(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版)|\b(?:not|possibly)\s+(?:an?\s+)?Australian\s+(?:edition|market)\b/i;
   const conflictingAustralianMarket = /(?:中国|国内|欧洲|欧盟|日本|北美|美国|加拿大|俄罗斯|新西兰)(?:版|市场|交付)|国行|美版|日版|欧版|\b(?:Chinese|European|Japanese|North American|New Zealand)\s+(?:edition|market)\b/i;
@@ -1057,7 +1070,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const regionalMarketWithoutConfirmation = /(?:并非|不是|未确认|没确认|尚未核对|不确定|可能|假设)\s*(?:是否是|是否|是不是|是)?\s*(?:阿根廷|墨西哥|南美)|\b(?:not|possibly|unsure about)\s+(?:(?:an?|the)\s+)?(?:Argentin|Mexic|South American)/i;
   const namedDifferentRegion = /(?:北美|美国|欧洲|欧盟|加拿大|日本|澳大利亚|澳洲|新西兰|俄罗斯|中国|国内)(?:版|市场|交付|规格)|国行|欧版|日版|澳版|\b(?:North American|US|European|Canadian|Japanese|Australian|New Zealand|Russian|Chinese)\s+(?:edition|market)\b/i;
   const regionalManualMarket = regionalCandidates.length > 1 || regionalMarketWithoutConfirmation.test(queryIdentity) ||
-    namedDifferentRegion.test(queryIdentity) || nonEnglishManual ? 'conflict' : regionalCandidates[0];
+    namedDifferentRegion.test(queryIdentity) ? 'conflict' : regionalCandidates[0];
   const airConditioning = equipmentMentioned(configurationText, /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
@@ -1069,6 +1082,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
   const deereIvt = /\b(?:AutoPowr|IVT)\b|无级变速(?:箱|器)?/i;
   const deerePtq = /\b(?:PowrQuad|AutoQuad)\s*(?:Plus\b|\+)|\bCommandQuad\b/i;
+  const deereF5 = brand === '约翰迪尔' && manualNumbers.includes('OMAR194992');
+  const f5PowrQuad = /\bPowrQuad\b/i;
+  const f5OtherQuad = /\b(?:AutoQuad|CommandQuad|PowrQuad\s*(?:Plus\b|\+))/i;
+  const f5ClimaTrak = /\bClima\s*Trak\b/i;
+  const f5Tls = /三连杆(?:式)?悬[架挂]|\bTLS\b/i;
+  const f5Brakes = /前(?:轮|桥)?制动器|前(?:轮|桥)?刹车|\bfront brakes?\b/i;
+  const f5Valve = /选装(?:的)?(?:选择控制阀|SCV)控制单元|选装(?:的)?选择控制阀|\boptional SCV\b/i;
   const deereRearPto = /后(?:部|置)?(?:动力输出(?:轴)?|PTO)|\brear\s+PTO\b/i;
   const deereStarFire = /\bStarFire\b/i;
   const deerePowerShift = /\bPowerShift\b|全动力换挡变速箱/i;
@@ -1584,7 +1604,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
     ['deere_powershift', brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePowerShift) &&
       !deniedOption(deerePowerShift) && !deereIvt.test(configurationText)],
-    ['deere_ivt', brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
+    ['deere_f5_powrquad', deereF5 && equipmentMentioned(configurationText, f5PowrQuad) &&
+      !deniedOption(f5PowrQuad) && !f5OtherQuad.test(configurationText) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
+    ['deere_f5_climatrak', deereF5 && equipmentMentioned(configurationText, f5ClimaTrak) && !deniedOption(f5ClimaTrak)],
+    ['deere_f5_tls', deereF5 && equipmentMentioned(configurationText, f5Tls) && !deniedOption(f5Tls)],
+    ['deere_f5_front_brakes', deereF5 && equipmentMentioned(configurationText, f5Brakes) && !deniedOption(f5Brakes)],
+    ['deere_f5_optional_scv', deereF5 && equipmentMentioned(configurationText, f5Valve) && !deniedOption(f5Valve)],
+    ['deere_ivt', (!deereF5 || !f5PowrQuad.test(configurationText) && !f5OtherQuad.test(configurationText)) && brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
     ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
       !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
@@ -1608,7 +1634,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
   if (j5 && models.length === 1) serviceOptions.push(...j5SpecificationOptions(configurationText, models[0]));
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -1623,9 +1649,10 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   const market = chunk.requiredMarket;
   if ((market === 'AR' || market === 'MX' || market === 'SA') &&
       (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
-        scope.regionalManualMarket && scope.regionalManualMarket !== market)) return undefined;
+        scope.nonEnglishManual || scope.regionalManualMarket && scope.regionalManualMarket !== market)) return undefined;
   if (market === 'EXPORT' && (!chunk.requiredManualNumber ||
-      !scope.manualNumbers?.includes(chunk.requiredManualNumber) || scope.regionalManualMarket)) return undefined;
+      !scope.manualNumbers?.includes(chunk.requiredManualNumber) || scope.regionalManualMarket ||
+      (chunk.version?.includes('简体中文出口版') ? scope.incompatibleChineseExport : scope.nonEnglishManual))) return undefined;
   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (market === 'AU' && !scope.australianEdition &&
       !(scope.australianNewZealandEdition && chunk.requiredManualNumber && scope.manualNumbers?.includes(chunk.requiredManualNumber) &&
