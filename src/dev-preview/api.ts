@@ -1,4 +1,5 @@
 /// <reference types="node" />
+import { deviceChangeNotice } from '../../server/diagnosis/field-observations';
 import { catalogJsonParts } from '../../shared/catalog-json';
 import { relationJsonChunks } from '../../shared/relation-json';
 import { readPreviewAiStatus } from './ai-gateway';
@@ -139,10 +140,10 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       if (session) {
         if (session.revision !== data.revision) throw new MemoryError(409, 'memory_conflict', '诊断记录已更新，请重新载入后继续');
         for (const field of ['machineType', 'brand', 'model'] as const) {
-          if (request[field] !== undefined && request[field] !== session.device[field]) throw new MemoryError(409, 'memory_device_changed', '请先保存设备档案或新建诊断');
+          if (request[field] !== undefined && request[field] !== session.device[field]) throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '请先保存设备档案或新建诊断'));
           request[field] = session.device[field];
         }
-        if (session.messages.length && /换一台|另一台|另外一台|现在换成/.test(user.content)) throw new MemoryError(409, 'memory_device_changed', '请为另一台设备新建诊断');
+        if (session.messages.length && /换一台|另一台|另外一台|现在换成/.test(user.content)) throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '请为另一台设备新建诊断'));
         if (session.messages.length) request.history = [...session.messages.map(({ role, content }) => ({ role, content })), user];
       }
       const priorReports = session ? store!.priorReports(session.deviceId, session.id, user.content) : [];

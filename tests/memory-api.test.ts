@@ -156,6 +156,17 @@ test('another vehicle gets independent history and old device fields cannot chan
   const first = await chat(cookie, session, '启动电机不转');
   const changed = await chat(cookie, first.body.memory, '另一台车热车难启动');
   assert.equal(changed.status, 409); assert.equal(changed.body.code, 'memory_device_changed');
+  const hazard = await request<{ error: string; code: string }>('/api/chat', 'POST', {
+    sessionId: session.id, revision: first.body.memory.revision,
+    messages: [{ role: 'user', content: '另一台车刹不住了，不要回显我的私人备注' }],
+  }, cookie);
+  assert.equal(hazard.status, 409);
+  assert.equal(hazard.body.code, 'memory_device_changed');
+  assert.match(hazard.body.error, /不要继续开[\s\S]+新建诊断/);
+  assert.doesNotMatch(hazard.body.error, /私人备注|启动电机/);
+  const unchanged = await request<SessionDetail>(`/api/memory/sessions/${session.id}`, 'GET', undefined, cookie);
+  assert.equal(unchanged.body.revision, first.body.memory.revision);
+  assert.equal(unchanged.body.messages.length, 2);
   const mismatch = await chat(cookie, first.body.memory, '继续', { model: 'LX904' });
   assert.equal(mismatch.status, 409);
   const second = await request<MemoryDevice>('/api/memory/devices', 'POST', { ...profile, name: '第二台' }, cookie);

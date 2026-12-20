@@ -25,6 +25,8 @@ export interface DiagnosisRouterInput {
   scope: RetrievalContext & { engineModel?: string; faultCodes?: string[] };
   retrieved: KnowledgeChunk[];
   clarificationNeeded: boolean;
+  /** A carried warning can only raise risk, never grant evidence authority. */
+  reportedDanger?: boolean;
   faultCodeClarification?: FaultCodeClarification;
   requestedMode?: DiagnosisMode;
   llmConfigured: boolean;
@@ -168,7 +170,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     candidate.retrieval?.recall !== 'vector' &&
     (!candidate.retrieval?.referenceOnly || candidate.relevance.level === 'high') &&
     TECHNICAL.has(input.retrieved[index].entryType ?? '') && candidate.riskLevel === 'high');
-  const riskLevel: DiagnosticRiskLevel = (HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
+  const riskLevel: DiagnosticRiskLevel = (input.reportedDanger || HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
     : usable.length && usable.every(candidate => candidate.riskLevel === 'low') ? 'low' : 'unknown';
   const reliable = usable.some(candidate => candidate.sourceIndexed && candidate.referenceVerification === 'verified' && candidate.modelMatch === 'exact' && candidate.relevance.level === 'high');
   // 2026-10-22: for an open question (no brand/model) 通识 entries count as partial, never direct, evidence.

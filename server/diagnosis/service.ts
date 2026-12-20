@@ -7,8 +7,10 @@ import { literatureChatReply, type LiteratureSearch } from '../../shared/literat
 import type { ChatResponse, DiagnosisTrace } from '../../shared/chat';
 import type { DiagnosisCandidateAssessment } from '../../shared/diagnosis';
 import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shared/memory';
-import type { RetrievalContext } from '../knowledge/scope';
-import { resolveDiagnosticContext } from '../knowledge/conversation';
+import { resolveScope, type RetrievalContext } from '../knowledge/scope';
+import { requestedFaultCodes } from '../knowledge/fault-codes';
+import { fieldDanger, fieldReply, observedTerms } from './field-observations';
+import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
 import { buildDiagnosticReply, renderDiagnosticReply } from './reply';
 import { sevenRTyreField, tyreFailure } from '../knowledge/tyre-lookup';
@@ -207,7 +209,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       context = { ...context, topicRoot: prior.topicRoot, symptomQuery: [prior.topicRoot, currentQuery].join(' '),
         query: [context.scope.brand, context.scope.model, context.scope.machineType, ...context.conditions, prior.topicRoot, currentQuery].filter(Boolean).join(' ') };
     }
-    const { query, symptomQuery, clarificationNeeded } = context;
+    const { symptomQuery, clarificationNeeded } = context;
+    const report = pendingReturn ? undefined : context.fieldReport;
+    const query = [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
     const activeTopic = pendingReturn ? prior!.topicKey : identifyPlannerTopic(context.topicRoot) ?? (prior && !prior.topicPending && plannerConversationHints(prior).isFeedback(currentQuery) ? prior.topicKey : undefined);
     const sameTopic = prior && activeTopic === prior.topicKey && !/(?:换(?:个|一个)|另(?:一个|外一个|一)?|新的?)(?:故障|问题)/.test(currentQuery);
     const carry = sameMachine && sameTopic ? prior!.state.scope : undefined;
@@ -216,23 +220,41 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const scope = { ...context.scope, engineModel: engineModel === undefined ? carry?.engineModel : engineModel || undefined,
       faultCodes: faultCodes === undefined ? carry?.faultCodes : faultCodes };
     const tyreField = sevenRTyreField(currentQuery, scope);
+    const lookupQuestion = context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery;
+    const controller = controllerReport(lookupQuestion);
     const retrievalStart = now();
-    if (dependencies.prepareRetrieval && !clarificationNeeded) {
+    // With no machine, code or lookup target there is no admissible model
+    // evidence yet. A bounded observation question needs neither the global
+    // text shards nor an external generation. The safety router still runs.
+    const unidentified = !prior && !tyreField && !scope.brand && !scope.model && !scope.engineModel &&
+      !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
+      (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
+    const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
+      (isBareControllerQuestion(currentQuery) || !!context.unavailableLookupTurns);
+    const askFirst = askModel || unidentified && !!report &&
+      !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query) &&
+      !requestedFaultCodes(currentQuery, []).length;
+    const skipRetrieval = clarificationNeeded || askFirst;
+    if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(query, scope, signal);
       signal?.throwIfAborted();
     }
     // A denied identity is an explicit exception: do not query or cite the old machine.
-    const retrieved = clarificationNeeded ? [] : search(query, config.topK, scope);
-    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || clarificationNeeded
+    const retrieved = skipRetrieval ? [] : search(query, config.topK, scope);
+    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
     const decisionStart = now();
-    const routerInput = { query, currentQuery, scope, retrieved, clarificationNeeded, faultCodeClarification,
+    const routerInput = { query, currentQuery: lookupQuestion, scope, retrieved, clarificationNeeded, faultCodeClarification, reportedDanger: fieldDanger(report),
       requestedMode: diagnosisMode, llmConfigured: llm.hasAnyConfigured(), llmConfigValid: llm.getStatus?.().configValid,
-      manualAvailable: dependencies.retrieve || clarificationNeeded ? undefined : hasApplicableManual(query, scope) };
+      manualAvailable: dependencies.retrieve || skipRetrieval ? undefined : hasApplicableManual(query, scope) };
     let coordination = decideCoordination(routerInput);
     const plannerScope = { ...scope, conditions: context.conditions };
-    const planner = memory?.plannerSessionSeed ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
+    // A new informal intake has not issued a formal checklist step. Preserve
+    // existing checkpoints and all stop, safety and clarification decisions.
+    const intake = report && !tyreField && !faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
+      (fieldDanger(report) || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && !coordination.directEligibleIds?.length) ? report : undefined;
+    const planner = memory?.plannerSessionSeed && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
       revision: memory.session.revision, topicRoot: context.topicRoot, currentQuery, scope: plannerScope,
       checkpoint: memory.plannerCheckpoint, engineSpecified: engineModel !== undefined, faultCodesSpecified: faultCodes !== undefined, routing: coordination,
       context: { routerInput: { ...routerInput, scope: plannerScope }, routerConfig: coordinationConfig() } }) : undefined;
@@ -248,12 +270,22 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A user stop never causes a new provider call. Existing high-risk responses
     // retain priority so that safety guidance is not hidden.
     if (stopReason && coordination.route !== 'safe') coordination = { ...coordination, route: 'local', reason: stopReason, aiRequired: false };
+    const guided = intake && (fieldDanger(intake) || !stopReason && !planner?.questions?.length &&
+      (coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
+    if (askFirst) delete coordination.retrievalOutcome;
+    const missingCodeScope = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
+      !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow) &&
+      (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery));
+    const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
+    if (canClarify && (missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+      coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
+    }
     const decisionMs = now() - decisionStart;
     const excluded = new Set(coordination.excludedKnowledgeIds ?? []);
     const admissible = retrieved.filter(chunk => referenceVerification(chunk.status) !== 'failed' &&
       (!chunk.entryId || !excluded.has(chunk.entryId)));
     let displayed = admissible;
-    const trace: DiagnosisTrace = { retrievalCount: clarificationNeeded ? 0 : 1, aiAttempts: 0, aiSuccesses: 0, aiProvider: null,
+    const trace: DiagnosisTrace = { retrievalCount: skipRetrieval ? 0 : 1, aiAttempts: 0, aiSuccesses: 0, aiProvider: null,
       scoreMethod: 'keyword-weighted-overlap', contextChars: 0, sentKnowledgeIds: [],
       timings: { retrievalMs, decisionMs, externalAiMs: 0, totalMs: 0 },
       mainLoop: { enabled: false, ran: false, status: null, reason: null, toolSteps: 0, toolEvents: [] } };
@@ -379,12 +411,51 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       return payload;
     };
-    const replyPlan = (route = coordination) => buildDiagnosticReply({
-      query, currentQuery, reportedQuestion: history.at(-1)?.content, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
-      // User observations guide follow-up selection; they are not verified repair evidence.
-      progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
-      priorReports: memory?.priorReports,
-    });
+    const replyPlan = (route = coordination) => {
+      if (guided && (askFirst || fieldDanger(intake))) return guided;
+      const reply = buildDiagnosticReply({
+        query, currentQuery: lookupQuestion, reportedQuestion: history.at(-1)?.content, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
+        // User observations guide follow-up selection; they are not verified repair evidence.
+        progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
+        priorReports: memory?.priorReports,
+      });
+      if (controller && missingCodeScope &&
+          (route.route === 'local' || route.route === 'clarify' && route.reason === 'identity_required') &&
+          !reply.causes.length && reply.questions.length && !reply.suggestions.some(item => item.kind === 'professional')) {
+        const code = controller.controller + ' ' + controller.number;
+        const publication = scope.model && resolveScope(lookupQuestion, scope);
+        const hasBook = !!publication && !!publication.manualNumbers?.length;
+        const hasIssue = !!publication && !!publication.manualIssues?.length;
+        if (context.unavailableLookupTurns) {
+          return {
+            ...reply, topic: code, supportLevel: 'none' as const, background: undefined, suggestions: [],
+            understanding: '先保留你看到的 ' + code + '，不用专门找说明书，也不用开机重现。' +
+              (context.unavailableLookupTurns > 1 ? '先不追问了，之后有仪表文字或当时的表现可以接着说。' : '可以先按当时的表现判断下一步。'),
+            questions: context.unavailableLookupTurns > 1 ? [] : [{ text: '当时除了这个码，车有什么变化？比如没劲、抬不动，或者只是仪表提示。' }],
+            sourceNote: '报码是你提供的线索，具体含义仍要结合机型和版本核对。',
+          };
+        }
+        return {
+          ...reply, topic: code, supportLevel: 'none' as const, background: undefined, suggestions: [],
+          understanding: '已记下 ' + code + '。' + (hasBook && hasIssue
+            ? '当前机型、版本或配置还没有匹配的已核验释义，先按车的表现缩小范围。'
+            : '同一报码在不同机型或版本上的含义可能不同。'),
+          questions: [{ text: !scope.model ? '这台车的品牌和完整型号是什么？说车身上标的就行，不用找章节。'
+            : hasBook && hasIssue ? '报码那会儿车有什么变化，还是只有仪表提示？'
+              : hasBook ? '编号已经记下，封面上“版本”或“版次”旁边写的是什么？看不清也可以直接说。'
+                : '能看到随车手册封面上的编号、语言或印次吗？只说已有信息就行。' }],
+          sourceNote: '报码来自你的描述，尚未匹配到适用于这台车的已核验代码行。',
+        };
+      }
+      if (!guided) return reply;
+      // Keep a supported answer and any mandatory prohibitions. Avoid attaching
+      // weakly related retrieval hits to a question about an observation.
+      if (route.route === 'ai' || reply.causes.length || reply.suggestions.some(item => item.evidenceIds.length || item.kind === 'professional')) {
+        return { ...reply, questions: guided.questions };
+      }
+      if (reply.supportLevel === 'manual' && !reply.questions.length) return reply;
+      return guided;
+    };
     const localResponse = (failed = false, outputIssues: string[] = [], failureKind?: string): Promise<DiagnosticResult> => {
       const rejected = outputIssues.length > 0;
       const route = failed || rejected ? { ...coordination, route: 'local' as const,
@@ -396,7 +467,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         displayed = admissible.filter(chunk => chunk.entryId && directIds.has(chunk.entryId));
       }
       const diagnosticReply = replyPlan(route);
-      if (tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (diagnosticReply === guided || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'
@@ -443,6 +514,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         candidate.modelMatch === 'exact' && candidate.sourceIndexed && candidate.referenceVerification === 'verified'));
     systemMessage.content += '\n本次回答路径为AI补充：来源核验仅指文献核对，未实车验证。待核验、适用性待确认或未提供发动机/故障码适配元数据的资料只能作参考；不能作为本机操作或故障码含义的依据。历史回答和用户检查报告也不是手册证据。';
     if (styleGuidance[style]) systemMessage.content += '\n表达偏好仅调整组织方式，须完整遵守证据与安全约束。' + styleGuidance[style];
+    if (guided) systemMessage.content += '\n本轮先从用户已经描述的表现缩小范围。只解释有依据的区分点，必要追问由本地提供。不要重复追问、索要章节或要求试车。';
     if (planner?.questions?.length) systemMessage.content += '\n本轮追问由本地诊断计划提供，请专注解释和安全分析，不要再提出额外问题。';
     if (memory) systemMessage.content += memoryPrompt(memory.session, memory.priorReports, memory.longTerm);
     trace.contextChars = formatForPrompt(promptChunks, config.contextMaxChars).length;

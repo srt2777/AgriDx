@@ -1,5 +1,5 @@
 import type { ChatKnowledgeSource, ChatRoleFlow, FallbackReason } from '../../../shared/chat';
-import type { CoordinationDecision } from '../../../shared/diagnosis';
+import type { CoordinationDecision, DiagnosticReply } from '../../../shared/diagnosis';
 import type { KnowledgeRole } from '../../../shared/knowledge-catalog';
 
 export const EVIDENCE_ROLES: { id: KnowledgeRole; zh: string; en: string }[] = [
@@ -21,9 +21,11 @@ export function evidenceRows(flow: ChatRoleFlow | undefined, sources: readonly C
 }
 
 export type ChatPathBadge = 'source-answer' | 'clarify' | 'ai-assist' | 'safety-fallback';
-export function chatPathBadge(coordination?: CoordinationDecision, fallbackReason?: FallbackReason, provider?: string): ChatPathBadge {
+export function chatPathBadge(coordination?: CoordinationDecision, fallbackReason?: FallbackReason, provider?: string,
+  reply?: Pick<DiagnosticReply, 'supportLevel' | 'questions'>): ChatPathBadge {
   if (fallbackReason || coordination?.route === 'safe') return 'safety-fallback';
   if (coordination?.route === 'clarify') return 'clarify';
   if (coordination?.route === 'ai' || provider === 'gemini' || provider === 'deepseek' || provider === 'openai') return 'ai-assist';
+  if (coordination?.reason === 'planner_clarify' || reply?.supportLevel === 'none' && reply.questions.length) return 'clarify';
   return 'source-answer';
 }

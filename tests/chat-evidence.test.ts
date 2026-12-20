@@ -15,3 +15,13 @@ test('path badges distinguish source, clarification, AI and safety fallback', ()
   assert.equal(chatPathBadge({ route: 'ai', requestedMode: 'ai_assisted', effectiveMode: 'ai_assisted', reason: 'ai_requested', evidenceLevel: 'partial', llmConfigured: true }, undefined, 'openai'), 'ai-assist');
   assert.equal(chatPathBadge({ route: 'safe', requestedMode: 'auto', effectiveMode: 'knowledge_only', reason: 'high_risk_restricted', evidenceLevel: 'none', llmConfigured: false }, 'provider_unavailable'), 'safety-fallback');
 });
+
+test('local observation questions do not claim to be source answers', () => {
+  const observed = { supportLevel: 'none' as const, questions: [{ text: '转速是否也下降？' }] };
+  const local = { route: 'local' as const, requestedMode: 'auto' as const, effectiveMode: 'auto' as const,
+    reason: 'planner_clarify' as const, evidenceLevel: 'none' as const, llmConfigured: false };
+  assert.equal(chatPathBadge(local), 'clarify');
+  assert.equal(chatPathBadge(undefined, undefined, 'knowledge-base', observed), 'clarify');
+  assert.equal(chatPathBadge({ ...local, route: 'safe' }, undefined, 'knowledge-base', observed), 'safety-fallback');
+  assert.equal(chatPathBadge(undefined, undefined, 'knowledge-base', { ...observed, supportLevel: 'manual' }), 'source-answer');
+});
