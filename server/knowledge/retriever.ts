@@ -368,7 +368,8 @@ export function nextControllerQuestion(request: FaultCodeQuery, query: string, c
       delete identity.maximumMachineSerial;
     }
     if (archiveApplicability(identity, scope) !== 'matched') continue;
-    const option = chunk.requiredAttachment === 'front_hitch' ? 'front_hitch' : chunk.requiredServiceOption;
+    const option = chunk.requiredAttachment === 'front_hitch' || chunk.requiredAttachment === 'front_axle_suspension'
+      ? chunk.requiredAttachment : chunk.requiredServiceOption;
     const q = missingSerial ? { text: serialQuestion } : option && equipmentQuestion(option, query);
     if (q) questions.set(q.text, q);
   }

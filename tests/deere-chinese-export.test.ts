@@ -72,12 +72,57 @@ test('L3 在确认设备后才匹配，不能把提问、回忆不清或手册�
     ] as const) {
       const item: KnowledgeChunk = key === 'front_hitch' ? { ...doc, requiredAttachment: key } : { ...doc, requiredServiceOption: key };
       assert.equal(match('实车配备' + name, item), 'matched', name);
-      for (const prefix of ['我不确定是不是', '没有配备', '可能有', '假设有', '我记不清有没有', '是否配备', '说明书上写着']) {
+      for (const prefix of ['我不确定是不是', '没有配备', '可能有', '假设有', '我记不清有没有', '是否配备', '说明书上写着', '手册中有', '说明书里写着，', '听别人说这车有', '网上说装了', '手册上看见']) {
         assert.equal(match(prefix + name, item), undefined, prefix + name);
       }
     }
     assert.equal(match('前制动器没反应', { ...doc, requiredServiceOption: 'deere_l3_front_brakes' }), 'matched');
     assert.equal(match('配备 StarFire', { ...doc, requiredServiceOption: 'deere_l3_rtk' }), undefined);
     assert.equal(match('配备 PowerShift 还是 IVT', { ...doc, requiredServiceOption: 'deere_powershift' }), undefined);
+  } finally { configureIndexedModels([fixture]); }
+});
+
+test('同型号的 F9 和 L3 出口手册分别核对整机序列号、印次和实装配置', () => {
+  const f9: KnowledgeChunk = { ...fixture, models: ['9230'], version: 'OMAR309179 F9 简体中文出口版',
+    requiredManualNumber: 'OMAR309179', requiredManualIssue: 'F9', minimumMachineSerial: '013000',
+    maximumMachineSerial: '015999', requiredServiceOption: 'deere_powershift' };
+  const l3: KnowledgeChunk = { ...f9, version: 'OMRE312193 L3 简体中文出口版', requiredManualNumber: 'OMRE312193',
+    requiredManualIssue: 'L3', minimumMachineSerial: '016000', maximumMachineSerial: '021999' };
+  configureIndexedModels([fixture, f9, l3]);
+  try {
+    for (const [book, serial, correct] of [
+      ['OMAR309179 F9', '013000', f9], ['OMAR309179 F9', '015999', f9], ['OMRE312193 L3', '016000', l3],
+      ['OMRE312193 L3', '015999', undefined], ['OMAR309179 F9', '016000', undefined],
+      ['OMAR309179 F9', '012999', undefined], ['OMAR309179 L3', '013000', undefined],
+      ['OMRE312193 F9', '016000', undefined], ['OMAR309179 F9', '', undefined],
+    ] as const) {
+      const ask = (equipment: string) => resolveScope('随车手册 ' + book + '。整机序列号 ' + serial + '。' +
+        equipment + '。PTP 000126.16 是什么意思？', { brand: '约翰迪尔', model: '9230' });
+      for (const doc of [f9, l3]) {
+        assert.equal(archiveApplicability(doc, ask('实车配备 PowerShift')), doc === correct ? 'matched' : undefined, book + serial);
+        assert.equal(archiveApplicability(doc, ask('不清楚有没有 PowerShift')), undefined);
+        assert.equal(archiveApplicability(doc, ask('实车装的是 IVT')), undefined);
+        assert.equal(archiveApplicability(doc, ask('手册中有 PowerShift')), undefined);
+        assert.equal(archiveApplicability(doc, ask('手册中有 PowerShift。实车也确实配备 PowerShift')),
+          doc === correct ? 'matched' : undefined, book + serial);
+        assert.equal(archiveApplicability(doc, ask('手册中有 PowerShift。实车没配 PowerShift')), undefined);
+      }
+    }
+  } finally { configureIndexedModels([fixture]); }
+});
+
+test('履带式 RT 严格按下载原件 L3，目录 A4 或 C2、轮式 R 及猜测的前桥悬架不匹配', () => {
+  const rt: KnowledgeChunk = { ...fixture, models: ['9460RT'], version: 'OMRE346369 L3 简体中文出口版',
+    requiredManualNumber: 'OMRE346369', requiredManualIssue: 'L3', requiredAttachment: 'front_axle_suspension' };
+  configureIndexedModels([fixture, rt, { ...rt, models: ['9460R'] }]);
+  try {
+    const match = (issue: string, equipment: string, model = '9460RT') => archiveApplicability(rt,
+      resolveScope('随车手册 OMRE346369 ' + issue + '。' + equipment + '。SFA 000158.04 报码是什么意思？', { brand: '约翰迪尔', model }));
+    assert.equal(match('L3', '实车配备前桥悬架'), 'matched');
+    for (const issue of ['A4', 'C2', '']) assert.equal(match(issue, '实车配备前桥悬架'), undefined);
+    assert.equal(match('L3', '实车配备前桥悬架', '9460R'), undefined);
+    for (const prefix of ['没装', '是否配备', '手册上写着', '不清楚有没有', '大概有', '不是']) {
+      assert.equal(match('L3', prefix + '前桥悬架'), undefined, prefix);
+    }
   } finally { configureIndexedModels([fixture]); }
 });

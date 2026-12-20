@@ -1,4 +1,5 @@
 import { j5SpecificationOptions } from './j5-specifications';
+import { equipmentObservation } from './controller-details';
 import { groundSpeedConfiguration } from './ground-speed';
 import { configureCompactControllerCodes, displayFaultCodePattern, readCompactControllerCodes, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
@@ -1012,21 +1013,24 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const frontLoader = (loader.test(configurationText) || loaderConnector) && !absentLoader.test(configurationText) &&
     !/(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|带|装|挂)?(?:该|任何)?装载机|后(?:置|部)?装载机|后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
   const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出(?:轴|箱)|\s*PTO)|\bfront[ -]PTO\b/i);
-  const frontAxleSuspension = equipmentMentioned(configurationText,
-    /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
-  const l3Book = brand === '约翰迪尔' && manualNumbers.length === 1 &&
-    (manualNumbers[0] === 'OMRE312193' || manualNumbers[0] === 'OMRE346368');
+  // These Chinese export manuals share the same tests for installed options.
+  // The publication, printed issue and serial requirements stay on each record.
+  const pairedChineseManual = brand === '约翰迪尔' && manualNumbers.length === 1 &&
+    ['OMRE312193', 'OMRE346368', 'OMAR309179', 'OMRE346369'].includes(manualNumbers[0]);
   // A guess, a question about an option, or a quoted manual heading does
-  // not establish that an L3 tractor has the assembly. The fault attached
+  // not establish that this tractor has the assembly. The fault attached
   // to a confirmed assembly (e.g. "前制动器没反应") is not a denial.
+  const observed = pairedChineseManual ? equipmentObservation(configurationText) : configurationText;
   const installed = (name: RegExp) => {
-    if (!equipmentMentioned(configurationText, name)) return false;
-    if (!l3Book) return true;
+    if (!equipmentMentioned(observed, name)) return false;
+    if (!pairedChineseManual) return true;
     const option = '(?:' + name.source + ')';
-    return !new RegExp('(?:不清楚|不确定|不太确定|可能|也许|大概|好像|似乎|不知道|不晓得|记不清|没看清|未确认|无法确认|未核对|假设|如果|是不是|不是|并非|是否|有没有|装没装|配没配|(?:说明书|手册)(?:上|里)?(?:写|提|列|注明))[^，,。！？?!；;]{0,16}' + option +
-      '|' + option + '\\s*(?:吗|么|呢[？?]|有没有|装没装|配没配|是否配备|不确定|不清楚|记不清|未确认|没装|没配|[?？])', 'i').test(configurationText);
+    return !new RegExp('(?:不清楚|不确定|不太确定|可能|也许|大概|好像|似乎|不知道|不晓得|记不清|没看清|未确认|无法确认|未核对|假设|如果|是不是|不是|并非|是否|有没有|装没装|配没配|猜的|说不准|好像是|应该是)[^，,。！？?!；;]{0,16}' + option +
+      '|' + option + '\\s*(?:吗|么|呢[？?]|有没有|装没装|配没配|是否配备|不确定|不清楚|记不清|未确认|没装|没配|[?？])', 'i').test(observed);
   };
-  const onL3 = (name: RegExp) => l3Book && installed(name);
+  const onChineseDiagnosticBook = (name: RegExp) => pairedChineseManual && installed(name);
+  const frontAxleSuspension = installed(
+    /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
   const frontHitch = installed(/前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
   const categoryThreeDrawbar = equipmentMentioned(configurationText, /(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)\s*(?:的)?牵引(?:杆|板)|牵引(?:杆|板)\s*(?:是|为|属|类别)?\s*(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)/i);
   const shanghaiEngine = equipmentMentioned(configurationText, /上柴(?:柴油机|发动机|机型)?/);
@@ -1616,20 +1620,20 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_g8_oos', deereG8Handbook && equipmentMentioned(configurationText, deereG8Oos) &&
       !configurations.includes('CAB') && !deniedOption(deereG8Oos)],
     ['deere_powershift', brand === '约翰迪尔' &&
-      (l3Book ? onL3(/\bPowerShift\b|(?:全)?动力换[挡档]变速箱/i) &&
+      (pairedChineseManual ? onChineseDiagnosticBook(/\bPowerShift\b|(?:全)?动力换[挡档]变速箱/i) &&
         !/手动换[档挡]变速箱|\b(?:e23|e[ -]?19|PowrQuad|AutoQuad|CommandQuad)\b/i.test(configurationText) :
         equipmentMentioned(configurationText, deerePowerShift) && !deniedOption(deerePowerShift)) &&
       !deereIvt.test(configurationText)],
-    ['deere_l3_front_brakes', onL3(/前(?:轮|桥)?制动器|前(?:轮|桥)?刹车|\bfront brakes?\b/i)],
-    ['deere_l3_trailer_brakes', onL3(/(?:挂车|拖车)(?:气压|气|液压)?制动(?:器|系统)?|\btrailer brakes?\b/i)],
-    ['deere_l3_trailer_lights', onL3(/(?:挂车|拖车)(?:照明|灯具|灯光|泛光灯|制动灯)|\btrailer lights?\b/i)],
-    ['deere_l3_itec', onL3(/\biTEC\b/i)],
-    ['deere_l3_joystick', onL3(/单手柄控制|\bjoystick\b/i)],
-    ['deere_l3_filter', onL3(/排气滤清器|\bexhaust filter\b/i)],
-    ['deere_l3_rtk', onL3(/\bRTK\b/i) && onL3(deereStarFire)],
-    ['deere_l3_manual', onL3(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
-    ['deere_l3_scv', onL3(/选择控制阀|\bSCV\b/i)],
-    ['deere_l3_ims', onL3(/农具管理系统|\bIMS\b/i)],
+    ['deere_l3_front_brakes', onChineseDiagnosticBook(/前(?:轮|桥)?制动器|前(?:轮|桥)?刹车|\bfront brakes?\b/i)],
+    ['deere_l3_trailer_brakes', onChineseDiagnosticBook(/(?:挂车|拖车)(?:气压|气|液压)?制动(?:器|系统)?|\btrailer brakes?\b/i)],
+    ['deere_l3_trailer_lights', onChineseDiagnosticBook(/(?:挂车|拖车)(?:照明|灯具|灯光|泛光灯|制动灯)|\btrailer lights?\b/i)],
+    ['deere_l3_itec', onChineseDiagnosticBook(/\biTEC\b/i)],
+    ['deere_l3_joystick', onChineseDiagnosticBook(/单手柄控制|\bjoystick\b/i)],
+    ['deere_l3_filter', onChineseDiagnosticBook(/排气滤清器|\bexhaust filter\b/i)],
+    ['deere_l3_rtk', onChineseDiagnosticBook(/\bRTK\b/i) && onChineseDiagnosticBook(deereStarFire)],
+    ['deere_l3_manual', onChineseDiagnosticBook(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
+    ['deere_l3_scv', onChineseDiagnosticBook(/选择控制阀|\bSCV\b/i)],
+    ['deere_l3_ims', onChineseDiagnosticBook(/农具管理系统|\bIMS\b/i)],
     ['deere_f5_powrquad', deereF5 && equipmentMentioned(configurationText, f5PowrQuad) &&
       !deniedOption(f5PowrQuad) && !f5OtherQuad.test(configurationText) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     ['deere_f5_climatrak', deereF5 && equipmentMentioned(configurationText, f5ClimaTrak) && !deniedOption(f5ClimaTrak)],

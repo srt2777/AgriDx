@@ -2,8 +2,9 @@ import type { ServiceOption } from './types';
 
 /** Phrases used both for a single, grounded question and its short replies.
  * A label is never evidence that an option is installed. */
-const equipment: Partial<Record<ServiceOption | 'front_hitch', string>> = {
+const equipment: Partial<Record<ServiceOption | 'front_hitch' | 'front_axle_suspension', string>> = {
   deere_powershift: 'PowerShift 动力换挡变速箱', deere_l3_manual: '手动换挡变速箱',
+  front_axle_suspension: '前桥悬架',
   deere_active_seat: '主动座椅', deere_rear_pto: '后动力输出轴', rear_hitch: '后部悬挂', front_hitch: '前置三点悬挂',
   deere_starfire: 'StarFire 接收器', deere_l3_rtk: 'StarFire RTK', deere_jdlink: 'JDLink 远程信息系统',
   deere_autotrac: 'AutoTrac 自动转向系统', deere_l3_front_brakes: '前制动器', deere_l3_trailer_brakes: '拖车制动器',
@@ -15,11 +16,17 @@ const equipment: Partial<Record<ServiceOption | 'front_hitch', string>> = {
 export const detailLead = (code: string) => '已记下 ' + code + ' 和随车手册版本，先核对这台车的适用条件。';
 export const serialQuestion = '这台车的整机序列号是哪六位？保留开头的 0，手边没有就说“不清楚”。';
 const optionPrompt = (name: string) => '这台车实际装有' + name + '吗？';
-export function equipmentQuestion(key: ServiceOption | 'front_hitch', query: string) {
+/** A table heading, online listing or hearsay does not describe this unit.
+ * Leave a later, separately stated observation available for confirmation. */
+export function equipmentObservation(text: string) {
+  return text.replace(/(?:(?:说明书|手册|目录|资料|网页|网上)(?:上面?|里面?|中)?(?:写|提|列|说|注明|标|看到|看见|显示|有|介绍|讲|提到)|听(?:别人|人家|他们|师傅|人)?说|别人说|据说|\b(?:the )?manual (?:says|lists|mentions|shows)\b)[^。！？?!；;\n]*/gi, ' ');
+}
+
+export function equipmentQuestion(key: ServiceOption | 'front_hitch' | 'front_axle_suspension', query: string) {
   const name = equipment[key];
   if (!name || /没(?:有)?(?:装|配)|未装|未配|并非|不(?:是|确定|清楚)|说不准|可能|记不清|不晓得|不知道|还没核对/.test(query)) return;
   if (/(?:PowerShift|手动换挡变速箱|IVT|PowrQuad)/i.test(name) &&
-      /(?:PowerShift|IVT|AutoPowr|手动换[档挡]|动力换[档挡]|无级变速|PowrQuad|AutoQuad|CommandQuad|e23|e19)/i.test(query)) return;
+      /(?:PowerShift|IVT|AutoPowr|手动换[档挡]|动力换[档挡]|无级变速|PowrQuad|AutoQuad|CommandQuad|e23|e19)/i.test(equipmentObservation(query))) return;
   return { text: optionPrompt(name), options: ['实车配备' + name, '没有配备' + name, '不清楚'] };
 }
 
