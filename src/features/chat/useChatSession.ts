@@ -1,3 +1,4 @@
+import { preferredAnswerStyle } from './answer-feedback';
 import { useDiagnosticMemory } from '../../hooks/useDiagnosticMemory';
 import { isRecord } from '../../lib/api-client';
 import type { DeviceProfile, MemoryDevice, SessionDetail } from '../../../shared/memory';
@@ -121,7 +122,9 @@ export function useChatSession({ handoff, translate: t, focusInput, minLoadingMs
       const session = memory.ready ? await memory.prepare(profile) : null;
       if (requestRef.current !== controller) return;
       controller.signal.throwIfAborted();
+      const answerStyle = preferredAnswerStyle(trimmed);
       const request = { ...createChatRequest(messages, trimmed, { machineType, brand, model, engineModel, faultCodes }, session?.revision === 0 ? 38 : 20), diagnosisMode,
+        ...(answerStyle ? { answerStyle } : {}),
         ...(telemetrySummary ? { telemetrySummary } : {}),
         ...(session ? { sessionId: session.id, revision: session.revision } : {}) };
       submitted = true;

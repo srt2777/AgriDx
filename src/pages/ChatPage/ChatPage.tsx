@@ -1,3 +1,6 @@
+import { sha256Hex } from '../../../shared/sha256';
+import { compactAnswerBoundaries } from '../../features/chat/presentation';
+import { AnswerFeedback } from './AnswerFeedback';
 import { EvidenceReview } from './EvidenceReview';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
@@ -420,7 +423,7 @@ export default function ChatPage() {
           )}
 
           {/* 消息列表 */}
-          {messages.map((msg) => (
+          {messages.map((msg, position) => (
             <div
               key={msg.id}
               ref={msg.id === messages.at(-1)?.id ? lastMessageRef : undefined}
@@ -460,7 +463,7 @@ export default function ChatPage() {
                 ) : msg.role === 'user' ? (
                   <div className="whitespace-pre-wrap">{msg.content}</div>
                 ) : (
-                  <DiagnosticAnswer message={msg} t={t} onAnswer={handleQuickQuestion} disabled={isLoading || memory.busy || sendBlocked} />
+                  <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} disabled={isLoading || memory.busy || sendBlocked} />
                 )}
                 {msg.role === 'assistant' && voice.hasVoiceControls(msg.id) && (
                   <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-border/50 pt-2 text-xs">
@@ -593,7 +596,8 @@ export default function ChatPage() {
   );
 }
 
-function DiagnosticAnswer({ message, t, onAnswer, disabled }: {
+function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
+  question: string;
   message: ChatMessage; t: (zh: string, en: string) => string; onAnswer: (answer: string) => void; disabled: boolean;
 }) {
   const reply = message.diagnosticReply;
@@ -604,6 +608,23 @@ function DiagnosticAnswer({ message, t, onAnswer, disabled }: {
     : [source.sourceTitle || source.sourceId || source.source, source.pages?.pdf ? t(`PDF第${source.pages.pdf}页`, `PDF p. ${source.pages.pdf}`) : '', source.pages?.printed ? t(`印刷第${source.pages.printed}页`, `Printed p. ${source.pages.printed}`) : ''].filter(Boolean).join(' · ');
   const used = sources.filter(source => source.usage === 'answer-evidence');
   const usedLabels = [...new Set(used.map(sourceLabel))];
+  const style = reply?.answerStyle ?? 'balanced';
+  const mainBackground = !!reply?.background?.length && !reply.causes.length && !reply.suggestions.length && !reply.aiSupplement;
+  const manuals = used.filter(source => source.evidenceKind === 'archive' && source.referenceVerification === 'verified');
+  const briefCitations = [...new Set(manuals.map(source => {
+    const publication = source.version?.match(/\bOM[A-Z]+\d+[A-Z]?(?: [A-Z]\d{1,2})?\b/)?.[0];
+    const page = source.pages?.pdf;
+    return [publication || source.sourceTitle || source.sourceId,
+      page ? t('PDF 第 ' + page + ' 页', 'PDF p. ' + page) : source.entryId].filter(Boolean).join(' · ');
+  }))];
+  const boundaries = [...new Set(manuals.flatMap(source =>
+    compactAnswerBoundaries(source.scopeBoundary ?? '', reply?.understanding ?? '')))];
+  const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
+  const steps = reply?.suggestions.length ? <section className="mt-4">
+    <h3 className="mb-2 font-semibold">{t('建议先做', 'Suggested next steps')}</h3>
+    <ol className="list-decimal space-y-2 pl-5">{[...reply.suggestions].sort((a, b) => a.priority - b.priority)
+      .map((suggestion, index) => <li key={index}>{suggestion.text}</li>)}</ol>
+  </section> : null;
   const rows = evidenceRows(message.roleFlow, sources);
   const badge = chatPathBadge(message.coordination, message.fallbackReason, message.provider);
   const badgeLabel = {
@@ -612,7 +633,8 @@ function DiagnosticAnswer({ message, t, onAnswer, disabled }: {
     'ai-assist': t('AI 辅助', 'AI assisted'),
     'safety-fallback': t('安全降级', 'Safety fallback'),
   }[badge];
-  const badgeReason = message.fallbackReason === 'not_configured'
+  const alreadyDisclosed = /未配置外部 AI|已尝试外部 AI|当前环境只启用本地|本次没有调用外部/.test(reply?.understanding ?? '');
+  const badgeReason = alreadyDisclosed ? undefined : message.fallbackReason === 'not_configured'
     ? t('外部AI未配置，使用本地资料。', 'External AI is not configured; local evidence is used.')
     : message.fallbackReason === 'provider_unavailable'
     ? t('外部AI不可用，已回退本地资料。', 'External AI was unavailable; local evidence is used.')
@@ -626,16 +648,26 @@ function DiagnosticAnswer({ message, t, onAnswer, disabled }: {
     t('驱动形式（两驱 / 四驱）', 'Driveline (2WD / 4WD)'),
     t('排放阶段或市场', 'Emission stage or market'),
   ];
-  return <div className="chat-answer">
+  return <div className="chat-answer" data-answer-style={style}>
     <div className="mb-3 flex flex-wrap items-center gap-2 text-xs" role="status"><span className="rounded-full border border-border px-2 py-1 font-medium">{badgeLabel}</span>{badgeReason && <span className="text-muted-foreground">{badgeReason}</span>}</div>
     {reply ? <>
       <p className="whitespace-pre-wrap">{reply.understanding}</p>
-      {!!reply.background?.length && <details className="chat-answer-extra mt-4" open={!isAnswerExtraFoldedByDefault('background')}><summary>{t('通用原理参考（非本机结论，需核对）', 'General principles (not a vehicle diagnosis; verify)')}</summary>{reply.background.map((item, index) => <p key={index} className="mt-2">{item.text}</p>)}</details>}
+      {mainBackground && reply.background?.map((item, index) => <p key={index} className="mt-2 whitespace-pre-wrap">{item.text}</p>)}
+      {briefCitations.length > 0 && <p className="chat-citation mt-2 break-words text-xs text-muted-foreground">
+        {briefCitations[0]}{briefCitations.length > 1 ? ' +' + (briefCitations.length - 1) : ''}
+        {style === 'evidence' && manuals[0]?.entryId ? ' · ' + manuals[0].entryId : ''}
+      </p>}
+      {boundaries.length > 0 && <section className="chat-answer-conditions text-sm">
+        {style === 'conditions' && <h3 className="mb-1 font-semibold">{t('适用条件与例外', 'Conditions and exceptions')}</h3>}
+        {boundaries.map(line => <p key={line} className="mt-1">{line}</p>)}
+      </section>}
+      {instructionsFirst && steps}
+      {!mainBackground && !!reply.background?.length && <details className="chat-answer-extra mt-4" open={!isAnswerExtraFoldedByDefault('background')}><summary>{t('通用原理参考（非本机结论，需核对）', 'General principles (not a vehicle diagnosis; verify)')}</summary>{reply.background.map((item, index) => <p key={index} className="mt-2">{item.text}</p>)}</details>}
       {reply.causes.length > 0 && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('可能原因，仍需核实', 'Possible causes to verify')}</h3><ul className="space-y-2 pl-4 list-disc">{reply.causes.map((cause, index) => <li key={index}>{cause.text}{cause.basis === 'general_hypothesis' && <span className="ml-1 text-xs text-muted-foreground">{t('（通用分析，非本机结论）', ' (general analysis, not a vehicle diagnosis)')}</span>}</li>)}</ul></section>}
       {reply.aiSupplement && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('AI 补充分析（推断，需核对）', 'AI analysis (inference, verify before use)')}</h3><div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{reply.aiSupplement}</DeferredMarkdown></div></section>}
-      {reply.suggestions.length > 0 && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('建议先做', 'Suggested next steps')}</h3><ol className="list-decimal space-y-2 pl-5">{[...reply.suggestions].sort((a, b) => a.priority - b.priority).map((suggestion, index) => <li key={index}>{suggestion.text}</li>)}</ol></section>}
-      {reply.questions.length > 0 && <section className="chat-follow-up mt-4"><h3 className="mb-2 font-semibold">{t('再确认一下', 'A couple of questions')}</h3>{reply.questions.slice(0, 2).map((question, index) => <div key={index} className="mt-3"><p>{question.text}</p>{question.options?.length ? <div className="mt-2 flex flex-wrap gap-2">{question.options.slice(0, 6).map((option, optionIndex) => <button key={optionIndex} type="button" disabled={disabled} className="chat-follow-up-option rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div> : null}</div>)}</section>}
-      <details className="chat-answer-extra chat-follow-up mt-4"><summary>{t('补充适用条件', 'Add applicability')}</summary><div className="mt-2 flex flex-wrap gap-2">{contextFollowups.map(option => <button key={option} type="button" disabled={disabled} className="chat-follow-up-option min-h-11 rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div></details>
+      {!instructionsFirst && steps}
+      {reply.questions.length > 0 && <section className="chat-follow-up mt-4"><h3 className="mb-2 font-semibold">{t('再确认一下', 'A couple of questions')}</h3>{reply.questions.map((question, index) => <div key={index} className="mt-3"><p>{question.text}</p>{question.options?.length ? <div className="mt-2 flex flex-wrap gap-2">{question.options.map((option, optionIndex) => <button key={optionIndex} type="button" disabled={disabled} className="chat-follow-up-option rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div> : null}</div>)}</section>}
+      {(reply.questions.length > 0 || style === 'conditions' && !boundaries.length) && <details className="chat-answer-extra chat-follow-up mt-4"><summary>{t('补充适用条件', 'Add applicability')}</summary><div className="mt-2 flex flex-wrap gap-2">{contextFollowups.map(option => <button key={option} type="button" disabled={disabled} className="chat-follow-up-option min-h-11 rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div></details>}
     </> : <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.localSummary || message.content}</DeferredMarkdown></div>}
     {message.role === 'assistant' && <details className="chat-evidence mt-4 border-t border-border/50 pt-3">
       <summary className="cursor-pointer text-xs font-medium">{t('查看依据与核对项', 'View evidence and checks')}{sources.length ? ` (${sources.length})` : ''}</summary>
@@ -654,6 +686,7 @@ function DiagnosticAnswer({ message, t, onAnswer, disabled }: {
         <details><summary className="cursor-pointer">{t('查看保存的完整答复', 'Saved full answer')}</summary><div className="prose prose-sm mt-2 max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.content}</DeferredMarkdown></div></details>
       </div>
     </details>}
+    {message.role === 'assistant' && reply && question && <AnswerFeedback id={reply.feedbackKey ?? ("turn_" + sha256Hex(message.id).slice(0, 32))} question={question} style={style} t={t} />}
   </div>;
 }
 

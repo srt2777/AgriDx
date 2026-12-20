@@ -46,3 +46,13 @@ test('回答正文仍在折叠区之外默认显示', () => {
     assert.ok(index < evidenceDetailsIndex, `正文部分应在折叠区之前：${marker}`);
   }
 });
+
+test('同册共同适用范围只展示一次，保留小数、不同配置和所有例外', async () => {
+  const { compactAnswerBoundaries } = await import('../src/features/chat/presentation');
+  const prefix = '限 7210R，J5 版，序列号 080001 起。';
+  const a = prefix + '钢轮限 2.5 m。';
+  const b = prefix + '铸轮限 2.55 m。不得混用。';
+  assert.deepEqual(compactAnswerBoundaries([a,b,b].join('\n'), ''), [a, '铸轮限 2.55 m。不得混用。']);
+  assert.deepEqual(compactAnswerBoundaries([a,b].join('\n'), a), ['铸轮限 2.55 m。不得混用。']);
+  assert.deepEqual(compactAnswerBoundaries('仅限 A。不得拆装。\n仅限 B。不得拆装。', ''), ['仅限 A。不得拆装。', '仅限 B。不得拆装。']);
+});

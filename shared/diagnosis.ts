@@ -1,3 +1,4 @@
+import type { AnswerStyle } from './answer-preference';
 /** Public diagnosis modes and decisions, without server initialization. */
 export const DIAGNOSIS_MODES = ['auto', 'knowledge_only', 'ai_assisted'] as const;
 export type DiagnosisMode = typeof DIAGNOSIS_MODES[number];
@@ -19,6 +20,9 @@ export interface RetrievalBasis {
 }
 /** Only server-built, grounded facts enter the structured answer. */
 export interface DiagnosticReply {
+  answerStyle?: AnswerStyle;
+  /** Stable across restoration from a saved turn. Contains no chat text. */
+  feedbackKey?: string;
   understanding: string;
   topic?: string;
   supportLevel: 'manual' | 'general' | 'reference_only' | 'none';

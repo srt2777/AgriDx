@@ -1,24 +1,18 @@
-# Agent 学习：轨迹、奖励、SFT 数据集（离线）
+# Agent 回答偏好、轨迹和离线评估
 
-来源：CMU 11-768 第 8/9/11/12 讲（SFT、RL 基础、高级 RL 算法、RL 系统），按
-`~/workspace/goals/cmu-11-768-ai-agents-course-study/files/sft-rl-agridx-checklist.md`
-清单 1–10 条实现。清单 11–13 条（真正的 RL 权重训练、稳定更新、扩展部署）
-不在本模块里：AgriDx 用的是 DeepSeek API 模型（deepseek-flash），仓库里
-没有训练管线，做不了对 DeepSeek 权重的 SFT/RL 梯度训练。
+## 对话中的奖励与反馈
 
-## 边界（先读这段）
+`answer-rewards.ts` 在检索、适用范围筛选、安全检查和追问规划完成后，比较原回答与去重版本。检查按内容、证据 ID、数值单位、肯否、选项及顺序进行。步骤只合并相邻且完全相同的重复项，避免漏掉复查。保留全部内容得 6 分，保留非空出处得 2 分，重复项每项扣 1 分，最多扣 4 分。缺漏、增添或改变顺序的候选直接淘汰。同分取原文。没有字数奖励。这道检查只能防止改写时丢失信息，事实仍需回到原件核对。
 
-- **这不是权重训练。** 本模块做的是离线三件事：记录诊断轨迹、按写死的
-  规则给轨迹打分、把好轨迹导出成 SFT 格式并做示例选择。没有任何一步会
-  更新模型权重，也不要在任何地方声称“已微调/已训练模型”。
-- **没有真实用户轨迹。** 提交的数据集（`data/sft-good-trajectories.jsonl`）
-  是离线合成的：只用仓库已有的 6 个 Planner 主题、逻辑链和已核验证据 ID
-  生成，每条都过了奖励器才算“好轨迹”。机型、症状措辞和读数是合成夹具值，
-  不是手册数据，不得当作维修事实引用。
-- **不改变线上诊断行为。** 轨迹记录接进诊断服务时只多一个可选回调
-  `onTrajectory`，默认开启构建、默认不写盘、不上传；诊断答案、路由、
-  Planner、工具调用都不受它影响。开关：`trajectoryRecording: false`
-  可关闭构建；不传 `onTrajectory` 则轨迹只构建不保存。
+新旧界面共用本机偏好，按规格、维护、诊断、说明分别计分。一次有帮助给原表达方式加 2 分，需改进扣 2 分。有明确替代方式时给它加 1 分。例如反馈缺条件，会提高下次突出适用条件的优先级。分值按 30 天半衰期衰减，90 天后失效，单项限制在 ±6。同一条回答改选会覆盖旧票，可撤销或清空。浏览器只存最近 160 票。请求只传固定样式枚举，省略时按默认规则处理。详见[交互说明](../../docs/diagnosis-interaction.md)。
+
+设计参考了 [TRL 偏好对](https://github.com/huggingface/trl/blob/971b6fb31417ed367832554b695618930e255ad0/docs/source/dpo_trainer.md#L39)、[组内相对打分与奖励权重](https://github.com/huggingface/trl/blob/971b6fb31417ed367832554b695618930e255ad0/docs/source/grpo_trainer.md#L79)、[OpenRLHF 的奖励与指标分离](https://github.com/OpenRLHF/OpenRLHF/blob/69686e5d108af8dfa7f8bcdbd9b5f741b1591a71/examples/python/reward_func.py#L4) 和 [verl 的按任务评估](https://github.com/verl-project/verl/blob/f46cf8c2efbc6109a33facfcd563931bbd0764c8/docs/preparation/reward_function.rst#L6)。这里借用同一输入比较候选与独立评分的做法。代码没有梯度更新、偏好模型训练或额外模型请求。用户投票不能改变来源核验、维修事实或安全要求。
+
+## 离线轨迹与样例的边界
+
+原有模块沿用 CMU 11-768 第 8、9、11、12 讲的轨迹、奖励和示例选择思路。记录器通过可选回调 `onTrajectory` 输出，默认构建但不保存、不上传。传入 `trajectoryRecording: false` 可关闭构建。记录器不调整诊断结果。
+
+提交的 `data/sft-good-trajectories.jsonl` 使用 6 个 Planner 主题、逻辑链和证据 ID 合成。模拟机型、措辞和读数不能作为维修事实。另行派生训练或评测数据应采用[带来源与审核记录的快照](../../docs/knowledge-handoff.md)，遵守来源、机型和场景隔离规则。反馈、样例和派生记录均不计入正式归档。
 
 ## 模块
 
