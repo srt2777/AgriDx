@@ -1,4 +1,5 @@
 import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
+import { observeTurn, type FieldReport } from '../diagnosis/field-observations';
 import { requestedFaultCodes } from './fault-codes';
 
 export interface DiagnosticHistoryMessage {
@@ -9,6 +10,10 @@ export interface DiagnosticHistoryMessage {
 export interface DiagnosticContext {
   /** Latest user text, for the answer to address the current turn. */
   currentQuery: string;
+  fieldReport?: FieldReport;
+  /** Actual earlier user report plus an identity-only or edition-only answer. */
+  completedLookup?: string;
+  unavailableLookupTurns?: number;
   symptomQuery: string;
   /** Stable first symptom in the active question, excluding follow-up feedback. */
   topicRoot: string;
@@ -107,9 +112,48 @@ function modelFromText(text: string, hasBrand: boolean, hasModel: boolean): stri
   if (explicit) return explicit;
   // Short model answers are common after the user has supplied the brand.
   const bare = text.trim().replace(/[，,。！!？?；;]+$/g, '').trim();
-  if (hasBrand && (!hasModel || /[a-z]/i.test(bare)) && !/^(?:SPN|FMI)\s*\d/i.test(bare) &&
+  if (!manualNumbersIn(bare).length && !controllerReport(bare) && hasBrand && (!hasModel || /[a-z]/i.test(bare)) && !/^(?:SPN|FMI)\s*\d/i.test(bare) &&
       /^(?=.*\d)[a-z0-9][a-z0-9.\-_ /()（）]*$/i.test(bare)) return bare;
   return undefined;
+}
+
+/** Keep the controller and the original zero padding. A decimal measurement
+ * or a series name is not a fault-code reply. */
+export function controllerReport(value: string) {
+  if (!/\d[.]\d/.test(value)) return;
+  const codes = requestedFaultCodes(value, []);
+  const code = codes[0];
+  if (codes.length === 1 && code.controller && /^[A-Z]{2,6}\d?$/i.test(code.controller) &&
+      /^\d{3,7}\.\d{1,2}$/.test(code.number)) return code;
+}
+
+/** An isolated display reading can be disambiguated before loading any
+ * equipment-specific evidence. Reject compound questions or extra numbers. */
+export function isBareControllerQuestion(text: string) {
+  const value = text.replace(/[\s，,：:。？?!！]/g, '');
+  return /^(?:另一个问题|再问一个|请问)?(?:故障码|报码|报警码|仪表显示)?[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗)?$/i.test(value);
+}
+
+// A user can read the cover in several short turns. A standalone "F5"
+// qualifies only the already reported publication, never an unrelated model.
+function coverFragment(text: string, previous: string) {
+  if (!manualNumbersIn(previous).length) return;
+  const answer = text.normalize('NFKC').trim().replace(/[。！!]+$/, '');
+  const issue = /^(?:印次|版次|版本)?\s*(?:是|为|:)?\s*([a-z]\d)\s*版?$/i.exec(answer);
+  if (issue) return '版次 ' + issue[1].toUpperCase();
+  if (/^(?:是|标的是)?(?:简体中文|简中|英文|中文|北美|欧洲|澳大利亚|出口|日本|中国|随车)(?:出口)?(?:版|机型|手册|说明书)?$/.test(answer)) return answer;
+}
+
+// No device name, symptom or publication is inferred from an absent detail.
+function unavailableDetail(text: string) {
+  return /^(?:我|我这|手头|暂时|现在|也|还|真|没法|目前)*(?:手册|型号|机型|说明书|印次|版本|编号)?(?:没有|没有带|没带|找不到|不知道|不晓得|不清楚|没看清|看不清|没留意|没注意|说不上来|不在手边|不在身边|没法看|没)(?:手册|型号|机型|说明书|印次|版本|编号|带手册|带说明书)?(?:啊|了|呢|呀)?[。！!？?]*$/.test(text.trim());
+}
+
+function editionAnswer(text: string) {
+  if (manualNumbersIn(text).length !== 1) return false;
+  const rest = text.normalize('NFKC').replace(/\bOM[A-Z]+[ -]?\d+[A-Z]?\b/ig, '')
+    .replace(/简体中文|简中|中文|英文|英语|英语版|出口|北美|欧洲|手册|操作|说明书|随车|编号|版本|印次|版|补充|就是|上面|写着|是|的|[\s.,。:：]/g, '');
+  return /^(?:[A-Z]\d)?$/i.test(rest);
 }
 
 /** A field-only user reply can complete one earlier user report on the same machine. */
@@ -155,6 +199,7 @@ function removeDeniedIdentities(text: string, scope: RetrievalContext): { text: 
 function isContinuation(text: string): boolean {
   const clean = text.trim();
   return clean.length <= 100 && (
+    /^(?:我|这个|这车|现在|那我|就|再|能|还|可不可以|能不能){0,4}(?:开一会|开回|开到|挪一下|再开|继续开|继续用|继续干|试一下|再试)/.test(clean) ||
     /^(?:那|还|也|只|只有|仅|但是|不过|现在|刚才|更正|纠正|之前说错|取消诊断|停止诊断|结束诊断|暂停诊断|先暂停|暂时暂停|故障已解决|问题已解决|已修好|补充|继续|恢复诊断|下一步|已经|已检查|检查结果|测量结果|怎么|为什么|需要|应该|能不能|可以|是否|多久|多长|多少|什么油|有什么|怎么办|会不会|是的|对|不是|请问|具体)/.test(clean) ||
     /已(?:经)?(?:检查|测量|更换|排除)|检查.*(?:正常|异常|完成)|换过|测过/.test(clean) ||
     /空载|负载|带负荷|怠速|加油门|热车|冷车|挂挡|行驶时|作业时|启动时|起动时|报警|故障码/.test(clean) ||
@@ -185,7 +230,14 @@ export function resolveDiagnosticContext(
   const pendingIdentity = new Set<IdentityField>();
   let currentDeclaration = '';
 
-  for (const message of users) {
+  let fieldReport: FieldReport | undefined;
+  let completedLookup: string | undefined;
+  let unavailableLookupTurns = 0;
+  for (const [index, message] of history.entries()) {
+    if (message.role !== 'user') continue;
+    completedLookup = undefined;
+    const previousUnknown = unavailableLookupTurns;
+    unavailableLookupTurns = 0;
     const corrected = correctionText(message.content.trim());
     const declaration = removeDeniedIdentities(corrected, { ...explicitScope, ...scope });
     const text = declaration.text;
@@ -204,6 +256,20 @@ export function resolveDiagnosticContext(
       emissions = [];
       configurations = [];
       drives = [];
+    }
+    if (!pendingIdentity.size && symptoms.length === 1 && controllerReport(symptoms[0])) {
+      if (unavailableDetail(text)) {
+        unavailableLookupTurns = previousUnknown + 1;
+        completedLookup = symptoms[0];
+        continue;
+      }
+      const fragment = (scope.model || explicitScope.model) && coverFragment(text, symptoms[0]);
+      if (fragment) {
+        completedLookup = [symptoms[0], fragment].join(' ');
+        symptoms[0] = completedLookup;
+        currentDeclaration = fragment;
+        continue;
+      }
     }
     const detected = resolveScope(text, {});
     const brand = detected.brand ?? text.match(/(?:品牌|牌子)\s*(?:是|为|[:：])\s*([^\s，,。；;]{1,30})/)?.[1];
@@ -255,7 +321,31 @@ export function resolveDiagnosticContext(
     if (detected.driveConfigurations.length) drives = detected.driveConfigurations;
 
     const body = withoutSelection(text);
-    if (!body || identityOnly(text, model)) continue;
+    // “换成 X” can correct a selector on an existing fault. Keep that
+    // question for a new search, never an old code, hazard or intake state.
+    if (replacedMachine && (!/换成/.test(message.content) || /另(?:外)?一台|换一台/.test(message.content) ||
+        fieldReport || symptoms.some(value => !!controllerReport(value)))) symptoms = [];
+    if (changed || pendingIdentity.size) fieldReport = undefined;
+    const prior = fieldReport;
+    const identity = !body || identityOnly(text, model);
+    // A short answer to an observation question (including “不清楚”) is
+    // distinct from a device selector. Only an ordinal needs a matching prompt.
+    if (!identity || prior && /不清楚/.test(body)) {
+      const last = history[index - 1];
+      fieldReport = observeTurn(prior, body, last?.role === 'assistant' ? last.content : undefined);
+      if (prior && !fieldReport && /规格|胎压|保养周期|手册|说明书|[Kk][Bb]-|\d{3,7}\.\d{1,2}/.test(body)) symptoms = [];
+      if (prior && fieldReport && (prior.family !== fieldReport.family ||
+          /说错|更正|不是.{0,14}[，,]是|换个问题|另一个问题/.test(message.content))) symptoms = [];
+    }
+    // Do not carry a reading across machines, a second code, an unrelated
+    // question, or a withdrawn identity. No assistant suggestion is eligible.
+    if (!changed && !pendingIdentity.size && symptoms.length === 1 && controllerReport(symptoms[0]) &&
+        (identity || editionAnswer(text))) {
+      completedLookup = [symptoms[0], text].join(' ');
+      if (!identity) symptoms[0] = completedLookup;
+      continue;
+    }
+    if (identity) continue;
     const report = !changed && !pendingIdentity.size && symptoms.length === 1 && completedPrintedReport(symptoms[0], body);
     if (report) {
       symptoms = [report.topic];
@@ -288,6 +378,9 @@ export function resolveDiagnosticContext(
     /序列号|整机(?:号|编号)|\bPIN\b/i.test(currentDeclaration) ? withoutSelection(currentDeclaration) : undefined;
   return {
     currentQuery,
+    ...(fieldReport ? { fieldReport } : {}),
+    ...(completedLookup ? { completedLookup } : {}),
+    ...(unavailableLookupTurns ? { unavailableLookupTurns } : {}),
     topicRoot: symptoms[0] ?? '',
     conditions: [...emissions, ...configurations, ...drives],
     symptomQuery: symptoms.join(' ').replace(/请区分本地资料依据和模型补充分析[。.]?/g, '').trim(),

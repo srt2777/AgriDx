@@ -462,6 +462,8 @@ export default function ChatPage() {
                   )
                 ) : msg.role === 'user' ? (
                   <div className="whitespace-pre-wrap">{msg.content}</div>
+                ) : msg.role === 'error' ? (
+                  <div className="whitespace-pre-wrap" role="alert">{msg.content}</div>
                 ) : (
                   <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} disabled={isLoading || memory.busy || sendBlocked} />
                 )}
@@ -626,7 +628,7 @@ function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
       .map((suggestion, index) => <li key={index}>{suggestion.text}</li>)}</ol>
   </section> : null;
   const rows = evidenceRows(message.roleFlow, sources);
-  const badge = chatPathBadge(message.coordination, message.fallbackReason, message.provider);
+  const badge = chatPathBadge(message.coordination, message.fallbackReason, message.provider, reply);
   const badgeLabel = {
     'source-answer': t('来源回答', 'Source answer'),
     clarify: t('需补充信息', 'Needs clarification'),
