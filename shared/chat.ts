@@ -1,3 +1,4 @@
+import type { AnswerStyle } from './answer-preference';
 import type { MemorySession, PriorDeviceReport } from './memory';
 import type { CoordinationDecision, DiagnosisMode, DiagnosticReply, RetrievalBasis } from './diagnosis';
 import type { KnowledgePages, KnowledgeRole } from './knowledge-catalog';
@@ -22,6 +23,8 @@ export interface MachineContext {
 
 export interface ChatRequest {
   diagnosisMode?: DiagnosisMode;
+  /** Optional local formatting choice. It cannot change the admissible sources. */
+  answerStyle?: AnswerStyle;
   sessionId?: string;
   revision?: number;
   messages: ChatApiMessage[];

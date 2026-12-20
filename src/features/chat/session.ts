@@ -1,3 +1,4 @@
+import { isAnswerStyle } from '../../../shared/answer-preference';
 import type { AnswerMode, ChatProvider, ChatRequest, ChatResponse, FallbackReason, MachineContext } from '../../../shared/chat';
 import type { DiagnosticReply } from '../../../shared/diagnosis';
 import { isDiagnosisMode } from '../../../shared/diagnosis';
@@ -64,12 +65,15 @@ const finite = (value: unknown): value is number => typeof value === 'number' &&
 export function parseDiagnosticReply(value: unknown): DiagnosticReply | undefined {
   if (!isRecord(value) || !text(value.understanding, 2000) || !value.understanding.trim()
     || !oneOf(value.supportLevel, ['manual', 'general', 'reference_only', 'none']) || !text(value.sourceNote, 2000)
-    || !Array.isArray(value.causes) || value.causes.length > 8 || !Array.isArray(value.suggestions) || value.suggestions.length > 12
+    || !Array.isArray(value.causes) || value.causes.length > 64 || !Array.isArray(value.suggestions) || value.suggestions.length > 64
     || !Array.isArray(value.questions) || value.questions.length > 6) return undefined;
   if (!value.causes.every(cause => isRecord(cause) && text(cause.text) && texts(cause.evidenceIds) && oneOf(cause.basis, ['source_candidate', 'general_hypothesis']))
     || !value.suggestions.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds) && finite(item.priority) && oneOf(item.kind, ['observe', 'record', 'professional']))
     || !value.questions.every(item => isRecord(item) && text(item.text) && (item.options === undefined || texts(item.options, 8, 300)))) return undefined;
   return {
+    ...(typeof value.feedbackKey === 'string' && /^turn_[a-f0-9]{32}$/.test(value.feedbackKey)
+      ? { feedbackKey: value.feedbackKey } : {}),
+    ...(isAnswerStyle(value.answerStyle) ? { answerStyle: value.answerStyle } : {}),
     understanding: value.understanding, ...(text(value.topic, 220) ? { topic: value.topic } : {}), supportLevel: value.supportLevel, sourceNote: value.sourceNote,
     ...(Array.isArray(value.background) && value.background.length <= 2 && value.background.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds))
       ? { background: value.background.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds] })) } : {}),

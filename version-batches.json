@@ -4186,6 +4186,13 @@
       "base": "4.1.451",
       "version": "4.1.452",
       "date": "2026-12-20"
+    },
+    {
+      "id": "agent-answer-feedback-20261220",
+      "kind": "feature",
+      "base": "4.1.452",
+      "version": "4.1.453",
+      "date": "2026-12-20"
     }
   ]
 }

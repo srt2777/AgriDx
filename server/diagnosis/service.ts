@@ -1,3 +1,6 @@
+import { sha256Hex } from '../../shared/sha256';
+import { chooseCompleteAnswer } from '../../agent/learning/answer-rewards';
+import { isAnswerStyle, type AnswerStyle } from '../../shared/answer-preference';
 import { cardLookupReply, relatedCardLinks, type CardArchive } from '../../shared/card-reference';
 import { researchKnowledgeReply } from '../../shared/research-knowledge';
 import { literatureChatReply, type LiteratureSearch } from '../../shared/literature-archive';
@@ -166,7 +169,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       try { reportShadow(report); } catch { /* Reporting must never surface to the request. */ }
     }).finally(() => { shadowInFlight--; });
   };
-  return async ({ history, machineType, brand, model, engineModel, faultCodes, diagnosisMode, telemetrySummary }, memory, signal, onDelta) => {
+  const styleGuidance: Record<AnswerStyle, string> = {
+    balanced: '',
+    conditions: '将结论的适用条件和例外紧接在结论后，区分各配置。',
+    focused: '先答当前问题，然后给必要依据，不复述问题或重复结论。',
+    evidence: '将手册事实与推断分开。同一出处集中标注一次，保留参数与限制。',
+    steps: '先提示立即需要避免的风险，再按安全顺序列出允许的观察和记录。',
+  };
+  return async ({ history, machineType, brand, model, engineModel, faultCodes, diagnosisMode, telemetrySummary, answerStyle }, memory, signal, onDelta) => {
+    const style = isAnswerStyle(answerStyle) ? answerStyle : 'balanced';
     const question = history.at(-1)!.content;
     if (dependencies.cardArchive) {
       const cards = await cardLookupReply(question, dependencies.cardArchive, signal);
@@ -274,16 +285,30 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         // The existing Router owns high-risk and identity clarification replies.
         if (planner.questions && payload.diagnosticReply && !faultCodeAmbiguity.length && coordination.route !== 'safe' && coordination.route !== 'clarify') {
           payload.diagnosticReply.questions = aiAlreadyAsked ? [] : planner.questions;
-          payload.choices[0].message.content = renderDiagnosticReply(payload.diagnosticReply);
-          if (payload.provider === 'knowledge-base') payload.localSummary = payload.choices[0].message.content;
         }
+      }
+      if (payload.diagnosticReply) {
+        const checked = chooseCompleteAnswer(payload.diagnosticReply);
+        // The local loading ID changes when the same turn is restored from
+        // memory. Bind the vote to its session revision without exposing IDs.
+        payload.diagnosticReply = { ...checked, ...(style === 'balanced' ? {} : { answerStyle: style }),
+          ...(memory ? { feedbackKey: 'turn_' + sha256Hex(JSON.stringify([
+            'answer-feedback-v1', memory.session.id, memory.session.revision,
+          ])).slice(0, 32) } : {}) };
+        payload.choices[0].message.content = renderDiagnosticReply(payload.diagnosticReply);
+        if (payload.provider === 'knowledge-base') payload.localSummary = payload.choices[0].message.content;
       }
       trace.timings.totalMs = now() - started;
       payload.diagnosisTrace = trace;
       const usedIds = new Set([...(payload.diagnosticReply?.background ?? []), ...(payload.diagnosticReply?.causes ?? []), ...(payload.diagnosticReply?.suggestions ?? [])]
         .flatMap(item => item.evidenceIds));
-      if (tyreField && payload.provider === 'knowledge-base' && displayed.length === 1 && displayed[0].entryId &&
-          payload.diagnosticReply?.sourceNote.endsWith(' ' + displayed[0].entryId)) usedIds.add(displayed[0].entryId);
+      // A value in the lead paragraph has no cause or suggestion slot. Only
+      // count its checked, explicit citation, never every retrieved source.
+      for (const row of displayed) {
+        if (!row.entryId || !row.locator || !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified') continue;
+        const note = payload.diagnosticReply?.sourceNote.split('\n仿真演示数据')[0];
+        if (note?.endsWith(' ' + row.entryId) && note.includes(row.locator)) usedIds.add(row.entryId);
+      }
       const promptIds = new Set(trace.sentKnowledgeIds);
       for (const source of payload.knowledgeSources) source.usage = source.entryId && usedIds.has(source.entryId)
         ? 'answer-evidence' : source.entryId && promptIds.has(source.entryId) && payload.provider !== 'knowledge-base'
@@ -417,6 +442,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded &&
         candidate.modelMatch === 'exact' && candidate.sourceIndexed && candidate.referenceVerification === 'verified'));
     systemMessage.content += '\n本次回答路径为AI补充：来源核验仅指文献核对，未实车验证。待核验、适用性待确认或未提供发动机/故障码适配元数据的资料只能作参考；不能作为本机操作或故障码含义的依据。历史回答和用户检查报告也不是手册证据。';
+    if (styleGuidance[style]) systemMessage.content += '\n表达偏好仅调整组织方式，须完整遵守证据与安全约束。' + styleGuidance[style];
     if (planner?.questions?.length) systemMessage.content += '\n本轮追问由本地诊断计划提供，请专注解释和安全分析，不要再提出额外问题。';
     if (memory) systemMessage.content += memoryPrompt(memory.session, memory.priorReports, memory.longTerm);
     trace.contextChars = formatForPrompt(promptChunks, config.contextMaxChars).length;
@@ -453,8 +479,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         return localResponse(false, [...new Set(filtered.removedIssues)]);
       }
       const diagnosticReply = { ...replyPlan(), aiSupplement: filtered.content };
-      // Let a useful AI analysis lead; local facts and inferred analysis remain separate.
-      diagnosticReply.understanding = `${[scope.brand, scope.model].filter(Boolean).join(' ')}${scope.model ? '：' : ''}${(symptomQuery || currentQuery).replace(/[。！？?!]+$/u, '')}。下面区分已有资料与通用分析，原因尚待检查验证。`;
+      // The checked local answer can contain the only supported figure or
+      // restriction. An AI supplement must never replace it with a query echo.
       if (/[？?]|请.{0,12}(?:补充|确认)/.test(filtered.content)) diagnosticReply.questions = [];
       if (filtered.removedIssues.length) {
         diagnosticReply.aiSupplement = '已移除未通过来源或安全检查的段落，以下保留通用分析：\n\n' + filtered.content;

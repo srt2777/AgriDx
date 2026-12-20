@@ -1,3 +1,4 @@
+import { isAnswerStyle, type AnswerStyle } from '../../shared/answer-preference';
 import type { ChatMessage } from '../llm/types';
 import { isDiagnosisMode, type DiagnosisMode } from '../knowledge/coordination';
 import type { RetrievalContext } from '../knowledge/scope';
@@ -5,6 +6,7 @@ import type { ChatTelemetrySummary } from '../../shared/chat';
 
 export interface DiagnosticRequest extends RetrievalContext {
   diagnosisMode?: DiagnosisMode;
+  answerStyle?: AnswerStyle;
   history: (ChatMessage & { role: 'user' | 'assistant' })[];
   telemetrySummary?: ChatTelemetrySummary;
 }
@@ -38,6 +40,7 @@ export function parseDiagnosticRequest(input: unknown): DiagnosticRequest {
   if (body.messages.length > 40) {
     throw new DiagnosticInputError('对话轮次过多，请新开对话', 'too_long');
   }
+  if (body.answerStyle !== undefined && !isAnswerStyle(body.answerStyle)) throw new DiagnosticInputError('回答样式无效');
   if (body.diagnosisMode !== undefined && !isDiagnosisMode(body.diagnosisMode)) throw new DiagnosticInputError('回答模式无效');
   const telemetry = body.telemetrySummary;
   const telemetryRecord = telemetry && typeof telemetry === 'object' && !Array.isArray(telemetry) ? telemetry as Record<string, unknown> : undefined;
@@ -64,6 +67,7 @@ export function parseDiagnosticRequest(input: unknown): DiagnosticRequest {
   return {
     history,
     diagnosisMode: body.diagnosisMode as DiagnosisMode | undefined,
+    ...(body.answerStyle ? { answerStyle: body.answerStyle } : {}),
     machineType: (body.machineType as string | undefined)?.trim(),
     brand: (body.brand as string | undefined)?.trim(),
     model: (body.model as string | undefined)?.trim(),

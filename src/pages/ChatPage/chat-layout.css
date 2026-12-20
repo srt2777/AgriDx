@@ -253,3 +253,35 @@ html.glass-off .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat
   }
   .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .chat-input-glass { width: calc(100% - 16px); }
 }
+
+/* Both shells share a single, local and reversible answer preference. */
+.chat-feedback {
+  margin-block-start: .75rem;
+  color: var(--muted-foreground);
+  font-size: .8125rem;
+  overflow-wrap: anywhere;
+}
+.chat-feedback-actions { display: flex; gap: .25rem .5rem; align-items: center; flex-wrap: wrap; }
+.chat-feedback-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  min-block-size: 2.5rem;
+  padding: .375rem .625rem;
+  border: 1px solid transparent;
+  border-radius: .625rem;
+  color: inherit;
+  cursor: pointer;
+}
+.chat-feedback-actions button:hover,
+.chat-feedback-actions button[aria-pressed="true"] {
+  border-color: currentColor;
+  color: var(--primary);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
+}
+.chat-feedback-actions button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.chat-feedback [role="status"] p { margin: .25rem 0; }
+.chat-answer-conditions { margin-block: .75rem; padding-inline-start: .75rem; border-inline-start: 2px solid var(--primary); overflow-wrap: anywhere; }
+.chat-answer[data-answer-style="focused"] > section { margin-block-start: .625rem; }
+.chat-answer[data-answer-style="steps"] ol > li::marker { font-weight: 700; color: var(--primary); }
+@media (pointer: coarse) { .chat-feedback-actions button { min-block-size: 44px; } }

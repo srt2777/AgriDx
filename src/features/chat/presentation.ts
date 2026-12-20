@@ -27,3 +27,24 @@ export function compactLegacyGeneralSourceNote(note: string): string {
   const grouped = [...groups].map(([status, ids]) => `${ids.join('、')}（${status}）`).join('；');
   return `本次参考${grouped}通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。${match[2]}`;
 }
+
+/** Scope lines often share a complete opening sentence. Remove only a
+ * repeated prefix from this same source. Never apply substring matching to
+ * conditions, decimal points, configuration names or a later safety step. */
+export function compactAnswerBoundaries(scope: string, answer: string): string[] {
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const line of new Set(scope.split('\n').map(s => s.trim()).filter(Boolean))) {
+    const parts = line.split(/(?<=。)/).filter(Boolean);
+    let repeated = 0;
+    while (repeated < parts.length && seen.has(parts.slice(0, repeated + 1).join(''))) repeated++;
+    const rest = parts.slice(repeated).join('').trim();
+    if (rest && !answer.split('\n').includes(rest)) result.push(rest);
+    let prefix = '';
+    for (const part of parts) {
+      prefix += part;
+      seen.add(prefix);
+    }
+  }
+  return result;
+}

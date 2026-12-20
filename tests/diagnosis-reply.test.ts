@@ -216,3 +216,19 @@ test('a verified matching index can return a manual number and its cited page', 
   assert.doesNotMatch(run('约翰迪尔 2030 OML31484 维修手册的订购号是什么？').understanding, /TM-1051B/);
   assert.doesNotMatch(run('约翰迪尔 2030 原册维修手册的订购号是什么？', 'conflict').understanding, /TM-1051B/);
 });
+
+test('同一条目保留第四项原因、全部禁止事项、数值边界和单次出处', () => {
+  const record = { ...manual, text: [
+    '- 可能原因：线束连接松动；保险损坏；插头受潮；指示灯损坏；线束连接松动',
+    '- 安全禁令：禁止拆开电器；切勿带电操作；不要触碰端子；不得靠近旋转部件',
+    '- 检查步骤：记录表头 < 5 V 或 > 7 V 的已有提示',
+  ].join('\n') };
+  const result = plan([record]);
+  assert.deepEqual(result.causes.map(c => c.text), ['线束连接松动', '保险损坏', '插头受潮', '指示灯损坏']);
+  assert.equal(result.suggestions.length, 5);
+  const text = renderDiagnosticReply(result);
+  assert.match(text, /不得靠近旋转部件/);
+  assert.match(text, /< 5 V 或 > 7 V/);
+  assert.equal(text.split('TEST-001').length - 1, 1);
+  assert.doesNotMatch(text, /你描述的是|目前还不能只凭/);
+});

@@ -70,7 +70,9 @@ function axleReferenceLabel(question: string): string | undefined {
 }
 
 function plain(text: string): string {
-  return text.replace(/[<>]/g, '').replace(/[\r\n]+/g, ' ').replace(/\*\*|`/g, '').trim();
+  // Keep numeric inequalities in checked values. Losing a leading < or >
+  // can change an exclusion or safe operating limit into an exact value.
+  return text.replace(/[<>](?![ \t]*=?[ \t]*[+-]?(?:\d|\.\d))/g, '').replace(/[\r\n]+/g, ' ').replace(/\*\*|`/g, '').trim();
 }
 
 function fields(text: string): { label: string; text: string }[] {
@@ -375,6 +377,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const progress = input.progress ?? '';
   const query = plain(input.symptomQuery || input.query || input.currentQuery || '当前故障现象').slice(0, 220);
   const machine = plain([scope.brand, scope.model].filter(Boolean).join(' '));
+  const identity = machine ? machine + '，' : '';
+  const systemName = /水温|过热|冷却|开锅/.test(query) ? '冷却系统'
+    : /起动|启动|打不着/.test(query) ? '起动系统'
+    : /液压|提升器/.test(query) ? '液压系统' : '故障';
   const chunks = input.chunks.filter(chunk => referenceVerification(chunk.status) !== 'failed');
   const exact = chunks.filter(chunk => hasReliableManualEvidence([chunk]) &&
     (!coordination.candidates?.length || coordination.candidates.some(candidate => candidate.entryId === chunk.entryId &&
@@ -393,7 +399,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const generalSourceSummary = [...generalByStatus].map(([status, ids]) => `${ids.join('、')}（${status}）`).join('；');
   const reply: DiagnosticReply = {
     topic: query,
-    understanding: `${machine ? `你咨询的是${machine}。` : ''}你描述的是“${query}”。目前还不能只凭这一现象确定具体故障。`,
+    understanding: identity + (scope.model
+      ? '需要结合报警和工况区分' + systemName + '异常的原因。'
+      : '先确认机型和出现异常时的工况，才能对照手册缩小范围。'),
     supportLevel: exact.length ? 'manual' : general.length ? 'general' : reference.length ? 'reference_only' : 'none',
     causes: [], suggestions: [], questions: [],
     sourceNote: exact.length ? `本次可参考匹配且已核对的资料：${exact.map(chunk => chunk.entryId).join('、')}。文献核对不代表本机已经确诊或实车验证。`
@@ -685,7 +693,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     !assessSuggestedAction(question).restricted &&
     faultSymptomPhrases(specQuestion).some(phrase => normalizeFaultSymptom(symptom).includes(phrase)));
   const reported = progress.split(/[。；;\n]/).filter(text => /已(?:经)?检查|检查.*(?:正常|异常|完成)/.test(text) && !assessSuggestedAction(text).restricted).slice(-2).map(plain).join('；').slice(0, 180);
-  if (reported) reply.understanding += `你已报告“${reported}”（用户观察，尚未独立核验），后续不把它当作手册事实。`;
+  const observationNote = reported ? '已记录你的现场观察“' + reported + '”，仍需核实。' : '';
   if (coordination.route !== 'safe' && !tableLookup) {
     const background = general.flatMap(chunk => chunk.text.split(/[。\n]/).map(plain)
       .filter(text => text.length >= 12 && text.length <= 260 && !/^[#*]|参数|标准值|\d|调至|更换|拆卸|开启|短接|故障码/.test(text) && !assessSuggestedAction(text).restricted)
@@ -695,7 +703,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const principlesOnly = !scope.brand && !scope.model && general.length > 0 &&
     !/故障|异常|不转|不起|不着|困难|过高|过热|没劲|无力|泄漏|漏油|异响|冒烟|怎么办|排查|检查|维修|拆卸|调压/.test(query);
   if (principlesOnly && coordination.route !== 'safe') {
-    reply.understanding = `你想了解“${query}”。以下是本地通识资料的原理参考，未作为具体机型手册或实车结论。`;
+    reply.understanding = reply.background?.length
+      ? '通用原理（非本机结论）'
+      : '现有通识资料没有足够信息解释这个问题。请补充具体部件或工作场景。';
     return reply;
   }
   if (coordination.route === 'safe') {
@@ -725,7 +735,12 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       for (const field of fields(chunk.text)) {
         if (/^(?:可能原因(?:选摘)?|原表可能原因|故障原因|故障表.*原因)$/.test(field.label)) {
           for (const text of clauses(field.text)) {
-            if (assessSuggestedAction(text).restricted || contradictedByReport(text, progress) || reply.causes.some(cause => cause.text === text)) continue;
+            if (assessSuggestedAction(text).restricted || contradictedByReport(text, progress)) continue;
+            const prior = reply.causes.find(cause => cause.text === text);
+            if (prior) {
+              if (!prior.evidenceIds.includes(chunk.entryId!)) prior.evidenceIds.push(chunk.entryId!);
+              continue;
+            }
             reply.causes.push({ text, evidenceIds: [chunk.entryId!], basis: 'source_candidate' });
           }
         }
@@ -739,8 +754,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
         }
       }
     }
-    reply.causes = reply.causes.slice(0, 3);
-    if (reply.causes.length) reply.understanding += '匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。';
+    if (reply.causes.length) {
+      reply.understanding = identity + systemName + '的可能原因需要结合检查结果区分，不能直接决定换件。';
+    }
+    reply.understanding += observationNote;
     if (!reply.suggestions.length) reply.suggestions.push({
       text: '先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。',
       kind: 'record', evidenceIds: [], priority: 1,
@@ -764,7 +781,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     text: '安全停机并完全冷却后，只从外部观察散热器表面有无草屑遮挡、地面有无液体痕迹；不触碰风扇、不打开盖、不拆洗或加液。',
     kind: 'observe', evidenceIds: [], priority: 1,
   });
-  reply.suggestions = reply.suggestions.sort((a, b) => a.priority - b.priority).filter((item, index, all) => all.findIndex(other => other.text === item.text) === index).slice(0, 3);
+  const distinct: DiagnosticReply['suggestions'] = [];
+  for (const suggestion of reply.suggestions.sort((a, b) => a.priority - b.priority)) {
+    const prior = distinct.find(item => item.text === suggestion.text && item.kind === suggestion.kind);
+    if (prior) prior.evidenceIds = [...new Set([...prior.evidenceIds, ...suggestion.evidenceIds])];
+    else distinct.push(suggestion);
+  }
+  reply.suggestions = distinct;
   const bookReference = !exact.length && (coordination.route === 'local' || coordination.route === 'safe') &&
     editionLimitedFaultReference(chunks[0], input);
   if (bookReference) {
@@ -786,11 +809,22 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
 /** Natural main answer; routing, provider failures and raw retrieval data belong in details. */
 export function renderDiagnosticReply(reply: DiagnosticReply): string {
   const sections = [reply.understanding];
-  if (reply.background?.length) sections.push((reply.supportLevel === 'reference_only' ? '资料参考（请核对来源和用途）：\n' : '通用原理参考（非本机结论，尚需核对）：\n') + reply.background.map(item => `- ${item.text}（${item.evidenceIds.join('、')}，无手册页码）`).join('\n'));
-  if (reply.causes.length) sections.push('资料中列出的可能方向：\n' + reply.causes.map(cause => `- ${cause.text}（${cause.evidenceIds.join('、')}，待验证）`).join('\n'));
-  if (reply.aiSupplement) sections.push('AI补充分析（推断，需核对）：\n' + reply.aiSupplement);
-  if (reply.suggestions.length) sections.push('建议按以下顺序处理：\n' + reply.suggestions.map((suggestion, index) => `${index + 1}. ${suggestion.text}${suggestion.evidenceIds.length ? `（${suggestion.evidenceIds.join('、')}）` : ''}`).join('\n'));
+  const cite = (ids: string[]) => {
+    const extra = ids.filter(id => !reply.sourceNote.split(/[^0-9A-Z-]+/).includes(id));
+    return extra.length ? '（' + extra.join('、') + '）' : '';
+  };
+  if (reply.background?.length) {
+    const lead = !reply.causes.length && !reply.suggestions.length && !reply.aiSupplement;
+    const label = lead ? '' : reply.supportLevel === 'reference_only' ? '资料参考\n' : '通用原理参考（非本机结论）\n';
+    sections.push(label + reply.background.map(item => '- ' + item.text + cite(item.evidenceIds)).join('\n'));
+  }
+  if (reply.causes.length) sections.push('可能原因（待验证）\n' +
+    reply.causes.map(cause => '- ' + cause.text + cite(cause.evidenceIds)).join('\n'));
+  if (reply.aiSupplement) sections.push('AI补充分析（推断，需核对）\n' + reply.aiSupplement);
+  if (reply.suggestions.length) sections.push('建议按以下顺序处理\n' + reply.suggestions.map((suggestion, i) =>
+    (i + 1) + '. ' + suggestion.text + cite(suggestion.evidenceIds)).join('\n'));
+  if (reply.questions.length) sections.push('需要确认\n' + reply.questions.map((question, i) =>
+    (i + 1) + '. ' + question.text).join('\n'));
   sections.push(reply.sourceNote);
-  if (reply.questions.length) sections.push('为了缩小范围，先确认：\n' + reply.questions.map((question, index) => `${index + 1}. ${question.text}`).join('\n'));
   return sections.filter(Boolean).join('\n\n');
 }
