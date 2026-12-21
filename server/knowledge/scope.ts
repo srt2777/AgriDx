@@ -1016,7 +1016,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // These Chinese export manuals share the same tests for installed options.
   // The publication, printed issue and serial requirements stay on each record.
   const pairedChineseManual = brand === '约翰迪尔' && manualNumbers.length === 1 &&
-    ['OMRE312193', 'OMRE346368', 'OMAR309179', 'OMRE346369'].includes(manualNumbers[0]);
+    ['OMRE312193', 'OMRE346368', 'OMAR309179', 'OMRE346369', 'OMAR287624', 'OMAR291051', 'OMAR309197', 'OMRE312223'].includes(manualNumbers[0]);
   // A guess, a question about an option, or a quoted manual heading does
   // not establish that this tractor has the assembly. The fault attached
   // to a confirmed assembly (e.g. "前制动器没反应") is not a denial.
@@ -1632,6 +1632,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_l3_filter', onChineseDiagnosticBook(/排气滤清器|\bexhaust filter\b/i)],
     ['deere_l3_rtk', onChineseDiagnosticBook(/\bRTK\b/i) && onChineseDiagnosticBook(deereStarFire)],
     ['deere_l3_manual', onChineseDiagnosticBook(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
+    // A controller prefix printed before a number is not an equipment declaration.
+    ['deere_sco', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/辅助液压控制单元(?:\s*SCO\b)?/i)],
+    ['deere_scu', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/豪华液压控制单元(?:\s*SCU\b)?/i)],
+    ['deere_autopowr', manualNumbers[0] === 'OMAR287624' && onChineseDiagnosticBook(/\bAutoPowr\b(?:\s*变速箱)?/i) &&
+      !/(?:全)?动力换[挡档]变速箱|手动换[档挡]变速箱|\b(?:PowerShift|e23|e[ -]?19|PowrQuad|AutoQuad|CommandQuad)\b/i.test(configurationText)],
     ['deere_l3_scv', onChineseDiagnosticBook(/选择控制阀|\bSCV\b/i)],
     ['deere_l3_ims', onChineseDiagnosticBook(/农具管理系统|\bIMS\b/i)],
     ['deere_f5_powrquad', deereF5 && equipmentMentioned(configurationText, f5PowrQuad) &&

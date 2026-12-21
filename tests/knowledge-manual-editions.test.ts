@@ -1894,11 +1894,11 @@ test('7R 外侧轮胎问答在新会话和旧话题后均按原表字段核对�
   assert.equal(calls, 0);
 });
 
-test('分轮读码只问缺少的实车条件，改口、猜测和换车立即撤回旧依据', async () => {
+function controllerDialogFactory() {
   const service = createDiagnosticService({
     hasAnyConfigured: () => true, chat: async () => { throw new Error('不得调用外部服务'); },
   }, { config: { logDecisions: false } });
-  const dialog = () => {
+  return () => {
     const messages: { role: string; content: string }[] = [];
     return async (content: string) => {
       messages.push({ role: 'user', content });
@@ -1911,6 +1911,10 @@ test('分轮读码只问缺少的实车条件，改口、猜测和换车立即�
         route: result.coordination?.route, citations: result.knowledgeSources };
     };
   };
+}
+
+test('分轮读码只问缺少的实车条件，改口、猜测和换车立即撤回旧依据', async () => {
+  const dialog = controllerDialogFactory();
   const ask = dialog();
   assert.match((await ask('PTP 000126.16 是什么意思')).ask, /型号/);
   assert.match((await ask('约翰迪尔 9230')).ask, /封面/);
@@ -1955,4 +1959,50 @@ test('分轮读码只问缺少的实车条件，改口、猜测和换车立即�
   assert.match((await second('有')).source, /KB-JD-9360R-L3-P455-001/);
   assert.doesNotMatch((await second('说错了，是 IVT')).source, /KB-JD-9360R-L3/);
   assert.equal((await second('刹不住了')).route, 'safe');
+});
+
+test('履带式报码按实车配置逐问，分册定位随封面更正，出现危险时中止查表', async () => {
+  const dialog = controllerDialogFactory();
+  const front = dialog();
+  assert.match((await front('约翰迪尔 9430T 上面报了个 SCO 001973.13，啥意思')).ask, /封面/);
+  assert.match((await front('OMAR291051 A9')).ask, /整机序列号/);
+  const linkage = await front('000001');
+  assert.match(linkage.ask, /前置三点悬挂/);
+  assert.equal(linkage.citations.length, 0);
+  const module = await front('有的');
+  assert.match(module.ask, /辅助液压控制单元 SCO/);
+  assert.doesNotMatch(module.ask, /悬挂/);
+  assert.equal(module.citations.length, 0);
+  const confirmed = await front('装了');
+  assert.match(confirmed.text, /前悬挂架升降功能未标定/);
+  assert.match(confirmed.source, /KB-JD-9430T-A9-P317-010/);
+  assert.equal((await front('说错了，没装前置三点悬挂')).citations.length, 0);
+
+  const reverse = dialog();
+  await reverse('约翰迪尔 9430T 报 SCO 001973.13');
+  await reverse('OMAR291051 A9');
+  await reverse('910999');
+  assert.match((await reverse('实车配备辅助液压控制单元 SCO')).ask, /前置三点悬挂/);
+  assert.match((await reverse('是的')).source, /KB-JD-9430T-A9-P317-010/);
+
+  const corrected = dialog();
+  await corrected('ECU 001180.00 是什么意思');
+  await corrected('约翰迪尔 9530T');
+  assert.match((await corrected('随车手册 OMAR309197 F9')).ask, /序列号/);
+  const f9 = await corrected('911000');
+  assert.match(f9.text, /排气压力传感器/);
+  assert.match(f9.source, /OMAR309197 F9.*PDF物理第313页.*155-10页/);
+  assert.equal((await corrected('说错了，整机序列号 912000')).citations.length, 0);
+  const c1 = await corrected('我重新看了，手册是 OMRE312223 C1');
+  assert.match(c1.text, /排气温度过高/);
+  assert.match(c1.source, /OMRE312223 C1.*PDF物理第310页.*155-9页/);
+  assert.doesNotMatch(c1.text + c1.source, /排气压力传感器|OMAR309197/);
+  assert.equal((await corrected('现在刹不住了')).route, 'safe');
+
+  const change = dialog();
+  await change('约翰迪尔 9630T 报 SCU 000158.04 啥意思');
+  await change('手册是 OMAR291051 A9');
+  await change('000001');
+  assert.match((await change('有')).text, /豪华液压控制单元/);
+  assert.equal((await change('说错了，装的是辅助液压控制单元 SCO')).citations.length, 0);
 });

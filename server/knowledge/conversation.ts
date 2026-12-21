@@ -132,7 +132,11 @@ export function controllerReport(value: string) {
  * equipment-specific evidence. Reject compound questions or extra numbers. */
 export function isBareControllerQuestion(text: string) {
   const value = text.replace(/[\s，,：:。？?!！]/g, '');
-  return /^(?:另一个问题|再问一个|请问)?(?:我这个|我这|那个|这个|的)?(?:故障码|报码|报警码|仪表(?:盘)?(?:显示|说是|报了|上写的|上是))?[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(value);
+  const reading = value
+    .replace(/^(?:另一个问题|再问一个|请问)?(?:我这个|我这|那个|这个|的)?/, '')
+    .replace(/^(?:仪表(?:盘)?|显示屏|屏幕)?(?:上面|上头|上边|上)?(?:显示|说是|报警码|写着|写的|是|跳出|报出|报)(?:了)?(?:一?个)?/, '')
+    .replace(/^(?:故障码|报码|报警码|码)(?:是|为)?/, '');
+  return /^[a-z]{2,6}\d?\d{6}\.\d{2}(?:这(?:个码|个)?|故障码|码)?(?:表示|是)?(?:什么|啥)?(?:意思|含义|码|故障|问题|怎么回事)?(?:呢|啊|吗|呀)?$/i.test(reading);
 }
 
 // A user can read the cover in several short turns. A standalone "F5"
@@ -234,7 +238,7 @@ export function resolveDiagnosticContext(
   let fieldReport: FieldReport | undefined;
   let completedLookup: string | undefined;
   let unavailableLookupTurns = 0;
-  let details: { base: string; serial?: string; option?: string; full: string } | undefined;
+  let details: { base: string; report?: string; serial?: string; option?: string; attachment?: string; full: string } | undefined;
   for (const [index, message] of history.entries()) {
     if (message.role !== 'user') continue;
     completedLookup = undefined;
@@ -268,12 +272,25 @@ export function resolveDiagnosticContext(
       // Chat option buttons send the same short answer with a UI prefix.
       // Strip it only for the pending code's literal field parsers.
       const detail = text.replace(/^补充[：:]\s*/, '');
+      // Only replace a cover supplied in its own earlier turn. Keep the
+      // operator's original reading and confirmed serial on the same machine.
+      // The replacement must be a publication only, with an explicit correction.
+      const cover = detail.replace(/^(?:我)?(?:重新看了(?:一下)?|重新核对了|看错了|说错了|更正一下|更正)[，,\s：:]*/, '');
+      if (knownModel && details?.report && details.full === reading && cover !== detail && editionAnswer(cover)) {
+        details.base = [details.report, cover].join(' ');
+        delete details.option;
+        delete details.attachment;
+        details.full = [details.base, details.serial].filter(Boolean).join('。');
+        symptoms[0] = completedLookup = details.full;
+        currentDeclaration = '';
+        continue;
+      }
       const followup = knownModel && manualNumbersIn(reading).length === 1
         ? controllerDetailAnswer(detail, code.controller + ' ' + code.number, prompt) : undefined;
       if (followup) {
         if (!details || details.full !== reading) details = { base: reading, full: reading };
         details[followup.field] = followup.value;
-        details.full = [details.base, details.serial, details.option].filter(Boolean).join('。');
+        details.full = [details.base, details.serial, details.option, details.attachment].filter(Boolean).join('。');
         symptoms[0] = completedLookup = details.full;
         currentDeclaration = '';
         if (followup.declined) unavailableLookupTurns = previousUnknown + 1;
@@ -283,8 +300,11 @@ export function resolveDiagnosticContext(
         unavailableLookupTurns = previousUnknown + 1;
         if (details && details.full === reading) {
           if (/序列号/.test(text)) delete details.serial;
-          else delete details.option;
-          details.full = [details.base, details.serial, details.option].filter(Boolean).join('。');
+          else {
+            delete details.option;
+            delete details.attachment;
+          }
+          details.full = [details.base, details.serial, details.option, details.attachment].filter(Boolean).join('。');
           symptoms[0] = details.full;
         }
         completedLookup = symptoms[0];
@@ -293,6 +313,10 @@ export function resolveDiagnosticContext(
       const fragment = knownModel && coverFragment(detail, reading);
       if (fragment) {
         completedLookup = [reading, fragment].join(' ');
+        if (details?.full === reading) {
+          details.base = [details.base, fragment].join(' ');
+          details.full = completedLookup;
+        }
         symptoms[0] = completedLookup;
         currentDeclaration = '';
         continue;
@@ -376,7 +400,15 @@ export function resolveDiagnosticContext(
     if (!changed && !pendingIdentity.size && symptoms.length === 1 && controllerReport(symptoms[0]) &&
         (identity || editionAnswer(text))) {
       completedLookup = [symptoms[0], text].join(' ');
-      if (!identity) { symptoms[0] = completedLookup; currentDeclaration = ''; }
+      // A bare cover like “OMAR291051 A9” is removed by the identity
+      // tokenizer. Keep it for the next turn even without the word 手册.
+      if (editionAnswer(text)) {
+        if (!manualNumbersIn(symptoms[0]).length && isBareControllerQuestion(symptoms[0])) {
+          details = { report: symptoms[0], base: completedLookup, full: completedLookup };
+        }
+        symptoms[0] = completedLookup;
+        currentDeclaration = '';
+      }
       continue;
     }
     if (identity) continue;
