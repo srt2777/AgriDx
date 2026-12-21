@@ -71,10 +71,13 @@ async function assertCatalogBody(response: Response, expected: ExpectedField[], 
 }
 
 /** Read the loopback HTTP entity directly without converting every network
- * buffer into a Fetch stream chunk. Every byte still crosses the socket. */
+ * buffer into a Fetch stream chunk. Every byte still crosses the socket.
+ * Give each GET and HEAD its own connection. Serializing a large selection
+ * can otherwise leave a pooled loopback socket at its idle expiry while
+ * the test and the Express server share the same event loop. */
 async function assertCatalogHttp(url: string, expected: ExpectedField[]) {
   const response = await new Promise<import('node:http').IncomingMessage>((resolve, reject) =>
-    get(url, { highWaterMark: 1024 * 1024 }, resolve).once('error', reject));
+    get(url, { agent: false, highWaterMark: 1024 * 1024 }, resolve).once('error', reject));
   assert.equal(response.statusCode, 200, url);
   assert.match(response.headers['content-type'] ?? '', /^application\/json\b/, url);
   const compare = catalogComparator(expected, url);
@@ -94,7 +97,7 @@ async function assertCatalogHttpRepresentation(url: string, expected: ExpectedFi
   }
   const etag = `"${size.toString(16)}-${hash.digest('base64').slice(0, 27)}"`;
   const response = await new Promise<import('node:http').IncomingMessage>((resolve, reject) =>
-    request(url, { method: 'HEAD' }, resolve).once('error', reject).end());
+    request(url, { agent: false, method: 'HEAD' }, resolve).once('error', reject).end());
   assert.equal(response.statusCode, 200, url);
   assert.match(response.headers['content-type'] ?? '', /^application\/json\b/, url);
   assert.equal(response.headers['content-length'], String(size), url);
