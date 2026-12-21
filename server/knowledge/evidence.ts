@@ -1,3 +1,4 @@
+import { sriSpeedSubjects } from './sri-speed';
 import { rimTreadSubjects } from './rim-tread';
 import { frontTreadSubjects, matchesTreadCell } from './front-tread';
 import { groundSpeedSubjects } from './ground-speed';
@@ -207,6 +208,7 @@ export function pressureChartSubjects(text: string): Set<string> {
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>, pressures?: ReadonlySet<string>,
   tread?: ReadonlySet<string>, speeds?: ReadonlySet<string>): boolean {
+  if (/^表速(?:配置|胎径|挡位)/.test(term)) return (speeds ?? sriSpeedSubjects(query)).has(term.toLowerCase());
   if (/^档速(?:表型|胎组|胎号|挡位)/.test(term)) {
     return (speeds ?? groundSpeedSubjects(query)).has(term.toLowerCase());
   }

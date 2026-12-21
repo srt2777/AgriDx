@@ -90,7 +90,8 @@ function next(s: FieldReport): Question | undefined {
     case 'power':
       if (o.gauge === '有个表针往下走' && !o.speed) return pick(
         ask('needle', '你看到往下走的是发动机转速表的指针，还是别的表？', '转速表', '别的表', '没看清'), when, warning);
-      return pick(o.engineSound && !o.speed ? ask('speed', '当时看过转速表吗？没看也没关系，不用重新开车。', '转速降了', '转速没变', '没看') : speed,
+      return pick(o.engineSound && !o.speed ? ask('speed', '当时看过转速表吗？没看也没关系，不用重新开车。', '转速降了', '转速没变', '没看') : o.motion === '行驶速度下降'
+        ? ask('speed', '车慢下来时，发动机转速跟着往下掉，还是转速稳、车却走不快？没看过也没关系。', '转速也掉', '转速稳，车走不动', '没留意') : speed,
         ...(o.speed === '转速或声音平稳'
           ? [ask('grip', s.askedAboutSlip
             ? '你当时看见驱动轮刨土了吗？没看清也可以直接说。'
@@ -214,15 +215,15 @@ const looseStart = /(?:起动|启动|打火|点火|着车)(?:有点|很|特别)?
 // specific manual or an operation always goes to the regular lookup/router.
 const tyreSizeQuestion = /(?:轮胎|车胎|前胎|后胎|外胎|双胎|轮子|外侧胎)(?:的|是|都|有|用|一般|要|是个|什么){0,4}(?:多大|哪种尺寸|多宽|什么规格|尺寸|规格|胎号)/;
 const tyreMark = /^(?:标的|上面写的|上面是|是|写的是|胎侧|胎壁|标记|规格){0,3}((?:IF|VF)?\d{3}\/\d{2}R\d{2}(?:\.\d)?)(?:的)?$/i;
-const tyrePosition = /^(?:我这|那个|就|是|的|双胎|单胎|轮胎|车胎|前轮|后轮|前胎|后胎|里面|外面|这条|那条|内边|外边|内侧|外侧|前边|后边|啊|呀|[0-9]{3}){1,10}$/;
+const tyrePosition = /^(?:我这|那个|就|是|的|双胎|单胎|轮胎|车胎|前轮|后轮|前胎|后胎|里面|外面|这条|那条|内边|外边|内侧|外侧|前边|后边|前面|后面|前头|后头|那一对|那俩|那两个|这两个|那两个轮子|啊|呀|[0-9]{3}){1,10}$/;
 const missingCode = /^(?:我这个|我这|我那个|这个|那个|这台|我的|车上|仪表盘?|显示屏|屏幕|拖拉机|车|上面|报了个?|有个|显示|方向盘|转向|的){0,10}(?:故障码|报警码|报码|故障代码)(?:是|叫|表示|代表|到底是)?(?:什么|啥|怎么个)(?:意思|含义|情况)(?:啊|呀|呢)?$/;
-const shifting = /换[挡档]|换向|挂[挡档]|前进[挡档]?和?倒[挡档]?|倒[挡档]/;
+const shifting = /换[挡档]|换向|挂(?:上|了|上了)?[挡档]|前进[挡档]?和?倒[挡档]?|倒[挡档]/;
 const notSteering = /不是(?:转向|方向盘|打方向)|方向盘没(?:有)?问题/;
 const sideways = /(?:往|向)(?:左|右|一)(?:边|侧)?(?:跑|偏|拐|去|歪)|跑偏|走偏|往[左右]带/;
 const implementPull = /(?:犁|农具|机具|挂的东西)(?:自己|一直|也|有点|在|总是|老是|老|往|向|一|左|右|边|侧|偏着){0,6}(?:走偏|跑偏|偏|歪|跑)/;
 const steeringWords = /(?:转向|方向盘|方向)(?:就是|有点|那个|咋|突然|很|太|好像|不怎么|老是|不太|不是很|挺|变得){0,4}(?:不对劲|不对|对劲都没有|一边重一边轻|一边轻一边重|很沉|沉|太重|不跟手|打不动|不正常)|方向(?:盘)?(?:就是|感觉)?(?:不怎么|不太|不是很)(?:对劲|对)/;
 const steeringContext = /(?:拖拉机|车|开着|行驶|开起来|走起来|方向盘|方向|直线|直行|刹车|制动)/;
-const brakeFailure = /制动.{0,4}(?:失灵|失效)|刹不住|刹(?:车)?不灵|没(?:有)?刹车(?!灯|片|油|声|踏板)|刹车(?!片|灯|油|异响|声).{0,6}(?:不灵|刹不住|不管用|没用|失灵|失效|踩到底|踩不动)|刹车(?:也|突然|一下子|完全|彻底|就|现在){0,3}没(?:有)?了|停不住车/;
+const brakeFailure = /(?:刹车)?踩不住刹车|制动.{0,4}(?:失灵|失效)|刹不住|刹(?:车)?不灵|没(?:有)?刹车(?!灯|片|油|声|踏板)|刹车(?!片|灯|油|异响|声).{0,6}(?:不灵|刹不住|不管用|没用|失灵|失效|踩到底|踩不动)|刹车(?:也|突然|一下子|完全|彻底|就|现在){0,3}没(?:有)?了|停不住车/;
 const driftExcluded = /转向灯|方向灯|方向指示|安装方向|导航|行驶方向|旋转方向|换方向|不跑偏|没(?:有)?跑偏|跑偏已解决|没有(?:往|向)[左右]|不(?:是)?(?:往|向)[左右]|轮距|方向盘没(?:有)?问题/;
 const isDrift = (t: string) => sideways.test(t) && !driftExcluded.test(t) &&
   (steeringContext.test(t) || /^(?:有点|怎么|一直|就是|它|老是?|总是?|自己|慢慢|有点儿){0,4}(?:跑偏|走偏|(?:往|向)(?:左|右|一)(?:边|侧)?(?:跑|偏|拐|去|歪))(?:了|啊|呀|咋回事|怎么办)?$/.test(t));
@@ -252,6 +253,8 @@ const redSignal = /(?:表上|表盘|仪表|屏幕).{0,12}(?:红灯|红色|红的
 const noRedSignal = /(?:没有|没|不是|并非).{0,4}红(?:色|灯|的)|红.{0,5}(?:没(?:有)?|不)(?:亮|闪)/;
 const squirting = /(?:油管|油管子|油路|管子?|接头|软管).{0,6}(?:呲|滋|飙|喷)(?:着|出|出来|了)?油|油.{0,3}往外(?:呲|滋|飙)/;
 const noSquirt = /(?:没(?:有)?|并非|不(?:是)?).{0,4}(?:呲|滋|飙|喷)/;
+const lostRoadSpeed = (t: string) => !explicitLookup.test(t) && !/农具|升降|提升器|方向盘|刹车|制动|转向|启动|起动|马达/.test(t) &&
+      /(?:车速|这车|车子|拖拉机|开起来|走起来|跑起来|走得|跑得).{0,9}(?:越来越慢|越跑越慢|越走越慢|比以前慢|比之前慢|突然慢了|提不起来|快不起来)|(?:车速|速度).{0,3}(?:上不去|提不上去)|油门.{0,7}(?:还|也|就是)(?:走不快|跑不快)/.test(t);
 function recognize(t: string): Family | undefined {
   if ((!explicitLookup.test(t) || /现在|正在|刚才|怎么办|起火了|冒烟了/.test(t)) && possibleFire(t)) return 'fireRisk';
   if (brakeFailure.test(t)) return 'brakes';
@@ -314,6 +317,9 @@ function recognize(t: string): Family | undefined {
       !/转速|车速|油门|速度|压力|水温|精神|力气|发动机|马达/.test(t)) return 'lift';
   if (/液压.{0,6}(?:有(?:点|些)?问题|不正常|有毛病|不对劲)/.test(t)) return 'hydraulics';
   if (/打不着|打不起火|打不燃|打不响|打不起来火|打不着火|点不着火|拧钥匙.{0,6}(?:不响|没反应)|马达.{0,5}(?:不转|转得慢|没反应)/.test(t)) return 'start';
+  // A change in road speed is an observation, even if a range was
+  // mentioned. Ask about engine speed before suggesting a subsystem.
+  if (lostRoadSpeed(t)) return 'power';
   if (/(?:踩|加).{0,6}油门.{0,6}(?:没反应|不管用|没什么反应|没反映)/.test(t)) return 'power';
   if (/没(?:有)?(?:劲儿?|力气|力了)|不得劲|憋得慌|干不动|拉不动|走不动|跑不动|使不上(?:劲|力)|带不动|没啥力|没啥劲|没什么(?:力气|劲)|力气小了|不怎么(?:有|得)劲|(?:车|拖拉机|机器).{0,8}(?:不走了|发软)|不怎么往前走|(?:车|发动机|拖拉机|柴油机).{0,4}(?:不出力|使不出劲|提不起速|跑不起来)|(?:转速|转数).{0,3}(?:掉下去|往下掉|降了|提不上去|上不去|升不起来|起不来)|干活.{0,6}(?:发闷|有点闷|掉转速|憋车)|^(?:我|我的|我这|它|车|这台|那个|现在){0,3}不走了$/.test(t)) return 'power';
   if (/(?:排气(?:管)?|尾气|发动机).{0,6}冒烟|老冒烟/.test(t) && !/(?:没有|没|不)冒烟/.test(t)) return 'smoke';
@@ -348,8 +354,9 @@ function ordinal(text: string, q?: Question) {
 
 function capture(s: FieldReport, t: string) {
   const o = s.observed;
+  if (s.family === 'power' && lostRoadSpeed(t)) o.motion = '行驶速度下降';
   if (s.family === 'tyreSize') {
-    const front = /前[胎轮边]/.test(t), back = /后[胎轮边]/.test(t);
+    const front = /前[胎轮边面头]/.test(t), back = /后[胎轮边面头]/.test(t);
     const inner = /内侧|内边|里面/.test(t), outer = /外侧|外边|外面/.test(t);
     if (front !== back) o.wheel = front ? '前轮' : '后轮';
     if (/双胎/.test(t) && !/单胎/.test(t)) {
@@ -391,6 +398,7 @@ function capture(s: FieldReport, t: string) {
   if (s.family === 'shift') {
     if (/挂不进|挂不上|进不了挡/.test(t)) o.motion = '挂不进挡';
     else if (/等一会|过一会|半天才动|半天才走|延迟|慢半拍/.test(t)) o.motion = '切换后延迟起步';
+    else if (/挂(?:上|上了|了)[挡档].{0,8}(?:不走|没走|不动|没动)/.test(t) && !/不是|并非|没有不走/.test(t)) o.motion = '挂上挡后车辆不走';
     else if (/一冲|一窜|冲一下|顿挫/.test(t) && !/没有|没什么|不会|不是/.test(t)) o.motion = '切换时有冲击';
   }
   if (s.family === 'rotation') {
@@ -499,7 +507,7 @@ function capture(s: FieldReport, t: string) {
       o.when = /下地|干活|带(?:上)?负荷|带(?:上)?农具|带(?:上)?犁|一使劲|拉犁|作业/.test(t)
         ? '空车正常，作业时没劲' : '空车时正常';
     } else if (/空(?:车|载).{0,5}(?:也|就|都|没劲|拉不动)/.test(t)) o.when = '空车也没劲';
-    else if (/带(?:上|着|个|着个|了个)?(?:农具|犁|负荷|负载)|(?:挂|拉|装)(?:上|着|了)?(?:农具|犁|旋耕机)|耕地|犁地|旋耕/.test(t)) o.when = '带负荷时没劲';
+    else if (/带(?:上|着|个|着个|了个)?(?:农具|犁|负荷|负载)|(?:挂|拉|装)(?:上|着|了)?(?:农具|犁|旋耕机)|拉(?:着)?(?:东西|重物|重车|货)|耕地|犁地|旋耕/.test(t)) o.when = '带负荷时没劲';
     else if (/干活|一(?:下地|使劲)|作业时/.test(t)) o.when = '作业时没劲';
     else if (delayed.test(t)) o.when = '使用一段时间后出现';
     const deniedSmoke = /(?:没(?:有)?|不(?:是)?|并未)(?:冒|看到)?([黑白蓝]烟)/;
@@ -626,6 +634,8 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   const reported = evidenceWords(statement, t.replace(/不(?:知道|晓得)(?:怎么回事|怎么形容|咋说)/g, ''));
   const possible = recognize(t);
   let family = possible && urgent.has(possible) ? possible : recognize(reported);
+  if (!family && last && /^(?:还|刚才|刚刚|有个|现在|那个|一盏|又|同时|后来)*(?:红灯|红色的?灯)(?:也|还|又|在)?(?:亮了|亮着|闪了|闪着)$/.test(t) &&
+      !/交通|路口|信号灯/.test(t)) family = 'redWarning';
   if (!family && !prior && !explicitLookup.test(t) &&
       /(?:车|机器|机子|拖拉机|我这|感觉|觉得).{0,32}(?:哪(?:一?个地方|儿|里|一块儿?).{0,8}(?:不太对|有点不对|出.{0,3}(?:毛病|问题)|有毛病|有点问题)|是不是.{0,6}出.{0,3}(?:问题|毛病))/.test(t) &&
       !/没(?:有)?(?:什么|啥)?(?:问题|毛病)|没出问题|不是车/.test(t)) family = 'unclear';
@@ -640,7 +650,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
     if (last === 'steering' && /往[左右]打|向[左右]打|费劲|吃力/.test(reported)) family = 'steering';
     if (last === 'surge' && /顿挫|一冲|冲一下|挂上|走起来|往前走|反复顿|换挡|挂挡|停稳|停车|没看到|报警|刚保养|没印象/.test(t)) family = last;
     if (last === 'heat' && /已(?:经)?躲开|人都远离|离远了/.test(t)) family = last;
-    if (last === 'power' && /(?:掉|没看)转速|黑烟|白烟|蓝烟|声音.{0,4}小了|换.{0,4}犁/.test(reported)) family = last;
+    if (last === 'power' && /拉(?:着)?(?:东西|重物|重车|货)|(?:掉|没看)转速|黑烟|白烟|蓝烟|声音.{0,4}小了|换.{0,4}犁/.test(reported)) family = last;
   }
   if (!prior && !family && !explicitLookup.test(t) &&
       /(?:车底|底下|车下|机子下面).{0,18}(?:看到|看着|发现|地上|下面).{0,5}湿了?一(?:大)?片/.test(t) &&

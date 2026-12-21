@@ -11,6 +11,8 @@ import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../kn
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
 import { rimInquiry } from './rim-inquiry';
+import { sriInquiry } from './sri-inquiry';
+import { sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
 import { fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
@@ -233,14 +235,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const canIntake = !prior && !tyreField && !scope.engineModel &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
-    // The wheel chart uses only confirmed user fields. Keep a new danger,
+    // A chart question uses only confirmed user fields. Keep a new danger,
     // a changed machine and any explicit request for AI on the ordinary path.
-    const rim = canIntake && !report && !context.completedLookup ? rimInquiry(history, scope) : undefined;
+    const canReadChart = canIntake && !report && !context.completedLookup;
+    const sri = canReadChart ? sriInquiry(history, scope) : undefined;
+    const chart = sri ?? (canReadChart ? rimInquiry(history, scope) : undefined);
     // A tyre marking next to the repeated model can look like a second
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
-    const query = rim?.reply ? '轮距查表' : rim?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
-    const lookupQuestion = rim?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
+    const query = chart?.reply ? (sri ? '挡位车速查表' : '轮距查表') : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
+    const lookupQuestion = chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
     const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
@@ -254,14 +258,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // symptom. Ask about observations first, including in a saved machine.
     // Keep codes, explicit manual lookups and requests for AI on their routes.
     const locationOnly = canIntake && !controller && !context.completedLookup &&
-      (report?.family === 'unclear' || report?.family === 'wheelIssue') &&
+      (report?.family === 'unclear' || report?.family === 'wheelIssue' ||
+        report?.family === 'power' && report.observed.motion === '行驶速度下降' && report.turns <= 5) &&
       !/查阅|对比|手册|资料|说明书|参数|原理|步骤|排查|维修|代码|故障码|报码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery));
     // An answer like “没看见有报码” is an observation, not a fault
     // code lookup. Keep the raw turn for safety, actual IDs and new topics.
     const noCodeSeen = unidentified && !!report && report.turns > 1 && report.observed.warning === '没看到报警' &&
       /^(?:我|刚才|也|当时|还|仪表盘?|上面|都){0,5}没(?:有)?(?:看到|看见|见到|听到)?(?:什么|有)?(?:报警|报码|故障码|亮灯)(?:啊|呀|的)?[。！!]*$/
         .test(currentQuery.replace(/^补充[：:]/, '').replace(/\s/g, ''));
-    const askFirst = !!rim?.reply || askModel || (locationOnly || missingReading || noCodeSeen || unidentified && !!report &&
+    const askFirst = !!chart?.reply || askModel || (locationOnly || missingReading || noCodeSeen || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
       !requestedFaultCodes(currentQuery, []).length;
     // A bare size question contains no tyre, manual or axle selector. Ask
@@ -297,7 +302,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const askReading = askFirst && missingReading && coordination.reason === 'identity_required';
     const intake = report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !scope.faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
       (fieldDanger(report) || askReading || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && !coordination.directEligibleIds?.length) ? report : undefined;
-    const planner = memory?.plannerSessionSeed && !rim && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
+    const planner = memory?.plannerSessionSeed && !chart && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
       revision: memory.session.revision, topicRoot: context.topicRoot, currentQuery, scope: plannerScope,
       checkpoint: memory.plannerCheckpoint, engineSpecified: engineModel !== undefined, faultCodesSpecified: faultCodes !== undefined, routing: coordination,
       context: { routerInput: { ...routerInput, scope: plannerScope }, routerConfig: coordinationConfig() } }) : undefined;
@@ -324,9 +329,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery) ||
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
-    const rimMiss = !!rim?.question && !retrieved.some(row => row.applicability === 'matched' &&
-      row.entryId?.includes('-RIM-') && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
-    if (canClarify && (rimMiss || rim?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
+      row.entryId?.includes(sri ? '-SRI-' : '-RIM-') && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+    if (canClarify && (chartMiss || chart?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const decisionMs = now() - decisionStart;
@@ -394,7 +399,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       // the original source boundary in the evidence panel and in history.
       if (displayed.length === 1 && payload.provider === 'knowledge-base' && payload.knowledgeSources.length === 1) {
         const row = displayed[0];
-        const reference = rimTreadReference(row, scope.model);
+        const reference = rimTreadReference(row, scope.model) ?? sriSpeedReference(row, scope.model);
         if (reference && row.applicability === 'matched' && row.entryId && usedIds.has(row.entryId) &&
             payload.diagnosticReply?.sourceNote === reference.citation) {
           payload.knowledgeSources[0].answerScope = reference.conditions;
@@ -471,9 +476,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return payload;
     };
     const replyPlan = (route = coordination) => {
-      if (rim?.reply && route.route === 'local') return rim.reply;
-      if (rimMiss && route.route === 'local') return {
-        topic: '轮距查表', understanding: '没有找到与这组轮胎、轮辋和手册版次同时吻合的轮距。请核对胎侧有没有 VF、IF 或其他后缀，以及图上的位置号。',
+      if (chart?.reply && route.route === 'local') return chart.reply;
+      if (chartMiss && route.route === 'local') return {
+        topic: sri ? '挡位车速查表' : '轮距查表',
+        understanding: sri ? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :
+          '没有找到与这组轮胎、轮辋和手册版次同时吻合的轮距。请核对胎侧有没有 VF、IF 或其他后缀，以及图上的位置号。',
         questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
       };
       if (guided && (askFirst || fieldDanger(intake))) return guided;
@@ -483,6 +490,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
         priorReports: memory?.priorReports,
       });
+      if (sri?.question && reply.supportLevel === 'reference_only' && displayed[0]?.entryId?.includes('-SRI-')) {
+        reply.topic = scope.model + ' 挡位车速';
+      }
       if (controller && missingCodeScope &&
           (route.route === 'local' || route.route === 'clarify' && route.reason === 'identity_required') &&
           !reply.causes.length && reply.questions.length && !reply.suggestions.some(item => item.kind === 'professional')) {
@@ -552,7 +562,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         displayed = admissible.filter(chunk => chunk.entryId && directIds.has(chunk.entryId));
       }
       const diagnosticReply = replyPlan(route);
-      if (diagnosticReply === guided || rimMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (diagnosticReply === guided || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'

@@ -1,0 +1,65 @@
+import type { KnowledgeChunk } from './types';
+
+// A speed class, a printed SRI column and one direction-specific row.
+const transmissions = {
+  powrquad: 'pw', powrquadplus: 'pq', autoquadplus: 'aq', autoquadplusecoshift: 'ae',
+  commandquadplus: 'cq', commandquadplusecoshift: 'ce', directdrive: 'dd',
+} as const;
+export const sriTransmissionPattern = /\b(?:(?:powrquad(?:\s*(?:plus|\+))?|(?:autoquad|commandquad)\s*(?:plus|\+))(?:\s*eco\s*shift)?|direct\s*drive)(?![a-z0-9+])/gi;
+export function sriTransmission(name: string): string | undefined {
+  const key = name.toLowerCase().replace(/\s/g, '').replace('+', 'plus');
+  return Object.hasOwn(transmissions, key) ? transmissions[key as keyof typeof transmissions] : undefined;
+}
+
+export function sriSpeedSubjects(text: string): ReadonlySet<string> {
+  const empty = new Set<string>();
+  if (!/\bSRI\s*[:：=]?\s*\d/i.test(text) || !/车速|地面速度|行驶速度|挡速|表速|跑多快|时速/.test(text)) return empty;
+  let q = text.normalize('NFKC').toLowerCase()
+    .replace(/\bomal\s*\d{6}(?:\s*(?:(?:issue|版次|版本)\s*)?[a-z]\d{1,2})?\b/g, ' ');
+  const read = (re: RegExp, value: (m: RegExpExecArray) => string | undefined, absent?: string) => {
+    const all = new Set([...q.matchAll(re)].map(value));
+    q = q.replace(re, ' ');
+    return all.size === 1 ? [...all][0] : all.size ? undefined : absent;
+  };
+  const kind = read(sriTransmissionPattern, m => sriTransmission(m[0]));
+  const rate = read(/(?<![\d.])(30|40|50)\s*(?:km\s*\/\s*h\b|公里(?:每|\/)小时|千米(?:每|\/)小时)/g, m => m[1]);
+  const count = read(/(?<![\d./])(16|20|24)\s*\/\s*\1(?![\d./])/g, m => m[1]);
+  const factory = read(/出厂(?:时)?(未配|不带|带|配有|配)爬行(?:挡|档|变速箱|传动)?/g, m => /未配|不带/.test(m[1]) ? 'n' : 'w', 'x');
+  const mode = read(/(?:常规|普通|标准|爬行)[挡档]/g, m => m[0].startsWith('爬行') ? 'c' : 's');
+  const sri = read(/\bsri\s*[:=]?\s*(\d{3,4})(?![\d.])\s*(?:mm\b|毫米)?/g, m => m[1]);
+  const gear = read(/(?<![a-z0-9.-])([a-f])\s*(?:范围|区段|段|区|组)?\s*(r?[1-8])\s*[档挡]/g, m => m[1] + m[2]);
+  const direction = read(/前进|倒车|倒退|后退/g, m => m[0] === '前进' ? 'f' : 'r', 'x');
+  if (!kind || !rate || !count || !factory || !mode || !sri || !gear || !direction ||
+      direction !== 'x' && (direction === 'r') !== gear.includes('r') ||
+      factory === 'n' && mode === 'c') return empty;
+  // Reject extra values, uncertainty, actual observations, repair requests
+  // and instructions. Do not turn an underspecified question into a reading.
+  const rest = q.replace(/\b(?:john\s*deere|jd|6\d{3}[mr]h?)\b/g, ' ')
+    .replace(/约翰迪尔|迪尔|拖拉机|欧洲(?:\/出口)?版|欧版|北美版|英文版|英语|英文|随车|操作|使用|说明书|手册|原表|查表|查一下|请查|请问|表列|表内|理论|地面速度|行驶速度|时速|车速|表速|挡速|跑多快|变速箱|传动|轮胎|读数|数值|对应|多少|什么|是多少|版本|版|为|是|的|在|时|[\s,，。?、:()]/g, '');
+  if (rest) return empty;
+  return new Set(['表速配置' + kind + rate + count + factory + mode, '表速胎径' + sri, '表速挡位' + gear]);
+}
+
+// One stored cell can be explicitly shared by two transmission variants.
+export function sriSpeedIndexKeys(groups?: readonly (readonly string[])[]) {
+  if (groups?.length !== 3 || !groups[0]?.length || !groups[0].every(term => term.startsWith('表速配置')) ||
+      groups[1]?.length !== 1 || !groups[1][0].startsWith('表速胎径') ||
+      groups[2]?.length !== 1 || !groups[2][0].startsWith('表速挡位')) return;
+  return groups[0].map(spec => [spec, groups[1][0], groups[2][0]].join('＋'));
+}
+
+export function sriSpeedReference(row: KnowledgeChunk, model?: string) {
+  const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, engineModel, scopeBoundary } = row;
+  if (!model || !entryId || !/^KB-JD-6[MR]-OMAL\d{6}-[A-Z]\d+-SRI-P\d+-\d+$/.test(entryId) ||
+      !manual || !issue || !engineModel || !locator || !row.models?.includes(model.toUpperCase())) return;
+  const scope = scopeBoundary?.split('\n').find(line => line.startsWith('仅限约翰迪尔 '));
+  const region = row.requiredMarket === 'EU' ? (scope?.includes('英文欧洲／出口版') ? '欧洲／出口版' : '欧洲版')
+    : row.requiredMarket === 'NA' ? '北美版' : undefined;
+  const engine = scope?.match(/英文(?:欧洲(?:／出口)?|北美)版随车手册，(\d+ 缸 [A-Z0-9]+)，/)?.[1];
+  const years = scope?.match(/适用年款及范围为 ([^。]+)。/)?.[1];
+  if (!scope || !region || !engine?.endsWith(' ' + engineModel) || !scope.includes(manual + ' ' + issue + ' 英文' + region + '随车手册') ||
+      !years && !scope.includes('适用范围依随车印次核对。')) return;
+  const conditions = '仅限约翰迪尔 ' + model.toUpperCase() + ' ' + region + '（' + engine +
+    (years ? '，' + years : '') + '）。仅供查表，不作选挡或安全车速建议。';
+  return { conditions, citation: conditions + '英文手册 ' + manual + ' ' + issue + '，' + locator + ' ' + entryId };
+}

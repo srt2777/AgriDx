@@ -97,6 +97,13 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // a different tractor, such as K5. Keep both in the publication parser.
   clean = clean.replace(/\bOM[A-Z]+(?:[ \t]+(?=\d{5,7}[A-Z]?\b))?\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
     reference => ' '.repeat(reference.length));
+  // SRI tables also use A–F for ranges and R for reverse. Only the
+  // token explicitly followed by 挡 is a gear, leaving other models intact.
+  if (/\bSRI\s*[:：=]?\s*\d/i.test(text) && /PowrQuad|AutoQuad|CommandQuad|Direct\s*Drive/i.test(text) &&
+      /车速|地面速度|行驶速度|挡速|表速|跑多快|时速/.test(text)) {
+    clean = clean.replace(/(?<![a-z0-9.-])[A-F]\s*(?:范围|区段|区|段|组)?\s*R?[1-8](?=\s*[挡档])/gi,
+      gear => ' '.repeat(gear.length));
+  }
   // In a transmission speed question B1–B4 identify gears, even when a
   // short tractor model has the same name. Keep unrelated model tokens.
   if (/车速|地面速度|行驶速度/.test(text) && /PowrQuad|AutoQuad/i.test(text)) {
