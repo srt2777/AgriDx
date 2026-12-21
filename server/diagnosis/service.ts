@@ -231,13 +231,19 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // With no machine, code or lookup target there is no admissible model
     // evidence yet. A bounded observation question needs neither the global
     // text shards nor an external generation. The safety router still runs.
-    const unidentified = !prior && !tyreField && !scope.brand && !scope.model && !scope.engineModel &&
+    const canIntake = !prior && !tyreField && !scope.engineModel &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
+    const unidentified = canIntake && !scope.brand && !scope.model;
     const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
       (isBareControllerQuestion(currentQuery) || !!context.unavailableLookupTurns);
-    const askFirst = askModel || unidentified && !!report &&
-      !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query) &&
+    // A bare question about an unread display or an unquoted word has no
+    // lookup key yet. Ask for one usable observation before searching.
+    const tyreDescription = canIntake && report?.family === 'tyreSize' && (unidentified || report.turns > 1);
+    const missingReading = !controller && !context.completedLookup && (tyreDescription || unidentified &&
+      (report?.family === 'unreadCode' || report?.family === 'steeringCode' || report?.family === 'smokeTerm'));
+    const askFirst = askModel || (missingReading || unidentified && !!report &&
+      !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
       !requestedFaultCodes(currentQuery, []).length;
     const skipRetrieval = clarificationNeeded || askFirst || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
@@ -257,8 +263,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const plannerScope = { ...scope, conditions: context.conditions };
     // A new informal intake has not issued a formal checklist step. Preserve
     // existing checkpoints and all stop, safety and clarification decisions.
-    const intake = report && !tyreField && !faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
-      (fieldDanger(report) || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && !coordination.directEligibleIds?.length) ? report : undefined;
+    const askReading = askFirst && missingReading && coordination.reason === 'identity_required';
+    const intake = report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
+      (fieldDanger(report) || askReading || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && !coordination.directEligibleIds?.length) ? report : undefined;
     const planner = memory?.plannerSessionSeed && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
       revision: memory.session.revision, topicRoot: context.topicRoot, currentQuery, scope: plannerScope,
       checkpoint: memory.plannerCheckpoint, engineSpecified: engineModel !== undefined, faultCodesSpecified: faultCodes !== undefined, routing: coordination,
@@ -276,7 +283,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // retain priority so that safety guidance is not hidden.
     if (stopReason && coordination.route !== 'safe') coordination = { ...coordination, route: 'local', reason: stopReason, aiRequired: false };
     const guided = intake && (fieldDanger(intake) || !stopReason && !planner?.questions?.length &&
-      (coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
+      (askReading || coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
     if (askFirst) delete coordination.retrievalOutcome;
     const needsCodeDetail = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
       !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow);
@@ -466,6 +473,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
                 : '能看到随车手册封面上的编号、语言或印次吗？只说已有信息就行。' }],
           sourceNote: '报码来自你的描述，尚未匹配到适用于这台车的已核验代码行。',
         };
+      }
+      // Mixed reports can include a safety keyword even when the operator
+      // denies that symptom. Keep every restriction and the safe route.
+      // Narrow the follow-up, never the safety decision or the evidence.
+      if (askFirst && report && !fieldDanger(report) && route.route === 'safe' &&
+          !stopReason && !planner?.questions?.length && !tyreFailure(currentQuery) &&
+          !reply.causes.length && reply.supportLevel === 'none' && reply.questions.length > 1) {
+        const observation = fieldReply(report);
+        return { ...reply, questions: observation.questions,
+          understanding: [reply.understanding, observation.understanding].join('\n') };
       }
       if (!guided) return reply;
       // Keep a supported answer and any mandatory prohibitions. Avoid attaching

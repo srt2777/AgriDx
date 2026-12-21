@@ -39,23 +39,30 @@ function instrumentedProvider(fail = false) {
   return { provider, generations: () => generations, sent: () => sent };
 }
 
-test('all three modes use one retrieval and at most one successful generation, including safety and clarification', async () => {
-  const cases: [DiagnosticRequest, string, number][] = [
+test('all three modes search once for a lookup target, skip unread codes and generate at most once', async () => {
+  const cases: [DiagnosticRequest, string, number, number?][] = [
     [request(), 'local', 0],
     [request('knowledge_only'), 'local', 0],
     [request('ai_assisted'), 'ai', 1],
     [request('auto', '制动失灵怎么办'), 'safe', 0],
     [request('ai_assisted', '制动失灵怎么办'), 'safe', 0],
-    [{ ...request('auto', '故障码是什么意思'), brand: undefined, model: undefined }, 'clarify', 0],
+    [{ ...request('auto', '故障码 A12 是什么意思'), brand: undefined, model: undefined }, 'clarify', 0],
+    [{ ...request('auto', '故障码是什么意思'), brand: undefined, model: undefined }, 'clarify', 0, 0],
   ];
-  for (const [input, expectedRoute, expectedGenerations] of cases) {
+  for (const [input, expectedRoute, expectedGenerations, expectedLookups = 1] of cases) {
     const mock = instrumentedProvider();
     let retrievals = 0;
     const diagnose = createDiagnosticService(mock.provider, {
       retrieve: () => { retrievals++; return [fixture]; }, config: { logDecisions: false },
     });
     const response = await diagnose(input);
-    assert.equal(retrievals, 1, `${expectedRoute}: actual retrieval calls`);
+    assert.equal(retrievals, expectedLookups, input.history[0].content);
+    if (!expectedLookups) {
+      assert.deepEqual(response.knowledgeSources, []);
+      assert.deepEqual(response.diagnosisTrace?.sentKnowledgeIds, []);
+      assert.equal(response.diagnosticReply?.questions.length, 1);
+      assert.match(response.diagnosticReply!.questions[0].text, /屏幕.*字母.*数字/);
+    }
     assert.equal(response.coordination?.route, expectedRoute);
     assert.ok(response.diagnosticReply?.understanding);
     assert.ok(response.diagnosticReply &&

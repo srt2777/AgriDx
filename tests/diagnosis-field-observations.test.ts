@@ -527,3 +527,228 @@ test('带犁没劲和抬犁没劲先分清，负荷与烟色一起说时无需�
   assert.equal(observeTurn(undefined, '挂上犁后抬起来没劲')?.family, 'lift');
   assert.equal(observeTurn(undefined, '这个犁在半空放不下，一挂犁也没劲')?.family, 'suspended');
 });
+
+test('从车后或液压说到提升，保留已问的共同线索，能用口语补充或改口', async () => {
+  const { send } = dialog();
+  const messages = ['液压好像有点问题', '具体就是后面啊', '那个农具提都提不起来', '动是动，慢得很',
+    '没留意', '没看到报警', '我也没印象'];
+  const queries = [];
+  for (const message of messages) queries.push(await send(message));
+  const prompts = queries.map(turn => turn.ask).filter(Boolean);
+  assert.equal(new Set(prompts).size, prompts.length);
+  assert.match(queries[1].ask, /报警/);
+  assert.match(queries[2].ask, /完全不动/);
+  assert.match(queries[3].ask, /冷车/);
+  assert.match(queries[4].ask, /保养/);
+  assert.match(queries[5].r.understanding, /提升缓慢.*没看到报警/);
+  assert.doesNotMatch(queries[5].r.understanding, /冷车|热车|未保养/);
+
+  const next = dialog();
+  await next.send('我这个车后面，那个东西不好使了');
+  await next.send('提都提不起来');
+  assert.match((await next.send('其实能抬，就是自己往下掉')).r.understanding, /自行下沉/);
+  assert.match((await next.send('凉着还行，热了才这样')).r.understanding, /热车/);
+  assert.match((await next.send('空着也不行')).r.understanding, /空载/);
+  assert.match((await next.send('挂的是旋耕机')).r.understanding, /农具是旋耕机/);
+});
+
+test('车后带转的东西先防卷入，停稳后按实际表现缩小范围，不猜哪根轴', async () => {
+  for (const [part, report, result] of [
+    ['带转的那个', '不转了', /转动部位未转/],
+    ['那个带起来转的东西', '慢得很', /转动缓慢/],
+    ['不是抬的问题，是那个旋转的东西', '它还在转，声音不对', /转动部位有异响/],
+  ] as const) {
+    const { send } = dialog();
+    assert.match((await send('我也不太懂啊，反正车后头那块儿有点不对劲')).ask, /后面/);
+    const risk = await send(part);
+    assert.equal(risk.result.coordination?.route, 'safe');
+    assert.match(risk.r.understanding, /不要靠近.*不要重新接合/);
+    assert.match(risk.ask, /停稳/);
+    const updated = await send(report);
+    assert.match(updated.r.understanding, result);
+    assert.doesNotMatch(updated.r.topic, /传动轴|动力输出轴|刀轴/);
+    assert.equal(updated.ask, '');
+    assert.match((await send('人和车都停稳了')).ask, /报警/);
+  }
+  assert.notEqual(observeTurn(undefined, '起动机带着转，车还是打不着')?.family, 'rotation');
+});
+
+test('冒烟、焦味和火苗优先撤离，未知来源不当成普通排烟，已撤离不要求回去观察', async () => {
+  for (const problem of ['车头有点冒烟了', '有点冒烟了', '电瓶冒黑烟，不是排气管', '闻到一股焦糊味儿', '轮胎冒烟怎么办', '有火苗了']) {
+    const { send } = dialog();
+    await send('我那个车，怎么说呢，不太好用');
+    const risk = await send(problem);
+    assert.equal(risk.result.coordination?.route, 'safe');
+    assert.match(risk.r.understanding, /远离机器.*不要靠近.*消防/);
+    assert.match(risk.ask, /安全位置/);
+    assert.doesNotMatch(risk.ask, /什么颜色|机型|转速/);
+    for (const reply of ['我能去看看吗', '要不要开盖看看', '还能不能干一会']) {
+      const still = await send(reply);
+      assert.match(still.r.understanding, /不要继续作业/);
+      assert.equal(still.ask, '');
+    }
+    assert.match((await send('人已经离开了')).r.understanding, /不要返车/);
+  }
+  const { send } = dialog();
+  await send('车后头有点问题');
+  await send('带转的那个');
+  const escalated = await send('有点冒烟了');
+  assert.match(escalated.ask, /远离|离开/);
+  assert.match(escalated.r.understanding, /消防/);
+  assert.match((await send('不是排气管，是电瓶那边在冒')).r.understanding, /消防/);
+});
+
+test('排气、起动和未发生的现象不误作火情，分清声音和实际转动', async () => {
+  const { send } = dialog();
+  assert.match((await send('排气管有点冒黑烟')).ask, /起动/);
+  assert.match((await send('在地里干活时候')).ask, /转速/);
+  assert.match((await send('转速降了')).r.understanding, /作业时冒烟.*转速下降/);
+  const start = dialog();
+  assert.match((await start.send('车就那个启动不起来')).ask, /马达/);
+  const sound = await start.send('启动机声音正常');
+  assert.match(sound.ask, /带着发动机转/);
+  assert.doesNotMatch(sound.r.understanding, /起动机能转/);
+  assert.match((await start.send('能转，就是打不着')).r.understanding, /起动机能转/);
+  for (const phrase of ['打不起火', '没冒烟，就是排气管有点黑', '机油压力灯没亮，也没冒烟', '手册里说的冒烟是什么意思']) {
+    const turn = await dialog().send(phrase);
+    assert.doesNotMatch(turn.r.understanding, /消防|起火风险|机油压力报警/);
+    assert.notEqual(turn.result.coordination?.route, 'safe');
+  }
+});
+
+test('换方向先区分转弯与前后挡，转向异常持续防险，指示灯和查码不同', async () => {
+  for (const answer of ['我是说换挡的时候', '后者', '补充：前进挡和倒挡切换']) {
+    const { send } = dialog();
+    const first = await send('我那拖拉机换方向的时候不太顺');
+    assert.match(first.ask, /方向盘.*前进挡/);
+    const shift = await send(answer);
+    assert.match(shift.ask, /挂不进去/);
+    assert.match(shift.r.understanding, /不要强行挂挡/);
+    assert.doesNotMatch((await send('不是方向盘有问题')).r.understanding, /转向异常/);
+    assert.match((await send('挂上后过一会儿才动')).r.understanding, /延迟起步/);
+  }
+  const turn = dialog();
+  await turn.send('换方向不顺');
+  assert.match((await turn.send('前者')).r.understanding, /转向异常.*不要继续行驶/);
+  assert.match((await turn.send('往一边跑')).r.understanding, /应急规程/);
+  assert.match((await turn.send('还能开回去吗')).r.understanding, /不要继续行驶/);
+  assert.equal(observeTurn(undefined, '方向灯的规格是多少'), undefined);
+  for (const phrase of ['方向盘的那个故障码是啥意思', '屏幕上面那个故障码什么意思']) {
+    const code = dialog({ diagnosisMode: 'knowledge_only' });
+    const r = await code.send(phrase);
+    assert.match(r.ask, /字母.*数字.*小数点/);
+    assert.doesNotMatch(r.r.understanding, /^转向异常/);
+    assert.match((await code.send('没记住')).ask, /车有什么变化/);
+  }
+  assert.equal(observeTurn(undefined, 'ICU 002003.09 是什么意思'), undefined);
+});
+
+test('用户只报某个表针的方向时先问是什么表，猜的车轮表现可撤回', async () => {
+  const { send } = dialog();
+  await send('那个车子我感觉就是不大对嘛');
+  await send('开了半个小时以后，会没有力了');
+  const needle = await send('表的那个指针往下走了');
+  assert.match(needle.ask, /转速表.*别的表/);
+  assert.doesNotMatch(needle.r.understanding, /转速下降/);
+  assert.match((await send('不是水温表，是转速表')).r.understanding, /转速下降/);
+  const grip = dialog();
+  await grip.send('干活就发闷');
+  await grip.send('发动机转速倒是正常');
+  assert.match((await grip.send('轮子原地转')).r.understanding, /打滑/);
+  assert.doesNotMatch((await grip.send('我没看，估计的')).r.topic, /打滑|空转/);
+  const rear = dialog();
+  await rear.send('后面那个不转了');
+  assert.doesNotMatch((await rear.send('还没停下来')).r.understanding, /转动部位未转/);
+  assert.match((await rear.send('我摸一下行吗')).r.understanding, /不要靠近/);
+});
+
+test('口述轮胎尺寸分轮位、内外和胎侧标记，换车不继承标记，到危险现象立即转安全提示', async () => {
+  const { send, queries } = dialog();
+  const first = await send('这车我不咋会用，咱就想知道轮胎是多大的');
+  assert.match(first.ask, /前轮.*后轮/);
+  const second = await send('约翰迪尔 7R 230 后轮双胎');
+  assert.match(second.ask, /里面.*外边/);
+  assert.doesNotMatch(second.ask, /前轮|单胎/);
+  assert.match((await send('外边那条')).ask, /胎侧/);
+  const fourth = await send('标的 520/85R42');
+  assert.match(fourth.r.understanding, /后轮.*双胎.*外侧胎.*520\/85R42.*你提供的/);
+  assert.equal(fourth.ask, '');
+  assert.deepEqual(queries, []);
+  const other = await send('换一台车，这车没劲');
+  assert.doesNotMatch(other.r.understanding, /双胎|520|外侧胎/);
+  const hazard = dialog();
+  await hazard.send('外侧轮胎规格');
+  assert.match((await hazard.send('轮胎冒烟怎么办')).r.understanding, /消防/);
+  assert.equal(observeTurn(undefined, '手册 OMRE579770 J5 后轮胎规格'), undefined);
+});
+
+test('现场说法包含省略、否定和演变时，保留风险和新事实', async () => {
+  const { send } = dialog();
+  await send('这个机器一干活就冒白烟');
+  await send('排气口冒的');
+  assert.doesNotMatch((await send('一点焦味也没有')).r.understanding, /起火风险/);
+  const risk = await send('排气管没冒烟，是线束冒的');
+  assert.match(risk.r.understanding, /消防/);
+  assert.match((await send('要不要拿水浇啊')).r.understanding, /远离/);
+  const oil = dialog();
+  await oil.send('机油压力灯亮了怎么办');
+  assert.match((await oil.send('不过灯已经不亮了')).r.understanding, /机油/);
+  const startup = dialog();
+  await startup.send('我这拖拉机是不是坏了');
+  await startup.send('点火费劲');
+  const crank = await startup.send('响倒是响，发动机也跟着转');
+  assert.match(crank.ask, /一直没着火.*又熄了/);
+  assert.doesNotMatch(crank.r.understanding, /没着火/);
+  assert.match((await startup.send('还是打不着')).r.understanding, /没着/);
+});
+
+test('否认其他系统异常但本轮仍走安全路由，只问当前观察并保留禁止项', async () => {
+  const { send } = dialog();
+  const result = await send('既不是刹车的问题，也不是方向盘，就是后面一抬就掉');
+  assert.equal(result.result.coordination?.route, 'safe');
+  assert.match(result.r.understanding, /不安排试车.*[\s\S]*自行下沉/);
+  assert.match(result.ask, /冷车/);
+  assert.ok(result.r.suggestions.some(item => item.kind === 'professional'));
+});
+
+test('司机零散地补充跑偏信息，先安全停车，停稳后只问已有观察，修正工况不重复问', async () => {
+  const { send, queries } = dialog();
+  assert.match((await send('车有点跑偏')).ask, /安全位置停稳/);
+  const right = await send('有一点，老往右边拐');
+  assert.match(right.r.understanding, /不要继续行驶.*向右偏/);
+  assert.equal(right.ask, '');
+  assert.match((await send('头两天还是好的')).r.understanding, /不要继续行驶.*向右偏/);
+  const stopped = await send('我已经停好了');
+  assert.match(stopped.ask, /踩刹车.*没踩刹车/);
+  const coasting = await send('没踩也偏');
+  assert.match(coasting.r.understanding, /向右偏.*未制动也偏/);
+  const correction = await send('我说错了，是踩刹车的时候才有');
+  assert.match(correction.r.understanding, /向右偏.*制动时才出现.*专业人员/);
+  assert.doesNotMatch(correction.r.understanding, /未制动也偏/);
+  assert.doesNotMatch(correction.ask, /型号|刹车/);
+  assert.match((await send('还能把它开回去么')).r.understanding, /不要再试车或开回去/);
+  assert.deepEqual(queries, []);
+});
+
+test('跑偏区分车和犁，左右只记现场描述，不把方向灯、资料问题或另一台车带进来', async () => {
+  const { send } = dialog();
+  assert.match((await send('老往左跑')).ask, /安全位置/);
+  assert.match((await send('已经安全停稳')).ask, /车本身.*农具/);
+  const tool = await send('不是方向盘，是后面的犁跑偏');
+  assert.match(tool.ask, /入土/);
+  assert.doesNotMatch(tool.r.understanding, /转向异常|向左偏/);
+  assert.match((await send('没入土也偏')).r.understanding, /未入土也偏/);
+  const start = observeTurn(undefined, '我那个方向就是不怎么对劲')!;
+  for (const line of ['转向灯有点问题', '方向盘没问题', '我车没有跑偏', '车轮安装方向不对', '刹车灯没有了']) {
+    const report = observeTurn(undefined, line);
+    assert.ok(!report || !['brakes', 'drift', 'steering'].includes(report.family), line);
+  }
+  for (const line of ['另一台车打不着', '查手册里的轮距规格', '转向的保养周期是多少']) {
+    assert.notEqual(observeTurn(start, line)?.family, 'steering', line);
+  }
+  assert.equal(observeTurn(start, '方向盘没事，刹车也没有了')?.family, 'brakes');
+  assert.equal(observeTurn(start, '我怀疑是往左偏')?.observed.motion, undefined);
+  const steer = observeTurn(start, '走起来慢慢往右边去')!;
+  assert.equal(steer.observed.motion, '向右偏');
+  assert.equal(observeTurn(steer, '说错了，不是往右偏')?.observed.motion, undefined);
+});
