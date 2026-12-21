@@ -1,0 +1,236 @@
+diff --git a/server/knowledge/archive.ts b/server/knowledge/archive.ts
+index 7ce754b..ce5f20e 100644
+--- a/server/knowledge/archive.ts
++++ b/server/knowledge/archive.ts
+@@ -21,6 +21,7 @@ interface EvidenceScope {
+   same_row_codes?: string[];
+   engine_model?: string;
+   required_engine_brand?: '上柴' | '东方红';
++  required_engine_fuel?: KnowledgeChunk['requiredEngineFuel'];
+   emission_stage?: '国三' | '国四';
+   models?: string[];
+   configuration?: 'CAB' | 'ROPS';
+@@ -217,6 +218,9 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id:
+   if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
+     throw new Error(`分册必须确认的手册编号须与来源版本一致：${id}`);
+   }
++  if (entry.required_engine_fuel !== undefined && !['diesel', 'gasoline', 'lpg'].includes(entry.required_engine_fuel)) {
++    throw new Error(`不支持的发动机燃料配置：${id}`);
++  }
+ }
+
+ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
+@@ -256,6 +260,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
+     requiresExactModel: entry.models !== undefined,
+     engineModel: entry.engine_model,
+     requiredEngineBrand: entry.required_engine_brand,
++    requiredEngineFuel: entry.required_engine_fuel,
+     configuration: entry.configuration ?? source.configuration,
+     powershiftEdition: source.powershift_edition,
+     driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
+diff --git a/server/knowledge/fault-codes.ts b/server/knowledge/fault-codes.ts
+index 120e21c..79967a0 100644
+--- a/server/knowledge/fault-codes.ts
++++ b/server/knowledge/fault-codes.ts
+@@ -2,10 +2,10 @@ const dottedCode = '\\d{1,7}\\.\\d{1,2}';
+ const printedSpnFmi = /^SPN (\d{1,7}) FMI (\d{1,2})$/;
+ export const integerDisplayCode = /^\d{4,5}$/;
+ const controller = '[A-Z][A-Z0-9]{1,7}';
+-const powertrainCode = 'P[A-F0-9]{4}';
++const vehicleReferenceCode = '(?:P[A-F0-9]{4}|U[0-3][A-F0-9]{3})';
+ const displayCode = 'ERROR[-‐‑–]\\s*(?:[0-9]{1,3}|ENG|ECU|ACU|NET)';
+ const threeFieldCode = '\\d[ \\t]*[/／][ \\t]*\\d{3}[ \\t]*[/／][ \\t]*\\d{2}';
+-const namedCode = `(?:${powertrainCode}|${displayCode})`;
++const namedCode = `(?:${vehicleReferenceCode}|${displayCode})`;
+ const partialThreeFieldCode = '(?:\\d[ \\t]*[/／][ \\t]*\\d{1,3}[ \\t]*[/／][ \\t]*\\d{1,2}|\\d{3}[ \\t]*[/／][ \\t]*\\d{2}|\\d[ \\t]*[/／][ \\t]*\\d{3})';
+ const compactDotted = /(?<![a-z0-9_.-])([a-z]{2,8})(\d{1,7}\.\d{1,2})(?![a-z0-9_.-])/gi;
+ let knownCompactDotted = new Set<string>();
+@@ -205,7 +205,7 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
+       const field = match[1].toUpperCase() + ' ' + match[2];
+       requests.set(field, {number:field, controller:owner(match.index), explicit:true, incomplete:true});
+     }
+-    for (const match of text.matchAll(/(?<![a-z0-9_.-])P[A-F0-9]{4}(?![a-z0-9_.-])/gi)) {
++    for (const match of text.matchAll(new RegExp(`(?<![a-z0-9_.-])${vehicleReferenceCode}(?![a-z0-9_.-])`, 'gi'))) {
+       const controller = owner(match.index);
+       if (!controller) continue;
+       const number = faultCodeKey(match[0]);
+diff --git a/server/knowledge/retriever.ts b/server/knowledge/retriever.ts
+index f329614..cc66ed5 100644
+--- a/server/knowledge/retriever.ts
++++ b/server/knowledge/retriever.ts
+@@ -153,7 +153,7 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
+     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
+       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
+     applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample, chunk.spnFmiTable,
+-      chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
++      chunk.engineModel, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+ }
+
+ /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
+@@ -315,7 +315,7 @@ export function getFaultCodeDiagnostics(query: string, context: RetrievalContext
+ /** Explain a missing identity field without returning an inapplicable row's condition or action. */
+ export function japaneseCodeScopeHint(query: string, context: RetrievalContext) {
+   if (!singleRowViews.length || !context.faultCodes?.length &&
+-      !/(?:SPN|FMI)\s*[:：=#]?\s*\d|\bP[A-F0-9]{4}\b|\b3J\d{3}-\d{4}-\d\b|\d{1,7}\.\d{1,2}\b/i.test(query)) return;
++      !/(?:SPN|FMI)\s*[:：=#]?\s*\d|\b(?:P[A-F0-9]{4}|U[0-3][A-F0-9]{3})\b|\b3J\d{3}-\d{4}-\d\b|\d{1,7}\.\d{1,2}\b/i.test(query)) return;
+   const scope = resolveScope(query, context);
+   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || scope.electric) return;
+   const views = singleRowViews.filter(view => view.requiredMarket === 'JP' && (!scope.brand || view.brand === scope.brand));
+@@ -555,13 +555,14 @@ function tokenize(text: string): string[] {
+   const lower = text.toLowerCase();
+   // 英文/数字 token
+   const enTokens = lower.match(/[a-z0-9]{2,}/g) || [];
++  const shortUnits = lower.match(/(?<![a-z0-9])[mr]\/s(?![a-z0-9])/g) || [];
+   // 中文按 2-gram
+   const zhBigrams: string[] = [];
+   // Do not fabricate bigrams across identity-removal gaps or punctuation.
+   for (const run of lower.match(/[\u4e00-\u9fa5]+/g) || []) {
+     for (let i = 0; i < run.length - 1; i++) zhBigrams.push(run.slice(i, i + 2));
+   }
+-  return [...enTokens, ...zhBigrams];
++  return [...enTokens, ...shortUnits, ...zhBigrams];
+ }
+
+ /** Vocabulary only: these aliases express symptoms, never infer a failed component. */
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+index d981ab4..3e00a86 100644
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -47,7 +47,7 @@ let indexedEngineNames = new Set<string>();
+ let indexedManualNumbers: string[] = [];
+ let indexedReferenceIds = new Set<string>();
+ let trialReports = indexTrialReports([]);
+-let indexedPowertrainCodes = new Set<string>();
++let indexedVehicleReferenceCodes = new Set<string>();
+ let modelDriveTypes = new Map<string, Set<string>>();
+
+ // Manufacturer English catalog (printed p.150) and the 2015 3022ДЦ.1 manual
+@@ -69,13 +69,14 @@ function escapeRegex(text: string): string {
+ }
+
+ /** References identify documents, not the equipment being diagnosed. Keep scan offsets intact. */
+-function withoutReferences(text: string): string {
++function withoutReferences(text: string, keepManualNumbers = false): string {
+   let clean = text.replace(/\[[^\]\r\n]*\]\((?:https?:\/\/|\/)[^)\r\n]*\)|https?:\/\/[^\s<>，；。！？、：,;!:]+?\.(?:pdf|md)(?=\.[\u4e00-\u9fff])|https?:\/\/[^\s<>，；。！？、：,;!:]+|\b(?:SRC|KB|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b|\bTK-\d+\b|(?:\/|知识库\/|server\/)[^\s<>，；。！？、：,;:!]+?\.(?:pdf|md)\b|(?<![a-z0-9])[a-z0-9][a-z0-9_.-]*?\.(?:pdf|md)\b/gi,
+     (reference) => ' '.repeat(reference.length));
+   // New collection ID prefixes are index references, not machine identities.
+   // Only registered complete IDs are removed; similar unknown models remain visible.
+   clean = clean.replace(/(?<![a-z0-9_-])[a-z0-9]+(?:-[a-z0-9]+)+(?![a-z0-9_-])/gi,
+     (reference) => indexedReferenceIds.has(reference.toUpperCase()) ? ' '.repeat(reference.length) : reference);
++  if (keepManualNumbers) return clean;
+   for (const number of indexedManualNumbers) {
+     clean = clean.replace(new RegExp(`${MODEL_TOKEN_START}${escapeRegex(number)}(?![a-z0-9.\\p{Script=Cyrillic}-])`, 'giu'),
+       (reference) => ' '.repeat(reference.length));
+@@ -123,7 +124,7 @@ export function archiveModelKey(model: string): string {
+
+ /** Published manual identifiers are distinct from tractor models and serial numbers. */
+ export function manualNumbersIn(text: string): string[] {
+-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
++  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+[A-Z]?|3J\d{3}-\d{4}-\d|TD\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+ }
+
+ function publicationIdsIn(text: string): string[] {
+@@ -199,7 +200,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
+     .filter((id): id is string => Boolean(id)));
+   // Only registered manual numbers are references; dotted model suffixes remain identities.
+   indexedManualNumbers = [...new Set(chunks.flatMap((chunk) =>
+-    chunk.version?.match(/\bSM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? [],
++    chunk.version?.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? [],
+   ))];
+   const declared = new Set([...chunks.flatMap(declaredModels), ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);
+   indexedModels = [...declared].filter((model) => /^[a-z0-9.]+$/.test(model)).sort((a, b) => b.length - a.length);
+@@ -225,8 +226,8 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
+   const modelNames = new Set(indexedModels);
+   const faultCodes = chunks.flatMap(chunk => chunk.faultCodes ?? []);
+   configureCompactControllerCodes(faultCodes, modelNames);
+-  indexedPowertrainCodes = new Set(faultCodes
+-    .map(code => code.toLowerCase()).filter(code => /^p[a-f0-9]{4}$/.test(code) && !modelNames.has(code)));
++  indexedVehicleReferenceCodes = new Set(faultCodes
++    .map(code => code.toLowerCase()).filter(code => /^(?:p[a-f0-9]{4}|u[0-3][a-f0-9]{3})$/.test(code) && !modelNames.has(code)));
+   modelFamilies = [...new Set([
+     'workmaster', 'lx', 't', 'pl', 'tg',
+     ...indexedModels.filter(model => !/^\d{3}g\d+$/.test(model)).flatMap((model) => {
+@@ -388,7 +389,7 @@ function modelMentions(text: string): ModelMention[] {
+     .replace(threeFieldFaultCodePattern, code => ' '.repeat(code.length))
+     .replace(/((?:故障码|错误码|报警码|报码|\b(?:dtc|(?:fault|error)\s+code)\b)\s*[:：=]?\s*)([a-z]+\d[a-z0-9]*(?:[.-][a-z0-9]+)*|\d{1,7}(?:\.\d{1,2})?)(?![a-z0-9_.-])/gi,
+       (_match, label: string, code: string) => label + ' '.repeat(code.length))
+-    .replace(/\bp[a-f0-9]{4}\b/gi, code => indexedPowertrainCodes.has(code.toLowerCase()) ? ' '.repeat(code.length) : code);
++    .replace(/\b(?:p[a-f0-9]{4}|u[0-3][a-f0-9]{3})\b/gi, code => indexedVehicleReferenceCodes.has(code.toLowerCase()) ? ' '.repeat(code.length) : code);
+   const mentions: ModelMention[] = [];
+   for (const {model, pattern} of modelPatterns) {
+     for (const match of scanText.matchAll(pattern)) {
+@@ -475,6 +476,7 @@ export interface ResolvedScope {
+   excludedPowershiftEditions?: ('full' | 'partial')[];
+   engineModels?: string[];
+   engineBrand?: '上柴' | '东方红';
++  engineFuels?: NonNullable<KnowledgeChunk['requiredEngineFuel']>[];
+   cabExcluded?: boolean;
+   frontLoader?: boolean;
+   frontPto?: boolean;
+@@ -559,6 +561,7 @@ export function trialScopeForQuery(query: string) {
+
+ export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
+   const { identity: queryIdentity, trial } = trialScopeForQuery(query);
++  const documentQuery = withoutReferences(query, true);
+   // The full LR nameplate includes its slash suffix. Keep variants distinct.
+   const namedEngines = queryIdentity.match(/\bLR[A-Z0-9-]*\d[A-Z0-9-]*\/\d+\b/gi) ?? [];
+   const engineModels = [context.engineModel, ...namedEngines, ...readInstalledEngines(queryIdentity).names].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
+@@ -665,8 +668,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
+     .map(hit => hit[1] === '上柴' ? '上柴' as const : '东方红' as const));
+   const engineBrand = installedEngines.size === 1 ? [...installedEngines][0] :
+     shanghaiEngine === ytoEngine ? undefined : shanghaiEngine ? '上柴' : '东方红';
+-  const manualIssues = [...queryIdentity.toUpperCase().matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+-  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
++  const fuelConfigurations = [
++    ['diesel', /柴油(?:发动机|机|版|型|配置)|\bdiesel[ -](?:engine|tractor|version)\b/i],
++    ['gasoline', /汽油(?:发动机|机|版|型|配置)|\bgasoline[ -](?:engine|tractor|version)\b/i],
++    ['lpg', /(?:液化石油气|液化气|\bLPG\b|\bLP[ -]gas\b)\s*(?:发动机|版|型|配置|engine\b|tractor\b|version\b)/i],
++  ] as const;
++  const engineFuels = fuelConfigurations.filter(([, pattern]) => equipmentMentioned(configurationText, pattern)).map(([fuel]) => fuel);
++  const manualIssues = [...documentQuery.toUpperCase().matchAll(/\bOM[A-Z]+\d+[A-Z]?\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
++  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(documentQuery);
+   const japaneseEdition = /日本(?:版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)/i.test(queryIdentity);
+   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
+   const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
+@@ -704,7 +713,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
+       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
+   ];
+   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
+-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
++  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
+ }
+
+@@ -715,6 +724,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
+   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;
+   if (chunk.requiredManualIssue && (!scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== chunk.requiredManualIssue))) return undefined;
+   if (chunk.requiredEngineBrand && chunk.requiredEngineBrand !== scope.engineBrand) return undefined;
++  if (chunk.requiredEngineFuel && scope.engineFuels?.length && !scope.engineFuels.includes(chunk.requiredEngineFuel)) return undefined;
+   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
+   if (chunk.requiredMarket === 'AU' && !scope.australianEdition) return undefined;
+   if (chunk.requiredMarket === 'US' && !scope.unitedStatesEdition) return undefined;
+diff --git a/server/knowledge/types.ts b/server/knowledge/types.ts
+index fed00d5..d9c0d53 100644
+--- a/server/knowledge/types.ts
++++ b/server/knowledge/types.ts
+@@ -44,6 +44,7 @@ export interface KnowledgeChunk {
+   requiredServiceOption?: ServiceOption;
+   requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
+   requiredManualNumber?: string;
++  requiredEngineFuel?: 'diesel' | 'gasoline' | 'lpg';
+   requiredMarket?: 'EU' | 'JP' | 'AU' | 'US';
+   requiredManualIssue?: string;
+   requiredBrakeSystem?: 'air';
+diff --git "a/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py" "b/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py"
+index c91e106..02382b0 100644
+--- "a/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py"
++++ "b/\347\237\245\350\257\206\345\272\223/\345\267\245\345\205\267/\346\240\241\351\252\214\347\264\242\345\274\225.py"
+@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
+                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
+
+
+-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
++MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|3J\d{3}-\d{4}-\d|TD\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+
+
+ def check_single_row(view, point):

@@ -1,0 +1,30 @@
+[
+  {
+    "sha256": "1d28ddbf68e001ede94888514f362d7b0b916fc65f30912c44eb460095d0fc21",
+    "physical_page": 2,
+    "draft_entry_ids": [
+      "KB-KB-TD170-1974-2-AU-TERM-001",
+      "KB-KB-TD170-1974-2-AU-TERM-002",
+      "KB-KB-TD170-1974-2-AU-TERM-003",
+      "KB-KB-TD170-1974-2-AU-TERM-004",
+      "KB-KB-TD170-1974-2-AU-TERM-005",
+      "KB-KB-TD170-1974-2-AU-TERM-006",
+      "KB-KB-TD170-1974-2-AU-TERM-007",
+      "KB-KB-TD170-1974-2-AU-TERM-008",
+      "KB-KB-TD170-1974-2-AU-TERM-009",
+      "KB-KB-TD170-1974-2-AU-TERM-010",
+      "KB-KB-TD170-1974-2-AU-TERM-011",
+      "KB-KB-TD170-1974-2-AU-TERM-012",
+      "KB-KB-TD170-1974-2-AU-TERM-013",
+      "KB-KB-TD170-1974-2-AU-TERM-014",
+      "KB-KB-TD170-1974-2-AU-TERM-015",
+      "KB-KB-TD170-1974-2-AU-TERM-016",
+      "KB-KB-TD170-1974-2-AU-TERM-017",
+      "KB-KB-TD170-1974-2-AU-TERM-018",
+      "KB-KB-TD170-1974-2-AU-TERM-019",
+      "KB-KB-TD170-1974-2-AU-TERM-020"
+    ],
+    "original_render_sha256": "e689993e1866d8c9e27338546d9cf8694013496902646bc2dcbfb9c4d5a503e6",
+    "review_note": "核对原图的 19 个缩略语、图例及其下方的加州第 65 号提案警告。物理第3页重复同一整页。"
+  }
+]
