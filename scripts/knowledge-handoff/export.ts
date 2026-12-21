@@ -118,7 +118,7 @@ async function main() {
       'sources.jsonl.gz': await writeLines(stage, 'sources.jsonl.gz', catalog.values()),
       'entries.jsonl.gz': await writeLines(stage, 'entries.jsonl.gz', records()),
     };
-    const readerFiles = ['scripts/knowledge-handoff/records.ts', 'scripts/knowledge-handoff/export.ts'];
+    const readerFiles = ['scripts/knowledge-handoff/records.ts', 'scripts/knowledge-handoff/export.ts', 'server/knowledge/rim-tread.ts'];
     const exporter = Object.fromEntries(readerFiles.map(file => [file, sha(read(file))]));
     const manifest = { schema: 'agridx-evidence-v1', git: base, kbVersion: kb.kb_version,
       snapshotSha256: snapshot, kbContent: kb.content_hash, counts, files, exporter,

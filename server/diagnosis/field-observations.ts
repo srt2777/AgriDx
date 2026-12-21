@@ -238,7 +238,8 @@ function recognize(t: string): Family | undefined {
   if (hasRed(t) && /表.{0,6}(?:红格|红区|到顶|爆表)/.test(t) || /仪表.{0,8}(?:一直叫|不停响|滴滴|报警|有点?问题|不对劲|灯亮|有.{0,4}灯亮)|干活.{0,4}温度高|(?:亮了|亮着)(?:个|一个)?(?:红|黄)?灯/.test(t)) return 'display';
   if (!explicitLookup.test(t) && (/农具|旋耕机|刀轴|传动轴|动力输出轴/.test(t) ||
       rearPlace.test(t) && /那个|东西|轴|旋转/.test(t)) && rotationStopped(t)) return 'rotation';
-  if (tyreSizeQuestion.test(t) && !/[a-z0-9]|手册|说明书|原配|出厂|表格|推荐|能用|更换|适配|安装|改装|换胎|胎压|轮距|轴荷|载荷|轮辋|爆|坏|报警|故障|冒烟|漏|异响|抖|晃|裂|磨损|鼓包|修|开过去|对比|扭矩|速度|制动|刹车|转向|方向盘|没劲|打滑|怎么换/i.test(t)) return 'tyreSize';
+  const tyreObservation = t.replace(/(?<![a-z0-9])7(?:210|230|250|270|290|310)?r(?:210|230|250|270|290|310)?(?![a-z0-9])/ig, '');
+  if (tyreSizeQuestion.test(tyreObservation) && !/[a-z0-9]|手册|说明书|原配|出厂|表格|推荐|能用|更换|适配|安装|改装|换胎|胎压|轮距|轴荷|载荷|轮辋|爆|坏|报警|故障|冒烟|漏|异响|抖|晃|裂|磨损|鼓包|修|开过去|对比|扭矩|速度|制动|刹车|转向|方向盘|没劲|打滑|怎么换/i.test(tyreObservation)) return 'tyreSize';
   if (missingCode.test(t)) return /方向盘|转向/.test(t) ? 'steeringCode' : 'unreadCode';
   if (/^(?:说明书|手册)(?:上|里)?(?:说的|提到的|写的)?[“「]?冒烟[”」]?(?:是|指的?是?)?(?:什么意思|啥意思|什么含义)$/.test(t)) return 'smokeTerm';
   if (!explicitLookup.test(t)) {
@@ -506,7 +507,10 @@ function uncertainObservation(t: string): Slot | undefined {
 export function observeTurn(prior: FieldReport | undefined, statement: string, previousAnswer?: string): FieldReport | undefined {
   if (separate.test(statement)) prior = undefined;
   const previous = prior && next(prior);
-  const raw = statement.replace(/^补充[：:]/, '').replace(/[\s，。,、！!？?~～…]/g, '');
+  const normalized = statement.replace(/^补充[：:]/, '').replace(/[\s，。,、！!？?~～…]/g, '');
+  const raw = prior?.family === 'tyreSize'
+    ? normalized.replace(/^(?:就|是|就是)?([前后])(?:面|边|头)(?:那|这)?(?:两个|俩|的|两条)(?:呢|啊|呀)?$/, '$1轮')
+    : normalized;
   const asked = previous && previousAnswer?.includes(previous.text) ? previous : undefined;
   const short = ordinal(raw, asked);
   // A terse answer is only about rpm when the last question actually asked

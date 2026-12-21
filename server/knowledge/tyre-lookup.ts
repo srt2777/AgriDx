@@ -12,7 +12,7 @@ export function tyreFailure(question: string): boolean {
 export function sevenRTyreField(question: string, scope: RetrievalContext): TyreField | undefined {
   const q = question.normalize('NFKC').replace(/\s+/g, '');
   if (scope.faultCodes?.length || scope.engineModel || tyreFailure(question.normalize('NFKC')) ||
-      /故障|报码|报警|坏了|损坏|漏气|漏油|抖动|异响|跑偏|振动|发热|冒烟|制动|刹车|转向|行驶|还能|继续|带压|危险|怎么修|怎么换|怎么拆|分析|对比|比较|为何|为什么|原因|顺便|另外|同时/.test(q)) return;
+      /故障|报码|报警|坏了|损坏|漏气|漏油|抖动|异响|跑偏|振动|发热|冒烟|制动|刹车|转向|行驶|还能|继续|带压|危险|怎么修|怎么换|怎么拆|分析|对比|比较|为何|为什么|原因|顺便|另外(?!一?(?:个|辆|台)(?:车|机器|拖拉机|设备))|同时/.test(q)) return;
   if (scope.brand && !/约翰迪尔|john\s*deere|^jd$|^迪尔$/i.test(scope.brand)) return;
   if (!/(?:^|[^a-z0-9])7(?:210|230|250|270|290|310)?r(?![a-z0-9])|OMRE579770\b/i.test(question) &&
       !/^7(?:210|230|250|270|290|310)?r$/i.test(scope.model?.trim() ?? '')) return;

@@ -1,3 +1,4 @@
+import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
 import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
 import { fieldDanger, observationTopic, observeTurn, type FieldReport } from '../diagnosis/field-observations';
@@ -12,6 +13,8 @@ export interface DiagnosticContext {
   /** Latest user text, for the answer to address the current turn. */
   currentQuery: string;
   fieldReport?: FieldReport;
+  /** Do not reapply the previous vehicle form or its engine and codes. */
+  switchedMachine?: true;
   /** Actual earlier user report plus an identity-only or edition-only answer. */
   completedLookup?: string;
   unavailableLookupTurns?: number;
@@ -107,12 +110,14 @@ function correctionText(text: string): string {
 }
 
 function modelFromText(text: string, hasBrand: boolean, hasModel: boolean): string | undefined {
+  const bare = text.trim().replace(/[，,。！!？?；;]+$/g, '').trim();
+  // A sidewall reading in a chart conversation must not replace the tractor.
+  if (/^(?:VF|IF)?\s*\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:R|-)\d{2}(?:\.\d+)?(?:\s*-R[1-4])?$/i.test(bare)) return;
   const known = resolveScope(text, {}).models.filter((model) => model !== '国三' && model !== '国四');
   if (known.length) return known.join('/');
   const explicit = text.match(/(?:型号|机型)\s*(?:是|为|[:：])?\s*([a-z0-9][a-z0-9.\-_ /()（）]*\d[a-z0-9.\-_ /()（）]*|\d+[a-z0-9.\-_ /()（）]*)/i)?.[1]?.trim();
   if (explicit) return explicit;
   // Short model answers are common after the user has supplied the brand.
-  const bare = text.trim().replace(/[，,。！!？?；;]+$/g, '').trim();
   if (!manualNumbersIn(bare).length && !controllerReport(bare) && hasBrand && (!hasModel || /[a-z]/i.test(bare)) && !/^(?:SPN|FMI)\s*\d/i.test(bare) &&
       /^(?=.*\d)[a-z0-9][a-z0-9.\-_ /()（）]*$/i.test(bare)) return bare;
   return undefined;
@@ -233,6 +238,9 @@ export function resolveDiagnosticContext(
   let drives: string[] = [];
   let ambiguousIdentity = '';
   const pendingIdentity = new Set<IdentityField>();
+  // An unbound chat may keep sending the old vehicle form after a switch.
+  // Retain only declarations the user gave about the replacement vehicle.
+  let switchedMachine = false;
   let currentDeclaration = '';
 
   let fieldReport: FieldReport | undefined;
@@ -244,8 +252,10 @@ export function resolveDiagnosticContext(
     completedLookup = undefined;
     const previousUnknown = unavailableLookupTurns;
     unavailableLookupTurns = 0;
+    const switchVehicle = changesMachine(message.content);
+    if (switchVehicle) switchedMachine = true;
     const corrected = correctionText(message.content.trim());
-    const declaration = removeDeniedIdentities(corrected, { ...explicitScope, ...scope });
+    const declaration = removeDeniedIdentities(corrected, switchedMachine ? scope : { ...explicitScope, ...scope });
     const text = declaration.text;
     currentDeclaration = text;
     for (const field of declaration.denied) pendingIdentity.add(field);
@@ -263,9 +273,9 @@ export function resolveDiagnosticContext(
       configurations = [];
       drives = [];
     }
-    const code = !pendingIdentity.size && symptoms.length === 1 ? controllerReport(symptoms[0]) : undefined;
+    const code = !switchVehicle && !pendingIdentity.size && symptoms.length === 1 ? controllerReport(symptoms[0]) : undefined;
     if (code) {
-      const knownModel = scope.model || explicitScope.model;
+      const knownModel = scope.model || (switchedMachine ? undefined : explicitScope.model);
       const last = history[index - 1];
       const prompt = last?.role === 'assistant' ? last.content : undefined;
       const reading = symptoms[0];
@@ -327,7 +337,7 @@ export function resolveDiagnosticContext(
     const brand = detected.brand ?? text.match(/(?:品牌|牌子)\s*(?:是|为|[:：])\s*([^\s，,。；;]{1,30})/)?.[1];
     const model = modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
     const machineType = declaredMachineType(text);
-    const replacedMachine = /换一台|另一台|另外一台|换成/.test(message.content) ||
+    const replacedMachine = switchVehicle || /换成/.test(message.content) ||
       Boolean(machineType && scope.machineType && machineType !== scope.machineType);
     const changed = Boolean(
       (brand && scope.brand && brand !== scope.brand) ||
@@ -378,7 +388,7 @@ export function resolveDiagnosticContext(
     // model. Transfer just the search topic, never the previous observations,
     // serial, codes, configuration or hazard to the other machine.
     if (replacedMachine) {
-      const sameLookup = identity && /换成/.test(message.content) && !/另(?:外)?一台|换一台/.test(message.content);
+      const sameLookup = identity && /换成/.test(message.content) && !switchVehicle;
       const codeOrManual = symptoms.some(value => requestedFaultCodes(value, []).length ||
         /故障码|报码|报警码|手册|说明书|序列号|\b(?:SPN|FMI|DTC)\b/i.test(value));
       if (!sameLookup || fieldDanger(fieldReport) || codeOrManual) symptoms = [];
@@ -426,7 +436,7 @@ export function resolveDiagnosticContext(
   // gate must see both identities to reject conflicting fields; removing user
   // identities from the symptom text must never bypass that check.
   const declaredScope = { ...scope };
-  const explicitBrand = resolveScope('', explicitScope).brand;
+  const explicitBrand = switchedMachine ? undefined : resolveScope('', explicitScope).brand;
   if (explicitBrand && explicitBrand !== scope.brand && !explicitScope.model?.trim() &&
     !pendingIdentity.has('brand') && !pendingIdentity.has('machineType')) {
     delete scope.model;
@@ -435,7 +445,7 @@ export function resolveDiagnosticContext(
     // Stale form values cannot restore an identity the user just denied.
     if (pendingIdentity.has(field) || (field !== 'machineType' && pendingIdentity.has('machineType')) ||
       (field === 'model' && pendingIdentity.has('brand'))) continue;
-    if (explicitScope[field]?.trim()) scope[field] = explicitScope[field]!.trim();
+    if (!switchedMachine && explicitScope[field]?.trim()) scope[field] = explicitScope[field]!.trim();
   }
   const currentQuery = users.at(-1)?.content.trim() ?? '';
   // The current declaration below retains its exact publication and serial. The
@@ -445,6 +455,7 @@ export function resolveDiagnosticContext(
   return {
     currentQuery,
     ...(fieldReport ? { fieldReport } : {}),
+    ...(switchedMachine && { switchedMachine: true as const }),
     ...(completedLookup ? { completedLookup } : {}),
     ...(unavailableLookupTurns ? { unavailableLookupTurns } : {}),
     topicRoot: symptoms[0] ?? '',

@@ -154,6 +154,8 @@ test('owners cannot list, read, update, delete or append another browser records
 test('another vehicle gets independent history and old device fields cannot change an active session', async () => {
   const { cookie, device, session } = await setup();
   const first = await chat(cookie, session, '启动电机不转');
+  const oralSwitch = await chat(cookie, first.body.memory, '不对，另外个车，换成 7R，外侧的轮胎是什么规格');
+  assert.equal(oralSwitch.status, 409); assert.equal(oralSwitch.body.code, 'memory_device_changed');
   const changed = await chat(cookie, first.body.memory, '另一台车热车难启动');
   assert.equal(changed.status, 409); assert.equal(changed.body.code, 'memory_device_changed');
   const hazard = await request<{ error: string; code: string }>('/api/chat', 'POST', {

@@ -4,6 +4,7 @@ import { parsePages } from '../../server/knowledge/archive';
 import { hasIndexedReference, referenceVerification } from '../../server/knowledge/evidence';
 import { documentedSpnFmiRows, faultCodeKey } from '../../server/knowledge/fault-codes';
 import { archiveModelKey, archiveModelKeys, publicationIdsIn } from '../../server/knowledge/scope';
+import { rimTreadLocator } from '../../server/knowledge/rim-tread';
 import { evidenceEditions, type KnowledgeChunk } from '../../server/knowledge/types';
 
 export const sha = (s: string | Buffer) => createHash('sha256').update(s).digest('hex');
@@ -63,9 +64,18 @@ export function projectView(view: KnowledgeChunk, catalog: Catalog, primary: boo
   const drives = Object.entries(source.model_drive_types ?? {})
     .map(([name, drive]) => [archiveModelKey(name), drive]).filter(([model]) => fields.models.includes(model));
   const scope = drives.length ? { ...conditions, modelDrives: Object.fromEntries(drives) } : conditions;
+  // Preserve the full citation and its digest. The first page of each model-specific
+  // projection is its own cell, even if another model shares the section title.
+  const locatorsByModel = /^KB-JD-6R-[A-Z]\d+-RIM-/.test(view.entryId!)
+    ? Object.fromEntries(fields.models.map(model => {
+      const locator = rimTreadLocator(view.locator, model);
+      if (!locator) throw new Error('缺少机型对应页 ' + id + ' ' + model);
+      return [model, locator];
+    })) : undefined;
   const citation = {
     entryId: view.entryId, sourceId: view.sourceId, card, heading,
     locator: view.locator, pages: pageReferences(view.locator),
+    ...(locatorsByModel && { locatorsByModel }),
     url: source.verified_html_chapters?.[view.locator]?.url ?? source.url,
     version: source.version, sourceSha256: digest,
     originalSha256: source.manual_sha256 ?? source.verified_html_chapters?.[view.locator]?.sha256 ?? source.html_sha256 ?? registered.storedOriginal ?? null,

@@ -205,8 +205,16 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
                 continue
         if contains is not None and folded(contains) not in folded(entry['title'] + '\n' + view['text']):
             continue
-        yield {'entryId': entry['entryId'], 'title': entry['title'], 'entryType': entry['entryType'],
-               'lineage': entry['lineage'], 'evidence': view}
+        result = {'entryId': entry['entryId'], 'title': entry['title'], 'entryType': entry['entryType'],
+                  'lineage': entry['lineage'], 'evidence': view}
+        # The complete cited evidence and its revision never change at lookup.
+        locators = view['citation'].get('locatorsByModel')
+        if model and locators is not None:
+            locator = locators.get(model_key(model))
+            require(locator and all(page in view['citation']['locator'] for page in locator.split('；')),
+                    '机型对应的页码缺失或与原引用不一致')
+            result['modelLocator'] = locator
+        yield result
         limit -= 1
         if not limit:
             return

@@ -58,3 +58,15 @@ test('offline index, verification, scope, and split isolation use only Python st
   const python = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
   execFileSync(python, ['-B', 'tests/handoff_reader.py'], { encoding: 'utf8' });
 });
+
+test('共用轮距条目导出时保留全量出处和各机型独立页序', () => {
+  const entryId = 'KB-JD-6R-L6-RIM-P377-073';
+  const locator = 'PDF物理第377页，印刷第65-17页（6110R）；PDF物理第381页，印刷第65-21页（6120R）；PDF物理第379页，印刷第65-19页（6110R、6120R）';
+  const chart = { ...view, entryId, heading: entryId + '｜轮距', entryType: '机型资料', locator,
+    indexedReference: { entryId, sourceId: view.sourceId! }, models: ['6110R', '6120R'] };
+  const row = projectView(chart, catalog(), true);
+  assert.equal(row.lane, 'reference');
+  assert.equal(row.citation.locator, locator);
+  assert.equal(row.citation.locatorsByModel?.['6120r'], 'PDF物理第381页，印刷第65-21页；PDF物理第379页，印刷第65-19页');
+  assert.throws(() => projectView({ ...chart, models: ['6135R'] }, catalog(), true), /缺少机型对应页/);
+});

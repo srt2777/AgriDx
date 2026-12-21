@@ -2,6 +2,7 @@ import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnos
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+import { rimTreadCitation } from '../knowledge/rim-tread';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyLiftMechanismLookup, isMasseyLightingLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyPtoProcedureMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, asksForPrintedFaultCodeComparison, type FaultCodeClarification } from '../knowledge/fault-codes';
@@ -360,11 +361,19 @@ function observedQuestion(query: string, progress: string): DiagnosticReply['que
   return { text: '异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。' };
 }
 
-export function tyreDetails(field: TyreField, scope: RetrievalContext): Pick<DiagnosticReply, 'understanding' | 'questions' | 'sourceNote'> {
+export function tyreDetails(field: TyreField, scope: RetrievalContext, question = ''): Pick<DiagnosticReply, 'understanding' | 'questions' | 'sourceNote'> {
   const model = /^7(?:210|230|250|270|290|310)r$/i.test(scope.model ?? '') ? '' : '完整型号、';
+  if (field === 'outerSize') {
+    const wheel = /前轮|前胎/.test(question) !== /后轮|后胎/.test(question);
+    const next = wheel ? '已有照片或记录里，胎侧的完整标记怎么写？' : '先说是前轮还是后轮？';
+    return {
+      understanding: '外侧轮胎规格要看胎侧标记。外轮距是两轮的间距，不能当成轮胎尺寸。',
+      questions: [{ text: next + '核对原配时还要按' + model + '整机序列号和随车手册印次确认。' }],
+      sourceNote: '暂不引用其他配置的轮胎参数。',
+    };
+  }
   const identity = '请核对' + model + '整机序列号、随车手册编号和印次。';
   const [understanding, detail] = {
-    outerSize: ['外侧轮胎的尺寸要按实车配置核对。外轮距是两轮的间距，不能当作轮胎规格。', '请提供前轮或后轮、单胎或双胎，以及外侧胎壁上的完整规格标记。'],
     outerTread: ['还不能确定这台车的外轮距上限。钢制和铸造后轮要分开查。', '请确认是否为夹式双胎，以及后轮是钢制还是铸造。'],
     pressure: ['没有匹配到这组条件的原表基准胎压。不能用每胎最大载荷替代胎压，也不能套用相邻轴荷档。', '请核对前后轮位置、单胎或双胎、胎侧规格、载荷指数、速度级别和实测整桥轴荷（kg）。'],
   }[field];
@@ -423,7 +432,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   if (tyreField && !input.faultCodeClarification && (coordination.reason === 'tyre_details' ||
       (coordination.route === 'safe' || coordination.route === 'local') &&
       !diagramReference(current, exact.filter(chunk => tyreFieldMatches(tyreField, chunk, current))))) {
-    Object.assign(reply, tyreDetails(tyreField, scope), { supportLevel: 'none' });
+    Object.assign(reply, tyreDetails(tyreField, scope, current), { supportLevel: 'none' });
     if (coordination.route === 'safe') {
       reply.understanding += '涉及操作风险时先按规程安全停机，切勿据此调整或试车。';
       reply.suggestions.push({ text: '请具备资质的人员现场核实轮胎和轮辋状况。', kind: 'professional', evidenceIds: [], priority: 1 });
@@ -571,6 +580,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => {
+    const rim = diagram && first === diagram.chunk && rimTreadCitation(first, scope.model);
+    if (rim) return rim;
     const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
     const conditions = first.singleFaultRow ? scopeLines.filter(line => !scopeLines.some(other => other !== line && other.startsWith(line))) : scopeLines;
     return [conditions.join(' '), first.sourceTitle || first.heading, first.locator, first.entryId].filter(Boolean).join(' ');

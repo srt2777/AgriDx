@@ -3,6 +3,7 @@ import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
 import { hasIndexedReference, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
 import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
+import { rimTreadSubjects } from '../knowledge/rim-tread';
 import { diagramReference, hasReliableManualEvidence } from './reply';
 import { sevenRTyreField, tyreFailure, tyreFieldMatches } from '../knowledge/tyre-lookup';
 export { requiredDiagnosticCoverage } from '../knowledge/evidence';
@@ -115,10 +116,18 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const validThresholds = Number.isFinite(config.highRelevanceThreshold) && Number.isFinite(config.mediumRelevanceThreshold) && config.mediumRelevanceThreshold > 0 && config.highRelevanceThreshold >= config.mediumRelevanceThreshold;
   const isAssisted = effectiveMode === 'ai_assisted';
   const tyreField = sevenRTyreField(input.currentQuery, input.scope);
-  const exact = isAssisted ? undefined : tyreField
+  // A unique verified chart cell can answer this narrowly scoped question
+  // locally. It remains documentary reference material in a diagnosis.
+  const only = input.retrieved.length === 1 ? input.retrieved[0] : undefined;
+  const rim = !isAssisted && only?.entryType === '机型资料' && only.entryId?.includes('-RIM-') &&
+    only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
+    !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
+    rimTreadSubjects(input.currentQuery).size === 3 && archiveApplicability(only, resolved) === 'matched'
+    ? diagramReference(input.currentQuery, [only])?.chunk : undefined;
+  const exact = isAssisted ? undefined : rim ?? (tyreField
     ? diagramReference(input.currentQuery, input.retrieved.filter(chunk => tyreFieldMatches(tyreField, chunk, input.currentQuery) &&
       hasReliableManualEvidence([chunk]) && archiveApplicability(chunk, resolved) === 'matched'))?.chunk
-    : exactLookup(input.currentQuery, input.retrieved, input.scope, resolved, input.query);
+    : exactLookup(input.currentQuery, input.retrieved, input.scope, resolved, input.query));
   const indexedDocuments = new Map<string, string>();
   const conflictingEntryIds = new Set<string>();
   const candidates: DiagnosisCandidateAssessment[] = input.retrieved.map(chunk => {
@@ -142,7 +151,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
       (['component', 'general'].includes(chunk.retrieval.tier) || chunk.retrieval.recall === 'vector');
     const excluded = invalidScore || verification === 'failed' || modelMatch === 'conflict' || level === 'low' && !structuralReference || Boolean(chunk.entryId && !sourceIndexed && !learningReference);
     const directEligible = !isAssisted && !excluded && !chunk.retrieval?.referenceOnly &&
-      !['component', 'general'].includes(chunk.retrieval?.tier ?? '') && sourceIndexed && TECHNICAL.has(chunk.entryType ?? '') && modelMatch === 'exact' && verification === 'verified' &&
+      !['component', 'general'].includes(chunk.retrieval?.tier ?? '') && sourceIndexed && (chunk === rim || TECHNICAL.has(chunk.entryType ?? '')) && modelMatch === 'exact' && verification === 'verified' &&
       [chunk.locator, chunk.version, chunk.scopeBoundary].every(v => v?.trim()) && (chunk === exact || !tyreField && level === 'high' && coverageSufficient && chunk.diagnosticMetadata?.riskLevel === 'low');
     return { entryId: chunk.entryId, sourceId: chunk.sourceId, relevance: { score, method: score === null ? 'unavailable' : 'keyword-weighted-overlap', calibrated: false, level },
       coverage, coverageSufficient, modelMatch, referenceVerification: verification, verificationBasis: verification === 'verified' ? 'document-review' : 'none',
@@ -176,7 +185,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   // 2026-10-22: for an open question (no brand/model) 通识 entries count as partial, never direct, evidence.
   const hasDiagnosticEvidence = candidates.some((candidate, index) => !candidate.excluded && (candidate.sourceIndexed && TECHNICAL.has(input.retrieved[index].entryType ?? '')
     || input.retrieved[index].generalEvidence === true && input.retrieved[index].entryType === '通识学习' && resolved.openArchive));
-  const evidenceLevel: CoordinationDecision['evidenceLevel'] = !hasDiagnosticEvidence ? 'none'
+  const evidenceLevel: CoordinationDecision['evidenceLevel'] = !hasDiagnosticEvidence && !(rim && direct.length === 1) ? 'none'
     : !isAssisted && direct.length === 1 && !SYNTHESIS_REQUEST.test(input.currentQuery) && !evidenceConflict ? 'direct_reference' : 'partial';
   const ids = (selected: DiagnosisCandidateAssessment[]) => [...new Set(selected.flatMap(candidate => candidate.entryId ? [candidate.entryId] : []))];
   const sufficient = !evidenceConflict && usable.some(candidate => candidate.sourceIndexed && candidate.referenceVerification === 'verified' &&

@@ -40,6 +40,8 @@ class HandoffTests(unittest.TestCase):
                  example('e', sources[3], 'e30', 'quarantine')]
         items[0]['views'][0]['lookup']['manuals'] = ['OMAR194992']
         items[0]['views'][0]['scope']['requiredAttachment'] = 'front_pto'
+        items[0]['views'][0]['scope']['locator'] = 'PDF 1；PDF 3'
+        items[0]['views'][0]['citation'].update(locator='PDF 1；PDF 3', locatorsByModel={'a30': 'PDF 3'})
         books = [{'source': s, 'digest': sha256(encode(s)).hexdigest()} for s in sources]
         files = {}
         for name, rows in [('entries.jsonl.gz', items), ('sources.jsonl.gz', books)]:
@@ -60,6 +62,12 @@ class HandoffTests(unittest.TestCase):
         requests = [{'id': k, 'evidence': [row], 'scenario': scene, 'split': split}
                     for k, row, scene, split in items]
         return list(group_plan(self.db, requests, self.manifest, self.pin, prior))
+
+    def test_filtered_locator_keeps_the_full_evidence(self):
+        selected = next(match(self.db, model='A-30', keyword='制动器'))
+        self.assertEqual(selected['modelLocator'], 'PDF 3')
+        self.assertEqual(selected['evidence']['citation']['locator'], 'PDF 1；PDF 3')
+        self.assertNotIn('modelLocator', next(match(self.db, evidence=selected['evidence']['id'])))
 
     def test_selection(self):
         self.assertEqual(len(list(match(self.db, model='A-30', keyword='制动器', code='ECU 000027.03',
