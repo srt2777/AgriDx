@@ -68,6 +68,12 @@ class HandoffTests(unittest.TestCase):
         self.assertEqual(selected['modelLocator'], 'PDF 3')
         self.assertEqual(selected['evidence']['citation']['locator'], 'PDF 1；PDF 3')
         self.assertNotIn('modelLocator', next(match(self.db, evidence=selected['evidence']['id'])))
+        exact = dict(evidence=selected['evidence']['id'], keyword='制动器', code='ECU 000027.03',
+                     model='A-30', manual='OMAR 194992', issue='J5')
+        self.assertEqual(list(match(self.db, **exact)), [selected])
+        for conflict in [dict(model='B-30'), dict(issue='J6'), dict(keyword='制动'), dict(code='ECU 000027.30'),
+                         dict(manual='OMAR19499'), dict(lane='quarantine')]:
+            self.assertFalse(list(match(self.db, **{**exact, **conflict})))
 
     def test_selection(self):
         self.assertEqual(len(list(match(self.db, model='A-30', keyword='制动器', code='ECU 000027.03',

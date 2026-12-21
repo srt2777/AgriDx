@@ -1040,7 +1040,11 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // from the supplemental tier. Avoid building the cold vector index for it.
   const hasSingleManualHit = namedScope && limit === 1 &&
     scored.some(chunk => chunk.entryId && chunk.entryType !== '通识学习');
-  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit) {
+  // A fully identified table cell never admits substitute evidence. When
+  // every eligible position has already matched, a second pass can only
+  // annotate the same cells and would load the complete vector vocabulary.
+  const exactTableCovered = exactRimCell && eligiblePositions.every(position => scoredByPosition.has(position));
+  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit && !exactTableCovered) {
     applyVectorRecall({ vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
   }

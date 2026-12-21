@@ -185,7 +185,7 @@ export function archiveModelKeys(chunk: Pick<KnowledgeChunk, 'model' | 'models'>
 
 let indexedModels: string[] = [];
 let ambiguousNumericModels = new Set<string>();
-let modelPatterns: { model: string; pattern: RegExp }[] = [];
+let modelPatterns: { model: string; pattern: RegExp; ascii: boolean }[] = [];
 let modelFamilies: string[] = ['workmaster', 'lx', 't', 'pl', 'tg'];
 let numericModelPattern: RegExp | undefined;
 let shortNumericModelPattern: RegExp | undefined;
@@ -259,7 +259,7 @@ export function configureModelVocabulary(data: ReturnType<typeof collectIndexedM
   indexedModels = [...declared].filter((model) => /^[a-z0-9.]+$/.test(model)).sort((a, b) => b.length - a.length);
   modelPatterns = [...declared].filter((model) => /^[0-9a-z.α\p{Script=Cyrillic}]+$/u.test(model)).map((model) => {
     const token = [...model].map(escapeRegex).join('[\\s\\-_/()（）]*');
-    return { model, pattern: new RegExp(`${MODEL_TOKEN_START}${token}${MODEL_TOKEN_END}`, 'giu') };
+    return { model, ascii: /^[a-z0-9.]+$/.test(model), pattern: new RegExp(`${MODEL_TOKEN_START}${token}${MODEL_TOKEN_END}`, 'giu') };
   });
   const numericBases = [...new Set(indexedModels.flatMap((model) => /^(\d{4})(?:g\d+)?$/.exec(model)?.[1] ?? []))];
   // Product names such as 1604(G4) must retain the suffix even when that edition is absent from the archive.
@@ -289,6 +289,7 @@ export function configureModelVocabulary(data: ReturnType<typeof collectIndexedM
       return prefix ? [prefix] : /^[a-z]{1,5}$/.test(model) ? [model] : [];
     }),
   ])].sort((a, b) => b.length - a.length);
+  familyPattern = undefined;
   trialReports = nextReportIndex;
 }
 
@@ -452,6 +453,27 @@ function withoutFendtElectricalLabels(text: string): string {
         /^\s*(?:型号|机型|车型|拖拉机|系列|tractors?\b)/i.test(after)) return label;
     return ' '.repeat(label.length);
   });
+}
+
+let familyPattern: RegExp | undefined;
+let unknownModelPatterns: RegExp[] | undefined;
+
+function buildFamilyPattern() {
+  const families = modelFamilies.map(escapeRegex).join('|');
+  return new RegExp(`${MODEL_TOKEN_START}(?:${families})[\\s-]*\\d[a-z0-9]*(?:[.-]\\s*[a-z0-9]+)*(?:\\s+(?:pro|su))?(?:\\s*[(（]\\s*g\\d+\\s*[)）])?(?!${MODEL_CHAR})`, 'giu');
+}
+
+function buildUnknownModelPatterns() {
+  // Unknown families require a recognized brand or an explicit model label, never a bare number.
+  const letters = '[a-z\\p{Script=Cyrillic}]';
+  const candidate = `(?:${letters}+|\\d+${letters}+)[\\s-]*\\d${MODEL_CHAR}*(?:[.-]\\s*${MODEL_CHAR}+)*(?:\\s+(?:pro|su))?(?:\\s*[(（]\\s*g\\d+\\s*[)）])?`;
+  const aliases = Object.values(BRAND_ALIASES).flat().sort((a, b) => b.length - a.length)
+    .map((alias) => /^[a-z ]+$/.test(alias)
+      ? `(?<![a-z])${alias.replace(/ /g, '\\s*')}(?![a-z])` : escapeRegex(alias)).join('|');
+  return [
+    new RegExp(`(?:${aliases})[\\s:：-]*(${candidate})(?!${MODEL_CHAR})`, 'giu'),
+    new RegExp(`(?:型号|机型)\\s*[:：=]?\\s*(?:为|是)?\\s*(${candidate})(?!${MODEL_CHAR})`, 'giu'),
+  ];
 }
 
 function modelMentions(text: string): ModelMention[] {
@@ -658,7 +680,12 @@ function modelMentions(text: string): ModelMention[] {
       (_match, label: string, code: string) => label + ' '.repeat(code.length))
     .replace(/\b(?:p[a-f0-9]{4}|u[0-3][a-f0-9]{3})\b/gi, code => indexedVehicleReferenceCodes.has(code.toLowerCase()) ? ' '.repeat(code.length) : code);
   const mentions: ModelMention[] = [];
-  for (const {model, pattern} of modelPatterns) {
+  // Declared ASCII identities can only match a contiguous substring after
+  // removing every allowed separator. /iu also folds long s and Kelvin sign.
+  // The original regex still owns boundaries, offsets, aliases and ordering.
+  const compactIdentity = scanText.replace(/[\s\-_/()（）]/gu, '').toLowerCase().replace(/ſ/g, 's');
+  for (const {model, pattern, ascii} of modelPatterns) {
+    if (ascii && !compactIdentity.includes(model)) continue;
     for (const match of scanText.matchAll(pattern)) {
       mentions.push({ start: match.index!, end: match.index! + match[0].length, model });
     }
@@ -675,21 +702,11 @@ function modelMentions(text: string): ModelMention[] {
     mentions.push({ start: match.index!, end: match.index! + match[0].length, model: normalizeModel(match[0]) });
   }
   // Unknown models in indexed families remain identities, preventing a generic fallback.
-  const families = modelFamilies.map(escapeRegex).join('|');
-  const regex = new RegExp(`${MODEL_TOKEN_START}(?:${families})[\\s-]*\\d[a-z0-9]*(?:[.-]\\s*[a-z0-9]+)*(?:\\s+(?:pro|su))?(?:\\s*[(（]\\s*g\\d+\\s*[)）])?(?!${MODEL_CHAR})`, 'giu');
+  const regex = familyPattern ??= buildFamilyPattern();
   for (const match of scanText.matchAll(regex)) {
     mentions.push({ start: match.index!, end: match.index! + match[0].length, model: normalizeModel(match[0]) });
   }
-  // Unknown families require a recognized brand or an explicit model label, never a bare number.
-  const letters = '[a-z\\p{Script=Cyrillic}]';
-  const candidate = `(?:${letters}+|\\d+${letters}+)[\\s-]*\\d${MODEL_CHAR}*(?:[.-]\\s*${MODEL_CHAR}+)*(?:\\s+(?:pro|su))?(?:\\s*[(（]\\s*g\\d+\\s*[)）])?`;
-  const aliases = Object.values(BRAND_ALIASES).flat().sort((a, b) => b.length - a.length)
-    .map((alias) => /^[a-z ]+$/.test(alias)
-      ? `(?<![a-z])${alias.replace(/ /g, '\\s*')}(?![a-z])` : escapeRegex(alias)).join('|');
-  for (const pattern of [
-    new RegExp(`(?:${aliases})[\\s:：-]*(${candidate})(?!${MODEL_CHAR})`, 'giu'),
-    new RegExp(`(?:型号|机型)\\s*[:：=]?\\s*(?:为|是)?\\s*(${candidate})(?!${MODEL_CHAR})`, 'giu'),
-  ]) {
+  for (const pattern of (unknownModelPatterns ??= buildUnknownModelPatterns())) {
     for (const match of scanText.matchAll(pattern)) {
       const model = normalizeModel(match[1]);
       if (/^err\d/.test(model)) continue;

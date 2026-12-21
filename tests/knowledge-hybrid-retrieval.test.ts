@@ -6,6 +6,19 @@ import { decideDiagnosisRoute } from '../server/diagnosis/router';
 
 loadKnowledgeBase();
 
+test('首次精确轮距查值不构建全库向量，仍严格区分版次和配置', () => {
+  const question = '欧洲版随车手册 OMAL225960 L4。法兰后桥，16 位普通轮辋，后胎 800/70R38，位置 1，后轮距是多少？';
+  const machine = { brand: '约翰迪尔', model: '6175R', machineType: '拖拉机' };
+  assert.equal(vectorRecallStats().documents, 0);
+  const found = retrieve(question, 6, machine);
+  assert.equal(found.length, 1);
+  assert.match(found[0].entryId ?? '', /OMAL225960-L4-RIM-/);
+  assert.deepEqual(found[0].pages, { pdf: '510', printed: '80C-25' });
+  assert.equal(vectorRecallStats().documents, 0);
+  assert.ok(!retrieve(question.replace('L4', 'L1'), 6, machine)
+    .some(hit => hit.entryId?.includes('-RIM-')));
+});
+
 test('向量特征哈希：同一文本稳定，不同文本区分，空文本无特征', () => {
   const a = vectorFeatureHashes('拖拉机方向盘转向不灵敏');
   const b = vectorFeatureHashes('拖拉机方向盘转向不灵敏');

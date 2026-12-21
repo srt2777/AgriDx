@@ -170,7 +170,9 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
         code = re.sub(r'^([a-z]{2,8})(\d{1,7}\.\d{1,2})$', r'\1 \2', folded(code))
     for name, term in [('faultCodes', code), ('keywords', keyword), ('models', model), ('manuals', manual)]:
         if term is not None:
-            if table == 'views':
+            # The evidence key is unique. Probe its term memberships directly
+            # instead of scanning every row of the model or manual.
+            if table == 'views' and not evidence:
                 table = 'terms AS first CROSS JOIN views ON first.row=views.rowid'
                 order = 'first.row'
                 checks.append('first.kind=? AND first.term=?')

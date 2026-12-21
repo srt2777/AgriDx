@@ -256,7 +256,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const locationOnly = canIntake && !controller && !context.completedLookup &&
       (report?.family === 'unclear' || report?.family === 'wheelIssue') &&
       !/查阅|对比|手册|资料|说明书|参数|原理|步骤|排查|维修|代码|故障码|报码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery));
-    const askFirst = !!rim?.reply || askModel || (locationOnly || missingReading || unidentified && !!report &&
+    // An answer like “没看见有报码” is an observation, not a fault
+    // code lookup. Keep the raw turn for safety, actual IDs and new topics.
+    const noCodeSeen = unidentified && !!report && report.turns > 1 && report.observed.warning === '没看到报警' &&
+      /^(?:我|刚才|也|当时|还|仪表盘?|上面|都){0,5}没(?:有)?(?:看到|看见|见到|听到)?(?:什么|有)?(?:报警|报码|故障码|亮灯)(?:啊|呀|的)?[。！!]*$/
+        .test(currentQuery.replace(/^补充[：:]/, '').replace(/\s/g, ''));
+    const askFirst = !!rim?.reply || askModel || (locationOnly || missingReading || noCodeSeen || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
       !requestedFaultCodes(currentQuery, []).length;
     // A bare size question contains no tyre, manual or axle selector. Ask
