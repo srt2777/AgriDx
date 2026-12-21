@@ -24,7 +24,12 @@ interface SourceMetadata {
   model: string;
   document_type: string;
 }
-interface SearchableLibraryEntry { entry: LibraryEntry; searchable: string }
+interface SearchableLibraryEntry { entry: LibraryEntry; searchable?: string }
+// Avoid retaining a second copy of every body on catalogue, graph and
+// citation-only requests. The normalized text is local to this generation.
+function searchableText(row: SearchableLibraryEntry) {
+  return row.searchable ??= librarySearchText(row.entry);
+}
 type LibraryRow = SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] };
 interface CatalogState {
   catalog: KnowledgeCatalog;
@@ -35,6 +40,7 @@ interface CatalogState {
   library: LibraryRow[];
   libraryById: Map<string, LibraryRow>;
   modelLibraryRows: WeakMap<KnowledgeChunk[], readonly LibraryRow[]>;
+  categoryPage?: { collection: KnowledgeLibrary['collection']; kind: CatalogFilters['kind']; matches: SearchableLibraryEntry[] };
 }
 
 /** Group the existing records exactly once; no facts, causal edges or applicability are inferred. */
@@ -296,10 +302,10 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     if (archived[index]) combined.push(archived[index]);
     if (learning[index]) combined.push(learning[index]);
   }
-  const searchable = (entry: LibraryEntry): SearchableLibraryEntry => ({ entry, searchable: librarySearchText(entry) });
+  const searchable = (entry: LibraryEntry): SearchableLibraryEntry => ({ entry });
   const editions = new Map(chunks.filter(chunk => chunk.editionEvidence).map(chunk =>
     [chunk.entryId, chunk.editionEvidence!.map(view => searchable(archiveEntry(view)))]));
-  const library = combined.map(entry => ({ ...searchable(entry), editions: editions.get(entry.entryId) }));
+  const library = combined.map(entry => ({ entry, editions: editions.get(entry.entryId) }));
   const libraryById = new Map(library.map(row => [row.entry.entryId, row]));
   const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById,
     modelLibraryRows: new WeakMap() };
@@ -351,8 +357,8 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
     const occurrences: { token: string; position: number }[] = [];
     for (let position = 0; position < rows.length; position++) {
       const row = rows[position];
-      const add = ({ searchable }: SearchableLibraryEntry) => {
-        for (const token of knowledgeIdTokens(searchable)) occurrences.push({ token, position });
+      const add = (candidate: SearchableLibraryEntry) => {
+        for (const token of knowledgeIdTokens(searchableText(candidate))) occurrences.push({ token, position });
       };
       add(row);
       row.editions?.forEach(add);
@@ -377,17 +383,24 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const query = filters.q?.trim() ?? '';
   const terms = libraryTerms(query);
   const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
-  const matchesView = ({ entry, searchable }: SearchableLibraryEntry) =>
-    (!filters.entry || entry.entryId === filters.entry) && matchesLibraryFilters(entry, filters, brand) &&
-    terms.every(term => searchable.includes(term));
+  const matchesView = (row: SearchableLibraryEntry) =>
+    (!filters.entry || row.entry.entryId === filters.entry) && matchesLibraryFilters(row.entry, filters, brand) &&
+    terms.every(term => searchableText(row).includes(term));
   const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
-  const matches = unfiltered ? state.library : [];
-  if (!unfiltered) {
+  // A page change need not scan the whole collection again. Keep only one
+  // unscoped category, with no free text, machine data or user identifiers.
+  const category = !unfiltered && !filters.model && !filters.topic && !filters.entryType &&
+    !filters.entry && !filters.role && terms.length === 0;
+  const prior = category && state.categoryPage;
+  const listing = prior && prior.collection === collection && prior.kind === filters.kind ? prior.matches : undefined;
+  const matches = unfiltered ? state.library : listing ?? [];
+  if (!unfiltered && !listing) {
     for (const row of narrowByKnowledgeId(libraryCandidates(state, filters, brand), terms)) {
       const match = matchesView(row) ? row : row.editions?.find(matchesView);
       if (match) matches.push(match);
     }
+    if (category) state.categoryPage = { kind: filters.kind, collection, matches };
   }
   const pageSize = 20;
   const requested = Number(filters.page ?? '1');

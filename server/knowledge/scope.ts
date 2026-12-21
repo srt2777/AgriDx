@@ -333,6 +333,11 @@ const gradeAfterFuelTopic = new RegExp(
 const gradeAfterFuelLimit = new RegExp(
   `((?:生物柴油|\\bbiodiesel\\b)[^。！？\\n；;]{0,24}?(?:最高比例|比例上限|浓度上限)[^A-Za-z0-9。！？\\n；;]{0,16})(${biodieselRange})(?![a-z0-9_.-])(?!\\s*(?:拖拉机|机型|型号|系列))`, 'gi');
 
+/** Keep gauge readings out of the numeric model and lookup selectors. */
+export function withoutReportedSpeedChange(text: string) {
+  return text.replace(/转速\s*从\s*\d{2,4}\s*转?\s*(?:降|掉)到\s*\d{2,4}(?![.\da-z-])/gi, match => ' '.repeat(match.length));
+}
+
 function withoutNumericMeasurementsOrSerials(text: string): string {
   // Only unambiguous labels qualify single-letter units and numbers used as parts or serial references.
   const serialNumber = /((?:零件号|零件编号|部件号|部件编号|整机号|整机编号|出厂号|出厂编号|车架号|发动机号|序列号|线束编号)[ \t]*[:：=#]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}(?:[a-z0-9]+|[.-][a-z0-9]+)*)(?![a-z0-9]|[.-][a-z0-9])/gi;
@@ -348,7 +353,7 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
   const serviceHours = /(完成[ \t]*)(\d{3,4}[ \t]*h)(?=[ \t]*(?:技术)?保养)/gi;
   const liters = /((?:油箱容量|容积|容量|加注|补充|消耗|油量)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*[l升])(?![a-z0-9]|降|程|举|高|压|档|挡)/gi;
   const blankValue = (_match: string, label: string, value: string) => label + ' '.repeat(value.length);
-  return text.replace(serialNumber, blankValue).replace(ordinal, blankValue)
+  return withoutReportedSpeedChange(text).replace(serialNumber, blankValue).replace(ordinal, blankValue)
     .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue)
     .replace(ptoLeadingSpeed, speed => ' '.repeat(speed.length))
     .replace(ptoAxleSpeed, (speed, offset: number, query: string) => {

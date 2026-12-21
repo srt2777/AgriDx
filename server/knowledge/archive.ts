@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
-import { readArchiveEntries } from './archive-index.mjs';
+import { readArchiveEntryParts } from './archive-index.mjs';
+import { hashArchiveParts, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn, serialIsInEdition } from './scope';
@@ -93,13 +94,19 @@ type RoleFields = Pick<ArchiveEntry, 'roles' | 'role_basis' | 'risk_level' | 'ri
 
 /** entry-roles.jsonl (2026-10-22 sidecar): reviewed roles only; the AI review queue is never loaded. */
 export function loadRoleSidecar(indexRoot: string): Map<string, RoleFields> {
+  return parseRoleSidecar(readRoleSidecar(indexRoot));
+}
+
+function readRoleSidecar(indexRoot: string): string {
   const file = path.join(indexRoot, 'entry-roles.jsonl');
-  const result = new Map<string, RoleFields>();
-  let text: string;
-  try { text = fs.readFileSync(file, 'utf8'); } catch (error) {
-    if ((error as { code?: string }).code === 'ENOENT') return result;
+  try { return fs.readFileSync(file, 'utf8'); } catch (error) {
+    if ((error as { code?: string }).code === 'ENOENT') return '';
     throw error;
   }
+}
+
+function parseRoleSidecar(text: string): Map<string, RoleFields> {
+  const result = new Map<string, RoleFields>();
   for (const line of text.split(/\r?\n/)) {
     if (!line.trim()) continue;
     const record: unknown = JSON.parse(line);
@@ -427,10 +434,83 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
   });
 }
 
+function archiveInputs(archiveRoot: string) {
+  const index = path.join(archiveRoot, '农用拖拉机知识库');
+  return {
+    sourcesText: fs.readFileSync(path.join(index, 'sources.json'), 'utf8'),
+    rolesText: readRoleSidecar(index),
+    parts: readArchiveEntryParts(index),
+  };
+}
+
+function documentReader(archiveRoot: string) {
+  const realArchiveRoot = fs.realpathSync(archiveRoot);
+  return (file: string, id: string) => {
+    const relative = path.relative(archiveRoot, file);
+    const realRelative = path.relative(realArchiveRoot, fs.realpathSync(file));
+    if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
+      throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
+    }
+    return fs.readFileSync(file, 'utf8');
+  };
+}
+
+/** Standalone readers still get independent records, including the original
+ * index text on demand. Snapshot consumers never need to join every part. */
+export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
+  const inputs = archiveInputs(archiveRoot);
+  const result = validateArchive(inputs, documentReader(archiveRoot));
+  if (options.configureModels !== false) configureIndexedModels(result.chunks.flatMap(evidenceEditions), result.sources);
+  return { ...result, indexTexts: {
+    'sources.json': inputs.sourcesText,
+    get 'entries.jsonl'() { return inputs.parts.join(''); },
+  }, entryParts: inputs.parts };
+}
+
+interface VerifiedDocument { id: string; digest: string }
+interface SnapshotArchive extends ReturnType<typeof validateArchive> {
+  indexDigests: { 'sources.json': string; 'entries.jsonl': string };
+  rolesDigest: string;
+  documents: Map<string, VerifiedDocument>;
+  cwd: string;
+}
+
+/** The caller owns the previous, successfully published generation. Compare
+ * bytes of all its inputs, including unversioned sidecars and bodies. Paths
+ * are checked again before every read, even if the content is identical.
+ * On a changed body, validate the exact bytes just read, never a second read. */
+export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive {
+  const inputs = archiveInputs(ARCHIVE_ROOT);
+  const indexDigests = {
+    'sources.json': hashKnowledgeSnapshotInput(inputs.sourcesText),
+    'entries.jsonl': hashArchiveParts(inputs.parts),
+  };
+  const rolesDigest = hashKnowledgeSnapshotInput(inputs.rolesText);
+  const read = documentReader(ARCHIVE_ROOT);
+  const cwd = process.cwd();
+  const bodies = new Map<string, string>();
+  if (previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
+      indexDigests['entries.jsonl'] === previous.indexDigests['entries.jsonl'] &&
+      indexDigests['sources.json'] === previous.indexDigests['sources.json']) {
+    for (const [file, { id, digest }] of previous.documents) {
+      const body = read(file, id);
+      bodies.set(file, body);
+      if (hashKnowledgeSnapshotInput(body) !== digest) break;
+      if (bodies.size === previous.documents.size) return previous;
+    }
+  }
+  const documents = new Map<string, VerifiedDocument>();
+  const data = validateArchive(inputs, (file, id) => {
+    const body = bodies.get(file) ?? read(file, id);
+    bodies.delete(file);
+    documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body) });
+    return body;
+  });
+  return { ...data, indexDigests, rolesDigest, documents, cwd };
+}
+
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
-export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}): { chunks: KnowledgeChunk[]; fileCount: number; sources: ArchiveSource[]; indexTexts: Record<'sources.json' | 'entries.jsonl', string> } {
-  const INDEX_ROOT = path.join(archiveRoot, '农用拖拉机知识库');
-  const sourcesText = fs.readFileSync(path.join(INDEX_ROOT, 'sources.json'), 'utf8');
+function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>) {
   const sources: unknown = JSON.parse(sourcesText);
   if (!Array.isArray(sources)) throw new Error('sources.json 必须是数组');
   const sourceMap = new Map<string, ArchiveSource>();
@@ -513,14 +593,12 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     sourceMap.set(source.source_id, source);
   }
 
-  const sidecar = loadRoleSidecar(INDEX_ROOT);
-  const realArchiveRoot = fs.realpathSync(archiveRoot);
+  const sidecar = parseRoleSidecar(rolesText);
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
-  const entriesText = readArchiveEntries(INDEX_ROOT);
-  const lines = entriesText.split(/\r?\n/).filter((line) => line.trim());
-  for (const line of lines) {
+  for (const part of parts) for (const line of part.split(/\r?\n/)) {
+    if (!line.trim()) continue;
     const value: unknown = JSON.parse(line);
     requireStrings(value, ['entry_id', 'source_id', 'brand', 'model', 'title', 'knowledge_path', 'locator', 'status', 'entry_type'], 'entries.jsonl');
     const entry = value as ArchiveEntry;
@@ -546,12 +624,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     const file = path.resolve(process.cwd(), entry.knowledge_path);
     let document = documents.get(file);
     if (!document) {
-      const relative = path.relative(archiveRoot, file);
-      const realRelative = path.relative(realArchiveRoot, fs.realpathSync(file));
-      if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
-        throw new Error(`知识文档必须位于整理后的知识库内：${entry.entry_id}`);
-      }
-      const sections = parseArchiveSections(fs.readFileSync(file, 'utf8'));
+      const sections = parseArchiveSections(read(file, entry.entry_id));
       // Every indexed section of this file uses the same checked path and introduction.
       const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
         .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
@@ -560,6 +633,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     const section = document.sections.get(entry.entry_id);
     if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
+    document.sections.delete(entry.entry_id);
     const citations: string[] = [];
     const figures: string[] = [];
     const troubleshooting: string[] = [];
@@ -583,7 +657,5 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     chunks.push(primary);
   }
   for (const id of sidecar.keys()) if (!ids.has(id)) throw new Error(`entry-roles.jsonl引用的条目不存在：${id}`);
-  if (options.configureModels !== false) configureIndexedModels(chunks.flatMap(evidenceEditions), [...sourceMap.values()]);
-  return { chunks, fileCount: documents.size, sources: [...sourceMap.values()], indexTexts: { 'sources.json': sourcesText, 'entries.jsonl': entriesText } };
+  return { chunks, fileCount: documents.size, sources: [...sourceMap.values()] };
 }
-

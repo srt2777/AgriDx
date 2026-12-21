@@ -41,6 +41,8 @@ export interface TrajectoryToolCall {
 
 export interface TrajectoryToolOutput {
   tool: string;
+  /** Offline input only. Disambiguates two calls to the same tool. */
+  step?: number;
   /** Redacted, truncated tool output text. Live service runs never fill
    *  this in: the main-loop trace is desensitised by design, so live
    *  trajectories carry an empty list here. Only offline fixtures may
@@ -131,6 +133,7 @@ function truncate(value: string, max: number): string {
 export function buildDiagnosticTrajectory(input: BuildTrajectoryInput): DiagnosticTrajectory {
   const toolOutputs = (input.toolOutputs ?? []).map(output => ({
     tool: output.tool,
+    ...(output.step === undefined ? {} : { step: output.step }),
     text: truncate(redactTrajectoryText(output.text), MAX_TOOL_OUTPUT_CHARS),
   }));
   return {
@@ -141,7 +144,7 @@ export function buildDiagnosticTrajectory(input: BuildTrajectoryInput): Diagnost
     ...(input.machine ? { machine: { ...input.machine } } : {}),
     plannerTopic: input.plannerTopic ?? null,
     plannerUsed: input.plannerUsed ?? false,
-    toolCalls: (input.toolCalls ?? []).map(call => ({ ...call })),
+    toolCalls: (input.toolCalls ?? []).map(call => ({ ...call, evidenceIds: [...call.evidenceIds] })),
     toolOutputs,
     evidenceIds: [...(input.evidenceIds ?? [])],
     answer: truncate(redactTrajectoryText(input.answer), MAX_TEXT_CHARS),

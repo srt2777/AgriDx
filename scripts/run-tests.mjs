@@ -20,7 +20,10 @@ export function runTests({ isolated = false } = {}) {
     .sort();
   if (files.length === 0) throw new Error('tests/ 中没有找到 *.test.ts 或 *.test.mjs 文件。');
   // 显式传文件列表，Windows/Unix 都不依赖 shell 展开通配符。
-  run(process.execPath, ['--import', 'tsx', '--test', ...testWorkers(files, isolated)]);
+  const reporters = process.env.GITHUB_ACTIONS === 'true' && process.env.GITHUB_STEP_SUMMARY
+    ? ['--test-reporter=spec', '--test-reporter-destination=stdout',
+      '--test-reporter=./scripts/lib/github-test-summary.mjs', '--test-reporter-destination=stdout'] : [];
+  run(process.execPath, ['--import', 'tsx', '--test', ...reporters, ...testWorkers(files, isolated)]);
 }
 
 if (isMain(import.meta.url)) main(() => runTests({ isolated: process.argv.includes('--isolated') }), 'test');

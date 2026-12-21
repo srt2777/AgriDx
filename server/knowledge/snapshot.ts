@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadArchive } from './archive';
+import { readSnapshotArchive } from './archive';
 import { buildKnowledgeCatalog } from './catalog-data';
 import { configureIndexedModels } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
@@ -9,7 +9,7 @@ import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 import { evidenceEditions, type KnowledgeChunk } from './types';
 import { isManualCollectionStats, type CatalogFilters, type KnowledgeCatalog, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
-import { computeSnapshotSha256FromContents, hashKnowledgeSnapshotRows } from './snapshot-sha';
+import { hashKnowledgeSnapshotInput, hashKnowledgeSnapshotRows, snapshotSha256FromDigests } from './snapshot-sha';
 import type { SemanticRelationsInput } from './relations-semantic';
 
 export interface KnowledgeSnapshot {
@@ -36,6 +36,7 @@ export interface KnowledgeSnapshot {
 const KB_ROOT = path.resolve(process.cwd(), 'server/knowledge');
 const INDEX_ROOT = path.resolve(process.cwd(), '知识库/整理后的知识库/农用拖拉机知识库');
 let current: KnowledgeSnapshot | undefined;
+let published: ReturnType<typeof buildCatalogInputs> | undefined;
 
 /** Preserve the catalog's nullable metadata contract without request-time file reads. */
 function readVersionMetadata(): string | null {
@@ -124,6 +125,40 @@ function splitByHeading(relPath: string, content: string): KnowledgeChunk[] {
 }
 
 
+// Share only the validated immutable archive and its derived catalog. Metadata,
+// semantic report, learned entries and ordinary files are read for every reload.
+function readCatalogInputs() {
+  const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8');
+  const hierarchyDigest = hashKnowledgeSnapshotInput(hierarchyText);
+  const commonText = fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8');
+  const commonDigest = hashKnowledgeSnapshotInput(commonText);
+  const archive = readSnapshotArchive(published?.archive);
+  const learning = freezeData(loadLearningEntries());
+  const learningDigest = hashKnowledgeSnapshotInput(JSON.stringify(learning));
+  if (published && published.archive === archive && hierarchyDigest === published.hierarchyDigest &&
+      commonDigest === published.commonDigest && learningDigest === published.learningDigest) return published;
+  return buildCatalogInputs(archive, learning, learningDigest, hierarchyText, hierarchyDigest, commonText, commonDigest);
+}
+
+function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, learning: ReturnType<typeof loadLearningEntries>,
+  learningDigest: string, hierarchyText: string, hierarchyDigest: string, commonText: string, commonDigest: string) {
+  const hierarchy: unknown = JSON.parse(hierarchyText);
+  const commonData: unknown = JSON.parse(commonText);
+  const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
+  // buildKnowledgeCatalog already validates both structures. Reuse that generation,
+  // without additional disk reads or an independent hierarchy/alias registry.
+  const hierarchyEntries = (hierarchy as { entries: HierarchyRecord[] }).entries;
+  const retrievalOrganization = freezeData(buildRetrievalOrganization(hierarchyEntries, commonData as CommonFrameworkDefinition));
+  const manualSourceIds = freezeData(archive.sources.filter(source =>
+    /整机|使用.*(?:说明|手册)|维修手册|保养说明书|保养手册/.test(source.document_type ?? ''))
+    .map(source => source.source_id));
+  freezeData(archive.chunks);
+  const snapshotSha = computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization);
+  const snapshotSha256 = snapshotSha256FromDigests({ 'hierarchy.json': hierarchyDigest, ...archive.indexDigests });
+  return { archive, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
+    retrievalOrganization, manualSourceIds, snapshotSha, snapshotSha256 };
+}
+
 /** Read and validate everything before replacing any active consumer's data. */
 export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   const semanticBefore = readSemanticReport(process.cwd());
@@ -134,22 +169,8 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     chunks.push(...splitByHeading(relative.replace(/\\/g, '/'), fs.readFileSync(path.join(KB_ROOT, relative), 'utf8')));
     fileCount++;
   }
-  // hierarchy.json 只读一次：原文既用于解析，也用于快照 SHA，不重读文件
-  //（快照测试要求每个索引文件在一次加载里只读一次）。
-  const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8');
-  const hierarchy: unknown = JSON.parse(hierarchyText);
-  const commonData: unknown = JSON.parse(fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8'));
-  const archive = loadArchive(undefined, { configureModels: false });
-  const learning = loadLearningEntries();
-  freezeData(learning);
-  const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
-  // buildKnowledgeCatalog already validates both structures. Reuse that generation,
-  // without additional disk reads or an independent hierarchy/alias registry.
-  const hierarchyEntries = (hierarchy as { entries: HierarchyRecord[] }).entries;
-  const retrievalOrganization = freezeData(buildRetrievalOrganization(hierarchyEntries, commonData as CommonFrameworkDefinition));
-  const manualSourceIds = freezeData(archive.sources.filter(source =>
-    /整机|使用.*(?:说明|手册)|维修手册|保养说明书|保养手册/.test(source.document_type ?? ''))
-    .map(source => source.source_id));
+  const candidate = readCatalogInputs();
+  const { archive, learning, selectCatalog, hierarchyEntries, retrievalOrganization, manualSourceIds, snapshotSha, snapshotSha256 } = candidate;
   // Passing records as arguments to push can overflow the stack on a large archive.
   for (const chunk of archive.chunks) chunks.push(chunk);
   for (const chunk of learningChunks(learning)) chunks.push(chunk);
@@ -162,12 +183,6 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   let catalog: KnowledgeCatalog | undefined;
   const kbVersion = readVersionMetadata();
   const manualCollection = freezeData(readManualCollection());
-  // 快照 SHA 用加载时已读入内存的三份索引原文算，不再重读文件。
-  const snapshotSha256 = computeSnapshotSha256FromContents({
-    'hierarchy.json': hierarchyText,
-    'entries.jsonl': archive.indexTexts['entries.jsonl'],
-    'sources.json': archive.indexTexts['sources.json'],
-  });
   const catalogMetadata = { kbVersion, snapshotSha256, manualCollection };
   const semanticAfter = readSemanticReport(process.cwd());
   const semantic = JSON.stringify(semanticBefore) === JSON.stringify(semanticAfter) ? semanticAfter : { reason: '载入知识快照期间语义审核报告或来源发生变化。' };
@@ -196,7 +211,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     }
   }
   const next: KnowledgeSnapshot = Object.freeze({
-    kbVersion, snapshotSha256, snapshotSha: computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization), entryModels,
+    kbVersion, snapshotSha256, snapshotSha, entryModels,
     chunks, getEntry: (entryId: string) => entriesById.get(entryId),
     fileCount: fileCount + archive.fileCount + new Set(learning.map(entry => entry.knowledgePath)).size, archivedEntries: archive.chunks.length,
     learningEntries: learning.length,
@@ -212,6 +227,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   // is deferred until hierarchy/catalog validation succeeds, preserving old scope
   // recognition as well as old data when any input is invalid.
   configureIndexedModels(archive.chunks.flatMap(evidenceEditions), archive.sources);
+  published = candidate;
   current = next;
   return next;
 }

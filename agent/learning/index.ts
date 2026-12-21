@@ -21,3 +21,5 @@ export { exportSftDataset, sftExampleToJsonl, trajectoryToSftExample } from './s
 export type { SftExample, SftMessage, SftMessageRole } from './sft';
 export { buildExemplarPromptSection, loadSftDataset, selectExemplars } from './exemplars';
 export { createFileTrajectorySink } from './fileSink';
+export { rankQuestions, reviewConsultationTurn } from './consultation';
+export type { ConsultationTurn, ConsultationCheck } from './consultation';

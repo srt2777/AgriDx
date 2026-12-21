@@ -4,6 +4,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
 import { loadArchive } from '../server/knowledge/archive';
+import { readArchiveEntryParts, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { hashArchiveParts, hashKnowledgeSnapshotInput } from '../server/knowledge/snapshot-sha';
 import { hasIndexedReference, referenceVerification } from '../server/knowledge/evidence';
 
 function fixture(t: { after: (fn: () => void) => void }) {
@@ -123,4 +125,23 @@ test('a shared electronic-manual fact requires a registered chapter and exact so
   fs.writeFileSync(f.document, document);
   f.write([first, { ...second, verified_html_chapters: { [locator]: { url: firstChapter, sha256: 'b'.repeat(64) } } }], [entry]);
   assert.throws(load, /电子手册章节登记无效/);
+});
+
+test('多分片逐份解析和增量哈希保留原有换行、顺序及跨分片查重', t => {
+  const f = fixture(t);
+  const index = path.join(f.root, '农用拖拉机知识库');
+  const dir = path.join(index, 'entries.d');
+  fs.mkdirSync(dir);
+  const extra = { ...f.entry, entry_id: 'TEST-002', title: '校对页码' };
+  fs.appendFileSync(f.document, '## TEST-002｜校对页码\r\n测试用。\r\n');
+  fs.writeFileSync(path.join(dir, 'part-000003.jsonl'), JSON.stringify(extra) + '\r\n');
+  fs.writeFileSync(path.join(dir, 'part-000002.jsonl'), '');
+  const parts = readArchiveEntryParts(index);
+  assert.deepEqual(parts, [JSON.stringify(f.entry) + '\n', '', JSON.stringify(extra) + '\r\n']);
+  assert.equal(hashArchiveParts(parts), hashKnowledgeSnapshotInput(readArchiveEntries(index)));
+  const archive = loadArchive(f.root, { configureModels: false });
+  assert.deepEqual(archive.chunks.map(e => e.entryId), ['TEST-001', 'TEST-002']);
+  assert.equal(archive.indexTexts['entries.jsonl'], readArchiveEntries(index));
+  fs.writeFileSync(path.join(dir, 'part-000004.jsonl'), JSON.stringify(f.entry));
+  assert.throws(() => loadArchive(f.root, { configureModels: false }), /编号重复/);
 });

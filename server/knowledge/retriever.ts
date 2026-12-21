@@ -184,6 +184,15 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
       editions.set(position, prepared);
       return prepared[0];
     }
+    // An unchanged server document retains object identity only after every
+    // input has been checked again. Reuse just lexical metadata, never query
+    // results, filters, model registries or a browser's compiled shard.
+    if (!snapshot.prepared && preparedSnapshot && !preparedSnapshot.prepared &&
+        chunk === preparedSnapshot.chunks[position] && Object.isFrozen(chunk) && index[position]) {
+      const views = editionsByPosition.get(position);
+      if (views) editions.set(position, views);
+      return index[position];
+    }
     if (!chunk.editionEvidence) return prepareChunk(chunk);
     const views = evidenceEditions(chunk).map(prepareChunk);
     editions.set(position, views);

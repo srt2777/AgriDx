@@ -19,7 +19,7 @@
 | 文件 | 作用 |
 |---|---|
 | `trajectory.ts` | 轨迹类型与构建器。token/成本没测到就记 null，不编；正文脱敏（密钥、Bearer、邮箱、手机号、长十六进制）。不写盘、不发网。 |
-| `reward.ts` | 纯函数奖励器 + GRPO 式分组打分。规则与权重写死在文件头：Planner 对错、工具是否绕过、数值是否只引用工具返回、缺信息是否先问、证据冲突是否提示、分步信用分配。`total >= 6 且无 bypass_tools / fabricated_number` 才算好轨迹。 |
+| `reward.ts` | 纯函数奖励器 + GRPO 式分组打分。规则与权重写死在文件头：Planner 对错、工具是否绕过、数值是否只引用工具返回、缺信息是否先问、证据冲突是否提示、分步信用分配。总分至少 6 且没有 `GOOD_TRAJECTORY_BLOCKING_FLAGS` 中的任何一项才算好轨迹。 |
 | `sft.ts` | SFT 导出器。工具返回不进导出文件：工具回合只留工具名和证据 ID，`train: false`（mask，不计 loss）；只训模型自己的话。导出时校验该约定，违规直接抛错。 |
 | `exemplars.ts` | 只读示例加载器（离线/脚本用）。按主题挑奖励分最高的 1–3 条，拼成标明“仅作格式参考、不作故障证据”的提示段。**没有接进线上诊断**，想用必须显式调用。 |
 | `synthetic.ts` | 合成数据集构建器：6 主题 × 3 症状 × 3 工具方案 = 54 候选，每条过奖励器，达标才留。 |
@@ -49,3 +49,11 @@ const section = buildExemplarPromptSection(selectExemplars(loadSftDataset('agent
 生成数据集：`node --import tsx scripts/generate-sft-dataset.ts`
 
 测试：`tests/agent-learning.test.ts`（轨迹、奖励、分组、导出、示例、服务集成）。
+
+## 现场追问与逐轮评测
+
+`consultation.ts` 的 `rankQuestions` 在每轮按安全前提、已答、说不清和重复问法筛选专家给出的候选。优先问能区分两种情况的问题，分数相同时沿用原顺序。候选用完就收束，现场选择不读离线评分或用户投票。
+
+离线的 `reviewConsultationTurn` 需要评测方逐轮给出期望证据、危险性、应记住或撤回的线索。逐项检查是否漏报危险、未核验引用、越范围判断、忽略改口、重复提问或一次追问多项。所有检查均通过才算合格。轨迹评测可另给 `expectedEvidenceIds` 和量值约束。工具失败、证据范围错、单位或范围不一致、多步返回无法定位都不能靠其他得分放行。测试见 `tests/agent-consultation.test.ts`。
+
+GitHub Actions 的检查摘要从已有校验与 Node 测试事件生成，分别显示正式条数、距目标条数、通识条数，以及问诊、知识检索和其他测试结果。摘要只用汇总数字与固定文案，不写用户描述。原校验与退出状态仍生效。
