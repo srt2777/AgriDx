@@ -1874,6 +1874,7 @@ test('7R 外侧轮胎问答在新会话和旧话题后均按原表字段核对�
     [pressure.replace('1814', '1815'), '7210R', false],
   ] as const) {
     const res = await ask(q, model, previous);
+    if (model === '7R') assert.equal(res.diagnosisTrace?.retrievalCount, 0, q);
     assert.equal(res.knowledgeSources?.length, 0, q);
     assert.match(res.diagnosticReply!.questions[0].text, /序列号/);
     assert.doesNotMatch(res.choices[0].message.content, /服务暂不可用|目前还不能只凭|3404|3860|2900|55 kPa|蓄电池/);
@@ -2070,6 +2071,24 @@ test('从“轮子隔多远”到具体表项，每次补一项，不把胎号�
   assert.equal(answer.diagnosisTrace?.retrievalCount, 1);
   assert.match(answer.choices[0].message.content, /176 cm/);
   assert.equal(answer.knowledgeSources?.[0].entryId, 'KB-JD-6R-D7-RIM-P399-005');
+  messages.length = 0;
+  for (const input of ['约翰迪尔 6145R 这台车左右两个轮子隔多远？', '补充：前轮', '600/65R28', '5号',
+    '补充：二段式前桥', '补充：8 位标准轮辋']) {
+    const result = await send(input);
+    assert.equal(result.diagnosisTrace?.retrievalCount, 0);
+    assert.equal(result.diagnosticReply?.questions.length, 1);
+  }
+  const clicked = await send('OMAL217682 D7');
+  assert.equal(clicked.knowledgeSources?.[0].entryId, answer.knowledgeSources?.[0].entryId);
+  assert.match(clicked.choices[0].message.content, /176 cm/);
+  messages.length = 0;
+  await send('约翰迪尔 6145R 轮距多少');
+  assert.match((await send('补充：不清楚')).diagnosticReply!.understanding, /不用开车或拆轮/);
+  messages.length = 0;
+  await send('约翰迪尔 6145R 轮距多少');
+  const danger = await send('补充：前轮冒烟了');
+  assert.match(danger.choices[0].message.content, /停机|停止|远离/);
+  assert.doesNotMatch(danger.choices[0].message.content, /已有照片|已记下前轮|176 cm/);
   messages.length = 0;
   await send('约翰迪尔 6145R 前轮距多少');
   const missing = await send('不清楚');

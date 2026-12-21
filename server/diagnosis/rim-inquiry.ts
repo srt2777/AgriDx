@@ -98,7 +98,12 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     const step = next(d);
     if (!step || !history[i - 1].content.includes(questions[step].text)) return;
     if (step === 'entry' && /\d\s+\d/.test(history[i].content.normalize('NFKC'))) return;
-    const supplied = compact(history[i].content);
+    // Chat buttons send “补充：前轮”. Only unwrap an actual option for
+    // the current prompt. Free text and warnings still take the ordinary path.
+    const raw = compact(history[i].content);
+    const prompt: DiagnosticReply['questions'][number] = questions[step];
+    const supplied = raw.startsWith('补充:') && prompt.options?.some(option => compact(option) === raw.slice(3))
+      ? raw.slice(3) : raw;
     if (unsure.test(supplied) && i === history.length - 1) { unavailable = true; break; }
     const filled = answer(step, supplied, d);
     if (!filled) return;

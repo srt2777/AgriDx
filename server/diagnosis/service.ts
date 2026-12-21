@@ -252,7 +252,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const askFirst = !!rim?.reply || askModel || (missingReading || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
       !requestedFaultCodes(currentQuery, []).length;
-    const missingTyreModel = context.switchedMachine && tyreField === 'outerSize' && !scope.model &&
+    // A bare size question contains no tyre, manual or axle selector. Ask
+    // for the wheel first, without fetching every shard for the whole family.
+    // Keep any extra words (including symptoms) on the normal safety path.
+    const plainSize = tyreField === 'outerSize' && history.length === 1 &&
+      /^(?:请问)?(?:约翰迪尔|迪尔|JD)?(?:7(?:210|230|250|270|290|310)?R)?(?:拖拉机)?的?(?:前轮|后轮)?外侧的?(?:轮胎|车胎|双胎|胎)的?(?:(?:规格|尺寸|型号)(?:是?多少|是?什么)?|多大)[?。!]*$/i
+        .test(currentQuery.normalize('NFKC').replace(/\s/g, ''));
+    const missingTyreModel = (plainSize || context.switchedMachine && tyreField === 'outerSize' && !scope.model) &&
       !fieldDanger(report) && !prior && !telemetrySummary && (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
     const skipRetrieval = clarificationNeeded || askFirst || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
