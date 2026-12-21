@@ -219,6 +219,8 @@ npm run build:client # 单独构建前端
 npm run build:server # 单独编译后端
 ```
 
+默认测试只合并 `scripts/lib/manual-readers.mjs` 中显式列出的只读手册套件，复用同一个知识快照。每个套件保留独立的钩子和原用例。新增测试、修改文件或全局状态的测试、依赖冷启动的测试保持进程隔离。用 `npm test -- --isolated` 可逐文件独立复跑，排查缓存和顺序影响。
+
 ### 离线知识质量检查
 
 复用既有`知识库/工具/校验索引.py`生成只读规则报告；Python 3.10+，PDF页数检查仍需Poppler的`pdfinfo`或PyMuPDF。默认不保存文件，不修改知识正文、索引或核验状态，也不调用外部AI。JSON与Markdown报告、增量缓存均需显式指定：
