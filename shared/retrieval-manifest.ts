@@ -135,14 +135,34 @@ export async function readRetrievalManifest(sha: string, expected: KnowledgeView
   return root;
 }
 
-export async function readRetrievalIndex(sha: string, expected: KnowledgeViewManifest, read: Read): Promise<CompiledRetrieval> {
+/** A clarification only needs the complete identity dictionary. Keep the
+ * directory pinned to this generation until the first evidence request. */
+export async function readRetrievalDirectory(sha: string, expected: KnowledgeViewManifest, read: Read) {
   const { layout: _layout, facets, directory, profiles, vectors, ...base } = await readRetrievalManifest(sha, expected, read);
-  // Limit concurrent inflations. The numeric document statistics can be
-  // decoded independently of the profile and component dictionaries.
-  const [mapping, values] = await Promise.all([read(directory) as Promise<Directory>, read(vectors) as Promise<CompiledRetrieval['vectors']>]);
-  const { vocabulary, locationsById, ordinals } = mapping;
-  const entryComponents = unpackComponents(mapping);
-  const scopes = unpackProfiles(await read(profiles) as Profiles);
-  return { ...base, vocabulary, locationsById, ordinals, profiles: scopes, vectors: values,
-    retrievalOrganization: { ...facets, entryComponents } };
+  const mapping = await read(directory) as Directory;
+  const { vocabulary, locationsById, ordinals } = mapping ?? {};
+  if (!Array.isArray(base.sources) || !Array.isArray(vocabulary?.referenceIds) ||
+      !Array.isArray(vocabulary.models) || !Array.isArray(vocabulary.manualReferences) ||
+      !Array.isArray(vocabulary.engineNames) || !Array.isArray(vocabulary.faultCodes) ||
+      !Array.isArray(vocabulary.trials) || vocabulary.referenceIds.length !== locationsById?.length ||
+      vocabulary.referenceIds.length !== mapping.byReference?.length || ordinals?.length !== base.count) {
+    throw new Error('Invalid retrieval directory');
+  }
+  return {
+    vocabulary, sources: base.sources,
+    // The original request may already be over. Always use the new deadline
+    // and reader, and publish only after both remaining assets validate.
+    async complete(load: Read): Promise<CompiledRetrieval> {
+      const entryComponents = unpackComponents(mapping);
+      const values = await load(vectors) as CompiledRetrieval['vectors'];
+      const scopes = unpackProfiles(await load(profiles) as Profiles);
+      return { ...base, vocabulary, locationsById, ordinals, profiles: scopes, vectors: values,
+        retrievalOrganization: { ...facets, entryComponents } };
+    },
+  };
+}
+
+export async function readRetrievalIndex(sha: string, expected: KnowledgeViewManifest, read: Read): Promise<CompiledRetrieval> {
+  const identity = await readRetrievalDirectory(sha, expected, read);
+  return identity.complete(read);
 }

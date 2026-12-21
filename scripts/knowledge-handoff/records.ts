@@ -4,7 +4,7 @@ import { parsePages } from '../../server/knowledge/archive';
 import { hasIndexedReference, referenceVerification } from '../../server/knowledge/evidence';
 import { documentedSpnFmiRows, faultCodeKey } from '../../server/knowledge/fault-codes';
 import { archiveModelKey, archiveModelKeys, publicationIdsIn } from '../../server/knowledge/scope';
-import { rimTreadLocator } from '../../server/knowledge/rim-tread';
+import { isRimTreadEntry, rimTreadLocator } from '../../server/knowledge/rim-tread';
 import { evidenceEditions, type KnowledgeChunk } from '../../server/knowledge/types';
 
 export const sha = (s: string | Buffer) => createHash('sha256').update(s).digest('hex');
@@ -66,7 +66,7 @@ export function projectView(view: KnowledgeChunk, catalog: Catalog, primary: boo
   const scope = drives.length ? { ...conditions, modelDrives: Object.fromEntries(drives) } : conditions;
   // Preserve the full citation and its digest. The first page of each model-specific
   // projection is its own cell, even if another model shares the section title.
-  const locatorsByModel = /^KB-JD-6R-[A-Z]\d+-RIM-/.test(view.entryId!)
+  const locatorsByModel = isRimTreadEntry(view.entryId)
     ? Object.fromEntries(fields.models.map(model => {
       const locator = rimTreadLocator(view.locator, model);
       if (!locator) throw new Error('缺少机型对应页 ' + id + ' ' + model);

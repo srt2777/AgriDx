@@ -94,7 +94,7 @@ export function parseChatMetadata(value: unknown): Pick<ChatMessage, 'diagnostic
     result.knowledgeSources = value.knowledgeSources.filter(source => isRecord(source) && text(source.source) && text(source.heading))
       .map(source => {
         const item: ChatResponse['knowledgeSources'][number] = { source: source.source, heading: source.heading };
-        for (const field of ['entryId', 'entryType', 'evidenceLabel', 'sourceId', 'locator', 'version', 'status', 'sourceTitle', 'scopeBoundary', 'engineModel'] as const) {
+        for (const field of ['entryId', 'entryType', 'evidenceLabel', 'sourceId', 'locator', 'version', 'status', 'sourceTitle', 'scopeBoundary', 'answerScope', 'engineModel'] as const) {
           if (text(source[field])) item[field] = source[field];
         }
         if (source.diagnosticEvidence === false) item.diagnosticEvidence = false;

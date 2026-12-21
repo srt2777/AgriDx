@@ -9,6 +9,7 @@
  * - 未来接入 PDF/Word 时，只需在 loadAll() 里加新解析器，返回 {path, heading, text}。
  */
 import crypto from 'node:crypto';
+import { parsePages } from './pages';
 import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
@@ -954,8 +955,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // up unrelated repair instructions elsewhere in the same manual.
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
-        (!exactRimCell ||
-          !scope.brand || scope.nonEnglishManual || scope.otherMarketEdition)) continue;
+        (!exactRimCell || !scope.brand || scope.nonEnglishManual ||
+          // archiveApplicability checks region and edition for each candidate.
+          (c.requiredMarket !== 'EU' && c.requiredMarket !== 'NA'))) continue;
     if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
@@ -1130,7 +1132,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     result = result.flatMap(chunk => {
       const locator = rimTreadLocator(chunk.locator, scope.models[0]);
       if (!locator || !chunk.locator) return [];
-      return [{ ...chunk, locator, text: chunk.text.replace(chunk.locator, locator) }];
+      return [{ ...chunk, locator, pages: parsePages(locator), text: chunk.text.replace(chunk.locator, locator) }];
     });
   }
   if (cacheKey) retrievalCache.set(cacheKey, { expiresAt: now + CACHE_TTL_MS, chunks: result.map(cloneChunk) });

@@ -11,6 +11,7 @@ import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../kn
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
 import { rimInquiry } from './rim-inquiry';
+import { rimTreadReference } from '../knowledge/rim-tread';
 import { fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
@@ -249,7 +250,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const tyreDescription = canIntake && report?.family === 'tyreSize' && (unidentified || report.turns > 1);
     const missingReading = !controller && !context.completedLookup && (tyreDescription || unidentified &&
       (report?.family === 'unreadCode' || report?.family === 'steeringCode' || report?.family === 'smokeTerm'));
-    const askFirst = !!rim?.reply || askModel || (missingReading || unidentified && !!report &&
+    // A model alone cannot turn “后面有点问题” into a retrievable
+    // symptom. Ask about observations first, including in a saved machine.
+    // Keep codes, explicit manual lookups and requests for AI on their routes.
+    const locationOnly = canIntake && !controller && !context.completedLookup &&
+      (report?.family === 'unclear' || report?.family === 'wheelIssue') &&
+      !/查阅|对比|手册|资料|说明书|参数|原理|步骤|排查|维修|代码|故障码|报码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery));
+    const askFirst = !!rim?.reply || askModel || (locationOnly || missingReading || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
       !requestedFaultCodes(currentQuery, []).length;
     // A bare size question contains no tyre, manual or axle selector. Ask
@@ -260,7 +267,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         .test(currentQuery.normalize('NFKC').replace(/\s/g, ''));
     const missingTyreModel = (plainSize || context.switchedMachine && tyreField === 'outerSize' && !scope.model) &&
       !fieldDanger(report) && !prior && !telemetrySummary && (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
-    const skipRetrieval = clarificationNeeded || askFirst || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    // A user asking for local-only retrieval with a known model still
+    // gets a scoped lookup, even if the useful next step is a question.
+    const requestedModelSearch = locationOnly && !!scope.model && !fieldDanger(report) &&
+      (diagnosisMode ?? coordinationConfig().defaultMode) === 'knowledge_only';
+    const skipRetrieval = clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(query, scope, signal);
       signal?.throwIfAborted();
@@ -299,7 +310,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     if (stopReason && coordination.route !== 'safe') coordination = { ...coordination, route: 'local', reason: stopReason, aiRequired: false };
     const guided = intake && (fieldDanger(intake) || !stopReason && !planner?.questions?.length &&
       (askReading || coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
-    if (askFirst) delete coordination.retrievalOutcome;
+    if (askFirst && skipRetrieval) delete coordination.retrievalOutcome;
     const needsCodeDetail = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
       !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow);
     const codeDetail = needsCodeDetail && !skipRetrieval && !dependencies.retrieve
@@ -373,6 +384,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         if (!row.entryId || !row.locator || !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified') continue;
         const note = payload.diagnosticReply?.sourceNote.split('\n仿真演示数据')[0];
         if (note?.endsWith(' ' + row.entryId) && note.includes(row.locator)) usedIds.add(row.entryId);
+      }
+      // Only a fully cited local readout gets the compact scope. Preserve
+      // the original source boundary in the evidence panel and in history.
+      if (displayed.length === 1 && payload.provider === 'knowledge-base' && payload.knowledgeSources.length === 1) {
+        const row = displayed[0];
+        const reference = rimTreadReference(row, scope.model);
+        if (reference && row.applicability === 'matched' && row.entryId && usedIds.has(row.entryId) &&
+            payload.diagnosticReply?.sourceNote === reference.citation) {
+          payload.knowledgeSources[0].answerScope = reference.conditions;
+        }
       }
       const promptIds = new Set(trace.sentKnowledgeIds);
       for (const source of payload.knowledgeSources) source.usage = source.entryId && usedIds.has(source.entryId)

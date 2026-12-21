@@ -60,6 +60,8 @@ export interface ChatKnowledgeSource {
   sourceIndexed?: boolean;
   sourceTitle?: string;
   scopeBoundary?: string;
+  /** A model-specific display line for a directly cited chart. */
+  answerScope?: string;
   models?: string[];
   engineModel?: string;
   faultCodes?: string[];

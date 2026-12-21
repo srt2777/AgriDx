@@ -31,7 +31,7 @@ export function rimTreadSubjects(text: string): Set<string> {
   // Unknown terms, extra sizes, competing selectors, uncertainty and
   // requests to fit/adjust a wheel are not plain chart readings.
   const rest = q.replace(/\b(?:john\s*deere|jd|6\d{3}[mr]h?|omal\d{6}(?:\s*(?:(?:issue|版次|版本)\s*)?[a-z]\d{1,2})?)\b/g, ' ')
-    .replace(/约翰迪尔|迪尔|拖拉机|欧洲版|欧版|英文版|英文|英语|随车|使用|操作|手册|说明书|原表|查表|请查|请问|前轮距表?|后轮距表?|轮距表?|标准|普通(?:型|式)?|常规(?:型|式)?|重载(?:型|式)?|重型|轮辐|轮盘|排列|组合|前轮|后轮|前胎|后胎|轮胎|轮辋|规格|标注|读数|数值|对应|多少|什么|是|为|的|在|时|[()\s.,。?、:]/g, '');
+    .replace(/约翰迪尔|迪尔|拖拉机|欧洲版|欧版|北美版|英文版|英文|英语|随车|使用|操作|手册|说明书|原表|查表|请查|请问|前轮距表?|后轮距表?|轮距表?|标准|普通(?:型|式)?|常规(?:型|式)?|重载(?:型|式)?|重型|轮辐|轮盘|排列|组合|前轮|后轮|前胎|后胎|轮胎|轮辋|规格|标注|读数|数值|对应|多少|什么|是|为|的|在|时|[()\s.,。?、:]/g, '');
   if (rest) return empty;
   const table = '轮辋表型' + axle + (heavy ? 'h' : 'n') + count;
   return new Set([table, '轮辋胎号' + tyre, '轮辋栏' + position]);
@@ -52,24 +52,38 @@ export function rimTreadLocator(locator: string | undefined, model: string) {
   }).join('；');
 }
 
-/** The value already contains the wheel, tyre, position and every row footnote. */
-export function rimTreadCitation(row: {
+export function isRimTreadEntry(id: string | undefined) {
+  return !!id && /^KB-JD-6[MR]-(?:OMAL\d{6}-)?[A-Z]\d+-RIM-P\d+-\d+$/.test(id);
+}
+
+interface TreadReference {
   entryId?: string;
   requiredManualNumber?: string;
   requiredManualIssue?: string;
+  requiredMarket?: string;
   engineModel?: string;
   locator?: string;
   scopeBoundary?: string;
   models?: string[];
-}, model?: string) {
-  const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, engineModel, scopeBoundary } = row;
-  if (!model || !entryId || !/^KB-JD-6R-[A-Z]\d+-RIM-/.test(entryId) || !manual || !issue ||
-      !engineModel || !locator || !row.models?.includes(model.toUpperCase())) return;
-  const scope = scopeBoundary?.split('\n').find(line => line.startsWith('仅限约翰迪尔 '));
-  const engine = scope?.match(/英文欧洲版随车手册，(\d+ 缸 [A-Z0-9]+)，/)?.[1];
-  if (!engine?.endsWith(' ' + engineModel)) return;
-  const axle = scope?.match(/本节所引前桥 ([0-9/]+)。/)?.[1];
-  const position = scope?.includes('只查原表交付栏') ? '交付栏不代表当前装法' : '位置号按原表图示';
-  return '仅限约翰迪尔 ' + model.toUpperCase() + '（' + engine + (axle ? '，前桥 ' + axle : '') + '），' +
-    position + '。欧洲版英文手册 ' + manual + ' ' + issue + '，' + locator + ' ' + entryId;
+}
+
+/** The readout already contains the wheel, tyre, position and row notes.
+ * Keep limits that depend on this edition, including the masked range. */
+export function rimTreadReference(row: TreadReference, model?: string) {
+  const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, engineModel } = row;
+  if (!model || !isRimTreadEntry(entryId) || !manual || !issue || !engineModel || !locator ||
+      !row.models?.includes(model.toUpperCase())) return;
+  const scope = row.scopeBoundary?.split('\n').find(line => line.startsWith('仅限约翰迪尔 '));
+  const region = row.requiredMarket === 'EU' ? '欧洲版' : row.requiredMarket === 'NA' ? '北美版' : undefined;
+  const engine = scope?.match(/英文(?:欧洲|北美)版随车手册，(\d+ 缸 [A-Z0-9]+)，/)?.[1];
+  if (!region || !scope?.includes(manual + ' ' + issue + ' 英文' + region + '随车手册') ||
+      !engine?.endsWith(' ' + engineModel)) return;
+  const axle = scope.match(/本节所引前桥 ([0-9A-Z/]+)。/)?.[1];
+  const years = scope.match(/适用年款及范围为 ([^。]+)。/)?.[1];
+  if (entryId?.includes('-OMAL') && !years) return;
+  const position = scope.includes('只查原表交付栏') ? '交付栏不代表当前装法' : '位置号按原表图示';
+  const rim = scope.includes('非标准轮辋不适用') ? '，限标准轮辋偏置' : '';
+  const conditions = '仅限约翰迪尔 ' + model.toUpperCase() + ' ' + region + '（' + engine +
+    (years ? '，' + years : '') + (axle ? '，前桥 ' + axle : '') + '）' + rim + '。' + position + '。';
+  return { conditions, citation: conditions + '英文手册 ' + manual + ' ' + issue + '，' + locator + ' ' + entryId };
 }

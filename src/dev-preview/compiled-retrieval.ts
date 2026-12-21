@@ -1,4 +1,4 @@
-import { readRetrievalIndex, readRetrievalManifest } from '../../shared/retrieval-manifest';
+import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { compiledReader, relevantParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
@@ -12,7 +12,9 @@ export function loadRetrievalData() {
   return current;
 }
 
-let registry: { data: CompiledRetrieval; activate: ReturnType<typeof compiledReader> } | undefined;
+type Directory = Awaited<ReturnType<typeof readRetrievalDirectory>>;
+type Ready = { data: CompiledRetrieval; activate: ReturnType<typeof compiledReader> };
+let registry: Directory | Ready | undefined;
 
 /** Build identity recognition from the complete vocabulary, before the
  * diagnostic service resolves context from earlier turns. */
@@ -20,26 +22,34 @@ export async function prepareCompiledRetrieval(signal?: AbortSignal) {
   if (registry) return;
   const timeout = AbortSignal.timeout(45_000);
   const deadline = signal ? AbortSignal.any([signal, timeout]) : timeout;
-  const data = await readRetrievalIndex(__AGRIDX_RETRIEVAL__, __AGRIDX_KNOWLEDGE_VIEW__,
+  const data = await readRetrievalDirectory(__AGRIDX_RETRIEVAL__, __AGRIDX_KNOWLEDGE_VIEW__,
     sha => loadAsset(sha, deadline, 'knowledge-retrieval-'));
   deadline.throwIfAborted();
-  const activate = compiledReader(data, __AGRIDX_KNOWLEDGE_VIEW__);
   configureModelVocabulary(data.vocabulary, data.sources);
-  registry = { data, activate };
+  registry = data;
 }
 
 export async function prepareCompiledTurn(query: string, context: RetrievalContext, signal?: AbortSignal) {
   if (!registry) throw new Error('Missing compiled model dictionary');
-  const { data, activate } = registry;
-  const scope = resolveScope(query, context);
-  // Trial samples are evidence-level fields and must be checked on the rows.
-  const selection = relevantParts(data, scope, requestedEntryIds(query),
-    scope.trial ? undefined : profile => !!archiveApplicability(profile, scope));
   const controller = new AbortController();
   const timeout = AbortSignal.any([controller.signal, AbortSignal.timeout(60_000), ...(signal ? [signal] : [])]);
   try {
-    const next = await activate(sha => loadAsset(sha, timeout, 'knowledge-retrieval-'), selection);
+    const load = (sha: string) => loadAsset(sha, timeout, 'knowledge-retrieval-');
+    if ('complete' in registry) {
+      const identity = registry;
+      const loaded = await identity.complete(load);
+      timeout.throwIfAborted();
+      if (registry !== identity) throw new Error('Retrieval directory released');
+      registry = { data: loaded, activate: compiledReader(loaded, __AGRIDX_KNOWLEDGE_VIEW__) };
+    }
+    const { data, activate } = registry;
+    const scope = resolveScope(query, context);
+    // Trial samples are evidence-level fields and must be checked on the rows.
+    const selection = relevantParts(data, scope, requestedEntryIds(query),
+      scope.trial ? undefined : profile => !!archiveApplicability(profile, scope));
+    const next = await activate(load, selection);
     timeout.throwIfAborted();
+    if (registry?.activate !== activate) throw new Error('Retrieval selection released');
     current = next;
   } finally {
     controller.abort();
