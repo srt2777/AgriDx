@@ -32,17 +32,17 @@ function next(d: Details): Step | undefined {
 function answer(step: Step, value: string, d: Details) {
   if (step === 'wheel') return wheel(value);
   if (step === 'tyre') {
-    const m = /^(?:胎侧|写着|标的是|轮胎|前胎|后胎)?((?:VF|IF)?\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:R|-)\d{2}(?:\.\d+)?(?:-R[1-4])?)$/.exec(value);
+    const m = /^(?:胎侧|胎上|胎壁|轮胎|前胎|后胎)?(?:写着|写的(?:是)?|标的(?:是)?|是)?((?:VF|IF)?\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:R|-)\d{2}(?:\.\d+)?(?:-R[1-4])?)$/.exec(value);
     if (value.startsWith(d.wheel === '前' ? '后' : '前')) return;
     return m?.[1];
   }
   if (step === 'entry') {
-    if (/^(?:出厂|交付|出厂交付|出厂时|交车时|交付时|出厂的|交付的|出厂的时候)$/.test(value)) return '交付时';
-    const m = /^(?:图上|图中)?(?:位置|第)?(1[0-6]|[1-9])(?:号|号位置|个位置)?$/.exec(value);
+    if (/^(?:出厂|交付|出厂交付|交车)(?:时|的时候|那会儿)?的?$/.test(value)) return '交付时';
+    const m = /^(?:图上|图中)?(?:位置|第)?(1[0-6]|[1-9])(?:号|号位置|个位置|个)?$/.exec(value);
     return m && '位置 ' + m[1];
   }
   if (step === 'book') {
-    const m = /^(?:随车手册|手册编号)?(OMAL\d{6})(?:版本|版次)?([A-Z]\d{1,2})$/.exec(value);
+    const m = /^(?:(?:随车)?手册(?:编号)?(?:是)?)?(OMAL\d{6})(?:版本|版次)?([A-Z]\d{1,2})$/.exec(value);
     return m && m[1] + ' ' + m[2];
   }
   return questions[step].options.find(option => compact(option) === value);
@@ -53,7 +53,7 @@ function answer(step: Step, value: string, d: Details) {
 export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
     { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined } | undefined {
   const model = scope.model?.trim().toUpperCase();
-  if (!model || !/^6(?:(?:110|120|130|135|145)[RM]|155RH?|(?:175|195|215)R)$/.test(model) ||
+  if (!model || !/^6(?:(?:110|120|130|135|145|155|175|195)[RM]|155RH|215R)$/.test(model) ||
       canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
   const label = model + ' 轮距';
   let start = history.length - 1;
@@ -91,14 +91,15 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   const opening = first.replace(/^(?:麻烦|我想|想|帮我|请问|请|查一下|查查|咨询一下)+/, '')
     .replace(/^(?:我这台|我这辆|我的|我这|这台|这辆)?(?:约翰迪尔|迪尔|JD)?/, '').replace(new RegExp('^' + model), '')
     .replace(/^(?:这台|这辆)?(?:拖拉机|车|机器)?的?/, '');
-  const match = /^(前|后)?(?:轮距|(?:面|边)?(?:左右)?(?:两个|俩|两边的?)?(?:轮子|轮胎|车轮)(?:之间|中间)?的?(?:间距|距离|隔|相隔|离))(?:(?:有|是|大概|一般|要|为|查|都|个|得|米|多远|多少|多宽|多大|多长|厘米|毫米|啊|呢|来着|下|一下))+$/.exec(opening);
+  const spoken = opening.replace(/^(?:我就想问下|我想问一下|我想问问|我想问下|我问一下|我就想问一下|我就是想问下|我就想知道|我想知道|想问一下|麻烦问一下)(?:啊|呀|呢)?/, '');
+  const match = /^(前|后)?(?:轮距|(?:面|边|头)?(?:那|这)?(?:左右)?(?:两个|俩|两边的?)?(?:轮子|轮胎|车轮)(?:之间|中间)?的?(?:间距|距离|隔着?|相隔|离))(?:(?:有|是|大概|一般|要|为|查|都|个|得|米|多远|多少|多宽|多大|多长|厘米|毫米|啊|呀|呢|来着|下|一下))+$/.exec(spoken);
   if (!match && !/^(?:前|后)?轮距$/.test(opening)) return;
   const d: Details = { wheel: match?.[1] ?? (/^[前后]/.test(opening) ? opening[0] : undefined) };
   let unavailable = false;
   for (let i = start + 2; i < history.length; i += 2) {
     const step = next(d);
     if (!step || !history[i - 1].content.includes(questions[step].text)) return;
-    if (step === 'entry' && /\d\s+\d/.test(history[i].content.normalize('NFKC'))) return;
+    if (/\d\s+\d/.test(history[i].content.normalize('NFKC'))) return;
     // Chat buttons send “补充：前轮”. Only unwrap an actual option for
     // the current prompt. Free text and warnings still take the ordinary path.
     const raw = compact(history[i].content);
@@ -106,9 +107,18 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     const supplied = raw.startsWith('补充:') && prompt.options?.some(option => compact(option) === raw.slice(3))
       ? raw.slice(3) : raw;
     if (unsure.test(supplied) && i === history.length - 1) { unavailable = true; break; }
-    const filled = answer(step, supplied, d);
-    if (!filled) return;
-    d[step] = filled;
+    // A short spoken answer can cover successive prompts together.
+    // Consume every clause, in order, or hand the entire turn back to
+    // routing. Never strip an accident report, correction or restriction.
+    const parts = supplied.split(/[,、;。]/);
+    if (parts.length > 5 || parts.some(part => !part)) return;
+    for (const part of parts) {
+      const field = next(d);
+      if (!field) return;
+      const filled = answer(field, part, d);
+      if (!filled) return;
+      d[field] = filled;
+    }
   }
   const step = next(d);
   if (unavailable) return stop();

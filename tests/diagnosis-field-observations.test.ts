@@ -834,3 +834,95 @@ test('已选机型也能从模糊位置起问，纠正侧别和声音后不凭�
     assert.notEqual(observeTurn(undefined, text)?.family, 'wheelIssue', text);
   }
 });
+
+test('从哪里有问题到后悬挂下沉，遇到听不懂的章节名仍从表现问起', async () => {
+  const { send } = dialog();
+  assert.match((await send('我那个车啊，这两天感觉有哪个地方是不是出问题了')).ask, /变化/);
+  assert.match((await send('就是那个，后头那一块儿')).ask, /后面/);
+  const narrowed = await send('说不上来，就挂着那个东西嘛，它老自己慢慢往下掉');
+  assert.match(narrowed.r.understanding, /车后.*下沉/);
+  assert.match(narrowed.r.understanding, /远离/);
+  assert.doesNotMatch(narrowed.ask, /型号|哪一章|完全不动/);
+  assert.match((await send('熄火以后掉得特别快')).r.understanding, /熄火后下沉.*远离/);
+
+  const other = dialog();
+  await other.send('我就觉得哪个地方有点不对');
+  assert.match((await other.send('不清楚什么部件，你问我哪一章我哪知道')).ask, /报警/);
+  assert.match((await other.send('刚才像有股糊味儿，我还有几十米到家能不能开')).r.understanding, /远离|撤离/);
+});
+
+test('空车正常不能复述成空车没劲，没看转速表也不能从声音补造转速', async () => {
+  const { send } = dialog();
+  assert.match((await send('就是我开着那个拖拉机，老感觉拖不动，有点儿带不起来')).ask, /转速/);
+  const field = await send('空车没事，就一下地，一使劲儿它就那个，闷下去了');
+  assert.match(field.r.understanding, /空车正常，作业时没劲/);
+  assert.doesNotMatch(field.r.understanding, /空车也没劲/);
+  const sound = await send('转速表没注意，耳朵听着声音小了');
+  assert.match(sound.r.understanding, /声音变小/);
+  assert.doesNotMatch(sound.r.topic, /转速下降|转速提不上/);
+  await send('对对，黑烟也有点儿');
+  const tool = await send('就刚换个大犁');
+  assert.match(tool.r.understanding, /冒黑烟.*换过农具/);
+  assert.doesNotMatch(tool.r.understanding, /确诊|转速下降|空车也没劲/);
+  assert.equal(observeTurn(undefined, '拖拉机空车也没劲')?.observed.when, '空车也没劲');
+});
+
+test('从异响到车轮附近，保留方位和行驶条件，先停机再报修', async () => {
+  const { send } = dialog();
+  const sound = await send('我这车那个后面啊，它老咯噔咯噔的，怎么了呀');
+  assert.match(sound.ask, /走起来/);
+  await send('平地也有，越走越响');
+  const side = await send('就后头左边轱辘旁边嘛');
+  assert.match(side.ask, /停稳/);
+  const parked = await send('现在已经停好了');
+  assert.match(parked.r.understanding, /后轮.*左侧.*行走时响.*远离/);
+  assert.doesNotMatch(parked.ask, /左边|右边|停稳|前轮/);
+});
+
+test('答起动声、灯光和没看见报码，保持当前故障对话', async () => {
+  const { send } = dialog();
+  await send('我这车这两天老是打不着火');
+  await send('就是那个，哒的一声，然后就没动静了');
+  await send('灯一下子就暗了');
+  const answer = await send('也没看见有报码');
+  assert.match(answer.r.understanding, /灯光变暗.*响了一声.*没看到报警/);
+  assert.doesNotMatch(answer.r.understanding, /没有故障|电池坏了|故障码含义/);
+  assert.equal(answer.result.diagnosisTrace?.retrievalCount, 0);
+});
+
+test('车身反复前冲、转向费劲和仪表红色提示都先处理人车安全', async () => {
+  const a = dialog();
+  assert.match((await a.send('拖拉机昨天开始一走就是一顿一顿的，也不知道哪的问题')).ask, /停稳/);
+  assert.match((await a.send('车子一冲一冲的')).r.understanding, /不要继续/);
+  assert.match((await a.send('我已经停好了')).r.understanding, /保持停机/);
+  const b = dialog();
+  assert.match((await b.send('我这车啊先前还好好的，现在打方向有点费劲了')).ask, /停稳/);
+  await b.send('都停车了');
+  assert.match((await b.send('就往左打时费劲，右边好点儿')).r.understanding, /向左转向费力.*不要再试车/);
+  const c = dialog();
+  assert.match((await c.send('这拖拉机是不是哪里出啥毛病了，表上那个红的东西老闪')).ask, /停稳/);
+  assert.match((await c.send('像个油壶滴油那样子的')).r.understanding, /机油压力警告.*不要再启动/);
+});
+
+test('湿痕不确定油种，呲油伤到手转急救，不要求靠近查漏', async () => {
+  const { send } = dialog();
+  const first = await send('这车底下不晓得啥情况，看着湿了一大片');
+  assert.match(first.ask, /油.*水/);
+  assert.doesNotMatch(first.r.topic, /漏油|液压油/);
+  await send('车前头下面一滩油');
+  assert.match((await send('我也不知道是哪的，那个管上还呲油')).r.understanding, /不要用手/);
+  const wound = await send('蹭到手背上了，像针扎了一下');
+  assert.match(wound.r.understanding, /急救.*注入/);
+  assert.equal(wound.ask, '');
+  const heat = await dialog().send('这家伙前边跟开锅似的，一阵一阵白气直冒');
+  assert.match(heat.r.understanding, /烫伤.*开盖/);
+});
+
+test('否认、手册查词和无关描述不生成新的现场异常', () => {
+  for (const [line, family] of [
+    ['车现在打方向不费劲', 'steering'], ['打方向有点费劲在手册哪一页', 'steering'],
+    ['我车不再一冲一冲了', 'surge'], ['表上红灯没有闪', 'redWarning'],
+    ['油管没呲油', 'spray'], ['昨天刚洗车，车底湿了一片', 'leak'],
+    ['我没听到咯噔咯噔的声音', 'noise'], ['我这拖拉机没出问题', 'unclear'],
+  ]) assert.notEqual(observeTurn(undefined, line)?.family, family, line);
+});

@@ -2147,3 +2147,65 @@ test('6M、6R 年款与北美版按本机型首个读数页引用，保留禁装
     assert.ok(!out.knowledgeSources.some(s => s.answerScope || s.entryId?.includes('-RIM-')), question);
   }
 });
+
+test('6M 和 6R 跨市场查轮距时核对表头、标记与脚注，隔离列不借同胎其他位置', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const ask = (model: string, content: string) => service(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }));
+  const north = '北美版随车手册 ';
+  const eu = '欧洲版随车手册 OMAL226049 A0。法兰后桥，2 位普通轮辋，后胎 650/65R42，';
+  const tank = '欧洲／出口版随车手册 OMAL225960 L4。法兰后桥，16 位普通轮辋，后胎 800/70R38，位置 1，后轮距是多少？';
+  for (const [model, question, answer, pdf, printed] of [
+    ['6120M', north + 'OMAL226045 I9。二段式前桥，2 位标准轮辋，前胎 10.5/80-18 -R4，位置 2，前轮距是多少？', /159 cm.*62\.6 in/, '223', '80A-12'],
+    ['6175M', eu + '交付时的后轮距是多少？', /187 cm.*73\.6 in/, '273', '80C-3'],
+    ['6175M', north + 'OMAL226089 I9。三段式前桥（版本 2），2 位标准轮辋，前胎 16.9R28 -R2，位置 2，前轮距是多少？', /185 cm.*72\.8 in/, '200', '80A-7'],
+    ['6130R', north + 'OMAL225932 L4。法兰后桥，16 位普通轮辋，后胎 13.6-46 -R2，位置 2，后轮距是多少？', /189 cm.*74\.3 in/, '478', '80C-18'],
+    ['6175R', tank, /231 cm.*90\.8 in.*油箱时不适用/, '510', '80C-25'],
+  ] as const) {
+    const result = await ask(model, question);
+    const sources = result.knowledgeSources;
+    assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+    assert.equal(sources.length, 1, question);
+    assert.equal(sources[0].usage, 'answer-evidence');
+    assert.match(result.diagnosticReply!.understanding, answer);
+    assert.ok(sources[0].answerScope?.includes(question.startsWith(north) ? '北美版' : question === tank ? '欧洲／出口版' : '欧洲版'));
+    assert.deepEqual(sources[0].pages, { pdf, printed });
+  }
+  for (const [model, question] of [
+    ['6175M', eu + '位置 1，后轮距是多少？'],
+    ['6175M', eu.replace('欧洲版', '北美版') + '交付时的后轮距是多少？'],
+    ['6215R', tank], ['6175R', tank.replace('L4', 'L1')],
+    ['6110R', north + 'OMAL225932 L4。二段式前桥，16 位标准轮辋，前胎 380/70R28，位置 1，前轮距是多少？'],
+  ]) assert.ok(!(await ask(model, question)).knowledgeSources.some(x => x.entryId?.includes('-RIM-')), question);
+});
+
+test('口述轮距一次补充两项，不要求用户逐个按钮作答，混入险情立即退出查表', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const messages: { role: string; content: string }[] = [];
+  const send = async (content: string) => {
+    messages.push({ role: 'user', content });
+    const res = await service(parseDiagnosticRequest({ machineType: '拖拉机', messages, diagnosisMode: 'auto' }));
+    messages.push({ role: 'assistant', content: res.choices[0].message.content });
+    assert.equal(res.diagnosisTrace?.aiAttempts, 0);
+    return res;
+  };
+  const opening = '约翰迪尔 6175M 我就想问下啊，后头那两个轮子隔着有多远？';
+  for (const [line, next] of [[opening, /胎侧/], ['胎上写着 650/65R42，交车时的', /法兰/],
+    ['法兰式后桥，2 位普通轮辋', /手册/]] as const) {
+    const out = await send(line);
+    assert.match(out.diagnosticReply!.questions[0].text, next);
+    assert.equal(out.diagnosisTrace?.retrievalCount, 0);
+  }
+  const result = await send('OMAL226049 A0');
+  assert.equal(result.knowledgeSources.length, 1);
+  assert.equal(result.knowledgeSources[0].pages?.pdf, '273');
+  assert.match(result.diagnosticReply!.understanding, /187 cm/);
+  messages.length = 0;
+  await send(opening);
+  const alert = await send('胎上写着 650/65R42，现在爆胎了');
+  assert.ok(!alert.knowledgeSources.some(x => x.entryId?.includes('-RIM-')));
+  assert.match(alert.choices[0].message.content, /远离/);
+});
