@@ -173,11 +173,14 @@ function requireStrings(value: unknown, fields: string[], label: string): void {
 
 export function parseArchiveSections(text: string) {
   const sections = new Map<string, { heading: string; text: string }>();
-  for (const match of text.matchAll(/^##\s+([^\r\n]+)\r?\n([\s\S]*?)(?=^##\s+|(?![\s\S]))/gm)) {
+  // Normalize once. Per-section replace on a CRLF checkout otherwise leaves
+  // hundreds of thousands of rope fragments alive through the cached chunks.
+  const normalized = text.replace(/\r\n/g, '\n');
+  for (const match of normalized.matchAll(/^##\s+([^\r\n]+)\n([\s\S]*?)(?=^##\s+|(?![\s\S]))/gm)) {
     const heading = match[1].trim();
     const key = heading.split('｜')[0].trim();
     if (sections.has(key)) throw new Error(`知识章节重复：${key}`);
-    sections.set(key, { heading, text: match[2].replace(/\r\n/g, '\n').trim() });
+    sections.set(key, { heading, text: match[2].trim() });
   }
   return sections;
 }

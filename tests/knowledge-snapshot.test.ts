@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
+import { observeSnapshotReads } from './helpers/snapshot-read';
 import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
@@ -14,7 +15,7 @@ const question = '东方红 LF804S 启动机不转';
 test('检索、目录和统计初始化共用一次归档读取，重复入口不再读取文件', t => {
   const reads = new Map<string, number>();
   const original = fs.readFileSync;
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     const file = String(args[0]);
     reads.set(file, (reads.get(file) ?? 0) + 1);
     return original(...args);
@@ -70,7 +71,7 @@ test('目录校验失败不会切换检索、统计、目录或型号识别，�
   const beforeScope = queryWithoutIdentity('SM-SNAPSHOT.98765 启动困难');
   const original = fs.readFileSync;
   let invalid = true;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const file = String(args[0]);
     const data = original(...args);
     if (file === path.join(index, 'sources.json')) {
@@ -108,7 +109,7 @@ test('通用框架校验失败同样保留目录、诊断缓存及健康统计�
   const reply = retrieve(question);
   const previousStats = stats();
   const original = fs.readFileSync;
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     const data = original(...args);
     if (String(args[0]) !== path.join(index, '通用框架.json')) return data;
     const framework = JSON.parse(String(data));
@@ -126,7 +127,7 @@ test('归档损坏和普通知识读取失败均保留上一个完整快照', t 
   const previous = loadKnowledgeSnapshot();
   const original = fs.readFileSync;
   let failure = 'archive';
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     const file = String(args[0]);
     if (failure === 'archive' && file === path.join(index, 'entries.jsonl')) return '{ invalid JSON';
     if (failure === 'generic' && file.includes('01_通用原理') && file.endsWith('.md')) throw new Error('simulated read failure');

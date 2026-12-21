@@ -22,6 +22,22 @@ export function hashKnowledgeSnapshotInput(content: string | Uint8Array): string
   return nativeHash ? nativeHash('sha256', content, 'hex') : sha256Hex(content);
 }
 
+/** Hash successive JSON arrays without holding a second archive-sized string.
+ * Chunk at whole rows so Unicode, escaping and the legacy digest stay exact. */
+export function hashKnowledgeSnapshotRows(...tables: (readonly unknown[])[]): string {
+  const hash = typeof process !== 'undefined' && process.getBuiltinModule?.('node:crypto')?.createHash('sha256');
+  if (!hash) return hashKnowledgeSnapshotInput(tables.map(table => JSON.stringify(table)).join(''));
+  for (const table of tables) {
+    hash.update('[');
+    for (let start = 0; start < table.length; start += 512) {
+      if (start) hash.update(',');
+      hash.update(JSON.stringify(table.slice(start, start + 512)).slice(1, -1));
+    }
+    hash.update(']');
+  }
+  return hash.digest('hex');
+}
+
 export function computeSnapshotSha256FromContents(contents: Partial<Record<string, string | Buffer>>): string | null {
   try {
     const files: Record<string, string> = {};

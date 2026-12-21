@@ -3,6 +3,7 @@ import { once } from 'node:events';
 import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
+import { observeSnapshotReads } from './helpers/snapshot-read';
 import express from 'express';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
@@ -18,7 +19,7 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
   const original = fs.readFileSync;
   let reads = 0;
   let collectionReads = 0;
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     if (String(args[0]) === versionFile) reads++;
     if (String(args[0]) === collectionFile) collectionReads++;
     return original(...args);
@@ -83,7 +84,7 @@ test('两个目录路由实例尊重各自注入的版本，不读取隐式全�
   const catalog = getKnowledgeCatalog();
   let reads = 0;
   const original = fs.readFileSync;
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     if (String(args[0]) === versionFile) reads++;
     return original(...args);
   });
@@ -108,7 +109,7 @@ test('快照重载成功时目录数据与版次整体切换，旧快照和来�
   const original = fs.readFileSync;
   const before = getKnowledgeCatalog({ brand: '东方红', model: 'LF804S' });
   const nextVersion = '2026.10.999';
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => String(args[0]) === versionFile
+  observeSnapshotReads(t, (...args) => String(args[0]) === versionFile
     ? JSON.stringify({ kb_version: nextVersion }) : original(...args));
   t.after(() => { t.mock.restoreAll(); reloadKnowledgeSnapshot(); });
   const next = reloadKnowledgeSnapshot();
@@ -130,7 +131,7 @@ test('无效知识重载不会发布新版本元数据或切换检索与统计',
   const question = '东方红 LF804S 启动机不转';
   const reply = retrieve(question);
   const counts = stats();
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     const file = String(args[0]);
     if (file === versionFile) return JSON.stringify({ kb_version: '2026.10.999' });
     if (file === path.join(root, 'hierarchy.json')) return '{ malformed';
@@ -147,7 +148,7 @@ test('无效知识重载不会发布新版本元数据或切换检索与统计',
 test('可选版本记录缺失、损坏或非字符串时仍按原契约返回null', t => {
   const original = fs.readFileSync;
   let mode = 'missing';
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     if (String(args[0]) !== versionFile) return original(...args);
     if (mode === 'missing') throw Object.assign(new Error('missing metadata'), { code: 'ENOENT' });
     return mode === 'invalid-json' ? '{ malformed' : JSON.stringify({ kb_version: 42 });
