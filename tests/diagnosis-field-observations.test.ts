@@ -926,3 +926,36 @@ test('否认、手册查词和无关描述不生成新的现场异常', () => {
     ['我没听到咯噔咯噔的声音', 'noise'], ['我这拖拉机没出问题', 'unclear'],
   ]) assert.notEqual(observeTurn(undefined, line)?.family, family, line);
 });
+
+test('a change in actual speed leaves the chart and uses observed engine speed and grip', async () => {
+  const { send } = dialog({ brand: '约翰迪尔', model: '6110M', machineType: '拖拉机' });
+  assert.match((await send('我这车一档能跑多快啊')).ask, /哪个字母/);
+  const slow = await send('车跑起来越来越慢');
+  assert.match(slow.ask, /转速/);
+  assert.doesNotMatch(slow.ask, /挡位|爬行|SRI|手册/);
+  assert.match((await send('发动机声音没变，仪表转速也正常')).ask, /驱动轮/);
+  const traction = await send('轮子在刨土');
+  assert.match(traction.ask, /农具|干活/);
+  assert.doesNotMatch(traction.r.understanding, /确诊|一定是|更换/);
+});
+
+test('driver descriptions distinguish initial engagement, braking danger and loss of speed under load', async () => {
+  const a = dialog();
+  const stopped = await a.send('我那车挂上挡怎么就不走了');
+  assert.match(stopped.r.understanding, /挂上挡后车辆不走/);
+  assert.match((await a.send('还踩不住刹车')).ask, /安全/);
+  const b = dialog();
+  await b.send('这车跑着跑着速度就上不去了');
+  assert.match((await b.send('转速也掉')).ask, /空车/);
+  assert.match((await b.send('是在拉东西的时候')).ask, /排气/);
+  assert.match((await b.send('红灯还亮了')).ask, /安全/);
+});
+
+test('rear pair answers the wheel question without establishing a dual tyre installation', async () => {
+  const { send } = dialog();
+  assert.match((await send('约翰迪尔7R外侧轮胎规格是多少？')).ask, /前轮.*后轮/);
+  const rear = await send('后面那一对');
+  assert.match(rear.ask, /胎侧/);
+  assert.doesNotMatch(rear.r.understanding, /后轮双胎|已确认双胎/);
+  assert.match((await send('轮胎都瘪了')).ask, /安全/);
+});

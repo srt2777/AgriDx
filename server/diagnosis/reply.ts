@@ -2,6 +2,7 @@ import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnos
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+import { sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyLiftMechanismLookup, isMasseyLightingLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyPtoProcedureMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
@@ -580,8 +581,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => {
-    const rim = diagram && first === diagram.chunk && rimTreadReference(first, scope.model)?.citation;
-    if (rim) return rim;
+    const chart = diagram && first === diagram.chunk &&
+      (rimTreadReference(first, scope.model) ?? sriSpeedReference(first, scope.model))?.citation;
+    if (chart) return chart;
     const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
     const conditions = first.singleFaultRow ? scopeLines.filter(line => !scopeLines.some(other => other !== line && other.startsWith(line))) : scopeLines;
     return [conditions.join(' '), first.sourceTitle || first.heading, first.locator, first.entryId].filter(Boolean).join(' ');

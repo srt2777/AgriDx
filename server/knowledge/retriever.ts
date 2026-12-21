@@ -15,6 +15,7 @@ export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { frontTreadSubjects } from './front-tread';
+import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
 import { rimTreadIndexKey, rimTreadLocator, rimTreadSubjects } from './rim-tread';
@@ -39,7 +40,8 @@ let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new Map<string, number[]>();
-let positionsByRimCell = new Map<string, number[]>();
+let positionsByExactCell = new Map<string, number[]>();
+let sriChartManuals = new Set<string>();
 let rimChartManuals = new Set<string>();
 let positionsByBrand = new Map<string, number[]>();
 let positionsByModel = new Map<string, number[]>();
@@ -215,7 +217,8 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   faultRangeViews = [];
   spnFmiTables = [];
   positionsByEntryId = new Map();
-  positionsByRimCell = new Map();
+  positionsByExactCell = new Map();
+  sriChartManuals = new Set();
   rimChartManuals = new Set();
   positionsByBrand = new Map();
   positionsByModel = new Map();
@@ -233,12 +236,18 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   for (const [position, { chunk }] of nextIndex.entries()) {
     // Index only dedicated chart cards. Positions refer to this snapshot,
     // so the usual applicability, verification and evidence checks still run.
-    const cellKey = rimTreadIndexKey(nextIndex[position].requiredSubjects);
-    if (cellKey && chunk.requiredManualNumber) {
-      rimChartManuals.add(chunk.requiredManualNumber);
-      const matches = positionsByRimCell.get(cellKey) ?? [];
-      matches.push(position);
-      positionsByRimCell.set(cellKey, matches);
+    if (chunk.requiredManualNumber) {
+      const groups = nextIndex[position].requiredSubjects;
+      const rim = rimTreadIndexKey(groups);
+      const keys = rim ? [rim] : sriSpeedIndexKeys(groups);
+      if (keys) {
+        (rim ? rimChartManuals : sriChartManuals).add(chunk.requiredManualNumber);
+        for (const key of keys) {
+          const matches = positionsByExactCell.get(key) ?? [];
+          matches.push(position);
+          positionsByExactCell.set(key, matches);
+        }
+      }
     }
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
@@ -840,7 +849,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
   const rimTread = rimTreadSubjects(subjectQuery);
   const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
-  const speeds = groundSpeedSubjects(subjectQuery);
+  // Read the unstripped question. B1 in a gear context would otherwise
+  // have been removed as a possible second tractor model.
+  const sri = sriSpeedSubjects(query);
+  const speeds = sri.size ? sri : groundSpeedSubjects(subjectQuery);
   const mountingFigures = masseyMountingFigures(query);
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
   const scopedMasseyFigure = /\bTL\d{3,4}\b/i.test(subjectQuery);
@@ -918,10 +930,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // position used by the keyword/vector indexes.
   const exactRimCell = !requestedIds.size && rimTread.size === 3 && scope.models.length === 1 &&
     scope.manualNumbers?.length === 1 && rimChartManuals.has(scope.manualNumbers[0]);
+  const exactSriCell = !requestedIds.size && sri.size === 3 && scope.models.length === 1 &&
+    scope.manualNumbers?.length === 1 && sriChartManuals.has(scope.manualNumbers[0]);
+  const exactCell = exactRimCell || exactSriCell;
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
-    : exactRimCell
-      ? positionsByRimCell.get([...rimTread].join('＋')) ?? []
+    : exactCell
+      ? positionsByExactCell.get([...(exactRimCell ? rimTread : sri)].join('＋')) ?? []
       : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
@@ -958,6 +973,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         (!exactRimCell || !scope.brand || scope.nonEnglishManual ||
           // archiveApplicability checks region and edition for each candidate.
           (c.requiredMarket !== 'EU' && c.requiredMarket !== 'NA'))) continue;
+    if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('表速配置') &&
+        (!exactSriCell || !scope.brand || scope.nonEnglishManual || scope.manualIssues?.length !== 1 ||
+          scope.manualIssues[0] !== c.requiredManualIssue || c.requiredMarket !== 'EU' && c.requiredMarket !== 'NA')) continue;
     if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
@@ -1043,7 +1061,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // A fully identified table cell never admits substitute evidence. When
   // every eligible position has already matched, a second pass can only
   // annotate the same cells and would load the complete vector vocabulary.
-  const exactTableCovered = exactRimCell && eligiblePositions.every(position => scoredByPosition.has(position));
+  const exactTableCovered = exactCell && eligiblePositions.every(position => scoredByPosition.has(position));
   if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit && !exactTableCovered) {
     applyVectorRecall({ vectorQuery, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
