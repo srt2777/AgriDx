@@ -4,6 +4,7 @@ import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { observeSnapshotReads } from './helpers/snapshot-read';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { test } from 'node:test';
@@ -135,7 +136,7 @@ test('术语关系可显式查阅，不能成为故障证据或挤占症状检�
 test('术语原始概念错绑时拒绝切换快照，继续提供上次完整知识库', t => {
   const before = loadKnowledgeSnapshot();
   const read = fs.readFileSync;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = read(...args);
     if (String(args[0]).replaceAll('\\', '/').endsWith('expansion-875/index.jsonl') && typeof data === 'string') {
       return data.replace(/"source_uri":"[^"]+"/, '"source_uri":"http://aims.fao.org/aos/agrovoc/c_wrong"');

@@ -72,3 +72,14 @@ test('an unprovided book and factory option stay unfilled, including in a short 
   assert.equal(key(follow(...turns, '出厂未配爬行变速箱', '725')!.question!), '表速配置aq4024ns＋表速胎径725＋表速挡位a1');
   assert.equal(follow(...turns, '可能有，还是没有'), undefined);
 });
+
+test('PowrReverser and the MC/RC ranges do not fall through to neighbouring products', () => {
+  const question = first.replace('OMAL226005', 'OMAL226029').replace('PowrQuad PLUS', 'PowrReverser');
+  assert.equal(key(question), '表速配置pr3016xs＋表速胎径700＋表速挡位a1');
+  assert.equal(key(question.replace('PowrReverser', 'PowrReverser PLUS')), '');
+  assert.equal(key(question + ' 还是 PowrQuad PLUS'), '');
+  assert.equal(key('6095RC ' + first), key(first));
+  assert.equal(key('6095RCX ' + first), '');
+  const f = follow('A1挡一般能跑多快', '常规挡，AutoQuad PLUS，40公里，24/24', 'OMAL226029 A0');
+  assert.match(f?.reply?.questions[0].text ?? '', /出厂/);
+});

@@ -16,8 +16,8 @@ const fields = {
 type Step = keyof typeof fields;
 type Details = Partial<Record<Step, string>>;
 type Intake = { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined };
-const splitByFactory = /^OMAL(?:226005|226045|225932|225902) /;
-const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682)$/;
+const splitByFactory = /^OMAL(?:226005|226045|225932|225902|226029|229676|225926|229717|226282) /;
+const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749)$/;
 const compact = (text: string) => text.normalize('NFKC').toUpperCase().replace(/\s/g, '').replace(/[。?！!]+$/g, '');
 const digit = (n: string) => n.replace(/[一二三四五六七八](?=[档挡]|$)/g, c => String('一二三四五六七八'.indexOf(c) + 1));
 const gearRow = /^([A-F])(?:区段|区|组|段|范围)?(?:那个|的)?(R?[1-8])(?:档|挡)?$/;
@@ -68,8 +68,9 @@ function parse(step: Step, raw: string, ordinal?: string) {
  * replies. The previous prompt identifies only which field the reply fills. */
 export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model?.trim().toUpperCase();
-  if (!model || !/^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R)$/.test(model) ||
-      canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
+  if (!model || canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
+  const hasTables = /^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R|(?:095|105|115)[MR]C|(?:125|140|210)M|155MH)$/.test(model);
+  if (!hasTables && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
   const label = model + ' 挡位车速';
   let start = history.length - 1;
   while (start >= 2 && history[start - 1].role === 'assistant' && history[start - 1].content.includes(label) &&
@@ -85,6 +86,14 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (sriSpeedSubjects(original).size === 3) {
     const books = manualNumbersIn(original);
     if (books.length > 1 || books.length && !supported.test(books[0])) return;
+    // A complete request for an indexed table on a different machine
+    // must not fall through to a guessed numeric answer.
+    if (!hasTables) {
+      if (books.length === 1 && start === history.length - 1) {
+        return reply('这本手册的已核验车速表没有覆盖当前机型。请核对机身型号和随车手册封面编号。');
+      }
+      return;
+    }
     const given = resolveScope(original, scope);
     if (given.identityConflict || given.ambiguous || given.nonEnglishManual ||
         given.models.length !== 1 || given.models[0] !== model.toLowerCase()) return;
@@ -98,6 +107,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     if (book && (!books.length || book.startsWith(books[0] + ' '))) return { question: '随车手册 ' + book + '。' + original };
     return;
   }
+  if (!hasTables) return;
   const first = digit(compact(original).replace(/[,、]/g, '')
     .replace(/^(?:麻烦|我想问一下|我想问问|我想|请问|我就是想问一下|想问下|帮我|看下|查查|查一下|就那个|那个|就是|我这|我的|我家|这台|辆|台|车子?|拖拉机|迪尔|约翰迪尔|JD)+/, '')
     .replace(new RegExp('^' + model), '').replace(/^(?:这个|那个|的|车|拖拉机)+/, ''));

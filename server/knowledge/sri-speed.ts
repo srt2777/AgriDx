@@ -2,10 +2,10 @@ import type { KnowledgeChunk } from './types';
 
 // A speed class, a printed SRI column and one direction-specific row.
 const transmissions = {
-  powrquad: 'pw', powrquadplus: 'pq', autoquadplus: 'aq', autoquadplusecoshift: 'ae',
+  powrreverser: 'pr', powrquad: 'pw', powrquadplus: 'pq', autoquadplus: 'aq', autoquadplusecoshift: 'ae',
   commandquadplus: 'cq', commandquadplusecoshift: 'ce', directdrive: 'dd',
 } as const;
-export const sriTransmissionPattern = /\b(?:(?:powrquad(?:\s*(?:plus|\+))?|(?:autoquad|commandquad)\s*(?:plus|\+))(?:\s*eco\s*shift)?|direct\s*drive)(?![a-z0-9+])/gi;
+export const sriTransmissionPattern = /\b(?:(?:powrquad(?:\s*(?:plus|\+))?|(?:autoquad|commandquad)\s*(?:plus|\+))(?:\s*eco\s*shift)?|powr\s*reverser|direct\s*drive)(?![a-z0-9+])/gi;
 export function sriTransmission(name: string): string | undefined {
   const key = name.toLowerCase().replace(/\s/g, '').replace('+', 'plus');
   return Object.hasOwn(transmissions, key) ? transmissions[key as keyof typeof transmissions] : undefined;
@@ -34,8 +34,8 @@ export function sriSpeedSubjects(text: string): ReadonlySet<string> {
       factory === 'n' && mode === 'c') return empty;
   // Reject extra values, uncertainty, actual observations, repair requests
   // and instructions. Do not turn an underspecified question into a reading.
-  const rest = q.replace(/\b(?:john\s*deere|jd|6\d{3}[mr]h?)\b/g, ' ')
-    .replace(/约翰迪尔|迪尔|拖拉机|欧洲(?:\/出口)?版|欧版|北美版|英文版|英语|英文|随车|操作|使用|说明书|手册|原表|查表|查一下|请查|请问|表列|表内|理论|地面速度|行驶速度|时速|车速|表速|挡速|跑多快|变速箱|传动|轮胎|读数|数值|对应|多少|什么|是多少|版本|版|为|是|的|在|时|[\s,，。?、:()]/g, '');
+  const rest = q.replace(/\b(?:john\s*deere|jd|6\d{3}(?:[mr][hc]?))\b/g, ' ')
+    .replace(/约翰迪尔|迪尔|拖拉机|欧洲(?:\/出口)?版|欧版|北美(?:\/出口)?版|英文版|英语|英文|随车|操作|使用|说明书|手册|原表|查表|查一下|请查|请问|表列|表内|理论|地面速度|行驶速度|时速|车速|表速|挡速|跑多快|变速箱|传动|轮胎|读数|数值|对应|多少|什么|是多少|版本|版|为|是|的|在|时|[\s,，。?、:()]/g, '');
   if (rest) return empty;
   return new Set(['表速配置' + kind + rate + count + factory + mode, '表速胎径' + sri, '表速挡位' + gear]);
 }
@@ -50,14 +50,18 @@ export function sriSpeedIndexKeys(groups?: readonly (readonly string[])[]) {
 
 export function sriSpeedReference(row: KnowledgeChunk, model?: string) {
   const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, engineModel, scopeBoundary } = row;
-  if (!model || !entryId || !/^KB-JD-6[MR]-OMAL\d{6}-[A-Z]\d+-SRI-P\d+-\d+$/.test(entryId) ||
-      !manual || !issue || !engineModel || !locator || !row.models?.includes(model.toUpperCase())) return;
+  if (!model || !entryId || !/^KB-JD-6(?:[MR]|MC-RC)-OMAL\d{6}-[A-Z]\d+-SRI-P\d+-\d+$/.test(entryId) ||
+      !manual || !issue || !locator || !row.models?.includes(model.toUpperCase())) return;
   const scope = scopeBoundary?.split('\n').find(line => line.startsWith('仅限约翰迪尔 '));
   const region = row.requiredMarket === 'EU' ? (scope?.includes('英文欧洲／出口版') ? '欧洲／出口版' : '欧洲版')
-    : row.requiredMarket === 'NA' ? '北美版' : undefined;
-  const engine = scope?.match(/英文(?:欧洲(?:／出口)?|北美)版随车手册，(\d+ 缸 [A-Z0-9]+)，/)?.[1];
+    : row.requiredMarket === 'NA' ? (scope?.includes('英文北美／出口版') ? '北美／出口版' : '北美版') : undefined;
+  const cover = scope?.match(/英文(?:欧洲|北美)(?:／出口)?版随车手册，([^。]+)，变速箱与轮胎按原表。/)?.[1];
+  // Some covers list several engine families without a one-to-one mapping.
+  // Never infer a particular tractor's engine from its row in the speed table.
+  const engine = engineModel ? (cover?.endsWith(' ' + engineModel) && /^\d+ 缸 [A-Z0-9]+$/.test(cover) ? cover : undefined)
+    : cover && /^封面列 [A-Z0-9]+(?:、[A-Z0-9]+)+，按随车配置核对$/.test(cover) ? cover : undefined;
   const years = scope?.match(/适用年款及范围为 ([^。]+)。/)?.[1];
-  if (!scope || !region || !engine?.endsWith(' ' + engineModel) || !scope.includes(manual + ' ' + issue + ' 英文' + region + '随车手册') ||
+  if (!scope || !region || !engine || !scope.includes(manual + ' ' + issue + ' 英文' + region + '随车手册') ||
       !years && !scope.includes('适用范围依随车印次核对。')) return;
   const conditions = '仅限约翰迪尔 ' + model.toUpperCase() + ' ' + region + '（' + engine +
     (years ? '，' + years : '') + '）。仅供查表，不作选挡或安全车速建议。';
