@@ -765,3 +765,72 @@ test('换车后的 7R 口语追问不继承表单中的旧机型、发动机和�
   assert.match(mark.r.understanding, /520\/85R42.*你提供的/);
   assert.equal(mark.ask, '');
 });
+
+test('从后面那俩轮子不对劲到制动时的异响，不猜测双胎或故障部件', async () => {
+  const { send } = dialog();
+  const first = await send('我那个拖拉机就是后面那俩轮子，好像有点不对劲');
+  assert.equal(first.result.coordination?.route, 'safe');
+  assert.match(first.r.understanding, /安全停车.*后轮/);
+  assert.match(first.ask, /停稳/);
+  const parked = await send('已经安全停稳');
+  assert.match(parked.ask, /轮子晃.*怪响.*瘪/);
+  const noise = await send('有怪响');
+  assert.match(noise.ask, /左边.*右边/);
+  assert.doesNotMatch(noise.r.understanding, /双胎|轴承|螺母|轮距/);
+  const position = await send('左边');
+  assert.match(position.ask, /转弯或刹车/);
+  const result = await send('我说反了，右边，只在刹车时');
+  assert.match(result.r.understanding, /后轮，右侧，车轮附近有异响，制动时出现/);
+  assert.doesNotMatch(result.r.understanding, /左侧|左右/);
+  assert.equal(result.ask, '');
+});
+
+test('先说某处有问题，再补充轮子，允许跳过未知项，保留停机和转向、火险提示', async () => {
+  const { send } = dialog({ brand: '约翰迪尔', model: '6155RH' });
+  await send('就是感觉车后边有点问题，具体我也讲不清');
+  assert.match((await send('就是后头那两个轱辘')).ask, /停稳/);
+  const wait = await send('还没停稳，看着一晃一晃的');
+  assert.match(wait.r.understanding, /安全停车/);
+  assert.doesNotMatch(wait.ask, /左边|右边/);
+  const side = await send('停好了');
+  assert.match(side.ask, /左边/);
+  assert.doesNotMatch(side.r.understanding, /左侧|右侧/);
+  const stop = await send('没留意');
+  assert.doesNotMatch(stop.ask, /左边/);
+  assert.match((await send('还有股糊味，刚才又冒烟了')).r.understanding, /消防/);
+  for (const text of ['手册 6R 前轮距有问题吗', '前轮驱动开关不太对劲', '车轮安装方向不对',
+    '轮胎没漏气，也没鼓包', '轮子没怎么转', '刹车失灵车轮晃', '方向盘抖得厉害，前轮也晃']) {
+    assert.notEqual(observeTurn(undefined, text)?.family, 'wheelIssue', text);
+  }
+});
+
+test('车轮异常只按已知观察追问，不把左右晃认成侧别或把选项当作确诊', async () => {
+  const { send } = dialog();
+  const a = await send('车已经安全停稳，我右前轮左右晃，能继续开吗');
+  assert.match(a.r.understanding, /前轮，右侧，车轮晃动/);
+  assert.match(a.ask, /转弯|刹车/);
+  const b = await send('记不清了');
+  assert.equal(b.ask, '');
+  assert.match(b.r.understanding, /不要再开车/);
+  const { send: send2 } = dialog();
+  await send2('车轮有毛病');
+  const c = await send2('不是轮子晃，是胎鼓包了，停稳了');
+  assert.match(c.r.understanding, /破损迹象.*远离.*不要再开车/);
+  assert.equal(c.ask, '');
+});
+
+test('已选机型也能从模糊位置起问，纠正侧别和声音后不凭空补回', async () => {
+  const { send, queries } = dialog({ brand: '约翰迪尔', model: '6145R' });
+  assert.match((await send('后面出了点问题')).ask, /后面具体/);
+  const next = await send('后面两个轮子一走就晃，还有怪响，现在已经停好了');
+  assert.match(next.r.understanding, /后轮，车轮晃动，车轮附近有异响，一走就出现/);
+  assert.match(next.ask, /左边/);
+  assert.equal(queries.length, 0);
+  assert.match((await send('右边')).r.understanding, /右侧/);
+  const fixed = await send('右边是我猜的，没看清是哪边。也没听到怪响');
+  assert.doesNotMatch(fixed.r.understanding, /右侧|左侧|怪响|异响/);
+  assert.match(fixed.r.understanding, /后轮，车轮晃动/);
+  for (const text of ['不是车轮的问题，是发动机有怪响', '轮胎没毛病，后面的农具不对劲', '轮胎没有漏气也没瘪']) {
+    assert.notEqual(observeTurn(undefined, text)?.family, 'wheelIssue', text);
+  }
+});

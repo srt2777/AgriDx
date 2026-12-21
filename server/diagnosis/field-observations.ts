@@ -5,10 +5,10 @@ import type { DiagnosticReply } from '../../shared/diagnosis';
  * narrowing a query, never manufacturer evidence, completed tests or a diagnosis.
  * No extra persistence, provider call or lookup. A different machine resets it.
  */
-type Family = 'tyreSize' | 'directionChange' | 'shift' | 'steeringCode' | 'unreadCode' | 'smokeTerm' |
+type Family = 'wheelIssue' | 'tyreSize' | 'directionChange' | 'shift' | 'steeringCode' | 'unreadCode' | 'smokeTerm' |
   'fireRisk' | 'unclear' | 'rear' | 'rotation' | 'hydraulics' | 'power' | 'lift' | 'start' | 'noise' | 'leak' | 'display' | 'heat' |
   'brakes' | 'drift' | 'implementDrift' | 'steering' | 'spray' | 'injury' | 'suspended' | 'oilLight' | 'vibration' | 'steeringUncertain' | 'steeringShake' | 'smoke' | 'stall' | 'hot' | 'temperature' | 'pressure';
-type Slot = 'wheel' | 'pair' | 'side' | 'mark' | 'needle' | 'symptom' | 'speed' | 'grip' | 'motion' | 'crank' | 'where' | 'when' | 'liquid' |
+type Slot = 'wheel' | 'wheelNoise' | 'pair' | 'side' | 'mark' | 'needle' | 'symptom' | 'speed' | 'grip' | 'motion' | 'crank' | 'where' | 'when' | 'liquid' |
   'engineSound' | 'gauge' | 'warning' | 'change' | 'exhaust' | 'parked' | 'implement' | 'tool';
 export interface FieldReport {
   family: Family;
@@ -35,7 +35,7 @@ const change = ask('change', '第一次出现前，有没有刚做过保养、�
 const position = ask('where', '按当时看到或听到的，大概在车头、驾驶位置附近，还是车后面？',
   '在车头', '驾驶位置附近', '在车后面', '说不准');
 const seen = (s: FieldReport, key: Slot) => !!s.observed[key] || s.skipped.includes(key);
-const urgent = new Set<Family>(['directionChange', 'shift', 'steeringCode', 'fireRisk', 'rotation', 'stall', 'hot', 'temperature', 'pressure', 'brakes', 'drift', 'implementDrift', 'steering', 'spray', 'injury', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
+const urgent = new Set<Family>(['wheelIssue', 'directionChange', 'shift', 'steeringCode', 'fireRisk', 'rotation', 'stall', 'hot', 'temperature', 'pressure', 'brakes', 'drift', 'implementDrift', 'steering', 'spray', 'injury', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
 export const fieldDanger = (s?: FieldReport) => !!s && urgent.has(s.family);
 
 function next(s: FieldReport): Question | undefined {
@@ -46,6 +46,14 @@ function next(s: FieldReport): Question | undefined {
     return missing.find(item => item.slot !== s.deferred) ?? missing[0];
   };
   switch (s.family) {
+    case 'wheelIssue':
+      if (o.parked !== '已停稳') return pick(parked);
+      if (o.motion === '轮胎有破损迹象') return;
+      return pick(
+        ...(!o.wheelNoise ? [ask('motion', '只回想当时，最明显的是轮子晃、有怪响，还是轮胎看着瘪了？', '轮子晃', '有怪响', '轮胎瘪了', '说不准')] : []),
+        ask('wheel', '记得是前轮还是后轮吗？', '前轮', '后轮', '没留意'),
+        ask('side', '从驾驶位置看，是左边、右边，还是两边都有？', '左边', '右边', '两边都有', '分不清'),
+        ...(o.wheelNoise || o.motion === '车轮晃动' ? [ask('when', '回想刚才，是一走就这样，还是只在转弯或刹车时出现？', '一走就有', '只在转弯时', '只在刹车时', '没留意')] : []));
     case 'tyreSize':
       return pick(ask('wheel', '你问的是前轮还是后轮？', '前轮', '后轮', '不清楚'),
         o.pair ? ask('side', '双胎里你想查里面还是外边那条？', '内侧', '外侧', '不清楚')
@@ -211,6 +219,19 @@ const brakeFailure = /制动.{0,4}(?:失灵|失效)|刹不住|刹(?:车)?不灵|
 const driftExcluded = /转向灯|方向灯|方向指示|安装方向|导航|行驶方向|旋转方向|换方向|不跑偏|没(?:有)?跑偏|跑偏已解决|没有(?:往|向)[左右]|不(?:是)?(?:往|向)[左右]|轮距|方向盘没(?:有)?问题/;
 const isDrift = (t: string) => sideways.test(t) && !driftExcluded.test(t) &&
   (steeringContext.test(t) || /^(?:有点|怎么|一直|就是|它|老是?|总是?|自己|慢慢|有点儿){0,4}(?:跑偏|走偏|(?:往|向)(?:左|右|一)(?:边|侧)?(?:跑|偏|拐|去|歪))(?:了|啊|呀|咋回事|怎么办)?$/.test(t));
+const wheelNoun = /轮子|轱辘|车轮|轮胎|车胎|前轮(?!距)|后轮(?!距)|前胎|后胎/;
+const wheelNoise = /怪响|异响|怪声|咔咔|哐哐|有点响|嘎吱/;
+const wheelSigns = /不(?:太|大|怎么)?对(?:劲|了|头|$)|不正常|有(?:点|些)?(?:毛病|问题|怪)|怪怪的|不太好使|晃|摆动|发抖|在抖|一抖一抖|瘪|漏气|没气|松动/;
+const removeDeniedSigns = (t: string) => t.replace(/(?:不是|没(?:有)?|并未|不)(?:在|看见|听见|听到|看到|发现|觉得)?(?:什么|啥|很|太)?(?:轮子|轮胎|轱辘|车轮)?(?:晃动?|抖动?|瘪|漏气|松动|异响|怪响|鼓包|破损|爆胎|响|问题|毛病|不对劲)/g, '');
+function reportedWheelIssue(t: string) {
+  if (explicitLookup.test(t) || /安装方向|方向盘|转向灯|轮距|轮胎尺寸|传动轴|前轮驱动|后轮驱动|驱动开关|车轮转速传感器|换过轮胎|换了轮胎|轮子在刨土|轮子没怎么转/.test(t)) return false;
+  if (/(?:不是|不在)(?:前|后|左|右)?(?:轮子|轱辘|车轮|轮胎|车胎)(?:的问题|的毛病|那边|是)/.test(t)) return false;
+  return t.split(/(?:发动机|后悬挂|悬挂|液压|农具|提升器|旋耕机|变速箱|仪表|方向盘|刹车灯)/).some(part => {
+    const visible = removeDeniedSigns(part);
+    return wheelNoun.test(visible) && (wheelSigns.test(visible) || wheelNoise.test(visible));
+  });
+}
+
 function recognize(t: string): Family | undefined {
   if ((!explicitLookup.test(t) || /现在|正在|刚才|怎么办|起火了|冒烟了/.test(t)) && possibleFire(t)) return 'fireRisk';
   if (brakeFailure.test(t)) return 'brakes';
@@ -234,6 +255,7 @@ function recognize(t: string): Family | undefined {
   if (/方向盘.{0,4}(?:发抖|抖动|抖得|一抖一抖|抖$|震动)/.test(t)) return 'steeringShake';
   if (/(?:农具|犁|铲斗|悬挂|提升器).{0,12}(?:放不下|降不下|落不下|掉不下|卡在半空|悬在上面)/.test(t)) return 'suspended';
   if (oilAlert(t) && /红灯|是红的|亮(?:了|着)?|警告|报警/.test(t)) return 'oilLight';
+  if (reportedWheelIssue(t)) return 'wheelIssue';
   if (/仪表(?:盘)?.{0,12}(?:一亮一亮|闪个不停|一闪一闪|一直闪)/.test(t)) return 'display';
   if (hasRed(t) && /表.{0,6}(?:红格|红区|到顶|爆表)/.test(t) || /仪表.{0,8}(?:一直叫|不停响|滴滴|报警|有点?问题|不对劲|灯亮|有.{0,4}灯亮)|干活.{0,4}温度高|(?:亮了|亮着)(?:个|一个)?(?:红|黄)?灯/.test(t)) return 'display';
   if (!explicitLookup.test(t) && (/农具|旋耕机|刀轴|传动轴|动力输出轴/.test(t) ||
@@ -277,7 +299,7 @@ function recognize(t: string): Family | undefined {
   if (/(?:车|机子|拖拉机|农机|机器).{0,9}(?:这个|那个)?.{0,4}(?:犯毛病|怪怪的|有点怪|有点不对|不太好用|出毛病了)/.test(t)) return 'unclear';
   if (/(?:车|机子|机器|它|那个|这个).{0,20}(?:不(?:大|太|咋|怎么)?好(?:用|使)|不如以前|没以前好用|不正常|有点?问题|一动不动|不太灵|不行了)|出毛病了|出问题了/.test(t) &&
       !/没(?:有)?(?:什么)?(?:问题|毛病)|没出问题|不是什么问题/.test(t)) return 'unclear';
-  if (/感觉有点怪|不(?:太|大|咋)?对劲|^(?:我|我的|我这|这个|那个|这台|那台|这|那|就|吧|它|现在|最近|好像|有点|怎么回事){0,6}(?:有点?问题|坏了|有毛病)|(?:车|机子|机器|发动机|拖拉机|农机|那个东西|前面|后面|前边|后边).{0,10}(?:有点?问题|有毛病|出了?问题|有点不对|不太对|不正常|坏了|不行了|不好使|怪怪的|犯毛病|有点怪|不大对|怪得很|不怎么对|出毛病|出了点状况)|(?:出|有)了?点毛病/.test(t)) return 'unclear';
+  if (/感觉有点怪|不(?:太|大|咋)?对劲|^(?:我|我的|我这|这个|那个|这台|那台|这|那|就|吧|它|现在|最近|好像|有点|怎么回事){0,6}(?:有点?问题|坏了|有毛病)|(?:车|机子|机器|发动机|拖拉机|农机|那个东西|前面|后面|前边|后边).{0,10}(?:有点?问题|有毛病|出(?:了)?(?:点|一点|些)?问题|有点不对|不太对|不正常|坏了|不行了|不好使|怪怪的|犯毛病|有点怪|不大对|怪得很|不怎么对|出毛病|出了点状况)|(?:出|有)了?点毛病/.test(t)) return 'unclear';
 }
 
 // Only a response to a question derived from this user's previous observations
@@ -339,6 +361,29 @@ function capture(s: FieldReport, t: string) {
   if (/没停稳|没停车|还在(?:走|开)|还没(?:有)?停/.test(t) && fieldDanger(s)) o.parked = '尚未确认停稳';
   else if (/已(?:经)?(?:安全)?停(?:车|稳|好|了)|停稳了|人和?车都停好了|人车都安全/.test(t)) o.parked = '已停稳';
 
+  if (s.family === 'wheelIssue') {
+    const said = t.replace(/^.*(?:说错了|说反了|更正一下)/, '')
+      .replace(/(?:并非|不是|不在)(?:车)?(?:前|后|左|右)(?:面|侧|边|头|部|方|轮|胎)?/g, '');
+    delete o.where;
+    if (/^(?:车|人和车|我)?(?:已经|现在)?停(?:好了|稳了|住了|车了)$/.test(said)) o.parked = '已停稳';
+    if (/(?:没(?:有)?|未|没法|不能|还没)(?:能|安全)?停(?:好|稳|住|下|车)/.test(t)) o.parked = '尚未确认停稳';
+    const front = /前(?:面|头|边|轮|胎|部)/.test(said), back = /后(?:面|头|边|轮|胎|部)/.test(said);
+    if (front !== back) o.wheel = front ? '前轮' : '后轮';
+    const side = said.replace(/左右晃|左右摆|往[左右](?:偏|跑)|[左右]转/g, '');
+    if (/两边都|左右都/.test(side)) o.side = '两边都有';
+    else if (/[左右](?:边|侧|前|后|轮|胎|面的|面那|手边|$)/.test(side) && side.includes('左') !== side.includes('右')) o.side = side.includes('左') ? '左侧' : '右侧';
+    const sign = removeDeniedSigns(said);
+    if (/(?:没有|没|不是)(?:听到|听见|什么|啥)?(?:怪响|异响|怪声|响声)/.test(t)) delete o.wheelNoise;
+    if (o.motion === '车轮晃动' && /(?:没(?:有)?|不是|不)(?:轮子|轱辘|车轮)?晃/.test(t)) delete o.motion;
+    if (/鼓包|破损|爆胎|裂开|炸了|撕裂|脱层/.test(sign)) o.motion = '轮胎有破损迹象';
+    else if (/瘪|没气|漏气/.test(sign)) o.motion = sign.includes('瘪') ? '轮胎看着瘪了' : '轮胎气量异常';
+    else if (/晃|摆动|发抖|在抖|一抖一抖/.test(sign)) o.motion = '车轮晃动';
+    if (wheelNoise.test(sign)) o.wheelNoise = '车轮附近有异响';
+    if (/只(?:有)?(?:在)?(?:踩)?刹车时|一踩刹车就|刹车才/.test(said)) o.when = '制动时出现';
+    else if (/只(?:有)?(?:在)?转弯时|一转弯就|转弯才/.test(said)) o.when = '转弯时出现';
+    else if (/一走就|一走起来就|一开动就/.test(said)) o.when = '一走就出现';
+    return;
+  }
   if (s.family === 'steering' || s.family === 'drift') {
     if (t === '都没有') o.change = '未报告近期换胎或保养';
     const event = t.replace(/^.*(?:我说错了|更正一下|说反了|说错了|应该是)/, '');
@@ -529,6 +574,12 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   if (!family && last === 'lift' && /架子.{0,5}往下|挂着的那个(?:机器|农具)/.test(reported)) family = 'lift';
   if (!family && last === 'smoke' && /排气[口管]|烟色|(?:焦味|糊味)(?:也|都)?没有/.test(t)) family = 'smoke';
   const rear = last === 'rear' || prior?.observed.where === '车后' || rearPlace.test(reported);
+  // "那俩轮子" identifies the location. It cannot establish dual tyres,
+  // a failed part or even which side is affected.
+  if (last === 'unclear' && !family && !explicitLookup.test(t) && wheelNoun.test(reported) &&
+      !/轮距|尺寸|换过|换了|安装|不在|没问题|没事|没毛病/.test(t)) family = 'wheelIssue';
+  if (last === 'wheelIssue' && !explicitLookup.test(t) && /冒烟|着火|起火|糊味/.test(reported) &&
+      !/没(?:有)?冒烟|没(?:有)?着火|不是冒烟|排气/.test(t)) family = 'fireRisk';
   if (!family && last === 'tyreSize' && (tyreMark.test(t) || tyrePosition.test(t) &&
       /轮|胎|侧|边|面|那条|这条/.test(t) || /^(?:没看到|没照片|看不到)$/.test(t))) family = 'tyreSize';
   if (last === 'directionChange' && !explicitLookup.test(t) && (!family || !urgent.has(family))) {
@@ -578,6 +629,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   if (tracking && family === 'drift' && last !== 'drift') family = last;
   const incidentUpdate = tracking && !explicitLookup.test(t) && (sideways.test(t) ||
       /(?:之前|前两天|头两天|昨天|刚才|原来|上次|前几天|刚开始).{0,6}(?:好好的|还是好的|没事|没有|正常|没问题)|直线|直行|刹车|制动|开回|没踩|偏[了的]|才偏|也偏|农具偏|轮子|轮胎|入土|不跟手|发卡|方向|没看|空车上路|还是歪/.test(t)) ||
+    last === 'wheelIssue' && !explicitLookup.test(t) && !/农具|提升器|发动机|悬挂|变速箱/.test(t) && /轮子|轱辘|轮胎|左边|右边|两边都有|后轮|前轮|左后|右后|左前|右前|晃|抖|瘪|漏气|爆胎|鼓包|怪响|怪声|异响|咔咔|哐哐|刹车时|转弯时|停稳|停好|还没停|开回去|充气/.test(t) ||
     last === 'oilLight' && /报警|机油|油壶|灯|熄灭/.test(t) ||
     last === 'shift' && /档|挡|换向|操作|有个码|报警|灯|没看到|刚保养过|换了农具|停了很久/.test(t) ||
     last === 'fireRisk' && /人|远离|跑开|走开|离开|靠近|凑近|撤|看|盖|烟|灭|糊|焦|火|电瓶|浇|泼水|取东西|拿东西|线束|开机|启动|接着|还没/.test(t) ||
@@ -630,6 +682,10 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   }
   const proposedPart = s.family === 'power' && speculation.test(t) && /离合器|变速箱|供油|喷油嘴|油泵/.test(t);
   capture(s, reported);
+  if (s.family === 'wheelIssue' && /没看清|不确定|记不清|分不清/.test(t) && /哪边|哪侧|左边|右边|左右/.test(t)) {
+    delete s.observed.side;
+    if (!s.skipped.includes('side')) s.skipped.push('side');
+  }
   if (s.family === 'power' && prior?.reportedGrip && /没看.{0,4}(?:估计|猜)|是我猜的/.test(t)) {
     delete s.observed.grip;
     if (!s.skipped.includes('grip')) s.skipped.push('grip');
@@ -667,7 +723,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
 // failure cause, pressure or repair action is added to retrieval.
 export function observationTopic(s: FieldReport) {
   const symptoms: Record<Family, string> = {
-    tyreSize: '轮胎尺寸核对', directionChange: '换方向不顺', shift: '换挡异常', steeringCode: '转向报码咨询', unreadCode: '仪表报码咨询', smokeTerm: '冒烟一词的含义',
+    wheelIssue: '车轮异常', tyreSize: '轮胎尺寸核对', directionChange: '换方向不顺', shift: '换挡异常', steeringCode: '转向报码咨询', unreadCode: '仪表报码咨询', smokeTerm: '冒烟一词的含义',
     fireRisk: '现场烟雾或燃烧风险', rear: '后方农具异常', rotation: '农具转动异常', temperature: '温度偏高', stall: '意外熄火', hot: '水温偏高', pressure: '液压压力异常', unclear: '', hydraulics: '液压', power: '动力不足', lift: '提升', start: '起动困难', noise: '异响',
     leak: '液体泄漏', display: '仪表', heat: '冷却系统高温风险', brakes: '制动失灵', drift: '跑偏待确认', implementDrift: '农具走偏', steering: '转向异常',
     spray: '油液喷射', injury: '油液喷射', suspended: '农具无法下降', oilLight: '仪表报警',
@@ -678,11 +734,12 @@ export function observationTopic(s: FieldReport) {
 
 export function observedTerms(s: FieldReport) {
   const o = s.observed;
-  return [observationTopic(s), (s.family === 'lift' || s.family === 'noise') && o.symptom, (o.speed === '转速下降' || o.speed === '转速有波动' || o.speed === '转速提不上去') && o.speed, o.grip && !o.grip.startsWith('未见') && o.grip, o.crank,
+  return [observationTopic(s), s.family === 'wheelIssue' && o.wheel, s.family === 'wheelIssue' && o.side, o.wheelNoise, (s.family === 'lift' || s.family === 'noise') && o.symptom, (o.speed === '转速下降' || o.speed === '转速有波动' || o.speed === '转速提不上去') && o.speed, o.grip && !o.grip.startsWith('未见') && o.grip, o.crank,
     o.motion, o.implement, o.tool, o.engineSound, o.exhaust?.startsWith('冒') && o.exhaust, o.where, o.when].filter(Boolean).join(' ');
 }
 
 const reminders: Record<Family, string> = {
+  wheelIssue: '先按本机规程安全停车、停机，人员远离车轮。不要继续行驶、充气或拆轮，请专业人员现场检查。',
   tyreSize: '要核对实车轮胎大小，最有用的是胎侧的完整标记。轮距不能当成轮胎尺寸。',
   directionChange: '先按本机规程安全停车，停稳后再说。不用来回换挡或转弯试车。',
   shift: '请按本机规程安全停车、停机，不要强行挂挡或再试车。请合格人员检查。',
@@ -721,6 +778,12 @@ const reminders: Record<Family, string> = {
 
 function focusAdvice(s: FieldReport) {
   const o = s.observed;
+  if (s.family === 'wheelIssue') {
+    const facts = [o.wheel, o.side, o.motion, o.wheelNoise, o.when].filter(Boolean).join('，');
+    const note = facts ? '你提到' + facts + '。' : '';
+    if (o.parked !== '已停稳') return reminders.wheelIssue + note;
+    return note + '保持停机，远离车轮，不要再开车、充气或拆轮。请专业人员现场检查。';
+  }
   if (s.family === 'tyreSize' && o.mark) return '这是你提供的胎侧标记。核对原配或替换规格还需要完整机型和对应手册。';
   if (s.family === 'power') {
     if (s.askedAboutSlip) return '如果当时驱动轮空转、车却走得慢，才支持打滑这个方向。只回想当时的表现，不要再试车。';

@@ -53,7 +53,7 @@ function answer(step: Step, value: string, d: Details) {
 export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
     { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined } | undefined {
   const model = scope.model?.trim().toUpperCase();
-  if (!model || !/^6(?:110|120|130|135|145|155|175|195|215)R$/.test(model) ||
+  if (!model || !/^6(?:(?:110|120|130|135|145)[RM]|155RH?|(?:175|195|215)R)$/.test(model) ||
       canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
   const label = model + ' 轮距';
   let start = history.length - 1;
@@ -74,7 +74,8 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   // Never infer a book, regional edition or printing from a model number.
   if (rimTreadSubjects(original).size) {
     const stated = resolveScope(original, scope);
-    if (stated.ambiguous || stated.identityConflict || stated.otherMarketEdition || stated.nonEnglishManual ||
+    if (stated.ambiguous || stated.identityConflict || stated.nonEnglishManual ||
+        stated.otherMarketEdition && (!stated.northAmericanEdition || stated.incompatibleNorthAmericanMarket) ||
         stated.models.length !== 1 || stated.models[0] !== model.toLowerCase()) return;
     const manuals = manualNumbersIn(original);
     if (manuals.length === 1 && stated.manualIssues?.length === 1 && start === history.length - 1) return { question: original };

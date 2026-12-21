@@ -70,3 +70,17 @@ test('共用轮距条目导出时保留全量出处和各机型独立页序', ()
   assert.equal(row.citation.locatorsByModel?.['6120r'], 'PDF物理第381页，印刷第65-21页；PDF物理第379页，印刷第65-19页');
   assert.throws(() => projectView({ ...chart, models: ['6135R'] }, catalog(), true), /缺少机型对应页/);
 });
+
+test('年款轮距表的型号匹配不能截断后缀，6M 和 6R 都带上本机型读数页', () => {
+  for (const [entryId, first, second] of [
+    ['KB-JD-6R-OMAL225966-L1-RIM-P391-001', '6155R', '6155RH'],
+    ['KB-JD-6M-OMAL226005-A0-RIM-P225-001', '6110M', '6120M'],
+  ]) {
+    const locator = 'PDF物理第1页，印刷第80A-1页（' + first + '）；PDF物理第2页，印刷第80A-2页（' + second + '）';
+    const chart = { ...view, entryId, heading: entryId + '｜轮距', entryType: '机型资料', locator,
+      indexedReference: { entryId, sourceId: view.sourceId! }, models: [first, second] };
+    const row = projectView(chart, catalog(), true);
+    assert.equal(row.citation.locatorsByModel?.[first.toLowerCase()], 'PDF物理第1页，印刷第80A-1页');
+    assert.equal(row.citation.locatorsByModel?.[second.toLowerCase()], 'PDF物理第2页，印刷第80A-2页');
+  }
+});

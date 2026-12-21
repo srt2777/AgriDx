@@ -619,8 +619,11 @@ function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
     return [publication || source.sourceTitle || source.sourceId,
       page ? t('PDF 第 ' + page + ' 页', 'PDF p. ' + page) : source.entryId].filter(Boolean).join(' · ');
   }))];
-  const boundaries = [...new Set(manuals.flatMap(source =>
-    compactAnswerBoundaries(source.scopeBoundary ?? '', reply?.understanding ?? '')))];
+  const chart = manuals.length === 1 && manuals[0].applicability === 'matched' ? manuals[0] : undefined;
+  const boundaries = chart?.answerScope && reply?.sourceNote.startsWith(chart.answerScope)
+    ? [chart.answerScope]
+    : [...new Set(manuals.flatMap(source =>
+      compactAnswerBoundaries(source.scopeBoundary ?? '', reply?.understanding ?? '')))];
   const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
   const steps = reply?.suggestions.length ? <section className="mt-4">
     <h3 className="mb-2 font-semibold">{t('建议先做', 'Suggested next steps')}</h3>

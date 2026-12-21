@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { exportRetrievalManifest, readRetrievalIndex, readRetrievalManifest } from '../shared/retrieval-manifest';
+import { exportRetrievalManifest, readRetrievalDirectory, readRetrievalIndex, readRetrievalManifest } from '../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -238,4 +238,25 @@ test('拒绝同数异版、组件错位及机型模板损坏，任一字典缺�
     }), /Invalid/);
   }
   assert.deepEqual(await readRetrievalIndex(id, view, read), data);
+});
+
+test('仅追问先读两份机型目录，需要证据才补足索引，失败可按同一快照重试', async () => {
+  const { data, id, calls, read } = packedManifest();
+  const root = await read(id);
+  calls.length = 0;
+  const directory = await readRetrievalDirectory(id, view, read);
+  assert.deepEqual(calls, [id, root.directory]);
+  assert.deepEqual(directory.vocabulary, data.vocabulary);
+  assert.deepEqual(directory.sources, data.sources);
+  await assert.rejects(directory.complete(async () => { throw Error('aborted'); }), /aborted/);
+  calls.length = 0;
+  const full = await directory.complete(read);
+  assert.deepEqual(calls, [root.vectors, root.profiles]);
+  assert.deepEqual(full, data);
+  compiledReader(full, view);
+  await assert.rejects(readRetrievalDirectory(id, view, async sha => {
+    const asset = await read(sha);
+    if (sha === root.directory) delete asset.vocabulary.models;
+    return asset;
+  }), /Invalid retrieval directory/);
 });

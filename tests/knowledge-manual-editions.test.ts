@@ -2035,6 +2035,8 @@ test('6R 两册轮距表分清机型、图中位置、交付栏和脚注，读�
     assert.deepEqual(res.knowledgeSources?.map(item => item.entryId), ['KB-JD-6R-' + id]);
     assert.equal(res.knowledgeSources?.[0].usage, 'answer-evidence');
     assert.ok(res.knowledgeSources?.[0].locator?.startsWith('PDF物理第' + physical + '页'));
+    assert.equal(res.knowledgeSources?.[0].pages?.pdf, String(physical));
+    assert.ok(res.knowledgeSources?.[0].answerScope?.includes(model + ' 欧洲版'));
     assert.match(res.diagnosticReply!.sourceNote, new RegExp(model + '.*PDF物理第' + physical + '页'));
     assert.doesNotMatch(res.diagnosticReply!.sourceNote, /6145R、6155R|6110R、6120R/);
   }
@@ -2095,4 +2097,53 @@ test('从“轮子隔多远”到具体表项，每次补一项，不把胎号�
   assert.equal(missing.diagnosticReply?.questions.length, 0);
   assert.equal(missing.knowledgeSources?.length, 0);
   assert.match(missing.diagnosticReply!.understanding, /不用开车或拆轮/);
+});
+
+test('6M、6R 年款与北美版按本机型首个读数页引用，保留禁装和转向限位要求', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const ask = (model: string, content: string, mode: 'auto' | 'knowledge_only' = 'auto') => service(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: mode, messages: [{ role: 'user', content }],
+  }));
+  const m = '欧洲版随车手册 OMAL226005 A0。';
+  const l = '欧洲版随车手册 OMAL225902 L1。';
+  const n = '北美版随车手册 OMAL225966 L1。';
+  const front = '三段式前桥（版本 2），';
+  const shared = front + '2 位标准轮辋，前胎 14.9R28，位置 1，前轮距是多少？';
+  const rh = front + '16 位标准轮辋，前胎 320/90R50，位置 13，前轮距是多少？';
+  for (const [model, book, question, answer, pdf, printed] of [
+    ['6120M', m, '二段式前桥，2 位标准轮辋，前胎 10.5/80-18 -R4，交付时的前轮距是多少？', /176 cm（69\.2 in\.）/, '226', '80A-5'],
+    ['6135M', m, front + '8 位标准轮辋，前胎 16.9R28，位置 8，前轮距是多少？', /156 cm.*AL225331/, '246', '80A-25'],
+    ['6130R', l, front + '16 位标准轮辋，前胎 480/65R24，位置 1，前轮距是多少？', /202 cm.*2\.55\/2\.75 m/, '417', '80A-42'],
+    ['6145R', n, shared, /205 cm（80\.8 in\.）/, '391', '80A-4'],
+    ['6155R', n, shared, /205 cm（80\.8 in\.）/, '393', '80A-6'],
+    ['6155RH', n, rh, /167 cm.*AL225331/, '421', '80A-34'],
+    ['6155RH', n, '法兰后桥，16 位普通轮辋，后胎 320/90R50，位置 9，后轮距是多少？', /163 cm（64\.0 in\.）/, '515', '80C-28'],
+    ['6155R', n, '法兰后桥，16 位重载轮辋，后胎 520/85R42，位置 10，后轮距是多少？', /位置 10 禁止安装/, '523', '80C-36'],
+  ] as const) {
+    for (const mode of ['auto', 'knowledge_only'] as const) {
+      const result = await ask(model, book + question, mode);
+      assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+      assert.equal(result.knowledgeSources.length, 1);
+      const source = result.knowledgeSources[0];
+      assert.deepEqual(source.pages, { pdf, printed });
+      assert.equal(source.usage, 'answer-evidence');
+      assert.ok(source.locator?.startsWith('PDF物理第' + pdf + '页，印刷第' + printed + '页'));
+      assert.match(result.diagnosticReply!.understanding, answer);
+      assert.ok(source.answerScope?.includes(model + ' ') && source.answerScope.includes('MY18'));
+      assert.ok(result.diagnosticReply?.sourceNote.startsWith(source.answerScope));
+      assert.doesNotMatch(source.answerScope, /6145R、6155R|6110M、6120M/);
+      if (book === n) assert.match(source.answerScope, /北美版.*1RWxxxxxxxx037589.*1L0xxxxxxxx948138/);
+    }
+  }
+  for (const [model, question] of [
+    ['6155R', n + rh], ['6155RH', n + shared], ['6155R', n.replace('北美版', '欧洲版') + shared],
+    ['6155R', n.replace('L1', 'L2') + shared], ['6155R', n + shared + '我现在能装吗？'],
+    ['6155R', n + shared.replace('标准', '非标准')], ['6155R', '不是' + n + shared],
+    ['6145R', n + front + '8 位标准轮辋，前胎 13.6R28，位置 1，前轮距是多少？'],
+    ['6135M', m + front + '16 位标准轮辋，前胎 420/85R24，位置 6，前轮距是多少？'],
+  ]) {
+    const out = await ask(model, question, 'knowledge_only');
+    assert.ok(!out.knowledgeSources.some(s => s.answerScope || s.entryId?.includes('-RIM-')), question);
+  }
 });
