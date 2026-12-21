@@ -2,7 +2,7 @@
 
 面向农业机械的故障诊断与资料检索平台，结合有来源的知识资料、对话式排查和三维结构示意。当前持续开发主线为 **V4**，具体版本以 `package.json` 为准。
 
-[开发站](https://agridx-dev-preview.z3464715478.chatgpt.site/) · [快速开始](#快速开始) · [仓库地图](docs/README.md) · [架构说明](docs/architecture.md) · [贡献指南](CONTRIBUTING.md) · [更新日志](CHANGELOG.md)
+[V4 开发版](https://agridx-v4-development.camelliaaaaa29.chatgpt.site/) · [手势图谱](https://agridx-v4-development.camelliaaaaa29.chatgpt.site/#/knowledge?view=graph) · [独立预览](https://agridx-dev-preview.z3464715478.chatgpt.site/) · [快速开始](#快速开始) · [仓库地图](docs/README.md) · [架构说明](docs/architecture.md) · [贡献指南](CONTRIBUTING.md) · [更新日志](CHANGELOG.md)
 
 开发版清单、建立者、建立时间、初始版本与自动同步方式见[开发站登记](docs/deployment/development-sites.md)。[V4 独立开发站](https://agridx-v4-development.orangeglade33.chatgpt.site)默认仅所有者可访问；原公开开发站继续保留。
 

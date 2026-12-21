@@ -27,6 +27,17 @@
 - **隐私**　点击开启后才请求视频，始终关闭音频。画面仅在本页内存中处理，不上传、录制或存入诊断记忆。关闭手控、离开图谱、切到后台或视频中断时释放摄像头。相机权限尚未返回就取消时，迟到的视频轨也会立即关闭。
 - **性能**　只处理最新的视频帧。指尖经过速度自适应滤波、微动抑制和异常跳点确认。镜头回调延迟与已观察到手离开分别计时。放大镜固定中心和外边界，点击与绘图使用同一投影。绘图不排队重播旧手势。持续拥塞或 WebGL 不可用时改用同一舞台的 Canvas 2D 绘制全部编号。
 
+高负载时，镜头回调可能晚于画面采集。划动速度按视频时间计算，短时间内至少两段同向位移才能拨转。瞬间遮住外侧手指时先保留倍率，连续收拢再缩小。控制期间绘制阻塞会优先切换到二维画布，保留当前视角和瞄准点。没有新画面时暂停操作，手确实离开或视频时间断开后重新定位。
+
+### 手势算法来源
+
+本项目独立实现。以下项目用于比对思路，未复制代码、引入运行时依赖或下载模型。
+
+- [One Euro Filter](https://github.com/casiez/OneEuroFilter/blob/3e2b68b692be3465444057698819ac258ddcdc71/typescript/src/OneEuroFilter.ts)（BSD-3-Clause）按运动速度调整滤波。这里让横纵坐标使用相同截止频率，开合单独处理。
+- [MediaPipe RelativeVelocityFilter](https://github.com/google-ai-edge/mediapipe/blob/54cedb27f0e5003c28842e24f8f50780785315fd/mediapipe/util/filtering/relative_velocity_filter.cc)（Apache-2.0）通过短时间内的位移和时长估算速度。图谱还检查方向、位移和姿势切换，丢失目标即停转。
+- [WonderSnap](https://github.com/AkbarSheikh-debug/wondersnap/blob/cf2dcb1f27313175f9b7482bf427f76240452c23/src/logic/gestures.js)（MIT）对姿势变化做连续帧确认。图谱将确认也用于指尖遮挡造成的突然缩小，主动张手仍即时反馈。
+- [js-handtracking](https://github.com/jcmellado/js-handtracking/blob/0e6f06f64aba04020b71cfae79c16cdf697a81f9/src/handtracking.js) 与 [fingerpose](https://github.com/andypotato/fingerpose/blob/cbafab4f5811ddd22d52a66d28cdfb4c59df9358/src/FingerPoseEstimator.js) 分别展示轮廓和关节点方案。这里用前景连通域、掌心距离变换与指尖轮廓估计，不按肤色筛选，也不推断被遮挡的关节。
+
 测试见 [手势与投影](../tests/knowledge-hand-focus.test.ts) 和 [索引切换](../tests/knowledge-point-stream.test.ts)。轮廓用例使用合成剪影，不能替代不同设备、暗光和真实手部的体验测试。
 
 ## 历史设计记录

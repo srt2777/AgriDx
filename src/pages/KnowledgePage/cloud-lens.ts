@@ -32,32 +32,45 @@ export function createHandOrbit() {
   let last: Aim | undefined;
   let lastTime = 0;
   let swiping = false;
-  let fastFrames = 0;
-  let pendingX = 0, pendingY = 0;
-  const clear = () => {
-    swiping = false;
-    fastFrames = pendingX = pendingY = 0;
-  };
+  // Motion is measured in video time. A short history bridges a frame
+  // where a finger slowed or the camera delivered the same position twice.
+  // Store only displacements, never frames or an extrapolated release speed.
+  const trail: { x: number; y: number; start: number }[] = [];
+  const clear = () => { swiping = false; trail.length = 0; };
   function move(aim: Aim | undefined, now: number) {
-    const before = last, dt = Math.max(8, now - lastTime);
+    if (!Number.isFinite(now) || (last && now <= lastTime)) return;
+    const before = last, start = lastTime, dt = Math.max(8, now - start);
     lastTime = now;
     last = aim;
-    if (!before || !aim || aim.held || before.held || aim.mode !== before.mode || aim.mode === 'spread' || dt > 140) {
+    if (!before || !aim || aim.held || before.held || aim.mode !== before.mode || aim.mode === 'spread' || dt > 160) {
       clear();
       return;
     }
     let x = aim.x - before.x, y = aim.y - before.y;
     if (aim.mode === 'point') {
       const speed = Math.hypot(x, y) * 1000 / dt;
-      if (speed < (swiping ? .35 : 1.05)) { clear(); return; }
-      if (!swiping) {
-        if (x * pendingX + y * pendingY < 0) clear();
-        pendingX += x;
-        pendingY += y;
-        if (++fastFrames < 2 || Math.hypot(pendingX, pendingY) < .085) return;
-        swiping = true;
-        x = pendingX;
-        y = pendingY;
+      if (swiping) {
+        if (speed < .35) { clear(); return; }
+      } else {
+        while (trail.length && (now - trail[0].start > 220 || trail.length >= 4)) trail.shift();
+        if (speed < .35) return;
+        const previous = trail.at(-1);
+        if (previous && (x * previous.x + y * previous.y <= 0 ||
+            Math.abs(x * previous.y - y * previous.x) > 1.7 * (x * previous.x + y * previous.y))) clear();
+        trail.push({ x, y, start });
+        // Require two coherent displacements. Try the most recent motion first,
+        // so the slow approach does not dilute the start of a fast swipe.
+        for (let i = trail.length - 2; i >= 0; i--) {
+          x += trail[i].x;
+          y += trail[i].y;
+          const distance = Math.hypot(x, y);
+          if (distance >= .085 && distance * 1000 >= 1.05 * (now - trail[i].start)) {
+            swiping = true;
+            trail.length = 0;
+            break;
+          }
+        }
+        if (!swiping) return;
       }
     }
     if (x || y) return { x: x * Math.PI * 1.6, y: y * Math.PI * .72 };

@@ -71,12 +71,14 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   function ready(now: number) {
     if (!gl || !fence) return true;
     const state = gl.clientWaitSync(fence, 0, 0);
-    if (state === gl.TIMEOUT_EXPIRED && now - fenceAt < 650) return false;
+    const latency = now - fenceAt;
+    if (state === gl.TIMEOUT_EXPIRED && latency < (controlled ? 170 : 650)) return false;
     gl.deleteSync(fence);
     fence = null;
     // A long pause or hidden tab is not evidence that the GPU is slow.
-    if (now - fenceAt < 1200) {
-      slowFrames = now - fenceAt > 100 || state === gl.WAIT_FAILED ? slowFrames + 1 : 0;
+    if (latency < 1200) {
+      if (controlled && latency >= 170 || state === gl.WAIT_FAILED) slowFrames = 3;
+      else slowFrames = latency > 100 ? slowFrames + 1 : 0;
     }
     return true;
   }
@@ -123,7 +125,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       frame = requestAnimationFrame(draw);
       return;
     }
-    if (preferCanvas && slowFrames >= 3) {
+    if (preferCanvas && slowFrames >= (controlled ? 2 : 3)) {
       preferCanvas();
       return;
     }
@@ -137,7 +139,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       if (!controlled && !focus && now - lastInput > 900) points.rotation.y += dt * .105;
       material.uniforms.time.value = elapsed;
     }
-    if (dirty || now - lastPaint >= (renderer ? 1000 / 65 : controlled ? 110 : 48)) {
+    if (dirty || moving && now - lastPaint >= (renderer ? 1000 / 65 : controlled ? 110 : 48)) {
       if (renderer && gl) {
         renderer.render(scene, camera);
         fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
@@ -146,7 +148,9 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       lastPaint = now;
       dirty = false;
     }
-    if (moving) frame = requestAnimationFrame(draw);
+    // Finish timing an outstanding draw even when animation is paused.
+    // An idle pause between user inputs must never count as a slow frame.
+    if (moving || fence) frame = requestAnimationFrame(draw);
   }
   function wake() {
     dirty = true;

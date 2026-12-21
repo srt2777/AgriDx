@@ -38,9 +38,11 @@ export function createHandFocus() {
   let vx = 0, vy = 0, extent = 0, previousExtent = 0;
   let offset: XY = { x: 0, y: 0 };
   let nextMode: Aim['mode'] | undefined;
+  let possibleOcclusion = false;
 
   function reset() {
     last = raw = filtered = shown = outlier = nextMode = undefined;
+    possibleOcclusion = false;
     vx = vy = extent = previousExtent = 0;
     offset = { x: 0, y: 0 };
   }
@@ -52,7 +54,11 @@ export function createHandFocus() {
     if (!Number.isFinite(now) || (last !== undefined && now <= last)) return shown;
     if (!sample || sample.quality < .56 ||
         ![sample.quality, sample.palm.x, sample.palm.y, sample.openness, sample.fingers,
-          sample.tip?.x ?? 0, sample.tip?.y ?? 0].every(Number.isFinite)) return hold(now);
+          sample.tip?.x ?? 0, sample.tip?.y ?? 0].every(Number.isFinite)) {
+      nextMode = outlier = undefined;
+      possibleOcclusion = false;
+      return hold(now);
+    }
     // A late video callback still contains a hand. Slow software rendering
     // must not be mistaken for evidence that it left the frame.
     if (last !== undefined && now - last > frameTimeoutMs) reset();
@@ -72,7 +78,14 @@ export function createHandFocus() {
       offset = { x: shown.x - palm.x, y: shown.y - palm.y };
     } else if (mode === 'point') offset = { x: 0, y: 0 };
     const target = { x: clamp(origin.x + offset.x), y: clamp(origin.y + offset.y) };
-    const value = mode === 'spread' ? clamp(sample.openness) : 0;
+    let value = mode === 'spread' ? clamp(sample.openness) : 0;
+    // A temporarily occluded outer finger can halve the apparent span
+    // without changing the pose. Confirm an abrupt collapse on the
+    // next frame, while keeping ordinary aperture changes immediate.
+    if (!switching && shown && mode === 'spread' && previousExtent - value > .24 && !possibleOcclusion) {
+      possibleOcclusion = true;
+      value = previousExtent;
+    } else possibleOcclusion = false;
     if (!raw || !filtered || !shown || last === undefined) {
       extent = previousExtent = value;
       last = now;

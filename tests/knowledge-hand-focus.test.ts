@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createContourTracker } from '../src/pages/KnowledgePage/hand-contour';
+import { startHandCamera } from '../src/pages/KnowledgePage/hand-camera';
 import { createHandFocus, graphPosition, trackingArea, type HandSample, type Aim } from '../src/pages/KnowledgePage/hand-focus';
 import { createHandOrbit, normalizedFocus, projectFocus, focusRadius, observeCloudSize } from '../src/pages/KnowledgePage/cloud-lens';
 import { cloudHits, cloudSpace } from '../src/pages/KnowledgePage/cloud-space';
@@ -230,4 +231,131 @@ test('the lens and renderer know the surface size even when the observer only re
     if (previous) Object.defineProperty(globalThis, 'ResizeObserver', previous);
     else Reflect.deleteProperty(globalThis, 'ResizeObserver');
   }
+});
+
+test('短时指尖遮挡不会使放大镜忽大忽小，连续收拢仍能缩小', () => {
+  const f = createHandFocus();
+  const hand = { fingers: 5, quality: 1, openness: .95, palm: { x: .36, y: .52 } };
+  const start = f.update(hand, 0)!;
+  const clipped = { ...hand, fingers: 3, openness: .28 };
+  near(f.update(clipped, 32)!.zoom, start.zoom);
+  near(f.update(hand, 64)!.zoom, start.zoom);
+  near(f.update(clipped, 96)!.zoom, start.zoom);
+  const closing = f.update(clipped, 128)!;
+  assert.ok(closing.zoom < 3.2);
+  near(closing.x, start.x);
+  near(closing.y, start.y);
+  // Opening is never delayed by the guard for an occluded fingertip.
+  assert.ok(f.update(hand, 160)!.zoom > 4.8);
+});
+
+test('快划跨过一次短暂停顿仍按真实距离转向，停手或重新定位时不补转', () => {
+  const track = createHandOrbit();
+  const at = (x: number, t: number, held = false) =>
+    track.move({ x, y: .4, mode: 'point', zoom: 1, held }, t);
+  assert.equal(at(.25, 0), undefined);
+  assert.equal(at(.34, 44), undefined);
+  assert.equal(at(.34, 84), undefined);
+  const turn = at(.5, 152);
+  near(turn!.x, .25 * Math.PI * 1.6);
+  assert.equal(at(.5, 185), undefined);
+  assert.equal(at(.5, 212), undefined);
+  assert.equal(at(.55, 240), undefined);
+  assert.equal(at(.9, 248, true), undefined);
+  assert.equal(at(.94, 292), undefined);
+  assert.equal(at(.6, 650), undefined);
+  assert.equal(at(.65, 710), undefined);
+  assert.equal(at(.3, 690), undefined);
+  assert.equal(at(.65, 730), undefined);
+  assert.equal(at(.9, 1040), undefined);
+  assert.equal(at(.9, 1075), undefined);
+});
+
+test('反向抖动和垂直拐弯不会拼成快划，换手前必须连续看到新姿势', () => {
+  const orbit = createHandOrbit();
+  for (const [i, [x, y]] of [[.2, .3], [.28, .3], [.2, .3], [.2, .4], [.3, .4]].entries()) {
+    assert.equal(orbit.move({ x, y, mode: 'point', zoom: 1, held: false }, i * 40), undefined);
+  }
+  const f = createHandFocus();
+  const spread = { fingers: 5, quality: 1, openness: 1, palm: { x: .46, y: .52 } };
+  f.update(point(.3), 1);
+  assert.equal(f.update(spread, 40)?.held, true);
+  assert.equal(f.update(undefined, 78)?.held, true);
+  assert.equal(f.update(spread, 112)?.held, true);
+  assert.equal(f.update(spread, 145)?.mode, 'spread');
+});
+
+test('渲染阻塞只暂停镜头，下一张连续采集帧保留瞄准点，断流和关闭各自清理', async t => {
+  const saved = new Map<string, PropertyDescriptor | undefined>();
+  function install(name: string, value: unknown) {
+    saved.set(name, Object.getOwnPropertyDescriptor(globalThis, name));
+    Object.defineProperty(globalThis, name, { value, configurable: true });
+  }
+  t.after(() => {
+    for (const [name, value] of saved) {
+      if (value) Object.defineProperty(globalThis, name, value);
+      else Reflect.deleteProperty(globalThis, name);
+    }
+  });
+  let wall = 100, tick: () => void, next: VideoFrameRequestCallback;
+  let pixels = new Uint8ClampedArray(240 * 180 * 4).fill(38);
+  let stopped = 0;
+  const clock = Object.assign(new EventTarget(), {
+    isSecureContext: true, setTimeout: () => 1, clearTimeout() {},
+    setInterval(fn: () => void) { tick = fn; return 2; }, clearInterval() {},
+  });
+  const context = { drawImage() {}, getImageData: () => ({ data: pixels }) };
+  const track = Object.assign(new EventTarget(), { stop() { stopped++; } });
+  const stream = { getTracks: () => [track], getVideoTracks: () => [track] };
+  install('window', clock);
+  install('document', Object.assign(new EventTarget(), { createElement: () => ({ getContext: () => context }) }));
+  install('navigator', { mediaDevices: { getUserMedia: async () => stream } });
+  install('performance', { now: () => wall });
+  const video = {
+    videoWidth: 240, videoHeight: 180, readyState: 4, style: {}, srcObject: null,
+    play: async () => {}, pause() {}, cancelVideoFrameCallback() {},
+    requestVideoFrameCallback(fn: VideoFrameRequestCallback) { next = fn; return 1; },
+  };
+  const poses: (Aim | undefined)[] = [];
+  const states: string[] = [];
+  const camera = startHandCamera(video as unknown as HTMLVideoElement, s => states.push(s), a => poses.push(a));
+  await Promise.resolve();
+  await Promise.resolve();
+  function send(time: number, fingers?: number) {
+    if (fingers !== undefined) {
+      const hand = silhouette(fingers);
+      pixels = new Uint8ClampedArray(240 * 180 * 4).fill(38);
+      for (let i = 0; i < height; i++) pixels.set(hand.subarray(i * width * 4, (i + 1) * width * 4), i * 240 * 4);
+    }
+    next(wall, { mediaTime: time / 1000 } as VideoFrameCallbackMetadata);
+    wall += 34;
+  }
+  send(0);
+  wall += 1000;
+  for (let i = 0; i < 8; i++) send(1000 + 34 * i);
+  assert.equal(states.at(-1), 'ready');
+  send(1300, 1);
+  const tip = poses.at(-1)!;
+  assert.equal(tip.mode, 'point');
+  send(1334, 5);
+  send(1368, 5);
+  assert.equal(poses.at(-1)?.mode, 'spread');
+  wall += 1600;
+  tick!();
+  assert.equal(states.at(-1), 'lost');
+  assert.equal(poses.at(-1), undefined);
+  send(1368);
+  assert.equal(poses.at(-1), undefined);
+  send(1450, 5);
+  near(poses.at(-1)!.x, tip.x);
+  near(poses.at(-1)!.y, tip.y);
+  assert.equal(states.at(-1), 'ready');
+  send(4100, 5);
+  assert.ok(Math.abs(poses.at(-1)!.y - tip.y) > .15);
+  wall += 3200;
+  tick!();
+  assert.equal(states.at(-1), 'unavailable');
+  camera.stop();
+  assert.equal(stopped, 1);
+  assert.equal(video.srcObject, null);
 });

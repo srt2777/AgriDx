@@ -10,7 +10,7 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
   let stopped = false;
   let stream: MediaStream | undefined;
   let frame = 0, timer = 0, watchdog = 0;
-  let previousMediaTime = -1;
+  let previousMediaTime: number | undefined;
   let startTime = 0;
   let samples = 0;
   let lastFrame = 0;
@@ -100,11 +100,19 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       const paint = (now: number, metadata?: VideoFrameCallbackMetadata) => {
         if (stopped) return;
         if (document.hidden) return stop();
-        const mediaTime = metadata?.mediaTime ?? video.currentTime;
+        // The callback's wall clock includes drawing and scheduling jitter.
+        // Use presentation timestamps for motion and arrival for the watchdog.
+        const mediaTime = (metadata?.mediaTime ?? video.currentTime) * 1000;
         if (!video.videoWidth || !video.videoHeight || video.readyState < 2 ||
-            previousMediaTime === mediaTime || now - lastFrame < 24) return queue();
+            !Number.isFinite(mediaTime)) return queue();
+        if (previousMediaTime !== undefined) {
+          if (mediaTime < previousMediaTime) {
+            focus.reset();
+            onFrame(undefined, undefined, mediaTime, mirrored);
+          } else if (mediaTime - previousMediaTime < 23) return queue();
+        }
         previousMediaTime = mediaTime;
-        lastFrame = now;
+        lastFrame = performance.now();
         try {
           if (!tracker || ratio !== video.videoWidth / video.videoHeight) {
             ratio = video.videoWidth / video.videoHeight;
@@ -123,10 +131,10 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
               if (++samples === 8) set('ready');
             } else {
               const sample = tracker.read(pixels);
-              const aim = focus.update(sample, now, mirrored);
+              const aim = focus.update(sample, mediaTime, mirrored);
               if (aim) seen = true;
               set(aim || !seen ? 'ready' : 'lost');
-              onFrame(aim, sample, now, mirrored);
+              onFrame(aim, sample, mediaTime, mirrored);
             }
           }
         } catch {
@@ -139,7 +147,9 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
         const delay = performance.now() - lastFrame;
         if (delay > 3000) stop('unavailable');
         else if (delay > frameTimeoutMs && seen && state === 'ready') {
-          focus.reset();
+          // Hide the controls while there is no live image. A delayed
+          // callback may still be for the next captured frame. Focus expiry
+          // uses the gap in that stream, not the cost of a GPU redraw.
           set('lost');
           onFrame(undefined, undefined, performance.now(), mirrored);
         }
