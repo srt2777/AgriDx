@@ -8,6 +8,7 @@
 import argparse
 import collections
 import datetime
+import functools
 import hashlib
 import itertools
 import json
@@ -22,6 +23,7 @@ import unicodedata
 sys.dont_write_bytecode = True
 from archive_index import archive_entry_rows
 from knowledge_quality import atomic_write, safe_output
+import knowledge_semantic as semantic
 from knowledge_semantic import scan, validator
 
 KB_ROOT = Path('知识库/整理后的知识库/农用拖拉机知识库')
@@ -98,7 +100,7 @@ def fold_templates(entries):
     return clusters, member_of
 
 
-def classify(relations, entries, member_of, threshold):
+def classify(relations, entries, member_of, threshold, *, reasons_for=None):
     shingle = {}
     normalized = {}
 
@@ -108,8 +110,11 @@ def classify(relations, entries, member_of, threshold):
         return shingle[eid]
 
     pairs = {}
-    candidates = ((r['left_entry_id'], r['right_entry_id'], r.get('reasons', []), r.get('semantic_similarity'))
-                  for r in relations)
+    if reasons_for is None:
+        candidates = ((r['left_entry_id'], r['right_entry_id'], r.get('reasons', []), r.get('semantic_similarity'))
+                      for r in relations)
+    else:
+        candidates = ((a, b, None, None) for a, b in relations)
     exact = collections.defaultdict(list)
     for eid, e in entries.items():
         if e['body']:
@@ -122,11 +127,23 @@ def classify(relations, entries, member_of, threshold):
             continue
         if member_of.get(a) and member_of.get(a) == member_of.get(b):
             continue  # 同模板簇：范围变体，整簇只审一次
-        score = jaccard(sh(a), sh(b))
+        left, right = sh(a), sh(b)
+        # Intersection cannot exceed the smaller set and union cannot
+        # be smaller than the larger one. Equality must still be checked.
+        n, m = len(left), len(right)
+        if max(n, m) and min(n, m) / max(n, m) < threshold:
+            continue
+        score = jaccard(left, right)
         if score < threshold:
             continue
-        risky = any(re.search('数值|单位|否定|安全', reason) for reason in reasons)
+        # Exact-only pairs never had relation reasons. Defer only the lexical
+        # relations, preserving their precedence over exact matches.
         cross = entries[a]['source_id'] != entries[b]['source_id']
+        # Within a single source the output is always same_source_similar,
+        # independent of the relation's reasons. Retain the pair and score.
+        if reasons is None and cross:
+            reasons = reasons_for(a, b)
+        risky = cross and any(re.search('数值|单位|否定|安全', reason) for reason in reasons)
         # 同来源高相似多为同一手册模板下的不同主题（如不同 Section），只入报告不送审
         tier = ('conflict_candidate' if risky else 'dup_candidate') if cross else 'same_source_similar'
         pairs[(a, b)] = {
@@ -208,6 +225,49 @@ def unreviewed(rows, pairs):
     return [p for p in pairs if p['tier'] in REVIEW_TIERS and p['pair_id'] not in decided]
 
 
+def ensure_valid(quality):
+    if quality['summary']['errors']:
+        errors = quality.get('errors', [])[:3]
+        raise RuntimeError(f'质量检查存在错误，预审中止：{json.dumps(errors, ensure_ascii=False)[:600]}')
+
+
+def screen(repo, threshold):
+    """Same rules and candidates as scan() without materializing a second report.
+
+    This mode has no embeddings, reviewer, file writes or relation report. Keep
+    the complete archive audit and stable-input check. Evaluate the original
+    relation classifier for cross-source candidates that survive the original
+    template and Jaccard filters. Same-source pairs keep their own tier.
+    """
+    audit = validator.ArchiveAudit(repo, {}, None, False)
+    ensure_valid(audit.run())
+    sources, records = audit.read_indices()
+    by_source = {row['source_id']: row for row in sources}
+    by_id = {row['entry_id']: row for _, row in records}
+
+    def feature(identity, recall_only):
+        row = by_id[identity]
+        section = audit.document(row['knowledge_path'])[identity]
+        return semantic.extract_features(row, by_source[row['source_id']], section, recall_only=recall_only)
+
+    recall = {eid: feature(eid, True) for eid in by_id}
+    candidates = semantic.lexical_candidates(recall, semantic.DEFAULT_TOP_K, pairs_only=True)
+    del recall
+
+    @functools.lru_cache(maxsize=4096)
+    def full(identity):
+        return feature(identity, False)
+
+    def reasons_for(a, b):
+        return semantic.classify(full(a), full(b))['reasons']
+
+    entries = load_entries(repo)
+    clusters, member_of = fold_templates(entries)
+    pairs = classify(sorted(candidates), entries, member_of, threshold, reasons_for=reasons_for)
+    semantic.assert_stable(audit, hash_content=True)
+    return entries, clusters, pairs
+
+
 def main():
     parser = argparse.ArgumentParser(description='离线语义去重预审；只出标签、结论和待审记录，不修改知识')
     parser.add_argument('--threshold', type=float, default=0.8, help='字符3-gram Jaccard 下限')
@@ -219,13 +279,14 @@ def main():
     parser.add_argument('--report', type=Path, help='簇、分级与预审结论 JSON（写入 server/data/knowledge-quality/）')
     args = parser.parse_args()
     repo = validator.REPO
-    result = scan(repo=repo)
-    if result['blocked']:
-        errors = result['quality'].get('errors', [])[:3]
-        raise RuntimeError(f'质量检查存在错误，预审中止：{json.dumps(errors, ensure_ascii=False)[:600]}')
-    entries = load_entries(repo)
-    clusters, member_of = fold_templates(entries)
-    pairs = classify(result['relations'], entries, member_of, args.threshold)
+    if args.check and not args.write_review and not args.report and args.reviewer == 'none':
+        entries, clusters, pairs = screen(repo, args.threshold)
+    else:
+        result = scan(repo=repo)
+        ensure_valid(result['quality'])
+        entries = load_entries(repo)
+        clusters, member_of = fold_templates(entries)
+        pairs = classify(result['relations'], entries, member_of, args.threshold)
     review_path = repo / REVIEW_FILE
     existing = read_review(review_path)
     kb_version = json.loads((repo / KB_ROOT / 'kb-version.json').read_text(encoding='utf8'))['kb_version']

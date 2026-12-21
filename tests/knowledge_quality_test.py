@@ -61,6 +61,46 @@ class QualityTests(unittest.TestCase):
     def rules(self, report):
         return {x['rule_id'] for x in report['findings']}
 
+    def test_one_file_many_sections_keeps_line_offsets_and_validation(self):
+        entry = self.entries[0]
+        relative = entry['knowledge_path']
+        a = validator.ArchiveAudit(self.root, {}, None, False)
+        text = '# 同一册\n\n' + ''.join(f'## TEST-{n}｜标题 {n}\n\n  正文第{n}条\n更多\n' for n in range(70))
+        (self.root / relative).write_text(text, encoding='utf8')
+        area = '知识库/整理后的知识库'
+        with patch.object(a, 'resolved', wraps=a.resolved) as resolved:
+            for i in range(70):
+                self.assertIsInstance(a.dependency(relative, area), str)
+                section = a.document(relative)[f'TEST-{i}']
+                self.assertEqual(text.count('\n', 0, text.index(f'正文第{i}条')), section['line'])
+                self.assertEqual(f'正文第{i}条\n更多', section['body'])
+            self.assertEqual(list(a.changed_paths()), [])
+            self.assertLessEqual(resolved.call_count, 3)
+        self.assertIn('unavailable', a.dependency(relative, '知识库/原始农机说明书'))
+        self.assertIn('unavailable', a.dependency([], area))
+
+    def test_detect_retargeted_card_even_when_original_target_did_not_change(self):
+        relative = self.entries[0]['knowledge_path']
+        card = self.root / relative
+        original = card.with_name('original.md')
+        card.rename(original)
+        try:
+            card.symlink_to(original)
+        except OSError:
+            return  # Windows without symlink permission
+        a = validator.ArchiveAudit(self.root, {}, self.cache, False)
+        causal = a.causal_checks
+
+        def move(entries):
+            card.unlink()
+            card.symlink_to(self.root / self.entries[1]['knowledge_path'])
+            return causal(entries)
+
+        with patch.object(a, 'causal_checks', side_effect=move):
+            result = a.run()
+        self.assertIn('snapshot.changed', self.rules(result))
+        self.assertFalse(self.cache.exists())
+
     def test_default_is_read_only_and_accepts_legacy_cards(self):
         before = {str(p): p.read_bytes() for p in self.root.rglob('*') if p.is_file()}
         report = self.scan()

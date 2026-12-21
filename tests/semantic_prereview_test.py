@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import sys
 import unittest
+import tempfile
+from unittest.mock import patch
 
 TOOLS = Path(__file__).resolve().parents[1] / '知识库/工具'
 sys.path.insert(0, str(TOOLS))
@@ -18,6 +20,55 @@ def entry(eid, source, model, body, title='Rear PTO'):
 
 
 class PrereviewTest(unittest.TestCase):
+    def test_check_only_matches_the_full_report_and_still_audits_the_sources(self):
+        from knowledge_semantic_test import ArchiveFixture, BASE
+        with tempfile.TemporaryDirectory() as directory:
+            f = ArchiveFixture(directory)
+            f.add()
+            f.add()
+            f.add({**BASE, 'body': BASE['body'] + ' 12 V'})
+            f.add({**BASE, 'body': BASE['body'] + ' 禁止启动'})
+            f.add({**BASE, 'body': '一般说明，非特定机型的作业步骤。'})
+            result = f.scan()
+            self.assertFalse(result['blocked'])
+            entries = pr.load_entries(f.root)
+            clusters, member = pr.fold_templates(entries)
+            for threshold in (0, 0.8, 1):
+                expected = pr.classify(result['relations'], entries, member, threshold)
+                self.assertTrue(expected)
+                self.assertEqual(pr.screen(f.root, threshold), (entries, clusters, expected))
+            with patch.object(pr.semantic, 'assert_stable', side_effect=RuntimeError('changed input')):
+                with self.assertRaisesRegex(RuntimeError, 'changed input'):
+                    pr.screen(f.root, 0.8)
+            (f.root / f.sources[0]['path']).write_text('changed', encoding='utf8')
+            with self.assertRaisesRegex(RuntimeError, '质量检查存在错误'):
+                pr.screen(f.root, 0.8)
+
+    def test_compact_recall_is_the_same_for_ties_legacy_cards_and_exact_groups(self):
+        features, minimal = {}, {}
+        for n in range(35):
+            eid = 'test-' + str(n)
+            entry = {'entry_id': eid, 'case_key': 'repeat' if n < 2 else None,
+                     'title': '转速变化 ' + str(n % 4)}
+            body = '热机转速变化 ' + str(n % 24)
+            if n % 3:
+                body = '- 故障现象：' + body
+            full = pr.semantic.extract_features(entry, {}, {'body': body})
+            lean = pr.semantic.extract_features(entry, {}, {'body': body}, recall_only=True)
+            self.assertEqual(lean, {k: full[k] for k in lean})
+            features[eid] = full
+            minimal[eid] = lean
+        for k in (1, 12, 128):
+            self.assertEqual(set(pr.semantic.lexical_candidates(features, k)),
+                             pr.semantic.lexical_candidates(minimal, k, pairs_only=True))
+
+    def test_deferred_reasons_preserve_exact_only_and_same_source_tiers(self):
+        entries = {key: entry(key, source, 'M1', 'same body') for key, source
+                   in [('a', 's1'), ('b', 's2'), ('c', 's1')]}
+        rows = pr.classify([('a', 'b')], entries, {}, 0.8, reasons_for=lambda a, b: ['安全禁令不同'])
+        self.assertEqual({(r['a'], r['b']): r['tier'] for r in rows}, {
+            ('a', 'b'): 'conflict_candidate', ('a', 'c'): 'same_source_similar', ('b', 'c'): 'dup_candidate'})
+
     def test_template_entries_fold_into_one_scope_variant_cluster(self):
         entries = {e['entry_id']: e for e in [
             entry('A-1', 'S1', '5055E', '目录Section 50列出“Rear PTO”；精确型号“5055E”。'),

@@ -454,6 +454,9 @@ class ArchiveAudit:
         self.index = self.repo / INDEX_PATH
         self.proofs = proofs
         self.files, self.file_stats, self.documents = {}, {}, {}
+        # Only validated, hashed inputs live here. Never carry resolutions
+        # into another scan or use a path alias as a content fingerprint.
+        self.input_paths = {}
         self.findings = []
         self.entry_locations = {}
         self.hash_bytes = 0
@@ -501,9 +504,26 @@ class ArchiveAudit:
 
     def dependency(self, relative, area):
         try:
-            return self.track(self.resolved(relative, area))
+            key = (relative, area)
+            if isinstance(relative, str) and key in self.input_paths:
+                return self.files[self.input_paths[key]]
+            path = self.resolved(relative, area)
+            value = self.track(path)
+            self.input_paths[key] = path
+            return value
         except (ValueError, OSError) as error:
             return {'unavailable': str(error)}
+
+    def changed_paths(self):
+        # A symlink may be retargeted while its original target still has
+        # identical stat and contents. Recheck each alias, including cache hits.
+        for (relative, area), original in self.input_paths.items():
+            try:
+                if self.resolved(relative, area) == original:
+                    continue
+            except (ValueError, OSError, RuntimeError):
+                pass
+            yield relative
 
     def emit(self, rule, message, record=None, path='', line=None, field='', observed=None):
         record = record if isinstance(record, dict) else {}
@@ -683,19 +703,28 @@ class ArchiveAudit:
         return {**result, 'findings': self.findings[start:]}
 
     def document(self, relative):
-        path = self.resolved(relative, '知识库/整理后的知识库')
+        area = '知识库/整理后的知识库'
+        # Do not skip validation on first open. Reuse the already parsed
+        # in-memory document for subsequent rows in the same file.
+        if isinstance(relative, str):
+            cached_path = self.input_paths.get((relative, area))
+            if cached_path in self.documents:
+                return self.documents[cached_path]
+        path = self.resolved(relative, area)
         require(path.suffix == '.md' and path.name not in ['README.md', '待补资料.md'] and '采集记录' not in path.parts,
                 'entry.path', '条目须指向正式知识卡', 'knowledge_path')
         if path not in self.documents:
             self.track(path)
             text = path.read_text('utf8')
             sections = {}
+            offset = line = 0
             for match in re.finditer(r'^##\s+([^\r\n]+)\r?\n([\s\S]*?)(?=^##\s+|\Z)', text, re.M):
                 key = match[1].split('｜')[0].strip()
                 require(key not in sections, 'entry.section', f'Markdown标题键重复：{key}', 'heading')
                 body_start = match.start(2) + len(match[2]) - len(match[2].lstrip())
-                sections[key] = {'heading': match[1].strip(), 'body': match[2].strip(),
-                                 'line': text.count('\n', 0, body_start)}
+                line += text.count('\n', offset, body_start)
+                offset = body_start
+                sections[key] = {'heading': match[1].strip(), 'body': match[2].strip(), 'line': line}
             self.documents[path] = sections
         return self.documents[path]
 
@@ -985,6 +1014,8 @@ class ArchiveAudit:
                 common_summary = validate_common_framework(self.repo)
             except (ValueError, OSError, KeyError, TypeError) as error:
                 self.emit('index.json', f'通用框架：{error}', path=self.relative(common_path))
+        for relative in self.changed_paths():
+            self.emit('snapshot.changed', '索引路径在扫描期间变化', path=relative)
         for path, before in self.file_stats.items():
             try:
                 unchanged = before == self.stat(path)
