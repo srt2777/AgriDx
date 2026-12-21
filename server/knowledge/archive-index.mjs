@@ -24,10 +24,14 @@ export function archiveEntryFiles(indexDirectory) {
 }
 
 /** Preserve raw text in the unpartitioned archive and separate rows at part boundaries. */
-export function readArchiveEntries(indexDirectory) {
+export function readArchiveEntryParts(indexDirectory) {
   const files = archiveEntryFiles(indexDirectory);
   return files.map((file, index) => {
     const contents = fs.readFileSync(path.join(indexDirectory, file), 'utf8');
     return contents && index + 1 < files.length && !contents.endsWith('\n') ? contents + '\n' : contents;
-  }).join('');
+  });
+}
+
+export function readArchiveEntries(indexDirectory) {
+  return readArchiveEntryParts(indexDirectory).join('');
 }

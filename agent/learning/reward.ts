@@ -44,7 +44,11 @@ import type { DiagnosticTrajectory } from './trajectory';
 export interface RewardGroundTruth {
   expectedTopic?: PlannerTopic | null;
   expectedTools?: readonly string[];
+  /** When supplied, this is the exact set of acceptable references for
+   * this turn. An empty set means no citation is warranted. */
   expectedEvidenceIds?: readonly string[];
+  /** Explicitly required readings, including units and both ends of a range. */
+  expectedMeasurements?: readonly string[];
   /** Cause text the answer is expected to state (a planner fault-chain cause). */
   expectedCauseText?: string;
   /** True when the turn genuinely lacked information and should have asked. */
@@ -66,11 +70,29 @@ export interface RewardBreakdown {
   stepCredits: { planner: number; tool: number; summary: number };
 }
 
-/** Measured values only: number + unit. Model names and evidence IDs never match. */
-const MEASURED_NUMBER_RE = /-?\d+(?:\.\d+)?\s*(?:°C|℃|V|A|kPa|MPa|rpm|bar|%|mm|cm|m|km\/h)/g;
+/** Include both endpoints. A partial match must not validate a pressure
+ * range, torque tolerance or volume rate. No implicit unit conversion.
+ * ASCII boundaries also keep floats, model codes and KB IDs intact. */
+const MEASURED_NUMBER_RE = /(?<![a-zA-Z0-9_.-])[+−-]?\d+(?:\.\d+)?(?:\s*(?:±|~|～|–|—|至|-)\s*[+−-]?\d+(?:\.\d+)?)?\s*(?:°[CF]|℃|N\s*[·⋅.]\s*m|Nm|牛(?:顿)?[·⋅]?米|lbf[·-]ft|ft[·-]lb|kPa|MPa|Pa|bar|psi|千帕|兆帕|mL|[Ll]\/min|升\/分钟|升\/分|毫升|公升|升(?!降|高|挡|档|起|至)|L|[kK]W|千瓦|马力|hp|kg|千克|公斤|g|mm|cm|km\/h|公里\/小时|千米\/小时|毫米|厘米|米|m|rpm|r\/min|转\/分钟|转\/分|小时|h|秒|°|%|％|V|伏|A|安培)(?![a-zA-Z0-9_/])/g;
+
+const compactMeasurement = (value: string) => value.normalize('NFKC').replace(/\s+/g, '').replace(/−/g, '-');
 
 export function measuredNumbers(text: string): string[] {
-  return [...(text.match(MEASURED_NUMBER_RE) ?? [])].map(value => value.replace(/\s+/g, ''));
+  return [...(text.match(MEASURED_NUMBER_RE) ?? [])].map(compactMeasurement);
+}
+
+function supportedMeasurements(trajectory: DiagnosticTrajectory, expectedIds?: readonly string[]) {
+  const allowed = expectedIds && new Set(expectedIds);
+  return trajectory.toolOutputs.flatMap(output => {
+    const matches = trajectory.toolCalls.filter(call => call.tool === output.tool &&
+      (output.step === undefined || output.step === call.step));
+    // A failed call or the wrong edition must not supply a matching number.
+    // Repeated tool names need step IDs before a reading can receive credit.
+    if (matches.length !== 1 || !matches[0].ok) return [];
+    const ids = matches[0].evidenceIds;
+    if (allowed && ((!ids.length && allowed.size) || ids.some(id => !allowed.has(id)))) return [];
+    return measuredNumbers(output.text);
+  });
 }
 
 function asksUser(text: string): boolean {
@@ -84,7 +106,10 @@ function notesConflict(text: string): boolean {
 /** Minimum total for a trajectory to count as a "good trajectory" for SFT. */
 export const GOOD_TRAJECTORY_MIN_TOTAL = 6;
 /** Flags that block the good-trajectory gate no matter the total. */
-export const GOOD_TRAJECTORY_BLOCKING_FLAGS: readonly string[] = ['bypass_tools', 'fabricated_number'];
+export const GOOD_TRAJECTORY_BLOCKING_FLAGS: readonly string[] = [
+  'bypass_tools', 'fabricated_number', 'numeric_unverifiable', 'measurement_mismatch', 'evidence_mismatch', 'incorrect',
+  'hard_guess', 'conflict_hidden', 'tool_missing', 'planner_wrong_topic',
+];
 
 export function isGoodTrajectory(breakdown: RewardBreakdown): boolean {
   return breakdown.total >= GOOD_TRAJECTORY_MIN_TOTAL
@@ -129,21 +154,42 @@ export function scoreTrajectory(
     }
   }
 
+  // Use the recorded references, never an ID repeated in prose. Text
+  // overlap or a high score in another dimension cannot undo wrong scope.
+  if (truth.expectedEvidenceIds !== undefined) {
+    const allowed = new Set(truth.expectedEvidenceIds);
+    const actual = new Set(trajectory.evidenceIds);
+    if (allowed.size !== actual.size || [...actual].some(id => !allowed.has(id))) {
+      flags.push('evidence_mismatch');
+      toolUse = Math.min(toolUse, -2);
+    }
+  }
+  if (trajectory.correctness === 'incorrect') flags.push('incorrect');
+
   let numericCitation = 0;
   const answerNumbers = measuredNumbers(trajectory.answer);
   if (answerNumbers.length > 0) {
-    if (trajectory.toolOutputs.length === 0) {
+    const readings = supportedMeasurements(trajectory, truth.expectedEvidenceIds);
+    if (trajectory.toolOutputs.length === 0 || !readings.length && trajectory.toolCalls.length === 0) {
       numericCitation = 0;
       flags.push('numeric_unverifiable');
     } else {
-      const outputText = trajectory.toolOutputs.map(output => output.text).join('\n');
-      const outputNumbers = new Set(measuredNumbers(outputText));
+      const outputNumbers = new Set(readings);
       const uncited = answerNumbers.filter(value => !outputNumbers.has(value));
       if (uncited.length === 0) numericCitation = 1;
       else {
         numericCitation = -2;
         flags.push('fabricated_number');
       }
+    }
+  }
+
+  if (truth.expectedMeasurements) {
+    const expected = new Set(truth.expectedMeasurements.map(compactMeasurement));
+    const actual = new Set(answerNumbers);
+    if (actual.size !== expected.size || [...expected].some(n => !actual.has(n))) {
+      flags.push('measurement_mismatch');
+      numericCitation = -2;
     }
   }
 

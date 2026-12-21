@@ -1,3 +1,5 @@
+import { rankQuestions } from '../../agent/learning/consultation';
+import { captureConditions, conditionFamily, conditionFollowUp, contrastAdvice, hazardFromReport, requestPurpose } from './field-conditions';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 
 /**
@@ -5,10 +7,10 @@ import type { DiagnosticReply } from '../../shared/diagnosis';
  * narrowing a query, never manufacturer evidence, completed tests or a diagnosis.
  * No extra persistence, provider call or lookup. A different machine resets it.
  */
-type Family = 'surge' | 'redWarning' | 'wheelIssue' | 'tyreSize' | 'directionChange' | 'shift' | 'steeringCode' | 'unreadCode' | 'smokeTerm' |
+type Family = 'stuck' | 'rescueQuestion' | 'brakeLamp' | 'noSymptom' | 'entrapment' | 'startUnsafe' | 'consumption' | 'emission' | 'surge' | 'redWarning' | 'wheelIssue' | 'tyreSize' | 'directionChange' | 'shift' | 'steeringCode' | 'unreadCode' | 'smokeTerm' |
   'fireRisk' | 'unclear' | 'rear' | 'rotation' | 'hydraulics' | 'power' | 'lift' | 'start' | 'noise' | 'leak' | 'display' | 'heat' |
   'brakes' | 'drift' | 'implementDrift' | 'steering' | 'spray' | 'injury' | 'suspended' | 'oilLight' | 'vibration' | 'steeringUncertain' | 'steeringShake' | 'smoke' | 'stall' | 'hot' | 'temperature' | 'pressure';
-type Slot = 'wheel' | 'wheelNoise' | 'pair' | 'side' | 'mark' | 'needle' | 'symptom' | 'speed' | 'grip' | 'motion' | 'crank' | 'where' | 'when' | 'liquid' |
+type Slot = 'other' | 'load' | 'measure' | 'wheel' | 'wheelNoise' | 'pair' | 'side' | 'mark' | 'needle' | 'symptom' | 'speed' | 'grip' | 'motion' | 'crank' | 'where' | 'when' | 'liquid' |
   'engineSound' | 'gauge' | 'warning' | 'change' | 'exhaust' | 'parked' | 'implement' | 'tool';
 export interface FieldReport {
   family: Family;
@@ -17,6 +19,7 @@ export interface FieldReport {
   turns: number;
   /** Questions actually sent in this branch, never treated as observations. */
   offered?: string[];
+  purpose?: 'rpm' | 'summary';
   deferred?: Slot;
   askedAboutSlip?: boolean;
   /** Used only to retract a just-reported, then disclaimed wheel observation. */
@@ -35,17 +38,28 @@ const change = ask('change', '第一次出现前，有没有刚做过保养、�
 const position = ask('where', '按当时看到或听到的，大概在车头、驾驶位置附近，还是车后面？',
   '在车头', '驾驶位置附近', '在车后面', '说不准');
 const seen = (s: FieldReport, key: Slot) => !!s.observed[key] || s.skipped.includes(key);
-const urgent = new Set<Family>(['surge', 'redWarning', 'wheelIssue', 'directionChange', 'shift', 'steeringCode', 'fireRisk', 'rotation', 'stall', 'hot', 'temperature', 'pressure', 'brakes', 'drift', 'implementDrift', 'steering', 'spray', 'injury', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
+const urgent = new Set<Family>(['stuck', 'rescueQuestion', 'brakeLamp', 'entrapment', 'startUnsafe', 'emission', 'surge', 'redWarning', 'wheelIssue', 'directionChange', 'shift', 'steeringCode', 'fireRisk', 'rotation', 'stall', 'hot', 'temperature', 'pressure', 'brakes', 'drift', 'implementDrift', 'steering', 'spray', 'injury', 'heat', 'suspended', 'oilLight', 'steeringUncertain', 'steeringShake']);
 export const fieldDanger = (s?: FieldReport) => !!s && urgent.has(s.family);
 
 function next(s: FieldReport): Question | undefined {
-  if (s.skipped.length >= 2 || s.turns >= 7) return;
+  if (s.skipped.length >= 2 || s.turns >= 7 || s.purpose === 'summary') return;
   const o = s.observed;
-  const pick = (...items: Question[]) => {
-    const missing = items.filter(item => !seen(s, item.slot) && !s.offered?.includes(item.text));
-    return missing.find(item => item.slot !== s.deferred) ?? missing[0];
-  };
+  const contrast: Slot | undefined = s.family === 'lift' && o.motion === '提升缓慢' && o.when && o.implement && seen(s, 'warning') ? 'other'
+    : s.family === 'start' && o.crank === '起动机转得慢' ? 'gauge'
+    : s.family === 'power' && o.when && o.speed === '转速下降' ? 'exhaust' : undefined;
+  const pick = (...items: Question[]) => rankQuestions<Slot, Question>(items, {
+    ...s, contrast, prerequisite: fieldDanger(s) && items.includes(parked) && o.parked !== '已停稳' ? 'parked' : undefined,
+  }).selected;
   switch (s.family) {
+    case 'brakeLamp': return pick(ask('side', '根据已有观察，是单侧还是两侧制动灯都没亮？不用再试车。', '单侧', '两侧', '没留意'));
+    case 'noSymptom': return pick(ask('symptom', '你想核对使用方法，还是还观察到别的异常？先说最明显的一点就行。'));
+    case 'stuck': case 'rescueQuestion': case 'entrapment': case 'startUnsafe': return;
+    case 'emission':
+      return o.gauge ? undefined : pick(ask('gauge', '你还记得仪表原话或完整报码吗？只用现有信息，不用再通电。', '没记住'));
+    case 'consumption':
+      return pick(ask('measure', '你比的是每亩用油、每小时用油，还是一箱油能干多少活？', '每亩', '每小时', '没算过'),
+        ask('when', '上次和这次的地块、农具和耕深大致一样吗？', '同一块地，同样的犁', '换了地', '没留意'),
+        ask('symptom', '油耗变大时，有没有同时发现动力下降、黑烟或漏油？', '没劲', '有黑烟', '漏油', '没留意'));
     case 'surge':
       if (o.parked !== '已停稳') return pick(parked);
       return pick(ask('when', '只回想刚才，车是刚挂上挡时冲一下，还是已经走起来了还反复顿？',
@@ -112,8 +126,12 @@ function next(s: FieldReport): Question | undefined {
       return pick(ask('motion', '当时农具是完全不动、能升但很慢，还是升上去又自己往下掉？',
         '完全不动', '升得很慢', '升上去又下沉', '没留意'),
       ask('when', '冷车就这样，还是用一阵、车热了才出现？', '冷车就这样', '热车才这样', '没留意'),
-      ask('implement', '是后面挂着的农具，还是前面的装载机？', '后面挂的农具', '前装载机', '不清楚'), warning, change);
+      ask('implement', '是后面挂着的农具，还是前面的装载机？', '后面挂的农具', '前装载机', '不清楚'), warning,
+      ...(o.motion === '提升缓慢' && o.when && o.implement ? [ask('other',
+        '只回忆当时的情况，只有提升慢，还是其他液压动作也慢？不用开车验证。', '只有提升慢', '其他液压动作也慢', '没留意')] : []), change);
     case 'start':
+      if (o.crank === '起动机转得慢') return pick(warning, change,
+        ask('gauge', '上次拧钥匙时，仪表灯有没有跟着明显变暗？不用再打火。', '灯光变暗', '灯光没变', '没留意'));
       if (o.crank === '马达能带着发动机转') return pick(ask('symptom',
         '上次是一直没着火，还是着了一下又熄了？', '一直没着', '着了一下又熄了', '没看清'), warning, change);
       if (o.engineSound && !o.crank) return pick(ask('crank',
@@ -257,7 +275,7 @@ const lostRoadSpeed = (t: string) => !explicitLookup.test(t) && !/农具|升降|
       /(?:车速|这车|车子|拖拉机|开起来|走起来|跑起来|走得|跑得).{0,9}(?:越来越慢|越跑越慢|越走越慢|比以前慢|比之前慢|突然慢了|提不起来|快不起来)|(?:车速|速度).{0,3}(?:上不去|提不上去)|油门.{0,7}(?:还|也|就是)(?:走不快|跑不快)/.test(t);
 function recognize(t: string): Family | undefined {
   if ((!explicitLookup.test(t) || /现在|正在|刚才|怎么办|起火了|冒烟了/.test(t)) && possibleFire(t)) return 'fireRisk';
-  if (brakeFailure.test(t)) return 'brakes';
+  if (brakeFailure.test(t.replace(/(?:不是|并非|没说)(?:刹车|制动)?(?:刹不住|失灵|失效)|(?:刹车|制动)(?:并)?没(?:有)?(?:失灵|失效|问题)/g, ''))) return 'brakes';
   if (!explicitLookup.test(t)) {
     if (squirting.test(t) && !noSquirt.test(t)) return 'spray';
     if (effort.test(t) && !noEffort.test(t)) return 'steering';
@@ -632,8 +650,22 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
     ? '转速' + raw : asked?.slot === 'speed' && /^(?:没看|没看过|我没看)$/.test(raw) ? '没看转速表' : raw);
   const last = prior?.family;
   const reported = evidenceWords(statement, t.replace(/不(?:知道|晓得)(?:怎么回事|怎么形容|咋说)/g, ''));
+  const hazard = !explicitLookup.test(t) || /(?:人|现在|突发|紧急|正在|救命|受伤|衣袖|卷进|绞住|射进|喷到)/.test(t) ? hazardFromReport(t, last) : undefined;
   const possible = recognize(t);
+  const deniedRotation = /(?:不是|并非|不在|说错了不是)(?:那个|后面|带|传动轴|输出轴|动力输出|转的)/.test(t) &&
+    /悬挂|提升|抬不起来/.test(t) && !/缠住|卷入|受伤|人.{0,3}下面/.test(t);
+  const unknownLiquid = !explicitLookup.test(t) && /(?:车底下|车下|油管|车后).{0,5}滴了?一[滩摊].{0,4}(?:不知道|看不出|不清楚)/.test(t) && !/下雨|没滴|没有/.test(t);
   let family = possible && urgent.has(possible) ? possible : recognize(reported);
+  const contextual = !explicitLookup.test(t) && conditionFollowUp(t, last);
+  if (!family || !urgent.has(family)) {
+    const detail = !explicitLookup.test(t) && conditionFamily(reported, last);
+    if (detail) family = detail;
+    else if (unknownLiquid) family = 'leak';
+    else if (contextual && (!family || family === 'unclear' || fieldDanger(prior))) family = last;
+    if (last === 'noise' && prior?.observed.where === '农具附近' && /旋耕刀|传动轴|缠草/.test(t)) family = 'rotation';
+    if (last === 'consumption' && /动力.{0,4}(?:下降|差了)|没劲/.test(reported)) family = 'power';
+  }
+  if (hazard && (hazard === 'entrapment' || hazard === 'suspended' || hazard === 'stuck' || hazard === 'brakes' && family === 'brakeLamp' || !family || !urgent.has(family))) family = hazard;
   if (!family && last && /^(?:还|刚才|刚刚|有个|现在|那个|一盏|又|同时|后来)*(?:红灯|红色的?灯)(?:也|还|又|在)?(?:亮了|亮着|闪了|闪着)$/.test(t) &&
       !/交通|路口|信号灯/.test(t)) family = 'redWarning';
   if (!family && !prior && !explicitLookup.test(t) &&
@@ -678,7 +710,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   if (last === 'smokeTerm' && /^(?:只是查手册|没有冒烟|只是查手册没有冒烟|记不清|排气管|别的部位)$/.test(t)) family = last;
   if (last === 'shift' && (notSteering.test(t) || /挂不进|挂不上|一冲|一窜|顿挫|过一会|半天才动|延迟|慢半拍/.test(t)) &&
       (!family || !urgent.has(family))) family = 'shift';
-  if (rear && (prior || /声|响|转不|不转|有问题|慢|有毛病|不对劲|不好使/.test(t)) && !explicitLookup.test(t) && !/轮子|车轮|方向盘|发动机|起动机|启动机|马达/.test(t) &&
+  if (!deniedRotation && rear && (prior || /声|响|转不|不转|有问题|慢|有毛病|不对劲|不好使/.test(t)) && !explicitLookup.test(t) && !/轮子|车轮|方向盘|发动机|起动机|启动机|马达/.test(t) &&
       rotationPart.test(reported) && (!family || !urgent.has(family))) family = 'rotation';
   if ((last === 'rear' || last === 'hydraulics' || last === 'unclear') && !family && /提不起来|抬不起来|升不起来/.test(reported) && !/转速|速度|压力/.test(t)) family = 'lift';
   if (last === 'lift' && family === 'unclear' && /农具|旋耕机|犁/.test(t)) family = 'lift';
@@ -723,12 +755,14 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
     last === 'fireRisk' && /人|远离|跑开|走开|离开|靠近|凑近|撤|看|盖|烟|灭|糊|焦|火|电瓶|浇|泼水|取东西|拿东西|线束|开机|启动|接着|还没/.test(t) ||
     last === 'rotation' && /转|响|声音|怪声|异声|慢得很|不动|没看到|灯|晃|抖|报警|护罩|摸|碰|停下来|靠近|过去/.test(t) ||
     last === 'steering' && /往一边|跑偏|沉|方向|在走|躲|转弯|跑起来|转不|开车/.test(t);
-  const dangerFollow = fieldDanger(prior) && (incidentUpdate || (last === 'stall' && /热了|冷车|挂挡|熄火|钥匙|柴油机|打着|负荷|空车|怠速|干活|行驶/.test(t)) ||
+  const dangerFollow = fieldDanger(prior) && (contextual || incidentUpdate || (last === 'stall' && /热了|冷车|挂挡|熄火|钥匙|柴油机|打着|负荷|空车|怠速|干活|行驶/.test(t)) ||
     (last === 'pressure' && /压力|升降|提升|冷车|热车|有这个问题/.test(t)) || (last === 'hot' && /红区|水温|温度/.test(t)) || drivingFollowUp.test(t) || /一走就有|一走才|走起来|更厉害|越来越|人没事|还在抖/.test(t) || unsure.test(t) ||
     !explicitLookup.test(t) && t.length <= 26 && /还好|不严重|没事|不碍事|走两步|挪动|能动|可以吗|行吗|还能撑|继续干活|不行吗|不用管|不需要管|什么办|怎么办/.test(t));
   if (last === 'pressure' && prior?.observed.parked !== '已停稳' && (family === 'lift' || family === 'leak')) family = 'pressure';
   if (dangerFollow && (!family || !urgent.has(family))) family = last;
   if (last === 'injury' && dangerFollow) family = 'injury';
+  if (hazard === 'entrapment' || hazard === 'injury') family = hazard;
+  if (last === 'noise' && !family && /报过.{0,3}码.{0,8}(?:记不住|不记得|没记住)/.test(t)) family = 'noise';
   if (explicitLookup.test(t) && !dangerFollow && family !== 'tyreSize' && family !== 'unreadCode' && family !== 'smokeTerm' && (!family || !urgent.has(family))) return;
   if (!prior && !family && !explicitLookup.test(t) &&
       /(?:油壶|机油(?:压力)?)灯没(?:有)?亮|没(?:有)?冒烟/.test(t) && !/起火|闪烁|喷油|制动|刹车|发烫|压力低/.test(t)) family = 'unclear';
@@ -775,6 +809,15 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   }
   const proposedPart = s.family === 'power' && speculation.test(t) && /离合器|变速箱|供油|喷油嘴|油泵/.test(t);
   capture(s, reported);
+  captureConditions(s, reported, prior);
+  if (s.family === 'noise' && /报过.{0,3}码.{0,8}(?:记不住|不记得|没记住)/.test(t)) s.observed.warning = '出现过报码，原文不详';
+  if (s.family === 'leak' && /记不准在哪|不清楚在哪|说不准哪边/.test(t) && !s.skipped.includes('where')) s.skipped.push('where');
+  if (s.family === 'noSymptom') {
+    delete s.observed.warning;
+    delete s.observed.where;
+    delete s.observed.parked;
+  }
+  if (s.family === last && !fieldDanger(s)) s.purpose = requestPurpose(t, prior);
   if (s.family === 'wheelIssue' && /没看清|不确定|记不清|分不清/.test(t) && /哪边|哪侧|左边|右边|左右/.test(t)) {
     delete s.observed.side;
     if (!s.skipped.includes('side')) s.skipped.push('side');
@@ -806,7 +849,8 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   // can confirm an existing observation without changing any fields.
   const confirmation: FieldReport = { family: s.family, observed: {}, skipped: [], turns: 1 };
   capture(confirmation, reported);
-  if (!family && !unknownSlot && !s.askedAboutSlip && !proposedPart && !unsure.test(t) && !inputChanged && !Object.keys(confirmation.observed).length &&
+  captureConditions(confirmation, reported);
+  if (!family && !s.purpose && !unknownSlot && !s.askedAboutSlip && !proposedPart && !unsure.test(t) && !inputChanged && !Object.keys(confirmation.observed).length &&
     !(previous && seen(s, previous.slot) && previous.options.includes(t)) &&
     !/^(?:然后呢|那怎么办|还有呢|下一步呢|怎么弄|咋办|怎么办|那咋办|还有什么办法|是的)$/.test(t)) return;
   return s;
@@ -816,22 +860,32 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
 // failure cause, pressure or repair action is added to retrieval.
 export function observationTopic(s: FieldReport) {
   const symptoms: Record<Family, string> = {
+    stuck: '车轮陷住', rescueQuestion: '卷缠救援常识', brakeLamp: '制动灯异常', noSymptom: '补充观察', entrapment: '人员卷缠危险', startUnsafe: '起动接线危险', consumption: '油耗增加', emission: '排放系统提示',
     surge: '行驶顿挫', redWarning: '红色仪表提示', wheelIssue: '车轮异常', tyreSize: '轮胎尺寸核对', directionChange: '换方向不顺', shift: '换挡异常', steeringCode: '转向报码咨询', unreadCode: '仪表报码咨询', smokeTerm: '冒烟一词的含义',
     fireRisk: '现场烟雾或燃烧风险', rear: '后方农具异常', rotation: '农具转动异常', temperature: '温度偏高', stall: '意外熄火', hot: '水温偏高', pressure: '液压压力异常', unclear: '', hydraulics: '液压', power: '动力不足', lift: '提升', start: '起动困难', noise: '异响',
     leak: '液体泄漏', display: '仪表', heat: '冷却系统高温风险', brakes: '制动失灵', drift: '跑偏待确认', implementDrift: '农具走偏', steering: '转向异常',
     spray: '油液喷射', injury: '油液喷射', suspended: '农具无法下降', oilLight: '仪表报警',
     steeringUncertain: '抖动', steeringShake: '方向盘抖动', vibration: '抖动', smoke: '排烟',
   };
+  if (s.family === 'suspended' && s.observed.other) return '悬挂农具夹挤风险';
   return s.family === 'leak' && s.observed.symptom === '看到湿痕' && !s.observed.liquid ? '液体痕迹' : symptoms[s.family];
 }
 
 export function observedTerms(s: FieldReport) {
   const o = s.observed;
-  return [observationTopic(s), s.family === 'wheelIssue' && o.wheel, s.family === 'wheelIssue' && o.side, o.wheelNoise, (s.family === 'lift' || s.family === 'noise') && o.symptom, (o.speed === '转速下降' || o.speed === '转速有波动' || o.speed === '转速提不上去') && o.speed, o.grip && !o.grip.startsWith('未见') && o.grip, o.crank,
+  return [observationTopic(s), s.family === 'wheelIssue' && o.wheel, s.family === 'wheelIssue' && o.side, o.wheelNoise, (s.family === 'lift' || s.family === 'noise' || s.family === 'consumption') && o.symptom, (o.speed === '转速下降' || o.speed === '转速有波动' || o.speed === '转速提不上去') && o.speed, o.grip && !o.grip.startsWith('未见') && o.grip, o.crank,
     o.motion, o.implement, o.tool, o.engineSound, o.exhaust?.startsWith('冒') && o.exhaust, o.where, o.when].filter(Boolean).join(' ');
 }
 
 const reminders: Record<Family, string> = {
+  brakeLamp: '先安全停车，核对制动灯状态。',
+  noSymptom: '已记下你说的情况。这些信息没有指明具体故障。',
+  stuck: '安全停车，远离车轮，请专业人员救援。',
+  rescueQuestion: '如有人员卷缠，请联系当地急救和消防救援。',
+  entrapment: '有人可能被卷缠，立即联系当地急救和消防救援。',
+  startUnsafe: '不要搭线或短接起动。',
+  emission: '安全停车后按仪表原文核对，不要屏蔽提示。',
+  consumption: '先按相同作业条件比较单位油耗。',
   surge: '车身突然前冲或连续顿挫时有碰撞风险。让周围人避让，按本机规程安全停车、停机，不要继续开或试挂挡，请专业人员现场检查。',
   redWarning: '先停止作业，按本机规程安全停车、停机。红色提示的含义要按图标或提示文字核对，不要为了查看它重新启动。',
   wheelIssue: '先按本机规程安全停车、停机，人员远离车轮。不要继续行驶、充气或拆轮，请专业人员现场检查。',
@@ -938,17 +992,17 @@ function focusAdvice(s: FieldReport) {
 export function fieldReply(s: FieldReport): DiagnosticReply {
   const q = next(s);
   const o = s.observed;
-  const facts = [o.wheel, o.pair, o.side, o.mark, o.implement === '车后升降部分' ? undefined : o.where, (s.family === 'lift' || s.family === 'noise') && o.symptom, o.gauge, o.implement, o.tool, o.motion, o.crank, o.when, o.speed, o.engineSound, o.grip, o.exhaust, o.liquid, o.warning, o.change, o.parked];
+  const facts = [o.wheel, o.pair, o.side, o.mark, o.implement === '车后升降部分' ? undefined : o.where, (s.family === 'lift' || s.family === 'noise' || s.family === 'consumption') && o.symptom, o.gauge, o.implement, o.tool, o.motion, o.crank, o.when, o.speed, o.engineSound, o.grip, o.exhaust, o.liquid, o.load && o.motion !== '空载能提升，带载提升异常' && o.load, o.other, o.measure, o.warning, o.change, o.parked];
   const report = [...new Set(facts.filter(Boolean))].join('，');
-  const branch = focusAdvice(s);
+  const branch = contrastAdvice(s) ?? focusAdvice(s);
   let understanding = report && !fieldDanger(s) ? '你提到' + report + '。' + branch : branch;
   if (s.family === 'tyreSize' && !q) {
     if (!o.mark) understanding += '待有胎侧标记或完整机型后再核对。';
   } else if (s.family === 'smokeTerm' && !q) understanding = '如果只查手册，可以直接贴那句话，我会按上下文解释。';
-  else if (!q && !fieldDanger(s)) understanding += '先不追问了。以后有报警原文、已有照片或完整机型时，可以接着核对手册。';
+  else if (!q && !s.purpose && !fieldDanger(s)) understanding += '先不追问了。以后有报警原文、已有照片或完整机型时，可以接着核对手册。';
   return {
     topic: observedTerms(s) || '异常表现', understanding, supportLevel: 'none', causes: [],
-    suggestions: fieldDanger(s) && s.family !== 'injury' ? [{
+    suggestions: fieldDanger(s) && s.family !== 'rescueQuestion' && s.family !== 'injury' && s.family !== 'entrapment' ? [{
       text: '停止危险作业，不安排试车、拆检或调压。', kind: 'professional', priority: 0, evidenceIds: [],
     }] : [],
     questions: q ? [{ text: q.text, options: q.options }] : [],

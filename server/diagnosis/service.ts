@@ -7,7 +7,7 @@ import { literatureChatReply, type LiteratureSearch } from '../../shared/literat
 import type { ChatResponse, DiagnosisTrace } from '../../shared/chat';
 import type { DiagnosisCandidateAssessment } from '../../shared/diagnosis';
 import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shared/memory';
-import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../knowledge/scope';
+import { queryWithoutIdentity, withoutReportedSpeedChange, resolveScope, type RetrievalContext } from '../knowledge/scope';
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
 import { rimInquiry } from './rim-inquiry';
@@ -266,8 +266,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const noCodeSeen = unidentified && !!report && report.turns > 1 && report.observed.warning === '没看到报警' &&
       /^(?:我|刚才|也|当时|还|仪表盘?|上面|都){0,5}没(?:有)?(?:看到|看见|见到|听到)?(?:什么|有)?(?:报警|报码|故障码|亮灯)(?:啊|呀|的)?[。！!]*$/
         .test(currentQuery.replace(/^补充[：:]/, '').replace(/\s/g, ''));
-    const askFirst = !!chart?.reply || askModel || (locationOnly || missingReading || noCodeSeen || unidentified && !!report &&
-      !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
+    // A driver may answer a speed question with two gauge readings, or ask
+    // for the current summary after saying no code was shown. Never strip
+    // the input to the safety router, evidence lookup or code parser.
+    const fieldWords = report?.family === 'power' && report.turns > 1
+      ? withoutReportedSpeedChange(query).replace(/没(?:有)?(?:看到|看见|见到)?(?:故障码|报码)(?![a-z0-9])/gi, '')
+      : query;
+    const summarize = unidentified && report?.purpose === 'summary' && report.turns > 1 &&
+      !/查阅|对比|手册|资料|说明书|参数|原理|步骤|代码|故障码|报码|[a-z0-9]/i.test(fieldWords);
+    const askFirst = !!chart?.reply || askModel || (locationOnly || missingReading || noCodeSeen || summarize || unidentified && !!report &&
+      !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(fieldWords)) &&
       !requestedFaultCodes(currentQuery, []).length;
     // A bare size question contains no tyre, manual or axle selector. Ask
     // for the wheel first, without fetching every shard for the whole family.
@@ -281,7 +289,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // gets a scoped lookup, even if the useful next step is a question.
     const requestedModelSearch = locationOnly && !!scope.model && !fieldDanger(report) &&
       (diagnosisMode ?? coordinationConfig().defaultMode) === 'knowledge_only';
-    const skipRetrieval = clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    // Do not make someone reporting personal injury wait for a code lookup.
+    // This never suppresses the router, planner or session ownership checks.
+    const rescue = report?.family === 'entrapment' || report?.family === 'injury';
+    const skipRetrieval = rescue || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(query, scope, signal);
       signal?.throwIfAborted();
@@ -300,7 +311,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A new informal intake has not issued a formal checklist step. Preserve
     // existing checkpoints and all stop, safety and clarification decisions.
     const askReading = askFirst && missingReading && coordination.reason === 'identity_required';
-    const intake = report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !scope.faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
+    const intake = rescue ? report : report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !scope.faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
       (fieldDanger(report) || askReading || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && !coordination.directEligibleIds?.length) ? report : undefined;
     const planner = memory?.plannerSessionSeed && !chart && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
       revision: memory.session.revision, topicRoot: context.topicRoot, currentQuery, scope: plannerScope,
@@ -320,7 +331,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     if (stopReason && coordination.route !== 'safe') coordination = { ...coordination, route: 'local', reason: stopReason, aiRequired: false };
     const guided = intake && (fieldDanger(intake) || !stopReason && !planner?.questions?.length &&
       (askReading || coordination.route === 'local' || coordination.route === 'ai')) ? fieldReply(intake) : undefined;
-    if (askFirst && skipRetrieval) delete coordination.retrievalOutcome;
+    if ((rescue || askFirst) && skipRetrieval) delete coordination.retrievalOutcome;
     const needsCodeDetail = !!controller && !stopReason && !faultCodeAmbiguity.length && !faultCodeClarification &&
       !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow);
     const codeDetail = needsCodeDetail && !skipRetrieval && !dependencies.retrieve
@@ -484,6 +495,21 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
       };
       if (guided && (askFirst || fieldDanger(intake))) return guided;
+      // A standalone safety or reference question is not a report of a
+      // breakdown. Keep the restrictive route and provide no operation.
+      if (route.route === 'safe' && unidentified && history.length === 1 && !report && !controller &&
+          !route.directEligibleIds?.length && !stopReason && !planner?.questions?.length) {
+        const text = currentQuery.replace(/[，。！？、\s?!]/g, '');
+        const reference = /^(?:不是|没有)(?:方向盘沉|转向异常|刹不住)(?:(?:是|我|想|要|只想|请)?(?:想|要)?查|我要的是|我问的是)(?:方向盘|转向|刹车|制动)(?:的)?(?:螺母|螺栓)(?:的)?(?:拧紧)?扭矩$/.test(text)
+          ? '你要核对的是紧固扭矩。机型、紧固位置和版本不同，不能套用其他车型的数值。请先保持停机，由专业人员按对应手册核对。'
+          : /^(?:说明书|手册)(?:说|上|里面|写着|要|请){0,4}(?:防止|避免|禁止)(?:衣服|人员|衣物|人)(?:被)?(?:卷入|缠入)(?:传动轴|动力输出轴)(?:的警示|的说明)?在(?:哪|第几)(?:一)?[章节页]$/.test(text)
+            ? '你问的是防卷入警示的位置。不同版本的页码可能不同。保持停机，人员和衣物远离传动部件。' : undefined;
+        if (reference) return {
+          topic: '安全资料核对', understanding: reference, supportLevel: 'none' as const, suggestions: [], causes: [],
+          questions: [{ text: '这台拖拉机的品牌和完整型号是什么？只说已有信息就可以。' }],
+          sourceNote: '待核对随车手册。',
+        };
+      }
       const reply = buildDiagnosticReply({
         query, currentQuery: lookupQuestion, reportedQuestion: history.at(-1)?.content, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
         // User observations guide follow-up selection; they are not verified repair evidence.

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ARCHIVE_ENTRY_INDEX, readArchiveEntries } from './archive-index.mjs';
+import { ARCHIVE_ENTRY_INDEX, readArchiveEntryParts } from './archive-index.mjs';
 import { sha256Hex } from '../../shared/sha256';
 
 /**
@@ -38,16 +38,30 @@ export function hashKnowledgeSnapshotRows(...tables: (readonly unknown[])[]): st
   return hash.digest('hex');
 }
 
-export function computeSnapshotSha256FromContents(contents: Partial<Record<string, string | Buffer>>): string | null {
+// Part boundaries already carry the exact line separators of the logical
+// index. Feeding each part into the same hash avoids a giant joined string.
+export function hashArchiveParts(parts: readonly string[]): string {
+  const hash = typeof process !== 'undefined' && process.getBuiltinModule?.('node:crypto')?.createHash('sha256');
+  if (!hash) return hashKnowledgeSnapshotInput(parts.join(''));
+  for (const part of parts) hash.update(part);
+  return hash.digest('hex');
+}
+
+export function snapshotSha256FromDigests(digests: Record<typeof SNAPSHOT_INDEX_FILES[number], string>): string {
+  const files: Record<string, string> = {};
+  for (const name of [...SNAPSHOT_INDEX_FILES].sort()) files[`${INDEX_RELATIVE}/${name}`] = digests[name];
+  return hashKnowledgeSnapshotInput(JSON.stringify(files));
+}
+
+export function computeSnapshotSha256FromContents(contents: Partial<Record<string, string | Buffer | string[]>>): string | null {
   try {
-    const files: Record<string, string> = {};
+    const digests = {} as Record<typeof SNAPSHOT_INDEX_FILES[number], string>;
     for (const name of SNAPSHOT_INDEX_FILES) {
       const content = contents[name];
       if (content === undefined) return null;
-      files[`${INDEX_RELATIVE}/${name}`] = hashKnowledgeSnapshotInput(content);
+      digests[name] = Array.isArray(content) ? hashArchiveParts(content) : hashKnowledgeSnapshotInput(content);
     }
-    const sorted = Object.fromEntries(Object.entries(files).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
-    return hashKnowledgeSnapshotInput(JSON.stringify(sorted));
+    return snapshotSha256FromDigests(digests);
   } catch {
     return null;
   }
@@ -55,9 +69,9 @@ export function computeSnapshotSha256FromContents(contents: Partial<Record<strin
 
 export function computeSnapshotSha256(indexRoot: string): string | null {
   try {
-    const contents: Record<string, Buffer | string> = {};
+    const contents: Record<string, Buffer | string[]> = {};
     for (const name of SNAPSHOT_INDEX_FILES) {
-      contents[name] = name === ARCHIVE_ENTRY_INDEX ? readArchiveEntries(indexRoot) : fs.readFileSync(path.join(indexRoot, name));
+      contents[name] = name === ARCHIVE_ENTRY_INDEX ? readArchiveEntryParts(indexRoot) : fs.readFileSync(path.join(indexRoot, name));
     }
     return computeSnapshotSha256FromContents(contents);
   } catch {

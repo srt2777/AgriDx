@@ -139,3 +139,35 @@ test('归档损坏和普通知识读取失败均保留上一个完整快照', t 
   assert.throws(() => reloadKnowledgeSnapshot(), /simulated read failure/);
   assert.equal(loadKnowledgeSnapshot(), previous);
 });
+
+test('重载只共享输入一致的已核数据，正文和角色变化须重新校验', t => {
+  const previous = loadKnowledgeSnapshot();
+  const original = fs.readFileSync;
+  const entry = previous.chunks.find(row => row.sourceId && row.entryId)!;
+  const body = path.resolve(entry.source);
+  const roleFile = path.join(index, 'entry-roles.jsonl');
+  let mode = 'unchanged';
+  let bodyReads = 0;
+  observeSnapshotReads(t, (...args) => {
+    const file = String(args[0]);
+    if (file === body) {
+      bodyReads++;
+      if (mode === 'body') return '## NOT-THE-SAME｜编号变化\n待核实';
+    }
+    if (mode === 'roles' && file === roleFile) return '{"entry_id":"NOT-AN-ENTRY","unknown":true}';
+    return original(...args);
+  });
+  const next = reloadKnowledgeSnapshot();
+  assert.notEqual(next, previous);
+  assert.equal(next.getEntry(entry.entryId!), entry);
+  assert.equal(bodyReads, 1);
+  assert.equal(next.snapshotSha, previous.snapshotSha);
+  assert.equal(next.snapshotSha256, previous.snapshotSha256);
+  mode = 'body';
+  assert.throws(() => reloadKnowledgeSnapshot(), /知识章节缺失/);
+  assert.equal(bodyReads, 2);
+  mode = 'roles';
+  assert.throws(() => reloadKnowledgeSnapshot(), /entry-roles.jsonl含未知字段/);
+  assert.equal(loadKnowledgeSnapshot(), next);
+  assert.equal(next.getEntry(entry.entryId!), entry);
+});
