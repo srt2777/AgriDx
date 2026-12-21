@@ -5,6 +5,7 @@ import type { ServiceOption } from './types';
 const equipment: Partial<Record<ServiceOption | 'front_hitch' | 'front_axle_suspension', string>> = {
   deere_powershift: 'PowerShift 动力换挡变速箱', deere_l3_manual: '手动换挡变速箱',
   front_axle_suspension: '前桥悬架',
+  deere_autopowr: 'AutoPowr 变速箱', deere_sco: '辅助液压控制单元 SCO', deere_scu: '豪华液压控制单元 SCU',
   deere_active_seat: '主动座椅', deere_rear_pto: '后动力输出轴', rear_hitch: '后部悬挂', front_hitch: '前置三点悬挂',
   deere_starfire: 'StarFire 接收器', deere_l3_rtk: 'StarFire RTK', deere_jdlink: 'JDLink 远程信息系统',
   deere_autotrac: 'AutoTrac 自动转向系统', deere_l3_front_brakes: '前制动器', deere_l3_trailer_brakes: '拖车制动器',
@@ -27,11 +28,16 @@ export function equipmentQuestion(key: ServiceOption | 'front_hitch' | 'front_ax
   if (!name || /没(?:有)?(?:装|配)|未装|未配|并非|不(?:是|确定|清楚)|说不准|可能|记不清|不晓得|不知道|还没核对/.test(query)) return;
   if (/(?:PowerShift|手动换挡变速箱|IVT|PowrQuad)/i.test(name) &&
       /(?:PowerShift|IVT|AutoPowr|手动换[档挡]|动力换[档挡]|无级变速|PowrQuad|AutoQuad|CommandQuad|e23|e19)/i.test(equipmentObservation(query))) return;
+  if (key === 'deere_autopowr' && /PowerShift|手动换[档挡]|动力换[档挡]|PowrQuad|AutoQuad|CommandQuad|e23|e19/i.test(equipmentObservation(query))) return;
   return { text: optionPrompt(name), options: ['实车配备' + name, '没有配备' + name, '不清楚'] };
 }
 
 const names = [...new Set([...Object.values(equipment), 'PowerShift', '全动力换挡变速箱', 'AutoPowr', '无级变速箱',
   'AutoTrac', 'StarFire', 'JDLink', 'SCV', 'IMS', '前轮制动器', '后悬挂', '前悬挂', '主动式座椅'])];
+// A front linkage can be a second independent condition on a controller row.
+function optionField(label: string) {
+  return /^(?:前置三点悬挂|前悬挂)$/.test(label) ? 'attachment' : 'option';
+}
 const normal = (s: string) => s.replace(/\s/g, '').replaceAll('档', '挡').toLowerCase();
 
 /** Only a user-reported detail can qualify an earlier controller code.
@@ -47,19 +53,18 @@ export function controllerDetailAnswer(raw: string, code: string, previous?: str
   }
   const asked = prompt ? names.filter(name => prompt.includes(optionPrompt(name))) : [];
   if (asked.length === 1 && /^(?:嗯[,\s]*)?(?:有|有的|装了|是的|是|配了|确定有|配了这个|有装这个)$/.test(text)) {
-    return { field: 'option', value: '实车配备' + asked[0] } as const;
+    return { field: optionField(asked[0]), value: '实车配备' + asked[0] } as const;
   }
   const detail = text.replace(/^(?:有的|有|对|是的)[,\s]*/, '')
-    .replace(/^(?:这台车|实车|车上|我这台)?(?:确认|确实)?(?:配备|配有|装有|安装了|装了|是|有)?(?:的|的是)?\s*/, '');
+    .replace(/^(?:这台车|实车|车上|我这台)?(?:确认|确实)?(?:配备|配有|装有|安装了|装了|装的是|配的是|是|有)?(?:的|的是)?\s*/, '');
   const label = names.find(name => normal(name) === normal(detail));
-  if (label) return { field: 'option', value: '实车配备' + label } as const;
+  if (label) return { field: optionField(label), value: '实车配备' + label } as const;
   if (asked.length === 1 && /^(?:没有|没装|没配|不是|没装这个|没这个)$/.test(text)) {
-    return { field: 'option', value: '', declined: true } as const;
+    return { field: optionField(asked[0]), value: '', declined: true } as const;
   }
   const negative = /^(?:我|这台车|实车|车上)?(?:不清楚|不知道|记不清|不确定|未确认|不是|没有|未装|没装|未配备|没配)(?:是否|是不是|有没有|配备|装有|装)?\s*/.exec(text);
-  if (negative && names.some(name => normal(name) === normal(text.slice(negative[0].length)))) {
-    return { field: 'option', value: '', declined: true } as const;
-  }
+  const denied = negative && names.find(name => normal(name) === normal(text.slice(negative[0].length)));
+  if (denied) return { field: optionField(denied), value: '', declined: true } as const;
   if (prompt?.includes(serialQuestion) && /^(?:好像|大概|看着|可能|估计|不确定|应该)(?:是|是不是)?\s*\d{6}(?:吧)?$/.test(text)) {
     return { field: 'serial', value: '', declined: true } as const;
   }

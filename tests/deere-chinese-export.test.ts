@@ -126,3 +126,47 @@ test('履带式 RT 严格按下载原件 L3，目录 A4 或 C2、轮式 R 及猜
     }
   } finally { configureIndexedModels([fixture]); }
 });
+
+test('9430T 履带式 A9 需核对实装控制单元与前悬挂，报码或题头不能补配置', () => {
+  const sco: KnowledgeChunk = { ...fixture, models: ['9430T'], version: 'OMAR291051 A9 简体中文出口版',
+    requiredManualNumber: 'OMAR291051', requiredManualIssue: 'A9', minimumMachineSerial: '000001',
+    maximumMachineSerial: '910999', requiredServiceOption: 'deere_sco', requiredAttachment: 'front_hitch' };
+  const scu: KnowledgeChunk = { ...sco, requiredAttachment: undefined, requiredServiceOption: 'deere_scu' };
+  const unit = '辅助液压控制单元 SCO';
+  const front = '实车配备前置三点悬挂';
+  const check = (row: KnowledgeChunk, answer: string, serial = '910999', model = '9430T') =>
+    archiveApplicability(row, resolveScope('随车手册 OMAR291051 A9。整机序列号 ' + serial + '。' +
+      answer + '。' + (row === sco ? 'SCO 001973.13' : 'SCU 000158.04') + ' 是什么意思？', { brand: '约翰迪尔', model }));
+  configureIndexedModels([fixture, sco, scu]);
+  try {
+    const full = '实车配备' + unit + '。' + front;
+    assert.equal(check(sco, full), 'matched');
+    assert.equal(check(sco, full, '000001'), 'matched');
+    for (const serial of ['911000', '000000', '']) assert.equal(check(sco, full, serial), undefined);
+    assert.equal(check(sco, full, '910999', '9430'), undefined);
+    assert.equal(check(scu, '实车配备豪华液压控制单元 SCU'), 'matched');
+    assert.equal(check(scu, full), undefined);
+    for (const answer of [front, '实车配备' + unit, '实车配备豪华液压控制单元 SCU。' + front,
+      '实车配备' + unit + '。没有配备前置三点悬挂', '没配备' + unit + '。' + front,
+      '手册上写着' + unit + '。' + front, '不知道有没有' + unit + '。' + front,
+      '实车配备' + unit + '。不清楚有没有前置三点悬挂']) {
+      assert.equal(check(sco, answer), undefined, answer);
+    }
+  } finally { configureIndexedModels([fixture]); }
+});
+
+test('履带式 AutoPowr 以实车确认为准，IVT 简称与其他变速箱不替代该表适用条件', () => {
+  const row: KnowledgeChunk = { ...fixture, models: ['8330T'], version: 'OMAR287624 A9 简体中文出口版',
+    requiredManualNumber: 'OMAR287624', requiredManualIssue: 'A9', minimumMachineSerial: '905000',
+    requiredServiceOption: 'deere_autopowr' };
+  configureIndexedModels([fixture, row]);
+  try {
+    const check = (equipment: string) => archiveApplicability(row, resolveScope(
+      'OMAR287624 A9。整机序列号 905000。' + equipment + '。ACU 523953.02 什么意思？', { brand: '约翰迪尔', model: '8330T' }));
+    assert.equal(check('实车配备 AutoPowr 变速箱'), 'matched');
+    for (const say of ['配备 IVT', '无级变速箱', '未装 AutoPowr', '手册注明 AutoPowr', '听说有 AutoPowr',
+      '实车配备 PowerShift，手册写着 AutoPowr', '配备 AutoPowr 还是动力换挡变速箱']) {
+      assert.equal(check(say), undefined, say);
+    }
+  } finally { configureIndexedModels([fixture]); }
+});

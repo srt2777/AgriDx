@@ -4235,6 +4235,13 @@
       "base": "4.1.458",
       "version": "4.1.459",
       "date": "2026-12-20"
+    },
+    {
+      "id": "deere-t-dtc-editions-20261220",
+      "kind": "knowledge",
+      "base": "4.1.459",
+      "version": "4.1.460",
+      "date": "2026-12-21"
     }
   ]
 }

@@ -357,7 +357,8 @@ export function nextControllerQuestion(request: FaultCodeQuery, query: string, c
         !matchesSingleFaultRow(chunk.faultCodes, request) || chunk.entryType === '资料核验' ||
         chunk.requiredMarket !== 'EXPORT' || !chunk.version?.includes('简体中文出口版') ||
         chunk.requiredManualNumber !== scope.manualNumbers[0] || chunk.requiredManualIssue !== scope.manualIssues?.[0] ||
-        !chunk.status?.startsWith('自动复核通过')) continue;
+        referenceVerification(chunk.status) !== 'verified' ||
+        !(chunk.status?.startsWith('自动复核通过') || chunk.status === '引用选页已核对。')) continue;
     // Compare only the identity fields when deciding what to ask. Preserve
     // every supplied constraint, in particular an out-of-range serial.
     const identity = { ...chunk, requiredServiceOption: undefined, requiredAttachment: undefined };
@@ -368,8 +369,10 @@ export function nextControllerQuestion(request: FaultCodeQuery, query: string, c
       delete identity.maximumMachineSerial;
     }
     if (archiveApplicability(identity, scope) !== 'matched') continue;
-    const option = chunk.requiredAttachment === 'front_hitch' || chunk.requiredAttachment === 'front_axle_suspension'
-      ? chunk.requiredAttachment : chunk.requiredServiceOption;
+    const option = chunk.requiredAttachment === 'front_hitch' && !scope.frontHitch ||
+        chunk.requiredAttachment === 'front_axle_suspension' && !scope.frontAxleSuspension
+      ? chunk.requiredAttachment : chunk.requiredServiceOption && !scope.serviceOptions?.includes(chunk.requiredServiceOption)
+        ? chunk.requiredServiceOption : undefined;
     const q = missingSerial ? { text: serialQuestion } : option && equipmentQuestion(option, query);
     if (q) questions.set(q.text, q);
   }
