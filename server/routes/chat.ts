@@ -1,3 +1,4 @@
+import { changesMachine } from '../../shared/machine-change';
 import { deviceChangeNotice } from '../diagnosis/field-observations';
 import { Router } from 'express';
 import { createHash } from 'node:crypto';
@@ -46,7 +47,7 @@ export function createChatRoutes(diagnose: DiagnosticService, store = getMemoryS
         if (remembered.revision !== revision) throw new MemoryError(409, 'memory_conflict', '诊断记录已更新，请重新载入后继续');
         if (active.has(remembered.id)) throw new MemoryError(409, 'memory_busy', '本次诊断正在回答，请等待后再继续');
         if (remembered.messages.length >= 2000) throw new MemoryError(409, 'memory_limit', '本次诊断记录已达上限，请新建诊断');
-        if (remembered.messages.length && /换一台|另一台|另外一台|现在换成/.test(user.content)) {
+        if (remembered.messages.length && changesMachine(user.content)) {
           throw new MemoryError(409, 'memory_device_changed', deviceChangeNotice(user.content, '诊断另一台设备时，请选择或新建设备档案并新建诊断，避免混用检查结果'));
         }
         for (const field of ['machineType', 'brand', 'model'] as const) {

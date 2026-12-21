@@ -1,3 +1,4 @@
+import { rimTreadSubjects } from './rim-tread';
 import { frontTreadSubjects, matchesTreadCell } from './front-tread';
 import { groundSpeedSubjects } from './ground-speed';
 import { rearTreadSubjects } from './rear-tread';
@@ -212,6 +213,7 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   if (/^后距(?:表型|胎号|轮位|栏|气轮|配重|行胎|行距|行栏|间距)/.test(term)) {
     return (tread ?? rearTreadSubjects(query)).has(term.toLowerCase());
   }
+  if (/^轮辋(?:表型|胎号|栏)/.test(term)) return (tread ?? rimTreadSubjects(query)).has(term.toLowerCase());
   if (/^轮距(?:表型|胎号|胎行|档)/.test(term)) return matchesTreadCell(term, tread ?? frontTreadSubjects(query));
   if (/^胎压(?:规格|等级|组别|轴荷)/.test(term)) {
     const selectors = pressures ?? pressureChartSubjects(query);

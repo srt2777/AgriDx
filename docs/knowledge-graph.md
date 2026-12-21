@@ -28,6 +28,7 @@
 - 只覆盖来源归档：通识学习条目没有机型与系统归属，不进入社区报告；“千寻位置”按 2026-11-01 的决定不显示，源知识不删除。
 - 每句话都有来源：报告句子只由确定性计数与索引字段生成（条目类型、已标注角色、来源贡献、已评审风险），不用 LLM 自由生成新事实；每句的 `sources` 列出它所计数或点名的全部条目（`entry_id` + `source_id` + 定位页码；定位无 PDF 页码时页码为 `null` 并保留完整定位文字）。
 - 快照绑定：每份报告带 `kbVersion` 与 `snapshotSha`（快照加载时对归档条目及分层关联算出的 SHA-256）；快照一变报告随之重建，旧报告比对不上当前快照时判为 `stale` 并明示过期，不静默使用。
+- 服务端按完整记录分块计算社区报告摘要，每块至多 512 行，保持原有序列化顺序和字节值。知识卡按文件归一化换行，图谱和目录仍使用索引原文的独立摘要。重载失败时继续使用上一个完整快照。
 - 接口：`GET /api/knowledge/community-reports`，可用 `brand` / `model` / `component` 依次筛选单个分组，用 `offset` / `limit` 分页（与关系接口相同的分页规则）；实现见 `server/knowledge/community-reports.ts`，类型见 `shared/knowledge-community-reports.ts`，测试见 `tests/knowledge-community-reports.test.ts`，抽查记录见 `docs/knowledge-community-reports-audit.md`。
 
 ## 2026-11-01：Graphify 查询与图谱显示范围

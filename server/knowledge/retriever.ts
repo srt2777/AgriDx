@@ -16,6 +16,7 @@ import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand
 import { frontTreadSubjects } from './front-tread';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
+import { rimTreadIndexKey, rimTreadLocator, rimTreadSubjects } from './rim-tread';
 import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
@@ -37,6 +38,8 @@ let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new Map<string, number[]>();
+let positionsByRimCell = new Map<string, number[]>();
+let rimChartManuals = new Set<string>();
 let positionsByBrand = new Map<string, number[]>();
 let positionsByModel = new Map<string, number[]>();
 let seriesPendingPositions: number[] = [];
@@ -211,6 +214,8 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   faultRangeViews = [];
   spnFmiTables = [];
   positionsByEntryId = new Map();
+  positionsByRimCell = new Map();
+  rimChartManuals = new Set();
   positionsByBrand = new Map();
   positionsByModel = new Map();
   seriesPendingPositions = [];
@@ -225,6 +230,15 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     return brandKeys.get(brand);
   };
   for (const [position, { chunk }] of nextIndex.entries()) {
+    // Index only dedicated chart cards. Positions refer to this snapshot,
+    // so the usual applicability, verification and evidence checks still run.
+    const cellKey = rimTreadIndexKey(nextIndex[position].requiredSubjects);
+    if (cellKey && chunk.requiredManualNumber) {
+      rimChartManuals.add(chunk.requiredManualNumber);
+      const matches = positionsByRimCell.get(cellKey) ?? [];
+      matches.push(position);
+      positionsByRimCell.set(cellKey, matches);
+    }
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
       positions.push(position);
@@ -823,7 +837,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const weightSubjects = weightChartSubjects(subjectQuery);
   const pressureSubjects = pressureChartSubjects(subjectQuery);
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
-  const treadSubjects = rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
+  const rimTread = rimTreadSubjects(subjectQuery);
+  const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
   const speeds = groundSpeedSubjects(subjectQuery);
   const mountingFigures = masseyMountingFigures(query);
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
@@ -900,9 +915,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const selectedEditions = new Map<number, IndexedChunk>();
   // Keep snapshot order for equally ranked ID lookups and the original
   // position used by the keyword/vector indexes.
+  const exactRimCell = !requestedIds.size && rimTread.size === 3 && scope.models.length === 1 &&
+    scope.manualNumbers?.length === 1 && rimChartManuals.has(scope.manualNumbers[0]);
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
-    : scopedPositions(scope, generalAllowed && namedScope);
+    : exactRimCell
+      ? positionsByRimCell.get([...rimTread].join('＋')) ?? []
+      : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
     // These entries interpret a particular printed code row. An unrecognized or incomplete
@@ -934,6 +953,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // A standalone rear-wheel or ground-speed cell request must not pick
     // up unrelated repair instructions elsewhere in the same manual.
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
+    if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
+        (!exactRimCell ||
+          !scope.brand || scope.nonEnglishManual || scope.otherMarketEdition)) continue;
     if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
@@ -1101,6 +1123,15 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   }
   while (retrievalCache.size >= CACHE_MAX_ENTRIES) {
     retrievalCache.delete(retrievalCache.keys().next().value!);
+  }
+  if (exactRimCell) {
+    // Shared table readings retain every model/page association in the catalog.
+    // Narrow only the returned view, without mutating any cached source object.
+    result = result.flatMap(chunk => {
+      const locator = rimTreadLocator(chunk.locator, scope.models[0]);
+      if (!locator || !chunk.locator) return [];
+      return [{ ...chunk, locator, text: chunk.text.replace(chunk.locator, locator) }];
+    });
   }
   if (cacheKey) retrievalCache.set(cacheKey, { expiresAt: now + CACHE_TTL_MS, chunks: result.map(cloneChunk) });
   return result.map(cloneChunk);

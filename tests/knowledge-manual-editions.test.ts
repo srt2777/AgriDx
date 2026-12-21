@@ -1874,6 +1874,7 @@ test('7R 外侧轮胎问答在新会话和旧话题后均按原表字段核对�
     [pressure.replace('1814', '1815'), '7210R', false],
   ] as const) {
     const res = await ask(q, model, previous);
+    if (model === '7R') assert.equal(res.diagnosisTrace?.retrievalCount, 0, q);
     assert.equal(res.knowledgeSources?.length, 0, q);
     assert.match(res.diagnosticReply!.questions[0].text, /序列号/);
     assert.doesNotMatch(res.choices[0].message.content, /服务暂不可用|目前还不能只凭|3404|3860|2900|55 kPa|蓄电池/);
@@ -2005,4 +2006,93 @@ test('履带式报码按实车配置逐问，分册定位随封面更正，出�
   await change('000001');
   assert.match((await change('有')).text, /豪华液压控制单元/);
   assert.equal((await change('说错了，装的是辅助液压控制单元 SCO')).citations.length, 0);
+});
+
+test('6R 两册轮距表分清机型、图中位置、交付栏和脚注，读数页在本机型表头页之前', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('unexpected generation'); } },
+    { config: { logDecisions: false } });
+  const ask = (model: string, content: string) => service(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }));
+  const d = '欧洲版随车手册 OMAL217682 D7。';
+  const l = '欧洲版随车手册 OMAL219396 L6。';
+  const field = '二段式前桥，8 位标准轮辋，前胎 600/65R28，位置 5，前轮距是多少？';
+  const shared = l + '二段式前桥，16 位标准轮辋，前胎 480/65R28，交付时的前轮距是多少？';
+  for (const [model, question, answer, id, physical] of [
+    ['6145R', d + field, /176 cm（69\.1 in\.）/, 'D7-RIM-P399-005', 399],
+    ['6175R', d + field.replace('65R28', '70R28').replace('位置 5', '位置 8'), /位置 8 禁止安装/, 'D7-RIM-P401-061', 401],
+    ['6145R', d + '三段式前桥（版本 2），8 位标准轮辋，前胎 16.9R28，位置 8，前轮距是多少？', /154 cm.*仅适用于 AL225331/, 'D7-RIM-P476-027', 476],
+    ['6145R', d + '法兰后桥，16 位普通轮辋，后胎 18.4R38，位置 9，后轮距是多少？', /163 cm.*油箱时不适用/, 'D7-RIM-P543-001', 543],
+    ['6120R', shared, /1812 mm（71\.34 in\.）/, 'L6-RIM-P377-073', 381],
+    ['6130R', shared, /1812 mm（71\.34 in\.）/, 'L6-RIM-P377-073', 384],
+    ['6110R', shared, /1812 mm（71\.34 in\.）/, 'L6-RIM-P377-073', 377],
+    ['6120R', shared, /1812 mm（71\.34 in\.）/, 'L6-RIM-P377-073', 381],
+  ] as const) {
+    const res = await ask(model, question);
+    assert.match(res.diagnosticReply!.understanding, answer);
+    assert.equal(res.diagnosisTrace?.retrievalCount, 1);
+    assert.equal(res.diagnosisTrace?.aiAttempts, 0);
+    assert.deepEqual(res.knowledgeSources?.map(item => item.entryId), ['KB-JD-6R-' + id]);
+    assert.equal(res.knowledgeSources?.[0].usage, 'answer-evidence');
+    assert.ok(res.knowledgeSources?.[0].locator?.startsWith('PDF物理第' + physical + '页'));
+    assert.match(res.diagnosticReply!.sourceNote, new RegExp(model + '.*PDF物理第' + physical + '页'));
+    assert.doesNotMatch(res.diagnosticReply!.sourceNote, /6145R、6155R|6110R、6120R/);
+  }
+  for (const q of [field, d.replace(/ D7/, '') + field, d.replace('D7', 'D9') + field, d.replace('欧洲', '北美') + field,
+    d + field.replace('位置 5', '位置 9'), d + field.replace('600', 'VF600'), d + field + '我现在直接换上行吗？']) {
+    const result = await ask('6145R', q);
+    assert.ok(!result.knowledgeSources?.some(item => item.entryId?.includes('-RIM-')), q);
+    assert.doesNotMatch(result.choices[0].message.content, /176 cm|69\.1 in/);
+  }
+});
+
+test('从“轮子隔多远”到具体表项，每次补一项，不把胎号当机型或臆造手册', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected generation'); } },
+    { config: { logDecisions: false } });
+  const messages: { role: string; content: string }[] = [];
+  const send = async (content: string) => {
+    messages.push({ role: 'user', content });
+    const res = await service(parseDiagnosticRequest({ machineType: '拖拉机', messages, diagnosisMode: 'auto' }));
+    messages.push({ role: 'assistant', content: res.choices[0].message.content });
+    assert.equal(res.diagnosisTrace?.aiAttempts, 0);
+    return res;
+  };
+  for (const [input, ask] of [
+    ['约翰迪尔 6145R 这台车左右两个轮子隔多远？', /前面.*后面/],
+    ['前面那俩', /胎侧/], ['600/65R28', /位置号/], ['5号', /前桥/], ['二段式前桥', /标准轮辋/], ['8 位标准轮辋', /随车手册/],
+  ] as const) {
+    const result = await send(input);
+    assert.equal(result.diagnosisTrace?.retrievalCount, 0);
+    assert.equal(result.diagnosticReply?.questions.length, 1);
+    assert.match(result.diagnosticReply!.questions[0].text, ask);
+    assert.equal(result.knowledgeSources?.length, 0);
+  }
+  const answer = await send('OMAL217682 D7');
+  assert.equal(answer.diagnosisTrace?.retrievalCount, 1);
+  assert.match(answer.choices[0].message.content, /176 cm/);
+  assert.equal(answer.knowledgeSources?.[0].entryId, 'KB-JD-6R-D7-RIM-P399-005');
+  messages.length = 0;
+  for (const input of ['约翰迪尔 6145R 这台车左右两个轮子隔多远？', '补充：前轮', '600/65R28', '5号',
+    '补充：二段式前桥', '补充：8 位标准轮辋']) {
+    const result = await send(input);
+    assert.equal(result.diagnosisTrace?.retrievalCount, 0);
+    assert.equal(result.diagnosticReply?.questions.length, 1);
+  }
+  const clicked = await send('OMAL217682 D7');
+  assert.equal(clicked.knowledgeSources?.[0].entryId, answer.knowledgeSources?.[0].entryId);
+  assert.match(clicked.choices[0].message.content, /176 cm/);
+  messages.length = 0;
+  await send('约翰迪尔 6145R 轮距多少');
+  assert.match((await send('补充：不清楚')).diagnosticReply!.understanding, /不用开车或拆轮/);
+  messages.length = 0;
+  await send('约翰迪尔 6145R 轮距多少');
+  const danger = await send('补充：前轮冒烟了');
+  assert.match(danger.choices[0].message.content, /停机|停止|远离/);
+  assert.doesNotMatch(danger.choices[0].message.content, /已有照片|已记下前轮|176 cm/);
+  messages.length = 0;
+  await send('约翰迪尔 6145R 前轮距多少');
+  const missing = await send('不清楚');
+  assert.equal(missing.diagnosticReply?.questions.length, 0);
+  assert.equal(missing.knowledgeSources?.length, 0);
+  assert.match(missing.diagnosticReply!.understanding, /不用开车或拆轮/);
 });

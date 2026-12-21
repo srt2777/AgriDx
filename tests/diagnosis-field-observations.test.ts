@@ -752,3 +752,16 @@ test('跑偏区分车和犁，左右只记现场描述，不把方向灯、资�
   assert.equal(steer.observed.motion, '向右偏');
   assert.equal(observeTurn(steer, '说错了，不是往右偏')?.observed.motion, undefined);
 });
+
+test('换车后的 7R 口语追问不继承表单中的旧机型、发动机和报码', async () => {
+  const { send } = dialog({ machineType: '拖拉机', brand: '约翰迪尔', model: '6145R', engineModel: '6068U', faultCodes: ['A12'] });
+  const first = await send('不对，另外个车，换成 7R，外侧的轮胎是什么规格');
+  assert.match(first.ask, /前轮还是后轮/);
+  assert.doesNotMatch(first.r.understanding, /6145R|启动困难|操作风险/);
+  const second = await send('后面两个呢？');
+  assert.match(second.r.understanding, /后轮，外侧胎/);
+  assert.match(second.ask, /胎侧/);
+  const mark = await send('胎侧 520/85R42');
+  assert.match(mark.r.understanding, /520\/85R42.*你提供的/);
+  assert.equal(mark.ask, '');
+});

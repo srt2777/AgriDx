@@ -10,6 +10,7 @@ import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shar
 import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../knowledge/scope';
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
+import { rimInquiry } from './rim-inquiry';
 import { fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
 import { buildSystemPrompt } from '../knowledge/systemPrompt';
@@ -198,7 +199,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       memory?.plannerCheckpoint ? plannerConversationHints(memory.plannerCheckpoint) : undefined);
     const currentQuery = context.currentQuery;
     const prior = memory?.plannerCheckpoint;
-    const sameMachine = prior && (['machineType', 'brand', 'model'] as const).every(field => (prior.state.scope[field] ?? '') === (context.scope[field] ?? ''));
+    const sameMachine = prior && !context.switchedMachine && (['machineType', 'brand', 'model'] as const).every(field => (prior.state.scope[field] ?? '') === (context.scope[field] ?? ''));
     const pendingReturn = prior?.topicPending && (
       /^(?:继续|恢复)(?:(?:刚才|之前|原来|原)(?:的)?)?(?:故障|诊断|问题)[。！!]*$/.test(currentQuery) ||
       /^(?:取消诊断|停止诊断|结束诊断|暂停诊断|先暂停|暂时暂停|故障已解决|问题已解决|已经修好|已修好)[。！!]*$/.test(currentQuery) ||
@@ -216,17 +217,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // for an unidentified machine. Red-zone or steam reports always win.
     const scopedCooling = context.fieldReport?.family === 'hot' && !!context.scope.model;
     const report = pendingReturn || scopedCooling ? undefined : context.fieldReport;
-    const query = [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
     const activeTopic = pendingReturn ? prior!.topicKey : identifyPlannerTopic(context.topicRoot) ?? (prior && !prior.topicPending && plannerConversationHints(prior).isFeedback(currentQuery) ? prior.topicKey : undefined);
     const sameTopic = prior && activeTopic === prior.topicKey && !/(?:换(?:个|一个)|另(?:一个|外一个|一)?|新的?)(?:故障|问题)/.test(currentQuery);
     const carry = sameMachine && sameTopic ? prior!.state.scope : undefined;
     // Apply retained scope before retrieval and every Router evaluation so the
     // Planner cannot disagree with the evidence or AI prompt about applicability.
-    const scope = { ...context.scope, engineModel: engineModel === undefined ? carry?.engineModel : engineModel || undefined,
+    const scope = context.switchedMachine ? { ...context.scope } : { ...context.scope, engineModel: engineModel === undefined ? carry?.engineModel : engineModel || undefined,
       faultCodes: faultCodes === undefined ? carry?.faultCodes : faultCodes };
     const tyreField = sevenRTyreField(currentQuery, scope);
-    const lookupQuestion = context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery;
-    const controller = controllerReport(lookupQuestion);
     const retrievalStart = now();
     // With no machine, code or lookup target there is no admissible model
     // evidence yet. A bounded observation question needs neither the global
@@ -234,6 +232,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const canIntake = !prior && !tyreField && !scope.engineModel &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
+    // The wheel chart uses only confirmed user fields. Keep a new danger,
+    // a changed machine and any explicit request for AI on the ordinary path.
+    const rim = canIntake && !report && !context.completedLookup ? rimInquiry(history, scope) : undefined;
+    // A tyre marking next to the repeated model can look like a second
+    // vehicle. While gathering fields, route the current observation alone.
+    // The safety router always receives the original current turn as well.
+    const query = rim?.reply ? '轮距查表' : rim?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
+    const lookupQuestion = rim?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
+    const controller = controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
     const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
       (isBareControllerQuestion(currentQuery) || !!context.unavailableLookupTurns);
@@ -242,10 +249,18 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const tyreDescription = canIntake && report?.family === 'tyreSize' && (unidentified || report.turns > 1);
     const missingReading = !controller && !context.completedLookup && (tyreDescription || unidentified &&
       (report?.family === 'unreadCode' || report?.family === 'steeringCode' || report?.family === 'smokeTerm'));
-    const askFirst = askModel || (missingReading || unidentified && !!report &&
+    const askFirst = !!rim?.reply || askModel || (missingReading || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(query)) &&
       !requestedFaultCodes(currentQuery, []).length;
-    const skipRetrieval = clarificationNeeded || askFirst || !!context.unavailableLookupTurns && !!controller;
+    // A bare size question contains no tyre, manual or axle selector. Ask
+    // for the wheel first, without fetching every shard for the whole family.
+    // Keep any extra words (including symptoms) on the normal safety path.
+    const plainSize = tyreField === 'outerSize' && history.length === 1 &&
+      /^(?:请问)?(?:约翰迪尔|迪尔|JD)?(?:7(?:210|230|250|270|290|310)?R)?(?:拖拉机)?的?(?:前轮|后轮)?外侧的?(?:轮胎|车胎|双胎|胎)的?(?:(?:规格|尺寸|型号)(?:是?多少|是?什么)?|多大)[?。!]*$/i
+        .test(currentQuery.normalize('NFKC').replace(/\s/g, ''));
+    const missingTyreModel = (plainSize || context.switchedMachine && tyreField === 'outerSize' && !scope.model) &&
+      !fieldDanger(report) && !prior && !telemetrySummary && (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
+    const skipRetrieval = clarificationNeeded || askFirst || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(query, scope, signal);
       signal?.throwIfAborted();
@@ -264,9 +279,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A new informal intake has not issued a formal checklist step. Preserve
     // existing checkpoints and all stop, safety and clarification decisions.
     const askReading = askFirst && missingReading && coordination.reason === 'identity_required';
-    const intake = report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
+    const intake = report && (report.family !== 'tyreSize' || tyreDescription) && !tyreField && !scope.faultCodes?.length && !faultCodeAmbiguity.length && !faultCodeClarification &&
       (fieldDanger(report) || askReading || !clarificationNeeded && coordination.route !== 'clarify' && coordination.route !== 'safe' && !coordination.directEligibleIds?.length) ? report : undefined;
-    const planner = memory?.plannerSessionSeed && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
+    const planner = memory?.plannerSessionSeed && !rim && (!intake || prior) ? planDiagnosticTurn({ sessionId: memory.session.id, sessionSeed: memory.plannerSessionSeed, deviceId: memory.session.deviceId,
       revision: memory.session.revision, topicRoot: context.topicRoot, currentQuery, scope: plannerScope,
       checkpoint: memory.plannerCheckpoint, engineSpecified: engineModel !== undefined, faultCodesSpecified: faultCodes !== undefined, routing: coordination,
       context: { routerInput: { ...routerInput, scope: plannerScope }, routerConfig: coordinationConfig() } }) : undefined;
@@ -293,7 +308,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery) ||
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
-    if (canClarify && (missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    const rimMiss = !!rim?.question && !retrieved.some(row => row.applicability === 'matched' &&
+      row.entryId?.includes('-RIM-') && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+    if (canClarify && (rimMiss || rim?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const decisionMs = now() - decisionStart;
@@ -428,6 +445,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return payload;
     };
     const replyPlan = (route = coordination) => {
+      if (rim?.reply && route.route === 'local') return rim.reply;
+      if (rimMiss && route.route === 'local') return {
+        topic: '轮距查表', understanding: '没有找到与这组轮胎、轮辋和手册版次同时吻合的轮距。请核对胎侧有没有 VF、IF 或其他后缀，以及图上的位置号。',
+        questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
+      };
       if (guided && (askFirst || fieldDanger(intake))) return guided;
       const reply = buildDiagnosticReply({
         query, currentQuery: lookupQuestion, reportedQuestion: history.at(-1)?.content, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
@@ -504,7 +526,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         displayed = admissible.filter(chunk => chunk.entryId && directIds.has(chunk.entryId));
       }
       const diagnosticReply = replyPlan(route);
-      if (diagnosticReply === guided || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (diagnosticReply === guided || rimMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'

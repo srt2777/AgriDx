@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { buildCausalEdges, causalEdgesForChunks, formatCausalEdgesForPrompt, getCausalEdges } from '../server/knowledge/causal';
 import { readCatalogRelations } from '../server/knowledge/relations';
-import { computeSnapshotSha256, computeSnapshotSha256FromContents } from '../server/knowledge/snapshot-sha';
+import { computeSnapshotSha256, computeSnapshotSha256FromContents, hashKnowledgeSnapshotRows } from '../server/knowledge/snapshot-sha';
 import { sha256Hex } from '../shared/sha256';
 import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
@@ -17,6 +17,13 @@ import { parseKnowledgeRelations, relationsMatchCatalog } from '../src/features/
 
 const INDEX_ROOT = path.resolve('知识库/整理后的知识库/农用拖拉机知识库');
 const SHA = /^[a-f0-9]{64}$/;
+
+test('snapshot arrays match the full JSON digest across row boundaries, escapes and editions', () => {
+  const rows = Array.from({ length: 1025 }, (_, index) => [index, '轮距🚜\r\n"\\', undefined, { scope: ['EU', 'NA'] }]);
+  for (const tables of [[[], []], [rows, []], [rows, rows.slice(0, 512), ['edition', '副册']]]) {
+    assert.equal(hashKnowledgeSnapshotRows(...tables), sha256Hex(tables.map(table => JSON.stringify(table)).join('')));
+  }
+});
 
 test('causal edges load from the same snapshot: every edge validates, none claims a probability', () => {
   const snapshot = loadKnowledgeSnapshot();

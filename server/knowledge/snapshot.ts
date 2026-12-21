@@ -9,7 +9,7 @@ import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 import { evidenceEditions, type KnowledgeChunk } from './types';
 import { isManualCollectionStats, type CatalogFilters, type KnowledgeCatalog, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
-import { computeSnapshotSha256FromContents, hashKnowledgeSnapshotInput } from './snapshot-sha';
+import { computeSnapshotSha256FromContents, hashKnowledgeSnapshotRows } from './snapshot-sha';
 import type { SemanticRelationsInput } from './relations-semantic';
 
 export interface KnowledgeSnapshot {
@@ -71,7 +71,7 @@ function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organiza
     .sort((a, b) => a[0].localeCompare(b[0]));
   const editions = Object.entries(organization.editionComponents ?? {}).flatMap(([id, sources]) =>
     Object.entries(sources).map(([source, components]) => JSON.stringify([id, source, [...components].sort()]))).sort();
-  return hashKnowledgeSnapshotInput(JSON.stringify(archived) + JSON.stringify(links) + (editions.length ? JSON.stringify(editions) : ''));
+  return editions.length ? hashKnowledgeSnapshotRows(archived, links, editions) : hashKnowledgeSnapshotRows(archived, links);
 }
 
 /** Freeze plain data recursively so response consumers cannot corrupt cached evidence. */
@@ -134,12 +134,12 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     chunks.push(...splitByHeading(relative.replace(/\\/g, '/'), fs.readFileSync(path.join(KB_ROOT, relative), 'utf8')));
     fileCount++;
   }
-  const archive = loadArchive(undefined, { configureModels: false });
   // hierarchy.json 只读一次：原文既用于解析，也用于快照 SHA，不重读文件
   //（快照测试要求每个索引文件在一次加载里只读一次）。
   const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8');
   const hierarchy: unknown = JSON.parse(hierarchyText);
   const commonData: unknown = JSON.parse(fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8'));
+  const archive = loadArchive(undefined, { configureModels: false });
   const learning = loadLearningEntries();
   freezeData(learning);
   const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
