@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-21T16:33:17+08:00",
+  "observedAt": "2026-12-21T17:32:05+08:00",
   "stats": {
     "asOf": "2026-12-21",
     "wholeManuals": 2341,
@@ -28,7 +28,7 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-21T16:33:17+08:00",
+        "observedAt": "2026-12-21T17:32:05+08:00",
         "pagesWithCandidates": 648238,
         "pagesAwaitingRecognition": 12674,
         "pagesAwaitingTextRepair": 2905,
@@ -37,7 +37,7 @@
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-fcc731baef02a61c5d1489c7a4452d1277fcb194d167876e3a8bb177ef81da1a.json",
+  "indexAsset": "assets/manual-page-ledger-4fd54e404898af1f9b327554af98a191fa6823c144f2cb1de027ff3139c820bc.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
