@@ -1,0 +1,80 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 1,
+    "printed_page": "原件未印页码",
+    "original_render_sha256": "a71318168ff85fbafc5d0a4643e8db1a9714a26c8076ba6af642caab6414b597",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P001-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P001-02"
+    ],
+    "review_note": "目视核对原厂英文封面、出版号、版次、出版者及印制地。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 2,
+    "printed_page": "原件未印页码",
+    "original_render_sha256": "77a9f3ae1a445240129ec30c2723268ceb4e10b60437ee185cf7e68bff18974b",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P002-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P002-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P002-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P002-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P002-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P002-06"
+    ],
+    "review_note": "目视核对前言全文和安全警示图标，保留序列号、订件及保修的不同出处。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 3,
+    "printed_page": "印刷第1页",
+    "original_render_sha256": "ed05279ddfdb942b00ffffc7200f495268f65e5ffaf48821b2c14fd7c9e6ad4c",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P003-11"
+    ],
+    "review_note": "目视核对目录各行、印刷页号 1 与底部 RU 图注。注意图注展示的 Roll-Gard 和顶篷属于图中配置。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 4,
+    "printed_page": "原件未印页码，目录对应印刷第2页",
+    "original_render_sha256": "4d8ef6c652b11c23a2a9dfd2218445ee90942fb0f1830f7642329223d90c5e40",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-17",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-18",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-19",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-20",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-21",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-22",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P004-23"
+    ],
+    "review_note": "目视逐一核对 A 至 W 数据行与四幅照片。页上未印数字 2，目录以及相邻印刷页确认章节页顺序。"
+  }
+]
