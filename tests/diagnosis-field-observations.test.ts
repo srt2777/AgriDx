@@ -710,3 +710,45 @@ test('否认其他系统异常但本轮仍走安全路由，只问当前观察�
   assert.match(result.ask, /冷车/);
   assert.ok(result.r.suggestions.some(item => item.kind === 'professional'));
 });
+
+test('司机零散地补充跑偏信息，先安全停车，停稳后只问已有观察，修正工况不重复问', async () => {
+  const { send, queries } = dialog();
+  assert.match((await send('车有点跑偏')).ask, /安全位置停稳/);
+  const right = await send('有一点，老往右边拐');
+  assert.match(right.r.understanding, /不要继续行驶.*向右偏/);
+  assert.equal(right.ask, '');
+  assert.match((await send('头两天还是好的')).r.understanding, /不要继续行驶.*向右偏/);
+  const stopped = await send('我已经停好了');
+  assert.match(stopped.ask, /踩刹车.*没踩刹车/);
+  const coasting = await send('没踩也偏');
+  assert.match(coasting.r.understanding, /向右偏.*未制动也偏/);
+  const correction = await send('我说错了，是踩刹车的时候才有');
+  assert.match(correction.r.understanding, /向右偏.*制动时才出现.*专业人员/);
+  assert.doesNotMatch(correction.r.understanding, /未制动也偏/);
+  assert.doesNotMatch(correction.ask, /型号|刹车/);
+  assert.match((await send('还能把它开回去么')).r.understanding, /不要再试车或开回去/);
+  assert.deepEqual(queries, []);
+});
+
+test('跑偏区分车和犁，左右只记现场描述，不把方向灯、资料问题或另一台车带进来', async () => {
+  const { send } = dialog();
+  assert.match((await send('老往左跑')).ask, /安全位置/);
+  assert.match((await send('已经安全停稳')).ask, /车本身.*农具/);
+  const tool = await send('不是方向盘，是后面的犁跑偏');
+  assert.match(tool.ask, /入土/);
+  assert.doesNotMatch(tool.r.understanding, /转向异常|向左偏/);
+  assert.match((await send('没入土也偏')).r.understanding, /未入土也偏/);
+  const start = observeTurn(undefined, '我那个方向就是不怎么对劲')!;
+  for (const line of ['转向灯有点问题', '方向盘没问题', '我车没有跑偏', '车轮安装方向不对', '刹车灯没有了']) {
+    const report = observeTurn(undefined, line);
+    assert.ok(!report || !['brakes', 'drift', 'steering'].includes(report.family), line);
+  }
+  for (const line of ['另一台车打不着', '查手册里的轮距规格', '转向的保养周期是多少']) {
+    assert.notEqual(observeTurn(start, line)?.family, 'steering', line);
+  }
+  assert.equal(observeTurn(start, '方向盘没事，刹车也没有了')?.family, 'brakes');
+  assert.equal(observeTurn(start, '我怀疑是往左偏')?.observed.motion, undefined);
+  const steer = observeTurn(start, '走起来慢慢往右边去')!;
+  assert.equal(steer.observed.motion, '向右偏');
+  assert.equal(observeTurn(steer, '说错了，不是往右偏')?.observed.motion, undefined);
+});
