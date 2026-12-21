@@ -81,3 +81,29 @@ test('热更新按新编号和顺序定位，跨块换位、更名、删除及�
   await assert.rejects(replace(), /repeated/);
   assert.deepEqual(old, indexPoints(data));
 });
+
+test('热更新沿用完整的未变化分组，末块修改、扩容和截短都不能污染前一版', async () => {
+  const before = structuredClone(data);
+  before.groups[0].entries.at(-1)![0] = 'lowercase';
+  const old = indexPoints(before);
+  const next = structuredClone(before);
+  const replace = (text = encodeKnowledgePoints(next)) => readPointStream(new Response(text),
+    { ...revision, archivedEntries: next.groups[0].entries.length }, new AbortController().signal, old);
+  const same = await replace();
+  assert.equal(same.groups[0], old.groups[0]);
+  assert.equal(same.groups[2], old.groups[2]);
+  next.groups[0].entries[2049][1] = '刚刚核实';
+  const renamed = await replace();
+  assert.notEqual(renamed.groups[0], old.groups[0]);
+  assert.deepEqual(renamed, indexPoints(next));
+  next.groups[0].entries.length = 2048;
+  const shorter = await replace();
+  assert.deepEqual(shorter, indexPoints(next));
+  assert.equal(shorter.groups[0].uppercaseIds, true);
+  next.groups[0].entries.push(['NEW', '新条目'], ['newer', '另一条']);
+  assert.deepEqual(await replace(), indexPoints(next));
+  assert.deepEqual(await replace(JSON.stringify(next)), indexPoints(next));
+  next.groups[0].entries[2049] = next.groups[0].entries[63];
+  await assert.rejects(replace(), /repeated/);
+  assert.deepEqual(old, indexPoints(before));
+});

@@ -22,10 +22,10 @@ export function appendPoints(group: PointColumns, entries: KnowledgePoint[], pre
 }
 
 /** Retain two columns of references, shared with the renderer. */
-export function indexPoints({ groups, ...revision }: KnowledgePoints): PointIndex {
-  return { ...revision, groups: groups.map(({ collection, label, entries }) => {
+export function indexPoints({ groups, ...revision }: KnowledgePoints, previous?: PointIndex): PointIndex {
+  return { ...revision, groups: groups.map(({ collection, label, entries }, i) => {
     const group: PointColumns = { collection, label, ids: [], titles: [], uppercaseIds: true };
-    appendPoints(group, entries);
+    appendPoints(group, entries, previous?.groups[i]);
     return group;
   }) };
 }

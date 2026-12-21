@@ -1,174 +1,256 @@
 import {
-  AdditiveBlending, BufferAttribute, BufferGeometry, Color, type Intersection, PerspectiveCamera,
-  Points, Raycaster, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer,
+  BufferAttribute, BufferGeometry, Matrix4, PerspectiveCamera,
+  Points, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer,
 } from 'three';
-import { pointIdAt, pointIndexOf, type PointColumns } from '@/features/knowledge/point-index';
+import { pointIndexOf, type PointColumns } from '@/features/knowledge/point-index';
 import { createCanvasPointPainter } from './knowledge-point-cloud-canvas';
+import { cloudHits, cloudSpace } from './cloud-space';
+import { focusRadius, observeCloudSize } from './cloud-lens';
+import type { Focus } from './hand-focus';
 
 const vertexShader = /* glsl */ `
   attribute vec3 tint;
   uniform float time;
   uniform float size;
+  uniform float intensity;
+  uniform vec2 screenSize;
+  uniform vec3 lens;
+  uniform float lensRadius;
   uniform vec3 selectedPosition;
   varying vec3 light;
+  varying float brightness;
   void main() {
     vec4 view = modelViewMatrix * vec4(position, 1.);
+    vec4 clip = projectionMatrix * view;
+    vec2 pixel = (clip.xy / clip.w * .5 + .5) * screenSize;
+    vec2 delta = pixel - lens.xy;
+    float r = min(1., length(delta) / lensRadius);
+    float scale = lens.z / (1. + (lens.z - 1.) * r);
+    float detail = (scale - 1.) / max(1., lens.z - 1.);
+    clip.xy += 2. * delta * (scale - 1.) / screenSize * clip.w;
+    gl_Position = clip;
+
     float radius = length(position);
     float wave = pow(.5 + .5 * cos(radius * 12. - time * 2.4), 12.);
     float glint = pow(.5 + .5 * sin(dot(position, vec3(43., 69., 31.)) + time), 10.);
     float selected = step(distance(position, selectedPosition), .000001);
-    light = mix(tint * (.30 + .44 * wave + .26 * glint), vec3(1., .96, .86), selected);
-    gl_Position = projectionMatrix * view;
-    gl_PointSize = clamp(size * 3.1 / -view.z * (1. + wave * .3), 1., size * 2.) + selected * size * 2.;
+    float depth = clamp(3.1 / max(.1, -view.z), .54, 1.56);
+    float power = .78 + .27 * wave + .28 * glint + .19 * detail;
+    float nearCore = 1. - smoothstep(.10, .58, radius);
+    brightness = min(1., (.33 + .51 * wave + .28 * glint) * depth * intensity +
+      .34 * detail + selected);
+    power += .14 * nearCore;
+    light = mix(tint * power, vec3(1., .94, .72), selected);
+    gl_PointSize = clamp(size * depth * (1. + .36 * wave + .32 * glint + .45 * detail),
+      1.1, size * 3.) + selected * size * 3.;
   }
 `;
 const fragmentShader = /* glsl */ `
   varying vec3 light;
+  varying float brightness;
   void main() {
-    float radius = length(2. * gl_PointCoord - 1.);
-    float glow = exp(-6. * radius * radius) * (1. - smoothstep(.68, 1., radius));
-    gl_FragColor = vec4(light, glow);
+    vec2 d = 2. * gl_PointCoord - 1.;
+    float r = dot(d, d);
+    float glow = (.68 * exp(-9. * r) + .32 * exp(-3. * r)) * (1. - smoothstep(.6, 1., r));
+    gl_FragColor = vec4(light, glow * brightness);
   }
 `;
 
-function hash(value: string, result = 2166136261) {
-  for (let i = 0; i < value.length; i++) result = Math.imul(result ^ value.charCodeAt(i), 16777619);
-  return result >>> 0;
-}
+export interface CloudPose { x: number; y: number; zoom: number; time: number }
 
-export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas') {
+export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void) {
   const renderer = mode === 'gpu' ? new WebGLRenderer({
     canvas, alpha: true, antialias: false, failIfMajorPerformanceCaveat: true,
   }) : undefined;
+  // Present at most one render ahead. On a busy GPU a second draw call
+  // can stall the video callback for many frames. Poll without blocking,
+  // retain the newest pose, and let slow software drivers use the CPU path.
+  const gl = renderer?.getContext() as WebGL2RenderingContext | undefined;
+  let fence: WebGLSync | null = null;
+  let fenceAt = 0, slowFrames = 0;
+  function ready(now: number) {
+    if (!gl || !fence) return true;
+    const state = gl.clientWaitSync(fence, 0, 0);
+    if (state === gl.TIMEOUT_EXPIRED && now - fenceAt < 650) return false;
+    gl.deleteSync(fence);
+    fence = null;
+    // A long pause or hidden tab is not evidence that the GPU is slow.
+    if (now - fenceAt < 1200) {
+      slowFrames = now - fenceAt > 100 || state === gl.WAIT_FAILED ? slowFrames + 1 : 0;
+    }
+    return true;
+  }
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
-  camera.position.z = 3.1;
-  const count = groups.reduce((n, group) => n + group.ids.length, 0);
-  const position = new Float32Array(count * 3);
-  const tints = new Uint8Array(count * 3);
-  const color = new Color();
-  let index = 0;
-  for (const group of groups) {
-    const cluster = hash(`${group.collection}/${group.label}`) / 2 ** 32;
-    color.setHSL(group.collection === 'archive' ? .075 + .075 * cluster : .35 + .10 * cluster, .82, .66);
-    const red = Math.round(color.r * 255), green = Math.round(color.g * 255), blue = Math.round(color.b * 255);
-    for (const id of group.ids) {
-      const seed = hash(id);
-      const polar = 2 * (hash(':polar', seed) / 2 ** 32) - 1;
-      const phase = 2 * Math.PI * (cluster + .48 * (hash(':angle', seed) / 2 ** 32 - .5));
-      const radius = .17 + .94 * Math.sqrt(hash(':radius', seed) / 2 ** 32);
-      const equator = Math.sqrt(1 - polar * polar);
-      position[index] = Math.cos(phase) * equator * radius * 1.21;
-      position[index + 1] = polar * radius * .88;
-      position[index + 2] = Math.sin(phase) * equator * radius;
-      tints[index] = red;
-      tints[index + 1] = green;
-      tints[index + 2] = blue;
-      index += 3;
-    }
-  }
-  // In dense software-rendered clouds each unselected point paints one pixel.
-  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 240_000 ? 0 : 1);
+  const { position, tints, count } = cloudSpace(groups);
+  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 80_000 ? 0 : 1);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
   geometry.setAttribute('tint', new BufferAttribute(tints, 3, true));
   const material = new ShaderMaterial({
-    vertexShader, fragmentShader, transparent: true, depthWrite: false, blending: AdditiveBlending,
-    uniforms: { time: { value: 0 }, size: { value: 1 }, selectedPosition: { value: new Vector3(10, 10, 10) } },
+    vertexShader, fragmentShader, transparent: true, depthWrite: false,
+    uniforms: {
+      time: { value: 0 }, size: { value: 1 }, intensity: { value: 1 },
+      screenSize: { value: new Vector2(1, 1) }, lens: { value: new Vector3(0, 0, 1) },
+      lensRadius: { value: 1 }, selectedPosition: { value: new Vector3(10, 10, 10) },
+    },
   });
   const points = new Points(geometry, material);
-  points.rotation.set(.12, .3, -.17);
   scene.add(points);
-  const ray = new Raycaster();
-  const pointer = new Vector2();
-  let frame = 0;
-  let previous = 0;
-  let elapsed = 0;
+  const projection = new Matrix4();
+  let frame = 0, previous = 0, elapsed = 0;
   let lastPaint = -Infinity;
-  let dirty = true;
-  let selectedIndex = -1;
-  let inView = true;
-  const draw = (now: number) => {
-    const dt = Math.min((now - previous) / 1000, .036);
+  let dirty = true, inView = true, disposed = false;
+  let selectedIndex = -1, zoom = 1;
+  let width = 1, height = 1;
+  let focus: Focus | undefined;
+  let controlled = false;
+  let lastInput = -Infinity;
+  function setDistance() {
+    camera.position.z = Math.max(1.9, Math.min(10, zoom * Math.max(3.58, 4.27 / camera.aspect)));
+  }
+  function reset() {
+    zoom = 1;
+    setDistance();
+    points.rotation.set(.68, .26, -.18);
+    points.position.y = .135;
+    wake();
+  }
+  function draw(now: number) {
+    frame = 0;
+    if (disposed || !inView || document.hidden) return;
+    if (!ready(now)) {
+      frame = requestAnimationFrame(draw);
+      return;
+    }
+    if (preferCanvas && slowFrames >= 3) {
+      preferCanvas();
+      return;
+    }
+    const dt = Math.max(0, Math.min((now - previous) / 1000, .06));
     previous = now;
-    const moving = animate() && inView && !document.hidden;
+    const moving = animate();
     if (moving) {
       elapsed += dt;
-      points.rotation.y += dt * .12;
+      // Glints remain live while aiming. No particle can slide out from
+      // under a stationary finger, even if the camera temporarily loses it.
+      if (!controlled && !focus && now - lastInput > 900) points.rotation.y += dt * .105;
       material.uniforms.time.value = elapsed;
     }
-    if (renderer) renderer.render(scene, camera);
-    else if (dirty || now - lastPaint >= 50) {
-      painter?.paint(camera, points, elapsed, selectedIndex);
+    if (dirty || now - lastPaint >= (renderer ? 1000 / 65 : controlled ? 110 : 48)) {
+      if (renderer && gl) {
+        renderer.render(scene, camera);
+        fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+        fenceAt = now;
+      } else painter?.paint(camera, points, elapsed, selectedIndex, focus);
       lastPaint = now;
       dirty = false;
     }
-    frame = moving ? requestAnimationFrame(draw) : 0;
-  };
-  const wake = () => {
+    if (moving) frame = requestAnimationFrame(draw);
+  }
+  function wake() {
     dirty = true;
-    if (frame) return;
+    if (frame || disposed || !inView || document.hidden) return;
     previous = performance.now();
     frame = requestAnimationFrame(draw);
-  };
-  const resize = new ResizeObserver(([event]) => {
-    const { width, height } = event.contentRect;
-    if (!width || !height) return;
-    const dpr = Math.min(devicePixelRatio, 1.75);
+  }
+  function setLens() {
+    const uniforms = material.uniforms;
+    uniforms.lens.value.set((focus?.x ?? .5) * width, (1 - (focus?.y ?? .5)) * height, focus?.zoom ?? 1);
+    uniforms.lensRadius.value = focusRadius(width, height);
+  }
+  const stopResize = observeCloudSize(canvas, (nextWidth, nextHeight) => {
+    width = nextWidth;
+    height = nextHeight;
+    const dpr = Math.min(devicePixelRatio, renderer ? 1.75 : 1.5);
     renderer?.setPixelRatio(dpr);
     renderer?.setSize(width, height, false);
     painter?.resize(width, height, dpr);
-    material.uniforms.size.value = Math.max(1.2, Math.min(3.6, width / 140)) * dpr;
+    const density = Math.max(.24, Math.min(1.3, width * height / Math.max(count * 3, 1)));
+    material.uniforms.size.value = Math.max(2.85, Math.min(3.45, width / 275)) * dpr * Math.pow(density, .14);
+    material.uniforms.intensity.value = Math.pow(density, .14);
+    material.uniforms.screenSize.value.set(width, height);
     camera.aspect = width / height;
+    setDistance();
     camera.updateProjectionMatrix();
+    setLens();
     wake();
   });
-  resize.observe(canvas);
   const visibility = new IntersectionObserver(([entry]) => {
     inView = entry.isIntersecting;
     if (inView) wake();
   });
   visibility.observe(canvas);
   document.addEventListener('visibilitychange', wake);
-  wake();
+  reset();
+  function hits(x: number, y: number, limit: number, tolerance: number) {
+    camera.updateMatrixWorld();
+    points.updateMatrixWorld();
+    projection.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse).multiply(points.matrixWorld);
+    return cloudHits(groups, position, projection.elements, width, height, { x, y }, focus, limit, tolerance);
+  }
   return {
-    wake,
+    wake, reset,
+    pose(): CloudPose {
+      return { x: points.rotation.x, y: points.rotation.y, zoom, time: elapsed };
+    },
+    restore(pose: CloudPose) {
+      points.rotation.x = pose.x;
+      points.rotation.y = pose.y;
+      zoom = pose.zoom;
+      elapsed = material.uniforms.time.value = pose.time;
+      setDistance();
+      wake();
+    },
+    control(active: boolean) {
+      controlled = active;
+      lastInput = performance.now();
+    },
+    focus(value?: Focus) {
+      if (value?.x === focus?.x && value?.y === focus?.y && value?.zoom === focus?.zoom) return;
+      const rescale = (focus?.zoom ?? 1) !== 1 || (value?.zoom ?? 1) !== 1;
+      focus = value;
+      if (!rescale) return; // Only the HTML reticle moves at 1×.
+      setLens();
+      wake();
+    },
+    nearby() {
+      if (!focus) return [];
+      const limit = focus.zoom >= 4 ? 3 : focus.zoom >= 2 ? 2 : 1;
+      return hits(focus.x * width, focus.y * height, limit, Math.min(66, 28 + focus.zoom * 6));
+    },
     highlight(id: string) {
       selectedIndex = id ? pointIndexOf(groups, id) : -1;
-      const index = selectedIndex * 3;
       const selected = material.uniforms.selectedPosition.value;
-      if (index >= 0) selected.fromArray(position, index);
+      if (selectedIndex >= 0) selected.fromArray(position, selectedIndex * 3);
       else selected.set(10, 10, 10);
       wake();
     },
     rotate(dx: number, dy: number) {
       points.rotation.y += dx;
-      points.rotation.x = Math.max(-1.4, Math.min(1.4, points.rotation.x + dy));
+      points.rotation.x = Math.max(-1.54, Math.min(1.54, points.rotation.x + dy));
+      lastInput = performance.now();
       wake();
     },
     zoom(factor: number) {
-      camera.position.z = Math.max(1.25, Math.min(8, camera.position.z * factor));
+      zoom = Math.max(.5, Math.min(2.6, zoom * factor));
+      setDistance();
       wake();
     },
     pick(clientX: number, clientY: number) {
       const rect = canvas.getBoundingClientRect();
-      pointer.set(2 * (clientX - rect.left) / rect.width - 1, 1 - 2 * (clientY - rect.top) / rect.height);
-      camera.updateMatrixWorld();
-      points.updateMatrixWorld();
-      ray.setFromCamera(pointer, camera);
-      ray.params.Points = { threshold: camera.position.z / rect.height * 3.2 };
-      // Choose the particle closest to the pointer; depth resolves coincident hits.
-      const hit = ray.intersectObject(points).reduce<Intersection | undefined>(
-        (best, next) => !best || next.distanceToRay! < best.distanceToRay! ? next : best, undefined);
-      return hit?.index === undefined ? undefined : pointIdAt(groups, hit.index);
+      if (!rect.width || !rect.height) return;
+      return hits((clientX - rect.left) * width / rect.width, (clientY - rect.top) * height / rect.height, 1, 8)[0]?.id;
     },
     dispose() {
+      disposed = true;
       cancelAnimationFrame(frame);
       document.removeEventListener('visibilitychange', wake);
-      resize.disconnect();
+      stopResize();
       visibility.disconnect();
       geometry.dispose();
       material.dispose();
+      if (fence && gl) gl.deleteSync(fence);
       renderer?.dispose();
     },
   };
