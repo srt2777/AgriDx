@@ -2209,3 +2209,50 @@ test('口述轮距一次补充两项，不要求用户逐个按钮作答，混�
   assert.ok(!alert.knowledgeSources.some(x => x.entryId?.includes('-RIM-')));
   assert.match(alert.choices[0].message.content, /远离/);
 });
+
+test('同一表格读数按手中分册引用，保留对应物理页、印刷页、市场和机型', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const ask = (model: string, content: string, diagnosisMode: 'auto' | 'knowledge_only' = 'auto') =>
+    service(parseDiagnosticRequest({ machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode,
+      messages: [{ role: 'user', content }] }));
+  const field = 'PowrQuad PLUS 30 km/h 版 16/16，SRI 825 mm，常规挡 A1 挡，理论车速是多少？';
+  const primary = await ask('6145R', '北美版随车手册 OMAL225966 L1。' + field);
+  const same = primary.knowledgeSources[0];
+  assert.ok(same.entryId?.includes('225966-L1-SRI-P166'));
+  assert.equal(same.pages?.pdf, '166');
+  assert.equal(same.sourceId, 'SRC-JD-OMAL225966-L1-NA');
+  for (const mode of ['auto', 'knowledge_only'] as const) {
+    const wrongModel = await ask('6250R', '北美版随车手册 OMAL225969 L1。' + field, mode);
+    assert.ok(!wrongModel.knowledgeSources.some(item => item.entryId?.includes('-SRI-')));
+    assert.ok(!wrongModel.diagnosticReply?.understanding.includes('2.4 km/h'));
+    for (const [model, issue, source, question, pdf, printed, value, condition] of [
+      ['6145R', '北美版随车手册 OMAL225969 L1。', 'SRC-JD-OMAL225969-L1-NA', field,
+        '160、159', '50D-4、50D-3', '2.4 km/h', '北美／出口版'],
+      ['6110R', '北美版随车手册 OMAL219392 L4。', 'SRC-JD-OMAL219392-L4-NA', field.replace('825', '700').replace('A1', 'B1'),
+        '216、215', '45-4、45-3', '4.8 km/h', '北美版'],
+      ['6155M', '欧洲版随车手册 OMAL229749 J5。', 'SRC-JD-OMAL229749-J5-EU', field,
+        '145、144', '50D-3、50D-2', '2.4 km/h', '6068G、6068L、6068U'],
+      ['6110M', '欧洲版随车手册 OMAL226029 A0。', 'SRC-JD-OMAL226029-A0-EU',
+        field.replace('PowrQuad PLUS', 'PowrReverser').replace('825', '700'),
+        '96', '50D-3', '1.8 km/h', '4045U、4045G、6068G'],
+      ['6095RC', '欧洲版随车手册 OMAL226282 A0。', 'SRC-JD-OMAL226282-A0-EU', field.replace('825', '700'),
+        '86', '50D-3', '2.4 km/h', '4045HL502'],
+      ['6155MH', '欧洲版随车手册 OMAL229725 J5。', 'SRC-JD-OMAL229725-J5-EU', field.replace('16/16', '20/20').replace('825', '875'),
+        '144', '50D-6', '2.6 km/h', 'MY20 起'],
+    ] as const) {
+      const result = await ask(model, issue + question, mode);
+      assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+      assert.equal(result.knowledgeSources.length, 1);
+      const citation = result.knowledgeSources[0];
+      assert.equal(citation.sourceId, source);
+      assert.deepEqual(citation.pages, { pdf, printed });
+      assert.equal(citation.usage, 'answer-evidence');
+      assert.ok(citation.answerScope?.includes(condition));
+      assert.ok(result.diagnosticReply?.understanding.includes(value));
+      assert.ok(result.diagnosticReply?.sourceNote.includes(citation.locator!));
+      if (model === '6145R') assert.equal(citation.entryId, same.entryId);
+      if (model === '6155MH') assert.match(result.diagnosticReply!.understanding, /低于 2100 rpm 时达到 30 km\/h/);
+    }
+  }
+});

@@ -151,7 +151,10 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     figureSubjects: figures.length ? figures : undefined,
     tableBoxes: boxes.length ? boxes : undefined,
-    requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)),
+    // A separately cited edition has its own validated figure line but
+    // no primary search terms. Use that exact cell, never its sibling's.
+    requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)) ??
+      (figures.length === 1 && sriSpeedIndexKeys(figures[0]) ? figures[0] : undefined),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
     applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample, chunk.spnFmiTable,
@@ -242,22 +245,29 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (!brandKeys.has(brand)) brandKeys.set(brand, canonicalBrand(brand));
     return brandKeys.get(brand);
   };
+  const indexChart = (view: IndexedChunk, position: number) => {
+    const manual = view.chunk.requiredManualNumber;
+    if (!manual) return;
+    const groups = view.requiredSubjects;
+    const rim = rimTreadIndexKey(groups);
+    const keys = rim ? [rim] : sriSpeedIndexKeys(groups);
+    if (!keys) return;
+    (rim ? rimChartManuals : sriChartManuals).add(manual);
+    for (const key of keys) {
+      const matches = positionsByExactCell.get(key) ?? [];
+      if (matches.at(-1) !== position) matches.push(position);
+      positionsByExactCell.set(key, matches);
+    }
+  };
   for (const [position, { chunk }] of nextIndex.entries()) {
     // Index only dedicated chart cards. Positions refer to this snapshot,
     // so the usual applicability, verification and evidence checks still run.
-    if (chunk.requiredManualNumber) {
-      const groups = nextIndex[position].requiredSubjects;
-      const rim = rimTreadIndexKey(groups);
-      const keys = rim ? [rim] : sriSpeedIndexKeys(groups);
-      if (keys) {
-        (rim ? rimChartManuals : sriChartManuals).add(chunk.requiredManualNumber);
-        for (const key of keys) {
-          const matches = positionsByExactCell.get(key) ?? [];
-          matches.push(position);
-          positionsByExactCell.set(key, matches);
-        }
-      }
-    }
+    // Keep an edition's own manual and aliases searchable. A shared cell
+    // contributes one candidate position even when several editions match.
+    const chartViews = editionsByPosition.get(position);
+    if (chartViews) {
+      for (const view of chartViews) indexChart(view, position);
+    } else if (chunk.requiredManualNumber) indexChart(nextIndex[position], position);
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
       positions.push(position);

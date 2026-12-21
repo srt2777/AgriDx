@@ -99,7 +99,7 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
     reference => ' '.repeat(reference.length));
   // SRI tables also use A–F for ranges and R for reverse. Only the
   // token explicitly followed by 挡 is a gear, leaving other models intact.
-  if (/\bSRI\s*[:：=]?\s*\d/i.test(text) && /PowrQuad|AutoQuad|CommandQuad|Direct\s*Drive/i.test(text) &&
+  if (/\bSRI\s*[:：=]?\s*\d/i.test(text) && /PowrQuad|Powr\s*Reverser|AutoQuad|CommandQuad|Direct\s*Drive/i.test(text) &&
       /车速|地面速度|行驶速度|挡速|表速|跑多快|时速/.test(text)) {
     clean = clean.replace(/(?<![a-z0-9.-])[A-F]\s*(?:范围|区段|区|段|组)?\s*R?[1-8](?=\s*[挡档])/gi,
       gear => ' '.repeat(gear.length));
@@ -1746,6 +1746,8 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   if (chunk.configuration === 'CAB' && scope.cabExcluded) return undefined;
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;
   const engine = chunk.engineModel?.toUpperCase();
+  if (!engine && scope.engineModels?.length && chunk.entryId?.includes('-SRI-P') &&
+      chunk.scopeBoundary?.includes('封面列 ')) return undefined;
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
   if (chunk.requiredEngineSerialRange && !engineSerialMatches(scope.engineSerial, chunk.requiredEngineSerialRange)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;

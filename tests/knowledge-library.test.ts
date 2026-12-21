@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { observeSnapshotReads } from './helpers/snapshot-read';
 import path from 'node:path';
 import { test } from 'node:test';
 import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
@@ -87,7 +88,7 @@ function verifyLibraryRecords() {
 test('统一目录在原始换行及强制CRLF加载下逐页覆盖全部原编号、唯一正文和类别', t => {
   verifyLibraryRecords();
   const read = fs.readFileSync;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = read(...args);
     return typeof data === 'string' ? data.replace(/\r?\n/g, '\r\n') : data;
   });
@@ -132,7 +133,7 @@ test('通识索引用途或正文损坏时原子重载失败，继续提供上�
   const previousStats = stats();
   const read = fs.readFileSync;
   let failure = 'purpose';
-  t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  observeSnapshotReads(t, (...args) => {
     const file = String(args[0]);
     const data = read(...args);
     if (failure === 'purpose' && file === path.resolve(LEARNING_INDEXES[0])) {

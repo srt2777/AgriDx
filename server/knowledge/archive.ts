@@ -471,6 +471,7 @@ interface VerifiedDocument { id: string; digest: string }
 interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   indexDigests: { 'sources.json': string; 'entries.jsonl': string };
   rolesDigest: string;
+  rows: ReadonlyMap<string, KnowledgeChunk>;
   documents: Map<string, VerifiedDocument>;
   cwd: string;
 }
@@ -489,28 +490,45 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const read = documentReader(ARCHIVE_ROOT);
   const cwd = process.cwd();
   const bodies = new Map<string, string>();
+  const documents = new Map<string, VerifiedDocument>();
+  let sameIndex: SnapshotArchive | undefined;
   if (previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
       indexDigests['entries.jsonl'] === previous.indexDigests['entries.jsonl'] &&
       indexDigests['sources.json'] === previous.indexDigests['sources.json']) {
-    for (const [file, { id, digest }] of previous.documents) {
-      const body = read(file, id);
-      bodies.set(file, body);
-      if (hashKnowledgeSnapshotInput(body) !== digest) break;
-      if (bodies.size === previous.documents.size) return previous;
+    for (const [file, prior] of previous.documents) {
+      const body = read(file, prior.id);
+      if (hashKnowledgeSnapshotInput(body) === prior.digest) documents.set(file, prior);
+      else bodies.set(file, body);
     }
+    if (!bodies.size) return previous;
+    // The logical row order, all sources and the sidecar are identical.
+    // Only changed files need new sections. Preserve the exact bytes checked.
+    if (Object.isFrozen(previous.chunks)) sameIndex = previous;
   }
-  const documents = new Map<string, VerifiedDocument>();
+  const rows = new Map<string, KnowledgeChunk>();
+  // A new publication can change a few records while readers still hold the
+  // entire preceding generation. Reuse a frozen row only if all its inputs,
+  // including every edition, match. Never reuse a computed result or ranking.
+  const reusable = previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest
+    ? previous.rows : undefined;
   const data = validateArchive(inputs, (file, id) => {
     const body = bodies.get(file) ?? read(file, id);
     bodies.delete(file);
     documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body) });
     return body;
-  });
-  return { ...data, indexDigests, rolesDigest, documents, cwd };
+  }, { rows, reusable, documents, sameIndex });
+  return { ...data, fileCount: documents.size, indexDigests, rolesDigest, rows, documents, cwd };
+}
+
+interface SnapshotRows {
+  rows: Map<string, KnowledgeChunk>;
+  reusable?: ReadonlyMap<string, KnowledgeChunk>;
+  sameIndex?: SnapshotArchive;
+  documents: ReadonlyMap<string, VerifiedDocument>;
 }
 
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
-function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>) {
+function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>, snapshot?: SnapshotRows) {
   const sources: unknown = JSON.parse(sourcesText);
   if (!Array.isArray(sources)) throw new Error('sources.json 必须是数组');
   const sourceMap = new Map<string, ArchiveSource>();
@@ -593,12 +611,30 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     sourceMap.set(source.source_id, source);
   }
 
+  const sourceDigests = new Map<string, string>();
+  if (snapshot) for (const [id, source] of sourceMap) {
+    sourceDigests.set(id, hashKnowledgeSnapshotInput(JSON.stringify(source)));
+  }
   const sidecar = parseRoleSidecar(rolesText);
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
+  // The previous map is in logical index order. Its keys include the
+  // full card digest, so a change anywhere in the card refreshes its rows.
+  const priorRows = snapshot?.sameIndex?.rows.entries();
   for (const part of parts) for (const line of part.split(/\r?\n/)) {
     if (!line.trim()) continue;
+    const previous = priorRows?.next().value;
+    if (previous && snapshot?.sameIndex) {
+      const [fingerprint, prior] = previous;
+      const file = path.resolve(process.cwd(), prior.source);
+      if (snapshot.documents.has(file) && snapshot.documents.get(file) === snapshot.sameIndex.documents.get(file)) {
+        ids.add(prior.entryId!);
+        snapshot.rows.set(fingerprint, prior);
+        chunks.push(prior);
+        continue;
+      }
+    }
     const value: unknown = JSON.parse(line);
     requireStrings(value, ['entry_id', 'source_id', 'brand', 'model', 'title', 'knowledge_path', 'locator', 'status', 'entry_type'], 'entries.jsonl');
     const entry = value as ArchiveEntry;
@@ -634,6 +670,22 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     const section = document.sections.get(entry.entry_id);
     if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
     document.sections.delete(entry.entry_id);
+    let fingerprint: string | undefined;
+    if (snapshot) {
+      // Each digest has a fixed width. Raw index bytes cover locator, status,
+      // role overrides and edition order. The full document includes inherited
+      // applicability even if the individual heading did not change.
+      const editions = Array.isArray(entry.edition_evidence) ? entry.edition_evidence : [];
+      const inputs = [snapshot.documents.get(file)!.digest, sourceDigests.get(entry.source_id)!];
+      for (const view of editions) inputs.push(sourceDigests.get(view?.source_id) ?? '');
+      fingerprint = hashKnowledgeSnapshotInput(inputs.join('') + '\n' + line);
+      const prior = snapshot.reusable?.get(fingerprint);
+      if (prior && Object.isFrozen(prior)) {
+        snapshot.rows.set(fingerprint, prior);
+        chunks.push(prior);
+        continue;
+      }
+    }
     const citations: string[] = [];
     const figures: string[] = [];
     const troubleshooting: string[] = [];
@@ -654,6 +706,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting,
         primary.faultCodes ?? []);
     }
+    if (fingerprint) snapshot!.rows.set(fingerprint, primary);
     chunks.push(primary);
   }
   for (const id of sidecar.keys()) if (!ids.has(id)) throw new Error(`entry-roles.jsonl引用的条目不存在：${id}`);

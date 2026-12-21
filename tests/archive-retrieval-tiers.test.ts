@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { observeSnapshotReads } from './helpers/snapshot-read';
 import path from 'node:path';
 import { before, test } from 'node:test';
 import { DiagnosisRouter } from '../server/diagnosis/router';
@@ -143,7 +144,7 @@ test('a shared fault number requires its controller prefix before retrieving exa
   const [powerShift, autoPowr] = cards;
   assert.ok(powerShift && autoPowr);
   const original = fs.readFileSync;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = original(...args);
     const relevant = [[powerShift, 'PTP 000177.17、P242F'], [autoPowr, 'PTI 177.17']] as const;
     return relevant.filter(([card]) => String(args[0]) === path.resolve(card.source))
@@ -155,7 +156,13 @@ test('a shared fault number requires its controller prefix before retrieving exa
       }, data);
   });
   t.after(() => { mock.mock.restore(); reloadKnowledgeSnapshot(); });
-  reloadKnowledgeSnapshot();
+  const untouched = loadKnowledgeSnapshot().chunks.find(card =>
+    card.entryId && card.sourceId && card.source !== powerShift.source && card.source !== autoPowr.source)!;
+  const refreshed = reloadKnowledgeSnapshot();
+  assert.equal(refreshed.getEntry(untouched.entryId!), untouched);
+  assert.notEqual(refreshed.getEntry(powerShift.entryId!), powerShift);
+  assert.ok(refreshed.getEntry(powerShift.entryId!)?.text.includes('PTP 000177.17'));
+  assert.ok(!powerShift.text.includes('PTP 000177.17'));
 
   const executor = new ToolExecutor(buildContextRegistry());
   const ambiguous = await executor.execute('search_knowledge', { query: '故障码 177.17 是什么', context: lf, limit: 1 });
@@ -187,7 +194,7 @@ test('instrument display codes use their precise model table and retain legacy t
     chunk.sourceId === lfSource && chunk.entryType === '维护/故障知识' && chunk.entryId && chunk.heading.includes('｜'));
   assert.ok(card);
   const original = fs.readFileSync;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = original(...args);
     if (String(args[0]) !== path.resolve(card.source)) return data;
     const input = String(data);
@@ -216,7 +223,7 @@ test('three-field displays preserve zeros and require a unique card for the exac
   const original = fs.readFileSync;
   const codes = [[target, '1 / 013 / 01'], [differentSystem, '2/013/01'],
     [conflicting, '3/204/05'], [duplicate, '3/204/05']] as const;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = original(...args);
     return codes.filter(([card]) => String(args[0]) === path.resolve(card.source))
       .reduce<string | Buffer>((text, [card, code]) => {
@@ -286,7 +293,7 @@ test('a documented Cyrillic model alias matches through the Agent and diagnosis 
   const adjacentEntry = entryFor(adjacent);
   const entries = [targetEntry, adjacentEntry];
   const read = fs.readFileSync;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = read(...args);
     const file = String(args[0]);
     if (file === path.join(indexRoot, 'sources.json')) return JSON.stringify([...JSON.parse(String(data)), target, adjacent]);
@@ -490,7 +497,7 @@ test('failed highest-ranked references are removed before top-k selection', t =>
   assert.ok(originalFirst?.entryId && originalFirst.sourceId === lfSource);
   const entriesPath = path.resolve('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl');
   const read = fs.readFileSync;
-  const mock = t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
+  const mock = observeSnapshotReads(t, (...args) => {
     const data = read(...args);
     if (String(args[0]) !== entriesPath) return data;
     return String(data).split(/\r?\n/).map(line => {
