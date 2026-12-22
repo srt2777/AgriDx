@@ -4291,6 +4291,13 @@
       "base": "4.1.466",
       "version": "4.1.467",
       "date": "2026-12-21"
+    },
+    {
+      "id": "point-cloud-hand-focus-20261221",
+      "kind": "feature",
+      "base": "4.1.467",
+      "version": "4.1.468",
+      "date": "2026-12-21"
     }
   ]
 }

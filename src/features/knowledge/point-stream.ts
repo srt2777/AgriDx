@@ -32,6 +32,12 @@ function withoutComma(line: string, required: boolean) {
   return required ? line.slice(1) : line;
 }
 
+function copyPrefix(group: PointColumns, prior: PointColumns, count: number) {
+  group.ids = prior.ids.slice(0, count);
+  group.titles = prior.titles.slice(0, count);
+  group.uppercaseIds = prior.uppercaseIds || group.ids.every(id => /^[A-Z0-9._-]+$/.test(id));
+}
+
 /** Read the same JSON served by the API and the static preview. Only expose
  * the new snapshot once its last block, all identities and counts agree. */
 export async function readPointStream(response: Response, expected: GraphRevision, signal: AbortSignal,
@@ -41,6 +47,10 @@ export async function readPointStream(response: Response, expected: GraphRevisio
   const check = checkPointBlocks(expected);
   let points: PointIndex | undefined;
   let group: PointColumns | undefined;
+  // Most updates leave the large brand groups untouched. Keep a count of
+  // matching rows instead of allocating two temporary columns for them.
+  let prefix = 0;
+  let prior: PointColumns | undefined;
   let legacy: string[] | undefined;
   let complete = false;
   let lastYield = performance.now();
@@ -58,19 +68,44 @@ export async function readPointStream(response: Response, expected: GraphRevisio
     } else if (complete) {
       if (line.trim()) throw new Error('Unexpected text after knowledge graph');
     } else if (line === ']}') {
-      if (group) group = undefined;
-      else complete = true;
+      if (group) {
+        if (prior && !group.ids.length) {
+          if (prefix === prior.ids.length) points.groups[points.groups.length - 1] = prior;
+          else copyPrefix(group, prior, prefix);
+        }
+        group = prior = undefined;
+        prefix = 0;
+      } else complete = true;
     } else if (!group) {
       if (!line.endsWith(',"entries":[')) throw new Error('Invalid point group header');
       const header = JSON.parse(withoutComma(line, !!points.groups.length) + ']}') as KnowledgePointGroup;
       check.add(header);
       group = { collection: header.collection, label: header.label, ids: [], titles: [], uppercaseIds: true };
+      const candidate = previous?.groups[points.groups.length];
+      prior = candidate?.collection === group.collection && candidate.label === group.label ? candidate : undefined;
       points.groups.push(group);
     } else {
-      const rows: unknown = JSON.parse('[' + withoutComma(line, !!group.ids.length) + ']');
+      const rows: unknown = JSON.parse('[' + withoutComma(line, prefix > 0 || !!group.ids.length) + ']');
       if (!Array.isArray(rows) || !rows.length || rows.length > 1024) throw new Error('Invalid point block');
+      const offset = prefix || group.ids.length;
+      // Share matching strings with the old display AND the ID validation
+      // set. Only exact, same-position strings are eligible. Malformed rows
+      // still reach check.add and duplicate checks span the entire stream.
+      let identical = !!prior && group.ids.length === 0;
+      if (prior) for (let i = 0; i < rows.length; i++) {
+        const row = rows[i], at = offset + i;
+        if (Array.isArray(row) && typeof row[0] === 'string' && row[0] === prior.ids[at]) {
+          row[0] = prior.ids[at];
+          if (row[1] !== prior.titles[at]) identical = false;
+        } else identical = false;
+      }
       check.add({ collection: group.collection, label: group.label, entries: rows });
-      appendPoints(group, rows, previous?.groups[points.groups.length - 1]);
+      if (identical) prefix += rows.length;
+      else {
+        if (prefix && prior) copyPrefix(group, prior, prefix);
+        prefix = 0;
+        appendPoints(group, rows, prior);
+      }
       // Stream reads can finish in consecutive microtasks. Let the existing
       // graph react to user input and cancellation while the next one loads.
       if (performance.now() - lastYield >= 16 && typeof document !== 'undefined' && !document.hidden) {
@@ -80,7 +115,7 @@ export async function readPointStream(response: Response, expected: GraphRevisio
     }
   }
   signal.throwIfAborted();
-  if (legacy) return indexPoints(checkedPoints(JSON.parse(legacy.join('\n')), expected));
+  if (legacy) return indexPoints(checkedPoints(JSON.parse(legacy.join('\n')), expected), previous);
   if (!complete || !points || group) throw new Error('Incomplete knowledge graph');
   check.finish(points);
   return points;
