@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/MarkdownContent-DP6ec9UN.js","assets/r3f-BlddqEAa.js","assets/three-D6T3icy9.js","assets/index-DdqO3DkH.js"])))=>i.map(i=>d[i]);
+import{j as r,r as s,_ as a}from"./r3f-BlddqEAa.js";const t=s.lazy(()=>a(()=>import("./MarkdownContent-DP6ec9UN.js"),__vite__mapDeps([0,1,2,3])));function n({children:e}){return r.jsx(s.Suspense,{fallback:r.jsx("div",{className:"whitespace-pre-wrap",children:e}),children:r.jsx(t,{children:e})})}export{n as D};
