@@ -196,6 +196,12 @@ for await (const line of currentIndexLines()) {
     assert.equal(view.locator, alternative.locator, id);
     assert.ok(view.content.includes(alternative.summary) && view.content.includes(alternative.locator), id);
     for (const line of changedSections.get(sectionKey)?.split('\n') ?? []) {
+      if (line === '- 分册依据：' + alternative.source_id + '｜' + alternative.locator + '｜同表同值') {
+        const charts = changedSections.get(sectionKey)!.split('\n').filter(row => row.startsWith('- 图表查值：'));
+        assert.equal(charts.length, 1, id);
+        assert.equal(charts[0].split('｜')[1], alternative.summary, id);
+        assert.ok(view.content.split('\n').includes(charts[0]), id);
+      }
       if (!/^- 分册图表(?:查值|边界)：/.test(line)) continue;
       const stop = line.indexOf('：');
       const [sid, terms, answer] = line.slice(stop + 1).split('｜');
