@@ -1,3 +1,4 @@
+import { handAssets } from './scripts/lib/hand-assets';
 import { literatureAssetsPlugin } from './scripts/lib/literature-assets.mjs';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -18,7 +19,7 @@ const buildCommit = resolveBuildCommit();
 
 export default defineConfig({
   define: { __AGRIDX_DEV_PREVIEW__: 'false', __AGRIDX_BUILD_COMMIT__: JSON.stringify(buildCommit), __AGRIDX_GATEWAY_REQUIRED__: JSON.stringify({ minimumSchema: 2, capabilities: ['onboarding', 'modelList', 'validationState', 'readiness', 'customEndpoint'], sourceHash: gatewaySourceHash() }) },
-  plugins: [literatureAssetsPlugin(__dirname), react(), tailwindcss(), versionHistoryPlugin(__dirname), {
+  plugins: [handAssets(__dirname), literatureAssetsPlugin(__dirname), react(), tailwindcss(), versionHistoryPlugin(__dirname), {
     name: 'agridx-build-identity',
     apply: 'build',
     transformIndexHtml: () => buildCommit ? [{ tag: 'meta', attrs: { name: 'agridx-build-commit', content: buildCommit }, injectTo: 'head' as const }] : [],

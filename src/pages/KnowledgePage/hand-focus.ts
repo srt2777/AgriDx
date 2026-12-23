@@ -3,6 +3,7 @@
 export type XY = { x: number; y: number };
 export type HandSample = {
   palm: XY;
+  joints?: XY[];
   tip?: XY;
   fingers: number;
   openness: number;

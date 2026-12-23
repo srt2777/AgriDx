@@ -1,5 +1,6 @@
 import { useEffect, useEffectEvent, useRef, useState, type KeyboardEvent, type PointerEvent, type RefObject } from 'react';
 import { createHandOrbit, normalizedFocus, observeCloudSize } from './cloud-lens';
+import { handOutline } from './hand-landmarks';
 import { startHandCamera, type CameraStatus } from './hand-camera';
 import type { Focus, XY } from './hand-focus';
 import type { CloudHit } from './cloud-space';
@@ -7,7 +8,7 @@ import type { createKnowledgePointCloud } from './knowledge-point-cloud';
 
 type Cloud = ReturnType<typeof createKnowledgePointCloud>;
 type Contact = XY & { distance: number; active: boolean };
-const engaged = (s: CameraStatus) => ['starting', 'calibrating', 'ready', 'lost'].includes(s);
+const engaged = (s: CameraStatus) => !['off', 'blocked', 'unavailable', 'busy'].includes(s);
 const center: Focus = { x: .5, y: .5, zoom: 2.5 };
 
 export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
@@ -15,6 +16,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
   const cursor = useRef<HTMLDivElement>(null);
   const scale = useRef<HTMLOutputElement>(null);
   const video = useRef<HTMLVideoElement>(null);
+  const outline = useRef<SVGPathElement>(null);
   const marker = useRef<HTMLSpanElement>(null);
   const camera = useRef<ReturnType<typeof startHandCamera> | undefined>(undefined);
   const contacts = useRef(new Map<number, Contact>());
@@ -114,13 +116,22 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     stop();
     if (active || !video.current) return;
     const orbit = createHandOrbit();
+    let gliding: number | undefined;
     cloud.current?.control(true);
     camera.current = startHandCamera(video.current, state => {
       setStatus(state);
       if (!engaged(state)) cloud.current?.control(false);
     }, (next, sample, now, mirrored) => {
+      if (gliding !== undefined && cursor.current && (!next || next.mode !== 'point' || now >= gliding)) {
+        cursor.current.style.translate = '';
+        gliding = undefined;
+      }
       const turn = orbit.move(next, now);
       if (turn) cloud.current?.rotate(turn.x, turn.y);
+      if (outline.current) {
+        if (sample?.joints) outline.current.setAttribute('d', handOutline(sample.joints, mirrored));
+        else outline.current.removeAttribute('d');
+      }
       if (marker.current) {
         const target = next?.mode === 'point' ? sample?.tip : sample?.palm;
         marker.current.hidden = !target || !next || next.held;
@@ -130,6 +141,15 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
         }
       }
       aim(next, next?.held ? 'held' : turn ? 'orbit' : next?.mode);
+    }, (shift, time) => {
+      // Only move the overlay between confirmed samples. Block matches can
+      // never trigger zoom, rotate the scene, or select a knowledge entry.
+      const target = lens.current;
+      if (!target || cursor.current?.dataset.mode !== 'point') return;
+      const dx = Math.min(1 - target.x, Math.max(-target.x, shift.x));
+      const dy = Math.min(1 - target.y, Math.max(-target.y, shift.y));
+      cursor.current.style.translate = dx * bounds.current.width + 'px ' + dy * bounds.current.height + 'px';
+      gliding = time;
     });
   }
   function reset() {
@@ -267,6 +287,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
       event.preventDefault();
     },
   };
-  return { cursor, scale, video, marker, calibrate: () => camera.current?.calibrate(), hits, status, active, manual, handlers,
+  return { cursor, scale, video, outline, marker, contours: () => camera.current?.contours(),
+    recognize: () => camera.current?.recognize(), calibrate: () => camera.current?.calibrate(), hits, status, active, manual, handlers,
     sync, zoom, reset, stop, toggleLens, toggleCamera };
 }
