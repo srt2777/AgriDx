@@ -1,11 +1,13 @@
+import { startHandVision } from './hand-vision';
 import { createContourTracker } from './hand-contour';
 import { createHandFocus, frameTimeoutMs, type Aim, type HandSample } from './hand-focus';
 
-export type CameraStatus = 'off' | 'starting' | 'calibrating' | 'ready' | 'lost' | 'blocked' | 'unavailable' | 'busy';
+export type CameraStatus = 'off' | 'starting' | 'loading' | 'searching' | 'point' | 'spread' | 'palm' | 'out' |
+  'calibrating' | 'ready' | 'lost' | 'blocked' | 'unavailable' | 'busy';
 type HandFrame = (aim: Aim | undefined, sample: HandSample | undefined, now: number, mirrored: boolean) => void;
 
-/** Start only inside a click handler. Camera data is read into a detached
- * canvas and never sent to the graph, the network or persistent storage. */
+/** Start only inside a click handler. The camera feeds a dedicated local
+ * worker, or a small detached canvas if the detector is unavailable. */
 export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatus) => void, onFrame: HandFrame) {
   let stopped = false;
   let stream: MediaStream | undefined;
@@ -13,9 +15,11 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
   let previousMediaTime: number | undefined;
   let startTime = 0;
   let samples = 0;
-  let lastFrame = 0;
+  let lastFrame = 0, lastResult = 0;
   let state: CameraStatus = 'off';
   let seen = false;
+  let vision: ReturnType<typeof startHandVision>;
+  let ratio = 0;
   let tracker: ReturnType<typeof createContourTracker> | undefined;
   let mirrored = true;
   const focus = createHandFocus();
@@ -41,6 +45,8 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       track.stop();
     }
     stream = undefined;
+    vision?.stop();
+    vision = undefined;
     video.pause();
     video.srcObject = null;
     canvas.width = canvas.height = 0;
@@ -63,6 +69,35 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
     seen = false;
     onFrame(undefined, undefined, startTime, mirrored);
     set('calibrating');
+  }
+  function contours() {
+    if (stopped) return;
+    vision?.stop();
+    vision = undefined;
+    ratio = 0;
+    focus.reset();
+    seen = false;
+    set('calibrating');
+    onFrame(undefined, undefined, performance.now(), mirrored);
+  }
+  function recognize() {
+    if (stopped) return;
+    vision?.stop();
+    tracker?.reset();
+    tracker = undefined;
+    ratio = 0;
+    seen = false;
+    focus.reset();
+    onFrame(undefined, undefined, performance.now(), mirrored);
+    vision = startHandVision(() => set('searching'), (sample, time) => {
+      if (stopped) return;
+      lastResult = performance.now();
+      const aim = focus.update(sample, time, mirrored);
+      if (aim) seen = true;
+      set(aim?.mode ?? (seen ? 'out' : 'searching'));
+      onFrame(aim, sample, time, mirrored);
+    }, contours);
+    if (vision) set('loading');
   }
   async function open() {
     if (!window.isSecureContext || !navigator.mediaDevices?.getUserMedia) return stop('unavailable');
@@ -90,7 +125,7 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       window.clearTimeout(timer);
       const context = canvas.getContext('2d', { willReadFrequently: true, alpha: false });
       if (!context) return stop('unavailable');
-      let ratio = 0;
+      recognize();
       const queue = () => {
         if (stopped) return;
         frame = nativeFrames ? video.requestVideoFrameCallback(paint) : requestAnimationFrame(paint);
@@ -107,6 +142,7 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
             !Number.isFinite(mediaTime)) return queue();
         if (previousMediaTime !== undefined) {
           if (mediaTime < previousMediaTime) {
+            vision?.reset();
             focus.reset();
             onFrame(undefined, undefined, mediaTime, mirrored);
           } else if (mediaTime - previousMediaTime < 23) return queue();
@@ -114,6 +150,17 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
         previousMediaTime = mediaTime;
         lastFrame = performance.now();
         try {
+          if (vision) {
+            const next = video.videoWidth / video.videoHeight;
+            if (ratio && ratio !== next) {
+              focus.reset();
+              vision.reset();
+              onFrame(undefined, undefined, mediaTime, mirrored);
+            }
+            ratio = next;
+            vision.read(video, mediaTime);
+            return queue();
+          }
           if (!tracker || ratio !== video.videoWidth / video.videoHeight) {
             ratio = video.videoWidth / video.videoHeight;
             const scale = 240 / Math.max(video.videoWidth, video.videoHeight);
@@ -146,11 +193,13 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       watchdog = window.setInterval(() => {
         const delay = performance.now() - lastFrame;
         if (delay > 3000) stop('unavailable');
-        else if (delay > frameTimeoutMs && seen && state === 'ready') {
+        else if ((delay > frameTimeoutMs || vision && performance.now() - lastResult > frameTimeoutMs) && seen && (state === 'ready' || state === 'point' || state === 'spread' || state === 'palm')) {
           // Hide the controls while there is no live image. A delayed
           // callback may still be for the next captured frame. Focus expiry
           // uses the gap in that stream, not the cost of a GPU redraw.
-          set('lost');
+          vision?.reset();
+          if (vision) focus.reset();
+          set(vision ? 'out' : 'lost');
           onFrame(undefined, undefined, performance.now(), mirrored);
         }
       }, 100);
@@ -162,5 +211,5 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
     }
   }
   void open();
-  return { stop: exit, calibrate };
+  return { stop: exit, calibrate, contours, recognize };
 }

@@ -137,17 +137,25 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   const motion = useRef(playing);
   const pose = useRef<CloudPose | undefined>(undefined);
   const selection = useRef(pointId);
-  const { active, manual, status, hits, cursor, scale, video, marker, sync, ...controls } =
+  const { active, manual, status, hits, cursor, scale, video, outline, marker, sync, ...controls } =
     useCloudControls(canvas, cloud, select, renderMode);
   const syncControls = useEffectEvent(sync);
   const stopOnLoss = useEffectEvent(controls.stop);
+  const fallback = status === 'ready' || status === 'lost' || status === 'calibrating';
+  const tracked = status === 'point' || status === 'spread' || status === 'palm';
   const cameraMessage = {
     off: '',
-    starting: t('请允许使用摄像头，先把手移出画面。', 'Allow camera access and move your hand out of view.'),
-    calibrating: t('正在记录背景，请保持镜头不动，手先离开画面。', 'Hold the camera still and keep your hand out of view.'),
-    ready: t('伸出一根手指瞄准，快速划动拨转。张手放大，握拳拖动。', 'Point to aim, swipe to turn, spread to magnify or drag with a closed fist.'),
-    lost: t('暂时没看到手。请在框内伸出一根手指，或重新校准背景。', 'Hand out of view. Point inside the frame or recalibrate the background.'),
-    blocked: t('当前页面无法使用摄像头。可检查浏览器权限，或使用局部放大。', 'Camera access is blocked. Check page permissions or use the lens.'),
+    starting: t('请允许浏览器使用摄像头。', 'Allow camera access in the browser.'),
+    loading: t('正在加载手部识别，手可以留在画面里。', 'Loading hand tracking. Your hand can stay in view.'),
+    searching: t('还没看到手。请把一只手放在镜头前，露出手腕和手指。', 'Show one hand, including your wrist and fingertips.'),
+    point: t('已识别手指。指尖定位，快速划动旋转图谱。', 'Finger detected. Aim with your fingertip or swipe to rotate.'),
+    spread: t('已识别张手。手指分得越开，局部放得越大。', 'Open hand detected. Spread your fingers farther to zoom in.'),
+    palm: t('已识别握拳。移动拳头可以转动图谱。', 'Fist detected. Move it to turn the graph.'),
+    out: t('手已离开识别范围。将手移回镜头即可继续。', 'Tracking paused. Bring your hand back into view.'),
+    calibrating: t('轮廓模式正在记录背景。请移开手，保持镜头不动。', 'Outline mode is sampling the background. Move your hand away and keep the camera still.'),
+    ready: t('轮廓模式已就绪。伸出一根手指瞄准，张手放大。', 'Outline mode ready. Point to aim or spread to magnify.'),
+    lost: t('轮廓模式未看到手。请重新校准背景或重试手部识别。', 'No outline detected. Recalibrate the background or retry tracking.'),
+    blocked: t('摄像头权限受限。请在系统浏览器中打开本页，允许此站点使用摄像头后重试。', 'Camera blocked. Open this page in your browser and allow camera access for this site.'),
     unavailable: t('未能读取摄像头。可拖动图谱或使用局部放大。', 'Camera unavailable. Drag the graph or use the lens.'),
     busy: t('摄像头正忙，请关闭占用它的应用后重试。', 'Camera busy. Close other camera apps and try again.'),
   }[status];
@@ -252,13 +260,16 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
         {filter !== 'archive' && <span data-collection="learning">{t('通识与术语', 'Learning and terminology')}</span>}
       </div>
     </div>
-    <div className="cloud-operation">
-      <div className="cloud-camera-view" hidden={!active}>
+    <div className="cloud-operation" data-camera={status}>
+      <div className="cloud-camera-view" data-tracked={tracked || undefined} hidden={!active}>
         <video ref={video} muted playsInline aria-label={t('手势定位预览', 'Hand position preview')} />
         <span className="cloud-working-area" aria-hidden="true" style={{
           left: trackingArea.left * 100 + '%', top: trackingArea.top * 100 + '%',
           width: trackingArea.width * 100 + '%', height: trackingArea.height * 100 + '%',
         }} />
+        <svg className="cloud-hand-outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path ref={outline} vectorEffect="non-scaling-stroke" />
+        </svg>
         <span className="cloud-finger" ref={marker} hidden />
       </div>
       <div>
@@ -268,11 +279,20 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
           <span role="status">{cameraMessage}</span>
         </p>
         <small id="cloud-camera-note">{active
-          ? t('请用固定镜头和静止背景。框内位置对应整张图，画面仅在本机处理。', 'Keep the camera and background still. The frame maps to the full graph. Video stays on this device.')
+          ? fallback
+            ? t('仅检测与背景不同的轮廓。请固定镜头，使用静止背景。', 'Only changed outlines are tracked. Keep the camera and background still.')
+            : t('指向定位，张手放大，握拳拖动。虚线框对应整张图，画面只在本机处理。', 'Point, spread or drag with a fist. The dashed frame maps to the graph. Video stays on your device.')
           : t('开启手控后才请求摄像头。画面只在本机处理，不保存、不上传。', 'Hand control asks for camera access only when enabled. No video is saved or uploaded.')}</small>
       </div>
-      {active && <button type="button" className="cloud-recalibrate" onClick={controls.calibrate}
-        disabled={status === 'starting' || status === 'calibrating'}><ScanLine aria-hidden="true" />{t('重新校准', 'Recalibrate')}</button>}
+      {active && status !== 'starting' && <div className="cloud-camera-actions">
+        {fallback && <button type="button" className="cloud-recalibrate" onClick={controls.calibrate}
+          disabled={status === 'calibrating'}><ScanLine aria-hidden="true" />{t('重新校准', 'Recalibrate')}</button>}
+        <button type="button" onClick={fallback ? controls.recognize : controls.contours}>
+          {fallback ? t('重试手部识别', 'Retry tracking') : t('切换到轮廓模式', 'Use outline mode')}
+        </button>
+      </div>}
+      {(status === 'blocked' || status === 'unavailable') &&
+        <a className="catalog-action" href={window.location.href} target="_blank" rel="noopener noreferrer">{t('在新窗口打开', 'Open in new window')}</a>}
       {!active && status !== 'off' && <button type="button" onClick={controls.stop} aria-label={t('关闭摄像头提示', 'Dismiss camera notice')}><X aria-hidden="true" /></button>}
     </div>
     {(manual || active) && <div className="cloud-reading" aria-label={t('焦点附近的知识', 'Knowledge near the focus')}>

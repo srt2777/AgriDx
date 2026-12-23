@@ -1,5 +1,6 @@
 import { useEffect, useEffectEvent, useRef, useState, type KeyboardEvent, type PointerEvent, type RefObject } from 'react';
 import { createHandOrbit, normalizedFocus, observeCloudSize } from './cloud-lens';
+import { handOutline } from './hand-landmarks';
 import { startHandCamera, type CameraStatus } from './hand-camera';
 import type { Focus, XY } from './hand-focus';
 import type { CloudHit } from './cloud-space';
@@ -7,7 +8,7 @@ import type { createKnowledgePointCloud } from './knowledge-point-cloud';
 
 type Cloud = ReturnType<typeof createKnowledgePointCloud>;
 type Contact = XY & { distance: number; active: boolean };
-const engaged = (s: CameraStatus) => ['starting', 'calibrating', 'ready', 'lost'].includes(s);
+const engaged = (s: CameraStatus) => !['off', 'blocked', 'unavailable', 'busy'].includes(s);
 const center: Focus = { x: .5, y: .5, zoom: 2.5 };
 
 export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
@@ -15,6 +16,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
   const cursor = useRef<HTMLDivElement>(null);
   const scale = useRef<HTMLOutputElement>(null);
   const video = useRef<HTMLVideoElement>(null);
+  const outline = useRef<SVGPathElement>(null);
   const marker = useRef<HTMLSpanElement>(null);
   const camera = useRef<ReturnType<typeof startHandCamera> | undefined>(undefined);
   const contacts = useRef(new Map<number, Contact>());
@@ -121,6 +123,10 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     }, (next, sample, now, mirrored) => {
       const turn = orbit.move(next, now);
       if (turn) cloud.current?.rotate(turn.x, turn.y);
+      if (outline.current) {
+        if (sample?.joints) outline.current.setAttribute('d', handOutline(sample.joints, mirrored));
+        else outline.current.removeAttribute('d');
+      }
       if (marker.current) {
         const target = next?.mode === 'point' ? sample?.tip : sample?.palm;
         marker.current.hidden = !target || !next || next.held;
@@ -267,6 +273,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
       event.preventDefault();
     },
   };
-  return { cursor, scale, video, marker, calibrate: () => camera.current?.calibrate(), hits, status, active, manual, handlers,
+  return { cursor, scale, video, outline, marker, contours: () => camera.current?.contours(),
+    recognize: () => camera.current?.recognize(), calibrate: () => camera.current?.calibrate(), hits, status, active, manual, handlers,
     sync, zoom, reset, stop, toggleLens, toggleCamera };
 }
