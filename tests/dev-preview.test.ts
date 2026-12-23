@@ -144,17 +144,28 @@ test('开发快照只包含已索引资料，路径不会暴露本机文件或�
   assert.equal(fs.readFileSync(collectionsFile), snapshot[collectionsFile]);
 });
 
+// Keep the build inputs out of the two live runtimes. The plugin closes
+// over the raw files even after Vite emits the compressed assets. This
+// snapshot is private to this build and no assertion uses its text later.
+async function buildPreviewApi(directory: string): Promise<number> {
+  const knowledge = createKnowledgeSnapshot();
+  const parts = partitionKnowledgeSnapshot(knowledge);
+  const count = parts.length;
+  assert.deepEqual(parts.flatMap(part => Object.keys(part)), Object.keys(knowledge));
+  parts.length = 0;
+  await build({
+    configFile: false, logLevel: 'silent', plugins: [knowledgeSnapshotPlugin(knowledge)],
+    define: { __AGRIDX_PREVIEW_RELEASE__: JSON.stringify({ version: 'test', commit: 'test' }) },
+    build: { outDir: directory, lib: { entry: path.resolve('src/dev-preview/api.ts'), formats: ['es'], fileName: () => 'api.mjs' } },
+  });
+  for (const key of Object.keys(knowledge)) Reflect.deleteProperty(knowledge, key);
+  return count;
+}
+
 test('实际浏览器构建保持完整知识目录、诊断来源与型号隔离，且无需生产接口', async (t) => {
   const directory = mkdtempSync(path.join(tmpdir(), 'agridx-preview-'));
   try {
-    const knowledge = createKnowledgeSnapshot();
-    const parts = partitionKnowledgeSnapshot(knowledge);
-    assert.deepEqual(parts.flatMap(part => Object.keys(part)), Object.keys(knowledge));
-    await build({
-      configFile: false, logLevel: 'silent', plugins: [knowledgeSnapshotPlugin(knowledge)],
-      define: { __AGRIDX_PREVIEW_RELEASE__: JSON.stringify({ version: 'test', commit: 'test' }) },
-      build: { outDir: directory, lib: { entry: path.resolve('src/dev-preview/api.ts'), formats: ['es'], fileName: () => 'api.mjs' } },
-    });
+    const partCount = await buildPreviewApi(directory);
     const { previewFetch } = await import(pathToFileURL(path.join(directory, 'api.mjs')).href);
     assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
     let snapshotRequests = 0;
@@ -173,9 +184,10 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       await assert.rejects(previewFetch(catalogRequest), /Cannot load the knowledge snapshot/);
       const responses = await Promise.all([previewFetch(catalogRequest), previewFetch(catalogRequest)]);
       assert.deepEqual(responses.map(response => response.status), [404, 404]);
-      assert.equal(snapshotRequests, parts.length + 1, 'concurrent retries share one snapshot load');
+      assert.equal(snapshotRequests, partCount + 1, 'concurrent retries share one snapshot load');
     } finally {
       snapshotFetch.mock.restore();
+      snapshotFetch.mock.resetCalls();
     }
     loadKnowledgeBase();
     loadKnowledgeCatalog();
@@ -302,7 +314,10 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       await assertCatalogError('symptom=unknown', 404);
       t.diagnostic(JSON.stringify({ snapshot: catalog.snapshotSha256, totals: catalog.totals, coverage,
         componentKinds: testedComponents.size, partKinds: testedParts.size, previewBytes, httpGetBytes, httpHeadChecks }));
-    } finally { await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve())); }
+    } finally {
+      baseFields.clear();
+      await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
+    }
     const provider = { hasAnyConfigured: () => false, chat: async () => { throw new Error('Must not call an external model'); } };
     const diagnose = createDiagnosticService(provider);
     for (const model of ['5E-1004', '不存在的型号']) {
