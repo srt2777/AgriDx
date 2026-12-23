@@ -2,8 +2,8 @@ import type { HandSample, XY } from './hand-focus';
 
 type Joint = XY & { z: number };
 export type HandDetection = { points: Joint[]; world?: Joint[] };
-export type LandmarkFrame = { bitmap: ImageBitmap; time: number };
-export type LandmarkReply = { type: 'ready' | 'error' } | { type: 'result'; hand?: HandDetection };
+export type LandmarkFrame = { bitmap: ImageBitmap | VideoFrame; time: number };
+export type LandmarkReply = { type: 'ready' | 'error' | 'bitmap' } | { type: 'result'; hand?: HandDetection };
 
 const bases = [5, 9, 13, 17]; // Index through little finger, in MediaPipe order.
 const unit = (n: number) => Math.max(0, Math.min(1, n));

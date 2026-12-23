@@ -38,7 +38,9 @@ self.onmessage = ({ data }: MessageEvent<LandmarkFrame>) => {
     const { landmarks, worldLandmarks } = tracker.detectForVideo(data.bitmap, lastTime);
     reply({ type: 'result', hand: landmarks[0] ? { points: landmarks[0], world: worldLandmarks[0] } : undefined });
   } catch {
-    reply({ type: 'error' });
+    // Some WebGL implementations cannot import a WebCodecs frame.
+    // Let the caller retry the next live image through ImageBitmap.
+    reply({ type: 'displayWidth' in data.bitmap ? 'bitmap' : 'error' });
   } finally {
     data.bitmap.close();
   }

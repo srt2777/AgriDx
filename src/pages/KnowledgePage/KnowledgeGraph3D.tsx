@@ -147,8 +147,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     off: '',
     starting: t('请允许浏览器使用摄像头。', 'Allow camera access in the browser.'),
     loading: t('正在加载手部识别，手可以留在画面里。', 'Loading hand tracking. Your hand can stay in view.'),
-    searching: t('还没看到手。请把一只手放在镜头前，露出手腕和手指。', 'Show one hand, including your wrist and fingertips.'),
-    point: t('已识别手指。指尖定位，快速划动旋转图谱。', 'Finger detected. Aim with your fingertip or swipe to rotate.'),
+    searching: t('掌心朝向镜头，四指或五指向上，露出手腕和指尖。', 'Face your palm toward the camera with four or five fingers up. Include your wrist and fingertips.'),
+    point: t('已识别手指，快速划动可旋转图谱。', 'Finger detected. Aim with your fingertip or swipe to rotate.'),
     spread: t('已识别张手。手指分得越开，局部放得越大。', 'Open hand detected. Spread your fingers farther to zoom in.'),
     palm: t('已识别握拳。移动拳头可以转动图谱。', 'Fist detected. Move it to turn the graph.'),
     out: t('手已离开识别范围。将手移回镜头即可继续。', 'Tracking paused. Bring your hand back into view.'),
@@ -262,7 +262,14 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     </div>
     <div className="cloud-operation" data-camera={status}>
       <div className="cloud-camera-view" data-tracked={tracked || undefined} hidden={!active}>
-        <video ref={video} muted playsInline aria-label={t('手势定位预览', 'Hand position preview')} />
+        <video ref={video} muted playsInline onLoadedMetadata={event => {
+          // Keep the live preview and pose feedback in view on first grant.
+          // Never scroll for an individual gesture or a later recognition.
+          const panel = event.currentTarget.closest('.cloud-operation');
+          if (panel && panel.getBoundingClientRect().bottom > window.innerHeight - 68) {
+            panel.scrollIntoView({ block: 'nearest' });
+          }
+        }} aria-label={t('手势定位预览', 'Hand position preview')} />
         <span className="cloud-working-area" aria-hidden="true" style={{
           left: trackingArea.left * 100 + '%', top: trackingArea.top * 100 + '%',
           width: trackingArea.width * 100 + '%', height: trackingArea.height * 100 + '%',
@@ -281,7 +288,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
         <small id="cloud-camera-note">{active
           ? fallback
             ? t('仅检测与背景不同的轮廓。请固定镜头，使用静止背景。', 'Only changed outlines are tracked. Keep the camera and background still.')
-            : t('指向定位，张手放大，握拳拖动。虚线框对应整张图，画面只在本机处理。', 'Point, spread or drag with a fist. The dashed frame maps to the graph. Video stays on your device.')
+            : t('指尖定位，张手放大，握拳转动。虚线框对应全图。画面仅在本机处理。', 'Point, spread or drag with a fist. The dashed frame maps to the graph. Video stays on your device.')
           : t('开启手控后才请求摄像头。画面只在本机处理，不保存、不上传。', 'Hand control asks for camera access only when enabled. No video is saved or uploaded.')}</small>
       </div>
       {active && status !== 'starting' && <div className="cloud-camera-actions">

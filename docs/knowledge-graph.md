@@ -18,27 +18,27 @@
 
 ## 手势与局部放大
 
-新版 NV1.28、旧版 OV1.34 共用图谱控件。点的位置按编号和分组确定，颜色区分来源归档和通识。视觉距离不代表两条知识存在因果关系。轮询期间保留当前选择、暂停状态、搜索词和视角，未变化的整组按顺序逐行核对后复用。标题或编号改变时按新数据重建，旧数据保持只读。
+新版 NV1.29、旧版 OV1.35 共用图谱控件。点的位置按编号和分组确定，颜色区分来源归档和通识。视觉距离不代表两条知识存在因果关系。轮询期间保留当前选择、暂停状态、搜索词和视角，未变化的整组按顺序逐行核对后复用。标题或编号改变时按新数据重建，旧数据保持只读。
 
-- **启用**　固定镜头，选择与手有明显明暗差的静止背景。点击“手势控制”并允许摄像头，先移开手，等提示校准完毕再伸手。画面中的虚线框对应整张图。前置镜头镜像，后置镜头保持原方向。
+- **启用**　点击“手势控制”，允许浏览器使用摄像头。手可以从第一帧就在画面里。掌心朝向镜头，四指朝上，拇指可收起或张开，手腕和指尖都要入镜。看到手上出现连线、预览框变绿表示识别成功。虚线框对应整张图。前置镜头镜像，后置镜头保持原方向。
 - **操作**　单指缓移瞄准，快速划动按位移拨转。握拳拖动，松开后停止拨转。指向后张手，保持指尖原先瞄准的位置，按指尖间距从 1 倍连续放大到 6 倍。再移动手掌即可调整焦点。停稳后，按倍率显示附近至多三个编号和标题，按编号打开对应条目与出处。
 - **替代操作**　鼠标拖转或点选。开启“局部放大”后移动鼠标、拖动或转动滚轮，也能双指缩放。图谱获焦时用方向键瞄准，同时按 Shift 微调，用加减键缩放，回车打开首条。Esc 退出手控或放大。点“重置视角”同时关闭相机。
-- **适用范围**　浏览器需在安全上下文中允许相机。单手轮廓识别以静止背景为基准，不需要另外下载手势模型。遮挡、运动背景、镜头晃动和逆光都可能影响识别。短暂漏检先保持位置，持续漏检隐藏焦点。移动镜头后移开手并点“重新校准”。识别不稳时可用鼠标、触控和键盘。
+- **适用范围**　需要安全上下文和相机权限。主模式读取单手的 21 个关节。遮挡、逆光和手指贴近边缘可能影响识别。首次识别资源约 9 MB，同站按需加载。资源超时、浏览器能力不足时进入轮廓模式。此时固定镜头、移开手让背景校准，完成后再伸手。可以重新校准或重试关键点识别。
 - **隐私**　点击开启后才请求视频，始终关闭音频。画面仅在本页内存中处理，不上传、录制或存入诊断记忆。关闭手控、离开图谱、切到后台或视频中断时释放摄像头。相机权限尚未返回就取消时，迟到的视频轨也会立即关闭。
-- **性能**　只处理最新的视频帧。指尖经过速度自适应滤波、微动抑制和异常跳点确认。镜头回调延迟与已观察到手离开分别计时。放大镜固定中心和外边界，点击与绘图使用同一投影。绘图不排队重播旧手势。持续拥塞或 WebGL 不可用时改用同一舞台的 Canvas 2D 绘制全部编号。
+- **性能**　镜头帧只在一个工作线程里逐张识别，不排队。未找到手时交替检查全幅、中央与长边两端，先还原到原始画面再换算图谱位置。指尖采用速度自适应滤波。识别较慢时，在 260 毫秒以内，根据指尖和至少两处关节附近的纹理一致位移提前移动光标。此反馈不改变倍率、不旋转图谱，也不选择知识条目。
 
 高负载时，镜头回调可能晚于画面采集。划动速度按视频时间计算，短时间内至少两段同向位移才能拨转。瞬间遮住外侧手指时先保留倍率，连续收拢再缩小。控制期间绘制阻塞会优先切换到二维画布，保留当前视角和瞄准点。没有新画面时暂停操作，手确实离开或视频时间断开后重新定位。
 
 ### 手势算法来源
 
-本项目独立实现。以下项目用于比对思路，未复制代码、引入运行时依赖或下载模型。
+使用 [Google MediaPipe](https://github.com/google-ai-edge/mediapipe) 的 Hand Landmarker v1 与 Tasks Vision 0.10.17，版本和校验见[许可与出处](../public/licenses/mediapipe-vision.txt)。运行时从站内加载，图像不经过外部识别服务。原始手部检测资源由 [open-source-hands](https://github.com/abouchedidxcode/open-source-hands/tree/dd79fb7b3a9d2e9868e433611e6b8737dfca3936) 提供同版本副本。参考 [map-gesture-controls](https://github.com/sanderdesnaijer/map-gesture-controls/tree/d8dd25ed461106f9598dc999011a5c8c4a0f3af8) 的交互思路，按本图谱的坐标、选点及摄像头生命周期独立实现控制。
 
 - [One Euro Filter](https://github.com/casiez/OneEuroFilter/blob/3e2b68b692be3465444057698819ac258ddcdc71/typescript/src/OneEuroFilter.ts)（BSD-3-Clause）按运动速度调整滤波。这里让横纵坐标使用相同截止频率，开合单独处理。
 - [MediaPipe RelativeVelocityFilter](https://github.com/google-ai-edge/mediapipe/blob/54cedb27f0e5003c28842e24f8f50780785315fd/mediapipe/util/filtering/relative_velocity_filter.cc)（Apache-2.0）通过短时间内的位移和时长估算速度。图谱还检查方向、位移和姿势切换，丢失目标即停转。
 - [WonderSnap](https://github.com/AkbarSheikh-debug/wondersnap/blob/cf2dcb1f27313175f9b7482bf427f76240452c23/src/logic/gestures.js)（MIT）对姿势变化做连续帧确认。图谱将确认也用于指尖遮挡造成的突然缩小，主动张手仍即时反馈。
-- [js-handtracking](https://github.com/jcmellado/js-handtracking/blob/0e6f06f64aba04020b71cfae79c16cdf697a81f9/src/handtracking.js) 与 [fingerpose](https://github.com/andypotato/fingerpose/blob/cbafab4f5811ddd22d52a66d28cdfb4c59df9358/src/FingerPoseEstimator.js) 分别展示轮廓和关节点方案。这里用前景连通域、掌心距离变换与指尖轮廓估计，不按肤色筛选，也不推断被遮挡的关节。
+- [js-handtracking](https://github.com/jcmellado/js-handtracking/blob/0e6f06f64aba04020b71cfae79c16cdf697a81f9/src/handtracking.js) 与 [fingerpose](https://github.com/andypotato/fingerpose/blob/cbafab4f5811ddd22d52a66d28cdfb4c59df9358/src/FingerPoseEstimator.js) 分别展示轮廓和关节点方案。轮廓备用模式通过前景连通域、掌心距离变换和指尖轮廓估计位置。
 
-测试见 [手势与投影](../tests/knowledge-hand-focus.test.ts) 和 [索引切换](../tests/knowledge-point-stream.test.ts)。轮廓用例使用合成剪影，不能替代不同设备、暗光和真实手部的体验测试。
+测试见[手部定位](../tests/knowledge-hand-landmarks.test.ts)、[手势与投影](../tests/knowledge-hand-focus.test.ts) 和[索引切换](../tests/knowledge-point-stream.test.ts)。可使用 [MediaPipe 样例](https://github.com/google-ai-edge/mediapipe-samples/tree/7046a547830ca51d9a94cee1cf712e65639737b3) 的手部视频与 [Sign Language Digits](https://github.com/ardamavi/Sign-Language-Digits-Dataset/tree/4b09433ef9d5c60602e8805bb54b8aa2428527f8) 的 4、5 两组照片，通过虚拟摄像头复测。设备权限和实际环境还需真机体验。
 
 ## 历史设计记录
 

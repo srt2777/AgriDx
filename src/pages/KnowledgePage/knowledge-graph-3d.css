@@ -23,7 +23,7 @@
 }
 .cloud-tools { margin-inline-start: auto; gap: .25rem; }
 .cloud-tools button { padding-inline: .45rem; }
-.point-cloud-controls svg, .cloud-operation svg, .cloud-reading svg { width: 1.1rem; height: 1.1rem; flex: none; }
+.point-cloud-controls svg, .cloud-operation button svg, .cloud-reading svg { width: 1.1rem; height: 1.1rem; flex: none; }
 .cloud-divider { height: 1.4rem; border-inline-start: 1px solid var(--border); margin-inline: .24rem; }
 .point-cloud-controls button:hover, .cloud-operation button:hover, .cloud-reading button:hover {
   border-color: var(--primary); background: color-mix(in srgb, var(--primary) 7%, var(--card));
@@ -133,16 +133,24 @@
 }
 .cloud-operation {
   display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1rem;
+  scroll-margin-block-end: max(4.25rem, env(safe-area-inset-bottom));
   margin-top: -.32rem; color: var(--foreground); line-height: 1.55;
 }
-.cloud-operation > div:nth-child(2) { flex: 1 1 14rem; }
+body:has(.auto-update-status) .cloud-operation { scroll-margin-block-end: 8rem; }
+.cloud-operation > div:nth-child(2) { flex: 1 1 14rem; min-width: 0; }
+.cloud-operation:has(.cloud-camera-view:not([hidden])) {
+  padding: .6rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background-color: var(--card);
+}
 .cloud-operation p { font-size: .9rem; }
 .cloud-operation small, .cloud-reading small { display: block; font-size: .8rem; color: var(--muted-foreground); }
 .cloud-operation [role='status']:not(:empty) { display: block; font-weight: 600; }
 .cloud-camera-view { flex: 0 0 auto; position: relative; overflow: hidden; background-color: #071226; border-radius: .8rem; }
 .cloud-camera-actions { display: flex; flex-wrap: wrap; gap: .45rem; }
 .cloud-camera-actions button { font-size: .8rem; }
-.cloud-hand-outline { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.cloud-camera-view .cloud-hand-outline { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .cloud-hand-outline path {
   fill: none; stroke: #8dffeb; stroke-width: 1.9px; stroke-linejoin: round; stroke-linecap: round;
   filter: drop-shadow(0 1px 1px #021f33);
@@ -181,8 +189,11 @@
   .cloud-tools { margin-top: .16rem; }
   .point-cloud-stage canvas { height: clamp(19rem, 105cqw, 29rem); }
   .point-cloud-legend { inset: auto auto .55rem .55rem; gap: .35rem .8rem; font-size: .72rem; }
-  .cloud-camera-view video { max-width: 8.3rem; max-height: 7rem; }
-  .cloud-operation > div:nth-child(2) { flex-basis: 10rem; }
+  .cloud-operation { column-gap: .65rem; }
+  .cloud-camera-view video { max-width: min(8.3rem, 38cqw); max-height: 7.6rem; }
+  .cloud-operation > div:nth-child(2) { flex-basis: 8rem; }
+  .cloud-camera-actions { flex-basis: 100%; }
+  .cloud-camera-actions button { min-height: 2.6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .cloud-vector { display: none; }

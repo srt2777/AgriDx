@@ -1,6 +1,6 @@
 import { startHandVision } from './hand-vision';
 import { createContourTracker } from './hand-contour';
-import { createHandFocus, frameTimeoutMs, type Aim, type HandSample } from './hand-focus';
+import { createHandFocus, frameTimeoutMs, trackingArea, type Aim, type HandSample, type XY } from './hand-focus';
 
 export type CameraStatus = 'off' | 'starting' | 'loading' | 'searching' | 'point' | 'spread' | 'palm' | 'out' |
   'calibrating' | 'ready' | 'lost' | 'blocked' | 'unavailable' | 'busy';
@@ -8,7 +8,8 @@ type HandFrame = (aim: Aim | undefined, sample: HandSample | undefined, now: num
 
 /** Start only inside a click handler. The camera feeds a dedicated local
  * worker, or a small detached canvas if the detector is unavailable. */
-export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatus) => void, onFrame: HandFrame) {
+export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatus) => void, onFrame: HandFrame,
+  preview?: (delta: XY, time: number) => void) {
   let stopped = false;
   let stream: MediaStream | undefined;
   let frame = 0, timer = 0, watchdog = 0;
@@ -96,7 +97,12 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       if (aim) seen = true;
       set(aim?.mode ?? (seen ? 'out' : 'searching'));
       onFrame(aim, sample, time, mirrored);
-    }, contours);
+    }, contours, preview && ((shift, time) => {
+      if (state === 'point') preview({
+        x: (mirrored ? -1 : 1) * shift.x / trackingArea.width,
+        y: shift.y / trackingArea.height,
+      }, time);
+    }));
     if (vision) set('loading');
   }
   async function open() {
