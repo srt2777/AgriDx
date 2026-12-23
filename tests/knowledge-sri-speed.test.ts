@@ -5,7 +5,7 @@ import { matchesManualLookupTerm } from '../server/knowledge/evidence';
 import { validManualIssue } from '../server/knowledge/manual-issue';
 import { archiveModelKey } from '../server/knowledge/scope';
 import { sriInquiry } from '../server/diagnosis/sri-inquiry';
-import type { DiagnosticHistoryMessage } from '../server/knowledge/conversation';
+import { resolveDiagnosticContext, type DiagnosticHistoryMessage } from '../server/knowledge/conversation';
 
 const first = '欧洲版随车手册 OMAL226005 A0。PowrQuad PLUS 30 km/h 版 16/16，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
 const key = (q: string) => [...sriSpeedSubjects(q)].join('＋');
@@ -130,7 +130,7 @@ test('a two-digit catalog year prompts for the actual cover date without losing 
   assert.equal(key(ask(short, '10JUL2026')!.question!), key(full));
   assert.equal(ask(short, 'OMAL243722 10JUL2026'), undefined);
   assert.equal(ask(short, '10JUL26'), undefined);
-  assert.equal(ask(short, '09JUL2026'), undefined);
+  assert.match(ask(short, '09JUL2026')?.reply?.understanding ?? '', /版次不符/);
   assert.equal(ask(short, '1 0JUL2026'), undefined);
   assert.equal(ask(short, '不清楚')?.reply?.questions.length, 0);
   const turns = ['一挡能跑多快', 'A1', '常规挡，PowrQuad PLUS，30公里，16/16', 'OMAL243791 10JUL26'];
@@ -158,4 +158,61 @@ test('SRI citations take the specific verified cell after the whole-book scope',
   assert.match(sriSpeedReference(row, '6M 140')!.conditions, /4045U 或 4045L/);
   assert.equal(sriSpeedReference(row, '6125M'), undefined);
   assert.equal(sriSpeedReference({ ...row, scopeBoundary: cell.split('。')[0] }, '6M 125'), undefined);
+});
+
+test('six-cylinder and high-crop inquiries retain the exact book and CommandQuad version', () => {
+  const ask = (modelName: string, ...turns: string[]) => followModel({ ...model, model: modelName }, ...turns);
+  const query = '随车手册 OMAL243877 03JUL2026。CommandQuad EcoShift 40 km/h 版 20/20，SRI 1000 mm，常规挡 ER4 挡，理论车速是多少？';
+  assert.equal(key(query), '表速配置cs4020xs＋表速胎径1000＋表速挡位er4');
+  assert.notEqual(key(query.replace(' EcoShift', ' PLUS EcoShift')), key(query));
+  assert.notEqual(key(query.replace(' EcoShift', '')), key(query));
+  assert.equal(key(query.replace('CommandQuad', 'CommandQuad 或 CommandQuad PLUS')), '');
+  const compactDate = query.replace('03JUL2026', '03JUL26');
+  assert.match(ask('6M 220', compactDate)?.reply?.questions[0].text ?? '', /四位年份/);
+  assert.equal(ask('6M 220', compactDate, '03JUL2026')?.question, query.normalize('NFKC'));
+  assert.match(ask('6M 220', compactDate, '30JUN2026')?.reply?.understanding ?? '', /版次不符/);
+  assert.equal(ask('6M 220', compactDate.replace('03JUL26', '30JUN26')), undefined);
+  const turns = ['我这车一挡能跑多快', 'A1', '普通挡，PowrQuad PLUS，30公里，16/16', 'OMAL243842 30JUN26'];
+  assert.match(ask('6MH 155', ...turns)?.reply?.questions[0].text ?? '', /四位年份/);
+  assert.match(ask('6MH 155', ...turns, '03JUL2026')?.reply?.understanding ?? '', /版次不符/);
+  assert.equal(key(ask('6MH 155', ...turns, '30JUN2026', '850')!.question!), '表速配置pq3016xs＋表速胎径850＋表速挡位a1');
+  assert.match(ask('6M 210', '我这车一挡能跑多快')?.reply?.understanding ?? '', /没有覆盖 6M 210/);
+  assert.notEqual(archiveModelKey('6MH 155'), archiveModelKey('6M 155'));
+});
+
+test('vehicle-specific engine lists are read only from the matched frame row', () => {
+  const scopeBoundary = '仅限约翰迪尔 6M 145、6M 155 的 OMAL243877 03JUL2026 英文欧洲／出口版随车手册，' +
+    '封面列 6068B、6068G、6068L、6068U，按随车配置核对，变速箱与轮胎按原表。适用年款及范围为 MY25 起，MW 车架。' +
+    '6M 145 配 6068U，6M 155 配 6068U 或 6068L 或 6068G。';
+  const row = {
+    source: '', heading: '', text: '', entryId: 'KB-JD-6M-OMAL243877-03JUL2026-SRI-P242-001',
+    requiredManualNumber: 'OMAL243877', requiredManualIssue: '03JUL2026', locator: 'PDF物理第242页，印刷第50DB-1页',
+    models: ['6M 145', '6M 155'], requiredMarket: 'EU' as const, scopeBoundary,
+  };
+  assert.match(sriSpeedReference(row, '6M145')!.conditions, /6 缸 6068U，MY25 起，MW 车架/);
+  assert.match(sriSpeedReference(row, '6m155')!.conditions, /6 缸 6068U 或 6068L 或 6068G，MY25 起/);
+  assert.equal(sriSpeedReference(row, '6MH 155'), undefined);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: scopeBoundary.replace('6M 145 配', '6M 155 配') }, '6M 155'), undefined);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: scopeBoundary.replace('配 6068U，', '配 4045G，') }, '6M 145'), undefined);
+});
+
+test('short gear and cover replies preserve the user-declared tractor without a prefilled model', () => {
+  const messages: DiagnosticHistoryMessage[] = [];
+  function send(content: string) {
+    messages.push({ role: 'user', content });
+    const { scope } = resolveDiagnosticContext(messages, { machineType: '拖拉机' });
+    const answer = sriInquiry(messages, scope);
+    if (answer?.reply) messages.push({ role: 'assistant', content: answer.reply.understanding + answer.reply.questions[0]?.text });
+    return { scope, answer };
+  }
+  const turns = ['约翰迪尔6MH 155我这车一挡能跑多快', 'A1', '普通挡，PowrQuad PLUS，30公里，16/16', 'OMAL243842 30JUN26', '30JUN2026'];
+  for (const turn of turns) {
+    const { scope, answer } = send(turn);
+    assert.equal(scope.model, '6mh155', turn);
+    assert.equal(answer?.reply?.questions.length, 1, turn);
+  }
+  const before = messages.slice();
+  assert.equal(key(send('SRI 850 mm').answer!.question!), '表速配置pq3016xs＋表速胎径850＋表速挡位a1');
+  const change = resolveDiagnosticContext([...before, { role: 'user', content: '换一台，约翰迪尔 6M 220' }], {});
+  assert.equal(change.scope.model, '6m220');
 });

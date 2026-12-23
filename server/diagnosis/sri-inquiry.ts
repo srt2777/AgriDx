@@ -20,8 +20,15 @@ type Step = keyof typeof fields;
 type Details = Partial<Record<Step, string>>;
 type Intake = { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined };
 const splitByFactory = /^OMAL(?:226005|226045|225932|225902|226029|229676|225926|229717|226282) /;
-const dated = /^OMAL243(?:791|722|816|767|731|692)(?: |$)/;
-const shortIssue = /\b(OMAL243(?:791|722|816|767|731|692))\s+(?:ISSUE\s+)?10JUL26\b/i;
+const datedCovers = new Map([
+  ['OMAL243791', '10JUL2026'], ['OMAL243722', '10JUL2026'], ['OMAL243816', '10JUL2026'],
+  ['OMAL243767', '10JUL2026'], ['OMAL243731', '10JUL2026'], ['OMAL243692', '10JUL2026'],
+  ['OMAL243877', '03JUL2026'], ['OMAL243842', '30JUN2026'],
+]);
+const shortIssue = /\b(OMAL\d{6})\s+(?:ISSUE\s+)?(\d{2}[A-Z]{3}\d{2})\b/i;
+function catalogDate(book: string, issue: string) {
+  return datedCovers.get(book.toUpperCase())?.replace(/20(\d{2})$/, '$1') === issue.toUpperCase();
+}
 const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749)$/;
 const compact = (text: string) => text.normalize('NFKC').toUpperCase().replace(/\s/g, '').replace(/[。?！!]+$/g, '');
 const digit = (n: string) => n.replace(/[一二三四五六七八](?=[档挡]|$)/g, c => String('一二三四五六七八'.indexOf(c) + 1));
@@ -32,7 +39,7 @@ function next(d: Details): Step | undefined {
   if (d.book && d.rating === '40 km/h 版' && d.count === '24/24' &&
     /^(?:POWRQUAD|AUTOQUAD)PLUS$/.test(d.transmission ?? '')) {
     if (splitByFactory.test(d.book)) order.push('factory');
-    if (dated.test(d.book)) order.push('installation');
+    if (datedCovers.has(d.book.split(' ')[0]) && !d.book.startsWith('OMAL243842 ')) order.push('installation');
   }
   order.push('sri');
   return order.find(step => !d[step]);
@@ -41,7 +48,7 @@ function next(d: Details): Step | undefined {
 function parseBook(value: string) {
   const m = /^(OMAL\d{6})(?:ISSUE|版次)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}20\d{2})$/.exec(value);
   if (!m || !validManualIssue(m[2])) return;
-  if (dated.test(m[1]) ? m[2] === '10JUL2026' : supported.test(m[1]) && m[2].length < 4) return m[1] + ' ' + m[2];
+  if (datedCovers.get(m[1]) === m[2] || supported.test(m[1]) && m[2].length < 4) return m[1] + ' ' + m[2];
 }
 
 function brokenNumbers(raw: string) {
@@ -96,9 +103,9 @@ function parse(step: Step, raw: string, ordinal?: string) {
 export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model).toUpperCase();
   if (!model || canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
-  const hasTables = /^6M(?:95|105|110|115|125|130|140|150)$/.test(model) ||
+  const hasTables = /^6M(?:95|105|110|115|125|130|140|145|150|155|165|175|180|185|195|200|220|240|H155)$/.test(model) ||
     /^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R|(?:095|105|115)[MR]C|(?:125|140|210)M|155MH)$/.test(model);
-  if (!hasTables && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
+  if (!hasTables && model !== '6M210' && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
   const label = model + ' 挡位车速';
   let start = history.length - 1;
   while (start >= 2 && history[start - 1].role === 'assistant' && history[start - 1].content.includes(label) &&
@@ -106,6 +113,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (start < 0) return;
   const firstMessage = history[start].content.normalize('NFKC');
   const shortened = firstMessage.match(shortIssue);
+  if (shortened && !catalogDate(shortened[1], shortened[2])) return;
   // A catalog year is only a cue to ask for the cover. Do not promote
   // an abbreviated date, even when there is just one indexed edition.
   const original = shortened ? firstMessage.replace(shortIssue, '$1') : firstMessage;
@@ -115,10 +123,16 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       questions: step ? [fields[step]] : [], sourceNote: '按你提供的信息核对。' },
   });
   const stop = () => reply('先不猜具体速度。留着已有的挡位和配置记录，之后补上缺的字段就能继续核对，不用试车。');
+  const coverMismatch = (book: string, answer: string) => {
+    const date = compact(answer).replace(/^(?:日期是|封面是|写的是|是)/, '');
+    if (!brokenNumbers(answer) && date.length === 9 && validManualIssue(date) && datedCovers.get(book) !== date) {
+      return reply('封面日期 ' + date + ' 和已核验的 ' + book + ' 版次不符。请按随车手册核对完整编号与日期，先不套用其他版本的车速。');
+    }
+  };
   if (sriSpeedSubjects(original).size === 3) {
     const books = manualNumbersIn(original);
     if (shortened && (books.length !== 1 || /\b\d{2}[A-Z]{3}(?:20)?\d{2}\b/i.test(original))) return;
-    if (books.length > 1 || books.length && !supported.test(books[0]) && !dated.test(books[0])) return;
+    if (books.length > 1 || books.length && !supported.test(books[0]) && !datedCovers.has(books[0])) return;
     // A complete request for an indexed table on a different machine
     // must not fall through to a guessed numeric answer.
     if (!hasTables) {
@@ -133,7 +147,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     if (shortened && given.manualIssues?.length) return;
     if (books.length === 1 && given.manualIssues?.length === 1 && start === history.length - 1) return { question: original };
     if (given.manualIssues?.length) return;
-    const needsDate = books.length === 1 && dated.test(books[0]);
+    const needsDate = books.length === 1 && datedCovers.has(books[0]);
     const field = needsDate ? 'coverDate' : 'book';
     if (start === history.length - 1) return reply('挡位和配置已记下，还需确认随车版本。', field);
     if (start !== history.length - 3 || !history[start + 1].content.includes(fields[field].text)) return;
@@ -143,14 +157,19 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       brokenNumbers(last) ? undefined : parse('book', compact(last));
     if (book && (!books.length || book.startsWith(books[0] + ' '))) return { question: books.length ?
       original.replace(/\bOMAL\d{6}\b/i, book) : '随车手册 ' + book + '。' + original };
-    return;
+    return needsDate ? coverMismatch(books[0], last) : undefined;
   }
-  if (!hasTables) return;
   const first = digit(compact(original).replace(/[,、]/g, '')
     .replace(/^(?:麻烦|我想问一下|我想问问|我想|请问|我就是想问一下|想问下|帮我|看下|查查|查一下|就那个|那个|就是|我这|我的|我家|这台|辆|台|车子?|拖拉机|迪尔|约翰迪尔|JD)+/, '')
-    .replace(new RegExp('^' + (model === '6M95' ? '6M0?95' : model)), '').replace(/^(?:这个|那个|的|车|拖拉机)+/, ''));
+    .replace(new RegExp('^' + (model === '6M95' ? '6M0?95' : model)), '').replace(/^(?:我这|我的|我家|这台|这个|那个|的|车|拖拉机)+/, ''));
   const match = /^(常规|普通|爬行)?((?:[A-F](?:区|段|组|范围)?)?R?[1-8])?[挡档](?:一般|大概|正常|理论上|到底|能|可以|是|的|下|车速|速度|时速)*(?:跑多快|走多快|能跑多少|跑多少|走多少|跑几码|车速多少|多少)(?:公里|码|啊|呀|呢|来着)?$/.exec(first);
   if (!match) return;
+  if (!hasTables) {
+    if (model === '6M210' && start === history.length - 1) {
+      return reply('当前已核验的车速表没有覆盖 6M 210。请核对机身型号及随车手册封面编号，不能按相邻机型估算。');
+    }
+    return;
+  }
   const d: Details = {};
   const ordinal = match[2] && /^R?[1-8]$/.test(match[2]) ? match[2] : undefined;
   if (match[2] && !ordinal) d.gear = parse('gear', match[2]);
@@ -166,12 +185,13 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     if (/^(?:不知道|没看清|不太清楚|不清楚|没记住|看不清|没有记录|没带手册|算了|先跳过)$/.test(value)) return stop();
     if (pendingBook) {
       d.book = readCoverDate(pendingBook, written);
-      if (!d.book) return;
+      if (!d.book) return i === history.length - 1 ? coverMismatch(pendingBook, written) : undefined;
       pendingBook = undefined;
       continue;
     }
-    if (step === 'book' && /^(?:OMAL\d{6})(?:(?:ISSUE)?10JUL26)?$/.test(value) && dated.test(value.slice(0, 10))) {
-      pendingBook = value.slice(0, 10);
+    const abbreviated = step === 'book' && /^(OMAL\d{6})(?:(?:ISSUE)?(\d{2}[A-Z]{3}\d{2}))?$/.exec(value);
+    if (abbreviated && datedCovers.has(abbreviated[1]) && (!abbreviated[2] || catalogDate(abbreviated[1], abbreviated[2]))) {
+      pendingBook = abbreviated[1];
       continue;
     }
     for (const part of value.split(/[,、;。]/)) {
