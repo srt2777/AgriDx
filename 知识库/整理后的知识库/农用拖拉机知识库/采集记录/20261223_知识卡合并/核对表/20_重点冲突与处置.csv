@@ -1,0 +1,19 @@
+﻿组号,分类,核查层次,相关ID,来源ID,物理页,分歧与上下文,合并处置
+C01,机型与容量,原件表头已核,KB-DONGFENG-ZB75C-OM-007、KB-DONGFENG-ZB75C-OM-143、KB-DONGFENG-ZB75C-OM-144、KB-DONGFENG-ZB75C-OM-145、KB-DONGFENG-ZB75C-OM-146、KB-DONGFENG-ZB75C-OM-147、KB-DONGFENG-ZB75C-OM-196,SRC-DONGFENG-ZB75C-AU-201311-EN,7、48、49,ZB75c 规格表列机油 10 L、变速箱 25 L、前差速器 6 L、前轮毂 2×1 L。第 7 章列 15 L、40 L、前桥 7 L、轮毂 2×0.5 L，表头是 DFS 654／854。,按表头分开。前桥与前差速器的部位名称也不完全相同。不要把比较表当加注建议。
+C02,动力输出转速,附件互指,KB-BRANSON-20R-105、KB-BRANSON-20R-126、KB-BRANSON-20R-217,SRC-BRANSON-20R-OM,64、74、149,仪表指示称发动机 2600 rpm 时第二挡达 1000 rpm，操纵杆页标 760 rpm（540E），规格表列 540/790 rpm。,核对确切传动配置、铭牌和原表。暂停第二挡数值回答。
+C03,后轮轮距,附件互指,KB-BELARUS-MTZ80-82-1975-015、KB-BELARUS-MTZ80-82-1975-163,SRC-BELARUS-MTZ80-82-1975,7–8、135–136,MTZ-80／82 总表列 1300–1800 mm，调整章节列 1350–2050 mm。,轮胎、轮毂方向与版本未明确前不合并区间。
+C04,预热单位,附件互指,KB-BELARUS-MTZ80-82-1975-211、KB-BELARUS-MTZ80-82-1975-251,SRC-BELARUS-MTZ80-82-1975,192、231,D-240 起动程序的 15–20 мин 与预热器章节约 30–35 秒至约 950 ℃ 的语境不同。,核对俄文时间单位、指示器与加热过程，不能将分钟自行改成秒。
+C05,小齿轮螺母扭矩,附件互指,KB-DAVID-BROWN-770-1412-SM-231、KB-DAVID-BROWN-770-1412-SM-239,SRC-DAVID-BROWN-770-1412-SM,18–19、36,David Brown 770 装配页为 200 lbf·ft，尺寸表为 150 lbf·ft。装配页公斤力米的换算也有疑点。,检查零件位置及勘误，不给出紧固值。
+C06,双单位不符,附件标疑,KB-CASEIH-1190-1690-SM-035,SRC-CASEIH-1190-SM,12,前端盖螺栓一处并列 27 N·m 和 10 ft·lb。按单位关系两者不相等。,不根据另一端盖或单位换算代选扭矩。
+C07,紧固值识别,附件标疑,KB-CASEIH-1190-1690-SM-359,SRC-CASEIH-1190-SM,108–109,文本层在感应弹簧总成固定螺栓处出现 102422 N·m，另一单位列 75–90 ft·lb。,回查原图与连接符，屏蔽连续大数和猜测区间。
+C08,尺寸小数点,附件标疑,KB-AC-WD45-SM-071,SRC-AC-WD45-SM,22,连杆轴承下差系列出现 0.45 英寸，附件质疑是否漏零。,不要擅改成 0.045 英寸，先核对原表。
+C09,预热温度分段,附件标疑,KB-BRANSON-20R-107,SRC-BRANSON-20R-OM,65,两段温度均包含 32°F，预热时长分别写 10 秒与 20 秒。,核实临界温度归属，不能直接插值。
+C10,空调故障定位,卡片与 JSONL,KB-FENDT-900VARIO-OM-358、KB-FENDT-900VARIO-OM-359,SRC-FENDT-900VARIO-OM-930000000014-EN,卡 221，元数据 222,储液罐蓝球变色和风机壳滴水两条，卡片指向 PDF 221，JSONL 指向 222，页集不相交。,两套页码并存，未见相同指纹原件时不选边。
+C11,耕深与跨页,原件表格已核,KB-WODE-WF1404-1804-UM-066,SRC-WODE-WF1404-1804-UM,25–26,1L-525 原表是 1 cm–24 cm。相邻 1L-627 写 18 cm–24 cm。该卡另列的 1FSL-435 在次页。,不把相邻型号数值套给 1L-525。1FSL-435 补引物理第 26 页。
+C12,机具尺寸单位,原件表格已核,KB-WODE-WF1404-1804-UM-068,SRC-WODE-WF1404-1804-UM,26,SGTN 组表格原印一轴到刀轴距离 500±10 cm，卡片怀疑为 mm。,保留原印和疑点，不换成 mm 作为装配值。
+C13,技术术语错译,原件正文已核,KB-DONGFENG-ZB75C-OM-056、KB-DONGFENG-ZB75C-OM-061、KB-DONGFENG-ZB75C-OM-062、KB-DONGFENG-ZB75C-OM-063、KB-DONGFENG-ZB75C-OM-098、KB-DONGFENG-ZB75C-OM-099、KB-DONGFENG-ZB75C-OM-100、KB-DONGFENG-ZB75C-OM-102,SRC-DONGFENG-ZB75C-AU-201311-EN,27–28、34–35,三点悬挂 Draft Control 被直译为草稿控制。原件第 34 页开始说明上拉杆的力调节输入，第 35 页接续操作与注意事项。,正式表述用力调节、牵引力控制和 Draft Control。标题定位应包含原文起始页。
+C14,保养间隔口径,原件正文已核,KB-DONGFENG-ZB75C-OM-129、KB-DONGFENG-ZB75C-OM-130、KB-DONGFENG-ZB75C-OM-131、KB-DONGFENG-ZB75C-OM-132、KB-DONGFENG-ZB75C-OM-133、KB-DONGFENG-ZB75C-OM-134、KB-DONGFENG-ZB75C-OM-192,SRC-DONGFENG-ZB75C-AU-201311-EN,42–43、67,第六章列保养项目，记录表列按时填写的行。记录表脚注明确仪表 30 小时首保，再工作 50 小时为仪表 80 小时。,区分累计仪表工时与两次保养间隔。避免把记录栏逐行当成独立维修规程。
+C15,PTO 转速异值,附件标疑,KB-DONGFENG-ZB25-ZB35-ZB45-OM-037,SRC-DONGFENG-ZB25-ZB35-ZB45-OPERATORS-MANUAL,37,ZB25 快速参考标题与规格表分别报 750、730，附件亦标待核。,需回查型号列及实际配置，不作为已核验转速。
+C16,结构编号,附件标疑,KB-CASEIH-1190-1690-SM-013,SRC-CASEIH-1190-SM,6,正文写 cap screw (11)，图中 11 为油封磨损套，1 才是盖形螺钉。,区分图号和零件号，先核对插图。
+C17,发电机故障表行对应,原件表格已核,KB-DONGFENG-ZB75C-OM-185,SRC-DONGFENG-ZB75C-AU-201311-EN,62,发电机异响表第 b 行左列为轴承损坏，右列却写修理或更换碳刷弹簧。,保留主线已核对故障表，勿按相邻行拼配原因和处理。
+C18,动力输出转速与用途,原件正文已核,KB-DONGFENG-ZB75C-OM-066、KB-DONGFENG-ZB75C-OM-106,SRC-DONGFENG-ZB75C-AU-201311-EN,28、36,2.2.4 节先写 540 和厂家指定时的 1000 rpm，又称当地割草设备为 450 rpm。4.6.6 节写 540／1000 两档及机具限制。,分开核对主机挡位和机具要求。不能从卡片推断割草时应采用的转速。

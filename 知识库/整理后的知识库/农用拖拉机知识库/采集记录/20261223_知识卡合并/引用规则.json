@@ -1,0 +1,4777 @@
+{
+  "schema": 1,
+  "exactOnly": {
+    "KB-AC-WD45-SM-071": [
+      "重点核对 C08"
+    ],
+    "KB-AC-WD45-SM-283": [
+      "原文疑点待核"
+    ],
+    "KB-BELARUS-MTZ2022-OM-005": [
+      "原文疑点待核"
+    ],
+    "KB-BELARUS-MTZ2022-OM-059": [
+      "原文疑点待核"
+    ],
+    "KB-BELARUS-MTZ80-82-1975-015": [
+      "重点核对 C03"
+    ],
+    "KB-BELARUS-MTZ80-82-1975-163": [
+      "重点核对 C03"
+    ],
+    "KB-BELARUS-MTZ80-82-1975-211": [
+      "重点核对 C04"
+    ],
+    "KB-BELARUS-MTZ80-82-1975-251": [
+      "重点核对 C04"
+    ],
+    "KB-BRANSON-20R-005": [
+      "原文疑点待核"
+    ],
+    "KB-BRANSON-20R-105": [
+      "重点核对 C02"
+    ],
+    "KB-BRANSON-20R-107": [
+      "重点核对 C09"
+    ],
+    "KB-BRANSON-20R-126": [
+      "重点核对 C02"
+    ],
+    "KB-BRANSON-20R-151": [
+      "原文疑点待核"
+    ],
+    "KB-BRANSON-20R-189": [
+      "原文疑点待核"
+    ],
+    "KB-BRANSON-20R-217": [
+      "重点核对 C02"
+    ],
+    "KB-BRANSON-25SERIES-OM-066": [
+      "原卡字符异常"
+    ],
+    "KB-BRANSON-3015R-SM-421": [
+      "原卡字符异常"
+    ],
+    "KB-CASE-580SR-SM-801": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-802": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-803": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-804": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-805": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-806": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-807": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-808": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-809": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-810": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-811": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-812": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-813": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-814": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-815": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-816": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-817": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-818": [
+      "配置冲突",
+      "原文疑点待核"
+    ],
+    "KB-CASE-580SR-SM-830": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-831": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-832": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-833": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-834": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-835": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-836": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-837": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-838": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-839": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-840": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-841": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-842": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-843": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-844": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-845": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-846": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-847": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-848": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-849": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-850": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-851": [
+      "配置冲突"
+    ],
+    "KB-CASE-580SR-SM-852": [
+      "配置冲突"
+    ],
+    "KB-CASE-A8810-SM-988": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-1190-1690-SM-002": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-1190-1690-SM-010": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-1190-1690-SM-013": [
+      "重点核对 C16"
+    ],
+    "KB-CASEIH-1190-1690-SM-035": [
+      "重点核对 C06"
+    ],
+    "KB-CASEIH-1190-1690-SM-056": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-1190-1690-SM-086": [
+      "页码不一致"
+    ],
+    "KB-CASEIH-1190-1690-SM-097": [
+      "页码不一致"
+    ],
+    "KB-CASEIH-1190-1690-SM-292": [
+      "页码不一致"
+    ],
+    "KB-CASEIH-1190-1690-SM-303": [
+      "页码不一致"
+    ],
+    "KB-CASEIH-1190-1690-SM-359": [
+      "重点核对 C07"
+    ],
+    "KB-CASEIH-2090-2590-SM-057": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-081": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-171": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-172": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-174": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-197": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-202": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-204": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-206": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-229": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-247": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-264": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-2090-2590-SM-273": [
+      "原文疑点待核"
+    ],
+    "KB-CASEIH-PUMA165-210-SM-379": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-002": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-021": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-062": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-144": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-151": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-205": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARES-546-696-207": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARION-SM-001": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARION-SM-017": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARION-SM-072": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARION-SM-206": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARION-SM-207": [
+      "原文疑点待核"
+    ],
+    "KB-CLAAS-ARION-SM-264": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-053": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-066": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-075": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-076": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-103": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-175": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-222": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-231": [
+      "重点核对 C05"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-239": [
+      "重点核对 C05"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-246": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-247": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-255": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-264": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-268": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-278": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-283": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-303": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-311": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-330": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-331": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-338": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-345": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-352": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-364": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-367": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-368": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-384": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-387": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-388": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-389": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-424": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-426": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-429": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-431": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-445": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-459": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-471": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-476": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-477": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-478": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-480": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-504": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-508": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-510": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-513": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-519": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-520": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-521": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-533": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-538": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-540": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-543": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-544": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-553": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-554": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-556": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-557": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-559": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-561": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-564": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-572": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-575": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-577": [
+      "原文疑点待核"
+    ],
+    "KB-DAVID-BROWN-770-1412-SM-578": [
+      "原文疑点待核"
+    ],
+    "KB-DF-AGROTRON-MK3-020": [
+      "原文疑点待核"
+    ],
+    "KB-DF-AGROTRON-MK3-078": [
+      "原文疑点待核"
+    ],
+    "KB-DONGFENG-ZB25-ZB35-ZB45-OM-037": [
+      "重点核对 C15"
+    ],
+    "KB-DONGFENG-ZB25-ZB35-ZB45-OM-040": [
+      "原文疑点待核"
+    ],
+    "KB-DONGFENG-ZB75C-OM-003": [
+      "原文疑点待核"
+    ],
+    "KB-DONGFENG-ZB75C-OM-007": [
+      "重点核对 C01"
+    ],
+    "KB-DONGFENG-ZB75C-OM-056": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-061": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-062": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-063": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-066": [
+      "重点核对 C18"
+    ],
+    "KB-DONGFENG-ZB75C-OM-098": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-099": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-100": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-102": [
+      "重点核对 C13"
+    ],
+    "KB-DONGFENG-ZB75C-OM-106": [
+      "重点核对 C18"
+    ],
+    "KB-DONGFENG-ZB75C-OM-129": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-130": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-131": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-132": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-133": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-134": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-137": [
+      "原文疑点待核"
+    ],
+    "KB-DONGFENG-ZB75C-OM-143": [
+      "重点核对 C01"
+    ],
+    "KB-DONGFENG-ZB75C-OM-144": [
+      "重点核对 C01"
+    ],
+    "KB-DONGFENG-ZB75C-OM-145": [
+      "重点核对 C01"
+    ],
+    "KB-DONGFENG-ZB75C-OM-146": [
+      "重点核对 C01"
+    ],
+    "KB-DONGFENG-ZB75C-OM-147": [
+      "重点核对 C01"
+    ],
+    "KB-DONGFENG-ZB75C-OM-185": [
+      "重点核对 C17"
+    ],
+    "KB-DONGFENG-ZB75C-OM-188": [
+      "原文疑点待核"
+    ],
+    "KB-DONGFENG-ZB75C-OM-192": [
+      "重点核对 C14"
+    ],
+    "KB-DONGFENG-ZB75C-OM-196": [
+      "重点核对 C01"
+    ],
+    "KB-FENDT-300VARIO-WS-001": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-006": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-330": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-350": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-370": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-390": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-391": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-399": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-300VARIO-WS-900": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS-014": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-001": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-007": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-008": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-027": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-028": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-259": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-260": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-365": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-366": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-395": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-396": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-431": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-432": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-489": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-490": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-505": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS2-506": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-001": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-007": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-008": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-575": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-576": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-577": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS3-578": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS4-001": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS4-135": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-COM3-WS4-136": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-OM-061": [
+      "页码不一致"
+    ],
+    "KB-FENDT-900VARIO-OM-084": [
+      "页码不一致"
+    ],
+    "KB-FENDT-900VARIO-OM-143": [
+      "原文疑点待核"
+    ],
+    "KB-FENDT-900VARIO-OM-167": [
+      "页码不一致"
+    ],
+    "KB-FENDT-900VARIO-OM-358": [
+      "重点核对 C10",
+      "页码不一致"
+    ],
+    "KB-FENDT-900VARIO-OM-359": [
+      "重点核对 C10",
+      "页码不一致"
+    ],
+    "KB-FENDT-900VARIO-OM-388": [
+      "页码不一致"
+    ],
+    "KB-FENDT-FAVORIT900-WS-688": [
+      "原文疑点待核"
+    ],
+    "KB-FIAT-513R-WM-031": [
+      "原文疑点待核"
+    ],
+    "KB-FIAT-513R-WM-033": [
+      "原文疑点待核"
+    ],
+    "KB-FIAT-513R-WM-034": [
+      "原文疑点待核"
+    ],
+    "KB-FIAT-513R-WM-060": [
+      "原文疑点待核"
+    ],
+    "KB-FIAT-513R-WM-087": [
+      "原文疑点待核"
+    ],
+    "KB-FIAT-513R-WM-090": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-2000-3000-4000-V2-360": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-2000-3000-4000-V2-382": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-6610-OM-129": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-6610-OM-143": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-6610-OM-152": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-6610-OM-154": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-6610-OM-157": [
+      "原文疑点待核"
+    ],
+    "KB-FORD-6610-OM-160": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-003": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-094": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-095": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-113": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-120": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-124": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-131": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-147": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-MA-FR-156": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-PL-002": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-PL-113": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-SM-030": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-SM-048": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-SM-054": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-SM-115": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-DEXTA-SM-128": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-MAJOR-PL-004": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-SUPERMAJOR-OM-117": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-SUPERMAJOR-OM-118": [
+      "原文疑点待核"
+    ],
+    "KB-FORDSON-SUPERMAJOR-OM-119": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2030-UTILITY-OMR50675-349": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2032R-2038R-064": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2032R-2038R-149": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2032R-2038R-238": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2032R-2038R-241": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2032R-2038R-330": [
+      "原文疑点待核"
+    ],
+    "KB-JD-2036R-312": [
+      "原文疑点待核"
+    ],
+    "KB-JD-3025D-3035D-3043D-166": [
+      "原文疑点待核"
+    ],
+    "KB-JD-3025D-3035D-3043D-210": [
+      "原文疑点待核"
+    ],
+    "KB-JD-3025D-3035D-3043D-224": [
+      "原文疑点待核"
+    ],
+    "KB-JD-3025D-3035D-3043D-252": [
+      "原文疑点待核"
+    ],
+    "KB-JD-3025D-3035D-3043D-317": [
+      "原文疑点待核"
+    ],
+    "KB-JD-3033R-3039R-3046R-011": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4044M-4044R-4052M-4052R-4066M-4066R-306": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4044M-4044R-4052M-4052R-4066M-4066R-316": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4044M-4044R-4052M-4052R-4066M-4066R-331": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4100-4115-OM-OMM146316-096": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4105-OM-OMLV19126-202": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4105-OM-OMLV19126-209": [
+      "原文疑点待核"
+    ],
+    "KB-JD-4320-4520-4720-OM-OMLVU26161-167": [
+      "原文疑点待核"
+    ],
+    "KB-JD-44-INCH-SNOW-BLADE-SPIN-STEER-LAWN-OM-OMM146501-008": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5020-ROW-CROP-OM-OMR46936-093": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-089": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-217": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-218": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-262": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-271": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-283": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-301": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5045D-332": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5225-TM2187-018": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5225-TM2187-065": [
+      "原文疑点待核"
+    ],
+    "KB-JD-5225-TM2187-066": [
+      "原文疑点待核"
+    ],
+    "KB-JD-6110R-6120R-6130R-6135R-341": [
+      "原文疑点待核"
+    ],
+    "KB-JD-6110R-6120R-6130R-6135R-493": [
+      "原文疑点待核"
+    ],
+    "KB-JD-6140R-OM-482": [
+      "原文疑点待核"
+    ],
+    "KB-JD-6140R-OM-485": [
+      "原文疑点待核"
+    ],
+    "KB-JD-6140R-OM-486": [
+      "原文疑点待核"
+    ],
+    "KB-JD-720-730-PC532-2807": [
+      "原文疑点待核"
+    ],
+    "KB-JD-720-730-PC532-2974": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-200-215-230-147": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-200-215-230-148": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-200-215-230-170": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-200-215-230-269": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-200-215-230-276": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-200-215-230-393": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-OM-423": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-OM-424": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7M-OM-466": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7R-104": [
+      "原文疑点待核"
+    ],
+    "KB-JD-7R-110": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2050-B2350-B2650-B3150-WSM-9Y111-09820-097": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2050-B2350-B2650-B3150-WSM-9Y111-09820-098": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2050-B2350-B2650-B3150-WSM-9Y111-09820-281": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2050-B2350-B2650-B3150-WSM-9Y111-09820-535": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2320-B2620-B2920-WSM-9Y111-01173-070": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2320-B2620-B2920-WSM-9Y111-01173-071": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2320-B2620-B2920-WSM-9Y111-01173-081": [
+      "原文疑点待核"
+    ],
+    "KB-KB-B2320-B2620-B2920-WSM-9Y111-01173-085": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-028": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-029": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-032": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-039": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-041": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-044": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-062": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-082": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-139": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-149": [
+      "原文疑点待核"
+    ],
+    "KB-KB-LANDINI-MISTRAL-40-45-50-TM-200407-154": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-010": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-015": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-018": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-020": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-027": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-031": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-034": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-035": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-039": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-108": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-143": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-156": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-160": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-163": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-164": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-165": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-217": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-226": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-246": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-321": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-322": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-324": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-325": [
+      "原文疑点待核"
+    ],
+    "KB-KB-MAHINDRA-3535-4035-4535-5035-SM-200806-327": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-045": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-109": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-118": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-119": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-120": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-121": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-122": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-123": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-124": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-125": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-126": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-127": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-128": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-129": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-130": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-131": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-132": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-133": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-134": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-135": [
+      "卡片无物理页",
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-136": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-137": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-138": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-139": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-140": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-141": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-142": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-143": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-144": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-145": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-146": [
+      "卡片无物理页",
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM45-WM55-SM-84269847-147": [
+      "卡片无物理页"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-024": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-025": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-039": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-041": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-068": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-089": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-090": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-156": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-216": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-289": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-303": [
+      "原文疑点待核"
+    ],
+    "KB-KB-NH-WM50-WM60-WM70-SM-47866583-323": [
+      "页码不一致"
+    ],
+    "KB-KIOTI-DK-4810-5810-012": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-040": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-048": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-049": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-175": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-176": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-183": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-186": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-189": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-DK-4810-5810-192": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-004": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-005": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-006": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-007": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-008": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-009": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-010": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-011": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-051": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-054": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-057": [
+      "原文疑点待核"
+    ],
+    "KB-KIOTI-NX4510-6010-OM-060": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-001": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-002": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-003": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-004": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-005": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-006": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-007": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-008": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-009": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-010": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-011": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-012": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-013": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-014": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-015": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-016": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-017": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-018": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-019": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-020": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-021": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-022": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-023": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-024": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-025": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-026": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-027": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-028": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-029": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-030": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-031": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-032": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-033": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-034": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-035": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-036": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-037": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-038": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-039": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-040": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-041": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-042": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-043": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-044": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-045": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-046": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-047": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-048": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-049": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-050": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-051": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-052": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-053": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-054": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-055": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-056": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-057": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-058": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-059": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-060": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-061": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-062": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-063": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-064": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-065": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-066": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-067": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-068": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-069": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-070": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-071": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-072": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-073": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-074": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-075": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-076": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-077": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-078": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-079": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-080": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-081": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-082": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-083": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-084": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-085": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-086": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-087": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-088": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-089": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-090": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-091": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-092": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-093": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-094": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-095": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-096": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-097": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-098": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-099": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-100": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-101": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-102": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-103": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-104": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-105": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-106": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-107": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-108": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-109": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-110": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-111": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-112": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-113": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-114": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-115": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-116": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-117": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-118": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-119": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-120": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-121": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-122": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-123": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-124": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-125": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-126": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-127": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-128": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-129": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-130": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-131": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-132": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-133": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-134": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-135": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-136": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-137": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-138": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-139": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-140": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-141": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-142": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-143": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-144": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-145": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-146": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-147": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-148": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-149": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-150": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-151": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-152": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-153": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-154": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-155": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-156": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-157": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-158": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-159": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-160": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-161": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-162": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-163": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-164": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-165": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-166": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-167": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-168": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-169": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-170": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-171": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-172": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-173": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-174": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-175": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-176": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-177": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-178": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-179": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-180": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-181": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-182": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-183": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-184": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-185": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-186": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-187": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-188": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-189": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-190": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-191": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-192": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-193": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-194": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-195": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-196": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-197": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-198": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-199": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-200": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-201": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-202": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-203": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-204": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-205": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-206": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-207": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-208": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-209": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-210": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-211": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-212": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-213": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-214": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-215": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-216": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-217": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-218": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-219": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-220": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-221": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-222": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-223": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-224": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-225": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-226": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-227": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-228": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-229": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-230": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-231": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-232": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-233": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-234": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-235": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-236": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-237": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-238": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-239": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-240": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-241": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-242": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-243": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-244": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-245": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-246": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-247": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-248": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-249": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-250": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-251": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-252": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-253": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-254": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-255": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-256": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-257": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-258": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-259": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-260": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-261": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-262": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-263": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-264": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-265": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-266": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-267": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-268": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-269": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-270": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-271": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-272": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-273": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-274": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-275": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-276": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-277": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-278": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-279": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-280": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-281": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-282": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-283": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-284": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-285": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-286": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-287": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-288": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-289": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-290": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-291": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-292": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-293": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-294": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-295": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-296": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-297": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-298": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-299": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-300": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-301": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-302": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-303": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-304": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-305": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-306": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-307": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-308": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-309": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-310": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-311": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-312": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-313": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-314": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-315": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-316": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-317": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-318": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-319": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-320": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-321": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-322": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-323": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-324": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-325": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-326": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-327": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-328": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-329": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-330": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-331": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-332": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-333": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-334": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-335": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-336": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-337": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-338": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-339": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-340": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-341": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-342": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-343": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-344": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-345": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-346": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-347": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-348": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-349": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-350": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-351": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-352": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-353": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-354": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-355": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-356": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-357": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-358": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-359": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-360": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-361": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-362": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-363": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-364": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-365": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-366": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-367": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-368": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-369": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-370": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-371": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-372": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-373": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-374": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-375": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-376": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-377": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-378": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-379": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-380": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-381": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-382": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-383": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-384": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-385": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-386": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-387": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-388": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-389": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-390": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-391": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-392": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-393": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-394": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-395": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-396": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-397": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-398": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-399": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-400": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-401": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-402": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-403": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-404": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-405": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-406": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-407": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-408": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-409": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-410": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-411": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-412": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-413": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-414": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-415": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-416": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-417": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-418": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-419": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-420": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-421": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-422": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-423": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-424": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-425": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-426": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-427": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-428": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-429": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-430": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-431": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-432": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-433": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-434": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-435": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-436": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-437": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-438": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-439": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-440": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-441": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-442": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-443": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-444": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-445": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-446": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-447": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-448": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-449": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-450": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-451": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-452": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-453": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-454": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-455": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-456": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-457": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-458": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-459": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-460": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-461": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-462": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-463": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-464": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-465": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-466": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-467": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-468": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-469": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-470": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-471": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-472": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-473": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-474": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-475": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-476": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-477": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-478": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-479": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-480": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-481": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-482": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-483": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-484": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B2650HSDC-B3350HSDC-WSM-485": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-B7410-B7510-B7610-WSM-338": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-001": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-008": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-036": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-037": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-040": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-044": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-063": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-067": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-069": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-091": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-106": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-115": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-229": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-245": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-297": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-298": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-318": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-BX23-WSM-330": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3301-4701-WS-020": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3560-6060-WS-027": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-001": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-002": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-003": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-004": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-005": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-006": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-007": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-008": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-009": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-010": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-011": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-012": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-013": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-014": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-015": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-016": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-017": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-018": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-019": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-020": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-021": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-022": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-023": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-024": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-025": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-026": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-027": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-028": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-029": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-030": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-031": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-032": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-033": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-034": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-035": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-036": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-037": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-038": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-039": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-040": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-041": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-042": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-043": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-044": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-045": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-046": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-047": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-048": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-049": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-050": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-051": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-052": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-053": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-054": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-055": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-056": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-057": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-058": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-059": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-060": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-061": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-062": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-063": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-064": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-065": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-066": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-067": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-068": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-069": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-070": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-071": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-072": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-073": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-074": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-075": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-076": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-077": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-078": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-079": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-080": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-081": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-082": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-083": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-084": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-085": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-086": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-087": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-088": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-089": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-090": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-091": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-092": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-093": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-094": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-095": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-096": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-097": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-098": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-099": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-100": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-101": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-102": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-103": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-104": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-105": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-106": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-107": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-108": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-109": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-110": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-111": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-112": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-113": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-114": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-115": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-116": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-117": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-118": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-119": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-120": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-121": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-122": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-123": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-124": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-125": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-126": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-127": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-128": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-129": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-130": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-131": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-132": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-133": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-134": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-135": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-136": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-137": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-138": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-139": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-140": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-141": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-142": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-143": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-144": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-145": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-146": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-147": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-148": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-149": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-150": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-151": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-152": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-153": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-154": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-155": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-156": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-157": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-158": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-159": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-160": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-161": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-162": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-163": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-164": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-165": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-166": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-167": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-168": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-169": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-170": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-171": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-172": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-173": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-174": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-175": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-176": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-177": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-178": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-179": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-180": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-181": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-182": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-183": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-184": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-185": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-186": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-187": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-188": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-189": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-190": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-191": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-192": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-193": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-194": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-195": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-196": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-197": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-198": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-199": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-200": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-201": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-202": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-203": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-204": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-205": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-206": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-207": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-208": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-209": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-210": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-211": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-212": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-213": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-214": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-215": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-216": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-217": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-218": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-219": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-220": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-221": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-222": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-223": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-224": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-225": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-226": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-227": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-228": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-229": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-230": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-231": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-232": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-233": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-234": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-235": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-236": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-237": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-238": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-239": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-240": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-241": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-242": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-243": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-244": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-245": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-246": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-247": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-248": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-249": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-250": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-251": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-252": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-253": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-254": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-255": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-256": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-257": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-258": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-259": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-260": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-261": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-262": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-263": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-264": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-265": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-266": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-267": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-268": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-269": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-270": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-271": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-272": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-273": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-274": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-275": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-276": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-277": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-278": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-279": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-280": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-281": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-282": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-283": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-284": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-285": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-286": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-287": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-288": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-289": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-290": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-291": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-292": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-293": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-294": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-295": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-296": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-297": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-298": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-299": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-300": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-301": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-302": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-303": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-304": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-305": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-306": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-307": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-308": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-309": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-310": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-311": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-312": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-313": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-314": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-315": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-316": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-317": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-318": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-319": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-320": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-L3800-WSM-321": [
+      "原文疑点待核"
+    ],
+    "KB-KUBOTA-M8560-M9960-WSM-PART2-083": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-066": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-081": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-089": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-114": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-116": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-134": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-135": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-141": [
+      "原文疑点待核"
+    ],
+    "KB-LOVOL-PHASER-1000-UH-172": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-109": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-137": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-141": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-152": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-159": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-193": [
+      "原文疑点待核"
+    ],
+    "KB-LS-J2023H-237": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-046": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-066": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-117": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-142": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-158": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-242": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-244": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-251": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-273": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-300": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-322": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-331": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-332": [
+      "原文疑点待核"
+    ],
+    "KB-MAHINDRA-EMAX-S20-343": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-071": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-076": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-152": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-166": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-209": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-211": [
+      "原文疑点待核"
+    ],
+    "KB-MCCORMICK-XTX-145-215-257": [
+      "原文疑点待核"
+    ],
+    "KB-MF-3690-RM-053": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-176": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-178": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-404": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-428": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-516": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-550": [
+      "原文疑点待核"
+    ],
+    "KB-MF-5400-565": [
+      "原文疑点待核"
+    ],
+    "KB-MF-6100-WS-007": [
+      "原文疑点待核"
+    ],
+    "KB-MF-6100-WS-025": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8400-OIB-145": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8400-OIB-146": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8400-OIB-213": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8400-OIB-216": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8400-OIB-218": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-030": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-031": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-552": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-553": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-554": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-555": [
+      "原文疑点待核"
+    ],
+    "KB-MF-8600-WSM-556": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-001": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-002": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-003": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-004": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-005": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-006": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-007": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-008": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-009": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-010": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-011": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-012": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-013": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-014": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-015": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-016": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-017": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-018": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-019": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-020": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-021": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-022": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-023": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-024": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-025": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-026": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-027": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-028": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-029": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-030": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-031": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-032": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-033": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-034": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-035": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-036": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-037": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-038": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-039": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-040": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-041": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-042": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-043": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-044": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-045": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-046": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-047": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-048": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-049": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-050": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-051": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-052": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-053": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-054": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-055": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-056": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-057": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-058": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-059": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-060": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-061": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-062": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-063": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-064": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-065": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-066": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-067": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-068": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-069": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-070": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-071": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-072": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-073": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-074": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-075": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-076": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-077": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-078": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-079": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-080": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-081": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-082": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-083": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-084": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-085": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-086": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-087": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-088": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-089": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-090": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-091": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-092": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-093": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-094": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-095": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-096": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-097": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-098": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-099": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-100": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-101": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-102": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-103": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-104": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-105": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-106": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-107": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-108": [
+      "原文疑点待核"
+    ],
+    "KB-MF-MF255-MF265-MF270-MF275-MF290-SM-109": [
+      "原文疑点待核"
+    ],
+    "KB-NH-CX720-CX880-OM-426": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-034": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-045": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-047": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-077": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-078": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-106": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-108": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-148": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-149": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-150": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-169": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-175": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-176": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-180": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-186": [
+      "原文疑点待核"
+    ],
+    "KB-SAME-LASER110-130-150-WM-208": [
+      "页码不一致"
+    ],
+    "KB-SAME-LASER110-130-150-WM-209": [
+      "页码不一致"
+    ],
+    "KB-TYM-T303HST-T353HST-WSM-019": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T303HST-T353HST-WSM-201": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T390-T400-T430-T450-SM-026": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T390-T400-T430-T450-SM-070": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T390-T400-T430-T450-SM-073": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T390-T400-T430-T450-SM-102": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T390-T400-T430-T450-SM-108": [
+      "原文疑点待核"
+    ],
+    "KB-TYM-T390-T400-T430-T450-SM-251": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-009": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-111": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-113": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-116": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-122": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-141": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-169": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-183": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-207": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-225": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-228": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C330-C335-RM-322": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-002": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-021": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-029": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-054": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-080": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-085": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-101": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-122": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-144": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-145": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-187": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-232": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-245": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-259": [
+      "原文疑点待核"
+    ],
+    "KB-URSUS-C360-C360-3P-RM-268": [
+      "原文疑点待核"
+    ],
+    "KB-VALTRA-BH140-BH160-BH180-OM-036": [
+      "原文疑点待核"
+    ],
+    "KB-VALTRA-N134-N174-DIRECT-396": [
+      "原文疑点待核"
+    ],
+    "KB-VALTRA-N134-N174-DIRECT-484": [
+      "原文疑点待核"
+    ],
+    "KB-VALTRA-N134-N174-DIRECT-496": [
+      "原文疑点待核"
+    ],
+    "KB-VALTRA-T-SM-178": [
+      "原卡字符异常"
+    ],
+    "KB-VALTRA-T-SM-180": [
+      "原卡字符异常"
+    ],
+    "KB-VALTRA-T-SM-184": [
+      "原卡字符异常"
+    ],
+    "KB-VALTRA-T-SM-189": [
+      "原卡字符异常"
+    ],
+    "KB-VALTRA-T-SM-213": [
+      "原卡字符异常"
+    ],
+    "KB-VALTRA-T-SM-222": [
+      "原卡字符异常"
+    ],
+    "KB-VALTRA-T-SM-223": [
+      "原卡字符异常"
+    ],
+    "KB-VERSATILE-2360-OM-163": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-168": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-207": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-303": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-321": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-335": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-345": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-388": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-421": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-485": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-487": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-498": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-504": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-517": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-622": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-627": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-628": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-637": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-643": [
+      "原文疑点待核"
+    ],
+    "KB-VERSATILE-2360-OM-651": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-045": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-066": [
+      "重点核对 C11"
+    ],
+    "KB-WODE-WF1404-1804-UM-068": [
+      "重点核对 C12"
+    ],
+    "KB-WODE-WF1404-1804-UM-172": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-175": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-186": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-188": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-203": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-211": [
+      "原文疑点待核"
+    ],
+    "KB-WODE-WF1404-1804-UM-212": [
+      "原文疑点待核"
+    ],
+    "KB-YANMAR-EF494T-OM-061": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-011": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-022": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-023": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-025": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-026": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-037": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-044": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-045": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-048": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-058": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-072": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-073": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-080": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-083": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-091": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-108": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-114": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-124": [
+      "原文疑点待核"
+    ],
+    "KB-YTO-X804-X904-OM-SR-155": [
+      "原文疑点待核"
+    ],
+    "KB-ZETOR-CRYSTAL-150-160-OM-167": [
+      "原文疑点待核"
+    ],
+    "KB-ZETOR-MAJOR-60-80-022": [
+      "原文疑点待核"
+    ],
+    "KB-ZETOR-MAJOR-60-80-189": [
+      "原文疑点待核"
+    ]
+  },
+  "sameText": {
+    "B0001": [
+      "KB-JD-720-730-PC532-4378",
+      "KB-JD-720-730-PC532-4396"
+    ],
+    "B0002": [
+      "KB-JD-720-730-PC532-4550",
+      "KB-JD-720-730-PC532-4557"
+    ],
+    "B0003": [
+      "KB-JD-720-730-PC532-4615",
+      "KB-JD-720-730-PC532-4618"
+    ],
+    "B0004": [
+      "KB-JD-720-730-PC532-4682",
+      "KB-JD-720-730-PC532-4685"
+    ],
+    "B0005": [
+      "KB-JD-720-730-PC532-4821",
+      "KB-JD-720-730-PC532-4843"
+    ],
+    "B0006": [
+      "KB-JD-720-730-PC532-4822",
+      "KB-JD-720-730-PC532-4845"
+    ],
+    "B0007": [
+      "KB-JD-720-730-PC532-4823",
+      "KB-JD-720-730-PC532-4846"
+    ],
+    "B0008": [
+      "KB-JD-720-730-PC532-4824",
+      "KB-JD-720-730-PC532-4847"
+    ],
+    "B0009": [
+      "KB-JD-720-730-PC532-4825",
+      "KB-JD-720-730-PC532-4848"
+    ],
+    "B0010": [
+      "KB-JD-720-730-PC532-4850",
+      "KB-JD-720-730-PC532-4865"
+    ],
+    "B0011": [
+      "KB-JD-720-730-PC532-4851",
+      "KB-JD-720-730-PC532-4864"
+    ],
+    "B0012": [
+      "KB-JD-720-730-PC532-4852",
+      "KB-JD-720-730-PC532-4863"
+    ],
+    "B0013": [
+      "KB-JD-720-730-PC532-4860",
+      "KB-JD-720-730-PC532-4862"
+    ],
+    "B0014": [
+      "KB-JD-720-730-PC532-4871",
+      "KB-JD-720-730-PC532-4886"
+    ],
+    "B0015": [
+      "KB-JD-720-730-PC532-4878",
+      "KB-JD-720-730-PC532-4897"
+    ],
+    "B0016": [
+      "KB-JD-720-730-PC532-5343",
+      "KB-JD-720-730-PC532-5367"
+    ],
+    "B0017": [
+      "KB-JD-720-730-PC532-5344",
+      "KB-JD-720-730-PC532-5346"
+    ],
+    "B0018": [
+      "KB-JD-720-730-PC532-5404",
+      "KB-JD-720-730-PC532-5420"
+    ],
+    "B0019": [
+      "KB-JD-720-730-PC532-5422",
+      "KB-JD-720-730-PC532-5440"
+    ],
+    "B0020": [
+      "KB-JD-720-730-PC532-5423",
+      "KB-JD-720-730-PC532-5428",
+      "KB-JD-720-730-PC532-5439"
+    ],
+    "B0021": [
+      "KB-JD-720-730-PC532-5441",
+      "KB-JD-720-730-PC532-5457",
+      "KB-JD-720-730-PC532-5463"
+    ],
+    "B0022": [
+      "KB-JD-720-730-PC532-5442",
+      "KB-JD-720-730-PC532-5447",
+      "KB-JD-720-730-PC532-5456",
+      "KB-JD-720-730-PC532-5462"
+    ],
+    "B0023": [
+      "KB-JD-720-730-PC532-5679",
+      "KB-JD-720-730-PC532-5706"
+    ],
+    "B0024": [
+      "KB-JD-720-730-PC532-5682",
+      "KB-JD-720-730-PC532-5686"
+    ],
+    "B0025": [
+      "KB-JD-720-730-PC532-5721",
+      "KB-JD-720-730-PC532-5726"
+    ],
+    "B0026": [
+      "KB-JD-720-730-PC532-5945",
+      "KB-JD-720-730-PC532-5962"
+    ],
+    "B0027": [
+      "KB-JD-720-730-PC532-5946",
+      "KB-JD-720-730-PC532-5963"
+    ],
+    "B0028": [
+      "KB-KB-B2050-B2350-B2650-B3150-WSM-9Y111-09820-294",
+      "KB-KB-B2050-B2350-B2650-B3150-WSM-9Y111-09820-307"
+    ]
+  }
+}

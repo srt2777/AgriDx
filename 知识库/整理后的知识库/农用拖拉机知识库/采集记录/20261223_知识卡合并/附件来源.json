@@ -1,0 +1,1816 @@
+{
+  "schema": 1,
+  "archiveSha256": "fb72c9a8e468908eca8f2d81c23afc22c65e57dc64273ebff581dd7ed4a3ee16",
+  "documents": {
+    "allis-chalmers-wd45-shop-manual.md": {
+      "sourceId": "SRC-AC-WD45-SM",
+      "brand": "Allis-Chalmers",
+      "models": [
+        "B",
+        "C",
+        "CA",
+        "G",
+        "RC",
+        "WC",
+        "WF",
+        "WD",
+        "WD45",
+        "WD45 Diesel"
+      ],
+      "device": "拖拉机等手册",
+      "count": 304,
+      "mdSha256": "e85f25810e9bc59f4149ed91ffce404783be849979fdf78cecc28f48c8e7437e",
+      "jsonlSha256": "35e47489ec24707d0544f4f3032a70a8a9c4f7b04872de73052a6a23cbef41b3",
+      "reportedPdfSha256": "11d4c35b63215fdf63a2f44d34a1d1f52cebcdcb4faf348dfe62a6fa9d24d927"
+    },
+    "belarus-mtz-2022-2022v-operation-manual.md": {
+      "sourceId": "SRC-BELARUS-MTZ-2022-2022V-OM",
+      "brand": "Belarus",
+      "models": [
+        "MTZ 2022",
+        "MTZ 2022V"
+      ],
+      "device": "拖拉机等手册",
+      "count": 265,
+      "mdSha256": "ee46f0ec3812970e7da1073639185e5bccb574e68047c7b3590fc8f09db4839d",
+      "jsonlSha256": "2d328c8c8e4028a36633e12c3a8d224e38cbc458a39e7265edd785a7d8f27a48"
+    },
+    "belarus-mtz-80-82-traktory-1975.md": {
+      "sourceId": "SRC-BELARUS-MTZ80-82-1975",
+      "brand": "Belarus",
+      "models": [
+        "MTZ-80",
+        "MTZ-82"
+      ],
+      "device": "拖拉机等手册",
+      "count": 273,
+      "mdSha256": "54f7e0e543ef360dcfeaa8c2ab940a03f556d7524b99f4708a08af873e10be90",
+      "jsonlSha256": "bf4a8a2affb7c0ce984941e59484162a88ea6332f0ed21072ccda57168c69f5c"
+    },
+    "branson-25-series-operators-manual.md": {
+      "sourceId": "SRC-BRANSON-25SERIES-OPERATORS-MAINTENANCE-MANUAL",
+      "brand": "Branson",
+      "models": [
+        "3125R",
+        "3625R",
+        "4125R",
+        "5025R",
+        "5825R",
+        "6225R",
+        "5025C",
+        "5825C",
+        "6225C",
+        "4125H",
+        "5025H",
+        "5025CH",
+        "5825H",
+        "5825CH",
+        "6225H",
+        "6225CH"
+      ],
+      "device": "拖拉机等手册",
+      "count": 158,
+      "mdSha256": "172bf31ed06ecc780378be723ee0d73ae58372482e01595459881454ee7f33f6",
+      "jsonlSha256": "c71373e945c682b20f6ff664996834a89c9e09fecdfdebb36fcb1beb3870bcd7",
+      "reportedPdfSha256": "46b6abb40a1a8000433b20000aa56773d13dc0bae18b16882f50a966e7314efd"
+    },
+    "branson-3015r-4015r-f36r-f42r-service-manual.md": {
+      "sourceId": "SRC-BRANSON-3015R-SM",
+      "brand": "Branson",
+      "models": [
+        "3015R(h)",
+        "3515R(h)",
+        "4015R(h)",
+        "F36R(h)",
+        "F42R(h)"
+      ],
+      "device": "拖拉机等手册",
+      "count": 454,
+      "mdSha256": "4edbd04081a254e006ffad3815daf0a55a114a28a3ba19d06483c55aff4e4adb",
+      "jsonlSha256": "dea3aaea1b95c7efe625c34cd48b2b433b2810a4b31b112e89c07bd17ffc2219"
+    },
+    "branson-k62-k78-operators-manual.md": {
+      "sourceId": "SRC-BRANSON-K62-K68-K72-K78-OPERATORS-MANUAL",
+      "brand": "Branson",
+      "models": [
+        "K62",
+        "K68",
+        "K72",
+        "K78"
+      ],
+      "device": "拖拉机等手册",
+      "count": 135,
+      "mdSha256": "6fa97a7371a2d6042732503146daef02e9195fd62b3de896d1f32cf0312c622c",
+      "jsonlSha256": "e10acda48aae80cdaffba37207131070065aa59a688f1b19b6da8c1195c87433",
+      "reportedPdfSha256": "b3836f5a46b854ce789a22ad6d0fc76b0f25861d4903051542b93acab77e791f"
+    },
+    "case-580sr-590sr-695sr-service-manual.md": {
+      "sourceId": "SRC-CASE-580SR-SM",
+      "brand": "Case",
+      "models": [
+        "580SR",
+        "580SR+",
+        "590SR",
+        "695SR"
+      ],
+      "device": "装载挖掘机",
+      "count": 990,
+      "mdSha256": "2b6ba8e9991fd5404b14f9f2d58b1ce1329bb8cf2abace53abc1db3a0f6db90e",
+      "jsonlSha256": "3e3623edc767f2db102420b2f52961e19cbc03740ec3294649b0dac19879a55e",
+      "reportedPdfSha256": "d869ae685567a8aff5b34257f599c1a7caaa19fa53e89e654e4efbeaac372c60",
+      "scopeNote": [
+        "580SR／580SR+ Powershift 型号标题与配置矩阵不一致，隔离电路图。"
+      ]
+    },
+    "case-a8810-service-manual.md": {
+      "sourceId": "SRC-CASE-A8810-SM",
+      "brand": "Case IH",
+      "models": [
+        "A8810 DA"
+      ],
+      "device": "甘蔗收割机",
+      "count": 989,
+      "mdSha256": "80137f75807a4cd7a84f5ebdacd7743da4738805c1fda6459850f43488e8f189",
+      "jsonlSha256": "0aa70949aa68131e362672615346b69246eb902190017721104623816dfffae5",
+      "reportedPdfSha256": "e6eb42b0c4f833e4ef07c5064b3c4d691514d437f5f2338e00b18ec5d90e4882"
+    },
+    "case-ih-2090-2590-shop-manual.md": {
+      "sourceId": "SRC-CASEIH-2090-2590-SM",
+      "brand": "Case IH",
+      "models": [
+        "2090",
+        "2290",
+        "2390",
+        "2590",
+        "2094",
+        "2294",
+        "2394",
+        "2594"
+      ],
+      "device": "拖拉机等手册",
+      "count": 282,
+      "mdSha256": "721cf4d7c2863d950ac556dfc33479e0d6dc1380176b6893075056ec483a9044",
+      "jsonlSha256": "9b9a9eeb0ebf9b32b5ab7fff750c93fb0531a1d3f301dd9319a696ae4d51c987",
+      "reportedPdfSha256": "134467e43b70f7aa86c20ad087e61595cd397f10f97dd7352b9cd77babbe0415"
+    },
+    "case-ih-farmall-u-pro-service-manual.md": {
+      "sourceId": "SRC-CASEIH-FARMALLU-SM",
+      "brand": "Case IH",
+      "models": [
+        "Farmall 95U Pro EP",
+        "Farmall 105U Pro EP",
+        "Farmall 115U Pro EP"
+      ],
+      "device": "拖拉机等手册",
+      "count": 979,
+      "mdSha256": "32ba30c9c9f0941ce3b3d0658881ea4e94a75bbaef0ba374f1d36eb58fd8a2ff",
+      "jsonlSha256": "0e2c763e78a9cf013d6cee6ba9552b0602c5976b0e932f9c8a3fb5060a921cc4",
+      "reportedPdfSha256": "0d12b2a772d41b01506c14ac55f9bbb839c61b5ff4a5aac3b7ad91a7d00d791b"
+    },
+    "case-ih-puma-165-210-service-manual.md": {
+      "sourceId": "SRC-CASEIH-PUMA-165-210-SM",
+      "brand": "Case IH",
+      "models": [
+        "Puma 165 Multicontroller",
+        "Puma 165",
+        "Puma 180 Multicontroller",
+        "Puma 180",
+        "Puma 195 Multicontroller",
+        "Puma 195",
+        "Puma 210 Multicontroller",
+        "Puma 210"
+      ],
+      "device": "拖拉机等手册",
+      "count": 1000,
+      "mdSha256": "e6326caa6e6993ef7a4f8fb0864f0edae956620ac9c458c0c4d72270128bd49f",
+      "jsonlSha256": "1b3bbe9f19e504daa358a3d29d79e731b611d3468b4511622224db9beae83b4d",
+      "reportedPdfSha256": "b8a3a5bd412f4c1cdc291abd783e1347b79d2c688b3e6001cce5489e17ed0f88"
+    },
+    "claas-arion-service-manual.md": {
+      "sourceId": "SRC-CLAAS-ARION-SM",
+      "brand": "CLAAS",
+      "models": [
+        "Arion 610C Quadrishift",
+        "Arion 620C Quadrishift",
+        "Arion 630C Quadrishift"
+      ],
+      "device": "拖拉机等手册",
+      "count": 264,
+      "mdSha256": "75e4bb17bb73116be233e7ab158cd372dccbd6888bc8d7b6386b5d62dfd6c5da",
+      "jsonlSha256": "9ead56928f2c5cc3757d6effa90ae267e1539eb78fdf44cb57b660e9db0cf3e7",
+      "reportedPdfSha256": "94d12030b8b35fa52f0c7a59154d5ab8af3709e5daa3893d9b24c07eed0e59c4"
+    },
+    "david-brown-770-1412.md": {
+      "sourceId": "SRC-DAVID-BROWN-770-1412-SM",
+      "brand": "David Brown",
+      "models": [
+        "770",
+        "780",
+        "880",
+        "885",
+        "990",
+        "995",
+        "996",
+        "1200",
+        "1210",
+        "1212",
+        "1410",
+        "1412",
+        "3800",
+        "4600",
+        "770–1412"
+      ],
+      "device": "拖拉机等手册",
+      "count": 579,
+      "mdSha256": "961a1f80ca3e95e2923634bf09a5f2b85ea80a7ea3b2d1cafb856d77c4d4f0b9",
+      "jsonlSha256": "14772b4614706e2092eb9541baf44d8ecce796abf7ac754b7ab764c5af035799"
+    },
+    "deutz-fahr-fl35-70hp-operators-manual.md": {
+      "sourceId": "SRC-DEUTZ-FAHR-FL35-70HP-OPERATORS-MANUAL",
+      "brand": "Deutz-Fahr",
+      "models": [
+        "FL354",
+        "FL354C",
+        "FL400",
+        "FL400C",
+        "FL404",
+        "FL404C",
+        "FL450",
+        "FL450C",
+        "FL454",
+        "FL454C",
+        "FL500",
+        "FL500C",
+        "FL504",
+        "FL504C",
+        "FL554",
+        "FL554C",
+        "FL554-1",
+        "FL554C-1",
+        "FL604",
+        "FL604C",
+        "FL704-1",
+        "FL704C-1"
+      ],
+      "device": "拖拉机等手册",
+      "count": 417,
+      "mdSha256": "302d40892bd886c1afc4bb2fb5e91e8ed79dc40f07b2d1705fe523d0e6a8bef1",
+      "jsonlSha256": "5ea360f214905ca79024466fa813531c8061e903e83bf760a146907b4cac859f",
+      "reportedPdfSha256": "a56c2621cf5a11d8ae640f862337937ff47ade5a29a9bd182b4ea71c0d251385"
+    },
+    "deutz-fahr-topliner-4060-4090-operator-manual.md": {
+      "sourceId": "SRC-DF-TOPLINER-4060-4090-OM",
+      "brand": "Deutz-Fahr",
+      "models": [
+        "Topliner 4060",
+        "Topliner 4060H",
+        "Topliner 4065H",
+        "Topliner 4070H",
+        "Topliner 4075H",
+        "Topliner 4080H",
+        "Topliner 4090H"
+      ],
+      "device": "联合收割机",
+      "count": 268,
+      "mdSha256": "6d89a322cd6c0ff8ddf431bffc307d4addb82c72a9ce4a108e74033010156269",
+      "jsonlSha256": "c24fa23d9b967b9cda6caab4f224b47538ecf0cd9be522d4e5903530f2773457"
+    },
+    "dongfeng-zb25-zb35-zb45-operators-manual.md": {
+      "sourceId": "SRC-DONGFENG-ZB25-ZB35-ZB45-OPERATORS-MANUAL",
+      "brand": "东风",
+      "models": [
+        "ZB25",
+        "ZB35",
+        "ZB45"
+      ],
+      "device": "拖拉机等手册",
+      "count": 112,
+      "mdSha256": "c11f5fa89846c51373e89468ef339a69412d242f47100fa934d5e9cf15adfb96",
+      "jsonlSha256": "19f8db0468a1c14ade3cf9a9fa3f51f48540f1df085e263f42473ca7285b5822",
+      "reportedPdfSha256": "0582311854c51e6c06fa8e768fff766dad4fb68f24da65def0dcfbad0340c379"
+    },
+    "dongfeng-zb75c-operator-manual.md": {
+      "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "brand": "东风",
+      "models": [
+        "ZB75c"
+      ],
+      "device": "拖拉机等手册",
+      "count": 197,
+      "mdSha256": "3eb1cc33b72f25541513ed6c1ce7bb2f0d65bda0a3d97b95a8fb815d5fa301d7",
+      "jsonlSha256": "a5344b5c3b2d10736fde5e15381438c040c087814800ad19302050ffc1e6076c",
+      "reportedPdfSha256": "620c4ae8e123a2d0bd94abe015fd90eec222d846f5b04b31d83ff5f62678595b"
+    },
+    "fendt-300-vario-workshop-manual.md": {
+      "sourceId": "SRC-FENDT-300-VARIO-WS",
+      "brand": "Fendt",
+      "models": [
+        "309 Vario COM III",
+        "310 Vario COM III",
+        "311 Vario COM III",
+        "312 Vario COM III",
+        "309 Vario",
+        "310 Vario",
+        "311 Vario",
+        "312 Vario"
+      ],
+      "device": "拖拉机等手册",
+      "count": 933,
+      "mdSha256": "26349765ba92b32d39c99159d5370bc6b358bff54ff4fd1dcb2cb37f1ff589d2",
+      "jsonlSha256": "c29655ad37da55b25d209d1cbce1940cd18bfc801bd25cc74028e72c1f99b4d5",
+      "reportedPdfSha256": "746676d95b945e3011dc8f3db62f017b27fa7d5dfe9788baabbd232d83a979d0"
+    },
+    "fendt-900-vario-com-iii-workshop-manual.md": {
+      "sourceId": "SRC-FENDT-900-VARIO-COM-III-WS",
+      "brand": "Fendt",
+      "models": [
+        "919 Vario COM III",
+        "922 Vario COM III",
+        "925 Vario COM III",
+        "928 Vario COM III",
+        "931 Vario COM III",
+        "934 Vario COM III"
+      ],
+      "device": "拖拉机等手册",
+      "count": 564,
+      "mdSha256": "bccc3b0c0470b64e5b384d7a9961c96339692b992446aafe73f0306643194a24",
+      "jsonlSha256": "7146ff9d9f36b2dba34642a5093b3b8b0418d5b72d6c81d8658d4462a8ca633c",
+      "reportedPdfSha256": "d8efe8937b8cb26aa32abce76537c53c19ce34dfe7f63d244cf7bd045897411c"
+    },
+    "fendt-924-939-vario-operators-manual-ro.md": {
+      "sourceId": "SRC-FENDT-924-939-VARIO-OM-RO",
+      "brand": "Fendt",
+      "models": [
+        "924 Vario",
+        "927 Vario",
+        "930 Vario",
+        "933 Vario",
+        "936 Vario",
+        "939 Vario"
+      ],
+      "device": "拖拉机等手册",
+      "count": 342,
+      "mdSha256": "03b122ad30507c5b0619e422523c6e00d551c94a3bd16cb6504b1c98f3bd3aed",
+      "jsonlSha256": "79f9a5071f7852b6535f512dda63fffac278df1df8af25e45b95163b8ad4a360"
+    },
+    "fendt-936-vario-service-manual-2of4.md": {
+      "sourceId": "SRC-FENDT-900-VARIO-COM-III-WS-V2",
+      "brand": "Fendt",
+      "models": [
+        "919 Vario COM III",
+        "922 Vario COM III",
+        "925 Vario COM III",
+        "928 Vario COM III",
+        "931 Vario COM III",
+        "934 Vario COM III"
+      ],
+      "device": "拖拉机等手册",
+      "count": 556,
+      "mdSha256": "4fea6fb8b488b96735ed223d36e1e9fcdb68289094b0b3016f2c256e5888b724",
+      "jsonlSha256": "1b0305defbfa78a8ea3b82b9e69897828a094caae0e9ac4a0eaa0b93082b1d4a",
+      "reportedPdfSha256": "416ee0dcda95375a48b84cc1548e1e5076c653fa54172db5f25c86078078a1c4",
+      "scopeNote": [
+        "文件名 936 与附件所述封面不符。仅按 919/922/925/928/931/934 分卷检索，不绑定 936。"
+      ]
+    },
+    "fendt-936-vario-service-manual-3of4.md": {
+      "sourceId": "SRC-FENDT-900-VARIO-COM-III-WS-V3",
+      "brand": "Fendt",
+      "models": [
+        "919 Vario COM III",
+        "922 Vario COM III",
+        "925 Vario COM III",
+        "928 Vario COM III",
+        "931 Vario COM III",
+        "934 Vario COM III"
+      ],
+      "device": "拖拉机等手册",
+      "count": 596,
+      "mdSha256": "e395f85367f9e8616e7990facb5813743711a5a49df7a9e5eaff347c5ff502e4",
+      "jsonlSha256": "e0977e447958cfd81cc4ce03d90b4d2c7a038100a2195a66acef7f0b6a4fa6a9",
+      "reportedPdfSha256": "30315e231e25fa26b26fafbb0b205fbe21d4e7b2deb110c915c14b2bdeed819a",
+      "scopeNote": [
+        "文件名 936 与附件所述封面不符。仅按 919/922/925/928/931/934 分卷检索，不绑定 936。"
+      ]
+    },
+    "fendt-936-vario-service-manual-4of4.md": {
+      "sourceId": "SRC-FENDT-900-VARIO-COM-III-WS-V4",
+      "brand": "Fendt",
+      "models": [
+        "919 Vario COM III",
+        "922 Vario COM III",
+        "925 Vario COM III",
+        "928 Vario COM III",
+        "931 Vario COM III",
+        "934 Vario COM III"
+      ],
+      "device": "拖拉机等手册",
+      "count": 399,
+      "mdSha256": "9df467b68d9ac4bc78ea267bc9e1c3fd16b30f0edfe24384cefc27fb103432cd",
+      "jsonlSha256": "1b2bf603bccef18a5ca3676609e766210512fe558078a75a901de4da382eadfc",
+      "reportedPdfSha256": "9e33f220bff0a297df360a36cfb4ed6da78442ad7ff3c5b9fb3c30676bdda31a",
+      "scopeNote": [
+        "文件名 936 与附件所述封面不符。仅按 919/922/925/928/931/934 分卷检索，不绑定 936。"
+      ]
+    },
+    "fendt-favorit-900-workshop-manual.md": {
+      "sourceId": "SRC-FENDT-FAVORIT-900-WS",
+      "brand": "Fendt",
+      "models": [
+        "Favorit 916",
+        "Favorit 920",
+        "Favorit 924",
+        "Favorit 926"
+      ],
+      "device": "拖拉机等手册",
+      "count": 1000,
+      "mdSha256": "3130359d832d7844dd5b7774fccd5e76f36b0cca28d3f205f8f00f111a98ec9b",
+      "jsonlSha256": "fa22ca14bd8cc50fbef6bdc8d931604839fdb5fe04e9a41f532084e197f0c5cd",
+      "reportedPdfSha256": "7b302324c6936c3f857750c8218d536aff4f46e751bf5561f72045e124735d52"
+    },
+    "fiat-513r-workshop-manual.md": {
+      "sourceId": "SRC-FIAT-513R-WM",
+      "brand": "Fiat",
+      "models": [
+        "513R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 115,
+      "mdSha256": "a9ec8e3e4c76b5a263c56cbca1ec4325b72147284efd8f9084dc65d8dfe20d3e",
+      "jsonlSha256": "b14d7ef47930eaed82c60368e02279692adf859b54532d13705ae59953a982aa",
+      "reportedPdfSha256": "a5404851ae7b4649d14e0726d786f3aa0cc5e091e599fad52ea9a9ee5c55af73"
+    },
+    "ford-6610-operators-manual.md": {
+      "sourceId": "SRC-FORD-6610-OM",
+      "brand": "Ford",
+      "models": [
+        "5610",
+        "6610",
+        "7610",
+        "7810"
+      ],
+      "device": "拖拉机等手册",
+      "count": 163,
+      "mdSha256": "fb681c802f6f193623133ecbe0641bb3c0ac0a80a951d42c7483c0e21196014c",
+      "jsonlSha256": "739325e6be1c305d8a2ce69adeb769464e8ab6814a414a714a92f87f610e7e14",
+      "reportedPdfSha256": "374207e8a32f00d4c4df9b876f39ed3101a87b7718edc919472aea4b525c7687"
+    },
+    "fordson-dexta-manuel-atelier-fr.md": {
+      "sourceId": "SRC-FORDSON-DEXTA-MA-FR",
+      "brand": "Fordson",
+      "models": [
+        "Dexta",
+        "Super Dexta"
+      ],
+      "device": "拖拉机等手册",
+      "count": 206,
+      "mdSha256": "e58af5b52f0555ffe1c4a5d64152f34f88927f34b8f68dc2df2446eb04a66052",
+      "jsonlSha256": "82791d4ce0178b40c449479280c0ce568e4d96547e21ef8c8efb30339a8ebe96",
+      "reportedPdfSha256": "c7ac730b003d8e3c4300506316432deab2ba8154d58157e30b2d983aba82e9f4"
+    },
+    "fordson-dexta-super-dexta-parts-list.md": {
+      "sourceId": "SRC-FORDSON-DEXTA-PL",
+      "brand": "Fordson",
+      "models": [
+        "Dexta",
+        "Super Dexta"
+      ],
+      "device": "拖拉机等手册",
+      "count": 113,
+      "mdSha256": "b9d70b85586a104eb6d1b1f0e10929b508cf26442cc05e132154ff5d6fb1d699",
+      "jsonlSha256": "40d0bb577ba93ebc0b49a25a03d27ced0a204fdbda752d690bb38f3271a1d9b1",
+      "reportedPdfSha256": "ccc4b1302f6c57306d5fcd7c09fb49c8ce2b70a900ee49a2fa8065ba9360f826"
+    },
+    "fordson-major-parts-manual.md": {
+      "sourceId": "SRC-FORDSON-MAJOR-PL",
+      "brand": "Fordson",
+      "models": [
+        "Major"
+      ],
+      "device": "拖拉机等手册",
+      "count": 117,
+      "mdSha256": "3175351f461eea3433bf93ea5cb074772a92d01bcd39c39ebab3d2c677df2042",
+      "jsonlSha256": "01823e0550af302500a275e980751d1bfacd207dd82ae3c5396f012e484237b7",
+      "reportedPdfSha256": "e51e35b50d6af12375d5c775f556c4c12abb771af1d7e423a6ce527ada319bb9"
+    },
+    "fordson-super-major-owners-manual.md": {
+      "sourceId": "SRC-FORDSON-SUPERMAJOR-OM",
+      "brand": "Fordson",
+      "models": [
+        "Super Major"
+      ],
+      "device": "拖拉机等手册",
+      "count": 121,
+      "mdSha256": "30cad6bae81a3c69ab9a4450a3d2455d136c5119b7ca01ce51224985d2377480",
+      "jsonlSha256": "7f711b1cec6e700bfa42691a4fcdc7f8f58bbfe90d83232e691e764095c009a4",
+      "reportedPdfSha256": "26bf344b854ae2a0dd5d2281b98f6c87b7779b694e9bf341893e55ce037e3364"
+    },
+    "john-deere-6140r-6210r-operators-manual.md": {
+      "sourceId": "SRC-JD-6140R-OM",
+      "brand": "约翰迪尔",
+      "models": [
+        "6140R",
+        "6150R",
+        "6170R",
+        "6190R",
+        "6210R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 570,
+      "mdSha256": "f342bd1a99157670879772163d767878ed2625e14780587c75a6779bfee95ec7",
+      "jsonlSha256": "aee3aaeb3d827a75d6dfa6df700c100a6000256ba8baba640eb93812bab7080f"
+    },
+    "john-deere-7200r-7280r-operators-manual.md": {
+      "sourceId": "SRC-JD-7200R-OM",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200R",
+        "7215R",
+        "7230R",
+        "7260R",
+        "7280R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 598,
+      "mdSha256": "6fd97f77500b9aa27c3ea0c433d4f50a0a48e1a609f7b2acc03e193781d7c425",
+      "jsonlSha256": "749a73c0dee33bf56fc8a0e920dd5332a65c824aaa63c4b7a4be7f28a08565ec"
+    },
+    "john-deere-8130-service-manual.md": {
+      "sourceId": "SRC-JOHN-DEERE-8130-8230-8330-8430-8530-OM-OMAR259994-RU",
+      "brand": "约翰迪尔",
+      "models": [
+        "8130",
+        "8230",
+        "8330",
+        "8430",
+        "8530"
+      ],
+      "device": "拖拉机等手册",
+      "count": 502,
+      "mdSha256": "b670cdbfdafa24fe7b04ee10c01a45bce05ecd9966564bdf32f9a25dbfc7af10",
+      "jsonlSha256": "4921f78dda52d894da1918fd22bd452dcf3f075c90f23378b09c6e91f5b26041",
+      "reportedPdfSha256": "7b7d4701bfdc6fe081a6ce72530477d35e4afcac92436cdbc8837d5f9064a866"
+    },
+    "john-deere-8245r-8370r-operators-manual.md": {
+      "sourceId": "SRC-JD-8245R-OM",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8335R",
+        "8345R",
+        "8370R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 660,
+      "mdSha256": "75badb6945f5e4b4d24102ee2be8a14f37a8c15831bbc0074cb4dc9e32790ad4",
+      "jsonlSha256": "26a4b27147a2e14beeec1e75ec06f8445098f8060baa9bea337b614b36ac4969"
+    },
+    "john-deere-8310rt-8360rt-operators-manual.md": {
+      "sourceId": "SRC-JD-8310RT-OM",
+      "brand": "约翰迪尔",
+      "models": [
+        "8310RT",
+        "8335RT",
+        "8360RT"
+      ],
+      "device": "拖拉机等手册",
+      "count": 424,
+      "mdSha256": "d13c184e92d7b744fa747a852a502ebba1a1171d0721acba7cc3e34af32287b7",
+      "jsonlSha256": "467a9dd90675cf125a652332c0dea3b1d5049245f8eac09c0126e72f738053d2"
+    },
+    "john-deere-990-operators-manual.md": {
+      "sourceId": "SRC-JD-990-OM",
+      "brand": "约翰迪尔",
+      "models": [
+        "990"
+      ],
+      "device": "拖拉机等手册",
+      "count": 184,
+      "mdSha256": "15f71f7eabf619aca358fffe4d4b8d72a0e1b579749337015dfaa007d74a3398",
+      "jsonlSha256": "baa83414e02ae38fab32667c4e8e47e12782e8283cdaacb5861dd5016967f286"
+    },
+    "kioti-ck25-ck30-ck35-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-CK25-CK30-CK35-OWNERS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "CK25",
+        "CK30",
+        "CK35"
+      ],
+      "device": "拖拉机等手册",
+      "count": 137,
+      "mdSha256": "b08a175ecea96f6511934ee1ff64ff162e42ab9d3bdc740cbcf7d06c2ff45e35",
+      "jsonlSha256": "10c585658c470c1356ea74f1a4b156b526868e6b9efe85a91891e5095e445ead",
+      "reportedPdfSha256": "52f5432b440e742c05421832d4837989cfc7f4684d58facb7118364120245755"
+    },
+    "kioti-dk35-dk40-dk450l-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DK35-DK40-DK450L-OWNERS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "DK35",
+        "DK40",
+        "DK450L"
+      ],
+      "device": "拖拉机等手册",
+      "count": 126,
+      "mdSha256": "54de31d1dcc52ccfd6b5d3ce20d9671f0e45e745981a9261356eba1697711261",
+      "jsonlSha256": "c57b2ed7342ba5a4aa7e139ed97aa029415615779decb74189eb3f56ab67bcc0",
+      "reportedPdfSha256": "ccaf4e2394a4396bdc0423aeba8c0d548981a817c26ca26f4dcbd6d5e039897c"
+    },
+    "kioti-dk4210-dk6010-hse-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DK4210HSE-DK4210CHSE-DK4710HSE-DK4710CHSE-DK5310HSE-DK5310CHSE-DK6010HSE-DK6010CHSE-OWNERS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "DK4210HSE",
+        "DK4210CHSE",
+        "DK4710HSE",
+        "DK4710CHSE",
+        "DK5310HSE",
+        "DK5310CHSE",
+        "DK6010HSE",
+        "DK6010CHSE"
+      ],
+      "device": "拖拉机等手册",
+      "count": 214,
+      "mdSha256": "f46c0db1bb8409ea98407445de4dfa891109d7763ac6430fee6510181502bc0f",
+      "jsonlSha256": "18e2d2b36b5443f80f430b3fdef4b5ee4c999dd5d108e392e92c2f7c3d6f577d",
+      "reportedPdfSha256": "770b881798c8554cecec1ead520771e9e20e954e4ad48263a31231db04aabe28"
+    },
+    "kioti-dk6010-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DK6010-OWNERS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "DK6010"
+      ],
+      "device": "拖拉机等手册",
+      "count": 242,
+      "mdSha256": "bc2f0c52d3e928545a29a1aff45dde6ce6b9e8b2248cb0bcb2b4d398c3856790",
+      "jsonlSha256": "abfdf1ea12897a24f15e308627b1efd1f13dbeaa2a22237a2e7efccbd550507e"
+    },
+    "kioti-ds3510-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DS3510-OM",
+      "brand": "Kioti",
+      "models": [
+        "DS3510"
+      ],
+      "device": "拖拉机等手册",
+      "count": 170,
+      "mdSha256": "beba9c284db33b1e435aa52e0c559991f019be8504499ccd1b98bae44176d210",
+      "jsonlSha256": "5322791c87bf36fbc00b3c6f0ee0fd93c271d9da42a90cb7a764b984454a27c5"
+    },
+    "kioti-ds4110-ds4510-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DS4110-DS4510-DS4110HS-DS4510HS-OWNERS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "DS4110",
+        "DS4510",
+        "DS4110HS",
+        "DS4510HS"
+      ],
+      "device": "拖拉机等手册",
+      "count": 177,
+      "mdSha256": "ee594aba36a3beba56c4bfad300971516fe6f52a5b31ab7edb7ae34d5771b250",
+      "jsonlSha256": "ef0ded3867dc59faed98c88fb1d6c4236005da3daed8a7ce1b064e996cb2610a",
+      "reportedPdfSha256": "045b34c98c7a848391b450d41c7486a2e93a9b32abe8b7de987ca6e01bf7ee9e"
+    },
+    "kioti-ex35-ex50-operators-manual.md": {
+      "sourceId": "SRC-KIOTI-EX35-EX40-EX45-EX50-EX35C-EX40C-EX45C-EX50C-OPERATORS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "EX35",
+        "EX40",
+        "EX45",
+        "EX50",
+        "EX35C",
+        "EX40C",
+        "EX45C",
+        "EX50C"
+      ],
+      "device": "拖拉机等手册",
+      "count": 229,
+      "mdSha256": "2021da3a713c02bdf17b6c2b2b0aa2cb3cf71ed075383fcdee471989dd234da6",
+      "jsonlSha256": "64e33ef29d4ac7fd3f81fcb1dcdd559c0eea466422ff8ea5004a287387fa237a"
+    },
+    "kioti-nx4510-6010-operators-manual.md": {
+      "sourceId": "SRC-KIOTI-NX4510-6010-OM",
+      "brand": "Kioti",
+      "models": [
+        "NX4510",
+        "NX5010",
+        "NX5510",
+        "NX6010"
+      ],
+      "device": "拖拉机等手册",
+      "count": 264,
+      "mdSha256": "cc6053b472b2e5d7b8b68231e40485c95e0de5d37566806ad4b079fb6f1ef664",
+      "jsonlSha256": "612b10d63aaec001aa010aa5efb9c3cf287cff9e06e67005d182a797ee75d0d3",
+      "reportedPdfSha256": "0ddfd1045e2f9a79cd999b498a347a861806d19fcdc72e6b48556f7a52c33e0b"
+    },
+    "kioti-px7520-px9020-px1002-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-PX7520-9020-1002-OM",
+      "brand": "Kioti",
+      "models": [
+        "PX7520",
+        "PX9020",
+        "PX1002"
+      ],
+      "device": "拖拉机等手册",
+      "count": 223,
+      "mdSha256": "54227f054b6c33001a0d95d8e0964f3e38405c215714b2b4db8a83b4cc1f837a",
+      "jsonlSha256": "c3f78cdc540a54a6cf87ac7cb5d5dece9e9b55318b05481de6cc04ffb3e1842b",
+      "reportedPdfSha256": "ae913aac331ba0af0a83d640f74abf3ad05ee89fe4fdfb1c1a4490e121f63c29"
+    },
+    "kioti-rx6010c-rx6010pc-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-RX6010C-RX6010PC-OWNERS-MANUAL",
+      "brand": "Kioti",
+      "models": [
+        "RX6010C",
+        "RX6010PC"
+      ],
+      "device": "拖拉机等手册",
+      "count": 218,
+      "mdSha256": "9e4002e178523b8a52ea165713249a84a10d1c8f09be405db275706cd28e2b5a",
+      "jsonlSha256": "1724d4a77a948fef9cc8d17e8517ebec8c0c39db9414d4208684e4222bab1c8d",
+      "reportedPdfSha256": "e29b9b5971757c0d35055df6bb9829b41aae637f63a0974b6584ce6ab62b89fe"
+    },
+    "kioti-rx6030-rx7030-rx8030-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-RX6030-8030-OM",
+      "brand": "Kioti",
+      "models": [
+        "RX6030",
+        "RX7030",
+        "RX8030"
+      ],
+      "device": "拖拉机等手册",
+      "count": 252,
+      "mdSha256": "b67e6241bed9b38bf41b1fb7ca50d96be8445e47c3d0ccde233b11190153dcb7",
+      "jsonlSha256": "e5d2e95b397e560e0cd7a8c71a5e2344fdab9fce524f519d4643642acef4e301"
+    },
+    "kubota-b1830-b2230-b2530-b3030-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-B1830-B2230-B2530-B3030-WSM",
+      "brand": "久保田",
+      "models": [
+        "B1830",
+        "B2230",
+        "B2530",
+        "B3030"
+      ],
+      "device": "拖拉机等手册",
+      "count": 526,
+      "mdSha256": "8a0e90e4177be27d7b3525a118014c26a4cdb8473c19dc570e70dd7a593f46a4",
+      "jsonlSha256": "45b62b8ccfd18831393b79d62c571e3bcbabad787d465476d0aff6d91fdf6b73"
+    },
+    "kubota-b2650hsdc-b3350hsdc-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-B2650HSDC-B3350HSDC-WSM",
+      "brand": "久保田",
+      "models": [
+        "B2650HSDC",
+        "B3350HSDC"
+      ],
+      "device": "拖拉机等手册",
+      "count": 485,
+      "mdSha256": "93a87ac5f8ed872fcd3a9328dd5a34cc7cd24f7d3d91cd2afe10f6c202702e2b",
+      "jsonlSha256": "92212e99751520ca18cae9ce08a7c4e1e51219bded14b94f5a70649c9046c785",
+      "reportedPdfSha256": "169dbecb11470d49a1d53c2a48ee967e50a54cb1f8c47f4b7a7c8dc18f5f120d",
+      "scopeNote": [
+        "附件称封面 B2650HSDC、B3350HSDC，表头出现 B3050HSDC。不得新增推定别名或扩至非驾驶室版。"
+      ]
+    },
+    "kubota-b3200-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-B3200-WSM",
+      "brand": "久保田",
+      "models": [
+        "B3200"
+      ],
+      "device": "拖拉机等手册",
+      "count": 367,
+      "mdSha256": "569887f28a640f81b10963f6ecbaa30820a9db91fb42f222a8f3925b3b76fbab",
+      "jsonlSha256": "1cb608f06bc30ec558f4c9a6d518968b91ed0f7620742ddadc9fee7e4bf4c3c1",
+      "reportedPdfSha256": "041fd2fc3de98cda06ee99b48113afa866e6fe642a61a7ea1280117b2a803db0"
+    },
+    "kubota-b7410-b7510-b7610-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-B7410-B7510-B7610-WSM",
+      "brand": "久保田",
+      "models": [
+        "B7410",
+        "B7510",
+        "B7610"
+      ],
+      "device": "拖拉机等手册",
+      "count": 373,
+      "mdSha256": "9195b918234e9093148a46b9df7b6583cbdd9fd07c168f2cfa9399353b3709be",
+      "jsonlSha256": "d65a5f3c599f0fdf9fa33008c893a3ffdbd67323325ce68205ab5c098d160127"
+    },
+    "kubota-bx1800-bx2200-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX1800-2200-WS",
+      "brand": "久保田",
+      "models": [
+        "BX1800",
+        "BX2200"
+      ],
+      "device": "拖拉机等手册",
+      "count": 283,
+      "mdSha256": "3bf757d441c9891075707772a422166d283785a8a46155c349b87988fb89fc5c",
+      "jsonlSha256": "6193a00e10a9d4a607cda06b73d5f0ff544f08184e77ff87199c9636dec30007",
+      "reportedPdfSha256": "30af86b89f878523f42982f4478f12d19298488e3e59042d10df72bcdb5e11db"
+    },
+    "kubota-bx1870-bx2370-bx2670-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX1870-BX2370-BX2670-WSM",
+      "brand": "久保田",
+      "models": [
+        "BX1870",
+        "BX2370",
+        "BX2670",
+        "RCK48-18BX",
+        "RCK54-23BX",
+        "RCK60B-23BX",
+        "RCK48P-18BX",
+        "RCK54P-23BX",
+        "RCK54D-26BX",
+        "RCK60D-26BX",
+        "LA203A",
+        "LA243A"
+      ],
+      "device": "拖拉机等手册",
+      "count": 417,
+      "mdSha256": "1dd9022d83c4210fed51aa281023cad78c7fac386ca8ef75fe8dfd7a1afce260",
+      "jsonlSha256": "043ac51462a4e965f9d367fe2c47541e474b24c3befb5839ab80fc98bd03dde6",
+      "reportedPdfSha256": "efde1cd17e1c414947c87236bc4ac238dbecb333e006cfa378dce6026b811c63"
+    },
+    "kubota-bx1880-bx2380-bx2680-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX1880-BX2380-BX2680-WSM",
+      "brand": "久保田",
+      "models": [
+        "BX1880",
+        "BX2380",
+        "BX2680",
+        "RCK60B-23BX",
+        "RCK54-23BX",
+        "RCK48-18BX",
+        "RCK60D-26BX",
+        "RCK54D-26BX"
+      ],
+      "device": "拖拉机等手册",
+      "count": 436,
+      "mdSha256": "6098d863432e9936df3fa96c0786436bb0689b2136defb14fa90e423a68a92b7",
+      "jsonlSha256": "3b343f921182f05a46ab532f287fd56fa640deafbe0ef421a12800584cfefce2",
+      "reportedPdfSha256": "2b6f60c9b4574d4e539e62106b613019c75a8b09cb37ecc4a06ddef47877a109"
+    },
+    "kubota-bx23s-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX23S-WSM",
+      "brand": "久保田",
+      "models": [
+        "BX23S",
+        "LA340",
+        "BT603",
+        "RCK54D",
+        "RCK60D",
+        "RCK54",
+        "RCK60B"
+      ],
+      "device": "拖拉机等手册",
+      "count": 511,
+      "mdSha256": "2e4b6fa611a94c0d13c19c530d3428859fcb5833a90724a8329d2e4f73350c8b",
+      "jsonlSha256": "6e4af58729d0d16191cd0593150b79d6ad412daf38f19f64e132815c3a8a1327",
+      "reportedPdfSha256": "68974601e10c50cf7a7ef80b4861c3ef4eba95640d2aa432c257171f56a6b075"
+    },
+    "kubota-l2800-l3400-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L2800-L3400-WSM",
+      "brand": "久保田",
+      "models": [
+        "L2800",
+        "L3400"
+      ],
+      "device": "拖拉机等手册",
+      "count": 385,
+      "mdSha256": "2ee6945bf77da04abb43c41e3d9978fd7d27de2965ecc4dfdb41a1e716d4c97c",
+      "jsonlSha256": "998c7ed9604c7dd151f210a6a5041f83504b3f8d0b7438684a34dbfa5ed50418",
+      "reportedPdfSha256": "a9e1557ff2089bd879b57d577d39b4db9c9436ccdfe5f98121df24ed35689e44"
+    },
+    "kubota-l3130-l5030-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L3130-WS",
+      "brand": "久保田",
+      "models": [
+        "L3130",
+        "L3430",
+        "L3830",
+        "L4630",
+        "L5030"
+      ],
+      "device": "拖拉机等手册",
+      "count": 619,
+      "mdSha256": "a062809905e084cdb4f3d6b4ff1f155e44af4b7dd9aaf997669b22ebb47f2e74",
+      "jsonlSha256": "0b2130c2c4d24eb693a8e6ea21fbe899cce5adbbf99d40a1cd2069f42e27c365",
+      "reportedPdfSha256": "f89e0a866eb12ea08f8caff0a3beb876ce2ab51422d6986cb06724ba8304f45d"
+    },
+    "kubota-l3301-l3901-l4701-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L3301-4701-WS",
+      "brand": "久保田",
+      "models": [
+        "L3301",
+        "L3901",
+        "L4701"
+      ],
+      "device": "拖拉机等手册",
+      "count": 662,
+      "mdSha256": "f776c9c2ee4a9664d30625bdb2f95dd0074e1a7574391e6002f05358883917f8",
+      "jsonlSha256": "fad74e213b24b5783b556de95a735d52bb3000d7449b6bafa7fd7cc6496f78be",
+      "reportedPdfSha256": "1d77b94e6eec988a98fb0db9fe8253995bcae17ab2db532a0dd7ecb3701587bc"
+    },
+    "kubota-l35-tlb-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L35-TL720-BT900-WSM",
+      "brand": "久保田",
+      "models": [
+        "L35",
+        "TL720",
+        "BT900"
+      ],
+      "device": "拖拉机等手册",
+      "count": 503,
+      "mdSha256": "f2d8e9e37d1afacd088cb56cad42a4514032dc541608f27bce10021f378cbebf",
+      "jsonlSha256": "1d5d08338b26e72485a70607e2c4d00f3cb541aa446d67b740f5046eb2633913",
+      "reportedPdfSha256": "f7f05245117f46b1bcd95581335b365ebd176ec1faa3af397ae627dacd42b737"
+    },
+    "kubota-l3560-l6060-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L3560-6060-WS",
+      "brand": "久保田",
+      "models": [
+        "L3560",
+        "L4060",
+        "L4760",
+        "L5060",
+        "L5460",
+        "L6060"
+      ],
+      "device": "拖拉机等手册",
+      "count": 801,
+      "mdSha256": "6217cb89c54718dea646a12866576dbaeda8a0392067aee00ade06c5c47db5ef",
+      "jsonlSha256": "b117b6ab0a10e8eaca2ecd7ab0c89232acf7b2893c71d9fa82f8ffa84f49137e",
+      "reportedPdfSha256": "a3554660b3257a8314b63a6043efa440b733e67fe54ccc35ea971f24d4b4a838"
+    },
+    "kubota-l3800-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L3800-WSM",
+      "brand": "久保田",
+      "models": [
+        "L3800"
+      ],
+      "device": "拖拉机等手册",
+      "count": 321,
+      "mdSha256": "ff38cbc8e2919cc41b34cf0679e5f37baad22e863a8bfab7a69da91852af5cbc",
+      "jsonlSha256": "51ae53264e08dc83e3b2455b18b0fe476387234950e2de96300136f969f427e0",
+      "reportedPdfSha256": "5ebbc0c548d3388cf18c25f9a52f566fd8bcf629979a0b847819f39d886baff1",
+      "scopeNote": [
+        "页眉与封面或封底型号及编号冲突。9Y021-13601 与 9Y011-13601 不互认。"
+      ]
+    },
+    "kubota-lx2620-lx2620su-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-LX2620-LX2620SU-OPERATORS-MANUAL",
+      "brand": "久保田",
+      "models": [
+        "LX2620",
+        "LX2620SU"
+      ],
+      "device": "拖拉机等手册",
+      "count": 137,
+      "mdSha256": "4839fe9090f990d3c85758d80c1db7ca96d2f05f6583026e93240f00e19e31c6",
+      "jsonlSha256": "d680c1e3ff3d79fa0ca1fcf880b74596913e75ab118bb0aaaf5ee259a7d3365d",
+      "reportedPdfSha256": "7b5a250e472f31364620933d4050d717d15e86e875ee8fdc7779f652e5a710f0"
+    },
+    "kubota-m130x-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-M130X-WSM",
+      "brand": "久保田",
+      "models": [
+        "M130X"
+      ],
+      "device": "拖拉机等手册",
+      "count": 654,
+      "mdSha256": "750316b5fb61bd1aaff367f8f946e90bfb29a807e957a4320eb205431183ad5c",
+      "jsonlSha256": "eac4c32e83d8b64fbf0843d92ee4724a4a663369afdc383fedc768f349a957d4"
+    },
+    "kubota-m5040-m6040-m7040-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-M5040-M6040-M7040-WSM",
+      "brand": "久保田",
+      "models": [
+        "M5040",
+        "M6040",
+        "M7040"
+      ],
+      "device": "拖拉机等手册",
+      "count": 559,
+      "mdSha256": "177746b5f2a18c3e588184ccd4e871a650cdd6b760ac0ce0d1b13ab5bcb84386",
+      "jsonlSha256": "0490eb8621bde747ce0e7e047e9a1acba4b80d72a4331c340e9a78c484eb3ed4",
+      "reportedPdfSha256": "b94aa1b8d280dac3e9afd2c2c788d7beef2c0a36f07a481120361444293bb274"
+    },
+    "kubota-m5640su-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-M5640SU-WSM",
+      "brand": "久保田",
+      "models": [
+        "M5640SU",
+        "M5640DT-SU"
+      ],
+      "device": "拖拉机等手册",
+      "count": 358,
+      "mdSha256": "fe9ef4b9304f90c5e2cf291372ab0bdcb3cdc2b4b2ee14e8959074ad2483b60c",
+      "jsonlSha256": "9d0c08d22561736bf8e3a9722967f1f1fabd62f65cd2b4dddd10d4400a3c739c",
+      "reportedPdfSha256": "33cb558abc616c894733eae1966fe2e60c5e8426f761f12baeaf479b147aef92"
+    },
+    "kubota-m6800-m6800s-m8200-m9000-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-M6800-M6800S-M8200-M9000-WSM",
+      "brand": "久保田",
+      "models": [
+        "M6800",
+        "M6800S",
+        "M8200",
+        "M9000"
+      ],
+      "device": "拖拉机等手册",
+      "count": 638,
+      "mdSha256": "8805cac7e04594171320d1a3c31254743e38f8604afe132fb7f4471b9bb8de65",
+      "jsonlSha256": "7a25edc99666a19dd78fbb8eaf6db66b6da4669c775aa4c33b9ab65ad90fe8f9",
+      "reportedPdfSha256": "0afa281158161388f70ca2164c206880ad2a9de81b16c5594f4c1ffb36b81511"
+    },
+    "kubota-m7-131-m7-151-m7-171-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M7-131-M7-151-M7-171-OPERATORS-MANUAL",
+      "brand": "久保田",
+      "models": [
+        "M7-131",
+        "M7-151",
+        "M7-171"
+      ],
+      "device": "拖拉机等手册",
+      "count": 290,
+      "mdSha256": "ad4880ca40706b13c5554c8ad2aacaef4076ccc25d93181a5575140b95896480",
+      "jsonlSha256": "a7e9a79cffab7a1e3ab1f8c745d9176377175fc069f92cc37e544f73a1c73e35"
+    },
+    "kubota-m8560-m9960-workshop-manual-part1.md": {
+      "sourceId": "SRC-KUBOTA-M8560-M9960-WSM-PART1",
+      "brand": "久保田",
+      "models": [
+        "M8560",
+        "M9960"
+      ],
+      "device": "拖拉机等手册",
+      "count": 362,
+      "mdSha256": "4b51dd370292c5d412e14fbcde8fbb24b8f7e7d5f9a7b35fe87aa27950be517b",
+      "jsonlSha256": "75aebc63042141526fd4c3e0f19432c11b69f1fd67b6db5452afa044eb3614c0",
+      "reportedPdfSha256": "5050ba0c7c0a70eaa3345370f14b59ae60b3110999b72e95f2126491a88df728"
+    },
+    "kubota-m8560-m9960-workshop-manual-part2.md": {
+      "sourceId": "SRC-KUBOTA-M8560-M9960-WSM-PART2",
+      "brand": "久保田",
+      "models": [
+        "M8560",
+        "M9960"
+      ],
+      "device": "拖拉机等手册",
+      "count": 356,
+      "mdSha256": "aee15c22112d35c28af7f1f4762ab0cf1db8406dc21c9b83196168f42819667b",
+      "jsonlSha256": "1b7426a63f3f2be0c60f0d2fc1935170baed10839764df588ef7170359d0481d",
+      "reportedPdfSha256": "0d6202d164b3c8b1b11bb028f7990cf02b5ff0fd2e0bb2205c4b7fec561581a5"
+    },
+    "kubota-st30-st35-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-ST30-ST35-WSM",
+      "brand": "久保田",
+      "models": [
+        "STα-30",
+        "STα-35"
+      ],
+      "device": "拖拉机等手册",
+      "count": 359,
+      "mdSha256": "6f445eea2723cf2f4e37a5a3b682c097e6420c86d3a491b37ed0335cc405448f",
+      "jsonlSha256": "bc9cbbb6ed220ca1747bd02e0dffeb8e4f2aaf95091b51d3a97345fad51091d0",
+      "reportedPdfSha256": "99267bd0531fdf39c5c9e82c139174efa3b59ccb42b391e455e89dd50a61a3e1"
+    },
+    "kubota-stv32-stv36-stv40-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-STV32-STV36-STV40-WSM",
+      "brand": "久保田",
+      "models": [
+        "STV32",
+        "STV36",
+        "STV40"
+      ],
+      "device": "拖拉机等手册",
+      "count": 383,
+      "mdSha256": "6fe6ac3481289c9ae741900a46e96f2d201df068b7971fec6d1f05b5e9397dbf",
+      "jsonlSha256": "ec0f01d5b9713cebc38a559b3ef3da321c5da1dfe91008b26694d4dd7cbbc9db",
+      "reportedPdfSha256": "b33ef45597954ee1ba5fce804bcad61743e3dde914b325a35cccbbc941e3bbb8"
+    },
+    "kubota-stw34-stw37-stw40-workshop-manual-part1.md": {
+      "sourceId": "SRC-KUBOTA-STW34-STW37-STW40-WSM-PART1",
+      "brand": "久保田",
+      "models": [
+        "STW34",
+        "STW37",
+        "STW40"
+      ],
+      "device": "拖拉机等手册",
+      "count": 200,
+      "mdSha256": "d7784e4fb224e0ba7356328bbabea90ec0c1c19375f04582b15cfbc1a2c5e271",
+      "jsonlSha256": "5c2d85db2b6117356ed0feac6bf7690a88e90859a62f7158ef6cf99f40a4958a",
+      "reportedPdfSha256": "4468b7c871e080fe251369cdff5e7fced6c784959b6ee1da78776ee389ba9fb3"
+    },
+    "kubota-stw34-stw37-stw40-workshop-manual-part2.md": {
+      "sourceId": "SRC-KUBOTA-STW34-STW37-STW40-WSM-PART2",
+      "brand": "久保田",
+      "models": [
+        "STW34",
+        "STW37",
+        "STW40"
+      ],
+      "device": "拖拉机等手册",
+      "count": 200,
+      "mdSha256": "928a321f1af625cb47d705ea863b7c2862cd69753bcd7f79474131e0d3ef9142",
+      "jsonlSha256": "2cd77b6dc7f76fdae93161bca64e4b4775644593cf4aa820d1158a2545c9419e",
+      "reportedPdfSha256": "bbefb21f0c0c2a272c00798988845e8d30fc7ad34947c869990661af0fca6df9"
+    },
+    "landini-globalfarm-operators-manual.md": {
+      "sourceId": "SRC-LANDINI-GLOBALFARM-OM",
+      "brand": "Landini",
+      "models": [
+        "Globalfarm 90",
+        "Globalfarm 95",
+        "Globalfarm 100",
+        "Globalfarm 105"
+      ],
+      "device": "拖拉机等手册",
+      "count": 534,
+      "mdSha256": "488b5730a19f50b9dea9ea11b445c6e9a473772b77e74f9ed1f77162321b6676",
+      "jsonlSha256": "5590323739f1dee474ea416aef14b97453bc810f8a9c2acbeb7d97b82627204c",
+      "reportedPdfSha256": "2054dec33b32bf9a1125478b37eab9d13607aef6044089ed8727c6482c538a60"
+    },
+    "lovol-phaser-1000-series-engine-users-handbook.md": {
+      "sourceId": "SRC-LOVOL-PHASER-1000-UH",
+      "brand": "雷沃",
+      "models": [
+        "Phaser",
+        "1000"
+      ],
+      "device": "发动机专册",
+      "count": 220,
+      "mdSha256": "489ae57fdf5e0a99e0faadfab9dbb5dce3e4d85adeee3edcbb50b47344fb1cb8",
+      "jsonlSha256": "f923b3a7bc1e061a3db4a2e1adc6758573cd5320e9a689d99089b0a18cfa6195",
+      "reportedPdfSha256": "d20d41213fb1336ec32b5b3fe130a847218096c0676307d81c7c9befe7814a58"
+    },
+    "ls-g3033-g3033h-g3038-g3038h-operators-manual.md": {
+      "sourceId": "SRC-LS-G3033-G3033H-G3038-G3038H-OM",
+      "brand": "LS",
+      "models": [
+        "G3033",
+        "G3033H",
+        "G3038",
+        "G3038H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 112,
+      "mdSha256": "003a45c45746837d91847d4cda9368ef3dd66c00b978cee2259ce45eab21b207",
+      "jsonlSha256": "dce902502983ea45ca939f51aa4ac97888631ce3f5433d5e1c32642ab072e3a6"
+    },
+    "ls-mt122-mt125-operators-manual.md": {
+      "sourceId": "SRC-LS-MT122-MT125-OPERATORS-MANUAL",
+      "brand": "LS",
+      "models": [
+        "MT122",
+        "MT125"
+      ],
+      "device": "拖拉机等手册",
+      "count": 196,
+      "mdSha256": "59e380a262a7c2f6341df72f0aa213c4af059c2ec3a17882beab8f94dc807519",
+      "jsonlSha256": "8f868d617b9121bb705c66687f573318456526b3461a92c440d7817adb501c9a",
+      "reportedPdfSha256": "985c108ac45072f1b87a79239453e13b23405918d11aa7fcdc102ea8ad1bdadf"
+    },
+    "ls-mt225e-mt225he-operators-manual.md": {
+      "sourceId": "SRC-LS-MT225E-MT225HE-OM",
+      "brand": "LS",
+      "models": [
+        "MT225E",
+        "MT225HE"
+      ],
+      "device": "拖拉机等手册",
+      "count": 210,
+      "mdSha256": "ba909c3083e86c5c7f087735bf7476fb69c2a785e1ec5a8277778dac5ecf74e5",
+      "jsonlSha256": "27de606210929e971e715ef98a4fcd03f14930508a0bf174e870a87bc5637c1f"
+    },
+    "ls-mt230e-mt235e-mt240e-operators-manual.md": {
+      "sourceId": "SRC-LS-MT230E-MT235E-MT240E-OM",
+      "brand": "LS",
+      "models": [
+        "MT230E",
+        "MT235E",
+        "MT240E"
+      ],
+      "device": "拖拉机等手册",
+      "count": 280,
+      "mdSha256": "18c12135583e281252d435778db37cab9bc38ef63d522c7f791cb0e4131735b2",
+      "jsonlSha256": "f62957b027bb554ca024ba3076788368dc51d872eb886ab33e4958859ca34f0d"
+    },
+    "ls-mt458-mt468-operators-manual.md": {
+      "sourceId": "SRC-LS-MT458-MT468-OM",
+      "brand": "LS",
+      "models": [
+        "MT458",
+        "MT468"
+      ],
+      "device": "拖拉机等手册",
+      "count": 242,
+      "mdSha256": "fbd2419ee6566f36f421c9d675c296a43b638d0149124a47b3144c146cd8862e",
+      "jsonlSha256": "107865fe4aeae465015cf91d8545d16f08eb5007bcd1d50764950e9596c005f1"
+    },
+    "ls-mt563-mt568-mt573-operators-manual.md": {
+      "sourceId": "SRC-LS-MT563-MT568-MT573-OM",
+      "brand": "LS",
+      "models": [
+        "MT563",
+        "MT568",
+        "MT573"
+      ],
+      "device": "拖拉机等手册",
+      "count": 254,
+      "mdSha256": "9b6bc6689f4c3c75d8b8c15dbf3718acbdb402e5897aca12d2cdd9e309beb294",
+      "jsonlSha256": "4c23b4d33f9ae0864b630a78ce4d0f28d480b52020d36ecad983445558151bd9"
+    },
+    "ls-p7010-p7020-p7030-p7040-operators-manual.md": {
+      "sourceId": "SRC-LS-P7010-P7020-P7030-P7040-OM",
+      "brand": "LS",
+      "models": [
+        "P7010",
+        "P7020",
+        "P7030",
+        "P7040"
+      ],
+      "device": "拖拉机等手册",
+      "count": 162,
+      "mdSha256": "17ee2081afe1886de87690ebe1917d3c4d8450ba447fbeec214eff9f1358b134",
+      "jsonlSha256": "0af76057f14b5f6633b98a4cf307652fe8973efff9e6b78ca6a442fa592457ac"
+    },
+    "ls-r4041-r4041h-r4047-r4047h-operators-manual.md": {
+      "sourceId": "SRC-LS-R4041-R4041H-R4047-R4047H-OM",
+      "brand": "LS",
+      "models": [
+        "R4041",
+        "R4041H",
+        "R4047",
+        "R4047H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 138,
+      "mdSha256": "b292565d1c68bd989889373a191cabc41b878a22144deafe61de20ca0c900b7f",
+      "jsonlSha256": "60c68fa3f2b4c08565c537542441ec9ffe6d5ace0a19c5d805ade5227ade988a"
+    },
+    "ls-u5010-u5020-u5030-operators-manual.md": {
+      "sourceId": "SRC-LS-U5010-U5020-U5030-OM",
+      "brand": "LS",
+      "models": [
+        "U5010",
+        "U5020",
+        "U5030"
+      ],
+      "device": "拖拉机等手册",
+      "count": 128,
+      "mdSha256": "09a0e660c88a2c529130777d3d819139a1dda001642e6d54f6da97ef7e96c140",
+      "jsonlSha256": "a1da924ed5f8fa3f14fbee18febf806a358cd6c690db3b53c986ace0eadeac9d"
+    },
+    "ls-xg3025-xg3025h-operators-manual.md": {
+      "sourceId": "SRC-LS-XG3025-XG3025H-OM",
+      "brand": "LS",
+      "models": [
+        "XG3025",
+        "XG3025H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 144,
+      "mdSha256": "1461075b2d6440fcb9aa3a374b0381031ca55a57929340ba875339ec7e48e0c6",
+      "jsonlSha256": "dd30eb0538ca2e04c895652df91d31a6dbbec7cb72329b439f4031adb558f22d"
+    },
+    "ls-xg3135-xg3135h-xg3140-xg3140h-operators-manual.md": {
+      "sourceId": "SRC-LS-XG3135-XG3135H-XG3140-XG3140H-OM",
+      "brand": "LS",
+      "models": [
+        "XG3135",
+        "XG3135H",
+        "XG3140",
+        "XG3140H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 151,
+      "mdSha256": "714be6a1a5c7e95808c6a4f4ffb9ef37ff1112a04f0382076e32c7826363df61",
+      "jsonlSha256": "4afad64ca79b20989fc4c8454f022b52255b82e8a340743a3610a5f3e1e950eb"
+    },
+    "ls-xp8084-xp8094-xp8101-operators-manual.md": {
+      "sourceId": "SRC-LS-XP8084-XP8094-XP8101-OM",
+      "brand": "LS",
+      "models": [
+        "XP8084",
+        "XP8094",
+        "XP8101"
+      ],
+      "device": "拖拉机等手册",
+      "count": 288,
+      "mdSha256": "71d64d1da38ca08969bbe73f571a3f27001c149bfc3eb6b06cd92cd3aee59ec4",
+      "jsonlSha256": "18e37626c9419a98ab02708eacdf3a591733dc88854f8a09d70fb45fffe72868"
+    },
+    "ls-xr3032-xr3032h-xr3037-xr3037h-operators-manual.md": {
+      "sourceId": "SRC-LS-XR3032-XR3032H-XR3037-XR3037H-OM",
+      "brand": "LS",
+      "models": [
+        "XR3032",
+        "XR3032H",
+        "XR3037",
+        "XR3037H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 178,
+      "mdSha256": "bf483b99fd0807213a976f2930ffa91135df1eb9d93d53dadd288b7f3d2de4b8",
+      "jsonlSha256": "028ec89e078e5bb6e9dff2890fabcf390e688f7ebd58db3149a332bb06fc00c3"
+    },
+    "ls-xr3135-xr3135h-xr3140-xr3140h-operators-manual.md": {
+      "sourceId": "SRC-LS-XR3135-XR3135H-XR3140-XR3140H-OM",
+      "brand": "LS",
+      "models": [
+        "XR3135",
+        "XR3135H",
+        "XR3140",
+        "XR3140H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 248,
+      "mdSha256": "484695b9debeeabf4229088e8dcf78fb6f9c361b7f020cf277e68160be242f62",
+      "jsonlSha256": "02d91701425c59aa0d1de10b42b976dacaf614747336a8ff085bef756b24cb67"
+    },
+    "ls-xr4040-xr4040h-xr4046-xr4046h-operators-manual.md": {
+      "sourceId": "SRC-LS-XR4040-XR4040H-XR4046-XR4046H-OM",
+      "brand": "LS",
+      "models": [
+        "XR4040",
+        "XR4040H",
+        "XR4046",
+        "XR4046H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 176,
+      "mdSha256": "3223e7caea53a5380f86124d7472d9bb4e57abccecddb460d206572519229d32",
+      "jsonlSha256": "871a4d47c961c35fe9f5c09a7697fdf6719564a434e17154d688dd593a1a0080"
+    },
+    "ls-xr4140-xr4145-xr4150-xr4155-operators-manual.md": {
+      "sourceId": "SRC-LS-XR4140-XR4145-XR4150-XR4155-OM",
+      "brand": "LS",
+      "models": [
+        "XR4140",
+        "XR4145",
+        "XR4150",
+        "XR4155"
+      ],
+      "device": "拖拉机等手册",
+      "count": 252,
+      "mdSha256": "74c9933eaa6db3ddb7bf34460ba215a9849f21085a62cda4a3db7f8a9a8f2597",
+      "jsonlSha256": "f845cc85bfca4fd026b9dbd19df7f3ea001b72a8ea8a6de7fc8ff21bd7eca18c"
+    },
+    "ls-xr45-xr45hst-xr50-xr50hst-xr60-operators-manual.md": {
+      "sourceId": "SRC-LS-XR45-XR45HST-XR50-XR50HST-XR60-OM",
+      "brand": "LS",
+      "models": [
+        "XR45",
+        "XR45HST",
+        "XR50",
+        "XR50HST",
+        "XR60"
+      ],
+      "device": "拖拉机等手册",
+      "count": 147,
+      "mdSha256": "ea62ffdd1774641fc1de85a3a76eab6b2c1fc4de3c602e95782761355e8654ce",
+      "jsonlSha256": "fca5732f0fe9e3930fe48cbc083d71ac86d5af5f2ea0b6526d80ae0c535f711d"
+    },
+    "ls-xu5055-xu5065-operators-manual.md": {
+      "sourceId": "SRC-LS-XU5055-XU5065-OM",
+      "brand": "LS",
+      "models": [
+        "XU5055",
+        "XU5065"
+      ],
+      "device": "拖拉机等手册",
+      "count": 152,
+      "mdSha256": "d38fa2fdfedfffdb47a12b80b704d102345191bd7c364109987f905542649284",
+      "jsonlSha256": "6cc133356c9d08cb13c276acf11606c5b1bbf64a0fad5871acda9dfe3ba2c93f"
+    },
+    "ls-xu6158-xu6163-xu6168-operators-manual.md": {
+      "sourceId": "SRC-LS-XU6158-XU6163-XU6168-OM",
+      "brand": "LS",
+      "models": [
+        "XU6158",
+        "XU6163",
+        "XU6168"
+      ],
+      "device": "拖拉机等手册",
+      "count": 234,
+      "mdSha256": "6729c95ecf289aa755fffec2d239fe26ec14692ce3d060df2144e99220071e64",
+      "jsonlSha256": "0abd0d03348aeef7e06ff33275058e90d4094c7300ef765934869048f0cf8ece"
+    },
+    "mahindra-jivo-245-service-manual.md": {
+      "sourceId": "SRC-MAHINDRA-JIVO-245-DI-SERVICE-MANUAL",
+      "brand": "Mahindra",
+      "models": [
+        "Jivo 245 DI"
+      ],
+      "device": "拖拉机等手册",
+      "count": 87,
+      "mdSha256": "97c742c34181353d5ef7309d2a0a4341497c9051565acc10ed07e8affcb820c6",
+      "jsonlSha256": "79c6985ad77bf9ebd2f426dc0b571ffc1805a844b72bada3e0bb6643e0556e98",
+      "reportedPdfSha256": "cea1f1e0eda15af9ec85957ecbf3b08497a3c260aeff4139f903cfdd0a1a8a3f"
+    },
+    "massey-ferguson-6100-series-workshop-manual.md": {
+      "sourceId": "SRC-MF-6100-WS",
+      "brand": "麦赛福格森",
+      "models": [
+        "6110",
+        "6120",
+        "6130",
+        "6140",
+        "6150",
+        "6160",
+        "6170",
+        "6180",
+        "6190"
+      ],
+      "device": "拖拉机等手册",
+      "count": 466,
+      "mdSha256": "240ebf3ef28a7cc5cd283d482875a18aa23ddcd449ab9928ae78f73a1b987034",
+      "jsonlSha256": "c6ad4f8f6a3547e9f365a5a9b57c5b5fa6b4950b46ef7398223cef46a7a599de",
+      "reportedPdfSha256": "93cf4b5b414bd72cc1ec812fdbb0bea913faf86e4980ac4f570c3638b59fa1e0"
+    },
+    "massey-ferguson-8925-8926-service-manual.md": {
+      "sourceId": "SRC-MF-8925-SM",
+      "brand": "麦赛福格森",
+      "models": [
+        "8925",
+        "8926"
+      ],
+      "device": "伸缩臂叉装车",
+      "count": 670,
+      "mdSha256": "22dcd3df501f21c82b04870e6a45ed0aeba5d44fce466d6ac67f5004b1a1dd5f",
+      "jsonlSha256": "65b99441da5c3db14f01433d5566bb078d9a4ecbfe1976beb9fbe89019d4cbec"
+    },
+    "massey-ferguson-mf-3690-repair-manual.md": {
+      "sourceId": "SRC-MF-3690-RM",
+      "brand": "麦赛福格森",
+      "models": [
+        "3615",
+        "3625",
+        "3635",
+        "3645"
+      ],
+      "device": "拖拉机等手册",
+      "count": 435,
+      "mdSha256": "e7176d13606b4d7c4479c37516e78071a583cac6748318bdd9baabdf9e07ba59",
+      "jsonlSha256": "3ed50412d0579e664bf68d3fbddc7906fa0732d0c0c417b7aff9955a56d07531",
+      "reportedPdfSha256": "e5f7244b4107f33ef7366e510ad3d1d326aac6c3702b1873e3b1f8c74e5a2296"
+    },
+    "mccormick-series-f-training-manual.md": {
+      "sourceId": "SRC-MCCORMICK-F-TM",
+      "brand": "McCormick",
+      "models": [
+        "F60 GE",
+        "F60",
+        "F70 GE",
+        "F70",
+        "F80 GE",
+        "F80",
+        "F75 GE",
+        "F75",
+        "F75 XL",
+        "F85 GE",
+        "F85",
+        "F85 XL",
+        "F95 GE",
+        "F95",
+        "F95 XL",
+        "F105 GE",
+        "F105",
+        "F105 XL"
+      ],
+      "device": "拖拉机等手册",
+      "count": 951,
+      "mdSha256": "96ed7dbe4147c07855a2e00cd5fb3a87faf9c6ab0887dc5940c6f08a46249c5b",
+      "jsonlSha256": "36d449f1f4e9937cf2f4d3e8fae4aed5b8089339b5728e77d0ec17d01f4718de",
+      "reportedPdfSha256": "687895d97a338f35d157f4ea311c2a135e134f33c577aca9efa9f1658255890d"
+    },
+    "mf255-mf290-shop-manual.md": {
+      "sourceId": "SRC-MASSEY-FERGUSON-MF255-MF265-MF270-MF275-MF290-SHOP-MANUAL",
+      "brand": "麦赛福格森",
+      "models": [
+        "MF255",
+        "MF265",
+        "MF270",
+        "MF275",
+        "MF290"
+      ],
+      "device": "拖拉机等手册",
+      "count": 109,
+      "mdSha256": "3f7d2afde2b3d8f81492a57ee7b6e19b4975d5d6e6779240ed04276603cb307f",
+      "jsonlSha256": "1ff7d7adc7d1e935996afd12c5afa24bc9a5845f64cd303c07079b5fda4b2791",
+      "reportedPdfSha256": "da9c3e65279042bade6c8b0f7a91fcec2586c0e3bb99ab83f95ef75507cbc6b6",
+      "scopeNote": [
+        "登记题名仅列 MF265，卡片称封面为五机型。按具体发动机及各页机型限定。"
+      ]
+    },
+    "new-holland-cx720-cx880-operators-manual.md": {
+      "sourceId": "SRC-NH-CX720-CX880-OM",
+      "brand": "纽荷兰",
+      "models": [
+        "CX720",
+        "CX740",
+        "CX760",
+        "CX780",
+        "CX820",
+        "CX840",
+        "CX860",
+        "CX880"
+      ],
+      "device": "联合收割机",
+      "count": 600,
+      "mdSha256": "f7b57a9b6d4de49cf7abcaac9d8add285631108c7ca9b3edfec8e02ed20079aa",
+      "jsonlSha256": "726398b095e2f73019478f53ded3500f1191dea4650b24a5f624f33e5e375de7"
+    },
+    "same-solaris-30-40-50-workshop-manual.md": {
+      "sourceId": "SRC-SAME-SOLARIS-30-40-50-WSM",
+      "brand": "SAME",
+      "models": [
+        "Solaris 30",
+        "Solaris 40",
+        "Solaris 50"
+      ],
+      "device": "拖拉机等手册",
+      "count": 430,
+      "mdSha256": "a19e27b719bef92564dbd7ac79f16972f90d7e082d2d8bafefcf50c8c36c8c37",
+      "jsonlSha256": "610b5980d44e48b6bca9ad3c7ae6fcdcdd90947e4977dbfdf489f472b8b1583e",
+      "reportedPdfSha256": "577bd05084e0293705b315515fd0e0d8df0d62c975b9fdc6eb8d456e4d5d730b"
+    },
+    "tym-t303hst-t353hst-workshop-manual.md": {
+      "sourceId": "SRC-TYM-T303HST-T353HST-WSM",
+      "brand": "TYM",
+      "models": [
+        "T303HST",
+        "T353HST"
+      ],
+      "device": "拖拉机等手册",
+      "count": 249,
+      "mdSha256": "e14e02eceb0b382379a84bc8e681739cff9f289e04f20192d8a642ee82763e37",
+      "jsonlSha256": "09bd6d3567f4f6259341fdf3aa28d4497027f450827b2d6cbfd6c98252e809fe"
+    },
+    "tym-t754-operators-manual.md": {
+      "sourceId": "SRC-TYM-T754-T754SM-T754SC-OPERATORS-MANUAL",
+      "brand": "TYM",
+      "models": [
+        "T754",
+        "T754SM",
+        "T754SC"
+      ],
+      "device": "拖拉机等手册",
+      "count": 208,
+      "mdSha256": "2bc49f59b64707fde95797a17f2627a876e39af2a6828de2826b20b4d197048a",
+      "jsonlSha256": "cc6d2c94ccd8172f368735036637e00f39e6e02f35221a5cc33873da40dd4d82",
+      "reportedPdfSha256": "0396aff3c29928248f22d31cd29c3c0d25ba506e6fac3d09d2553a33c9f9dea3"
+    },
+    "ursus-c-330-c-335-repair-manual-1986.md": {
+      "sourceId": "SRC-URSUS-C330-C335-RM",
+      "brand": "Ursus",
+      "models": [
+        "C-330",
+        "C-335"
+      ],
+      "device": "拖拉机等手册",
+      "count": 345,
+      "mdSha256": "b7a6a695a591f125636fce8b1817b30e56f61f6e422be7446cfe7c6cc1acb3ad",
+      "jsonlSha256": "423782446e90c4b1b432fa05e74b5e4a317b3c26ac6f1c97d665177c7c711c84"
+    },
+    "ursus-c-360-c-360-3p-repair-manual-1981.md": {
+      "sourceId": "SRC-URSUS-C360-C360-3P-RM",
+      "brand": "Ursus",
+      "models": [
+        "C-360",
+        "C-360-3P"
+      ],
+      "device": "拖拉机等手册",
+      "count": 282,
+      "mdSha256": "2578f8790bcbd021180edfd5c02461e62de5f22cd3a8771b3842b432f961df66",
+      "jsonlSha256": "15b0cb2c5cac04d4bce6afccc29b731a8445e37207605d6615f1fd17e729cc9b"
+    },
+    "valtra-bh140-bh160-bh180-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-BH140-BH160-BH180-OM",
+      "brand": "Valtra",
+      "models": [
+        "BH140",
+        "BH160",
+        "BH180"
+      ],
+      "device": "拖拉机等手册",
+      "count": 109,
+      "mdSha256": "65a9e2d5444ed2c49a55259be2dc7cde8e0b87e7e6edc45512588cc3b52c7aff",
+      "jsonlSha256": "6be66fe14a29a920776eb9f0f4336c67bc32cf2ee13a6ac0db8b4b6360bf633b"
+    },
+    "valtra-f-series-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-F-OM",
+      "brand": "Valtra",
+      "models": [
+        "F75N 2D0",
+        "F75S 2D0",
+        "F85N 2D0",
+        "F85S 2D0",
+        "F95N 2D0",
+        "F95S 2D0",
+        "F105N 2D0",
+        "F105S 2D0"
+      ],
+      "device": "拖拉机等手册",
+      "count": 245,
+      "mdSha256": "51937969d0bf87fa92778f585074afaef4a980657caa5ee0291339ede87fda2b",
+      "jsonlSha256": "eb06eabb593215e592da4e07cfb61d9cdd127e1c7cee0dd1eaeba3657bcd4922",
+      "reportedPdfSha256": "d7316056222ab419acad0e5a2f27efd611021744fe656285aeec2ef8b8c75979"
+    },
+    "valtra-n-series-active-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-NACTIVE-OM",
+      "brand": "Valtra",
+      "models": [
+        "N134 A",
+        "N154e A",
+        "N174 A"
+      ],
+      "device": "拖拉机等手册",
+      "count": 434,
+      "mdSha256": "993a910fa72a394d4f1e0d3c9c59aa50d011945dff6660a6a6e8189cb70e2cf0",
+      "jsonlSha256": "ed1ecb677fee51902f7b3589bb79f9ba482b48e87d5f50a98e7105c6e69a0acd"
+    },
+    "valtra-n-series-hitech-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-NHITECH-OM",
+      "brand": "Valtra",
+      "models": [
+        "N104 H",
+        "N114e H",
+        "N124 H",
+        "N134 H",
+        "N154e H",
+        "N174 H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 447,
+      "mdSha256": "65ddd255e618758b0c0f7a2ab1849cf0f71ca0c1b038edfebb33a3692a957115",
+      "jsonlSha256": "c1dab799ac123261f0a3877ad22fbaf0af8ab56fbd36d65e62300d12a009f218"
+    },
+    "valtra-n-series-versu-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-NVERSU-OM",
+      "brand": "Valtra",
+      "models": [
+        "N134 V",
+        "N154e V",
+        "N174 V"
+      ],
+      "device": "拖拉机等手册",
+      "count": 518,
+      "mdSha256": "68c596defcff9927225f54e31d122846920e7cfd9341e65d5558a9e162e579b4",
+      "jsonlSha256": "c714909a3fc1cb1da9500425db22fb5dbb24534cda4d4a8946898f009c1b2713"
+    },
+    "valtra-t-series-hitech-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-THITECH-OM",
+      "brand": "Valtra",
+      "models": [
+        "T144 H",
+        "T154 H",
+        "T174e H",
+        "T194 H",
+        "T214 H",
+        "T234 H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 414,
+      "mdSha256": "3c4daf3a892abcfb5cda71474067e0d1f069a0198a575067924e9382ed4b0b69",
+      "jsonlSha256": "7bbc601253d378105d6e7cb88797c8bbf139cdaafe5e22b6d71ca1c630c50b78"
+    },
+    "valtra-t-series-service-manual.md": {
+      "sourceId": "SRC-VALTRA-T-SM",
+      "brand": "Valtra",
+      "models": [
+        "T121c",
+        "T131c",
+        "T161c",
+        "T171c",
+        "T121h",
+        "T131h",
+        "T151eh",
+        "T161h",
+        "T171h",
+        "T191h",
+        "T151eLS",
+        "T161LS",
+        "T171LS",
+        "T191LS"
+      ],
+      "device": "拖拉机等手册",
+      "count": 661,
+      "mdSha256": "390f2f69420243fe07e4c93431278dfe9be34a19d5ecbcab05e1e04b1f01b467",
+      "jsonlSha256": "08836d41942772f8be49150917b5f4ecab44236150002eebb73d469b67b77d37",
+      "reportedPdfSha256": "12e4e456020ad647caf7fa0eb10083679766382189b471ccbe0871b0ccc34457"
+    },
+    "valtra-t2-series-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-T2VERSU-OM",
+      "brand": "Valtra",
+      "models": [
+        "T132 V",
+        "T152 V",
+        "T162e V",
+        "T172 V",
+        "T182 V",
+        "T202 V"
+      ],
+      "device": "拖拉机等手册",
+      "count": 404,
+      "mdSha256": "5a992b250abebffa95950ed9400a9bffc1f42fad05f260fd48e8ee56746662bc",
+      "jsonlSha256": "aa912760fcc4b5c17393ccec3175a6cc812911c05338d19f89486cbee1150c41"
+    },
+    "valtra-t3-series-operators-manual.md": {
+      "sourceId": "SRC-VALTRA-T3HITECH-OM",
+      "brand": "Valtra",
+      "models": [
+        "T133 H",
+        "T153 H",
+        "T173 H",
+        "T193 H"
+      ],
+      "device": "拖拉机等手册",
+      "count": 370,
+      "mdSha256": "e3f5874fd3162053c0d777eea14b8d383a2c95a90765a9f8d9537e62bf2a017b",
+      "jsonlSha256": "94b16521930244307ae2efebdc5d129b554e9436982485aca4aa6b4131b2ba3c"
+    },
+    "versatile-2360-operators-manual.md": {
+      "sourceId": "SRC-VERSATILE-2360-OM",
+      "brand": "Versatile",
+      "models": [
+        "2290",
+        "2335",
+        "2360",
+        "2375",
+        "2425"
+      ],
+      "device": "拖拉机等手册",
+      "count": 659,
+      "mdSha256": "6800ecbd5352dc2b2b44355fb3c84b46b0a72dfcf1a516bb96ca1e3e47ceb80d",
+      "jsonlSha256": "a3f554034acf02b353f2c64a91f6b0bfe7e043d3d70c779ff50656713a16c897",
+      "reportedPdfSha256": "aebc7d2ecf6fa8264096d7c21006b564410a771333e8e61f5f8a1bb8e35afcc0"
+    },
+    "wode-wf1404-wf1804.md": {
+      "sourceId": "SRC-WODE-WF1404-1804-UM",
+      "brand": "沃得",
+      "models": [
+        "WF1404-3",
+        "WF1504-1",
+        "WF1604-1",
+        "WF1404",
+        "WF1504",
+        "WF1604",
+        "WF1804"
+      ],
+      "device": "拖拉机等手册",
+      "count": 237,
+      "mdSha256": "78ba1bc93f083c033ae616e478d841fd937c0496a5148ee5dd636601b5d48a66",
+      "jsonlSha256": "062ff9ccbfe8b217912483a2cb0cab14a32d001f24c5430fb9ee7898670c6bfb",
+      "reportedPdfSha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8"
+    },
+    "yanmar-ef494t-operators-manual.md": {
+      "sourceId": "SRC-YANMAR-EF494T-OPERATORS-MANUAL",
+      "brand": "洋马",
+      "models": [
+        "EF494T"
+      ],
+      "device": "拖拉机等手册",
+      "count": 81,
+      "mdSha256": "6bb59cdc2921e90ac5ec81187475cc1e5ee95f53d53292a190bd7e5d87198dcc",
+      "jsonlSha256": "16529f393ee8141df8c6499e5bc6b21d89e0dab5ee60473d0bbcabdd85e3c558",
+      "reportedPdfSha256": "05df74a345bb9e70844a738c97709dada2e815ebddd8bf37a5c35396a7325cf9"
+    },
+    "yto-x804-x904-operator-maintenance-manual-serbian.md": {
+      "sourceId": "SRC-YTO-X804-X904-OM-SR",
+      "brand": "东方红",
+      "models": [
+        "X804",
+        "X904"
+      ],
+      "device": "拖拉机等手册",
+      "count": 165,
+      "mdSha256": "d4be66057fd5671446a1a902033c3c38d87a073ab1ef08093e2aaada60a45a73",
+      "jsonlSha256": "9dfbb3f5d520a22ad69525ca185e4e0846ccf8a81d29e04175b30de370ae36f8",
+      "reportedPdfSha256": "844263c1496c90e895a9d1889303966f98eac530c76ef4a248a51562be6d3dca"
+    },
+    "zetor-crystal-150-160-operators-manual.md": {
+      "sourceId": "SRC-ZETOR-CRYSTAL-150-160-OM",
+      "brand": "Zetor",
+      "models": [
+        "Crystal 150",
+        "Crystal 160"
+      ],
+      "device": "拖拉机等手册",
+      "count": 182,
+      "mdSha256": "ebabe3a8a38ef814dde8e761c0c7bb6ba92fefada04156a91f166591105e1af0",
+      "jsonlSha256": "1a11bb54a9fe99e9d341bc284f47b1fde8fb687f4dfc052c290fb2ca905a8a78"
+    }
+  }
+}
