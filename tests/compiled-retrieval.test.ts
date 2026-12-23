@@ -260,3 +260,14 @@ test('仅追问先读两份机型目录，需要证据才补足索引，失败�
     return asset;
   }), /Invalid retrieval directory/);
 });
+
+test('分册只共享完全等价的适用条件，品牌、发动机和出口版条件不能串用', () => {
+  const key = (fields: Partial<KnowledgeChunk>) => prepareChunk({ ...fact, ...fields }).applicabilityKey;
+  assert.equal(key({}), key({ entryId: 'KB-OTHER', locator: '第 21 页', text: '同配置另一条' }));
+  assert.notEqual(key({}), key({ requiresBrand: true }));
+  const sri = { entryId: 'KB-JD-6M-OMAL243791-10JUL2026-SRI-P199-001' };
+  assert.notEqual(key(sri), key({ ...sri, scopeBoundary: '封面列 多种发动机' }));
+  assert.notEqual(key({ spnFmiTable: true }), key({ spnFmiTable: true, scopeBoundary: '英文出口版' }));
+  assert.notEqual(key({ requiredManualIssue: '10JUL2026' }), key({ requiredManualIssue: '11JUL2026' }));
+  assert.notEqual(key({ requiredManualNumber: 'OMAL243791' }), key({ requiredManualNumber: 'OMAL243722' }));
+});

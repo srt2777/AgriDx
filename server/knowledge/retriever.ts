@@ -157,7 +157,11 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
       (figures.length === 1 && sriSpeedIndexKeys(figures[0]) ? figures[0] : undefined),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
-    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample, chunk.spnFmiTable,
+    // Match every discriminator read by archiveApplicability, including
+    // gates expressed as predicates on the title ID and scope note.
+    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.requiresBrand,
+      chunk.trialSample, chunk.spnFmiTable, Boolean(chunk.spnFmiTable && chunk.scopeBoundary?.includes('英文出口版')),
+      Boolean(!chunk.engineModel && chunk.entryId?.includes('-SRI-P') && chunk.scopeBoundary?.includes('封面列 ')),
       chunk.engineModel, chunk.requiredEngineSerialRange, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.maximumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
@@ -944,6 +948,11 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const componentSources = new Set<KnowledgeChunk>();
   // Many sections share one source/configuration scope. Resolve each distinct scope once.
   const applicabilityByScope = new Map<string, KnowledgeChunk['applicability']>();
+  const applicabilityFor = (view: IndexedChunk) => {
+    const key = view.applicabilityKey;
+    if (!applicabilityByScope.has(key)) applicabilityByScope.set(key, archiveApplicability(view.chunk, scope));
+    return applicabilityByScope.get(key);
+  };
   const selectedEditions = new Map<number, IndexedChunk>();
   // Keep snapshot order for equally ranked ID lookups and the original
   // position used by the keyword/vector indexes.
@@ -966,7 +975,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (editions) {
       // Disjoint model ranges give at most one matched view. For an open question,
       // rank only eligible bodies and retain the first edition when scores tie.
-      let eligible = editions.filter(view => referenceVerification(view.chunk.status) !== 'failed' && archiveApplicability(view.chunk, scope));
+      let eligible = editions.filter(view => referenceVerification(view.chunk.status) !== 'failed' && applicabilityFor(view));
       if (eligible.some(view => view.chunk.corroboratesWebSource)) {
         // A plain article-title lookup preserves its original source. A reader can
         // explicitly choose the independently paginated manual for that same fact.
@@ -1013,10 +1022,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // term/ID lookups, keeping symptom-based ranking on the original evidence set.
     if (c.learningKind === 'terminology' && !requestedIds.size &&
       (!/术语|词汇|词表|概念|定义|英文|英语|上位|下位|关联词|翻译/.test(query) || namedScope)) continue;
-    if (!learning && c.entryId && !applicabilityByScope.has(indexed.applicabilityKey)) {
-      applicabilityByScope.set(indexed.applicabilityKey, archiveApplicability(c, scope));
-    }
-    const modelApplicability = learning ? undefined : applicabilityByScope.get(indexed.applicabilityKey);
+    const modelApplicability = !learning && c.entryId ? applicabilityFor(indexed) : undefined;
     // Without a controller-qualified code this is a document reference, even
     // if the machine model and serial happen to match the book exactly.
     const tableReference = c.controllerCodeTable || c.spnFmiTable && !requestedIds.size;

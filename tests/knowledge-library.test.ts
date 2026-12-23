@@ -59,6 +59,12 @@ function verifyLibraryRecords() {
         for (const edition of index.edition_evidence) {
           const reference = `- 分册依据：${edition.source_id}｜${edition.locator}`;
           assert.ok(citations.some(line => line === reference || line.startsWith(reference + '｜')), reference);
+          if (citations.includes(reference + '｜同表同值')) {
+            const figures = section.split('\n').filter(line => line.startsWith('- 图表查值：'));
+            assert.equal(figures.length, 1, reference);
+            assert.equal(figures[0].split('｜')[1], edition.summary, reference);
+            assert.ok(edition.models.every((name: string) => index.models.includes(name)), reference);
+          }
         }
         const otherFigures = section.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
         for (const line of otherFigures) {

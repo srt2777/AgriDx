@@ -1,3 +1,4 @@
+import { validManualIssue } from './manual-issue';
 import fs from 'node:fs';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
@@ -232,7 +233,7 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
   if (entry.required_engine_fuel !== undefined && !['diesel', 'gasoline', 'lpg'].includes(entry.required_engine_fuel)) {
     throw new Error(`发动机燃料限定无效：${id}`);
   }
-  if (entry.required_manual_issue !== undefined && (!/^[A-Z]\d{1,2}$/.test(entry.required_manual_issue) ||
+  if (entry.required_manual_issue !== undefined && (!validManualIssue(entry.required_manual_issue) ||
       !source.version?.split(/[^A-Z0-9]+/i).includes(entry.required_manual_issue) ||
       source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
     throw new Error('条目指定版次与来源不符：' + id);
@@ -325,7 +326,7 @@ const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'sc
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
-  heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryCodes: readonly string[]): KnowledgeChunk[] {
+  heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[]): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
   const primaryModels = entry.models ?? primary.models;
   if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
@@ -417,7 +418,22 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
       model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: source.verified_html_chapters ? '已对照网页正文。' : '引用选页已核对。' };
-    const editionFigures = figures.get(edition.source_id) ?? [];
+    let editionFigures = figures.get(edition.source_id) ?? [];
+    // A book can reuse one exact lookup only after independent page,
+    // model, issue, and answer verification. Its evidence stays separate.
+    const sameCell = citation === prefix + '｜同表同值';
+    if (citation.includes('｜同表同值')) {
+      const main = primaryText.split('\n').filter(line => /^- 图表(?:查值|边界)：/.test(line));
+      const fields = main[0]?.slice('- 图表查值：'.length).split('｜');
+      if (!sameCell || entry.entry_type !== '机型资料' || !entry.required_manual_number || !edition.required_manual_number ||
+          !primary.manual_pdf_pages || !source.manual_pdf_pages || !pageList || editionFigures.length ||
+          !entry.models || edition.models.some(model => !primaryModels.includes(model)) ||
+          main.length !== 1 || !main[0].startsWith('- 图表查值：') || fields.length !== 2 ||
+          fields[1] !== edition.summary || fields[0].split('＋').some(group => group.split('、').some(term => term.trim().length < 2))) {
+        throw new Error('同表同值须逐册核对唯一图表、机型、完整读数及条件：' + entry.entry_id + '/' + edition.source_id);
+      }
+      editionFigures = main;
+    }
     // Checked comparisons use the code for documentary lookup across the cited rows.
     const boundaryLabel = '- 图表边界：';
     const comparisonCodes = entry.entry_type === '资料核验' && pages.length > 1
@@ -427,7 +443,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     const text = [`- 手册要点：${edition.summary}`, ...editionFigures,
       ...(comparisonCodes.length ? [`- 故障码：${comparisonCodes.join('、')}`] : []),
       ...(troubleshooting.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
-      citation.replace('- 分册依据：', '- 依据 ')].join('\n');
+      (sameCell ? prefix : citation).replace('- 分册依据：', '- 依据 ')].join('\n');
     const view = evidenceChunk(projection, source, heading, text);
     if (webSupplement) view.corroboratesWebSource = true;
     return view;
@@ -553,7 +569,8 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (source.emission_stage !== undefined && !['国三', '国四'].includes(source.emission_stage)) {
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
     }
-    if (source.required_manual_issue !== undefined && (!/^[A-Z][0-9]{1,2}$/.test(source.required_manual_issue) || !source.version.includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
+    if (source.required_manual_issue !== undefined && (!validManualIssue(source.required_manual_issue) ||
+        !source.version.split(/[^A-Z0-9]+/i).includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const exportLabel = source.version.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版';
@@ -703,7 +720,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
     const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
-      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting,
+      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting, primaryText,
         primary.faultCodes ?? []);
     }
     if (fingerprint) snapshot!.rows.set(fingerprint, primary);

@@ -60,6 +60,22 @@ CAUSAL_PDF_RE = re.compile(r"PDF\s*(?:物理)?\s*第?\s*(\d[\d、，,～~\-\–\
 CAUSAL_PRINTED_RE = re.compile(r"印刷(?:页码|页脚)?\s*第?\s*((?:\d+[A-Z]+|[A-Z]+)-\d+(?:[、，,～~–-](?:\d+[A-Z]*|[A-Z]+)-\d+)*|\d[\d、，,～~\-–]*(?:[A-Z]+-\d+)?)", re.I)
 
 
+def valid_manual_issue(issue):
+    if not isinstance(issue, str):
+        return False
+    if re.fullmatch(r'[A-Z][0-9]{1,2}', issue):
+        return True
+    match = re.fullmatch(r'([0-9]{2})([A-Z]{3})(20[0-9]{2})', issue)
+    if not match:
+        return False
+    try:
+        month = 'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split().index(match[2]) + 1
+        datetime.date(int(match[3]), month, int(match[1]))
+    except ValueError:
+        return False
+    return True
+
+
 def _norm(text):
     return re.sub(r'\s+', ' ', str(text or '')).strip()
 
@@ -435,6 +451,17 @@ def check_editions(entry, primary, sources, body):
         prefix = f"- 分册依据：{sid}｜{edition['locator']}"
         citation = next((line for line in citations if line == prefix or line.startswith(prefix + '｜')), None)
         require(citation, 'entry.evidence', f'知识卡缺少对应的分册依据及页码：{sid}', 'edition_evidence')
+        if '｜同表同值' in citation:
+            main = [line for line in body.splitlines() if line.startswith(('- 图表查值：', '- 图表边界：'))]
+            fields = main[0].removeprefix('- 图表查值：').split('｜') if len(main) == 1 else []
+            exact = (citation == prefix + '｜同表同值' and entry.get('entry_type') == '机型资料'
+                     and entry.get('required_manual_number') and edition.get('required_manual_number')
+                     and primary.get('manual_pdf_pages') and source.get('manual_pdf_pages') and '印刷第' in edition['locator']
+                     and not any(row.startswith(sid + '｜') for row in figure_rows)
+                     and entry.get('models') and set(models) <= set(primary_models)
+                     and len(fields) == 2 and main[0].startswith('- 图表查值：') and fields[1] == edition['summary']
+                     and all(len(term.strip()) >= 2 for group in fields[0].split('＋') for term in group.split('、')))
+            require(exact, 'entry.evidence', f'同表同值须逐册核对唯一图表、机型、完整读数及条件：{sid}', 'edition_evidence')
         if source.get('verified_html_chapters'):
             check_electronic_citation(source, edition['locator'], citation)
         links = re.findall(r'\]\(([^)]+)\)', citation)
@@ -605,7 +632,7 @@ class ArchiveAudit:
                 require(type(source['allow_reference_without_machine_serial']) is bool and bool(source.get('minimum_machine_serial')),
                         'scope.serial_reference', '缺少序列号时的引用规则须为布尔值且声明序列号下限', 'allow_reference_without_machine_serial')
             if 'required_manual_issue' in source:
-                require(re.fullmatch(r'[A-Z]\d{1,2}',source['required_manual_issue']) and source['required_manual_issue'] in source['version'],
+                require(valid_manual_issue(source['required_manual_issue']) and source['required_manual_issue'] in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I),
                         'scope.condition', '手册版次与来源不符', 'required_manual_issue')
             if 'required_market' in source:
                 patterns = {'EU': r'OM[A-Z]+\d+', 'JP': r'3J\d{3}-\d{4}-\d'}
@@ -753,7 +780,7 @@ class ArchiveAudit:
                 require(entry['required_engine_fuel'] in ('diesel', 'gasoline', 'lpg'),
                         'scope.condition', '发动机燃料限定无效', 'required_engine_fuel')
             if 'required_manual_issue' in entry:
-                require(re.fullmatch(r'[A-Z]\d{1,2}', entry['required_manual_issue']) and
+                require(valid_manual_issue(entry['required_manual_issue']) and
                         entry['required_manual_issue'] in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I) and
                         source.get('required_manual_issue', entry['required_manual_issue']) == entry['required_manual_issue'],
                         'scope.condition', '条目指定版次须与来源版次一致', 'required_manual_issue')

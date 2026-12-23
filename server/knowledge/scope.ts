@@ -1,3 +1,4 @@
+import { manualRevisionToken } from './manual-issue';
 import { j5SpecificationOptions } from './j5-specifications';
 import { equipmentObservation } from './controller-details';
 import { groundSpeedConfiguration } from './ground-speed';
@@ -64,6 +65,9 @@ let modelDriveTypes = new Map<string, Set<string>>();
 // identify the same BF06M1013FC-equipped model. No spelling rule applies to other models.
 const MODEL_ALIASES = new Map([
   ['3022дц.1', '3022dc.1'],
+  // The 6M 95 cover and MC17 overview use 95, the Deere catalog uses
+  // 095. The older 6095M is a different tractor.
+  ['6m095', '6m95'],
   // The Kubota workshop manual prints a Greek alpha. Accept the ASCII keyboard spelling.
   ['stα30', 'sta30'],
   ['stα35', 'sta35'],
@@ -140,10 +144,18 @@ function brandsIn(text: string): string[] {
   })).map(([brand]) => brand);
 }
 
+// Cache only the fixed brand names in the alias table. Do not retain user
+// input or publications, and discard any answers when the registry changes.
+const indexedBrands = new Map<string, string>();
+
 export function canonicalBrand(brand: string | undefined): string | undefined {
   if (!brand) return undefined;
+  const prior = indexedBrands.get(brand);
+  if (prior !== undefined) return prior;
   const known = brandsIn(brand);
-  return known.length === 1 ? known[0] : brand.toLowerCase();
+  const result = known.length === 1 ? known[0] : brand.toLowerCase();
+  if (Object.prototype.hasOwnProperty.call(BRAND_ALIASES, brand)) indexedBrands.set(brand, result);
+  return result;
 }
 
 function normalizeModel(model: string): string {
@@ -256,6 +268,7 @@ export function configureModelVocabulary(data: ReturnType<typeof collectIndexedM
       modelDriveTypes.get(key)!.add(drive);
     }
   }
+  indexedBrands.clear();
   indexedReferenceIds = new Set(data.referenceIds);
   const manualReferences = [...data.manualReferences];
   const alternatives = manualReferences.sort((a, b) => b.length - a.length).map(number =>
@@ -929,7 +942,6 @@ export function trialScopeForQuery(query: string) {
 }
 
 // Some Deere publications print a calendar date in place of an ISSUE code.
-const manualRevisionToken = '(?:[A-Z]\\d{1,2}|(?:0?[1-9]|[12][0-9]|3[01])(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)20\\d{2})';
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);

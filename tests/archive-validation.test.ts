@@ -145,3 +145,40 @@ test('多分片逐份解析和增量哈希保留原有换行、顺序及跨分�
   fs.writeFileSync(path.join(dir, 'part-000004.jsonl'), JSON.stringify(f.entry));
   assert.throws(() => loadArchive(f.root, { configureModels: false }), /编号重复/);
 });
+
+test('same PDF reading reuses only the verified lookup, never its scope, page or issue', t => {
+  const f = fixture(t);
+  const first = { ...f.source, brand: f.entry.brand, models: ['TESTMODEL', 'SECOND'], manual_pdf_pages: 7,
+    version: 'OMAL123456 10JUL2026 英文欧洲版', required_manual_issue: '10JUL2026', verified_pdf_pages: { 1: '核对主册' } };
+  const second = { ...first, source_id: 'SRC-TEST-002', version: 'OMAL123457 08JUN2025 英文北美版',
+    required_manual_issue: '08JUN2025', models: ['TESTMODEL', 'OTHER'], verified_pdf_pages: { 5: '核对分册' } };
+  const locator = 'PDF物理第5页，印刷第50D-3页';
+  const view = { source_id: second.source_id, required_manual_number: 'OMAL123457', models: ['TESTMODEL'],
+    locator, scope_boundary: '仅分册配置', summary: '测试 A1 挡，SRI 725 mm，1.5 km/h。' };
+  const entry = { ...f.entry, models: first.models, entry_type: '机型资料', required_manual_number: 'OMAL123456',
+    scope_boundary: '仅主册配置', locator: 'PDF物理第1页，印刷第50D-1页', edition_evidence: [view] };
+  const lookup = '- 图表查值：配置测试＋胎径725｜' + view.summary;
+  const marker = '- 分册依据：' + view.source_id + '｜' + locator + '｜同表同值';
+  const doc = fs.readFileSync(f.document, 'utf8') + lookup + '\n' + marker + '\n';
+  const load = () => loadArchive(f.root, { configureModels: false }).chunks[0];
+  f.write([first, second], [entry]);
+  fs.writeFileSync(f.document, doc);
+  const primary = load();
+  const other = primary.editionEvidence?.[0];
+  assert.ok(other);
+  assert.ok(other.text.includes(lookup) && other.text.includes(locator) && !other.text.includes('仅主册配置'));
+  assert.ok(primary.text.includes(lookup) && !primary.text.includes(locator));
+  assert.equal(other.requiredManualIssue, second.required_manual_issue);
+  assert.equal(other.requiredManualNumber, view.required_manual_number);
+  assert.deepEqual(other.models, ['TESTMODEL']);
+  for (const broken of [doc.replace(lookup, ''), doc + lookup, doc.replace('1.5 km/h', '1.6 km/h'),
+    doc.replace('同表同值', '同表同值｜附加条件'), doc + '- 分册图表查值：' + second.source_id + '｜额外主题｜' + view.summary]) {
+    fs.writeFileSync(f.document, broken);
+    assert.throws(load, /同表同值/);
+  }
+  fs.writeFileSync(f.document, doc);
+  f.write([first, second], [{ ...entry, edition_evidence: [{ ...view, models: ['OTHER'] }] }]);
+  assert.throws(load, /同表同值/);
+  f.write([first, second], [{ ...entry, edition_evidence: [{ ...view, summary: view.summary + '多出限制' }] }]);
+  assert.throws(load, /同表同值/);
+});
