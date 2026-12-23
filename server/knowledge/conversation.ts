@@ -335,7 +335,14 @@ export function resolveDiagnosticContext(
     details = undefined;
     const detected = resolveScope(text, {});
     const brand = detected.brand ?? text.match(/(?:品牌|牌子)\s*(?:是|为|[:：])\s*([^\s，,。；;]{1,30})/)?.[1];
-    const model = modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
+    // In a chart follow-up a bare gear or cover date also matches our
+    // unindexed-model fallback. Keep only unambiguous replies to the last
+    // chart prompt. A correction or a different machine still takes priority.
+    const last = history[index - 1];
+    const chartValue = !switchVehicle && scope.model && last?.role === 'assistant' &&
+      last.content.includes('挡位车速') &&
+      /^(?:[A-F]R?[1-8]|\d{2}[A-Z]{3}(?:20)?\d{2}|SRI\s*\d{3,4}(?:\s*mm)?|(?:30|40|50)\s*km\/h)[。！!?？]*$/i.test(text.normalize('NFKC').trim());
+    const model = chartValue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
     const machineType = declaredMachineType(text);
     const replacedMachine = switchVehicle || /换成/.test(message.content) ||
       Boolean(machineType && scope.machineType && machineType !== scope.machineType);

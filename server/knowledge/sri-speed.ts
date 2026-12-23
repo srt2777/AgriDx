@@ -5,7 +5,7 @@ import type { KnowledgeChunk } from './types';
 // A speed class, a printed SRI column and one direction-specific row.
 const transmissions = {
   powrreverser: 'pr', powrquad: 'pw', powrquadplus: 'pq', autoquadplus: 'aq', autoquadplusecoshift: 'ae',
-  commandquad: 'cm', commandquadplus: 'cq', commandquadplusecoshift: 'ce', directdrive: 'dd',
+  commandquad: 'cm', commandquadecoshift: 'cs', commandquadplus: 'cq', commandquadplusecoshift: 'ce', directdrive: 'dd',
 } as const;
 export const sriTransmissionPattern = /\b(?:(?:(?:powrquad|commandquad)(?:\s*(?:plus|\+))?|autoquad\s*(?:plus|\+))(?:\s*eco\s*shift)?|powr\s*reverser|direct\s*drive)(?![a-z0-9+])/gi;
 export function sriTransmission(name: string): string | undefined {
@@ -39,7 +39,7 @@ export function sriSpeedSubjects(text: string): ReadonlySet<string> {
       factory === 'n' && mode === 'c') return empty;
   // Reject extra values, uncertainty, actual observations, repair requests
   // and instructions. Do not turn an underspecified question into a reading.
-  const rest = q.replace(/\b(?:john\s*deere|jd|6m\s*0?\d{2,3}|6\d{3}(?:[mr][hc]?))\b/g, ' ')
+  const rest = q.replace(/\b(?:john\s*deere|jd|6mh\s*155|6m\s*0?\d{2,3}|6\d{3}(?:[mr][hc]?))\b/g, ' ')
     .replace(/约翰迪尔|迪尔|拖拉机|欧洲(?:\/出口)?版|欧版|北美(?:\/出口)?版|英文版|英语|英文|随车|操作|使用|说明书|手册|原表|查表|查一下|请查|请问|表列|表内|理论|地面速度|行驶速度|时速|车速|表速|挡速|跑多快|变速箱|传动|轮胎|读数|数值|对应|多少|什么|是多少|版本|版|为|是|的|在|时|[\s,，。?、:()]/g, '');
   if (rest) return empty;
   return new Set(['表速配置' + kind + rate + count + factory + mode, '表速胎径' + sri, '表速挡位' + gear]);
@@ -80,6 +80,16 @@ export function sriSpeedReference(row: KnowledgeChunk, model?: string) {
       : match === '6M 150' ? '4045U' : undefined;
     if (!options || !scope.includes('6M 110 和 125 配 4045G，6M 130 和 140 配 4045U 或 4045L，6M 150 配 4045U。')) return;
     applicableEngine = '4 缸 ' + options;
+  } else if (manual === 'OMAL243877' && !engineModel) {
+    // The multi-engine cover applies to the book. Use only the engine list
+    // explicitly paired with this exact model in the frame identification table.
+    const mapping = scope.split('。').filter(line => line.includes(' 配 6068')).flatMap(line => line.split('，'));
+    const variants = mapping.filter(part => part.startsWith(match + ' 配 '));
+    if (variants.length !== 1) return;
+    const options = variants[0].slice(match.length + 3);
+    if (!/^6068[BGLU](?: 或 6068[BGLU])*$/.test(options) ||
+        options.split(' 或 ').some(code => !engine.includes(code))) return;
+    applicableEngine = '6 缸 ' + options;
   }
   const conditions = '仅限约翰迪尔 ' + match + ' ' + region + '（' + applicableEngine +
     (years ? '，' + years : '') + '）。仅供查表，不作选挡或安全车速建议。';
