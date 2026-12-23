@@ -11,6 +11,7 @@ export interface IndexedChunk {
   haystack: string;
   tableSymptom?: string;
   requiredSubjects?: string[][];
+  manualTopic?: string;
   figureSubjects?: string[][][];
   tableBoxes?: string[];
   applicabilityKey: string;

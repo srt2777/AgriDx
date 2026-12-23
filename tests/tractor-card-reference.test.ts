@@ -1,14 +1,17 @@
 import { test } from 'node:test';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import { createInterface } from 'node:readline';
+import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import path from 'node:path';
 import scopeTokens from '../shared/tractor-card-scope-tokens.json';
 import assert from 'node:assert/strict';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
-import { buildCardCatalog, cardDirectory } from '../scripts/lib/card-archive.mjs';
+import { buildCardCatalog, cardDirectory, supplementDirectory } from '../scripts/lib/card-archive.mjs';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { tractorCards } from '../server/knowledge/card-archive';
-import { cardLookupReply, createCardArchive } from '../shared/card-reference';
+import { cardLookupReply, createCardArchive, cardModelTokens } from '../shared/card-reference';
 
 const id = 'KB-BRANSON-20R-180';
 const query = '3120R 的空气滤清器如何保养？';
@@ -17,14 +20,43 @@ const chat = createDiagnosticService({hasAnyConfigured: () => false, chat: async
 
 test('all active candidate IDs have a unique Markdown heading; canonical and retired cards stay in their original paths', async () => {
   const catalog = await buildCardCatalog(process.cwd());
-  const expectedTokens = new Set(catalog.flatMap(doc =>
-    ((doc.title + ' ' + doc.filename.slice(0,-3)).normalize('NFKC').toLowerCase().match(/[a-z0-9]+(?:[.][0-9]+)?/g) ?? [])
-      .filter(token => /\d/.test(token))));
+  const expectedTokens = new Set(catalog.flatMap(cardModelTokens));
   assert.deepEqual(scopeTokens, [...expectedTokens].sort());
   const ids = new Set(catalog.flatMap(doc => doc.cards.map(row => row[0])));
   const review = await readFile(path.join(cardDirectory, '..', '条目审阅.jsonl'), 'utf8');
   const expectedIds = new Set(review.trim().split(/\r?\n/).map(line => JSON.parse(line) as { 编号: string; 处置: string })
     .filter(row => ['待审新增候选', '已审资料归档'].includes(row.处置)).map(row => row.编号));
+  const supplemental = path.join(supplementDirectory, '..', '附件元数据');
+  const newIds = new Set<string>();
+  const files = await readdir(supplemental);
+  assert.equal(files.length,120);
+  for (const f of files) {
+    for (const line of (await readFile(path.join(supplemental,f),'utf8')).trim().split(/\r?\n/)) {
+      const row = JSON.parse(line);
+      assert.equal(row.usage,'reference-only');
+      assert.ok(!expectedIds.has(row.entry_id));
+      newIds.add(row.entry_id);
+      expectedIds.add(row.entry_id);
+    }
+  }
+  assert.equal(newIds.size,43470);
+  // Independent of the release's exclusion list. Fail CI on a future promotion left in the reference catalog.
+  const base = path.resolve(supplementDirectory, '../../..');
+  const removed: string[] = [];
+  for (const file of archiveEntryFiles(base)) {
+    const rows = createInterface({input:createReadStream(path.join(base,file), 'utf8'), crlfDelay:Infinity});
+    for await (const raw of rows) {
+      if (!raw.trim()) continue;
+      const key = JSON.parse(raw).entry_id;
+      if (expectedIds.delete(key)) removed.push(key);
+    }
+  }
+  const promoted = JSON.parse(await readFile(path.join(supplementDirectory,'..','正式同号.json'),'utf8')) as string[];
+  assert.deepEqual(removed.sort(), promoted.slice().sort());
+  assert.equal(removed.filter(key=>!newIds.has(key)).length,23);
+  assert.equal(ids.size,catalog.reduce((sum,d)=>sum+d.cards.length,0));
+  assert.equal(ids.size,65895-removed.filter(key=>newIds.has(key)).length);
+  assert.ok(!ids.has('KB-JD-3010-OMR28873R-060'));
   assert.deepEqual(ids, expectedIds);
   assert.ok(!ids.has('KB-JD-6R-719'));
   assert.ok(ids.has('KB-JD-6R-529'));
@@ -84,9 +116,9 @@ test('static chat loads the compressed catalog and only the referenced Markdown 
       requested.push(name);
       return new Response(gzipSync(JSON.stringify(catalog)));
     }
-    if (name === 'branson-20r.md') {
+    if (name === 'branson-20r.md.gz') {
       requested.push(name);
-      return new Response(await readFile(cardDirectory + '/' + name,'utf8'));
+      return new Response(gzipSync(await readFile(path.join(cardDirectory,name.slice(0,-3)))));
     }
     return new Response('{}',{status:503});
   });
@@ -97,9 +129,134 @@ test('static chat loads the compressed catalog and only the referenced Markdown 
     const reply = await requestChatStream({messages:[{role:'user',content:id}]},new AbortController().signal,'unavailable',()=>{});
     assert.match(reply.content,/空气滤清器清洁/);
     assert.equal(reply.knowledgeSources?.[0].usage,'reference-only');
-    assert.deepEqual(requested,['catalog.json.gz','branson-20r.md']);
+    assert.deepEqual(requested,['catalog.json.gz','branson-20r.md.gz']);
   } finally {
     if (previous === undefined) delete host.__AGRIDX_DEV_PREVIEW__;
     else host.__AGRIDX_DEV_PREVIEW__ = previous;
   }
+});
+
+test('supplemental lookups preserve model boundaries, use English headings and never supply repair evidence',async () => {
+  const english = await tractorCards.search('MT225E 空气滤清器');
+  assert.ok(english.some(row=>row.entryId==='KB-LS-MT225E-MT225HE-OM-157'));
+  for (const row of english) {
+    assert.equal(row.citation.usage,'reference-only');
+    assert.equal(row.citation.diagnosticEvidence,false);
+    assert.match(row.citation.source,/补充知识卡\/ls-mt225e-mt225he-operators-manual\.md#L\d+$/);
+    assert.match(row.citation.locator,/157|165|173/);
+    assert.doesNotMatch(row.body,/^##/m);
+  }
+  const exact = (await tractorCards.search('kb-ls-mt225e-mt225he-om-157'))[0];
+  assert.match(exact.title,/air cleaner/i);
+  assert.equal(exact.citation.sourceId,'SRC-LS-MT225E-MT225HE-OM');
+  const digits = await tractorCards.search('12H293');
+  assert.ok(digits.length > 0);
+  assert.ok(digits.every(r=>/^件号 12H 293(?!\d)/.test(r.title)));
+  assert.deepEqual(await tractorCards.search('12H 293'), digits);
+  assert.deepEqual(await tractorCards.search('沃得 WF1404-2 液压'), []);
+  assert.deepEqual(await tractorCards.search('空气滤清器',undefined,{brand:'LS',model:'MT225E-8'}), []);
+  for (const card of await tractorCards.search('芬特 936 电气')) assert.doesNotMatch(card.entryId,/900VARIO-COM3-WS/);
+  assert.deepEqual(await tractorCards.search('电气',undefined,{brand:'Case',model:'580SR'}),[]);
+  assert.deepEqual(await tractorCards.search('KB-JD-3010-OMR28873R-060'),[]);
+  assert.deepEqual(await tractorCards.search('KB-JD-3025D-3035D-3043D-002'),[]);
+});
+
+test('held cards return traceable warnings without reading risky text or leaking an adjacent excluded card',async () => {
+  const q = 'KB-DONGFENG-ZB75C-OM-007';
+  const reply = await cardLookupReply('查知识卡 '+q,tractorCards);
+  assert.equal(reply?.knowledgeSources[0]?.entryId,q);
+  assert.equal(reply?.knowledgeSources[0]?.diagnosticEvidence,false);
+  assert.match(reply!.choices[0].message.content,/待核对/);
+  assert.doesNotMatch(JSON.stringify(reply),/25\s*L|变速箱|10\s*L|前差速器/);
+  let reads = 0;
+  const archive = createCardArchive(async()=>[{filename:'one.md',title:'TS300',cards:[
+    ['KB-ONE','机油',1,{group:'B01'}],['KB-TWO','机油',5,{group:'B01'}],['KB-THREE','机油',7,{hold:'条件冲突'}],
+  ]}],async()=>{reads++; return '## KB-ONE｜机油\n第一项\n## KB-MOVED｜漏出\n错误项\n## KB-TWO｜机油\n第二项\n## KB-THREE｜机油\n异常项';});
+  const matches = await archive.search('机油');
+  assert.deepEqual(matches.map(m=>m.body),['第一项']);
+  assert.equal((await archive.search('KB-TWO'))[0].body,'第二项');
+  const hold = await archive.search('KB-THREE');
+  assert.equal(reads,2);
+  assert.match(hold[0].title,/条件冲突/);
+  assert.doesNotMatch(JSON.stringify(hold),/异常项/);
+});
+
+test('both extended books keep their full pre-merge text, source checksums and independent page reviews', async () => {
+  const { createHash } = await import('node:crypto');
+  const base = path.resolve(supplementDirectory, '../../..');
+  const sources = JSON.parse(await readFile(path.join(base,'sources.json'),'utf8'));
+  const receipts = [
+    ['SRC-WD-WF1404-1804-2022', '72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8',
+      'KB-WODE-WF1404-1804-UM-066-1FSL-435', '210ca298e38065817b233358a653115037f5d23d0ff62766e0f0e738fe62fa89', [25,26]],
+    ['SRC-DONGFENG-ZB75C-AU-201311-EN', '620c4ae8e123a2d0bd94abe015fd90eec222d846f5b04b31d83ff5f62678595b',
+      'KB-DONGFENG-ZB75C-OM-005', '4243ab593563e9e66b88f305db8673fce582f45c5bc063746852a4faef9988b1', [7,27,28,34,35,36]],
+  ] as const;
+  for (const [id, digest, first, prefix, pages] of receipts) {
+    const source = sources.find((row: {source_id:string}) => row.source_id === id);
+    assert.equal(source.manual_sha256, digest);
+    const filename = id.startsWith('SRC-WD-') ? '增补2000_WDWF22_20261015.md' : '东风-ZB75c-澳大利亚版底盘与电气故障.md';
+    const card = (await readFile(path.join(base, '机型知识卡',filename), 'utf8')).replace(/\r\n/g, '\n');
+    const marker = '\n## ' + first + '｜';
+    assert.equal(card.split(marker).length, 2);
+    assert.equal(createHash('sha256').update(card.split(marker)[0]).digest('hex'), prefix);
+    for (const page of pages) {
+      assert.ok(source.verified_pdf_pages[page]);
+      if (id.startsWith('SRC-WD-')) assert.equal(source.verified_pdf_pages[page],
+        '2026-12-23增核：第二章主要配套农机具，按行及共用栏核对，存疑项另列。');
+    }
+  }
+});
+
+test('one scoped formal paragraph is cited in full, never replaced by its supplemental copy', async () => {
+  const ask = (brand: string, model: string, content: string) => chat({ brand, model, diagnosisMode: 'auto',
+    machineType: '拖拉机', history: [{ role: 'user', content }] });
+  const ls = '美国版 52121611/19，';
+  for (const [model, power, other] of [['MT122','16.0 kW','18.4 kW'], ['MT125','18.4 kW','16.0 kW']]) {
+    const result = await ask('LS', model, ls + '这台发动机的额定功率是多少？');
+    assert.equal(result.knowledgeSources.length,1);
+    const source = result.knowledgeSources[0];
+    assert.equal(source.entryId, 'KB-LS-MT122-MT125-OM-192-' + model + '-POWER');
+    assert.equal(source.sourceId,'SRC-LS-MT122-MT125-OPERATORS-MANUAL');
+    assert.match(source.locator!, /PDF物理第192页/);
+    const text = result.choices[0].message.content;
+    assert.ok(text.includes(power) && text.includes('3000 r/min') && !text.includes(other));
+    assert.ok(result.diagnosticReply?.sourceNote.endsWith(' ' + source.entryId));
+    assert.equal(result.diagnosticReply?.supportLevel,'reference_only');
+  }
+  const exercise = await ask('东风','ZB75c','澳大利亚版，差速锁在转弯时能用吗？');
+  assert.match(exercise.choices[0].message.content, /转弯时禁止接合差速锁/);
+  const table = await ask('沃得','WF1404-3','国三 86 页本，1LF-435 耕深多少？');
+  assert.match(table.choices[0].message.content, /22–28 cm.*\n.*序列号覆盖待核实/);
+  assert.equal(table.knowledgeSources[0].entryId,'KB-WODE-WF1404-1804-UM-066-1LF-435');
+  assert.deepEqual(table.coordination?.directEligibleIds, []);
+  for (const q of ['国三 82 页本，1LF-435 耕深多少', '国四 86 页本，1LF-435 耕深多少', '国三 86 页本，1LF-435A 耕深多少']) {
+    const mismatch = await ask('沃得','WF1404-3',q);
+    assert.ok(!mismatch.knowledgeSources.some(row => row.entryId === table.knowledgeSources[0].entryId));
+  }
+  for (const prefix of ['美国版 52121611/18', '美国版', '日本版 52121611/19']) {
+    const wrongBook = await ask('LS','MT125',prefix+'，发动机额定功率多少千瓦？');
+    assert.doesNotMatch(wrongBook.choices[0].message.content,/18\.4 kW/);
+  }
+});
+
+test('ordinary assembly uses pitch, grade and manual, with a narrow follow-up and no default torque', async () => {
+  const machine = { brand:'LS', model:'MT122', machineType:'拖拉机', diagnosisMode:'auto' as const };
+  const user = (content:string) => ({ role:'user' as const, content });
+  const question = user('美国版52121611/19，普通装配 M12×1.25 这螺栓的扭矩是多少？');
+  const first = await chat({...machine, history:[question]});
+  assert.match(first.choices[0].message.content,/强度等级是多少/);
+  assert.doesNotMatch(first.choices[0].message.content,/Re-use|Permanent/);
+  const follow = (text:string) => chat({...machine,history:[question,
+    {role:'assistant',content:first.choices[0].message.content},user(text)]});
+  const answer = await follow('8.8级');
+  assert.match(answer.choices[0].message.content,/Re-use 75（56），Permanent 90（67），Maximum 100（74）.*不得当作默认紧固值/);
+  assert.equal(answer.knowledgeSources[0].entryId,'KB-LS-MT122-MT125-OM-132-M12X1D25-G8D8');
+  for (const term of ['不知道', 'MT125 8.8级', '10.8级', '刹车失灵了，8.8级']) {
+    const bad = await follow(term);
+    assert.doesNotMatch(bad.choices[0].message.content,/Re-use \d/);
+    if (term.includes('刹车')) assert.equal(bad.coordination?.route,'safe');
+  }
+  const safety = await chat({...machine, history:[user('美国版52121611/19，热车能不能直接打开水箱盖？')]});
+  assert.equal(safety.coordination?.route,'safe');
+  assert.doesNotMatch(safety.choices[0].message.content,/慢慢松盖/);
 });

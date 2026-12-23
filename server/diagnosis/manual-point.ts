@@ -1,0 +1,98 @@
+import type { DiagnosticReply } from '../../shared/diagnosis';
+import type { KnowledgeChunk } from '../knowledge/types';
+import { archiveApplicability, type ResolvedScope } from '../knowledge/scope';
+import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { MANUAL_TOPIC, manualTopicMatches } from '../knowledge/manual-topic';
+import { assessSuggestedAction } from './answerGuard';
+
+const CONTENT = /^- (资料内容|操作\/维护内容|安全内容)：([^\n\r]+)$/gm;
+const FIELDS = new Map([['机型资料', '资料内容'], ['操作/维护知识', '操作/维护内容'], ['安全操作', '安全内容']]);
+
+// Use only a single, edition-matched, approved paragraph. Keep tables,
+// evidence conflicts, real breakdowns and ongoing diagnostic steps on their
+// usual paths. A topic marker by itself is never proof of review.
+export function manualPoint(question: string, chunks: readonly KnowledgeChunk[], resolved: ResolvedScope) {
+  if (!resolved.brand || resolved.models.filter(model => model !== '国三' && model !== '国四').length !== 1 || resolved.ambiguous || resolved.identityConflict ||
+      !chunks.some(row => row.text.includes('- 检索主题：')) ||
+      /综合|对比|比较|还伴随|同时出现|故障码|报码|如何维修|怎么修|怎么调|如何调|调压|调阀|怎么拆|如何拆|试车|短接|跨接|绕过|屏蔽|带压|不停机|运转中|失灵|失控|伤人|被卷|着火|漏油|继续作业|照常开|擅自|强行|能超|能带动|可以超|行不行|能不能挂|可以挂|载人|几个人|带故障|带负荷|还在转|继续运行|能不能加压|开大压力|增压到/.test(question) ||
+      assessSuggestedAction(question).restricted) return;
+  const uncertain = /待核实|待核验|待确认|未确认|未知|尚未确认|未核实|未核验|不明确/;
+  const found = chunks.filter(row => {
+    const topic = row.text.match(MANUAL_TOPIC)?.[1];
+    if (!topic || !manualTopicMatches(question, topic)) return false;
+    if (row.entryType !== '安全操作' && /能不能用|能用吗/.test(question)) return false;
+    if (!row.entryId || !row.sourceId || !row.version?.trim() || !row.scopeBoundary?.trim() ||
+        !row.requiresExactModel || !row.locator || !hasIndexedReference(row) ||
+        referenceVerification(row.status) !== 'verified' || row.applicability !== 'matched' ||
+        row.retrieval?.referenceOnly || row.retrieval?.recall === 'vector' ||
+        ['component', 'general'].includes(row.retrieval?.tier ?? '') ||
+        archiveApplicability(row, resolved) !== 'matched') return false;
+    if (row.requiredManualNumber && (resolved.manualNumbers?.length !== 1 ||
+        resolved.manualNumbers[0] !== row.requiredManualNumber)) return false;
+    // Unconfirmed publication/serial coverage can only support a reading
+    // from an explicitly named book, never a machine-level conclusion.
+    const unknown = row.scopeBoundary.split(/[；;。\n]/).map(s => s.trim()).filter(s => uncertain.test(s));
+    const edition = row.scopeBoundary.match(/(\d+)\s*页本/)?.[1];
+    const requested = [...question.matchAll(/(\d+)\s*页(?:本|版)/g)];
+    if (edition && requested.some(match => match[1] !== edition)) return false;
+    const selectionNote = row.entryType === '操作/维护知识' && row.heading.includes('选用配套机具') &&
+      /选配|配套|选用/.test(question) && !/安装|调试|改装|能不能用|能用吗|行不行|怎么装|能带|能拉/.test(question);
+    if (unknown.length && (!(row.entryType === '机型资料' || selectionNote) || !row.emissionStage ||
+        !question.includes(row.emissionStage) || !edition || !requested.length ||
+        !unknown.every(note => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(note)))) return false;
+    return true;
+  });
+  if (found.length !== 1) return;
+  const chunk = found[0];
+  const rows = [...chunk.text.matchAll(CONTENT)];
+  if (rows.length !== 1 || rows[0][1] !== FIELDS.get(chunk.entryType ?? '')) return;
+  const fact = rows[0][2].trim();
+  if (!fact || assessSuggestedAction(fact).restricted) return;
+  return { chunk, fact, bookOnly: uncertain.test(chunk.scopeBoundary!) };
+}
+
+export function citedPoint(point: NonNullable<ReturnType<typeof manualPoint>>, model: string, safety?: DiagnosticReply): DiagnosticReply {
+  const { chunk, fact } = point;
+  const scope = chunk.scopeBoundary!.split('\n').at(-1)!.split('。')[0].replace(/^仅限/, '');
+  const note = scope.includes(model) ? scope : model + ' · ' + scope;
+  return {
+    topic: chunk.heading.split('｜').at(-1),
+    understanding: [fact, point.bookOnly && '仅供查阅所选手册。版次和序列号覆盖待核实，配套前须按实车和机具说明书确认。',
+      safety?.understanding].filter(Boolean).join('\n'),
+    supportLevel: 'reference_only', questions: [], causes: [],
+    suggestions: safety?.suggestions.filter(s => !s.evidenceIds.length) ?? [],
+    sourceNote: note + ' · ' + chunk.locator + ' ' + chunk.entryId,
+  };
+}
+
+// A reply to the immediate grade question can fill in a single missing
+// field. Never carry a size across a switch, a report, or a second question.
+const GRADE_QUESTION = '螺栓头部标的强度等级是多少';
+const BOLT = /普通装配|一般装配|通用装配|通用螺栓/;
+const FASTENER_SIZE = /(?<![a-z0-9.-])M\s*\d+\s*[x×*]\s*\d+(?:\.\d+)?(?![a-z0-9.-])/gi;
+
+export function gradeFollowUp(history: readonly { role: string; content: string }[]): string | undefined {
+  if (history.length < 3) return;
+  const [question, previous, current] = history.slice(-3);
+  if (question.role !== 'user' || previous.role !== 'assistant' || current.role !== 'user' ||
+      !previous.content.includes(GRADE_QUESTION) || !BOLT.test(question.content) ||
+      (question.content.match(FASTENER_SIZE) ?? []).length !== 1 || !/扭矩|力矩/.test(question.content)) return;
+  const grade = current.content.normalize('NFKC').match(/^(?:补充[:：]?\s*)?(?:强度(?:等级)?|标的|是|头上写的)?\s*(8\.8|10\.9|12\.9)\s*级?[。！.]?\s*$/);
+  if (!grade) return;
+  const rest = question.content.replace(FASTENER_SIZE, '');
+  if (/\d+\.\d+/.test(rest)) return;
+  return question.content + ' 强度' + grade[1] + '级';
+}
+
+export function missingFastener(question: string): DiagnosticReply | undefined {
+  if (!/螺栓|螺丝|螺纹|紧固件/.test(question) || !/扭矩|力矩/.test(question) ||
+      !/(?<![a-z0-9])M\s*\d+/i.test(question) || /对比|比较|解释|故障|原因|怎么拆|能用吗/.test(question)) return;
+  const lacksGrade = BOLT.test(question) && (question.match(FASTENER_SIZE) ?? []).length === 1 &&
+    !/\d+\.\d+/.test(question.replace(FASTENER_SIZE, ''));
+  const text = lacksGrade ? GRADE_QUESTION + '？请只说已知的标记，不必为此拆卸。' :
+    '请核对紧固部位、直径和螺距、强度等级，以及这次的装配条件。有部位专用规定时请优先核对该规定。';
+  return {
+    topic: '螺栓扭矩查表', understanding: '目前的条件没有对应到唯一可用的扭矩行，不能套用相近规格或上限值。',
+    sourceNote: '', questions: [{ text }], causes: [], suggestions: [], supportLevel: 'none',
+  };
+}

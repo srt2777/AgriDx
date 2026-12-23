@@ -579,7 +579,9 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
         market === 'AU' ? /澳大利亚版/.test(source.version) :
         market === 'NA' ? /北美(?:出口)?版/.test(source.version) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
-          source.brand === '久保田' && /\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b/.test(source.version)) :
+          source.brand === '久保田' && /\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b/.test(source.version) ||
+          source.brand === 'LS' && /\b52121611\/19\b/.test(source.version) &&
+          source.models?.every(model => model === 'MT122' || model === 'MT125')) :
         manualNumbersIn(source.version).some(id =>
           market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' &&
             (/^3J\d{3}-\d{4}-\d$/.test(id) || source.brand === '约翰迪尔' &&

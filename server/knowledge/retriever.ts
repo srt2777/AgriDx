@@ -14,6 +14,7 @@ import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from '
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { MANUAL_TOPIC, manualTopicMatches } from './manual-topic';
 import { frontTreadSubjects } from './front-tread';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
@@ -137,6 +138,7 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
 
 export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
+  const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
   const subject = /^- 检索对象：([^\r\n]+)$/m.exec(chunk.text)?.[1];
   const figures = [...chunk.text.matchAll(/^- 图表(?:查值|边界)：([^｜\r\n]+)｜/gm)]
     .map(match => match[1].split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, ''))))
@@ -149,6 +151,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     .join('\n').replace(/\b(?:SRC|KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b/g, '') : chunk.text;
   return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
+    ...(manualTopic ? { manualTopic } : {}),
     figureSubjects: figures.length ? figures : undefined,
     tableBoxes: boxes.length ? boxes : undefined,
     // A separately cited edition has its own validated figure line but
@@ -1007,6 +1010,16 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
+    if (!requestedIds.size && indexed.manualTopic) {
+      if (!manualTopicMatches(query, indexed.manualTopic)) continue;
+      // Do not let a different page-count edition or an unconfirmed serial
+      // range enter even a model-assisted answer under a loose lexical match.
+      const edition = c.scopeBoundary?.match(/(\d+)\s*页本/)?.[1];
+      const requested = [...query.matchAll(/(\d+)\s*页(?:版|本)/g)];
+      if (edition && requested.some(match => match[1] !== edition)) continue;
+      if (c.scopeBoundary?.includes('序列号覆盖待核实') &&
+          (!edition || requested.length === 0 || !c.emissionStage || !scope.emissions.includes(c.emissionStage))) continue;
+    }
     if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name, weightSubjects, pressureSubjects, treadSubjects, speeds)))) continue;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
@@ -1051,7 +1064,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       (!context.engineModel || c.engineModel?.trim().toUpperCase() === context.engineModel.trim().toUpperCase()) &&
       figureMatches(indexed, normalizedSourceQuery);
     const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) +
-      termMatch + (figureMatch || namedBox || reviewedDocumentLookup ? 30 : 0);
+      termMatch + (figureMatch || namedBox || reviewedDocumentLookup ||
+        indexed.manualTopic && applicability === 'matched' && referenceVerification(c.status) === 'verified' ? 30 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {

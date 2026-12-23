@@ -17,6 +17,7 @@ export function beforeWodeFaultReview(records: string): string {
     return current
       .replace(`"sha256": "${source.sha256}"`, `"sha256": "${digest}"`)
       .replace(`"bytes": ${source.bytes},`, `"bytes": ${original.length},`)
+      .replace(/^ {6}"2[56]": "2026-12-23增核：第二章主要配套农机具，按行及共用栏核对，存疑项另列。",?\n/gm, '')
       .replace(/^ {6}"7[1-3]": "2026-11-20增核：[^"]*(",?)\n/gm, '')
       .replace(/("7[04567]": "[^"\n]*) 2026-11-20增核：[^"]*/g, '$1')
       .replace(/,\n {4}\},\n {4}"updated_at"/, '\n    },\n    "updated_at"');
