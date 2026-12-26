@@ -83,7 +83,7 @@ export function editionInquiry(history: readonly DiagnosticHistoryMessage[], sco
     { question: string; query: string; reply?: undefined } | { reply: DiagnosticReply; question?: undefined; query?: undefined } | undefined {
   const model = scope.model?.trim();
   if (model?.toUpperCase() === '2025R') return compactPowerInquiry(history, scope);
-  if (model && /^M7040SUD?$/i.test(model)) return kubotaInquiry(history, scope);
+  if (model && /^M7040(?:SUD?)?$/i.test(model)) return kubotaInquiry(history, scope);
   if (!model || !/^(?:3010|3020|4020|4120|4320|4520|4720)$/.test(model) || canonicalBrand(scope.brand) !== '约翰迪尔') return;
   let start = history.length - 1;
   while (start >= 2 && history.length - start < 5 && history[start - 1].role === 'assistant' &&

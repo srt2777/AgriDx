@@ -81,6 +81,35 @@ class ReviewRegressions(unittest.TestCase):
                 cli.main()
         self.assertFalse(target.exists())
 
+    def test_lexical_top_k_matches_direct_scoring_at_the_posting_limit(self):
+        # Reverse insertion order, ties, overlapping terms and a singleton
+        # exercise both the posting cutoff and score reset between queries.
+        ids = [f'entry-{n:03}' for n in range(137)]
+        tokens = {key: {'shared'} for key in ids[::-1]}
+        groups = {'at-limit': ids[:128], 'overflow': ids[5:134],
+                  'odd': ids[::2], 'even': ids[1::2], 'first': ids[:3],
+                  'other': ids[8:14], 'last': ids[-4:], 'solo': ids[-1:]}
+        for term, members in groups.items():
+            for key in members:
+                tokens[key].add(term)
+        features = {key: {'tokens': terms} for key, terms in tokens.items()}
+        with patch.object(semantic, 'candidate_tokens', side_effect=lambda item: item['tokens']):
+            for k in (0, 1, 12, 150):
+                expected = set()
+                for key in ids:
+                    scores = {}
+                    for term in sorted(tokens[key]):
+                        members = groups.get(term, ids)
+                        if 2 <= len(members) <= 128:
+                            for peer in members:
+                                if peer != key:
+                                    scores[peer] = scores.get(peer, 0.0) + 1 / len(members)
+                    for peer in sorted(scores, key=lambda p: (-scores[p], p))[:k]:
+                        expected.add(tuple(sorted((key, peer))))
+                pairs = semantic.lexical_candidates(features, k)
+                self.assertEqual(dict(pairs), {pair: {'lexical_top_k'} for pair in expected})
+                self.assertEqual(semantic.lexical_candidates(features, k, pairs_only=True), expected)
+
     def test_lexical_ties_are_independent_of_token_iteration_order(self):
         import itertools
         features = {identity: {'tokens': []} for identity in ['a', 'b', 'c', 'd', 'e', *[f'f{i}' for i in range(8)]]}

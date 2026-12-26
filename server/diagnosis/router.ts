@@ -3,7 +3,7 @@ import { axleEntry, axleSubjects } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosisCandidateAssessment, DiagnosticCoverageKey, DiagnosticRiskLevel, DiagnosisMode, RouteReason } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
-import { hasIndexedReference, isManualValueLookup, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
+import { hasIndexedReference, isManualDirectoryLookup, isManualValueLookup, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
 import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { sriSpeedSubjects } from '../knowledge/sri-speed';
 import { rimTreadSubjects } from '../knowledge/rim-tread';
@@ -143,6 +143,20 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
       hasIndexedReference(row) && referenceVerification(row.status) === 'verified' &&
       row.applicability === 'matched' && archiveApplicability(row, resolved) === 'matched' &&
       row.scopeBoundary?.trim() && !UNCERTAIN_SCOPE.test(row.scopeBoundary)))?.chunk : undefined;
+  // Directory and unit-gap rows are still reference-only. A precise
+  // citation can be shown locally without promoting either to a repair fact.
+  const bookReference = !isAssisted && !point && !specification && !input.reportedDanger &&
+    !input.clarificationNeeded && !input.faultCodeClarification && !input.scope.engineModel &&
+    !input.scope.faultCodes?.length && !requestedFaultCodes(input.currentQuery, []).length &&
+    resolved.models.length === 1 && resolved.manualNumbers?.length === 1 &&
+    (isManualDirectoryLookup(input.currentQuery) || isManualValueLookup(input.currentQuery) && resolved.machineSerial)
+    ? diagramReference(input.currentQuery, input.retrieved.filter(row =>
+      (row.entryType === '资料索引' && isManualDirectoryLookup(input.currentQuery) ||
+        row.entryType === '资料核验' && row.requiredManualIssue && row.requiredManualIssue === resolved.manualIssues?.[0] &&
+        printedFieldRequest(input.currentQuery, row.text)) &&
+      row.requiredManualNumber === resolved.manualNumbers?.[0] && hasIndexedReference(row) &&
+      referenceVerification(row.status) === 'verified' && row.applicability === 'matched' &&
+      archiveApplicability(row, resolved) === 'matched'))?.chunk : undefined;
   const chart = (point?.bookOnly ? undefined : point?.chunk) ?? specification ?? (!isAssisted && only &&
     (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
@@ -240,6 +254,10 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   if (!config.configValid || !validThresholds) return result('local', 'invalid_config');
   if (!config.allowExternalAi) return result('local', 'server_local_only');
   if (effectiveMode === 'knowledge_only') return result('local', 'local_requested');
+  if (effectiveMode === 'auto' && bookReference && !direct.length && usable.some(candidate =>
+      candidate.entryId === bookReference.entryId && candidate.modelMatch === 'exact')) {
+    return result('local', 'insufficient_evidence');
+  }
   if (effectiveMode === 'auto' && point?.bookOnly && !direct.length && usable.some(candidate =>
       candidate.entryId === point.chunk.entryId && candidate.relevance.level === 'high' && candidate.modelMatch === 'unknown')) {
     return result('local', 'direct_reference');

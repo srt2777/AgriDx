@@ -2643,3 +2643,39 @@ test('Kubota asks only for missing data, follows observations and interrupts a m
   const other = await session()(us + '提升器无力');
   assert.ok(!other.causes.some(cause => cause.evidenceIds.includes('KB-M7040SU-3C34199711-002')));
 });
+
+test('Automatically handle incomplete model, drive and power questions before any external request', async () => {
+  let calls = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => {
+    calls++; throw Error('unexpected external request');
+  } }, { config: { logDecisions: false } });
+  const session = (model: string) => {
+    const messages: { role: 'assistant' | 'user'; content: string }[] = [];
+    return async (content: string) => {
+      messages.push({ role: 'user', content });
+      const result = await service(parseDiagnosticRequest({
+        machineType: '拖拉机', model, brand: model === '2025R' ? '约翰迪尔' : '久保田', diagnosisMode: 'auto', messages,
+      }));
+      messages.push({ role: 'assistant', content: result.choices[0].message.content });
+      return result.diagnosticReply!;
+    };
+  };
+  const us = '美国版 3C341-9971-1。';
+  const wrong = await session('M7040')(us + '发动机排量是多少？');
+  assert.match(wrong.understanding, /完整型号/);
+  assert.doesNotMatch(wrong.understanding, /3331/);
+  const drive = session('M7040SU');
+  const choice = await drive(us + '两驱四驱，前轮前束多少？');
+  assert.match(choice.questions[0].text, /两轮驱动.*四轮驱动/);
+  assert.doesNotMatch(choice.understanding, /至 [58] mm/);
+  const selected = await drive('实车四驱');
+  assert.match(selected.understanding, /2 至 8 mm/);
+  assert.match(selected.sourceNote, /第78页/);
+  assert.match((await session('M7040SU')('美国版 3C341-9999-1。前轮前束多少？')).understanding, /编号.*不匹配/);
+  const power = session('2025R');
+  assert.match((await power('我这车多少匹？')).questions[0].text, /发动机.*PTO/);
+  assert.match((await power('PTO')).questions[0].text, /OMTR/);
+  assert.match((await power('OMTR122882 E2')).questions[0].text, /序列号/);
+  assert.match((await power('NP000091')).understanding, /12\.8 kW/);
+  assert.equal(calls, 0);
+});

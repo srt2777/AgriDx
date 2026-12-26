@@ -17,7 +17,7 @@ import type { KnowledgeChunk } from '../server/knowledge/types';
 const revision = { kbVersion: '2026.12.1', snapshotSha256: '1'.repeat(64), archivedEntries: 1, learningEntries: 1 };
 const view: KnowledgeViewManifest = { ...revision, schema: 1, builtAt: '2026-12-19T00:00:00.000Z', chunks: 3,
   points: '2'.repeat(64), catalog: '3'.repeat(64) };
-const fact: KnowledgeChunk = { heading: 'KB-A｜故障现象', source: 'a.md', text: '- 检索对象：胎压＋轮胎、前轮\n- 故障现象：转向过重。\n- 可能原因：胎压过低。',
+const fact: KnowledgeChunk = { heading: 'KB-A｜故障现象', source: 'a.md', text: '- 检索主题：前轮、前胎＋气压、胎压\n- 检索对象：胎压＋轮胎、前轮\n- 故障现象：转向过重。\n- 可能原因：胎压过低。',
   entryId: 'KB-A', sourceId: 'SRC-A', locator: '第 7 页', pages: { pdf: '7' }, models: ['A'], brand: '甲',
   requiredMarket: 'EXPORT', minimumMachineSerial: '080001', entryType: '维护/故障知识', roles: ['symptom', 'cause'] };
 const alternate: KnowledgeChunk = { ...fact, sourceId: 'SRC-B', text: '另一印次', locator: '第 9 页', pages: { pdf: '9' },
@@ -47,6 +47,11 @@ test('编译后的检索行保留正文、术语界限、机型、分册、定�
   const loaded = await compiledReader(data, view)(read);
   assert.deepEqual(roundTrip(loaded.prepared), roundTrip([[prepareChunk(fact), prepareChunk(alternate)], prepareChunk(learning), prepareChunk(hint)]));
   assert.deepEqual(loaded.chunks.map(row => row.entryId), ['KB-A', 'TK-1234', undefined]);
+  const input = prepareChunk(fact);
+  assert.equal(input.manualTopic, '前轮、前胎＋气压、胎压');
+  const profiles: RetrievalProfile[] = [];
+  const packed = packView(input, profiles, new Map());
+  assert.equal(unpackView(roundTrip(packed), profiles).manualTopic, input.manualTopic);
   assert.equal(loaded.chunks[1].diagnosticEvidence, false);
   assert.equal(loaded.chunks[1].learningKind, 'terminology');
   assert.deepEqual(loaded.retrievalOrganization, data.retrievalOrganization);

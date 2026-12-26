@@ -506,7 +506,7 @@
       "first": 31,
       "failures": 0,
       "external_calls": 0,
-      "sha256": "39c1f4a0c61c810b12003c9acb350ee4e820828c26c29a53ae06015e72c5eae5"
+      "sha256": "27d2738ed9b7d35c5c8be90b492c7ee55327d86c4456d97840f9dde84a9918f8"
     },
     "knowledge_only": {
       "tests": 31,
@@ -544,7 +544,7 @@
       "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
       "pdf_page": 131,
       "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机在额定转速下的扭矩是多少？",
-      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），额定转速下发动机扭矩原印 53.1（39.2 lb·ft）。原表未在 53.1 旁标出公制单位，不能补填后作为设定值。当前服务端未配置外部 AI 密钥，本次没有调用外部模型。",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），额定转速下发动机扭矩原印 53.1（39.2 lb·ft）。原表未在 53.1 旁标出公制单位，不能补填后作为设定值。",
       "causes": [],
       "steps": [],
       "questions": [],

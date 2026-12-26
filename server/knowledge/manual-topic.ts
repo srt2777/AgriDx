@@ -28,8 +28,9 @@ function hasTerm(query: string, name: string): boolean {
 // Match a complete, single-field table request after a supplied publication
 // and serial. "额定转速" must not win a question about "额定转速下的扭矩".
 export function printedFieldRequest(question: string, text: string): boolean {
-  const name = /^- 图表(?:查值|边界)：([^＋｜\r\n]+)｜/m.exec(text)?.[1];
-  if (!name) return false;
+  const selectors = /^- 图表(?:查值|边界)：([^｜\r\n]+)｜/m.exec(text)?.[1];
+  if (!selectors || !manualTopicMatches(question, selectors)) return false;
+  const name = selectors.split('＋')[0];
   const q = normal(question).trim().replace(/[?。!]+$/, '').split(/[。,;:!?]/).at(-1)?.trim() ?? '';
   const label = q.replace(/^(?:请问|这车的?|这台车的?|查一下|想查|帮我查)\s*/, '').replace(/\s/g, '');
   return name.split('、').some(term => {

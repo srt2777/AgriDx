@@ -52,6 +52,7 @@ export function unpackView(row: PackedView, profiles: RetrievalProfile[]): Index
   const [scope, applicabilityKey] = profile;
   const chunk = { ...scope, ...evidence };
   return { chunk, applicabilityKey, heading: terms.heading, haystack: terms.haystack, requiredSubjects: terms.requiredSubjects,
+    ...(terms.manualTopic ? { manualTopic: terms.manualTopic } : {}),
     tableSymptom: terms.tableSymptom, tableBoxes: terms.tableBoxes, figureSubjects: terms.figureSubjects };
 }
 

@@ -54,8 +54,11 @@ def jaccard(a, b):
     return shared / (len(a) + len(b) - shared)
 
 
-def load_entries(repo):
-    entries = {entry['entry_id']: entry for entry in archive_entry_rows(repo / KB_ROOT)}
+def load_entries(repo, *, indexed=None):
+    # In check mode the audit has already loaded these exact JSONL rows.
+    # Preserve this reader's own section boundaries, including ### headers.
+    entries = indexed if indexed is not None else {
+        entry['entry_id']: entry for entry in archive_entry_rows(repo / KB_ROOT)}
 
     ids_by_path = collections.defaultdict(set)
     for eid, entry in entries.items():
@@ -262,7 +265,7 @@ def screen(repo, threshold):
     def reasons_for(a, b):
         return semantic.classify(full(a), full(b))['reasons']
 
-    entries = load_entries(repo)
+    entries = load_entries(repo, indexed=by_id)
     clusters, member_of = fold_templates(entries)
     pairs = classify(sorted(candidates), entries, member_of, threshold, reasons_for=reasons_for)
     semantic.assert_stable(audit, hash_content=True)

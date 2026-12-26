@@ -16,8 +16,7 @@ const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAt
   air_conditioning: '已装驾驶室空调',
 };
 
-// Keep the exhaustive archive check in its own early test file so it starts
-// alongside the rest of the suite instead of joining the slowest checks late.
+// Compare the immutable generation with a separate parse of every index row.
 test('indexes each archived entry exactly once and preserves the 9 existing chunks', () => {
   loadKnowledgeBase();
   const indexed = readArchiveEntries('知识库/整理后的知识库/农用拖拉机知识库')
