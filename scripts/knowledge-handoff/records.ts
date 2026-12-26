@@ -29,10 +29,10 @@ export function pageReferences(locator: string) {
 export function retrievalFields(view: KnowledgeChunk) {
   const terms: string[][][] = [];
   const keywords = new Set<string>();
-  for (const [, label, raw] of view.text.matchAll(/^[-*]\s*(检索对象|检索同义问法|关键词|故障现象|图表查值|图表边界)[：:][ \t]*(.+)$/gm)) {
+  for (const [, label, raw] of view.text.matchAll(/^[-*]\s*(检索对象|检索主题|检索同义问法|关键词|故障现象|图表查值|图表边界)[：:][ \t]*(.+)$/gm)) {
     const value = raw.split('｜')[0].trim();
     const groups = value.split('＋').map(group => group.split('、').map(s => s.trim()).filter(Boolean));
-    if (label === '检索对象' || label.startsWith('图表')) terms.push(groups);
+    if (label === '检索对象' || label === '检索主题' || label.startsWith('图表')) terms.push(groups);
     for (const item of groups.flat()) keywords.add(item);
   }
   // Keep printed tokens as strings. The looser server keys are an extra

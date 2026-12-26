@@ -1,0 +1,32 @@
+﻿批次,来源号,组内卡数,原件指纹状态,处置
+case-ih-385-885-shop-manual,SRC-CASEIH-385-485-585-685-885-SM,415,附件自述,同一页可能有多项维修工序，按段落及机型列分别核对。
+fendt-6300-service-manual,SRC-FENDT-6300C-PC-3906039M4,611,附件自述,3906039M4 为 6300 C 联合收割机零件目录，不作拖拉机维修依据。
+iseki-sf224f-sf235f-parts-catalog,SRC-ISEKI-SF224F-SF235F-PC-EN,229,附件自述,SF224F、SF235F 骑乘式割草机图版与零件表，按机型与图位核对。
+iseki-sxe213h95-sxe224he125-instructions,SRC-ISEKI-SXE213H95-SXE224HE125-OM-EN,31,附件自述,三语资料只列选页，不外推至未覆盖的语言和章节。
+iseki-tj75-operators-manual,SRC-ISEKI-TJ75-0708-01-100-EN-COPY-7DA6642549,117,附件自述,OM-TJ75/-EN-10，附件与主线 PDF 指纹不同。仅保留该副本的页码和定位。
+jd-1023e-1025r-operators-manual,SRC-JD-1023E-1025R-OM-OMLVU28482-H5-EXPORT,124,已核指纹及封面,OMLVU28482 H5 出口版，封面列 1023E 和 1025R，2015 年 8 月。
+jd-2025r-operators-manual,SRC-JD-2025R-OMTR122882-E2-EXPORT,152,已核指纹及封面,OMTR122882 E2 出口版，2025R，序列号从 NP000001 起。
+jd-2026r-operators-manual,SRC-JD-2025R-OMTR139957-J4-EXPORT,152,已核指纹及封面,OMTR139957 J4 出口版，2025R，序列号从 RS000001 起。不要按文件名放宽机型。
+jd-4049m-4066r-operators-manual,SRC-JD-4049M-4049R-4066M-4066R-OM-OMLVU32572-G8-EXPORT,200,已核指纹及封面,OMLVU32572 G8 欧洲出口版，4049M、4049R、4066M、4066R。
+jd-6105m-6140m-operators-manual,SRC-JD-OMAL213126-L5-EU,442,已核指纹及封面,OMAL213126 L5 欧洲版，四缸 4045R。各挡速表按机型、变速箱、速度版、轮胎 SRI 和挡位核对。
+jd-7720-7820-7920-operators-manual,SRC-JD-7720-7820-7920-OM-OMAR188670-I5-NA,486,已核指纹及封面,OMAR188670 I5 北美版，7720、7820、7920。
+jd-8225r-8345r-operators-manual,SRC-JD-OMAR276030-C1-NA,486,已核指纹及封面,OMAR276030 C1 北美版，仅按 8225R、8245R、8270R、8295R、8320R、8345R。
+jd-8295rt-8345rt-operators-manual,SRC-JD-OMAR276060-C1-NA,396,已核指纹及封面,OMAR276060 C1 北美版，8295RT、8320RT、8345RT 履带机。
+jd-engines-saran-ctm3274,SRC-JD-3029-4039-4045-6059-6068-ENGINES-SARAN-CTM3274,389,附件自述,CTM3274 适用 Saran 发动机专册限定范围，不能套用整机。
+kubota-all-tractors-general-workshop-manual,SRC-KUBOTA-TRACTOR-MECHANISM-WSM,390,附件自述,通用原理，不推定任何一款拖拉机的参数或配置。
+kubota-b8200-workshop-manual-part2,SRC-KUBOTA-B8200-B8200E-B8200D-BF300-WSM-PART2,158,附件自述,BF300 是配套装载机。B8200E 与 B8200D 按各原表分列。
+kubota-bx1860-bx2660-workshop-manual,SRC-KUBOTA-BX1860-BX2360-BX2660-WSM,391,附件自述,割草机具与拖拉机分别按子表核对，同一附件不能证明主机通用。
+kubota-bx23s-la340-bt603-operators-manual,SRC-KUBOTA-BX23S-LA340-BT603-OM,165,附件自述,BX23S、LA340、BT603 仅按对应机体或属具的章节使用。
+kubota-bx25-rck-la240-bt601-workshop-manual,SRC-KUBOTA-BX25-WSM,448,附件自述,BX25、RCK 系列、LA240、BT601 分开核对，同一割草机具不证明主机通用。
+kubota-bx25dlb-operators-manual,SRC-KUBOTA-BX25DLB-LA240A-BT602-OM,143,附件自述,BX25DLB、LA240A 和 BT602 按机体与附件的对应章节核对。
+kubota-engine-03-m-series-workshop-manual,SRC-KUBOTA-ENGINE-03-M-E3B-DI-E3B-E3BG-WSM,194,附件自述,仅用于 03-M 发动机系列的对应列和规格，不能外推到整机。
+kubota-engine-sm-e2b-series-workshop-manual,SRC-KUBOTA-ENGINE-SM-E2B-WSM,140,附件自述,仅用于 SM-E2B 发动机系列的对应列和规格，不能外推到整机。
+kubota-m5l-111-operators-manual,SRC-KUBOTA-M5L-111-OM,176,附件自述,普通 M 系列和 M5L-111 专用页须结合机型核对。
+kubota-m7040su-m7040sud-operators-manual,SRC-KB-M7040SU-3C34199711,90,已核指纹及封面,3C341-9971-1 美国英文版，M7040SU、M7040SUD，版权年 2009。
+kubota-stw34-stw37-stw40-workshop-manual-part3,SRC-KUBOTA-STW34-STW37-STW40-WSM-PART3,155,附件自述,仅限取得的第 3 分卷，不能据此宣称全套齐备。
+tym-t1003-operators-manual,SRC-TYM-T1003-T903-T803-OM-EN,130,附件自述,按 T803、T903 和 T1003 对应型号列核对，发动机参数分列。
+tym-t1054-operators-manual,SRC-TYM-T854-T954-T1054-OM-EN,204,附件自述,同型号在其他版本也出现，按册号和配置核对。
+tym-t1104-operators-manual,SRC-TYM-T854-T954-T1004-T1054-T1104-OM-EN,200,附件自述,同型号在其他版本也出现，按册号和配置核对。
+tym-t264-operators-manual,SRC-TYM-T264NH-OM-EN,113,附件自述,型号保留 NH 后缀，不能按文件名的短型号匹配。
+tym-t474-operators-manual,SRC-TYM-T474NH-T474SH-OM-EN,175,附件自述,T474NH 与 T474SH 区分配置，不能省略后缀。
+tym-t494-operators-manual,SRC-TYM-T494-T574-NH-SH-OM-EN,191,附件自述,T494NH、T494SH、T574NH、T574SH 按实际配置分列。

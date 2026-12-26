@@ -62,6 +62,18 @@ class PrereviewTest(unittest.TestCase):
             self.assertEqual(set(pr.semantic.lexical_candidates(features, k)),
                              pr.semantic.lexical_candidates(minimal, k, pairs_only=True))
 
+    def test_reuse_audited_rows_preserves_nested_headings_and_input_rows(self):
+        from knowledge_semantic_test import ArchiveFixture, BASE
+        with tempfile.TemporaryDirectory() as directory:
+            fixture = ArchiveFixture(directory)
+            eid = fixture.add({**BASE, 'body': BASE['body'] + '\n### 附表\n不属于正文'})
+            indexed = {row['entry_id']: row for row in fixture.entries}
+            expected = pr.load_entries(fixture.root)
+            self.assertEqual(expected[eid]['body'], BASE['body'])
+            with patch.object(pr, 'archive_entry_rows', side_effect=AssertionError('second index read')):
+                self.assertEqual(pr.load_entries(fixture.root, indexed=indexed), expected)
+            self.assertNotIn('body', indexed[eid])
+
     def test_deferred_reasons_preserve_exact_only_and_same_source_tiers(self):
         entries = {key: entry(key, source, 'M1', 'same body') for key, source
                    in [('a', 's1'), ('b', 's2'), ('c', 's1')]}

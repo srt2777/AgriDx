@@ -9,6 +9,7 @@ import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyLiftMechanismLookup, isMasseyLightingLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyPtoProcedureMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, asksForPrintedFaultCodeComparison, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
+import { MANUAL_TOPIC, reportedFaultTopic } from '../knowledge/manual-topic';
 import { assessSuggestedAction } from './answerGuard';
 import { sevenRTyreField, tyreFailure, tyreFieldMatches, type TyreField } from '../knowledge/tyre-lookup';
 
@@ -700,14 +701,25 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     return reply;
   }
   const symptom = manualFields.find(field => field.label === '故障现象')?.text || first?.heading.split('｜').at(-1);
+  // A reviewed symptom may be expressed in the operator's own words.
+  // Keep normal risk, model, evidence and multi-symptom checks. Display only
+  // an observation question and the candidate causes, never a repair script.
+  const namedSymptoms = exact.filter(row => {
+    const topic = MANUAL_TOPIC.exec(row.text)?.[1];
+    return row.entryType === '维护/故障知识' && topic && row.text.includes('原表可能原因') &&
+      !topic.includes('＋') && reportedFaultTopic(question, topic);
+  });
+  const singleSymptom = namedSymptoms.length === 1 && first === namedSymptoms[0] &&
+    first.requiredManualNumber && first.version && first.pages?.pdf && first.applicability === 'matched' &&
+    manualNumbersIn(question).includes(first.requiredManualNumber);
   const tableLookup = Boolean(symptom && first.entryType === '维护/故障知识' && first.requiresExactModel && first.retrieval?.recall !== 'vector' &&
     manualFields.some(field => field.label === '原表可能原因') &&
     coordination.candidates?.some(c => c.entryId === first.entryId && !c.excluded &&
       c.modelMatch === 'exact' && c.relevance.level === 'high') &&
-    /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗|可能是什么问题/.test(question) &&
+    (singleSymptom || /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗|可能是什么问题/.test(question)) &&
     !/怎么修|如何修|调压|短接|跨接|拆|怎么换|如何换|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) &&
     !assessSuggestedAction(question).restricted &&
-    faultSymptomPhrases(specQuestion).some(phrase => normalizeFaultSymptom(symptom).includes(phrase)));
+    (singleSymptom || faultSymptomPhrases(specQuestion).some(phrase => normalizeFaultSymptom(symptom).includes(phrase))));
   const reported = progress.split(/[。；;\n]/).filter(text => /已(?:经)?检查|检查.*(?:正常|异常|完成)/.test(text) && !assessSuggestedAction(text).restricted).slice(-2).map(plain).join('；').slice(0, 180);
   const observationNote = reported ? '已记录你的现场观察“' + reported + '”，仍需核实。' : '';
   if (coordination.route !== 'safe' && !tableLookup) {
@@ -814,7 +826,17 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.sourceNote = `${source.sourceTitle}，${source.locator}（${source.entryId}）。${hasUnconfirmedPublicationDetails(source) ? [...new Set(source.scopeBoundary?.split('\n'))].join(' ') : '该册列有此型号，实际车辆的版次与序列号覆盖仍须核实。'}`;
     reply.questions.push({ text: '能否用随车说明书的版次或整机铭牌核对这些列项的适用范围？' });
   }
-  const observation = observedQuestion(query, progress);
+  const namedRow = coordination.route === 'local' && tableLookup && singleSymptom &&
+    reply.causes.some(cause => cause.evidenceIds.includes(first.entryId!));
+  const firstReport = !progress || progress.trim() === input.reportedQuestion?.trim();
+  const prompt = namedRow && firstReport && !/(?:已经|确认|检查过|查过|试过|点火时|只在|转得慢|是在|已知|已检查|负荷时|油量表)/.test(progress) &&
+    manualFields.find(field => field.label === '追问线索')?.text;
+  const observation = prompt && prompt.length <= 90 && prompt.includes('？') && !assessSuggestedAction(prompt).restricted
+    ? { text: plain(prompt) + '只需回忆已有情况，无需试车。' } : observedQuestion(query, progress);
+  if (namedRow) {
+    reply.sourceNote = [machine, first.version, first.locator, first.entryId].join(' · ');
+    reply.understanding = identity + '按“' + plain(symptom!) + '”核对。' + observationNote;
+  }
   if (!scope.model && !/型号.{0,5}(?:不知|未知|不知道|不清楚)|暂时不知道型号/.test(progress)) reply.questions.push({ text: '铭牌上的完整型号是什么？暂时不知道也可以，先描述已有现象。' });
   if (!alreadyReported(observation.text, progress)) reply.questions.push(observation);
   if (!reply.questions.length) reply.questions.push({ text: '已有检查结果中，哪一项与出现异常前不同？请只补充新情况。' });

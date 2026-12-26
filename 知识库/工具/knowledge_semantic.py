@@ -64,7 +64,11 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
             if value:
                 buckets[key, value].append(identity)
         for token in candidate_tokens(feature):
-            postings[token].append(identity)
+            # Common terms do not participate in lexical scoring. Keep a
+            # 129th posting to distinguish overflow from the inclusive cap.
+            ids = postings[token]
+            if len(ids) <= 128:
+                ids.append(identity)
     for (kind, _), ids in buckets.items():
         for pair in itertools.combinations(sorted(ids), 2):
             if pairs_only:
@@ -74,27 +78,42 @@ def lexical_candidates(features, top_k, *, pairs_only=False):
 
     # Traverse terms in the same order for every record. Floating-point additions
     # and the deterministic score/ID tie-break then match the inverted pair scan.
-    terms_by_entry = collections.defaultdict(list)
-    for token, ids in sorted(postings.items()):
-        if 2 <= len(ids) <= 128:
-            weighted_posting = 1 / len(ids), ids
-            for identity in ids:
-                terms_by_entry[identity].append(weighted_posting)
-    for identity, terms in terms_by_entry.items():
-        scores = collections.defaultdict(float)
-        for weight, ids in terms:
-            for neighbour in ids:
-                scores[neighbour] += weight
-        scores.pop(identity, None)
-        # All neighbours qualify if there are at most top_k of them.
-        neighbours = scores if pairs_only and len(scores) <= top_k else heapq.nsmallest(
-            top_k, scores, key=lambda other: (-scores[other], other))
-        for neighbour in neighbours:
-            pair = (identity, neighbour) if identity < neighbour else (neighbour, identity)
+    # Dense slots avoid building a new dictionary of string keys for each
+    # record. Sorted IDs keep the original secondary ordering on score ties.
+    identities = sorted(features)
+    rank = {identity: index for index, identity in enumerate(identities)}
+    terms_by_entry = [[] for _ in identities]
+    for token in sorted(key for key, ids in postings.items() if 2 <= len(ids) <= 128):
+        slots = [rank[identity] for identity in postings[token]]
+        weighted_posting = 1 / len(slots), slots
+        for index in slots:
+            terms_by_entry[index].append(weighted_posting)
+    del postings, rank
+    scores = [0.0] * len(identities)
+    for index, terms in enumerate(terms_by_entry):
+        if not terms:
+            continue
+        touched = []
+        for weight, slots in terms:
+            for other in slots:
+                if scores[other] == 0.0:
+                    touched.append(other)
+                scores[other] += weight
+        # Weights are strictly positive. Never spend one of the k slots on
+        # the query itself, even if it is the only positive score.
+        touched.remove(index)
+        neighbours = touched if pairs_only and len(touched) <= top_k else heapq.nsmallest(
+            top_k, touched, key=lambda other: (-scores[other], other))
+        for other in neighbours:
+            lo, hi = (index, other) if index < other else (other, index)
+            pair = identities[lo], identities[hi]
             if pairs_only:
                 pairs.add(pair)
             else:
                 pairs[pair].add('lexical_top_k')
+        scores[index] = 0.0
+        for other in touched:
+            scores[other] = 0.0
     return pairs
 
 def embedding_candidates(vectors, pairs, top_k, threshold):

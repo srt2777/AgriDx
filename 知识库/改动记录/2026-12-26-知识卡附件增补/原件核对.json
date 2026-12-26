@@ -1,0 +1,719 @@
+{
+  "SRC-KB-M7040SU-3C34199711": {
+    "source_id": "SRC-KB-M7040SU-3C34199711",
+    "models": [
+      "M7040SU",
+      "M7040SUD"
+    ],
+    "brand": "久保田",
+    "version": "3C341-9971-1 美国版 English (U.S.A.)，版权年 2009",
+    "manual_sha256": "efca7c277d0c03c555bdfb266960b630f5902273640e1c599a4f16adca7bcc99",
+    "manual_pdf_pages": 90,
+    "manual_bytes": 4009700,
+    "path": "知识库/原始农机说明书/久保田/M7040SU-3C34199711/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_M7040SU和M7040SUD_3C341-9971-1_2026-12-26.md",
+    "sha256": "de5ef6fbebefeace884a966ad3a041b1be67917871b2ff600d14590bdb817406",
+    "bytes": 1688,
+    "field": "增补原件及来源",
+    "pages": [
+      {
+        "physical": 1,
+        "printed": "原件未印页码",
+        "native_sha256": "7e36f2d3beb782e2597e99b2acb868e10555a6ee7e539894937e97a6ad938009",
+        "page_image_sha256": "d31ded4d519343e67a7f5ea98f5d4f180f92fca679227ddefe5833c0a66fea14",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 2,
+        "printed": "原件未印页码",
+        "native_sha256": "13584b2f5dcbc7009ff8c638908e361d9e52f70e97e1df0f869c4f03a4cb3285",
+        "page_image_sha256": "1779c6cbed4132b9557dbb867519f13286bd5d310255b8f8a07653fc303fa16d",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 3,
+        "printed": "原件未印页码",
+        "native_sha256": "6d68049e1873a3e3f40fa6b7ad42d49303a2a6d57838eac70b44c986a55c5d32",
+        "page_image_sha256": "ff5b0e159ea7087ae703314e3928e8b28c3146314481403c94b0f096a9ff7528",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 4,
+        "printed": "原件未印页码",
+        "native_sha256": "8c73e7cdec00c4e1d678e6899e61310304e6a6247752cb585ac5d44da76fe8e3",
+        "page_image_sha256": "139a13c9e71cb3e1c9b379d5884549dcb89bcc77111ce7ffdbe6ffd4974401d2",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 5,
+        "printed": "原件未印页码",
+        "native_sha256": "1c6c57bd627c0874f28d0ba3323424db51aaeb48d33b6815109e920440419007",
+        "page_image_sha256": "000e31c305d9e1857fc036a7be97440f52cc8332f9c5822efaff32a7c1be3a41",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 6,
+        "printed": "原件未印页码",
+        "native_sha256": "179bfc7dc669a66abe77d5db78f8aef7e8260ab9adbc14d32bff6b78cf2d97fe",
+        "page_image_sha256": "0d6442265cb8a822414d4737b23ec24b4a1097982aeaf24665c3f09e0d9011ba",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 7,
+        "printed": "原件未印页码",
+        "native_sha256": "104d33b01559ca4141bff190a729b4cb966e9bd82d517894eb37bafc2bdd7588",
+        "page_image_sha256": "43f02d7d58dac6a80fe9708923377b4b7c800f3bb5e1ca3b13922af020175034",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 8,
+        "printed": "原件未印页码",
+        "native_sha256": "70e8ec0ac9113ac7ea09e214dacc31d5b5d4090abaaede3ff8d3cb9bc76e12e2",
+        "page_image_sha256": "e2fae18323f57242540bfad373e548dc9f68be9320e72acb52f8d71343042ad5",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 9,
+        "printed": "安全操作章印刷第1页",
+        "native_sha256": "6f7627b60858102b0ba3a263730a5c046f4132deea53a93da34b21b3a6566d87",
+        "page_image_sha256": "e9582feb2c6d99c996155ca7c13df0f3d305b3a82016e221014c37b44313f9ef",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 10,
+        "printed": "安全操作章印刷第2页",
+        "native_sha256": "cba9607fd6d9f023ab259ac89ad010f90d36cacf40b7479eac300f656eb93b55",
+        "page_image_sha256": "0d79ff04cb4f3c0ff5ed5a0fee71b7301b1426b3af1a001349ebcced9361e644",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 11,
+        "printed": "安全操作章印刷第3页",
+        "native_sha256": "a012e0978385c033c29ce2600d194ae205c7924246ad652bb55b530873291da9",
+        "page_image_sha256": "129d33a14089a950f83a3942fc96362aa4b92b31599a280601bba22cca35f61a",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 12,
+        "printed": "安全操作章印刷第4页",
+        "native_sha256": "539ae2709dfcd9b60f2872c3ded16ffdc30b64ded71f3b93690b6618892cd744",
+        "page_image_sha256": "800daf42fe27fc974f91d371c7f8040178af331c73591baf699caeb9b10d90ee",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 13,
+        "printed": "安全操作章印刷第5页",
+        "native_sha256": "3ad5e4f115b72bb160551d24318b84c551ff983dd91ebd45bf5d1f4ab13a5d5c",
+        "page_image_sha256": "969acc91623d6a85d41004f47ff969faec867eb73ddb5173320dbd62752d727c",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 14,
+        "printed": "安全操作章印刷第6页",
+        "native_sha256": "3297ed3c0ec4d493e1b5199c50e31d6dac3138b4a9d4c15566ceb44025510c71",
+        "page_image_sha256": "bb66b7563eee339b833b0208605d8692676776853dd35bc234f8065fd96e204e",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 15,
+        "printed": "安全操作章印刷第7页",
+        "native_sha256": "0c0280a62bf58aee8400ed4ebbcfa8c002405317d62a71d21f78ca877fa865e6",
+        "page_image_sha256": "7dc93293069e12e507ff863a4e1a96c9cf599ce0f1de42005783d30ccc36f78c",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 16,
+        "printed": "安全操作章印刷第8页",
+        "native_sha256": "5386a67127ecc0d7b0c952b61ac1c9ea1ce808f34d587ed31483f9ad657657f7",
+        "page_image_sha256": "69085516f3d1e8cfa7fb646d789c004352b1a9fddf0854488399dafdf81fac41",
+        "resolution_dpi": 144,
+        "ocr_text_sha256": "d048e490256e8465593df6f52ae56f75442e5782fc4cbc218dac196984d980fb",
+        "ocr_png_sha256": "f3ed4470fa2a04dc4c899d5c583704b8d2b5825bd4d52ccbcf4332dac0dad48d",
+        "ocr_summary": "288 dpi 英文 OCR 辅助识别，标贴图号及内容另按原图核对"
+      },
+      {
+        "physical": 17,
+        "printed": "安全操作章印刷第9页",
+        "native_sha256": "f90e64bbfc81b0c6c009c78f499986284c25ed422c8aa2ba5988fd50332cb9a0",
+        "page_image_sha256": "4718f3e4f06ee4592ece778fb6e38da47d5d92ffaffeced11bb02876e79b03e8",
+        "resolution_dpi": 144,
+        "ocr_text_sha256": "651b613653a49f690a1731e5675ab8d9f82b11693f831f396a6fbe7edb3b8e26",
+        "ocr_png_sha256": "66952da03cb1c7bff1c0ae1aefaa4617bd222b42a7473f8ed79c0ef751535080",
+        "ocr_summary": "288 dpi 英文 OCR 辅助识别，标贴图号及内容另按原图核对"
+      },
+      {
+        "physical": 18,
+        "printed": "安全操作章印刷第10页",
+        "native_sha256": "453c3b3a23b1b71a9e47d9ae707545395becea049ae18ed4956ff4a23cad6078",
+        "page_image_sha256": "c467bde4a32f78f37c83c6b0caa50544f6af4cbe026ecfe6dfbe638517c57a9c",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 19,
+        "printed": "正文印刷第1页",
+        "native_sha256": "368b52e3c45908807cb11fcc41ae6f2abaab923c60ef8044a81841a621ab208f",
+        "page_image_sha256": "75016f6356529a739a23649120808cbe8059c8a5455e368010ba9ac54e695efb",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 20,
+        "printed": "正文印刷第2页",
+        "native_sha256": "6a05a82c2cba158875b602c21a2269ba909bcbafb0b90ec3112a2286faac34e0",
+        "page_image_sha256": "8e6689d7e3fc97bc7c66ffa276cde4fca08e624853a9abd98ecb780b91c0f6d7",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 21,
+        "printed": "正文印刷第3页",
+        "native_sha256": "5fc96f40e46ef446c1fbb08f6046607e259e26ce73be01d9d57e2534a9597584",
+        "page_image_sha256": "8c1f339a726ff95e7b3dd7247074ae24b78921c769df079e5baec773f6d5bd50",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 22,
+        "printed": "正文印刷第4页",
+        "native_sha256": "97c60bfccf8659404ec13389c047248b382c4ca4c1d065a653736c484a6f4e1d",
+        "page_image_sha256": "5e5ab1c43b66fb3a3deb959ded75acc63fb41884135c297e545b93f37afbe66e",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 23,
+        "printed": "正文印刷第5页",
+        "native_sha256": "1289f6ea16e15a16f31c1076405224a525d6303630574ee2b2b9dcf5bb0bc974",
+        "page_image_sha256": "aab34649479c5f81d1b4795e32d3a83e39d428248862d91793db80ea5b70d081",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 24,
+        "printed": "正文印刷第6页",
+        "native_sha256": "4a8cafad7c2edf16c3c63a205b67e1ff05f68c123fa75320b7c093eee4b5341d",
+        "page_image_sha256": "b95d3f588d1cb2ed9cdd5b34fb752f656a03a4b9c4d7bbbce94c8eab916fa4c2",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 25,
+        "printed": "正文印刷第7页",
+        "native_sha256": "ea15ee4b4affeba0c18386eadb506359262305cdcf72fc479de8e872f1e672f8",
+        "page_image_sha256": "57e8fa1d8a81e53cf5c9c152ae60eb9367da291f01d09af51de0582f82862ce7",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 26,
+        "printed": "正文印刷第8页",
+        "native_sha256": "b1b30b6ce142e84725c9f6fb3f913263418b40f8af812a7a6455e0118922e7d5",
+        "page_image_sha256": "4d65cf47efc904d79fbd6e3eafce34f2bcdc7eb641d594dba8b1a5e6a6e8fba2",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 27,
+        "printed": "正文印刷第9页",
+        "native_sha256": "68453408f104dc0a248145778083e85853fd6c85ebb70fe2b6be0966d966298e",
+        "page_image_sha256": "2674b9ee730398edac9e00680d62ab7951c58ac6325a4b057875d55e7f1bc14f",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 28,
+        "printed": "正文印刷第10页",
+        "native_sha256": "4f20199dee5193c9fabda794b101480de018a2132d4c690bb628389d0c21bb02",
+        "page_image_sha256": "a46dae26b84abc6d48ac58370cd5eb366aa580b85ca7d4bbc87cd785909056db",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 29,
+        "printed": "正文印刷第11页",
+        "native_sha256": "a14db28d8dd7687a657105db62e72921806fa9dcbdc585c97673e0846b1b58ee",
+        "page_image_sha256": "60ee34a87cacfeee40c25a0173d7d37e1637203f3c582ff23c6f1f3de93a8cdd",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 30,
+        "printed": "正文印刷第12页",
+        "native_sha256": "bfdaf84c92777b81df36327f9080166e3d5e0f1200098bf8522444e257039e92",
+        "page_image_sha256": "336f3e5f21b12f2203980005e8f8ac211193916194d588a1ec2258894ead7710",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 31,
+        "printed": "正文印刷第13页",
+        "native_sha256": "c669caac077c924d9b55dea09ab55dab8d674f132275adcf6b5329d361c23801",
+        "page_image_sha256": "66187bbed951e1eff84907110dce10ca7c13e59feb7e3d02b5057c56be45546d",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 32,
+        "printed": "正文印刷第14页",
+        "native_sha256": "aab9bbcc4c82b001ec48680a909786e15d1fe0a738e70a3fa801589be19166ec",
+        "page_image_sha256": "fe3f74446216c1038d24091d14e2115bd051e4f9febba00336bcdbcbd84d8caf",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 33,
+        "printed": "正文印刷第15页",
+        "native_sha256": "9f5a8965426d30a4caa256e5c2479c25fa9dfe74ccd96ebcb3d0f0f4b20172db",
+        "page_image_sha256": "9e94b7cda8e4591687d2304f3f89fe3c1a75a05dcb2ca07f58358e33eb41849b",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 34,
+        "printed": "正文印刷第16页",
+        "native_sha256": "72b78c63d6743ad5664928e551d294c321a95e036646ef393f32030ba6d822ec",
+        "page_image_sha256": "5eaa4f1b3f861effbf0e715e46998076478f008174107acda46352b7cfc1c785",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 35,
+        "printed": "正文印刷第17页",
+        "native_sha256": "c10d2a104c5fcf8b82d1b1bbd040c2da645dc1d31d80dc0f4cf8ff0ce1f1e821",
+        "page_image_sha256": "6b4db2918bde2ed5dfd81ca438215ea9956e6befee3adf066f7d74dd49e6aec4",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 36,
+        "printed": "正文印刷第18页",
+        "native_sha256": "8a843a6edc8522a93a101fa07ae37ee4130f2571fbe2008903967ce70b82c7b1",
+        "page_image_sha256": "6f85ac598fa265fa479625228f49bb5b5baac05a2c055c4a41b4b9f48014cee5",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 37,
+        "printed": "正文印刷第19页",
+        "native_sha256": "5fd185f510c701fc57bdd3be4eb37f4f7fe3ebdc524efb400760ae1b707fadf3",
+        "page_image_sha256": "b5ebb149650ad20487652a31056a0d6889a1b8900c643bea6e876ad598d6aabb",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 38,
+        "printed": "正文印刷第20页",
+        "native_sha256": "b59474e27674aef4ae71255f21256a8296936f3c60d9cc97a2cf4fe2d0d6cfd7",
+        "page_image_sha256": "7da40fa14476649ad01f6ca7e0a98b21621c867e25fb9c6d60b6947ed7b32d5a",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 39,
+        "printed": "正文印刷第21页",
+        "native_sha256": "507bdf4b75f0f598d7ac9a32ced8a3415c6f33a7518839bde97166b5b7376675",
+        "page_image_sha256": "b8a149074ca5c34e975e59c42e4bf9123c276a4f7065ab06ee43480198841263",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 40,
+        "printed": "正文印刷第22页",
+        "native_sha256": "c7c42f074690714a010720e92aa0f76888fc0180885efaaf0271bb07e20a7e0a",
+        "page_image_sha256": "46de489b27c78e43c7c39966a949be1fdc6f8bad5cafd1b6e918394dcdc78e91",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 41,
+        "printed": "正文印刷第23页",
+        "native_sha256": "50c51ebd1096727c25bb98fc8a8f51f7f332e575673649658199983ff313d8ab",
+        "page_image_sha256": "c88cdbe55b873a7208abb440821d07ce4eccafd8df6ea311f70800bb7706a3ff",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 42,
+        "printed": "正文印刷第24页",
+        "native_sha256": "6820d4f4662164b552926edb87186a449b3963202469481ba9d027100dc8cf84",
+        "page_image_sha256": "f2b36846e40dad45e563d35c1082c0518a8fc233a658aeabf015d86bfdb12d7e",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 43,
+        "printed": "正文印刷第25页",
+        "native_sha256": "ccdc2a599e7882128c25f3c6a147d65761df94893ecf65210f39694f8adec233",
+        "page_image_sha256": "28d3c83c5e60b9884bdeec8f57ec2b9746e9333813a7949f58b7d9784f13e99d",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 44,
+        "printed": "正文印刷第26页",
+        "native_sha256": "c334bb810ee023d1f907fc35f43c7e38e2a083fe18119e1862844ecfbaf1bf36",
+        "page_image_sha256": "c0fcef54537769588f07f5e59e9ae4e5afa35cdc6b7b2d9b16d857b770e1e341",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 45,
+        "printed": "正文印刷第27页",
+        "native_sha256": "9e001fa04e4ca5227602b64152e64f13fa62d4c73f2c8f2730fe4f86dc5eac5e",
+        "page_image_sha256": "3747414a1a7da33629ab40511174f15859e1ebd7138b6145edd4ff89ae728db5",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 46,
+        "printed": "正文印刷第28页",
+        "native_sha256": "1ecf1c3412be9dc45f370169537ffced848cb1067f559f1ffadbf011edb0f875",
+        "page_image_sha256": "78abb00c0eba5d211e26d19e1506a9c87694db94f6335038ff19ca5f5f5b3acd",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 47,
+        "printed": "正文印刷第29页",
+        "native_sha256": "9ee2d7503a622670f7ea21425da6014761f232a70debe935299d672c99b39afd",
+        "page_image_sha256": "42ea247353f967dd3c013735c0518ba0bf3f17ba228a4309d81ec9800b50fa9c",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 48,
+        "printed": "正文印刷第30页",
+        "native_sha256": "ec8cd189b753a31adf2a7a750ca283602700345f106768bb3d422f93fd8bee74",
+        "page_image_sha256": "d11eca14a69a638d274aaca78ea62b467c01e66f43e99c5813849382677fd6b2",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 49,
+        "printed": "正文印刷第31页",
+        "native_sha256": "8e6afe62fb6d316825c72c6c7d56db9061e653fb7fdc479e7e2b4d068620d98a",
+        "page_image_sha256": "b5eaef8cbe47a2036ef0e2149d75cc5aacdacfb584c2824d3745cb127543a841",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 50,
+        "printed": "正文印刷第32页",
+        "native_sha256": "82913cc342c4d6add433466ac90ec517953b1cf6b61f21956683239e9f679ed3",
+        "page_image_sha256": "2ba7158a029f6527f1f703f68eb00146abf51be5e9f604af02c62960820ac0d6",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 51,
+        "printed": "正文印刷第33页",
+        "native_sha256": "ce124430d6d7874a407adbcd6b886f3fbcdf74e74b2af8c8455955e5d72ac6ac",
+        "page_image_sha256": "6a06a12f41ea4ce06e9b4c543f6d6fa264ad33bf7a3ac77b5482559ba8be8728",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 52,
+        "printed": "正文印刷第34页",
+        "native_sha256": "c9f02b45108f34dedd29fdd1b7c0a5dac96dcd3a8a9332c8f323f1ea0c032d17",
+        "page_image_sha256": "5f17e0cb30c490c7cd9edcc61c0e06725ce06b366f8aa60766b4636acb23b7ba",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 53,
+        "printed": "正文印刷第35页",
+        "native_sha256": "16d80a4c6a6ec7c6918425d48b530e93e39a4e9e07b0dcc0c618fb625660dbc6",
+        "page_image_sha256": "8c585aa28e23fe0e85d3726817328680a96e483956353a692da0b9de443127d3",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 54,
+        "printed": "正文印刷第36页",
+        "native_sha256": "09586eee240a8f8761c2a9a5b2aeb4ccdf847040587c6fa8792690d6ff8e237f",
+        "page_image_sha256": "e6dca9062b75a33be1d80a41e915c863adcd779a5341a919a15c441765efa186",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 55,
+        "printed": "正文印刷第37页",
+        "native_sha256": "df6c0087cccb24b0a988ac293563a8bad3cef3be2317bb5dff312cf86000b004",
+        "page_image_sha256": "48c0c8c54b6bdc653c53b24528ca654ef7bb66c22f7bb573d166ae11f9f8f521",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 56,
+        "printed": "正文印刷第38页",
+        "native_sha256": "39dcd8d881e33e9615a5752b312d3b01ac22f8de3fa04a4eea4bb0ec3330e9ca",
+        "page_image_sha256": "5ba69e575dde2787167623d853dd6cbffb5e41a7651fd13fb85f9bb98877fc94",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 57,
+        "printed": "正文印刷第39页",
+        "native_sha256": "ed36f09556b8f4fdb1a9898fda9270bf6e8068319cf8b139de2064bd124f5f92",
+        "page_image_sha256": "717f4603aac175f24b793a9461125efa859a9dfeeef8ffae72d05c0293f31c66",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 58,
+        "printed": "正文印刷第40页",
+        "native_sha256": "2b9dc913b484402239210d4b8825882d2cc4a946c058d3c676c234d86a10eb99",
+        "page_image_sha256": "6469331a2da072a7a9eb3350883a9a41658a6f8831555c7076f71166af4ef5c3",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 59,
+        "printed": "正文印刷第41页",
+        "native_sha256": "53f8501838addbffc94f3931b7ca189c50b8da81901e359397ceb743acb13a5e",
+        "page_image_sha256": "b7d331f4ad5d4941d396d7436fa5373605cca2ad645f1fa9621e1f4933f49823",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 60,
+        "printed": "正文印刷第42页",
+        "native_sha256": "fa5285d84398129e6013fffceb50adda8937714dacdb5a8aeaba1c7b40f164d9",
+        "page_image_sha256": "a123a7350e70649ac82d09521fbbec99a8f41a2a6d3995ddf7f71c7775f2f557",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 61,
+        "printed": "正文印刷第43页",
+        "native_sha256": "ae60d5289dbaa60be079cabed756a9e11c9795fce1fcbabe870e6b3538170e45",
+        "page_image_sha256": "81622f3c925369b91fc57e6a9feacbd6b9d628a2ede4e2bc357c01d829f46511",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 62,
+        "printed": "正文印刷第44页",
+        "native_sha256": "0709c26db9c3e6d1ba1302f8975720df490ea4496e13c5645604de956afa29ee",
+        "page_image_sha256": "65954c7e9447e1543e93fc8f6fc82f1a5e785f6c4e827db629b8a7047ea54b99",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 63,
+        "printed": "正文印刷第45页",
+        "native_sha256": "351f2bbd631bbe85d8b8da907c20bcd0b4915450307e4e625f36389e0e845072",
+        "page_image_sha256": "9dec880ee5d2d02791e9f896ed191cd6a0f211754e43d26f42dd414bf2ba171d",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 64,
+        "printed": "正文印刷第46页",
+        "native_sha256": "68378445bf12e1ab288b42ae480ea8d82df0128bda5e3bdb50fb13533ff359df",
+        "page_image_sha256": "ecdd8a8c9953cc5bc7163752505794f9c73fafe2f346ec3e011acc9b3d2b2465",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 65,
+        "printed": "正文印刷第47页",
+        "native_sha256": "8ecaba34dbb3a2f10db05ba9fdd6594981486f836270fd99c20ec1ed4ef92588",
+        "page_image_sha256": "e867bb712d4a82eb55a790d494ad3e39e44434df234f68db3446dcc55432f39c",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 66,
+        "printed": "正文印刷第48页",
+        "native_sha256": "3f4c6f3e82e722be68da46d4ffb00e05bf5f3f6bc353a63d327057f7baad19f8",
+        "page_image_sha256": "de01ce65522f08c64a15f47a98daf78abbdd6322459accc5f8505c6a92ef10cc",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 67,
+        "printed": "正文印刷第49页",
+        "native_sha256": "8527dc77d1684820eec12f64a1cdea8a381bae6cc9b24619fd2a8a233ab928dc",
+        "page_image_sha256": "13d19fa658c1566cab779602a56b07b5eb33398905dd76ee8e483d7fda2ec2e9",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 68,
+        "printed": "正文印刷第50页",
+        "native_sha256": "161a259b9dc820549b69bff1c607461287baef296375736c98736e827aac86ba",
+        "page_image_sha256": "bceee74eef74129876bc40dd3888e89fadff9b195bdb6235a660cdfcbfc88d3e",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 69,
+        "printed": "正文印刷第51页",
+        "native_sha256": "8e13d0e6db4dd6156bfd8f78a3073efc096e176aac4e04e22f717554905b4e4c",
+        "page_image_sha256": "673cd96fa4bda7e64ae7a0c20afcd831e5c44f752f4d653507cc2b2bf55340d9",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 70,
+        "printed": "正文印刷第52页",
+        "native_sha256": "0c7f01071417d1c97c1f2bfe12176fae3c814641682a8628c8f8f5de9b16345d",
+        "page_image_sha256": "afb2da07ab44e52bdf7ae61f17a931eeaa418963e8766a7c02a6ea62ae2928cc",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 71,
+        "printed": "正文印刷第53页",
+        "native_sha256": "dbcfe72921db821c62546c190c85dc316254f8907568004ed4d5f417d24c13a0",
+        "page_image_sha256": "f3b6bcdfb0159b40e1cae1bd98c5d396e97792c561e7887a77862a1718dc5c95",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 72,
+        "printed": "正文印刷第54页",
+        "native_sha256": "84889fe888e0f9234454b6e8fc161047bf5a484221bf706828ace2192bb5aa86",
+        "page_image_sha256": "db05b085e657e4867bdac337cf2a7bb4f29bbc36f10b5e8f872143e7ac72a50c",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 73,
+        "printed": "正文印刷第55页",
+        "native_sha256": "29a23e05d98afdcf90dcb1c02d43d38b22572132786f083ea82bfa939446fbe4",
+        "page_image_sha256": "7e8681392b89fdd2b607b3e93c06208495d202d28851c9a2f1a9418c4d7115cb",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 74,
+        "printed": "正文印刷第56页",
+        "native_sha256": "a0e778fdd55eabaf5a2aaf6d1220c285c99e37f463ac48ceb4e33e3657bf0df6",
+        "page_image_sha256": "3cc90f2e85b48563c05b9f178abd9da02e94522097e6632653457052c38d5fdb",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 75,
+        "printed": "正文印刷第57页",
+        "native_sha256": "384395e546939f6d21d4be34b09865be6c67ac7d6685be84f5d791ef51c25fbe",
+        "page_image_sha256": "3e9dfa7141cf4352dcfaf82dc67a9eb3f181090862826b48ca63b6de9d1e8013",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 76,
+        "printed": "正文印刷第58页",
+        "native_sha256": "54ff5bac68e28b43d25f9ef03a556619c1d36e81323e5f44bcde81670e0805fd",
+        "page_image_sha256": "31e91002e046b6cb4aeea8734c6d6e71e5224ba7f02c18616774b209231d9aa0",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 77,
+        "printed": "正文印刷第59页",
+        "native_sha256": "b8b16cb3c0c6febcde502f0b6a13d69dd3c7dbf215b59a5064223b3f071c9bfc",
+        "page_image_sha256": "c2724207ab69610fff83fb50f13533986a21541b0048b4c8127267ac1c47aaff",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 78,
+        "printed": "正文印刷第60页",
+        "native_sha256": "85961762781e065d0e55c9e1cd71e3e57a65d6f55d834163ebb6786ec85495ac",
+        "page_image_sha256": "f4b63b8fccfd3515e53b96909d38be1777430947894d9d020a1c86c254b5abca",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 79,
+        "printed": "正文印刷第61页",
+        "native_sha256": "2225a928a3d584df6a52759771e7d642434dae4b4ef803dad0e3034375fec3a4",
+        "page_image_sha256": "38046dc8e567d0b38fcb7755731f0d4ae516827339fd3bc5a976067eb27a9402",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 80,
+        "printed": "正文印刷第62页",
+        "native_sha256": "2025fa66edafe1d2a6e18819d8999171c0a6ba7ffcc91cb03af21b58b6c4c8d4",
+        "page_image_sha256": "de0a38cc9ca20eeb796051e0f9c46f12e8c54c1733fceca8ad35b3fac02cd2a8",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 81,
+        "printed": "正文印刷第63页",
+        "native_sha256": "f863c8477ba2f9f37bfeb9e09d3816d8446ff4d56a4b191be96a4fe9ffde0927",
+        "page_image_sha256": "d2bd560bf2a4a997d4a695b581b010e59ae7e0015402f88f8c4027baa8a3d06d",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 82,
+        "printed": "正文印刷第64页",
+        "native_sha256": "b0cfb6b90ab2233b6074cae1ca4283fda0e3ed0e6c574d0febf90f6895994a8b",
+        "page_image_sha256": "3e6000256f4d51909f499da37e2079ccf916390f8eca78196ec08ffddbe2989e",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 83,
+        "printed": "正文印刷第65页",
+        "native_sha256": "718d9cf88b5d49f369e3e52cadca5e669e942f5169c98d504d959be565d5a1b5",
+        "page_image_sha256": "cbc5aa001fd9b146d743deabcc4d6db2da9762e2056bebad48ce89113956b76e",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 84,
+        "printed": "正文印刷第66页",
+        "native_sha256": "0b1447c92378441c5175d31044edde580b6143d6f9546bfdb3e3b4aff4e39aba",
+        "page_image_sha256": "e1f2fe877373ebe0dea6c72b424a85101b30eebcf4e84705fca6e223b1fc8644",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 85,
+        "printed": "正文印刷第67页",
+        "native_sha256": "602b01b881c6a67a23bb37333400f78300f9e999495fe21d9832f2075fc03191",
+        "page_image_sha256": "c2b636de88a966dfbb1eda4187e5679289f919b7cc099c55a62f3a2199c91b99",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 86,
+        "printed": "正文印刷第68页",
+        "native_sha256": "1fd909f2f44c723bacd6d89e82a17250a095390971c60e93ae12fe05f4ebf6c9",
+        "page_image_sha256": "0b49c204fe1adf56028073d75329701aa3d8e5491b237076fd0bfb5a1345353a",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 87,
+        "printed": "正文印刷第69页",
+        "native_sha256": "4291d4d1500322695e7c09b8c82c97702df3ef528f4909fe3a731747a5994102",
+        "page_image_sha256": "3efcab4d26c0c4a8020afd5ca15ef185641d6c82af5fc44faeaa66bb90785490",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 88,
+        "printed": "正文印刷第70页",
+        "native_sha256": "4355c794d713b2f1f3a0a8480fd1c3d16d2bd0f7ed0ee3a0b3d084af33ebc469",
+        "page_image_sha256": "dce6f3f3e7c7742f54860b553388a4fec01dc1b261e08ccb4387bfbd9f6d8f75",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 89,
+        "printed": "正文印刷第71页",
+        "native_sha256": "e9484192687b3d9adbcb9b5083876f7f55d512542481f1d44fcebdcd69594d48",
+        "page_image_sha256": "c2f6fbad83710176b04a44f91cece255136e75db0474f623cb5f875448d94458",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 90,
+        "printed": "正文印刷第72页",
+        "native_sha256": "f2eadcd44b45d5e4e670c280360edebd4c65c9b856129382dee7f0a3dfeee3be",
+        "page_image_sha256": "7b2a5ed151e990a994c64c33cc7d942a475c4df214cdedec54653b4483eb5903",
+        "resolution_dpi": 144
+      }
+    ]
+  },
+  "SRC-JD-2025R-OMTR122882-E2-EXPORT": {
+    "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+    "models": [
+      "2025R"
+    ],
+    "brand": "约翰迪尔",
+    "version": "OMTR122882 E2 英文出口版",
+    "manual_sha256": "5bf64e037f626012ed7b484535cc62f104a8567e12fe00b2c13d8c7245999d80",
+    "manual_pdf_pages": 152,
+    "manual_bytes": 5255544,
+    "path": "知识库/原始农机说明书/约翰迪尔/2025R-OMTR122882-E2-出口/来源记录.md",
+    "sha256": "a1f3bb1ad3f6e8d8f26d3235424238243f32890ebae155310f94bc0358e83185",
+    "bytes": 1058,
+    "field": "保留既有来源并扩充核验页",
+    "pages": [
+      {
+        "physical": 1,
+        "printed": "封面",
+        "native_sha256": "1fc7974bcb95c03c2a6f31032a74274756c6a1211bceb9fd204559ba06cb4c0a",
+        "page_image_sha256": "60d27ebf8e6e07143cf92ff37850f115904657beaf5a33359f13cf377904ea69",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 131,
+        "printed": "400-1",
+        "native_sha256": "692b7485bed628742d23fdc79988154e94bb27e5f09f73ccb873447a05249768",
+        "page_image_sha256": "00adb8eeae7af2c4b002db4331481f234d7d3a267b2c2732ce3516aac326f821",
+        "resolution_dpi": 144
+      }
+    ]
+  },
+  "SRC-JD-2025R-OMTR139957-J4-EXPORT": {
+    "source_id": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+    "models": [
+      "2025R"
+    ],
+    "brand": "约翰迪尔",
+    "version": "OMTR139957 J4 英文出口版",
+    "manual_sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+    "manual_pdf_pages": 152,
+    "manual_bytes": 5735525,
+    "path": "知识库/原始农机说明书/约翰迪尔/2025R-OMTR139957-J4-出口/来源记录.md",
+    "sha256": "41dd462173a97177e3ab9e51458e50393c8927c4622c51fe35202cad14c0e955",
+    "bytes": 1157,
+    "field": "保留既有来源并扩充核验页",
+    "pages": [
+      {
+        "physical": 1,
+        "printed": "封面",
+        "native_sha256": "e1fab77c9c8c18169d74bf191f61dad175d5a868c8bcd7fa780ce1df732d2e2a",
+        "page_image_sha256": "37eb018b761484a78d246a864910a954a83d348a6e98fd1d7b3e283d6d9fecdf",
+        "resolution_dpi": 144
+      },
+      {
+        "physical": 132,
+        "printed": "400-1",
+        "native_sha256": "e613733f8e30f71406bbbab4879390cee5b4cbb9078e66c9be1dbc3fbb868462",
+        "page_image_sha256": "a7d468e53550dbe4cd1853663f1630c36bb80b84b7c63f864bc1dfc139521e22",
+        "resolution_dpi": 144
+      }
+    ]
+  }
+}
