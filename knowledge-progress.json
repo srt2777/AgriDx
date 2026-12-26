@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T18:35:12+08:00",
+  "observedAt": "2026-12-26T19:54:54+08:00",
   "stats": {
     "asOf": "2026-12-26",
     "wholeManuals": 2341,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T18:35:12+08:00",
+        "observedAt": "2026-12-26T19:54:54+08:00",
         "pagesWithCandidates": 648240,
         "pagesAwaitingRecognition": 12672,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 23008,
+        "pagesWithFormalCitations": 23079,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-161d5413ec48bddfc97bf269568e418b0c035e32c15354f90ac192fa97489eca.json",
+  "indexAsset": "assets/manual-page-ledger-64d578ac0d958a64adaac99f88d6f81d7ea68395123cd58c134a795dfbd2e6c5.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3306,6 +3306,22 @@
       "fully_split_pages": 0,
       "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
       "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-axle-573841-20261226": {
+      "approved_entries": 691,
+      "alternate_citations": 2613,
+      "reference_pages": 46,
+      "fully_split_pages": 0,
+      "formal_source_commit": "f0d85402fe671e89dd614b554ee8609a07b8ab1c",
+      "at": "2026-12-26T19:54:54+08:00"
+    },
+    "deere-axle-579745-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 5876,
+      "reference_pages": 25,
+      "fully_split_pages": 0,
+      "formal_source_commit": "f0d85402fe671e89dd614b554ee8609a07b8ab1c",
+      "at": "2026-12-26T19:54:54+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
