@@ -1,5 +1,5 @@
 .dev-console {
- min-height: 100vh; color: var(--foreground); background: var(--background); font: 14px/1.6 system-ui, sans-serif; }
+ min-height: 100vh; color: var(--foreground); background: var(--background); font: 14px/1.6 var(--ui-font); }
 .dev-console * { box-sizing: border-box; }
 .dev-console button, .dev-console input, .dev-console select { font: inherit; }
 .dev-console button, .dev-console a { -webkit-tap-highlight-color: transparent; }
@@ -80,7 +80,7 @@
 .console-help { color: var(--muted-foreground); font-size: 11px; line-height: 1.9; margin: 14px 0 0; }
 .console-service-heading { display: flex; align-items: center; justify-content: space-between; color: var(--primary); margin-bottom: 20px; }
 .console-service-version { display: block; font-size: 28px; margin-bottom: 20px; font-weight: 550; }
-.console-commit { display: inline-flex; align-items: center; gap: 8px; font: 22px/1.5 ui-monospace, monospace; }
+.console-commit { display: inline-flex; align-items: center; gap: 8px; font: 22px/1.5 var(--ui-mono); }
 .console-commit-message { overflow-wrap: anywhere; color: var(--muted-foreground); font-size: 12px; line-height: 1.7; }
 .console-properties { margin: 15px 0 0; }
 .console-properties > div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 11px 0; border-bottom: 1px solid var(--border); }

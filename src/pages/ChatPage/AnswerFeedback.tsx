@@ -47,12 +47,12 @@ export function AnswerFeedback({ id, question, style, t }: {
   const negative = vote && vote !== 'helpful' ? vote : undefined;
   return <div className="chat-feedback" role="group" aria-label={t('评价这条回答', 'Rate this answer')}>
     <div className="chat-feedback-actions">
-      <button type="button" aria-pressed={vote === 'helpful'} onClick={() => change(vote === 'helpful' ? null : 'helpful')}>
-        <ThumbsUp size={15} aria-hidden="true" />{t('有帮助', 'Helpful')}
+      <button type="button" title={t('有帮助', 'Helpful')} aria-pressed={vote === 'helpful'} onClick={() => change(vote === 'helpful' ? null : 'helpful')}>
+        <ThumbsUp size={16} aria-hidden="true" /><span className="sr-only">{t('有帮助', 'Helpful')}</span>
       </button>
-      <button type="button" aria-pressed={!!negative} aria-expanded={panel === 'reasons'}
+      <button type="button" title={t('需改进', 'Needs work')} aria-pressed={!!negative} aria-expanded={panel === 'reasons'}
         onClick={() => setPanel(panel === 'reasons' ? null : 'reasons')}>
-        <ThumbsDown size={15} aria-hidden="true" />{t('需改进', 'Needs work')}
+        <ThumbsDown size={16} aria-hidden="true" /><span className="sr-only">{t('需改进', 'Needs work')}</span>
       </button>
       {vote && <button type="button" onClick={() => change(null)}>
         <Undo2 size={14} aria-hidden="true" />{t('撤销', 'Undo')}

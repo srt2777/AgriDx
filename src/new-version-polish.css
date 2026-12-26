@@ -1,8 +1,9 @@
-/* Motion and emphasis for the new UI only. Classic pages do not use these roots. */
+/* Motion and emphasis for the new UI only. */
 
 @media (prefers-reduced-motion: no-preference) {
   .new-version-main,
   .expo-header { animation: nv-page-enter var(--motion-enter, 520ms) var(--motion-ease-out, cubic-bezier(.16, 1, .3, 1)) both; }
+  .expo-header { animation-duration: var(--motion-rise, 640ms); }
 }
 @keyframes nv-page-enter { from { opacity: 0; } to { opacity: 1; } }
 
@@ -10,16 +11,14 @@
   .new-version-nav-item { transition: color var(--motion-color, 180ms) ease; }
   .new-version-shell .knowledge-page .library-collections button,
   .new-version-shell .knowledge-page .catalog-brand-pills button,
-  .new-version-shell .rounded-3xl,
-  .new-version-shell .chat-context {
+  .new-version-shell .rounded-3xl {
     transition: transform var(--motion-hover, 220ms) var(--motion-ease-out, cubic-bezier(.16, 1, .3, 1)), border-color var(--motion-color, 180ms) ease, box-shadow var(--motion-hover, 220ms) ease, background-color var(--motion-color, 180ms) ease;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
   .new-version-shell .knowledge-page .library-collections button:hover,
   .new-version-shell .knowledge-page .catalog-brand-pills button:hover,
-  .new-version-shell .rounded-3xl:hover,
-  .new-version-shell .chat-context:hover {
+  .new-version-shell .rounded-3xl:hover {
     transform: translateY(-2px);
     border-color: color-mix(in srgb, var(--hub-primary) 62%, var(--border));
     box-shadow:
@@ -30,10 +29,6 @@
 
 .new-version-shell .knowledge-page .catalog-stats strong {
   font-variant-numeric: tabular-nums;
-}
-
-.new-version-shell .chat-glass {
-  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--hub-primary) 24%, transparent);
 }
 
 .new-version-shell .model-stage {
@@ -59,17 +54,16 @@
   border-color: color-mix(in srgb, var(--hub-primary) 50%, var(--border));
 }
 
-/* Shared rhythm for the new shell. Classic pages do not use this root. */
+/* Shared rhythm for the new shell. */
 .new-version-shell {
   --nv-gap: 8px;
 }
-.new-version-shell .new-version-main h1 {
+.new-version-shell .new-version-main h1:not(.chat-toolbar-title) {
   letter-spacing: -0.03em;
   line-height: 1.2;
 }
 .new-version-shell .knowledge-page-heading p,
-.new-version-shell .new-version-main .text-sm.leading-7,
-.new-version-shell .chat-empty p {
+.new-version-shell .new-version-main .text-sm.leading-7 {
   font-size: 15px;
   line-height: 1.7;
   color: color-mix(in srgb, var(--foreground) 78%, var(--muted-foreground));
@@ -81,7 +75,6 @@
 .new-version-shell .knowledge-page { padding-block: 32px 72px; }
 .new-version-shell .catalog-stats,
 .new-version-shell .rounded-3xl,
-.new-version-shell .chat-empty,
 .new-version-shell .catalog-state,
 .new-version-shell .catalog-empty {
   border: 1px solid color-mix(in srgb, var(--hub-primary, var(--primary)) 28%, var(--border));
@@ -93,18 +86,15 @@
 }
 .new-version-shell .catalog-stats { border-radius: 18px; }
 .new-version-shell .catalog-state,
-.new-version-shell .catalog-empty,
-.new-version-shell .chat-empty {
+.new-version-shell .catalog-empty {
   border-radius: 18px;
   padding: 28px 20px;
 }
 .new-version-shell .catalog-state h2,
-.new-version-shell .catalog-empty p,
-.new-version-shell .chat-empty h2 { color: var(--foreground); }
+.new-version-shell .catalog-empty p { color: var(--foreground); }
 .new-version-shell .catalog-action:focus-visible,
 .new-version-shell .library-collections button:focus-visible,
-.new-version-shell .model-part:focus-visible,
-.new-version-shell .chat-empty button:focus-visible {
+.new-version-shell .model-part:focus-visible {
   outline: 2px solid var(--ring);
   outline-offset: 3px;
 }
@@ -132,10 +122,6 @@
 .nv-skeleton-block span:nth-child(3) { width: 54%; }
 .nv-skeleton-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; }
 .nv-skeleton-grid i { height: 140px; border-radius: 18px; }
-.new-version-shell .chat-message.is-reply > div:last-child,
-.new-version-shell .chat-message.is-user > div:nth-child(1) {
-  box-shadow: inset 0 1px 0 color-mix(in srgb, white 16%, transparent);
-}
 .new-version-shell .model-stage[data-component]:not([data-component='all']) {
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 55%, transparent);
 }
@@ -151,12 +137,8 @@
     background-size: 220% 100%;
     animation: nv-shimmer 1.4s ease-in-out infinite;
   }
-  .new-version-shell .chat-message { animation: chat-message-in var(--motion-rise, 640ms) var(--motion-ease-out, cubic-bezier(.16, 1, .3, 1)) both; }
-  .new-version-shell .chat-message.is-user { animation-name: chat-message-user; }
 }
 @keyframes nv-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
-@keyframes chat-message-in { from { opacity: 0; } to { opacity: 1; } }
-@keyframes chat-message-user { from { opacity: 0; } to { opacity: 1; } }
 
 @media (prefers-reduced-motion: reduce) {
   .new-version-main,
@@ -166,7 +148,6 @@
   .new-version-shell .rounded-3xl,
   .new-version-shell .knowledge-page .library-collections button,
   .new-version-shell .evidence-entry,
-  .new-version-shell .chat-message,
   .new-version-shell .model-stage,
   .nv-skeleton-block span,
   .nv-skeleton-grid i { animation: none; transition: none; }

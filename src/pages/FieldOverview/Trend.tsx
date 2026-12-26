@@ -74,23 +74,23 @@ export default function Trend({ t }: { t: Copy }) {
           <svg viewBox="0 0 600 132" preserveAspectRatio="none" aria-hidden="true">
             <defs>
               <linearGradient id="fo-area" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#4b9bf9" stopOpacity=".31" />
-                <stop offset="100%" stopColor="#4b9bf9" stopOpacity=".02" />
+                <stop offset="0%" stopColor="var(--surface-blue)" stopOpacity=".31" />
+                <stop offset="100%" stopColor="var(--surface-blue)" stopOpacity=".02" />
               </linearGradient>
             </defs>
             {[10, 38, 66, 94, 122].map((y) => (
               <path
                 key={y}
                 d={`M0 ${y}H600`}
-                stroke="#e2eaf3"
+                stroke="var(--surface-rule)"
                 strokeDasharray="4 5"
                 vectorEffect="non-scaling-stroke"
               />
             ))}
             <path d={`${line} L595 122 H5Z`} fill="url(#fo-area)" />
-            <path d={line} fill="none" stroke="#3286ed" strokeWidth="2.8" vectorEffect="non-scaling-stroke" />
+            <path d={line} fill="none" stroke="var(--surface-blue)" strokeWidth="2.8" vectorEffect="non-scaling-stroke" />
             {active !== null && (
-              <path d={`M${points[active].x} 8 V122`} stroke="#7faee7" strokeDasharray="4 3" />
+              <path d={`M${points[active].x} 8 V122`} stroke="var(--field-accent)" strokeDasharray="4 3" />
             )}
           </svg>
           {points.map((p, i) => (

@@ -1,5 +1,13 @@
 import { hasSeries6TableScope, sriEngineDescription, sriModelEngines } from './sri-engines';
 
+/** Spoken ownership and a pause before the version carry no chart values.
+ * Restrict the prefix to one identified machine and keep all other tokens. */
+function normalizeRimQuestion(text: string): string {
+  return text.normalize('NFKC')
+    .replace(/(^|[。?!\s])(?:我的|我这台|我这辆|这台|这辆)\s*(?=(?:约翰迪尔|迪尔|john\s*deere|jd|6\d{3}[mr]))/gi, '$1')
+    .replace(/((?:三|3)(?:段|节|件|片)式?前(?:桥|轴))\s*[,、]\s*(?=(?:版本|型式|第|v)\s*[12一二](?![\d一二]))/gi, '$1');
+}
+
 /**
  * Column key for a printed rim/dish arrangement, not a recommendation.
  * Accept only a single unambiguous chart reading. Repeated identity-free
@@ -8,7 +16,7 @@ import { hasSeries6TableScope, sriEngineDescription, sriModelEngines } from './s
 export function rimTreadSubjects(text: string): Set<string> {
   const empty = new Set<string>();
   if (!/轮辋|轮圈|钢圈/.test(text) || !/轮距|前轮距|后轮距/.test(text)) return empty;
-  let q = text.normalize('NFKC').toLowerCase();
+  let q = normalizeRimQuestion(text).toLowerCase();
   const take = (pattern: RegExp, key: (x: RegExpExecArray) => string) => {
     const values = new Set([...q.matchAll(pattern)].map(key));
     q = q.replace(pattern, ' ');
@@ -17,8 +25,8 @@ export function rimTreadSubjects(text: string): Set<string> {
   // Preserve radial/bias notation, special service suffixes and VF/IF.
   const tyre = take(/(?<![a-z0-9./-])(?:480\/70r-\s*38|(?:(?:vf|if)\s*)?\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:r|-)\d{2}(?:\.\d+)?(?:\s*-(?:r[1-4]|i3))?)(?![a-z0-9./-])/g, m => m[0].replace(/\s/g, ''));
   if (!tyre) return empty;
-  const axle = take(/(?:两|二|2)(?:段|节|件|片)式?前(?:桥|轴)|(?:三|3)(?:段|节|件|片)式?前(?:桥|轴)\s*[(]?\s*(?:版本|型式|第|v)?\s*([12一二])(?![\d一二])\s*(?:型|版)?\s*[)]?|前轮未分桥型表|法兰(?:式)?后(?:桥|轴)/g, m =>
-    m[0].startsWith('法兰') ? 'rr' : m[0] === '前轮未分桥型表' ? 'fr' : m[1] ? '3f' + (/[1一]/.test(m[1]) ? '1' : '2') : '2f');
+  const axle = take(/(?:两|二|2)(?:段|节|件|片)式?前(?:桥|轴)|(?:三|3)(?:段|节|件|片)式?前(?:桥|轴)\s*[(]?\s*(?:版本|型式|第|v)?\s*([12一二])(?![\d一二])\s*(?:型|版)?\s*[)]?|三段式前桥未分版本表|前轮未分桥型表|法兰(?:式)?后(?:桥|轴)/g, m =>
+    m[0].startsWith('法兰') ? 'rr' : m[0] === '前轮未分桥型表' ? 'fr' : m[0] === '三段式前桥未分版本表' ? '3f0' : m[1] ? '3f' + (/[1一]/.test(m[1]) ? '1' : '2') : '2f');
   if (!axle || (axle === 'rr' ? /前轮|前胎|前桥|前轴/ : /后轮|后胎|后桥|后轴/).test(q)) return empty;
   const count = take(/(?<!\d)(2|8|16)\s*(?:个)?(?:位置|位)\s*(?:的)?\s*(?:标准|重载(?:型|式)?|重型|普通(?:型|式)?)?\s*(?:轮辋|轮圈|钢圈)|(?:轮辋|轮圈|钢圈)\s*(2|8|16)\s*(?:个)?(?:位置|位)/g,
     m => m[1] ?? m[2]);

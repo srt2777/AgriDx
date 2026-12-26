@@ -62,15 +62,13 @@ html.theme-dark .field-input input::placeholder { color: #a6bbb4; }
 .field-head a { color: var(--surface-sub); font-size: .86rem; gap: 3px; }
 .field-tools { display: grid; grid-template-columns: repeat(3,minmax(0, 1fr)); gap: clamp(10px, 1.35vw, 24px); }
 .field-tools a {
-  --art-light: #bdf6bf; --art-mid: #53ce9e; --art-deep: #04715d;
+  --art-light: #8ed7ac; --art-mid: #2a9574; --art-deep: #075b46; --art-line: var(--surface-blue);
   position: relative; isolation: isolate;
   padding: clamp(16px,1.6vw,26px); display: grid; align-content: center; gap: .4rem; min-height: 158px;
   border-radius: 20px; border: 1px solid var(--surface-rule);
   background: radial-gradient(ellipse 58% 114% at 93% 100%, color-mix(in srgb, var(--art-mid) 13%, transparent), transparent), var(--surface-sheet);
   box-shadow: var(--surface-shadow); color: var(--surface-ink);
 }
-.field-tools [data-art='orbit'] { --art-light: #b0eaff; --art-mid: #8094f7; --art-deep: #5f47ca; }
-.field-tools [data-art='parts'] { --art-light: #fff1c2; --art-mid: #f5b24c; --art-deep: #a35a22; }
 .field-art { position: absolute; width: 37%; max-width: 158px; right: 4%; bottom: 8%; z-index: -1; }
 .field-link-mark { color: var(--surface-sub); position: absolute; right: 17px; top: 15px; }
 .field-tools strong { font-weight: 650; font-size: 1.15rem; letter-spacing: -.018em; }

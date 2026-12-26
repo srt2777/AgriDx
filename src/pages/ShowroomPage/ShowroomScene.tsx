@@ -1,3 +1,4 @@
+import { canvasFont } from '../../lib/canvas-font';
 /**
  * Showroom 3D scene: the field, the T70, the four zones, weather and the
  * camera/drive rig. WebGL2 via React Three Fiber; quality tiers switch
@@ -7,9 +8,10 @@
  * (see ShowroomPage). Post uses the in-repo @react-three/postprocessing
  * stack (N8AO + Bloom) — no extra effect libraries.
  */
-import { Suspense, use, useEffect, useMemo, useRef } from 'react';
+import { createContext, createRef, Suspense, use, useEffect, useMemo, useRef } from 'react';
+import { useLang } from '@/hooks/useLang';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Html, useGLTF, useProgress } from '@react-three/drei';
+import { useGLTF, useProgress } from '@react-three/drei';
 import { Bloom, EffectComposer, N8AO } from '@react-three/postprocessing';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { SkeletonUtils } from 'three-stdlib';
@@ -59,15 +61,15 @@ function kioskTexture(): THREE.CanvasTexture {
     ctx.fillStyle = '#0e2a22';
     ctx.fillRect(0, 0, 1024, 576);
     ctx.fillStyle = '#7ad7ff';
-    ctx.font = 'bold 54px "PingFang SC", sans-serif';
+    ctx.font = `bold 54px ${canvasFont()}`;
     ctx.fillText('司稼 · 智能诊断', 48, 88);
     ctx.fillStyle = '#e8f4ee';
-    ctx.font = '30px "PingFang SC", sans-serif';
+    ctx.font = `30px ${canvasFont()}`;
     ctx.fillText('故障输入 → 知识库检索 → 诊断与维修建议', 48, 150);
     ctx.fillStyle = '#2e7d46';
     ctx.fillRect(48, 190, 420, 150);
     ctx.fillStyle = '#ffffff';
-    ctx.font = '28px "PingFang SC", sans-serif';
+    ctx.font = `28px ${canvasFont()}`;
     ctx.fillText('鸿鹄 T70 · 作业监测', 72, 240);
     ctx.fillText('发动机 正常 · 液压 正常', 72, 290);
     ctx.fillStyle = '#123f2e';
@@ -78,7 +80,7 @@ function kioskTexture(): THREE.CanvasTexture {
     ctx.fillStyle = '#886423';
     ctx.fillRect(48, 380, 928, 130);
     ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 34px "PingFing SC", sans-serif';
+    ctx.font = `bold 34px ${canvasFont()}`;
     ctx.fillText('点 击 屏 幕 开 始 诊 断 演 示', 48, 460);
   });
 }
@@ -88,10 +90,10 @@ function boardTexture(lines: string[], title: string): THREE.CanvasTexture {
     ctx.fillStyle = '#fbfaf6';
     ctx.fillRect(0, 0, 768, 512);
     ctx.fillStyle = '#20553f';
-    ctx.font = 'bold 46px "PingFang SC", sans-serif';
+    ctx.font = `bold 46px ${canvasFont()}`;
     ctx.fillText(title, 40, 80);
     ctx.fillStyle = '#33413c';
-    ctx.font = '30px "PingFang SC", sans-serif';
+    ctx.font = `30px ${canvasFont()}`;
     lines.forEach((line, i) => ctx.fillText(line, 40, 150 + i * 52));
   });
 }
@@ -137,7 +139,41 @@ function findPartNodes(root: THREE.Object3D): Map<string, THREE.Object3D[]> {
   return map;
 }
 
-function T70({ sim, snow, onPartSelect }: { sim: SimState; snow: { value: number }; onPartSelect: (id: string) => void }) {
+// Each DOM label belongs to the page's React tree. The scene only supplies
+// anchors. Creating a second React root per label can race route teardown
+// when R3F reconnects its event target during a camera or quality change.
+const sensorParts = T70_PARTS.filter(part => part.hotspot);
+function createLabelAnchors() {
+  const items = [...SHOWROOM_ZONES, ...sensorParts];
+  return new Map(items.map(({ id }) => [id, {
+    anchor: createRef<THREE.Group>(), label: createRef<HTMLDivElement>(),
+  }]));
+}
+
+const LabelAnchors = createContext<ReturnType<typeof createLabelAnchors>>(new Map());
+
+function ProjectLabels() {
+  const anchors = use(LabelAnchors);
+  const point = useMemo(() => new THREE.Vector3(), []);
+  useFrame(({ camera, size }) => {
+    camera.updateMatrixWorld();
+    for (const { anchor, label } of anchors.values()) {
+      const node = label.current;
+      if (!node) continue;
+      if (anchor.current) anchor.current.getWorldPosition(point).project(camera);
+      const visible = anchor.current && Math.abs(point.z) < 1 && Math.abs(point.x) <= 1 && Math.abs(point.y) <= 1;
+      node.style.visibility = visible ? 'visible' : 'hidden';
+      if (!visible) continue;
+      const x = (1 + point.x) * size.width / 2;
+      const y = (1 - point.y) * size.height / 2;
+      node.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+    }
+  });
+  return null;
+}
+
+function T70({ sim, snow }: { sim: SimState; snow: { value: number } }) {
+  const labels = use(LabelAnchors);
   use(ensureStudioMeshopt());
   const { scene } = useGLTF(HONGHU_T70_PARTS_URL, false, false, attachStudioMeshopt);
   const group = useRef<THREE.Group>(null);
@@ -186,7 +222,7 @@ function T70({ sim, snow, onPartSelect }: { sim: SimState; snow: { value: number
 
   const hotspots = useMemo(() => {
     const nodes = findPartNodes(model);
-    return T70_PARTS.filter((p) => p.hotspot).map((part) => {
+    return sensorParts.map((part) => {
       const targets = nodes.get(part.id) ?? [];
       if (targets.length === 0) return null;
       const box = new THREE.Box3();
@@ -194,20 +230,8 @@ function T70({ sim, snow, onPartSelect }: { sim: SimState; snow: { value: number
       if (box.isEmpty()) return null;
       const center = box.getCenter(new THREE.Vector3());
       const size = box.getSize(new THREE.Vector3());
-      // The four sensor hotspots sit within ~30 px of each other on
-      // screen, so their labels used to land on the same spot and
-      // overlap. The dot stays exactly on its part; only the label is
-      // fanned out into its own screen quadrant (see the CSS offsets).
-      const labelClass =
-        part.id === 'gps_antenna'
-          ? 'showroom-hotspot-label--beidou'
-          : part.id === 'sensor_roof_l'
-            ? 'showroom-hotspot-label--roof-l'
-            : part.id === 'sensor_roof_r'
-              ? 'showroom-hotspot-label--roof-r'
-              : 'showroom-hotspot-label--battery';
       const lift = part.id === 'sensor_roof_l' ? 0.3 : 0.12;
-      return { part, labelClass, position: [center.x, center.y + size.y * 0.5 + lift, center.z] as [number, number, number] };
+      return { part, position: [center.x, center.y + size.y * 0.5 + lift, center.z] as [number, number, number] };
     }).filter((h): h is NonNullable<typeof h> => h !== null);
   }, [model]);
 
@@ -340,23 +364,8 @@ function T70({ sim, snow, onPartSelect }: { sim: SimState; snow: { value: number
           <meshBasicMaterial color="#7ad7ff" transparent opacity={0.35} />
         </mesh>
       </group>
-      {hotspots.map(({ part, labelClass, position }) => (
-        <Html key={part.id} position={position} center zIndexRange={[30, 0]} style={{ pointerEvents: 'none' }}>
-          <div className="showroom-hotspot-anchor">
-            <button
-              type="button"
-              className="showroom-hotspot-dotbtn"
-              title={part.zh}
-              onClick={(event) => {
-                event.stopPropagation();
-                onPartSelect(part.id);
-              }}
-            >
-              <span className="showroom-hotspot-dot" />
-            </button>
-            <span className={`showroom-hotspot-label ${labelClass}`}>{part.zh}</span>
-          </div>
-        </Html>
+      {hotspots.map(({ part, position }) => (
+        <group key={part.id} ref={labels.get(part.id)?.anchor} position={position} />
       ))}
     </group>
   );
@@ -924,6 +933,7 @@ function DiagLightStrip({ sim }: { sim: SimState }) {
 }
 
 function ZoneBooth({ zone, sim, onZoneSelect }: { zone: (typeof SHOWROOM_ZONES)[number]; sim: SimState; onZoneSelect: (id: ZoneId) => void }) {
+  const labels = use(LabelAnchors);
   const wallTexture = useMemo(() => (zone.id === 'embodied' ? boardTexture(['感知 — 激光雷达 · 摄像头', '决策 — 任务规划 · 避障', '执行 — 六轴机械臂 · 采摘'], '具身智能闭环') : null), [zone.id]);
   const kiosk = useMemo(() => (zone.id === 'agridex' ? kioskTexture() : null), [zone.id]);
   const center: [number, number, number] =
@@ -938,9 +948,7 @@ function ZoneBooth({ zone, sim, onZoneSelect }: { zone: (typeof SHOWROOM_ZONES)[
         <ringGeometry args={[2.6, 2.85, 48]} />
         <meshBasicMaterial color={zone.color} transparent opacity={0.7} side={THREE.DoubleSide} />
       </mesh>
-      <Html position={[0, 3.4, 0]} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
-        <div className="showroom-zone-tag" style={{ borderColor: zone.color }}>{zone.zh}</div>
-      </Html>
+      <group ref={labels.get(zone.id)?.anchor} position={[0, 3.4, 0]} />
       {zone.id === 'diagnosis' && (
         <>
           <mesh position={[0, 0.35, 0]} receiveShadow castShadow onClick={() => onZoneSelect(zone.id)}>
@@ -1164,7 +1172,7 @@ function ProgressReporter({ onProgress }: { onProgress: (progress: number) => vo
   return null;
 }
 
-function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProgress, onPartSelect, onZoneSelect, onAutopilotArrived }: ShowroomSceneProps) {
+function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProgress, onZoneSelect, onAutopilotArrived }: ShowroomSceneProps) {
   const { gl, scene, camera } = useThree();
   const farmGroundTex = useMemo(() => canvasTexture(2048, 2048, paintFarmGround), []);
   const terrain = useMemo(() => farmGroundGeometry(), []);
@@ -1230,25 +1238,29 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
     const prevRatio = gl.getPixelRatio();
     const camera2 = camera as THREE.PerspectiveCamera;
     const prevAspect = camera2.aspect;
-    gl.setPixelRatio(1);
-    gl.setSize(3840, 2160, false);
-    camera2.aspect = 3840 / 2160;
-    camera2.updateProjectionMatrix();
-    gl.render(scene, camera);
-    gl.domElement.toBlob((blob) => {
-      if (blob) {
+    // Snapshot the frame during the same task as render. No persistent
+    // drawing buffer or full-resolution render loop is needed for export.
+    try {
+      gl.setPixelRatio(1);
+      gl.setSize(3840, 2160, false);
+      camera2.aspect = 3840 / 2160;
+      camera2.updateProjectionMatrix();
+      gl.render(scene, camera);
+      gl.domElement.toBlob((blob) => {
+        if (!blob) return;
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
         a.download = `agridx-showroom-4k-${photoRequest}.png`;
         a.click();
         URL.revokeObjectURL(url);
-      }
+      }, 'image/png');
+    } finally {
       gl.setPixelRatio(prevRatio);
       gl.setSize(prevSize.x, prevSize.y, false);
       camera2.aspect = prevAspect;
       camera2.updateProjectionMatrix();
-    }, 'image/png');
+    }
   }, [photoRequest, gl, scene, camera]);
 
   return (
@@ -1280,7 +1292,7 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
       ))}
       {/* T70 centre stage */}
       <Suspense fallback={null}>
-        <T70 sim={sim} snow={snow} onPartSelect={onPartSelect} />
+        <T70 sim={sim} snow={snow} />
       </Suspense>
       {SHOWROOM_ZONES.filter((z) => z.id !== 'tractor').map((zone) => (
         <ZoneBooth key={zone.id} zone={zone} sim={sim} onZoneSelect={onZoneSelect} />
@@ -1301,17 +1313,43 @@ function SceneContents({ sim, weather, quality, photoRequest, onPosition, onProg
   );
 }
 
+// Keep each dot on the measured part. Offset only its text, with one
+// quadrant for each of the four close sensor positions on the T70.
+const labelSide: Record<string, string> = {
+  gps_antenna: 'beidou', sensor_roof_l: 'roof-l', sensor_roof_r: 'roof-r', battery_box: 'battery',
+};
+
 export default function ShowroomScene(props: ShowroomSceneProps) {
   const tier = QUALITY_TIERS[props.quality];
+  const labels = useMemo(() => createLabelAnchors(), []);
+  const zh = useLang() === 'zh';
   return (
-    <Canvas
-      dpr={tier.pixelRatio}
-      shadows={tier.shadows}
-      gl={{ antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' }}
-      camera={{ fov: 55, near: 0.1, far: 400 }}
-      style={{ touchAction: 'none' }}
-    >
-      <SceneContents {...props} />
-    </Canvas>
+    <>
+      <Canvas
+        dpr={tier.pixelRatio}
+        shadows={tier.shadows}
+        gl={{ antialias: true }}
+        camera={{ fov: 55, near: 0.1, far: 400 }}
+        style={{ touchAction: 'none' }}
+      >
+        <LabelAnchors value={labels}>
+          <SceneContents {...props} />
+          <ProjectLabels />
+        </LabelAnchors>
+      </Canvas>
+      {SHOWROOM_ZONES.map(zone => (
+        <div key={zone.id} ref={labels.get(zone.id)?.label} className="showroom-projection showroom-zone-tag"
+          style={{ borderColor: zone.color }}>{zh ? zone.zh : zone.en}</div>
+      ))}
+      {sensorParts.map(part => (
+        <div key={part.id} ref={labels.get(part.id)?.label} className="showroom-projection showroom-hotspot-anchor">
+          <button type="button" className="showroom-hotspot-dotbtn" title={zh ? part.zh : part.en}
+            aria-label={zh ? part.zh : part.en} onClick={() => props.onPartSelect(part.id)}>
+            <span className="showroom-hotspot-dot" />
+            <span className={`showroom-hotspot-label showroom-hotspot-label--${labelSide[part.id]}`}>{zh ? part.zh : part.en}</span>
+          </button>
+        </div>
+      ))}
+    </>
   );
 }

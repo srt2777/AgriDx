@@ -1,1 +1,27 @@
-/* Use installed fonts. Remote CSS imports block first paint when font CDNs are slow. */
+/* Installed system fonts avoid a network dependency for the first paint.
+   The same stack is used for controls, portals, SVG and painted labels. */
+:root {
+  --ui-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --ui-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", var(--ui-font);
+  --ui-caption: .8125rem;
+  --ui-label: .875rem;
+  --ui-body: 1rem;
+  --ui-subhead: 1.125rem;
+  --ui-section: clamp(1.125rem, 1rem + .48vw, 1.375rem);
+  --ui-title: clamp(1.5rem, 1.25rem + .8vw, 2rem);
+  --ui-hero: clamp(1.875rem, 1.35rem + 1.75vw, 3.125rem);
+  --ui-medium: 550;
+  --ui-strong: 650;
+  --ui-leading: 1.65;
+  --ui-heading-leading: 1.32;
+}
+body, button, input, select, textarea, option, summary, h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--ui-font);
+}
+body { font-size: var(--ui-body); line-height: var(--ui-leading); }
+h1, h2, h3, h4, h5, h6 { font-weight: var(--ui-strong); line-height: var(--ui-heading-leading); }
+code, kbd, pre, samp { font-family: var(--ui-mono); }
+table, time, output, input[type='number'] { font-variant-numeric: tabular-nums; }
+:lang(zh):is(h1,h2,h3,h4,h5,h6) { text-wrap: pretty; }
+svg.lucide { stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }

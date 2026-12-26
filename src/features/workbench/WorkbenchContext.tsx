@@ -1,6 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
-import { useUiVersion } from '../../hooks/useUiVersion';
 import { knowledgeGeneration, subscribeKnowledgeGeneration } from '../knowledge/view-assets';
 import type { KnowledgeCatalog } from '../../../shared/knowledge-catalog';
 import { requestKnowledgeCatalog, clearCachedKnowledgeCatalog } from '../knowledge/catalog-api';
@@ -19,8 +18,7 @@ import {
 } from './store';
 function useWorkbenchState() {
   const { pathname } = useLocation();
-  const uiVersion = useUiVersion();
-  const needsCatalog = (uiVersion === 'old' && pathname === '/') || pathname.startsWith('/workspace/');
+  const needsCatalog = pathname.startsWith('/workspace/');
   const generation = useSyncExternalStore(subscribeKnowledgeGeneration, knowledgeGeneration, knowledgeGeneration);
   const [catalog, setCatalog] = useState<KnowledgeCatalog | null>(null);
   const [catalogStatus, setCatalogStatus] = useState<'loading' | 'ready' | 'error'>('loading');

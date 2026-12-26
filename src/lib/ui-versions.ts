@@ -1,7 +1,2 @@
-import type { UiVersion } from '@/hooks/useUiVersion';
-
-/** Independent interface release numbers; the project build version remains separate. */
-export const UI_RELEASES: Record<UiVersion, string> = {
-  new: 'NV1.34',
-  old: 'OV1.40',
-};
+/** Current interface release. Project and knowledge builds advance independently. */
+export const UI_RELEASE = 'NV1.35';

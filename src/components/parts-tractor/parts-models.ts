@@ -62,3 +62,10 @@ export function orderedParts(model: PartsModelId): CatalogPart[] {
   const rank = new Map(T70_TREE.map((id, index) => [id, index]));
   return parts.sort((a, b) => (rank.get(a.partId) ?? 99) - (rank.get(b.partId) ?? 99));
 }
+
+/** Read the titles and selections from the same manifest as the studio.
+ * The electric model has a battery bay, never diesel engine motion. */
+export const T70_WALKTHROUGH = (['body_shell', 'gps_antenna', 'wheel_fl', 'battery_box'] as const).map((name) => ({
+  name,
+  presentation: name === 'battery_box' ? 'xray' as const : 'solid' as const,
+}));

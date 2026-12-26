@@ -1,58 +1,52 @@
 /* 3D 智能农机装备展示大厅 — fullscreen overlay page, glassmorphism HUD. */
-.showroom-page { position: fixed; inset: 0; overflow: hidden; background: #eef0ee; color: #20302d; font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+.showroom-page { position: fixed; inset: 0; overflow: hidden; background: var(--surface-page); color: var(--surface-ink); font-family: var(--ui-font); }
 .showroom-canvas { position: absolute; inset: 0; }
 .showroom-canvas canvas { display: block; outline: none; }
 
-.showroom-loader { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(238, 240, 238, 0.92); z-index: 60; }
-.showroom-loader-inner { display: flex; flex-direction: column; gap: 10px; align-items: center; min-width: 320px; text-align: center; }
-.showroom-loader-inner strong { font-size: 20px; color: #20553f; }
-.showroom-progress { width: 320px; height: 8px; border-radius: 4px; background: #d5d9d5; overflow: hidden; }
+.showroom-loader { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--surface-page); z-index: 60; }
+.showroom-loader-inner { display: flex; flex-direction: column; gap: 10px; align-items: center; width: min(20rem, 90%); text-align: center; }
+.showroom-loader-inner strong { font-size: 20px; color: var(--surface-blue); }
+.showroom-progress { width: 100%; height: 8px; border-radius: 4px; background: var(--surface-track); overflow: hidden; }
 .showroom-progress i { display: block; height: 100%; background: #2e7d46; transition: width 0.2s ease; }
 
 .showroom-topbar { position: absolute; top: 0; left: 0; right: 0; z-index: 40; display: flex; align-items: center; gap: 14px; padding: 10px 16px; background: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.72)); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(32, 85, 63, 0.15); }
-.showroom-back { color: #20553f; text-decoration: none; font-weight: 600; white-space: nowrap; }
-.showroom-title { font-size: 17px; color: #20553f; white-space: nowrap; }
+.showroom-back { color: var(--surface-blue); text-decoration: none; font-weight: 600; white-space: nowrap; }
+.showroom-title { font-size: 17px; color: var(--surface-blue); white-space: nowrap; }
 .showroom-zonenav { display: flex; gap: 6px; margin-left: auto; flex-wrap: nowrap; }
-/* The topbar must stay exactly one row tall (~52px): the weather panel
- * and the quality bar are absolutely positioned at top: 64px and would
- * cover a wrapped second row of zone buttons (seen at 1080px, where the
- * "AgriDx 智能诊断交互区" pill slid under the weather summary). So
- * below 1400px the title hides and the zone pills shrink; below 1100px
- * the WebGL2/Rapier badges hide too. The zone nav never wraps. */
 @media (max-width: 1400px) {
   .showroom-topbar { gap: 8px; padding: 8px 12px; }
   .showroom-title { display: none; }
-  .showroom-zonenav button { padding: 5px 9px; font-size: 12px; }
+  .showroom-zonenav button { padding: 5px 9px; font-size: var(--ui-caption); }
 }
 @media (max-width: 1100px) {
   .showroom-backend, .showroom-physics { display: none; }
 }
-.showroom-zonenav button, .showroom-quality button, .showroom-top-actions button { border: 1px solid rgba(32, 85, 63, 0.25); background: rgba(255,255,255,0.75); color: #20302d; border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 13px; white-space: nowrap; }
-.showroom-zonenav button.active, .showroom-quality button.active, .showroom-weather-switch button.active { background: #20553f; color: #fff; border-color: #20553f; }
+.showroom-zonenav button, .showroom-quality button, .showroom-top-actions button { border: 1px solid rgba(32, 85, 63, 0.25); background: rgba(255,255,255,0.75); color: var(--surface-ink); border-radius: var(--field-radius); padding: 6px 12px; cursor: pointer; font-size: var(--ui-label); white-space: nowrap; }
+.showroom-zonenav button.active, .showroom-quality button.active, .showroom-weather-switch button.active { background: #20553f; color: #fff; border-color: var(--surface-blue); }
 .showroom-top-actions { display: flex; gap: 8px; align-items: center; }
-.showroom-backend, .showroom-physics { font-size: 12px; color: #5a6b63; background: rgba(255,255,255,0.7); border: 1px solid rgba(32,85,63,0.2); border-radius: 999px; padding: 4px 8px; white-space: nowrap; }
+.showroom-backend, .showroom-physics { font-size: var(--ui-caption); color: var(--surface-sub); background: rgba(255,255,255,0.7); border: 1px solid rgba(32,85,63,0.2); border-radius: var(--field-radius); padding: 4px 8px; white-space: nowrap; }
 
 .showroom-weather { position: absolute; top: 64px; right: 16px; z-index: 40; width: 300px; }
-.showroom-weather-summary { width: 100%; display: flex; gap: 10px; align-items: center; border: 1px solid rgba(255,255,255,0.5); background: rgba(255,255,255,0.55); backdrop-filter: blur(12px); border-radius: 14px; padding: 10px 12px; cursor: pointer; font-size: 14px; color: #20302d; box-shadow: 0 4px 18px rgba(0,0,0,0.08); }
+.showroom-weather-summary { width: 100%; display: flex; gap: 10px; align-items: center; border: 1px solid rgba(255,255,255,0.5); background: rgba(255,255,255,0.55); backdrop-filter: blur(12px); border-radius: 14px; padding: 10px 12px; cursor: pointer; font-size: var(--ui-label); color: var(--surface-ink); box-shadow: 0 4px 18px rgba(0,0,0,0.08); }
 .showroom-weather-icon { font-size: 22px; }
-.showroom-weather-city { font-size: 12px; color: #20553f; font-weight: 600; white-space: nowrap; }
-.showroom-suit { margin-left: auto; border-radius: 999px; padding: 3px 9px; font-size: 12px; color: #fff; }
+.showroom-weather-city { font-size: var(--ui-caption); color: var(--surface-blue); font-weight: 600; white-space: nowrap; }
+.showroom-suit { margin-left: auto; border-radius: var(--field-radius); padding: 3px 9px; font-size: var(--ui-caption); color: #fff; }
 .suit-good { background: #2e7d46; } .suit-caution { background: #b7791f; } .suit-bad { background: #b3362b; }
 .showroom-weather-detail { margin-top: 8px; border: 1px solid rgba(255,255,255,0.5); background: rgba(255,255,255,0.72); backdrop-filter: blur(14px); border-radius: 14px; padding: 12px; box-shadow: 0 4px 18px rgba(0,0,0,0.08); }
-.showroom-weather-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 13px; }
-.showroom-weather-note { font-size: 12px; color: #5a6b63; margin: 8px 0; }
-.showroom-weather-source { font-size: 11px; color: #7a8a82; margin: 0 0 8px; line-height: 1.5; }
+.showroom-weather-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: var(--ui-label); }
+.showroom-weather-note { font-size: var(--ui-caption); color: var(--surface-sub); margin: 8px 0; }
+.showroom-weather-source { font-size: var(--ui-caption); color: #7a8a82; margin: 0 0 8px; line-height: 1.5; }
 .showroom-weather-switch { display: flex; gap: 4px; flex-wrap: wrap; }
 .showroom-weather-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
-.showroom-weather-actions > button { border: 1px solid rgba(32,85,63,0.3); background: #fff; border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 12px; color: #20553f; }
+.showroom-weather-actions > button { border: 1px solid rgba(32,85,63,0.3); background: #fff; border-radius: var(--field-radius); padding: 6px 12px; cursor: pointer; font-size: var(--ui-caption); color: var(--surface-blue); }
 .showroom-weather-actions .showroom-cycle { margin-top: 0; }
 .showroom-weather-switch button { font-size: 17px; border: 1px solid rgba(32,85,63,0.25); background: #fff; border-radius: 10px; padding: 5px 8px; cursor: pointer; }
-.showroom-cycle { display: flex; gap: 6px; align-items: center; font-size: 12px; margin-top: 8px; color: #33413c; }
+.showroom-cycle { display: flex; gap: 6px; align-items: center; font-size: var(--ui-caption); margin-top: 8px; color: var(--surface-sub); }
 /* Forecast: the icon row (weather switch, above) and the bar chart are
  * separate zones. Bars live inside a fixed-height chart strip and are
  * aligned to its bottom, so they can never reach the icons above. */
 .showroom-forecast { display: flex; gap: 4px; align-items: flex-end; margin-top: 10px; }
-.showroom-forecast-bar { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10px; color: #5a6b63; min-width: 0; }
+.showroom-forecast-bar { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: var(--ui-caption); color: var(--surface-sub); min-width: 0; }
 .showroom-forecast-chart { display: flex; align-items: flex-end; justify-content: center; width: 100%; overflow: hidden; }
 .showroom-forecast-bar i { display: block; width: 100%; max-width: 26px; background: #7ad7ff; border-radius: 3px 3px 0 0; }
 
@@ -63,7 +57,7 @@
 .showroom-rain-drops { position: absolute; inset: 0; background-image: radial-gradient(circle at 12% 22%, rgba(255,255,255,0.5) 0 3px, transparent 4px), radial-gradient(circle at 34% 58%, rgba(255,255,255,0.45) 0 2px, transparent 3px), radial-gradient(circle at 58% 30%, rgba(255,255,255,0.5) 0 4px, transparent 5px), radial-gradient(circle at 76% 68%, rgba(255,255,255,0.45) 0 2px, transparent 3px), radial-gradient(circle at 88% 16%, rgba(255,255,255,0.5) 0 3px, transparent 4px), radial-gradient(circle at 46% 84%, rgba(255,255,255,0.4) 0 2px, transparent 3px); }
 @keyframes showroom-rain-fall { from { transform: translateY(-8%); } to { transform: translateY(8%); } }
 
-.showroom-minimap { position: absolute; right: 16px; bottom: 16px; z-index: 40; display: flex; flex-direction: column; gap: 6px; align-items: center; font-size: 12px; color: #33413c; background: rgba(255,255,255,0.6); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.5); border-radius: 12px; padding: 8px; }
+.showroom-minimap { position: absolute; right: 16px; bottom: 16px; z-index: 40; display: flex; flex-direction: column; gap: 6px; align-items: center; font-size: var(--ui-caption); color: var(--surface-sub); background: rgba(255,255,255,0.6); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.5); border-radius: 12px; padding: 8px; }
 .showroom-map { position: relative; width: 176px; height: 120px; border-radius: 8px; background: linear-gradient(#8aa864, #6f9450); border: 1px solid rgba(32,85,63,0.25); overflow: hidden; }
 .showroom-map::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 10px; margin-top: -5px; background: #b09268; }
 .showroom-map::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: rgba(46,125,70,0.5); }
@@ -90,49 +84,62 @@
 .showroom-quality button { background: rgba(255,255,255,0.7); backdrop-filter: blur(8px); }
 
 .showroom-card { position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 45; width: min(560px, calc(100vw - 32px)); background: rgba(255,255,255,0.88); backdrop-filter: blur(14px); border: 1px solid rgba(32,85,63,0.18); border-radius: 16px; padding: 16px 18px; box-shadow: 0 10px 32px rgba(0,0,0,0.16); }
-.showroom-card h2 { margin: 8px 0 6px; font-size: 19px; color: #20553f; }
-.showroom-card p { margin: 0; font-size: 14px; line-height: 1.65; color: #33413c; }
-.showroom-card-tag { display: inline-block; color: #fff; font-size: 12px; border-radius: 999px; padding: 3px 10px; }
+.showroom-card h2 { margin: 8px 0 6px; font-size: 19px; color: var(--surface-blue); }
+.showroom-card p { margin: 0; font-size: var(--ui-label); line-height: 1.65; color: var(--surface-sub); }
+.showroom-card-tag { display: inline-block; color: #fff; font-size: var(--ui-caption); border-radius: var(--field-radius); padding: 3px 10px; }
 .showroom-card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-.showroom-card-actions button { border: 1px solid rgba(32,85,63,0.3); background: #fff; border-radius: 999px; padding: 7px 14px; cursor: pointer; font-size: 13px; }
-.showroom-card-actions button:first-child { background: #20553f; color: #fff; border-color: #20553f; }
+.showroom-card-actions button { border: 1px solid rgba(32,85,63,0.3); background: #fff; border-radius: var(--field-radius); padding: 7px 14px; cursor: pointer; font-size: var(--ui-label); }
+.showroom-card-actions button:first-child { background: #20553f; color: #fff; border-color: var(--surface-blue); }
 .showroom-part-card { bottom: 24px; }
-.showroom-icon-btn { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.15); background: rgba(255,255,255,0.85); cursor: pointer; font-size: 13px; }
+.showroom-icon-btn { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.15); background: rgba(255,255,255,0.85); cursor: pointer; font-size: var(--ui-label); }
 
 .showroom-kiosk { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); z-index: 46; width: min(420px, calc(100vw - 32px)); max-height: calc(100vh - 140px); overflow: auto; background: rgba(255,255,255,0.92); backdrop-filter: blur(16px); border: 1px solid rgba(32,85,63,0.18); border-radius: 16px; padding: 16px; box-shadow: 0 10px 32px rgba(0,0,0,0.18); }
 .showroom-kiosk-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.showroom-kiosk-head strong { font-size: 16px; color: #20553f; }
-.showroom-kiosk-live { display: block; font-size: 11px; color: #2e7d46; margin-top: 2px; }
-.showroom-kiosk-note { font-size: 13px; color: #5a6b63; line-height: 1.6; }
+.showroom-kiosk-head strong { font-size: 16px; color: var(--surface-blue); }
+.showroom-kiosk-live { display: block; font-size: var(--ui-caption); color: #2e7d46; margin-top: 2px; }
+.showroom-kiosk-note { font-size: var(--ui-label); color: var(--surface-sub); line-height: 1.6; }
 .showroom-presets { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
-.showroom-presets button { text-align: left; border: 1px solid rgba(32,85,63,0.25); background: #f4f7f4; border-radius: 10px; padding: 8px 10px; cursor: pointer; font-size: 13px; }
+.showroom-presets button { text-align: left; border: 1px solid rgba(32,85,63,0.25); background: #f4f7f4; border-radius: 10px; padding: 8px 10px; cursor: pointer; font-size: var(--ui-label); }
 .showroom-kiosk-form { display: flex; gap: 8px; }
-.showroom-kiosk-form input { flex: 1; min-width: 0; border: 1px solid rgba(32,85,63,0.3); border-radius: 10px; padding: 9px 10px; font-size: 14px; }
+.showroom-kiosk-form input { flex: 1; min-width: 0; border: 1px solid rgba(32,85,63,0.3); border-radius: 10px; padding: 9px 10px; font-size: var(--ui-label); }
 .showroom-kiosk-form button { background: #20553f; color: #fff; border: none; border-radius: 10px; padding: 9px 14px; cursor: pointer; }
 .showroom-kiosk-form button:disabled, .showroom-presets button:disabled { opacity: 0.55; cursor: default; }
-.showroom-kiosk-status { font-size: 13px; color: #5a6b63; }
-.showroom-kiosk-error { font-size: 13px; color: #b3362b; }
+.showroom-kiosk-status { font-size: var(--ui-label); color: var(--surface-sub); }
+.showroom-kiosk-error { font-size: var(--ui-label); color: #b3362b; }
 .showroom-kiosk-answer { margin-top: 10px; border-top: 1px solid rgba(32,85,63,0.15); padding-top: 10px; }
-.showroom-kiosk-answer p { white-space: pre-wrap; font-size: 14px; line-height: 1.7; margin: 8px 0 0; }
-.showroom-demo-tag { font-size: 11px; color: #fff; background: #2e7d46; border-radius: 999px; padding: 2px 8px; }
+.showroom-kiosk-answer p { white-space: pre-wrap; font-size: var(--ui-label); line-height: 1.7; margin: 8px 0 0; }
+.showroom-demo-tag { font-size: var(--ui-caption); color: #fff; background: #2e7d46; border-radius: var(--field-radius); padding: 2px 8px; }
 
 .showroom-help { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 50; width: min(480px, calc(100vw - 32px)); background: rgba(255,255,255,0.95); border-radius: 16px; padding: 20px 22px; box-shadow: 0 12px 36px rgba(0,0,0,0.2); }
-.showroom-help h2 { margin: 0 0 10px; color: #20553f; }
-.showroom-help ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.9; color: #33413c; }
+.showroom-help h2 { margin: 0 0 10px; color: var(--surface-blue); }
+.showroom-help ul { margin: 0; padding-left: 18px; font-size: var(--ui-label); line-height: 1.9; color: var(--surface-sub); }
 
-/* Sensor hotspots: the dot sits exactly on the part (Html centres the
- * 0×0 anchor on it); the label is absolutely positioned into its own
- * screen quadrant so the four roof labels can never overlap. */
-.showroom-hotspot-anchor { position: relative; width: 0; height: 0; }
-.showroom-hotspot-dotbtn { position: absolute; left: 0; top: 0; width: 22px; height: 22px; margin: -11px 0 0 -11px; display: flex; align-items: center; justify-content: center; background: transparent; border: none; cursor: pointer; padding: 0; pointer-events: auto; }
-.showroom-hotspot-dot { display: block; width: 14px; height: 14px; border-radius: 50%; background: #7ad7ff; border: 2px solid #fff; box-shadow: 0 0 0 3px rgba(122, 215, 255, 0.4), 0 1px 6px rgba(0,0,0,0.3); animation: showroom-pulse 2s infinite; }
-.showroom-hotspot-label { position: absolute; background: rgba(20, 30, 26, 0.78); color: #fff; font-size: 11px; border-radius: 999px; padding: 3px 8px; white-space: nowrap; pointer-events: none; }
-.showroom-hotspot-label--beidou { right: 12px; bottom: 14px; }
-.showroom-hotspot-label--roof-l { right: 12px; top: 6px; }
-.showroom-hotspot-label--roof-r { left: 12px; bottom: 14px; }
-.showroom-hotspot-label--battery { left: 12px; top: 6px; }
-@keyframes showroom-pulse { 0%, 100% { box-shadow: 0 0 0 3px rgba(122,215,255,0.4), 0 1px 6px rgba(0,0,0,0.3); } 50% { box-shadow: 0 0 0 7px rgba(122,215,255,0.12), 0 1px 6px rgba(0,0,0,0.3); } }
-.showroom-zone-tag { background: rgba(255,255,255,0.88); border: 2px solid #2e7d46; color: #20553f; font-size: 13px; font-weight: 600; border-radius: 999px; padding: 5px 12px; white-space: nowrap; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+/* Keep the selectable point on the part. Position the labels in four
+   quadrants relative to the centre of the 24px button. */
+.showroom-projection { position: absolute; top: 0; left: 0; z-index: 20; visibility: hidden; pointer-events: none; }
+.showroom-hotspot-anchor { width: 0; height: 0; z-index: 30; }
+.showroom-page .showroom-hotspot-dotbtn {
+  position: absolute; inset: -12px auto auto -12px; width: 24px; height: 24px;
+  display: grid; place-items: center; background: transparent; border: none; color: white;
+  cursor: pointer; padding: 0; pointer-events: auto; line-height: 1.28;
+}
+.showroom-hotspot-dot {
+  display: block; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--field-accent); border: 2px solid white; box-shadow: 0 0 0 3px #1727216b;
+}
+.showroom-hotspot-label {
+  position: absolute; width: max-content; max-width: 33vw; padding: 5px 8px;
+  font-size: var(--ui-caption); font-weight: 550; text-align: center; white-space: normal;
+  border-radius: var(--field-radius); color: #fff; background: #13251deb;
+}
+.showroom-hotspot-dotbtn:is(:focus-visible,:hover) .showroom-hotspot-label {
+  background: #114f3a; box-shadow: 0 0 0 2px var(--field-accent);
+}
+.showroom-hotspot-label--beidou { right: 28px; bottom: 29px; }
+.showroom-hotspot-label--roof-l { right: 30px; top: 28px; }
+.showroom-hotspot-label--roof-r { left: 28px; bottom: 29px; }
+.showroom-hotspot-label--battery { left: 30px; top: 28px; }
+.showroom-zone-tag { background: rgba(255,255,255,0.88); border: 2px solid #2e7d46; color: var(--surface-blue); font-size: var(--ui-label); font-weight: 600; border-radius: var(--field-radius); padding: 5px 12px; white-space: nowrap; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
 
 @media (max-width: 760px) {
   .showroom-title { display: none; }
@@ -140,4 +147,97 @@
   .showroom-weather { width: 240px; }
   .showroom-kiosk { top: auto; bottom: 16px; transform: none; right: 16px; left: 16px; width: auto; }
   .showroom-minimap { display: none; }
+}
+
+/* Full-screen driving keeps the same controls and spacing as the workspace.
+   The top row, view options and touch steering have separate hit areas. */
+.showroom-page { --showroom-gutter: clamp(.5rem, 1vw, 1rem); --showroom-row: calc(4.25rem + env(safe-area-inset-top)); }
+.showroom-page .showroom-topbar {
+  padding: calc(.5rem + env(safe-area-inset-top)) var(--showroom-gutter) .5rem; min-height: 3.75rem;
+  gap: .6rem; color: var(--surface-ink); background: var(--surface-sheet); border-bottom: 1px solid var(--surface-rule);
+}
+.showroom-back { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 44px; }
+.showroom-page .showroom-title { font-size: var(--ui-body); font-weight: var(--ui-strong); }
+.showroom-zonenav { min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+.showroom-top-actions { margin-left: auto; flex-shrink: 0; gap: .3rem; }
+.showroom-page :is(.showroom-backend,.showroom-physics,.showroom-minimap,.showroom-zone-tag) {
+  border-color: var(--surface-rule); background: var(--surface-sheet); color: var(--surface-sub);
+}
+.showroom-page :is(.showroom-card, .showroom-help, .showroom-kiosk, .showroom-weather-summary, .showroom-weather-detail) {
+  background: var(--surface-sheet); color: var(--surface-ink);
+  border: 1px solid var(--surface-rule); border-radius: var(--field-panel-radius); box-shadow: var(--field-popover-shadow);
+  backdrop-filter: none;
+}
+.showroom-page :is(.showroom-card, .showroom-help, .showroom-kiosk) {
+  max-height: calc(100dvh - var(--showroom-row) - 2rem); overflow: auto; overscroll-behavior: contain;
+}
+.showroom-page :is(.showroom-card,.showroom-help) h2 { padding-right: 2.5rem; font-size: var(--ui-section); }
+.showroom-page :is(.showroom-weather-grid,.showroom-weather-note,.showroom-weather-source,.showroom-kiosk-note,.showroom-kiosk-live,.showroom-cycle) {
+  color: var(--surface-sub); font-size: var(--ui-caption); line-height: var(--ui-leading);
+}
+.showroom-page :is(.showroom-kiosk-form input,.showroom-kiosk-answer,.showroom-forecast) {
+  color: var(--surface-ink); border-color: var(--surface-rule); background: var(--surface-page);
+}
+.showroom-page :is(.showroom-zonenav, .showroom-top-actions, .showroom-weather-detail, .showroom-quality, .showroom-card-actions, .showroom-kiosk, .showroom-presets) button,
+.showroom-page :is(select, .showroom-icon-btn) {
+  min-height: 44px; padding: .4rem .65rem; border: 1px solid var(--surface-rule); border-radius: var(--field-radius);
+  font-size: var(--ui-label); color: var(--surface-ink); background: var(--surface-sheet); box-shadow: none;
+}
+.showroom-page button:not(.showroom-hotspot-dotbtn,.showroom-map-zone,.showroom-weather-summary) {
+  display: inline-flex; justify-content: center; align-items: center; gap: .35rem; line-height: 1.4;
+}
+.showroom-page :is(.showroom-top-actions button,.showroom-icon-btn,.showroom-weather-switch button) {
+  min-width: 44px; width: 44px; height: 44px; padding: 0;
+}
+.showroom-page :is(.showroom-zonenav,.showroom-quality) button { white-space: nowrap; }
+.showroom-page :is(.showroom-top-actions, .showroom-zonenav, .showroom-weather-detail, .showroom-quality, .showroom-card-actions, .showroom-kiosk) button:hover:enabled,
+.showroom-page .showroom-icon-btn:hover { background: var(--surface-tint); color: var(--surface-blue); }
+.showroom-page :is(.showroom-top-actions button[aria-pressed=true],.showroom-weather-switch button.active, .showroom-zonenav button.active,
+  .showroom-quality button.active,.showroom-card-actions button:first-child,.showroom-kiosk-form button,.showroom-card-tag,.showroom-demo-tag) {
+  background: var(--field-action); color: var(--field-on-action); border-color: transparent;
+}
+.showroom-page :is(button,select,a,input):focus-visible { outline: 2px solid var(--surface-blue); outline-offset: -2px; }
+.showroom-page .showroom-weather { right: var(--showroom-gutter); top: var(--showroom-row); z-index: 42; }
+.showroom-page .showroom-weather-summary { min-height: 44px; font-size: var(--ui-label); border-radius: var(--field-radius); }
+.showroom-weather-icon { color: var(--surface-blue); flex-shrink: 0; }
+.showroom-page .showroom-weather-detail {
+  width: min(23rem, calc(100vw - 2 * var(--showroom-gutter))); max-height: calc(100dvh - var(--showroom-row) - 6rem);
+  overflow-y: auto; overscroll-behavior: contain; position: absolute; right: 0;
+}
+.showroom-page .showroom-weather-switch { display: flex; flex-wrap: wrap; }
+.showroom-page .showroom-quality { left: var(--showroom-gutter); top: var(--showroom-row); }
+.showroom-page :where(.showroom-zone-select, .showroom-quality select) { display: none; }
+.showroom-page .showroom-drive-hud { left: var(--showroom-gutter); bottom: max(1rem, env(safe-area-inset-bottom)); }
+.showroom-page.showroom-has-card .showroom-drive-hud { bottom: min(19rem, 55dvh); }
+.showroom-page .showroom-card { max-height: 48dvh; }
+.showroom-page .showroom-quality button { box-shadow: var(--surface-shadow); }
+body:has(.dev-preview-status) .showroom-page .showroom-topbar { padding-right: 6.6rem; }
+@media (max-width: 1180px) {
+  .showroom-page :is(.showroom-zonenav, .showroom-backend, .showroom-physics) { display: none; }
+  .showroom-page .showroom-zone-select { display: block; min-width: 0; max-width: 16rem; font-size: var(--ui-body); }
+}
+@media (max-width: 680px) {
+  .showroom-page .showroom-topbar { gap: .35rem; }
+  .showroom-page .showroom-weather { width: min(14rem, calc(100vw - 10.25rem)); }
+  .showroom-page .showroom-weather-summary { padding: .35rem .55rem; gap: .4rem; }
+  .showroom-page .showroom-weather-city { display: none; }
+  .showroom-page .showroom-quality select { display: block; max-width: 5.3rem; font-size: var(--ui-body); }
+  .showroom-page .showroom-quality button:not(:last-child) { display: none; }
+  .showroom-page .showroom-quality button:last-child { min-width: 44px; }
+  .showroom-page .showroom-drive-hud { gap: .55rem; }
+}
+@media (max-width: 445px) {
+  .showroom-page .showroom-back { min-width: 42px; }
+  .showroom-back span, .showroom-quality button span { display: none; }
+  .showroom-page .showroom-top-actions { gap: 0; }
+  .showroom-page .showroom-quality select { padding-inline: .25rem; }
+  .showroom-page .showroom-weather { width: calc(100vw - 10.25rem); }
+  .showroom-page .showroom-suit { flex-shrink: 0; }
+}
+@media (max-width: 359px) {
+  .showroom-page .showroom-weather-icon { display: none; }
+  .showroom-page .showroom-zone-select { padding-inline: .12rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .showroom-page :is(.showroom-rain-streaks, .showroom-rain-drops) { animation: none; }
 }

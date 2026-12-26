@@ -2,6 +2,25 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { servePreview } from '../scripts/dev-preview-gateway/worker.js';
+import { liveManualIndexUrl, readManualProgress } from '../src/hooks/useLiveManualProgress';
+
+test('手册逐页进度只允许固定的公开文件，查询串、身份与重定向都不透传', async () => {
+  const url = 'https://preview.example/knowledge-progress.json';
+  const result = await servePreview(new Request(url + '?secret=private', {
+    headers: { Cookie: 'private', Authorization: 'Bearer private' },
+  }), async (input: string, init: RequestInit) => {
+    assert.match(input, /^https:\/\/raw\.githubusercontent\.com\/srt2777\/AgriDx\/dev-preview-built\/knowledge-progress\.json\?t=\d+$/);
+    assert.deepEqual(init, { redirect: 'manual' });
+    return Response.json({ schema: 1 });
+  });
+  assert.equal(result.status, 200);
+  assert.match(result.headers.get('content-type')!, /^application\/json/);
+  assert.equal(result.headers.get('cache-control'), 'no-store');
+  assert.deepEqual(await result.json(), { schema: 1 });
+  for (const suffix of ['.bak', '/secrets.json', '.js']) {
+    assert.equal((await servePreview(new Request(url + suffix), async () => assert.fail())).status, 404);
+  }
+});
 
 test('开发入口仅使用固定预览产物，不把访客凭据或生产查询转发到GitHub', async () => {
   let seen: { url: string; options: unknown } | undefined;
@@ -70,4 +89,53 @@ test('农机工作台的首屏配图可通过开发网关读取', async () => {
   assert.equal(response.status, 200);
   assert.equal(response.headers.get('content-type'), 'image/webp');
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), image);
+});
+
+
+test('手册目录直连失败、过期、总量变化或返回无效文件时只尝试同源一次，保留校验和取消', async () => {
+  const stats = JSON.parse(readFileSync(new URL(
+    '../知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json', import.meta.url), 'utf8'));
+  const total = stats.wholePhysicalPages + stats.splitPhysicalPages;
+  const books = stats.wholeManuals + stats.completeSplitManuals;
+  const feed = {
+    schema: 1, observedAt: stats.processing.pageLedger.observedAt, stats,
+    independent: { pages: 1, candidates: 1 }, granular: { pages: 1, sentences: 1, terms: 1 },
+    confirmedBlankPages: 0, indexAsset: 'assets/manual-page-ledger-' + 'd'.repeat(64) + '.json',
+  };
+  const start = Date.parse(feed.observedAt);
+  const get = (request: typeof fetch, signal = new AbortController().signal) =>
+    readManualProgress(signal, books, total, start, request);
+  const direct = await get(async () => Response.json(feed));
+  assert.equal(liveManualIndexUrl(direct), 'https://raw.githubusercontent.com/srt2777/AgriDx/dev-preview-built/' + feed.indexAsset);
+  for (const bad of [
+    () => { throw new Error('unavailable'); },
+    () => new Response(null, { status: 502 }),
+    () => new Response('<html />'),
+    () => Response.json({ ...feed, observedAt: new Date(start - 1000).toISOString() }),
+    () => Response.json({ ...feed, indexAsset: 'https://example.invalid/index.json' }),
+    () => Response.json({ ...feed, stats: { ...stats, wholeManuals: stats.wholeManuals + 1 } }),
+  ]) {
+    const calls: string[] = [];
+    const result = await get(async (input, options) => {
+      calls.push(String(input));
+      assert.equal(options?.redirect, 'error');
+      assert.equal(options?.credentials, 'omit');
+      assert.equal(options?.referrerPolicy, 'no-referrer');
+      if (calls.length === 1) return bad();
+      return Response.json(feed);
+    });
+    assert.equal(calls.length, 2);
+    assert.match(calls[1], /^\/knowledge-progress\.json\?t=\d+$/);
+    assert.equal(liveManualIndexUrl(result), '/' + feed.indexAsset);
+  }
+  const controller = new AbortController();
+  let calls = 0;
+  assert.equal(await get(async (_input, init) => {
+    calls++;
+    controller.abort();
+    assert.ok(init?.signal?.aborted);
+    return Response.json(feed);
+  }, controller.signal), undefined);
+  assert.equal(calls, 1);
+  assert.equal(await get(async () => Response.json({ ...feed, indexAsset: '/bad.json' })), undefined);
 });

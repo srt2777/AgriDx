@@ -20,10 +20,7 @@ test('count-up eases out once and respects reduced motion', () => {
 test('spring glass stays off the premium-motion flag and keeps reduced motion', () => {
   const flag = read('src/components/motion/flag.ts');
   const css = read('src/spring-glass.css');
-  const home = read('src/pages/HomePage/HomePage.tsx');
   const workbench = read('src/pages/WorkbenchPage/WorkbenchPage.tsx');
-  const stage = read('src/pages/HomePage/home-stage.css');
-  const choreography = read('src/pages/HomePage/home-stage.ts');
   assert.match(flag, /PREMIUM_MOTION_ENABLED = false/);
   assert.match(css, /backdrop-filter: blur\(16px\) saturate\(1\.45\)/);
   assert.match(css, /translate3d\(130%, 0, 0\)/);
@@ -31,13 +28,10 @@ test('spring glass stays off the premium-motion flag and keeps reduced motion', 
   assert.match(css, /cubic-bezier\(0\.34, 1\.56, 0\.64, 1\)/);
   assert.match(css, /font-variant-numeric: tabular-nums/);
   assert.match(css, /prefers-reduced-motion: reduce/);
-  assert.match(home, /IntersectionObserver/);
   assert.match(workbench, /IntersectionObserver/);
   assert.doesNotMatch(workbench, /scrollTo\(/);
-  assert.doesNotMatch(home, /scroll-behavior|preventDefault\(\)/);
-  assert.match(stage, /translate3d\(0, 14px, 0\)/);
-  assert.match(stage, /90ms/);
-  assert.match(stage, /cubic-bezier\(0\.16, 1, 0\.3, 1\)/);
-  assert.match(choreography, /export function scrollProgress/);
-  assert.doesNotMatch(choreography, /chapter-line|IntersectionObserver/);
+  const tools = read('src/pages/ExhibitionPage/field-desk.css');
+  assert.match(tools, /prefers-reduced-motion: no-preference/);
+  assert.match(tools, /\.art-detail/);
+  assert.match(read('src/components/Layout.tsx'), /MotionConfig reducedMotion="user"/);
 });

@@ -1,4 +1,3 @@
-import { workbenchRoutes } from '@/features/workbench/navigation';
 import { Search } from 'lucide-react';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
@@ -23,8 +22,8 @@ export function CommandButton({ className = '' }: { className?: string }) {
   );
 }
 
-/** Glass destination list for the new version. Ctrl/Cmd+K toggles it. */
-export default function CommandPalette({ classic = false }: { classic?: boolean } = {}) {
+/** Shared destination list. Ctrl/Cmd+K toggles it. */
+export default function CommandPalette() {
   const lang = useLang();
   const navigate = useNavigate();
   const location = useLocation();
@@ -34,7 +33,7 @@ export default function CommandPalette({ classic = false }: { classic?: boolean 
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [index, setIndex] = useState(0);
-  const results = useMemo(() => filterCommands(query, classic ? workbenchRoutes.map(route => ({ id: route.path, path: route.path, zh: route.zh, en: route.en, hintZh: '工作台', hintEn: 'Workspace', words: `${route.zh} ${route.en}` })) : undefined).map(route => classic && route.id === 'hub' ? { ...route, zh: '首页', en: 'Home', hintZh: '', hintEn: '' } : route), [query, classic]);
+  const results = useMemo(() => filterCommands(query), [query]);
   const t = (zh: string, en: string) => (lang === 'zh' ? zh : en);
 
   useEffect(() => {
@@ -115,14 +114,14 @@ export default function CommandPalette({ classic = false }: { classic?: boolean 
           }
         }}
       >
-        <p id={titleId} className="command-palette-title">{classic ? t('搜索', 'Search') : t('快速前往', 'Quick navigation')}</p>
+        <p id={titleId} className="command-palette-title">{t('快速前往', 'Quick navigation')}</p>
         <label className="command-palette-field">
           <Search size={16} strokeWidth={1.5} />
           <input
             ref={inputRef}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder={classic ? t('搜索页面', 'Search pages') : t('大厅、展厅、目录、模型、诊断', 'Hub, hall, catalog, model, diagnosis')}
+            placeholder={t('搜索页面、机型工具或工作台', 'Hub, hall, catalog, model, diagnosis')}
             aria-controls="command-results"
             aria-activedescendant={active ? `command-${active.id}` : undefined}
             aria-autocomplete="list"
@@ -150,6 +149,6 @@ export default function CommandPalette({ classic = false }: { classic?: boolean 
         </ul>
       </div>
     </div>,
-    classic ? document.querySelector('.classic-version-shell .fluid-body') ?? document.body : document.body,
+    document.body,
   );
 }

@@ -114,7 +114,6 @@
 .expo-header .theme-switch,
 .expo-header .expo-icon-button { width: 34px; height: 34px; min-height: 34px; }
 .expo-header .demo-note-button { min-height: 32px; }
-.expo-header .ui-version-switch button { min-height: 28px; }
 .expo-icon-button {
   display: inline-flex;
   align-items: center;

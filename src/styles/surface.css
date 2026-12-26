@@ -1,20 +1,37 @@
-/* One neutral set of surfaces for both shells. Keep semantic safety and
-   evidence colours, maps and diagnostic content under their own themes. */
-:root [data-ui-version][data-route] {
+/* Primary workspace surfaces. Evidence and safety visuals retain their semantics. */
+:root {
   --surface-page: #f8faf9;
+  --field-accent: #e5a435;
+  --field-amber-ink: #83510e;
+  --field-amber-fill: #fff3d8;
+  --field-action: #106047;
+  --field-on-action: #fff;
+  --field-hover: #094633;
+  --field-steel: #61736c;
+  --field-radius: 10px;
+  --field-panel-radius: 16px;
+  --field-popover-shadow: 0 10px 34px #0d2b211c, 0 2px 6px #0d2b2108;
   --surface-sheet: #fff;
-  --surface-ink: #18231f;
-  --surface-sub: #55645f;
-  --surface-rule: #e0e7e3;
+  --surface-ink: #172721;
+  --surface-sub: #52645b;
+  --surface-rule: #dce5df;
   --surface-track: #e8eeeb;
-  --surface-tint: #dcf0e7;
-  --surface-blue: #11634c;
+  --surface-tint: #e1f0e8;
+  --surface-blue: #116349;
   --surface-shadow: 0 1px 3px #131c3710, 0 8px 28px -15px #131c3715;
-  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--ui-font);
   -webkit-font-smoothing: antialiased;
 }
-:root.theme-dark [data-ui-version][data-route] {
+:root.theme-dark {
   --surface-page: #101715;
+  --field-accent: #f1b64a;
+  --field-amber-ink: #ffd585;
+  --field-amber-fill: #3e301b;
+  --field-action: #8adbbc;
+  --field-on-action: #082e21;
+  --field-hover: #a4ebce;
+  --field-steel: #afc6bb;
+  --field-popover-shadow: 0 12px 40px #0006;
   --surface-sheet: #19221f;
   --surface-ink: #eff7f3;
   --surface-sub: #adc0b9;
@@ -31,6 +48,8 @@ html:root .new-version-shell[data-ui-version='new'][data-route] {
   --field-card: var(--surface-sheet);
   --field-wash: var(--surface-tint);
   --field-blue: var(--surface-blue);
+  --nv-background: var(--surface-page);
+  --nv-on-primary: var(--field-on-action);
   --nv-card: var(--surface-sheet);
   --nv-muted: var(--surface-sub);
   --nv-border: var(--surface-rule);
@@ -45,15 +64,6 @@ html:root .new-version-shell[data-ui-version='new'][data-route] {
   --border: var(--surface-rule);
   background: var(--surface-page);
   color: var(--surface-ink);
-}
-html:root .fluid-workspace[data-ui-version='old'][data-route] {
-  --wb-bg: var(--surface-page);
-  --wb-card: var(--surface-sheet);
-  --wb-text: var(--surface-ink);
-  --wb-muted: var(--surface-sub);
-  --wb-line: var(--surface-rule);
-  --wb-blue: var(--surface-blue);
-  --wb-tint: var(--surface-tint);
 }
 html:root .new-version-shell[data-ui-version] .new-version-header-glass {
   border: 0; border-radius: 0; border-bottom: 1px solid var(--surface-rule);
@@ -71,19 +81,6 @@ html:root .new-version-shell[data-ui-version] .new-version-tools :is(.theme-swit
 }
 html:root .new-version-shell[data-ui-version] .new-version-tools button:not([aria-pressed]):hover {
   background: var(--surface-track); color: var(--surface-ink);
-}
-html:root .new-version-shell[data-ui-version] .new-version-tools .ui-version-switch {
-  border: 0; border-radius: 2rem; padding: .2rem; background: var(--surface-track); box-shadow: none;
-}
-html:root .new-version-shell[data-ui-version] .new-version-tools .ui-version-switch button {
-  font-size: .8rem; font-weight: 510; letter-spacing: 0; color: var(--surface-sub);
-}
-html:root .new-version-shell[data-ui-version] .new-version-tools .ui-version-switch button[aria-pressed='true'] {
-  color: var(--surface-ink); font-weight: 620;
-}
-html:root [data-ui-version] .ui-version-switch .ui-version-indicator {
-  --selection-fill: var(--surface-sheet);
-  --selection-shadow: 0 1px 4px #14254920;
 }
 html:root .new-version-shell[data-ui-version] .new-version-navigation .nv-nav-pill {
   background: var(--surface-tint); border: 0; border-radius: .9rem; box-shadow: none;
@@ -155,14 +152,14 @@ html .new-version-shell[data-ui-version] :is(.expo-world-stage, .expo-catalog) {
 }
 @media (max-width: 760px) {
   html:root .new-version-shell[data-ui-version] .new-version-header-content {
-    grid-template-columns: auto minmax(0, 1fr); gap: .08rem .45rem; padding: .3rem .6rem;
+    grid-template-columns: auto minmax(0, 1fr) auto; gap: .45rem; padding: .25rem .6rem;
   }
   .new-version-header .new-version-brand { padding-left: 2.4rem; gap: .44rem; }
   html .new-version-shell[data-ui-version] .new-version-header .new-version-tools {
-    grid-column: 1/-1; grid-row: 2; justify-content: space-between; width: 100%; gap: 2px;
+    grid-column: 3; grid-row: 1; justify-content: flex-end; width: auto; gap: 2px;
   }
   .new-version-header .dev-preview-status { justify-self: end; border: 0; padding: 0; gap: .2rem; }
-  .new-version-header .dev-preview-status .preview-privacy { left: auto; right: 0; }
+  .new-version-header .dev-preview-status .preview-privacy { position: fixed; top: 3.7rem; left: auto; right: .75rem; width: min(23rem, calc(100vw - 1.5rem)); }
   html .new-version-shell[data-ui-version] .new-version-nav-toggle[data-collapsed='true'] {
     position: absolute; left: 1.3rem; top: .85rem; bottom: auto;
   }
@@ -268,123 +265,19 @@ html:root [data-ui-version] .knowledge-page .manual-collection-stats > div:nth-c
   html:root [data-ui-version][data-route] .knowledge-page .knowledge-page-heading { margin-bottom: .85rem; }
 }
 
-
-/* Keep the classic global reset out of the dark toolbar. */
-html:root .fluid-workspace[data-ui-version='old'] .knowledge-page .page-container { padding-block-start: 1rem; }
-html .fluid-workspace[data-ui-version='old'] .knowledge-page .library-collections {
-  background: transparent !important;
-}
-html .fluid-workspace[data-ui-version='old'] .knowledge-page :is(.library-collections, .point-cloud-controls) button {
-  border-radius: .7rem !important;
-}
-html .fluid-workspace[data-ui-version='old'] .point-cloud-controls { background-color: var(--surface-track); }
-html .fluid-workspace[data-ui-version='old'] .point-cloud-controls button[aria-pressed='true'] {
-  background-color: var(--surface-sheet) !important; color: var(--surface-ink) !important;
-}
-@media (max-width: 600px) {
-  html:root .fluid-workspace[data-ui-version='old'] .fluid-topbar {
-    padding-inline: .65rem; gap: .35rem;
-  }
-  html:root .fluid-workspace[data-ui-version='old'] .fluid-topbar .fluid-breadcrumb {
-    min-width: 0; flex: 1 1 0; overflow: hidden;
-  }
-  html:root .fluid-workspace[data-ui-version='old'] .fluid-tools { gap: .08rem; flex: none; }
-  html:root .fluid-workspace[data-ui-version='old'] .ui-version-switch button { padding-inline: .38rem; }
-  html:root .fluid-workspace[data-ui-version='old'] .knowledge-page :is(.page-container, .knowledge-graph-views) {
-    padding-inline: 0;
-  }
-}
-html .fluid-workspace[data-ui-version='old'] .cloud-bar button { border-radius: 1rem !important; }
-html .fluid-workspace[data-ui-version='old'] .cloud-bar .cloud-tools button[aria-pressed='true'],
-html .fluid-workspace[data-ui-version='old'] .cloud-bar button:hover {
-  background-color: #293556 !important; color: #edf4ff !important;
-}
-html .fluid-workspace[data-ui-version='old'] .point-cloud .cloud-bar > button[aria-pressed='true'] {
-  background-color: #99e2ff !important; color: #091c30 !important;
-}
-html .fluid-workspace[data-ui-version='old'] .point-cloud .point-cloud-search input { padding-inline-start: 2.7rem !important; }
-html .fluid-workspace[data-ui-version='old'] .ui-version-switch {
-  border: 0 !important; border-radius: 2rem !important; background-color: var(--surface-track);
-}
-html .fluid-workspace[data-ui-version='old'] .ui-version-switch button { border-radius: 2rem !important; }
-html .fluid-workspace[data-ui-version='old'] .ui-version-switch button[aria-pressed='true'] {
-  background: transparent !important; color: var(--surface-ink) !important;
-}
-html .fluid-workspace[data-ui-version='old'] .ui-version-indicator .fluid-selection-surface {
-  background: var(--surface-sheet) !important;
-}
-html .fluid-workspace[data-ui-version='old'] .cloud-camera-view[data-tracked] { outline: 2px solid #2bb6a2; }
-html .fluid-workspace[data-ui-version='old'] .cloud-reticle[data-mode='spread']::after { outline: 2px solid currentColor; }
-
-/* Lead with a single invitation and make the examples usable with a thumb. */
-html:root [data-ui-version][data-route='/chat'] .chat-twin-link {
-  display: inline-flex; gap: .44rem; align-items: center; align-self: flex-start;
-  font-size: .8rem; line-height: 1.5; color: var(--surface-sub); padding: .55rem .72rem;
-  margin-bottom: .3rem; background: var(--surface-sheet); border-radius: 2rem;
-}
-html:root [data-ui-version][data-route='/chat'] .chat-twin-link:hover { color: var(--surface-blue); }
-html:root [data-ui-version][data-route='/chat'] .chat-twin-link svg:first-child { color: var(--surface-blue); }
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-toolbar-actions { flex: 1 0 auto; }
-@media (max-width: 360px) {
-  html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-machine-trigger span { display: none; }
-}
-html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .chat-empty h2 {
-  color: var(--surface-ink); font-size: clamp(1.4rem, 2.3vw, 2rem); letter-spacing: -.02em; line-height: 1.32;
-}
-html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .chat-empty > p { text-wrap: balance; margin-top: .9rem; color: var(--surface-sub); line-height: 1.7; }
-html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .new-version-main .chat-composer {
-  background: var(--surface-sheet); border: 1px solid var(--surface-rule); border-radius: 1.5rem;
-  padding: .65rem .95rem .45rem; box-shadow: 0 8px 32px -14px #111c421e;
-}
-html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .new-version-main .chat-composer:focus-within {
-  border-color: var(--surface-blue); box-shadow: 0 0 0 3px var(--surface-tint);
-}
-html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .new-version-main .chat-compose-row button { border-radius: 50%; }
-html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .new-version-main .chat-message.is-user > div:first-child {
-  border: 0; background: var(--surface-track); border-radius: 1.25rem;
-}
-html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-twin-link {
-  margin-left: .8rem; margin-top: .45rem;
-}
-@media (max-width: 600px) {
-  html:root .fluid-workspace[data-ui-version='old'] .dev-preview-status {
-    align-self: center; margin: 0 auto .32rem; padding-block: 0; transform: none;
-    max-width: calc(100% - 1.5rem);
-  }
-  html:root .fluid-workspace[data-ui-version='old'] .preview-privacy {
-    min-width: min(20rem, calc(100vw - 2rem)); left: 50%; right: auto; transform: translateX(-50%);
-  }
-  html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-message-list:has(.chat-empty) {
-    padding-block: 4rem .35rem;
-  }
-  html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-empty { padding: 0; }
-  html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-empty > div:first-child { margin-bottom: .5rem; }
-  html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-empty > div:last-child { margin-top: .7rem; }
-  html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-empty > p { margin-top: .45rem; }
-}
-@media (max-height: 540px) {
-  html:root :is(.new-version-shell, .fluid-workspace)[data-ui-version][data-route='/chat'] .new-version-main .chat-composer { padding: .18rem .75rem; }
-}
-@media (forced-colors: active) {
-  [data-ui-version] :is(.library-collections, .point-cloud-controls, .cloud-bar) button[aria-pressed='true'] {
-    outline: 2px solid Highlight;
-  }
-}
-
 /* A quiet, contiguous frame. Keep the route itself scrollable on short screens. */
 html:root .new-version-shell[data-ui-version] > .new-version-header {
   margin: 0; width: 100%; max-width: none; padding: 0; background: var(--surface-sheet);
 }
 html:root .new-version-shell[data-ui-version] .new-version-header-glass { width: 100%; max-width: none; }
 html:root .new-version-shell[data-ui-version] .new-version-nav-item.is-active svg { color: var(--surface-blue); }
-html:root .new-version-shell[data-ui-version] .field-hero h1 { font-size: clamp(2rem, 3.45vw, 3.8rem); line-height: 1.18; }
+
 html:root .new-version-shell[data-ui-version] .new-version-workspace {
   width: 100%; margin: 0 auto; gap: 0; max-width: 1780px;
 }
 html:root .new-version-shell[data-ui-version] .new-version-content {
   padding: clamp(16px, 2vw, 34px) clamp(18px, 2.4vw, 42px) 0;
 }
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .new-version-content { padding-top: .65rem; }
 html:root .new-version-shell[data-ui-version][data-route='/knowledge'] .new-version-breadcrumb { display: none; }
 html:root .new-version-shell[data-ui-version] .knowledge-page .page-container { padding-inline: 0; }
 .nav-caption { display: none; }
@@ -415,90 +308,11 @@ html:root .new-version-shell[data-ui-version] .knowledge-page .page-container { 
   .new-version-header .new-version-brand { padding-left: 2.5rem; }
 }
 
-/* Empty conversations present the editor first. A real thread keeps the
-   original scroll boundary and the composer docked below its messages. */
-html:root .new-version-shell[data-route='/chat'] .chat-glass .chat-toolbar {
-  border-bottom: 0; flex-wrap: wrap; gap: .4rem .85rem;
-}
-html:root .new-version-shell[data-route='/chat'] .chat-toolbar .chat-twin-link {
-  margin: 0; padding: .32rem .62rem; background: var(--surface-track); font-size: .77rem;
-}
-html:root .new-version-shell[data-route='/chat'] .chat-start {
-  align-items: stretch; overflow-y: auto; overflow-x: hidden;
-  padding: 0 .4rem 1rem; overscroll-behavior: contain;
-}
-html:root .new-version-shell[data-route='/chat'] .chat-start > .overflow-y-auto {
-  flex: none; overflow: visible; margin-top: auto; padding: 1rem 0 0;
-}
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-message-list {
-  width: 100%; padding: 0 0 1.1rem;
-}
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .new-version-main .chat-start .chat-empty { margin: 0 auto; }
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-empty > div:first-child {
-  display: flex; color: var(--surface-blue); margin-bottom: .9rem;
-}
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-empty > p {
-  margin-top: .6rem; max-width: 38rem; font-size: .93rem;
-}
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-composer {
-  max-width: 48rem; padding: 1rem 1.2rem .75rem; box-shadow: 0 6px 24px -8px #143b2b22;
-}
-@media (max-width: 760px) {
-  html:root .new-version-shell[data-route='/chat'] .chat-toolbar .chat-twin-link { order: 3; }
-  .chat-empty .diagnosis-signal { height: 3.35rem; }
-}
-@media (max-height: 630px) {
-  html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-thread.chat-start .chat-empty > div:first-child { display: none; }
-}
-
-/* The workspace keeps its object picker and activity log visible together. */
-html:root .fluid-workspace[data-route='/'] .wb-page-heading {
-  padding: clamp(1rem, 2.4vw, 2.2rem); border-radius: 1.35rem;
-  background-color: var(--surface-tint);
-}
-html:root .fluid-workspace[data-route='/'] .wb-page-heading .wb-button {
-  border-radius: 2rem !important; min-height: 44px; padding-inline: 1rem;
-}
-html:root .fluid-workspace[data-route='/'] .wb-grid-two > .wb-panel { border-radius: 1.1rem !important; }
-
-/* Keep the same height while typing so the focused composer stays put. */
-.diagnosis-signal { color: var(--surface-blue); height: clamp(3rem, 8vh, 5rem); width: auto; }
-html:root [data-ui-version][data-route='/chat'] .chat-prompts {
-  display: flex; justify-content: center; flex-wrap: wrap; gap: .55rem;
-  width: 100%; margin: 1.1rem auto 0; flex: none;
-}
-html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-prompts {
-  margin-bottom: auto; padding-bottom: 5vh;
-}
-.chat-prompts[data-has-draft='true'] { visibility: hidden; }
-html:root [data-ui-version][data-route='/chat'] .chat-prompts .chat-chip {
-  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
-  min-height: 40px; padding: .5rem 1rem; font-size: .84rem;
-  color: var(--surface-sub); border: 1px solid var(--surface-rule);
-  background: var(--surface-sheet); border-radius: 2rem !important; cursor: pointer;
-}
-html:root [data-ui-version][data-route='/chat'] .chat-prompts .chat-chip:is(:hover,:focus-visible) {
-  background-color: var(--surface-tint); color: var(--surface-blue); border-color: var(--surface-blue);
-}
-.chat-prompts .chat-chip::before { content: ''; background: #548d75; height: .45rem; width: .45rem; border-radius: 50%; }
-.chat-prompts .chat-chip:nth-child(2)::before { background: #739acf; }
-.chat-prompts .chat-chip:nth-child(3)::before { background: #da9b48; }
-.chat-prompts .chat-chip:nth-child(4)::before { background: #a082cd; }
-@media (max-width: 650px) {
-  html:root [data-ui-version][data-route='/chat'] .chat-prompts {
-    display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); max-width: 21rem;
-  }
-  html:root [data-ui-version][data-route='/chat'] .chat-prompts .chat-chip { min-height: 44px; padding-inline: .5rem; }
-}
 @media (prefers-reduced-motion: no-preference) {
-  .diagnosis-signal rect { transform-box: fill-box; transform-origin: center; animation: signal-start .56s both ease-out; }
-  .chat-prompts button { transition: background-color .18s, border-color .18s, transform .18s; }
-  .chat-prompts button:active { transform: scale(.97); }
   .archive-totals strong { animation: count-arrive .3s ease-out; }
   .knowledge-graph-link svg { transition: transform .45s cubic-bezier(.2,.75,.25,1); }
   .knowledge-graph-link:is(:hover,:focus-visible) svg { transform: rotate(36deg); }
 }
-@keyframes signal-start { from { transform: scaleY(.35); } 53% { transform: scaleY(1.12); } }
 @keyframes count-arrive { from { opacity: .62; transform: translateY(3px); } }
 
 /* One compact reading surface, with the source type visible before expanding. */

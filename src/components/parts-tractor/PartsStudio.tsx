@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useId, useRef, useState, type ChangeEvent, type KeyboardEvent } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
-import { Camera, Download, Upload, X } from 'lucide-react';
+import { Camera, Download, Route, Upload, X } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
 import DeferredScene from '@/components/DeferredScene';
 import { PREMIUM_MOTION_ENABLED } from '@/components/motion/flag';
@@ -20,7 +20,7 @@ import { STUDIO_LIGHTS, STUDIO_PRESENTATIONS, type StudioLight, type StudioPrese
 import PartsTractorScene from './PartsTractorScene';
 import { partTitle, resolveSelection, selectionForPart, type CatalogPart, type PartsModelId } from './parts-catalog';
 import { faultList, partExample } from './part-faults';
-import { DEFAULT_PARTS_MODEL, orderedParts, PARTS_MODEL_ORDER, PARTS_SHOWCASE } from './parts-models';
+import { DEFAULT_PARTS_MODEL, orderedParts, PARTS_MODEL_ORDER, PARTS_SHOWCASE, T70_WALKTHROUGH } from './parts-models';
 import '../tractor-viewer.css';
 import './parts-studio.css';
 
@@ -267,6 +267,29 @@ export default function PartsStudio({ onImport }: { onImport: (event: ChangeEven
           </button>
           <p className="studio-share-note" aria-live="polite">{shareNote}</p>
         </div>
+        {modelId === 't70' && <details className="parts-walkthrough">
+          <summary><Route size={17} aria-hidden="true" />{t('鸿鹄 T70 部件导览', 'Honghu T70 part guide')}</summary>
+          <ol>
+            {T70_WALKTHROUGH.map(({ name, presentation: view }, index) => {
+              const item = resolveSelection(name, modelId);
+              if (!item) return null;
+              const showXray = view === 'xray' && !staticView;
+              return <li key={name}>
+                <button type="button" aria-pressed={selection === name} onClick={event => {
+                  setFaultPartId(null);
+                  setExplode(0);
+                  if (!staticView) setPresentation(view);
+                  choose(name);
+                  returnFocus.current = event.currentTarget;
+                }}>
+                  <span aria-hidden="true">{index + 1}</span>
+                  {partTitle(item.node, language, modelId)}
+                  {showXray && <small>{t('透视', 'X-ray')}</small>}
+                </button>
+              </li>;
+            })}
+          </ol>
+        </details>}
         {activeSimulation && <p className="parts-simulation-note" data-source="simulated" role="status"><strong>{t('仿真数据 · 告警结构定位', 'Simulated data · Alert structure selection')}</strong><span>{selectedLabel} · <time dateTime={new Date(activeSimulation.at).toISOString()}>{new Date(activeSimulation.at).toLocaleTimeString(language === 'zh' ? 'zh-CN' : 'en-GB', { hour12: false })}</time> · {t('所选样本的定位；当前告警以面板为准。', 'Selection from that sample; current alerts are in the panel.')}</span><button type="button" onClick={() => setSimulation(null)}>{t('清除定位高亮', 'Clear selection highlight')}</button></p>}
         <div className="model-stage parts-stage" data-model={modelId} data-outline={outline ? 'on' : 'off'} data-engine={modelId === 'diesel' && engineRunning && !reduced && !staticView ? 'running' : 'paused'} data-component={selection ?? 'all'} data-fault={faultPartId ?? ''} data-simulation={activeSimulation?.partId ?? ''} data-explode={explode >= 1 ? 'open' : 'closed'}>
           <div className="parts-viewport" tabIndex={staticView ? -1 : 0} role="group" aria-label={t('结构示意视图；可用二维列表选择部件', 'Structure view; use the 2D list to select parts')} onPointerDownCapture={event => {

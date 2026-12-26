@@ -60,11 +60,18 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     const engineSerial = record.requiredEngineSerialRange?.first ?? record.requiredEngineSerialRange?.last;
     const equipment = [
       manualNumber && '随车手册 ' + [manualNumber, issue].filter(Boolean).join(' '),
-      !manualNumber && issue && '版次 ' + issue, attachment, configuration,
+      !manualNumber && issue && !(market && source?.required_manual_issue === issue) && '版次 ' + issue, attachment, configuration,
       minimum && '整机序列号 ' + minimum, engineSerial && '发动机序列号 ' + engineSerial, required_brake_system === 'air' && '实车装有气制动',
       equipmentContext(title, record.text)].filter(Boolean).join('，');
     const context = { machineType: '拖拉机', brand, model: exactModel };
     const question = market + ['查阅 ' + entry_id, equipment].filter(Boolean).join('，');
+    if (views.every(view => referenceVerification(view.status) === 'failed')) {
+      // Keep the immutable identity for audits, but never return it from
+      // the public retriever, even if the caller names its ID and title.
+      assert.deepEqual(retrieve(question, 3, context), [], entry_id);
+      assert.deepEqual(retrieve(question + '，' + title, 3, context), [], entry_id);
+      continue;
+    }
     const scopeKey = JSON.stringify([brand, exactModel, market, equipment]);
     let scope = scopes.get(scopeKey);
     if (!scope) {
@@ -98,4 +105,18 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     }
   }
   assert.equal(archiveById.size, 0);
+});
+
+test('6110M 查阅原编号时区分印次与实车型号，旧版次和未通过的摘要不出值', () => {
+  loadKnowledgeBase();
+  const model = { brand: '约翰迪尔', model: '6110M', machineType: '拖拉机' };
+  const id = 'KB-JD-6110M-002';
+  const question = '北美版，版次 L4，查阅 ' + id;
+  for (const query of [question, question + '，版次 L4', '北美版，随车手册 OMAL219620 L4，查阅 ' + id]) {
+    assert.equal(retrieve(query, 1, model)[0]?.entryId, id, query);
+  }
+  for (const query of ['北美版，查阅 ' + id, question.replace('L4', 'D0'), question + '，版次 D0',
+    question + '，机型 6135M', question.replace('北美', '欧洲'), question.replace('002', '312')]) {
+    assert.deepEqual(retrieve(query, 3, model), [], query);
+  }
 });

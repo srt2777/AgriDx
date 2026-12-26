@@ -42,9 +42,9 @@ export const WORLD_ZONES = [
 ] as const;
 
 /** All pavilion destinations stay inside the modern workspace. */
-export function pavilionDestination(id: ZoneId): { path: '/knowledge' | '/chat' | '/models'; classicResearch: false } {
+export function pavilionDestination(id: ZoneId): { path: '/knowledge' | '/chat' | '/models' } {
   const zone = WORLD_ZONES.find(item => item.id === id)!;
-  return { path: zone.path, classicResearch: false };
+  return { path: zone.path };
 }
 
 export interface DriveState {

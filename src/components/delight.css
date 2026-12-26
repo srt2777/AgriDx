@@ -1,4 +1,4 @@
-/* New-version delight. Classic pages do not carry data-ui-version="new". */
+/* New-version delight. */
 
 .nv-ticker { font-variant-numeric: tabular-nums; }
 
@@ -127,11 +127,6 @@ html[data-ui-version='new'] [data-sonner-toaster] {
 html[data-ui-version='new'] [data-sonner-toast] {
   backdrop-filter: blur(16px);
   box-shadow: 0 16px 40px rgb(0 0 0 / 24%), inset 0 1px 0 rgb(255 255 255 / 16%);
-}
-html[data-ui-version='old'] [data-sonner-toaster] {
-  --normal-bg: var(--card);
-  --normal-text: var(--foreground);
-  --normal-border: var(--border);
 }
 
 @media (prefers-reduced-motion: reduce) {

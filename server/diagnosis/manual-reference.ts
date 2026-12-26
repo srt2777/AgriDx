@@ -1,0 +1,81 @@
+import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
+import type { parseManualReference } from '../../shared/manual-reference';
+import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { archiveModelKey, archiveModelKeys, canonicalBrand } from '../knowledge/scope';
+import { isRimTreadEntry, rimTreadLocator, rimTreadReference } from '../knowledge/rim-tread';
+import { sriSpeedReference } from '../knowledge/sri-speed';
+import { axleReference } from '../knowledge/axle-chart';
+import { parsePages } from '../knowledge/pages';
+import type { KnowledgeChunk } from '../knowledge/types';
+
+type Reference = NonNullable<ReturnType<typeof parseManualReference>>;
+
+function response(content: string, knowledgeSources: ChatKnowledgeSource[] = []): ChatResponse {
+  return {
+    choices: [{ message: { role: 'assistant', content } }], provider: 'knowledge-base',
+    model: 'manual-reference', answerMode: 'local-evidence', fellBack: false,
+    knowledgeChunks: knowledgeSources.length, knowledgeSources,
+  };
+}
+
+/** Explain the record the reader opened, without treating a handbook edition,
+ * a search filter or an alternative model on the page as a confirmed machine. */
+export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[],
+  selected: { brand?: string; model?: string }): ChatResponse {
+  const t = (zh: string, en: string) => ref.english ? en : zh;
+  const rows = candidates.filter(row => row.entryId === ref.entryId && row.sourceId === ref.sourceId);
+  const row = rows.length === 1 ? rows[0] : undefined;
+  if (!row || !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified' ||
+      row.riskLevel === 'high' || row.entryType !== '机型资料' || !row.pages?.pdf ||
+      !row.locator || !row.version || !row.scopeBoundary?.trim()) {
+    return response(t('这条手册资料当前没有可引用的已核验原页。请回到机型目录核对编号、来源和复核状态。',
+      'No verified manual page is available for this selection. Check the entry, source and review status in the model directory.'));
+  }
+
+  const filters = ref.filters;
+  const mismatch = (values: string[], expected?: string) => {
+    const chosen = filters.filter(value => values.includes(value));
+    return chosen.length > 1 || (chosen.length === 1 && !!expected && chosen[0] !== expected);
+  };
+  if (!selected.brand || !selected.model || !row.brand || canonicalBrand(row.brand) !== canonicalBrand(selected.brand) ||
+      !archiveModelKeys(row).includes(archiveModelKey(selected.model)) ||
+      mismatch(['CAB', 'ROPS'], row.configuration) || mismatch(['2WD', '4WD'], row.driveConfiguration) ||
+      mismatch(['国三', '国四'], row.emissionStage)) {
+    return response(t('请先核对铭牌和当前选择的品牌、完整型号及配置。所选资料与当前车辆还不能对应。',
+      'Check the make, full model and configuration against the nameplate. The selected entry could not be matched.'));
+  }
+
+  // Different models in the same entry can point to different printed
+  // pages. Narrow the citation without writing to a shared index object.
+  const model = selected.model.toUpperCase();
+  const locator = isRimTreadEntry(row.entryId) ? rimTreadLocator(row.locator, model) : row.locator;
+  const lines = row.text.split(/\r?\n/);
+  const facts = lines.filter(line => line.startsWith('- 手册要点：'));
+  const point = facts.length === 1 ? facts[0].replace(/^- 手册要点：/, '').trim() : '';
+  if (!point || !locator) {
+    return response(t('该页需结合原表阅读，请在机型目录展开原条目。', 'Open the entry in the model directory to consult the original table.'));
+  }
+  const reference = rimTreadReference({ ...row, locator }, model) ?? sriSpeedReference(row, model) ?? axleReference(row, model);
+  const limits = lines.flatMap(line => {
+    const match = /^- (适用范围|限制|安全[^：]*|警告|禁止|注意事项|适用条件|脚注|表头条件|原印核对|使用限制|补证范围|图表边界|同册配置依据)：(.+)$/.exec(line);
+    if (!match) return [];
+    const value = (match[1] === '图表边界' ? match[2].split('｜').at(-1)! : match[2]).trim();
+    if (!value || point.includes(value) || reference?.conditions.includes(value)) return [];
+    if (/^适用(范围|条件)$/.test(match[1]) && row.scopeBoundary!.includes(value)) return [];
+    return [value];
+  });
+  const scope = [...new Set([reference?.conditions ?? row.scopeBoundary, ...limits])].join('\n\n');
+  const edition = row.requiredManualNumber ? [row.requiredManualNumber, row.requiredManualIssue].filter(Boolean).join(' ') : row.version;
+  const citation: ChatKnowledgeSource = {
+    entryId: row.entryId, sourceId: row.sourceId, heading: row.heading, source: row.source,
+    entryType: row.entryType, evidenceKind: 'archive', evidenceLabel: t('已核验手册 · 查阅', 'Verified manual · Reference'),
+    sourceIndexed: true, referenceVerification: 'verified', applicability: 'pending',
+    usage: 'reference-only', diagnosticEvidence: false, locator, version: row.version,
+    scopeBoundary: row.scopeBoundary, answerScope: scope, sourceTitle: row.sourceTitle,
+    pages: locator === row.locator ? row.pages : parsePages(locator), models: row.models, status: row.status,
+  };
+  return response([point, t('**适用条件**　', '**Scope**  ') + scope,
+    edition + ' · ' + locator,
+    t('仅供查阅。作业前请核对本机配置、序列号和随车手册印次。', 'Reference only. Check the configuration, serial number and edition supplied with your machine before use.'),
+  ].join('\n\n'), [citation]);
+}

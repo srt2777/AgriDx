@@ -1,3 +1,4 @@
+import { hasFailedVerification } from '@shared/evidence-review';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -5,19 +6,20 @@ import { BookOpen, ChevronRight, SlidersHorizontal } from 'lucide-react';
 import type { KnowledgeLibrary, KnowledgeOrganization, LibraryEntry, LibraryKind } from '@shared/knowledge-catalog';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { KnowledgePeek } from '@/components/CardPeek';
-import { useUiVersion } from '@/hooks/useUiVersion';
 
 export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: LibraryEntry; lang: string; initiallyOpen?: boolean }) {
+  const withheld = entry.collection === 'archive' && hasFailedVerification(entry.status);
   const [open, setOpen] = useState(initiallyOpen);
-  const version = useUiVersion();
   const { t, format, separator } = useUiCopy(lang);
   const terminology = entry.collection === 'learning' && entry.learningKind === 'terminology';
   const category = terminology ? t('术语参考', 'Terminology reference') : entry.collection === 'learning' ? t('通识学习', 'General learning') : t('来源归档', 'Source archive');
   return <details className="evidence-entry" data-collection={entry.collection} open={open} onToggle={event => setOpen(event.currentTarget.open)}>
-    <summary><BookOpen size={20} strokeWidth={1.4} /><div><h3>{format(entry.title)}</h3>
+    <summary><BookOpen size={20} strokeWidth={1.4} /><div><h3>{withheld ? t('复核未通过 · 仅保留历史记录', 'Review failed · Historical record only') : format(entry.title)}</h3>
       <span>{entry.entryId}{separator}{category}{format(entry.entryType) !== category && <>{separator}{format(entry.entryType)}</>}</span>
-    </div>{version === 'new' && <KnowledgePeek kind={entry.collection === 'learning' ? 'learning' : 'archive'} caption={entry.entryType} />}<ChevronRight size={18} className="evidence-toggle" /></summary>
+    </div><KnowledgePeek kind={entry.collection === 'learning' ? 'learning' : 'archive'} caption={entry.entryType} /><ChevronRight size={18} className="evidence-toggle" /></summary>
     {open && <div className="evidence-entry-body">
+      {withheld && <p className="withheld-evidence"><strong>{t('此条已暂停引用。', 'This entry has been withheld. ')}</strong>
+        {t('请勿用原摘要中的数值或步骤调整车辆。', 'Do not use its original values or procedures to adjust the tractor.')}</p>}
       <dl className="evidence-provenance">
         <div><dt>{t('核验状态', 'Verification status')}</dt><dd>{entry.status}</dd></div>
         {entry.collection === 'learning' ? <>
@@ -31,7 +33,12 @@ export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: Lib
           <div><dt>{t('适用范围', 'Applicability')}</dt><dd>{entry.scopeBoundary}</dd></div>
         </>}
       </dl>
-      <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{entry.content}</DeferredMarkdown></div>
+      {withheld ? <details className="withheld-original">
+        <summary>{t('查阅原摘要与复核记录', 'View the original summary and review notes')}</summary>
+        <h4>{format(entry.title)}</h4>
+        <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{entry.content}</DeferredMarkdown></div>
+      </details> :
+        <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{entry.content}</DeferredMarkdown></div>}
       {entry.collection === 'archive' && <div className="evidence-entry-footer"><Link className="hero-text-link" to={`/knowledge?${new URLSearchParams({ brand: entry.brand, model: entry.models[0] })}`}>
         {t('查看这份资料的机型目录', 'Open this document’s model directory')}<ChevronRight size={15} />
       </Link></div>}

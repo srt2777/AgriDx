@@ -13,6 +13,7 @@ type Family = 'stuck' | 'rescueQuestion' | 'brakeLamp' | 'noSymptom' | 'entrapme
 type Slot = 'other' | 'load' | 'measure' | 'wheel' | 'wheelNoise' | 'pair' | 'side' | 'mark' | 'needle' | 'symptom' | 'speed' | 'grip' | 'motion' | 'crank' | 'where' | 'when' | 'liquid' |
   'engineSound' | 'gauge' | 'warning' | 'change' | 'exhaust' | 'parked' | 'implement' | 'tool';
 export interface FieldReport {
+  risingGauge?: boolean;
   family: Family;
   observed: Partial<Record<Slot, string>>;
   skipped: Slot[];
@@ -933,6 +934,12 @@ const reminders: Record<Family, string> = {
 
 function focusAdvice(s: FieldReport) {
   const o = s.observed;
+  if (s.family === 'hot' && s.risingGauge) {
+    if (o.parked !== '已停稳') return '水温表在往上走，先停止作业，按本机规程安全停车、停机。远离蒸汽和风扇，热机或带压时不要开盖。';
+    const gauge = o.gauge ? '你记得当时' + o.gauge + '。' : '';
+    return gauge + '保持停机，热机或带压时不要开盖，不要重新启动看表。' +
+      (o.gauge ? '把作业负荷和当时的表针位置告诉维修人员，核对冷却系统。' : '');
+  }
   if (s.family === 'wheelIssue') {
     const facts = [o.wheel, o.side, o.motion, o.wheelNoise, o.when].filter(Boolean).join('，');
     const note = facts ? '你提到' + facts + '。' : '';

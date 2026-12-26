@@ -5,7 +5,7 @@
   color: var(--foreground);
   background: radial-gradient(ellipse at 50% 0%, var(--accent), transparent 52%),
     var(--background);
-  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: var(--ui-font);
 }
 
 .new-version-skip-link { position: fixed; z-index: 60; top: -80px; left: 20px; padding: 10px 16px; border-radius: 8px; background: var(--card); color: var(--foreground); font-size: 13px; font-weight: 600; box-shadow: 0 8px 24px rgb(0 0 0 / 28%); }
@@ -31,19 +31,14 @@
 .new-version-route-label { color: var(--muted-foreground); }
 .new-version-header, .new-version-subheader { flex-shrink: 0; }
 .new-version-main { min-width: 0; flex: 1 0 auto; }
-.new-version-shell[data-route='/chat'] { height: 100dvh; overflow: hidden; }
-.new-version-shell[data-route='/chat'] .new-version-main { display: flex; flex-direction: column; min-height: 0; }
-.new-version-shell[data-route='/chat'] .chat-glass { height: auto; min-height: 0; flex: 1; }
 
 /* Existing feature pages consume the shared CSS variables; these rules only adapt their viewport chrome. */
 .new-version-shell .knowledge-page { min-height: calc(100dvh - 140px); }
-.new-version-shell .chat-glass { height: calc(100dvh - 8.5rem); min-height: 520px; }
-.new-version-shell .site-header { display: none; }
 .new-version-shell h1,
 .new-version-shell h2,
 .new-version-shell h3,
 .new-version-shell h4,
-.new-version-shell .font-serif { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+.new-version-shell .font-serif { font-family: var(--ui-font); }
 /* The attribute raises specificity above the legacy html.dark material rule,
    which otherwise leaves a green rim around model controls in dark mode. */
 .new-version-shell[data-ui-version='new'] .model-control-glass,
@@ -68,7 +63,6 @@
   .new-version-wordmark small { display: none; }
   .new-version-subheader { padding-block: 11px 12px; font-size: 9px; }
   .new-version-route-label { display: none; }
-  .new-version-shell .chat-glass { height: calc(100dvh - 10.5rem); min-height: 440px; }
 }
 
 .new-version-header { width: min(100% - 56px, 1744px); margin: 8px auto 0; }
@@ -84,8 +78,6 @@
 .new-version-header .theme-switch,
 .new-version-header .new-version-language { width: 34px; height: 34px; min-height: 34px; }
 .new-version-header .demo-note-button { min-height: 32px; padding-inline: 10px; font-size: 11px; }
-.new-version-header .ui-version-switch button { min-height: 28px; padding-block: 2px; }
-.new-version-header .ui-version-switch.is-exhibition button { min-width: 56px; }
 @media (pointer: coarse) {
   .new-version-header .command-launch,
   .new-version-header .theme-switch,
@@ -94,9 +86,7 @@
   .expo-header .theme-switch,
   .expo-header .expo-icon-button { width: 40px; height: 40px; min-height: 40px; }
   .new-version-header .demo-note-button,
-  .expo-header .demo-note-button,
-  .new-version-header .ui-version-switch button,
-  .expo-header .ui-version-switch button { min-height: 40px; }
+  .expo-header .demo-note-button { min-height: 40px; }
 }
 .new-version-nav-item { position: relative; border-radius: 999px; }
 .new-version-nav-label { position: relative; z-index: 1; }
@@ -113,13 +103,11 @@
   .new-version-brand { grid-column: 1; grid-row: 1; }
   .new-version-tools { grid-column: 1; grid-row: 2; justify-content: flex-start; gap: 8px; flex-wrap: wrap; }
   .new-version-navigation { grid-column: 1; grid-row: 3; }
-  .new-version-shell .chat-glass { height: calc(100dvh - 16rem); }
 }
 
 .new-version-wordmark small { color: var(--wheat); }
 
-/* Knowledge, diagnosis, and the model studio share the hall's night-blue frame.
-   Classic pages never use this shell. */
+/* Knowledge, diagnosis, and the model studio share the hall's night-blue frame. */
 html.theme-dark .new-version-shell {
   background:
     radial-gradient(ellipse 88% 42% at 50% -10%, rgb(122 215 255 / 16%), transparent 62%),
@@ -169,11 +157,6 @@ html.theme-dark .new-version-shell .model-stage {
 .new-version-main .modern-research-page { padding-block: 16px 48px; }
 .modern-research-page > h1 { font-size: 28px; margin-bottom: 24px; }
 .modern-research-page .research-section { padding: 24px; border-radius: 16px; }
-.new-version-shell[data-route='/chat'] .new-version-workspace { align-items: stretch; overflow: hidden; }
-.new-version-shell[data-route='/chat'] .new-version-content { overflow: hidden; }
-.new-version-shell[data-route='/chat'] .new-version-main { flex: 1; overflow: hidden; }
-.new-version-shell[data-route='/chat'] .route-shell-reveal { display: flex; flex: 1; min-height: 0; flex-direction: column; }
-.new-version-shell[data-route='/chat'] .chat-glass { height: auto; min-height: 0; flex: 1; }
 @media (max-width: 900px) {
   .new-version-workspace { display: flex; flex-direction: column; width: 100%; margin-top: 8px; padding-bottom: calc(72px + env(safe-area-inset-bottom,0px)); }
   .new-version-content { width: 100%; flex: 1; }

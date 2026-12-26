@@ -1,6 +1,6 @@
 {
   "name": "agri-fault-diagnosis",
-  "version": "4.1.482",
+  "version": "4.1.483",
   "private": true,
   "type": "module",
   "scripts": {
@@ -36,7 +36,6 @@
   "dependencies": {
     "@dimforge/rapier3d-compat": "^0.21.0",
     "@mediapipe/tasks-vision": "0.10.17",
-    "@radix-ui/colors": "^3.0.0",
     "@radix-ui/react-alert-dialog": "^1.1.14",
     "@radix-ui/react-slot": "^1.2.3",
     "@react-three/drei": "^10.7.8",

@@ -23,7 +23,7 @@ interface ChatSessionOptions {
    * Called with the final reply of each settled turn (assistant or error).
    * ChatPage uses it to speak voice-initiated turns; text turns ignore it.
    */
-  onTurnSettled?: (turn: { messageId: string; role: 'assistant' | 'error'; content: string }) => void;
+  onTurnSettled?: (turn: { messageId: string; role: 'assistant' | 'error'; content: string; saveFailed?: boolean }) => void;
 }
 
 /** Owns conversation lifecycle; the page renders the workspace and input controls. */
@@ -83,7 +83,7 @@ export function useChatSession({ handoff, translate: t, focusInput, minLoadingMs
     setDeviceNotes(device?.notes || '');
     setMachineType(device?.machineType || ''); setBrand(device?.brand || ''); setModel(device?.model || '');
   }, []);
-  const resumeOnBoot = !(isRecord(handoff) && ['machineType', 'brand', 'model', 'question'].some(key => typeof handoff[key] === 'string'));
+  const [resumeOnBoot] = useState(() => !(isRecord(handoff) && ['machineType', 'brand', 'model', 'question'].some(key => typeof handoff[key] === 'string')));
   const memory = useDiagnosticMemory(onRestore, onDevice, resumeOnBoot);
   const profile: DeviceProfile = useMemo(() => ({ name: deviceName.trim(), machineType, brand: brand.trim(), model: model.trim(), hours: hours.trim() ? Number(hours) : null, notes: deviceNotes.trim() }), [deviceName, machineType, brand, model, hours, deviceNotes]);
 
@@ -170,7 +170,7 @@ export function useChatSession({ handoff, translate: t, focusInput, minLoadingMs
       setCurrentFallbackReason(reply.fallbackReason);
       setMessages((previous) => previous.map((message) => message.id === loadingMessage.id
         ? { id: message.id, ...reply } : message));
-      onTurnSettled?.({ messageId: loadingMessage.id, role: reply.role === 'error' ? 'error' : 'assistant', content: reply.content });
+      onTurnSettled?.({ messageId: loadingMessage.id, role: reply.role === 'error' ? 'error' : 'assistant', content: reply.content, saveFailed: reply.memorySaveFailed });
     } catch (error) {
       if (requestRef.current !== controller) return;
       resetStatus();

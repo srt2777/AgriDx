@@ -1,3 +1,4 @@
+import { canvasFont } from '../../lib/canvas-font';
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Html, MeshReflectorMaterial, OrbitControls, RoundedBox, useGLTF } from '@react-three/drei';
@@ -250,7 +251,7 @@ function ZoneSign({ number, color }: { number: string; color: string }) {
     context.fillStyle = color;
     context.fillRect(0, 0, 14, 128);
     context.fillStyle = '#f4fbff';
-    context.font = '700 64px sans-serif';
+    context.font = `700 64px ${canvasFont()}`;
     context.fillText(number, 36, 84);
     const map = new THREE.CanvasTexture(canvas);
     map.colorSpace = THREE.SRGBColorSpace;

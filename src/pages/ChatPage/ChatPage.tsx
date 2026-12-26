@@ -1,11 +1,11 @@
 import { sha256Hex } from '../../../shared/sha256';
-import { compactAnswerBoundaries, offerOverheatWorkspace } from '../../features/chat/presentation';
+import { compactAnswerBoundaries, offerOverheatWorkspace, separateServiceNotice } from '../../features/chat/presentation';
 import { AnswerFeedback } from './AnswerFeedback';
 import { EvidenceReview } from './EvidenceReview';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
-import { useRef, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
-import { Send, Trash2, Loader2, Bot, User, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer } from 'lucide-react';
+import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
+import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -21,11 +21,9 @@ import {
   AlertDialogTrigger,
 } from '@/components/ui/alert-dialog';
 import { toast } from 'sonner';
-import { LiquidGlass } from '@/components/ui/liquid-glass';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import content, { pick } from '@/data/content';
 import { useLang } from '@/hooks/useLang';
-import { useUiVersion } from '@/hooks/useUiVersion';
 
 import type { ChatProvider } from '@shared/chat';
 import { MACHINE_TYPES_ZH, MACHINE_TYPES_EN, composeDiagnosticQuestion, readDiagnosticTextAttachment, type ChatMessage } from '@/features/chat/session';
@@ -46,9 +44,9 @@ import { useTelemetry } from '@/hooks/useTelemetry';
 
 export default function ChatPage() {
   const location = useLocation();
+  const navigate = useNavigate();
   const handoff: unknown = location.state;
   const lang = useLang();
-  const version = useUiVersion();
   const { t } = useUiCopy(lang);
   const providerLabel = (provider?: ChatProvider) =>
     provider === 'knowledge-base' ? t('本地知识库', 'Local knowledge base') :
@@ -63,19 +61,23 @@ export default function ChatPage() {
   } : undefined;
   useEffect(() => {
     const node = workspaceRef.current;
-    if (!node || version !== 'new') return;
+    if (!node) return;
+    // Measure the persistent header, independent of entrance transforms,
+    // browser scroll anchoring and the active message's position.
+    const header = node.closest('.new-version-shell')?.querySelector('.new-version-header');
     const fit = () => {
       const viewport = window.visualViewport;
-      const available = Math.max(240, (viewport?.height ?? window.innerHeight) + (viewport?.offsetTop ?? 0) - node.getBoundingClientRect().top - 12);
+      const top = header?.getBoundingClientRect().height ?? 0;
+      const available = Math.max(220, (viewport?.height ?? window.innerHeight) - top);
       node.style.setProperty('--chat-available-height', `${available}px`);
     };
     fit();
     const observer = new ResizeObserver(fit);
-    if (node.parentElement) observer.observe(node.parentElement);
+    if (header) observer.observe(header);
     window.addEventListener('resize', fit);
     window.visualViewport?.addEventListener('resize', fit);
     return () => { observer.disconnect(); window.removeEventListener('resize', fit); window.visualViewport?.removeEventListener('resize', fit); node.style.removeProperty('--chat-available-height'); };
-  }, [version]);
+  }, []);
   const focusInput = useCallback(() => {
     if (window.matchMedia('(pointer: fine)').matches) textareaRef.current?.focus({ preventScroll: true });
   }, []);
@@ -86,7 +88,17 @@ export default function ChatPage() {
     syncStatus, pendingTurn, pendingStorageFailed, recoverSavedRecord, discardPendingTurn,
     diagnosisMode, setDiagnosisMode, deviceName, setDeviceName, hours, setHours, deviceNotes, setDeviceNotes, progress, setProgress,
     engineModel, setEngineModel, faultCodeInput, setFaultCodeInput, attachment, setAttachment, sendError,
-  } = useChatSession({ handoff, translate: t, focusInput, telemetrySummary, minLoadingMs: version === 'new' && PREMIUM_MOTION_ENABLED ? 900 : 0, onTurnSettled: (turn) => voiceApiRef.current?.handleTurnSettled(turn.messageId, turn.role, turn.content) });
+  } = useChatSession({
+    handoff, translate: t, focusInput, telemetrySummary,
+    onTurnSettled: turn => {
+      // Navigation only supplies the initial draft. A reload after the
+      // answer must resume the saved conversation, not replay the handoff.
+      if (handoff && turn.role === 'assistant' && !turn.saveFailed) {
+        navigate(location.pathname + location.search + location.hash, { replace: true, state: null, preventScrollReset: true });
+      }
+      voiceApiRef.current?.handleTurnSettled(turn.messageId, turn.role, turn.content);
+    },
+  });
   const voice = useChatVoice({
     translate: t,
     onTranscript: (text) => {
@@ -115,7 +127,7 @@ export default function ChatPage() {
       toast.success(t('已复制未保存内容', 'Unsaved content copied'));
     } catch { toast.error(t('复制失败，请使用导出保存。', 'Copy failed; use export instead.')); }
   }, [pendingTurn, t]);
-  const orb = useDiagnosisOrb(PREMIUM_MOTION_ENABLED && version === 'new' && isLoading);
+  const orb = useDiagnosisOrb(PREMIUM_MOTION_ENABLED && isLoading);
   useUpdateBlocker('/chat', isLoading || memory.busy || !memory.ready || !!input.trim() || !!attachment
     || progress.trim() !== (memory.session?.progress ?? '')
     || hasUnsavedProfile(profile, memory.devices.find(device => device.id === memory.deviceId)));
@@ -131,9 +143,14 @@ export default function ChatPage() {
   const lastMessageRef = useRef<HTMLDivElement>(null);
   const previousLastMessage = useRef<Pick<ChatMessage, 'id' | 'role'> | undefined>(undefined);
   const followThread = useRef(true);
-  // The classic immersive context panel starts closed on every viewport: it
-  // overlays the thread instead of pushing messages down, so it is never a
-  // resident row. The new-version panel also started closed.
+  const [showLatest, setShowLatest] = useState(false);
+  const trackScroll = () => {
+    const thread = threadRef.current;
+    if (!thread) return;
+    const distance = thread.scrollHeight - thread.scrollTop - thread.clientHeight;
+    followThread.current = distance < 100;
+    setShowLatest(distance > 160);
+  };
   const [contextOpen, setContextOpen] = useState(false);
   const contextTriggerRef = useRef<HTMLButtonElement>(null);
   const contextPanelRef = useRef<HTMLElement>(null);
@@ -147,10 +164,6 @@ export default function ChatPage() {
   const voiceApiRef = useRef<ReturnType<typeof useChatVoice> | null>(null);
 
   useEffect(() => {
-    // Shared by both versions: the new-version settings/extras details only
-    // exist there (their refs stay null in the classic UI), while the
-    // context panel exists in both, so outside-click and Escape handling
-    // must also run for the classic floating panel.
     const onPointerDown = (event: PointerEvent) => {
       const target = event.target as Node;
       if (settingsRef.current?.open && !settingsRef.current.contains(target)) settingsRef.current.open = false;
@@ -171,21 +184,20 @@ export default function ChatPage() {
     document.addEventListener('pointerdown', onPointerDown);
     document.addEventListener('keydown', onKeyDown);
     return () => { document.removeEventListener('pointerdown', onPointerDown); document.removeEventListener('keydown', onKeyDown); };
-  }, [contextOpen, version]);
+  }, [contextOpen]);
 
   const scrollToBottom = useCallback(() => {
     if (!followThread.current) return;
-    if (version === 'new' && threadRef.current) threadRef.current.scrollTo({ top: threadRef.current.scrollHeight, behavior: 'auto' });
+    if (threadRef.current) threadRef.current.scrollTo({ top: threadRef.current.scrollHeight, behavior: 'auto' });
     else messagesEndRef.current?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
-  }, [version]);
+  }, []);
   useEffect(() => {
     const last = messages.at(-1);
     const previous = previousLastMessage.current;
     previousLastMessage.current = last && { id: last.id, role: last.role };
-    if (version === 'old' && messages.length === 0) return;
     // When a long reply replaces its loading row, start at its beginning so the
     // first diagnosis and safety guidance are not scrolled out of view.
-    if (version === 'new' && followThread.current && previous?.id === last?.id && previous?.role === 'loading' && last?.role !== 'loading') {
+    if (followThread.current && previous?.id === last?.id && previous?.role === 'loading' && last?.role !== 'loading') {
       const thread = threadRef.current;
       const message = lastMessageRef.current;
       if (thread && message) {
@@ -194,12 +206,12 @@ export default function ChatPage() {
       }
     }
     scrollToBottom();
-  }, [messages, scrollToBottom, version]);
+  }, [messages, scrollToBottom]);
 
   useEffect(() => {
     const timer = window.setTimeout(focusInput, 100);
     return () => window.clearTimeout(timer);
-  }, [focusInput, version]);
+  }, [focusInput]);
 
   // A voice draft starts a spoken turn (its reply is read aloud); a typed
   // draft never does. Either way a new turn stops any playback in progress.
@@ -241,6 +253,12 @@ export default function ChatPage() {
     [sendMessage, voice],
   );
 
+  const addDetail = useCallback((label: string) => {
+    voiceDraftRef.current = false;
+    setInput(current => current + (current.trim() ? '\n' : '') + label + t('：', ': '));
+    textareaRef.current?.focus();
+  }, [setInput, t]);
+
   const handleStopRequest = useCallback(() => {
     voice.cancelPendingSpeech();
     stopRequest();
@@ -257,8 +275,24 @@ export default function ChatPage() {
   }, [setInput]);
 
   const isEmpty = messages.length === 0;
+  // field-sizing is still unavailable in some mobile browsers. Reset height
+  // before measuring, so pasted text, voice drafts and clearing shrink as well.
+  useLayoutEffect(() => {
+    const field = textareaRef.current;
+    if (!field) return;
+    const resize = () => {
+      field.style.height = 'auto';
+      field.style.height = field.scrollHeight + 'px';
+    };
+    resize();
+    let width = field.clientWidth;
+    const observer = new ResizeObserver(() => {
+      if (width !== field.clientWidth) { width = field.clientWidth; resize(); }
+    });
+    if (field.parentElement) observer.observe(field.parentElement);
+    return () => observer.disconnect();
+  }, [input, isEmpty]);
   const composedLength = composeDiagnosticQuestion(input, attachment).length;
-  const plate = [machineType, brand, model].filter(Boolean).join(' · ');
   const typeOptions = lang === 'zh' ? MACHINE_TYPES_ZH : MACHINE_TYPES_EN;
   const serviceStatus = currentFallbackReason === 'provider_unavailable'
     ? t('本地知识库 · LLM 暂不可用', 'Local KB · LLM temporarily unavailable')
@@ -290,17 +324,16 @@ export default function ChatPage() {
     </select>
   </>;
   const telemetryControl = <>
-    <label className={`inline-flex min-h-11 cursor-pointer items-center gap-2${version === 'old' ? ' rounded-md border border-border px-3 py-2' : ''}`}><input type="checkbox" checked={includeTelemetry} onChange={event => setIncludeTelemetry(event.target.checked)} disabled={isLoading || memory.busy} />{t('携带仿真监测摘要', 'Attach simulated monitoring summary')}</label>
+    <label className="inline-flex min-h-11 cursor-pointer items-center gap-2"><input type="checkbox" checked={includeTelemetry} onChange={event => setIncludeTelemetry(event.target.checked)} disabled={isLoading || memory.busy} />{t('携带仿真监测摘要', 'Attach simulated monitoring summary')}</label>
     {includeTelemetry && <div className="min-w-0 rounded-md border border-amber-500/40 bg-amber-500/5 px-3 py-2"><p>{t('发送前预览；将发送给所选模型服务。', 'Preview before sending; it will be sent to the selected model service.')}</p><pre className="mt-1 max-h-20 overflow-auto whitespace-pre-wrap">{telemetrySummary?.text}</pre><p className="mt-1 font-medium">{t('以下为仿真演示数据，不是真实设备读数，不得据此给出确定性故障结论。', 'Simulation demo data, not real device readings; do not use it for a definitive fault conclusion.')}</p></div>}
   </>;
   const clearControl = !isEmpty && <AlertDialog>
     <AlertDialogTrigger asChild>
-      <Button variant={version === 'new' ? 'ghost' : 'secondary'} size={version === 'new' ? 'icon' : 'sm'} className="chat-clear shrink-0" aria-label={t('清空对话', 'Clear conversation')} title={t('清空对话', 'Clear conversation')} disabled={isEmpty || isLoading || memory.busy}>
+      <Button variant="ghost" size="icon" className="chat-clear shrink-0" aria-label={t('清空对话', 'Clear conversation')} title={t('清空对话', 'Clear conversation')} disabled={isEmpty || isLoading || memory.busy}>
         <Trash2 className="h-4 w-4" />
-        {version === 'old' && <span className="hidden sm:inline">{t('清空对话', 'Clear')}</span>}
       </Button>
     </AlertDialogTrigger>
-    <AlertDialogContent portalContainer={version === 'old' ? document.querySelector<HTMLElement>('.classic-version-shell .fluid-body') ?? undefined : undefined}>
+    <AlertDialogContent>
       <AlertDialogHeader>
         <AlertDialogTitle>{t('确认清空对话？', 'Clear all messages?')}</AlertDialogTitle>
         <AlertDialogDescription>{t('清空后当前所有对话记录将被删除，且无法恢复。', 'All current messages will be deleted and cannot be recovered.')}</AlertDialogDescription>
@@ -311,9 +344,9 @@ export default function ChatPage() {
       </AlertDialogFooter>
     </AlertDialogContent>
   </AlertDialog>;
-  const extraControl = <details ref={version === 'new' ? extrasRef : undefined} className={version === 'new' ? 'chat-input-extras is-popover' : 'chat-input-extras mb-2 text-xs'}>
-    <summary className="cursor-pointer py-1">{t('补充资料', 'Add details')}</summary>
-    <div className={version === 'new' ? 'chat-input-extras-panel' : undefined}>
+  const extraControl = <details ref={extrasRef} className="chat-input-extras">
+    <summary><Plus size={18} aria-hidden="true" />{t('补充资料', 'Add details')}</summary>
+    <div className="chat-input-extras-panel">
       <div className="mt-2 grid gap-2 sm:grid-cols-2">
         <label>{t('发动机型号', 'Engine model')}<input value={engineModel} onChange={event => setEngineModel(event.target.value)} maxLength={100} disabled={isLoading || memory.busy} className="mt-1 h-10 w-full rounded-md border border-border bg-background px-3 text-sm" /></label>
         <label>{t('故障码原文（逗号分隔）', 'Fault codes (comma separated)')}<input value={faultCodeInput} onChange={event => setFaultCodeInput(event.target.value)} maxLength={660} disabled={isLoading || memory.busy} className="mt-1 h-10 w-full rounded-md border border-border bg-background px-3 text-sm" /></label>
@@ -329,10 +362,13 @@ export default function ChatPage() {
     </Link>
   );
   const hasDraft = Boolean(input.trim() || attachment);
+  const promptIcons = [Thermometer, Cloud, MoveVertical, Cog];
   const examples = isEmpty && (
     <div className="chat-prompts" role="group" aria-label={t('填入示例问题', 'Insert a sample question')}
       data-has-draft={hasDraft}>
-      {content.CHAT_QUICK_QUESTIONS.map(q => (
+      {content.CHAT_QUICK_QUESTIONS.map((q, index) => {
+        const Icon = promptIcons[index] ?? Tractor;
+        return (
         <button type="button" key={q.zh} title={pick(q, lang)}
           onClick={() => {
             voiceDraftRef.current = false;
@@ -341,22 +377,23 @@ export default function ChatPage() {
           }}
           disabled={hasDraft || isLoading || memory.busy || voice.isTranscribing || voice.isRecording}
           className="chat-chip">
-          {pick(q.label, lang)}
+          <Icon size={16} aria-hidden="true" />{pick(q.label, lang)}
         </button>
-      ))}
+        );
+      })}
     </div>
   );
 
   return (
-    <div ref={workspaceRef} className={`flex h-[calc(100dvh-5.625rem)] flex-col chat-glass${version === 'new' ? ' is-premium' : ''}`}>
-      {version === 'new' && <div className="chat-toolbar">
-        <strong className="chat-toolbar-title" data-shared-target="diagnosis">{t('智能诊断', 'Diagnosis')}</strong>
+    <div ref={workspaceRef} className="chat-glass">
+      <div className="chat-toolbar">
+        <h1 className="chat-toolbar-title" data-shared-target="diagnosis">{t('智能诊断', 'Diagnosis')}</h1>
         <div className="chat-toolbar-actions">
           <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
-            <Settings2 className="h-4 w-4" aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
+            <Tractor size={17} aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
           </Button>
           <details ref={settingsRef} className="chat-settings">
-            <summary aria-label={includeTelemetry ? t('回答设置，已附加仿真监测摘要', 'Answer settings, simulated monitoring attached') : t('回答设置', 'Answer settings')}>{t('设置', 'Settings')}{includeTelemetry && <span className="chat-settings-active">{t('仿真已附', 'Sim on')}</span>}</summary>
+            <summary aria-label={includeTelemetry ? t('回答设置，已附加仿真监测摘要', 'Answer settings, simulated monitoring attached') : t('回答设置', 'Answer settings')}><Settings2 size={17} aria-hidden="true" /><span>{t('设置', 'Settings')}</span>{includeTelemetry && <span className="chat-settings-active">{t('仿真已附', 'Sim on')}</span>}</summary>
             <div className="chat-settings-panel">
               <p className="chat-service-status" role="status" title={configurationHint}>{serviceStatus}</p>
               <div className="chat-mode-control">{modeControl}</div>
@@ -365,81 +402,31 @@ export default function ChatPage() {
           </details>
           {clearControl}
         </div>
-      </div>}
-
-      <div className={version === 'new' ? `chat-workspace${contextOpen ? '' : ' is-context-closed'}` : 'relative flex min-h-0 flex-1 flex-col'}>
-      {version === 'old' && <div className="old-chat-compact-bar">
-        <span className="old-chat-compact-plate" title={plate}>{plate || t('未选择机型', 'No model selected')}</span>
-        {includeTelemetry && <span className="text-xs">{t('仿真已附', 'Sim on')}</span>}
-        <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="old-chat-compact-trigger shrink-0 gap-1"
-          aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
-          <Settings2 className="h-4 w-4" aria-hidden="true" />{t('机型与记录', 'Machine & history')}
-        </Button>
-        {clearControl}
-      </div>}
-      {version === 'old' && contextOpen && <aside ref={contextPanelRef} id="chat-machine-context" className="old-chat-compact-panel" aria-label={t('机型与记录', 'Machine and history')}>
-        <p className="mb-2 text-xs text-muted-foreground" role="status" title={configurationHint}>{serviceStatus}</p>
-        <div className="old-chat-compact-panel-section">{modeControl}</div>
-        <div className="old-chat-compact-panel-section">{telemetryControl}</div>
-        <MachineContext framed onClose={() => { setContextOpen(false); contextTriggerRef.current?.focus(); }} {...contextProps} />
-      </aside>}
-      <div className={version === 'new' ? (isEmpty ? 'chat-thread chat-start' : 'chat-thread') : 'contents'}>
-      {/* 消息列表 */}
-      <div ref={threadRef} onScroll={() => { const node = threadRef.current; if (node) followThread.current = node.scrollHeight - node.scrollTop - node.clientHeight < 100; }} className="min-h-0 flex-1 overflow-y-auto" role="log" aria-label={t('诊断对话', 'Diagnosis conversation')} aria-live="polite">
-        <div className="chat-message-list mx-auto max-w-3xl px-4 py-6 md:px-6">
-
-          {/* 空状态 / 欢迎态 */}
-          {isEmpty && (
-            <div className="chat-empty flex flex-col items-center py-8 text-center">
-              <div className="mb-4 flex items-center justify-center">
-                {version === 'new' && PREMIUM_MOTION_ENABLED
-                  ? <ThinkingOrbs state="listening" label={t('待命', 'Listening')} />
-                  : <svg className="diagnosis-signal" viewBox="0 0 104 72" aria-hidden="true">
-                    <path fill="currentColor" opacity=".08" d="M18 36C18 9 49-2 75 13s4 58-22 54S18 56 18 36Z" />
-                    <path fill="currentColor" opacity=".09" d="M30 58C9 32 45 8 61 5s42 35 18 51-39 15-49 2Z" />
-                    {[6, 16, 30, 44, 25, 39, 24, 14, 6].map((height, i) =>
-                      <rect key={i} x={17 + i * 8} y={36 - height / 2} width="5" height={height} rx="2.5"
-                        fill={i === 5 ? '#d49a39' : 'currentColor'} style={{ animationDelay: (i * 46) + 'ms' }} />)}
-                  </svg>}
-              </div>
-              <h2 className="font-serif text-xl font-bold text-foreground">{t('农机遇到了什么问题？', 'What’s happening with your machine?')}</h2>
-              <p className="mt-2 max-w-md text-sm text-muted-foreground">{t(
-                '说说哪里不对劲。知道机型、故障码或当时的工况，也可以一起告诉我。',
-                'Start with what you see or hear. Include the model, fault code or operating conditions if you know them.',
-              )}</p>
-
-              {version === 'old' && examples}
+      </div>
+      <div className="chat-workspace">
+      <div className={isEmpty ? 'chat-thread chat-start' : 'chat-thread'}>
+      <div ref={threadRef} onScroll={trackScroll} className="chat-scroll" role="log" aria-label={t('诊断对话', 'Diagnosis conversation')} aria-live="polite">
+        <div className="chat-message-list">
+          {isEmpty && <div className="chat-empty">
+            <div className="chat-insignia" aria-hidden="true">
+              <Tractor size={35} />
+              <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
+                <path d="M1 8h7l3-5 4 11 4-13 3 7h9" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </div>
-          )}
-
-          {/* 消息列表 */}
+            <h2>{t('农机遇到了什么问题？', 'What’s happening with your machine?')}</h2>
+            <p>{t('用自己的话说说症状，我会一步步帮你排查。', 'Describe what you see or hear. We’ll work through it together.')}</p>
+          </div>}
           {messages.map((msg, position) => (
             <div
               key={msg.id}
               ref={msg.id === messages.at(-1)?.id ? lastMessageRef : undefined}
-              className={`chat-message mb-4 flex ${msg.role === 'user' ? 'is-user justify-end' : 'is-reply justify-start'}${msg.role === 'loading' ? ' is-thinking' : ''}${msg.role === 'assistant' ? ' is-answer' : ''}`}
+              className={`chat-message ${msg.role === 'user' ? 'is-user' : msg.role === 'error' ? 'is-error' : msg.role === 'loading' ? 'is-thinking' : 'is-answer'}`}
             >
-              {msg.role !== 'user' && (
-                <div className="mr-2 mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary">
-                  <Bot className="h-4 w-4" />
-                </div>
-              )}
-              {msg.role === 'assistant' && (
-                <span className="mr-2 mt-1 max-w-12 shrink-0 truncate text-xs font-medium text-muted-foreground">{t('司稼', 'Sijia')}</span>
-              )}
-              <div
-                className={`min-w-0 break-words ${msg.role === 'user' ? 'max-w-[85%] md:max-w-[75%]' : 'w-full'} rounded-2xl px-4 py-3 text-sm leading-relaxed ${
-                  msg.role === 'user'
-                    ? 'rounded-tr-sm bg-primary text-primary-foreground'
-                    : msg.role === 'error'
-                    ? 'rounded-tl-sm border border-destructive/30 bg-destructive/5 text-destructive'
-                    : msg.role === 'loading'
-                    ? 'rounded-tl-sm border border-border/60 bg-card text-muted-foreground'
-                    : 'rounded-tl-sm border border-border/60 bg-card text-foreground'
-                }`}
-              >
+              <span className="sr-only">{msg.role === 'user' ? t('你', 'You') : t('司稼', 'Sijia')}</span>
+              <div className="chat-message-body">
                 {msg.role === 'loading' ? (
-                  version === 'new' && PREMIUM_MOTION_ENABLED ? (
+                  PREMIUM_MOTION_ENABLED ? (
                     <ThinkingOrbs
                       state={orb === 'listening' ? 'searching' : orb}
                       label={orb === 'solving' ? t('整理判断…', 'Sorting the answer…') : t('检索资料…', 'Searching evidence…')}
@@ -447,7 +434,7 @@ export default function ChatPage() {
                   ) : (
                     <div className="flex items-center gap-2">
                       <Loader2 className="h-4 w-4 animate-spin" />
-                      <span>{t('正在思考...', 'Thinking...')}</span>
+                      <span>{t('正在核对资料…', 'Checking the evidence…')}</span>
                     </div>
                   )
                 ) : msg.role === 'user' ? (
@@ -455,7 +442,7 @@ export default function ChatPage() {
                 ) : msg.role === 'error' ? (
                   <div className="whitespace-pre-wrap" role="alert">{msg.content}</div>
                 ) : (
-                  <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} disabled={isLoading || memory.busy || sendBlocked} />
+                  <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} onDetail={addDetail} disabled={isLoading || memory.busy || sendBlocked || voice.isRecording || voice.isTranscribing} />
                 )}
                 {msg.role === 'assistant' && position === messages.length - 1 && messages[position - 1]?.role === 'user'
                   && offerOverheatWorkspace(messages[position - 1].content) && twinLink}
@@ -475,26 +462,19 @@ export default function ChatPage() {
                   </div>
                 )}
               </div>
-              {msg.role === 'user' && (
-                <div className="ml-2 mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-primary/80 text-primary-foreground">
-                  <User className="h-4 w-4" />
-                </div>
-              )}
             </div>
           ))}
           <div ref={messagesEndRef} />
         </div>
       </div>
 
-      {/* 输入区：旧版改为居中悬浮卡片（见 chat-layout.css 的旧版规则），
-          不再是通栏贴边条；新版 contentClassName 保持原样。 */}
-      <LiquidGlass
-        variant="regular"
-        className="chat-input-glass"
-        contentClassName={version === 'old' ? 'chat-input-content px-4 py-2 md:px-6' : 'chat-input-content border-t border-border/60 px-4 py-4 md:px-6'}
-      >
-        <form onSubmit={handleSubmit} className="chat-composer mx-auto max-w-3xl">
-          {version === 'old' && extraControl}
+      <div className="chat-input-content">
+        {!isEmpty && showLatest && <button type="button" className="chat-latest" aria-label={t('回到最新回答', 'Go to latest answer')} onClick={() => {
+          followThread.current = true;
+          setShowLatest(false);
+          scrollToBottom();
+        }}><ArrowDown size={17} /></button>}
+        <form onSubmit={handleSubmit} className="chat-composer">
           {attachment && <div className="chat-attachment mb-2 rounded-md border border-border p-2 text-xs"><div className="flex items-center justify-between gap-2"><span className="truncate">{attachment.name} · {attachment.text.length} {t('字符', 'characters')}</span><Button type="button" variant="ghost" size="icon" className="h-8 w-8" disabled={isLoading} aria-label={t('移除文本报告', 'Remove text report')} onClick={() => setAttachment(undefined)}><X className="h-3.5 w-3.5" /></Button></div><details><summary className="cursor-pointer">{t('预览将发送的文本', 'Preview text to send')}</summary><pre className="mt-2 max-h-32 overflow-auto whitespace-pre-wrap break-words">{attachment.text}</pre></details></div>}
           {pendingTurn && (syncStatus === 'unsaved' || syncStatus === 'recovering' || pendingTurn.recovered) && <div role="alert" className="mb-2 rounded-md border border-amber-500/40 bg-amber-500/5 p-3 text-xs leading-relaxed">
             <p className="font-medium">{pendingTurn.recovered
@@ -515,7 +495,7 @@ export default function ChatPage() {
               <Button type="button" variant="ghost" size="sm" onClick={() => { if (window.confirm(t('丢弃未保存的问答副本？该轮将只留在已保存记录中，无法恢复。', 'Discard the unsaved copy? That turn will only remain in the saved record and cannot be recovered.'))) discardPendingTurn(); }}>{t('丢弃未保存副本', 'Discard unsaved copy')}</Button>
             </div>
           </div>}
-          <div className="chat-compose-row flex items-end gap-2">
+          <div className="chat-compose-row">
             <Textarea
               aria-label={t('故障描述', 'Fault description')}
               aria-describedby="chat-input-help"
@@ -524,11 +504,15 @@ export default function ChatPage() {
               value={input}
               onChange={handleInputChange}
               onKeyDown={handleKeyDown}
-              placeholder={t('描述您遇到的农机故障现象...', 'Describe the fault symptom...')}
-              className={version === 'old' ? 'min-h-[44px] resize-none' : 'min-h-[60px] resize-none'}
+              placeholder={isEmpty ? t('描述故障现象，或输入机型和故障码', 'Describe a symptom or enter a model and fault code') : t('补充情况或继续提问', 'Add details or ask a follow-up')}
+              className="chat-draft"
               rows={1}
               disabled={isLoading || memory.busy || sendBlocked}
             />
+            <div className="chat-composer-footer">
+            {extraControl}
+            <span id="chat-input-help" className="sr-only">{t('电脑上按 Enter 发送，Shift + Enter 换行。手机上点发送按钮。', 'Enter to send, Shift+Enter for a new line. On a phone, tap send.')}</span>
+            <span className={`chat-character-count${composedLength > 2000 ? ' text-destructive' : ''}`} hidden={composedLength < 1500}>{composedLength} / 2000</span>
             {voice.voiceSupported !== false && (
               <Button
                 type="button"
@@ -552,12 +536,13 @@ export default function ChatPage() {
               type="submit"
               size="icon"
               disabled={(!input.trim() && !attachment) || composedLength > 2000 || memory.busy || sendBlocked}
-              className={version === 'new' && PREMIUM_MOTION_ENABLED ? 'shrink-0 glass-press' : 'shrink-0'}
-              data-motion={version === 'new' && PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined}
+              className={PREMIUM_MOTION_ENABLED ? 'shrink-0 glass-press' : 'shrink-0'}
+              data-motion={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined}
               aria-label={t('发送', 'Send')}
             >
-              <Send className="h-4 w-4" />
+              <ArrowUp size={21} aria-hidden="true" />
             </Button>}
+            </div>
           </div>
           {(voice.isRecording || voice.isTranscribing) && (
             <p role="status" className="mt-2 flex items-center gap-2 text-xs text-muted-foreground">
@@ -571,29 +556,22 @@ export default function ChatPage() {
               )}
             </p>
           )}
-          <div className="chat-composer-footer mt-2 flex justify-between gap-3 text-xs text-muted-foreground">
-            {version === 'new' && extraControl}
-            <span id="chat-input-help" className="chat-shortcut-help"><span className="hidden sm:inline">{t('Enter发送，Shift + Enter换行', 'Enter to send, Shift+Enter for newline')}</span><span className="sm:hidden">{t('点击发送；回车换行', 'Tap send; Enter adds a line')}</span></span>
-            <span className={composedLength > 2000 ? 'text-destructive' : ''}>{composedLength} / 2000</span>
-          </div>
           {sendError && <p role="alert" className="mt-2 text-xs text-destructive">{sendError}</p>}
         </form>
-      </LiquidGlass>
-      {version === 'new' && examples}
       </div>
-      {version === 'new' && (
+      {examples}
+      </div>
         <aside ref={contextPanelRef} id="chat-machine-context" hidden={!contextOpen} className="chat-context" aria-label={t('机具上下文', 'Machine context')}>
-          <MachineContext framed={false} onClose={() => { setContextOpen(false); contextTriggerRef.current?.focus(); }} {...contextProps} />
+          <MachineContext onClose={() => { setContextOpen(false); contextTriggerRef.current?.focus(); }} {...contextProps} />
         </aside>
-      )}
       </div>
     </div>
   );
 }
 
-function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
+function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }: {
   question: string;
-  message: ChatMessage; t: (zh: string, en: string) => string; onAnswer: (answer: string) => void; disabled: boolean;
+  message: ChatMessage; t: (zh: string, en: string) => string; onAnswer: (answer: string) => void; onDetail: (label: string) => void; disabled: boolean;
 }) {
   const reply = message.diagnosticReply;
   const sources = message.knowledgeSources || [];
@@ -618,20 +596,23 @@ function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
     : [...new Set(manuals.flatMap(source =>
       compactAnswerBoundaries(source.scopeBoundary ?? '', reply?.understanding ?? '')))];
   const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
-  const steps = reply?.suggestions.length ? <section className="mt-4">
+  const generalCauses = reply?.causes.every(cause => cause.basis === 'general_hypothesis');
+  const steps = reply?.suggestions.length ? <section className="chat-steps mt-4">
     <h3 className="mb-2 font-semibold">{t('建议先做', 'Suggested next steps')}</h3>
     <ol className="list-decimal space-y-2 pl-5">{[...reply.suggestions].sort((a, b) => a.priority - b.priority)
-      .map((suggestion, index) => <li key={index}>{suggestion.text}</li>)}</ol>
+      .map((suggestion, index) => <li key={index} data-urgent={suggestion.priority === 0 || undefined}>{suggestion.text}</li>)}</ol>
   </section> : null;
-  const rows = evidenceRows(message.roleFlow, sources);
+  const rows = evidenceRows(message.roleFlow, sources).filter(row => row.items.length);
   const badge = chatPathBadge(message.coordination, message.fallbackReason, message.provider, reply);
   const badgeLabel = {
     'source-answer': t('来源回答', 'Source answer'),
     observation: t('现象整理', 'Reported observations'),
     clarify: t('需补充信息', 'Needs clarification'),
     'ai-assist': t('AI 辅助', 'AI assisted'),
-    'safety-fallback': message.coordination?.route === 'safe' ? t('安全提醒', 'Safety advice') : t('安全降级', 'Safety fallback'),
+    'safety-fallback': message.coordination?.route === 'safe' ? t('安全提醒', 'Safety advice') : t('本地回答', 'Local answer'),
   }[badge];
+  const { finding, notice } = separateServiceNotice(reply?.understanding ?? '');
+  const safety = badge === 'safety-fallback' && message.coordination?.route === 'safe';
   const alreadyDisclosed = /未配置外部 AI|已尝试外部 AI|当前环境只启用本地|本次没有调用外部/.test(reply?.understanding ?? '');
   const badgeReason = alreadyDisclosed ? undefined : message.fallbackReason === 'not_configured'
     ? t('外部AI未配置，使用本地资料。', 'External AI is not configured; local evidence is used.')
@@ -648,54 +629,70 @@ function DiagnosticAnswer({ message, question, t, onAnswer, disabled }: {
     t('排放阶段或市场', 'Emission stage or market'),
   ];
   return <div className="chat-answer" data-answer-style={style}>
-    <div className="mb-3 flex flex-wrap items-center gap-2 text-xs" role="status"><span className="rounded-full border border-border px-2 py-1 font-medium">{badgeLabel}</span>{badgeReason && <span className="text-muted-foreground">{badgeReason}</span>}</div>
+    {safety && <p className="chat-safety" role="status">{badgeLabel}{badgeReason && ' · ' + badgeReason}</p>}
     {reply ? <>
-      <p className="whitespace-pre-wrap">{reply.understanding}</p>
+      <p className="chat-lead whitespace-pre-wrap">{finding}</p>
       {mainBackground && reply.background?.map((item, index) => <p key={index} className="mt-2 whitespace-pre-wrap">{item.text}</p>)}
-      {briefCitations.length > 0 && <p className="chat-citation mt-2 break-words text-xs text-muted-foreground">
-        {briefCitations[0]}{briefCitations.length > 1 ? ' +' + (briefCitations.length - 1) : ''}
-        {style === 'evidence' && manuals[0]?.entryId ? ' · ' + manuals[0].entryId : ''}
-      </p>}
       {boundaries.length > 0 && <section className="chat-answer-conditions text-sm">
         {style === 'conditions' && <h3 className="mb-1 font-semibold">{t('适用条件与例外', 'Conditions and exceptions')}</h3>}
         {boundaries.map(line => <p key={line} className="mt-1">{line}</p>)}
       </section>}
       {instructionsFirst && steps}
       {!mainBackground && !!reply.background?.length && <details className="chat-answer-extra mt-4" open={!isAnswerExtraFoldedByDefault('background')}><summary>{t('通用原理参考（非本机结论，需核对）', 'General principles (not a vehicle diagnosis; verify)')}</summary>{reply.background.map((item, index) => <p key={index} className="mt-2">{item.text}</p>)}</details>}
-      {reply.causes.length > 0 && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('可能原因，仍需核实', 'Possible causes to verify')}</h3><ul className="space-y-2 pl-4 list-disc">{reply.causes.map((cause, index) => <li key={index}>{cause.text}{cause.basis === 'general_hypothesis' && <span className="ml-1 text-xs text-muted-foreground">{t('（通用分析，非本机结论）', ' (general analysis, not a vehicle diagnosis)')}</span>}</li>)}</ul></section>}
+      {reply.causes.length > 0 && <section className="mt-4"><h3 className="mb-2 font-semibold">{generalCauses ? t('可能原因（通用分析，需核实）', 'Possible causes to verify · general analysis') : t('可能原因，仍需核实', 'Possible causes to verify')}</h3><ul className="space-y-2 pl-4 list-disc">{reply.causes.map((cause, index) => <li key={index}>{cause.text}{!generalCauses && cause.basis === 'general_hypothesis' && <span className="ml-1 text-xs text-muted-foreground">{t('（通用分析，非本机结论）', ' (general analysis, not a vehicle diagnosis)')}</span>}</li>)}</ul></section>}
       {reply.aiSupplement && <section className="mt-4"><h3 className="mb-2 font-semibold">{t('AI 补充分析（推断，需核对）', 'AI analysis (inference, verify before use)')}</h3><div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{reply.aiSupplement}</DeferredMarkdown></div></section>}
       {!instructionsFirst && steps}
       {reply.questions.length > 0 && <section className="chat-follow-up mt-4"><h3 className="mb-2 font-semibold">{t('再确认一下', 'Follow-up')}</h3>{reply.questions.map((question, index) => <div key={index} className="mt-3"><p>{question.text}</p>{question.options?.length ? <div className="mt-2 flex flex-wrap gap-2">{question.options.map((option, optionIndex) => <button key={optionIndex} type="button" disabled={disabled} className="chat-follow-up-option rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div> : null}</div>)}</section>}
-      {(reply.questions.length > 0 || style === 'conditions' && !boundaries.length) && <details className="chat-answer-extra chat-follow-up mt-4"><summary>{t('补充适用条件', 'Add applicability')}</summary><div className="mt-2 flex flex-wrap gap-2">{contextFollowups.map(option => <button key={option} type="button" disabled={disabled} className="chat-follow-up-option min-h-11 rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onAnswer(`补充：${option}`)}>{option}</button>)}</div></details>}
+      {(reply.questions.length > 0 || style === 'conditions' && !boundaries.length) && <details className="chat-answer-extra chat-follow-up mt-4"><summary>{t('补充适用条件', 'Add applicability')}</summary><div className="mt-2 flex flex-wrap gap-2">{contextFollowups.map(option => <button key={option} type="button" disabled={disabled} className="chat-follow-up-option min-h-11 rounded-lg border border-border bg-background px-3 py-2 text-left text-sm hover:border-primary disabled:opacity-50" onClick={() => onDetail(option)}>{option}</button>)}</div></details>}
     </> : <div className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.localSummary || message.content}</DeferredMarkdown></div>}
-    {message.role === 'assistant' && <details className="chat-evidence mt-4 border-t border-border/50 pt-3">
-      <summary className="cursor-pointer text-xs font-medium">{t('查看依据与核对项', 'View evidence and checks')}{sources.length ? ` (${sources.length})` : ''}</summary>
+    {!safety && (notice || badgeReason || badge === 'ai-assist') && <p className="chat-origin">
+      {badge === 'ai-assist' && <span>{badgeLabel}</span>}{notice ? t('本次仅用本地资料', 'Local evidence only') : badgeReason}
+    </p>}
+    {message.role === 'assistant' && <details className="chat-evidence mt-4">
+      <summary className="chat-citation">
+        <BookOpen size={15} aria-hidden="true" />
+        <span>{briefCitations.length ? <>
+          {briefCitations[0]}{briefCitations.length > 1 ? ' +' + (briefCitations.length - 1) : ''}
+          {style === 'evidence' && manuals[0]?.entryId ? ' · ' + manuals[0].entryId : ''}
+          <span className="sr-only">{t('查看依据与核对项', 'View evidence and checks')}</span>
+        </> : t('查看依据与核对项', 'View evidence and checks')}</span>
+      </summary>
       <div className="chat-evidence-body mt-3 space-y-4 text-xs leading-relaxed text-muted-foreground">
+        <p>{badgeLabel}</p>
+        {notice && <p>{notice}</p>}
         {usedLabels.length > 0 && <p>{t('依据：', 'Evidence: ')}{usedLabels.slice(0, 2).join('；')}{usedLabels.length > 2 ? t(`，另${usedLabels.length - 2}项见详情`, `; ${usedLabels.length - 2} more in details`) : ''}</p>}
         {reply?.sourceNote && <p>{compactLegacyGeneralSourceNote(reply.sourceNote)}</p>}
-        <section aria-label={t('证据路径', 'Evidence path')}>
+        {rows.length > 0 && <section aria-label={t('证据路径', 'Evidence path')}>
           <h3 className="mb-3 text-sm font-semibold text-foreground">{t('证据路径：现象 → 原因 → 检查 → 处理 → 复检', 'Evidence path: phenomenon → cause → check → action → retest')}</h3>
-          <div className="chat-evidence-grid">{rows.map(row => <section key={row.id} className="rounded-md border border-border/60 p-2"><h4 className="font-medium text-foreground">{langLabel(row, t)}</h4>{row.items.length ? <ul className="mt-2 space-y-2 text-xs">{row.items.map(item => <li key={item.entryId}><p className="text-foreground">{item.heading}</p><p>{item.source?.sourceTitle || item.source?.source || t('来源待核实', 'Source pending')}</p><p>{item.source?.pages?.pdf ? t(`PDF第${item.source.pages.pdf}页`, `PDF p. ${item.source.pages.pdf}`) : t('页码待核实', 'Page pending')}</p><p>{item.source?.scopeBoundary || t('适用范围待核实', 'Scope pending')}</p></li>)}</ul> : <p className="mt-2 text-xs text-muted-foreground">{t('暂无资料', 'No evidence yet')}</p>}</section>)}</div>
-        </section>
+          <div className="chat-evidence-grid">{rows.map(row => <section key={row.id} className="rounded-md border border-border/60 p-2"><h4 className="font-medium text-foreground">{langLabel(row, t)}</h4><ul className="mt-2 space-y-2 text-xs">{row.items.map(item => <li key={item.entryId}><p className="text-foreground">{item.heading}</p><p>{item.source?.sourceTitle || item.source?.source || t('来源待核实', 'Source pending')}</p><p>{item.source?.pages?.pdf ? t(`PDF第${item.source.pages.pdf}页`, `PDF p. ${item.source.pages.pdf}`) : t('页码待核实', 'Page pending')}</p><p>{item.source?.scopeBoundary || t('适用范围待核实', 'Scope pending')}</p></li>)}</ul></section>)}</div>
+        </section>}
         <EvidenceReview sources={sources} t={t} />
         {message.coordinationMessage && <p>{message.coordinationMessage}</p>}
         <p>{[message.provider, message.model, message.answerMode].filter(Boolean).join(' · ')}{message.knowledgeChunks !== undefined ? t(` · 检索${message.knowledgeChunks}条`, ` · ${message.knowledgeChunks} snippets`) : ''}</p>
-        {message.fallbackReason && <p>{message.fallbackReason === 'not_configured' ? t('外部AI未配置，本次使用本地资料。', 'External AI is not configured; using local evidence.') : t('外部AI暂不可用，本次回退本地资料。', 'External AI was unavailable; using local evidence.')}</p>}
+        {!notice && message.fallbackReason && <p>{message.fallbackReason === 'not_configured' ? t('外部AI未配置，本次使用本地资料。', 'External AI is not configured; using local evidence.') : t('外部AI暂不可用，本次回退本地资料。', 'External AI was unavailable; using local evidence.')}</p>}
         {(message.coordination || message.diagnosisTrace || message.roleFlow) && <><p>{t('相关性分数是未标定的检索匹配，不是诊断准确率。', 'Relevance scores are uncalibrated retrieval matches, not diagnostic accuracy.')}</p><pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words rounded-md bg-muted/50 p-3">{JSON.stringify({ coordination: message.coordination, trace: message.diagnosisTrace, roleFlow: message.roleFlow }, null, 2)}</pre></>}
         <details><summary className="cursor-pointer">{t('查看保存的完整答复', 'Saved full answer')}</summary><div className="prose prose-sm mt-2 max-w-none overflow-x-auto dark:prose-invert"><DeferredMarkdown>{message.content}</DeferredMarkdown></div></details>
       </div>
     </details>}
-    {message.role === 'assistant' && reply && question && <AnswerFeedback id={reply.feedbackKey ?? ("turn_" + sha256Hex(message.id).slice(0, 32))} question={question} style={style} t={t} />}
+    <div className="chat-response-actions">
+      <button type="button" className="chat-copy" title={t('复制完整回答', 'Copy full answer')} aria-label={t('复制完整回答', 'Copy full answer')}
+        onClick={async () => {
+          try {
+            await navigator.clipboard.writeText(message.content);
+            toast.success(t('回答已复制', 'Answer copied'));
+          } catch { toast.error(t('浏览器未允许复制，请选中文字复制。', 'Select the answer to copy it manually.')); }
+        }}><Copy size={16} aria-hidden="true" /></button>
+      {reply && question && <AnswerFeedback id={reply.feedbackKey ?? ('turn_' + sha256Hex(message.id).slice(0, 32))} question={question} style={style} t={t} />}
+    </div>
   </div>;
 }
 
 function langLabel(row: { zh: string; en: string }, t: (zh: string, en: string) => string) { return t(row.zh, row.en); }
 
 function MachineContext({
-  framed, onClose, t, typeOptions, machineType, setMachineType, brand, setBrand, model, setModel,
+  onClose, t, typeOptions, machineType, setMachineType, brand, setBrand, model, setModel,
   isLoading, memory, profile, deviceName, setDeviceName, hours, setHours, deviceNotes, setDeviceNotes, progress, setProgress,
 }: {
-  framed: boolean;
   onClose?: () => void;
   t: (zh: string, en: string) => string;
   typeOptions: readonly string[];
@@ -717,8 +714,7 @@ function MachineContext({
   progress: string;
   setProgress: (value: string) => void;
 }) {
-  const version = useUiVersion();
-  const separator = version === 'old' ? ' ' : ' · ';
+  const separator = ' · ';
   const [hud, setHud] = useState<'machine' | 'scope' | 'progress'>('machine');
   const plate = [machineType, brand, model].filter(Boolean).join(separator);
   const hudSteps = [
@@ -727,8 +723,8 @@ function MachineContext({
     ['progress', t('进度', 'Progress')],
   ] as const;
   return (
-    <div className={framed ? 'mb-6 w-full rounded-xl border border-border/60 bg-card p-4 text-left' : 'text-left'}>
-      {!framed && PREMIUM_MOTION_ENABLED && (
+    <div className="text-left">
+      {PREMIUM_MOTION_ENABLED && (
         <section className="chat-hud" aria-label={t('诊断步骤', 'Diagnosis steps')}>
           <div className="morph-steps" role="tablist" aria-label={t('诊断步骤', 'Diagnosis steps')}>
             {hudSteps.map(([id, label]) => (
@@ -745,7 +741,7 @@ function MachineContext({
         </section>
       )}
       <div className="mb-3 flex items-center justify-between gap-3 text-xs font-medium text-primary">
-        <span>{framed ? t('诊断上下文 · 请核对现场铭牌', 'Machine context · check the machine plate') : t('机具上下文', 'Machine context')}</span>
+        <span>{t('机型与记录', 'Machine and history')}</span>
         <div className="flex items-center gap-2"><Link to="/knowledge" className="underline underline-offset-4">{t('浏览资料', 'Browse evidence')}</Link>{onClose && <button type="button" className="chat-context-close" aria-label={t('关闭机型设置', 'Close machine settings')} onClick={onClose}><X className="h-4 w-4" /></button>}</div>
       </div>
       <div className="chat-fields grid grid-cols-1 gap-2 sm:grid-cols-3">
@@ -756,7 +752,7 @@ function MachineContext({
         <input aria-label={t('品牌', 'Brand')} maxLength={100} value={brand} onChange={(event) => setBrand(event.target.value)} placeholder={t('品牌（选填）', 'Brand (optional)')} disabled={isLoading || memory.busy} className="h-10 rounded-md border border-border bg-background px-3 text-sm text-foreground disabled:opacity-60" />
         <input aria-label={t('型号', 'Model')} maxLength={100} value={model} onChange={(event) => setModel(event.target.value)} placeholder={t('型号（选填）', 'Model (optional)')} disabled={isLoading || memory.busy} className="h-10 rounded-md border border-border bg-background px-3 text-sm text-foreground disabled:opacity-60" />
       </div>
-      <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{framed ? t('完整型号与配置帮助限定资料范围；系列资料不能直接代替具体机型。带入的问题仅预填，由你确认后发送。', 'The complete model and configuration define applicability. Series documents do not replace specific-model evidence. Imported questions are drafts for you to review and send.') : t('核对铭牌上的完整型号。系列资料不能代替具体机型。', 'Check the full model on the plate. Series documents do not replace a specific model.')}</p>
+      <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{t('完整型号与配置帮助限定资料范围；系列资料不能直接代替具体机型。带入的问题仅预填，由你确认后发送。', 'The complete model and configuration define applicability. Series documents do not replace specific-model evidence. Imported questions are drafts for you to review and send.')}</p>
       <details className="chat-evidence mt-4 border-t border-border/60 pt-3">
         <summary className="cursor-pointer text-sm font-medium">{t('诊断记忆', 'Diagnosis memory')}{separator}{memory.ready ? t('已连接', 'Connected') : t('未就绪', 'Not ready')}</summary>
         <div className="chat-evidence-body">

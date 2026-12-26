@@ -6,7 +6,7 @@ import { COMMAND_ROUTES } from '../src/lib/command-routes';
 import { WORLD_ZONES, pavilionDestination } from '../src/pages/ExhibitionPage/world-navigation';
 
 test('hall and primary features share the same destination order and current section', () => {
-  assert.deepEqual(MODERN_DESTINATIONS.map(item => item.path), ['/', '/knowledge', '/chat', '/models', '/fault-detection', '/workspace/assets', '/workspace/data', '/workspace/commands', '/workspace/records', '/showroom']);
+  assert.deepEqual(MODERN_DESTINATIONS.map(item => item.path), ['/', '/knowledge', '/chat', '/models', '/fault-detection', '/workspace/overview', '/workspace/assets', '/workspace/data', '/workspace/commands', '/workspace/records', '/showroom']);
   assert.deepEqual(COMMAND_ROUTES.slice(0, MODERN_DESTINATIONS.length).map(item => item.path), MODERN_DESTINATIONS.map(item => item.path));
   assert.equal(MODERN_DESTINATIONS.find(item => item.path === '/chat')?.zh, '司稼 · 智能诊断');
   assert.equal(MODERN_DESTINATIONS.find(item => item.path === '/chat')?.en, 'Sijia · Diagnosis');
@@ -17,7 +17,7 @@ test('hall and primary features share the same destination order and current sec
     const item = MODERN_DESTINATIONS.find(item => item.path === destination.path)!;
     assert.equal(item.zh, zone.zh);
     assert.equal(item.en, zone.en);
-    assert.equal(destination.classicResearch, false);
+    assert.deepEqual(Object.keys(destination), ['path']);
     assert.equal(modernLocation(destination.path).sectionPath, item.path);
     assert.deepEqual(modernLocation(destination.path).breadcrumbs.map(item => item.path), ['/', destination.path]);
   }
@@ -46,10 +46,10 @@ test('the hall has no second header, main landmark, global feature list or versi
   assert.match(shell, /new-version-navigation-rail/);
 });
 
-test('both shells offer the same five choices and expose each destination once', () => {
+test('desktop and mobile share five choices and expose each destination once', () => {
   assert.deepEqual([...PRIMARY_LINKS, ...NAV_GROUPS].map(row => row.zh), ['首页', '智能诊断', '知识库', '农机管理', '更多']);
-  assert.deepEqual(NAV_GROUPS[0].links.map(row => row.path), ['/workspace/assets', '/workspace/data', '/workspace/commands', '/workspace/records']);
+  assert.deepEqual(NAV_GROUPS[0].links.map(row => row.path), ['/workspace/overview', '/workspace/assets', '/workspace/data', '/workspace/commands', '/workspace/records']);
   assert.deepEqual([...PRIMARY_LINKS, ...NAV_GROUPS.flatMap(group => [...group.links])].map(row => row.path).sort(),
     [...MODERN_DESTINATIONS.map(row => row.path), '/version-history'].sort());
-  assert.match(readFileSync('src/ui/WorkspaceShell.tsx', 'utf8'), /<PrimaryNavigation classic/);
+  assert.match(readFileSync('src/components/NewVersionShell.tsx', 'utf8'), /<dialog ref=\{drawer\}/);
 });

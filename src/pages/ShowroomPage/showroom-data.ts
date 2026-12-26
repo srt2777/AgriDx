@@ -308,6 +308,13 @@ export interface QualityTier {
   /** Crop density multiplier (low tier thins the field to hold 30 fps). */
   crops: number;
 }
+/** Select a starting budget once. The visitor's explicit setting wins after that. */
+export function startingQuality(width: number, cores?: number, memoryGiB?: number): QualityId {
+  if (width < 740 || (memoryGiB ?? Infinity) <= 2 || (cores ?? Infinity) <= 2) return 'low';
+  if (width < 1180 || (memoryGiB ?? Infinity) <= 4 || (cores ?? Infinity) <= 4) return 'medium';
+  return 'high';
+}
+
 export const QUALITY_TIERS: Record<QualityId, QualityTier> = {
   high: { id: 'high', zh: '高', en: 'High', pixelRatio: 2, shadows: true, post: 'full', particles: 1, crops: 1 },
   medium: { id: 'medium', zh: '中', en: 'Medium', pixelRatio: 1.5, shadows: true, post: 'bloom', particles: 0.6, crops: 0.6 },

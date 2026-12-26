@@ -1,3 +1,4 @@
+import { canvasFont } from '../../lib/canvas-font';
 import type { MeshStandardMaterial } from 'three';
 import { DEMO_THRESHOLD_NOTE, TELEMETRY_WATERMARK, type TelemetryAlert, type TelemetryCatalog } from '../../../shared/telemetry';
 import { resolveSelection, selectionForPart, type PartsModelId } from './parts-catalog';
@@ -46,7 +47,7 @@ export function drawStructureWatermark(context: CanvasRenderingContext2D, width:
   context.fillStyle = 'rgba(0, 0, 0, 0.8)';
   context.fillRect(0, Math.max(0, height - band), width, band);
   context.fillStyle = '#ffffff';
-  context.font = `600 ${fontSize}px sans-serif`;
+  context.font = `600 ${fontSize}px ${canvasFont()}`;
   context.textBaseline = 'bottom';
   lines.forEach((line, index) => context.fillText(line, padding, height - padding - (lines.length - index - 1) * lineHeight, Math.max(1, width - padding * 2)));
   context.restore();
