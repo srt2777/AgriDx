@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T16:16:25+08:00",
+  "observedAt": "2026-12-26T16:56:50+08:00",
   "stats": {
     "asOf": "2026-12-26",
     "wholeManuals": 2341,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T16:16:25+08:00",
+        "observedAt": "2026-12-26T16:56:50+08:00",
         "pagesWithCandidates": 648240,
         "pagesAwaitingRecognition": 12672,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 22508,
+        "pagesWithFormalCitations": 22808,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-ddb0a47b255e087ba5d3e86b55fc1a8e24d94faa3eda6ed568dbf81bea85d9e9.json",
+  "indexAsset": "assets/manual-page-ledger-877cfebd1d554bd490f66b98406ba63f130341fed4ad14e66c7b1d68ee7e28c5.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3138,6 +3138,94 @@
       "fully_split_pages": 1,
       "formal_source_commit": "5b67bd41df93a8204883db5edea80ec9c23fedb3",
       "at": "2026-12-26T16:16:25+08:00"
+    },
+    "deere-6mr-213126-sri-20261226": {
+      "approved_entries": 1964,
+      "alternate_citations": 8997,
+      "reference_pages": 31,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-213150-sri-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 12981,
+      "reference_pages": 33,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-213158-sri-20261226": {
+      "approved_entries": 487,
+      "alternate_citations": 7340,
+      "reference_pages": 23,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-212524-sri-20261226": {
+      "approved_entries": 1526,
+      "alternate_citations": 5869,
+      "reference_pages": 31,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-212500-sri-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 7212,
+      "reference_pages": 29,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-212532-sri-20261226": {
+      "approved_entries": 238,
+      "alternate_citations": 5056,
+      "reference_pages": 23,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-222827-sri-20261226": {
+      "approved_entries": 898,
+      "alternate_citations": 9919,
+      "reference_pages": 36,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-222851-sri-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 10817,
+      "reference_pages": 36,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-216252-sri-20261226": {
+      "approved_entries": 1460,
+      "alternate_citations": 6440,
+      "reference_pages": 28,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-216276-sri-20261226": {
+      "approved_entries": 27,
+      "alternate_citations": 7466,
+      "reference_pages": 27,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-226282-scope-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 4066,
+      "reference_pages": 3,
+      "fully_split_pages": 0,
+      "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
+      "at": "2026-12-26T16:56:50+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
