@@ -297,9 +297,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // gets a scoped lookup, even if the useful next step is a question.
     const requestedModelSearch = locationOnly && !!scope.model && !fieldDanger(report) &&
       (diagnosisMode ?? coordinationConfig().defaultMode) === 'knowledge_only';
-    // Do not make someone reporting personal injury wait for a code lookup.
-    // This never suppresses the router, planner or session ownership checks.
-    const rescue = report?.family === 'entrapment' || report?.family === 'injury';
+    // A driver who cannot stop the vehicle must not wait for a manual
+    // lookup. Require a recognized safety report and a current loss of
+    // braking, not a chart topic or an assistant's earlier warning.
+    const brakeEmergency = report?.family === 'brakes' && report.observed.parked !== '已停稳' &&
+      /刹不住|停不住车|(?:现在|正在|突然|一下子|完全|彻底).{0,6}(?:没(?:有)?刹车|(?:刹车|制动)(?:失灵|失效))/.test(currentQuery);
+    // Keep the router, planner and session ownership checks in all cases.
+    const rescue = report?.family === 'entrapment' || report?.family === 'injury' || brakeEmergency;
     const skipRetrieval = rescue || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(query, scope, signal);

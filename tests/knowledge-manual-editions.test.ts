@@ -2432,3 +2432,57 @@ test('核对载荷指数、安装方式、跨机型限制及整机序列号边�
     assert.equal(response.knowledgeSources[0]?.usage, 'answer-evidence');
   }
 });
+
+test('6M 只按随车手册的印次和出厂爬行传动分表，信息不足时逐项核对', async () => {
+  let calls = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { calls++; throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const first = '欧洲版随车手册 OMAL232873 01OCT25。PowrQuad 40 km/h 版 24/24，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
+  for (const diagnosisMode of ['auto', 'knowledge_only']) {
+    type History = { role: 'user' | 'assistant'; content: string }[];
+    const ask = (history: History, content: string, model = '6110M') => service(parseDiagnosticRequest({
+      brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode, messages: [...history, { role: 'user', content }],
+    }));
+    const history: History = [];
+    for (const [content, field] of [[first, 'ISSUE'], ['J5', '出厂']]) {
+      const step = await ask(history, content);
+      assert.equal(step.diagnosticReply.questions.length, 1);
+      assert.ok(step.diagnosticReply.questions[0].text.includes(field));
+      assert.doesNotMatch(step.diagnosticReply.understanding, /表列 \d/);
+      history.push({ role: 'user', content }, { role: 'assistant', content: step.choices[0].message.content });
+    }
+    for (const [answer, expected, id, locator] of [
+      ['出厂就有', '1.5 km/h', 'P100-003', 'PDF物理第100页，印刷第50D-10页'],
+      ['出厂时没有', '1.6 km/h', 'P103-087', 'PDF物理第103页，印刷第50D-13页'],
+    ]) {
+      const found = await ask(history, answer);
+      assert.equal(found.knowledgeSources.length, 1);
+      const row = found.knowledgeSources[0];
+      assert.equal(row.sourceId, 'SRC-JD-OMAL232873-J5-EU');
+      assert.equal(row.entryId, 'KB-JD-6M-OMAL232873-J5-SRI-' + id);
+      assert.ok(found.diagnosticReply.understanding.includes(expected));
+      assert.ok(found.diagnosticReply.sourceNote.includes(locator));
+      assert.match(row.answerScope!, /4045G 或 4045U，仅开放式驾驶台 MY20 起/);
+      assert.equal(found.diagnosisTrace?.aiAttempts, 0);
+    }
+    assert.doesNotMatch((await ask(history, '不知道')).diagnosticReply.understanding, /表列 \d/);
+    const danger = await ask(history, '刹车失灵，现在完全刹不住');
+    assert.equal(danger.coordination?.route, 'safe');
+    assert.equal(danger.diagnosisTrace?.retrievalCount, 0);
+    assert.equal(danger.diagnosisTrace?.aiAttempts, 0);
+    assert.equal(danger.knowledgeSources.length, 0);
+    assert.match(danger.diagnosticReply.understanding, /不要继续开.*不要试刹.*停车/);
+    const shared = await ask([], '欧洲版随车手册 OMAL219616 L4。PowrReverser 30 km/h 版 16/16，SRI=700毫米，普通档 A1档，跑多快？');
+    assert.equal(shared.knowledgeSources[0].entryId, 'KB-JD-6M-OMAL226029-A0-SRI-P96-001');
+    assert.equal(shared.knowledgeSources[0].sourceId, 'SRC-JD-OMAL219616-L4-EU');
+    assert.match(shared.diagnosticReply.sourceNote, /PDF物理第152、151页，印刷第45-4、45-3页/);
+    const lowGear = '北美版随车手册 OMAL219652 L4。PowrQuad 30 km/h 版 16/16，SRI 925 mm，爬行挡 A1 挡，理论车速是多少？';
+    const low = await ask([], lowGear, '6155M');
+    assert.match(low.diagnosticReply.understanding, /0\.28 km\/h.*停稳.*离合器.*1000 rpm 禁止接合.*高牵引力/);
+    assert.match(low.diagnosticReply.sourceNote, /PDF物理第163页，印刷第45-19页/);
+    for (const [query, model] of [[lowGear, '6175M'], [lowGear.replace('A1 挡', 'AR1 挡'), '6155M']]) {
+      assert.doesNotMatch((await ask([], query, model)).diagnosticReply.understanding, /表列 \d/);
+    }
+  }
+  assert.equal(calls, 0);
+});

@@ -25,13 +25,24 @@ function entryTitle(chunk: KnowledgeChunk): string {
   return title || chunk.heading;
 }
 
-function toSource(chunk: KnowledgeChunk): CommunityReportSource {
-  return {
-    entry_id: chunk.entryId!,
-    source_id: chunk.sourceId!,
-    pages: chunk.pages ? { ...chunk.pages } : null,
-    locator: chunk.locator ?? '',
-  };
+// One view can occur in several models, components and sentences. Reuse only
+// the exact immutable view within this build, never another edition of its ID.
+function sentenceBuilder() {
+  const citations = new WeakMap<KnowledgeChunk, CommunityReportSource>();
+  function sourceFor(chunk: KnowledgeChunk): CommunityReportSource {
+    const existing = citations.get(chunk);
+    if (existing) return existing;
+    const source = Object.freeze({
+      entry_id: chunk.entryId!,
+      source_id: chunk.sourceId!,
+      pages: chunk.pages ? Object.freeze({ ...chunk.pages }) : null,
+      locator: chunk.locator ?? '',
+    });
+    citations.set(chunk, source);
+    return source;
+  }
+  return (kind: CommunityReportSentence['kind'], text: string, chunks: readonly KnowledgeChunk[]): CommunityReportSentence =>
+    ({ kind, text, sources: chunks.map(sourceFor) });
 }
 
 /** At most two example titles; the full cited set stays in `sources`. */
@@ -44,8 +55,48 @@ function examples(chunks: readonly KnowledgeChunk[]): string {
   return [...titles.values()].join('');
 }
 
-function sentence(kind: CommunityReportSentence['kind'], text: string, chunks: readonly KnowledgeChunk[]): CommunityReportSentence {
-  return { kind, text, sources: chunks.map(toSource) };
+// The full response can exceed V8's string limit. Preserve JSON.stringify's
+// field order, even for a page with one exceptionally large source list.
+function* reportFields(node: CommunityReportSet | CommunityReport | CommunityReportSentence): Generator<string> {
+  let comma = '';
+  yield '{';
+  for (const [key, value] of Object.entries(node)) {
+    if (value === undefined) continue;
+    yield comma + JSON.stringify(key) + ':';
+    comma = ',';
+    if (key === 'reports' || key === 'sentences') {
+      yield '[';
+      let separator = '';
+      for (const child of value) {
+        if (separator) yield separator;
+        yield* reportFields(child);
+        separator = ',';
+      }
+      yield ']';
+    } else if (key === 'sources') {
+      yield '[';
+      for (let i = 0; i < value.length; i += 128) {
+        if (i) yield ',';
+        yield JSON.stringify(value.slice(i, i + 128)).slice(1, -1);
+      }
+      yield ']';
+    } else {
+      yield JSON.stringify(value);
+    }
+  }
+  yield '}';
+}
+
+export function* communityReportJsonChunks(set: CommunityReportSet): Generator<string> {
+  let buffer = '';
+  for (const part of reportFields(set)) {
+    buffer += part;
+    if (buffer.length >= 32768) {
+      yield buffer;
+      buffer = '';
+    }
+  }
+  if (buffer) yield buffer;
 }
 
 /**
@@ -80,6 +131,7 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
     }
   }
 
+  const sentence = sentenceBuilder();
   const reports: CommunityReport[] = [];
   const covered = new Set<string>();
   for (const brand of catalog.brands) {
@@ -94,7 +146,7 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
         if (entryCount !== component.entryCount) {
           throw new Error(`社区报告分组计数与目录不一致：${key} 目录 ${component.entryCount} 条，聚合 ${entryCount} 条`);
         }
-        reports.push(buildReport(snapshot, brand.name, model.name, component.id, component.name, group, entryCount));
+        reports.push(buildReport(snapshot, brand.name, model.name, component.id, component.name, group, entryCount, sentence));
         for (const chunk of group) covered.add(chunk.entryId!);
       }
     }
@@ -128,6 +180,7 @@ function buildReport(
   componentName: string,
   group: KnowledgeChunk[],
   entryCount: number,
+  sentence: ReturnType<typeof sentenceBuilder>,
 ): CommunityReport {
   const sentences: CommunityReportSentence[] = [];
   const sources = new Set(group.map((chunk) => chunk.sourceId!));
