@@ -114,3 +114,13 @@ test('后桥螺栓附录必须对应唯一的直径、等级和连接位置', ()
   assert.ok(!matches(q.replace('M12', 'M120'), torque));
   assert.ok(!matches(q.replace('8.8', '8.80'), torque));
 });
+
+test('发动机型号可作为已有条件，不能覆盖用户追问的磨合项目', () => {
+  const topic = '发动机型号、配什么发动机、柴油机型号、什么发动机';
+  for (const q of ['时风SF240，发动机型号为SF138-2，发动机空载磨合几分钟？', '柴油机型号：390，空载磨合几分钟', '发动机型号 SF138-2 哪里看机油']) {
+    assert.ok(!matches(q, topic), q);
+  }
+  for (const q of ['柴油机型号是什么', '时风SF244发动机型号', '东风DF304G2-6配什么发动机']) {
+    assert.ok(matches(q, topic), q);
+  }
+});

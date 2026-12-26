@@ -16,6 +16,13 @@ function hasTerm(query: string, name: string): boolean {
       /(?:液压|转向|机|变速(?:箱)?|传动|副|附加|备用|后桥|前桥|制动|尿素|润滑|齿轮)(?:系统)?(?:的)?\s*油箱/.test(query)) return false;
   // Asking whether to check a setting or which wheel to set first is
   // different from asking for the value from the specification table.
+  // “发动机型号为 SF138-2，空载磨合几分钟” supplies the engine.
+  // A model label followed by an identifier is not the lookup subject.
+  // Keep the untouched question for scope checks and equipment conflicts.
+  if (/^(?:发动机|柴油机)型号$/.test(term)) {
+    const declared = query.replace(/(?:发动机|柴油机)型号\s*(?:是|为|[:=])?\s*(?=[A-Z0-9-]*\d)[A-Z0-9][A-Z0-9.-]*/g, '');
+    return declared.includes(term);
+  }
   if (term === '主传动齿轮' && /主传动齿轮轴承座/.test(query)) return false;
   if (term === '前束' && /磨合/.test(query) && !/多少|多大|毫米|范围|数值/.test(query)) return false;
   if (/^[前后]轮(?:轮)?距$/.test(term) && /前后轮距先调|先选前轮距还是后轮距|先定后轮距/.test(query)) return false;
