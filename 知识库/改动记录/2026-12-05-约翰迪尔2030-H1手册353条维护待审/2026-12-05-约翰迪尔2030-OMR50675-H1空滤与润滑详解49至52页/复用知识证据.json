@@ -1,0 +1,98 @@
+[
+  {
+    "physical_page": 49,
+    "earlier_physical_page": 47,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P047-13",
+    "explanation": "正常工况年度换干式空滤"
+  },
+  {
+    "physical_page": 49,
+    "earlier_physical_page": 48,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P048-08",
+    "explanation": "干式滤芯与卸尘阀装好才可运行"
+  },
+  {
+    "physical_page": 50,
+    "earlier_physical_page": 44,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P044-04",
+    "explanation": "最初50小时换变速液压滤芯"
+  },
+  {
+    "physical_page": 50,
+    "earlier_physical_page": 44,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P044-05",
+    "explanation": "首保后每500小时换变速液压滤芯"
+  },
+  {
+    "physical_page": 50,
+    "earlier_physical_page": 45,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P045-11",
+    "explanation": "散热器液位应在芯体与加注颈之间中点"
+  },
+  {
+    "physical_page": 51,
+    "earlier_physical_page": 45,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P045-19",
+    "explanation": "单换曲轴箱机油时同为5美制夸脱"
+  },
+  {
+    "physical_page": 51,
+    "earlier_physical_page": 47,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P047-12",
+    "explanation": "连换滤芯后机油容量同为6美制夸脱"
+  },
+  {
+    "physical_page": 51,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-02",
+    "explanation": "分离轴承200小时两下高温脂"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-03",
+    "explanation": "风扇皮带保养，详解只转引调整章节"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-04",
+    "explanation": "皮带轮200小时油面检查"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-05",
+    "explanation": "皮带轮润滑油种类"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 45,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P045-02",
+    "explanation": "无阻塞指示器时200小时查清干式滤芯"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-06",
+    "explanation": "三点悬挂200小时三个加脂点"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-07",
+    "explanation": "柴油燃油滤芯500小时"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-09",
+    "explanation": "汽油化油器进油滤清洁"
+  },
+  {
+    "physical_page": 52,
+    "earlier_physical_page": 46,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P046-10",
+    "explanation": "分电器凸轮500小时润滑"
+  }
+]

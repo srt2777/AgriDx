@@ -1,0 +1,87 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 61,
+    "printed_page": "印刷第59页",
+    "original_render_sha256": "a84de2d8cc676ac2a543fd5830559e3f5a240a2887f5241cd367770e4e27f486",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P061-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P061-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P061-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P061-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P061-05"
+    ],
+    "review_note": "核对冷却系压力盖、两个放水旋塞、节温器和上下软管。已登记容量和春秋周期复用原条。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 62,
+    "printed_page": "印刷第60页",
+    "original_render_sha256": "eccb0abc131db39588f41ac434826387826611b549b44829600eb515d01090c1",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P062-13"
+    ],
+    "review_note": "核对清洗剂与水、防冻方式、防锈和堵漏限制、停机热态或冷态气门检查、三处散热部位。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 63,
+    "printed_page": "印刷第61页",
+    "original_render_sha256": "cf4b13ea1f27f176d6a368eb727907ac060d00c7e1f7fe1d64f66ef28433957f",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P063-15"
+    ],
+    "review_note": "核对气门编号与两个上止点检查组，以及两类发动机的蓄电池选配、额定值和备件尺寸。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 64,
+    "printed_page": "印刷第62页",
+    "original_render_sha256": "163dd65f10cec27aec69cbbeba22bca47381f0abeb8b38fa99280ca46d957364",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P064-16"
+    ],
+    "review_note": "核对可维护蓄电池补水、冻前条件、比重修正、满电和充电阈值、单电池图及安全接线。"
+  }
+]

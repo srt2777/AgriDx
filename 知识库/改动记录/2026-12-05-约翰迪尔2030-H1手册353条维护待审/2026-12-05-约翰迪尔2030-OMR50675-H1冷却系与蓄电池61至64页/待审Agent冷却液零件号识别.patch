@@ -1,0 +1,28 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -362,6 +362,9 @@
+   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
++    // Keep the part number searchable without treating it as another machine.
++    .replace(/(?<![a-z0-9])T\d{4,6}[A-Z](?![a-z0-9])(?=\s*(?:夏季)?冷却液(?:调理|调节)剂|\s+summer\s+coolant\s+conditioner)|((?:冷却液(?:调理|调节)剂|零件号|部件编号)\s*[(（]?\s*[:：]?\s*)(T\d{4,6}[A-Z])(?![a-z0-9])/gi,
++      (match, label?: string) => label ? label + ' '.repeat(match.length - label.length) : ' '.repeat(match.length))
+     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
+       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -751,3 +751,11 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('a coolant conditioner part number does not replace the tractor model', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  for (const phrase of ['T19566T 夏季冷却液调理剂', '冷却液调节剂（T19566T）', '零件号 T19566T', 'T19566T Summer Coolant Conditioner']) {
++    assert.equal(resolveScope(`约翰迪尔 2030 原厂 ${phrase} 怎么查？`, context).identityConflict, false, phrase);
++  }
++  assert.equal(resolveScope('机型 T19566T 的冷却系统', context).identityConflict, true);
++});

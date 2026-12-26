@@ -1,0 +1,69 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 53,
+    "printed_page": "印刷第51页",
+    "original_render_sha256": "d528d720a627dfd286a6552d736a49f0971b1750be9bd1817e607b92d4069606",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P053-12"
+    ],
+    "review_note": "核对油门热态测试表、空格、油气滤路、皮带轮。低怠速及脚油门快怠速沿用前页。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 54,
+    "printed_page": "印刷第52页",
+    "original_render_sha256": "67e13280d9f847a28734ab8f6c888b7cc363d9ed7e1ca5747bb8ad59cc9c0ef8",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P054-07"
+    ],
+    "review_note": "核对手动转向器图、双放油塞、滤网、后轴和起动机，前轮轴承交叉引用不一致已留证。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 55,
+    "printed_page": "印刷第53页",
+    "original_render_sha256": "9feae98f6ba636db7a8a6c2c202c9ce3b26d3c3ee4d5e1bec06db08c3db4672e",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P055-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P055-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P055-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P055-04"
+    ],
+    "review_note": "核对1000小时经销商项目、冬季前后服务、安全禁令、两类年度滤芯工作；两幅通用宣传画不计独立事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 56,
+    "printed_page": "原件未印页码，目录对应印刷第54页",
+    "original_render_sha256": "b7f537aa5f89c19ee5068c20fb42425287802c89a0f07965708d495383fd513f",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P056-08"
+    ],
+    "review_note": "核对维修章目录起始、机罩、三图、柴油泵和保修限定。"
+  }
+]

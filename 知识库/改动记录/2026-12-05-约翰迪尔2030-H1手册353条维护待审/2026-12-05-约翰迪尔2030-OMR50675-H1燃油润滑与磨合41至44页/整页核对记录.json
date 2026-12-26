@@ -1,0 +1,91 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 41,
+    "printed_page": "印刷第39页",
+    "original_render_sha256": "bee64d8b484cc9c18e5993eb93b170be3a2b552d43d787ad01ea9294f48ff76e",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-17",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-18",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P041-19"
+    ],
+    "review_note": "核对柴油五个等级工况、温度边界、海拔、十六烷值、汽油辛烷两种试验方法和储存。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 42,
+    "printed_page": "印刷第40页",
+    "original_render_sha256": "414915851415a2a8a9db58b5b31c3043fcc0aa9f51ee44e961926bce17139a9c",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-17",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-18",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-19",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-20",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P042-21"
+    ],
+    "review_note": "核对油箱位置及容量、两燃料等级、三种油型和三档温度的九个表格值，以及两个脚注。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 43,
+    "printed_page": "印刷第41页",
+    "original_render_sha256": "e925aa5a31a7f768a48ec6e0adb3fb97e99404a8b55cd6f57774c4765e5c8600",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P043-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P043-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P043-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P043-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P043-05"
+    ],
+    "review_note": "核对齿轮油、变速液压油、两类润滑脂及存放条件。中部宣传画无独立设备事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 44,
+    "printed_page": "原件未印页码，目录对应印刷第42页",
+    "original_render_sha256": "fff00fd38a79db38d984010bc31b45e604851fdf7a0f827eb7b06a2c5246ac87",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P044-08"
+    ],
+    "review_note": "核对计时、初期补油不同规格、滤芯、车轮和转向首保、恶劣工况及表号。复用首次机油滤芯和前轮紧固周期条目。"
+  }
+]

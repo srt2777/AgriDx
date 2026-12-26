@@ -1,0 +1,20 @@
+[
+  {
+    "physical_page": 44,
+    "earlier_physical_page": 9,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P009-11",
+    "explanation": "初始 100 小时换曲轴箱油和机油滤芯"
+  },
+  {
+    "physical_page": 44,
+    "earlier_physical_page": 15,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-21",
+    "explanation": "初始 4 小时及 8 小时各复紧前轮固定件"
+  },
+  {
+    "physical_page": 44,
+    "earlier_physical_page": 15,
+    "earlier_entry_id": "KB-JD-2030-UTILITY-OMR50675-H1-P015-22",
+    "explanation": "前 100 小时经常检查前轮固定件紧度"
+  }
+]
