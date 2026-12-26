@@ -1,3 +1,5 @@
+import { hasIndexedReference, referenceVerification } from './evidence';
+import { MANUAL_TOPIC } from './manual-topic';
 import { manualRevisionToken } from './manual-issue';
 import { j5SpecificationOptions } from './j5-specifications';
 import { equipmentObservation } from './controller-details';
@@ -58,6 +60,23 @@ const BRAND_ALIASES: Record<string, string[]> = {
 let indexedEngineNames = new Set<string>();
 let indexedManualReference: RegExp | undefined;
 let indexedReferenceIds = new Set<string>();
+
+// Both the server snapshot and the browser's model dictionary are available
+// before the driver has supplied the publication number. Cache question
+// selectors here, never body text, values, citations or diagnoses.
+type InquiryTopic = { topic: string; needsDrive: boolean; number: string };
+let inquiryTopics: readonly InquiryTopic[] = [];
+export function kubotaInquiryTopics(): readonly InquiryTopic[] { return inquiryTopics; }
+function collectInquiryTopics(chunks: KnowledgeChunk[]) {
+  const topics: InquiryTopic[] = [];
+  for (const row of chunks) {
+    if (row.sourceId !== 'SRC-KB-M7040SU-3C34199711' || row.requiredMarket !== 'US' || !row.requiredManualNumber ||
+        row.entryType === '维护/故障知识' || !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified') continue;
+    const topic = MANUAL_TOPIC.exec(row.text)?.[1];
+    if (topic) topics.push({ topic, needsDrive: !!row.requiresExplicitDrive, number: row.requiredManualNumber });
+  }
+  return topics;
+}
 let trialReports = indexTrialReports([]);
 let indexedVehicleReferenceCodes = new Set<string>();
 let modelDriveTypes = new Map<string, Set<string>>();
@@ -258,6 +277,7 @@ export function collectIndexedModels(chunks: KnowledgeChunk[]) {
   ]))];
   return {
     manualReferences,
+    inquiryTopics: collectInquiryTopics(chunks),
     engineNames: [...new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] : []))],
     referenceIds: [...new Set(chunks.flatMap(chunk => [chunk.entryId, chunk.sourceId]).filter((id): id is string => Boolean(id)))],
     models: [...new Set(chunks.flatMap(declaredModels))],
@@ -296,6 +316,11 @@ export function configureModelVocabulary(data: ReturnType<typeof collectIndexedM
   }
   indexedBrands.clear();
   indexedReferenceIds = new Set(data.referenceIds);
+  // Optional for previous version-1 manifests. Do not keep another edition's
+  // questions when reloading an archive without this manual.
+  inquiryTopics = Array.isArray(data.inquiryTopics) && data.inquiryTopics.every(item =>
+    item && typeof item.topic === 'string' && item.topic.length > 0 && item.topic.length <= 1000 &&
+    typeof item.needsDrive === 'boolean' && item.number === '3C341-9971-1') ? data.inquiryTopics : [];
   const manualReferences = [...data.manualReferences];
   const alternatives = manualReferences.sort((a, b) => b.length - a.length).map(number =>
     /^1856-\d{3}-M\d{1,2}$/.test(number) ? escapeRegex(number).replace(/-/g, '[ \\t-]+') : escapeRegex(number)

@@ -35,6 +35,17 @@ test('handoff retains separate physical/printed locators, literals, serial, mark
   assert.deepEqual(pageReferences('网页第三节'), []);
 });
 
+test('handoff retains manual topic alternatives and physical pages across a cross-reference', () => {
+  const row = projectView({ ...view,
+    text: '- 检索主题：前轮、前桥＋前束、前束值\n- 检索主题：前轮、前桥＋前束、前束值',
+    locator: 'PDF物理第3页，原件未印页码。另见PDF物理第78页，正文印刷第60页',
+  }, catalog(), true);
+  assert.deepEqual(row.lookup.allOfAny, [[['前轮', '前桥'], ['前束', '前束值']]]);
+  assert.deepEqual(row.lookup.keywords, ['前轮', '前桥', '前束', '前束值'].sort());
+  assert.deepEqual(row.citation.pages.map(p => [p.pdf, p.printed, p.unnumbered]),
+    [['3', undefined, true], ['78', '60', undefined]]);
+});
+
 test('handoff distinguishes entry, edition and source review, no inferred approval or inherited body', () => {
   for (const status of ['已审核通过', '计划已核验', '核验失败', '已核验；待核实', '未核对']) {
     assert.equal(projectView({ ...view, status }, catalog(), true).lane, 'quarantine');

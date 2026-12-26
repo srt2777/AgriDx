@@ -31,7 +31,7 @@ function parse(input: string): Values | undefined {
   const region = /(?:英文)?(出口|北美)版?/;
   const q = raw.replace(bookId, '').replace(serialId, '').replace(region, '')
     .replace(/(?<![A-Z0-9])2025R(?![A-Z0-9])/, '')
-    .replace(/约翰迪尔|迪尔|英文版|随车|操作手册|使用说明书|说明书|手册|我这台车?|我这辆车?|我的|这台车?|这辆车?|拖拉机|请问|想查一下|帮我查一下|帮我查查|查一下|按|的|[。,\s]/g, '')
+    .replace(/约翰迪尔|迪尔|英文版|随车|操作手册|使用说明书|说明书|手册|我这台车?|我这辆车?|我这车|我的车?|这台车?|这辆车?|这车|拖拉机|请问|想查一下|帮我查一下|帮我查查|查一下|按|的|[。,\s]/g, '')
     .replace(/(?:啊|呀|呢|来着)$/, '');
   const power = q.match(/^(发动机|引擎|柴油机|动力输出轴|动力输出|PTO输出轴|PTO输出|PTO)?(?:厂家)?(?:估算)?(?:总)?(?:输出)?(?:(?:功率|马力)(?:是|有|为)?(?:多少|多大)?(?:马力|千瓦|匹)?|(?:是|有|为)?(?:多少|几)(?:马力|千瓦|匹|匹马力)|多大马力)$/);
   if (!power) return;
@@ -70,7 +70,7 @@ export function compactPowerInquiry(history: readonly DiagnosticHistoryMessage[]
     const prompt = step(details);
     if (!prompt || !previous.includes(label()) || !previous.includes(prompt) || history[i].role !== 'user') return;
     const value = normal(history[i].content).replace(/^补充[:：]?\s*/, '');
-    if (/^(?:不清楚|不知道|没带|没带手册|手边没有|没看清|看不清|不确定)$/.test(value)) {
+    if (/^(?:我(?:也|还)?)?(?:不清楚|不知道|没带|没带手册|手边没有|没看清|看不清|不确定)$/.test(value)) {
       return ask('可稍后提供手册封面和整机编号记录。无需试车或拆检。');
     }
     if (prompt === askPart) {
