@@ -32,11 +32,18 @@ export function createHandOrbit() {
   let last: Aim | undefined;
   let lastTime = 0;
   let swiping = false;
+  let grip: Aim | undefined;
+  let dragTime = -Infinity;
   // Motion is measured in video time. A short history bridges a frame
   // where a finger slowed or the camera delivered the same position twice.
   // Store only displacements, never frames or an extrapolated release speed.
   const trail: { x: number; y: number; start: number }[] = [];
-  const clear = () => { swiping = false; trail.length = 0; };
+  const clear = () => {
+    swiping = false;
+    trail.length = 0;
+    grip = undefined;
+    dragTime = -Infinity;
+  };
   function move(aim: Aim | undefined, now: number) {
     if (!Number.isFinite(now) || (last && now <= lastTime)) return;
     const before = last, start = lastTime, dt = Math.max(8, now - start);
@@ -47,7 +54,18 @@ export function createHandOrbit() {
       return;
     }
     let x = aim.x - before.x, y = aim.y - before.y;
-    if (aim.mode === 'point') {
+    if (aim.mode === 'palm') {
+      // Ignore tremor on closing the fist or after a pause. Accumulate
+      // movement from the anchor so a slow intentional drag retains its arc.
+      if (now - dragTime > 140) {
+        grip ??= before;
+        x = aim.x - grip.x;
+        y = aim.y - grip.y;
+        if (Math.hypot(x, y) < .009) return;
+        grip = undefined;
+      }
+      if (x || y) dragTime = now;
+    } else {
       const speed = Math.hypot(x, y) * 1000 / dt;
       if (swiping) {
         if (speed < .35) { clear(); return; }

@@ -20,9 +20,12 @@ export function useKnowledgeCatalog(query = '', enabled = true) {
   const generation = useSyncExternalStore(subscribeKnowledgeGeneration, knowledgeGeneration, knowledgeGeneration);
   const [attempt, setRevision] = useState(0);
   const revision = generation + attempt;
-  const [result, setResult] = useState(() => initialResult(query, 0));
+  const [result, setResult] = useState<CatalogResult | null>(() => enabled ? initialResult(query, 0) : null);
   useEffect(() => {
-    if (!enabled) return;
+    if (!enabled) {
+      setResult(null);
+      return;
+    }
     const cached = initialResult(query, revision);
     setResult(cached);
     if (cached.catalog) return;
@@ -44,7 +47,8 @@ export function useKnowledgeCatalog(query = '', enabled = true) {
     return () => { active = false; controller.abort(); window.clearTimeout(timeout); };
   }, [query, revision, enabled]);
   // A changed URL must never display the preceding model's evidence, even for one render.
-  const current = result.query === query && result.revision === revision ? result : initialResult(query, revision);
+  const current = !enabled ? { catalog: null, loading: false, failed: false }
+    : result?.query === query && result.revision === revision ? result : initialResult(query, revision);
   return { catalog: current.catalog, loading: current.loading, failed: current.failed, retry: () => {
     clearCachedKnowledgeCatalog(query);
     setRevision(value => value + 1);

@@ -225,3 +225,50 @@ test('关键点资源与公开发布的 v1 版本逐字节一致', () => {
   assert.equal(hash, 'fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1');
   assert(readFileSync(new URL('../public/licenses/mediapipe-vision.txt', import.meta.url), 'utf8').includes(hash));
 });
+
+test('指尖相碰时不把伸直的拇指当成指向，单独伸出时仍可瞄准', () => {
+  const { points } = pose(0);
+  points[3] = { x: .19, y: .65, z: 0 };
+  points[4] = { x: .08, y: .65, z: 0 };
+  const separated = readLandmarks({ points }, 1)!;
+  assert.equal(separated.tip, points[4]);
+  assert.equal(separated.fingers, 1);
+  const curled = points.map(p => ({ ...p }));
+  curled[4] = { ...curled[8], z: -.18 };
+  const pinched = readLandmarks({ points: curled, world: points }, 1)!;
+  assert.equal(pinched.tip, undefined);
+  assert.equal(pinched.fingers, 0);
+});
+
+test('视频直传在连续慢帧后改用缩小的位图，稳定恢复后重启直传', async t => {
+  const { launch, video, reply, stats, install } = workerHarness(t);
+  const widths: number[] = [];
+  install('VideoFrame', class { constructor() { widths.push(video.videoWidth); } });
+  install('createImageBitmap', async (...args: unknown[]) => {
+    widths.push((args.at(-1) as ImageBitmapOptions).resizeWidth!);
+    return { close: () => stats.released++ };
+  });
+  const tracker = launch();
+  reply({ type: 'ready' });
+  for (let i = 0; i < 27; i++) {
+    tracker.read(video, stats.clock);
+    await Promise.resolve();
+    stats.clock += i < 2 ? 180 : 32;
+    reply({ type: 'result', hand: pose(1) });
+  }
+  tracker.stop();
+  assert.deepEqual(widths, [640, 640, ...Array(24).fill(352), 640]);
+  assert.equal(stats.failed, 0);
+});
+
+test('侧面半弯的小指不抢焦点，单独伸直仍能跟踪', () => {
+  const { points } = pose(0);
+  points[19] = { x: .624, y: .43, z: -.0364 };
+  points[20] = { x: .61, y: .41, z: -.07 };
+  const bent = readLandmarks({ points }, 1)!;
+  assert.equal(bent.fingers, 0);
+  assert.equal(bent.tip, undefined);
+  points[19] = { x: .65, y: .38, z: 0 };
+  points[20] = { x: .65, y: .30, z: 0 };
+  assert.equal(readLandmarks({ points }, 1)!.tip, points[20]);
+});
