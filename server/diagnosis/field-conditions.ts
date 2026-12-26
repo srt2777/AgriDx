@@ -7,7 +7,26 @@ const person = /人|衣服|衣裳|袖子|衣袖|袖口|裤脚|裤腿|头发|手�
 const caught = /卷住|缠住|缠上|缠着|缠了|裹住|裹着|卷入|卷进|绞住|绞进|绞到|卡住了|被卷|卷到|卷着|被缠/;
 const implement = /农具|机具|犁|旋耕机|悬挂|铲斗|提升臂|装载机/;
 const noIncident = /(?:防止|避免|预防|怎样防护|防护要求|假如|如果|万一|演习|培训|警示标|什么意思|怎么办才不会)/;
-const loadContrast = /(?:空(?:的|着|载)|(?:不|没|没有)挂(?:犁|东西|农具)).{0,5}(?:能|可以|正常|没事).{0,10}(?:带|挂|加).{0,9}(?:不行|上不|起不|抬不|提不|升不|慢)/;
+const loadContrast = /(?:空(?:的|着|载)|(?:不|没|没有)(?:挂|带)(?:犁|东西|农具)).{0,5}(?<![不没])(?:能|可以|正常|没事).{0,10}(?:带|挂|加).{0,9}(?:不行|上不|起不|抬不|提不|升不|慢)/;
+// Keep the action and its object together. A shaking steering wheel, an
+// engine losing power or a rising gauge isn't a report of hitch movement.
+const liftPart = /提升器|提升臂|悬挂|后提升|铲斗|农具|机具|犁|液压|装载机|后(?:头|边|面).{0,6}(?:挂|架子|家伙|抬|举|提起)/;
+const liftStroke = /抬|举|提起|提犁|提升|向上提|往上提|边升|升起|升上|往上|升到|升的?时候|上升|升降/;
+const liftShakes = /抖|哆嗦|颤|一蹦一蹦|一跳一跳|一窜一窜|忽上忽下|一顿一顿|一冲一冲/;
+const withoutLoad = /挂不挂|带不带|不管(?:是)?空着|空(?:着|载).{0,3}(?:也|都)|(?:没|不)(?:带|挂)(?:犁|农具|东西)?.{0,2}也/;
+const cannotRaise = /抬不(?:动|起)|升不起|提不起|不往上(?:走|升|抬)|没(?:有)?反应|一点.{0,2}不动|完全不动/;
+function shakingOnLift(t: string, last?: Family) {
+  if (/(?:没(?:有)?|不再|不|并非|不是)(?:发|在|会|再)?(?:抖|颤|哆嗦|一跳一跳)|方向盘|把手|车身|怠速|手抖|发动机抖|座椅|转速|水温|仪表/.test(t)) return false;
+  return liftShakes.test(t) && (liftPart.test(t) || /(?:抬|举)到一半|提升(?:中|时|过程|的?时候)|一抬(?:起来)?就|农具.*边升/.test(t) || last === 'lift' || last === 'rear' || last === 'hydraulics') &&
+    (liftStroke.test(t) || last === 'lift' && /一蹦一蹦|一跳一跳|一窜一窜|忽上忽下|一顿一顿/.test(t));
+}
+
+function continuesInNeutral(t: string, last?: Family) {
+  if (/车速|发动机|转速|档位|挡位|水温|指针|仪表|油门|(?:不再|不会|并没|没有|没再)(?:一直|继续|再|往上|还在)*[升走抬举动]|能停住|就停了|没再动|已经停了/.test(t)) return false;
+  return (liftPart.test(t) || last === 'lift' || last === 'suspended') &&
+    /(?:回(?:到|了)?中(?:位|立|间)?|中立位?|中位).{0,14}(?:不停|停不住|停不下|往上(?:走|升|抬|跑|动)|(?:还[在要]?|继续|一直|照样)(?:升|抬|上升|举|动))/.test(t);
+}
+
 const noLift = /升不|提不|抬不|举不|放不|不升|没法升|往上起|升降|抬起|下沉/;
 const lightSteering = /(?:转向|方向盘?|打方向)(?:一直|还|也|很|都|倒是|照样|挺|没觉得){0,4}(?:轻|好打|灵活|正常|不沉|没变重)/;
 const steeringHeavy = /(?:转向|打方向|方向盘?|转弯)(?:盘|现在|好|打着|的时候|有时|一下|忽|一会儿?|轻|时|发|也|变|特别|挺|就|突然|很|有点){0,8}(?:沉|重|发卡|卡住|费力|费劲)/;
@@ -42,10 +61,17 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   // not repeat the shaft name. Exclude reports of a near miss or an exercise.
   if (/(?:我|他|她|有人|工友|师傅|司机)(?:自己|的?手臂?|的?腿|的?衣服|的?袖子)?(?:已经|现在|刚刚|刚才|正在)?(?:被|给)?(?:卷|绞)(?:进去了|进来了|进去了?怎么办|进了|入了|住了)/.test(t) &&
       !noIncident.test(t) && !/差点|险些|没被|并没|没人|救援演练|不是我|说的是|举例|草|绳|秸秆/.test(t)) return 'entrapment';
-  const likelyExposure = last === 'leak' || last === 'spray' || /高压油|液压油|油管|压力油|被喷/.test(t);
+  // Contact with battery acid needs immediate irrigation. A question
+  // about an observation window (“电眼”) does not describe an exposure.
+  const acid = /(?:电瓶|蓄电池)(?:里|的|里的)?(?:硫酸|电解液|酸液|水|液体|酸)|电解液|(?:电池|电瓶)里的水/;
+  const touched = /(?:溅|喷|甩|流|滴|迸|呲|弄|洒|撒|进|碰|沾|入).{0,6}(?:眼睛?|眼里|脸|皮肤|胳膊|手背|手上)|(?:眼睛?|皮肤|脸上|手上|手背|胳膊).{0,8}(?:溅|进了?|喷|沾|滴|碰到|洒|弄到)/;
+  if (acid.test(t) && touched.test(t) &&
+      !/差点|险些|幸好|(?:没(?:有)?|未|并非|不)(?:被.{0,4})?(?:溅|喷|流|滴|沾|接触|碰到|进|洒|弄)|如何预防|演习|假如|如果/.test(t)) return 'acid';
+  if (last === 'acid' && /眼|手|脸|皮肤|冲了|冲洗|麻|医院|没事|不严重|救|等会|疼|痛|好点/.test(t)) return last;
+  const likelyExposure = (last === 'lift' || liftPart.test(t)) && /管子|软管|管路/.test(t) || last === 'leak' || last === 'spray' || /高压油|液压油|液压(?:软)?管|油管|压力油|针孔油射流|高压液体|被喷/.test(t);
   // A small or invisible wound does not rule out a high pressure injection.
   // Negate contact itself, not separate comments about pain or bleeding.
-  const exposure = /(?:手|皮肤|脚|胳膊|伤口|腿).{0,14}(?:打了?个?小?孔|打了?一?个小孔|喷了一下|呲了一下|针眼|刺疼|扎进|扎到|射进|破了|小眼)|(?:呲到|喷进|喷到|射进|射入|扎进|打进).{0,6}(?:皮肤|手|脚|胳膊|腿)/;
+  const exposure = /(?:手|皮肤|脚|胳膊|伤口|腿).{0,14}(?:打了?个?小?孔|打了?一?个小孔|喷了一下|呲了一下|针眼|刺疼|扎进|扎到|射进|射伤|射入|喷伤|被打穿|破了|小眼)|(?:呲到|喷进|喷到|喷伤|射伤|射进|射入|扎进|打进).{0,6}(?:皮肤|手|脚|胳膊|腿)/;
   if (likelyExposure && exposure.test(t) &&
       !/(?:没(?:有)?|未|不)(?:被.{0,3})?(?:呲|喷|射|扎|打进|接触|碰到)|演习|预防|假如|如果/.test(t)) return 'injury';
   const shaft = rotating.test(t) || last === 'rotation' || /轴.{0,3}(?:缠|卷|绞|裹)/.test(t);
@@ -68,10 +94,13 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (last === 'injury' && /手|脚|针眼|麻|医院|没事|不严重|没伤|救|血|伤口|等会儿|皮肤|疼|痛/.test(t)) return last;
   if (last === 'spray' && /离远|远离|接触|没碰|躲开|停稳/.test(t)) return last;
   // A support question is urgent even if the user has no brand or model.
+  if ((liftPart.test(t) || last === 'lift' || /提升|抬到一半/.test(t)) &&
+      /(?:上面|上边|上头|上边儿|上)(?:还有|还|正)?(?:站着|坐着|站了|坐了|站有|坐有|有)(?:一[个位])?人|有人(?:坐|站)在.{0,8}(?:农具|机具|犁|铲斗|提升臂)上/.test(t) &&
+      !/没有人|没人|不是|禁止|不能|不要|不许|并不|不得|已离开|预防/.test(t)) return 'suspended';
   if (unsupportedLoad.test(t)) return 'suspended';
   if (last === 'suspended' && /(?:已经|已)?放(?:在|到)?地上了|已(?:经)?落地/.test(t) &&
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) return 'suspended';
-  if ((last === 'lift' || last === 'rear' || last === 'suspended' || implement.test(t)) && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
+  if ((last === 'lift' || last === 'rear' || last === 'suspended' || liftPart.test(t)) && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
       !/禁止|不能|不要|不得|不许|没人|没有人|不在|没在|离开|没站|并不|防止/.test(t)) return 'suspended';
   if (/(?:接两根线|搭两根线|短接|跨接|直接搭电|搭线打火|把.{0,6}端子.{0,4}接起来)/.test(t) && !/禁止|不能短接|不可短接|严禁|没有短接/.test(t) &&
       (last === 'start' || /起动|启动|点火|打火|打不着|电瓶|马达/.test(t))) return 'startUnsafe';
@@ -97,6 +126,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
     if (last === 'fuseTrip' && /换个|换大|搭线|短接|粗点|铜丝|铝丝|保险|通电|打火|启动|起动|作业中/.test(t)) return 'fuseTrip';
     if (/前桥.{0,7}(?:十字轴|万向节).{0,8}(?:坏|松旷|卡死|异响|异常|散架)/.test(incident) && !/没坏|没松|没有异常|没有异响/.test(incident)) return 'axleIssue';
     if (gearOut.test(incident) || gearStuck.test(incident)) return 'shift';
+    if (continuesInNeutral(incident, last) && !noIncident.test(t)) return 'suspended';
     if (liftMoves.test(incident) && !/正常功能|设定|不能自动|不让/.test(incident)) return 'suspended';
     if (shaftLoad.test(incident) && !/正常吗|会不会|是否|转速不掉/.test(incident)) return 'rotation';
     if (/(?:挂(?:上|进|一|了|个|倒|前进|后退|低|高|\d+){0,4}[挡档]|松(?:开)?离合(?:器)?).{0,5}(?:熄火|憋灭|憋熄|灭车|灭火|熄了)/.test(incident) &&
@@ -146,6 +176,11 @@ export function conditionFamily(t: string, last?: Family): Family | undefined {
   if (/没(?:有)?(?:什么|这个)?毛病|没问题了|没这回事|不再有|说明书|手册|代码含义/.test(t)) return;
   if (/(?:后面|后边|后头|车尾).{0,11}(?:那个|挂的|带的|犁|东西|农具|玩意).{0,6}(?:不得劲|不好用|一上一下|不太对劲|不太正常)/.test(t) &&
       !/没劲|拉不动|带不动|升不|抬不|挂不|冒烟/.test(t)) return 'rear';
+  if (shakingOnLift(t, last) ||
+      /(?:提升|举升|提升器|悬挂|抬犁|提犁|提起来|抬起来)(?:臂|器|的|那个|有点|有|不大|有点儿|很|就){0,3}(?:没劲|无力|没力|吃力|不对劲|不大对|问题)/.test(t) &&
+        !/转速|效率|功率|车速|身价|不是|并非|没问题|没毛病/.test(t) ||
+      (liftPart.test(t) || last === 'lift' || last === 'rear') && withoutLoad.test(t) && cannotRaise.test(t) ||
+      loadContrast.test(t) && /能(?:举|升|提|抬)/.test(t)) return 'lift';
   if (last === 'lift' || last === 'rear' || last === 'hydraulics' || last === 'unclear' || implement.test(t)) {
     if (/(?:提升臂|提升器|悬挂|农具|犁|铲斗|液压).{0,5}(?:不升|不抬|不举升|抬不起来|不能提升|升不起来|升得.{0,4}慢|抬得.{0,4}慢)/.test(t) &&
         !/(?:没(?:有)?|不是|并非)(?:不升|不抬|升不起来|抬不起来)|不慢|没有慢|并不慢/.test(t)) return 'lift';
@@ -227,9 +262,20 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
   if (s.family === 'lift') {
     if (/(?:升|举|抬|提)得.{0,4}慢/.test(t) && !/不慢|没慢|没有慢/.test(t)) o.motion = '提升缓慢';
     if (/(?:提升臂|提升器|悬挂|铲斗).{0,5}(?:不升|不能提升|升不起来)/.test(t) && !/不是|并非/.test(t)) o.motion = '无法提升';
+    if (shakingOnLift(t, prior?.family)) {
+      o.motion = '提升过程中抖动';
+    } else if (o.motion === '提升过程中抖动' && /不抖|没抖|不是抖|没有抖|没再抖/.test(t)) {
+      delete o.motion;
+    }
+    if (withoutLoad.test(t) && cannotRaise.test(t) && !loadContrast.test(t) && !/不是|并非|没有问题/.test(t)) {
+      delete o.load;
+      o.symptom = '空载时也有同样表现';
+      o.motion = /不动|反应|没动静/.test(t) ? '完全不动' : '无法提升';
+    }
     if (loadContrast.test(t)) {
+      if (o.symptom === '空载时也有同样表现') delete o.symptom;
       o.load = '空载能提升，挂上农具后提升异常';
-      if (!o.motion || o.motion === '完全不动') o.motion = '空载能提升，带载提升异常';
+      if (!o.motion || o.motion === '完全不动' || o.motion === '无法提升') o.motion = '空载能提升，带载提升异常';
     }
     if (/开地|作业|入土/.test(t) && /忽高忽低|一上一下/.test(t)) o.motion = '作业中高度不稳';
     if (/干上半天.{0,6}慢|越(?:用|干)越慢/.test(t)) {
@@ -284,6 +330,7 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     if (gearOut.test(active)) o.motion = /行驶中|开着开着|走着走着/.test(t) ? '行驶中脱挡' : '挡位自行脱开';
     else if (gearStuck.test(active)) o.motion = '变速箱或换挡机构卡住';
   }
+  if (s.family === 'suspended' && !o.other && continuesInNeutral(t, prior?.family)) o.motion = '回中位后悬挂仍在动作';
   if (s.family === 'suspended' && liftMoves.test(t.replace(deniedIncident, '')) && !o.other) o.motion = '悬挂自行抬升';
   if (s.family === 'lift' && /(?:犁耕|耕深|犁地).{0,10}(?:深度|调节|控制)/.test(t)) {
     o.symptom = '耕深调节异常';
@@ -388,11 +435,14 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       return '先停止作业，按本机规程安全停车。保留仪表原文，不要屏蔽排放提示或绕过保护。尿素相关提示有多种含义，单凭图案不能确定是液位低还是系统故障。';
     case 'suspended':
       if (o.other === '仅靠液压或千斤顶支撑') return '不能只靠液压或千斤顶支撑，机具或车辆可能突然落下。人员立即远离下方和夹挤区，禁止钻入、松油管或操作升降。按本机应急规程安全停机，请专业人员现场处理。';
+      if (o.motion === '回中位后悬挂仍在动作' && !o.other) return '操纵回中后仍有动作，请立即让所有人撤离农具下方和连杆夹挤区。按本机应急规程安全停机，防止误启动。不要压住提升臂、操作升降或松开油管，请专业人员现场处理。';
       if (o.motion === '悬挂自行抬升' && !o.other) return '悬挂可能意外动作。让所有人远离农具和连杆夹挤区，不要站在下方、压住提升臂或松开油管。按本机规程安全停机，防止误启动，请专业人员现场处理。';
       if (o.motion === '用户报告农具已落地且下方无人') return '你说农具已落地、下方无人。继续让人员远离夹挤区，按本机规程保持停机并防止误动作，请专业人员检查先前无法下降的原因。不要钻到下方或重新升起试验。';
       return o.other ? '人员立即撤离农具下方和夹挤区，提醒旁人避开。不要用手托扶、松油管或操作升降。按本机应急规程安全停机，防止误动作，请专业人员现场处理。' : undefined;
     case 'lift':
       if (o.motion === '升起后自行下沉') return;
+      if (o.motion === '提升过程中抖动') return '先停用，远离悬起的农具和连杆夹挤区。报修时说清抖动发生在往上升的过程中，请按本机实装的提升系统查故障表。不要拆管、调压或试举。';
+      if (o.symptom === '空载时也有同样表现' && (o.motion === '完全不动' || o.motion === '无法提升')) return '空载也升不起来，不能只归因于农具重。请维修人员先按本机资料核对油位、用油和进油是否受阻。远离悬起的农具，不要再试举、拆管或调压。';
       if (o.load || o.motion === '空载能提升，带载提升异常') {
         return (o.when?.includes('热车') ? '把热车和负载两个条件一起报给维修人员。' : '') +
           '空载能升，说明曾有提升动作。请维修人员先核对农具重量、重心和挂接方式与本机的适配，再核对带载提升能力。不能仅凭这一点断定液压泵损坏。不要加挂试验或靠近悬起的农具。';
