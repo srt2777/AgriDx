@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T03:19:20+08:00",
+  "observedAt": "2026-12-27T04:09:58+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T03:19:20+08:00",
+        "observedAt": "2026-12-27T04:09:58+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23458,
+        "pagesWithFormalCitations": 23617,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-bbafea57c67b54899b9a500bf4d1f3acc56f970b9888d662ba08c6ff57a78e26.json",
+  "indexAsset": "assets/manual-page-ledger-ee50eb3713b66ae309400cac60eab15f1c0a8917ead6c4a21c837d129fdfd725.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3386,6 +3386,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "108de4582f2f5503dd39027609abec21d270f41f",
       "at": "2026-12-27T03:19:20+08:00"
+    },
+    "kb-jd-8r-axle-export-eu-20261227": {
+      "approved_entries": 740,
+      "alternate_citations": 3428,
+      "reference_pages": 159,
+      "fully_split_pages": 0,
+      "formal_source_commit": "83fb12e8e19d4bba2d6633046596dbfad9216e1c",
+      "at": "2026-12-27T04:09:58+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
