@@ -1,0 +1,1 @@
+import{r as n}from"./client-Bzhhp2f_.js";import{u as c}from"./index-D7-xoaus.js";const e=t=>t;function f(t){const o=c(),r=t??o;return{t:n.useCallback((a,s)=>r==="zh"?a:s,[r]),format:e,separator:" · "}}export{f as u};

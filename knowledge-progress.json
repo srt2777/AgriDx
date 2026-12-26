@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T23:38:20+08:00",
+  "observedAt": "2026-12-27T01:30:16+08:00",
   "stats": {
-    "asOf": "2026-12-26",
-    "wholeManuals": 2341,
-    "wholePhysicalPages": 663218,
+    "asOf": "2026-12-27",
+    "wholeManuals": 2354,
+    "wholePhysicalPages": 666944,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
     "reviewedDrafts": 0,
     "byType": {
       "operator": {
-        "manuals": 2311,
-        "physicalPages": 655392
+        "manuals": 2324,
+        "physicalPages": 659118
       },
       "repair": {
         "manuals": 24,
@@ -23,21 +23,21 @@
       }
     },
     "processing": {
-      "preparedPages": 663817,
+      "preparedPages": 667543,
       "ocrPages": 57584,
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T23:38:20+08:00",
-        "pagesWithCandidates": 648240,
-        "pagesAwaitingRecognition": 12672,
-        "pagesAwaitingTextRepair": 2905,
+        "observedAt": "2026-12-27T01:30:16+08:00",
+        "pagesWithCandidates": 651956,
+        "pagesAwaitingRecognition": 12681,
+        "pagesAwaitingTextRepair": 2906,
         "pagesWithFormalCitations": 23376,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-0ba349b0220995e248b771f463a1c6004ebd048c1116fb9c1ef9c9a5d123258e.json",
+  "indexAsset": "assets/manual-page-ledger-ef67285cb202d465a68e8695a1dbec01638bd2656dec607cdd611032ce4abcb5.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -47,7 +47,7 @@
     "sentences": 317233,
     "terms": 29422
   },
-  "confirmedBlankPages": 2082,
+  "confirmedBlankPages": 2083,
   "fullySplitPages": 2524,
   "specifications": {
     "tablePages": 2439,
@@ -3370,6 +3370,15 @@
       "fully_split_pages": 0,
       "formal_source_commit": "113ebf656e5bd1eb9e19fbdecd62a5fde1c2bc1c",
       "at": "2026-12-26T23:38:20+08:00"
+    },
+    "deere-operator-guides-13-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 0,
+      "reference_pages": 0,
+      "fully_split_pages": 0,
+      "at": "2026-12-26T23:53:00+08:00",
+      "registered_physical_pages": 3726,
+      "registered_manuals": 13
     }
   },
   "reviewedManualCandidateBatches": {
@@ -5111,5 +5120,5 @@
       "at": "2026-12-23T15:13:41+08:00"
     }
   },
-  "confirmedFooterOnlyPages": 73
+  "confirmedFooterOnlyPages": 81
 }
