@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
@@ -27,7 +27,7 @@ const before3510 = <T extends Record<string, unknown>>(source: T): T => {
   return copy as T;
 };
 const hash = (value: string | Buffer) => createHash('sha256').update(value).digest('hex');
-const batch = loadArchive().chunks.filter(c => manifest.entry_ids.includes(c.entryId ?? ''));
+const batch = readOnlyArchive().filter(c => manifest.entry_ids.includes(c.entryId ?? ''));
 loadKnowledgeBase();
 
 test('续补四条保持4873行旧索引、67份正文、其他来源及原导航不变', () => {

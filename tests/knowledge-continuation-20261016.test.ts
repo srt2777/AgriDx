@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
 
 const index = '知识库/整理后的知识库/农用拖拉机知识库';
 const manifest = JSON.parse(fs.readFileSync(`${index}/采集记录/20261016_LF1504与M5续补.json`, 'utf8')) as { entry_ids: string[] };
-const all = loadArchive().chunks;
+const all = readOnlyArchive();
 const batch = all.filter(c => manifest.entry_ids.includes(c.entryId ?? ''));
 loadKnowledgeBase();
 loadKnowledgeCatalog();

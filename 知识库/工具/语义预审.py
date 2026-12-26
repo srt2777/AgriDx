@@ -101,13 +101,13 @@ def fold_templates(entries):
 
 
 def classify(relations, entries, member_of, threshold, *, reasons_for=None):
-    shingle = {}
     normalized = {}
 
+    # The pairs are sorted by entry ID. Cache nearby shingles without
+    # retaining one full set of strings per entry for the whole archive.
+    @functools.lru_cache(maxsize=16384)
     def sh(eid):
-        if eid not in shingle:
-            shingle[eid] = shingles(normalized.get(eid, ''))
-        return shingle[eid]
+        return shingles(normalized.get(eid, ''))
 
     pairs = {}
     if reasons_for is None:
@@ -150,6 +150,7 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
             'pair_id': 'DP-' + hashlib.sha256(f'{a}\n{b}'.encode()).hexdigest()[:16], 'a': a, 'b': b,
             'jaccard': round(score, 4), 'cosine': cosine,
             'cross_source': cross, 'tier': tier}
+    sh.cache_clear()
     return sorted(pairs.values(), key=lambda p: p['pair_id'])
 
 

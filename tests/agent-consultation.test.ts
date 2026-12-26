@@ -318,3 +318,16 @@ test('带载、起动和转向交叉问题不回退到先问机型', async () =>
   assert.match((await start('起不来车，发动机不着')).next, /马达|起动机/);
   assert.match((await start('电瓶没电了，能拿铁丝短接起动么')).answer, /不要接线/);
 });
+
+test('报出手册号后突然提及本人卷入或轮胎开裂，立即切回安全处理', async () => {
+  for (const phrase of ['OMR28874，我卷进去了', '我被卷进去了']) {
+    const send = conversation();
+    const rescue = await send(phrase);
+    assert.equal(rescue.route, 'safe');
+    assert.match(rescue.answer, /立即.*急救.*消防/);
+  }
+  const damage = await conversation()('我这台7R外侧轮胎裂开了，能继续开吗？');
+  assert.equal(damage.route, 'safe');
+  assert.match(damage.answer, /安全停车.*不得继续行驶/);
+  assert.doesNotMatch((await conversation()('如果我被卷进去了应该如何求救')).answer, /说明有人被农机卷缠/);
+});

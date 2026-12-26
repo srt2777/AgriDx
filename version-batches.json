@@ -4326,6 +4326,13 @@
       "base": "4.1.471",
       "version": "4.1.472",
       "date": "2026-12-23"
+    },
+    {
+      "id": "kb-edition-consultation-20261226",
+      "kind": "fix",
+      "base": "4.1.472",
+      "version": "4.1.473",
+      "date": "2026-12-26"
     }
   ]
 }

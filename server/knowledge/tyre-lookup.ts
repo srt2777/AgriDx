@@ -4,7 +4,7 @@ import type { RetrievalContext } from './scope';
 export type TyreField = 'outerSize' | 'outerTread' | 'pressure';
 
 export function tyreFailure(question: string): boolean {
-  return /爆胎|(?:轮胎|车胎|外胎|内胎|前胎|后胎|双胎|单胎|胎侧|胎壁|胎面)[^。！？\n]{0,10}(?:爆(?:了|开|裂)|炸了|撕裂|鼓包|脱层|露出帘线)|\b(?:tyre|tire)\s+(?:burst|blowout)\b/i.test(question);
+  return /爆胎|(?:轮胎|车胎|外胎|内胎|前胎|后胎|双胎|单胎|胎侧|胎壁|胎面)[^。！？\n]{0,10}(?:爆(?:了|开|裂)|炸了|撕裂|裂开|开裂|破裂|鼓包|脱层|露出帘线)|\b(?:tyre|tire)\s+(?:burst|blowout)\b/i.test(question);
 }
 
 /** Only classify a direct 7R lookup. Never interpret a wheel spacing, the
