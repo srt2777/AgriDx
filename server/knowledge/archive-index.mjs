@@ -27,7 +27,9 @@ export function archiveEntryFiles(indexDirectory) {
 export function readArchiveEntryParts(indexDirectory) {
   const files = archiveEntryFiles(indexDirectory);
   return files.map((file, index) => {
-    const contents = fs.readFileSync(path.join(indexDirectory, file), 'utf8');
+    // Decode the large CJK shards from a Buffer. This preserves UTF-8/BOM
+    // semantics without the slow large-string path in Node's sync reader.
+    const contents = fs.readFileSync(path.join(indexDirectory, file)).toString('utf8');
     return contents && index + 1 < files.length && !contents.endsWith('\n') ? contents + '\n' : contents;
   });
 }

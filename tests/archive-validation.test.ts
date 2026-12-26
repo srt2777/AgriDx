@@ -214,3 +214,60 @@ test('轮辋表对主册和分册逐机型校验页码、覆盖、脚注及同�
   }
   assert.throws(() => load(valid, locator.replace('65-1', '65-2')), /轮辋表须逐机型/);
 });
+
+test('条目可收窄整机序列号，不得越过来源起止号、改变系列或影响同册其余条目', t => {
+  const f = fixture(t);
+  const source = { ...f.source, models: [f.entry.model], minimum_machine_serial: '100001', maximum_machine_serial: '108001' };
+  const load = () => loadArchive(f.root, { configureModels: false }).chunks;
+  fs.appendFileSync(f.document, '## TEST-002｜其他条目\n同一来源。\n');
+  const limited = { ...f.entry, maximum_machine_serial: '108000' };
+  f.write([source], [limited, { ...f.entry, entry_id: 'TEST-002' }]);
+  assert.deepEqual(load().map(r => [r.minimumMachineSerial, r.maximumMachineSerial]),
+    [['100001', '108000'], ['100001', '108001']]);
+  f.write([{ ...source, maximum_machine_serial: undefined }], [limited]);
+  assert.equal(load()[0].maximumMachineSerial, '108000');
+  for (const bad of ['108002', '100000', 'A108000', '10800', 108000, null]) {
+    f.write([source], [{ ...limited, maximum_machine_serial: bad }]);
+    assert.throws(load, /条目终止整机序列号/);
+  }
+  f.write([f.source], [limited]);
+  assert.throws(load, /条目终止整机序列号/);
+});
+
+test('同主表检索键只复用已核对的条件，分册单独提供查值、限载、市场和页码', t => {
+  const f = fixture(t);
+  const first = { ...f.source, brand: f.entry.brand, models: ['TESTMODEL', 'SMALLER'], manual_pdf_pages: 7,
+    version: 'OMRE579770 J5', required_manual_issue: 'J5', verified_pdf_pages: { 1: '核对主册' } };
+  const second = { ...first, source_id: 'SRC-TEST-002', version: 'OMRE579745 J5',
+    models: ['TESTMODEL', 'OTHER'], verified_pdf_pages: { 5: '核对分册' } };
+  const locator = 'PDF物理第5页，印刷第81-2页';
+  const view = { source_id: second.source_id, required_manual_number: 'OMRE579745', models: ['TESTMODEL'],
+    required_market: 'EU', locator, scope_boundary: '仅分册限载', summary: '试验读数 100 kPa。禁止配前装载机。' };
+  const entry = { ...f.entry, models: first.models, entry_type: '操作/维护知识', required_manual_number: 'OMRE579770',
+    required_market: 'EXPORT', scope_boundary: '仅主册配置', locator: 'PDF物理第1页，印刷第81-1页', edition_evidence: [view] };
+  const terms = '胎压规格前测试单胎＋胎压轴荷2041,2268,2495';
+  const lookup = '- 图表查值：' + terms + '｜主册试验读数 100 kPa。';
+  const supplement = '- 分册图表查值：' + second.source_id + '｜同主表检索键#' + hashKnowledgeSnapshotInput(terms) + '｜' + view.summary;
+  const doc = fs.readFileSync(f.document, 'utf8') + [lookup, supplement, '- 分册依据：' + second.source_id + '｜' + locator, ''].join('\n');
+  const load = () => loadArchive(f.root, { configureModels: false }).chunks[0];
+  f.write([first, second], [entry]);
+  fs.writeFileSync(f.document, doc);
+  const primary = load();
+  const other = primary.editionEvidence?.[0];
+  assert.ok(other);
+  assert.deepEqual(other.models, ['TESTMODEL']);
+  assert.equal(other.requiredMarket, 'EU');
+  assert.equal(other.locator, locator);
+  assert.ok(other.text.includes('- 图表查值：' + terms + '｜' + view.summary));
+  assert.ok(!other.text.includes('主册') && !primary.text.includes('装载机'));
+  for (const broken of [doc.replace('2268', '2269'), doc.replace(lookup, ''), doc + lookup,
+    doc.replace('同主表检索键#', '同主表检索键#1'), doc.replace('分册图表查值', '分册图表边界')]) {
+    fs.writeFileSync(f.document, broken);
+    assert.throws(load, /分册检索键/);
+  }
+  fs.writeFileSync(f.document, doc.replace('禁止配前装载机', '允许配前装载机'));
+  assert.throws(load, /分册图表答复/);
+  fs.writeFileSync(f.document, doc);
+  f.write([first, second], [{ ...entry, edition_evidence: [{ ...view, models: ['OTHER'] }] }]);
+  assert.throws(load, /分册检索键/);
+});

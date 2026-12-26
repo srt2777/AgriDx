@@ -4389,6 +4389,13 @@
       "base": "4.1.480",
       "version": "4.1.481",
       "date": "2026-12-26"
+    },
+    {
+      "id": "kb-jd-axle-pressure-20261226",
+      "kind": "knowledge",
+      "base": "4.1.481",
+      "version": "4.1.482",
+      "date": "2026-12-26"
     }
   ]
 }

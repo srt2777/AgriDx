@@ -51,7 +51,7 @@ function detail(key: Step, value: string, load: boolean) {
  * intact. Never use the manual's serial threshold as the machine serial. */
 export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model);
-  if (!model || !/^(?:7r(?:210|230|250|270|290|310|330|350)|8r(?:230|250|280|310|340|370|410)|8(?:245|270|295|320|345|370|400)r)$/.test(model) ||
+  if (!model || !/^(?:7r(?:210|230|250|270|290|310|330|350)|8r(?:230|250|280|310|340|370|410)|7(?:210|230|250|270|290|310)r|8(?:245|270|295|320|335|345|370|400)r)$/.test(model) ||
       canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
   const label = model.toUpperCase() + ' 轮胎查表';
   let start = history.length - 1;
@@ -64,7 +64,11 @@ export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope:
   });
   const original = history[start].content.normalize('NFKC');
   if (!/胎压|充气压力|轮胎压力|打几个气|打多少气|每(?:一?条|个)?(?:轮胎|胎)|单条轮胎/.test(original)) return;
-  let question = original.replace(/(?:该|一般|要)?打(?:几个|多少)气/, '基准胎压是多少')
+  // A blank field in a pasted checklist is a missing answer. Only drop a
+  // complete empty field, never a partial number, a range or a second label.
+  const blank = /(^|[,;、])\s*整机序列号\s*[:=]?\s*(?:暂时)?(?:不知道|不清楚|未知|没填)?\s*(?=[,;、]|$)/;
+  const input = original.match(/序列号/g)?.length === 1 ? original.replace(blank, '$1') : original;
+  let question = input.replace(/(?:该|一般|要)?打(?:几个|多少)气/, '基准胎压是多少')
     .replace(/^(?:我这(?:个|台)?|请问一下|我想问一下|麻烦问下|就是那个|那个)+/, '');
   for (let i = start; i < history.length; i += 2) {
     const f = readAxleFields(question);

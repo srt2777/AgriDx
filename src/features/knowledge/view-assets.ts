@@ -7,7 +7,7 @@ import { readPointStream } from './point-stream';
 import { checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
   type GraphRevision, type KnowledgeViewManifest, type PublishedCatalog } from '../../../shared/knowledge-view';
 
-const bundledView = typeof __AGRIDX_KNOWLEDGE_VIEW__ === 'undefined' ? undefined : __AGRIDX_KNOWLEDGE_VIEW__;
+const bundledView = typeof __AGRIDX_KNOWLEDGE_VIEW__ === 'undefined' ? undefined : Object.freeze(__AGRIDX_KNOWLEDGE_VIEW__);
 let current = bundledView;
 /** The full offline diagnosis snapshot is pinned to the application build. */
 export const offlineViewIsCurrent = () => !bundledView || (!!current && sameRevision(current, bundledView) &&
@@ -104,7 +104,7 @@ function readCatalog(view: KnowledgeViewManifest) {
   let load = catalogLoads.get(view);
   if (!load) {
     load = unpackAsset('catalog', view, AbortSignal.timeout(40_000)).then(data => {
-      catalogRefs.set(view, new WeakRef(data));
+      if (typeof WeakRef === 'function') catalogRefs.set(view, new WeakRef(data));
       // The directory and its filtered pages share the brands array.
       visibleCatalogs.set(data.catalog.brands, data);
       return data;
@@ -166,7 +166,8 @@ export async function fetchPreviewRevision(signal: AbortSignal) {
   if (!response.ok) throw new Error('Knowledge version unavailable');
   const next: unknown = await response.json();
   if (!isViewManifest(next)) throw new Error('Invalid knowledge version');
-  return next;
+  // Identity-based caches require the small asset pointer to stay immutable.
+  return Object.freeze(next);
 }
 
 export async function readPreviewPoints(view: KnowledgeViewManifest, signal: AbortSignal) {
@@ -222,11 +223,25 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
   }
 }
 
+// Remounts within one validated preview may reuse its exact columns, but
+// a hidden graph must not keep a large index alive. A probe with a previous
+// generation always decodes and checks the replacement, even on retry.
+const displayedPoints = new WeakMap<KnowledgeViewManifest, WeakRef<PointIndex>>();
+export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
+  signal.throwIfAborted();
+  const cached = !previous && displayedPoints.get(view)?.deref();
+  if (cached) return cached;
+  const points = await readPreviewPointIndex(view, signal, previous);
+  signal.throwIfAborted();
+  if (typeof WeakRef === 'function') displayedPoints.set(view, new WeakRef(points));
+  return points;
+}
+
 /** Commit a generation only after its complete point set and matching catalog validate. */
 export function announceGraphRevision(next: GraphRevision) {
   if (current) {
     if (!isViewManifest(next) || !isNewerView(current, next)) return;
-    current = next;
+    current = Object.freeze(next);
   }
   generation++;
   for (const notify of subscribers) notify();

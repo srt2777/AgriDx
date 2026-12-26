@@ -427,7 +427,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   };
   const current = input.currentQuery || input.query;
   if (coordination.route === 'safe' && tyreFailure(current)) {
-    reply.understanding = '轮胎爆裂、鼓包或结构破损有失控和伤人风险。请按安全规程停止作业并安全停车，不得继续行驶、充气或自行拆装。';
+    reply.understanding = '轮胎爆裂、鼓包、漏气或结构破损有失控和伤人风险。请按安全规程停止作业并安全停车，不得继续行驶、充气或自行拆装。';
     reply.supportLevel = 'none';
     reply.sourceNote = '这是现场安全提示，未据此判定故障原因或给出轮胎参数。';
     reply.suggestions.push({ text: '让人员远离轮胎和轮辋，请具备资质的轮胎维修人员现场处理。', kind: 'professional', evidenceIds: [], priority: 1 });

@@ -60,6 +60,16 @@ CAUSAL_PDF_RE = re.compile(r"PDF\s*(?:物理)?\s*第?\s*(\d[\d、，,～~\-\–\
 CAUSAL_PRINTED_RE = re.compile(r"印刷(?:页码|页脚)?\s*第?\s*((?:\d+[A-Z]+|[A-Z]+)-\d+(?:[、，,～~–-](?:\d+[A-Z]*|[A-Z]+)-\d+)*|\d[\d、，,～~\-–]*(?:[A-Z]+-\d+)?)", re.I)
 
 
+SERIAL_FORMAT = r'(?:[0-9]{5,6}|[A-Z]{1,2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
+
+def serial_limit(first, last, ceiling=None):
+    if not isinstance(first, str) or not isinstance(last, str) or len(first) != len(last):
+        return False
+    prefix = 10 if len(first) == 17 else max(0, len(first) - 6)
+    return (bool(re.fullmatch(SERIAL_FORMAT, last)) and first[:prefix] == last[:prefix]
+            and first <= last and (ceiling is None or isinstance(ceiling, str) and last <= ceiling))
+
+
 def valid_manual_issue(issue):
     if not isinstance(issue, str):
         return False
@@ -408,6 +418,18 @@ def check_editions(entry, primary, sources, body):
         require(len(fields) == 3, 'entry.evidence', '分册图表查值须注明来源、主题及已核读数', 'edition_evidence')
         sid, terms, answer = fields
         edition = next((view for view in editions if isinstance(view, dict) and view.get('source_id') == sid), {})
+        if terms.startswith('同主表检索键'):
+            main = [value for value in body.splitlines() if value.startswith(('- 图表查值：', '- 图表边界：'))]
+            pair = main[0].split('：', 1)[1].split('｜') if len(main) == 1 else []
+            models = edition.get('models')
+            same_key = (len(pair) == 2 and pair[1] and main[0].startswith('- 图表查值：')
+                        and '- 分册图表查值：' + line in body.splitlines() and entry.get('models')
+                        and entry.get('required_manual_number') and edition.get('required_manual_number')
+                        and primary.get('manual_pdf_pages') and sources.get(sid, {}).get('manual_pdf_pages')
+                        and check_models(models) and set(models) <= set(primary_models)
+                        and terms == '同主表检索键#' + hashlib.sha256(pair[0].encode()).hexdigest())
+            require(same_key, 'entry.evidence', f'分册检索键须匹配唯一主表的完整查值条件和机型：{sid}', 'edition_evidence')
+            terms = pair[0]
         valid = answer and answer in edition.get('summary', '') and all(len(term.strip()) >= 2 for group in terms.split('＋') for term in group.split('、'))
         require(valid, 'entry.evidence', f'分册图表答复须出自该分册已核正文：{sid}', 'edition_evidence')
     if troubleshooting_rows:
@@ -687,20 +709,15 @@ class ArchiveAudit:
                     identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
                 require(identifiable and check_models(source.get('models')),
                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
-            serial_format = r'(?:[0-9]{5,6}|[A-Z]{1,2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
-                require(isinstance(serial, str) and bool(re.fullmatch(serial_format, serial)) and
+                require(isinstance(serial, str) and bool(re.fullmatch(SERIAL_FORMAT, serial)) and
                         check_models(source.get('models')),
                         'scope.serial', '起始整机序列号须匹配五至六位纯数字、一到两字母加六位数字短编号或十七位 PIN，并声明精确机型',
                         'minimum_machine_serial')
             if 'maximum_machine_serial' in source:
-                first, last = source.get('minimum_machine_serial'), source['maximum_machine_serial']
-                valid = isinstance(first, str) and isinstance(last, str) and len(first) == len(last)
-                if valid:
-                    prefix = 10 if len(first) == 17 else max(0, len(first) - 6)
-                    valid = bool(re.fullmatch(serial_format, last)) and first[:prefix] == last[:prefix] and first <= last
-                require(valid, 'scope.serial', '终止整机序列号须与起始号同一格式和系列，并且不早于起始号',
+                require(serial_limit(source.get('minimum_machine_serial'), source['maximum_machine_serial']),
+                        'scope.serial', '终止整机序列号须与起始号同一格式和系列，并且不早于起始号',
                         'maximum_machine_serial')
             path = self.resolved(source['path'], '知识库/原始农机说明书')
             require(bool(re.fullmatch(r'[a-f0-9]{64}', source['sha256'])) and self.track(path) == source['sha256'],
@@ -810,6 +827,10 @@ class ArchiveAudit:
             if 'required_engine_fuel' in entry:
                 require(entry['required_engine_fuel'] in ('diesel', 'gasoline', 'lpg'),
                         'scope.condition', '发动机燃料限定无效', 'required_engine_fuel')
+            if 'maximum_machine_serial' in entry:
+                require(serial_limit(source.get('minimum_machine_serial'), entry['maximum_machine_serial'],
+                                     source.get('maximum_machine_serial')),
+                        'scope.serial', '条目终止整机序列号超出来源范围', 'maximum_machine_serial')
             if 'required_manual_issue' in entry:
                 require(valid_manual_issue(entry['required_manual_issue']) and
                         entry['required_manual_issue'] in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I) and

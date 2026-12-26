@@ -4,6 +4,10 @@ import type { RetrievalContext } from './scope';
 export type TyreField = 'outerSize' | 'outerTread' | 'pressure';
 
 export function tyreFailure(question: string): boolean {
+  // A pasted pressure-table question can put the size, load and edition
+  // between the tyre and the damage. Check the reported clause separately.
+  if (/胎压|轮胎(?:的)?(?:气压|压力)|打(?:几个|多少)气/.test(question) &&
+      /(?:^|[，,；;。！？!?\n])\s*(?:但(?:是)?|还|而且|现在|发现|有点|已经|有|看着|侧面|胎侧|胎壁|这条胎|轮胎|单胎|双胎|前胎|后胎|前轮|后轮|也|在){0,4}(?:鼓包|起包|鼓(?:起|了)(?:来)?(?:一?个)?大?包|漏气|撕裂|露出帘线|脱层)/.test(question)) return true;
   return /爆胎|(?:轮胎|车胎|外胎|内胎|前胎|后胎|双胎|单胎|胎侧|胎壁|胎面)[^。！？\n]{0,10}(?:爆(?:了|开|裂)|炸了|撕裂|裂开|开裂|破裂|鼓包|脱层|露出帘线)|\b(?:tyre|tire)\s+(?:burst|blowout)\b/i.test(question);
 }
 
@@ -14,6 +18,8 @@ export function sevenRTyreField(question: string, scope: RetrievalContext): Tyre
   if (scope.faultCodes?.length || scope.engineModel || tyreFailure(question.normalize('NFKC')) ||
       /故障|报码|报警|坏了|损坏|漏气|漏油|抖动|异响|跑偏|振动|发热|冒烟|制动|刹车|转向|行驶|还能|继续|带压|危险|怎么修|怎么换|怎么拆|分析|对比|比较|为何|为什么|原因|顺便|另外(?!一?(?:个|辆|台)(?:车|机器|拖拉机|设备))|同时/.test(q)) return;
   if (scope.brand && !/约翰迪尔|john\s*deere|^jd$|^迪尔$/i.test(scope.brand)) return;
+  // The European book has its own exact axle table, independent of the export version.
+  if (/(?:^|[^a-z0-9])OMRE579745(?![a-z0-9])/i.test(question)) return;
   // "7R 210" (new series) is not "7210R" in OMRE579770.
   if (/(?:^|[^a-z0-9])7r\s*\d{3}(?![a-z0-9])/i.test(question) || /^7r\s*\d{3}$/i.test(scope.model?.trim() ?? '')) return;
   if (!/(?:^|[^a-z0-9])7(?:210|230|250|270|290|310)?r(?![a-z0-9])|OMRE579770\b/i.test(question) &&

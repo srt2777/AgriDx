@@ -1,4 +1,4 @@
-import { axleBook, axleEntry, axleIndexKeys } from './axle-chart';
+import { axleBook, isAxleEntry, axleIndexKeys } from './axle-chart';
 /**
  * 本地轻量 RAG
  *
@@ -163,7 +163,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     // no primary search terms. Use that exact cell, never its sibling's.
     requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)) ??
       (figures.length === 1 && (rimTreadIndexKey(figures[0]) || sriSpeedIndexKeys(figures[0]) ||
-        axleEntry.test(chunk.entryId ?? '') && axleIndexKeys(figures[0]))
+        isAxleEntry(chunk) && axleIndexKeys(figures[0]))
         ? figures[0] : undefined),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
@@ -279,7 +279,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (!manual) return;
     const groups = view.requiredSubjects;
     const rim = rimTreadIndexKey(groups);
-    const axle = axleEntry.test(view.chunk.entryId ?? '') ? axleIndexKeys(groups) : undefined;
+    const axle = isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
     const keys = rim ? [rim] : axle ?? sriSpeedIndexKeys(groups);
     if (!keys) return;
     (rim ? rimChartManuals : axle ? axleChartManuals : sriChartManuals).add(manual);
@@ -1031,7 +1031,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // Standalone lookups must not pick up another table or a repair
     // procedure. Even direct citations require a matched edition.
-    const axle = axleEntry.test(c.entryId ?? '');
+    const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
     if (axle && ((!exactAxleCell && !axleById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
         !scope.machineSerial || !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||

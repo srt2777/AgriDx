@@ -1,5 +1,5 @@
 import { printedFieldRequest } from '../knowledge/manual-topic';
-import { axleEntry, axleSubjects } from '../knowledge/axle-chart';
+import { isAxleEntry, axleSubjects } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosisCandidateAssessment, DiagnosticCoverageKey, DiagnosticRiskLevel, DiagnosisMode, RouteReason } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
@@ -126,7 +126,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const point = !isAssisted && !tyreField && !input.reportedDanger && !input.clarificationNeeded && !input.faultCodeClarification &&
     !input.scope.faultCodes?.length && !input.scope.engineModel && !requestedFaultCodes(input.currentQuery, []).length
     ? manualPoint(input.currentQuery, input.retrieved, resolved) : undefined;
-  const axle = only?.entryId && axleEntry.test(only.entryId) && !input.reportedDanger && !input.clarificationNeeded &&
+  const axle = only && isAxleEntry(only) && !input.reportedDanger && !input.clarificationNeeded &&
     !input.faultCodeClarification && !input.scope.engineModel && axleSubjects(input.currentQuery).size > 0;
   // An exact printed specification is a document lookup. A fault row
   // mentioning the same component must not replace the selected table row.

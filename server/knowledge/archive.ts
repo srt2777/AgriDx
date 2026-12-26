@@ -52,6 +52,8 @@ interface EditionEvidence extends EvidenceScope {
 
 export interface ArchiveEntry extends EvidenceScope {
   entry_id: string;
+  /** The catalog may narrow a book's open-ended machine range for this fact only. */
+  maximum_machine_serial?: string;
   trial_sample_number?: number;
   trial_event?: { hours: string; fault: string };
   brand: string;
@@ -260,6 +262,11 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
 }
 
 function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
+  if (entry.maximum_machine_serial !== undefined &&
+      (!source.minimum_machine_serial || !isManualMinimumSerial(entry.maximum_machine_serial) ||
+       !serialIsInEdition(entry.maximum_machine_serial, source.minimum_machine_serial, source.maximum_machine_serial))) {
+    throw new Error(`知识条目终止整机序列号超出来源范围：${entry.entry_id}`);
+  }
   let faultCodes = documentedFaultCodes(text);
   const pages = parsePages(entry.locator);
   const rows = documentedSpnFmiRows(text);
@@ -307,7 +314,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     requiredManualNumber: entry.required_manual_number,
     requiredServiceOption: entry.required_service_option,
     minimumMachineSerial: source.minimum_machine_serial,
-    maximumMachineSerial: source.maximum_machine_serial,
+    maximumMachineSerial: entry.maximum_machine_serial ?? source.maximum_machine_serial,
     requiredMarket: entry.required_market ?? source.required_market,
     requiredManualIssue: entry.required_manual_issue ?? source.required_manual_issue,
     allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
@@ -369,8 +376,24 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
   const figures = new Map<string, string[]>();
   for (const line of figureRows) {
     const stop = line.indexOf('：');
-    const [sid, terms, answer, extra] = line.slice(stop + 1).split('｜');
+    const [sid, selector, answer, extra] = line.slice(stop + 1).split('｜');
     const edition = editions.find(view => view.source_id === sid);
+    let terms = selector;
+    if (selector?.startsWith('同主表检索键')) {
+      // Only reuse the selectors, never the main book's answer or limits.
+      // Pin the full key, including every discrete index and load step.
+      const rows = primaryText.split('\n').filter(row => /^- 图表(?:查值|边界)：/.test(row));
+      const fields = rows.length === 1 ? rows[0].slice('- 图表查值：'.length).split('｜') : [];
+      const models = entry.models;
+      if (!line.startsWith('- 分册图表查值：') || !rows[0]?.startsWith('- 图表查值：') ||
+          fields.length !== 2 || !fields[1] || !models || !entry.required_manual_number ||
+          !edition?.required_manual_number || !primary.manual_pdf_pages || !sources.get(sid)?.manual_pdf_pages ||
+          !Array.isArray(edition.models) || edition.models.some(model => !models.includes(model)) ||
+          selector !== '同主表检索键#' + hashKnowledgeSnapshotInput(fields[0])) {
+        throw new Error('分册检索键须匹配唯一主表的完整查值条件和机型：' + entry.entry_id + '/' + sid);
+      }
+      terms = fields[0];
+    }
     if (!edition || !terms || !answer || extra !== undefined || !edition.summary.includes(answer) ||
         terms.split('＋').some(group => group.split('、').some(term => term.trim().length < 2))) {
       throw new Error(`分册图表答复须出自该分册已核正文：${entry.entry_id}/${sid}`);
@@ -502,7 +525,7 @@ function documentReader(archiveRoot: string) {
     if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
       throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
     }
-    return fs.readFileSync(file, 'utf8');
+    return fs.readFileSync(file).toString('utf8');
   };
 }
 
@@ -576,6 +599,36 @@ interface SnapshotRows {
   reusable?: ReadonlyMap<string, KnowledgeChunk>;
   sameIndex?: SnapshotArchive;
   documents: ReadonlyMap<string, VerifiedDocument>;
+}
+
+// A large manual repeats the same model lists and applicability text for
+// thousands of rows. Share exact values only inside a frozen generation.
+// Independent archive reads and validation of each row remain unchanged.
+function snapshotStrings() {
+  const strings = new Map<string, string>();
+  const lists = new Map<string, string[]>();
+  function intern(value: string) {
+    const seen = strings.get(value);
+    if (seen !== undefined) return seen;
+    strings.set(value, value);
+    return value;
+  }
+  function share(row: KnowledgeChunk) {
+    row.source = intern(row.source);
+    if (row.model) row.model = intern(row.model);
+    if (row.status) row.status = intern(row.status);
+    if (row.scopeBoundary) row.scopeBoundary = intern(row.scopeBoundary);
+    if (row.models) {
+      const key = JSON.stringify(row.models);
+      const previous = lists.get(key);
+      if (previous) row.models = previous;
+      else {
+        Object.freeze(row.models);
+        lists.set(key, row.models);
+      }
+    }
+  }
+  return share;
 }
 
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
@@ -675,6 +728,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   const ids = new Set<string>();
   // The previous map is in logical index order. Its keys include the
   // full card digest, so a change anywhere in the card refreshes its rows.
+  const share = snapshot && snapshotStrings();
   const priorRows = snapshot?.sameIndex?.rows.entries();
   for (const part of parts) for (const line of part.split(/\r?\n/)) {
     if (!line.trim()) continue;
@@ -760,6 +814,10 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
       primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures, troubleshooting, primaryText,
         primary.faultCodes ?? []);
+    }
+    if (share) {
+      share(primary);
+      primary.editionEvidence?.forEach(share);
     }
     if (fingerprint) snapshot!.rows.set(fingerprint, primary);
     chunks.push(primary);
