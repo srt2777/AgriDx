@@ -12,6 +12,9 @@ function normal(text: string) {
 function hasTerm(query: string, name: string): boolean {
   const term = normal(name.trim());
   if (!term || !query.includes(term)) return false;
+  // Capacity loss and drive noise are symptoms, not nameplate lookups.
+  if (/^(?:蓄电池|电瓶)容量$/.test(term) && /(?:蓄电池|电瓶)容量(?:偏低|低|不足|下滑|下降|变小|不够)/.test(query)) return false;
+  if (term === '后桥最终传动' && /后桥最终传动(?:有)?(?:异响|噪声|发热|漏油)/.test(query)) return false;
   if (/^油箱(?:容量|多大|多少升|能装多少)/.test(term) &&
       /(?:液压|转向|机|变速(?:箱)?|传动|副|附加|备用|后桥|前桥|制动|尿素|润滑|齿轮)(?:系统)?(?:的)?\s*油箱/.test(query)) return false;
   // Asking whether to check a setting or which wheel to set first is

@@ -1,0 +1,49 @@
+{"source":"SRC-YTO-ME30-35-RU","page":46,"locator":"5.1 第 4 行","issue":"俄文现象写离合器全踩下时动力输出轴不旋转，原因却含动力输出离合器未完全分离","action":"原样留疑，不能反转否定词入库"}
+{"source":"SRC-YTO-ME30-35-RU","page":47,"locator":"5.4 第 3 行","issue":"启动时车身发抖列在制动表内，与起步抖动和发动机启动表述易混","action":"不合并为起步抖动原因"}
+{"source":"SRC-YTO-ME30-35-RU","page":47,"locator":"5.6 第 2 行","issue":"标题同时涉及起动机断电与无法发动车辆，不能确定能否转动","action":"不按中文起动无力或曲轴转动但不起动改写"}
+{"source":"SRC-YTO-ME30-35-RU","page":48,"locator":"5.7 第 6 行及第 49 页","issue":"农具不入土一行没有明确的原因列","action":"仅作匹配及上拉杆核对方向，不虚构原因"}
+{"source":"SRC-YTO-ME30-35-RU","page":8,"locator":"轮距","issue":"俄文前、后轮行写作胎面，最高数值 1400 的对象与单位需结合正文复核","action":"只采用独立明确的行或共同规格"}
+{"source":"SRC-YTO-ME30-35-RU","page":8,"locator":"后配重及理论挡速","issue":"两组三列分界与两列一组的功率栏不同，未明示按何配置配对","action":"只采用独立明确的行或共同规格"}
+{"source":"SRC-YTO-ME30-35-RU","page":8,"locator":"第 1.2 节发动机缸径及行程","issue":"单位栏印为 м，不能改作 mm","action":"只采用独立明确的行或共同规格"}
+{"source":"SRC-YTO-ME30-35-RU","page":8,"locator":"第 1.2 节 ME300/ME304 的两种发动机","issue":"ZN390T 或 JD390 为选装，细分行无独立机型标题，不能把排量和转速强绑给 300 或 304","action":"只采用独立明确的行或共同规格"}
+{"source":"SRC-YTO-ME30-35-RU","page":9,"locator":"第 1.2 节额定功率行","issue":"本行印数但单位未列","action":"不补造单位"}
+{"source":"SRC-YTO-ME30-35-RU","page":9,"locator":"第 1.4 节四驱轮胎规格","issue":"轮胎两行的分格与 304/324 列边界不一致","action":"不按型号细分四驱轮胎规格。胎压按整组合并栏记录"}
+{"source":"SRC-YTO-ME30-35-RU","page":10,"locator":"电气件续表第 3 行","issue":"YG2221C3 同时列油压和燃油","action":"不直接认作机油压力传感器"}
+{"source":"SRC-YTO-ME30-35-RU","page":10,"locator":"1.6 最大提升力","issue":"610 mm 处各列只有下限，缺力的单位","action":"不作选型、压力设定或承载依据"}
+{"source":"SRC-YTO-ME30-35-RU","page":10,"locator":"1.6 液压输出接口","issue":"数量和规格行疑互换","action":"不作选型、压力设定或承载依据"}
+{"source":"SRC-YTO-ME30-35-RU","page":10,"locator":"1.6 泄放阀压力","issue":"调定压力的阀名需与本机液压原理图核实","action":"不作选型、压力设定或承载依据"}
+{"source":"SRC-YTO-ME30-35-RU","page":10,"locator":"1.6 上、下点销孔和轴伸","issue":"直径符号、偏差和轴伸标准排印不清","action":"不作选型、压力设定或承载依据"}
+{"source":"SRC-YTO-ME30-35-RU","page":10,"locator":"1.7 油底壳和液压系统油容量","issue":"原表分别为 4.5-65、5.5-65，数量级可疑","action":"不补小数点，不生成加油量"}
+{"source":"SRC-YTO-ME30-35-RU","page":11,"locator":"1.7 转向器润滑油","issue":"两种转向结构下的适用范围不清","action":"暂缓分配"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":50,"locator":"表 2-4 第 4 至 6 行","issue":"故障表用制动蹄和制动鼓，第 88 页只给出干式字样，第 100 页涉及制动盘","action":"不默认两款车均采用蹄鼓。暂留待核"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":52,"locator":"表 2-6 第一至二行","issue":"机械及液压转向共表，与第 88 页全液压转向配置对应关系不明。第二行还有油缸时动时动的印文","action":"先保留第 53 页液压项，不把机械件加入液压转向"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":53,"locator":"表 2-6 Power steering fails","issue":"原因栏混有助力极限位置、人工转向时油缸不动等表现","action":"不把伴随表现写成故障原因"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":55,"locator":"表 2-7 末行","issue":"无压力或输出弱的原因与处置列对应存疑，涉及油路开闭","action":"不据此提供操作或合并为提升泵故障"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":86,"locator":"7-1 质量","issue":"两行同印 Without Cab，数值不同","action":"保留原表疑点，不补配配置或单位"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":86,"locator":"7-1 前轮距","issue":"4WD 所在区域未给出明确值","action":"保留原表疑点，不补配配置或单位"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":86,"locator":"7-1 额定牵引","issue":"标题写 Power，单位写 kN","action":"保留原表疑点，不补配配置或单位"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":86,"locator":"7-1 Agricultural Interval","issue":"中文含义有歧义","action":"保留原表疑点，不补配配置或单位"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":87,"locator":"7-1 发动机转矩、耗油率及 40XT 转速","issue":"转矩及耗量附注另列 Lijia 4105、Xinchang C490 或 A498，不等同 A498BT。40XT 额定转速列 2200/2400","action":"不拆作单一规格"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":89,"locator":"7-1 动力输出转速","issue":"列 540（760）、1000，组合与本机选装关系需按操作章节核实","action":"不拼为三挡"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":90,"locator":"7-1 发电机功率和灯具","issue":"发电机 350/500 标作 kW，灯具行名称与数值可能错位","action":"不修正后转录"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":91,"locator":"7-1 制动油","issue":"原表为斜线","action":"不作为 0 L 或无需检查的依据"}
+{"source":"SRC-YTO-ME30-35-RU","page":7,"locator":"第 4 节 1、2 款","issue":"不同紧急工况中停车与熄火的顺序不可脱离情境","action":"不拆成行驶中熄火指令"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":75,"locator":"4.8 第 7 项","issue":"调节器电压印作 14.2.1±0.2V","action":"保留原印疑点，不取第 8 项发电机值替代"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":75,"locator":"4.8 第 3 项","issue":"原表充电参数涉及设备控制和容量符号，未验证不同实装电池安全边界","action":"不输出可直接照做的充电算法"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":96,"locator":"表 10-2 转向与行走第 2、3 行","issue":"同一前驱动轮描述有 M14、M12 两种规格，配置识别未完整","action":"不按相似位置分配扭矩"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":96,"locator":"表 10-2 驱动前桥第 2 行","issue":"左右半轴与壳体断句不清","action":"不按相似位置分配扭矩"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":96,"locator":"表 10-2 驱动前桥第 4、5 行","issue":"下盖与未指明盖的位置接近，均为 M10 且扭矩不同","action":"不按相似位置分配扭矩"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":96,"locator":"表 10-2 驱动前桥末行","issue":"brake 的具体指代存疑","action":"不按相似位置分配扭矩"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":97,"locator":"附表 10-3","issue":"后桥长半轴油封两处同规格但功率分组不同","action":"待按分解图复核安装位置及适用范围"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":97,"locator":"附表 10-3","issue":"制动曲柄有两种密封规格且未分位置","action":"待按分解图复核安装位置及适用范围"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":97,"locator":"附表 10-3","issue":"后座与壳体指向不明确","action":"待按分解图复核安装位置及适用范围"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":97,"locator":"附表 10-3","issue":"分配器进油口列两种尺寸且未分位置","action":"待按分解图复核安装位置及适用范围"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":98,"locator":"表 10-4 一轴后端 双作用","issue":"6107(6007) 括号内外的适用关系未释明","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":98,"locator":"表 10-4 副主动轴、二轴前端","issue":"6,308N 与 6,306N 使用逗号，未归一为订货号","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":98,"locator":"表 10-4 后动力输出轴后端","issue":"6,404N、6306、6308 与 6309 等多处近义位置，孔位关系待核","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":98,"locator":"表 10-4 后桥长半轴外端","issue":"6212、6214 受功率范围限制","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":99,"locator":"表 10-4 飞轮内","issue":"备注含 30、35 和 40，未据此给 50XT 配件","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":99,"locator":"表 10-4 后桥差速器","issue":"两规格同名位置，不知确切安装侧","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":99,"locator":"表 10-4 驱动前桥二级减速","issue":"30210 相同部位和数量重复两行，不叠加数量","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":99,"locator":"表 10-4 转向节和转向柱","issue":"同一位置多行不同代号，位置及装配关系不明","action":"暂缓，待配套零件图补证"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":100,"locator":"表 10-4 钢球、滚针","issue":"9.5V 后缀存疑，制动盘和差速器共列，滚针按功率范围选用","action":"暂缓，待配套零件图补证"}
