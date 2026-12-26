@@ -381,3 +381,21 @@ test('6R 的待核原因只说明所查分册、表题和条件，不能落到�
   assert.equal(sriMissReason(six.replace('CR7', 'CR6'), '6R 195'), undefined);
   assert.equal(sriMissReason(six, '6R 165'), undefined);
 });
+
+test('6R 表中方向和挡号矛盾时先核对，保留原表配置并只接受用户重报的挡号', () => {
+  const mx = { ...model, model: '6R 110' };
+  const q = '欧洲版随车手册 OMAL234790 07AUG2026。AutoQuad PLUS 40 km/h 版 24/24，出厂配爬行变速箱，SRI 700 mm，常规挡 倒车 A1 挡，理论车速是多少？';
+  assert.equal(key(q), '');
+  for (const stem of [q, q.replace('倒车 A1', '前进 AR1'), q.replace('倒车', '后退')]) {
+    const prompt = followModel(mx, stem)?.reply;
+    assert.match(prompt?.understanding ?? '', /方向和挡号对不上/);
+    assert.equal(prompt?.questions.length, 1);
+    assert.match(prompt?.questions[0].text ?? '', /前进还是倒车/);
+    assert.equal(followModel(mx, stem, '不清楚')?.question, undefined);
+    assert.equal(key(followModel(mx, stem, 'AR1')!.question!), '表速配置aq4024ws＋表速胎径700＋表速挡位ar1');
+    assert.equal(key(followModel(mx, stem, 'A1')!.question!), '表速配置aq4024ws＋表速胎径700＋表速挡位a1');
+    assert.equal(followModel(mx, stem, 'B1 但是刹不住车')?.question, undefined);
+  }
+  assert.equal(followModel(mx, q + '方向失灵了')?.question, undefined);
+  assert.equal(key(followModel(mx, q.replace('倒车', '前进'))!.question!), '表速配置aq4024ws＋表速胎径700＋表速挡位a1');
+});

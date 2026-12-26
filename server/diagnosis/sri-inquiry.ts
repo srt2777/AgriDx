@@ -153,7 +153,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (shortened && !catalogDate(shortened[1], shortened[2])) return;
   // A catalog year is only a cue to ask for the cover. Do not promote
   // an abbreviated date, even when there is just one indexed edition.
-  const original = shortened ? withoutMarker.replace(shortIssue, '$1') : withoutMarker;
+  let original = shortened ? withoutMarker.replace(shortIssue, '$1') : withoutMarker;
   if (!/跑|走|车速|速度|时速|表速|挡速|几码/.test(original)) return;
   const reply = (text: string, step?: Step): Intake => ({
     reply: { topic: label, understanding: label + '。' + text, supportLevel: 'none', causes: [], suggestions: [],
@@ -167,6 +167,26 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     }
   };
   const checkSyncro = () => reply('SyncroPlus 的 12/4 表按区段和 R 标倒挡，例如 AR。请核对挡位和传动配置，不用试车。');
+  // A direction which contradicts the printed gear is not a new model
+  // question. Only recover a single row in an otherwise complete request.
+  // Never remove the direction to answer without a corrected user field.
+  if (hasTables && /前进|倒车|倒退|后退/.test(original) && !sriSpeedSubjects(original).size) {
+    const base = original.replace(/前进|倒车|倒退|后退/g, ' ');
+    const row = /(?<![a-z0-9.-])[a-f]\s*(?:范围|区段|段|区|组)?\s*(?:r?[1-8]|r)\s*[档挡]/gi;
+    if (sriSpeedSubjects(base).size === 3 && [...base.matchAll(row)].length === 1) {
+      const message = '行驶方向和挡号对不上。请照表确认挡号里的 R。';
+      if (start === history.length - 1) return reply(message, 'gear');
+      const prompt = history[start + 1].content;
+      if (!prompt.includes(message) || !prompt.includes(fields.gear.text)) return;
+      const value = compact(history[start + 2].content);
+      if (/^(?:不清楚|不知道|没看清)$/.test(value)) return stop();
+      const fixed = parse('gear', value);
+      if (!fixed) return;
+      original = base.replace(row, fixed);
+      if (sriSpeedSubjects(original).size !== 3) return reply('挡号和变速箱配置不匹配，请重新核对手册表头。');
+      start += 2;
+    }
+  }
   const selectors = sriSpeedSubjects(original);
   // An invalid one-turn SyncroPlus request needs the same clarification
   // as the last turn of a guided lookup. Do not infer AR from AR1.

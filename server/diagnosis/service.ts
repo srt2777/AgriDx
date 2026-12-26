@@ -550,7 +550,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       // Related cards stay out of the model prompt, diagnostic decisions and planner evidence.
       const scopedModel = scope.model || currentQuery.match(/(?<![a-z0-9-])(?=[a-z0-9-]*[a-z])(?=[a-z0-9-]*\d)[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])/i)?.[0];
-      if (!boltClarification && !selectedPoint && !edition && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
+      if (!boltClarification && !selectedPoint && !edition && !chart && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
           (coordination.route === 'local' || coordination.route === 'ai') && coordination.riskLevel !== 'high') {
         try {
           const related = await dependencies.cardArchive.search(currentQuery, signal, { brand: scope.brand, model: scopedModel });

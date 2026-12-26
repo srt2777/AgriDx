@@ -72,3 +72,30 @@ test('6R 同表同值只归档一条，答复按随车分册选择原页，保�
   }
   assert.equal(calls, 0);
 });
+
+test('6R 车速追问保持本地，不能在补充传动型号时附上三张无关资料卡', async () => {
+  const history: { role: 'assistant' | 'user'; content: string }[] = [];
+  let calls = 0, searches = 0;
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true,
+    chat: async () => { calls++; throw Error('unexpected provider call'); },
+  }, {
+    config: { logDecisions: false },
+    cardArchive: { search: async () => { searches++; return []; } },
+  });
+  for (const content of ['我这车一挡能跑多快', 'A1', '普通挡', 'AutoQuad PLUS']) {
+    history.push({ role: 'user', content });
+    const answer = await service({ machineType: '拖拉机', brand: '约翰迪尔', model: '6R 110', diagnosisMode: 'auto', history });
+    assert.equal(answer.knowledgeSources.length, 0);
+    assert.equal(answer.diagnosticReply?.questions.length, 1);
+    history.push({ role: 'assistant', content: answer.choices[0].message.content });
+  }
+  assert.match(history.at(-1)!.content, /速度版本/);
+  const conflict = await service({
+    machineType: '拖拉机', brand: '约翰迪尔', model: '6R 110', diagnosisMode: 'auto',
+    history: [{ role: 'user', content: '欧洲版随车手册 OMAL234790 07AUG2026。AutoQuad PLUS 40 km/h 版 24/24，出厂配爬行变速箱，SRI 700 mm，常规挡 倒车 A1 挡，理论车速是多少？' }],
+  });
+  assert.match(conflict.diagnosticReply?.understanding ?? '', /方向和挡号对不上/);
+  assert.equal(calls, 0);
+  assert.equal(searches, 0);
+});
