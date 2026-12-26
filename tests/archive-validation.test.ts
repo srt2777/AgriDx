@@ -182,3 +182,35 @@ test('same PDF reading reuses only the verified lookup, never its scope, page or
   f.write([first, second], [{ ...entry, edition_evidence: [{ ...view, summary: view.summary + '多出限制' }] }]);
   assert.throws(load, /同表同值/);
 });
+
+test('轮辋表对主册和分册逐机型校验页码、覆盖、脚注及同表同值条件', t => {
+  const f = fixture(t);
+  const id = 'KB-JD-6M-OMAL213126-L5-RIM-P195-001';
+  const models = ['6105M', '6115M'];
+  const first = { ...f.source, brand: f.entry.brand, models, manual_pdf_pages: 3,
+    version: 'OMAL213126 L5 英文欧洲版', required_manual_issue: 'L5', verified_pdf_pages: { 1: '印刷第 65-1 页。' } };
+  const second = { ...first, source_id: 'SRC-TEST-002', version: 'OMAL213150 L4 英文欧洲版',
+    required_manual_issue: 'L4', verified_pdf_pages: { 2: '印刷第 66-7 页。', 3: '印刷第 66-8 页。', 4: '印刷第 66-9 页。' } };
+  const locator = 'PDF物理第1页，印刷第65-1页（6105M、6115M）';
+  const a = 'PDF物理第2页，印刷第66-7页（6105M）';
+  const b = 'PDF物理第3页，印刷第66-8页（6115M）';
+  const note = a.replace('6105M', '6115M');
+  const load = (extra: string, main = locator) => {
+    const view = { source_id: second.source_id, required_manual_number: 'OMAL213150', models,
+      locator: extra, scope_boundary: '分册轮辋配置', summary: '仅用于索引测试。' };
+    const entry = { ...f.entry, entry_id: id, models, entry_type: '机型资料', required_manual_number: 'OMAL213126',
+      scope_boundary: '主册轮辋配置', locator: main, edition_evidence: [view] };
+    f.write([first, second], [entry]);
+    fs.writeFileSync(f.document, '## ' + id + '｜' + entry.title + '\n- 图表查值：轮辋表型rrn8＋轮辋胎号300/95r46＋轮辋栏1｜' +
+      view.summary + '\n- 分册依据：' + view.source_id + '｜' + extra + '｜同表同值\n');
+    return loadArchive(f.root, { configureModels: false }).chunks[0];
+  };
+  const valid = [a, b, note].join('；');
+  assert.equal(load(valid).editionEvidence?.[0].locator, valid);
+  for (const altered of [a, b, a + '；' + a + '；' + b, valid.replace('6105M', '6125M'),
+    valid.replace('66-7', '66-8'), valid.replace('第2页', '第1页'), valid.replace('第2页', '第4页').replace('66-7', '66-9'),
+    valid.replace('6105M', '6105M、6105M'), valid.replace('（6105M）', ''), valid + '；']) {
+    assert.throws(() => load(altered), /轮辋表须逐机型/, altered);
+  }
+  assert.throws(() => load(valid, locator.replace('65-1', '65-2')), /轮辋表须逐机型/);
+});

@@ -15,6 +15,10 @@
 
 验收对照 GitHub main SHA、Development preview 工作流 headSha、`/dev-preview.json`、`/api/health` 和 HTML 的 `agridx-build-commit`。初始创建版本是历史固定字段，实际版本持续递增，以这些在线响应为准。私有站需要所有者登录，不能在公开 GitHub Actions 里存放访问令牌来绕过登录。
 
+### V4 开发站的首屏恢复
+
+独立 V4 开发站使用已核对的入口及首屏资源作为随站备份。检查当前构建时，需同时核对仓库、分支、提交和 HTML 中的构建标记。若上游暂时取不到所需脚本，可用本域 `/index.html?stable=1#/` 打开随站入口，保留现有会话。入口能打开后还要核对知识库页、三维依赖、图谱计数和具体条目。主线变更与独立开发站网关分别记录版本。
+
 ## 完整源码与运行边界
 
 新站源仓库保留初始提交的全部 Git 跟踪文件，排除继承的 `.openai` 旧站身份并替换为新身份；不复制 `.env`、本机凭据、私人数据库或 Git 历史。Sites Worker 复用现有 `scripts/dev-preview-gateway/worker.js`、`ai.js` 与 schema-only D1 迁移，完整页面、模型与知识快照来自 GitHub 构建。没有重新设计页面或裁剪成宣传页。

@@ -117,15 +117,17 @@ function headingWithoutId(chunk: KnowledgeChunk): string {
 
 /** Coverage means source content exists, never that the actual machine has been diagnosed. */
 export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetadata {
-  const fields = diagnosticFields(chunk.text);
-  const fieldText = (labels: RegExp) => [...fields].filter(([label]) => labels.test(label))
-    .map(([, value]) => value).join('\n');
+  // Reference tables have no diagnostic coverage. Only symptom/cause
+  // fields and the heading can still affect their risk classification.
+  const diagnostic = Boolean(chunk.entryId) && chunk.diagnosticEvidence !== false && !NON_DIAGNOSTIC_TYPES.has(chunk.entryType ?? '');
+  const fields = diagnostic || /现象|症状|原因/.test(chunk.text) ? diagnosticFields(chunk.text) : undefined;
+  const fieldText = (labels: RegExp) => fields ? [...fields].filter(([label]) => labels.test(label))
+    .map(([, value]) => value).join('\n') : '';
   const symptom = fieldText(/^(?:故障现象|适用现象|现象|故障症状|症状)$/);
   const causes = fieldText(/(?:可能原因(?:选摘)?|故障原因|故障表.*原因)$/);
   const checks = fieldText(/^(?:诊断步骤|检查方法|检查步骤|排查步骤|故障排查|初步核对|核对方向|原文核对方向|原文方向|初步方向|必须先区分变速配置)$/);
   const repair = fieldText(/^(?:维修建议|维修方法|维修步骤|处理建议|处理方法|对应处理方向|原文处理方向|手册处理方向|维修边界|整理维修边界)$/);
   const heading = headingWithoutId(chunk);
-  const diagnostic = Boolean(chunk.entryId) && chunk.diagnosticEvidence !== false && !NON_DIAGNOSTIC_TYPES.has(chunk.entryType ?? '');
   const coverage = {
     symptom: diagnostic && (substantiveClauses(symptom).length > 0 || (!symptom && /不能|无法|不转|不着|不足|故障|打滑|异常|过热|过高|跑偏|沉重|泄漏|漏油|失效|失灵|不起|无力|异响|冒.*烟/.test(heading))),
     causes: diagnostic && substantiveClauses(causes).length > 0,
@@ -160,7 +162,8 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     // A separately cited edition has its own validated figure line but
     // no primary search terms. Use that exact cell, never its sibling's.
     requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)) ??
-      (figures.length === 1 && (sriSpeedIndexKeys(figures[0]) || axleEntry.test(chunk.entryId ?? '') && axleIndexKeys(figures[0]))
+      (figures.length === 1 && (rimTreadIndexKey(figures[0]) || sriSpeedIndexKeys(figures[0]) ||
+        axleEntry.test(chunk.entryId ?? '') && axleIndexKeys(figures[0]))
         ? figures[0] : undefined),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
@@ -191,6 +194,17 @@ function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
 function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   if (preparedSnapshot === snapshot) return;
   const editions = new Map<number, IndexedChunk[]>();
+  // Intern only the exact serialized key within this build. Each view
+  // retains its own subject, verification, citation and model gates.
+  const keys = new Map<string, string>();
+  const prepare = (chunk: KnowledgeChunk) => {
+    const view = prepareChunk(chunk);
+    const key = view.applicabilityKey;
+    const shared = keys.get(key);
+    if (shared === undefined) keys.set(key, key);
+    else view.applicabilityKey = shared;
+    return view;
+  };
   const nextIndex = snapshot?.chunks.map((chunk, position) => {
     const prepared = snapshot.prepared?.[position];
     if (prepared) {
@@ -207,8 +221,8 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
       if (views) editions.set(position, views);
       return index[position];
     }
-    if (!chunk.editionEvidence) return prepareChunk(chunk);
-    const views = evidenceEditions(chunk).map(prepareChunk);
+    if (!chunk.editionEvidence) return prepare(chunk);
+    const views = evidenceEditions(chunk).map(prepare);
     editions.set(position, views);
     return views[0];
   }) ?? [];
@@ -219,8 +233,11 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   const manualIds = new Set(snapshot?.manualSourceIds);
   const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
   singleRowViews = allViews.map(item => item.chunk).filter(chunk => chunk.singleFaultRow && referenceVerification(chunk.status) === 'verified');
-  const manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
-    .map(item => [item.applicabilityKey, item.chunk])).values()];
+  const scopes = new Map<string, KnowledgeChunk>();
+  for (const item of allViews) {
+    if (item.chunk.sourceId && manualIds.has(item.chunk.sourceId)) scopes.set(item.applicabilityKey, item.chunk);
+  }
+  const manualScopes = [...scopes.values()];
   // Limit manual availability checks to scopes which could match the first
   // named model. archiveApplicability still verifies every model and condition.
   manualScopesByModel = new Map();
@@ -879,7 +896,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const weightSubjects = weightChartSubjects(subjectQuery);
   const pressureSubjects = pressureChartSubjects(axleBook.test(query) ? query : subjectQuery);
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
-  const rimTread = rimTreadSubjects(subjectQuery);
+  // A tyre suffix such as -I3 or -R4 can be mistaken for a model by
+  // identity stripping. Use the original query for this bounded grammar.
+  const rimTread = rimTreadSubjects(query);
   const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
   // Read the unstripped question. B1 in a gear context would otherwise
   // have been removed as a possible second tractor model.
@@ -1019,7 +1038,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
-        (!exactRimCell || !scope.brand || scope.nonEnglishManual ||
+        (!exactRimCell || !scope.brand || scope.nonEnglishManual || scope.manualIssues?.length !== 1 ||
+          scope.manualIssues[0] !== c.requiredManualIssue ||
           // archiveApplicability checks region and edition for each candidate.
           (c.requiredMarket !== 'EU' && c.requiredMarket !== 'NA'))) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('表速配置') &&

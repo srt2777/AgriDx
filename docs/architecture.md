@@ -92,6 +92,12 @@ flowchart LR
 
 `kb-version.json` 记录知识库独立版本（`YYYY.MM.N`）与内容哈希，`npm run verify` 校验；`/api/knowledge/catalog` 返回 `kbVersion`。语义去重（`语义去重.py`）只出候选报告，`语义预审.py` 做模板折叠、分级与可选离线 AI 预审，人工决定写入 `dedup-review.jsonl`，工具不删除、不改写条目。详见[统一知识目录](knowledge-library.md)、[知识质量](knowledge-quality.md)、[语义候选](knowledge-semantic.md)。
 
+### 用同一视角绘制分组、粒子和拾取区域
+
+新旧界面共用一个知识图谱。分组锚点、GPU 粒子、二维画布回退与点击坐标共用视角和局部放大投影。点位由知识编号和分组生成，实时动效不添加占位粒子。拖动暂停自动运镜，按需重绘少量标注。绘制循环只改标注的位移与可见性，不测量布局。视口外停绘，手控仍受摄像头开关与页面可见性约束。惯性由最后的有效位移和时间决定，暂停或新的控制会清除余量。
+
+构建服务端检索索引时，同一快照内相同的适用范围字符串只保留一份，手册编号按版次解析一次。来源编号的解析结果按来源对象弱引用缓存，核对版次后才复用。原件、适用机型、证据页和审核状态按主记录或分册分别核验。
+
 ## 版本与发布链路
 
 `npm run version:update` 同步项目版本、批次与 CHANGELOG 骨架；`check:version` 校验一致性、现行版本上限（见版本规则）及最新日志节的批次 ID、更新类型与验证。知识内容变化另运行 `node scripts/kb-version.mjs --bump`。PR 合入 main 且 CI 通过后，开发站与腾讯正式站按[开发预览](deployment/dev-preview.md)与[腾讯主干同步](deployment/tencent-production-sync.md)更新；部署结果单独验收。规则见[版本规则](version-policy.md)。

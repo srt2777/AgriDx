@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { Object3D, PerspectiveCamera } from 'three';
+import { createKnowledgePointCloud } from '../src/pages/KnowledgePage/knowledge-point-cloud';
 import { createCanvasPointPainter } from '../src/pages/KnowledgePage/knowledge-point-cloud-canvas';
 
 test('the compatibility renderer paints all visible knowledge points on one canvas', () => {
@@ -61,4 +62,62 @@ test('放大光带复用像素，光效跟随焦点而不改变拾取位置', ()
   assert.equal(red(66), 50);
   assert.equal(red(73), 0);
   assert.equal(writes, 1);
+});
+
+test('按住旋转时，久保田标注在每次绘制时跟随星团，暂停动效也不等松手', () => {
+  let queued: FrameRequestCallback | undefined;
+  let frame = 0;
+  let paints = 0;
+  const context = {
+    createImageData: (width: number, height: number) => ({ width, height, data: new Uint8ClampedArray(width * height * 4) }),
+    putImageData: () => { paints++; },
+  };
+  const canvas = { width: 0, height: 0, getContext: () => context,
+    getBoundingClientRect: () => ({ width: 900, height: 460 }) } as unknown as HTMLCanvasElement;
+  const button = { dataset: { group: '1' }, hidden: true, style: { transform: '' } };
+  const labels = { querySelectorAll: () => [button] } as unknown as HTMLElement;
+  class Observer { observe() {} disconnect() {} }
+  const browser = {
+    devicePixelRatio: 1.25, ResizeObserver: Observer, IntersectionObserver: Observer,
+    document: { hidden: false, addEventListener() {}, removeEventListener() {} },
+    requestAnimationFrame: (callback: FrameRequestCallback) => { queued = callback; return ++frame; },
+    cancelAnimationFrame: () => { queued = undefined; },
+  };
+  const originals = new Map(Object.keys(browser).map(key => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
+  const paint = () => {
+    const callback = queued;
+    queued = undefined;
+    assert.ok(callback);
+    const initial = paints;
+    callback(performance.now());
+    assert.equal(paints, initial + 1);
+    assert.equal(button.hidden, false);
+    return button.style.transform;
+  };
+  try {
+    Object.assign(globalThis, browser);
+    const groups = ['约翰迪尔', '久保田'].map((label, i) => ({ label, ids: i ? ['K'] : ['A', 'B'], titles: [],
+      uppercaseIds: true, collection: 'archive' as const }));
+    for (const playing of [false, true]) {
+      const cloud = createKnowledgePointCloud(canvas, groups, () => playing, 'canvas', undefined, labels);
+      try {
+        const start = paint();
+        cloud.control(true);
+        cloud.rotate(.24, .11);
+        const held = paint();
+        assert.notEqual(held, start);
+        cloud.rotate(.17, -.12);
+        const moved = paint();
+        assert.notEqual(moved, held);
+        cloud.control(false);
+        cloud.wake();
+        assert.equal(paint(), moved, 'letting go must not jump to a different position');
+      } finally { cloud.dispose(); }
+    }
+  } finally {
+    for (const [key, value] of originals) {
+      if (value) Object.defineProperty(globalThis, key, value);
+      else Reflect.deleteProperty(globalThis, key);
+    }
+  }
 });

@@ -1,4 +1,5 @@
-import { useEffect, useEffectEvent, useRef, useState, type KeyboardEvent, type PointerEvent, type RefObject } from 'react';
+import { useEffect, useEffectEvent, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent, type RefObject } from 'react';
+import { createPinchZoom, maxFocusZoom } from './pinch-zoom';
 import { createHandOrbit, normalizedFocus, observeCloudSize } from './cloud-lens';
 import { handOutline } from './hand-landmarks';
 import { startHandCamera, type CameraStatus } from './hand-camera';
@@ -7,7 +8,7 @@ import type { CloudHit } from './cloud-space';
 import type { createKnowledgePointCloud } from './knowledge-point-cloud';
 
 type Cloud = ReturnType<typeof createKnowledgePointCloud>;
-type Contact = XY & { distance: number; active: boolean };
+type Contact = XY & { distance: number; active: boolean; label?: HTMLElement };
 const engaged = (s: CameraStatus) => !['off', 'blocked', 'unavailable', 'busy'].includes(s);
 const center: Focus = { x: .5, y: .5, zoom: 2.5 };
 
@@ -20,7 +21,9 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
   const marker = useRef<HTMLSpanElement>(null);
   const camera = useRef<ReturnType<typeof startHandCamera> | undefined>(undefined);
   const contacts = useRef(new Map<number, Contact>());
-  const pinch = useRef<number | undefined>(undefined);
+  const pinch = useRef<{ initial: number; distance: number; zoom: ReturnType<typeof createPinchZoom> } | undefined>(undefined);
+  const pinchFrame = useRef(0);
+  const dragged = useRef(false);
   const lens = useRef<Focus | undefined>(undefined);
   const [manual, setManual] = useState(false);
   const [status, setStatus] = useState<CameraStatus>('off');
@@ -61,12 +64,14 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
         window.clearTimeout(trail.current);
         element.style.setProperty('--tail', tail + 'px');
         if (tail > 4) trail.current = window.setTimeout(() => element.style.setProperty('--tail', '0px'), 60);
-        element.style.setProperty('--spread', String((value.zoom - 1) / 5));
+        element.style.setProperty('--spread', String(Math.log(value.zoom) / Math.log(maxFocusZoom)));
       }
     }
     if (scale.current) {
       scale.current.hidden = !value;
-      const label = value && value.zoom.toFixed(1) + '×';
+      const direction = mode === 'in' && value && value.zoom < maxFocusZoom ? ' ＋'
+        : mode === 'out' && value && value.zoom > 1 ? ' −' : '';
+      const label = value && value.zoom.toFixed(1) + '×' + direction;
       if (label && scale.current.textContent !== label) scale.current.textContent = label;
     }
     if (!value) { clearReads(); return; }
@@ -97,7 +102,13 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
       }
     }
   }
+  function cancelPinch() {
+    cancelAnimationFrame(pinchFrame.current);
+    pinchFrame.current = 0;
+    pinch.current = undefined;
+  }
   function stop() {
+    cancelPinch();
     window.clearTimeout(previewTimer.current);
     if (cursor.current) cursor.current.style.translate = '';
     camera.current?.stop();
@@ -154,7 +165,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
           marker.current.style.top = 100 * target.y + '%';
         }
       }
-      aim(next, turn ? 'orbit' : next?.mode);
+      aim(next, next?.pinch ?? (turn ? 'orbit' : next?.mode));
     }, (shift, time) => {
       // Only move the overlay between confirmed samples. Block matches can
       // never trigger zoom, rotate the scene, or select a knowledge entry.
@@ -175,16 +186,20 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     stop();
     cloud.current?.reset();
   }
-  function sync() {
+  function sync(sameFrame: boolean) {
     clearReads();
-    contacts.current.clear();
-    pinch.current = undefined;
+    // A renderer change can replace the canvas mid-drag. Only changing
+    // the graph itself should discard a live contact on the same stage.
+    if (!sameFrame) {
+      contacts.current.clear();
+      cancelPinch();
+    }
     if (lens.current) {
       const previous = lens.current;
       lens.current = undefined;
       aim(previous, cursor.current?.dataset.mode);
     }
-    cloud.current?.control(manual || active);
+    cloud.current?.control(manual || active || contacts.current.size > 0);
   }
   const reposition = useEffectEvent(aim);
   const dismiss = useEffectEvent(stop);
@@ -195,6 +210,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     window.clearTimeout(previewTimer.current);
     camera.current = undefined;
     contacts.current.clear();
+    cancelPinch();
   }, []);
   useEffect(() => {
     const surface = canvas.current;
@@ -239,25 +255,50 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     const [a, b] = contacts.current.values();
     if (!a || !b) return;
     a.active = b.active = false;
-    const size = Math.max(6, Math.hypot(a.x - b.x, a.y - b.y));
+    const distance = Math.max(12, Math.hypot(a.x - b.x, a.y - b.y));
     if (!pinch.current) {
       if (active) stop();
       cloud.current?.control(true);
       setManual(true);
+      pinch.current = { initial: distance, distance, zoom: createPinchZoom(lens.current?.zoom ?? 1.6) };
     }
-    move((a.x + b.x) / 2, (a.y + b.y) / 2, (lens.current?.zoom ?? 1.6) * size / (pinch.current ?? size));
-    pinch.current = size;
+    const state = pinch.current;
+    const ratio = distance / state.distance;
+    state.distance = distance;
+    // Relative to the gap at contact. The natural pinch ratio is immediate;
+    // a sustained change of roughly 20% keeps zooming even between events.
+    const gap = Math.max(0, .44 + Math.log(distance / state.initial));
+    const { zoom, direction } = state.zoom.step(gap, performance.now(), ratio);
+    const rect = canvas.current?.getBoundingClientRect();
+    if (rect?.width && rect.height) aim(normalizedFocus(
+      ((a.x + b.x) / 2 - rect.left) / rect.width, ((a.y + b.y) / 2 - rect.top) / rect.height, zoom), direction);
+    if (!pinchFrame.current && ((direction === 'in' && zoom < maxFocusZoom) || (direction === 'out' && zoom > 1))) {
+      pinchFrame.current = requestAnimationFrame(() => {
+        pinchFrame.current = 0;
+        if (pinch.current === state) twoFingers();
+      });
+    }
   }
-  const handlers = {
-    onPointerDown(event: PointerEvent<HTMLCanvasElement>) {
-      if (event.button !== 0 || contacts.current.size >= 2) return;
+  function loseContact(event: PointerEvent<HTMLElement>) {
+    if (!contacts.current.delete(event.pointerId)) return;
+    if (pinch.current && lens.current) aim(lens.current);
+    cancelPinch();
+    if (!contacts.current.size) cloud.current?.control(active || manual);
+  }
+  const pointerHandlers = {
+    onPointerDown(event: PointerEvent<HTMLElement>) {
+      if (event.button !== 0 || contacts.current.size >= 2 || !(event.target instanceof Element)) return;
+      const label = event.target.closest<HTMLElement>('.cloud-landmarks button') ?? undefined;
+      if (!label && event.target !== canvas.current) return;
+      dragged.current = contacts.current.size > 0;
       const { pointerId, clientX: x, clientY: y } = event;
-      contacts.current.set(pointerId, { x, y, distance: 0, active: true });
-      event.currentTarget.setPointerCapture(pointerId);
+      contacts.current.set(pointerId, { x, y, distance: 0, active: true, label });
+      // Keep native button activation. The stage outlives a webgl loss.
+      (label ?? event.currentTarget).setPointerCapture(pointerId);
       cloud.current?.control(true);
       if (contacts.current.size === 2) twoFingers();
     },
-    onPointerMove(event: PointerEvent<HTMLCanvasElement>) {
+    onPointerMove(event: PointerEvent<HTMLElement>) {
       const { clientX: x, clientY: y } = event;
       const contact = contacts.current.get(event.pointerId);
       if (!contact) {
@@ -268,28 +309,30 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
       contact.x = x;
       contact.y = y;
       contact.distance += Math.hypot(dx, dy);
+      if (contact.distance > 5) dragged.current = true;
       if (contacts.current.size === 2) twoFingers();
       else if (contact.active && contact.distance > 5) {
         if (manual) move(x, y, lens.current?.zoom ?? center.zoom);
         else if (!active) cloud.current?.rotate(dx * .008, dy * .008);
       }
     },
-    onPointerUp(event: PointerEvent<HTMLCanvasElement>) {
+    onPointerUp(event: PointerEvent<HTMLElement>) {
       const contact = contacts.current.get(event.pointerId);
       if (!contact) return;
-      contacts.current.delete(event.pointerId);
-      pinch.current = undefined;
-      if (!contacts.current.size) cloud.current?.control(active || manual);
-      if (contact.active && contact.distance <= 5) {
+      if (Math.hypot(event.clientX - contact.x, event.clientY - contact.y) + contact.distance > 5) dragged.current = true;
+      loseContact(event);
+      if (!contact.label && contact.active && !dragged.current) {
         const id = cloud.current?.pick(event.clientX, event.clientY);
         if (id) select(id);
       }
     },
-    onLostPointerCapture(event: PointerEvent<HTMLCanvasElement>) {
-      contacts.current.delete(event.pointerId);
-      pinch.current = undefined;
-      if (!contacts.current.size) cloud.current?.control(active || manual);
-    },
+    onPointerCancel: loseContact,
+    onLostPointerCapture: loseContact,
+  };
+  function activateGroup(event: MouseEvent<HTMLButtonElement>) {
+    return event.detail === 0 || !dragged.current;
+  }
+  const handlers = {
     onKeyDown(event: KeyboardEvent<HTMLCanvasElement>) {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
       const step = event.shiftKey ? .01 : .045;
@@ -308,6 +351,6 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     },
   };
   return { cursor, scale, video, outline, marker, contours: () => camera.current?.contours(),
-    recognize: () => camera.current?.recognize(), calibrate: () => camera.current?.calibrate(), hits, status, active, manual, handlers,
+    recognize: () => camera.current?.recognize(), calibrate: () => camera.current?.calibrate(), hits, status, active, manual, handlers, pointerHandlers, activateGroup,
     sync, zoom, reset, stop, toggleLens, toggleCamera };
 }

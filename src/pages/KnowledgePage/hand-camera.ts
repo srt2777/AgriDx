@@ -2,7 +2,7 @@ import { startHandVision } from './hand-vision';
 import { createContourTracker } from './hand-contour';
 import { createHandFocus, frameTimeoutMs, trackingArea, type Aim, type HandSample, type XY } from './hand-focus';
 
-export type CameraStatus = 'off' | 'starting' | 'loading' | 'searching' | 'point' | 'spread' | 'palm' | 'out' |
+export type CameraStatus = 'off' | 'starting' | 'loading' | 'searching' | 'point' | 'spread' | 'pinch' | 'palm' | 'out' |
   'calibrating' | 'ready' | 'lost' | 'blocked' | 'unavailable' | 'busy';
 type HandFrame = (aim: Aim | undefined, sample: HandSample | undefined, now: number, mirrored: boolean) => void;
 
@@ -95,7 +95,7 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       lastResult = performance.now();
       const aim = focus.update(sample, time, mirrored);
       if (aim) seen = true;
-      set(aim?.mode ?? (seen ? 'out' : 'searching'));
+      set(aim?.pinch ? 'pinch' : aim?.mode ?? (seen ? 'out' : 'searching'));
       onFrame(aim, sample, time, mirrored);
     }, contours, preview && ((shift, time) => {
       if (state === 'point') preview({
@@ -199,7 +199,7 @@ export function startHandCamera(video: HTMLVideoElement, report: (s: CameraStatu
       watchdog = window.setInterval(() => {
         const delay = performance.now() - lastFrame;
         if (delay > 3000) stop('unavailable');
-        else if ((delay > frameTimeoutMs || vision && performance.now() - lastResult > frameTimeoutMs) && seen && (state === 'ready' || state === 'point' || state === 'spread' || state === 'palm')) {
+        else if ((delay > frameTimeoutMs || vision && performance.now() - lastResult > frameTimeoutMs) && seen && (state === 'ready' || state === 'point' || state === 'spread' || state === 'pinch' || state === 'palm')) {
           // Hide the controls while there is no live image. A delayed
           // callback may still be for the next captured frame. Focus expiry
           // uses the gap in that stream, not the cost of a GPU redraw.

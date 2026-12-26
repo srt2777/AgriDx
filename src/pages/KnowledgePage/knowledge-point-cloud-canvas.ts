@@ -45,7 +45,7 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
       const zoom = focus?.zoom ?? 1;
       // Screen-space radius after magnification. Match the shader without
       // another square root per point or a separate overlay canvas.
-      const edge = .39 + .085 * (zoom - 1);
+      const edge = .39 + Math.min(.46, .085 * (zoom - 1));
       const inverseSpan = zoom > 1 ? 1 / (zoom - 1) : 0;
       const strength = Math.min(1, zoom - 1);
       const brightness = Math.min(1.4, Math.max(.77, Math.sqrt(width * height / (3 * total))));

@@ -2743,3 +2743,66 @@ test('6MC 和 6RC 的合表不互借配置，规格有冲突时只提示核对',
   }
   assert.equal(calls, 0);
 });
+
+test('按用户口述逐步核实轮距信息，区分重载轮辋和普通轮辋，事故打断查表', async () => {
+  let calls = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { calls++; throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const q = '欧洲／出口版随车手册 OMAL212524 L4。法兰后桥，2 位轮辋，后胎 VF 650/60R38，交付时的后轮距是多少？';
+  for (const diagnosisMode of ['auto', 'knowledge_only']) {
+    const make = (model: string) => {
+      const history: { role: 'user' | 'assistant'; content: string }[] = [];
+      return async (content: string, append = true) => {
+        const input = { role: 'user' as const, content };
+        const out = await service(parseDiagnosticRequest({
+          brand: '约翰迪尔', machineType: '拖拉机', model, diagnosisMode, messages: [...history, input],
+        }));
+        if (append) history.push(input, { role: 'assistant', content: out.choices[0].message.content });
+        return out;
+      };
+    };
+    const turn = make('6125R');
+    const pick = await turn(q);
+    assert.equal(pick.knowledgeSources.length, 0);
+    assert.match(pick.diagnosticReply.questions[0].text, /重载表/);
+    const unsure = await turn('不知道', false);
+    assert.doesNotMatch(unsure.diagnosticReply.understanding, /\d+ mm/);
+    assert.equal(unsure.diagnosticReply.questions.length, 0);
+    const danger = await turn('现在爆胎了，咋办', false);
+    assert.equal(danger.coordination?.route, 'safe');
+    assert.match(danger.diagnosticReply.understanding, /安全停车/);
+    for (const [answer, size] of [['普通', '1812'], ['补充：重载', '1830']]) {
+      const ok = await turn(answer, false);
+      assert.equal(ok.knowledgeSources.length, 1);
+      assert.match(ok.knowledgeSources[0].locator!, /^PDF物理第318页，印刷第65-47页/);
+      assert.equal(ok.knowledgeSources[0].sourceId, 'SRC-JD-OMAL212524-L4-EU');
+      assert.ok(ok.diagnosticReply.understanding.includes(size + ' mm'));
+    }
+    const front = make('6105M');
+    for (const [s, field] of [['我想知道前面两个轮子隔着多远啊', '胎侧'], ['10.5/80-18 -I3，1号', '前桥'], ['二段式前桥，2 位标准轮辋', '手册']]) {
+      const step = await front(s);
+      assert.equal(step.knowledgeSources.length, 0);
+      assert.equal(step.diagnosticReply.questions.length, 1);
+      assert.ok(step.diagnosticReply.questions[0].text.includes(field));
+    }
+    const first = await front('OMAL213126 L5');
+    assert.match(first.diagnosticReply.understanding, /10\.5\/80-18 -I3.*1758 mm/);
+    assert.equal(first.knowledgeSources[0].entryId, 'KB-JD-6M-OMAL213126-L5-RIM-P195-002');
+    const bad = q.replace('2 位轮辋', '2 位普通轮辋');
+    for (const invalid of [bad + '能上路吗？', bad + '能装吗？', bad.replace('交付时', '位置 3'),
+      bad.replace('普通', '普通或重型'), bad.replace('法兰后桥', '二段式前桥'), bad.replace('L4', 'X1')]) {
+      const reject = await make('6125R')(invalid);
+      assert.equal(reject.knowledgeSources.length, 0);
+      assert.doesNotMatch(reject.diagnosticReply.understanding, /\d+ mm/);
+    }
+    const mc = await make('6105MC')('欧洲／出口版随车手册 OMAL222851 G6。法兰后桥，2 位普通轮辋，后胎 16.9R30，位置 2，后轮距是多少？');
+    assert.match(mc.diagnosticReply.understanding, /位置 2 禁止安装/);
+    assert.doesNotMatch(mc.diagnosticReply.understanding, /\d+ mm/);
+    assert.equal(mc.knowledgeSources[0].sourceId, 'SRC-JD-OMAL222851-G6-EU');
+    assert.match(mc.knowledgeSources[0].locator!, /^PDF物理第254页/);
+    const dash = await make('6115R')('北美版随车手册 OMAL212532 L4。法兰后桥，16 位普通轮辋，后胎 480/70R-38，位置 1，后轮距是多少？');
+    assert.match(dash.diagnosticReply.understanding, /480\/70R-38.*1916 mm.*原印胎号/);
+    assert.match(dash.knowledgeSources[0].locator!, /^PDF物理第301页/);
+  }
+  assert.equal(calls, 0);
+});

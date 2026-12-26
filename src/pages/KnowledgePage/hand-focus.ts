@@ -1,16 +1,19 @@
+import { createPinchZoom, directSpreadZoom, type ZoomDirection } from './pinch-zoom';
+
 /** Positions use fractions of the unmirrored camera frame on input,
  * and fractions of the graph viewport on output. */
 export type XY = { x: number; y: number };
 export type HandSample = {
   palm: XY;
   joints?: XY[];
+  pinch?: XY & { gap: number };
   tip?: XY;
   fingers: number;
   openness: number;
   quality: number;
 };
 export type Focus = XY & { zoom: number };
-export type Aim = Focus & { mode: 'point' | 'spread' | 'palm'; held: boolean };
+export type Aim = Focus & { mode: 'point' | 'spread' | 'palm'; held: boolean; pinch?: ZoomDirection };
 const clamp = (n: number, a = 0, b = 1) => Math.max(a, Math.min(n, b));
 const distance = (a: XY, b: XY) => Math.hypot(a.x - b.x, a.y - b.y);
 const blend = (v: number, target: number, alpha: number) => v + alpha * (target - v);
@@ -22,7 +25,7 @@ export function graphPosition(p: XY, mirror = true): XY {
   const { left, top, width, height } = trackingArea;
   return { x: clamp(((mirror ? 1 - p.x : p.x) - left) / width), y: clamp((p.y - top) / height) };
 }
-export const maxFocusZoom = 6;
+export { maxFocusZoom } from './pinch-zoom';
 export const holdMs = 210;
 export const frameTimeoutMs = 1200;
 const alpha = (dt: number, hz: number) => 1 / (1 + 1 / (2 * Math.PI * hz * dt));
@@ -43,13 +46,18 @@ export function createHandFocus() {
   let fingers = 0;
   let steadySpan = false;
   let lastFrame = -Infinity;
+  let pinch: ReturnType<typeof createPinchZoom> | undefined;
+  let pinchedAt = -Infinity;
+  let missingTips = false;
 
   function reset() {
     last = raw = filtered = shown = outlier = nextMode = undefined;
     reducedSpan = undefined;
     fingers = 0;
     steadySpan = false;
-    lastFrame = -Infinity;
+    lastFrame = pinchedAt = -Infinity;
+    pinch = undefined;
+    missingTips = false;
     vx = vy = extent = previousExtent = 0;
     offset = { x: 0, y: 0 };
   }
@@ -66,6 +74,8 @@ export function createHandFocus() {
           sample.tip?.x ?? 0, sample.tip?.y ?? 0].every(Number.isFinite)) {
       nextMode = outlier = undefined;
       reducedSpan = undefined;
+      pinchedAt = -Infinity;
+      pinch?.pause();
       return hold(now);
     }
     // A late video callback still contains a hand. Slow software rendering
@@ -75,22 +85,48 @@ export function createHandFocus() {
       lastFrame = now;
     }
     const palm = graphPosition(sample.palm, mirror);
-    const mode = sample.fingers === 1 && sample.tip ? 'point'
+    const tips = sample.pinch;
+    const validTips = tips && [tips.gap, tips.x, tips.y].every(Number.isFinite) &&
+      tips.gap >= 0 && tips.gap <= 2.6 && tips.x >= 0 && tips.x <= 1 && tips.y >= 0 && tips.y <= 1;
+    let startingPinch = false;
+    if (pinch && !validTips) {
+      pinch.pause();
+      if (!missingTips && shown) { missingTips = true; return { ...shown, held: true }; }
+      pinch = undefined;
+      pinchedAt = -Infinity;
+    }
+    missingTips = false;
+    if (!pinch && validTips && tips.gap <= .24) {
+      if (now - pinchedAt <= 200) {
+        pinch = createPinchZoom(shown?.zoom ?? 1);
+        startingPinch = true;
+        pinchedAt = -Infinity;
+      } else {
+        pinchedAt = now;
+        if (shown) return { ...shown, held: true };
+      }
+    } else pinchedAt = -Infinity;
+    const mode = pinch ? 'spread' : sample.fingers === 1 && sample.tip ? 'point'
       : sample.fingers >= 2 ? 'spread' : 'palm';
-    const switching = shown && shown.mode !== mode;
+    const switching = shown && (shown.mode !== mode || !!shown.pinch !== !!pinch);
     // Confirm pose changes on consecutive frames. Never chase the tallest
     // fingertip as a pointing hand unfolds. Rebase subsequent palm movement.
-    if (switching && nextMode !== mode) {
+    if (switching && !startingPinch && nextMode !== mode) {
       nextMode = mode;
       outlier = reducedSpan = undefined;
       return { ...shown!, held: true };
     }
     nextMode = undefined;
     const origin = mode === 'point' ? graphPosition(sample.tip!, mirror) : palm;
-    if (switching && shown && mode !== 'point') {
+    if (startingPinch && tips) {
+      // Preserve a prior point. When starting directly with a pinch, aim
+      // between the two tips. Their opening cannot displace the target.
+      const pivot = shown?.mode === 'point' ? shown : graphPosition(tips, mirror);
+      offset = { x: pivot.x - palm.x, y: pivot.y - palm.y };
+    } else if (switching && shown && mode !== 'point') {
       offset = { x: shown.x - palm.x, y: shown.y - palm.y };
     } else if (mode === 'point') offset = { x: 0, y: 0 };
-    const target = switching && shown && mode !== 'point' ? { x: shown.x, y: shown.y }
+    const target = switching && !startingPinch && shown && mode !== 'point' ? { x: shown.x, y: shown.y }
       : { x: clamp(origin.x + offset.x), y: clamp(origin.y + offset.y) };
     let value = mode === 'spread' ? clamp(sample.openness) : 0;
     // The wrist and fingertip are different reference frames. A switch must
@@ -105,7 +141,9 @@ export function createHandFocus() {
       extent = previousExtent = value;
       last = now;
       filtered = raw = target;
-      return shown = { ...target, zoom: 1 + extent * (maxFocusZoom - 1), mode, held: false };
+      const control = pinch && tips && pinch.step(tips.gap, now);
+      return shown = { ...target, zoom: control?.zoom ?? 1 + extent * (directSpreadZoom - 1), mode, held: false,
+        ...(control && { pinch: control.direction }) };
     }
     const dt = clamp((now - last) / 1000, .006, .09);
     const step = distance(raw, target);
@@ -122,6 +160,7 @@ export function createHandFocus() {
         (!outlier || distance(outlier, target) > .065 &&
           !continuing({ x: outlier.x - raw.x, y: outlier.y - raw.y }))) {
       outlier = target;
+      pinch?.pause();
       // We have a valid hand, just not a confirmed move. A slow camera can
       // take longer than holdMs between samples. Keep the reticle for this
       // frame without extending the last accepted pose or the loss timeout.
@@ -172,11 +211,13 @@ export function createHandFocus() {
     previousExtent = value;
     if (extent < .015 && value === 0) extent = 0;
     if (extent > .985 && value === 1) extent = 1;
-    const zoom = 1 + extent * (maxFocusZoom - 1);
+    const zoom = 1 + extent * (directSpreadZoom - 1);
+    const control = pinch && tips && pinch.step(tips.gap, now);
     return shown = {
       x: switching ? target.x : blend(shown.x, filtered.x, fraction),
       y: switching ? target.y : blend(shown.y, filtered.y, fraction),
-      zoom: !extent || extent === 1 || Math.abs(zoom - shown.zoom) > .11 ? zoom : shown.zoom,
+      zoom: control?.zoom ?? (!extent || extent === 1 || Math.abs(zoom - shown.zoom) > .11 ? zoom : shown.zoom),
+      ...(control && { pinch: control.direction }),
       mode, held: false,
     };
   }

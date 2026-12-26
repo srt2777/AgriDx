@@ -288,7 +288,10 @@ body:has(.auto-update-status) .cloud-operation { scroll-margin-block-end: 8rem; 
 /* The nameplates move with the actual data, using the picking camera.
    The native list stays available for very small and occluded groups. */
 .cloud-landmarks { position: absolute; inset: 0; pointer-events: none; }
-.point-cloud-stage[data-aiming] .cloud-landmarks { visibility: hidden; }
+.point-cloud-stage[data-aiming]:not(:has(.cloud-reticle:is([data-mode='palm'], [data-mode='orbit']):not([hidden]))) .cloud-landmarks {
+  visibility: hidden;
+}
+.point-cloud-stage[data-aiming] .cloud-landmarks button:not([hidden]) { pointer-events: none; }
 .cloud-landmarks button:not([hidden]), .cloud-choose {
   position: absolute; display: flex; align-items: center; pointer-events: auto;
   border-radius: 2rem; gap: .45rem; border: 1px solid #adcffc47;
@@ -296,8 +299,10 @@ body:has(.auto-update-status) .cloud-operation { scroll-margin-block-end: 8rem; 
   box-shadow: 0 3px 16px #02061442;
 }
 .cloud-landmarks button:not([hidden]) {
+  touch-action: none; user-select: none;
   top: 0; left: 0; max-width: 9.5rem; padding: .41rem .68rem;
 }
+.cloud-landmarks button:not([hidden]):active { cursor: grabbing; }
 .cloud-landmarks span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cloud-landmarks small { color: #a8dfff; font-size: .75rem; font-variant-numeric: tabular-nums; }
 .cloud-landmarks button::before, .cloud-landmarks button::after {

@@ -1,5 +1,6 @@
 import { validManualIssue } from './manual-issue';
 import fs from 'node:fs';
+import { isRimTreadEntry } from './rim-tread';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
 import { readArchiveEntryParts } from './archive-index.mjs';
@@ -188,6 +189,17 @@ export function parseArchiveSections(text: string) {
   return sections;
 }
 
+// Publication metadata is shared by many cells. Limit parsed numbers
+// to the lifetime of the source, including on reload or failed validation.
+const sourceNumbers = new WeakMap<ArchiveSource, { version: string; ids: readonly string[] }>();
+function sourceManuals(source: ArchiveSource) {
+  const previous = sourceNumbers.get(source);
+  if (previous && previous.version === source.version) return previous.ids;
+  const ids = manualNumbersIn(source.version);
+  sourceNumbers.set(source, { version: source.version, ids });
+  return ids;
+}
+
 function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: string): void {
   if (entry.required_engine_brand !== undefined && (!['上柴', '东方红'].includes(entry.required_engine_brand) || !entry.models?.length)) throw new Error('发动机厂家限定须注明精确整机型号：' + id);
   if (entry.engine_model !== undefined && (typeof entry.engine_model !== 'string' || !entry.engine_model.trim())) throw new Error(`知识条目发动机型号无效：${id}`);
@@ -242,7 +254,7 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
       !entry.models?.length || !entry.required_manual_number || source.required_market && source.required_market !== entry.required_market)) {
     throw new Error(`条目市场限定须注明精确机型、手册编号并符合来源范围：${id}`);
   }
-  if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
+  if (entry.required_manual_number !== undefined && !sourceManuals(source).includes(entry.required_manual_number)) {
     throw new Error(`分册必须确认的手册编号须与来源版本一致：${id}`);
   }
 }
@@ -325,6 +337,28 @@ const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'sc
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source']);
 
+// A shared rim reading can be on different pages for different models.
+// One page may be a data row for one model and a footnote for another.
+function rimPages(view: { locator: string; models?: string[] }, source: ArchiveSource, id: string) {
+  const byModel = new Map(view.models?.map(model => [model, new Set<string>()]));
+  const pages = new Set<string>();
+  const invalid = () => new Error('轮辋表须逐机型核对物理页与印刷页：' + id + '/' + source.source_id);
+  if (!byModel.size || !Number.isInteger(source.manual_pdf_pages)) throw invalid();
+  for (const part of view.locator.split('；')) {
+    const row = /^PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）$/.exec(part);
+    if (!row || Number(row[1]) > source.manual_pdf_pages! ||
+        !source.verified_pdf_pages?.[row[1]]?.replace(/\s/g, '').includes('印刷第' + row[2] + '页')) throw invalid();
+    for (const model of row[3].split('、')) {
+      const seen = byModel.get(model);
+      if (!seen || seen.has(row[1])) throw invalid();
+      seen.add(row[1]);
+    }
+    pages.add(row[1]);
+  }
+  if ([...byModel.values()].some(group => !group.size)) throw invalid();
+  return [...pages];
+}
+
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
   heading: string, citations: string[], figureRows: string[], troubleshootingRows: string[], primaryText: string, primaryCodes: readonly string[]): KnowledgeChunk[] {
   const editions = entry.edition_evidence;
@@ -359,7 +393,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     troubleshooting.set(sid, labels.map((label, index) => `- ${label}：${values[index]}`));
   }
   const sourceIds = new Set([entry.source_id]);
-  const modelEditions = new Map(primaryModels.map(model => [archiveModelKey(model), new Set(manualNumbersIn(primary.version))]));
+  const modelEditions = new Map(primaryModels.map(model => [archiveModelKey(model), new Set(sourceManuals(primary))]));
   return editions.map(edition => {
     requireStrings(edition, ['source_id', 'summary', 'scope_boundary', 'locator'], entry.entry_id);
     const source = sources.get(edition.source_id);
@@ -385,7 +419,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     for (const model of edition.models) {
       const key = archiveModelKey(model);
       const previous = modelEditions.get(key);
-      const numbers = manualNumbersIn(source.version);
+      const numbers = sourceManuals(source);
       if (previous && !webSupplement && (!edition.required_manual_number || !previous.size || numbers.some(number => previous.has(number)))) {
         throw new Error(`同型号的补充分册须以独立手册编号区分：${entry.entry_id}/${model}`);
       }
@@ -395,7 +429,8 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     // Enumerate physical and printed pages in matching order. Every page must have a recorded review.
     const pageList = edition.locator.match(/^PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页$/);
     const unprinted = edition.locator.match(/^PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，原件未印页码$/);
-    const pages = (pageList ?? unprinted)?.[1].split('、') ?? [];
+    const tagged = isRimTreadEntry(entry.entry_id) ? rimPages(edition, source, entry.entry_id) : undefined;
+    const pages = tagged ?? (pageList ?? unprinted)?.[1].split('、') ?? [];
     const count = source.manual_pdf_pages ?? source.pdf_pages;
     if (!source.verified_html_chapters && (!pages.length || !Number.isInteger(count) ||
         (pageList && pages.length !== pageList[2].split('、').length) || new Set(pages).size !== pages.length ||
@@ -426,7 +461,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       const main = primaryText.split('\n').filter(line => /^- 图表(?:查值|边界)：/.test(line));
       const fields = main[0]?.slice('- 图表查值：'.length).split('｜');
       if (!sameCell || entry.entry_type !== '机型资料' || !entry.required_manual_number || !edition.required_manual_number ||
-          !primary.manual_pdf_pages || !source.manual_pdf_pages || !pageList || editionFigures.length ||
+          !primary.manual_pdf_pages || !source.manual_pdf_pages || !(pageList || tagged) || editionFigures.length ||
           !entry.models || edition.models.some(model => !primaryModels.includes(model)) ||
           main.length !== 1 || !main[0].startsWith('- 图表查值：') || fields.length !== 2 ||
           fields[1] !== edition.summary || fields[0].split('＋').some(group => group.split('、').some(term => term.trim().length < 2))) {
@@ -575,14 +610,14 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       const market = source.required_market;
       const exportLabel = source.version.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版';
       const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : market === 'EXPORT' ? exportLabel : undefined;
-      const identifiable = regionalLabel ? source.version.includes(regionalLabel) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :
+      const identifiable = regionalLabel ? source.version.includes(regionalLabel) && sourceManuals(source).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'AU' ? /澳大利亚版/.test(source.version) :
-        market === 'NA' ? /北美(?:出口)?版/.test(source.version) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :
+        market === 'NA' ? /北美(?:出口)?版/.test(source.version) && sourceManuals(source).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
           source.brand === '久保田' && /\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b/.test(source.version) ||
           source.brand === 'LS' && /\b52121611\/19\b/.test(source.version) &&
           source.models?.every(model => model === 'MT122' || model === 'MT125')) :
-        manualNumbersIn(source.version).some(id =>
+        sourceManuals(source).some(id =>
           market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' &&
             (/^3J\d{3}-\d{4}-\d$/.test(id) || source.brand === '约翰迪尔' &&
               /日本出口版/.test(source.version) && /^OM[A-Z]+\d+$/.test(id)));
@@ -676,6 +711,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     }
 
     validateEvidenceScope(entry, source, entry.entry_id);
+    if (isRimTreadEntry(entry.entry_id)) rimPages(entry, source, entry.entry_id);
     const file = path.resolve(process.cwd(), entry.knowledge_path);
     let document = documents.get(file);
     if (!document) {

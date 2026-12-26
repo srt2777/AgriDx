@@ -2,10 +2,11 @@ import {
   BufferAttribute, BufferGeometry, Matrix4, PerspectiveCamera,
   Points, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer,
 } from 'three';
-import { pointIndexOf, type PointColumns } from '@/features/knowledge/point-index';
+import { pointIndexOf, type PointColumns } from '../../features/knowledge/point-index';
 import { createCanvasPointPainter } from './knowledge-point-cloud-canvas';
 import { cloudHits, cloudSpace } from './cloud-space';
-import { focusRadius, observeCloudSize } from './cloud-lens';
+import { focusRadius, observeCloudSize, projectFocus } from './cloud-lens';
+import { createCloudGlide } from './cloud-motion';
 import type { Focus } from './hand-focus';
 
 const vertexShader = /* glsl */ `
@@ -30,7 +31,7 @@ const vertexShader = /* glsl */ `
     float detail = (scale - 1.) / max(1., lens.z - 1.);
     // The illuminated band follows the projected lens, never the source
     // coordinates. Opening the hand sweeps it out over the existing points.
-    float edge = .39 + .085 * (lens.z - 1.);
+    float edge = .39 + min(.46, .085 * (lens.z - 1.));
     float rim = max(0., 1. - abs(r * scale - edge) * 11.) * min(1., lens.z - 1.);
     clip.xy += 2. * delta * (scale - 1.) / screenSize * clip.w;
     gl_Position = clip;
@@ -69,7 +70,7 @@ const fragmentShader = /* glsl */ `
   }
 `;
 
-export interface CloudPose { x: number; y: number; zoom: number; time: number }
+export interface CloudPose { x: number; y: number; zoom: number; time: number; drift: number }
 
 export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void, labels?: HTMLElement | null) {
   // A transparent particle field has no occluding surfaces. Allocate only
@@ -130,11 +131,26 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   let focus: Focus | undefined;
   let controlled = false;
   let lastInput = -Infinity;
+  const glide = createCloudGlide();
+  let drift = 0;
+  function depthPose() {
+    // Use one model transform for projection, drawing, labels and picking.
+    // No synthetic particles or per-frame position buffer uploads.
+    points.rotation.z = .042 * Math.sin(drift * .43);
+    points.scale.setScalar(1 + .022 * Math.sin(drift * .82));
+  }
+  function turn(dx: number, dy: number) {
+    points.rotation.y += dx;
+    points.rotation.x = Math.max(-1.54, Math.min(1.54, points.rotation.x + dy));
+  }
   function setDistance() {
     const span = groups.length === 1 ? 4.3 : 6.75;
     camera.position.z = Math.max(1.9, Math.min(12, zoom * Math.max(4.18, span / camera.aspect)));
   }
   function reset() {
+    glide.clear();
+    drift = 0;
+    depthPose();
     zoom = 1;
     setDistance();
     points.rotation.set(.06, -.04, 0);
@@ -145,14 +161,17 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   // Never measure the DOM or update React state in the animation loop.
   const projected = new Vector3();
   function labelGroups() {
-    if (!markers.length || controlled || focus) return;
+    // A drag suspends automatic rotation only. The button, leader and dot
+    // all belong to this paint, including while the pointer is captured.
+    if (!markers.length) return;
     for (let i = 0; i < markers.length; i++) {
       const marker = markers[i];
       const { button, slot } = marker;
       if (!slot) { button.hidden = true; continue; }
       projected.set(slot[0], slot[1], slot[2]).applyMatrix4(points.matrixWorld).project(camera);
-      const x = (1 + projected.x) * width / 2;
-      const y = (1 - projected.y) * height / 2;
+      const { x, y } = projectFocus({
+        x: (1 + projected.x) * width / 2, y: (1 - projected.y) * height / 2,
+      }, width, height, focus);
       const compact = width < 620;
       const half = compact ? 43 : 75;
       let hide = x < half || x > width - half || y < 58 || y > height - 55 ||
@@ -185,7 +204,14 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     // A software redraw projects every point on the main thread. During
     // control, spend that budget on actual input and camera frames instead
     // of polling for glints. Lens/rotation changes still wake the renderer.
-    const moving = animate() && (!painter || !controlled);
+    const play = animate();
+    if (!play) glide.clear();
+    const coast = glide.advance(now);
+    if (coast) {
+      turn(coast.x, coast.y);
+      dirty = true;
+    }
+    const moving = play && (!painter || !controlled);
     if (moving) {
       elapsed += dt;
       // GPU glints remain live while aiming. No particle can slide out from
@@ -193,9 +219,9 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       if (!controlled && !focus && now - lastInput > 900) {
         const easeIn = Math.min(1, (now - lastInput - 900) / 800);
         // Bounded parallax gives a sense of depth without hiding whole groups.
-        points.rotation.y += dt * easeIn * .062 * Math.cos(elapsed * .36);
-        points.rotation.x = Math.max(-1.54, Math.min(1.54,
-          points.rotation.x + dt * easeIn * .026 * Math.cos(elapsed * .44)));
+        drift += dt * easeIn;
+        depthPose();
+        turn(dt * easeIn * .094 * Math.cos(drift * .34), dt * easeIn * .046 * Math.cos(drift * .49));
       }
       material.uniforms.time.value = elapsed;
     }
@@ -211,7 +237,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     }
     // Finish timing an outstanding draw even when animation is paused.
     // An idle pause between user inputs must never count as a slow frame.
-    if (moving || fence) frame = requestAnimationFrame(draw);
+    if (moving || fence || glide.pending()) frame = requestAnimationFrame(draw);
   }
   function wake() {
     dirty = true;
@@ -260,23 +286,27 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   return {
     wake, reset,
     pose(): CloudPose {
-      return { x: points.rotation.x, y: points.rotation.y, zoom, time: elapsed };
+      return { x: points.rotation.x, y: points.rotation.y, zoom, time: elapsed, drift };
     },
     restore(pose: CloudPose) {
       points.rotation.x = pose.x;
       points.rotation.y = pose.y;
       zoom = pose.zoom;
+      drift = pose.drift;
+      depthPose();
       elapsed = material.uniforms.time.value = pose.time;
       setDistance();
       wake();
     },
     control(active: boolean) {
       const resume = painter && controlled && !active;
+      if (active) glide.clear();
       controlled = active;
       lastInput = performance.now();
       if (resume && animate()) wake();
     },
     focus(value?: Focus) {
+      if (!value || value.zoom > 1) glide.clear();
       if (value?.x === focus?.x && value?.y === focus?.y && value?.zoom === focus?.zoom) return;
       const rescale = (focus?.zoom ?? 1) !== 1 || (value?.zoom ?? 1) !== 1;
       focus = value;
@@ -297,17 +327,19 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       wake();
     },
     rotate(dx: number, dy: number) {
-      points.rotation.y += dx;
-      points.rotation.x = Math.max(-1.54, Math.min(1.54, points.rotation.x + dy));
+      turn(dx, dy);
       lastInput = performance.now();
+      if (animate()) glide.push(dx, dy, lastInput);
       wake();
     },
     zoom(factor: number) {
+      glide.clear();
       zoom = Math.max(.5, Math.min(2.6, zoom * factor));
       setDistance();
       wake();
     },
     pick(clientX: number, clientY: number) {
+      glide.clear();
       const rect = canvas.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
       return hits((clientX - rect.left) * width / rect.width, (clientY - rect.top) * height / rect.height, 1, 8)[0]?.id;
