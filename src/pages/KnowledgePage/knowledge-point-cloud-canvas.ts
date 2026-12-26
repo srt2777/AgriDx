@@ -15,8 +15,8 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
   for (let i = 0; i < total; i++) {
     const offset = i * 3;
     const x = positions[offset], y = positions[offset + 1], z = positions[offset + 2];
-    const radiusPhase = Math.hypot(x, y, z) * 12;
-    const sparklePhase = x * 43 + y * 69 + z * 31;
+    const radiusPhase = 2 * Math.atan2(z, x) + Math.hypot(x, y, z) * 2.1 + y * 1.4;
+    const sparklePhase = x * 87 + y * 151 + z * 59;
     const phaseOffset = i * 4;
     phases[phaseOffset] = Math.cos(radiusPhase);
     phases[phaseOffset + 1] = Math.sin(radiusPhase);
@@ -40,10 +40,10 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
       const { width, height, data } = pixels;
       const cx = width * (focus?.x ?? .5), cy = height * (focus?.y ?? .5);
       const zoom = focus?.zoom ?? 1;
-      const brightness = Math.min(1.35, Math.max(.39, Math.sqrt(width * height / (3.3 * total))));
+      const brightness = Math.min(1.4, Math.max(.77, Math.sqrt(width * height / (3 * total))));
       data.fill(0);
-      const waveCos = Math.cos(time * 2.4), waveSin = Math.sin(time * 2.4);
-      const glintCos = Math.cos(time), glintSin = Math.sin(time);
+      const waveCos = Math.cos(time * 1.48), waveSin = Math.sin(time * 1.48);
+      const glintCos = Math.cos(time * 1.3), glintSin = Math.sin(time * 1.3);
       for (let i = 0; i < total; i++) {
         const offset = i * 3;
         const x = positions[offset], y = positions[offset + 1], z = positions[offset + 2];
@@ -63,9 +63,9 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
         const glintBase = .5 + .5 * (phases[phaseOffset + 2] * glintCos + phases[phaseOffset + 3] * glintSin);
         const waveCube = waveBase * waveBase * waveBase;
         const glintFourth = glintBase * glintBase * glintBase * glintBase;
-        const wave = waveCube * waveCube * waveCube * waveCube;
-        const glint = glintFourth * glintFourth * glintBase * glintBase;
-        const light = Math.min(.98, (.23 + .51 * wave + .28 * glint) * brightness *
+        const wave = waveCube * waveCube * waveBase;
+        const glint = glintFourth * glintFourth * glintFourth * glintBase * glintBase;
+        const light = Math.min(.98, (.31 + .47 * wave + .32 * glint) * brightness *
           Math.min(1.55, 3.1 / depth) + .54 * detail);
         // A single write for ordinary samples keeps the fallback responsive
         // on a CPU. Small highlights only surround existing bright points.

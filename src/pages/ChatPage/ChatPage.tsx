@@ -5,7 +5,7 @@ import { EvidenceReview } from './EvidenceReview';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
 import { useRef, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
-import { Send, Trash2, Loader2, Bot, User, Sparkles, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX } from 'lucide-react';
+import { Send, Trash2, Loader2, Bot, User, Sparkles, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -325,7 +325,9 @@ export default function ChatPage() {
 
   return (
     <div ref={workspaceRef} className={`flex h-[calc(100dvh-5.625rem)] flex-col chat-glass${version === 'new' ? ' is-premium' : ''}`}>
-      <Link to="/cognitive-twin" className="px-4 py-2 text-sm text-primary underline shrink-0">{t('发动机过热：打开认知孪生工作台 →', 'Engine overheating: open cognitive twin →')}</Link>
+      <Link to="/cognitive-twin" className="chat-twin-link shrink-0">
+        <Thermometer size={16} aria-hidden="true" />{t('发动机过热 · 认知孪生演示', 'Engine overheating · Cognitive twin')}<ArrowUpRight size={15} aria-hidden="true" />
+      </Link>
       {version === 'old' ? <LiquidGlass
         variant="regular"
         className="chat-bar-glass"
@@ -336,7 +338,7 @@ export default function ChatPage() {
             <Bot className="h-4 w-4" />
           </div>
           <div className="min-w-0">
-            <div className="truncate text-sm font-semibold text-foreground">{t('司稼 · 拖拉机智能运维智能体', 'Sijia · Tractor Intelligent O&M Agent')}</div>
+            <div className="truncate text-sm font-semibold text-foreground">{t('司稼 · 智能诊断', 'Sijia · Diagnosis')}</div>
             <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground" role="status">
               <span title={configurationHint}>{serviceStatus}</span>
             </div>
@@ -344,7 +346,7 @@ export default function ChatPage() {
         </div>
         {clearControl}
       </LiquidGlass> : <div className="chat-toolbar">
-        <strong className="chat-toolbar-title" data-shared-target="diagnosis">{t('司稼 · 拖拉机智能运维智能体', 'Sijia · Tractor Intelligent O&M Agent')}</strong>
+        <strong className="chat-toolbar-title" data-shared-target="diagnosis">{t('司稼 · 智能诊断', 'Sijia · Diagnosis')}</strong>
         <div className="chat-toolbar-actions">
           <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
             <Settings2 className="h-4 w-4" aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
@@ -397,11 +399,11 @@ export default function ChatPage() {
                   ? <ThinkingOrbs state="listening" label={t('待命', 'Listening')} />
                   : <span className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary"><Sparkles className="h-7 w-7" /></span>}
               </div>
-              <h2 className="font-serif text-xl font-bold text-foreground">{pick(content.CHAT_WELCOME.title, lang)}</h2>
-              <p className="mt-2 max-w-md text-sm text-muted-foreground">{pick(content.CHAT_WELCOME.desc, lang)}</p>
-              <p className="mt-4 text-sm font-medium text-foreground">{version === 'new' ? t('从描述故障开始', 'Start with the symptom') : t('描述故障现象', 'Describe the fault')}</p>
-              <p className="mt-1 max-w-md text-sm text-muted-foreground">{version === 'new' ? t('可以先选择机型，也可以直接提问。', 'Choose a machine or ask a question directly.') : t('可填写品牌、型号和发生工况。', 'Include the brand, model and operating conditions.')}</p>
-
+              <h2 className="font-serif text-xl font-bold text-foreground">{t('农机遇到了什么问题？', 'What’s happening with your machine?')}</h2>
+              <p className="mt-2 max-w-md text-sm text-muted-foreground">{t(
+                '说说你看到或听到的异常。知道机型、故障码或当时的工况，也可以一起告诉我。',
+                'Start with what you see or hear. Include the model, fault code or operating conditions if you know them.',
+              )}</p>
 
               {/* 快捷提问按钮 */}
               <div className="mt-6 w-full">
@@ -414,7 +416,7 @@ export default function ChatPage() {
                       disabled={isLoading || memory.busy}
                       className="chat-chip rounded-md border border-border/60 bg-card p-3 text-left text-sm text-foreground transition-all hover:border-primary/40 hover:bg-accent/50 hover:text-primary disabled:opacity-50"
                     >
-                      {pick(q, lang)}
+                      <span>{pick(q, lang)}</span><ArrowUpRight size={16} aria-hidden="true" />
                     </button>
                   ))}
                 </div>

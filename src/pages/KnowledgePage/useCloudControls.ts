@@ -27,6 +27,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
   const [hits, setHits] = useState<CloudHit[]>([]);
   const lookup = useRef(0);
   const trail = useRef(0);
+  const previewTimer = useRef(0);
   const bounds = useRef({ width: 0, height: 0 });
   const reading = useRef<Focus | undefined>(undefined);
   const active = engaged(status);
@@ -97,6 +98,8 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     }
   }
   function stop() {
+    window.clearTimeout(previewTimer.current);
+    if (cursor.current) cursor.current.style.translate = '';
     camera.current?.stop();
     camera.current = undefined;
     setManual(false);
@@ -116,17 +119,28 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     stop();
     if (active || !video.current) return;
     const orbit = createHandOrbit();
-    let gliding: number | undefined;
+    let gliding: (XY & { time: number }) | undefined;
+    function previewPosition(aim?: Focus) {
+      if (!cursor.current) return;
+      cursor.current.style.translate = aim && gliding
+        ? (gliding.x - aim.x) * bounds.current.width + 'px ' + (gliding.y - aim.y) * bounds.current.height + 'px'
+        : '';
+    }
     cloud.current?.control(true);
     camera.current = startHandCamera(video.current, state => {
       setStatus(state);
       if (!engaged(state)) cloud.current?.control(false);
     }, (next, sample, now, mirrored) => {
-      if (gliding !== undefined && cursor.current && (!next || next.mode !== 'point' || now >= gliding)) {
-        cursor.current.style.translate = '';
-        gliding = undefined;
+      // Video can be ahead of the worker. Keep the preview in screen
+      // coordinates so a late result never applies the same motion twice.
+      if (gliding) {
+        if (!next || next.held || next.mode !== 'point' || now >= gliding.time) gliding = undefined;
+        previewPosition(next);
       }
       const turn = orbit.move(next, now);
+      // A rejected frame must not flash a new skeleton, hide the cursor or
+      // change its colour while the pose filter holds the previous reading.
+      if (next?.held) return;
       if (turn) cloud.current?.rotate(turn.x, turn.y);
       if (outline.current) {
         if (sample?.joints) outline.current.setAttribute('d', handOutline(sample.joints, mirrored));
@@ -134,22 +148,27 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
       }
       if (marker.current) {
         const target = next?.mode === 'point' ? sample?.tip : sample?.palm;
-        marker.current.hidden = !target || !next || next.held;
+        marker.current.hidden = !target || !next;
         if (target) {
           marker.current.style.left = 100 * (mirrored ? 1 - target.x : target.x) + '%';
           marker.current.style.top = 100 * target.y + '%';
         }
       }
-      aim(next, next?.held ? 'held' : turn ? 'orbit' : next?.mode);
+      aim(next, turn ? 'orbit' : next?.mode);
     }, (shift, time) => {
       // Only move the overlay between confirmed samples. Block matches can
       // never trigger zoom, rotate the scene, or select a knowledge entry.
       const target = lens.current;
       if (!target || cursor.current?.dataset.mode !== 'point') return;
-      const dx = Math.min(1 - target.x, Math.max(-target.x, shift.x));
-      const dy = Math.min(1 - target.y, Math.max(-target.y, shift.y));
-      cursor.current.style.translate = dx * bounds.current.width + 'px ' + dy * bounds.current.height + 'px';
-      gliding = time;
+      if (Math.hypot(shift.x, shift.y) > .16) return;
+      gliding = { x: Math.min(1, Math.max(0, target.x + shift.x)),
+        y: Math.min(1, Math.max(0, target.y + shift.y)), time };
+      previewPosition(target);
+      window.clearTimeout(previewTimer.current);
+      previewTimer.current = window.setTimeout(() => {
+        gliding = undefined;
+        previewPosition();
+      }, 260);
     });
   }
   function reset() {
@@ -173,6 +192,7 @@ export function useCloudControls(canvas: RefObject<HTMLCanvasElement | null>,
     camera.current?.stop();
     window.clearTimeout(lookup.current);
     window.clearTimeout(trail.current);
+    window.clearTimeout(previewTimer.current);
     camera.current = undefined;
     contacts.current.clear();
   }, []);

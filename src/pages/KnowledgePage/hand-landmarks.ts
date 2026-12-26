@@ -31,16 +31,29 @@ export function readLandmarks(hand: HandDetection | undefined, aspect: number): 
     Math.hypot(image[0].x - image[i].x, image[0].y - image[i].y))) * Math.max(aspect, 1);
   if (size < .001 || visibleSize < .032 || palm.x < 0 || palm.x > 1 || palm.y < 0 || palm.y > 1) return;
   const extended: number[] = [];
+  let distinctPointer = false;
   for (const i of bases) {
     const distal = length(i + 1, i + 2) + length(i + 2, i + 3);
     const straight = length(i, i + 3) / (length(i, i + 1) + distal);
     const reach = (length(0, i + 3) - length(0, i + 1)) / distal;
-    if (straight > .84 && reach > .22) extended.push(i + 3);
+    if (straight > .84 && reach > .22) {
+      extended.push(i + 3);
+      distinctPointer = straight > .95 || reach > .45;
+    }
   }
+  // A single half-curled finger (often the little finger in a side
+  // view) is weak evidence for aiming. Keep it for a multi-finger span.
+  if (extended.length === 1 && !distinctPointer) extended.pop();
   const thumb = length(4, 5) > .78 * size && length(4, 2) > .90 * (length(2, 3) + length(3, 4));
-  const tip = extended.length === 1 ? points[extended[0]] : !extended.length && thumb ? points[4] : undefined;
+  // A pinched or curled hand can have a straight thumb in depth. Only
+  // treat the thumb alone as a pointer when the image separates it from
+  // the folded fingers. Measure in image space with square pixels.
+  const separated = (i: number) => Math.hypot(image[4].x - image[i].x, image[4].y - image[i].y)
+    * Math.max(aspect, 1) > .38 * visibleSize;
+  const thumbOnly = !extended.length && thumb && separated(8) && separated(12);
+  const tip = extended.length === 1 ? points[extended[0]] : thumbOnly ? points[4] : undefined;
   // A raised thumb next to a pointing index finger must not start a zoom.
-  const fingers = tip ? 1 : extended.length + Number(thumb);
+  const fingers = tip ? 1 : extended.length > 1 ? extended.length + Number(thumb) : 0;
   if (tip && (tip.x < -.035 || tip.x > 1.035 || tip.y < -.035 || tip.y > 1.035)) return;
   const span = extended.length > 1 ? length(extended[0], extended[extended.length - 1]) / size : 0;
   const aperture = unit((length(4, 20) / size - .85) / 1.43);

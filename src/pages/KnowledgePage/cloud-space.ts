@@ -28,25 +28,31 @@ export function cloudSpace(groups: readonly PointColumns[]) {
     const phase = hash(group.label) / 4294967296;
     for (const id of group.ids) {
       state = hash(id) || 1;
-      const u = random(), family = random();
-      const arm = Math.floor(random() * 6);
-      const thread = Math.floor(random() * 4);
-      // Six bending streams with smaller filaments and a sparse outer shell.
-      const shell = family < .13;
-      const spread = (random() + random() + random() - 1.5);
-      const r = .045 + Math.pow(u, .73) * (shell ? 1.73 : 1.53);
-      const angle = tau * (arm / 6 + phase * .072) + 3.78 * Math.pow(r, .81) +
-        .092 * thread + spread * (shell ? 2.2 : family < .46 ? .46 : .095);
-      const elevation = shell ? .60 : .075 + .105 * (1 - u);
-      const bend = r * (.09 * Math.sin(2 * angle + 2.7 * r) + .044 * Math.sin(r * 6.7 + thread * 1.44));
-      position[at] = Math.cos(angle) * r;
-      position[at + 1] = bend + (random() + random() - 1) * elevation;
-      position[at + 2] = Math.sin(angle) * r;
-      const shine = random();
-      // Cyan to glacial blue for archived evidence, warm gold for learning.
-      tints[at] = archive ? 34 + 128 * shine + 86 * (1 - u) : 255;
-      tints[at + 1] = archive ? 120 + 105 * shine + 27 * (1 - u) : 131 + 91 * shine;
-      tints[at + 2] = archive ? 245 + shine * 10 : 42 + 48 * shine;
+      const a = random() * tau, family = random();
+      const dust = family < .075, arc = family >= .075 && family < .14;
+      const layer = family < .36 ? 1 : 0;
+      // Sample a folded ribbon in 3D. Keep the same strands at any zoom,
+      // density and snapshot. The sparse outer orbits also contain only IDs.
+      const threads = arc ? 7 : archive ? 40 : 5;
+      const lane = Math.round(random() * threads) / threads;
+      const q = (lane * 2 - 1) * (archive ? 1 : .89);
+      const twist = 2 * a + .44 * Math.sin(3 * a) + .65 + layer * 1.15;
+      const u = Math.cos(a), v = Math.sin(a);
+      const bend = Math.sin(2 * a + .36);
+      const noise = dust ? .49 : arc ? .002 : random() < .86 ? .0035 : .048;
+      const scatter = () => (random() + random() + random() - 1.5) * noise;
+      const r = (arc ? 1.46 + q * .16 : 1 + .45 * q * Math.cos(twist)) +
+        .06 * Math.cos(3 * a + .35) + .06 * bend + scatter();
+      position[at] = u * r * 1.19;
+      position[at + 1] = .17 * bend + .05 * Math.sin(3 * a) +
+        (arc ? .28 * Math.sin(2 * a + q) + .1 : .41 * q * Math.sin(twist) + .08 * Math.sin(4 * q + 2 * a)) + scatter();
+      position[at + 2] = v * r;
+      // Blue-violet to ice and mint. Amber is reserved for learning entries.
+      const hue = .5 + .5 * Math.sin(a - .96 + q * .42 + phase * .18);
+      const shine = random() ** 3 * (dust ? .55 : 1);
+      tints[at] = archive ? 34 + 93 * (1 - hue) + 126 * shine : 255;
+      tints[at + 1] = archive ? Math.min(255, 82 + 159 * hue + 68 * shine) : 176 + 55 * shine;
+      tints[at + 2] = archive ? Math.min(255, 254 - 20 * hue + 24 * shine) : 97 + 59 * shine;
       at += 3;
     }
   }

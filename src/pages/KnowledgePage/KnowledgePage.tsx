@@ -1,7 +1,7 @@
 import { ClassicDisclosure } from '@/ui/ClassicDisclosure';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, Layers, Loader2, Search, TriangleAlert } from 'lucide-react';
+import { Archive, ArrowRight, BookOpen, Check, ChevronRight, Files, GraduationCap, Layers, Loader2, Orbit, Search, Tractor, TriangleAlert } from 'lucide-react';
 import KnowledgeGraph from './KnowledgeGraph';
 import MachineEvidenceList from './MachineEvidenceList';
 import CommonFrameworkBrowser from './CommonFrameworkBrowser';
@@ -83,13 +83,29 @@ export default function KnowledgePage() {
   });
   const scopeLabel = model?.scope === 'exact' ? t('具体型号目录 · 配置仍需核对', 'Specific-model directory · check configuration') : model?.scope === 'series' ? t('系列资料 · 不等同于全部型号', 'Series documents · not every individual model') : t('完整型号待核实', 'Complete model needs verification');
 
+  const tabs = [
+    ['all', Layers, t('归档与学习', 'Overview')], ['archive', Archive, t('来源归档', 'Archives')],
+    ['learning', GraduationCap, t('通识学习', 'Learning')], ['literature', Files, t('农业文献', 'Literature')],
+    ['graph', Orbit, t('知识图谱', 'Graph')], ['machine', Tractor, t('按机型与部件浏览', 'Models & parts')],
+  ] as const;
+  const selectedTab = literatureView ? 'literature' : graphView ? 'graph' : machineView ? 'machine' : params.get('collection') || 'all';
+  const browse = (id: string) => setParams(id === 'machine' || id === 'graph' || id === 'literature' ? { view: id } : { collection: id });
   return <div className={`knowledge-page ${graphView ? 'knowledge-workbench-page' : ''}`}>
     <div className="page-container">
-      {!graphView && <><Link to="/" className="knowledge-back"><ArrowLeft size={15} />{t('返回首页', 'Back to home')}</Link>
-      <header className="knowledge-page-heading">
-        <div><div className="section-eyebrow">{t('司稼 · 知识库', 'SIJIA · KNOWLEDGE BASE')}</div><h1 data-shared-target={version === 'new' ? 'knowledge' : undefined}>{t('知识库', 'Knowledge base')}</h1><p>{t('按品牌、机型和部件查找。条数是已索引记录；每条保留来源、核验和适用范围。', 'Search by brand, model, and part. Counts are indexed records. Each entry keeps its source, check, and scope.')}</p>{version === 'new' && <span className="wheat-line" aria-hidden="true" />}</div>
-        <div className="knowledge-heading-icon" aria-hidden="true"><Layers size={38} strokeWidth={1.15} /><span>01 — 04</span></div>
-      </header></>}
+      <nav className="library-collections" aria-label={t('知识浏览方式', 'Knowledge browsing mode')}>
+        {tabs.map(([id, Icon, label]) => <button key={id} type="button" aria-pressed={selectedTab === id}
+          onClick={() => browse(id)}><Icon size={16} aria-hidden="true" />{label}</button>)}
+        <Link className="library-trail" to="/knowledge"><BookOpen size={16} aria-hidden="true" />{t('知识库', 'Library')}<ChevronRight size={14} aria-hidden="true" /></Link>
+        <select aria-label={t('切换知识视图', 'Change knowledge view')} value={selectedTab} onChange={event => browse(event.target.value)}>
+          {tabs.map(([id, , label]) => <option key={id} value={id}>{id === 'graph' ? t('图谱', 'Graph') : label}</option>)}
+        </select>
+      </nav>
+      {!graphView && <header className="knowledge-page-heading">
+        <div><h1 data-shared-target={version === 'new' ? 'knowledge' : undefined}>{t('知识库', 'Knowledge base')}</h1>
+          <p>{t('按品牌、机型和部件检索。每条知识保留来源、核验状态和适用范围。', 'Browse by brand, model or part. Entries include sources, verification and scope.')}</p></div>
+        <Link className="knowledge-graph-link" to="/knowledge?view=graph"><Orbit size={18} aria-hidden="true" />
+          {t('探索图谱', 'Explore graph')}<ArrowRight size={15} aria-hidden="true" /></Link>
+      </header>}
 
       {!graphView && <>
       <section className="manual-collection-overview" aria-labelledby="manual-collection-heading">
@@ -130,14 +146,6 @@ export default function KnowledgePage() {
           <CatalogDistributions {...distributions} loading={loading} failed={failed} retry={retry} lang={lang} params={params} />
         </Suspense>
       </ErrorBoundary>}</>}
-
-      <nav className="library-collections" aria-label={t('知识浏览方式', 'Knowledge browsing mode')}>
-        {[
-          ['all', t('归档与学习', 'Archive and learning')], ['archive', t('来源归档', 'Source archives')],
-          ['learning', t('通识学习', 'General learning')], ['literature', t('农业文献', 'Agricultural literature')], ['graph', t('知识图谱', 'Knowledge graph')], ['machine', t('按机型与部件浏览', 'Browse models and parts')],
-        ].map(([id, label]) => <button key={id} aria-pressed={literatureView ? id === 'literature' : graphView ? id === 'graph' : machineView ? id === 'machine' : id === (params.get('collection') || 'all')}
-          onClick={() => setParams(id === 'machine' || id === 'graph' || id === 'literature' ? { view: id } : { collection: id })}>{label}</button>)}
-      </nav>
 
       {literatureView && <ErrorBoundary fallback={<p role="alert">文献检索暂时不可用，请刷新重试。</p>}><Suspense fallback={<p role="status">正在加载文献检索…</p>}><LiteratureBrowser /></Suspense></ErrorBoundary>}
 
