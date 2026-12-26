@@ -12,12 +12,16 @@ import { readCatalogRelations } from '../knowledge/relations';
 import { knowledgePointsJson } from '../knowledge/points';
 import { communityReportJsonChunks, getCommunityReports, pageCommunityReports } from '../knowledge/community-reports';
 
-export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Router {
+export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], getGraphVersion?: ServerRuntime['getGraphVersion']): Router {
   const router = Router();
   const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Buffer>();
   // Check the generation before transferring a potentially multi-megabyte point set.
   router.get('/knowledge/graph-version', (_req, res) => {
     try {
+      if (getGraphVersion) {
+        res.set('Cache-Control', 'no-store').json(getGraphVersion());
+        return;
+      }
       const { kbVersion, snapshotSha256, totals } = getCatalog();
       res.set('Cache-Control', 'no-store').json({ kbVersion: kbVersion ?? null, snapshotSha256: snapshotSha256 ?? null,
         archivedEntries: totals.archivedEntries, learningEntries: totals.learningEntries });

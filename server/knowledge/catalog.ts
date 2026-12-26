@@ -9,3 +9,9 @@ export function loadKnowledgeCatalog(): KnowledgeCatalog {
 export function getKnowledgeCatalog(filters: CatalogFilters = {}): KnowledgeCatalog {
   return loadKnowledgeSnapshot().getCatalog(filters);
 }
+
+/** A freshness probe needs the published generation, not a rendered navigation tree. */
+export function getGraphVersion() {
+  const { kbVersion, snapshotSha256, archivedEntries, learningEntries } = loadKnowledgeSnapshot();
+  return { kbVersion, snapshotSha256, archivedEntries, learningEntries };
+}

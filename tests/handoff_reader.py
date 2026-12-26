@@ -40,8 +40,16 @@ class HandoffTests(unittest.TestCase):
                  example('e', sources[3], 'e30', 'quarantine')]
         items[0]['views'][0]['lookup']['manuals'] = ['OMAR194992']
         items[0]['views'][0]['scope']['requiredAttachment'] = 'front_pto'
+        items[0]['views'][0]['scope']['modelEngines'] = {'a30': ['A3', 'A4'], 'x30': ['X3']}
+        items[1]['views'][0]['scope']['engineModel'] = 'B3'
         items[0]['views'][0]['scope']['locator'] = 'PDF 1；PDF 3'
         items[0]['views'][0]['citation'].update(locator='PDF 1；PDF 3', locatorsByModel={'a30': 'PDF 3'})
+        mixed = items[3]['views'][0]
+        mixed['scope'].update(requiredManualNumber='OMAL226282', models=['6105MC', '6105RC'])
+        mixed['lookup'].update(manuals=['OMAL226282'], models=['6105mc', '6105rc'],
+                               keywords=['表速配置aq4024ws', '表速配置pq4024ws'])
+        mixed['text'] = 'PowrQuad PLUS 或 AutoQuad PLUS，表速配置aq4024ws、表速配置pq4024ws'
+        mixed['textSha256'] = sha256(mixed['text'].encode()).hexdigest()
         books = [{'source': s, 'digest': sha256(encode(s)).hexdigest()} for s in sources]
         files = {}
         for name, rows in [('entries.jsonl.gz', items), ('sources.jsonl.gz', books)]:
@@ -62,6 +70,22 @@ class HandoffTests(unittest.TestCase):
         requests = [{'id': k, 'evidence': [row], 'scenario': scene, 'split': split}
                     for k, row, scene, split in items]
         return list(group_plan(self.db, requests, self.manifest, self.pin, prior))
+
+    def test_engine_scope_follows_model_or_explicit_single_engine(self):
+        for code in ('a3', 'A4'):
+            self.assertEqual(len(list(match(self.db, model='A30', engine=code))), 1)
+        self.assertFalse(list(match(self.db, model='A30', engine='X3')))
+        self.assertFalse(list(match(self.db, manual='OMAR194992', engine='A4')))
+        self.assertEqual(len(list(match(self.db, model='B30', engine='b3'))), 1)
+        self.assertFalse(list(match(self.db, model='B30', engine='A4')))
+
+    def test_merged_gearbox_table_excludes_rc_only_keyword_and_text_for_mc(self):
+        for field in [dict(keyword='表速配置aq4024ws'), dict(contains='ＡｕｔｏＱｕａｄ'),
+                      dict(contains='表速配置aq4024ws')]:
+            self.assertFalse(list(match(self.db, model='6105MC', **field)))
+            self.assertEqual(len(list(match(self.db, model='6105RC', **field))), 1)
+        for model in ['6105 MC', '6105RC']:
+            self.assertEqual(len(list(match(self.db, model=model, keyword='表速配置pq4024ws'))), 1)
 
     def test_filtered_locator_keeps_the_full_evidence(self):
         selected = next(match(self.db, model='A-30', keyword='制动器'))

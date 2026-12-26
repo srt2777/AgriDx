@@ -28,16 +28,27 @@ const datedCovers = new Map([
 ]);
 // The catalogue identifies the download. It is not the ISSUE on the
 // cover. Ask for the latter and keep the question intact.
-const catalogMarker = /\b(?:(OMAL2196(?:16|52))\s*(?:ISSUE\s*)?D0|(OMAL232873)\s*01OCT25)\b/i;
-const needsIssue = /^OMAL(?:219616|219652|232873)$/;
+const catalogOnly = new Map([
+  ['OMAL219616', 'D0'], ['OMAL219652', 'D0'], ['OMAL232873', '01OCT25'],
+  ['OMAL213150', 'L5'], ['OMAL212524', 'K3'], ['OMAL212532', 'K3'], ['OMAL216276', 'J3'],
+]);
+function catalogHint(text: string) {
+  const hit = /\b(OMAL\d{6})\s*(?:ISSUE\s*)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{2})\b/i.exec(text);
+  return hit && catalogOnly.get(hit[1].toUpperCase()) === hit[2].toUpperCase() ? hit : undefined;
+}
+const needsIssue = /^OMAL(?:219616|219652|232873|2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/;
 const shortIssue = /\b(OMAL\d{6})\s+(?:ISSUE\s+)?(\d{2}[A-Z]{3}\d{2})\b/i;
 function catalogDate(book: string, issue: string) {
   return datedCovers.get(book.toUpperCase())?.replace(/20(\d{2})$/, '$1') === issue.toUpperCase();
 }
-const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749|219616|219652|232873)$/;
+const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749|219616|219652|232873|2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/;
 const compact = (text: string) => text.normalize('NFKC').toUpperCase().replace(/\s/g, '').replace(/[。?！!]+$/g, '');
 const digit = (n: string) => n.replace(/[一二三四五六七八](?=[档挡]|$)/g, c => String('一二三四五六七八'.indexOf(c) + 1));
-const gearRow = /^([A-F])(?:区段|区|组|段|范围)?(?:那个|的)?(R?[1-8])(?:档|挡)?$/;
+const gearRow = /^([A-F])(?:区段|区|组|段|范围)?(?:那个|的)?(R?[1-8]|R)(?:档|挡)?$/;
+
+function countPrompt(d: Details) {
+  return d.transmission === 'SYNCROPLUS' ? { text: fields.count.text, options: ['12/4', '不清楚'] } : fields.count;
+}
 
 function next(d: Details): Step | undefined {
   const order: Step[] = ['gear', 'mode', 'transmission', 'rating', 'count', 'book'];
@@ -62,7 +73,7 @@ function readCoverIssue(book: string, text: string) {
   if (brokenNumbers(text) || /(?<![A-Z])[A-Z]\s+\d/i.test(text.normalize('NFKC'))) return;
   const issue = compact(text).replace(/^(?:封面是|写的是|是)/, '');
   const value = parseBook(issue.startsWith('OMAL') ? issue : book + issue);
-  if (value?.startsWith(book + ' ') && !catalogMarker.test(value)) return value;
+  if (value?.startsWith(book + ' ') && !catalogHint(value)) return value;
 }
 
 function brokenNumbers(raw: string) {
@@ -95,7 +106,7 @@ function parse(step: Step, raw: string, ordinal?: string) {
       if (m) return m[1] + ' km/h 版';
       break;
     }
-    case 'count': if (/^(16|20|24)\/\1$/.test(value)) return value; break;
+    case 'count': if (/^(?:(16|20|24)\/\1|12\/4)$/.test(value)) return value; break;
     case 'book': return parseBook(value);
     case 'installation':
       if (/^(?:出厂配|后装)爬行变速箱$/.test(value)) return value;
@@ -120,16 +131,17 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   const model = scope.model && archiveModelKey(scope.model).toUpperCase();
   if (!model || canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
   const hasTables = /^6M(?:95|105|110|115|125|130|140|145|150|155|165|175|180|185|195|200|220|240|H155)$/.test(model) ||
-    /^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R|(?:095|105|115)[MR]C|(?:125|140|210)M|155MH)$/.test(model);
+    /^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R|(?:090|095|100|105|110|115)[MR]C|(?:105|115|125)[MR]|(?:140|210)M|155MH)$/.test(model);
   if (!hasTables && model !== '6M210' && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
+  const d: Details = {};
   const label = model + ' 挡位车速';
   let start = history.length - 1;
   while (start >= 2 && history[start - 1].role === 'assistant' && history[start - 1].content.includes(label) &&
       history[start - 2].role === 'user' && history.length - start < 19) start -= 2;
   if (start < 0) return;
   const firstMessage = history[start].content.normalize('NFKC');
-  const marker = firstMessage.match(catalogMarker);
-  const withoutMarker = marker ? firstMessage.replace(catalogMarker, marker[1] ?? marker[2]) : firstMessage;
+  const marker = catalogHint(firstMessage);
+  const withoutMarker = marker ? firstMessage.replace(marker[0], marker[1]) : firstMessage;
   const shortened = withoutMarker.match(shortIssue);
   if (shortened && !catalogDate(shortened[1], shortened[2])) return;
   // A catalog year is only a cue to ask for the cover. Do not promote
@@ -138,7 +150,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (!/跑|走|车速|速度|时速|表速|挡速|几码/.test(original)) return;
   const reply = (text: string, step?: Step): Intake => ({
     reply: { topic: label, understanding: label + '。' + text, supportLevel: 'none', causes: [], suggestions: [],
-      questions: step ? [fields[step]] : [], sourceNote: '按你提供的信息核对。' },
+      questions: step ? [step === 'count' ? countPrompt(d) : fields[step]] : [], sourceNote: '按你提供的信息核对。' },
   });
   const stop = () => reply('先不猜具体速度。留着已有的挡位和配置记录，之后补上缺的字段就能继续核对，不用试车。');
   const coverMismatch = (book: string, answer: string) => {
@@ -147,7 +159,18 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       return reply('封面日期 ' + date + ' 和已核验的 ' + book + ' 版次不符。请按随车手册核对完整编号与日期，先不套用其他版本的车速。');
     }
   };
+  const checkSyncro = () => reply('SyncroPlus 的 12/4 表按区段和 R 标倒挡，例如 AR。请核对挡位和传动配置，不用试车。');
   const selectors = sriSpeedSubjects(original);
+  // An invalid one-turn SyncroPlus request needs the same clarification
+  // as the last turn of a guided lookup. Do not infer AR from AR1.
+  if (hasTables && start === history.length - 1 && /\bsyncro\s*plus\b/i.test(original) &&
+      /\bSRI\s*[:=]?\s*\d/i.test(original) && /[挡档]/.test(original)) {
+    const books = manualNumbersIn(original);
+    if (books.length === 1 && !supported.test(books[0]) && !datedCovers.has(books[0])) {
+      return reply('没有查到这册的 SyncroPlus 车速表。请核对随车手册编号和封面印次。');
+    }
+    if (books.length === 1 && /^OMAL2131(?:26|50|58)$/.test(books[0]) && !selectors.size) return checkSyncro();
+  }
   if (selectors.size === 3) {
     const books = manualNumbersIn(original);
     if (shortened && (books.length !== 1 || /\b\d{2}[A-Z]{3}(?:20)?\d{2}\b/i.test(original))) return;
@@ -189,7 +212,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     if (/^(?:不清楚|不知道|没带|没有手册)$/.test(compact(last))) return stop();
     const book = needsDate ? readCoverDate(books[0], last) : issueOnly ? readCoverIssue(books[0], last) :
       brokenNumbers(last) ? undefined : parse('book', compact(last));
-    if (book && !catalogMarker.test(book) && (!books.length || book.startsWith(books[0] + ' '))) return finish(books.length ?
+    if (book && !catalogHint(book) && (!books.length || book.startsWith(books[0] + ' '))) return finish(books.length ?
       original.replace(/\bOMAL\d{6}\b/i, book) : '随车手册 ' + book + '。' + original, start + 2);
     if (start !== history.length - 3) return;
     return needsDate ? coverMismatch(books[0], last) : undefined;
@@ -197,7 +220,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   const first = digit(compact(original).replace(/[,、]/g, '')
     .replace(/^(?:麻烦|我想问一下|我想问问|我想|请问|我就是想问一下|想问下|帮我|看下|查查|查一下|就那个|那个|就是|我这|我的|我家|这台|辆|台|车子?|拖拉机|迪尔|约翰迪尔|JD)+/, '')
     .replace(new RegExp('^' + (model === '6M95' ? '6M0?95' : model)), '').replace(/^(?:我这|我的|我家|这台|这个|那个|的|车|拖拉机)+/, ''));
-  const match = /^(常规|普通|爬行)?((?:[A-F](?:区|段|组|范围)?)?R?[1-8])?[挡档](?:一般|大概|正常|理论上|到底|能|可以|是|的|下|车速|速度|时速)*(?:跑多快|走多快|能跑多少|跑多少|走多少|跑几码|车速多少|多少)(?:公里|码|啊|呀|呢|来着)?$/.exec(first);
+  const match = /^(常规|普通|爬行)?((?:[A-F](?:区|段|组|范围)?)?R?[1-8]|[A-D](?:区|段|组|范围)?R)?[挡档](?:一般|大概|正常|理论上|到底|能|可以|是|的|下|车速|速度|时速)*(?:跑多快|走多快|能跑多少|跑多少|走多少|跑几码|车速多少|多少)(?:公里|码|啊|呀|呢|来着)?$/.exec(first);
   if (!match) return;
   if (!hasTables) {
     if (model === '6M210' && start === history.length - 1) {
@@ -205,7 +228,6 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     }
     return;
   }
-  const d: Details = {};
   const ordinal = match[2] && /^R?[1-8]$/.test(match[2]) ? match[2] : undefined;
   if (match[2] && !ordinal) d.gear = parse('gear', match[2]);
   if (match[1]) d.mode = parse('mode', match[1] + '挡');
@@ -215,7 +237,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     const written = history[i].content;
     if (!step || !history[i - 1].content.includes(fields[step].text) || brokenNumbers(written)) return;
     let value = compact(history[i].content);
-    const field: DiagnosticReply['questions'][number] = fields[step];
+    const field: DiagnosticReply['questions'][number] = step === 'count' ? countPrompt(d) : fields[step];
     if (value.startsWith('补充:') && field.options?.some(o => compact(o) === value.slice(3))) value = value.slice(3);
     if (/^(?:不知道|没看清|不太清楚|不清楚|没记住|看不清|没有记录|没带手册|算了|先跳过)$/.test(value)) return stop();
     if (pendingBook) {
@@ -225,9 +247,9 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       continue;
     }
     const abbreviated = step === 'book' && /^(OMAL\d{6})(?:(?:ISSUE)?(\d{2}[A-Z]{3}\d{2}))?$/.exec(value);
-    const hint = step === 'book' && catalogMarker.exec(value);
+    const hint = step === 'book' && catalogHint(value);
     if (hint && hint[0] === value) {
-      pendingBook = hint[1] ?? hint[2];
+      pendingBook = hint[1];
       continue;
     }
     if (abbreviated && needsIssue.test(abbreviated[1]) && !abbreviated[2]) {
@@ -256,6 +278,11 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   const creeper = d.factory ?? d.installation;
   const question = '随车手册 ' + d.book + '。' + d.transmission + ' ' + d.rating + ' ' + d.count +
     '，' + (creeper ? creeper + '，' : '') + d.sri + '，' + d.mode + ' ' + d.gear + '，理论车速是多少？';
-  if (!sriSpeedSubjects(question).size) return reply('爬行挡与出厂配置对不上，请核对原有配置记录。');
+  if (!sriSpeedSubjects(question).size) {
+    if (d.transmission === 'SYNCROPLUS') {
+      return checkSyncro();
+    }
+    return reply('挡位、传动或出厂配置对不上，请核对原有配置记录。');
+  }
   return { question };
 }

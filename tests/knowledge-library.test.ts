@@ -15,6 +15,23 @@ const archiveCount = readArchiveEntries(archiveIndex).trim().split(/\r?\n/).leng
 const learningCount = LEARNING_INDEXES.reduce((count, file) => count + fs.readFileSync(file, 'utf8').trim().split(/\r?\n/).length, 0);
 const totalCount = archiveCount + learningCount;
 
+// Use a separate, literal Markdown reader as the test oracle. Searching the
+// whole card for each row could find a neighbour's identical body. Splitting
+// the remainder of a large card for every edition was also quadratic.
+function archiveSections(file: string) {
+  const sections = new Map<string, string>();
+  const text = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+  for (const block of text.split(/^## /m).slice(1)) {
+    const end = block.indexOf('\n');
+    if (end < 0) continue;
+    const heading = block.slice(0, end);
+    if (!heading.includes('｜')) continue;
+    assert.ok(!sections.has(heading), heading);
+    sections.set(heading, block.slice(end + 1).trim());
+  }
+  return sections;
+}
+
 function verifyLibraryRecords() {
   const texts = [readArchiveEntries(archiveIndex), ...LEARNING_INDEXES.map(file => fs.readFileSync(file, 'utf8'))];
   const rows = texts.flatMap(text => text.trim().split(/\r?\n/).map(line => JSON.parse(line)));
@@ -22,7 +39,8 @@ function verifyLibraryRecords() {
   assert.equal(expected.size, totalCount);
   const ids = new Set<string>();
   const collections = { archive: 0, learning: 0 };
-  const documents = new Map<string, string>();
+  const documents = new Map<string, Map<string, string>>();
+  const learning = new Map<string, string>();
   const first = getKnowledgeCatalog({ collection: 'all' });
   assert.equal(parseKnowledgeCatalog(first), first);
   assert.equal(first.totals.entries, totalCount);
@@ -46,14 +64,21 @@ function verifyLibraryRecords() {
       assert.ok(index, entry.entryId);
       assert.equal(entry.title, index.title);
       assert.equal(entry.knowledgePath, index.knowledge_path);
-      if (!documents.has(entry.knowledgePath)) documents.set(entry.knowledgePath, fs.readFileSync(entry.knowledgePath, 'utf8').replace(/\r\n/g, '\n'));
-      const document = documents.get(entry.knowledgePath)!;
       const body = entry.content.replace(/\r\n/g, '\n');
+      const file = entry.knowledgePath;
+      if (entry.collection === 'learning') {
+        if (!learning.has(file)) learning.set(file, fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n'));
+        assert.ok(learning.get(file)!.includes(body), entry.entryId);
+        assert.equal(entry.diagnosticEvidence, false);
+        continue;
+      }
+      if (!documents.has(file)) documents.set(file, archiveSections(file));
+      const sections = documents.get(file)!;
+      const heading = entry.entryId + '｜' + entry.title;
+      const section = sections.get(heading);
+      assert.ok(section, heading);
+      sections.delete(heading);
       if (index.edition_evidence?.length) {
-        const heading = `## ${entry.entryId}｜${entry.title}\n`;
-        const start = document.indexOf(heading);
-        assert.ok(start >= 0, entry.entryId);
-        const section = document.slice(start + heading.length).split('\n## ')[0];
         const citations = section.split('\n').filter(line => line.startsWith('- 分册依据：'));
         assert.equal(citations.length, index.edition_evidence.length);
         for (const edition of index.edition_evidence) {
@@ -82,9 +107,8 @@ function verifyLibraryRecords() {
         const primary = section.split('\n').filter(line => !editionLines.has(line)).join('\n').trim();
         assert.equal(body, primary, entry.entryId);
       } else {
-        assert.ok(document.includes(body), `sole Markdown body: ${entry.entryId}`);
+        assert.equal(body, section, entry.entryId);
       }
-      if (entry.collection === 'learning') assert.equal(entry.diagnosticEvidence, false);
     }
   }
   assert.deepEqual(ids, new Set(expected.keys()));
