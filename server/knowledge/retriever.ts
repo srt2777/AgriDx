@@ -15,7 +15,7 @@ import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from '
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
-import { MANUAL_TOPIC, manualTopicMatches } from './manual-topic';
+import { MANUAL_TOPIC, manualTopicMatches, printedFieldRequest, reportedFaultTopic } from './manual-topic';
 import { frontTreadSubjects } from './front-tread';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
@@ -1028,7 +1028,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
     if (!requestedIds.size && indexed.manualTopic) {
-      if (!manualTopicMatches(query, indexed.manualTopic)) continue;
+      if (indexed.tableSymptom
+        ? !reportedFaultTopic(query, indexed.manualTopic)
+        : !manualTopicMatches(query, indexed.manualTopic)) continue;
       // Do not let a different page-count edition or an unconfirmed serial
       // range enter even a model-assisted answer under a loose lexical match.
       const edition = c.scopeBoundary?.match(/(\d+)\s*页本/)?.[1];
@@ -1080,8 +1082,16 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       c.requiresExactModel && hasIndexedReference(c) && referenceVerification(c.status) === 'verified' &&
       (!context.engineModel || c.engineModel?.trim().toUpperCase() === context.engineModel.trim().toUpperCase()) &&
       figureMatches(indexed, normalizedSourceQuery);
+    // Short specification names such as “低怠速” lack a second group.
+    // In an identified publication, prefer the verified table cell over a
+    // cover page repeating the machine name and starting serial number.
+    const exactSpec = applicability === 'matched' && scope.machineSerial && scope.models.length === 1 &&
+      scope.manualNumbers?.length === 1 && c.requiredManualNumber === scope.manualNumbers[0] &&
+      scope.manualIssues?.length === 1 && c.requiredManualIssue === scope.manualIssues[0] &&
+      (c.entryType === '机型资料' || c.entryType === '资料核验') &&
+      hasIndexedReference(c) && referenceVerification(c.status) === 'verified' && printedFieldRequest(query, c.text);
     const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) +
-      termMatch + (figureMatch || namedBox || reviewedDocumentLookup ||
+      termMatch + (figureMatch || namedBox || reviewedDocumentLookup || exactSpec ||
         indexed.manualTopic && applicability === 'matched' && referenceVerification(c.status) === 'verified' ? 30 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&

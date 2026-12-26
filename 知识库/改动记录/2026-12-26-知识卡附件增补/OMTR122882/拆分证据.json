@@ -1,0 +1,652 @@
+{
+  "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+  "manual_sha256": "5bf64e037f626012ed7b484535cc62f104a8567e12fe00b2c13d8c7245999d80",
+  "manual_pdf_pages": 152,
+  "review_date": "2026-12-26",
+  "automatic_review": "通过",
+  "base": "6e49fcdb607e199e253be3e16d8cfa56711edc7b",
+  "reference_commit": "fb4d715c669d0f8f464924437691147d7ebe09fa",
+  "batch": "cards-manual-omtr122882-20261226",
+  "resulting_formal": 174879,
+  "independently_queryable": 0,
+  "newly_split_pages": 1,
+  "completed_pages": {
+    "131": {
+      "physical": 131,
+      "printed": "400-1",
+      "native_sha256": "692b7485bed628742d23fdc79988154e94bb27e5f09f73ccb873447a05249768",
+      "page_image_sha256": "00adb8eeae7af2c4b002db4331481f234d7d3a267b2c2732ce3516aac326f821",
+      "resolution_dpi": 144,
+      "coverage": "发动机 17 行、传动 6 行、液压 7 行及发动机功率标准脚注。原印扭矩单位缺项单作边界提示。"
+    }
+  },
+  "partial_pages": {},
+  "page_counts": {},
+  "auxiliary_page_counts": {
+    "131": 31
+  },
+  "unique_evidence_pairs": 31,
+  "counts_edition_pages_in_auxiliary": true,
+  "scope": "约翰迪尔 2025R OMTR122882 E2 英文出口版，整机序列号 NP000001 起。",
+  "dedup": "同条件的原件证据合并引用。条目与页成对去重，未将补证或多种问法另计知识条。",
+  "matched_editions": [
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-001",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "81a9b7d76287923e7ee658020b1e87150774531339516c80e6d757c6cafcc4fc",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机制造商是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-002",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "bda9b132454991e199a0907d0c2b8d220a3d9646ac0b9bbd0ff9821de4f84ccf",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机型号是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-003",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "ce6dac52d90b57ff832af4e4389e2dfd0d7f1f34b39b5e2442f4ac920995c6cf",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机燃料类型是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-004",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "98626997080ef489c4b4ed28fc5e7f4c9a700364a0b4b2c50d0709a3e580f1f8",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机总功率是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P138-001",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "873d5bcef7da15436e566a9f81910013e22df7aa814de5b8fb4f21cbb11715d6",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。厂家估算的PTO输出功率是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-006",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "8e3e9bc946c61f2d3ef3baf01478d840d940880be650247e039f5365a6c6d8cb",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。低怠速是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-007",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "8ff55d41451ee53a7604c7a320dc05f209b3e3dfdde3ad0a9450dcdeecad17b5",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。额定转速是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-008",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "26292d403fb3bc3c92e52e3457e27c8b24b6cbfc7d2c65b8ea5c3e4f555397b6",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。高怠速是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-009",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "fb38c06c5da108be87255b6dea5b20df199a67090d8ed8503664b51d7afbdc1f",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。工作转速范围是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-010",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "deb9eb5d08c18cb3c8b25dbdc70fc8e8094979167ec7e1eed8b6ee8cf5cddcd1",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机在额定转速下的扭矩是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-011",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "66d99d6f74bae78fbbac5f67e33bff613e9815e8a1e9924c13988188752b4225",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。最大扭矩是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-012",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "40da3094a1b40df21deea446a40a12d0c1f5dee222f81e78274300bcccbbde44",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机排量是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-013",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "a4b2b736c845c0f6a6e144558c6c68697e0e4ec032325c18ff0f98cf0dbe48d4",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。气缸数是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-014",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "55ef8e07d51fb4806233bfec3e64fbe2147836964dc70b308d80b88bed05b094",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机冷却系统形式是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-015",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "0d0b62bab8778d42d53c823e745477f096d38e203142186106b149dbd544b340",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机机油滤清器形式是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-016",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "3f59761a25e36d584afc1e74e52d166a76af57586c22c94dd8091f3b2baedec3",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机空气滤清器形式是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-017",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "4bdf15f7a7b12259bbacfad70abbaa310d4264454f2e625445911ed7aeb1d695",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。起动辅助是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-018",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "96cc29638dc4110234c83097d09538a6b7b68cb610d5f29dc5bc85995ea6d94d",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。整机传动类型是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-019",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "116b5b20e51489dc9274b1679fc5380a07b25c665f2050ae50b34bb6e2f59233",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。静液压传动速度范围档数是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-020",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "ef51f7d7e7aea016c51746a4edcb59af7a9fa64cb2105d876680a7e611ebe6de",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。机械前驱是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-021",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "cb2f74dadc0505a013ea2903602e0b301bbaf4a66003fc7a4db935cf4bca9400",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。最终传动是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-022",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "e3846fa4bc837b5641a3588686206ec23b7c165c5df6b14ab5ca1a53bd75324a",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。后桥连续承载能力是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-023",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "76f8c84f9e18ceecb3862af05dcc3d4f6511e70a09f4969c7e6af916c0745c8a",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。前桥连续承载能力是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-024",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "5ec5717e40380bd11a0f0090983e0776012af7919ca75e0b418f755d27b3d3bf",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。液压泵型式是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-025",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "e6ee4fb6fd07def2c2d87158158452e2cdbb14f81b07bfcc1d6e3ae3b279a6c1",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。静液压泵是什么？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-026",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "714cb13c2d28e7016144862f3af7509076af32b0cb4a7e6855b04fb7cae14a76",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。液压系统名义溢流压力是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-027",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "14b27c06e729bc2fed29385ba3e5df63d12494be6034827d19593fd8eb9f2539",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。机具液压流量是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-028",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "4b47f299e07b6702e872af1cc0c09a66dffe977bd5f1a19638f5c3afe9a44cf3",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。转向液压流量是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-029",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "1543b026b482f50133c7c02896f4e7c7b56def2b100aeba3af5ed8aaddbdf587",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。液压泵总流量是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-030",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "8ccc91e48c4e79cb24f77333e1852216e8fa482231a73e23610685974f299f25",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。液压系统最大工作压力及公差是多少？"
+    },
+    {
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-031",
+      "locator": "PDF物理第131页，印刷第400-1页",
+      "physical_pages": [
+        131
+      ],
+      "printed_pages": [
+        "400-1"
+      ],
+      "parent": "KB-JD-2025R-OM-131",
+      "issue": "E2",
+      "serial_from": "NP000001",
+      "evidence_sha256": "a66e300cfcb2b500845355bce000c845287bc579746f7e48ea0f23640a5d3baf",
+      "query": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机功率评定标准是什么？"
+    }
+  ],
+  "witnesses": [],
+  "knowledge_version": "2026.12.341",
+  "snapshot_sha256": "52f391dabbb32d4f5bd187b5770d2091dd0671ae6c0cb1f547016c8e94e10150",
+  "agent_tests": {
+    "auto": {
+      "tests": 31,
+      "passed": 31,
+      "first": 31,
+      "failures": 0,
+      "external_calls": 0,
+      "sha256": "39c1f4a0c61c810b12003c9acb350ee4e820828c26c29a53ae06015e72c5eae5"
+    },
+    "knowledge_only": {
+      "tests": 31,
+      "passed": 31,
+      "first": 31,
+      "failures": 0,
+      "external_calls": 0,
+      "sha256": "27d2738ed9b7d35c5c8be90b492c7ee55327d86c4456d97840f9dde84a9918f8"
+    }
+  },
+  "agent_answers": [
+    {
+      "mode": "auto",
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P138-001",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。厂家估算的PTO输出功率是多少？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），厂家估算的 PTO 输出功率为 12.8 kW（17.2 hp）。发动机总功率另列为 17.8 kW（23.9 hp）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "causes": [],
+      "steps": [
+        "保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。"
+      ],
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR135773-E3-P138-001",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "auto",
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-010",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机在额定转速下的扭矩是多少？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），额定转速下发动机扭矩原印 53.1（39.2 lb·ft）。原表未在 53.1 旁标出公制单位，不能补填后作为设定值。当前服务端未配置外部 AI 密钥，本次没有调用外部模型。",
+      "causes": [],
+      "steps": [],
+      "questions": [],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-010",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "auto",
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-024",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。液压泵型式是什么？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），液压系统的泵型式为齿轮泵。",
+      "causes": [],
+      "steps": [],
+      "questions": [],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-024",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "auto",
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-025",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。静液压泵是什么？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），规格表在静液压泵类型一栏标为 Open Center（开式中心）。",
+      "causes": [],
+      "steps": [],
+      "questions": [],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-025",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "knowledge_only",
+      "entry_id": "KB-JD-2025R-OMTR135773-E3-P138-001",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。厂家估算的PTO输出功率是多少？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），厂家估算的 PTO 输出功率为 12.8 kW（17.2 hp）。发动机总功率另列为 17.8 kW（23.9 hp）。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "causes": [],
+      "steps": [
+        "保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。"
+      ],
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR135773-E3-P138-001",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "knowledge_only",
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-010",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。发动机在额定转速下的扭矩是多少？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），额定转速下发动机扭矩原印 53.1（39.2 lb·ft）。原表未在 53.1 旁标出公制单位，不能补填后作为设定值。",
+      "causes": [],
+      "steps": [],
+      "questions": [],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-010",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "knowledge_only",
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-024",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。液压泵型式是什么？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），液压系统的泵型式为齿轮泵。",
+      "causes": [],
+      "steps": [],
+      "questions": [],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-024",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "mode": "knowledge_only",
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P146-025",
+      "source_id": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "pdf_page": 131,
+      "question": "2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。静液压泵是什么？",
+      "understanding": "这本手册的图表记载，E2 出口版（NP000001 起），规格表在静液压泵类型一栏标为 Open Center（开式中心）。",
+      "causes": [],
+      "steps": [],
+      "questions": [],
+      "source_note": "限原厂 2025R 英文出口手册 OMTR122882 E2。封面登记序列号 NP000001 起。 引用的部件按原页配装条件核对。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第131页，印刷第400-1页 KB-JD-2025R-OMTR153282-K5-P146-025",
+      "rank": 1,
+      "pass": true
+    }
+  ],
+  "excluded_model_tests": {
+    "model": "2026R",
+    "passed": 31,
+    "failed": 0,
+    "sha256": "6a9b70945fd96bfc1684ccb970c4387ca9e5fb10b72d2f68e48d7a008c672ba6"
+  }
+}

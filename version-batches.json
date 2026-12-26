@@ -4356,10 +4356,17 @@
       "date": "2026-12-26"
     },
     {
-      "id": "ui-focus-20261226",
-      "kind": "maintenance",
+      "id": "kb-tractor-cards-dec26-originals",
+      "kind": "knowledge",
       "base": "4.1.476",
       "version": "4.1.477",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "ui-focus-20261226",
+      "kind": "maintenance",
+      "base": "4.1.477",
+      "version": "4.1.478",
       "date": "2026-12-26"
     }
   ]

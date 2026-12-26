@@ -21,15 +21,15 @@
   },
   "processing": {
     "preparedPages": 663817,
-    "ocrPages": 57582,
+    "ocrPages": 57584,
     "candidateSections": 380060,
     "distinctTextSegments": 176246,
     "pageLedger": {
-      "observedAt": "2026-12-26T11:15:11+08:00",
-      "pagesWithCandidates": 648238,
-      "pagesAwaitingRecognition": 12674,
+      "observedAt": "2026-12-26T14:01:34+08:00",
+      "pagesWithCandidates": 648240,
+      "pagesAwaitingRecognition": 12672,
       "pagesAwaitingTextRepair": 2905,
-      "pagesWithFormalCitations": 22416,
+      "pagesWithFormalCitations": 22508,
       "pagesWithDraftCitations": 0
     }
   }

@@ -1,0 +1,2395 @@
+{
+  "schema": 1,
+  "archiveSha256": "51f6e6a244d434363e8900040cfd537d65e27e7e04bcafa01815303e363e108f",
+  "documents": {
+    "branson-6640c-operators-manual.md": {
+      "sourceId": "SRC-BRANSON-6640C-OM-EN",
+      "originalId": "SRC-BRANSON-6640C-OM-EN",
+      "brand": "Branson",
+      "models": [
+        "6640C"
+      ],
+      "device": "拖拉机等手册",
+      "count": 167,
+      "mdSha256": "00ec1e57676b17ad0fd67e89ddb6cde9e0fc85ef1eb0b1e99b7a04dd2719a2e9",
+      "jsonlSha256": "0eb0ec14ce57046b09aad181db61d79a2485ad52c24cfc0172a3172e8f4414a6",
+      "reportedPdfSha256": "fc355108b11cfb610d6a4970dd64e2ab75958990c47dc9a31f742e2626c4d404",
+      "reportedPages": 167,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "e48a723a50c7a648b0e20270dcce863bb45f6a233ad6fff9118efcbb813a21bf",
+      "metadataSha256": "2d7c3bc99d865fab3bb8723967559b1eb924c4d633ee6475e02d63926b6e8a25"
+    },
+    "branson-8050-operators-manual.md": {
+      "sourceId": "SRC-BRANSON-8050-OM-EN",
+      "originalId": "SRC-BRANSON-8050-OM-EN",
+      "brand": "Branson",
+      "models": [
+        "8050"
+      ],
+      "device": "拖拉机等手册",
+      "count": 163,
+      "mdSha256": "37878b7561ff9a054839784da116a5642e627688af1ac837cdf46ca06347c09a",
+      "jsonlSha256": "a90a9438dbab946c471c1f82317bf2184632e55f25d4c8d63003d4b51d6a68e6",
+      "reportedPdfSha256": "87b50f32ceb1c1d45a1d5191b3f6d2acd3a458b55b563966b06722170cb2008d",
+      "reportedPages": 163,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "69bde3410b98e87a109598f35f6a70afc599736755d9f39e242032d52744173f",
+      "metadataSha256": "90b91d474354eeddf293b078a52127dabc565ef5c64e99a80d300711bf83f39f"
+    },
+    "branson-9550c-operators-manual.md": {
+      "sourceId": "SRC-BRANSON-9550C-OM-EN",
+      "originalId": "SRC-BRANSON-9550C-OM-EN",
+      "brand": "Branson",
+      "models": [
+        "9550C"
+      ],
+      "device": "拖拉机等手册",
+      "count": 172,
+      "mdSha256": "f051fb74d2b3ea1ec43d7d2ca1179bfee4b38dbab2f29d94016b362229eba25a",
+      "jsonlSha256": "a87689a5e89667151b4a0e622a53bea7a7c77185c48dc062acb4871e96d1e96c",
+      "reportedPdfSha256": "47cafd2afe16b07c462de39e30bce978fb483b52ac78cfef824af95901889d87",
+      "reportedPages": 172,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "8753fb45f4211570e458128b45ce85aed0c9bd12f9254e918ed8ea042c0ec4e8",
+      "metadataSha256": "e52f0aaba7c5dbce6607d560f5751bbf73a5379ec3d9f86a3c55fd168e66a5b4"
+    },
+    "case-ih-385-885-shop-manual.md": {
+      "sourceId": "SRC-CASEIH-385-485-585-685-885-SM",
+      "originalId": "SRC-CASEIH-385-485-585-685-885-SM",
+      "brand": "Case IH",
+      "models": [
+        "385",
+        "485",
+        "585",
+        "685",
+        "885"
+      ],
+      "device": "拖拉机等手册",
+      "count": 415,
+      "mdSha256": "dd9a8a2cf0428bdfea5fcb13a52f94324d3e8baa1ca3f9558166c47061bcda55",
+      "jsonlSha256": "47657d8289e0acc9e7b0f95c5de30fd013e8c39828772372183d578f6626c2f6",
+      "reportedPdfSha256": "b6b13e9a91773cf54b0001f50ad28f9d2153c4c0ecb3884721bb34ad6ffd9fc2",
+      "reportedPages": 96,
+      "matchedPdf": false,
+      "scopeNote": [
+        "同一页可能有多项维修工序，按段落及机型列分别核对。"
+      ],
+      "cardFileSha256": "055670b956a95f1b47ed824855537a982959a59011368400bb973a1e83d28eed",
+      "metadataSha256": "5e944838fff9e77a53cca22667dbb7cac49cc0dbf6b2f6e636dce542b4f04e0c"
+    },
+    "case-ih-maxxum-135-180-operators-manual.md": {
+      "sourceId": "SRC-CASE-IH-MAXXUM-135-150-165-180-OM-87663820",
+      "originalId": "SRC-CASE-IH-MAXXUM-135-150-165-180-OM-87663820",
+      "brand": "Case IH",
+      "models": [
+        "Maxxum 135",
+        "Maxxum 150",
+        "Maxxum 165",
+        "Maxxum 180"
+      ],
+      "device": "拖拉机等手册",
+      "count": 282,
+      "mdSha256": "17496d3bf2b6435a1afcf5702fefce497c4980c03e3af9cc68c4c45ec1f04caa",
+      "jsonlSha256": "fff50057c1a5cc125c080e3bf16d66d0794367c65a4c8803c75e096c990044ca",
+      "reportedPdfSha256": "a9b1ab3d2ed1ab950cb2f27dbb00f04523698374c7aba3f2be3dc1b25cd3377b",
+      "reportedPages": 282,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "a7a851ce22d6e3a92dae35b7cd2966fd6799dd16fb8baec5f464d1d8ea6c29cd",
+      "metadataSha256": "c1f28187bace6d95e64d3aa9df0d1ff5b71e0e71acf99c1a5c0c7c0e305e3ffb"
+    },
+    "fendt-6300-service-manual.md": {
+      "sourceId": "SRC-FENDT-6300C-PC-3906039M4",
+      "originalId": "SRC-FENDT-6300C-PC-3906039M4",
+      "brand": "Fendt",
+      "models": [
+        "6300 C"
+      ],
+      "device": "联合收割机零件目录",
+      "count": 611,
+      "mdSha256": "288fc5b734c35f787b503d06f0627b3615cceed32908828b782dbaa42ac5fe03",
+      "jsonlSha256": "f94fd13dea700dc626eb12fe8371fec514b849653b847d426114079b8fd7562c",
+      "reportedPdfSha256": "0838be7839db99008890dc9902d430113caa2909b60ab09e664a100da6652257",
+      "reportedPages": 1128,
+      "matchedPdf": false,
+      "scopeNote": [
+        "3906039M4 为 6300 C 联合收割机零件目录，不作拖拉机维修依据。"
+      ],
+      "cardFileSha256": "9af2a97e15239d9c41283610d37562c71b537031f5c0c5559f588f3ff9c8fdd5",
+      "metadataSha256": "84cf9377ff9d821285acb5b7fe422834cedc452076cb28245edb2f5cf552e903"
+    },
+    "iseki-sf224f-sf235f-parts-catalog.md": {
+      "sourceId": "SRC-ISEKI-SF224F-SF235F-PC-EN",
+      "originalId": "SRC-ISEKI-SF224F-SF235F-PC-EN",
+      "brand": "ISEKI",
+      "models": [
+        "SF224F",
+        "SF235F"
+      ],
+      "device": "割草机零件目录",
+      "count": 229,
+      "mdSha256": "fb8db7be55b6a9d5b773b95fd0c0c57fce8fc7725950603e83fe70d9d8dce555",
+      "jsonlSha256": "8d8baa97821af71cbbae010faad7d7ee6c8088dc1b831f0e788d9388a97e498d",
+      "reportedPdfSha256": "3cfdcb3d02be687be043bf5f575425346aa8443c0b1653f32566f43fc4e820fa",
+      "reportedPages": 229,
+      "matchedPdf": false,
+      "scopeNote": [
+        "SF224F、SF235F 骑乘式割草机图版与零件表，按机型与图位核对。"
+      ],
+      "cardFileSha256": "8edf5cf8aa892706b33744b2d6fd4b50811b536d25c80558a25f564e175703c3",
+      "metadataSha256": "97caf4287ee61cebd76c8d6b6d23fd944a9b98fc1b9c39ef4b195e683857b077"
+    },
+    "iseki-sf310-sf370-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-SF310-SF370-OM-EN",
+      "originalId": "SRC-ISEKI-SF310-SF370-OM-EN",
+      "brand": "ISEKI",
+      "models": [
+        "SF310",
+        "SF370"
+      ],
+      "device": "割草机",
+      "count": 92,
+      "mdSha256": "a2a0a38e04061227a2e92ebf53fca636baf66d3d27ac38ad11ab1533e56a2e0f",
+      "jsonlSha256": "4441b374d9ce74d89e7c069ea81652a522af37578945d716d2cc8bcd468d77c5",
+      "reportedPdfSha256": "6c9f5719fd0df0605333ae30a8964d4f284040fbe631940988b5cae324eba0cb",
+      "reportedPages": 92,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "65d23b6c5a2a97203f5b436236f3b9adf4d37bc2bdcaa3e2f871c5dd5a810d1c",
+      "metadataSha256": "dbac70a6334dc5d83477cd810cabc9e6374e46e42fa4205e6e36f38e894afa25"
+    },
+    "iseki-sfh240-sfh220-front-mowers-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-SFH240-SFH220-OM-EN",
+      "originalId": "SRC-ISEKI-SFH240-SFH220-OM-EN",
+      "brand": "ISEKI",
+      "models": [
+        "SFH240",
+        "SFH220"
+      ],
+      "device": "割草机",
+      "count": 152,
+      "mdSha256": "566f3ffb33c1f76dd3e6b804b22fd6bdbdb072ef95f69ab2a54e9de770d71219",
+      "jsonlSha256": "14c2a3a6db66d3b8e5294193a44d93a0bdd0c0402f75bd6c46059d92f6e7de32",
+      "reportedPdfSha256": "c707f1a5168cd57b144d52e8be0e78fb29ecfdd8391c22ce36890739b89c00d1",
+      "reportedPages": 152,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "11db49af419de23a965951e7d925c2962168c1999e5a8fc7be0d91b92518d1d6",
+      "metadataSha256": "79e2de12c4bb5c12d113132683a035ec699564af24ed52853447fadab2ccf547"
+    },
+    "iseki-sgr17-sgr19-service-manual.md": {
+      "sourceId": "SRC-ISEKI-SGR17-SGR19-SM-EN",
+      "originalId": "SRC-ISEKI-SGR17-SGR19-SM-EN",
+      "brand": "ISEKI",
+      "models": [
+        "SGR17",
+        "SGR19"
+      ],
+      "device": "割草机",
+      "count": 128,
+      "mdSha256": "a8960a4f83eb2d3c8ba3166a97caacb6382b968bf9ae5e9257b158989eb6c7ac",
+      "jsonlSha256": "3923c8bdba7d3a6b517580235b0291b99db095197d3bb5291151568cae00dbab",
+      "reportedPdfSha256": "84f5a1b23b2db38ee5c9062dfe076ff2b73426eea784fe3ed71c1df4ebbcc3e2",
+      "reportedPages": 128,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "511358e2e7daec017a0c7ac0eadf7e21bfd9fcfd659db8ed8480e894e7720d62",
+      "metadataSha256": "10387b55b082d8e8e70cb04b07331162dfd217e6daa4f8a59f1cce0cd35304e6"
+    },
+    "iseki-sxe213h95-sxe224he125-instructions.md": {
+      "sourceId": "SRC-ISEKI-SXE213H95-SXE224HE125-OM-EN",
+      "originalId": "SRC-ISEKI-SXE213H95-SXE224HE125-OM-EN",
+      "brand": "ISEKI",
+      "models": [
+        "SXE213H95",
+        "SXE218HE105",
+        "SXE220HE105",
+        "SXE224HE125"
+      ],
+      "device": "草坪拖拉机",
+      "count": 31,
+      "mdSha256": "ddcbfe98e8bab9fac2e3e046f4777bf7b16ba3311602ea1bf753375742422947",
+      "jsonlSha256": "7b581801cc81d9607e5e56019569a54644f0e9556610288cea017f40d28c42d5",
+      "reportedPdfSha256": "f2646c8605f4142ec5fc6bf8d3062dc58af65913c97716910b276a3b6f9de6ec",
+      "reportedPages": 80,
+      "matchedPdf": false,
+      "scopeNote": [
+        "三语资料只列选页，不外推至未覆盖的语言和章节。"
+      ],
+      "cardFileSha256": "a792232be3f6b84f19d0383d5da41f88d31f90298f7d06683214b1cddcb7ab87",
+      "metadataSha256": "fcac4a0281770529e3f707f53a867a50481ea6d8d06ba45f44e75f3ed68b121b"
+    },
+    "iseki-tg5330-tg5390-tg5470-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-TG5330-TG5390-TG5470-OM-TG5470A-EN-10",
+      "originalId": "SRC-ISEKI-TG5330-TG5390-TG5470-OM-TG5470A-EN-10",
+      "brand": "ISEKI",
+      "models": [
+        "TG5330",
+        "TG5390",
+        "TG5470"
+      ],
+      "device": "拖拉机等手册",
+      "count": 176,
+      "mdSha256": "7520692136ffba030a990f2bc3ae683ecb612e91bd4872da8e7453b79083da5d",
+      "jsonlSha256": "bd3dad43788f3335e0e2a58212af8a3e5f3377e74c52eec5236aefd1fd18d9f1",
+      "reportedPdfSha256": "fcec9b188a2090e0b7de747182f01412ab23532e36740c097d6d734e4440d365",
+      "reportedPages": 176,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "db9787bd566b8c2003aec1b435a5a0206a2a44114deba08c033b8d732fd430e9",
+      "metadataSha256": "709663013de958e0a431363dffe652950f0517d903f2e82596b37507db54725c"
+    },
+    "iseki-th4295-th4335-th4365-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-TH4295-TH4335-TH4365-OM-TH4365-EN-10",
+      "originalId": "SRC-ISEKI-TH4295-TH4335-TH4365-OM-TH4365-EN-10",
+      "brand": "ISEKI",
+      "models": [
+        "TH4295",
+        "TH4335",
+        "TH4365"
+      ],
+      "device": "拖拉机等手册",
+      "count": 113,
+      "mdSha256": "6f36cd3c70f2a0285d5e2f8b408dfb7fda0c0e2eb1b2264d8c4dd5ad96d6d84a",
+      "jsonlSha256": "34e290eec83b906a8df4fc4ccb7cacbbdc904c69980b39bbc3ebe2490d2f7424",
+      "reportedPdfSha256": "40f5cc7407f862e8d57d090febab0c61fe4ba8f54295c3e8ef519da60585247d",
+      "reportedPages": 113,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "b0c30a1e10ec6184271ec627e89eb16f2a91cde51403a6c6a32d02220c5f956e",
+      "metadataSha256": "50f8426b2d7b2bcbc991a4f6ce4c0901b4a9af6d14998fe652516f3dca8687ee"
+    },
+    "iseki-tj75-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-TJ75-0708-01-100-EN-COPY-7DA6642549",
+      "originalId": "SRC-ISEKI-TJ75-0708-01-100-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TJ75"
+      ],
+      "device": "拖拉机等手册",
+      "count": 117,
+      "mdSha256": "67b75efd56ee2a0d461606b90164569d0a88e4c9b833b03d60c7c0d236a86f4a",
+      "jsonlSha256": "632f548cf92f026dafaabbdf9227160569cc2997a5f70fcf8763bae7c85c444a",
+      "reportedPdfSha256": "7da664254989dc7c64b2001ae45360f645b99379aaf99905e76953697c249385",
+      "reportedPages": 117,
+      "matchedPdf": false,
+      "scopeNote": [
+        "OM-TJ75/-EN-10，附件与主线 PDF 指纹不同。仅保留该副本的页码和定位。"
+      ],
+      "cardFileSha256": "164a13bb6c2b3ab4f22f8ac0785e7bc23b45ee8ade2acf534422fa9b154d87e6",
+      "metadataSha256": "672fd916499763eefa4a149836a1cb4e3155f49b5655ca1e63cac7f2befa44b5"
+    },
+    "iseki-tm3215-tm3245-tm3265-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-TM3215-TM3245-TM3265-OM-TM3215-EN-10",
+      "originalId": "SRC-ISEKI-TM3215-TM3245-TM3265-OM-TM3215-EN-10",
+      "brand": "ISEKI",
+      "models": [
+        "TM3215",
+        "TM3245",
+        "TM3265"
+      ],
+      "device": "拖拉机等手册",
+      "count": 103,
+      "mdSha256": "f52c5c2c8d6a42e7f0a266d14533a4fa113a4b3a2f85dac16766c2ad4b7e1a4b",
+      "jsonlSha256": "021fd960e385b4ec44e602ef10ff501446aa22f512728361cd165b2dbfbe8b49",
+      "reportedPdfSha256": "a15cb45ecf96c467c62d9d1644a2bff015951838e80cf48b2cbba361f386db95",
+      "reportedPages": 103,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "dabac8ec4cf2f48fdca603775d8fda7b834701dab74996ed745b6168680140a4",
+      "metadataSha256": "bbfed67ef4f28733fe0c9a9552e2b11c5831a384094d361d158b7b0776245869"
+    },
+    "iseki-txg23-operators-manual.md": {
+      "sourceId": "SRC-ISEKI-TXG23-OM-EN",
+      "originalId": "SRC-ISEKI-TXG23-OM-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TXG23"
+      ],
+      "device": "拖拉机等手册",
+      "count": 81,
+      "mdSha256": "0c1c2f809f3fb90d052984042dead11fd143452cf0d4493e547fac7948db9b09",
+      "jsonlSha256": "63614505b33b88c2251fce28791bede0d18fc7c6022963fa1d40882aae3a0849",
+      "reportedPdfSha256": "da46e213809a999a151207af04598fdc49572c1e1b099c61fd98872eed919969",
+      "reportedPages": 81,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "e0cecfc681605272b2023751d45004e24bcd961fd5a70286e502d6e37dd97bcc",
+      "metadataSha256": "0abb641257afd1910131a375458d7138da11ea759c889d884f5837318e65e6b0"
+    },
+    "jd-1023e-1025r-operators-manual.md": {
+      "sourceId": "SRC-JD-1023E-1025R-OM-OMLVU28482-H5-EXPORT",
+      "originalId": "SRC-JD-1023E-1025R-OM-OMLVU28482-H5-EXPORT",
+      "brand": "约翰迪尔",
+      "models": [
+        "1023E",
+        "1025R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 124,
+      "mdSha256": "832dc21ccaec1ef50114ff4d8eabe5d0f74ca753194d49c48c4997b189062010",
+      "jsonlSha256": "57b57f0be83d1546c4090f244ead2613c603aef40d83c30acf3cb58ead8dec63",
+      "reportedPdfSha256": "061cc7f36be22f8a8af8df2e51ad20773f8480c762bd7ccbc5cbeb87e4f6ee12",
+      "reportedPages": 124,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMLVU28482 H5 出口版，封面列 1023E 和 1025R，2015 年 8 月。"
+      ],
+      "cardFileSha256": "42d7ceb962827612167ad1ba8c07346f559c27bda16821950be958e829e94b74",
+      "metadataSha256": "15752bce979b4bf8b6bbd0d550b9a5bbd69bad5c97fc25c4b1dee21598725f40"
+    },
+    "jd-2025r-operators-manual.md": {
+      "sourceId": "SRC-JD-2025R-OMTR122882-E2-EXPORT",
+      "originalId": "SRC-JD-2025R-OM-OMTR122882-E2-EXPORT",
+      "brand": "约翰迪尔",
+      "models": [
+        "2025R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 152,
+      "mdSha256": "4e10a1b9fe54167d43432433e46f150a6efade8b3ce808ebce0eef38c7e20d05",
+      "jsonlSha256": "3255f234089ce93d1b349c18bd34ca2280799d27a9ae76680604c928b5eaa822",
+      "reportedPdfSha256": "5bf64e037f626012ed7b484535cc62f104a8567e12fe00b2c13d8c7245999d80",
+      "reportedPages": 152,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMTR122882 E2 出口版，2025R，序列号从 NP000001 起。"
+      ],
+      "cardFileSha256": "6f85e1a6ddbc194277cd3907509380d021f3ebbcf0e87ecef9f6eceba0a779fe",
+      "metadataSha256": "d59be48e11ad4e1a8516cfaf1ef8d0db5852a961d1152471eb44eb056dc1e5af"
+    },
+    "jd-2026r-operators-manual.md": {
+      "sourceId": "SRC-JD-2025R-OMTR139957-J4-EXPORT",
+      "originalId": "SRC-JD-2025R-OM-OMTR139957-J4-EXPORT",
+      "brand": "约翰迪尔",
+      "models": [
+        "2025R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 152,
+      "mdSha256": "95296737cc084cf2e6ada241c88f5970cf3dc82aac7a5487a24d4bf98bfd5498",
+      "jsonlSha256": "0d4ea24e2260d3403ca1e0c5040f14c71670a7f3733e9f17992f7f5835e5fc18",
+      "reportedPdfSha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "reportedPages": 152,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMTR139957 J4 出口版，2025R，序列号从 RS000001 起。不要按文件名放宽机型。"
+      ],
+      "cardFileSha256": "e6f5813d04e6d062b9defd7d225ce6b7527b42c0a5ad3064028529bd58f1ca87",
+      "metadataSha256": "8f20efb6c3eb6f715e005deba08bcf48f93724d24e78e9e9f56898ccd8ee0c83"
+    },
+    "jd-4049m-4066r-operators-manual.md": {
+      "sourceId": "SRC-JD-4049M-4049R-4066M-4066R-OM-OMLVU32572-G8-EXPORT",
+      "originalId": "SRC-JD-4049M-4049R-4066M-4066R-OM-OMLVU32572-G8-EXPORT",
+      "brand": "约翰迪尔",
+      "models": [
+        "4049M",
+        "4049R",
+        "4066M",
+        "4066R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 200,
+      "mdSha256": "70c06ec45efcd2418de019eb853e7a77fd2819c8637ba49c285a347db1eff784",
+      "jsonlSha256": "76a6dd107197c1f25d2549b028824565a3a4e963ac5632be94643ea90e4e4ce4",
+      "reportedPdfSha256": "d3d9dd55a616365c1b52c899b2f125d17d1810f1cf3f2b8b13974da41518ce63",
+      "reportedPages": 200,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMLVU32572 G8 欧洲出口版，4049M、4049R、4066M、4066R。"
+      ],
+      "cardFileSha256": "276ec000c2b73040f23a6bc51f56954a6764a9c3997f34e30e26223bbe49c42b",
+      "metadataSha256": "1e787aad701638d62719a19632682368763ea6a442278571b7abf3930f9d917e"
+    },
+    "jd-6105m-6140m-operators-manual.md": {
+      "sourceId": "SRC-JD-OMAL213126-L5-EU",
+      "originalId": "SRC-JD-6105M-6115M-6125M-6130M-6140M-OM-OMAL213126-L5-EU",
+      "brand": "约翰迪尔",
+      "models": [
+        "6105M",
+        "6115M",
+        "6125M",
+        "6130M",
+        "6140M"
+      ],
+      "device": "拖拉机等手册",
+      "count": 442,
+      "mdSha256": "118c6b566b49b507872ddb9cb0bd68c7b48818023052ddb6ca9b519f46733ea9",
+      "jsonlSha256": "58994ce318e95b9b30e5b292238ea48619abc742e03dacdafac021bbdd82f35c",
+      "reportedPdfSha256": "02d53f6f40f08c9f611d363e2e93a1e5b55e4de231d02e7b711801210396214b",
+      "reportedPages": 442,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMAL213126 L5 欧洲版，四缸 4045R。各挡速表按机型、变速箱、速度版、轮胎 SRI 和挡位核对。"
+      ],
+      "cardFileSha256": "4c4c8b44ee6a474f73dbd04087475b4d875814266bfb37efca15adfa1c788c16",
+      "metadataSha256": "5fa5592c64affbe95d715ba85d604aa955b2581f3f18b8ddcbac0f3877790108"
+    },
+    "jd-7720-7820-7920-operators-manual.md": {
+      "sourceId": "SRC-JD-7720-7820-7920-OM-OMAR188670-I5-NA",
+      "originalId": "SRC-JD-7720-7820-7920-OM-OMAR188670-I5-NA",
+      "brand": "约翰迪尔",
+      "models": [
+        "7720",
+        "7820",
+        "7920"
+      ],
+      "device": "拖拉机等手册",
+      "count": 486,
+      "mdSha256": "c138cee18e605de58aca3f03455f94fe80eff6bbb23a54db9f94cf006608fdc1",
+      "jsonlSha256": "dbf6f3505224ea2fb1cb7108d9409abec7b2d8f19e6a393ef89ab8baa201c6f6",
+      "reportedPdfSha256": "5d52ba89326643d21ce096f31fd98f55e5c9aa4d8f842e0a647363c6f18b3599",
+      "reportedPages": 486,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMAR188670 I5 北美版，7720、7820、7920。"
+      ],
+      "cardFileSha256": "920197a2148797a26df0a11ac23b9f259cb62be7bb0c2b84971dcece44f3c0a3",
+      "metadataSha256": "c7a494204d056e7ca27643f761fc1161fe93fd2efa84006962e5c2835cfe5699"
+    },
+    "jd-8225r-8345r-operators-manual.md": {
+      "sourceId": "SRC-JD-OMAR276030-C1-NA",
+      "originalId": "SRC-JD-8225R-8245R-8270R-8295R-8320R-8345R-OM-OMAR276030-C1-NA",
+      "brand": "约翰迪尔",
+      "models": [
+        "8225R",
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 486,
+      "mdSha256": "cdca8940df1a9c726ac022e017079e8f21a61b6525e0a71260246ba2be70da55",
+      "jsonlSha256": "ff7bb01745493851626c99812c1cba15a7eac3a79f04bb6c1aa3a6f256ad25c5",
+      "reportedPdfSha256": "e8902ce6877864acdbd8c5f0fa8b0d9263d4ac170da5f9220e7631e7f21e1b67",
+      "reportedPages": 486,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMAR276030 C1 北美版，仅按 8225R、8245R、8270R、8295R、8320R、8345R。"
+      ],
+      "cardFileSha256": "3c9abe8ae5fd350671abb0aeea37520441f2ee01ad4925c9efa7c84d403fc818",
+      "metadataSha256": "3d6a093dc38b246a003fbd538462b6659e36c95ce64dd8f500e57db87d28e5df"
+    },
+    "jd-8295rt-8345rt-operators-manual.md": {
+      "sourceId": "SRC-JD-OMAR276060-C1-NA",
+      "originalId": "SRC-JD-8295RT-8320RT-8345RT-OM-OMAR276060-C1-NA",
+      "brand": "约翰迪尔",
+      "models": [
+        "8295RT",
+        "8320RT",
+        "8345RT"
+      ],
+      "device": "拖拉机等手册",
+      "count": 396,
+      "mdSha256": "c3ddae8f04707ee6612a9e1a14b13281958982a38a8b9bc1b072c65314bf8512",
+      "jsonlSha256": "d5e535ea183032e687645a834885e20690ccbcea8c11d4394d4b5c9fc7a9e883",
+      "reportedPdfSha256": "cf32288497df01709aec82c9a4c9bfb1c73e8534be561cb134ac54b33cbcbf0b",
+      "reportedPages": 396,
+      "matchedPdf": true,
+      "scopeNote": [
+        "OMAR276060 C1 北美版，8295RT、8320RT、8345RT 履带机。"
+      ],
+      "cardFileSha256": "9d446bd5f8b9a89b16aea9a9902b232d748d50916e64f630c727789c0fd9e144",
+      "metadataSha256": "27e9efbfd47eb3b6803a1f11747d0a678db33c9ad0ff27d37ca60c08b447206d"
+    },
+    "jd-9370r-9620r-operators-manual.md": {
+      "sourceId": "SRC-JD-9370R-9420R-9470R-9520R-9570R-9620R-OM-OMRE578703-H5-NA",
+      "originalId": "SRC-JD-9370R-9420R-9470R-9520R-9570R-9620R-OM-OMRE578703-H5-NA",
+      "brand": "约翰迪尔",
+      "models": [
+        "9370R",
+        "9420R",
+        "9470R",
+        "9520R",
+        "9570R",
+        "9620R"
+      ],
+      "device": "拖拉机等手册",
+      "count": 578,
+      "mdSha256": "eddb65a6e26a726a4b4a5a7ddc4ca37449289b100a1ecf46003aaa6c9905dca6",
+      "jsonlSha256": "6dbdd8079164fb15fd5657355f8bd46c48c6a2149e09033005467ea898d0091c",
+      "reportedPdfSha256": "f5800315f69ab2ed622540b7ee69931a87c66fac4862dded40c0cee52595c48b",
+      "reportedPages": 578,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "11ac5df0fd9cfe29437737870eb7d992f6bf2071d4b4456c2f0f0abaf512eb9b",
+      "metadataSha256": "224f71ac223d54315f823f09191e374e79bc519edcb629f4810c7162eadb6ac7"
+    },
+    "jd-engines-saran-ctm3274.md": {
+      "sourceId": "SRC-JD-3029-4039-4045-6059-6068-ENGINES-SARAN-CTM3274",
+      "originalId": "SRC-JD-3029-4039-4045-6059-6068-ENGINES-SARAN-CTM3274",
+      "brand": "约翰迪尔",
+      "models": [
+        "3029",
+        "4039",
+        "4045",
+        "6059",
+        "6068"
+      ],
+      "device": "发动机专册",
+      "count": 389,
+      "mdSha256": "4fefbcd022909838557849e665c7f23c0d3375d0eb2fdbbe852aa17514e67f86",
+      "jsonlSha256": "da0b2f83d3249d5ea848ff2e01a6dee790b4313e52132d477fbc7ae6cbdc92c4",
+      "reportedPdfSha256": "21e5b843e841eb5c4ac2337705a8e087be80638daece2c3524cd5c1020b967a4",
+      "reportedPages": 389,
+      "matchedPdf": false,
+      "scopeNote": [
+        "CTM3274 适用 Saran 发动机专册限定范围，不能套用整机。"
+      ],
+      "cardFileSha256": "d0c875cac8565b44e45945330133b8f780ce6ddf3a6d217fd30d85ad464d7de8",
+      "metadataSha256": "c4e70a25c19b9bd8b751522f140c6b4a731ebf290f7a81d66d48f4f2def15bb1"
+    },
+    "kioti-cs2220h-cs2520h-operators-manual.md": {
+      "sourceId": "SRC-KIOTI-CS2220H-CS2520H-OM-EN",
+      "originalId": "SRC-KIOTI-CS2220H-CS2520H-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "CS2220H",
+        "CS2220HS",
+        "CS2520H",
+        "CS2520HS"
+      ],
+      "device": "拖拉机等手册",
+      "count": 190,
+      "mdSha256": "f497f92a32a3a5871365cdd10607e70ce26da04d76b3bf6f1d1c70464e3ac178",
+      "jsonlSha256": "a476070b74fd4329e82bc7bfb077b72867d090bc01e7ccbda5e9ff1d148f4867",
+      "reportedPdfSha256": "4006a2261d62a514cdb694cbeac344df070a8c0e3d2a2ec7a1c5693816400b0f",
+      "reportedPages": 190,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "790b1cbdde304f2450963d2f880c42a1bd90ee5502137e635da8ccd47a42e9c9",
+      "metadataSha256": "aba179b3abf1dcc044da07a2adfa9355521ff73c5a736f91295f64aa8613a7d5"
+    },
+    "kioti-cs2610-operators-manual.md": {
+      "sourceId": "SRC-KIOTI-CS2610-OM-EN",
+      "originalId": "SRC-KIOTI-CS2610-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "CS2610"
+      ],
+      "device": "拖拉机等手册",
+      "count": 170,
+      "mdSha256": "46b4e300037fdec8d47f6e454b165fc9d4d4657a3ef5da48cf2be09ee4858e36",
+      "jsonlSha256": "e2f9acd2c529aa652aa5bfb68200f81555774e596e8389438c1e88e608647b91",
+      "reportedPdfSha256": "3240c4b061fdf0423a21965fb69181cdc4dcfc39d404754b18a13db70b2246f8",
+      "reportedPages": 170,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "75575f95ec9b66445594a21b5232a2b6f9b9dd598105e187f2fafdd83503fbb4",
+      "metadataSha256": "51cea2d671b821ebef2dff8e83c266d5f5cab9762514c9cc9c7826779e604cf5"
+    },
+    "kioti-dk45-dk50-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DK45-DK50-OM-EN",
+      "originalId": "SRC-KIOTI-DK45-DK50-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "DK45",
+        "DK50"
+      ],
+      "device": "拖拉机等手册",
+      "count": 60,
+      "mdSha256": "cb267a449633c8d5bd5a8f927433469be77c82276e74f6a5babd189000b7acc9",
+      "jsonlSha256": "d3dbfc7d078cf8f7a65844b4e17225de701de0112d00240580bbbd7175691729",
+      "reportedPdfSha256": "52371f0eed36408f421a022f629db79b4793ae113e1110d73252e0f1c01f97ca",
+      "reportedPages": 60,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "8e765f20c837a318215a4cd7d0e8d053d35f77c8b767cd3573c0b47a0a9db7b6",
+      "metadataSha256": "cb06a78fcecebe6f66f857b93f89c2e8a522e96d4b06dc11f54c77eb03e67f84"
+    },
+    "kioti-dk651-dk751-dk801-dk901-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DK651-DK751-DK801-DK901-OM-EN",
+      "originalId": "SRC-KIOTI-DK651-DK751-DK801-DK901-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "DK651",
+        "DK751",
+        "DK801",
+        "DK901"
+      ],
+      "device": "拖拉机等手册",
+      "count": 125,
+      "mdSha256": "fdf978c5b5a5c0b4d74a00e84947818b5218e2f43b199a1cd95faa5f4b01ab03",
+      "jsonlSha256": "2a0abcf9758306eefaadea0ca784be80491789ca9ec1772d63779fb3f40f4de0",
+      "reportedPdfSha256": "1f385b19229a3a6f09191544393fde53c5203cd3a25e531391d3baea03cac89a",
+      "reportedPages": 125,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "cf7083ac875ec4435271183a5448da86e40522f275cdc74bef47d9ea8a88a306",
+      "metadataSha256": "75711a75a395d52d9fd393488cabdb57a96e1e19cc87cbfb23f3093d02b3ffd8"
+    },
+    "kioti-dk802-dk902-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-DK802-DK902-OM-EN",
+      "originalId": "SRC-KIOTI-DK802-DK902-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "DK802",
+        "DK902"
+      ],
+      "device": "拖拉机等手册",
+      "count": 121,
+      "mdSha256": "61f29abe7e3c70f93b41473ce8ff167c35a417ffbc2cca28eb275b1734cc6adc",
+      "jsonlSha256": "f32e19949202e1a24943e2e49f2efc506f0d6490ffba01734d5425e377fcb34b",
+      "reportedPdfSha256": "8b6d05ed4b26014cc1eb0616c6ea30582a8b3d57cc569e5ba1120ee8432b0f80",
+      "reportedPages": 121,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "23956cbcaf0757b70f62b45339fd60d80d3ba5f966a5f23cd361e57db5b5d466",
+      "metadataSha256": "faea774378e9f3d57a315f31526dfe132b75a449f7f435d57ba3c249597e3812"
+    },
+    "kioti-l3503-lk45-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-L3503-LK45-OM-EN",
+      "originalId": "SRC-KIOTI-L3503-LK45-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "L3503",
+        "LK45"
+      ],
+      "device": "拖拉机等手册",
+      "count": 128,
+      "mdSha256": "636b0d7433c24030c8b468a46ccafcd4014d4232eca20d5153d13fc32b2077d8",
+      "jsonlSha256": "cbb796e27bef0bfef5189107b3c2a55dc0804ce8d2a7fac875d0c7ca8d899771",
+      "reportedPdfSha256": "b615fa871a595c0eae3a5bf05aa196d38ff252867baf88257eab4e85c11a1da1",
+      "reportedPages": 128,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "02376862f8328483eeb68d7ccfbe14fbaac6d69ed32d11829636bdab998a4584",
+      "metadataSha256": "6b126442380b5f981c99e5c5ad0adec44afeb31985a17466b1767bfa73309d18"
+    },
+    "kioti-lx500l-owners-manual.md": {
+      "sourceId": "SRC-KIOTI-LX500L-OM-EN",
+      "originalId": "SRC-KIOTI-LX500L-OM-EN",
+      "brand": "Kioti",
+      "models": [
+        "LX500L"
+      ],
+      "device": "拖拉机等手册",
+      "count": 158,
+      "mdSha256": "5efb2aa2e777ff69d77eb43db235bcb53fac3b6deabf6ff5211da781aa215853",
+      "jsonlSha256": "8700de28e090f08835ed2c4b74a266458b7d541ed4dff2a4674ff0fabb52e2e4",
+      "reportedPdfSha256": "65c1f0db7e064e05a52c3ce0dfcf0adc68204b23bbcda929c9a8dd132804416f",
+      "reportedPages": 158,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "3cfe24c10473ce8bb3d22dc60261385973bc3b762648b3b1fc3eb16e8f7976d9",
+      "metadataSha256": "6c15eb962b33e7f47b5fbe5f95d90dcd91acc493c3ca706f68901e608ac8eb5e"
+    },
+    "kubota-all-tractors-general-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-TRACTOR-MECHANISM-WSM",
+      "originalId": "SRC-KUBOTA-TRACTOR-MECHANISM-WSM",
+      "brand": "久保田",
+      "models": [
+        "Tractor Mechanism（通用）"
+      ],
+      "device": "拖拉机通用机制",
+      "count": 390,
+      "mdSha256": "806a38da4356d52646b1c29c2c70bed35b1bfaddcee4b420804e159f124c2c6a",
+      "jsonlSha256": "20e684f84f6f764de19de2399d62c3259f8a65d0c812ddafaadff377bdcb331d",
+      "reportedPdfSha256": "dba380a0e6a5614928a06ee21c988cf33632143c510065c9797dd2809ed2ec97",
+      "reportedPages": 390,
+      "matchedPdf": false,
+      "scopeNote": [
+        "通用原理，不推定任何一款拖拉机的参数或配置。"
+      ],
+      "cardFileSha256": "9f1830618c75de35829619fd76fad10043f8a28fbfc92d86d08581695ac9c408",
+      "metadataSha256": "3f80ad7794cf1bfabe265e954bbc73a1ad3f4134bf10e62c539b9d9c6b6207bc"
+    },
+    "kubota-b1200-b1400-b1500-b1600-b1702-b1902-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B1200-B1400-B1500-B1600-B1702-B1902-OM",
+      "originalId": "SRC-KUBOTA-B1200-B1400-B1500-B1600-B1702-B1902-OM",
+      "brand": "久保田",
+      "models": [
+        "B1200",
+        "B1400",
+        "B1500",
+        "B1600",
+        "B1702",
+        "B1902"
+      ],
+      "device": "拖拉机等手册",
+      "count": 25,
+      "mdSha256": "dfcdd4c5a9777924a1f80db562fd87683cb76c497b301ec00ec96ba5933b9df2",
+      "jsonlSha256": "b59f4c5d9afc664b4977b0766235c1971f4b3782895a7f441696347fe0948762",
+      "reportedPdfSha256": "e7d27d3a76ad6a8cb52a749d0cfe59fe7e7bebd1e4b58428738b43dd94698b62",
+      "reportedPages": 25,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "904c61f3c97fbb9194a6f21dba62dd7510d6e6b7c2802edc0aaf40f386ac5636",
+      "metadataSha256": "1348030d0adb25c86180b16617a171a5f0afd19b2069bd525c542c14b2e8b2f7"
+    },
+    "kubota-b1700-b2100-b2400-workshop-manual-part1.md": {
+      "sourceId": "SRC-KUBOTA-B1700-B2100-B2400-WSM-PART1",
+      "originalId": "SRC-KUBOTA-B1700-B2100-B2400-WSM-PART1",
+      "brand": "久保田",
+      "models": [
+        "B1700",
+        "B2100",
+        "B2400"
+      ],
+      "device": "拖拉机等手册",
+      "count": 233,
+      "mdSha256": "1041b08a55cc0c2bffabd6483a17f8801047370da77879c99931f1bc788f4460",
+      "jsonlSha256": "7bb3850b1bc6319fd093a64da82aee82fe30c67501bc7b08292ce07e235a9ef4",
+      "reportedPdfSha256": "d208ab35b2075ee7b91b23478d88a4f58833e89a0bc687875f61aa178bcbe740",
+      "reportedPages": 233,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "9ba57ab942331dd82bb696ee4bfae351ab07ce11e49c0d779c03c0727831ae03",
+      "metadataSha256": "eabd3283f7b7acc55da1be391283606652521115b8163ef06407f4b847ee48e4"
+    },
+    "kubota-b1700-b2100-b2400-workshop-manual-part2.md": {
+      "sourceId": "SRC-KUBOTA-B1700-B2100-B2400-WSM-PART2",
+      "originalId": "SRC-KUBOTA-B1700-B2100-B2400-WSM-PART2",
+      "brand": "久保田",
+      "models": [
+        "B1700",
+        "B2100",
+        "B2400"
+      ],
+      "device": "拖拉机等手册",
+      "count": 233,
+      "mdSha256": "b0a93d1cf9e382e863598691dd2711db27ee4f7f2704add55c37382bdd695b19",
+      "jsonlSha256": "b7a41f559cfeb0cb54cc14324835016b790a3dc2d4ee7b77fdc30ca65117c967",
+      "reportedPdfSha256": "c3c9589154754ca159c790da3f68656300c0b085cc871d698a8641c6379d22d9",
+      "reportedPages": 233,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "4745a992f7ac011029dc693641732f07d3c7fc8d07f2c50f710d0402754d4071",
+      "metadataSha256": "e1f455a333a46e151c14b871c894d917d936b997053ec201b144108e5dafa85c"
+    },
+    "kubota-b1710-b2110-b2410-b2710-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-B1710-B2110-B2410-B2710-WSM",
+      "originalId": "SRC-KUBOTA-B1710-B2110-B2410-B2710-WSM",
+      "brand": "久保田",
+      "models": [
+        "B1710",
+        "B2110",
+        "B2410",
+        "B2710"
+      ],
+      "device": "拖拉机等手册",
+      "count": 370,
+      "mdSha256": "fa5bd677160c6c0e1a560e5734530a8cd4a633d1179033e1214d9fbbab727ac4",
+      "jsonlSha256": "dfea584473009b5ad1254fff8aab2c3194f93b627b8ad26c27d9bbc52d406832",
+      "reportedPdfSha256": "29fbdedf63907217e2bfd45d098ff54ed9b7b1ddd6596281119ef90b426787d8",
+      "reportedPages": 370,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "3036c9c107fc96224329fd2262cbf0b95ee7a000a2b68b7a59fe81e002cbe9f2",
+      "metadataSha256": "232bbb23db958665825afe31f3232d16dbc2290e6a384397e26a962961b85884"
+    },
+    "kubota-b2301-b2601-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B2301-B2601-OM",
+      "originalId": "SRC-KUBOTA-B2301-B2601-OM",
+      "brand": "久保田",
+      "models": [
+        "B2301",
+        "B2601"
+      ],
+      "device": "拖拉机等手册",
+      "count": 95,
+      "mdSha256": "32a4347c15beb03227589013d398f5f573f1a91c151edb35dfbe78469d9c4980",
+      "jsonlSha256": "5005daf7fb0e90a8dfeecf5aaa787f8bef19bf6542891b9fb60f4521ee3e243f",
+      "reportedPdfSha256": "e9077fd1d1dcfe2e147b72f97909823a930dd0b65dbd58c340a022303f396164",
+      "reportedPages": 95,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "4b21187945a37759ba4697bc5fe0b6ceb475a9da342e584a6d095857876cf978",
+      "metadataSha256": "53207bbdc5ff3d734bc5b7bf933f1687333ad4c3b67c1991445a933a5a29b877"
+    },
+    "kubota-b2320-b2620-b2920-b2320narrow-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B2320-B2620-B2920-B2320NARROW-OM",
+      "originalId": "SRC-KUBOTA-B2320-B2620-B2920-B2320NARROW-OM",
+      "brand": "久保田",
+      "models": [
+        "B2320",
+        "B2620",
+        "B2920",
+        "B2320NARROW"
+      ],
+      "device": "拖拉机等手册",
+      "count": 90,
+      "mdSha256": "8427cf02b0bb8d00896b7cbcc9549f0174f76b2d9efdd67240c15742e3d23a13",
+      "jsonlSha256": "b944fc80fe7eae859bea15c36ecfe405fb7dfba8242cc9aa06387492c7e4753e",
+      "reportedPdfSha256": "1a6b259db15621ee3d6fb85d2e5723af0a0e11f48c69056ee60e97ba89d30e67",
+      "reportedPages": 90,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "6646eb4dd934c28df435fac2f076a63706961a11b073868de7642bbca6e65949",
+      "metadataSha256": "1f2e2b30b6bdf2082acbb53c9cdc36d6823fc2ea720d90534258d2c9031238c2"
+    },
+    "kubota-b2401-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B2401DT-B2401DTWO-B2401DTN-OM",
+      "originalId": "SRC-KUBOTA-B2401DT-B2401DTWO-B2401DTN-OM",
+      "brand": "久保田",
+      "models": [
+        "B2401DT",
+        "B2401DTWO",
+        "B2401DTN"
+      ],
+      "device": "拖拉机等手册",
+      "count": 92,
+      "mdSha256": "14a94b715c62cb9783e476cc72ccf784991bc938f084d3950bcdaf0f6624f289",
+      "jsonlSha256": "1a85af4d82ceffb21249fa0163efb77016598b946bfc8cafce89dd82f11f2e9c",
+      "reportedPdfSha256": "b205a7725bbe7b1e7165f7162cfb004266cf350e0d79bc94b9242678958254ab",
+      "reportedPages": 92,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "dd4090d311b075d8196db552e07ba1be3c356837cb831892b249f22758583d42",
+      "metadataSha256": "b1b4b4b1b83883982678a8cac3c91154ceab19a57524590d8e1b38cacf39055c"
+    },
+    "kubota-b2630-b3030-b3000-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B2630-B3030-B3000-OM",
+      "originalId": "SRC-KUBOTA-B2630-B3030-B3000-OM",
+      "brand": "久保田",
+      "models": [
+        "B2630",
+        "B3030",
+        "B3000"
+      ],
+      "device": "拖拉机等手册",
+      "count": 100,
+      "mdSha256": "0e2da9adcb29d16af9052559ababa137008644dc254bfc54d1ee156687b3cb66",
+      "jsonlSha256": "6b430cc94d52507d70408f778e3124ff36568b2968a4431838bdfc4a4febfb20",
+      "reportedPdfSha256": "9b0239ce4ef4b1b19746ad16a9c752736edebaff5aef367fc321a6ffee0f4425",
+      "reportedPages": 100,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "fd369e9738e3a53814253a6a6726c59777e648a1458f3a2e0c7c4c0f52e59c57",
+      "metadataSha256": "89a8bcde15a3162a1ff6a3d221ddcbc701468aaf85f664b9b727ca6a471c2179"
+    },
+    "kubota-b2650-b3350-b3350su-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B2650-B3350-B3350SU-OM",
+      "originalId": "SRC-KUBOTA-B2650-B3350-B3350SU-OM",
+      "brand": "久保田",
+      "models": [
+        "B2650",
+        "B3350",
+        "B3350SU"
+      ],
+      "device": "拖拉机等手册",
+      "count": 112,
+      "mdSha256": "598ace3df5d3bbd0cfff01b65c9e54d234a8da71da42a7e0b76fb3c9d74f406b",
+      "jsonlSha256": "594f154451d4fa0ada3141caccab84cecce609a5f825dfd19dd9218415527672",
+      "reportedPdfSha256": "031a00c5f0457b65161c5ba5456071aeb9935cb19d152552fb1daff57e3e557d",
+      "reportedPages": 112,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "50faf9966c4e18d8536bdf6099e976d14c2ffa92912609742c18e54e3ff3af12",
+      "metadataSha256": "be1ff3d3d6611a50e0d55a25e6f429994cf04289dcc990c46f5448dc2997d4f8"
+    },
+    "kubota-b26tl-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-B26TL-OM",
+      "originalId": "SRC-KUBOTA-B26TL-OM",
+      "brand": "久保田",
+      "models": [
+        "B26TL"
+      ],
+      "device": "拖拉机等手册",
+      "count": 105,
+      "mdSha256": "9e8e83cf4eb4eeaed09f4527a9259c80457b85ea93f8d248a38b1e60b817e67c",
+      "jsonlSha256": "79bca63a8b4af40e5402f0db24bcb7c8a796a515570071902ebf3af8324b88fc",
+      "reportedPdfSha256": "e752e44cfb67fb606b8a7999d10076d307fb26798e7338fb133b6c3f7fb02044",
+      "reportedPages": 105,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "74b1279a7fcec77bd421ddaecad8665db07066ea13be7f14b0b8a17e00e29f58",
+      "metadataSha256": "e4545f2471d493489a355d0ab482777855b5a57f1545388398d5e9ec1d25a57b"
+    },
+    "kubota-b8200-workshop-manual-part1.md": {
+      "sourceId": "SRC-KUBOTA-B8200-WSM-PART1",
+      "originalId": "SRC-KUBOTA-B8200-WSM-PART1",
+      "brand": "久保田",
+      "models": [
+        "B8200E",
+        "B8200D"
+      ],
+      "device": "拖拉机等手册",
+      "count": 190,
+      "mdSha256": "aedf6325ff720b2cd4dae821c483c8ddf3fe7c2181fda9d03f10d4f2980f67fe",
+      "jsonlSha256": "13b21b0a19fce348c875a78d71afe565c08aef157bc3037ca1f6421b1d056752",
+      "reportedPdfSha256": "6818c7175a0a676cd7a560ff57f8e589d4570b5dda56cb66d1e93e0bf6e47bb6",
+      "reportedPages": 190,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "8604d8b7c273e00dda1331a02b6917193d952c6c2c656d98cd31fa56e088b9d5",
+      "metadataSha256": "b2eac5ce6101e6423d2c02e73bd0c782de0c160b800ba35223b09818e2180b01"
+    },
+    "kubota-b8200-workshop-manual-part2.md": {
+      "sourceId": "SRC-KUBOTA-B8200-B8200E-B8200D-BF300-WSM-PART2",
+      "originalId": "SRC-KUBOTA-B8200-B8200E-B8200D-BF300-WSM-PART2",
+      "brand": "久保田",
+      "models": [
+        "B8200",
+        "B8200E",
+        "B8200D",
+        "BF300"
+      ],
+      "device": "拖拉机等手册",
+      "count": 158,
+      "mdSha256": "f5cca70d4456382b2e876c8e4e4cc19107363923e7dc3f57f8e088e3a063caa5",
+      "jsonlSha256": "c3b35a8ff8d1b6c08d1375f136ad9cba7e8be661f370963f59fc273b8165b761",
+      "reportedPdfSha256": "8ab96e9e5c21939e3fec2fc4cfa32341b22805e0197111361a4e8518a3787b78",
+      "reportedPages": 158,
+      "matchedPdf": false,
+      "scopeNote": [
+        "BF300 是配套装载机。B8200E 与 B8200D 按各原表分列。"
+      ],
+      "cardFileSha256": "4945bf12d65094c292c55fc4d574c6d5f37e803e4d95dd6b511c500ea0f2220f",
+      "metadataSha256": "5af6114e9910e3a59f65aa733001a478f7443bbc7f71114a24f49af6efa3f64c"
+    },
+    "kubota-bx1500-bx2200-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX1500-BX1800-BX2200-OM",
+      "originalId": "SRC-KUBOTA-BX1500-BX1800-BX2200-OM",
+      "brand": "久保田",
+      "models": [
+        "BX1500",
+        "BX1800",
+        "BX2200"
+      ],
+      "device": "拖拉机等手册",
+      "count": 77,
+      "mdSha256": "be48c8b088fa6ac8586771fdd826be42ea7bc1aac4389b954f8d598ccdf5a52a",
+      "jsonlSha256": "ef0b4067134590c54d214acf9a693a61a91c3e42ea787dae863bba4499f94482",
+      "reportedPdfSha256": "77226bedc35a0378a28cdb00ccc5b12f9a813e4c3515225a4aea06eb82145588",
+      "reportedPages": 77,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "5bc71bb674fb7ff9fc2ea687b9749821fbf37ad355d19b45208c34e2447cedaa",
+      "metadataSha256": "34ae2fe915c0fc2b1a6e63f9de4d1af2c6c03c844f4745a721ccdbc8ba5a3a1e"
+    },
+    "kubota-bx1860-bx2660-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX1860-BX2360-BX2660-WSM",
+      "originalId": "SRC-KUBOTA-BX1860-BX2360-BX2660-WSM",
+      "brand": "久保田",
+      "models": [
+        "BX1860",
+        "BX2360",
+        "BX2660",
+        "RCK48-18BX",
+        "RCK54-23BX",
+        "RCK60B-23BX",
+        "RCK48P-18BX",
+        "RCK54P-23BX",
+        "LA203",
+        "LA243"
+      ],
+      "device": "拖拉机等手册",
+      "count": 391,
+      "mdSha256": "ea3d3c582d3fb2c73a18b946eee2edbe0dcfac84a230ac505ba7e5bcfc036ca9",
+      "jsonlSha256": "757a6cfb1fed9558d274f6e76e43cdfab67cac2e2877d305e41ccc98736c132c",
+      "reportedPdfSha256": "fca8b79f6c19e8827bd6215fff7ea0bf48090a538770c877d6a614edf1e6eee1",
+      "reportedPages": 391,
+      "matchedPdf": false,
+      "scopeNote": [
+        "割草机具与拖拉机分别按子表核对，同一附件不能证明主机通用。"
+      ],
+      "cardFileSha256": "2ed2550c9753dfb886da69206d15cb7f7448d6e07ab54dac69ca2156749d8e69",
+      "metadataSha256": "a9c5324e26662d2a3208389502e8cc2e1590ff74890e3a0f377edaa78f3d3865"
+    },
+    "kubota-bx23s-la340-bt603-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX23S-LA340-BT603-OM",
+      "originalId": "SRC-KUBOTA-BX23S-LA340-BT603-OM",
+      "brand": "久保田",
+      "models": [
+        "BX23S",
+        "LA340",
+        "BT603"
+      ],
+      "device": "拖拉机等手册",
+      "count": 165,
+      "mdSha256": "e5ce38e8b8c50421e6e1bf12e9d14ca77fd1ae75d90e87d7d99f9de539827b46",
+      "jsonlSha256": "1b875e94b01e6d8460658a288990724df3fa71f624bb053f795330542f9a60a4",
+      "reportedPdfSha256": "361cc4d3e1c9f4b84ed359996d6e70b62ace7ab8f14ff18d30f0d84093fd3b54",
+      "reportedPages": 165,
+      "matchedPdf": false,
+      "scopeNote": [
+        "BX23S、LA340、BT603 仅按对应机体或属具的章节使用。"
+      ],
+      "cardFileSha256": "0aedae2f1275a8c988a5198ff7ac93a692619119a971751efabe4b4c18768fca",
+      "metadataSha256": "73152dd9ab9739ba1eae9f4fcae8a7434acee296cca8a042f7d06729ac2cfba6"
+    },
+    "kubota-bx25-rck-la240-bt601-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX25-WSM",
+      "originalId": "SRC-KUBOTA-BX25-WSM",
+      "brand": "久保田",
+      "models": [
+        "BX25",
+        "RCK54(P)-23BX",
+        "RCK60B-23BX",
+        "LA240",
+        "BT601"
+      ],
+      "device": "拖拉机等手册",
+      "count": 448,
+      "mdSha256": "a32d989dcf044e4b3b6784fd2a7d34099b7bd71e87cfd1299e7d4853fdb744e5",
+      "jsonlSha256": "37c2e68da2c53e8feae4f316e33f1ff3338d53a4cb4dc88fb6292094d375d021",
+      "reportedPdfSha256": "4e533cf8079bd2c4f710691564fe737d9f65c0786b928819635d2bb25c7cf4ae",
+      "reportedPages": 448,
+      "matchedPdf": false,
+      "scopeNote": [
+        "BX25、RCK 系列、LA240、BT601 分开核对，同一割草机具不证明主机通用。"
+      ],
+      "cardFileSha256": "25140887a6a998dc45bdea443b9a1ddaac6a56b1f675f9b48703d777f73ba636",
+      "metadataSha256": "9a7b5200e578c2553a5d912ddaed26d60024c417176d0794f05a4c064043516b"
+    },
+    "kubota-bx25dlb-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-BX25DLB-LA240A-BT602-OM",
+      "originalId": "SRC-KUBOTA-BX25DLB-LA240A-BT602-OM",
+      "brand": "久保田",
+      "models": [
+        "BX25DLB",
+        "LA240A",
+        "BT602"
+      ],
+      "device": "拖拉机等手册",
+      "count": 143,
+      "mdSha256": "3e90d9dc38cf63ee72c9a720009905436d268c132ab36d3cf07a2ce2fd10bcac",
+      "jsonlSha256": "e5522502f3b5337469696ace96139ba351ef3382b1fc95146d7752e365e84cd4",
+      "reportedPdfSha256": "ac858d074fe1e6327663792b6eb2e83e646598cbc7c7a59a9278fb8b549e685b",
+      "reportedPages": 143,
+      "matchedPdf": false,
+      "scopeNote": [
+        "BX25DLB、LA240A 和 BT602 按机体与附件的对应章节核对。"
+      ],
+      "cardFileSha256": "4ba4614eccb5a2f4db0f1e0a848705ae9f7a27a59b7590fbd84237763bf112f1",
+      "metadataSha256": "eed2d960d2ffba5364df9aed0c882693f1eb60b28466dade5a9a522954a7df1d"
+    },
+    "kubota-ek1-261-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-EK1-261-OM",
+      "originalId": "SRC-KUBOTA-EK1-261-OM",
+      "brand": "久保田",
+      "models": [
+        "EK1-261"
+      ],
+      "device": "拖拉机等手册",
+      "count": 73,
+      "mdSha256": "767c47c2c6c503e93e509355216e955206a64b91c23feec2ac6271b365437677",
+      "jsonlSha256": "781f891b4b8129f4dd33a4931b1c09591f246433462b0cb4472400aeb8e43472",
+      "reportedPdfSha256": "950f2c2a5d920ef10adbe78c63d7aa3505fee917828451c83eeb9a77c9ef9710",
+      "reportedPages": 73,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "f7b91d421f51b1c623a7e61a4e234b93955f41e5e40fb284b98c958a25b564d6",
+      "metadataSha256": "b58dd8804ff56809c267dd67cd55e2f2f3782c3e3af9b433076e431dd53e0256"
+    },
+    "kubota-engine-03-m-series-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-ENGINE-03-M-E3B-DI-E3B-E3BG-WSM",
+      "originalId": "SRC-KUBOTA-ENGINE-03-M-E3B-DI-E3B-E3BG-WSM",
+      "brand": "久保田",
+      "models": [
+        "D1503-M",
+        "D1703-M",
+        "D1803-M",
+        "V2003-M",
+        "V2203-M",
+        "V2403-M",
+        "V2403-M-T",
+        "D1803-M-DI",
+        "V2403-M-DI",
+        "V2403-M-DI-T",
+        "D1703-M-BG",
+        "V2003-M-BG",
+        "V2003-M-T-BG",
+        "V2203-M-BG",
+        "V2403-M-BG"
+      ],
+      "device": "发动机专册",
+      "count": 194,
+      "mdSha256": "93473dc17b01822066478b8634b6d8063d6fb917fd938267d2385867db8952fb",
+      "jsonlSha256": "98bbecb70e786ed9caee11c83796cb9396eb7c6a3fbccd6b1839afc83cced155",
+      "reportedPdfSha256": "441bbf679ba4d4e2e76cfe3da273e0fe7f2657ffeb95ea1ce29fe424da7a34ee",
+      "reportedPages": 194,
+      "matchedPdf": false,
+      "scopeNote": [
+        "仅用于 03-M 发动机系列的对应列和规格，不能外推到整机。"
+      ],
+      "cardFileSha256": "1836550a90c3add851233f40db3aed2f3b1604612d92dc0b8f95ab810e4d1c1f",
+      "metadataSha256": "fc8458b2184f6f8aa7b4fb379904a8d40ed31c5656114afd2b06c651f01bd504"
+    },
+    "kubota-engine-sm-e2b-series-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-ENGINE-SM-E2B-WSM",
+      "originalId": "SRC-KUBOTA-ENGINE-SM-E2B-WSM",
+      "brand": "久保田",
+      "models": [
+        "Z482-E2B",
+        "Z602-E2B",
+        "D662-E2B",
+        "D722-E2B",
+        "D782-E2B",
+        "D902-E2B"
+      ],
+      "device": "发动机专册",
+      "count": 140,
+      "mdSha256": "d522934c4356b115726ff65a396fbc59324a9820c604be99c30e6443296875c1",
+      "jsonlSha256": "63886ea187b5add87f41021710a3a084e11b6d6f7d47a4d995d9f4586d129abc",
+      "reportedPdfSha256": "35404a1f310f313b63269b9bf91c102d1c015f86dc3b2b78a5e7d994a076c6c3",
+      "reportedPages": 140,
+      "matchedPdf": false,
+      "scopeNote": [
+        "仅用于 SM-E2B 发动机系列的对应列和规格，不能外推到整机。"
+      ],
+      "cardFileSha256": "9beee3a087ca6ef72172eb378a9df0be2ad416979b8cebefbb5fafb1c7179e86",
+      "metadataSha256": "eba67ca62af4a0cb309cad475fd711d2cfadecaaa21ae4494f206b5b650d04c4"
+    },
+    "kubota-l175-l210-l225-l225dt-l260-shop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L175-L260-SM",
+      "originalId": "SRC-KUBOTA-L175-L260-SM",
+      "brand": "久保田",
+      "models": [
+        "L175",
+        "L210",
+        "L225",
+        "L225DT",
+        "L260"
+      ],
+      "device": "拖拉机等手册",
+      "count": 53,
+      "mdSha256": "55e2f2161a174d7c9ca7c0f572a3835e8cab4e0cd26ef712352bba170c3bf6f1",
+      "jsonlSha256": "03e900ad58bffadc079f111e654878675c253cdeb9119742467fd9b94a2b6ad4",
+      "reportedPdfSha256": "2e84a274f348abcd5c3cace2c73cd6aa3c91029cb158bda3ac6849ec24debc59",
+      "reportedPages": 53,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "a33dd58cb5cf1ec7239a1ee0b74960140d1cc54b269e4f3be5c3f020c7a5ebec",
+      "metadataSha256": "81309d219dafd9d33fd97b24400eb6d06ff1d063526fe3b23122de3c4fd94936"
+    },
+    "kubota-l185-l355-shop-manual.md": {
+      "sourceId": "SRC-KUBOTA-L185-L355-SM",
+      "originalId": "SRC-KUBOTA-L185-L355-SM",
+      "brand": "久保田",
+      "models": [
+        "L185",
+        "L235",
+        "L245",
+        "L275",
+        "L285",
+        "L295",
+        "L305",
+        "L345",
+        "L355"
+      ],
+      "device": "拖拉机等手册",
+      "count": 63,
+      "mdSha256": "cca620ac81dfadb02b85fbb7546483c67e0c2a99a4a394a505440f78e921b25f",
+      "jsonlSha256": "0022f68657f1abb62af92cb03668809d17568bb09a0d8b6cff6686cff648fbaa",
+      "reportedPdfSha256": "e494f947bb503446f1de54ae9bc9f02af59823d2e0429a960a73b29da652ecbe",
+      "reportedPages": 63,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "bcc7bbedd2ac3f8db1ef66fbca8b57878459895f9b3e34c6256e9c68b66b26ff",
+      "metadataSha256": "9a44a666924689ae7c5f705dc780adceaf0dd74b24289a6b20cc72283cd84208"
+    },
+    "kubota-l2250-l2550-l2850-l3250-workshop-manual-part1.md": {
+      "sourceId": "SRC-KUBOTA-L2250-L2550-L2550GST-L2850-L2850GST-L3250-WSM-PART1",
+      "originalId": "SRC-KUBOTA-L2250-L2550-L2550GST-L2850-L2850GST-L3250-WSM-PART1",
+      "brand": "久保田",
+      "models": [
+        "L2250",
+        "L2550",
+        "L2550 GST",
+        "L2850",
+        "L2850 GST",
+        "L3250"
+      ],
+      "device": "拖拉机等手册",
+      "count": 169,
+      "mdSha256": "bbdfab8836f57d1faf470515425a9fec0a0286fae77eb52a30b8a061d18555eb",
+      "jsonlSha256": "0866c794b9d42d6acbb2f265a5a824a8c204e48307d51ebde3fbc3b5d61d4ef7",
+      "reportedPdfSha256": "7eced6b3389104f8f45305cc4bf3eb314c66fd6391254805174083f2daf6b8a5",
+      "reportedPages": 169,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "7e2c264bf78f985d5148c5962fdd7bf53ddf913666719936392793b5e657667b",
+      "metadataSha256": "b226e0b66cdfd328c449fec144f910a48a515c68ed6b918ceddb14065b41ef8a"
+    },
+    "kubota-l2250-l2550-l2850-l3250-workshop-manual-part2.md": {
+      "sourceId": "SRC-KUBOTA-L2250-L2550-L2550GST-L2850-L2850GST-L3250-WSM-PART2",
+      "originalId": "SRC-KUBOTA-L2250-L2550-L2550GST-L2850-L2850GST-L3250-WSM-PART2",
+      "brand": "久保田",
+      "models": [
+        "L2250",
+        "L2550",
+        "L2550 GST",
+        "L2850",
+        "L2850 GST",
+        "L3250"
+      ],
+      "device": "拖拉机等手册",
+      "count": 138,
+      "mdSha256": "b5a018cb8f1e052deab896600bd34535cbc7e0da0a35edef2e047fe069f88fb2",
+      "jsonlSha256": "7eb76269e761173b838cd604849ab294ff3d6bd5b10579b30d6efba8544f7f31",
+      "reportedPdfSha256": "c6602668a199dc86f8ee084c012e8a3306f4811a096c18fcadca556d61d50c5d",
+      "reportedPages": 138,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "61a990c81b7dd2851c064d09557b9bc32ddb21a0da1f5b51f8bec28229c18563",
+      "metadataSha256": "f0c57aa20b940dda0eed67f28631946525d5e531ca8c8bdfc48c7516ec169b46"
+    },
+    "kubota-l2250-l2550-l2850-l3250-workshop-manual-part3.md": {
+      "sourceId": "SRC-KUBOTA-L2250-L2550-L2550GST-L2850-L2850GST-L3250-WSM-PART3",
+      "originalId": "SRC-KUBOTA-L2250-L2550-L2550GST-L2850-L2850GST-L3250-WSM-PART3",
+      "brand": "久保田",
+      "models": [
+        "L2250",
+        "L2550",
+        "L2550 GST",
+        "L2850",
+        "L2850 GST",
+        "L3250"
+      ],
+      "device": "拖拉机等手册",
+      "count": 335,
+      "mdSha256": "2e8d4b80c49d1adbd1b4a95b25c34d859313c6b633665f404aaac178691d1c73",
+      "jsonlSha256": "aad002f6c1a4c7475ee3be0b3bc48f4e3852e9c4c489a762aaeb2429969687ce",
+      "reportedPdfSha256": "453e74cc52dcd4ff7415214c767b965dc67e8b20c0cfec94cab7a0c594bf518d",
+      "reportedPages": 335,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "997ce4b1a06ce8e6d9c2937fbb4297ea96eff4cba648f1d56e6a3133ba27e893",
+      "metadataSha256": "72e825dac3c0989e8f6c764b3e063ccf8a07ebdbac55a90e0638ee9caa96d89e"
+    },
+    "kubota-l2501-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-L2501-OM",
+      "originalId": "SRC-KUBOTA-L2501-OM",
+      "brand": "久保田",
+      "models": [
+        "L2501"
+      ],
+      "device": "拖拉机等手册",
+      "count": 97,
+      "mdSha256": "6885f4a95a028d8a0026ed6f7aee4e942ae31193c6a583f434710d78363a11a2",
+      "jsonlSha256": "e3dbbd281361ddd90fcbc3dce4c7afeabbcfd34a7d1e68f6fe4858c4572161bf",
+      "reportedPdfSha256": "43c791ac2ad29ea9ac673c15dc6cb1b31ff75e5c327423b2025b2c1fa39958a3",
+      "reportedPages": 97,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "4419a7f3561a6c129b7bc5b5dbfb3181d432a784722a52ab8d476063eefa012c",
+      "metadataSha256": "0ad9688aca0180cc63ccf48b53356ed379827cb79a2cc595bb65d5ade72236ed"
+    },
+    "kubota-l3301-l3901-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-L3301-L3901-OM",
+      "originalId": "SRC-KUBOTA-L3301-L3901-OM",
+      "brand": "久保田",
+      "models": [
+        "L3301",
+        "L3901"
+      ],
+      "device": "拖拉机等手册",
+      "count": 139,
+      "mdSha256": "df1572f84a3f2e8761f0b76b50edb46cf78903462c55cbd414897a3e811d9223",
+      "jsonlSha256": "6257b0fb540d5521cf087bc8d4b20212bb8a0d4d9254b195bd9274082dc0f848",
+      "reportedPdfSha256": "70beae93540ea641299d7b2ccd7913465146d9b73335949e3fcbc10d2faaaa63",
+      "reportedPages": 139,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "86024d51ab4543d39c915b64d91a91b3231bf62165b57c85812e506bec0045a7",
+      "metadataSha256": "3e295da25e5a22b4999bd906a6416c1cbf057870a743d38dc500ee545e872c74"
+    },
+    "kubota-l4701-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-L4701-OM",
+      "originalId": "SRC-KUBOTA-L4701-OM",
+      "brand": "久保田",
+      "models": [
+        "L4701"
+      ],
+      "device": "拖拉机等手册",
+      "count": 121,
+      "mdSha256": "c7d10d91530c58979a1006f38e31285537954b64b7c9abe1f0dd563e1dbf6abc",
+      "jsonlSha256": "65f60a8bc1b1b695878c92113d0f9b1eba8898b46669f8a29a6a82635e0da467",
+      "reportedPdfSha256": "e71f428492a8c8a5fce249f796fc22f1ef469404b6e895bf678deea2fd428c86",
+      "reportedPages": 121,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "3bb9ccfd5fdb1bc9cd847c75f79c63518c79c7d271ced82c7b38cd6242c20726",
+      "metadataSha256": "ee8d67046c4e09d7ff5777c85acc8eb32e9856873536476fb68e8200c4d22625"
+    },
+    "kubota-l47tl-m62tl-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-L47TL-M62TL-OM",
+      "originalId": "SRC-KUBOTA-L47TL-M62TL-OM",
+      "brand": "久保田",
+      "models": [
+        "L47TL",
+        "M62TL"
+      ],
+      "device": "拖拉机等手册",
+      "count": 159,
+      "mdSha256": "729d9c747adb204e1df9561054640a312cae0f5cb0f464e344be1300fa75154b",
+      "jsonlSha256": "ab773c95c71aa74e162707cf194e68f8831acbf4170a4fd4adaeff822cbe4edc",
+      "reportedPdfSha256": "cf2d986fda6549c79826269e2ad48f51001c50f17d60d29c593e8ae7c9e7b4b9",
+      "reportedPages": 159,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "551f3f31ede028281a3da991095d72bb1b753b1f4564b19019bd0b0d63d0babb",
+      "metadataSha256": "30fa15c92ba829b7b43aae1f4ed49a987c6ef8a167421129efe4d0e0f7578e87"
+    },
+    "kubota-lx2610-lx3310-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-LX2610-LX2610SU-LX3310-OM",
+      "originalId": "SRC-KUBOTA-LX2610-LX2610SU-LX3310-OM",
+      "brand": "久保田",
+      "models": [
+        "LX2610",
+        "LX2610SU",
+        "LX3310"
+      ],
+      "device": "拖拉机等手册",
+      "count": 154,
+      "mdSha256": "ca228430dc339f7a57f61c3034c039465245aab7efddcb91a4fc33542733bd92",
+      "jsonlSha256": "ac41334b55e7eaceeed1c0f66b58277babc306ef7462ab6c1bf1fb898a4d46da",
+      "reportedPdfSha256": "c9fb88792567d409fd73de9f21686ba515ae3a16a82169c2243cec19d15325b4",
+      "reportedPages": 154,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "f17c6ee7ead43c93a6c898f1ea016001492a16ae73138dadec3ce6b5aaa8f289",
+      "metadataSha256": "acf98a3b5d580f53a1674a917e8691cb25c34a1e12d4f91d0a765a1714004dca"
+    },
+    "kubota-m100gx-m135gx-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M100GX-M135GX-OM",
+      "originalId": "SRC-KUBOTA-M100GX-M135GX-OM",
+      "brand": "久保田",
+      "models": [
+        "M100GX",
+        "M110GX",
+        "M126GX",
+        "M135GX"
+      ],
+      "device": "拖拉机等手册",
+      "count": 178,
+      "mdSha256": "66e3efd952babf7e1a4fe022fe5f187d19794300b1d9fba29b5ea683d400a4fa",
+      "jsonlSha256": "6b2576e432d6afc13b9a0cb28a4c4ef88ad2fa4cf43f01d36e8cf6ce880dbebf",
+      "reportedPdfSha256": "3dba3ea772eab53b6ad06a04f7bbfad541cdaa1340d059190913e46af67bd1a7",
+      "reportedPages": 178,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "6c7a6269f6baa0a00eabf6fdb0aea60f444e141bdf44fa7ddfd06b59462ac289",
+      "metadataSha256": "aafcc39699c7d28564443c4edcb70b8bd1e5c00e12ce75e566e4eca6fc673f99"
+    },
+    "kubota-m4n-071-m5n-091-m5n-111-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M4N-071-M5N-091-M5N-111-OM",
+      "originalId": "SRC-KUBOTA-M4N-071-M5N-091-M5N-111-OM",
+      "brand": "久保田",
+      "models": [
+        "M4N-071",
+        "M5N-091",
+        "M5N-111"
+      ],
+      "device": "拖拉机等手册",
+      "count": 148,
+      "mdSha256": "52ef2aaec8906949e27aa095ce61686ce3bc44c33254a71b951cd62bfc5fd40e",
+      "jsonlSha256": "eb5e799dba21d44d181fd4badd3675f1feea4e0f176b8594aa5b290a9b5dd70a",
+      "reportedPdfSha256": "1c06632ad43a3b432de805736275fc0e3ec684a412b36ff3cc2b714aa7b45f7e",
+      "reportedPages": 148,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "29ccb83442de1dcff84a2e442d262ac1d34789801b0b31e9b7db60ca288f2553",
+      "metadataSha256": "fca92692d040946f2c1f531736d4cdf125d09154c2b530318b7c04d7d8aac8a5"
+    },
+    "kubota-m5-091-m5-111-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M5-091-M5-111-OM",
+      "originalId": "SRC-KUBOTA-M5-091-M5-111-OM",
+      "brand": "久保田",
+      "models": [
+        "M5-091",
+        "M5-111"
+      ],
+      "device": "拖拉机等手册",
+      "count": 142,
+      "mdSha256": "8469bf514eb614d15980ffdb08d0e64d55757da9ad51f4fcfd9fcec615e8b2cc",
+      "jsonlSha256": "d8b053e9eef56526f2575c655ee3958800facd753d6ef7567685ea4151880d30",
+      "reportedPdfSha256": "a1c1c245fcc87ec686a728145e257b803f633ebb298f2076c07276f407552bf2",
+      "reportedPages": 142,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "8b06971b4c00c21aed33ff894779bc6b0df5e567c401247455024b4ae91f1add",
+      "metadataSha256": "5e100f9a3fe75c26059ca51cc8d75daffda1e006c514f091ed7ca2649035b0f3"
+    },
+    "kubota-m5660suh-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M5660SUH-M5660SUHD-OM",
+      "originalId": "SRC-KUBOTA-M5660SUH-M5660SUHD-OM",
+      "brand": "久保田",
+      "models": [
+        "M5660SUH",
+        "M5660SUHD"
+      ],
+      "device": "拖拉机等手册",
+      "count": 115,
+      "mdSha256": "7d14bcac17304661a0f889308ec18514b8b6bd6adfad7d5d575749648f69874a",
+      "jsonlSha256": "5b9f49a3aaae0d42dbd438327449a5420ef0efc2b6754d2e78a3702d34fbc008",
+      "reportedPdfSha256": "084dc20549fd329835d5f7eef91bbb0a46717994ed9c0f75c3212a6bcdb4f0a8",
+      "reportedPages": 115,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "e5e26f210643f59153e1a52d12b29b5c76239690a7f5d17824608197a0997013",
+      "metadataSha256": "dbf1cf5fcb4796a05b04e4a89edcaaa12a27ef4fbd383576c6cefa4a0ae7995e"
+    },
+    "kubota-m5l-111-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M5L-111-OM",
+      "originalId": "SRC-KUBOTA-M5L-111-OM",
+      "brand": "久保田",
+      "models": [
+        "M5L-111"
+      ],
+      "device": "拖拉机等手册",
+      "count": 176,
+      "mdSha256": "3cb6049075578ae49cccc5093c75d2132ad922ad6003bbf15916d5502e51e254",
+      "jsonlSha256": "2cd59b7a3b4c17ff145988d6538abb2b4de2c1b649f562d8379872843b042787",
+      "reportedPdfSha256": "83001697d8b504656b3d5cd5284716369baa641120fd648fcedce04f52b78faa",
+      "reportedPages": 176,
+      "matchedPdf": false,
+      "scopeNote": [
+        "普通 M 系列和 M5L-111 专用页须结合机型核对。"
+      ],
+      "cardFileSha256": "bf5a364bd38810ab6ae1f81ce2bf15370f5849466559c6d4500d6439b884750f",
+      "metadataSha256": "445464ca753c5d05a908a882bf90ad195288e0ed02e491ebd089f4158e185621"
+    },
+    "kubota-m6-101-m6-141-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M6-101-M6-141-OM",
+      "originalId": "SRC-KUBOTA-M6-101-M6-141-OM",
+      "brand": "久保田",
+      "models": [
+        "M6-101",
+        "M6-111",
+        "M6-131",
+        "M6-141"
+      ],
+      "device": "拖拉机等手册",
+      "count": 205,
+      "mdSha256": "f26c8b303e540b2ad70c485798db21faef3c3b686354a25393a119191db55903",
+      "jsonlSha256": "f4740ba2a09cc1c981810ec087bd94b4a5c039f7c12a2600444d0f187475201e",
+      "reportedPdfSha256": "08eece8378aab26243c1a305fe0053ae58144a837a1c80a8c2c6dfe951904767",
+      "reportedPages": 205,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "3345224745c152557ef7a3bc7434d65882c62337ca5b4ec7609c51f9100aed4b",
+      "metadataSha256": "dcdeb5aa7d4361dd4b17a2ef60b40afe666a433d5141e3e545b3f6a30ec62898"
+    },
+    "kubota-m6060-m7060-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-M6060-M7060-OM",
+      "originalId": "SRC-KUBOTA-M6060-M7060-OM",
+      "brand": "久保田",
+      "models": [
+        "M6060",
+        "M7060"
+      ],
+      "device": "拖拉机等手册",
+      "count": 123,
+      "mdSha256": "ff60942e036fee39d2ad12e7e311d6f4955a64750edb342438e55141da3c3e9e",
+      "jsonlSha256": "eaf1850e4c9fdaa8c494248dd05a05854e48a0f3518bb813b695cc17d7fcc497",
+      "reportedPdfSha256": "7cab6668f3d232be87ebc2078e7ca0843f4a088e4571a08c08ade772a1b09092",
+      "reportedPages": 123,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "49b325c5163c217b13e9b5ed82edef868dcdcb9c89892a403982d970b0de2b32",
+      "metadataSha256": "c020f1d6a388f54d7c6b622e57007899c2043e16eacfdc54059473bdbd490f5d"
+    },
+    "kubota-m7040su-m7040sud-operators-manual.md": {
+      "sourceId": "SRC-KB-M7040SU-3C34199711",
+      "originalId": "SRC-KUBOTA-M7040SU-M7040SUD-OM",
+      "brand": "久保田",
+      "models": [
+        "M7040SU",
+        "M7040SUD"
+      ],
+      "device": "拖拉机等手册",
+      "count": 90,
+      "mdSha256": "3e097402df685f73de4b514f8f4f34bf47ef3fa0ecf895e49c233b1d244a2607",
+      "jsonlSha256": "bb6ad675df63e6d8346d68742b494625ca72efedf28ee83fa8076d693a8b1a5c",
+      "reportedPdfSha256": "efca7c277d0c03c555bdfb266960b630f5902273640e1c599a4f16adca7bcc99",
+      "reportedPages": 90,
+      "matchedPdf": true,
+      "scopeNote": [
+        "3C341-9971-1 美国英文版，M7040SU、M7040SUD，版权年 2009。"
+      ],
+      "cardFileSha256": "f68505ee01913c40d92711e49b0c175f78e5e31ce19bf45376336a32ebf6296d",
+      "metadataSha256": "afc9321fe00b1501c51a7d1fd1adb57f0aaf8fe055dbcea5ce88370dfbedc964"
+    },
+    "kubota-m9000dt-m-supplement-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-M9000DT-M-SUPPLEMENT-WSM",
+      "originalId": "SRC-KUBOTA-M9000DT-M-SUPPLEMENT-WSM",
+      "brand": "久保田",
+      "models": [
+        "M9000DT-M"
+      ],
+      "device": "拖拉机等手册",
+      "count": 39,
+      "mdSha256": "618d174e16f3fc0a91f804447742e24027cd015d116479cc910a914b892244d8",
+      "jsonlSha256": "4b18468907344699b9662c516d3cd93a147f70e309767413ff1ed3847a497b35",
+      "reportedPdfSha256": "342f7278327537e1ff880d84d9176952c3eefc6cfe59e8ba024a95ef324879f9",
+      "reportedPages": 39,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "1283ae2b7c3f1c03c2c88d5df48bc1024bcc607ddeb995a7226d6c3dcc1f2f35",
+      "metadataSha256": "7ff0ad01b13e7d8f8f5605a1ae6a2d4487d75d3d881ec4fcad49702a81817a37"
+    },
+    "kubota-me8200dtn-supplement-workshop-manual.md": {
+      "sourceId": "SRC-KUBOTA-ME8200DTN-SUPPLEMENT-WSM",
+      "originalId": "SRC-KUBOTA-ME8200DTN-SUPPLEMENT-WSM",
+      "brand": "久保田",
+      "models": [
+        "ME8200DTN"
+      ],
+      "device": "拖拉机等手册",
+      "count": 192,
+      "mdSha256": "420e52abfa7acfc52664f988eeb71c22708c50cdfef9d7e5cd7fdcbb4abb5be6",
+      "jsonlSha256": "3da710dd9ebdd50a5e2384a4e624601255724ba0b51d02a30e5318a9c42448ed",
+      "reportedPdfSha256": "bb49974d7cd78f4c512a94bba173ed090121e4c1dd03efc5fa8eda51a4016b26",
+      "reportedPages": 192,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "8d9b9f168b8f0ea8630cc63da015604a1d65caa34d323fb4571638fc098e1093",
+      "metadataSha256": "fe5df709ae84b56839274d66b14c2524b926fb5f2b9e4000933ffe23c0ec3117"
+    },
+    "kubota-mx4800-mx5200-mx5800-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-MX4800-MX5200-MX5800-OM",
+      "originalId": "SRC-KUBOTA-MX4800-MX5200-MX5800-OM",
+      "brand": "久保田",
+      "models": [
+        "MX4800",
+        "MX5200",
+        "MX5800"
+      ],
+      "device": "拖拉机等手册",
+      "count": 120,
+      "mdSha256": "d39acf37cc8c65b2be0263486bc1a4d38ba566f6dd62fd533b16d58f8e2fc8d7",
+      "jsonlSha256": "6d60b3ba99996d96aefabb281fb2faa6fd04fda5a29d96813dc446ad53fef579",
+      "reportedPdfSha256": "aa0b7ac0ac1fa0a75b649939e038c3d31221acd7286777a2b6f7711a252b3555",
+      "reportedPages": 120,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "e9bf4f4c5dde524b9135aaebb30f0433a758dd98dff39f0a8c66f1c90de5efaf",
+      "metadataSha256": "125d958fc85fe0a448fd6e9120eba0753b8de993f287226d8ca20892618309b6"
+    },
+    "kubota-mx5400-mx6000-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-MX5400-MX6000-OM",
+      "originalId": "SRC-KUBOTA-MX5400-MX6000-OM",
+      "brand": "久保田",
+      "models": [
+        "MX5400",
+        "MX6000"
+      ],
+      "device": "拖拉机等手册",
+      "count": 172,
+      "mdSha256": "7074b50f7ee2e96ba32005e5bcd60d25ee054e75a8eb70a9c29fd4406eaec58b",
+      "jsonlSha256": "db44dc4fdf7f8ce7f3748bae0e38c45ae4e95a0ce94d18c277de52c66e3907ae",
+      "reportedPdfSha256": "d1c1d7ac33648d8471723cf3a054e62303a10e0e2c431c4d6bd6b45fc541979e",
+      "reportedPages": 172,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "5aad22156a825b915ffa57a909d696997532c050acad8762f3a30cb5bd5100da",
+      "metadataSha256": "330a6b6fdd1085745d5c65ba139151ba80555f4d9f92657f53ec3333a4674472"
+    },
+    "kubota-stv32-stv36-stv40-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-STV32-STV36-STV40-OM",
+      "originalId": "SRC-KUBOTA-STV32-STV36-STV40-OM",
+      "brand": "久保田",
+      "models": [
+        "STV32",
+        "STV36",
+        "STV40"
+      ],
+      "device": "拖拉机等手册",
+      "count": 102,
+      "mdSha256": "ee9b0df3d3dd3484f725b7fac47cb942a2862c8f92b992eba08ddc6b9a58320c",
+      "jsonlSha256": "06784cb9ef57f8a6a64000e92469aeb61a920b2235c1703854ab51d912035f6d",
+      "reportedPdfSha256": "94d177bffae27447e93c68ec4a2ed97ae0bfbeb2febd0822c92b5121e8572fd5",
+      "reportedPages": 102,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "0e7443e8ddad3965c349fc7c11c03ac7ae104f55036a765ba96337ff7bdd101d",
+      "metadataSha256": "073cd41801da18ed0375a7f49ee837714ccaa2498989b8ea099af5cecd5878e9"
+    },
+    "kubota-stw34-stw37-stw40-operators-manual.md": {
+      "sourceId": "SRC-KUBOTA-STW34-STW37-STW40-OPS",
+      "originalId": "SRC-KUBOTA-STW34-STW37-STW40-OPS",
+      "brand": "久保田",
+      "models": [
+        "STW34",
+        "STW37",
+        "STW40"
+      ],
+      "device": "拖拉机等手册",
+      "count": 119,
+      "mdSha256": "25b76729e790b0f410018b17fb8a8978d0c1a08d2307a0aa5cb1c7c43a369e14",
+      "jsonlSha256": "0cbdb100990616035de3887b24a6a7161e924960862e5c34d6ff4ee217aaffc4",
+      "reportedPdfSha256": "6fe87134e9dd6eaf14e1f7027b78ecd449e07a4ee4fb5d1b8ca1bce089e94a92",
+      "reportedPages": 119,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "581c8b4e7b2eeba034f28821baf4b9dddcf4dcb3914e27df5cb5ba924bca2941",
+      "metadataSha256": "08c38895defe03bce812e1f8675a4a5e3546be1e8057581fa4b04595addf4e45"
+    },
+    "kubota-stw34-stw37-stw40-workshop-manual-part3.md": {
+      "sourceId": "SRC-KUBOTA-STW34-STW37-STW40-WSM-PART3",
+      "originalId": "SRC-KUBOTA-STW34-STW37-STW40-WSM-PART3",
+      "brand": "久保田",
+      "models": [
+        "STW34",
+        "STW37",
+        "STW40"
+      ],
+      "device": "拖拉机等手册",
+      "count": 155,
+      "mdSha256": "2ec5ac65264ccccc0f8bcb76de5070e51404b8d7cd4985a23b0d5bf3684ebdfb",
+      "jsonlSha256": "9bb3e80a9c5493dbb8c468bc0e8435cd49c0e19a6d40f2e606fcf434cee55fe6",
+      "reportedPdfSha256": "23e7efe2d1df30a29e524f88333c1466ff4aabb200c8f2f9255a29603fc5615c",
+      "reportedPages": 155,
+      "matchedPdf": false,
+      "scopeNote": [
+        "仅限取得的第 3 分卷，不能据此宣称全套齐备。"
+      ],
+      "cardFileSha256": "d7df221154ce9c8e0969b01f7e87dc03278ebad868e27851cb71c2d55deb8521",
+      "metadataSha256": "5557af9ecf0853fd144ca1ed528bce99f767a8eea4dff11a62ce554742a0cf55"
+    },
+    "mahindra-emax22-emax25-operators-manual.md": {
+      "sourceId": "SRC-MAHINDRA-EMAX22-EMAX25-OM-EN",
+      "originalId": "SRC-MAHINDRA-EMAX22-EMAX25-OM-EN",
+      "brand": "Mahindra",
+      "models": [
+        "eMax 22 HSTs",
+        "eMax 25 HSTs"
+      ],
+      "device": "拖拉机等手册",
+      "count": 90,
+      "mdSha256": "11f10b842ccf15f106f78e26091e0313f592e78f83a6e720b05840d442a361e2",
+      "jsonlSha256": "dacadb083e9dd04eb441431dcdb21a41b2db04a62135b649e7ab4d619d8fa9d4",
+      "reportedPdfSha256": "fb913941d3b3271653da47377db2a5310667ba4b1cde33db45da97dcb58042ff",
+      "reportedPages": 90,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "b2554e30aca8418345850cf95d1d171070084e04ed9541276e307d12c5cf7210",
+      "metadataSha256": "b4c463e3e4e24a55060ae893f80493e6971a7da174f03af51ceb654cd9775fba"
+    },
+    "massey-ferguson-2210-2225-2235-workshop-manual.md": {
+      "sourceId": "SRC-MASSEY-FERGUSON-MF2210-2225-2235-WSM-ED3ED543",
+      "originalId": "SRC-MASSEY-FERGUSON-MF2210-2225-2235-WSM-ED3ED543",
+      "brand": "麦赛福格森",
+      "models": [
+        "MF2210",
+        "2225",
+        "2235"
+      ],
+      "device": "拖拉机等手册",
+      "count": 40,
+      "mdSha256": "75fe662a399a7ec22062ab27c723357197232433ec0657f9666815efecc05b0e",
+      "jsonlSha256": "389aaf0b81128ceecb292dc8b187e138a99b276c7f486c1a8d79ffbae704bbda",
+      "reportedPdfSha256": "ed3ed543472a7bab47911cd574b073f6fefc6cf09d9295458856694cba8b68cc",
+      "reportedPages": 40,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "7fb5d5b70067b4887a7bf3560fafb20ba25d52aeba1298c06961f96467f8b41c",
+      "metadataSha256": "d3ac5ccc151b56c493338d0a434a7ffd5f9e4ec981e0c64868e5b3fc87deadc9"
+    },
+    "massey-ferguson-2418-operators-manual.md": {
+      "sourceId": "SRC-MASSEY-FERGUSON-2418-OM",
+      "originalId": "SRC-MASSEY-FERGUSON-2418-OM",
+      "brand": "麦赛福格森",
+      "models": [
+        "2418"
+      ],
+      "device": "拖拉机等手册",
+      "count": 66,
+      "mdSha256": "4f23acf5f01184e81932ddd61140088b0eb59c4000dce8abcfd1ed165b40ad84",
+      "jsonlSha256": "43ccf02fa28e247deeb5c4daa812c5a592b9e71d02f420ed446e962bfac7bc3e",
+      "reportedPdfSha256": "d326a116472f2ed23f27831d40e1ecaa2da903b9801988f7ddf8eca7b2a47efa",
+      "reportedPages": 66,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "0971041f0e80e38a07238d454c83d8ec446e60d2ec799f08e7995693d8048c1b",
+      "metadataSha256": "0ff6da1f910add34597d17cc87aba7f9d9b4accf38b7fbf85e786a11c3d98bad"
+    },
+    "massey-ferguson-2650-2680-service-manual.md": {
+      "sourceId": "SRC-MASSEY-FERGUSON-2650-2660-2670-2680-SM-4283420M1",
+      "originalId": "SRC-MASSEY-FERGUSON-2650-2660-2670-2680-SM-4283420M1",
+      "brand": "麦赛福格森",
+      "models": [
+        "2650",
+        "2660",
+        "2670",
+        "2680"
+      ],
+      "device": "拖拉机等手册",
+      "count": 51,
+      "mdSha256": "b6a5422beac9df69e484bc9b642eca9b35088248dbd0221c96d06f2616e530b5",
+      "jsonlSha256": "a18172d2f1dcdd5ed779fc07f8656c711ecb517a16e115876bf220f973a2bdc2",
+      "reportedPdfSha256": "0399edaed99c7cfecf7909f1a0c620f54a14697c554325905ebeef90c5cec59c",
+      "reportedPages": 51,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "de9034eeef37debfa35524bc94a6e67e86ad28118ebb75378903906fbfa57721",
+      "metadataSha256": "45e6cb39485acce48fd76e2ff99f527f7e632828624116ab636666b1fd4f6ac0"
+    },
+    "massey-ferguson-410-420-430-operators-manual.md": {
+      "sourceId": "SRC-MASSEY-FERGUSON-410-420-430-OM-0018903U1",
+      "originalId": "SRC-MASSEY-FERGUSON-410-420-430-OM-0018903U1",
+      "brand": "麦赛福格森",
+      "models": [
+        "410",
+        "420",
+        "430"
+      ],
+      "device": "拖拉机等手册",
+      "count": 118,
+      "mdSha256": "0a212f0fd80dc9e34e282f95af98dce0605d7a60f4f6de8e996fdebaee0da0c2",
+      "jsonlSha256": "aeba1c4bbb23295883ec388b28655b5e8fb779b97c75bfcad1c3c5704490e781",
+      "reportedPdfSha256": "7e40b45e99fb7a31bc5129104be96ce74709504c9ac21c4d3d16c288e38b8eb5",
+      "reportedPages": 118,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "a39f999fda542fce836d204171622744cc80d7a4d0b626ea8c8851fdf97b9e8b",
+      "metadataSha256": "a8e7d830038d7b5ba35232564691809d79608e8acc0e12dc6e64cd80fa3b2a98"
+    },
+    "massey-ferguson-4608-4609-4610-service-manual.md": {
+      "sourceId": "SRC-MASSEY-FERGUSON-4608-4609-4610-SM-4283492M3",
+      "originalId": "SRC-MASSEY-FERGUSON-4608-4609-4610-SM-4283492M3",
+      "brand": "麦赛福格森",
+      "models": [
+        "4608",
+        "4609",
+        "4610"
+      ],
+      "device": "拖拉机等手册",
+      "count": 41,
+      "mdSha256": "decc3fbff38074a9e859cb4a15218766677731124b1639925d454336671815ca",
+      "jsonlSha256": "5d8b0f41205f607f429727faef285c1e5e98d7015cebe236fb8eef5515077bed",
+      "reportedPdfSha256": "373027c3dc75dc8c986370685292d9874ec8f8ed506d9cfdb1e296724ca66a6e",
+      "reportedPages": 41,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "370c483c6019fe977b61aea15148b29ca6e99fca3ac527f4936abc8fa5b96175",
+      "metadataSha256": "2f734b8ce4be6da16e806c8bb2d0c6cc7561b07340b7fe24c9ae9770dd864ebb"
+    },
+    "new-holland-boomer-20-25-service-manual.md": {
+      "sourceId": "SRC-NEW-HOLLAND-BOOMER-20-25-SM-48017684",
+      "originalId": "SRC-NEW-HOLLAND-BOOMER-20-25-SM-48017684",
+      "brand": "纽荷兰",
+      "models": [
+        "Boomer 20",
+        "Boomer 25"
+      ],
+      "device": "拖拉机等手册",
+      "count": 41,
+      "mdSha256": "96a9945b46fd97cc253e44c2508284de327ca41f1f20584fd62904706e2ef911",
+      "jsonlSha256": "367f6ecbca9a955daed5a6cc2ff878a1004803c391b959915b593c615c6cd7f7",
+      "reportedPdfSha256": "78f27e6307275aa8b2a8c9d89e6e4d76b456532abb5faa5ece889ffafe49a2a6",
+      "reportedPages": 41,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "cdbdb9b67adab3307aac75e4a82660ff306794874c03d9bf96facbcf07abb34a",
+      "metadataSha256": "9211e26cdad51878d9565681893c5f8a3ba02de091f4fa9f31c629d5f79e6696"
+    },
+    "new-holland-boomer-3040-3045-3050-cvt-service-manual.md": {
+      "sourceId": "SRC-NEW-HOLLAND-BOOMER-3040-3045-3050-CVT-SM-48017760",
+      "originalId": "SRC-NEW-HOLLAND-BOOMER-3040-3045-3050-CVT-SM-48017760",
+      "brand": "纽荷兰",
+      "models": [
+        "Boomer 3040 CVT",
+        "Boomer 3045 CVT",
+        "Boomer 3050 CVT"
+      ],
+      "device": "拖拉机等手册",
+      "count": 51,
+      "mdSha256": "59a88f6b29ecd1a8a1e9fa81bac73129d63a3f05a39232a8c41f6e084d84625f",
+      "jsonlSha256": "fb62a4305f66cf62cb1fa2ed7329a2645f17e7f3f48f704fd763b55e5c88e49c",
+      "reportedPdfSha256": "fd92424f0e97fbb797f670a3f2a3e93ef6a3b0389c514ebde36b88b257d8f098",
+      "reportedPages": 51,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "f35c07a0ad2a91153e942e2a6bd6c204b335578669bb461d3eaad41f7252de50",
+      "metadataSha256": "280821af65a12189c674c562a332085885351ba09c0789aca3e12f38186de1bb"
+    },
+    "new-holland-boomer-41-47-operators-manual.md": {
+      "sourceId": "SRC-NEW-HOLLAND-BOOMER-41-47-OM-47578243",
+      "originalId": "SRC-NEW-HOLLAND-BOOMER-41-47-OM-47578243",
+      "brand": "纽荷兰",
+      "models": [
+        "Boomer 41",
+        "Boomer 47"
+      ],
+      "device": "拖拉机等手册",
+      "count": 216,
+      "mdSha256": "e05675df5b36ef23626ed9f8c11beb93b817d99bb82bee77f27f429a3cefb9b4",
+      "jsonlSha256": "dac94b2664c6d119a6b6969664a15ed3d86a1296fe3750c61e3fbd5bdd080c2d",
+      "reportedPdfSha256": "360907e6dfa48b4604c71dabd7d497824085f829132e20d7c29e1b29393f0b95",
+      "reportedPages": 216,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "fd51b003213b8a3b83e1bb40ad61690215c7cae7834be1bd7b411bc8c5ba9780",
+      "metadataSha256": "0bc000adf60a1cf510a9988e3575aaa21e5b675c28282a058cb0ac2a524e79e3"
+    },
+    "tym-2810-t290-t300-t330-service-manual.md": {
+      "sourceId": "SRC-TYM-2810-T290-T300-T330-SM-EN",
+      "originalId": "SRC-TYM-2810-T290-T300-T330-SM-EN",
+      "brand": "TYM",
+      "models": [
+        "2810",
+        "T290",
+        "T300",
+        "T330"
+      ],
+      "device": "拖拉机等手册",
+      "count": 223,
+      "mdSha256": "b8a6f38a129ca804aea20eddcdab593657da0550df7c2219bb1491906053d2f9",
+      "jsonlSha256": "a029e9f3614b4e889b5047babe731fb5da8cc68319055c38e19a60d1f4bcb4d6",
+      "reportedPdfSha256": "407c86c69913b67d496f3077aba8ca739094c07a2c00dac2a44342c9547145f8",
+      "reportedPages": 223,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "ea7869578911287ddad71e34751ba265aa7f5662d2c9efb6e54997c2f0df3930",
+      "metadataSha256": "194d375700c98f10a02f48db772cdc6e5c93bd0f609a19b1d9f41618efed4084"
+    },
+    "tym-t1003-operators-manual.md": {
+      "sourceId": "SRC-TYM-T1003-T903-T803-OM-EN",
+      "originalId": "SRC-TYM-T1003-T903-T803-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T1003",
+        "T903",
+        "T803"
+      ],
+      "device": "拖拉机等手册",
+      "count": 130,
+      "mdSha256": "49b325e423c9cb0b3e2dccef829a3ce621fae73423714497c2e48bec00c9b5ae",
+      "jsonlSha256": "73cd4de3927921b2b683788263b83319038b589dbf5cd050167aabc3973b125e",
+      "reportedPdfSha256": "44702dba6befb89ba7c6b5d4cb1b5b63c4c44d41a1e19918bc79deac1b9b8fcd",
+      "reportedPages": 130,
+      "matchedPdf": false,
+      "scopeNote": [
+        "按 T803、T903 和 T1003 对应型号列核对，发动机参数分列。"
+      ],
+      "cardFileSha256": "62c67e5182da0e289366a9d8e8b1fb01b682d980943c4ccb08cd34c6112285e0",
+      "metadataSha256": "986e1f74f67cfd4b93b00df6f992d0d4dfd6afdeaa952c16ee4b88065db63efa"
+    },
+    "tym-t1054-operators-manual.md": {
+      "sourceId": "SRC-TYM-T854-T954-T1054-OM-EN",
+      "originalId": "SRC-TYM-T854-T954-T1054-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T854",
+        "T954",
+        "T1054"
+      ],
+      "device": "拖拉机等手册",
+      "count": 204,
+      "mdSha256": "78a9276b0697dbb04c6afeb56a3285bc980ac5f3626f6bfbc6e4b24b7d530c3a",
+      "jsonlSha256": "7cb0dfc96cf55f4f4ef7664f398710f7a1ac6f2e114c904bfb9c82476682565c",
+      "reportedPdfSha256": "dfe93cff36cc70ef2fdccc7380f5eba826cabd6c0ee37a77c9193edbd85b3639",
+      "reportedPages": 204,
+      "matchedPdf": false,
+      "scopeNote": [
+        "同型号在其他版本也出现，按册号和配置核对。"
+      ],
+      "cardFileSha256": "43bc9c81030c34fa70386ab9fb938acaa0fe9e692f7b78aa52e471c22b21954e",
+      "metadataSha256": "b8b3702a84ed6ff752d82f21aaa6067869f9c3892af1d5740b57162d7481c0fc"
+    },
+    "tym-t1104-operators-manual.md": {
+      "sourceId": "SRC-TYM-T854-T954-T1004-T1054-T1104-OM-EN",
+      "originalId": "SRC-TYM-T854-T954-T1004-T1054-T1104-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T854",
+        "T954",
+        "T1004",
+        "T1054",
+        "T1104"
+      ],
+      "device": "拖拉机等手册",
+      "count": 200,
+      "mdSha256": "121051c4575bc763f77eca17c9bac0433be47c24bd888ce350ae46d3d6423c23",
+      "jsonlSha256": "d6650e87431a90362d60dc4ee9a20b2b1c3f081a5c78e8f686911b295f123fcf",
+      "reportedPdfSha256": "c8e4a92d2f3f1b3492dc86c1fad713376dcb234d232b704ec49ab4f330dd7e99",
+      "reportedPages": 200,
+      "matchedPdf": false,
+      "scopeNote": [
+        "同型号在其他版本也出现，按册号和配置核对。"
+      ],
+      "cardFileSha256": "418bf7c481446a69491456a2a10ac9b7f2b1ec2f3366a9fb7416625ba7a4d0fd",
+      "metadataSha256": "af36a1f922215f2562b0677f9a8edba602f3733d485b327fc017de3212ea6904"
+    },
+    "tym-t194-operators-manual.md": {
+      "sourceId": "SRC-TYM-T194-OM-EN",
+      "originalId": "SRC-TYM-T194-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T194"
+      ],
+      "device": "拖拉机等手册",
+      "count": 153,
+      "mdSha256": "5721a003819a60c8132cb9f7086ba78392877cf42085214adfc74654cef47edc",
+      "jsonlSha256": "994afe5b9d111c50a520bf0f6bb2e39927339d852fc3663f51e937b5241772c3",
+      "reportedPdfSha256": "c2326b747e58cd3fa4d2d684784a98ac877d3d3047545d336ce43466624dcfd0",
+      "reportedPages": 153,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "a7ee9216e07babd1a413cfa5ba59198ea550f53ea9795d0b232ce169351dc2bf",
+      "metadataSha256": "0971bbcf6c81a295d6300c9c0fdf719b15aefc8476896687fc45e222685f26ba"
+    },
+    "tym-t233-t273hst-operators-manual.md": {
+      "sourceId": "SRC-TYM-T233HST-T273HST-OM-EN",
+      "originalId": "SRC-TYM-T233HST-T273HST-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T233HST",
+        "T273HST"
+      ],
+      "device": "拖拉机等手册",
+      "count": 98,
+      "mdSha256": "b6d95c80e6147a5766dcdaeb65586d89691822cf39a69bf273e12317f61a4d83",
+      "jsonlSha256": "e7005ad2c4d9505d392cac2054629e15d52b455223677b648c57ccbf7bbd5b94",
+      "reportedPdfSha256": "ea05775da215196ea7a3f618af2baaca1a4696d5d59b5a6dfd67d6c1ad182630",
+      "reportedPages": 98,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "0aa7b333b169a09c071397540f546b32ccf1b83493e2fd6895cb7c29a68f5f79",
+      "metadataSha256": "f1106c1f39b8366522052228154c91665bc83d4ad6305c018f0df1de8cf801b7"
+    },
+    "tym-t254nh-operators-manual.md": {
+      "sourceId": "SRC-TYM-T254NH-OM-EN",
+      "originalId": "SRC-TYM-T254NH-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T254NH"
+      ],
+      "device": "拖拉机等手册",
+      "count": 88,
+      "mdSha256": "1ac6d26fa88f6a1657db4f8e9d80fcccc9b2a5f3abc07440f20e891a527c3968",
+      "jsonlSha256": "51ae48ac65ce175f1fcb8d9eb9a1ef3f827157b046de9a53a6aded7114b1b64f",
+      "reportedPdfSha256": "e2cc64e06651aabb327030dbd5f15250d3136605a567bf625532cf438f45c854",
+      "reportedPages": 88,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "87564795f918b1dc0edaeab5d30721840d8a1ff32b1219ad5f4ec4392d0440be",
+      "metadataSha256": "c44ad97bb7187cdb89deab458585e64eee66301d7890a68c62966873e3c621c5"
+    },
+    "tym-t264-operators-manual.md": {
+      "sourceId": "SRC-TYM-T264NH-OM-EN",
+      "originalId": "SRC-TYM-T264NH-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T264NH"
+      ],
+      "device": "拖拉机等手册",
+      "count": 113,
+      "mdSha256": "e68ecdf825c8fb5aba4739bb74b86daf1e3991b6222650e51e258c52d43f45af",
+      "jsonlSha256": "b11ce41cd87e387ed09b9b26b2b27b39dd029669c77a49792d100afb3be06ac7",
+      "reportedPdfSha256": "d09c43addb25552c44d72a9271e73d23bb8dc9c2373adf8af44c345f363fc762",
+      "reportedPages": 113,
+      "matchedPdf": false,
+      "scopeNote": [
+        "型号保留 NH 后缀，不能按文件名的短型号匹配。"
+      ],
+      "cardFileSha256": "62fec40cca97e0c4104e5f3f8c5cf485c5e0e4e578d1d7ac41b76c522c0b113c",
+      "metadataSha256": "995971e1020597eeb4f4660fa8cb08c5a97550a9ad510ac445d632160e51708b"
+    },
+    "tym-t353-operators-manual.md": {
+      "sourceId": "SRC-TYM-T353-OM-EN",
+      "originalId": "SRC-TYM-T353-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T353"
+      ],
+      "device": "拖拉机等手册",
+      "count": 92,
+      "mdSha256": "ca2bef8d9d28bf2828f5703b09bff4285e4d930ef7c71aaaa5ab3843f602cca8",
+      "jsonlSha256": "d86c03cfbeee2e836c20330bda365b22855a89cb9195e79a1bcbd6e6696aa76c",
+      "reportedPdfSha256": "09d25fe9becd9d1377bfc9e7a99347e414f27465bfe4808699150e69da17fed7",
+      "reportedPages": 92,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "99604fc49e4274a71158d3d2421ae47f3b2c8d2d8996a4a59fbdca14b7c9bd20",
+      "metadataSha256": "700c366a88087cd888fd42d1a0fa11c32377d3a3b029a6252c728723d5d52b8b"
+    },
+    "tym-t431-t451-operators-manual.md": {
+      "sourceId": "SRC-TYM-T431-T451-OM-EN",
+      "originalId": "SRC-TYM-T431-T451-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T431",
+        "T451"
+      ],
+      "device": "拖拉机等手册",
+      "count": 108,
+      "mdSha256": "ab1b76e627a28f51e521fc2dff715decc7bb817a977c759f1197bd04b0664be4",
+      "jsonlSha256": "9ce2ca917ee2e4a2828b7b0acd88aa1571b0805bccd36e4514ca9b1cf6aad6f7",
+      "reportedPdfSha256": "65d9ee3e704cf4fff2e2473cfa4ce0b0e173a42fe265d2b02adc8f8c1c5b7426",
+      "reportedPages": 108,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "a3097c5d5cc8b238a66fdd204581bcb818e2d91a0a68ef7527902e74b057bb51",
+      "metadataSha256": "7eac7a9c586a601cfa05c3f94391cf12d46d3b868c74ed8069d746346fce102e"
+    },
+    "tym-t454-t554-operators-manual.md": {
+      "sourceId": "SRC-TYM-T454-T554-OM-EN",
+      "originalId": "SRC-TYM-T454-T554-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T454",
+        "T554"
+      ],
+      "device": "拖拉机等手册",
+      "count": 120,
+      "mdSha256": "e2c00e78c8bb3fb203b25b963a4771fc9f89d6a1dd1db07536b1972bd354399e",
+      "jsonlSha256": "a4c3d4c633eda1d1f2d49c89e27ba05084fe82f6af92d7c457577a5479874e0d",
+      "reportedPdfSha256": "c330f95ea255bbafb895cf073faa579ceecbd83dba6eb47ccad0dad3eb7820d4",
+      "reportedPages": 120,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "ceab38ad16d33d7129f7e9206604b0c3e3a7ca2a6873e772ed7a546d1c83452f",
+      "metadataSha256": "ddc7baace88e8bb3f22d09508c2282cb916b698406c345151ea580a405618bb4"
+    },
+    "tym-t474-operators-manual.md": {
+      "sourceId": "SRC-TYM-T474NH-T474SH-OM-EN",
+      "originalId": "SRC-TYM-T474NH-T474SH-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T474NH",
+        "T474SH"
+      ],
+      "device": "拖拉机等手册",
+      "count": 175,
+      "mdSha256": "74345a2afb2976b6f694ed5e6686a66e11206279e0f286737d9332688e092398",
+      "jsonlSha256": "bf3eaf56ce025b8d04234712a873ba44954ff3cf5a06a2e19e23738fea1f476e",
+      "reportedPdfSha256": "f62d798ad955a8b77a2ae9d2bfff713867da95cee823eecdffe71a4c8ab2661a",
+      "reportedPages": 175,
+      "matchedPdf": false,
+      "scopeNote": [
+        "T474NH 与 T474SH 区分配置，不能省略后缀。"
+      ],
+      "cardFileSha256": "c306b3696134ddc682b51e1b5bc5d72dddd9e39c97ca6eb2472d9b82b7fa510c",
+      "metadataSha256": "72e729bd0367deaf599b4c00fdd04492a83550126078a0b62731f20a871f4964"
+    },
+    "tym-t494-operators-manual.md": {
+      "sourceId": "SRC-TYM-T494-T574-NH-SH-OM-EN",
+      "originalId": "SRC-TYM-T494-T574-NH-SH-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T494NH",
+        "T494SH",
+        "T574NH",
+        "T574SH"
+      ],
+      "device": "拖拉机等手册",
+      "count": 191,
+      "mdSha256": "444423f6a433f218cfd7d0419882f91ed0c1c58564948a370dcc99bd3cd2a5bf",
+      "jsonlSha256": "0e0a2fe511f5c9cd4ed6afea6a70da32a4d033aee7052b406cdceaf20f5a27ad",
+      "reportedPdfSha256": "cbd47d057bd484f9c71c298a9fd3261d64b9f198e30b38e2bfd984dfe0f1dd99",
+      "reportedPages": 191,
+      "matchedPdf": false,
+      "scopeNote": [
+        "T494NH、T494SH、T574NH、T574SH 按实际配置分列。"
+      ],
+      "cardFileSha256": "116b14fb7c07adefcb99ec015b1ef1797cce89a281fc166ced88f6d248c3e25a",
+      "metadataSha256": "c3f84947ae3a67d46cd81a590fd1b714af98c56fcef4e88b5df056e1eba1708b"
+    },
+    "tym-t603-operators-manual.md": {
+      "sourceId": "SRC-TYM-T603-OM-EN",
+      "originalId": "SRC-TYM-T603-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T603"
+      ],
+      "device": "拖拉机等手册",
+      "count": 121,
+      "mdSha256": "8f8e9253721384462b11efbd07a3965f11a2488ee72fd000401cf7eaa5e36542",
+      "jsonlSha256": "68c575bb1987ccc7a7549832bdca1f8ee24f075e9d57c84ced8d149396f023ea",
+      "reportedPdfSha256": "4a8c9ca2f40f08e25ad2c3f3bb6d3b9f8a63cb4ca75bbce446e0268fa154dfc5",
+      "reportedPages": 121,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "704a76bd2a54f8a5b9c59e2ae34d9550688eed3cfcf7ed7ad32bc267cc0e176a",
+      "metadataSha256": "153a1200bce1c30478b97a020c8f21f1b52754bee99e574aa925e6ad9ed04c94"
+    },
+    "tym-t700-operators-manual.md": {
+      "sourceId": "SRC-TYM-T700-OM-EN",
+      "originalId": "SRC-TYM-T700-OM-EN",
+      "brand": "TYM",
+      "models": [
+        "T700"
+      ],
+      "device": "拖拉机等手册",
+      "count": 124,
+      "mdSha256": "199018317d21a2cb6a0f23a047caba379ec507f23f078f2d440ef0c92ae609b5",
+      "jsonlSha256": "4effba0b5634e61ebad87fea7881f8fef058eb0feea87744a8ff5e300c00fb90",
+      "reportedPdfSha256": "120ab9c8f03582e51a442a2968a5987cbc7a844fcb5c0e18199db99bdf590290",
+      "reportedPages": 124,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "36e652c9943ce7d6d6c26dc043882e54d8cb7cca555b51da6b8fb1402e177cf9",
+      "metadataSha256": "1d46dc54f815a3a62e86b4500ea4ae70677038078ed8994468e298c1c152794b"
+    },
+    "yanmar-ef312t-ef352t-operators-manual.md": {
+      "sourceId": "SRC-YANMAR-EF312T-EF352T-OM-EN",
+      "originalId": "SRC-YANMAR-EF312T-EF352T-OM-EN",
+      "brand": "洋马",
+      "models": [
+        "EF312T",
+        "EF352T"
+      ],
+      "device": "拖拉机等手册",
+      "count": 70,
+      "mdSha256": "b4fc39dc15954126c9a7d2483987a361dce12abf9a0ef1e88c1564ca1fac8319",
+      "jsonlSha256": "e93b819da07520ca5e3d5486ebf34568031c24790da9f8728143a29a478118e8",
+      "reportedPdfSha256": "45ef36c3420249386be8e1ecd3d64c6dee9e942c0ff83f5aaa8ba3a31b36a899",
+      "reportedPages": 70,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "460217b30ea669f91dc8c129346f35fa9fe2fa2a0503b03fa725a84272ca621c",
+      "metadataSha256": "7275925bc93e8bf8a9207e5d13dc9f2d73221c54b758e1d469f3829ccf1b5326"
+    },
+    "yanmar-ef393t-operators-manual.md": {
+      "sourceId": "SRC-YANMAR-EF393T-OM-EN",
+      "originalId": "SRC-YANMAR-EF393T-OM-EN",
+      "brand": "洋马",
+      "models": [
+        "EF393T"
+      ],
+      "device": "拖拉机等手册",
+      "count": 76,
+      "mdSha256": "e303ce69dcfd6d3d532586937a31eb4bbc7f74c588abe67c96a0411158be65b8",
+      "jsonlSha256": "7e743a3fa4f2a3d11733d401ab7ec566f4bc0106239a8939511a2171114250e8",
+      "reportedPdfSha256": "8d01cc09710ab03f01bded3222f6681ab715613e6bf58a55efe6f3db5bc44e87",
+      "reportedPages": 76,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "e8ffcdbbb6244c3ed481d4c6fada0a49d3420bf22b9b80bd07892bfe956ebc11",
+      "metadataSha256": "54331bb09ddc75fc1bd549352ca2871cd376b32be3fa7bc9c8de8609c83417ac"
+    },
+    "yanmar-ef494t-technical-manual.md": {
+      "sourceId": "SRC-YANMAR-EF494T-TM-201106-0B040G02300",
+      "originalId": "SRC-YANMAR-EF494T-TM-201106-0B040G02300",
+      "brand": "洋马",
+      "models": [
+        "EF494T"
+      ],
+      "device": "拖拉机等手册",
+      "count": 239,
+      "mdSha256": "361d0a450709e3fffb40fdd50e8b4e01950620931fd1e53931e67f88a0d5ed76",
+      "jsonlSha256": "47a3a8ef710b687607cbc3214063e5799e129f5cf9327464c8fc91d085f22bc4",
+      "reportedPdfSha256": "2b91deed1638674a0d65da0f23d8258e94a59ac0bc762f2e82c3a5165649e778",
+      "reportedPages": 239,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "fc5fb0c252b28db4e8f2c9cd0b790d00bf3a7c0b2f94c3b69c1042fedeab21da",
+      "metadataSha256": "14f09afc9103f36958aa264691edfcb41aa19808c995aef2572b836e18c253fb"
+    },
+    "yanmar-lx410-lx450-lx490-operators-manual.md": {
+      "sourceId": "SRC-YANMAR-LX410-LX450-LX490-OM-0A042U00400-V10-EN",
+      "originalId": "SRC-YANMAR-LX410-LX450-LX490-OM-0A042U00400-V10-EN",
+      "brand": "洋马",
+      "models": [
+        "Lx410",
+        "Lx450",
+        "Lx490"
+      ],
+      "device": "拖拉机等手册",
+      "count": 168,
+      "mdSha256": "e6610d6814d02d130dd23d43e6531cd362e8b94872f2bb3ea2a5e69f6e7264a0",
+      "jsonlSha256": "f1ffc885451f933974787f3b27f6ade10327ccf34d8dce8394c90b486af30316",
+      "reportedPdfSha256": "dc16cbf7de00e84c6ac6e273fe13995ff3d3900da7dda03806d5e5980dc21bf8",
+      "reportedPages": 168,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "b7641ea3cc13e0016f445315a178c0466674a59658f12cda9fd2c9143825eb45",
+      "metadataSha256": "4a0a928736a0326f0efd07af75b365f85851dfb81c90626aaac7219822e7f7d1"
+    },
+    "yanmar-sc2400-operators-manual.md": {
+      "sourceId": "SRC-YANMAR-SC2400-OM-EN",
+      "originalId": "SRC-YANMAR-SC2400-OM-EN",
+      "brand": "Cub Cadet Yanmar",
+      "models": [
+        "SC2400"
+      ],
+      "device": "拖拉机等手册",
+      "count": 133,
+      "mdSha256": "cbb37116586a6df5a5ebf7caa60f2ea0b65690dd29fecb6a1c2abc65180346d0",
+      "jsonlSha256": "9f9851a8a2fe62e1e0b3f401a9581d36c8e6499d6e6fff03d0bc5de428e5e5d7",
+      "reportedPdfSha256": "5eb125ae4c50c2666a94a9c48f303ca79d9974e95b8b1f7e450bdb2ef199fb33",
+      "reportedPages": 133,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "ba31a1c12b446a9c061705014468649ca46fa3a883107c562aaf86e1de032a30",
+      "metadataSha256": "d8acfcfcd3e523daa7eb54d0e95e12ac736237b102faf180406f2fc27bc175f9"
+    },
+    "yanmar-ym135-ym155-service-manual.md": {
+      "sourceId": "SRC-YANMAR-YM135-YM155-SM-EN",
+      "originalId": "SRC-YANMAR-YM135-YM155-SM-EN",
+      "brand": "洋马",
+      "models": [
+        "YM135",
+        "YM135D",
+        "YM155",
+        "YM155D"
+      ],
+      "device": "拖拉机等手册",
+      "count": 159,
+      "mdSha256": "edad07e7caf3d4f7c86892ca069bcf4ae40e55d22beb504210746065ac3ee420",
+      "jsonlSha256": "efb941b637bd53eba8a5bbc7559711ae49dacd44a3c4af399cb2be6d496cc514",
+      "reportedPdfSha256": "0bd37c078f28fc1ab33aaf41ab2205d19723cf4d00c9ff34122e38a8c01c83bc",
+      "reportedPages": 159,
+      "matchedPdf": false,
+      "scopeNote": [
+        "机型来自附件。只限原卡所列版本、部件和配置，引用前核对原页。"
+      ],
+      "cardFileSha256": "2589765fa81f7887b0c6f9072d2afba204b41344ad4bd6f3f055c7bf005434ba",
+      "metadataSha256": "201bc0c79a6b3e30259f59a06772d4a5647d2f17afdb0bfdacbca85a3d827838"
+    }
+  }
+}
