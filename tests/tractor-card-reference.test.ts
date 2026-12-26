@@ -308,7 +308,7 @@ test('one scoped formal paragraph is cited in full, never replaced by its supple
   const exercise = await ask('东风','ZB75c','澳大利亚版，差速锁在转弯时能用吗？');
   assert.match(exercise.choices[0].message.content, /转弯时禁止接合差速锁/);
   const table = await ask('沃得','WF1404-3','国三 86 页本，1LF-435 耕深多少？');
-  assert.match(table.choices[0].message.content, /22–28 cm.*\n.*序列号覆盖待核实/);
+  assert.match(table.choices[0].message.content, /22–28 cm。.*\n仅限沃得国三 WF 七机型 86 页本.*排除国四及 82 页本。.*\n.*序列号覆盖待核实/);
   assert.equal(table.knowledgeSources[0].entryId,'KB-WODE-WF1404-1804-UM-066-1LF-435');
   assert.deepEqual(table.coordination?.directEligibleIds, []);
   for (const q of ['国三 82 页本，1LF-435 耕深多少', '国四 86 页本，1LF-435 耕深多少', '国三 86 页本，1LF-435A 耕深多少']) {
