@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T12:02:04+08:00",
+  "observedAt": "2026-12-26T16:16:25+08:00",
   "stats": {
     "asOf": "2026-12-26",
     "wholeManuals": 2341,
@@ -24,20 +24,20 @@
     },
     "processing": {
       "preparedPages": 663817,
-      "ocrPages": 57582,
+      "ocrPages": 57584,
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T12:02:04+08:00",
-        "pagesWithCandidates": 648238,
-        "pagesAwaitingRecognition": 12674,
+        "observedAt": "2026-12-26T16:16:25+08:00",
+        "pagesWithCandidates": 648240,
+        "pagesAwaitingRecognition": 12672,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 22416,
+        "pagesWithFormalCitations": 22508,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-22989cb6a9f9bde7c504a7e89f87f70ebb2c4e047857367f20f34a20c8f53e86.json",
+  "indexAsset": "assets/manual-page-ledger-ddb0a47b255e087ba5d3e86b55fc1a8e24d94faa3eda6ed568dbf81bea85d9e9.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -48,7 +48,7 @@
     "terms": 29422
   },
   "confirmedBlankPages": 2082,
-  "fullySplitPages": 2520,
+  "fullySplitPages": 2524,
   "specifications": {
     "tablePages": 2439,
     "valueCells": 11415,
@@ -3114,6 +3114,30 @@
       "fully_split_pages": 0,
       "formal_source_commit": "6e49fcdb607e199e253be3e16d8cfa56711edc7b",
       "at": "2026-12-26T12:02:04+08:00"
+    },
+    "cards-manual-3c34199711-20261226": {
+      "approved_entries": 792,
+      "alternate_citations": 605,
+      "reference_pages": 90,
+      "fully_split_pages": 2,
+      "formal_source_commit": "5b67bd41df93a8204883db5edea80ec9c23fedb3",
+      "at": "2026-12-26T16:16:25+08:00"
+    },
+    "cards-manual-omtr122882-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 31,
+      "reference_pages": 1,
+      "fully_split_pages": 1,
+      "formal_source_commit": "5b67bd41df93a8204883db5edea80ec9c23fedb3",
+      "at": "2026-12-26T16:16:25+08:00"
+    },
+    "cards-manual-omtr139957-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 31,
+      "reference_pages": 1,
+      "fully_split_pages": 1,
+      "formal_source_commit": "5b67bd41df93a8204883db5edea80ec9c23fedb3",
+      "at": "2026-12-26T16:16:25+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
