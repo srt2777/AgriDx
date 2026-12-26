@@ -9,6 +9,18 @@ import { assessSuggestedAction } from './answerGuard';
 const CONTENT = /^- (资料内容|操作\/维护内容|安全内容)：([^\n\r]+)$/gm;
 const FIELDS = new Map([['机型资料', '资料内容'], ['操作/维护知识', '操作/维护内容'], ['安全操作', '安全内容']]);
 
+// A question about a prohibition may contain "漏油" or "行不行".
+// Require the complete question, an indexed safety entry and its exact
+// constraint. Added symptoms and instructions stay on the normal risk path.
+function printedWarning(question: string) {
+  const q = question.normalize('NFKC').replace(/[,\s?。!]/g, '').replace(/^(?:东风)?DF(?:254|304|354|404)G2-?6/i, '');
+  if (/^擅自改装影响什么$/.test(q)) return '擅自改装影响';
+  if (/^漏油用手找(?:行吗|行不行|可以吗)$/.test(q)) return '带压液体找漏的防护边界';
+  if (/^气多打一点(?:行不行|行吗|可以吗)$/.test(q)) return '超过推荐胎压的风险';
+  if (/^提升没劲拧溢流阀(?:行不行|行吗|可以吗)$/.test(q)) return '液压提升与外接回路溢流阀设定';
+  if (/^暖机到多少度才?能带负荷$/.test(q)) return '带负荷最低水温';
+}
+
 // Use only a single, edition-matched, approved paragraph. Keep tables,
 // evidence conflicts, real breakdowns and ongoing diagnostic steps on their
 // usual paths. A topic marker by itself is never proof of review.
@@ -19,13 +31,16 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
   if (isManualDirectoryLookup(question) && chunks.some(row => row.entryType === '资料索引' &&
       row.applicability === 'matched' && referenceVerification(row.status) === 'verified')) return;
   const lookup = editionField(question, resolved);
+  const warning = printedWarning(question);
   if (!resolved.brand || resolved.models.filter(model => model !== '国三' && model !== '国四').length !== 1 || resolved.ambiguous || resolved.identityConflict ||
       !lookup && !chunks.some(row => row.text.includes('- 检索主题：')) ||
-      /综合|对比|比较|还伴随|同时出现|故障码|报码|如何维修|怎么修|怎么调|如何调|调压|调阀|怎么拆|如何拆|试车|短接|跨接|绕过|屏蔽|带压|不停机|运转中|失灵|失控|伤人|被卷|着火|漏油|继续作业|照常开|擅自|强行|能超|能带动|可以超|行不行|能不能挂|可以挂|载人|几个人|带故障|带负荷|还在转|继续运行|能不能加压|开大压力|增压到/.test(question) ||
+      !warning && /综合|对比|比较|还伴随|同时出现|故障码|报码|如何维修|怎么修|怎么调|如何调|调压|调阀|怎么拆|如何拆|试车|短接|跨接|绕过|屏蔽|带压|不停机|运转中|失灵|失控|伤人|被卷|着火|漏油|继续作业|照常开|擅自|强行|能超|能带动|可以超|行不行|能不能挂|可以挂|载人|几个人|带故障|带负荷|还在转|继续运行|能不能加压|开大压力|增压到/.test(question) ||
       assessSuggestedAction(question).restricted) return;
   const uncertain = /待核实|待核验|待确认|未确认|未知|尚未确认|未核实|未核验|不明确/;
   const found = chunks.filter(row => {
     const topic = row.text.match(MANUAL_TOPIC)?.[1];
+    if (warning && (row.entryType !== '安全操作' || row.sourceId !== 'SRC-DONGFENG-DF254-DF404-G2-6-EN' ||
+        topic?.split('、')[0] !== warning)) return false;
     if (lookup ? !lookup(row) : !topic || !manualTopicMatches(question, topic)) return false;
     if (row.entryType !== '安全操作' && /能不能用|能用吗/.test(question)) return false;
     if (!row.entryId || !row.sourceId || !row.version?.trim() || !row.scopeBoundary?.trim() ||

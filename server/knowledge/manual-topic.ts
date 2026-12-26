@@ -1,3 +1,5 @@
+import { tyreMatches } from './small-tyre';
+
 // Topic groups belong to individual, reviewed facts. They are neither
 // conversation examples nor alternate answers supplied by a document.
 export const MANUAL_TOPIC = /^- 检索主题：([^\r\n]+)$/m;
@@ -12,10 +14,22 @@ function hasTerm(query: string, name: string): boolean {
   if (!term || !query.includes(term)) return false;
   if (/^油箱(?:容量|多大|多少升|能装多少)/.test(term) &&
       /(?:液压|转向|机|变速(?:箱)?|传动|副|附加|备用|后桥|前桥|制动|尿素|润滑|齿轮)(?:系统)?(?:的)?\s*油箱/.test(query)) return false;
+  // Asking whether to check a setting or which wheel to set first is
+  // different from asking for the value from the specification table.
+  // “发动机型号为 SF138-2，空载磨合几分钟” supplies the engine.
+  // A model label followed by an identifier is not the lookup subject.
+  // Keep the untouched question for scope checks and equipment conflicts.
+  if (/^(?:发动机|柴油机)型号$/.test(term)) {
+    const declared = query.replace(/(?:发动机|柴油机)型号\s*(?:是|为|[:=])?\s*(?=[A-Z0-9-]*\d)[A-Z0-9][A-Z0-9.-]*/g, '');
+    return declared.includes(term);
+  }
+  if (term === '主传动齿轮' && /主传动齿轮轴承座/.test(query)) return false;
+  if (term === '前束' && /磨合/.test(query) && !/多少|多大|毫米|范围|数值/.test(query)) return false;
+  if (/^[前后]轮(?:轮)?距$/.test(term) && /前后轮距先调|先选前轮距还是后轮距|先定后轮距/.test(query)) return false;
   if (!/^[A-Z0-9]/.test(term)) return true;
   // Preserve the entire implement number, pitch and strength grade. E.g.
   // 2BML-6A, 2BML-60 and 2BML-6/8 are not the 2BML-6 row.
-  const part = /[A-Z][\w]*-\d|^\d[A-Z]+-|^M\d+X\d/.test(term);
+  const part = /[A-Z][\w]*-\d|^\d[A-Z]+-|^M\d+X\d|^\d+(?:[-·]\d+){2,}$/.test(term);
   const continuation = part ? /[A-Z0-9./_-]/ : /[A-Z0-9.]/;
   let pos = query.indexOf(term);
   while (pos >= 0) {
@@ -60,8 +74,53 @@ export function reportedFaultTopic(question: string, topic: string): boolean {
   });
 }
 
+// A callout is local to its figure. Match both full identifiers, including
+// the two parts of a chapter figure, before any general phrase matching.
+function figureCallout(query: string, topic: string): boolean | undefined {
+  const key = /^图(\d+(?:-\d+)?)(?:、图 \1)?＋(?=\d+号(?:、|$))/.exec(topic);
+  const circuit = /^电气原理图、电路图、线路图、电气图＋(?=\d+号(?:、|$))/.exec(topic);
+  if (!key && !circuit) return undefined;
+  const figures = new Set(Array.from(query.matchAll(/(?:图(?:号)?|FIG\.?)\s*(\d+(?:\s*-\s*\d+)?)(?![A-Z0-9]|\s*[-./]\s*\d)/g),
+    match => match[1].replace(/\s/g, '')));
+  const electrical = /电气原理图|电路图|线路图|电气图/.test(query);
+  if (key ? electrical || figures.size !== 1 || !figures.has(key[1]) : !electrical || figures.size > 0) return false;
+  // Do not answer one end of a range, a list or a correction.
+  const labels = query.replace(/(?:图(?:号)?|FIG\.?)\s*\d+(?:\s*-\s*\d+)?/g, '#');
+  if (/\d\s*(?:号)?\s*(?:和|或|及|、|,|到|至|~|与|以及|还有|跟|跟着)\s*(?:第|编号|标号|序号)?\s*\d|不是|并非|别看|不要查|排除/.test(labels)) return false;
+  const numbers = new Set<string>();
+  for (const match of query.matchAll(/(?:标号|编号|件号|序号|标注|位置号)\s*[:#]?\s*(\d+)(?![A-Z0-9]|[./-]\d)|(?<![A-Z0-9./-])(\d+)\s*号(?!图|[A-Z0-9])/g)) {
+    numbers.add(match[1] || match[2]);
+  }
+  if (numbers.size !== 1) return false;
+  return topic.slice(topic.indexOf('＋') + 1).split('、').includes([...numbers][0] + '号');
+}
+
 export function manualTopicMatches(question: string, topic: string): boolean {
+  if (/^[前后]轮、[前后]胎＋/.test(topic) && topic.endsWith('＋胎压、气压、充气压力、打多少气')) {
+    return tyreMatches(question, topic);
+  }
   const q = normal(question);
+  if (topic.startsWith('图') || topic.startsWith('电气原理图、')) {
+    const callout = figureCallout(q, topic);
+    if (callout !== undefined) return callout;
+  }
+  // Suffixes distinguish bearing types. Do not accept a base number
+  // inside 6307-2RS, a longer size or the other member of a comparison.
+  const code = /^([A-ZК\d.×]+)(?:、[^＋]+)?＋(?:轴承|滚针|O形圈|油封)(?:、|$)/.exec(topic)?.[1];
+  if (code) {
+    // Retain the Cyrillic К in the designation printed in the Russian book.
+    // A bare size is not interchangeable with a complete oil seal designation.
+    const items = q.replace(/(?<![A-Z0-9._/-])(?:DF(?:254|304|354|404)G2-?6|SF24[04])(?![A-Z0-9._/-])/g, ' ')
+      .replace(/\b(FB|W|PD|SD|PG|SG)\s+(?=\d+X)/g, '$1')
+      .match(/(?<![A-ZК0-9._/-])(?:[A-Z]{0,2}\d+(?:\.\d+)?(?:X\d+(?:\.\d+)?){1,2}|[A-Z]{0,2}\d{3,8}[A-ZК0-9]*|\d+[A-Z]+\d+)(?:[-/._][A-ZК0-9]+)*(?![A-ZК0-9._/-])/g) ?? [];
+    if (new Set(items).size !== 1 || items[0] !== normal(code) || /不是|并非|排除|通用吗|互换|替代/.test(q)) return false;
+  }
+  if (topic.startsWith('半轴壳与后桥壳、') || topic.startsWith('主传动齿轮轴承座与后桥壳、')) {
+    const threads = new Set(q.match(/(?<![A-Z0-9./_-])M\s*\d+[A-Z0-9./_-]*/g));
+    const grades = new Set(q.match(/(?<![\d.])\d{1,2}\.\d+(?![\d.])/g));
+    if (threads.size !== 1 || !threads.has('M12') || grades.size !== 1 || !grades.has('8.8') ||
+        /不是|并非|替代|换成|改用|螺距|细牙|粗牙|润滑|干装|涂油|涂胶/.test(q)) return false;
+  }
   // The ordinary table heading explains how to read the columns. For a
   // supplied thread designation use a matching row or ask for missing data.
   if (/^(?:普通装配|螺丝|螺栓)、/.test(topic) && /查表条件/.test(topic) &&

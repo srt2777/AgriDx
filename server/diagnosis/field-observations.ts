@@ -221,7 +221,7 @@ function next(s: FieldReport): Question | undefined {
 
 const unsure = /^(?:我|这个|那个|也|还|真|暂时|还是|当时|实在|就|有点|都|没太){0,5}(?:不知道|不晓得|不晓得咋说|说不上来|不(?:太)?清楚|不确定|没留意|没印象|没听清|没注意|没看见|记不清|记不得|说不准|说不好|说不清(?:楚)?|听不出来|看不(?:太)?出来|看不太明白|记不住|没记住|没(?:有)?(?:记录|照片|记下来)|没看(?:过)?|没听见|忘记了|分不清|忘了)[了啊吧呢呀哦嘛]*$/;
 const separate = /(?:再|另|换)(?:来)?(?:问)?(?:一)?个(?:新)?(?:故障|事|问题)|说别的|题外话|不说这个|换(?:一)?台|另(?:外)?一台/;
-const explicitLookup = /手册|说明书|原文|页码|第.{1,6}[节页章]|图号|[Kk][Bb]-|型号对比|规格|参数|扭矩|胎压|标准值|多少(?:毫|公|千|升|伏|安|转|度)|保养周期|什么型号|(?:报码|代码|故障码).{0,12}(?:意思|含义|\d)|\d{3,6}[.．]\d{1,2}|怎么(?:换|拆|修|调)|教我|维修步骤|原理|是什么意思|代表什么|含义|如何(?:调|拆|修|更换)|取消诊断|暂停诊断|停止诊断|结束诊断|已修好|已解决/i;
+const explicitLookup = /(?:坏了|故障车|故障拖拉机|坏车)(?:该|要)?(?:怎么运|如何运|运走)|手册|说明书|原文|页码|第.{1,6}[节页章]|图号|[Kk][Bb]-|型号对比|规格|参数|扭矩|胎压|标准值|多少(?:毫|公|千|升|伏|安|转|度)|保养周期|什么型号|(?:报码|代码|故障码).{0,12}(?:意思|含义|\d)|\d{3,6}[.．]\d{1,2}|怎么(?:换|拆|修|调)|教我|维修步骤|原理|是什么意思|代表什么|含义|如何(?:调|拆|修|更换)|取消诊断|暂停诊断|停止诊断|结束诊断|已修好|已解决/i;
 // “一抬就掉” describes movement. It says nothing about the cause or
 // which implement is fitted. Keep a drop in engine speed in the power branch.
 const spontaneousDrop = /(?:抬|提|升).{0,5}(?:起来|上去).{0,10}(?:一会儿?|自己|自动|自行).{0,5}又?下来/;
@@ -262,7 +262,7 @@ const looseStart = /(?:起动|启动|打火|点火|着车)(?:有点|很|特别)?
 // These are intentionally narrow. An actual reading, a request about a
 // specific manual or an operation always goes to the regular lookup/router.
 const tyreSizeQuestion = /(?:轮胎|车胎|前胎|后胎|外胎|双胎|轮子|外侧胎)(?:的|是|都|有|用|一般|要|是个|什么){0,4}(?:多大|哪种尺寸|多宽|什么规格|尺寸|规格|胎号)/;
-const tyreMark = /^(?:标的|上面写的|上面是|是|写的是|胎侧|胎壁|标记|规格){0,3}((?:IF|VF)?\d{3}\/\d{2}R\d{2}(?:\.\d)?)(?:的)?$/i;
+const tyreMark = /^(?:标的|上面写的|上面是|是|写的是|胎侧|胎壁|标记|规格){0,3}((?:IF|VF)?\d{3}\/\d{2}R\d{2}(?:\.\d)?|(?:\d{2}[x×])?\d{1,2}(?:\.\d{1,2})?[‐‑–—-]\d{2}(?:\.\d)?(?:-\d{1,2})?(?:NHS)?)(?:的)?$/i;
 const tyrePosition = /^(?:我这|那个|就|是|的|双胎|单胎|轮胎|车胎|前轮|后轮|前胎|后胎|里面|外面|这条|那条|内边|外边|内侧|外侧|前边|后边|前面|后面|前头|后头|那一对|那俩|那两个|这两个|那两个轮子|啊|呀|[0-9]{3}){1,10}$/;
 const missingCode = /^(?:我这个|我这|我那个|这个|那个|这台|我的|车上|仪表盘?|显示屏|屏幕|拖拉机|车|上面|报了个?|有个|显示|方向盘|转向|的){0,10}(?:故障码|报警码|报码|故障代码)(?:是|叫|表示|代表|到底是)?(?:什么|啥|怎么个)(?:意思|含义|情况)(?:啊|呀|呢)?$/;
 const shifting = /换[挡档]|换向|挂(?:上|了|上了)?[挡档]|前进[挡档]?和?倒[挡档]?|倒[挡档]/;
@@ -277,7 +277,7 @@ const isDrift = (t: string) => sideways.test(t) && !driftExcluded.test(t) &&
   (steeringContext.test(t) || /^(?:有点|怎么|一直|就是|它|老是?|总是?|自己|慢慢|有点儿){0,4}(?:跑偏|走偏|(?:往|向)(?:左|右|一)(?:边|侧)?(?:跑|偏|拐|去|歪))(?:了|啊|呀|咋回事|怎么办)?$/.test(t));
 const wheelNoun = /轮子|轱辘|车轮|轮胎|车胎|前轮(?!距)|后轮(?!距)|前胎|后胎/;
 const wheelNoise = /咯噔咯噔|咣当咣当|怪响|异响|怪声|咔咔|哐哐|有点响|嘎吱/;
-const wheelSigns = /不(?:太|大|怎么)?对(?:劲|了|头|$)|不正常|有(?:点|些)?(?:毛病|问题|怪)|怪怪的|不太好使|晃|摆动|发抖|在抖|一抖一抖|瘪|漏气|没气|松动/;
+const wheelSigns = /不(?:太|大|怎么)?对(?:劲|了|头|$)|不正常|有(?:点|些)?(?:毛病|问题|怪)|怪怪的|不太好使|晃|摆动|发抖|在抖|一抖一抖|瘪|漏气|没气|松动|鼓包|起包|破损|露出帘线|脱层/;
 const removeDeniedSigns = (t: string) => t.replace(/(?:不是|没(?:有)?|并未|不)(?:在|看见|听见|听到|看到|发现|觉得)?(?:什么|啥|很|太)?(?:轮子|轮胎|轱辘|车轮)?(?:晃动?|抖动?|瘪|漏气|松动|异响|怪响|鼓包|破损|爆胎|响|问题|毛病|不对劲)/g, '');
 function reportedWheelIssue(t: string) {
   if (explicitLookup.test(t) || /安装方向|方向盘|转向灯|轮距|轮胎尺寸|传动轴|前轮驱动|后轮驱动|驱动开关|车轮转速传感器|换过轮胎|换了轮胎|轮子在刨土|轮子没怎么转/.test(t)) return false;
@@ -479,7 +479,7 @@ function capture(s: FieldReport, t: string) {
     const sign = removeDeniedSigns(said);
     if (/(?:没有|没|不是)(?:听到|听见|什么|啥)?(?:怪响|异响|怪声|响声)/.test(t)) delete o.wheelNoise;
     if (o.motion === '车轮晃动' && /(?:没(?:有)?|不是|不)(?:轮子|轱辘|车轮)?晃/.test(t)) delete o.motion;
-    if (/鼓包|破损|爆胎|裂开|炸了|撕裂|脱层/.test(sign)) o.motion = '轮胎有破损迹象';
+    if (/鼓包|起包|破损|爆胎|裂开|炸了|撕裂|脱层|露出帘线/.test(sign)) o.motion = '轮胎有破损迹象';
     else if (/瘪|没气|漏气/.test(sign)) o.motion = sign.includes('瘪') ? '轮胎看着瘪了' : '轮胎气量异常';
     else if (/晃|摆动|发抖|在抖|一抖一抖/.test(sign)) o.motion = '车轮晃动';
     if (wheelNoise.test(sign)) o.wheelNoise = '车轮附近有异响';
@@ -703,7 +703,11 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   let family = possible && urgent.has(possible) ? possible : recognize(reported);
   const contextual = !explicitLookup.test(t) && conditionFollowUp(t, last);
   if (!family || !urgent.has(family)) {
-    const detail = !explicitLookup.test(t) && conditionFamily(reported, last);
+    // A colloquial pressure question for a home-built machine is
+    // missing its fitment, not requesting a value from a known manual.
+    const pressureOnly = /胎压/.test(t) && !explicitLookup.test(t.replace(/胎压/g, '')) &&
+      !/[a-z0-9]|认证|改装|对照|手册|标准|推荐|厂家/i.test(t) && conditionFamily(reported, last) === 'tyreSize';
+    const detail = pressureOnly ? 'tyreSize' : !explicitLookup.test(t) && conditionFamily(reported, last);
     if (detail) family = detail;
     else if (unknownLiquid) family = 'leak';
     else if (contextual && (!family || family === 'unclear' || fieldDanger(prior))) family = last;
@@ -745,6 +749,11 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
       !/轮距|尺寸|换过|换了|安装|不在|没问题|没事|没毛病/.test(t)) family = 'wheelIssue';
   if (last === 'wheelIssue' && !explicitLookup.test(t) && /冒烟|着火|起火|糊味/.test(reported) &&
       !/没(?:有)?冒烟|没(?:有)?着火|不是冒烟|排气/.test(t)) family = 'fireRisk';
+  if (last === 'tyreSize' && /^(?:说错了)?不是[前后](?:轮|胎)是[前后](?:轮|胎)$/.test(t)) family = 'tyreSize';
+  if (last === 'tyreSize' && prior?.observed.measure === '核对胎压' &&
+      /^(?:没有?|无)(?:铭牌|整车铭牌|记录|说明书|手册|装车记录)$/.test(t)) family = 'tyreSize';
+  if (last === 'tyreSize' && (!family || !urgent.has(family)) &&
+      /鼓包|起包|大包|漏气|破损|爆胎|露出帘线|脱层/.test(removeDeniedSigns(t))) family = 'wheelIssue';
   if (!family && last === 'tyreSize' && (unsure.test(t) || tyreMark.test(t) || tyrePosition.test(t) &&
       /轮|胎|侧|边|面|那条|这条/.test(t) || /^(?:没看到|没照片|看不到)$/.test(t))) family = 'tyreSize';
   if (last === 'directionChange' && !explicitLookup.test(t) && (!family || !urgent.has(family))) {
@@ -860,8 +869,20 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   }
   const proposedPart = s.family === 'power' && speculation.test(t) && /离合器|变速箱|供油|喷油嘴|油泵/.test(t);
   capture(s, reported);
+  const correctedWheel = s.family === 'tyreSize' && /^.*不是[前后](?:轮|胎)是([前后])(?:轮|胎)$/.exec(t);
+  if (correctedWheel) s.observed.wheel = correctedWheel[1] === '前' ? '前轮' : '后轮';
+  // An observed tyre mark describes one wheel. It cannot be carried
+  // across a corrected axle, even on an unlabelled machine.
+  if (s.family === 'tyreSize' && prior?.family === 'tyreSize' && prior.observed.wheel &&
+      s.observed.wheel && s.observed.wheel !== prior.observed.wheel) {
+    delete s.observed.mark;
+    delete s.observed.side;
+    delete s.observed.pair;
+    s.skipped = s.skipped.filter(slot => slot !== 'mark' && slot !== 'side');
+    s.offered = s.offered?.filter(question => !/胎侧|双胎/.test(question));
+  }
   captureConditions(s, reported, prior);
-  if (s.family === 'tyreSize' && /胎压|多少气|轮胎.{0,7}(?:充多少|打多少|气压|压力)/.test(t)) s.observed.measure = '核对胎压';
+  if (s.family === 'tyreSize' && /胎压|多少气|几个气|打啥气|打多大气|[打充]几(?:个)?压|(?:轮胎|车胎|[前后][轮胎]).{0,7}(?:充多少|打多少|气压|压力)/.test(t)) s.observed.measure = '核对胎压';
   if (s.family === 'start') {
     const o = s.observed;
     if (/绳拉|用绳|拉绳|绳子拉|[启起]动绳/.test(t) && !/(?:不(?:是|用)|没(?:有)?)(?:用)?(?:[启起]动绳|拉绳|绳)/.test(t)) o.starter = '拉绳起动';
@@ -1111,6 +1132,7 @@ export function fieldReply(s: FieldReport): DiagnosticReply {
   if (o.assembly && s.family !== 'unidentified') understanding = '组装车安全状态未确认前请先停用。' + understanding;
   if (s.family === 'tyreSize' && !q) {
     if (!o.mark) understanding += '待有胎侧标记或完整机型后再核对。';
+    else if (o.measure === '核对胎压') understanding += '请让轮胎服务人员按实际轮胎、轮辋、载荷和用途核对厂家的压力表。';
   } else if (s.family === 'smokeTerm' && !q) understanding = '如果只查手册，可以直接贴那句话，我会按上下文解释。';
   else if (!q && !s.purpose && !fieldDanger(s) && s.family !== 'starterType' && s.family !== 'oilAmount') understanding += '先不追问了。以后有报警原文、已有照片或完整机型时，可以接着核对手册。';
   return {

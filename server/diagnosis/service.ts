@@ -17,6 +17,7 @@ import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
 import { manualPoint, citedPoint, gradeFollowUp, missingFastener } from './manual-point';
 import { editionInquiry } from './edition-lookup';
+import { smallTyreInquiry } from './small-tyres';
 import { rimInquiry } from './rim-inquiry';
 import { sriInquiry } from './sri-inquiry';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
@@ -262,7 +263,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
     const boltQuery = canReadChart && !chart && !context.switchedMachine ? gradeFollowUp(history) : undefined;
-    const edition = canReadChart && !chart && !boltQuery && !context.switchedMachine ? editionInquiry(history, scope) : undefined;
+    const edition = canReadChart && !chart && !boltQuery && !context.switchedMachine ?
+      smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined;
     const query = boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
     const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);

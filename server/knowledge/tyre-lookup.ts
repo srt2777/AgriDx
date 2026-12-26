@@ -4,6 +4,10 @@ import type { RetrievalContext } from './scope';
 export type TyreField = 'outerSize' | 'outerTread' | 'pressure';
 
 export function tyreFailure(question: string): boolean {
+  // Spoken reports often call the tyre 前轮 or 后轮. A bulge mentioned
+  // after a size or pressure question must override the lookup too.
+  if (/(?:[前后]轮|车轮|轮胎|胎侧|胎压|打(?:多大|多少|几个)气|充多少气)/.test(question) &&
+      /(?:^|[，,；;。！？!?\n]|前轮|后轮|胎侧|轮胎)\s*(?:但是|现在|也|发现|看到|好像|已经|胎侧|侧面|上面|还有|有|出现|冒|看着|这条胎|了|一|个|大|小){0,8}(?:鼓包|起包|鼓(?:起来|了)?(?:一?个)?大?包|露(?:出)?帘线|脱层)/.test(question)) return true;
   // A pasted pressure-table question can put the size, load and edition
   // between the tyre and the damage. Check the reported clause separately.
   if (/胎压|轮胎(?:的)?(?:气压|压力)|打(?:几个|多少)气/.test(question) &&

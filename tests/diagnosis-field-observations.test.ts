@@ -1070,3 +1070,31 @@ test('公开机主描述用作问诊回归，不将猜测当结论或实车参�
   }
   assert.equal(observeTurn(undefined, '能不能用怠速油门带着干活'), undefined);
 });
+
+
+test('拼装车问胎压时只确认实装信息，危险描述覆盖之前的查表', async () => {
+  const { send } = dialog();
+  const start = await send('手搓的车胎压多少');
+  assert.match(start.ask, /前轮.*后轮/);
+  assert.match((await send('前轮')).ask, /胎侧/);
+  const size = await send('6.00-16');
+  assert.doesNotMatch(size.r.understanding, /\d\s*(?:kPa|公斤|MPa)/i);
+  const change = await send('不是前轮，是后轮');
+  assert.doesNotMatch(change.r.understanding, /6\.00-16/);
+  const danger = await send('后轮12.4-24，有一个大鼓包了');
+  assert.match(danger.r.understanding, /停机|停用|停止|停车/);
+  assert.doesNotMatch(danger.r.understanding, /\d\s*(?:kPa|公斤|MPa)/i);
+});
+
+test('支承与拖斗制动先回答是否安全，伤人时优先救援', async () => {
+  for (const [text, pattern] of [
+    ['家里小四轮只靠液压撑住行不行', /不能只靠液压.*禁止钻入/],
+    ['光靠千斤顶顶着能钻车底吗', /千斤顶.*远离/],
+    ['只靠液压撑住，人被机器压住了', /急救|救援/],
+    ['拖斗没有刹车能拉吗', /不要牵引没有独立制动的挂车/],
+  ] as const) {
+    const { r, result } = await dialog().send(text);
+    assert.match(r.understanding, pattern, text);
+    assert.equal(result.coordination?.route, 'safe', text);
+  }
+});

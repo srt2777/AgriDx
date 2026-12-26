@@ -12,6 +12,7 @@ const noLift = /升不|提不|抬不|举不|放不|不升|没法升|往上起|�
 const lightSteering = /(?:转向|方向盘?|打方向)(?:一直|还|也|很|都|倒是|照样|挺|没觉得){0,4}(?:轻|好打|灵活|正常|不沉|没变重)/;
 const steeringHeavy = /(?:转向|打方向|方向盘?|转弯)(?:盘|现在|好|打着|的时候|有时|一下|忽|一会儿?|轻|时|发|也|变|特别|挺|就|突然|很|有点){0,8}(?:沉|重|发卡|卡住|费力|费劲)/;
 const noSteeringIssue = /(?:没(?:有)?|不|不会|从来不)(?:发|变|觉得|算|怎么)?(?:重|沉|费力|费劲)|方向(?:灯|指示器)|旋转方向/;
+const unsupportedLoad = /(?:只靠|光靠|就靠|单靠|单用|光用|只用)(?:液压(?:系统|缸)?|油缸|提升器|千斤顶)(?:撑|托|顶|吊|支承|支撑)/;
 const dangerousSupport = /(?:手|人|身体).{0,7}(?:扶|托|顶|接住)|(?:人|我|师傅|司机).{0,8}(?:在|往|钻进)(?:那个|实际|这个|了|车|悬挂|机具|农具|犁|铲斗|提升臂|装载机){0,4}(?:下方|下边|底下|下面)|钻(?:到|进).{0,7}(?:下面|底下|下边)/;
 const slip = /(?:轮子|驱动轮|后轮|轱辘|车轮).{0,6}(?:挠地|刨土|空转)/;
 const hot = /(?:水温|冷却液温度)(?:又|一直|就|都|偏|变|时|特别|很|太|老是|有点|过){0,4}高(?:了|啊|呀|咋办|怎么回事|怎么办|得很|[，。]|$)/;
@@ -23,10 +24,10 @@ const speedDefinition = /^(?:能不能|先|告诉我|什么叫|那|这|那个|�
 /** Preserve a report of immediate danger even when the question ends in “能不能…”. */
 export function hazardFromReport(t: string, last?: Family): Family | undefined {
   // Prioritize a trapped person even if the same sentence describes a fault.
-  const body = /(?:人|小孩|司机|他|她|我|师傅|家人|手指|胳膊|脚|腿)(?:被|让|给|叫|遭|已|又|还|在|正|突然|已经|压在|拖拉机|旋耕机|机具|车轮|车底|下面|底下|下边|车|铲斗|轮胎|悬挂){0,5}(?:压住|夹住|挤住|碾伤|压伤|夹伤|压着|压在)/;
+  const body = /(?:人|小孩|司机|他|她|我|师傅|家人|手指|胳膊|脚|腿)(?:被|让|给|叫|遭|已|又|还|在|正|突然|已经|压在|拖拉机|旋耕机|机具|小四轮|农具|机器|机子|车轮|车底|下面|底下|下边|车|铲斗|轮胎|悬挂){0,5}(?:压住|夹住|挤住|碾伤|压伤|夹伤|压着|压在)/;
   const crushed = /(?:压|夹|挤|碾)(?:住|着|到|伤|在|了){1,3}(?:一[个位])?(?:人|我|小孩|司机|师傅|他|她|家人|手臂|胳膊|大腿|腿|脚|手指)|(?:有人|人被|人|我被)(?:被)?(?:压|夹|挤|碾)(?:在|住|着|伤|了)/;
   const nearCrush = /差点|险些|避免|防止|如何预防|能不能|会不会|培训|演习|假设|如果|万一|假如|举例|模拟|标志|手册|说明书/.test(t);
-  if ((crushed.test(t) || body.test(t)) && !/(?:压住|压着|压在)(?:接合杆|操纵杆|开关|手柄|踏板|离合器|刹车|油门|按钮|杆子|分配器)|(?:没(?:有)?|未|无人|并非|不会|没(?:有)?人|不是)(?:被|让|给)?(?:被|车|机具|拖拉机|旋耕机)?(?:压|夹|挤|碾)|幸好没|没被|已经脱险/.test(t)) {
+  if ((crushed.test(t) || body.test(t)) && !/(?:压住|压着|压在)(?:接合杆|操纵杆|开关|手柄|踏板|离合器|刹车|油门|按钮|杆子|分配器)|(?:没(?:有)?|未|无人|并非|不会|没(?:有)?人|不是)(?:被|让|给)?(?:被|车|机具|小四轮|农具|机器|机子|拖拉机|旋耕机)?(?:压|夹|挤|碾)|幸好没|没被|已经脱险/.test(t)) {
     if (!nearCrush || /现在|正在|救命|已受伤|刚才|已经被/.test(t)) return 'crush';
     if (/如果|假如|万一/.test(t)) return 'crushQuestion';
   }
@@ -66,6 +67,8 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (last === 'ropeFailure' && /绳|拉盘|接上|再试|拆|自己修|换一个|怎么办|打火|[启起]动|能用|修好|回位/.test(t)) return last;
   if (last === 'injury' && /手|脚|针眼|麻|医院|没事|不严重|没伤|救|血|伤口|等会儿|皮肤|疼|痛/.test(t)) return last;
   if (last === 'spray' && /离远|远离|接触|没碰|躲开|停稳/.test(t)) return last;
+  // A support question is urgent even if the user has no brand or model.
+  if (unsupportedLoad.test(t)) return 'suspended';
   if (last === 'suspended' && /(?:已经|已)?放(?:在|到)?地上了|已(?:经)?落地/.test(t) &&
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) return 'suspended';
   if ((last === 'lift' || last === 'rear' || last === 'suspended' || implement.test(t)) && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
@@ -133,8 +136,10 @@ const deniedIncident = /(?:没有|没再|没|并未|并非|不再|不是|从未|
 
 /** Narrow an observation without turning a diagnosis suggested by the driver into a finding. */
 export function conditionFamily(t: string, last?: Family): Family | undefined {
-  if (/(?:小四轮|小型拖拉机|小拖拉机|手扶|小厂|没(?:有)?铭牌|自攒).{0,20}(?:轮胎|车胎|胎压|前胎|后胎).{0,8}(?:多少气|打几|打多少|多少压|充多少|压力多少|气压多少|多少合适|几个气)/.test(t) &&
-      !/漏气|扎了|爆|破损|鼓包|裂纹|事故|歪了|松动|螺母|不稳/.test(t)) return 'tyreSize';
+  const wheelQuestion = t.replace(/(?:没(?:有)?|并未|不存在)(?:漏气|鼓包|破损|裂纹)/g, '');
+  if (/(?:小四轮|小型拖拉机|小拖拉机|手扶|小厂|没(?:有)?铭牌|自攒|自己攒|自己组装|手搓|拼装|自制)/.test(wheelQuestion) &&
+      /(?:轮胎|车胎|胎压|前胎|后胎|前轮|后轮).{0,8}(?:多少气|打几|打多少|打啥气|打多大气|多少压|充几|充多少|压力多少|气压多少|多少合适|几个气)|胎压(?:是|一般|要)?多少/.test(wheelQuestion) &&
+      !/漏|扎了|爆|破损|鼓包|起包|裂|事故|歪了|松动|螺母|不稳|胎压报警|发烫|冒烟|受伤|撞|翻了|压着|失灵|失控|刹车|制动|方向盘|转向|跑偏/.test(wheelQuestion)) return 'tyreSize';
   if (/^(?:拖拉机|这车|我的车|车子|车)(?:边上|旁边|下面|底下|车底|底部).{0,4}(?:有水|有油|有一片液体|湿了)$/.test(t)) return 'leak';
   if (/^(?:农具|犁|机具|铲斗)(?:已经|已)?放(?:到地上|下)了?(?:没有人|没人)(?:站)?在(?:农具|机具|犁|铲斗)?(?:旁边|下方|下面|底下)$/.test(t) ||
       /^(?:车的|这台车)?水温(?:正常|不高)(?:仪表)?没(?:有)?报警[了啊]?$/.test(t)) return 'noSymptom';
@@ -200,11 +205,14 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     s.risingGauge = true;
   }
   const o = s.observed;
+  if (s.family === 'suspended' && unsupportedLoad.test(t)) {
+    o.other = '仅靠液压或千斤顶支撑';
+  }
   if (s.family === 'suspended' && /(?:已经|已)?放(?:在|到)?地上了|已(?:经)?落地/.test(t) &&
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) {
     o.motion = '用户报告农具已落地且下方无人';
     delete o.other;
-  } else if (s.family === 'suspended' && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
+  } else if (s.family === 'suspended' && o.other !== '仅靠液压或千斤顶支撑' && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
       !/禁止|不能|不要|不得|不许|没人|没有人|不在|没在|离开|没站|并不|防止/.test(t)) {
     delete o.motion;
     o.other = '农具下方或夹挤区有人身风险';
@@ -246,6 +254,7 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     else if (steeringHeavy.test(t) && !noSteeringIssue.test(t) && !/(?:不是|并非|没说)(?:方向|转向)/.test(t)) o.motion = '转向沉重';
   }
   if (s.family === 'brakes') {
+    if (/(?:挂车|拖车|拖斗|挂斗)(?:没|没装|没有|无)(?:独立)?(?:刹车|制动)/.test(t)) o.other = '挂车缺少独立制动';
     if (/踩到底.{0,6}溜/.test(t)) o.motion = '制动踩到底仍滑行';
     if (/左右.{0,4}不一样/.test(t)) o.other = '左右制动表现不同';
   }
@@ -378,6 +387,7 @@ export function contrastAdvice(s: FieldReport): string | undefined {
     case 'emission':
       return '先停止作业，按本机规程安全停车。保留仪表原文，不要屏蔽排放提示或绕过保护。尿素相关提示有多种含义，单凭图案不能确定是液位低还是系统故障。';
     case 'suspended':
+      if (o.other === '仅靠液压或千斤顶支撑') return '不能只靠液压或千斤顶支撑，机具或车辆可能突然落下。人员立即远离下方和夹挤区，禁止钻入、松油管或操作升降。按本机应急规程安全停机，请专业人员现场处理。';
       if (o.motion === '悬挂自行抬升' && !o.other) return '悬挂可能意外动作。让所有人远离农具和连杆夹挤区，不要站在下方、压住提升臂或松开油管。按本机规程安全停机，防止误启动，请专业人员现场处理。';
       if (o.motion === '用户报告农具已落地且下方无人') return '你说农具已落地、下方无人。继续让人员远离夹挤区，按本机规程保持停机并防止误动作，请专业人员检查先前无法下降的原因。不要钻到下方或重新升起试验。';
       return o.other ? '人员立即撤离农具下方和夹挤区，提醒旁人避开。不要用手托扶、松油管或操作升降。按本机应急规程安全停机，防止误动作，请专业人员现场处理。' : undefined;
@@ -399,6 +409,7 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       if (o.other && /提升|装载机/.test(o.other)) return '转向和' + (o.other.includes('装载机') ? '装载机动作' : '提升') + '都出现变化。先按本机规程安全停车、停机，远离农具，不要继续行驶或试车。报修时请同时说明这两项变化，让专业人员按本机油路图确认有无共用供油环节。';
       return;
     case 'brakes':
+      if (o.other === '挂车缺少独立制动') return '不要牵引没有独立制动的挂车。已经在行驶时提醒旁人避让，按本机应急规程安全停车、停机，联系专业人员。不要靠试刹判断能不能拉。';
       if (o.motion || o.other) return '不要再开或试刹。按本机应急规程安全停车、停机，提醒旁人避让并联系现场救援。报修时说明' + [o.motion, o.other].filter(Boolean).join('，') + '。';
       return;
     case 'start':

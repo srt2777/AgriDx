@@ -1,0 +1,67 @@
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":5,"locator":"第 2.2.9 节与第 9 页 2.3.4、第 58 页第 2、7 项","issue":"制动踏板段文字混用离合踏板。另有坡道停放时锁定踏板的译名问题。","action":"不据此给出踩离合即可制动或坡道锁定离合的指令。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":9,"locator":"第 2.3.1 节上半页","issue":"低温热水和手摇起动段涉及高温液体、反转及飞轮风险。","action":"不将其中的单个动作拆成可直接执行的指令。保留检查及加载前条件。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":10,"locator":"第 2.4.2 节与第 2 页总体特性","issue":"本段含轴端带轮及转速计算，未明确与第 2 页独立式 540 r/min 花键轴是否同一配置。","action":"不混用两组转速，不给带轮装配、张紧和换算指令。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":20,"locator":"第 3.2.2 节 半轴与制动器","issue":"段内明写 TAISHAN，不能确认是时风本机的半轴壳和轮距配置。","action":"整段不向 SF240、SF244 或其他品牌推送，不以同页其他段的证据代替。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":29,"locator":"第 3.2.6 节 后轮","issue":"段内明写 TAISHAN，不能确认是时风本机的后轮规格与田间、道路胎压。","action":"整段不向 SF240、SF244 或其他品牌推送，不以同页其他段的证据代替。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":31,"locator":"安全阀段","issue":"段内明写 TAISHAN，不能确认是时风本机的安全阀压力。","action":"整段不向 SF240、SF244 或其他品牌推送，不以同页其他段的证据代替。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":43,"locator":"第 3.5.4 节及续页","issue":"段内明写 TAISHAN，不能确认是时风本机的电起动程序。","action":"整段不向 SF240、SF244 或其他品牌推送，不以同页其他段的证据代替。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":52,"locator":"附录第 9 行与第 12 页 3.1.1","issue":"皮带型号分别列 В-2000/В2400 和 В2000 或 В2240。","action":"两处带号不并表，不依靠相近字形纠正或订货。既有 SVC-003 只录成组、长度差及张力要求。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":43,"locator":"第 3.5.3 节","issue":"起动机功能句混入给蓄电池充电的描述。","action":"排除该功能句，起动机铭牌参数只按 QD1202A 表核对。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":58,"locator":"附录 8 第 2、9、10、22、27.2 项","issue":"踏板译名、失稳处置、失控处置、防护及负极接地文字有歧义或风险。","action":"不从这些段落提取行车指令、失控操作、拆管方法或改变搭铁线的做法。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":18,"locator":"第 2.1 节 Reverse；第 19 页 Gearbox；第 25 页图 2","issue":"倒挡列有 I～VIII，变速箱栏写（4＋1）×2，换挡图另画 F、N、R。第 25 页文字按高低范围解释副杆，和图上标记不能直接对应。","action":"暂缓 32 个倒挡速度、挡位总数和副杆方向，不推断本车具体变速箱。前进速度仅按表列读值。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":20,"locator":"Traveling wheel / 后轮选装第 1 格","issue":"8.3-24 后括注仅显示 Stripe pa，表格右边界截断。","action":"只按清晰胎号、选装行和整行压力登记，不补写花纹或用途。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":20,"locator":"第 2.5 节 Response pressure of the safety valve 左列","issue":"DF254G2-6 和 DF304G2-6 栏为 14 ml/r，单位为排量，和项目名称不符。","action":"两款压力值均暂停，不改作 14 MPa，不按右列填补。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":20,"locator":"第 2.5 节 Pump type；第 34 页第 5.4.1 节；第 35 页图 8","issue":"表列 CBN-E310B、HLCB-D04/04F1BR，转向原理文字写 HLCB-D06/06 (L)，图列 HLCB-D04/04。","action":"泵型号及选件搭配不统一，不给订货号或互换结论。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":34,"locator":"第 5.4.1 节及第 35 页图 8 第 4 项","issue":"全液压转向器正文列 BZZ1-E80，图例写 102SC-1-63-07-AH。","action":"不据此判定本机转向器具体型号或替换件。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":21,"locator":"第 2.6 节 Battery 与第 39 页 5.9.1","issue":"电器表列 6-QW-80L，电气章节列 6-QW-80。","action":"型号后缀和互换性不作结论，保留表列容量。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":25,"locator":"第 4.1 节工作油压与第 21 页仪表量程","issue":"第 25 页记 2～4 MPa，怠速不低于 0.5 MPa；第 21 页给出的仪表量程仅 0～1 MPa。","action":"不给出工作压力、怠速下限或自行换算的修订数字。仅在明确查表时给仪表量程及冲突说明。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":40,"locator":"Charging 与 Storage","issue":"同页有调节电压、恒压充电、恒流充电和停止判据，多种工况并列。蓄电池型号后缀另有差异。","action":"不向用户提供未核具体电瓶的充电设定、时长、控制阈值或存期。涉及人体酸液暴露不从机械手册派生医疗处方。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":7,"locator":"图 2-6","issue":"2 号件图注用词与图题不一致，图注中缺 5 号件。","action":"不推断缺项，不将其标为制动或离合手柄。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":15,"locator":"图 3-4、第 7 页图 2-5 与第 2 页","issue":"图注数个挡位组合与下方说明不一致，倒挡数量和主副挡可选关系表述有出入。","action":"图 3-4～3-8 中的六前进挡组件仅按 SF240 及原图位置查阅。跳过有歧义的图号。规格表只保留印刷公式，不换算倒挡数。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":13,"locator":"第 3-2 图标号 19","issue":"图注写 6260，与后页轴承表需要对照。","action":"不作为备件选型依据。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":21,"locator":"第 3.2.2 节续页、图 3-11 至图 3-13","issue":"承接第 20 页另标 TAISHAN 的半轴与制动器段。","action":"不移植制动调整数值或该组图注。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":22,"locator":"第 3.2.3 节第（2）项与第 58 页第 12 项","issue":"正文要求行车气压大于 0.36 MPa，附录写不得低于 343 kPa。二者换算后并不等价。","action":"仅收录差异及不能凭附录判定可行驶的提醒，不发布放行条件或调节量。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":23,"locator":"第 3.2.3 节续页第（5）项与第 58 页第 12 项","issue":"正文写主车与挂车同时制动，附录要求挂车先制动。","action":"不据此给出挂车制动的先后次序、拉杆调整或路试方法。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":24,"locator":"图 3-15 的 5 号与 17 号件","issue":"两项都写制动踏板，需排除与离合踏板混用的可能。","action":"不据二者判断踏板功能。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":27,"locator":"前轮气压段与第 58 页第 26 项","issue":"本页列 147～245 kPa，附录上限 0.2 MPa 即 200 kPa。前轮规格也与第 2 页不同。","action":"原文差异可复查，不据此推荐压力、轮胎互换或放行。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":27,"locator":"前轮轴承间隙段、图 3-18 与第 51 页附录","issue":"间隙上下限倒列，图 3-18 的 4、28 号同标 30205，第 51 页将前轮轴承分为外侧 30205 和内侧 30206，不能仅凭此图确定两侧轴承的订货代号。","action":"不提供轴承预紧、退扣角度或订件推断。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":30,"locator":"图 3-22 与第 3.3 节开头","issue":"图 3-22 延续第 29 页 TAISHAN 后轮说明。第 3.3 节还出现 7.5-16，与第 2 页的本车轮胎组合不同。","action":"不由此推荐后轮、配重或拆装方案。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":31,"locator":"图 3-23 与图上方的安全阀说明","issue":"说明段明写 TAISHAN。","action":"安全阀、管路及泵的实装匹配另核，不提取调压数据或步骤。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":32,"locator":"图 3-24 和第 3 项末段","issue":"图 3-24 与控制阀说明中同一字母表示的油路不同，轴向孔 J 的引图号指向轮辋图。","action":"不跨图解释油口，也不把两段当成接管说明。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":36,"locator":"图 3-30 第 1、7 项","issue":"油路图注提到燃油泵，另将齿轮泵位置写成齿轮阀。","action":"暂缓两项。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":37,"locator":"图 3-31 第 2、3 项和图下安全阀段","issue":"操纵杆与方向阀的引线和图注顺序疑似对调，开启压力排作 13,73-0,490 МПа，公差意义不明确。","action":"不判断两处序号，不读作区间、减法或调压值。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":39,"locator":"第 3.3.3 节和图 3-33、3-34","issue":"文字把三点悬挂引至图 3-33，实际 3-33 是分配器，悬挂为 3-34。","action":"按实际图题引用。液压输出段未给出完整卸压要求，不据此说明如何接管。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":42,"locator":"第 3.5.2 节第（4）项与密度表脚注","issue":"电解液液面印作高出隔板 10～15 厘米，还提到替代用水和密度修正。","action":"不自行把厘米改成毫米。不出补液量、替代用水或自行配酸步骤。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":43,"locator":"第 3.5.2 节放电表及第 3.5.3 节第 1 项","issue":"放电读数的区间边界重合，启齿端面间隙段把发电机与飞轮混写。","action":"不按端点判定放电量，不指导短接试验、过充、调起动机间隙。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":50,"locator":"附录 1、2 和附录 3 第 9、10 行","issue":"发动机连接螺栓未指明部位。部分润滑脂类别和牌号存疑。离合器轴承 6204-Z 在第 9、10 行重复，图 3-2 还列不同号。","action":"不发布模糊扭矩、润滑脂等效替换，不把重复行加成两只离合器轴承。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":51,"locator":"附录 5 第 4、5、10、11 行","issue":"同一图号出现两套不同齿数，未说明为双联还是其他配置。","action":"不将单一数字解释为通用替换齿数，不拆成多条选型建议。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":51,"locator":"附录 6 第 1、2 行","issue":"半轴近轮胎端的两行尺寸相同、油封前缀不同。","action":"原表未说明配对装用或替代关系，不据尺寸判断可通用。"}
+{"source":"SRC-SHIFENG-SF240-SF244-RU","page":50,"locator":"附录 1 第 7、8 个连接项","issue":"制动鼓和轮毂名称与另标 TAISHAN 的制动机构说明有交叉。","action":"未证实制动总成具体配置，暂不发布这两条紧固力矩。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":23,"locator":"第 3.2.2 节、第 3.4.1 节与下一页","issue":"无载磨合段包含紧急制动试验，下一页有架轮运行冲洗说明。","action":"不单独发布路试、架轮运转、柴油冲洗或带载试验操作。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":24,"locator":"第 3.4.3.2 节","issue":"清洁空气滤芯提到较高的压缩空气压力，未交代喷嘴、距离和个体防护要求。","action":"不摘作现场吹扫参数。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":25,"locator":"第 4.1 节开关说明与第 26 页第 4.2.1 节","issue":"预热及起动区的 Y、H、ST、P 标注和功能有出入。","action":"只对照一致的 OFF、ON 位置和起动时间限制，不给钥匙预热位置或接线建议。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":25,"locator":"图 2 与上方范围杆说明","issue":"图示有 F、N、R 和四个主挡，无法仅凭图对应正文的高低范围操纵。","action":"不由图推断高低挡手柄方向、倒挡数量或车速。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":25,"locator":"第 4.1 节末段与第 29 页第 4.3.2 节 c","issue":"前推一处写低速，另一处提到脱开，拨杆对象不够明确。","action":"保留变速手柄的位置，不发布前后推向、拆护罩或单凭此段接合的步骤。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":27,"locator":"第 4.2.3 节 b、c 与第 4.2.4 节末段","issue":"文中涉及单侧制动、紧急制动、低温放水和排放燃油等场景。","action":"不把单边制动当成道路转弯操作，不在未知防冻液和燃油条件下直接指导排放。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":35,"locator":"第 5.4.2 节 c 项","issue":"发动机停机后人工移车的转向力矩是特殊工况的上限，存在误用风险。","action":"不把该上限当操纵目标或指导用户强扳、推车、拖带。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":36,"locator":"图 9 第 2 项与 Thrust bearing","issue":"第一行在片簧和推力轴承之间缺少独立的序号或分隔。","action":"图 9 中该处不分配独立标号。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":37,"locator":"图 10 图注及 a、b 项","issue":"4 号写成 M16Nut M12，5 号在图注写螺母而正文称调整叉，3 号又出现推杆与拉杆两种叫法。","action":"不摘录 3、4、5 号规格和调整方法。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":38,"locator":"第 5.5 节 c 项 制动跑偏调整","issue":"原文提到高速急刹后按轮迹调拉杆。","action":"不提供高速制动试验或靠轮迹调整拉杆的做法。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":39,"locator":"第 5.6 节 最终传动","issue":"发现齿面剥落后原文建议交换左右件延长寿命，未给损伤极限。","action":"不据此建议继续使用损坏件或左右换件。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":42,"locator":"第 6.1.1 节 燃油与润滑剂表","issue":"柴油温度分界有共端点，使用旧标准号，分离轴承标准号疑有排印误差，油底壳和气泵行布局易混。","action":"旧表只作原文识别，不将旧油品牌号、温区重叠处、粘度互换或可疑标准号转为当前采购或加注建议。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":43,"locator":"第 6.1.1 节放油塞位置表续第 1 行","issue":"只写 Bottom of the oil tank，未明确对应哪一储油部件。","action":"不据此判断油箱种类或操作位置。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":44,"locator":"第 6.3 节第 3、6 项和第 45 页续文","issue":"涉及解除驻车制动、油箱加满、架车放气和越冬排水，不同环境、轮胎、冷却介质与支承条件影响风险。","action":"不单独发布解除制动、加满、架车、放气或越冬排水步骤。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":45,"locator":"第 6.3 节第 44 页续项及页末","issue":"防护篷布的防水性原文措辞易生歧义，存放条件也不完整。","action":"不据此给出篷布选材或封存操作要求。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":58,"locator":"附录 3 图例 6、13、18、20、28、29、33、35 号","issue":"6 号序号不清，13、18 号均作转速表，20 号词义不明，28、29、35 号开关名称与灯位需核，33 号 Slow Caution light 用途需核。","action":"不作配线或更换推断。只列标注清晰且无歧义的件名。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":59,"locator":"附录 4 第 22 行","issue":"传动轴位置栏有多余的数字，无法唯一对应各位置数量。","action":"不推断 48.7×3.55 密封圈在各处的数量。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":60,"locator":"附录 4 第 30、34 至 36 行","issue":"第 30 行未分别列出前驱动桥和提升器的数量。第 34 行后接第 36 行。","action":"30 行只述总数，第 35 行不补猜。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":61,"locator":"附录 5 第 9、10、21、29 行","issue":"滚针数量是两处合列，个别代号与常用写法不同。","action":"保留原文代号和分配，绝不猜补斜线、字母或改成另一型号。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":62,"locator":"附录 6 发动机及其他总成的紧固扭矩表","issue":"主轴承螺柱 M10、8.8 级的扭矩需专项核实。发动机表未列 390、490 具体变型、装配状态或复紧程序，分配器和差速器紧固点亦不够明确。","action":"第 1 至 6 行不提供实装扭矩。后桥两处连接只做带位置、等级和本表限定的原文查阅。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":62,"locator":"附录 7 第 1、3 项","issue":"后配重与螺栓重复出现，12.5/80-18 与数量 4/6 的解释不够明确。","action":"不据此推荐轮胎、配重或紧固件数量。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":3,"locator":"首段已装折叠 ROPS 与第 62 页附录 7","issue":"安全章节示例写有折叠防翻架，后附清单将安全架作为订单选装件。","action":"按实际装配判断，不能将图示当成全系列标配。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":8,"locator":"Tow Loads Safely 第 8 至 9 页和故障拖移段","issue":"制动配置、实际重量、路面和当地法规共同制约速度及牵引能力。","action":"不把书中极限车速或重量比转成上路许可、拖移操作或载重保证。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":10,"locator":"Service Tractor Safely 四驱支承段","issue":"涉及架起车轮并由发动机带动旋转。","action":"不收录可直接用于架车运转的操作。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":11,"locator":"Prevent Acid Burns 急救段","issue":"原印含自行中和、误服后大量饮用等做法。","action":"不转为医疗处置建议。仅保留预防、清水冲洗与紧急就医。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":11,"locator":"涂料段","issue":"去漆后的等待时长受涂层、溶剂和通风条件影响。","action":"不将原印分钟数写成动火许可。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":14,"locator":"Maintenance 末段","issue":"原文只写润滑油 1,000 小时或至少每年一次，未指明所属总成。","action":"不当成发动机机油或传动油的统一次数。"}
+{"source":"SRC-DONGFENG-DF254-DF404-G2-6-EN","page":57,"locator":"附录 2 表第 5 行","issue":"原表列 355，图中相关尺寸标 R361，基准关系尚需原厂图确认。","action":"不把第 5 行用作装配尺寸。"}
