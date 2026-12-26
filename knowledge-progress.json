@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T11:04:15+08:00",
+  "observedAt": "2026-12-26T12:02:04+08:00",
   "stats": {
     "asOf": "2026-12-26",
     "wholeManuals": 2341,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T11:04:15+08:00",
+        "observedAt": "2026-12-26T12:02:04+08:00",
         "pagesWithCandidates": 648238,
         "pagesAwaitingRecognition": 12674,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 22351,
+        "pagesWithFormalCitations": 22416,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-796aed610ba06d31ecfee1f620d67b30a65ec4070359e0a4e060cb266dbdccda.json",
+  "indexAsset": "assets/manual-page-ledger-22989cb6a9f9bde7c504a7e89f87f70ebb2c4e047857367f20f34a20c8f53e86.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3090,6 +3090,30 @@
       "fully_split_pages": 0,
       "formal_source_commit": "568f48d079ade9e25765def79d83c6236056be9d",
       "at": "2026-12-26T11:04:15+08:00"
+    },
+    "deere-6m-219616-sri-20261226": {
+      "approved_entries": 949,
+      "alternate_citations": 5017,
+      "reference_pages": 31,
+      "fully_split_pages": 0,
+      "formal_source_commit": "6e49fcdb607e199e253be3e16d8cfa56711edc7b",
+      "at": "2026-12-26T12:02:04+08:00"
+    },
+    "deere-6m-219652-sri-20261226": {
+      "approved_entries": 108,
+      "alternate_citations": 2105,
+      "reference_pages": 15,
+      "fully_split_pages": 0,
+      "formal_source_commit": "6e49fcdb607e199e253be3e16d8cfa56711edc7b",
+      "at": "2026-12-26T12:02:04+08:00"
+    },
+    "deere-6m-232873-sri-20261226": {
+      "approved_entries": 1350,
+      "alternate_citations": 6173,
+      "reference_pages": 19,
+      "fully_split_pages": 0,
+      "formal_source_commit": "6e49fcdb607e199e253be3e16d8cfa56711edc7b",
+      "at": "2026-12-26T12:02:04+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
