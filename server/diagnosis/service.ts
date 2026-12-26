@@ -1,5 +1,5 @@
 import { axleInquiry } from './axle-inquiry';
-import { axleEntry, axleReference } from '../knowledge/axle-chart';
+import { isAxleEntry, axleReference } from '../knowledge/axle-chart';
 import { sha256Hex } from '../../shared/sha256';
 import { chooseCompleteAnswer } from '../../agent/learning/answer-rewards';
 import { isAnswerStyle, type AnswerStyle } from '../../shared/answer-preference';
@@ -353,7 +353,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
     const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
-      (axle ? axleEntry.test(row.entryId ?? '') : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+      (axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
     if (canClarify && (chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
@@ -557,7 +557,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
         priorReports: memory?.priorReports,
       });
-      if (axle?.question && reply.supportLevel === 'reference_only' && axleEntry.test(displayed[0]?.entryId ?? '')) {
+      if (axle?.question && reply.supportLevel === 'reference_only' && isAxleEntry(displayed[0])) {
         reply.topic = scope.model + ' 轮胎查表';
       }
       if (sri?.question && reply.supportLevel === 'reference_only' && displayed[0]?.entryId?.includes('-SRI-')) {

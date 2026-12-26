@@ -3,8 +3,16 @@ import type { KnowledgeChunk } from './types';
 
 // A tyre's load index is not a whole-axle reading. Keep these two tables
 // separate, including in the compact, secondary-edition view.
-export const axleBook = /(?:^|[^a-z0-9])OM(?:TA30(?:581|775)|RE59(?:3213|2061))(?![a-z0-9])/i;
-export const axleEntry = /^KB-JD-OM(?:TA30(?:581|775)|RE59(?:3213|2061))-[A-Z]\d-(?:TP|LOAD)-P\d+-\d+$/;
+export const axleBook = /(?:^|[^a-z0-9])OM(?:TA30(?:581|775)|RE(?:59(?:3213|2061)|57(?:3841|9745)))(?![a-z0-9])/i;
+export const axleEntry = /^KB-JD-OM(?:TA30(?:581|775)|RE(?:59(?:3213|2061)|57(?:3841|9745)))-[A-Z]\d-(?:TP|LOAD)-P\d+-\d+$/;
+
+// The EU evidence is attached to the original 7R entry, whose export
+// reference uses a different lookup format. Classify each edition separately.
+export function isAxleEntry(row?: KnowledgeChunk): boolean {
+  return !!row?.entryId && (axleEntry.test(row.entryId) ||
+    row.sourceId === 'SRC-JD-OMRE579745-J5-EU' && row.requiredManualNumber === 'OMRE579745' &&
+    /^KB-JD-7R-J5-P\d+-\d+$/.test(row.entryId) && /^- 图表查值：(?:胎压规格|胎载指数)/m.test(row.text));
+}
 
 export interface AxleFields {
   type?: 'pressure' | 'load';
@@ -81,7 +89,7 @@ export function axleIndexKeys(groups?: readonly (readonly string[])[]) {
 }
 
 export function axleReading(row: KnowledgeChunk, question: string, terms: string, answer: string) {
-  if (!row.entryId || !axleEntry.test(row.entryId)) return answer;
+  if (!isAxleEntry(row)) return answer;
   const kg = readAxleFields(question)?.kg;
   const values = terms.split('＋').find(term => term.startsWith('胎压轴荷'))?.slice(4).split(',');
   return kg && values?.includes(kg) ? answer.replace('符合原表 ' + values.length + ' 档之一', kg + ' kg') : answer;
@@ -89,7 +97,7 @@ export function axleReading(row: KnowledgeChunk, question: string, terms: string
 
 export function axleReference(row: KnowledgeChunk, model?: string) {
   const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, minimumMachineSerial: lo, maximumMachineSerial: hi } = row;
-  if (!entryId || !axleEntry.test(entryId) || !model || !manual || !issue || !lo || !locator) return;
+  if (!entryId || !isAxleEntry(row) || !model || !manual || !issue || !lo || !locator) return;
   const name = row.models?.find(item => archiveModelKey(item) === archiveModelKey(model));
   const market = row.requiredMarket === 'EXPORT' ? '英文出口版' : row.requiredMarket === 'EU' ? '欧洲版' :
     row.requiredMarket === 'NA' ? '北美版' : undefined;
@@ -106,7 +114,13 @@ export function axleReference(row: KnowledgeChunk, model?: string) {
     const prints = parts[2].split('、');
     return parts[1].split('、').map((p, i) => [p, prints[i]]);
   });
-  const end = entryId.includes('-TP-') ? pages.findIndex(([, no]) => !/^80[AC]-\d+$/.test(no)) : 1;
+  // In the L3 and J5 charts the ordered value pages come first,
+  // followed by the tyre fitment page. The load table has two copies.
+  const paired = manual === 'OMRE573841' || manual === 'OMRE579745';
+  const pressure = entryId.includes('-TP-') || row.text.includes('- 图表查值：胎压规格');
+  const end = pressure
+    ? pages.findIndex(([, no]) => paired ? /^8[01]-2$/.test(no) : !/^80[AC]-\d+$/.test(no))
+    : paired ? 2 : 1;
   const selected = end < 0 ? pages : pages.slice(0, end);
   if (!selected.length || selected.some(([, no]) => !no)) return;
   const citation = manual + ' ' + issue + '，PDF物理第' + selected.map(([p]) => p).join('、') +

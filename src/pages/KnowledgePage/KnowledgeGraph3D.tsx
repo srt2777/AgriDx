@@ -4,7 +4,7 @@ import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { requestJson, requestResponse } from '@/lib/api-client';
 import { readPointStream } from '@/features/knowledge/point-stream';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
-import { announceGraphRevision, fetchPreviewRevision, previewManifest, readPreviewPointIndex } from '@/features/knowledge/view-assets';
+import { announceGraphRevision, fetchPreviewRevision, previewManifest, readDisplayPoints } from '@/features/knowledge/view-assets';
 import { isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { rankedGroups } from './cloud-space';
@@ -50,7 +50,7 @@ function usePoints() {
           }
           const manifest = isNewerView(bundled, candidate) ? candidate : bundled;
           target = manifest;
-          next = await readPreviewPointIndex(manifest, signal, previous?.points);
+          next = await readDisplayPoints(manifest, signal, previous?.points);
         } else {
           const version = await requestJson('/api/knowledge/graph-version', { signal, cache: 'no-store' });
           if (!isGraphRevision(version)) throw new Error('Invalid knowledge revision');

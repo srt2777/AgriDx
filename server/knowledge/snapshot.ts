@@ -62,7 +62,7 @@ function readManualCollection(): ManualCollectionStats | undefined {
 function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organization: RetrievalOrganization): string {
   const archived = chunks
     .filter((chunk) => chunk.entryId && chunk.diagnosticEvidence !== false)
-    .flatMap(evidenceEditions)
+    .flatMap(chunk => chunk.editionEvidence ? [chunk, ...chunk.editionEvidence] : [chunk])
     .map((chunk) => [chunk.entryId, chunk.sourceId, chunk.brand, chunk.model, chunk.models ?? null,
       chunk.entryType, chunk.heading, chunk.locator, chunk.roles ?? null, chunk.roleBasis ?? null,
       chunk.riskLevel ?? null, chunk.riskBasis ?? null, chunk.pages ?? null, chunk.sourceTitle ?? null])
@@ -128,7 +128,7 @@ function splitByHeading(relPath: string, content: string): KnowledgeChunk[] {
 // Share only the validated immutable archive and its derived catalog. Metadata,
 // semantic report, learned entries and ordinary files are read for every reload.
 function readCatalogInputs() {
-  const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8');
+  const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json')).toString('utf8');
   const hierarchyDigest = hashKnowledgeSnapshotInput(hierarchyText);
   const commonText = fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8');
   const commonDigest = hashKnowledgeSnapshotInput(commonText);

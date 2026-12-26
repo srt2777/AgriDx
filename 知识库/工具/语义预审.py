@@ -6,6 +6,7 @@
 4) 按 pair_id 增量合并到人工审核文件 dedup-review.jsonl。
 永不删除、永不修改条目或正文；不接入诊断服务。"""
 import argparse
+import array
 import collections
 import datetime
 import functools
@@ -106,11 +107,18 @@ def fold_templates(entries):
 def classify(relations, entries, member_of, threshold, *, reasons_for=None):
     normalized = {}
 
-    # The pairs are sorted by entry ID. Cache nearby shingles without
-    # retaining one full set of strings per entry for the whole archive.
+    # Sorted pairs repeatedly revisit the same cards after the set LRU
+    # has evicted them. Intern exact trigrams once and retain compact IDs.
+    # Unlike hashes, dictionary indices cannot merge distinct strings.
+    vocabulary = {}
+    encoded = {}
+
     @functools.lru_cache(maxsize=16384)
     def sh(eid):
-        return shingles(normalized.get(eid, ''))
+        if eid not in encoded:
+            grams = shingles(normalized.get(eid, ''))
+            encoded[eid] = array.array('I', (vocabulary.setdefault(g, len(vocabulary)) for g in grams))
+        return set(encoded[eid])
 
     pairs = {}
     if reasons_for is None:

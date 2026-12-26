@@ -1,4 +1,5 @@
-import { axleIndexKeys, axleSubjects } from '../server/knowledge/axle-chart';
+import { axleInquiry } from '../server/diagnosis/axle-inquiry';
+import { axleBook, axleIndexKeys, axleReference, axleSubjects, isAxleEntry } from '../server/knowledge/axle-chart';
 import { changesMachine } from '../shared/machine-change';
 import { rimTreadSubjects, rimTreadLocator } from '../server/knowledge/rim-tread';
 import assert from 'node:assert/strict';
@@ -23,6 +24,54 @@ test('7R 外胎规格、轮距和轴荷查表保持独立', () => {
   assert.equal(matchesManualLookupTerm(pressure, pressure, '载荷档145'), false);
   const load = '前轮载荷指数145，单胎每胎最大载荷是多少？';
   assert.equal(matchesManualLookupTerm(load, load, '载荷档145'), true);
+});
+
+test('7R 沿用原编号时只引用随车版次的轴荷表，按读数页与限载页分别处理', () => {
+  const question = '前轮第42组320/85R38单胎，载荷指数143，速度级别A8，实测轴荷1814kg，原表基准胎压是多少？';
+  assert.equal(sevenRTyreField('OMRE579770 J5，' + question, machine), 'pressure');
+  assert.equal(sevenRTyreField('OMRE579745 J5，' + question, machine), undefined);
+  assert.ok(axleBook.test('北美版 OMRE573841 L3') && axleBook.test('欧洲版OMRE579745 J5'));
+  for (const other of ['OMRE579770', 'XOMRE579745', 'OMRE5738410']) assert.ok(!axleBook.test(other));
+  const eu = {
+    source: '7R', heading: '轮胎', text: '- 图表查值：胎压规格前320/85R38单胎',
+    entryId: 'KB-JD-7R-J5-P409-001', sourceId: 'SRC-JD-OMRE579745-J5-EU',
+    models: ['7210R'], requiredManualNumber: 'OMRE579745', requiredManualIssue: 'J5',
+    requiredMarket: 'EU' as const, minimumMachineSerial: '080001',
+    scopeBoundary: '限约翰迪尔 7210R，随车欧洲版 OMRE579745 J5，整机序列号 080001 起。限原表所列档。',
+    locator: 'PDF物理第409、405、408页，印刷第80-6、80-2、80-5页',
+  };
+  assert.ok(isAxleEntry(eu));
+  assert.ok(!isAxleEntry({ ...eu, sourceId: 'SRC-JD-7R-OMRE579770' }));
+  assert.ok(!isAxleEntry({ ...eu, text: '- 图表查值：外胎规格' }));
+  assert.equal(axleReference(eu, '7R 210'), undefined);
+  assert.equal(axleReference({ ...eu, requiredMarket: 'EXPORT' }, '7210R'), undefined);
+  const result = axleReference(eu, '7210R');
+  assert.equal(result?.citation, 'OMRE579745 J5，PDF物理第409页，印刷第80-6页。KB-JD-7R-J5-P409-001');
+  assert.match(result?.conditions ?? '', /080001 起。限原表所列档/);
+});
+
+test('表单漏填整机号时只追问缺项，残缺号段和其他编号不能代填', () => {
+  const ask = (serial: string) => axleInquiry([{ role: 'user', content:
+    '随车手册欧洲版 OMRE579745 J5，' + serial + '，前轮第42组320/85R38单胎，载荷指数143，速度级别A8，实测轴荷1814kg，原表基准胎压是多少？',
+  }], machine);
+  for (const value of ['整机序列号', '整机序列号：', '整机序列号未知', '整机序列号暂时不知道']) {
+    const intake = ask(value);
+    assert.equal(intake?.reply?.questions.length, 1);
+    assert.match(intake?.reply?.questions[0].text ?? '', /六位整机序列号/);
+  }
+  for (const value of ['整机序列号0800', '整机序列号080001至080002', '发动机序列号080001', '整机序列号，序列号080001']) {
+    assert.equal(ask(value)?.question, undefined);
+  }
+});
+
+test('长表单中的损伤报告优先于查表，区分否认和其他部件', () => {
+  const extra = (phrase: string) => pressure.replace('原表', phrase + '，原表');
+  for (const phrase of ['有鼓包漏气', '现在侧面有鼓包', '还在漏气', '现在胎壁鼓了一个大包']) {
+    assert.ok(tyreFailure(extra(phrase)), phrase);
+  }
+  for (const phrase of ['没漏气也没鼓包', '没有发现鼓包', '液压油管鼓包', '气管漏气']) {
+    assert.ok(!tyreFailure(extra(phrase)), phrase);
+  }
 });
 
 test('轮胎损伤的实际报告不作普通查表请求', () => {

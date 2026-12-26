@@ -11,7 +11,7 @@ import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, i
 import { encodeKnowledgePoints, type KnowledgePoints } from '../shared/knowledge-points';
 import { decodeView } from '../src/features/knowledge/decode-view';
 import { indexPoints } from '../src/features/knowledge/point-index';
-import { fetchPreviewRevision, publishedCatalog, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
+import { fetchPreviewRevision, publishedCatalog, readDisplayPoints, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
 import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
 
 const revision = { kbVersion: '2026.12.1', snapshotSha256: '1'.repeat(64), archivedEntries: 2, learningEntries: 1 };
@@ -109,7 +109,9 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
     return new Response(corrupt === key ? 'truncated' : new Uint8Array(bytes));
   });
   const signal = new AbortController().signal;
-  assert.deepEqual(await fetchPreviewRevision(signal), view);
+  const fetched = await fetchPreviewRevision(signal);
+  assert.deepEqual(fetched, view);
+  assert.ok(Object.isFrozen(fetched));
   assert.deepEqual(await readPreviewPoints(view, signal), points);
   assert.deepEqual(reads.sort(), [view.points, view.catalog].sort());
   reads.length = 0;
@@ -152,6 +154,23 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   corrupt = revised.catalog;
   await assert.rejects(readPreviewPointIndex({ ...revised }, signal, before), /digest mismatch/);
   corrupt = '';
+  // A quick page return reuses the exact manifest only. A new manifest
+  // or a refresh goes through both checks; an interrupted read is not cached.
+  const held = await readDisplayPoints(streamed, signal);
+  const calls = reads.length;
+  assert.equal(await readDisplayPoints(streamed, signal), held);
+  assert.equal(reads.length, calls);
+  await assert.rejects(readDisplayPoints(streamed, AbortSignal.abort()), { name: 'AbortError' });
+  const updated = await readDisplayPoints(revised, signal, held);
+  assert.deepEqual(updated, indexPoints(edited));
+  assert.deepEqual(held, indexPoints(points));
+  assert.equal(await readDisplayPoints(revised, signal), updated);
+  const nextView = { ...revised };
+  corrupt = revised.points;
+  await assert.rejects(readDisplayPoints(revised, signal, held), /digest mismatch/);
+  await assert.rejects(readDisplayPoints(nextView, signal), /digest mismatch/);
+  corrupt = '';
+  assert.deepEqual(await readDisplayPoints(nextView, signal), updated);
   const invalid = save({ ...published, catalog: { ...published.catalog, brands: [null] } });
   await assert.rejects(readPreviewPoints({ ...view, catalog: invalid }, signal), /Invalid knowledge catalog/);
   await assert.rejects(readPreviewPointIndex({ ...streamed, catalog: invalid }, signal), /Invalid knowledge catalog/);
