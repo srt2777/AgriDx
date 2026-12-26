@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T01:30:16+08:00",
+  "observedAt": "2026-12-27T03:19:20+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T01:30:16+08:00",
+        "observedAt": "2026-12-27T03:19:20+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23376,
+        "pagesWithFormalCitations": 23458,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-ef67285cb202d465a68e8695a1dbec01638bd2656dec607cdd611032ce4abcb5.json",
+  "indexAsset": "assets/manual-page-ledger-bbafea57c67b54899b9a500bf4d1f3acc56f970b9888d662ba08c6ff57a78e26.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3379,6 +3379,13 @@
       "at": "2026-12-26T23:53:00+08:00",
       "registered_physical_pages": 3726,
       "registered_manuals": 13
+    },
+    "cn-df-g26-sf24x-20261227": {
+      "approved_entries": 1289,
+      "reference_pages": 95,
+      "fully_split_pages": 0,
+      "formal_source_commit": "108de4582f2f5503dd39027609abec21d270f41f",
+      "at": "2026-12-27T03:19:20+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
