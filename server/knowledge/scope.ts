@@ -47,6 +47,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   玉柴: ['玉柴', 'yuchai'],
   约翰迪尔: ['约翰迪尔', 'john deere', 'johndeere'],
   ISEKI: ['井关', 'iseki'],
+  LS: ['ls tractor', 'ls'],
   Belarus: ['belarus', 'беларус'],
   Valtra: ['valtra', 'valmet'],
   Fendt: ['芬特', 'fendt'],
@@ -96,6 +97,12 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // Only registered complete IDs are removed; similar unknown models remain visible.
   clean = clean.replace(/(?<![a-z0-9_-])[a-z0-9]+(?:-[a-z0-9]+)+(?![a-z0-9_-])/gi,
     (reference) => indexedReferenceIds.has(reference.toUpperCase()) ? ' '.repeat(reference.length) : reference);
+  // Exclude only complete metric thread sizes in fastener questions.
+  // Keep the pitch and grade intact in the original lookup text.
+  if (/螺栓|螺丝|紧固|螺纹|强度|普通装配/.test(clean)) {
+    clean = clean.replace(/(?<![a-z0-9.-])M\s*(?:8|10|12|14|16|18|20|22|24|30)\s*[x×*]\s*(?:1\.25|1\.5|1\.75|2)(?![a-z0-9.-])/gi,
+      size => ' '.repeat(size.length));
+  }
   if (keepManualNumbers) return joinPublicationNumber(clean);
   // A Deere catalog number can be followed by an issue name that also names
   // a different tractor, such as K5. Keep both in the publication parser.
@@ -131,6 +138,8 @@ function cyrillicBrandPattern(alias: string): RegExp {
 function brandsIn(text: string): string[] {
   const lower = withoutReferences(text).toLowerCase();
   return Object.entries(BRAND_ALIASES).filter(([, aliases]) => aliases.some((alias) => {
+    // "LS" is also the load-sensing hydraulic line on unrelated tractors.
+    if (alias === 'ls') return lower.trim() === 'ls' || /(?<![a-z0-9])ls\s*(?:牌|拖拉机|品牌|mt\s*\d{3})/i.test(lower);
     if (/^[a-z ]+$/.test(alias)) return new RegExp(`(^|[^a-z])${alias.replace(/ /g, '\\s*')}([^a-z]|$)`).test(lower);
     if (CYRILLIC_WORD.test(alias)) return cyrillicBrandPattern(alias).test(lower);
     // “时风” is also the everyday “时 + 风扇/风机” (when the fan/blower …):
@@ -173,8 +182,9 @@ export function archiveModelKey(model: string): string {
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
   const normalized = joinPublicationNumber(text.normalize('NFKC')).toUpperCase()
+    .replace(/\b52121611\s*\/\s*(\d{2})\b/g, '52121611/$1')
     .replace(/\b(1856)[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b/g, '$1-$2-$3');
-  return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+  return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|52121611\/\d{2}|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
 
 export function publicationIdsIn(text: string): string[] {

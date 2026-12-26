@@ -334,7 +334,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|52121611/\d{2}|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
 def check_single_row(view, point):
@@ -651,7 +651,9 @@ class ArchiveAudit:
                 elif market == 'US':
                     identifiable = ('美国版' in source['version'] and
                                     (re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']) or
-                                     source['brand'] == '久保田' and re.search(r'\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b', source['version'])))
+                                     source['brand'] == '久保田' and re.search(r'\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b', source['version']) or
+                                     source['brand'] == 'LS' and re.search(r'\b52121611/19\b', source['version']) and
+                                     check_models(source.get('models')) and set(source['models']) <= {'MT122', 'MT125'}))
                 else:
                     identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
                 require(identifiable and check_models(source.get('models')),

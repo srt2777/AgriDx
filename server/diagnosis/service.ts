@@ -10,6 +10,7 @@ import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shar
 import { queryWithoutIdentity, withoutReportedSpeedChange, resolveScope, type RetrievalContext } from '../knowledge/scope';
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
+import { manualPoint, citedPoint, gradeFollowUp, missingFastener } from './manual-point';
 import { rimInquiry } from './rim-inquiry';
 import { sriInquiry } from './sri-inquiry';
 import { sriSpeedReference } from '../knowledge/sri-speed';
@@ -243,8 +244,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A tyre marking next to the repeated model can look like a second
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
-    const query = chart?.reply ? (sri ? '挡位车速查表' : '轮距查表') : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' ');
-    const lookupQuestion = chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
+    const boltQuery = canReadChart && !chart && !context.switchedMachine ? gradeFollowUp(history) : undefined;
+    const query = boltQuery ?? (chart?.reply ? (sri ? '挡位车速查表' : '轮距查表') : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
+    const lookupQuestion = boltQuery ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
     const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
@@ -345,10 +347,23 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     if (canClarify && (chartMiss || chart?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
+    const boltClarification = canIntake && canClarify && !chart && !controller && !stopReason && !fieldDanger(report) &&
+      !planner?.questions?.length && !coordination.directEligibleIds?.length && !faultCodeAmbiguity.length &&
+      !faultCodeClarification && !coordination.candidates?.some(row => row.modelMatch === 'exact' && !row.excluded &&
+        row.sourceIndexed && row.relevance.level === 'high') ? missingFastener(lookupQuestion) : undefined;
+    if (boltClarification) coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     const decisionMs = now() - decisionStart;
     const excluded = new Set(coordination.excludedKnowledgeIds ?? []);
     const admissible = retrieved.filter(chunk => referenceVerification(chunk.status) !== 'failed' &&
       (!chunk.entryId || !excluded.has(chunk.entryId)));
+    const point = !prior && !chart && !controller && !telemetrySummary && !stopReason && !faultCodeAmbiguity.length &&
+      !faultCodeClarification && !clarificationNeeded && !fieldDanger(report) && !askFirst && !planner?.questions?.length &&
+      admissible.some(row => row.text.includes('- 检索主题：')) && coordination.effectiveMode !== 'ai_assisted' &&
+      (coordination.route === 'local' || coordination.route === 'safe' && coordination.reason !== 'unknown_operation_risk')
+      ? manualPoint(lookupQuestion, admissible, resolveScope(query, scope)) : undefined;
+    const selectedPoint = point && (point.bookOnly ? !coordination.directEligibleIds?.length &&
+      coordination.candidates?.some(row => row.entryId === point.chunk.entryId && row.modelMatch === 'unknown' && row.relevance.level === 'high') :
+      coordination.directEligibleIds?.length === 1 && coordination.directEligibleIds[0] === point.chunk.entryId) ? point : undefined;
     let displayed = admissible;
     const trace: DiagnosisTrace = { retrievalCount: skipRetrieval ? 0 : 1, aiAttempts: 0, aiSuccesses: 0, aiProvider: null,
       scoreMethod: 'keyword-weighted-overlap', contextChars: 0, sentKnowledgeIds: [],
@@ -472,7 +487,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       // Related cards stay out of the model prompt, diagnostic decisions and planner evidence.
       const scopedModel = scope.model || currentQuery.match(/(?<![a-z0-9-])(?=[a-z0-9-]*[a-z])(?=[a-z0-9-]*\d)[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])/i)?.[0];
-      if (dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
+      if (!boltClarification && !selectedPoint && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
           (coordination.route === 'local' || coordination.route === 'ai') && coordination.riskLevel !== 'high') {
         try {
           const related = await dependencies.cardArchive.search(currentQuery, signal, { brand: scope.brand, model: scopedModel });
@@ -583,11 +598,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         reason: rejected ? 'output_rejected' as const : 'provider_unavailable' as const,
         aiRequired: false, ...(rejected ? { outputIssues } : {}) } : coordination;
       const fallbackReason = failed ? 'provider_unavailable' as const : route.reason === 'llm_not_configured' ? 'not_configured' as const : undefined;
-      if (route.reason === 'direct_reference' || tyreField && route.effectiveMode !== 'ai_assisted') {
+      if (!selectedPoint && (route.reason === 'direct_reference' || tyreField && route.effectiveMode !== 'ai_assisted')) {
         const directIds = new Set(route.directEligibleIds ?? []);
         displayed = admissible.filter(chunk => chunk.entryId && directIds.has(chunk.entryId));
       }
-      const diagnosticReply = replyPlan(route);
+      if (selectedPoint) displayed = [selectedPoint.chunk];
+      if (boltClarification) displayed = [];
+      const diagnosticReply = boltClarification ?? (selectedPoint ? citedPoint(selectedPoint, scope.model ?? '',
+        route.route === 'safe' ? replyPlan(route) : undefined) : replyPlan(route));
       if (diagnosticReply === guided || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'

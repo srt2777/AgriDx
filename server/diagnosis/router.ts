@@ -5,6 +5,7 @@ import { hasIndexedReference, mentionsEntryId, referenceVerification, requiredDi
 import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { sriSpeedSubjects } from '../knowledge/sri-speed';
 import { rimTreadSubjects } from '../knowledge/rim-tread';
+import { manualPoint } from './manual-point';
 import { diagramReference, hasReliableManualEvidence } from './reply';
 import { sevenRTyreField, tyreFailure, tyreFieldMatches } from '../knowledge/tyre-lookup';
 export { requiredDiagnosticCoverage } from '../knowledge/evidence';
@@ -120,13 +121,16 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   // A unique verified chart cell can answer this narrowly scoped question
   // locally. It remains documentary reference material in a diagnosis.
   const only = input.retrieved.length === 1 ? input.retrieved[0] : undefined;
-  const chart = !isAssisted && only?.entryType === '机型资料' &&
+  const point = !isAssisted && !tyreField && !input.reportedDanger && !input.clarificationNeeded && !input.faultCodeClarification &&
+    !input.scope.faultCodes?.length && !input.scope.engineModel && !requestedFaultCodes(input.currentQuery, []).length
+    ? manualPoint(input.currentQuery, input.retrieved, resolved) : undefined;
+  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? (!isAssisted && only?.entryType === '机型资料' &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
     (only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery).size === 3 ||
       only.entryId?.includes('-SRI-') && sriSpeedSubjects(input.currentQuery).size === 3) &&
     archiveApplicability(only, resolved) === 'matched'
-    ? diagramReference(input.currentQuery, [only])?.chunk : undefined;
+    ? diagramReference(input.currentQuery, [only])?.chunk : undefined);
   const exact = isAssisted ? undefined : chart ?? (tyreField
     ? diagramReference(input.currentQuery, input.retrieved.filter(chunk => tyreFieldMatches(tyreField, chunk, input.currentQuery) &&
       hasReliableManualEvidence([chunk]) && archiveApplicability(chunk, resolved) === 'matched'))?.chunk
@@ -215,6 +219,10 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   if (!config.configValid || !validThresholds) return result('local', 'invalid_config');
   if (!config.allowExternalAi) return result('local', 'server_local_only');
   if (effectiveMode === 'knowledge_only') return result('local', 'local_requested');
+  if (effectiveMode === 'auto' && point?.bookOnly && !direct.length && usable.some(candidate =>
+      candidate.entryId === point.chunk.entryId && candidate.relevance.level === 'high' && candidate.modelMatch === 'unknown')) {
+    return result('local', 'direct_reference');
+  }
   if (effectiveMode === 'auto' && evidenceLevel === 'direct_reference') return result('local', 'direct_reference');
   if (input.llmConfigValid === false) return result('local', 'llm_config_invalid');
   if (!input.llmConfigured) return result('local', 'llm_not_configured');
