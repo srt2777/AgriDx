@@ -10,7 +10,7 @@ import { peekKnowledgeSnapshot } from '../knowledge/snapshot';
 import { getCausalEdges } from '../knowledge/causal';
 import { readCatalogRelations } from '../knowledge/relations';
 import { knowledgePointsJson } from '../knowledge/points';
-import { getCommunityReports, pageCommunityReports } from '../knowledge/community-reports';
+import { communityReportJsonChunks, getCommunityReports, pageCommunityReports } from '../knowledge/community-reports';
 
 export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Router {
   const router = Router();
@@ -64,8 +64,9 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Ro
       if (!req.aborted && !res.destroyed) throw error;
     }
   });
-  router.get('/knowledge/community-reports', (req, res) => {
+  router.get('/knowledge/community-reports', async (req, res) => {
     res.set('Cache-Control', 'no-store');
+    let page;
     try {
       const params = new URL(req.originalUrl, 'http://localhost').searchParams;
       const readFilter = (field: string): string | undefined => {
@@ -93,11 +94,19 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Ro
         return;
       }
       const selected = reports === set.reports ? set : { ...set, reports, totalReports: reports.length };
-      res.json(pageCommunityReports(selected, params));
+      page = pageCommunityReports(selected, params);
     } catch (error) {
       if (error instanceof RangeError) { res.status(400).json({ error: error.message, code: 'bad_request' }); return; }
       console.error('[community-reports] unexpected error:', error);
       res.status(500).json({ error: '社区报告暂时无法读取。', code: 'community_reports_unavailable' });
+      return;
+    }
+    res.type('application/json');
+    if (req.method === 'HEAD') { res.end(); return; }
+    try {
+      await pipeline(Readable.from(communityReportJsonChunks(page), { objectMode: false }), res);
+    } catch (error) {
+      if (!req.aborted && !res.destroyed) throw error;
     }
   });
   router.get('/knowledge/catalog', (req, res) => {

@@ -7,6 +7,7 @@ import { evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types
 import {
   buildCommunityReports,
   checkCommunityReportSet,
+  communityReportJsonChunks,
   communityReportsForSnapshot,
   getCommunityReports,
   isCommunityReportCurrent,
@@ -180,8 +181,36 @@ test('community reports are deterministic and cached per snapshot generation', (
   assert.equal(communityReportsForSnapshot(snapshot), set);
   assert.equal(getCommunityReports(), set);
   const again = buildCommunityReports(snapshot);
-  const hash = (value: unknown): string => createHash('sha256').update(JSON.stringify(value)).digest('hex');
+  const hash = (value: CommunityReportSet): string => {
+    const digest = createHash('sha256');
+    for (const chunk of communityReportJsonChunks(value)) digest.update(chunk);
+    return digest.digest('hex');
+  };
   assert.equal(hash(again), hash(set));
+});
+
+test('report JSON preserves every citation and the wire format across page and source batch boundaries', () => {
+  const { set } = load();
+  const first = set.reports[0];
+  const sentence = first.sentences[0];
+  const repeated = first.sentences.slice(1).flatMap(s => s.sources)
+    .find(s => s.entry_id === sentence.sources[0].entry_id && s.source_id === sentence.sources[0].source_id);
+  assert.equal(repeated, sentence.sources[0]);
+  assert.ok(Object.isFrozen(repeated) && Object.isFrozen(repeated.pages));
+  const sources = Array.from({ length: 1025 }, (_, i) => ({
+    ...sentence.sources[0], entry_id: String(i), locator: '第 ' + i + ' 页，使用 "引号"、换行\n和 🚜',
+  }));
+  for (const length of [0, 1, 127, 128, 129, 256, 1025]) {
+    const report = { ...first, sentences: [{ ...sentence, sources: sources.slice(0, length) }, sentence] };
+    const sample = { ...set, reports: [report, report], totalReports: 2, page: undefined };
+    const chunks = [...communityReportJsonChunks(sample)];
+    if (length === 1025) assert.ok(chunks.length > 1);
+    assert.equal(chunks.join(''), JSON.stringify(sample));
+  }
+  for (const offset of [0, set.totalReports]) {
+    const page = pageCommunityReports(set, new URLSearchParams('offset=' + offset + '&limit=1'));
+    assert.equal([...communityReportJsonChunks(page)].join(''), JSON.stringify(page));
+  }
 });
 
 test('community report paging mirrors the relations endpoint', () => {
