@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 import { before, test } from 'node:test';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
-import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
+import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { evidenceEditions } from '../server/knowledge/types';
+import { formatForPrompt, loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 import { resolveDiagnosticContext } from '../server/knowledge/conversation';
 import { resolveScope } from '../server/knowledge/scope';
 import { createDiagnosticService } from '../server/diagnosis/service';
@@ -2360,6 +2362,69 @@ test('同值跨册共用一条，随车版本决定来源、原页及适用范�
       header + '前轮第43组420/85R34单胎，载荷指数142，速度级别A8，实测轴荷2267kg，基准胎压是多少？',
       header + 'KB-JD-OMTA30775-G3-TP-P223-001，' + field.replace('3855', '3910'),
     ]) assert.ok(!retrieve(wrong, 5, identity).some(row => /-(?:TP|LOAD)-P/.test(row.entryId ?? '')), wrong);
+  }
+});
+
+test('8R 同值跨册只把选定版本的读数和限制交给对话，预算不足时不截断', () => {
+  const archive = loadKnowledgeSnapshot();
+  for (const id of ['KB-JD-OMTA30775-G3-LOAD-P220-001', 'KB-JD-OMRE597243-H0-TP-P222-002',
+    'KB-JD-OMTA30775-G3-TP-P277-007', 'KB-JD-OMTA28884-H2-TP-P222-001']) {
+    const chunk = archive.getEntry(id);
+    assert.ok(chunk);
+    const views = evidenceEditions(chunk);
+    assert.ok(views.length >= 2);
+    for (const view of views) {
+      const block = formatForPrompt([view]);
+      assert.ok(block.endsWith(view.text));
+      assert.ok(view.scopeBoundary && block.includes(view.scopeBoundary));
+      assert.ok(view.locator && block.includes(view.locator));
+      assert.ok(view.sourceId && block.includes(view.sourceId));
+      assert.equal(view.text.match(/^- 图表查值：/gm)?.length, 1);
+      assert.doesNotMatch(view.text, /^- 分册/m);
+      for (const other of views) {
+        if (other !== view) assert.ok(other.sourceId && !block.includes(other.sourceId));
+      }
+      assert.equal(formatForPrompt([view], block.length), block);
+      assert.equal(formatForPrompt([view], block.length - 1), '');
+    }
+  }
+});
+
+test('8R H0 和 H2 按市场、实测轴荷和安装列取值，前双胎同时提示车桥及挡泥板限制', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const identity = { brand: '约翰迪尔', model: '8R 230', machineType: '拖拉机' };
+  const field = '前轮第42组320/85R38双胎，载荷指数143，速度级别B，实测轴荷4080kg，原表基准胎压是多少？';
+  const alt = '前轮第43组420/85R34双胎，载荷指数142，速度级别A8，实测轴荷4080kg，原表基准胎压是多少？';
+  for (const [header, source, page] of [
+    ['随车手册英文出口版 OMRE597243 H0，整机序列号160001，', 'SRC-JD-OMRE597243-H0-EXPORT', '222'],
+    ['随车手册欧洲版 OMRE597269 H0，整机序列号200000，', 'SRC-JD-OMRE597269-H0-EU', '223'],
+    ['随车手册英文出口版 OMTA28884 H2，整机序列号220001，', 'SRC-JD-OMTA28884-H2-EXPORT', '222'],
+    ['随车手册欧洲版 OMTA28866 H2，整机序列号220001，', 'SRC-JD-OMTA28866-H2-EU', '224'],
+  ]) {
+    const result = await service(parseDiagnosticRequest({ ...identity, diagnosisMode: 'auto',
+      messages: [{ role: 'user', content: header + field }] }));
+    assert.equal(result.knowledgeSources.length, 1);
+    const row = result.knowledgeSources[0];
+    assert.equal(row.entryId, 'KB-JD-OMRE597243-H0-TP-P222-002');
+    assert.equal(row.sourceId, source);
+    assert.equal(row.referenceVerification, 'verified');
+    assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+    assert.match(result.diagnosticReply!.understanding, /4080 kg，原表基准胎压 97 kPa/);
+    assert.match(result.diagnosticReply!.understanding, /1300 MFWD 前桥禁装双胎/);
+    assert.match(result.diagnosticReply!.understanding, /620 或 710 mm 宽挡泥板/);
+    assert.ok(result.diagnosticReply!.sourceNote.includes('物理第' + page + '页，印刷第80A-1页'));
+    const hit = retrieve(header + alt, 5, identity).find(item => item.entryId === 'KB-JD-OMRE597243-H0-TP-P224-008');
+    if (source.endsWith('-EU')) assert.equal(hit, undefined);
+    else assert.equal(hit?.sourceId, source);
+    for (const wrong of [
+      header.replace(/\d{6}，$/, source.endsWith('H0-EU') ? '200001，' : '159999，') + field,
+      header.replace(/H[02]/, 'H1') + field,
+      header + field.replace('4080', '4081'),
+      header + field.replace('双胎', '三联胎'),
+      header + field + '，带 CTIS',
+      header + field + '，1300 MFWD',
+    ]) assert.ok(!retrieve(wrong, 5, identity).some(item => /-(?:TP|LOAD)-P/.test(item.entryId ?? '')), wrong);
   }
 });
 

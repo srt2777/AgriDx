@@ -3,8 +3,8 @@ import type { KnowledgeChunk } from './types';
 
 // A tyre's load index is not a whole-axle reading. Keep these two tables
 // separate, including in the compact, secondary-edition view.
-export const axleBook = /(?:^|[^a-z0-9])OM(?:TA30(?:581|775)|RE(?:59(?:3213|2061)|57(?:3841|9745)))(?![a-z0-9])/i;
-export const axleEntry = /^KB-JD-OM(?:TA30(?:581|775)|RE(?:59(?:3213|2061)|57(?:3841|9745)))-[A-Z]\d-(?:TP|LOAD)-P\d+-\d+$/;
+export const axleBook = /(?:^|[^a-z0-9])OM(?:TA(?:30(?:581|775)|288(?:84|66))|RE(?:59(?:3213|2061|72(?:43|69))|57(?:3841|9745)))(?![a-z0-9])/i;
+export const axleEntry = /^KB-JD-OM(?:TA(?:30(?:581|775)|288(?:84|66))|RE(?:59(?:3213|2061|72(?:43|69))|57(?:3841|9745)))-[A-Z]\d-(?:TP|LOAD)-P\d+-\d+$/;
 
 // The EU evidence is attached to the original 7R entry, whose export
 // reference uses a different lookup format. Classify each edition separately.
