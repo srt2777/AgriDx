@@ -1,28 +1,32 @@
-// The two archives share one search surface. A staged card can never displace a formal ID.
+// The legacy set and each dated supplement share one index. A staged card can never displace a formal ID.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import release from '../../shared/card-archive-release.json' with { type: 'json' };
 
 export const cardDirectory = release.legacy;
 export const supplementDirectory = release.addition;
 export const cardAssetDir = release.assets;
-const metadataRoot = path.dirname(supplementDirectory);
+const digest = text => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
 const slug = /^[a-z0-9-]+\.md$/;
-async function readJson(root, name) {
+async function readJson(root, metadataRoot, name) {
   return JSON.parse(await readFile(path.join(root, metadataRoot, name), 'utf8'));
 }
-async function metadata(root, filename, info) {
+async function metadata(root, metadataRoot, filename, info) {
   if (!info) throw Error('Missing card manifest: ' + filename);
   const file = path.join(root, metadataRoot, '附件元数据', filename.slice(0,-3) + '.jsonl');
-  const rows = (await readFile(file, 'utf8')).trim().split(/\r?\n/).map(line => JSON.parse(line));
+  const content = await readFile(file, 'utf8');
+  if (info.metadataSha256 && digest(content) !== info.metadataSha256) throw Error('Changed card metadata: ' + filename);
+  const rows = content.trim().split(/\r?\n/).map(line => JSON.parse(line));
   const byId = new Map(rows.map(row => [row.entry_id, row]));
   if (rows.length !== info.count || byId.size !== rows.length) throw Error('Card manifest count mismatch: ' + filename);
   return byId;
 }
 
-export async function buildCardCatalog(root, emitDocument) {
-  const [manifest, rules, shadow] = await Promise.all(['附件来源.json','引用规则.json','正式同号.json'].map(name => readJson(root, name)));
+async function readSupplement(root, directory) {
+  const metadataRoot = path.dirname(directory);
+  const [manifest, rules, shadow] = await Promise.all(['附件来源.json','引用规则.json','正式同号.json'].map(name => readJson(root, metadataRoot, name)));
   if (manifest.schema !== 1 || rules.schema !== 1 || !Array.isArray(shadow)) throw Error('Unknown card archive schema');
   const groups = new Map();
   for (const [group, ids] of Object.entries(rules.sameText)) {
@@ -32,11 +36,27 @@ export async function buildCardCatalog(root, emitDocument) {
     }
   }
   const excluded = new Set(shadow);
+  return { manifest, rules, excluded, groups, metadataRoot };
+}
+
+export async function buildCardCatalog(root, emitDocument) {
+  const first = await readSupplement(root, supplementDirectory);
+  const directories = [
+    { base: cardDirectory, policy: first },
+    { base: supplementDirectory, policy: first },
+    ...await Promise.all(release.updates.map(async item => ({
+      base: item.directory, batch: item.batch, policy: await readSupplement(root, item.directory),
+    }))),
+  ];
   const catalog = [];
   const ids = new Set();
   const names = new Set();
-  for (const base of [cardDirectory, supplementDirectory]) {
-    const supplement = base === supplementDirectory;
+  const policyIds = new Map();
+  for (const { base, batch, policy } of directories) {
+    const { manifest, rules, excluded, groups, metadataRoot } = policy;
+    const supplement = base !== cardDirectory;
+    if (!policyIds.has(policy)) policyIds.set(policy, new Set());
+    const owned = policyIds.get(policy);
     const directory = path.join(root, base);
     const files = (await readdir(directory)).sort();
     if (supplement && files.length !== Object.keys(manifest.documents).length) throw Error('Missing card documents');
@@ -44,8 +64,11 @@ export async function buildCardCatalog(root, emitDocument) {
       if (!slug.test(filename) || names.has(filename)) throw Error('Unexpected card document: ' + filename);
       names.add(filename);
       const info = supplement ? manifest.documents[filename] : undefined;
-      const byId = supplement ? await metadata(root, filename, info) : undefined;
+      const byId = supplement ? await metadata(root, metadataRoot, filename, info) : undefined;
       const markdown = await readFile(path.join(directory, filename), 'utf8');
+      if (batch && (!info.cardFileSha256 || !info.metadataSha256 || digest(markdown) !== info.cardFileSha256)) {
+        throw Error('Changed source document: ' + filename);
+      }
       const cards = [];
       const modelSets = [];
       const lines = markdown.split(/\r?\n/);
@@ -61,6 +84,7 @@ export async function buildCardCatalog(root, emitDocument) {
         const key = id.toUpperCase();
         if (ids.has(key)) throw Error('Duplicate candidate ID: ' + id);
         ids.add(key);
+        owned.add(key);
         count++;
         const row = byId?.get(id);
         if (byId && (!row || row.line !== i+1 || row.title !== title || row.source_id !== info.sourceId ||
@@ -77,7 +101,7 @@ export async function buildCardCatalog(root, emitDocument) {
         }
         const reason = rules.exactOnly[id];
         if (reason) attributes.hold = reason.join('、');
-        if (groups.has(id)) attributes.group = groups.get(id);
+        if (groups.has(id)) attributes.group = batch ? batch + '/' + groups.get(id) : groups.get(id);
         const card = [id, title, i+1];
         if (Object.keys(attributes).length) card.push(attributes);
         cards.push(card);
@@ -93,6 +117,7 @@ export async function buildCardCatalog(root, emitDocument) {
       const doc = { filename, title, source, cards };
       if (info) {
         doc.supplement = true;
+        if (batch) doc.batch = batch;
         doc.models = info.models;
         doc.brand = info.brand;
         if (modelSets.length) doc.modelSets = modelSets;
@@ -103,10 +128,48 @@ export async function buildCardCatalog(root, emitDocument) {
       emitDocument?.(filename, markdown);
     }
   }
-  for (const id of [...excluded, ...groups.keys(), ...Object.keys(rules.exactOnly)]) {
-    if (!ids.has(id.toUpperCase())) throw Error('Unknown card in citation rules: ' + id);
+  for (const [{excluded, groups, rules}, owned] of policyIds) {
+    for (const id of [...excluded, ...groups.keys(), ...Object.keys(rules.exactOnly)]) {
+      if (!owned.has(id.toUpperCase())) throw Error('Unknown card in citation rules: ' + id);
+    }
   }
   return catalog;
+}
+
+// Keep the filename, source, models and ID range in the small directory.
+// The browser can reject irrelevant manuals before it downloads any headings.
+export function emitCardIndex(catalog, emit) {
+  const directory = [];
+  let part = 0;
+  let size = 0;
+  let group = {};
+  function flush() {
+    if (!size) return;
+    emit('titles-' + part + '.json', JSON.stringify(group));
+    group = {};
+    size = 0;
+    part++;
+  }
+  for (const { cards, ...doc } of catalog) {
+    if (size + cards.length > 2500) flush();
+    const keys = cards.map(([key]) => key.toUpperCase()).sort();
+    // Legacy files lack structured models. Reject absent model tokens cheaply,
+    // while still finding variants documented only in a heading.
+    if (!doc.models) {
+      const tokens = new Set();
+      for (const [,title] of cards) {
+        for (const word of title.normalize('NFKC').toLowerCase().match(/[a-z0-9]+(?:[.][0-9]+)?/g) ?? []) {
+          if (/\d/.test(word)) tokens.add(word);
+        }
+      }
+      doc.headingTokens = [...tokens].sort();
+    }
+    group[doc.filename] = cards;
+    size += cards.length;
+    directory.push({ ...doc, cards: [], part, count: cards.length, first: keys[0], last: keys.at(-1) });
+  }
+  flush();
+  emit('catalog.json', JSON.stringify(directory));
 }
 
 export function previewCardAssets(root) {
@@ -115,7 +178,7 @@ export function previewCardAssets(root) {
     async generateBundle() {
       const emit = (name, data) => this.emitFile({ type: 'asset', fileName: cardAssetDir + '/' + name + '.gz', source: gzipSync(data) });
       const catalog = await buildCardCatalog(root, emit);
-      emit('catalog.json', JSON.stringify(catalog));
+      emitCardIndex(catalog, emit);
     },
   };
 }

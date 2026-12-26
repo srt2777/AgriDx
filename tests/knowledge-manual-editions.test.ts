@@ -2486,3 +2486,160 @@ test('6M 只按随车手册的印次和出厂爬行传动分表，信息不足�
   }
   assert.equal(calls, 0);
 });
+
+test('2025R distinguishes export and North American power evidence, including a short serial follow-up', async () => {
+  let calls = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { calls++; throw Error('local manual'); } },
+    { config: { logDecisions: false } });
+  const machine = { brand: '约翰迪尔', machineType: '拖拉机', model: '2025R' };
+  function session() {
+    const messages: { role: 'user' | 'assistant'; content: string }[] = [];
+    return async (content: string) => {
+      messages.push({role: 'user', content});
+      const answer = await service(parseDiagnosticRequest({ ...machine, diagnosisMode: 'knowledge_only', messages }));
+      messages.push({role: 'assistant', content: answer.choices[0].message.content});
+      return answer.diagnosticReply!;
+    };
+  }
+  for (const [book, serial, power, page] of [
+    ['OMTR122882 E2', 'NP000001', '12.8', '131'], ['OMTR139957 J4', 'RS000001', '13.6', '132'],
+    ['OMTR135773 E3', 'NP000001', '12.8', '138'], ['OMTR153282 K5', 'RS000001', '13.6', '146'],
+  ]) {
+    const ask = session();
+    const first = await ask('我这台2025R动力输出轴多少马力？');
+    assert.match(first.questions[0].text, /OMTR/);
+    assert.doesNotMatch(first.understanding, /12\.8|13\.6/);
+    assert.match((await ask(book)).questions[0].text, /序列号/);
+    const answer = await ask(serial);
+    assert.ok(answer.understanding.includes(power + ' kW'));
+    assert.ok(answer.sourceNote.includes(book.split(' ')[0]));
+    assert.ok(answer.sourceNote.includes('第' + page + '页'));
+    assert.equal(answer.understanding.split(power + ' kW').length, 2);
+  }
+  const clarify = session();
+  assert.match((await clarify('我这台2025R多少匹？')).questions[0].text, /发动机.*PTO/);
+  await clarify('发动机');
+  await clarify('OMTR122882 E2');
+  const gross = await clarify('NP002321');
+  assert.match(gross.understanding, /17\.8 kW.*23\.9 hp.*J1995/);
+  for (const question of ['英文出口版操作手册 OMTR139957 J4，整机序列号 NP000091。PTO功率是多少？',
+    '英文出口版操作手册 OMTR139957 E2，整机序列号 RS000001。PTO功率是多少？',
+    '北美版操作手册 OMTR122882 E2，整机序列号 NP000091。PTO功率是多少？']) {
+    const reply = await session()(question);
+    assert.doesNotMatch(reply.understanding, /12\.8|13\.6/);
+  }
+  // A text match on the pump must not turn a specification request into
+  // a contamination diagnosis. The torque unit gap also belongs to the
+  // original row, even though the request contains “额定转速”.
+  for (const mode of ['auto', 'knowledge_only'] as const) {
+    for (const [book, serial, page] of [['OMTR139957 J4', 'RS000001', '132'], ['OMTR122882 E2', 'NP000001', '131']]) {
+      for (const [topic, value, id] of [
+        ['液压泵型式是什么', '齿轮泵', '024'], ['静液压泵是什么', 'Open Center', '025'],
+        ['发动机在额定转速下的扭矩是多少', '未在 53.1 旁标出公制单位', '010'],
+        ['额定转速是多少', '3200 rpm', '007'],
+      ]) {
+        const content = '2025R 英文出口操作手册 ' + book + '，整机序列号 ' + serial + '。' + topic + '？';
+        const response = await service(parseDiagnosticRequest({
+          ...machine, diagnosisMode: mode, messages: [{ role: 'user', content }],
+        }));
+        const answer = response.diagnosticReply!;
+        assert.ok(answer.understanding.includes(value));
+        assert.equal(answer.causes.length, 0);
+        assert.ok(answer.sourceNote.includes('第' + page + '页'));
+        assert.ok(answer.sourceNote.includes('P146-' + id));
+      }
+    }
+  }
+  const danger = session();
+  await danger('2025R 的 PTO 功率是多少？');
+  await danger('OMTR122882 E2');
+  const stop = await danger('PTO 还在转能伸手清理吗？');
+  assert.match(stop.understanding, /停止|停机|危险/);
+  assert.doesNotMatch(stop.understanding, /12\.8|13\.6|整机序列号/);
+  assert.equal(calls, 0);
+});
+
+test('Kubota topics match the publication, explicit drive column, warning label and cited table', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local manual'); } },
+    { config: { logDecisions: false } });
+  const us = '美国版随车操作手册 3C341-9971-1。';
+  const machine = { brand: '久保田', machineType: '拖拉机', model: 'M7040SUD' };
+  const ask = async (question: string) => (await service(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply!;
+  const engine = await ask(us + '发动机排量多少？');
+  assert.match(engine.understanding, /3331 cm³/);
+  assert.match(engine.sourceNote, /第20页.*P020-/);
+  assert.equal(engine.causes.length, 0);
+  for (const [config, value] of [['两驱', '1 至 5 mm'], ['四驱', '2 至 8 mm']]) {
+    const answer = await ask(us + '实车' + config + '。前轮前束多少？');
+    assert.ok(answer.understanding.includes(value));
+    assert.match(answer.sourceNote, /第78页/);
+  }
+  for (const query of [us, us + '两驱和四驱。', '欧洲版随车手册 3C341-9971-1。四驱。',
+    '美国版随车手册 3C341-9999-1。两驱。']) {
+    assert.doesNotMatch((await ask(query + '前轮前束多少？')).understanding, /1 至 5 mm|2 至 8 mm/);
+  }
+  const decal = await ask(us + '安全标贴 3N300-9892-1 表示什么？');
+  assert.match(decal.sourceNote, /第18页/);
+  assert.ok(resolveScope('手册编号 3N300-9892-1', machine).manualNumbers?.includes('3N300-9892-1'));
+  assert.doesNotMatch((await ask(us + '手册编号 3N300-9892-1，发动机排量？')).understanding, /3331/);
+  assert.match((await ask(us + '油箱容量多大？')).understanding, /70 L/);
+  for (const part of ['液压油箱', '机油箱', '备用油箱']) {
+    assert.doesNotMatch((await ask(us + part + '容量多大？')).understanding, /70 L/);
+  }
+  const oil = await ask(us + '发动机机油多久换？');
+  assert.match(oil.understanding, /50 小时.*400 小时/);
+  const filter = await ask(us + '机油滤清器多久换？');
+  assert.match(filter.understanding, /机油滤清器.*50 小时.*400 小时/);
+  assert.notEqual(oil.sourceNote, filter.sourceNote);
+  const coolant = await ask(us + '防冻液比例？');
+  assert.match(coolant.understanding, /50%.*低于 50%.*不能/);
+  assert.match(coolant.sourceNote, /第84页.*第85页/);
+});
+
+
+test('Kubota asks only for missing data, follows observations and interrupts a manual lookup for a live danger', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local manual'); } },
+    { config: { logDecisions: false } });
+  const us = '美国版随车操作手册 3C341-9971-1。';
+  const machine = { brand: '久保田', machineType: '拖拉机', model: 'M7040SU' };
+  function session() {
+    const messages: { role: 'user' | 'assistant'; content: string }[] = [];
+    return async (question: string) => {
+      messages.push({role: 'user', content: question});
+      const result = await service(parseDiagnosticRequest({ ...machine, diagnosisMode: 'knowledge_only', messages }));
+      messages.push({role: 'assistant', content: result.choices[0].message.content});
+      return result.diagnosticReply!;
+    };
+  }
+  const ask = session();
+  assert.match((await ask('这车的前轮前束多少？')).questions[0].text, /编号.*版本/);
+  const missing = await ask('美国版 3C341-9971-1');
+  assert.match(missing.questions[0].text, /两轮驱动.*四轮驱动/);
+  assert.doesNotMatch(missing.understanding, /\bmm\b/);
+  assert.match((await ask('四驱')).understanding, /2 至 8 mm/);
+  const stop = session();
+  await stop(us + '前轮前束多少？');
+  const danger = await stop('还没停稳，水温太高了能不能开水箱盖？');
+  assert.match(danger.understanding, /不要在热机或带压时开盖/);
+  assert.doesNotMatch(danger.understanding, /前轮前束|至 8 mm/);
+  const symptom = await session()(us + '我车现在没冒黑烟，动力不足，咋回事');
+  assert.ok(symptom.causes.some(cause => cause.text.includes('空气滤清器') &&
+    cause.evidenceIds.includes('KB-M7040SU-3C34199711-002')));
+  assert.match(symptom.sourceNote, /第89页/);
+  assert.doesNotMatch(symptom.sourceNote, /KB-M7040SU-3C34199711-004/);
+  const smoke = await session()(us + '排气管冒黑烟，咋回事？');
+  assert.match(smoke.sourceNote, /KB-M7040SU-3C34199711-004/);
+  assert.match(smoke.questions[0].text, /冷车|负荷/);
+  const fluids = session();
+  const clarify = await fluids(us + '液压油箱多大？');
+  assert.match(clarify.questions[0].text, /发动机机油.*变速箱油/);
+  assert.doesNotMatch(clarify.understanding, /70 L|44 L|11 L/);
+  assert.match((await fluids('变速箱油')).understanding, /44 L/);
+  const separate = session();
+  await separate(us + '液压油箱多大？');
+  assert.match((await separate('单独的液压油箱')).understanding, /别套用变速箱/);
+  const other = await session()(us + '提升器无力');
+  assert.ok(!other.causes.some(cause => cause.evidenceIds.includes('KB-M7040SU-3C34199711-002')));
+});

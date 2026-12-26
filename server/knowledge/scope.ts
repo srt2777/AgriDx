@@ -179,9 +179,25 @@ export function archiveModelKey(model: string): string {
   return canonicalModel(normalizeModel(model));
 }
 
+// A few Kubota decal part numbers resemble tractor identities or even
+// publication numbers (e.g. 3N300-9892-1). Only remove an explicitly labelled
+// part from identity parsing. The lookup still sees the original characters.
+function withoutKubotaDecalIds(text: string): string {
+  return text.replace(/(?<![a-z0-9_.-])(?:TA040-(?:4958-1|4965-2|4935-1|4959-3)|3N300-9892-1)(?![a-z0-9_.-])/gi,
+    (code, index: number) => {
+      const before = text.slice(Math.max(0, index - 35), index);
+      const after = text.slice(index + code.length, index + code.length + 25);
+      if (/(?:型号|机型|车型|手册|说明书|MODEL)(?:编号)?\s*[:：=]?\s*$/i.test(before) ||
+          /^\s*(?:型|机型|拖拉机|手册|说明书)/.test(after)) return code;
+      const label = /(?:标贴|标签|贴纸|警示贴|警告贴|安全标牌)(?:\s*(?:零件号|编号|代号))?\s*[:：=#]?\s*$/.test(before) ||
+        /^\s*(?:号|的)?\s*(?:安全|警告|警示|危险|蓄电池)?(?:标贴|标签|贴纸|警示贴|警告贴|安全标牌)/.test(after);
+      return label ? ' '.repeat(code.length) : code;
+    });
+}
+
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
-  const normalized = joinPublicationNumber(text.normalize('NFKC')).toUpperCase()
+  const normalized = joinPublicationNumber(withoutKubotaDecalIds(text.normalize('NFKC'))).toUpperCase()
     .replace(/\b52121611\s*\/\s*(\d{2})\b/g, '52121611/$1')
     .replace(/\b(1856)[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b/g, '$1-$2-$3');
   return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|52121611\/\d{2}|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
@@ -636,7 +652,7 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/\bTL108[01]\b/gi, (number, offset: number, query: string) =>
       /安装(?:点|图)|图号|平面图|示意图|图\s*TL108[01]/i.test(query) &&
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
-  const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(machineText))))
+  const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(withoutKubotaDecalIds(machineText)))))
     // In a gear label such as 前进B3挡, B3 names the ratio rather than the machine.
     .replace(/((?:前进|倒车|倒退)\s*)((?:[LH]\s*[-‐–]\s*)?[A-D]\s*(?:[1-9]|R))(?=\s*(?:挡|档))/gi,
       (_match, direction: string, gear: string) => direction + ' '.repeat(gear.length))
@@ -1109,8 +1125,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚|新西兰)版|国行|美版|非欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|(?:并非|不是|不是按|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?欧(?:洲(?:\s*[／/]?\s*出口)?|盟)?版|\b(?:North American|US|Chinese)\s+edition|\b(?:not|possibly)\s+(?:an?\s+)?(?:EU|European)\s*(?:(?:\/\s*)?Export\s+)?edition/i.test(queryIdentity);
   // Language is not a market. A Simplified Chinese export manual is
   // distinct from a China-market edition and from an English translation.
-  const chineseManual = /(?:简体)?中文(?:通用)?(?:出口)?(?:版|手册|说明书)|\bChinese[ -](?:language\s+manual|export\s+edition)\b/i.test(queryIdentity);
-  const thirdLanguage = /(?:繁体中文|日文|日语|德文|法文|俄文|西班牙文|葡萄牙文)(?:出口)?(?:版|手册|说明书)|\b(?:Japanese|German|French|Russian|Spanish|Portuguese)[ -]language\s+manual\b/i.test(queryIdentity);
+  const chineseManual = /(?:简体)?中文(?:通用)?(?:出口)?(?:随车)?(?:操作|使用|保养|维修)?(?:版|手册|说明书)|\bChinese[ -](?:language\s+manual|export\s+edition)\b/i.test(queryIdentity);
+  const thirdLanguage = /(?:繁体中文|日文|日语|德文|法文|俄文|西班牙文|葡萄牙文)(?:出口)?(?:随车)?(?:操作|使用|保养|维修)?(?:版|手册|说明书)|\b(?:Japanese|German|French|Russian|Spanish|Portuguese)[ -]language\s+manual\b/i.test(queryIdentity);
   const nonEnglishManual = chineseManual || thirdLanguage;
   const incompatibleChineseExport = thirdLanguage || genericEnglishExportEdition ||
     /英文(?:版|手册|说明书)|英语版|\bEnglish[ -](?:language\s+manual|edition)\b|(?:不是|并非|不确定|未核对|未确认|可能|假设)\s*(?:是|是否是|是否)?\s*(?:随车手册|(?:简体)?中文(?:出口)?版|OM[A-Z]+\s*\d+|[A-Z]\d{1,2}版)/i.test(documentQuery);

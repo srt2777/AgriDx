@@ -1,7 +1,7 @@
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { archiveApplicability, type ResolvedScope } from '../knowledge/scope';
-import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { hasIndexedReference, isManualDirectoryLookup, referenceVerification } from '../knowledge/evidence';
 import { MANUAL_TOPIC, manualTopicMatches } from '../knowledge/manual-topic';
 import { editionField } from './edition-lookup';
 import { assessSuggestedAction } from './answerGuard';
@@ -14,6 +14,10 @@ const FIELDS = new Map([['机型资料', '资料内容'], ['操作/维护知识'
 // usual paths. A topic marker by itself is never proof of review.
 export function manualPoint(question: string, chunks: readonly KnowledgeChunk[], resolved: ResolvedScope):
     { chunk: KnowledgeChunk; fact: string; bookOnly: boolean; citation?: string } | undefined {
+  // A chapter or page request names the subject, but needs the directory
+  // locator rather than the procedure described on the destination page.
+  if (isManualDirectoryLookup(question) && chunks.some(row => row.entryType === '资料索引' &&
+      row.applicability === 'matched' && referenceVerification(row.status) === 'verified')) return;
   const lookup = editionField(question, resolved);
   if (!resolved.brand || resolved.models.filter(model => model !== '国三' && model !== '国四').length !== 1 || resolved.ambiguous || resolved.identityConflict ||
       !lookup && !chunks.some(row => row.text.includes('- 检索主题：')) ||
@@ -62,11 +66,15 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
 export function citedPoint(point: NonNullable<ReturnType<typeof manualPoint>>, model: string, safety?: DiagnosticReply): DiagnosticReply {
   const { chunk, fact } = point;
   const scope = chunk.scopeBoundary!.split('\n').at(-1)!.split('。')[0].replace(/^仅限/, '');
+  // The safety plan may already include the exact diagram reading. Keep
+  // all additional conditions, warnings and actions, including partial matches.
+  const safetyNote = safety?.understanding.split('\n')
+    .filter(line => line.trim().replace(/^这本手册的图表记载，/, '') !== fact).join('\n');
   const note = scope.includes(model) ? scope : model + ' · ' + scope;
   return {
     topic: chunk.heading.split('｜').at(-1),
     understanding: [fact, point.bookOnly && '仅供查阅所选手册。版次和序列号覆盖待核实，配套前须按实车和机具说明书确认。',
-      safety?.understanding].filter(Boolean).join('\n'),
+      safetyNote].filter(Boolean).join('\n'),
     supportLevel: 'reference_only', questions: [], causes: [],
     suggestions: safety?.suggestions.filter(s => !s.evidenceIds.length) ?? [],
     sourceNote: (point.citation ?? note + ' · ' + chunk.locator) + ' ' + chunk.entryId,

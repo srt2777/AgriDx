@@ -1,8 +1,9 @@
+import { printedFieldRequest } from '../knowledge/manual-topic';
 import { axleEntry, axleSubjects } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosisCandidateAssessment, DiagnosticCoverageKey, DiagnosticRiskLevel, DiagnosisMode, RouteReason } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
-import { hasIndexedReference, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
+import { hasIndexedReference, isManualValueLookup, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
 import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { sriSpeedSubjects } from '../knowledge/sri-speed';
 import { rimTreadSubjects } from '../knowledge/rim-tread';
@@ -127,7 +128,22 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     ? manualPoint(input.currentQuery, input.retrieved, resolved) : undefined;
   const axle = only?.entryId && axleEntry.test(only.entryId) && !input.reportedDanger && !input.clarificationNeeded &&
     !input.faultCodeClarification && !input.scope.engineModel && axleSubjects(input.currentQuery).size > 0;
-  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? (!isAssisted && only &&
+  // An exact printed specification is a document lookup. A fault row
+  // mentioning the same component must not replace the selected table row.
+  const specification = !isAssisted && !point && !tyreField && !input.reportedDanger && !input.clarificationNeeded &&
+    !input.faultCodeClarification && !input.scope.engineModel && !input.scope.faultCodes?.length &&
+    !requestedFaultCodes(input.currentQuery, []).length && resolved.models.length === 1 &&
+    resolved.manualNumbers?.length === 1 && resolved.manualIssues?.length === 1 &&
+    resolved.machineSerial && isManualValueLookup(input.currentQuery) &&
+    !/故障|异常|失效|不正常|泄漏|漏油|报警|坏了|没劲|怎么办|能否|能不能|怎么修|怎么调|为什么|原因|怎么查|区别|对比/.test(input.currentQuery)
+    ? diagramReference(input.currentQuery, input.retrieved.filter(row =>
+      row.entryType === '机型资料' && row.requiresExactModel && !row.retrieval?.referenceOnly &&
+      row.requiredManualNumber === resolved.manualNumbers?.[0] && row.requiredManualIssue === resolved.manualIssues?.[0] &&
+      row.minimumMachineSerial && printedFieldRequest(input.currentQuery, row.text) &&
+      hasIndexedReference(row) && referenceVerification(row.status) === 'verified' &&
+      row.applicability === 'matched' && archiveApplicability(row, resolved) === 'matched' &&
+      row.scopeBoundary?.trim() && !UNCERTAIN_SCOPE.test(row.scopeBoundary)))?.chunk : undefined;
+  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? specification ?? (!isAssisted && only &&
     (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
@@ -162,6 +178,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
       (['component', 'general'].includes(chunk.retrieval.tier) || chunk.retrieval.recall === 'vector');
     const excluded = invalidScore || verification === 'failed' || modelMatch === 'conflict' || level === 'low' && !structuralReference || Boolean(chunk.entryId && !sourceIndexed && !learningReference);
     const directEligible = !isAssisted && !excluded && !chunk.retrieval?.referenceOnly &&
+      (!specification || chunk === specification) &&
       !['component', 'general'].includes(chunk.retrieval?.tier ?? '') && sourceIndexed && (chunk === chart || TECHNICAL.has(chunk.entryType ?? '')) && modelMatch === 'exact' && verification === 'verified' &&
       [chunk.locator, chunk.version, chunk.scopeBoundary].every(v => v?.trim()) && (chunk === exact || !tyreField && level === 'high' && coverageSufficient && chunk.diagnosticMetadata?.riskLevel === 'low');
     return { entryId: chunk.entryId, sourceId: chunk.sourceId, relevance: { score, method: score === null ? 'unavailable' : 'keyword-weighted-overlap', calibrated: false, level },

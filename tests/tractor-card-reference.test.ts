@@ -4,12 +4,14 @@ import { createReadStream } from 'node:fs';
 import { createInterface } from 'node:readline';
 import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import path from 'node:path';
+import release from '../shared/card-archive-release.json';
 import scopeTokens from '../shared/tractor-card-scope-tokens.json';
 import assert from 'node:assert/strict';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
-import { buildCardCatalog, cardDirectory, supplementDirectory } from '../scripts/lib/card-archive.mjs';
+import { buildCardCatalog, cardDirectory, supplementDirectory, emitCardIndex } from '../scripts/lib/card-archive.mjs';
 import { createDiagnosticService } from '../server/diagnosis/service';
+import { loadKnowledgeBase } from '../server/knowledge/retriever';
 import { tractorCards } from '../server/knowledge/card-archive';
 import { cardLookupReply, createCardArchive, cardModelTokens } from '../shared/card-reference';
 
@@ -18,8 +20,13 @@ const query = '3120R 的空气滤清器如何保养？';
 const chat = createDiagnosticService({hasAnyConfigured: () => false, chat: async () => { throw Error('unexpected provider call'); }},
   {cardArchive: tractorCards, config: {logDecisions:false}});
 
+let testCatalog: ReturnType<typeof buildCardCatalog> | undefined;
+function referenceDocuments() {
+  return testCatalog ??= buildCardCatalog(process.cwd());
+}
+
 test('all active candidate IDs have a unique Markdown heading; canonical and retired cards stay in their original paths', async () => {
-  const catalog = await buildCardCatalog(process.cwd());
+  const catalog = await referenceDocuments();
   const expectedTokens = new Set(catalog.flatMap(cardModelTokens));
   assert.deepEqual(scopeTokens, [...expectedTokens].sort());
   const ids = new Set(catalog.flatMap(doc => doc.cards.map(row => row[0])));
@@ -40,6 +47,23 @@ test('all active candidate IDs have a unique Markdown heading; canonical and ret
     }
   }
   assert.equal(newIds.size,43470);
+  const updateIds = new Set<string>();
+  const retired: string[] = [];
+  for (const update of release.updates) {
+    const root = path.dirname(update.directory);
+    const folder = path.join(root,'附件元数据');
+    for (const name of await readdir(folder)) {
+      for (const line of (await readFile(path.join(folder,name),'utf8')).trim().split(/\r?\n/)) {
+        const row = JSON.parse(line);
+        assert.equal(row.usage,'reference-only');
+        assert.ok(!expectedIds.has(row.entry_id));
+        updateIds.add(row.entry_id);
+        expectedIds.add(row.entry_id);
+      }
+    }
+    retired.push(...JSON.parse(await readFile(path.join(root,'正式同号.json'),'utf8')));
+  }
+  assert.equal(updateIds.size,18416);
   // Independent of the release's exclusion list. Fail CI on a future promotion left in the reference catalog.
   const base = path.resolve(supplementDirectory, '../../..');
   const removed: string[] = [];
@@ -52,10 +76,10 @@ test('all active candidate IDs have a unique Markdown heading; canonical and ret
     }
   }
   const promoted = JSON.parse(await readFile(path.join(supplementDirectory,'..','正式同号.json'),'utf8')) as string[];
-  assert.deepEqual(removed.sort(), promoted.slice().sort());
-  assert.equal(removed.filter(key=>!newIds.has(key)).length,23);
+  assert.deepEqual(removed.sort(), promoted.concat(retired).sort());
+  assert.equal(removed.filter(key=>!newIds.has(key) && !updateIds.has(key)).length,23);
   assert.equal(ids.size,catalog.reduce((sum,d)=>sum+d.cards.length,0));
-  assert.equal(ids.size,65895-removed.filter(key=>newIds.has(key)).length);
+  assert.equal(ids.size,65895 + updateIds.size - removed.filter(key=>newIds.has(key) || updateIds.has(key)).length);
   assert.ok(!ids.has('KB-JD-3010-OMR28873R-060'));
   assert.deepEqual(ids, expectedIds);
   assert.ok(!ids.has('KB-JD-6R-719'));
@@ -66,6 +90,9 @@ test('all active candidate IDs have a unique Markdown heading; canonical and ret
 });
 
 test('agent tools discover by topic, read by exact ID and validate source identity',async () => {
+  // As in createServerRuntime, initialize the formal snapshot before
+  // starting the timer for an individual tool call. Keep the timeout intact.
+  loadKnowledgeBase();
   const executor = new ToolExecutor(buildContextRegistry(undefined, undefined, tractorCards));
   const result = await executor.execute('search_reference_cards', {query});
   assert.ok(result.ok);
@@ -108,13 +135,23 @@ test('missing data yields no fabricated references, a later request may retry, a
 test('static chat loads the compressed catalog and only the referenced Markdown document',async t => {
   const { gzipSync } = await import('node:zlib');
   const { requestChatStream } = await import('../src/features/chat/api');
-  const catalog = (await buildCardCatalog(process.cwd())).filter(doc => doc.filename === 'branson-20r.md');
+  const catalog = await referenceDocuments();
+  const parts = new Map<string,string>();
+  emitCardIndex(catalog, (name,text) => parts.set(name+'.gz',text));
+  const directory = JSON.parse(parts.get('catalog.json.gz')!) as { count: number; cards: string[]; part: number; filename: string }[];
+  assert.equal(directory.length, catalog.length);
+  assert.ok(directory.every(doc => doc.cards.length === 0 && doc.count > 0 && parts.has('titles-' + doc.part + '.json.gz')));
+  assert.ok(gzipSync(parts.get('catalog.json.gz')!).length * 10 < gzipSync(JSON.stringify(catalog)).length);
   const requested: string[] = [];
   t.mock.method(globalThis, 'fetch', async (url: string) => {
     const name = String(url).split('/').pop()!;
-    if (name === 'catalog.json.gz') {
+    if (parts.has(name)) {
       requested.push(name);
-      return new Response(gzipSync(JSON.stringify(catalog)));
+      return new Response(gzipSync(parts.get(name)!));
+    }
+    if (name === 'kubota-m7040su-m7040sud-operators-manual.md.gz') {
+      requested.push(name);
+      return new Response(gzipSync(await readFile(path.join(release.updates[0].directory,name.slice(0,-3)))));
     }
     if (name === 'branson-20r.md.gz') {
       requested.push(name);
@@ -129,10 +166,55 @@ test('static chat loads the compressed catalog and only the referenced Markdown 
     const reply = await requestChatStream({messages:[{role:'user',content:id}]},new AbortController().signal,'unavailable',()=>{});
     assert.match(reply.content,/空气滤清器清洁/);
     assert.equal(reply.knowledgeSources?.[0].usage,'reference-only');
-    assert.deepEqual(requested,['catalog.json.gz','branson-20r.md.gz']);
+    assert.deepEqual(requested,['catalog.json.gz','titles-0.json.gz','branson-20r.md.gz']);
+    const { previewTractorCards } = await import('../src/dev-preview/reference-cards');
+    const start = requested.length;
+    const question = 'M7040SU 要怎么换机油？';
+    assert.deepEqual(await previewTractorCards.search(question), await tractorCards.search(question));
+    assert.equal(requested.length-start, 2);
+    assert.match(requested[start], /^titles-\d+\.json\.gz$/);
+    assert.match(requested[start+1], /^kubota-m7040su-m7040sud-/);
+    const [held] = await previewTractorCards.search('KB-KUBOTA-M7040SU-M7040SUD-OM-016');
+    assert.match(held.title, /原卡待核对/);
+    assert.equal(requested.length-start, 2);
   } finally {
     if (previous === undefined) delete host.__AGRIDX_DEV_PREVIEW__;
     else host.__AGRIDX_DEV_PREVIEW__ = previous;
+  }
+});
+
+test('dated reference cards preserve the book and common conditions without lending authority to an OCR row', async () => {
+  const [oil] = await tractorCards.search('M7040SU 要怎么换机油？');
+  assert.equal(oil.entryId, 'KB-KUBOTA-M7040SU-M7040SUD-OM-080');
+  assert.equal(oil.citation.sourceId, 'SRC-KB-M7040SU-3C34199711');
+  assert.match(oil.citation.source, /\/fb4d715c669d0f8f464924437691147d7ebe09fa\/.+20261226_知识卡增补\/.+#L406$/);
+  assert.match(oil.citation.locator, /PDF物理第80页/);
+  assert.match(oil.citation.scopeBoundary ?? '', /M7040SU.*M7040SUD/);
+  assert.doesNotMatch(oil.body, /本段沿用全册共同条件|^## /m);
+  assert.equal(oil.citation.diagnosticEvidence, false);
+  assert.equal(oil.citation.usage, 'reference-only');
+  assert.equal(oil.citation.referenceVerification, 'pending');
+  assert.equal((await tractorCards.search('M7040SUD 水温'))[0]?.entryId, 'KB-KUBOTA-M7040SU-M7040SUD-OM-041');
+  assert.equal((await tractorCards.search('M7040SUD 冷却液温度'))[0]?.entryId, 'KB-KUBOTA-M7040SU-M7040SUD-OM-041');
+  for (const q of ['M7040SUD-1 电瓶', '2026R 液压', '2025R E2 RS000003 液压', '2025R J4 NP000058 液压',
+    '2025R NP000000 液压', '2025R OMTR139957 E2 液压', '2025R J7 液压']) {
+    assert.deepEqual(await tractorCards.search(q), [], q);
+  }
+  for (const [q, source] of [
+    ['2025R J4 液压', 'SRC-JD-2025R-OMTR139957-J4-EXPORT'],
+    ['2025R RS123456 液压', 'SRC-JD-2025R-OMTR139957-J4-EXPORT'],
+    ['2025R OMTR122882 液压', 'SRC-JD-2025R-OMTR122882-E2-EXPORT'],
+    ['2025R NP000001 液压', 'SRC-JD-2025R-OMTR122882-E2-EXPORT'],
+  ]) {
+    const results = await tractorCards.search(q);
+    assert.ok(results.length && results.every(row => row.citation.sourceId === source), q);
+  }
+  for (const key of ['KB-JD-2025R-OMTR139957-132', 'KB-JD-2025R-OM-131', 'KB-KUBOTA-M7040SU-M7040SUD-OM-016']) {
+    const [row] = await tractorCards.search(key);
+    assert.equal(row.entryId, key);
+    assert.match(row.title, /原卡待核对/);
+    assert.equal(row.citation.diagnosticEvidence, false);
+    assert.doesNotMatch(row.body, /12\.8|13\.6|适用条件：|贴花/);
   }
 });
 

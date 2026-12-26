@@ -1,3 +1,5 @@
+import { kubotaInquiry } from './kubota-inquiry';
+import { compactPowerField, compactPowerInquiry } from './compact-power';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { canonicalBrand, type ResolvedScope, type RetrievalContext } from '../knowledge/scope';
@@ -80,6 +82,8 @@ function prompt(d: Details) {
 export function editionInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
     { question: string; query: string; reply?: undefined } | { reply: DiagnosticReply; question?: undefined; query?: undefined } | undefined {
   const model = scope.model?.trim();
+  if (model?.toUpperCase() === '2025R') return compactPowerInquiry(history, scope);
+  if (model && /^M7040SUD?$/i.test(model)) return kubotaInquiry(history, scope);
   if (!model || !/^(?:3010|3020|4020|4120|4320|4520|4720)$/.test(model) || canonicalBrand(scope.brand) !== '约翰迪尔') return;
   let start = history.length - 1;
   while (start >= 2 && history.length - start < 5 && history[start - 1].role === 'assistant' &&
@@ -181,6 +185,7 @@ function field(d: Details, body: string) {
 export function editionField(question: string, scope: ResolvedScope) {
   if (scope.brand !== '约翰迪尔' || scope.models.length !== 1 || scope.manualNumbers?.length !== 1 ||
       scope.ambiguous || scope.identityConflict || scope.nonEnglishManual) return;
+  if (scope.models[0].toUpperCase() === '2025R') return compactPowerField(question, scope);
   const d = subject(question, scope.models[0]);
   if (!d?.book || !compatible(d) || d.book !== scope.manualNumbers[0]) return;
   const book = d.book;
