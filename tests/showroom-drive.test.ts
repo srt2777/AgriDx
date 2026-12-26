@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { autopilotInput, BOOST_MULTIPLIER, FIELD_PARAMS, hasManualInput, keysToDriveInput, planGuideRoute, resolveCollision, stepVehicle, steerAuthority, turnRadius, type Pose } from '../src/pages/ShowroomPage/showroom-drive';
-import { CROP_PLOTS, cropHeight, cropPlotAt, cropPlotCount, FIELD_OBSTACLES, gripForWeather, QUALITY_TIERS, terrainHeight } from '../src/pages/ShowroomPage/showroom-data';
+import { CROP_PLOTS, cropHeight, cropPlotAt, cropPlotCount, FIELD_OBSTACLES, gripForWeather, QUALITY_TIERS, startingQuality, terrainHeight } from '../src/pages/ShowroomPage/showroom-data';
 
 const start: Pose = { x: 0, z: 0, heading: 0, speed: 0, steer: 0 };
 
@@ -183,4 +183,13 @@ test('quality tiers thin the crops on low (frame-rate guard)', () => {
   assert.equal(QUALITY_TIERS.high.crops, 1);
   assert.ok(QUALITY_TIERS.medium.crops < 1 && QUALITY_TIERS.low.crops < QUALITY_TIERS.medium.crops);
   assert.ok(QUALITY_TIERS.low.crops <= 0.4);
+});
+
+test('展厅在窄屏和低内存设备降低初始渲染成本，三档均保留手动选择', () => {
+  assert.equal(startingQuality(390, 12, 8), 'low');
+  assert.equal(startingQuality(1440, 12, 2), 'low');
+  assert.equal(startingQuality(1024, 12, 8), 'medium');
+  assert.equal(startingQuality(1440, 4), 'medium');
+  assert.equal(startingQuality(1440, 8, 8), 'high');
+  assert.deepEqual(Object.keys(QUALITY_TIERS).sort(), ['high', 'low', 'medium']);
 });

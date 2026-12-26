@@ -14,7 +14,7 @@ import './showroom.css';
 import { useLang } from '@/hooks/useLang';
 import ShowroomScene from './ShowroomScene';
 import DiagnosisKiosk from './DiagnosisKiosk';
-import { FIELD, NANJING, QUALITY_TIERS, SHOWROOM_ZONES, SUITABILITY_COPY, WEATHER_PRESETS, forecast24h, forecastBarHeightPx, FORECAST_CHART_HEIGHT_PX, suitabilityFor, t70PartById, weatherById, zoneById, type QualityId, type WeatherId, type ZoneId } from './showroom-data';
+import { FIELD, NANJING, QUALITY_TIERS, startingQuality, SHOWROOM_ZONES, SUITABILITY_COPY, WEATHER_PRESETS, forecast24h, forecastBarHeightPx, FORECAST_CHART_HEIGHT_PX, suitabilityFor, t70PartById, weatherById, zoneById, type QualityId, type WeatherId, type ZoneId } from './showroom-data';
 import { blendWeather, nanjingForecastUrl, nextWeatherId, parseNanjingLive, WEATHER_TRANSITION_SECONDS, type NanjingLive } from './showroom-weather';
 import type { BlendedWeather } from './showroom-weather';
 import { planGuideRoute } from './showroom-drive';
@@ -46,7 +46,9 @@ export default function ShowroomPage() {
   const [rainDrops, setRainDrops] = useState(true);
   const engineRef = useRef<{ ctx: AudioContext; osc: OscillatorNode; gain: GainNode } | null>(null);
   const [weatherOpen, setWeatherOpen] = useState(false);
-  const [quality, setQuality] = useState<QualityId>('high');
+  const [quality, setQuality] = useState<QualityId>(() => startingQuality(
+    window.innerWidth, navigator.hardwareConcurrency, (navigator as Navigator & { deviceMemory?: number }).deviceMemory,
+  ));
   const [photoRequest, setPhotoRequest] = useState(0);
   const [focusZone, setFocusZone] = useState<ZoneId | null>(null);
   const [partId, setPartId] = useState<string | null>(null);

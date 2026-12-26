@@ -140,8 +140,12 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   if (/车速|地面速度|行驶速度/.test(text) && /PowrQuad|AutoQuad/i.test(text)) {
     clean = clean.replace(/(?<![a-z0-9-])B[1-4](?=\s*[挡档])/gi, '  ');
   }
-  // A repeated explicit issue label still describes the Deere publication.
-  if (/\bOM[A-Z]+\d+[A-Z]?\b/i.test(joinPublicationNumber(text))) {
+  // A standalone issue such as L4 may also name a machine. In a direct
+  // lookup of a known Deere card, only the explicitly labelled revision
+  // belongs to the publication. Keep bare or conflicting model names.
+  const deereLookup = /(?:版次|版本|\bISSUE|\bEDITION)/i.test(text) &&
+    [...requestedEntryIds(text)].some(id => id.startsWith('KB-JD-') && indexedReferenceIds.has(id));
+  if (deereLookup || /\bOM[A-Z]+\d+[A-Z]?\b/i.test(joinPublicationNumber(text))) {
     clean = clean.replace(/(?:版次|版本|\bISSUE|\bEDITION)\s*[:：]?\s*[A-Z]\d{1,2}(?![A-Z0-9]|[.-][A-Z0-9])/gi,
       reference => ' '.repeat(reference.length));
   }
