@@ -7,7 +7,7 @@
     "archive": 196916,
     "learning": 6971,
     "sources": 539,
-    "markdown_files": 1378
+    "markdown_files": 1379
   },
   "content_hash": {
     "entries": "ba071eadfecc66af003bb5e06e9f005d71bf6f2b88486005c49a936392ad2721",
@@ -21,7 +21,7 @@
     "learning_public_sources": "debec7f652735f9a6e69ca0062b7533b8f76ab2455c97d44abcc393216ec494a",
     "learning_terminology": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e",
     "terminology_source": "4e46f51952a624aaf64564699e56e31ba8bca070e7ed826d0513192c89dac0bd",
-    "markdown": "2400c1ea7e30af302658506de68bc85f69b59e3b6eacdab7807d4ea5232d3a98",
+    "markdown": "8095ddf596294eae3486f025dc09c456a3a9e8eb1244087ad91376abc81149fb",
     "learning_markdown": "08f3fce4bff57aec94ac834814d1db708616d06cf2c82878f847fcf9ba0d8229"
   }
 }
