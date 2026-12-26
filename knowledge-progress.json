@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T04:09:58+08:00",
+  "observedAt": "2026-12-27T05:58:09+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T04:09:58+08:00",
+        "observedAt": "2026-12-27T05:58:09+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23617,
+        "pagesWithFormalCitations": 23653,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-ee50eb3713b66ae309400cac60eab15f1c0a8917ead6c4a21c837d129fdfd725.json",
+  "indexAsset": "assets/manual-page-ledger-5acb5c48532a2f432fa881aa2e923ae57d4ef94eb721b715e3fc9dadbdef8907.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3394,6 +3394,13 @@
       "fully_split_pages": 0,
       "formal_source_commit": "83fb12e8e19d4bba2d6633046596dbfad9216e1c",
       "at": "2026-12-27T04:09:58+08:00"
+    },
+    "kb-yto-nortrac-compact-20261227": {
+      "approved_entries": 403,
+      "reference_pages": 36,
+      "fully_split_pages": 0,
+      "formal_source_commit": "f333c39e808c9ed17c1525dd32a68597c65913a4",
+      "at": "2026-12-27T05:58:09+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
