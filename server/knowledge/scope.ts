@@ -272,9 +272,11 @@ const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+
  * parts a preview query requests. Order matters for equal-length model names. */
 export function collectIndexedModels(chunks: KnowledgeChunk[]) {
   // Only registered manual numbers are references; dotted model suffixes remain identities.
-  const manualReferences = [...new Set(chunks.flatMap((chunk) => [
-    ...manualNumbersIn(chunk.version ?? ''),
-    ...(chunk.version?.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
+  // Preserve first occurrence order while parsing each edition only once.
+  const versions = new Set(chunks.map(chunk => chunk.version ?? ''));
+  const manualReferences = [...new Set([...versions].flatMap(version => [
+    ...manualNumbersIn(version),
+    ...(version.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
   ]))];
   return {
     manualReferences,
@@ -1813,7 +1815,7 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   const engine = chunk.engineModel?.toUpperCase();
   if (!engine && scope.engineModels?.length && chunk.entryId?.includes('-SRI-P') &&
       chunk.scopeBoundary?.includes('封面列 ')) return undefined;
-  if (!engine && chunk.entryId?.includes('-SRI-P')) {
+  if (!engine && (chunk.entryId?.includes('-SRI-P') || chunk.entryId?.includes('-RIM-P'))) {
     const engines = sriModelEngines(chunk);
     if (engines && (scope.models.length !== 1 || !engines[scope.models[0]]?.length ||
         new Set(scope.engineModels).size > 1 ||

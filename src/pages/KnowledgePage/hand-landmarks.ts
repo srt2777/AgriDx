@@ -61,7 +61,16 @@ export function readLandmarks(hand: HandDetection | undefined, aspect: number): 
     .38 * unit((span - .52) / 1.06) + .26 * aperture);
   // Handedness scores classify left versus right, not tracking quality. The
   // detector already gates presence; only screen geometry is checked here.
-  return { palm, fingers, tip, quality: 1, openness, joints: points };
+  // An extended thumb beside a pointing index is not a zoom command.
+  // Only a confirmed tip-to-tip pinch can start one. Use palm lengths,
+  // not pixels. The other three fingers may be folded or upright.
+  // The state machine requires two closed samples before zoom can start.
+  const pinch = length(0, 8) > 1.08 * size &&
+    length(5, 8) > .4 * size && length(0, 4) > .65 * size &&
+    [points[4], points[8]].every(p => p.x >= 0 && p.x <= 1 && p.y >= 0 && p.y <= 1)
+    ? { gap: length(4, 8) / size, x: (points[4].x + points[8].x) / 2, y: (points[4].y + points[8].y) / 2 }
+    : undefined;
+  return { palm, fingers, tip, quality: 1, openness, joints: points, ...(pinch && { pinch }) };
 }
 
 const chains = [[0, 1, 2, 3, 4], [0, 5, 6, 7, 8], [5, 9, 10, 11, 12],

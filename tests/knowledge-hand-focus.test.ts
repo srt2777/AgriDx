@@ -4,6 +4,8 @@ import { createContourTracker } from '../src/pages/KnowledgePage/hand-contour';
 import { startHandCamera } from '../src/pages/KnowledgePage/hand-camera';
 import { createHandFocus, graphPosition, trackingArea, type HandSample, type Aim } from '../src/pages/KnowledgePage/hand-focus';
 import { createHandOrbit, normalizedFocus, projectFocus, focusRadius, observeCloudSize } from '../src/pages/KnowledgePage/cloud-lens';
+import { createPinchZoom } from '../src/pages/KnowledgePage/pinch-zoom';
+import { createCloudGlide } from '../src/pages/KnowledgePage/cloud-motion';
 import { cloudHits, cloudSpace } from '../src/pages/KnowledgePage/cloud-space';
 
 // Generated silhouettes, independent of camera permissions and real users.
@@ -177,8 +179,9 @@ test('放大镜固定中心和边界，反投影保持可逆，点击返回绘�
   const group = { collection: 'archive' as const, label: '拖拉机', ids: ['A', 'B', 'C'], titles: ['甲', '乙', '丙'], uppercaseIds: true };
   const positions = new Float32Array([.02, 0, 0, 0, 0, 0, -.02, .01, 0]);
   const matrix = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
-  const focus = normalizedFocus(.5, .5, 9);
-  assert.equal(focus.zoom, 6);
+  assert.equal(normalizedFocus(.5, .5, 9).zoom, 9);
+  const focus = normalizedFocus(.5, .5, 20);
+  assert.equal(focus.zoom, 16);
   const radius = focusRadius(600, 400);
   for (const delta of [0, 1, 9, radius - 1, radius, radius + 1]) {
     const p = { x: 300 + delta, y: 200 };
@@ -193,8 +196,11 @@ test('放大镜固定中心和边界，反投影保持可逆，点击返回绘�
   assert.equal(picked[0].id, 'A');
   assert.equal(picked[0].title, '甲');
   const hits = cloudHits([group], positions, matrix, 600, 400, { x: 300, y: 200 }, focus, 3, 64);
-  assert.deepEqual(hits.map(p => p.id), ['B', 'A', 'C']);
-  assert.equal(new Set(hits.map(p => p.labelY)).size, 3);
+  // At 16× the third point is just outside the same 64 px pick radius.
+  assert.deepEqual(hits.map(p => p.id), ['B', 'A']);
+  const original = cloudHits([group], positions, matrix, 600, 400, { x: 300, y: 200 }, normalizedFocus(.5, .5, 6), 3, 64);
+  assert.deepEqual(original.map(p => p.id), ['B', 'A', 'C']);
+  assert.equal(new Set(original.map(p => p.labelY)).size, 3);
   const initial = cloudSpace([group]);
   const refreshed = cloudSpace([{ ...group, ids: ['D', ...group.ids] }]);
   assert.equal(initial.count, 3);
@@ -470,4 +476,73 @@ test('低帧率时有效张手的大幅位移先确认再移动，不把慢帧�
   assert.ok(f.update(hand(.68), 1250)?.held);
   assert.equal(f.update(undefined, 1290), undefined);
   near(f.update(hand(.35), 2600)!.x, graphPosition({ x: .35, y: .5 }).x);
+});
+
+test('方向取决于双指开合时长，短暂反向、抖动和丢帧不抢变焦', () => {
+  const cycle = (open: number, closed: number) => {
+    const f = createPinchZoom(4);
+    let t = 0;
+    for (const [gap, length] of [[.14, closed], [.9, open], [.42, 6]]) {
+      for (let i = 0; i < length; i++) f.step(gap, t += 20);
+    }
+    return f.step(.4, t).zoom;
+  };
+  assert.ok(cycle(46, 19) > 5);
+  assert.ok(cycle(19, 46) < 3.2);
+  near(cycle(38, 38), 4);
+  near(cycle(4, 3), 4);
+  const held = createPinchZoom(4);
+  const base = held.step(.92, 100, 1.25);
+  assert.equal(base.zoom, 5);
+  for (const time of [100, 84, 2000]) assert.equal(held.step(.94, time, time === 84 ? 1.15 : 1).zoom, 5);
+  assert.equal(held.step(.55, 2050).direction, 'in');
+  assert.equal(held.step(.5, 2100).direction, 'hold');
+  assert.equal(held.step(.25, 2130).direction, 'hold');
+  assert.equal(held.step(.2, 2180).direction, 'out');
+  assert.equal(held.step(.29, 2210).direction, 'out');
+});
+
+test('微惯性沿最后移动方向平缓收尾，不卡帧追赶，不影响手势识别的位移', () => {
+  for (const fps of [20, 30, 60, 120]) {
+    const glide = createCloudGlide();
+    glide.push(.12, -.064, 1000);
+    assert.equal(glide.advance(1040), undefined);
+    let previous = Infinity, length = 0;
+    for (let i = 1; i <= fps; i++) {
+      const delta = glide.advance(1048 + 1000 * i / fps);
+      if (!delta) continue;
+      const distance = Math.hypot(delta.x, delta.y);
+      assert.ok(delta.x > 0 && delta.y < 0 && distance < previous);
+      previous = distance;
+      length += distance;
+    }
+    assert.ok(length > .038 && length < .046);
+    assert.equal(glide.pending(), false);
+    glide.push(.18, 0, 3300);
+    assert.equal(glide.advance(4100), undefined);
+    glide.push(0, .03, 4500);
+    glide.clear();
+    assert.equal(glide.advance(4600), undefined);
+    glide.push(.0001, .0003, 4700);
+    assert.equal(glide.pending(), false);
+  }
+});
+
+test('同一时刻两指各移动一次，指距比例完整且停留时间只算一次', () => {
+  const pair = createPinchZoom(16);
+  for (let i = -500; i <= 100; i += 100) pair.step(.82, i);
+  pair.step(.71, 120, 86 / 102);
+  const stop = pair.step(.44, 120, 70 / 86);
+  near(stop.zoom, 16 * 70 / 102);
+  assert.equal(stop.direction, 'hold');
+  near(pair.step(.44, 174).zoom, stop.zoom);
+  near(pair.step(.44, 120, 1.5).zoom, stop.zoom);
+});
+
+test('停留在上下限后第一段反向位移立即按实际比例缩放', () => {
+  for (const [initial, gap, ratio] of [[16, .76, .88], [1, .14, 1.17]]) {
+    const zoom = createPinchZoom(initial);
+    for (let i = 0; i <= 800; i += 100) zoom.step(gap, i);
+    near(zoom.step(gap, 972, ratio).zoom, initial * ratio);
+  }
 });

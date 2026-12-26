@@ -365,6 +365,32 @@ def check_electronic_citation(source, locator, body):
     require(chapter.get('url') in links, 'entry.evidence', '电子手册章节或原文链接未登记', 'locator')
 
 
+RIM_ID = re.compile(r'KB-JD-6(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+-RIM-P\d+-\d+')
+RIM_PAGE = re.compile(r'PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）')
+
+
+def rim_pages(view, source):
+    # The same PDF page may be a row for one model and a note for another.
+    # Require coverage and unique pairs, including for secondary manuals.
+    by_model = {model: set() for model in view.get('models', [])}
+    count = source.get('manual_pdf_pages')
+    pages = {}
+    for part in view['locator'].split('；'):
+        match = RIM_PAGE.fullmatch(part)
+        if not match or type(count) is not int or int(match[1]) > count:
+            return []
+        page, printed, models = match.groups()
+        review = source.get('verified_pdf_pages', {}).get(page)
+        if not isinstance(review, str) or f'印刷第{printed}页' not in re.sub(r'\s', '', review):
+            return []
+        for model in models.split('、'):
+            if model not in by_model or page in by_model[model]:
+                return []
+            by_model[model].add(page)
+        pages[page] = None
+    return list(pages) if by_model and all(by_model.values()) else []
+
+
 def check_editions(entry, primary, sources, body):
     citations = [line for line in body.splitlines() if line.startswith('- 分册依据：')]
     figure_rows = [line.split('：', 1)[1] for line in body.splitlines() if line.startswith(('- 分册图表查值：', '- 分册图表边界：'))]
@@ -444,6 +470,9 @@ def check_editions(entry, primary, sources, body):
         unprinted = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，原件未印页码', edition['locator'])
         locator = match or unprinted
         pages = locator[1].split('、') if locator else []
+        if RIM_ID.fullmatch(entry['entry_id']):
+            pages = rim_pages(edition, source)
+            require(pages, 'entry.evidence', f'轮辋表须逐机型核对物理页与印刷页：{sid}', 'edition_evidence')
         count = source.get('manual_pdf_pages', source.get('pdf_pages'))
         require(source.get('verified_html_chapters') or (pages and (not match or len(pages) == len(match[2].split('、'))) and len(set(pages)) == len(pages) and
                 type(count) is int and all(int(page) <= count and source.get('verified_pdf_pages', {}).get(page) for page in pages)),
@@ -808,6 +837,8 @@ class ArchiveAudit:
             if source.get('verified_html_chapters'):
                 check_electronic_citation(source, entry['locator'], '\n'.join(
                     line for line in body.splitlines() if not line.startswith('- 分册')))
+            if RIM_ID.fullmatch(entry['entry_id']):
+                require(rim_pages(entry, source), 'entry.evidence', '轮辋表须逐机型核对物理页与印刷页', 'locator')
             check_editions(entry, source, edition_sources, body)
             check_single_row(entry, next((line for line in body.splitlines() if line.startswith('- 手册要点：')), ''))
             require(bool(re.search(r'(?<![A-Za-z0-9_-])' + re.escape(entry['source_id']) + r'(?![A-Za-z0-9_-])', body)),

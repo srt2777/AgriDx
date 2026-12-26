@@ -272,3 +272,78 @@ test('侧面半弯的小指不抢焦点，单独伸直仍能跟踪', () => {
   points[20] = { x: .65, y: .30, z: 0 };
   assert.equal(readLandmarks({ points }, 1)!.tip, points[20]);
 });
+
+test('拇指和食指先捏合，按停留时长连续放大、保持和缩小，旋转不会误触', () => {
+  function sample(gap: number, scale = 1) {
+    const hand = pose(1, 0);
+    hand.points[4] = { x: .35 + gap * .2775, y: .214, z: 0 };
+    for (const p of hand.points) {
+      p.x = .5 + scale * (p.x - .5);
+      p.y = .5 + scale * (p.y - .5);
+      p.z *= scale;
+    }
+    return readLandmarks(hand, 1)!;
+  }
+  assert.ok(sample(.08).pinch!.gap < .1);
+  assert.ok(Math.abs(sample(.78, .5).pinch!.gap - sample(.78).pinch!.gap) < .001);
+  assert.ok(readLandmarks(pose(4), 1)!.pinch!.gap > .65);
+  assert.equal(readLandmarks(pose(0), 1)!.pinch, undefined);
+  for (const fps of [15, 30, 60]) {
+    const motion = createHandFocus();
+    let t = 0;
+    const step = (gap: number) => motion.update(sample(gap), t += 1000 / fps)!;
+    for (let i = 0; i < fps; i++) assert.equal(step(.9).mode, 'point', 'no pinch without first closing');
+    step(.1);
+    assert.equal(step(.9).mode, 'point');
+    const focus = step(.8);
+    step(.12);
+    const closed = step(.1);
+    assert.equal(closed.pinch, 'out');
+    const first = step(.88);
+    assert.equal(first.zoom, closed.zoom);
+    assert.equal(first.pinch, 'in');
+    for (let i = 0; i < fps; i++) step(.88);
+    const second = step(.88);
+    assert.ok(second.zoom > 1.7 && second.zoom < 2.2);
+    assert.ok(Math.abs(second.x - focus.x) < 1e-6);
+    assert.ok(Math.abs(second.y - focus.y) < 1e-6);
+    const mid = step(.44);
+    for (let i = 0; i < fps; i++) assert.equal(step(.4 + .035 * Math.sin(i)).zoom, mid.zoom);
+    for (let i = 0; i < 5 * fps; i++) step(.86);
+    assert.equal(step(.81).zoom, 16);
+    step(.08);
+    for (let i = 0; i < fps; i++) step(.08);
+    const shrinking = step(.09);
+    assert.ok(shrinking.zoom < 10 && shrinking.zoom > 7);
+    motion.update(undefined, t += 34);
+    assert.equal(step(.09).zoom, shrinking.zoom, 'missing frames never accumulate zoom');
+    for (let i = 0; i < fps * 5; i++) step(.1);
+    assert.equal(step(.1).zoom, 1);
+    motion.reset();
+    assert.equal(step(.93).pinch, undefined);
+  }
+});
+
+test('四指朝上可用拇指食指捏放，另三指自然张开也不打断手控', () => {
+  for (const mirror of [false, true]) {
+    const motion = createHandFocus();
+    let t = 0;
+    const step = (gap: number) => {
+      const hand = pose(4, 0);
+      hand.points[4] = { ...hand.points[8], x: .35 - gap * .2775 };
+      return motion.update(readLandmarks(hand, 1), t += 40, mirror)!;
+    };
+    for (let i = 0; i < 10; i++) assert.equal(step(.8).pinch, undefined);
+    step(.1);
+    assert.equal(step(.15).pinch, 'out');
+    const opened = step(.87);
+    for (let i = 0; i < 30; i++) step(.85);
+    const zoomed = step(.85);
+    assert.ok(zoomed.zoom > 2 * opened.zoom);
+    assert.equal(zoomed.pinch, 'in');
+    assert.equal(zoomed.x, opened.x);
+    assert.equal(zoomed.y, opened.y);
+    for (let i = 0; i < 30; i++) step(.1);
+    assert.ok(step(.15).zoom < zoomed.zoom * .6);
+  }
+});

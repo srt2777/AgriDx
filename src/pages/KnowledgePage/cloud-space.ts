@@ -12,8 +12,8 @@ function hash(value: string) {
 const tau = 2 * Math.PI;
 type Slot = readonly [x: number, y: number, z: number, radius: number];
 const slots: Slot[] = [
-  [0, .03, 0, 1.52], [-2.14, .72, .04, .66], [2.12, -.7, .12, .58],
-  [2.04, .82, -.26, .47], [-2.12, -.76, -.12, .43],
+  [0, .03, .08, 1.5], [-2.02, .75, .43, .66], [2.09, -.75, -.34, .61],
+  [1.98, .79, .32, .47], [-2.08, -.78, -.43, .46],
 ];
 
 export function rankedGroups(groups: readonly PointColumns[]) {
@@ -70,8 +70,8 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
       const a = dust ? tau * random() :
         arm * tau / 4 + 5.6 * Math.sqrt(r) + .82 * r + offset + (strand ? (Math.floor(random() * 5) - 2) * .126 : 0);
       const ax = Math.cos(a) * r, ay = Math.sin(a) * r;
-      const depth = dust ? .7 : strand ? .032 : .09 + .14 * (1 - r);
-      const az = (random() + random() + random() - 1.5) * depth + .065 * Math.sin(a * 3 + r);
+      const depth = dust ? .8 : strand ? .055 : .13 + .19 * (1 - r);
+      const az = (random() + random() + random() - 1.5) * depth + .11 * Math.sin(a * 3 + r) * r;
       if (orbit) {
         // The warm orbits are learning entries. No synthetic background stars.
         const theta = random() * tau;
@@ -79,12 +79,12 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
         const radius = 1.93 + .19 * lane + (dust ? .48 : .036) * offset;
         position[at] = Math.cos(theta) * radius;
         position[at + 1] = Math.sin(theta) * (1.3 - lane * .08) + lane * .18 * Math.cos(theta);
-        position[at + 2] = Math.sin(theta) * .77 + lane * .28;
+        position[at + 2] = Math.sin(theta) * .99 + lane * .32;
       } else {
         const yy = ay * cos - az * sin;
         position[at] = cx + (ax * sy - yy * sx) * size;
         position[at + 1] = cy + (ax * sx + yy * sy) * size;
-        position[at + 2] = cz + (ay * sin + az * cos) * size;
+        position[at + 2] = cz + (ay * sin * 1.22 + az * cos) * size;
       }
       const shimmer = strand && !orbit ? .34 : 0;
       const ice = Math.min(1, random() ** 4 * .88 + shimmer + .84 * Math.max(0, 1 - r * 3));

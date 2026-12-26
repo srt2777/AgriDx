@@ -83,3 +83,18 @@ test('按原表每胎载荷查值，不把整桥重量或非额定胎压当成�
     text.replace('每条轮胎', '整桥'), text.replace('双胎', '单胎或双胎'), text.replace('指数180', '指数180至185'),
     text + '，外侧轮胎漏气', text + '，轴荷5500公斤']) assert.equal(axleSubjects(invalid).size, 0, invalid);
 });
+
+test('按原印胎号及桥型选择轮辋表，未写桥型与明确二段式分开', () => {
+  const q = '约翰迪尔 6140M 北美版 OMAL213158 F4，前轮未分桥型表，8 位轮辋，前胎 320/85R34 -R1，位置 5，前轮距多少？';
+  assert.deepEqual([...rimTreadSubjects(q)], ['轮辋表型frn8', '轮辋胎号320/85r34-r1', '轮辋栏5']);
+  assert.equal([...rimTreadSubjects(q.replace('320/85R34 -R1', '10.5/80-18 -I3'))][1], '轮辋胎号10.5/80-18-i3');
+  assert.equal([...rimTreadSubjects(q.replace('320/85R34 -R1', '480/70R-38'))][1], '轮辋胎号480/70r-38');
+  for (const extra of ['改装', '普通', '标准', '二段式前桥', '三段式前桥（版本 1）', '后胎', '能调吗', '非标准', '位置 4']) {
+    assert.equal(rimTreadSubjects(q + extra).size, 0, extra);
+  }
+  const r = '法兰后桥 2 位轮辋，后胎 VF 650/60R38，交付时的后轮距是多少？';
+  assert.equal(rimTreadSubjects(r).size, 0);
+  assert.equal([...rimTreadSubjects(r.replace('轮辋', '重型轮辋'))][0], '轮辋表型rrh2');
+  assert.equal([...rimTreadSubjects(r.replace('轮辋', '普通轮辋'))][0], '轮辋表型rrn2');
+  assert.equal(rimTreadSubjects(r.replace('轮辋', '普通重型轮辋')).size, 0);
+});

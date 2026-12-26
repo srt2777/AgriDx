@@ -181,13 +181,14 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   const syncControls = useEffectEvent(sync);
   const stopOnLoss = useEffectEvent(controls.stop);
   const fallback = status === 'ready' || status === 'lost' || status === 'calibrating';
-  const tracked = status === 'point' || status === 'spread' || status === 'palm';
+  const tracked = status === 'point' || status === 'spread' || status === 'pinch' || status === 'palm';
   const cameraMessage = {
     off: '',
     starting: t('请允许浏览器使用摄像头。', 'Allow camera access in the browser.'),
     loading: t('正在加载手部识别，手可以留在画面里。', 'Loading hand tracking. Your hand can stay in view.'),
     searching: t('掌心朝向镜头，四指或五指向上，露出手腕和指尖。', 'Face your palm toward the camera with four or five fingers up. Include your wrist and fingertips.'),
     point: t('已识别手指，快速划动可旋转图谱。', 'Finger detected. Aim with your fingertip or swipe to rotate.'),
+    pinch: t('双指分开停留放大，捏拢停留缩小，半开保持倍率。', 'Hold apart to zoom in, together to zoom out, halfway to hold.'),
     spread: t('已识别张手。手指分得越开，局部放得越大。', 'Open hand detected. Spread your fingers farther to zoom in.'),
     palm: t('已识别握拳。移动拳头可以转动图谱。', 'Fist detected. Move it to turn the graph.'),
     out: t('手已离开识别范围。将手移回镜头即可继续。', 'Tracking paused. Bring your hand back into view.'),
@@ -225,11 +226,12 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     };
     try {
       renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas, landmarks.current);
-      if (pose.current && framing.current === frameKey) renderer.restore(pose.current);
+      const sameFrame = framing.current === frameKey;
+      if (pose.current && sameFrame) renderer.restore(pose.current);
       framing.current = frameKey;
       renderer.highlight(selection.current);
       cloud.current = renderer;
-      syncControls();
+      syncControls(sameFrame);
       setGraphicsFailed(false);
     } catch {
       cloud.current = undefined;
@@ -278,7 +280,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       if (expanded && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setExpanded(false);
     }}>
       <div className="cloud-field">
-        <div className="point-cloud-stage" data-renderer={renderMode} data-aiming={active || manual || undefined}>
+        <div className="point-cloud-stage" {...controls.pointerHandlers} data-renderer={renderMode} data-aiming={active || manual || undefined}>
           <canvas key={renderMode} ref={canvas} role="img" tabIndex={graphicsFailed ? -1 : 0}
             aria-label={t('知识粒子点云，可拖动旋转或点击条目', 'Knowledge particle cloud. Drag to rotate or select a point.')}
             aria-describedby="cloud-point-instructions" {...controls.handlers} />
@@ -297,7 +299,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
           </Fragment>)}
           <div className="cloud-landmarks" ref={landmarks}>
             {labeled.map(group => <button hidden type="button" key={groupKey(group)}
-              data-group={choices.indexOf(group)} onClick={() => focusGroup(groupKey(group))}>
+              data-group={choices.indexOf(group)}
+              onClick={event => { if (controls.activateGroup(event)) focusGroup(groupKey(group)); }}>
               <span>{group.label}</span> <small>{group.ids.length.toLocaleString()}</small>
             </button>)}
           </div>
@@ -317,7 +320,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
           </div>
           {active && <div className="cloud-live" data-tracked={tracked || undefined} aria-hidden="true">
             {status === 'point' ? t('指尖定位', 'Point') : status === 'spread' ? t('张手放大', 'Spread')
-              : status === 'palm' ? t('握拳旋转', 'Rotate') : fallback ? t('轮廓模式', 'Outline')
+              : status === 'pinch' ? t('双指变焦', 'Pinch') : status === 'palm' ? t('握拳旋转', 'Rotate') : fallback ? t('轮廓模式', 'Outline')
               : status === 'out' ? t('等待手势', 'Paused') : t('识别中', 'Scanning')}
           </div>}
         </div>
@@ -366,14 +369,14 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
         </div>
         <div>
           <p id="cloud-point-instructions">{active ? null : manual
-            ? t('移动或拖动瞄准，滚轮、双指或加减键调整倍率。按 Esc 退出。', 'Move or drag the lens. Use the wheel, pinch or +/− to magnify. Esc exits.')
-            : t('拖动旋转，双指缩放。方向键定位，回车查看。', 'Drag to rotate or pinch to explore. Aim with arrow keys and open with Enter.')}
+            ? t('双指分开或捏拢并停留，持续变焦至 1–16 倍。松手保持，Esc 退出。', 'Hold two fingers apart or together for 1–16× zoom. Release to hold. Esc exits.')
+            : t('拖动星团或品牌标注旋转，双指缩放。方向键定位，回车查看。', 'Drag the stars or a label to rotate. Pinch to zoom. Aim with arrows and open with Enter.')}
             <span role="status">{cameraMessage}</span>
           </p>
           <small id="cloud-camera-note">{active
             ? fallback
               ? t('仅检测与背景不同的轮廓。请固定镜头，使用静止背景。', 'Only changed outlines are tracked. Keep the camera and background still.')
-              : t('指尖定位，张手放大，握拳转动。虚线框对应全图。画面仅在本机处理。', 'Point, spread or drag with a fist. The dashed frame maps to the graph. Video stays on your device.')
+              : t('指尖定位，拇指与食指先捏合再分开，停留可放至 16 倍。握拳转动。画面仅在本机处理。', 'Point, pinch thumb and index, then hold apart for up to 16×. Turn with a fist. Video stays on your device.')
             : t('开启手控后才请求摄像头。画面仅在本机处理，不保存、不上传。', 'Hand control asks for camera access only when enabled. No video is saved or uploaded.')}</small>
         </div>
         {active && status !== 'starting' && <div className="cloud-camera-actions">
