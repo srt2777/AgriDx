@@ -1,0 +1,1105 @@
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":102,"printed":"45-6","table_page":102,"side":0,"row":31,"gear":"DR4","sri":725,"km_h":"31.1","mph":"19.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":103,"printed":"45-7","table_page":103,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":104,"printed":"45-8","table_page":104,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":105,"printed":"45-9","table_page":105,"side":0,"row":24,"gear":"CR1","sri":725,"km_h":"-8.5","mph":"-5.3","reason":"负数或零"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":105,"printed":"45-9","table_page":105,"side":0,"row":31,"gear":"DR4","sri":725,"km_h":"31.1","mph":"19.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":105,"printed":"45-9","table_page":105,"side":1,"row":20,"gear":"CR1","sri":725,"km_h":"0.86","mph":"0.53","reason":"爬行传动比离群"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":106,"printed":"45-10","table_page":106,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":107,"printed":"45-11","table_page":107,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":108,"printed":"45-12","table_page":108,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":111,"printed":"45-15","table_page":110,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":113,"printed":"45-17","table_page":112,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":118,"printed":"45-22","table_page":118,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":118,"printed":"45-22","table_page":118,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0**","mph":"26.1**","reason":"脚注缺失"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":118,"printed":"45-22","table_page":118,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0**","mph":"26.1**","reason":"脚注缺失"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":119,"printed":"45-23","table_page":118,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":119,"printed":"45-23","table_page":118,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":119,"printed":"45-23","table_page":118,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":119,"printed":"45-23","table_page":118,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":120,"printed":"45-24","table_page":120,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":120,"printed":"45-24","table_page":120,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":120,"printed":"45-24","table_page":120,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":121,"printed":"45-25","table_page":120,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":121,"printed":"45-25","table_page":120,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":121,"printed":"45-25","table_page":120,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":121,"printed":"45-25","table_page":120,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":122,"printed":"45-26","table_page":122,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":122,"printed":"45-26","table_page":122,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":122,"printed":"45-26","table_page":122,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":123,"printed":"45-27","table_page":122,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":123,"printed":"45-27","table_page":122,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":123,"printed":"45-27","table_page":122,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":123,"printed":"45-27","table_page":122,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":124,"printed":"45-28","table_page":124,"side":0,"row":22,"gear":"F3","sri":875,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":124,"printed":"45-28","table_page":124,"side":0,"row":23,"gear":"F4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":125,"printed":"45-29","table_page":124,"side":0,"row":46,"gear":"FR3","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":125,"printed":"45-29","table_page":124,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":106,"printed":"45-10","table_page":106,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":110,"printed":"45-14","table_page":110,"side":1,"row":0,"gear":"A1","sri":700,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":110,"printed":"45-14","table_page":110,"side":1,"row":0,"gear":"A1","sri":725,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":110,"printed":"45-14","table_page":110,"side":1,"row":12,"gear":"AR1","sri":700,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":110,"printed":"45-14","table_page":110,"side":1,"row":12,"gear":"AR1","sri":725,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":112,"printed":"45-16","table_page":112,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":112,"printed":"45-16","table_page":112,"side":1,"row":0,"gear":"A1","sri":775,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":112,"printed":"45-16","table_page":112,"side":1,"row":1,"gear":"A2","sri":750,"km_h":"0.17","mph":"0.11","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":112,"printed":"45-16","table_page":112,"side":1,"row":12,"gear":"AR1","sri":750,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":112,"printed":"45-16","table_page":112,"side":1,"row":12,"gear":"AR1","sri":775,"km_h":"0.153","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":114,"printed":"45-18","table_page":114,"side":1,"row":0,"gear":"A1","sri":800,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":114,"printed":"45-18","table_page":114,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":114,"printed":"45-18","table_page":114,"side":1,"row":12,"gear":"AR1","sri":800,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":114,"printed":"45-18","table_page":114,"side":1,"row":12,"gear":"AR1","sri":825,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":116,"printed":"45-20","table_page":116,"side":1,"row":0,"gear":"A1","sri":875,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213126-L5-EU","physical":116,"printed":"45-20","table_page":116,"side":1,"row":12,"gear":"AR1","sri":875,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":113,"printed":"45-7","table_page":113,"side":0,"row":31,"gear":"DR4","sri":725,"km_h":"31.1","mph":"19.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":114,"printed":"45-8","table_page":114,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":115,"printed":"45-9","table_page":115,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":116,"printed":"45-10","table_page":116,"side":0,"row":24,"gear":"CR1","sri":725,"km_h":"-8.5","mph":"-5.3","reason":"负数或零"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":116,"printed":"45-10","table_page":116,"side":0,"row":31,"gear":"DR4","sri":725,"km_h":"31.1","mph":"19.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":116,"printed":"45-10","table_page":116,"side":1,"row":20,"gear":"CR1","sri":725,"km_h":"0.86","mph":"0.53","reason":"爬行传动比离群"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":117,"printed":"45-11","table_page":117,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":118,"printed":"45-12","table_page":118,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":119,"printed":"45-13","table_page":119,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":122,"printed":"45-16","table_page":121,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":124,"printed":"45-18","table_page":123,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":129,"printed":"45-23","table_page":129,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":129,"printed":"45-23","table_page":129,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0**","mph":"26.1**","reason":"脚注缺失"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":129,"printed":"45-23","table_page":129,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0**","mph":"26.1**","reason":"脚注缺失"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":130,"printed":"45-24","table_page":129,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":130,"printed":"45-24","table_page":129,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":130,"printed":"45-24","table_page":129,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":130,"printed":"45-24","table_page":129,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":131,"printed":"45-25","table_page":131,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":131,"printed":"45-25","table_page":131,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":131,"printed":"45-25","table_page":131,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":132,"printed":"45-26","table_page":131,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":132,"printed":"45-26","table_page":131,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":132,"printed":"45-26","table_page":131,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":132,"printed":"45-26","table_page":131,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":133,"printed":"45-27","table_page":133,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":133,"printed":"45-27","table_page":133,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":133,"printed":"45-27","table_page":133,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":134,"printed":"45-28","table_page":133,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":134,"printed":"45-28","table_page":133,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":134,"printed":"45-28","table_page":133,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":134,"printed":"45-28","table_page":133,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":135,"printed":"45-29","table_page":135,"side":0,"row":22,"gear":"F3","sri":875,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":135,"printed":"45-29","table_page":135,"side":0,"row":23,"gear":"F4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":136,"printed":"45-30","table_page":135,"side":0,"row":46,"gear":"FR3","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":136,"printed":"45-30","table_page":135,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":117,"printed":"45-11","table_page":117,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":121,"printed":"45-15","table_page":121,"side":1,"row":0,"gear":"A1","sri":700,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":121,"printed":"45-15","table_page":121,"side":1,"row":0,"gear":"A1","sri":725,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":121,"printed":"45-15","table_page":121,"side":1,"row":12,"gear":"AR1","sri":700,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":121,"printed":"45-15","table_page":121,"side":1,"row":12,"gear":"AR1","sri":725,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":123,"printed":"45-17","table_page":123,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":123,"printed":"45-17","table_page":123,"side":1,"row":0,"gear":"A1","sri":775,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":123,"printed":"45-17","table_page":123,"side":1,"row":1,"gear":"A2","sri":750,"km_h":"0.17","mph":"0.11","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":123,"printed":"45-17","table_page":123,"side":1,"row":12,"gear":"AR1","sri":750,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":123,"printed":"45-17","table_page":123,"side":1,"row":12,"gear":"AR1","sri":775,"km_h":"0.153","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":125,"printed":"45-19","table_page":125,"side":1,"row":0,"gear":"A1","sri":800,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":125,"printed":"45-19","table_page":125,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":125,"printed":"45-19","table_page":125,"side":1,"row":12,"gear":"AR1","sri":800,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":125,"printed":"45-19","table_page":125,"side":1,"row":12,"gear":"AR1","sri":825,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":127,"printed":"45-21","table_page":127,"side":1,"row":0,"gear":"A1","sri":875,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213150-L4-EU","physical":127,"printed":"45-21","table_page":127,"side":1,"row":12,"gear":"AR1","sri":875,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":116,"printed":"45-6","table_page":116,"side":0,"row":31,"gear":"DR4","sri":725,"km_h":"31.1","mph":"19.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":117,"printed":"45-7","table_page":117,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":118,"printed":"45-8","table_page":118,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":119,"printed":"45-9","table_page":119,"side":0,"row":24,"gear":"CR1","sri":725,"km_h":"-8.5","mph":"-5.3","reason":"负数或零"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":119,"printed":"45-9","table_page":119,"side":0,"row":31,"gear":"DR4","sri":725,"km_h":"31.1","mph":"19.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":119,"printed":"45-9","table_page":119,"side":1,"row":20,"gear":"CR1","sri":725,"km_h":"0.86","mph":"0.53","reason":"爬行传动比离群"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":120,"printed":"45-10","table_page":120,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":121,"printed":"45-11","table_page":121,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":122,"printed":"45-12","table_page":122,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":125,"printed":"45-15","table_page":124,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":127,"printed":"45-17","table_page":126,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":120,"printed":"45-10","table_page":120,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":124,"printed":"45-14","table_page":124,"side":1,"row":0,"gear":"A1","sri":700,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":124,"printed":"45-14","table_page":124,"side":1,"row":0,"gear":"A1","sri":725,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":124,"printed":"45-14","table_page":124,"side":1,"row":12,"gear":"AR1","sri":700,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":124,"printed":"45-14","table_page":124,"side":1,"row":12,"gear":"AR1","sri":725,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":126,"printed":"45-16","table_page":126,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":126,"printed":"45-16","table_page":126,"side":1,"row":0,"gear":"A1","sri":775,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":126,"printed":"45-16","table_page":126,"side":1,"row":1,"gear":"A2","sri":750,"km_h":"0.17","mph":"0.11","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":126,"printed":"45-16","table_page":126,"side":1,"row":12,"gear":"AR1","sri":750,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":126,"printed":"45-16","table_page":126,"side":1,"row":12,"gear":"AR1","sri":775,"km_h":"0.153","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":128,"printed":"45-18","table_page":128,"side":1,"row":0,"gear":"A1","sri":800,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":128,"printed":"45-18","table_page":128,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":128,"printed":"45-18","table_page":128,"side":1,"row":12,"gear":"AR1","sri":800,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":128,"printed":"45-18","table_page":128,"side":1,"row":12,"gear":"AR1","sri":825,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":130,"printed":"45-20","table_page":130,"side":1,"row":0,"gear":"A1","sri":875,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL213158-F4-NA","physical":130,"printed":"45-20","table_page":130,"side":1,"row":12,"gear":"AR1","sri":875,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":144,"printed":"45-5","table_page":144,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"15.7","mph":"9.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"16.3","mph":"10.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"18.9","mph":"11.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"19.6","mph":"12.2","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"27.8","mph":"17.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"28.8","mph":"17.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"21.2","mph":"13.2","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"22.0","mph":"13.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"25.6","mph":"15.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"26.5","mph":"16.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"30.6","mph":"19.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"31.7","mph":"19.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"37.5*","mph":"23.3*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":146,"printed":"45-7","table_page":146,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"38.9*","mph":"24.1*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"16.4","mph":"10.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"17.0","mph":"10.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"19.8","mph":"12.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"20.5","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"24.5","mph":"15.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"29.0","mph":"18.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"30.0","mph":"18.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"22.2","mph":"13.8","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"23.0","mph":"14.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"26.7","mph":"16.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"27.6","mph":"17.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"32.0","mph":"19.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"33.1","mph":"20.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"39.1*","mph":"24.3*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":147,"printed":"45-8","table_page":146,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":149,"printed":"45-10","table_page":148,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":16,"gear":"E1","sri":800,"km_h":"15.9","mph":"9.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":16,"gear":"E1","sri":825,"km_h":"15.7","mph":"9.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":17,"gear":"E2","sri":800,"km_h":"19.2","mph":"11.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":17,"gear":"E2","sri":825,"km_h":"18.9","mph":"11.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":18,"gear":"E3","sri":800,"km_h":"23.0","mph":"14.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":18,"gear":"E3","sri":825,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":19,"gear":"E4","sri":800,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":19,"gear":"E4","sri":825,"km_h":"27.8","mph":"17.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":20,"gear":"F1","sri":800,"km_h":"21.5","mph":"13.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":20,"gear":"F1","sri":825,"km_h":"21.2","mph":"13.2","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":21,"gear":"F2","sri":800,"km_h":"25.9","mph":"16.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":21,"gear":"F2","sri":825,"km_h":"25.6","mph":"15.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":22,"gear":"F3","sri":800,"km_h":"31.0","mph":"19.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"30.6","mph":"19.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"38.0*","mph":"23.6*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":150,"printed":"45-11","table_page":150,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"37.5*","mph":"23.3*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":40,"gear":"E1","sri":800,"km_h":"16.6","mph":"10.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":40,"gear":"E1","sri":825,"km_h":"16.4","mph":"10.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":41,"gear":"E2","sri":800,"km_h":"20.0","mph":"12.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":41,"gear":"E2","sri":825,"km_h":"19.8","mph":"12.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":42,"gear":"E3","sri":800,"km_h":"24.0","mph":"14.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":42,"gear":"E3","sri":825,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":43,"gear":"E4","sri":800,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":43,"gear":"E4","sri":825,"km_h":"29.0","mph":"18.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":44,"gear":"F1","sri":800,"km_h":"22.5","mph":"14.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":44,"gear":"F1","sri":825,"km_h":"22.2","mph":"13.8","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":45,"gear":"F2","sri":800,"km_h":"27.0","mph":"16.8","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":45,"gear":"F2","sri":825,"km_h":"26.7","mph":"16.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":46,"gear":"F3","sri":800,"km_h":"32.4","mph":"20.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":46,"gear":"F3","sri":825,"km_h":"32.0","mph":"19.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":47,"gear":"F4","sri":800,"km_h":"39.7*","mph":"24.7*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":151,"printed":"45-12","table_page":150,"side":0,"row":47,"gear":"F4","sri":825,"km_h":"39.1*","mph":"24.3*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"18.9","mph":"11.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"19.6","mph":"12.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"27.2","mph":"16.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"33.3","mph":"20.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"34.5","mph":"21.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"27.1","mph":"16.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"28.1","mph":"17.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"32.6","mph":"20.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"33.8","mph":"21.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"39.1","mph":"24.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0**","mph":"26.1**","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":154,"printed":"45-15","table_page":154,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0**","mph":"26.1**","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"19.7","mph":"12.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"20.4","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"24.6","mph":"15.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"28.4","mph":"17.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"34.8","mph":"21.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"36.0","mph":"22.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"28.3","mph":"17.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"29.3","mph":"18.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"34.0","mph":"21.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"35.2","mph":"21.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"40.8","mph":"25.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":155,"printed":"45-16","table_page":154,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":156,"printed":"45-17","table_page":156,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":156,"printed":"45-17","table_page":156,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":156,"printed":"45-17","table_page":156,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":157,"printed":"45-18","table_page":156,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":157,"printed":"45-18","table_page":156,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":157,"printed":"45-18","table_page":156,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":157,"printed":"45-18","table_page":156,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":158,"printed":"45-19","table_page":158,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":158,"printed":"45-19","table_page":158,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":158,"printed":"45-19","table_page":158,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":159,"printed":"45-20","table_page":158,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":159,"printed":"45-20","table_page":158,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":159,"printed":"45-20","table_page":158,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":159,"printed":"45-20","table_page":158,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":160,"printed":"45-21","table_page":160,"side":0,"row":22,"gear":"F3","sri":875,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":160,"printed":"45-21","table_page":160,"side":0,"row":23,"gear":"F4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":161,"printed":"45-22","table_page":160,"side":0,"row":46,"gear":"FR3","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":161,"printed":"45-22","table_page":160,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"18.9","mph":"11.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"19.6","mph":"12.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"27.2","mph":"16.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"33.3","mph":"20.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"34.5","mph":"21.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"27.1","mph":"16.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"28.1","mph":"17.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"32.6","mph":"20.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"33.8","mph":"21.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"39.1","mph":"24.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"47.8","mph":"29.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":162,"printed":"45-23","table_page":162,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"49.6","mph":"30.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"19.7","mph":"12.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"20.4","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"24.6","mph":"15.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"28.4","mph":"17.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"34.8","mph":"21.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"36.0","mph":"22.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"28.3","mph":"17.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"29.3","mph":"18.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"34.0","mph":"21.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"35.2","mph":"21.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"40.8","mph":"25.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"42.2","mph":"26.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"49.9","mph":"31.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":163,"printed":"45-24","table_page":162,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"51.7","mph":"32.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":165,"printed":"45-26","table_page":164,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"50.3","mph":"31.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":165,"printed":"45-26","table_page":164,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":167,"printed":"45-28","table_page":166,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"51.7","mph":"32.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":167,"printed":"45-28","table_page":166,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":169,"printed":"45-30","table_page":168,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212524-L4-EU","physical":148,"printed":"45-9","table_page":148,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":142,"printed":"45-4","table_page":142,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"15.7","mph":"9.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"16.3","mph":"10.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"18.9","mph":"11.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"19.6","mph":"12.2","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"27.8","mph":"17.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"28.8","mph":"17.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"21.2","mph":"13.2","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"22.0","mph":"13.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"25.6","mph":"15.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"26.5","mph":"16.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"30.6","mph":"19.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"31.7","mph":"19.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"37.5*","mph":"23.3*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"38.9*","mph":"24.1*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"16.4","mph":"10.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"17.0","mph":"10.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"19.8","mph":"12.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"20.5","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"24.5","mph":"15.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"29.0","mph":"18.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":144,"printed":"45-6","table_page":144,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"30.0","mph":"18.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"22.2","mph":"13.8","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"23.0","mph":"14.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"26.7","mph":"16.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"27.6","mph":"17.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"32.0","mph":"19.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"33.1","mph":"20.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"39.1*","mph":"24.3*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":145,"printed":"45-7","table_page":144,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":147,"printed":"45-9","table_page":146,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":16,"gear":"E1","sri":800,"km_h":"15.9","mph":"9.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":16,"gear":"E1","sri":825,"km_h":"15.7","mph":"9.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":17,"gear":"E2","sri":800,"km_h":"19.2","mph":"11.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":17,"gear":"E2","sri":825,"km_h":"18.9","mph":"11.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":18,"gear":"E3","sri":800,"km_h":"23.0","mph":"14.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":18,"gear":"E3","sri":825,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":19,"gear":"E4","sri":800,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":19,"gear":"E4","sri":825,"km_h":"27.8","mph":"17.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":20,"gear":"F1","sri":800,"km_h":"21.5","mph":"13.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":20,"gear":"F1","sri":825,"km_h":"21.2","mph":"13.2","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":21,"gear":"F2","sri":800,"km_h":"25.9","mph":"16.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":21,"gear":"F2","sri":825,"km_h":"25.6","mph":"15.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":22,"gear":"F3","sri":800,"km_h":"31.0","mph":"19.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"30.6","mph":"19.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"38.0*","mph":"23.6*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":148,"printed":"45-10","table_page":148,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"37.5*","mph":"23.3*","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":40,"gear":"E1","sri":800,"km_h":"16.6","mph":"10.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":40,"gear":"E1","sri":825,"km_h":"16.4","mph":"10.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":41,"gear":"E2","sri":800,"km_h":"20.0","mph":"12.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":41,"gear":"E2","sri":825,"km_h":"19.8","mph":"12.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":42,"gear":"E3","sri":800,"km_h":"24.0","mph":"14.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":42,"gear":"E3","sri":825,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":43,"gear":"E4","sri":800,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":43,"gear":"E4","sri":825,"km_h":"29.0","mph":"18.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":44,"gear":"F1","sri":800,"km_h":"22.5","mph":"14.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":44,"gear":"F1","sri":825,"km_h":"22.2","mph":"13.8","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":45,"gear":"F2","sri":800,"km_h":"27.0","mph":"16.8","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":45,"gear":"F2","sri":825,"km_h":"26.7","mph":"16.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":46,"gear":"F3","sri":800,"km_h":"32.4","mph":"20.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":46,"gear":"F3","sri":825,"km_h":"32.0","mph":"19.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":47,"gear":"F4","sri":800,"km_h":"39.7*","mph":"24.7*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":149,"printed":"45-11","table_page":148,"side":0,"row":47,"gear":"F4","sri":825,"km_h":"39.1*","mph":"24.3*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"18.9","mph":"11.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"19.6","mph":"12.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"27.2","mph":"16.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"33.3","mph":"20.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"34.5","mph":"21.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"27.1","mph":"16.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"28.1","mph":"17.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"32.6","mph":"20.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"33.8","mph":"21.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"39.1","mph":"24.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0**","mph":"26.1**","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":152,"printed":"45-14","table_page":152,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0**","mph":"26.1**","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"19.7","mph":"12.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"20.4","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"24.6","mph":"15.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"28.4","mph":"17.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"34.8","mph":"21.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"36.0","mph":"22.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"28.3","mph":"17.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"29.3","mph":"18.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"34.0","mph":"21.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"35.2","mph":"21.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"40.8","mph":"25.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":153,"printed":"45-15","table_page":152,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":154,"printed":"45-16","table_page":154,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":154,"printed":"45-16","table_page":154,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":154,"printed":"45-16","table_page":154,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":155,"printed":"45-17","table_page":154,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":155,"printed":"45-17","table_page":154,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":155,"printed":"45-17","table_page":154,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":155,"printed":"45-17","table_page":154,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":156,"printed":"45-18","table_page":156,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":156,"printed":"45-18","table_page":156,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":156,"printed":"45-18","table_page":156,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":157,"printed":"45-19","table_page":156,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":157,"printed":"45-19","table_page":156,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":157,"printed":"45-19","table_page":156,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":157,"printed":"45-19","table_page":156,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":158,"printed":"45-20","table_page":158,"side":0,"row":22,"gear":"F3","sri":875,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":158,"printed":"45-20","table_page":158,"side":0,"row":23,"gear":"F4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":159,"printed":"45-21","table_page":158,"side":0,"row":46,"gear":"FR3","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":159,"printed":"45-21","table_page":158,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"18.9","mph":"11.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"19.6","mph":"12.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"27.2","mph":"16.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"33.3","mph":"20.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"34.5","mph":"21.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"27.1","mph":"16.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"28.1","mph":"17.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"32.6","mph":"20.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"33.8","mph":"21.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"39.1","mph":"24.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"47.8","mph":"29.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":160,"printed":"45-22","table_page":160,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"49.6","mph":"30.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"19.7","mph":"12.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"20.4","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"24.6","mph":"15.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"28.4","mph":"17.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"34.8","mph":"21.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"36.0","mph":"22.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"28.3","mph":"17.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"29.3","mph":"18.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"34.0","mph":"21.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"35.2","mph":"21.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"40.8","mph":"25.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"42.2","mph":"26.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"49.9","mph":"31.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":161,"printed":"45-23","table_page":160,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"51.7","mph":"32.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":163,"printed":"45-25","table_page":162,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"50.3","mph":"31.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":163,"printed":"45-25","table_page":162,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":165,"printed":"45-27","table_page":164,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"51.7","mph":"32.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":165,"printed":"45-27","table_page":164,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":167,"printed":"45-29","table_page":166,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212500-K3-EU","physical":146,"printed":"45-8","table_page":146,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":0,"gear":"A1","sri":700,"km_h":"2.4","mph":"1.5","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":0,"gear":"A1","sri":725,"km_h":"2.5","mph":"1.5","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":1,"gear":"A2","sri":700,"km_h":"2.9","mph":"1.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":1,"gear":"A2","sri":725,"km_h":"3.0","mph":"1.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":2,"gear":"A3","sri":700,"km_h":"3.5","mph":"2.1","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":2,"gear":"A3","sri":725,"km_h":"3.6","mph":"2.2","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":3,"gear":"A4","sri":700,"km_h":"4.2","mph":"2.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":3,"gear":"A4","sri":725,"km_h":"4.4","mph":"2.7","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":16,"gear":"AR1","sri":700,"km_h":"2.5","mph":"1.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":16,"gear":"AR1","sri":725,"km_h":"2.6","mph":"1.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":17,"gear":"AR2","sri":700,"km_h":"3.0","mph":"1.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":17,"gear":"AR2","sri":725,"km_h":"3.1","mph":"1.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":18,"gear":"AR3","sri":700,"km_h":"3.6","mph":"2.2","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":18,"gear":"AR3","sri":725,"km_h":"3.7","mph":"2.3","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":19,"gear":"AR4","sri":700,"km_h":"4.4","mph":"2.7","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":19,"gear":"AR4","sri":725,"km_h":"4.6","mph":"2.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":0,"row":24,"gear":"CR1","sri":725,"km_h":"-8.5","mph":"-5.3","reason":"负数或零"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":0,"gear":"A1","sri":700,"km_h":"0.24","mph":"0.15","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":0,"gear":"A1","sri":725,"km_h":"0.25","mph":"0.15","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":1,"gear":"A2","sri":700,"km_h":"0.29","mph":"0.18","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":1,"gear":"A2","sri":725,"km_h":"0.30","mph":"0.19","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":2,"gear":"A3","sri":700,"km_h":"0.35","mph":"0.22","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":2,"gear":"A3","sri":725,"km_h":"0.36","mph":"0.22","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":3,"gear":"A4","sri":700,"km_h":"0.43","mph":"0.26","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":3,"gear":"A4","sri":725,"km_h":"0.44","mph":"0.27","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":12,"gear":"AR1","sri":700,"km_h":"0.25","mph":"0.16","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":12,"gear":"AR1","sri":725,"km_h":"0.26","mph":"0.16","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":13,"gear":"AR2","sri":700,"km_h":"0.30","mph":"0.19","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":13,"gear":"AR2","sri":725,"km_h":"0.31","mph":"0.19","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":14,"gear":"AR3","sri":700,"km_h":"0.36","mph":"0.23","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":14,"gear":"AR3","sri":725,"km_h":"0.38","mph":"0.23","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":15,"gear":"AR4","sri":700,"km_h":"0.44","mph":"0.28","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":15,"gear":"AR4","sri":725,"km_h":"0.46","mph":"0.29","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":153,"printed":"45-4","table_page":153,"side":1,"row":20,"gear":"CR1","sri":725,"km_h":"0.86","mph":"0.53","reason":"爬行传动比离群"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":0,"gear":"A1","sri":750,"km_h":"2.3","mph":"1.4","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":0,"gear":"A1","sri":800,"km_h":"2.4","mph":"1.5","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":1,"gear":"A2","sri":750,"km_h":"2.7","mph":"1.7","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":1,"gear":"A2","sri":800,"km_h":"2.9","mph":"1.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":2,"gear":"A3","sri":750,"km_h":"3.3","mph":"2.0","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":2,"gear":"A3","sri":800,"km_h":"3.5","mph":"2.2","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":3,"gear":"A4","sri":750,"km_h":"4.0","mph":"2.5","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":3,"gear":"A4","sri":800,"km_h":"4.3","mph":"2.7","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":16,"gear":"AR1","sri":750,"km_h":"2.4","mph":"1.5","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":16,"gear":"AR1","sri":800,"km_h":"2.5","mph":"1.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":17,"gear":"AR2","sri":750,"km_h":"2.9","mph":"1.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":17,"gear":"AR2","sri":800,"km_h":"3.1","mph":"1.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":18,"gear":"AR3","sri":750,"km_h":"3.4","mph":"2.1","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":18,"gear":"AR3","sri":800,"km_h":"3.7","mph":"2.3","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":19,"gear":"AR4","sri":750,"km_h":"4.2","mph":"2.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":0,"row":19,"gear":"AR4","sri":800,"km_h":"4.5","mph":"2.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":0,"gear":"A1","sri":800,"km_h":"0.24","mph":"0.15","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":1,"gear":"A2","sri":750,"km_h":"0.28","mph":"0.17","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":1,"gear":"A2","sri":800,"km_h":"0.29","mph":"0.18","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":2,"gear":"A3","sri":750,"km_h":"0.33","mph":"0.21","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":2,"gear":"A3","sri":800,"km_h":"0.35","mph":"0.22","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":3,"gear":"A4","sri":750,"km_h":"0.40","mph":"0.25","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":3,"gear":"A4","sri":800,"km_h":"0.43","mph":"0.27","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":12,"gear":"AR1","sri":750,"km_h":"0.24","mph":"0.15","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":12,"gear":"AR1","sri":800,"km_h":"0.25","mph":"0.16","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":13,"gear":"AR2","sri":750,"km_h":"0.29","mph":"0.18","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":13,"gear":"AR2","sri":800,"km_h":"0.31","mph":"0.19","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":14,"gear":"AR3","sri":750,"km_h":"0.34","mph":"0.21","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":14,"gear":"AR3","sri":800,"km_h":"0.37","mph":"0.23","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":15,"gear":"AR4","sri":750,"km_h":"0.42","mph":"0.26","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":154,"printed":"45-5","table_page":154,"side":1,"row":15,"gear":"AR4","sri":800,"km_h":"0.45","mph":"0.28","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":0,"gear":"A1","sri":825,"km_h":"2.5","mph":"1.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":0,"gear":"A1","sri":875,"km_h":"2.4","mph":"1.5","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":1,"gear":"A2","sri":825,"km_h":"3.0","mph":"1.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":1,"gear":"A2","sri":875,"km_h":"2.9","mph":"1.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":2,"gear":"A3","sri":825,"km_h":"3.6","mph":"2.2","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":2,"gear":"A3","sri":875,"km_h":"3.5","mph":"2.1","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":3,"gear":"A4","sri":825,"km_h":"4.4","mph":"2.8","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":3,"gear":"A4","sri":875,"km_h":"4.2","mph":"2.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":16,"gear":"AR1","sri":825,"km_h":"2.6","mph":"1.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":16,"gear":"AR1","sri":875,"km_h":"2.5","mph":"1.6","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":17,"gear":"AR2","sri":825,"km_h":"3.1","mph":"2.0","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":17,"gear":"AR2","sri":875,"km_h":"3.0","mph":"1.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":18,"gear":"AR3","sri":825,"km_h":"3.8","mph":"2.3","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":18,"gear":"AR3","sri":875,"km_h":"3.6","mph":"2.2","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":19,"gear":"AR4","sri":825,"km_h":"4.6","mph":"2.9","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":0,"row":19,"gear":"AR4","sri":875,"km_h":"4.4","mph":"2.7","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.25","mph":"0.16","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":0,"gear":"A1","sri":875,"km_h":"0.24","mph":"0.15","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":1,"gear":"A2","sri":825,"km_h":"0.30","mph":"0.19","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":1,"gear":"A2","sri":875,"km_h":"0.29","mph":"0.18","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":2,"gear":"A3","sri":825,"km_h":"0.36","mph":"0.23","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":2,"gear":"A3","sri":875,"km_h":"0.35","mph":"0.22","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":3,"gear":"A4","sri":825,"km_h":"0.44","mph":"0.28","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":3,"gear":"A4","sri":875,"km_h":"0.43","mph":"0.26","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":12,"gear":"AR1","sri":825,"km_h":"0.26","mph":"0.16","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":12,"gear":"AR1","sri":875,"km_h":"0.25","mph":"0.16","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":13,"gear":"AR2","sri":825,"km_h":"0.32","mph":"0.20","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":13,"gear":"AR2","sri":875,"km_h":"0.30","mph":"0.19","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":14,"gear":"AR3","sri":825,"km_h":"0.38","mph":"0.24","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":14,"gear":"AR3","sri":875,"km_h":"0.36","mph":"0.23","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":15,"gear":"AR4","sri":825,"km_h":"0.46","mph":"0.29","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":155,"printed":"45-6","table_page":155,"side":1,"row":15,"gear":"AR4","sri":875,"km_h":"0.44","mph":"0.28","reason":"段名印为 Am-ps"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"18.9","mph":"11.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"19.6","mph":"12.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"27.2","mph":"16.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"33.3","mph":"20.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"34.5","mph":"21.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"27.1","mph":"16.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"28.1","mph":"17.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"32.6","mph":"20.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"33.8","mph":"21.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"39.1","mph":"24.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0**","mph":"26.1**","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":156,"printed":"45-7","table_page":156,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0**","mph":"26.1**","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"19.7","mph":"12.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"20.4","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"24.6","mph":"15.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"28.4","mph":"17.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"34.8","mph":"21.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"36.0","mph":"22.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"28.3","mph":"17.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"29.3","mph":"18.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"34.0","mph":"21.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"35.2","mph":"21.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"40.8","mph":"25.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":157,"printed":"45-8","table_page":156,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":158,"printed":"45-9","table_page":158,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":158,"printed":"45-9","table_page":158,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":158,"printed":"45-9","table_page":158,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":159,"printed":"45-10","table_page":158,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":159,"printed":"45-10","table_page":158,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":159,"printed":"45-10","table_page":158,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":159,"printed":"45-10","table_page":158,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":160,"printed":"45-11","table_page":160,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":160,"printed":"45-11","table_page":160,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":160,"printed":"45-11","table_page":160,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":161,"printed":"45-12","table_page":160,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":161,"printed":"45-12","table_page":160,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":161,"printed":"45-12","table_page":160,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":161,"printed":"45-12","table_page":160,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":162,"printed":"45-13","table_page":162,"side":0,"row":22,"gear":"F3","sri":875,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":162,"printed":"45-13","table_page":162,"side":0,"row":23,"gear":"F4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":163,"printed":"45-14","table_page":162,"side":0,"row":46,"gear":"FR3","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":163,"printed":"45-14","table_page":162,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":16,"gear":"E1","sri":700,"km_h":"18.9","mph":"11.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":16,"gear":"E1","sri":725,"km_h":"19.6","mph":"12.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":17,"gear":"E2","sri":700,"km_h":"22.7","mph":"14.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":17,"gear":"E2","sri":725,"km_h":"23.5","mph":"14.6","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":18,"gear":"E3","sri":700,"km_h":"27.2","mph":"16.9","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":18,"gear":"E3","sri":725,"km_h":"28.2","mph":"17.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":19,"gear":"E4","sri":700,"km_h":"33.3","mph":"20.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":19,"gear":"E4","sri":725,"km_h":"34.5","mph":"21.5","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":20,"gear":"F1","sri":700,"km_h":"27.1","mph":"16.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":20,"gear":"F1","sri":725,"km_h":"28.1","mph":"17.4","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":21,"gear":"F2","sri":700,"km_h":"32.6","mph":"20.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":21,"gear":"F2","sri":725,"km_h":"33.8","mph":"21.0","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":22,"gear":"F3","sri":700,"km_h":"39.1","mph":"24.3","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"47.8","mph":"29.7","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":164,"printed":"45-15","table_page":164,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"49.6","mph":"30.8","reason":"与同表另一组 E/F 挡号重名"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":40,"gear":"E1","sri":700,"km_h":"19.7","mph":"12.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":40,"gear":"E1","sri":725,"km_h":"20.4","mph":"12.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":41,"gear":"E2","sri":700,"km_h":"23.7","mph":"14.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":41,"gear":"E2","sri":725,"km_h":"24.6","mph":"15.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":42,"gear":"E3","sri":700,"km_h":"28.4","mph":"17.7","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":42,"gear":"E3","sri":725,"km_h":"29.4","mph":"18.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":43,"gear":"E4","sri":700,"km_h":"34.8","mph":"21.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":43,"gear":"E4","sri":725,"km_h":"36.0","mph":"22.4","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":44,"gear":"F1","sri":700,"km_h":"28.3","mph":"17.6","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":44,"gear":"F1","sri":725,"km_h":"29.3","mph":"18.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":45,"gear":"F2","sri":700,"km_h":"34.0","mph":"21.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":45,"gear":"F2","sri":725,"km_h":"35.2","mph":"21.9","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":46,"gear":"F3","sri":700,"km_h":"40.8","mph":"25.3","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":46,"gear":"F3","sri":725,"km_h":"42.2","mph":"26.2","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":47,"gear":"F4","sri":700,"km_h":"49.9","mph":"31.0","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":165,"printed":"45-16","table_page":164,"side":0,"row":47,"gear":"F4","sri":725,"km_h":"51.7","mph":"32.1","reason":"倒车区 E/F 缺 R 标记"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":167,"printed":"45-18","table_page":166,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"50.3","mph":"31.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":167,"printed":"45-18","table_page":166,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":169,"printed":"45-20","table_page":168,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"51.7","mph":"32.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":169,"printed":"45-20","table_page":168,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL212532-L4-NA","physical":171,"printed":"45-22","table_page":170,"side":0,"row":47,"gear":"FR4","sri":875,"km_h":"52.0","mph":"32.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":112,"printed":"45-4","table_page":112,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":113,"printed":"45-5","table_page":113,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":114,"printed":"45-6","table_page":114,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":117,"printed":"45-9","table_page":116,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":119,"printed":"45-11","table_page":118,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":123,"printed":"45-15","table_page":122,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":125,"printed":"45-17","table_page":124,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":128,"printed":"45-20","table_page":128,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":128,"printed":"45-20","table_page":128,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":128,"printed":"45-20","table_page":128,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":129,"printed":"45-21","table_page":128,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":129,"printed":"45-21","table_page":128,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":129,"printed":"45-21","table_page":128,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":129,"printed":"45-21","table_page":128,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":131,"printed":"45-23","table_page":130,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":131,"printed":"45-23","table_page":130,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":131,"printed":"45-23","table_page":130,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":131,"printed":"45-23","table_page":130,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":132,"printed":"45-24","table_page":132,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":132,"printed":"45-24","table_page":132,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":132,"printed":"45-24","table_page":132,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":133,"printed":"45-25","table_page":132,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":133,"printed":"45-25","table_page":132,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":133,"printed":"45-25","table_page":132,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":133,"printed":"45-25","table_page":132,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":135,"printed":"45-27","table_page":134,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":135,"printed":"45-27","table_page":134,"side":1,"row":47,"gear":"FR4","sri":750,"km_h":"39.5","mph":"24.6","reason":"右半表 F 合并格未覆盖 R4"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":135,"printed":"45-27","table_page":134,"side":1,"row":47,"gear":"FR4","sri":775,"km_h":"40.8","mph":"25.4","reason":"右半表 F 合并格未覆盖 R4"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":138,"printed":"45-30","table_page":138,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":138,"printed":"45-30","table_page":138,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":138,"printed":"45-30","table_page":138,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":138,"printed":"45-30","table_page":138,"side":1,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":138,"printed":"45-30","table_page":138,"side":1,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":138,"printed":"45-30","table_page":138,"side":1,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":1,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":1,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":1,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":139,"printed":"45-31","table_page":138,"side":1,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":140,"printed":"45-32","table_page":140,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":140,"printed":"45-32","table_page":140,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":140,"printed":"45-32","table_page":140,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":141,"printed":"45-33","table_page":140,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":141,"printed":"45-33","table_page":140,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":141,"printed":"45-33","table_page":140,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":141,"printed":"45-33","table_page":140,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":112,"printed":"45-4","table_page":112,"side":0,"row":0,"gear":"A1","sri":750,"km_h":"2.3","mph":"1.4","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":112,"printed":"45-4","table_page":112,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":112,"printed":"45-4","table_page":112,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.48","mph":"0.92","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":113,"printed":"45-5","table_page":113,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.53","mph":"0.95","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":114,"printed":"45-6","table_page":114,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"2.01","mph":"1.25","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":116,"printed":"45-8","table_page":116,"side":1,"row":11,"gear":"C4","sri":725,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":116,"printed":"45-8","table_page":116,"side":1,"row":23,"gear":"CR4","sri":700,"km_h":"1.09","mph":"0.68","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":116,"printed":"45-8","table_page":116,"side":1,"row":23,"gear":"CR4","sri":725,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":118,"printed":"45-10","table_page":118,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1.073","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":120,"printed":"45-12","table_page":120,"side":1,"row":11,"gear":"C4","sri":800,"km_h":"1.06","mph":"0.66","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":120,"printed":"45-12","table_page":120,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":120,"printed":"45-12","table_page":120,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.11","mph":"0.69","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":120,"printed":"45-12","table_page":120,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":122,"printed":"45-14","table_page":122,"side":1,"row":11,"gear":"C4","sri":725,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":122,"printed":"45-14","table_page":122,"side":1,"row":23,"gear":"CR4","sri":700,"km_h":"1.09","mph":"0.68","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":122,"printed":"45-14","table_page":122,"side":1,"row":23,"gear":"CR4","sri":725,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":124,"printed":"45-16","table_page":124,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1.073","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":126,"printed":"45-18","table_page":126,"side":1,"row":11,"gear":"C4","sri":800,"km_h":"1.06","mph":"0.66","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":126,"printed":"45-18","table_page":126,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":126,"printed":"45-18","table_page":126,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.11","mph":"0.69","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":126,"printed":"45-18","table_page":126,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":128,"printed":"45-20","table_page":128,"side":1,"row":23,"gear":"CR4","sri":700,"km_h":"1.31","mph":"0.81","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":128,"printed":"45-20","table_page":128,"side":1,"row":23,"gear":"CR4","sri":725,"km_h":"1.36","mph":"0.84","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":1,"row":11,"gear":"C4","sri":750,"km_h":"1.35","mph":"0.84","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":1,"row":11,"gear":"C4","sri":775,"km_h":"1.39","mph":"0.86","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":1,"row":23,"gear":"CR4","sri":750,"km_h":"1.40","mph":"0.87","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":130,"printed":"45-22","table_page":130,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1.45","mph":"0.90","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":132,"printed":"45-24","table_page":132,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.32","mph":"0.82","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222827-G6-EU","physical":132,"printed":"45-24","table_page":132,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.36","mph":"0.84","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":115,"printed":"45-4","table_page":115,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":116,"printed":"45-5","table_page":116,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":117,"printed":"45-6","table_page":117,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":120,"printed":"45-9","table_page":119,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":122,"printed":"45-11","table_page":121,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":126,"printed":"45-15","table_page":125,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":128,"printed":"45-17","table_page":127,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":131,"printed":"45-20","table_page":131,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":131,"printed":"45-20","table_page":131,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":131,"printed":"45-20","table_page":131,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":132,"printed":"45-21","table_page":131,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":132,"printed":"45-21","table_page":131,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":132,"printed":"45-21","table_page":131,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":132,"printed":"45-21","table_page":131,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":134,"printed":"45-23","table_page":133,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":134,"printed":"45-23","table_page":133,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":134,"printed":"45-23","table_page":133,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":134,"printed":"45-23","table_page":133,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":135,"printed":"45-24","table_page":135,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":135,"printed":"45-24","table_page":135,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":135,"printed":"45-24","table_page":135,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":136,"printed":"45-25","table_page":135,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":136,"printed":"45-25","table_page":135,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":136,"printed":"45-25","table_page":135,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":136,"printed":"45-25","table_page":135,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":138,"printed":"45-27","table_page":137,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":138,"printed":"45-27","table_page":137,"side":1,"row":47,"gear":"FR4","sri":750,"km_h":"39.5","mph":"24.6","reason":"右半表 F 合并格未覆盖 R4"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":138,"printed":"45-27","table_page":137,"side":1,"row":47,"gear":"FR4","sri":775,"km_h":"40.8","mph":"25.4","reason":"右半表 F 合并格未覆盖 R4"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":141,"printed":"45-30","table_page":141,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":141,"printed":"45-30","table_page":141,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":141,"printed":"45-30","table_page":141,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":141,"printed":"45-30","table_page":141,"side":1,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":141,"printed":"45-30","table_page":141,"side":1,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":141,"printed":"45-30","table_page":141,"side":1,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":1,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":1,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":1,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":142,"printed":"45-31","table_page":141,"side":1,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":143,"printed":"45-32","table_page":143,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":143,"printed":"45-32","table_page":143,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":143,"printed":"45-32","table_page":143,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":144,"printed":"45-33","table_page":143,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":144,"printed":"45-33","table_page":143,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":144,"printed":"45-33","table_page":143,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":144,"printed":"45-33","table_page":143,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":115,"printed":"45-4","table_page":115,"side":0,"row":0,"gear":"A1","sri":750,"km_h":"2.3","mph":"1.4","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":115,"printed":"45-4","table_page":115,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":115,"printed":"45-4","table_page":115,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.48","mph":"0.92","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":116,"printed":"45-5","table_page":116,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.53","mph":"0.95","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":117,"printed":"45-6","table_page":117,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"2.01","mph":"1.25","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":119,"printed":"45-8","table_page":119,"side":1,"row":11,"gear":"C4","sri":725,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":119,"printed":"45-8","table_page":119,"side":1,"row":23,"gear":"CR4","sri":700,"km_h":"1.09","mph":"0.68","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":119,"printed":"45-8","table_page":119,"side":1,"row":23,"gear":"CR4","sri":725,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":121,"printed":"45-10","table_page":121,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1.073","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":123,"printed":"45-12","table_page":123,"side":1,"row":11,"gear":"C4","sri":800,"km_h":"1.06","mph":"0.66","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":123,"printed":"45-12","table_page":123,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":123,"printed":"45-12","table_page":123,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.11","mph":"0.69","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":123,"printed":"45-12","table_page":123,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":125,"printed":"45-14","table_page":125,"side":1,"row":11,"gear":"C4","sri":725,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":125,"printed":"45-14","table_page":125,"side":1,"row":23,"gear":"CR4","sri":700,"km_h":"1.09","mph":"0.68","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":125,"printed":"45-14","table_page":125,"side":1,"row":23,"gear":"CR4","sri":725,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":127,"printed":"45-16","table_page":127,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1.073","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":129,"printed":"45-18","table_page":129,"side":1,"row":11,"gear":"C4","sri":800,"km_h":"1.06","mph":"0.66","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":129,"printed":"45-18","table_page":129,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.08","mph":"0.67","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":129,"printed":"45-18","table_page":129,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.11","mph":"0.69","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":129,"printed":"45-18","table_page":129,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.13","mph":"0.70","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":131,"printed":"45-20","table_page":131,"side":1,"row":23,"gear":"CR4","sri":700,"km_h":"1.31","mph":"0.81","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":131,"printed":"45-20","table_page":131,"side":1,"row":23,"gear":"CR4","sri":725,"km_h":"1.36","mph":"0.84","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":1,"row":11,"gear":"C4","sri":750,"km_h":"1.35","mph":"0.84","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":1,"row":11,"gear":"C4","sri":775,"km_h":"1.39","mph":"0.86","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":1,"row":23,"gear":"CR4","sri":750,"km_h":"1.40","mph":"0.87","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":133,"printed":"45-22","table_page":133,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1.45","mph":"0.90","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":135,"printed":"45-24","table_page":135,"side":1,"row":23,"gear":"CR4","sri":800,"km_h":"1.32","mph":"0.82","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL222851-G6-EU","physical":135,"printed":"45-24","table_page":135,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.36","mph":"0.84","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":85,"printed":"45-4","table_page":85,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"30.4","mph":"18.9","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":86,"printed":"45-5","table_page":86,"side":0,"row":31,"gear":"DR4","sri":825,"km_h":"31.4","mph":"19.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":87,"printed":"45-6","table_page":87,"side":0,"row":31,"gear":"DR4","sri":800,"km_h":"41.1","mph":"25.6","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":90,"printed":"45-9","table_page":89,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":92,"printed":"45-11","table_page":91,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":96,"printed":"45-15","table_page":95,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"40.5*","mph":"25.2*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":98,"printed":"45-17","table_page":97,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"40.8*","mph":"25.4*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":101,"printed":"45-20","table_page":101,"side":0,"row":22,"gear":"F3","sri":725,"km_h":"40.5","mph":"25.1","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":101,"printed":"45-20","table_page":101,"side":0,"row":23,"gear":"F4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":101,"printed":"45-20","table_page":101,"side":0,"row":23,"gear":"F4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":102,"printed":"45-21","table_page":101,"side":0,"row":46,"gear":"FR3","sri":700,"km_h":"40.8","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":102,"printed":"45-21","table_page":101,"side":0,"row":46,"gear":"FR3","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":102,"printed":"45-21","table_page":101,"side":0,"row":47,"gear":"FR4","sri":700,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":102,"printed":"45-21","table_page":101,"side":0,"row":47,"gear":"FR4","sri":725,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":103,"printed":"45-22","table_page":103,"side":0,"row":22,"gear":"F3","sri":775,"km_h":"40.7","mph":"25.3","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":103,"printed":"45-22","table_page":103,"side":0,"row":23,"gear":"F4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":103,"printed":"45-22","table_page":103,"side":0,"row":23,"gear":"F4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":104,"printed":"45-23","table_page":103,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"41.1","mph":"25.5","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":104,"printed":"45-23","table_page":103,"side":0,"row":46,"gear":"FR3","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":104,"printed":"45-23","table_page":103,"side":0,"row":47,"gear":"FR4","sri":750,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":104,"printed":"45-23","table_page":103,"side":0,"row":47,"gear":"FR4","sri":775,"km_h":"42.0*","mph":"24.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":105,"printed":"45-24","table_page":105,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"40.5","mph":"25.2","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":105,"printed":"45-24","table_page":105,"side":0,"row":23,"gear":"F4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":105,"printed":"45-24","table_page":105,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":106,"printed":"45-25","table_page":105,"side":0,"row":46,"gear":"FR3","sri":800,"km_h":"41.0","mph":"25.4","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":106,"printed":"45-25","table_page":105,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":106,"printed":"45-25","table_page":105,"side":0,"row":47,"gear":"FR4","sri":800,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":106,"printed":"45-25","table_page":105,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"42.0*","mph":"26.1*","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":85,"printed":"45-4","table_page":85,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":86,"printed":"45-5","table_page":86,"side":0,"row":15,"gear":"D4","sri":825,"km_h":"30.0","mph":"18.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":91,"printed":"45-10","table_page":91,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":0,"gear":"A1","sri":825,"km_h":"1.5","mph":"0.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":1,"gear":"A2","sri":825,"km_h":"1.8","mph":"1.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":2,"gear":"A3","sri":825,"km_h":"2.1","mph":"1.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":3,"gear":"A4","sri":825,"km_h":"2.6","mph":"1.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":4,"gear":"B1","sri":825,"km_h":"3.6","mph":"2.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":5,"gear":"B2","sri":825,"km_h":"4.4","mph":"2.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":6,"gear":"B3","sri":825,"km_h":"5.2","mph":"3.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":7,"gear":"B4","sri":825,"km_h":"6.4","mph":"4.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":8,"gear":"C1","sri":825,"km_h":"5.9","mph":"3.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":9,"gear":"C2","sri":825,"km_h":"7.1","mph":"4.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":10,"gear":"C3","sri":825,"km_h":"8.5","mph":"5.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":11,"gear":"C4","sri":825,"km_h":"10.4","mph":"6.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":12,"gear":"D1","sri":825,"km_h":"9.7","mph":"6.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":13,"gear":"D2","sri":825,"km_h":"11.7","mph":"7.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":14,"gear":"D3","sri":825,"km_h":"14.0","mph":"8.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":15,"gear":"D4","sri":825,"km_h":"17.1","mph":"10.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":16,"gear":"E1","sri":825,"km_h":"15.7","mph":"9.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":17,"gear":"E2","sri":825,"km_h":"18.9","mph":"11.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":18,"gear":"E3","sri":825,"km_h":"22.7","mph":"14.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":19,"gear":"E4","sri":825,"km_h":"27.8","mph":"17.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":20,"gear":"F1","sri":825,"km_h":"21.2","mph":"13.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":21,"gear":"F2","sri":825,"km_h":"25.6","mph":"15.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"30.6","mph":"19.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"37.5","mph":"23.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":24,"gear":"AR1","sri":825,"km_h":"1.5","mph":"1.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":26,"gear":"AR3","sri":825,"km_h":"2.2","mph":"1.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":27,"gear":"AR4","sri":825,"km_h":"2.7","mph":"1.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":28,"gear":"BR1","sri":825,"km_h":"3.8","mph":"2.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":29,"gear":"BR2","sri":825,"km_h":"4.5","mph":"2.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":30,"gear":"BR3","sri":825,"km_h":"5.4","mph":"3.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":31,"gear":"BR4","sri":825,"km_h":"6.7","mph":"4.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":32,"gear":"CR1","sri":825,"km_h":"6.2","mph":"3.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":33,"gear":"CR2","sri":825,"km_h":"7.4","mph":"4.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":34,"gear":"CR3","sri":825,"km_h":"8.9","mph":"5.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":0,"row":35,"gear":"CR4","sri":825,"km_h":"10.9","mph":"6.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":36,"gear":"DR1","sri":825,"km_h":"10.1","mph":"6.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":37,"gear":"DR2","sri":825,"km_h":"12.2","mph":"7.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":38,"gear":"DR3","sri":825,"km_h":"14.6","mph":"9.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":39,"gear":"DR4","sri":825,"km_h":"17.8","mph":"11.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":40,"gear":"ER1","sri":825,"km_h":"16.4","mph":"10.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":41,"gear":"ER2","sri":825,"km_h":"19.8","mph":"12.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":42,"gear":"ER3","sri":825,"km_h":"23.7","mph":"14.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":43,"gear":"ER4","sri":825,"km_h":"29.0","mph":"18.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":44,"gear":"FR1","sri":825,"km_h":"22.2","mph":"13.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":45,"gear":"FR2","sri":825,"km_h":"26.7","mph":"16.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"32.0","mph":"19.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":94,"printed":"45-13","table_page":93,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"39.1","mph":"24.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.15","mph":"0.10","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":4,"gear":"B1","sri":825,"km_h":"0.38","mph":"0.23","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":5,"gear":"B2","sri":825,"km_h":"0.45","mph":"0.28","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":6,"gear":"B3","sri":825,"km_h":"0.54","mph":"0.34","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":7,"gear":"B4","sri":825,"km_h":"0.67","mph":"0.41","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":8,"gear":"C1","sri":825,"km_h":"0.61","mph":"0.38","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":9,"gear":"C2","sri":825,"km_h":"0.74","mph":"0.46","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":10,"gear":"C3","sri":825,"km_h":"0.89","mph":"0.55","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.08","mph":"0.67","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":13,"gear":"AR2","sri":825,"km_h":"0.19","mph":"0.12","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":15,"gear":"AR4","sri":825,"km_h":"0.28","mph":"0.18","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":16,"gear":"BR1","sri":825,"km_h":"0.39","mph":"0.24","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":17,"gear":"BR2","sri":825,"km_h":"0.47","mph":"0.29","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":18,"gear":"BR3","sri":825,"km_h":"0.57","mph":"0.35","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":19,"gear":"BR4","sri":825,"km_h":"0.69","mph":"0.43","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":20,"gear":"CR1","sri":825,"km_h":"0.64","mph":"0.40","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":21,"gear":"CR2","sri":825,"km_h":"0.77","mph":"0.48","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":22,"gear":"CR3","sri":825,"km_h":"0.92","mph":"0.57","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":93,"printed":"45-12","table_page":93,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.13","mph":"0.70","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":95,"printed":"45-14","table_page":95,"side":1,"row":0,"gear":"A1","sri":700,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":95,"printed":"45-14","table_page":95,"side":1,"row":0,"gear":"A1","sri":725,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":95,"printed":"45-14","table_page":95,"side":1,"row":12,"gear":"AR1","sri":700,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":95,"printed":"45-14","table_page":95,"side":1,"row":12,"gear":"AR1","sri":725,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":97,"printed":"45-16","table_page":97,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":97,"printed":"45-16","table_page":97,"side":1,"row":0,"gear":"A1","sri":775,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":97,"printed":"45-16","table_page":97,"side":1,"row":1,"gear":"A2","sri":750,"km_h":"0.17","mph":"0.11","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":97,"printed":"45-16","table_page":97,"side":1,"row":12,"gear":"AR1","sri":750,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":97,"printed":"45-16","table_page":97,"side":1,"row":12,"gear":"AR1","sri":775,"km_h":"0.153","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":0,"gear":"A1","sri":825,"km_h":"1.5","mph":"0.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":1,"gear":"A2","sri":825,"km_h":"1.8","mph":"1.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":2,"gear":"A3","sri":825,"km_h":"2.1","mph":"1.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":3,"gear":"A4","sri":825,"km_h":"2.6","mph":"1.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":4,"gear":"B1","sri":825,"km_h":"3.6","mph":"2.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":5,"gear":"B2","sri":825,"km_h":"4.4","mph":"2.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":6,"gear":"B3","sri":825,"km_h":"5.2","mph":"3.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":7,"gear":"B4","sri":825,"km_h":"6.4","mph":"4.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":8,"gear":"C1","sri":825,"km_h":"5.9","mph":"3.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":9,"gear":"C2","sri":825,"km_h":"7.1","mph":"4.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":10,"gear":"C3","sri":825,"km_h":"8.5","mph":"5.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":11,"gear":"C4","sri":825,"km_h":"10.4","mph":"6.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":12,"gear":"D1","sri":825,"km_h":"9.7","mph":"6.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":13,"gear":"D2","sri":825,"km_h":"11.7","mph":"7.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":14,"gear":"D3","sri":825,"km_h":"14.0","mph":"8.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":15,"gear":"D4","sri":825,"km_h":"17.1","mph":"10.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":16,"gear":"E1","sri":825,"km_h":"15.7","mph":"9.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":17,"gear":"E2","sri":825,"km_h":"18.9","mph":"11.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":18,"gear":"E3","sri":825,"km_h":"22.7","mph":"14.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":19,"gear":"E4","sri":825,"km_h":"27.8","mph":"17.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":20,"gear":"F1","sri":825,"km_h":"21.2","mph":"13.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":21,"gear":"F2","sri":825,"km_h":"25.6","mph":"15.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"30.6","mph":"19.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"37.5*","mph":"23.3*","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":24,"gear":"AR1","sri":825,"km_h":"1.5","mph":"1.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":26,"gear":"AR3","sri":825,"km_h":"2.2","mph":"1.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":27,"gear":"AR4","sri":825,"km_h":"2.7","mph":"1.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":28,"gear":"BR1","sri":825,"km_h":"3.8","mph":"2.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":29,"gear":"BR2","sri":825,"km_h":"4.5","mph":"2.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":30,"gear":"BR3","sri":825,"km_h":"5.4","mph":"3.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":31,"gear":"BR4","sri":825,"km_h":"6.7","mph":"4.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":32,"gear":"CR1","sri":825,"km_h":"6.2","mph":"3.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":33,"gear":"CR2","sri":825,"km_h":"7.4","mph":"4.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":34,"gear":"CR3","sri":825,"km_h":"8.9","mph":"5.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":0,"row":35,"gear":"CR4","sri":825,"km_h":"10.9","mph":"6.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":36,"gear":"DR1","sri":825,"km_h":"10.1","mph":"6.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":37,"gear":"DR2","sri":825,"km_h":"12.2","mph":"7.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":38,"gear":"DR3","sri":825,"km_h":"14.6","mph":"9.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":39,"gear":"DR4","sri":825,"km_h":"17.8","mph":"11.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":40,"gear":"ER1","sri":825,"km_h":"16.4","mph":"10.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":41,"gear":"ER2","sri":825,"km_h":"19.8","mph":"12.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":42,"gear":"ER3","sri":825,"km_h":"23.7","mph":"14.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":43,"gear":"ER4","sri":825,"km_h":"29.0","mph":"18.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":44,"gear":"FR1","sri":825,"km_h":"22.2","mph":"13.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":45,"gear":"FR2","sri":825,"km_h":"26.7","mph":"16.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"32.0","mph":"19.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":100,"printed":"45-19","table_page":99,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"39.1*","mph":"24.3*","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":0,"gear":"A1","sri":800,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.15","mph":"0.10","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":5,"gear":"B2","sri":825,"km_h":"0.45","mph":"0.28","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":6,"gear":"B3","sri":825,"km_h":"0.54","mph":"0.34","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":8,"gear":"C1","sri":825,"km_h":"0.61","mph":"0.38","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":9,"gear":"C2","sri":825,"km_h":"0.74","mph":"0.46","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.08","mph":"0.67","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":12,"gear":"AR1","sri":800,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":12,"gear":"AR1","sri":825,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":13,"gear":"AR2","sri":825,"km_h":"0.19","mph":"0.12","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":15,"gear":"AR4","sri":825,"km_h":"0.28","mph":"0.18","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":16,"gear":"BR1","sri":825,"km_h":"0.39","mph":"0.24","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":17,"gear":"BR2","sri":825,"km_h":"0.47","mph":"0.29","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":18,"gear":"BR3","sri":825,"km_h":"0.57","mph":"0.35","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":19,"gear":"BR4","sri":825,"km_h":"0.69","mph":"0.43","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":20,"gear":"CR1","sri":825,"km_h":"0.64","mph":"0.40","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":21,"gear":"CR2","sri":825,"km_h":"0.77","mph":"0.48","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":22,"gear":"CR3","sri":825,"km_h":"0.92","mph":"0.57","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216252-J3-EU","physical":99,"printed":"45-18","table_page":99,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.13","mph":"0.70","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":97,"printed":"45-10","table_page":97,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1073","mph":"0.67","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":103,"printed":"45-16","table_page":103,"side":1,"row":23,"gear":"CR4","sri":775,"km_h":"1073","mph":"0.67","reason":"超过标称版别"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":110,"printed":"45-23","table_page":109,"side":0,"row":46,"gear":"FR3","sri":750,"km_h":"40","mph":"25","reason":"到达设计上限但本格未标星"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":91,"printed":"45-4","table_page":91,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.23","mph":"0.14","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":92,"printed":"45-5","table_page":92,"side":0,"row":15,"gear":"D4","sri":825,"km_h":"30*","mph":"18.6*","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":97,"printed":"45-10","table_page":97,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":0,"gear":"A1","sri":825,"km_h":"1.5","mph":"1.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":1,"gear":"A2","sri":825,"km_h":"1.9","mph":"1.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":2,"gear":"A3","sri":825,"km_h":"2.2","mph":"1.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":3,"gear":"A4","sri":825,"km_h":"2.7","mph":"1.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":4,"gear":"B1","sri":825,"km_h":"3.8","mph":"2.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":5,"gear":"B2","sri":825,"km_h":"4.6","mph":"2.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":6,"gear":"B3","sri":825,"km_h":"5.5","mph":"3.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":7,"gear":"B4","sri":825,"km_h":"6.7","mph":"4.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":8,"gear":"C1","sri":825,"km_h":"6.2","mph":"3.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":9,"gear":"C2","sri":825,"km_h":"7.4","mph":"4.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":10,"gear":"C3","sri":825,"km_h":"8.9","mph":"5.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":11,"gear":"C4","sri":825,"km_h":"10.9","mph":"6.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":12,"gear":"D1","sri":825,"km_h":"10.1","mph":"6.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":13,"gear":"D2","sri":825,"km_h":"12.2","mph":"7.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":14,"gear":"D3","sri":825,"km_h":"14.6","mph":"9.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":15,"gear":"D4","sri":825,"km_h":"17.9","mph":"11.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":16,"gear":"E1","sri":825,"km_h":"16.4","mph":"10.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":17,"gear":"E2","sri":825,"km_h":"19.8","mph":"12.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":18,"gear":"E3","sri":825,"km_h":"23.7","mph":"14.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":19,"gear":"E4","sri":825,"km_h":"29.0","mph":"18.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":20,"gear":"F1","sri":825,"km_h":"22.2","mph":"13.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":21,"gear":"F2","sri":825,"km_h":"26.7","mph":"16.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"32.0","mph":"19.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"39.2","mph":"24.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":24,"gear":"AR1","sri":825,"km_h":"1.6","mph":"1.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":26,"gear":"AR3","sri":825,"km_h":"2.3","mph":"1.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":27,"gear":"AR4","sri":825,"km_h":"2.9","mph":"1.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":28,"gear":"BR1","sri":825,"km_h":"3.9","mph":"2.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":29,"gear":"BR2","sri":825,"km_h":"4.8","mph":"3.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":30,"gear":"BR3","sri":825,"km_h":"5.7","mph":"3.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":31,"gear":"BR4","sri":825,"km_h":"7.0","mph":"4.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":32,"gear":"CR1","sri":825,"km_h":"6.4","mph":"4.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":33,"gear":"CR2","sri":825,"km_h":"7.7","mph":"4.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":34,"gear":"CR3","sri":825,"km_h":"9.3","mph":"5.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":0,"row":35,"gear":"CR4","sri":825,"km_h":"11.4","mph":"7.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":36,"gear":"DR1","sri":825,"km_h":"10.6","mph":"6.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":37,"gear":"DR2","sri":825,"km_h":"12.7","mph":"7.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":38,"gear":"DR3","sri":825,"km_h":"15.2","mph":"9.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":39,"gear":"DR4","sri":825,"km_h":"18.7","mph":"11.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":40,"gear":"ER1","sri":825,"km_h":"17.2","mph":"10.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":41,"gear":"ER2","sri":825,"km_h":"20.7","mph":"12.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":42,"gear":"ER3","sri":825,"km_h":"24.7","mph":"15.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":43,"gear":"ER4","sri":825,"km_h":"30.3","mph":"18.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":44,"gear":"FR1","sri":825,"km_h":"23.2","mph":"14.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":45,"gear":"FR2","sri":825,"km_h":"27.9","mph":"17.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"33.4","mph":"20.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":100,"printed":"45-13","table_page":99,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"40*","mph":"25*","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.16","mph":"0.10","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":4,"gear":"B1","sri":825,"km_h":"0.38","mph":"0.24","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":5,"gear":"B2","sri":825,"km_h":"0.46","mph":"0.28","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":6,"gear":"B3","sri":825,"km_h":"0.55","mph":"0.34","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":7,"gear":"B4","sri":825,"km_h":"0.67","mph":"0.42","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":8,"gear":"C1","sri":825,"km_h":"0.62","mph":"0.38","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":9,"gear":"C2","sri":825,"km_h":"0.75","mph":"0.46","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":10,"gear":"C3","sri":825,"km_h":"0.89","mph":"0.56","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.09","mph":"0.67","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":13,"gear":"AR2","sri":825,"km_h":"0.20","mph":"0.12","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":15,"gear":"AR4","sri":825,"km_h":"0.29","mph":"0.18","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":16,"gear":"BR1","sri":825,"km_h":"0.40","mph":"0.25","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":17,"gear":"BR2","sri":825,"km_h":"0.48","mph":"0.30","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":18,"gear":"BR3","sri":825,"km_h":"0.57","mph":"0.36","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":19,"gear":"BR4","sri":825,"km_h":"0.70","mph":"0.44","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":20,"gear":"CR1","sri":825,"km_h":"0.65","mph":"0.40","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":21,"gear":"CR2","sri":825,"km_h":"0.78","mph":"0.48","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":22,"gear":"CR3","sri":825,"km_h":"0.93","mph":"0.58","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":99,"printed":"45-12","table_page":99,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.14","mph":"0.71","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":101,"printed":"45-14","table_page":101,"side":1,"row":0,"gear":"A1","sri":700,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":101,"printed":"45-14","table_page":101,"side":1,"row":0,"gear":"A1","sri":725,"km_h":"0.15","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":101,"printed":"45-14","table_page":101,"side":1,"row":12,"gear":"AR1","sri":700,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":101,"printed":"45-14","table_page":101,"side":1,"row":12,"gear":"AR1","sri":725,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":103,"printed":"45-16","table_page":103,"side":1,"row":0,"gear":"A1","sri":750,"km_h":"0.14","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":103,"printed":"45-16","table_page":103,"side":1,"row":0,"gear":"A1","sri":775,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":103,"printed":"45-16","table_page":103,"side":1,"row":1,"gear":"A2","sri":750,"km_h":"0.17","mph":"0.11","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":103,"printed":"45-16","table_page":103,"side":1,"row":12,"gear":"AR1","sri":750,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":103,"printed":"45-16","table_page":103,"side":1,"row":12,"gear":"AR1","sri":775,"km_h":"0.153","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":0,"gear":"A1","sri":825,"km_h":"1.5","mph":"1.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":1,"gear":"A2","sri":825,"km_h":"1.9","mph":"1.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":2,"gear":"A3","sri":825,"km_h":"2.2","mph":"1.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":3,"gear":"A4","sri":825,"km_h":"2.7","mph":"1.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":4,"gear":"B1","sri":825,"km_h":"3.8","mph":"2.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":5,"gear":"B2","sri":825,"km_h":"4.6","mph":"2.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":6,"gear":"B3","sri":825,"km_h":"5.5","mph":"3.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":7,"gear":"B4","sri":825,"km_h":"6.7","mph":"4.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":8,"gear":"C1","sri":825,"km_h":"6.2","mph":"3.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":9,"gear":"C2","sri":825,"km_h":"7.4","mph":"4.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":10,"gear":"C3","sri":825,"km_h":"8.9","mph":"5.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":11,"gear":"C4","sri":825,"km_h":"10.9","mph":"6.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":12,"gear":"D1","sri":825,"km_h":"10.1","mph":"6.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":13,"gear":"D2","sri":825,"km_h":"12.2","mph":"7.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":14,"gear":"D3","sri":825,"km_h":"14.6","mph":"9.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":15,"gear":"D4","sri":825,"km_h":"17.9","mph":"11.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":16,"gear":"E1","sri":825,"km_h":"16.4","mph":"10.2","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":17,"gear":"E2","sri":825,"km_h":"19.8","mph":"12.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":18,"gear":"E3","sri":825,"km_h":"23.7","mph":"14.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":19,"gear":"E4","sri":825,"km_h":"29.0","mph":"18.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":20,"gear":"F1","sri":825,"km_h":"22.2","mph":"13.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":21,"gear":"F2","sri":825,"km_h":"26.7","mph":"16.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":22,"gear":"F3","sri":825,"km_h":"32.0","mph":"19.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":23,"gear":"F4","sri":825,"km_h":"39.2**","mph":"24.4**","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":24,"gear":"AR1","sri":825,"km_h":"1.6","mph":"1.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":26,"gear":"AR3","sri":825,"km_h":"2.3","mph":"1.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":27,"gear":"AR4","sri":825,"km_h":"2.9","mph":"1.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":28,"gear":"BR1","sri":825,"km_h":"3.9","mph":"2.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":29,"gear":"BR2","sri":825,"km_h":"4.8","mph":"3.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":30,"gear":"BR3","sri":825,"km_h":"5.7","mph":"3.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":31,"gear":"BR4","sri":825,"km_h":"7.0","mph":"4.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":32,"gear":"CR1","sri":825,"km_h":"6.4","mph":"4.0","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":33,"gear":"CR2","sri":825,"km_h":"7.7","mph":"4.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":34,"gear":"CR3","sri":825,"km_h":"9.3","mph":"5.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":0,"row":35,"gear":"CR4","sri":825,"km_h":"11.4","mph":"7.1","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":36,"gear":"DR1","sri":825,"km_h":"10.6","mph":"6.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":37,"gear":"DR2","sri":825,"km_h":"12.7","mph":"7.9","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":38,"gear":"DR3","sri":825,"km_h":"15.2","mph":"9.5","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":39,"gear":"DR4","sri":825,"km_h":"18.7","mph":"11.6","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":40,"gear":"ER1","sri":825,"km_h":"17.2","mph":"10.7","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":41,"gear":"ER2","sri":825,"km_h":"20.7","mph":"12.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":42,"gear":"ER3","sri":825,"km_h":"24.7","mph":"15.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":43,"gear":"ER4","sri":825,"km_h":"30.3","mph":"18.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":44,"gear":"FR1","sri":825,"km_h":"23.2","mph":"14.4","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":45,"gear":"FR2","sri":825,"km_h":"27.9","mph":"17.3","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":46,"gear":"FR3","sri":825,"km_h":"33.4","mph":"20.8","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":106,"printed":"45-19","table_page":105,"side":0,"row":47,"gear":"FR4","sri":825,"km_h":"40*. **","mph":"25*. **","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":0,"gear":"A1","sri":800,"km_h":"0.15","mph":"0.09","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":0,"gear":"A1","sri":825,"km_h":"0.16","mph":"0.10","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":5,"gear":"B2","sri":825,"km_h":"0.46","mph":"0.28","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":6,"gear":"B3","sri":825,"km_h":"0.55","mph":"0.34","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":8,"gear":"C1","sri":825,"km_h":"0.62","mph":"0.38","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":9,"gear":"C2","sri":825,"km_h":"0.75","mph":"0.46","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":11,"gear":"C4","sri":825,"km_h":"1.09","mph":"0.67","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":12,"gear":"AR1","sri":800,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":12,"gear":"AR1","sri":825,"km_h":"0.16","mph":"0.10","reason":"超出同册传动规格范围"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":13,"gear":"AR2","sri":825,"km_h":"0.20","mph":"0.12","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":15,"gear":"AR4","sri":825,"km_h":"0.29","mph":"0.18","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":16,"gear":"BR1","sri":825,"km_h":"0.40","mph":"0.25","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":17,"gear":"BR2","sri":825,"km_h":"0.48","mph":"0.30","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":18,"gear":"BR3","sri":825,"km_h":"0.57","mph":"0.36","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":19,"gear":"BR4","sri":825,"km_h":"0.70","mph":"0.44","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":20,"gear":"CR1","sri":825,"km_h":"0.65","mph":"0.40","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":21,"gear":"CR2","sri":825,"km_h":"0.78","mph":"0.48","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":22,"gear":"CR3","sri":825,"km_h":"0.93","mph":"0.58","reason":"同配置两册数值不一"}
+{"source_id":"SRC-JD-OMAL216276-L4-EU","physical":105,"printed":"45-18","table_page":105,"side":1,"row":23,"gear":"CR4","sri":825,"km_h":"1.14","mph":"0.71","reason":"同配置两册数值不一"}

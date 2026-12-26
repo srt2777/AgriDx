@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sriSpeedReading, sriSpeedIndexKeys, sriSpeedReference, sriSpeedSubjects } from '../server/knowledge/sri-speed';
+import { sriConflictingRow, sriSpeedReading, sriSpeedIndexKeys, sriSpeedReference, sriSpeedSubjects } from '../server/knowledge/sri-speed';
 import { matchesManualLookupTerm } from '../server/knowledge/evidence';
 import { validManualIssue } from '../server/knowledge/manual-issue';
 import { archiveModelKey } from '../server/knowledge/scope';
@@ -259,4 +259,77 @@ test('爬行限制须来自所选分册，发动机提示只列实车对应的�
   assert.equal(sriSpeedReading(row, '爬行挡。'), '爬行挡。' + note);
   assert.equal(sriSpeedReading(row, '常规挡。'), '常规挡。');
   assert.equal(sriSpeedReading({ ...row, scopeBoundary: '' }, '爬行挡。'), '爬行挡。');
+});
+
+test('indexed SRI reverse rows use the printed SyncroPlus 12/4 gear without an inferred ordinal', () => {
+  const sheet = '欧洲版随车手册 OMAL213150 L4。SyncroPlus 30 km/h 版 12/4，SRI 700 mm，常规挡 AR 挡，理论车速是多少？';
+  const expected = '表速配置sy3012xs＋表速胎径700＋表速挡位ar';
+  assert.equal(key(sheet), expected);
+  assert.equal(key(sheet.replace('AR 挡', '倒车 A区 R挡')), expected);
+  assert.equal(key(sheet.replace('AR 挡', '前进 D3 挡')), expected.replace('ar', 'd3'));
+  for (const bad of ['AR1 挡', '前进 AR 挡', 'ER 挡', 'A4 挡', 'A 挡', 'R 挡']) {
+    assert.equal(key(sheet.replace('AR 挡', bad)), '', bad);
+  }
+  assert.equal(key(sheet.replace('12/4', '16/16')), '');
+  assert.equal(key(sheet.replace('常规挡 AR', '爬行挡 DR')), '');
+  assert.equal(key(sheet.replace('SyncroPlus', 'PowrQuad')), '');
+  const ask = (...turns: string[]) => followModel({ ...model, model: '6105M' }, ...turns);
+  assert.match(ask(sheet.replace('L4', 'L5'))?.reply?.questions[0].text ?? '', /ISSUE/);
+  assert.equal(key(ask(sheet.replace('L4', 'L5'), '封面是 L4')!.question!), expected);
+  assert.match(ask(sheet.replace('AR 挡', 'AR1 挡'))?.reply?.understanding ?? '', /区段和 R/);
+  assert.match(ask(sheet.replace('OMAL213150', 'OMAL333333'))?.reply?.understanding ?? '', /核对随车手册/);
+  const turns = ['我这台车 AR 挡跑多快呀', '常规挡', 'SyncroPlus', '30 公里'];
+  assert.deepEqual(ask(...turns)?.reply?.questions[0].options, ['12/4', '不清楚']);
+  assert.equal(key(ask(...turns, '补充：12/4', 'OMAL213150', 'L4', '700')!.question!), expected);
+});
+
+test('four Deere download markers ask for the cover ISSUE and keep the selected tractor', () => {
+  for (const [tractor, book, catalog, cover] of [
+    ['6105M', 'OMAL213150', 'L5', 'L4'], ['6115R', 'OMAL212524', 'K3', 'L4'],
+    ['6105R', 'OMAL212532', 'K3', 'L4'], ['6110MC', 'OMAL216276', 'J3', 'L4'],
+  ]) {
+    const context = { ...model, model: tractor };
+    const prompt = first.replace('OMAL226005 A0', book + ' ' + catalog);
+    assert.match(followModel(context, prompt)?.reply?.questions[0].text ?? '', /ISSUE/, prompt);
+    assert.equal(followModel(context, prompt, catalog)?.question, undefined);
+    const final = followModel(context, prompt, '封面是 ' + cover)?.question;
+    assert.ok(final?.includes(book + ' ' + cover));
+    assert.equal(key(final), key(prompt));
+  }
+});
+
+test('SRI engine variants are local to one edition and include exhaust-system restrictions', () => {
+  const prefix = '仅限约翰迪尔 6105M、6140M 的 OMAL213150 L4 英文欧洲／出口版随车手册，发动机按规格表逐型核对，变速箱与轮胎按原表。';
+  const scopeBoundary = prefix + '适用范围依随车印次核对。6105M 配 4045HL497 或 4045HL289，6140M 配 4045HL496 或 6068HL286。' +
+    '其中 4045HL289、6068HL286 仅用于无尾气净化系统的对应机型。';
+  const row = {
+    source: 'manual', heading: 'SRI', text: '', entryId: 'KB-JD-6M-OMAL213126-L5-SRI-P100-001',
+    requiredManualNumber: 'OMAL213150', requiredManualIssue: 'L4', requiredMarket: 'EU' as const,
+    locator: 'PDF物理第110页，印刷第45-4页', models: ['6105M', '6140M'], scopeBoundary,
+  };
+  const a = sriSpeedReference(row, '6105M')?.conditions;
+  const b = sriSpeedReference(row, '6140M')?.conditions;
+  assert.match(a ?? '', /4 缸 4045HL497 或 4 缸 4045HL289，仅限无尾气净化系统/);
+  assert.match(b ?? '', /4 缸 4045HL496 或 6 缸 6068HL286，仅限无尾气净化系统/);
+  assert.doesNotMatch(a ?? '', /6068/);
+  assert.doesNotMatch(b ?? '', /4045HL289/);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: scopeBoundary.split('其中')[0] }, '6105M'), undefined);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: scopeBoundary.replace('6105M 配', '6125M 配') }, '6105M'), undefined);
+});
+
+test('旧表与传动规格不一致时只解释精确命中项，不能替换邻近挡位或机型', () => {
+  const q = '欧洲版随车手册 OMAL226282 A0。PowrQuad PLUS 30 km/h 版 16/16，SRI 750 mm，常规挡 A1 挡，理论车速是多少？';
+  const row = {
+    heading: '', source: '', entryId: 'KB-JD-6MC-RC-OMAL226282-A0-SRI-P86-001',
+    applicability: 'matched' as const,
+    scopeBoundary: '挡位表与传动规格页范围不一致，具体速度待核实。',
+    text: '- 图表边界：表速配置pq3016xs＋表速胎径750＋表速挡位a1｜具体速度待核实。',
+  };
+  assert.ok(sriConflictingRow(row, q));
+  for (const question of [q.replace('A1', 'AR1'), q.replace('750', '700'), q.replace('常规', '爬行'), '这格有问题吗']) {
+    assert.equal(sriConflictingRow(row, question), false);
+  }
+  assert.equal(sriConflictingRow({ ...row, applicability: 'pending' }, q), false);
+  assert.equal(sriConflictingRow({ ...row, text: row.text.replace('边界', '查值') }, q), false);
+  assert.equal(sriConflictingRow({ ...row, text: row.text + '\n' + row.text }, q), false);
 });

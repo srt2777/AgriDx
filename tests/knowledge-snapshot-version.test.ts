@@ -5,7 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { observeSnapshotReads } from './helpers/snapshot-read';
 import express from 'express';
-import { getKnowledgeCatalog } from '../server/knowledge/catalog';
+import { getGraphVersion, getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { retrieve, stats } from '../server/knowledge/retriever';
 import { createCatalogRoutes } from '../server/routes/catalog';
@@ -30,6 +30,7 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
   assert.equal(collectionReads, 1);
   const manualCollection = JSON.parse(original(collectionFile, 'utf8'));
   const app = express();
+  app.use('/probe', createCatalogRoutes(() => { throw Error('graph probes must not build navigation'); }, getGraphVersion));
   app.use('/api', createCatalogRoutes(getKnowledgeCatalog));
   const server = app.listen(0, '127.0.0.1');
   await once(server, 'listening');
@@ -47,6 +48,13 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
     assert.deepEqual(catalog.manualCollection, manualCollection);
   }
   const rootUrl = 'http://127.0.0.1:' + address.port + '/api/knowledge';
+  const probe = await fetch(new URL('/probe/knowledge/graph-version', rootUrl));
+  assert.equal(probe.status, 200);
+  assert.equal(probe.headers.get('cache-control'), 'no-store');
+  assert.deepEqual(await probe.json(), {
+    kbVersion: snapshot.kbVersion, snapshotSha256: snapshot.snapshotSha256,
+    archivedEntries: snapshot.archivedEntries, learningEntries: snapshot.learningEntries,
+  });
   const version = await fetch(rootUrl + '/graph-version');
   assert.equal(version.status, 200);
   assert.equal(version.headers.get('cache-control'), 'no-store');

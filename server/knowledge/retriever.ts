@@ -17,6 +17,7 @@ import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedC
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { MANUAL_TOPIC, manualTopicMatches, printedFieldRequest, reportedFaultTopic } from './manual-topic';
 import { frontTreadSubjects } from './front-tread';
+import { sriModelEngines } from './sri-engines';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
@@ -168,7 +169,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.requiresBrand,
       chunk.trialSample, chunk.spnFmiTable, Boolean(chunk.spnFmiTable && chunk.scopeBoundary?.includes('英文出口版')),
       Boolean(!chunk.engineModel && chunk.entryId?.includes('-SRI-P') && chunk.scopeBoundary?.includes('封面列 ')),
-      chunk.engineModel, chunk.requiredEngineSerialRange, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.maximumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+      sriModelEngines(chunk), chunk.engineModel, chunk.requiredEngineSerialRange, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.maximumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
@@ -1024,6 +1025,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('表速配置') &&
         (!exactSriCell || !scope.brand || scope.nonEnglishManual || scope.manualIssues?.length !== 1 ||
           scope.manualIssues[0] !== c.requiredManualIssue || c.requiredMarket !== 'EU' && c.requiredMarket !== 'NA')) continue;
+    // A0 prints both transmissions in one 40 km/h table. The specification
+    // allows AutoQuad PLUS only on RC. The shared PowrQuad cells remain on MC.
+    if (c.requiredManualNumber === 'OMAL226282' && c.entryId?.includes('-SRI-P') &&
+        scope.models.some(name => name.endsWith('mc')) && /AutoQuad/i.test(query.normalize('NFKC'))) continue;
     if (isolatedCell && !indexed.requiredSubjects?.some(group => group.some(name => isolatedCell.has(name)))) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.

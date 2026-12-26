@@ -184,7 +184,7 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
             checks.append(name + '=?')
             values.append(term)
     attributes = dict(requiredManualIssue=issue, requiredMarket=market, configuration=configuration,
-                      requiredServiceOption=service, requiredAttachment=attachment, engineModel=engine,
+                      requiredServiceOption=service, requiredAttachment=attachment,
                       emissionStage=emission)
     if serial is not None:
         serial = serial.upper()
@@ -195,6 +195,19 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
         scope = view['scope']
         if any(folded(scope.get(k, '')) != folded(v) for k, v in attributes.items() if v is not None):
             continue
+        if engine is not None:
+            # Several speed tables list engine options by exact tractor model.
+            # Never use a sibling model's engine as an applicable variant.
+            direct = scope.get('engineModel')
+            engines = [direct] if direct else scope.get('modelEngines', {}).get(model_key(model or ''), [])
+            if not any(folded(name) == folded(engine) for name in engines):
+                continue
+        # In the A0 combined table the MC tractors share the PowrQuad
+        # column only. A text filter must not restore the RC-only option.
+        if scope.get('requiredManualNumber') == 'OMAL226282' and model_key(model or '').endswith('mc'):
+            if (re.fullmatch(r'表速配置aq4024[wnhx][sc]', folded(keyword or ''))
+                    or re.search(r'auto\s*quad|表速配置aq4024[wnhx][sc]', folded(contains or ''))):
+                continue
         if drive is not None:
             actual = scope.get('driveConfiguration') or scope.get('modelDrives', {}).get(model_key(model or ''))
             if not actual or folded(actual) != folded(drive):

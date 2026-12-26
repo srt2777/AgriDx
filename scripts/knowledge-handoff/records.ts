@@ -4,6 +4,7 @@ import { parsePages } from '../../server/knowledge/archive';
 import { hasIndexedReference, referenceVerification } from '../../server/knowledge/evidence';
 import { documentedSpnFmiRows, faultCodeKey } from '../../server/knowledge/fault-codes';
 import { archiveModelKey, archiveModelKeys, publicationIdsIn } from '../../server/knowledge/scope';
+import { sriModelEngines } from '../../server/knowledge/sri-engines';
 import { isRimTreadEntry, rimTreadLocator } from '../../server/knowledge/rim-tread';
 import { evidenceEditions, type KnowledgeChunk } from '../../server/knowledge/types';
 
@@ -63,7 +64,10 @@ export function projectView(view: KnowledgeChunk, catalog: Catalog, primary: boo
   const { text, heading, status, source: card, indexedReference, ...conditions } = view;
   const drives = Object.entries(source.model_drive_types ?? {})
     .map(([name, drive]) => [archiveModelKey(name), drive]).filter(([model]) => fields.models.includes(model));
-  const scope = drives.length ? { ...conditions, modelDrives: Object.fromEntries(drives) } : conditions;
+  const modelEngines = sriModelEngines(view);
+  if (modelEngines && !Object.keys(modelEngines).length) throw new Error('缺少车速表机型与发动机对照 ' + id);
+  const scope = { ...conditions, ...(drives.length && { modelDrives: Object.fromEntries(drives) }),
+    ...(modelEngines && { modelEngines }) };
   // Preserve the full citation and its digest. The first page of each model-specific
   // projection is its own cell, even if another model shares the section title.
   const locatorsByModel = isRimTreadEntry(view.entryId)

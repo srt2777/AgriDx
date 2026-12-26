@@ -16,7 +16,7 @@ import { manualPoint, citedPoint, gradeFollowUp, missingFastener } from './manua
 import { editionInquiry } from './edition-lookup';
 import { rimInquiry } from './rim-inquiry';
 import { sriInquiry } from './sri-inquiry';
-import { sriSpeedReference } from '../knowledge/sri-speed';
+import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
 import { fieldDanger, fieldReply, observedTerms } from './field-observations';
 import { controllerReport, isBareControllerQuestion, resolveDiagnosticContext } from '../knowledge/conversation';
@@ -520,6 +520,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     };
     const replyPlan = (route = coordination) => {
       if (chart?.reply && route.route === 'local') return chart.reply;
+      if (chartMiss && sri && route.route === 'local' && retrieved.some(row =>
+        referenceVerification(row.status) === 'pending' && hasIndexedReference(row) && sriConflictingRow(row, query))) {
+        return {
+          topic: chartTopic,
+          understanding: '该挡位的表速与同册传动规格范围不一致，速度待核实。请按随车手册的变速箱和轮胎配置，向经销商核对。',
+          questions: [], suggestions: [], causes: [], supportLevel: 'none' as const,
+          sourceNote: '不要按邻近挡位估算车速。',
+        };
+      }
       if (chartMiss && route.route === 'local') return {
         topic: chartTopic,
         understanding: axle ? '没有与这些条件完全吻合的已核验表值。请核对随车手册印次、序列号范围和胎侧标记，不要按邻近档位估算。' : sri ? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :

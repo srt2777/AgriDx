@@ -2236,8 +2236,8 @@ test('同一表格读数按手中分册引用，保留对应物理页、印刷�
       ['6110M', '欧洲版随车手册 OMAL226029 A0。', 'SRC-JD-OMAL226029-A0-EU',
         field.replace('PowrQuad PLUS', 'PowrReverser').replace('825', '700'),
         '96', '50D-3', '1.8 km/h', '4045U、4045G、6068G'],
-      ['6095RC', '欧洲版随车手册 OMAL226282 A0。', 'SRC-JD-OMAL226282-A0-EU', field.replace('825', '700'),
-        '86', '50D-3', '2.4 km/h', '4045HL502'],
+      ['6095MC', '欧洲版随车手册 OMAL226282 A0。', 'SRC-JD-OMAL226282-A0-EU', field.replace('825', '700'),
+        '86、423、424、426', '50D-3、500A-4、500A-5、500A-7', '2.4 km/h', '4045HL502'],
       ['6155MH', '欧洲版随车手册 OMAL229725 J5。', 'SRC-JD-OMAL229725-J5-EU', field.replace('16/16', '20/20').replace('825', '875'),
         '144', '50D-6', '2.6 km/h', 'MY20 起'],
     ] as const) {
@@ -2677,5 +2677,69 @@ test('Automatically handle incomplete model, drive and power questions before an
   assert.match((await power('PTO')).questions[0].text, /OMTR/);
   assert.match((await power('OMTR122882 E2')).questions[0].text, /序列号/);
   assert.match((await power('NP000091')).understanding, /12\.8 kW/);
+  assert.equal(calls, 0);
+});
+
+test('SyncroPlus 按随车印次回答倒挡，区分型号对应的发动机及排气配置', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('local only'); } },
+    { config: { logDecisions: false } });
+  const reverse = '欧洲版随车手册 OMAL213150 L4。SyncroPlus 30 km/h 版 12/4，SRI 700 mm，常规挡 AR 挡，理论车速是多少？';
+  for (const diagnosisMode of ['auto', 'knowledge_only']) {
+    const ask = (model: string, content: string) => service(parseDiagnosticRequest({
+      brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode, messages: [{ role: 'user', content }],
+    }));
+    const selected = await ask('6115M', reverse);
+    assert.equal(selected.diagnosisTrace?.aiAttempts, 0);
+    assert.equal(selected.knowledgeSources.length, 1);
+    const row = selected.knowledgeSources[0];
+    assert.equal(row.entryId, 'KB-JD-6M-OMAL213126-L5-SRI-P100-025');
+    assert.equal(row.sourceId, 'SRC-JD-OMAL213150-L4-EU');
+    assert.match(row.answerScope!, /6115M.*4045HL497/);
+    assert.doesNotMatch(row.answerScope!, /4045HL289/);
+    assert.match(selected.diagnosticReply.understanding, /倒车表列 2\.9 km\/h（1\.8 mph）/);
+    assert.match(selected.diagnosticReply.sourceNote, /PDF物理第110、109、429、430、431、434页，印刷第45-4、45-3、145-10、145-11、145-12、145-15页/);
+    const forward = reverse.replace('AR 挡', 'A1 挡');
+    const multi = await ask('6125M', forward);
+    assert.match(multi.knowledgeSources[0].answerScope!, /4045HL496.*4045HL289，仅限无尾气净化系统/);
+    const machine = { brand: '约翰迪尔', model: '6125M', machineType: '拖拉机' };
+    for (const engineModel of ['4045HL496', '4045HL289', '4045HL497']) {
+      const exact = retrieve(forward, 5, { ...machine, engineModel });
+      assert.equal(exact.some(hit => hit.entryId === multi.knowledgeSources[0].entryId), engineModel !== '4045HL497');
+    }
+    const marker = await ask('6115M', reverse.replace('L4', 'L5'));
+    assert.match(marker.diagnosticReply.questions[0].text, /ISSUE/);
+    assert.equal(marker.knowledgeSources.length, 0);
+  }
+});
+
+test('6MC 和 6RC 的合表不互借配置，规格有冲突时只提示核对', async () => {
+  let calls = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { calls++; throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const book = '欧洲版随车手册 OMAL226282 A0。';
+  const auto = book + 'AutoQuad PLUS 40 km/h 版 24/24，出厂配爬行变速箱，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
+  for (const diagnosisMode of ['auto', 'knowledge_only']) {
+    const ask = (model: string, content: string) => service(parseDiagnosticRequest({
+      brand: '约翰迪尔', model, machineType: '拖拉机', diagnosisMode, messages: [{ role: 'user', content }],
+    }));
+    const rc = await ask('6095RC', auto);
+    const mc = await ask('6095MC', auto.replace('AutoQuad', 'PowrQuad'));
+    for (const result of [rc, mc]) {
+      assert.equal(result.knowledgeSources[0].entryId, 'KB-JD-6MC-RC-OMAL226282-A0-SRI-P90-035');
+      assert.match(result.diagnosticReply.understanding, /前进表列 1\.5 km\/h.*AutoQuad PLUS 仅用于 RC/);
+    }
+    for (const name of ['AutoQuad', 'ＡｕｔｏＱｕａｄ']) {
+      const invalid = await ask('6095MC', auto.replace('AutoQuad', name));
+      assert.equal(invalid.knowledgeSources.length, 0);
+      assert.doesNotMatch(invalid.diagnosticReply.understanding, /表列 \d|mph/);
+    }
+    for (const cell of ['725 mm，爬行挡 CR4', '750 mm，常规挡 A1']) {
+      const pending = await ask('6095MC', book + 'PowrQuad PLUS 30 km/h 版 16/16，SRI ' + cell + ' 挡，理论车速是多少？');
+      assert.equal(pending.knowledgeSources.length, 0);
+      assert.equal(pending.diagnosticReply.supportLevel, 'none');
+      assert.match(pending.diagnosticReply.understanding, /表速与同册传动规格范围不一致/);
+      assert.doesNotMatch(pending.diagnosticReply.understanding, /表列 \d|mph|rpm/);
+    }
+  }
   assert.equal(calls, 0);
 });

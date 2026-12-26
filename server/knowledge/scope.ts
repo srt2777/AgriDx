@@ -1,4 +1,5 @@
 import { hasIndexedReference, referenceVerification } from './evidence';
+import { sriModelEngines } from './sri-engines';
 import { MANUAL_TOPIC } from './manual-topic';
 import { manualRevisionToken } from './manual-issue';
 import { j5SpecificationOptions } from './j5-specifications';
@@ -129,9 +130,9 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
     reference => ' '.repeat(reference.length));
   // SRI tables also use A–F for ranges and R for reverse. Only the
   // token explicitly followed by 挡 is a gear, leaving other models intact.
-  if (/\bSRI\s*[:：=]?\s*\d/i.test(text) && /PowrQuad|Powr\s*Reverser|AutoQuad|CommandQuad|Direct\s*Drive/i.test(text) &&
+  if (/\bSRI\s*[:：=]?\s*\d/i.test(text) && /PowrQuad|Powr\s*Reverser|AutoQuad|CommandQuad|Direct\s*Drive|Syncro\s*Plus/i.test(text) &&
       /车速|地面速度|行驶速度|挡速|表速|跑多快|时速/.test(text)) {
-    clean = clean.replace(/(?<![a-z0-9.-])[A-F]\s*(?:范围|区段|区|段|组)?\s*R?[1-8](?=\s*[挡档])/gi,
+    clean = clean.replace(/(?<![a-z0-9.-])[A-F]\s*(?:范围|区段|区|段|组)?\s*(?:R?[1-8]|R)(?=\s*[挡档])/gi,
       gear => ' '.repeat(gear.length));
   }
   // In a transmission speed question B1–B4 identify gears, even when a
@@ -278,7 +279,8 @@ export function collectIndexedModels(chunks: KnowledgeChunk[]) {
   return {
     manualReferences,
     inquiryTopics: collectInquiryTopics(chunks),
-    engineNames: [...new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] : []))],
+    engineNames: [...new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] :
+      Object.values(sriModelEngines(chunk) ?? {}).flat()))],
     referenceIds: [...new Set(chunks.flatMap(chunk => [chunk.entryId, chunk.sourceId]).filter((id): id is string => Boolean(id)))],
     models: [...new Set(chunks.flatMap(declaredModels))],
     faultCodes: [...new Set(chunks.flatMap(chunk => chunk.faultCodes ?? []))],
@@ -1811,6 +1813,12 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   const engine = chunk.engineModel?.toUpperCase();
   if (!engine && scope.engineModels?.length && chunk.entryId?.includes('-SRI-P') &&
       chunk.scopeBoundary?.includes('封面列 ')) return undefined;
+  if (!engine && chunk.entryId?.includes('-SRI-P')) {
+    const engines = sriModelEngines(chunk);
+    if (engines && (scope.models.length !== 1 || !engines[scope.models[0]]?.length ||
+        new Set(scope.engineModels).size > 1 ||
+        scope.engineModels?.some(name => !engines[scope.models[0]].includes(name)))) return undefined;
+  }
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
   if (chunk.requiredEngineSerialRange && !engineSerialMatches(scope.engineSerial, chunk.requiredEngineSerialRange)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;

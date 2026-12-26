@@ -27,7 +27,7 @@ export function createApp(runtime: ServerRuntime): express.Express {
   app.use('/api/chat', createChatRateLimiter());
   const memory = runtime.getMemoryStore ?? getMemoryStore;
   app.use('/api/memory', createMemoryRoutes(memory));
-  app.use('/api', createStatusRoutes(runtime), createCatalogRoutes(runtime.getCatalog), createChatRoutes(runtime.diagnose, memory));
+  app.use('/api', createStatusRoutes(runtime), createCatalogRoutes(runtime.getCatalog, runtime.getGraphVersion), createChatRoutes(runtime.diagnose, memory));
   app.use('/api', apiNotFound);
   app.use(errorHandler);
   return app;
