@@ -58,8 +58,8 @@
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background: radial-gradient(ellipse at 43% 55%, #101742 0%, transparent 53%),
-    radial-gradient(ellipse at 65% 47%, #092747 0%, transparent 51%), #030714;
+  background: radial-gradient(ellipse 47% 60% at 50% 50%, #17335c, #0a1835 51%, transparent),
+    radial-gradient(ellipse at 29% 26%, #171a39, transparent 42%), #030714;
   container-type: inline-size;
   --archive: #72daff;
   --learning: #ffc279;
@@ -281,3 +281,49 @@ body:has(.auto-update-status) .cloud-operation { scroll-margin-block-end: 8rem; 
   .point-cloud .point-cloud-controls button, .cloud-bar button { min-height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { .cloud-vector { display: none; } }
+
+/* The nameplates move with the actual data, using the picking camera.
+   The native list stays available for very small and occluded groups. */
+.cloud-landmarks { position: absolute; inset: 0; pointer-events: none; }
+.point-cloud-stage[data-aiming] .cloud-landmarks { visibility: hidden; }
+.cloud-landmarks button:not([hidden]), .cloud-choose {
+  position: absolute; display: flex; align-items: center; pointer-events: auto;
+  border-radius: 2rem; gap: .45rem; border: 1px solid #adcffc47;
+  background: #0c1932eb; color: #f6fbff; font-size: .8rem; line-height: 1.4;
+  box-shadow: 0 3px 16px #02061442;
+}
+.cloud-landmarks button:not([hidden]) {
+  top: 0; left: 0; max-width: 9.5rem; padding: .41rem .68rem;
+}
+.cloud-landmarks span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cloud-landmarks small { color: #a8dfff; font-size: .75rem; font-variant-numeric: tabular-nums; }
+.cloud-landmarks button::before, .cloud-landmarks button::after {
+  content: ''; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%);
+  width: 1px; height: 21px; background: #b1e7faab; pointer-events: none;
+}
+.cloud-landmarks button::after {
+  margin-bottom: 17px; width: 7px; height: 7px; border-radius: 50%;
+  box-shadow: 0 0 6px #fff, 0 0 16px 6px #81d6ff9c; background: white;
+}
+.cloud-landmarks button:not([hidden]):is(:focus-visible, :hover) {
+  background: #214572; border-color: #a4eaff; outline: 1px solid #a4eaff;
+}
+.cloud-choose { top: .9rem; right: .95rem; gap: 0; padding: 0 .6rem; overflow: hidden; }
+.cloud-choose:not(:has(button)) { max-width: 8rem; }
+.cloud-choose button { border: 0 !important; background: transparent !important; color: #fff !important; }
+html:root [data-ui-version][data-route] .knowledge-page .point-cloud .cloud-choose select {
+  appearance: auto; min-width: 0; width: 9rem; max-width: 100%;
+  background: transparent !important; color: #eaf6ff !important; border: 0 !important;
+  height: 2.25rem; min-height: 0; margin: 0; padding: .3rem; font: inherit;
+  box-shadow: none !important; cursor: pointer; color-scheme: dark;
+}
+.cloud-choose option { background: #101930; color: white; }
+.cloud-choose button { display: grid; place-items: center; padding: .5rem; color: inherit; }
+.cloud-choose:focus-within { outline: 2px solid #9ed9ff; }
+@container (max-width: 38rem) {
+  .cloud-landmarks button:not([hidden]) { padding: .32rem .56rem; font-size: .72rem; max-width: 5rem; }
+  .cloud-landmarks small { display: none; }
+  .cloud-choose { top: .55rem; right: .55rem; padding: 0 .25rem; font-size: .75rem; }
+  html:root [data-ui-version][data-route] .knowledge-page .point-cloud .cloud-choose select { width: min(6.8rem, 38cqw); }
+  .point-cloud-legend { flex-direction: column; align-items: flex-start; }
+}

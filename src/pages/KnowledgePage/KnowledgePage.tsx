@@ -46,8 +46,8 @@ export default function KnowledgePage() {
   if (!machineView && !graphView) query.set('collection', params.get('collection') || 'all');
   else ['collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page'].forEach(key => query.delete(key));
   if (literatureView) { for (const key of [...query.keys()]) query.delete(key); }
-  const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
-  const summary = useKnowledgeSummary(catalog?.totals.entries);
+  const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString(), !graphView);
+  const summary = useKnowledgeSummary(catalog?.totals.entries, !graphView);
   const { literatureCount, researchCount } = summary;
   const bundledCollection = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
   const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && !graphView && !machineView && !literatureView, bundledCollection);
@@ -149,7 +149,7 @@ export default function KnowledgePage() {
 
       {literatureView && <ErrorBoundary fallback={<p role="alert">文献检索暂时不可用，请刷新重试。</p>}><Suspense fallback={<p role="status">正在加载文献检索…</p>}><LiteratureBrowser /></Suspense></ErrorBoundary>}
 
-      {graphView && <KnowledgeGraph catalog={catalog} directoryFailed={failed} retryDirectory={retry} lang={lang} />}
+      {graphView && <KnowledgeGraph lang={lang} />}
 
       {!loading && !failed && !graphView && !literatureView && !machineView && catalog?.library && <KnowledgeLibraryBrowser library={catalog.library} organization={catalog.organization}
         filters={{ kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined, entry: params.get('entry') ?? undefined }} lang={lang} onChange={values => {

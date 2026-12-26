@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type Ref } from 'react';
+import { Fragment, useEffect, useRef, useState, type Ref } from 'react';
 import { preloadPage } from '@/lib/page-loaders';
 import { publicAsset } from '@/lib/public-asset';
 import { BookOpen, Boxes, Globe, House, MessageSquare, PanelLeftClose, PanelLeftOpen, Wrench, Activity, Tractor, Database, SlidersHorizontal, ListChecks } from 'lucide-react';
@@ -75,20 +75,24 @@ export function NewVersionShell({ mainContentRef }: { mainContentRef?: Ref<HTMLE
             {MODERN_DESTINATIONS.map(item => {
               const active = place.sectionPath === item.path;
               const Icon = NAV_ICONS[item.path];
-              return <Link key={item.path} to={item.path}
-                aria-current={active ? location.pathname === item.path ? 'page' : 'location' : undefined}
-                onPointerEnter={() => preloadPage(item.path, 'new')}
-                onFocus={() => preloadPage(item.path, 'new')}
-                onClick={event => {
-                  if (window.matchMedia('(max-width: 900px)').matches) setNavigationCollapsed(true);
-                  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0 || location.pathname === item.path) return;
-                  event.preventDefault();
-                  beginSharedTransition(null, () => navigate(item.path));
-                }}
-                className={`new-version-nav-item${active ? ' is-active' : ''}`}>
-                <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
-                <span className="new-version-nav-label">{t(item.zh, item.en)}</span>
-              </Link>;
+              return <Fragment key={item.path}>
+                {item.path === '/' && <span className="nav-caption">{t('工作空间', 'Workspace')}</span>}
+                {item.path === '/workspace/assets' && <span className="nav-caption">{t('设备与数据', 'Equipment & data')}</span>}
+                <Link to={item.path}
+                  aria-current={active ? location.pathname === item.path ? 'page' : 'location' : undefined}
+                  onPointerEnter={() => preloadPage(item.path, 'new')}
+                  onFocus={() => preloadPage(item.path, 'new')}
+                  onClick={event => {
+                    if (window.matchMedia('(max-width: 900px)').matches) setNavigationCollapsed(true);
+                    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0 || location.pathname === item.path) return;
+                    event.preventDefault();
+                    beginSharedTransition(null, () => navigate(item.path));
+                  }}
+                  className={`new-version-nav-item${active ? ' is-active' : ''}`}>
+                  <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
+                  <span className="new-version-nav-label">{t(item.zh, item.en)}</span>
+                </Link>
+              </Fragment>;
             })}
           </nav>
         </aside>

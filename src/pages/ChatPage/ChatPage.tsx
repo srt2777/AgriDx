@@ -323,11 +323,32 @@ export default function ChatPage() {
     </div>
   </details>;
 
+  const twinLink = (
+    <Link to="/cognitive-twin" className="chat-twin-link shrink-0">
+      <Thermometer size={16} aria-hidden="true" />{t('发动机过热 · 认知孪生演示', 'Engine overheating · Cognitive twin')}<ArrowUpRight size={15} aria-hidden="true" />
+    </Link>
+  );
+  const examples = isEmpty && (
+    <div className="chat-prompts mt-6 w-full">
+      <div className="mb-3 text-xs font-medium text-wheat">{version === 'new' ? t('可以这样问', 'You can ask') : t('示例问题', 'Example questions')}</div>
+      <div className="grid gap-2 md:grid-cols-2">
+        {content.CHAT_QUICK_QUESTIONS.map((q) => (
+          <button
+            key={pick(q, lang)}
+            onClick={() => handleQuickQuestion(pick(q, lang))}
+            disabled={isLoading || memory.busy}
+            className="chat-chip rounded-md border border-border/60 bg-card p-3 text-left text-sm text-foreground transition-all hover:border-primary/40 hover:bg-accent/50 hover:text-primary disabled:opacity-50"
+          >
+            <span>{pick(q, lang)}</span><ArrowUpRight size={16} aria-hidden="true" />
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+
   return (
     <div ref={workspaceRef} className={`flex h-[calc(100dvh-5.625rem)] flex-col chat-glass${version === 'new' ? ' is-premium' : ''}`}>
-      <Link to="/cognitive-twin" className="chat-twin-link shrink-0">
-        <Thermometer size={16} aria-hidden="true" />{t('发动机过热 · 认知孪生演示', 'Engine overheating · Cognitive twin')}<ArrowUpRight size={15} aria-hidden="true" />
-      </Link>
+      {version === 'old' && twinLink}
       {version === 'old' ? <LiquidGlass
         variant="regular"
         className="chat-bar-glass"
@@ -347,6 +368,7 @@ export default function ChatPage() {
         {clearControl}
       </LiquidGlass> : <div className="chat-toolbar">
         <strong className="chat-toolbar-title" data-shared-target="diagnosis">{t('司稼 · 智能诊断', 'Sijia · Diagnosis')}</strong>
+        {twinLink}
         <div className="chat-toolbar-actions">
           <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
             <Settings2 className="h-4 w-4" aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
@@ -386,7 +408,7 @@ export default function ChatPage() {
         <div className="old-chat-compact-panel-section">{telemetryControl}</div>
         <MachineContext framed onClose={() => { setContextOpen(false); contextTriggerRef.current?.focus(); }} {...contextProps} />
       </aside>}
-      <div className={version === 'new' ? 'chat-thread' : 'contents'}>
+      <div className={version === 'new' ? (isEmpty ? 'chat-thread chat-start' : 'chat-thread') : 'contents'}>
       {/* 消息列表 */}
       <div ref={threadRef} onScroll={() => { const node = threadRef.current; if (node) followThread.current = node.scrollHeight - node.scrollTop - node.clientHeight < 100; }} className="min-h-0 flex-1 overflow-y-auto" role="log" aria-label={t('诊断对话', 'Diagnosis conversation')} aria-live="polite">
         <div className="chat-message-list mx-auto max-w-3xl px-4 py-6 md:px-6">
@@ -405,22 +427,7 @@ export default function ChatPage() {
                 'Start with what you see or hear. Include the model, fault code or operating conditions if you know them.',
               )}</p>
 
-              {/* 快捷提问按钮 */}
-              <div className="mt-6 w-full">
-                <div className="mb-3 text-xs font-medium text-wheat">{version === 'new' ? t('可以这样问', 'You can ask') : t('示例问题', 'Example questions')}</div>
-                <div className="grid gap-2 md:grid-cols-2">
-                  {content.CHAT_QUICK_QUESTIONS.map((q) => (
-                    <button
-                      key={pick(q, lang)}
-                      onClick={() => handleQuickQuestion(pick(q, lang))}
-                      disabled={isLoading || memory.busy}
-                      className="chat-chip rounded-md border border-border/60 bg-card p-3 text-left text-sm text-foreground transition-all hover:border-primary/40 hover:bg-accent/50 hover:text-primary disabled:opacity-50"
-                    >
-                      <span>{pick(q, lang)}</span><ArrowUpRight size={16} aria-hidden="true" />
-                    </button>
-                  ))}
-                </div>
-              </div>
+              {version === 'old' && examples}
             </div>
           )}
 
@@ -589,6 +596,7 @@ export default function ChatPage() {
           {sendError && <p role="alert" className="mt-2 text-xs text-destructive">{sendError}</p>}
         </form>
       </LiquidGlass>
+      {version === 'new' && examples}
       </div>
       {version === 'new' && (
         <aside ref={contextPanelRef} id="chat-machine-context" hidden={!contextOpen} className="chat-context" aria-label={t('机具上下文', 'Machine context')}>

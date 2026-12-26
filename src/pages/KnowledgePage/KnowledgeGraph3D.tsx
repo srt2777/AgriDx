@@ -7,7 +7,8 @@ import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { announceGraphRevision, fetchPreviewRevision, previewManifest, readPreviewPointIndex } from '@/features/knowledge/view-assets';
 import { isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
-import { findPoints, type PointIndex } from '@/features/knowledge/point-index';
+import { rankedGroups } from './cloud-space';
+import { findPoints, type PointColumns, type PointIndex } from '@/features/knowledge/point-index';
 import { LibraryCard } from './KnowledgeLibraryBrowser';
 import { createKnowledgePointCloud, type CloudPose } from './knowledge-point-cloud';
 import { ArrowUpRight, Focus, Hand, Maximize2, Minimize2, Minus, Pause, Play, Plus, RotateCcw, ScanLine, Search, VideoOff, X } from 'lucide-react';
@@ -15,6 +16,7 @@ import { useCloudControls } from './useCloudControls';
 import { trackingArea } from './hand-focus';
 import './knowledge-graph-3d.css';
 
+const groupKey = (group: PointColumns) => group.collection + '/' + group.label;
 const PAGE_SIZE = 10;
 const REVISION_INTERVAL = 15_000;
 function usePoints() {
@@ -142,10 +144,24 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     setExpanded(false);
     requestAnimationFrame(() => detail.current?.scrollIntoView({ block: 'nearest' }));
   };
-  const groups = useMemo(() => data?.groups.filter(group => filter !== 'archive' && filter !== 'learning' || group.collection === filter), [data, filter]);
+  const groupId = params.get('pointGroup');
+  const choices = useMemo(() => rankedGroups(data?.groups.filter(g => filter === 'all' || g.collection === filter) ?? []), [data, filter]);
+  const focused = choices.find(group => groupKey(group) === groupId);
+  const groups = useMemo(() => focused ? [focused] : data && choices, [focused, data, choices]);
+  const landmarks = useRef<HTMLDivElement>(null);
+  const labeled = useMemo(() => focused ? [] : choices.filter(g => g.collection === (filter === 'learning' ? 'learning' : 'archive')).slice(0, 5), [choices, focused, filter]);
   const count = groups?.reduce((total, group) => total + group.ids.length, 0);
   const [search, setSearch] = useState('');
   const [page, setPage] = useState(0);
+  function focusGroup(key: string) {
+    setPage(0);
+    setParams(previous => {
+      const next = new URLSearchParams(previous);
+      if (key) next.set('pointGroup', key); else next.delete('pointGroup');
+      next.delete('point');
+      return next;
+    }, { replace: true, preventScrollReset: true });
+  }
   const needle = search.trim();
   const matches = useMemo(() => findPoints(groups, needle, page, PAGE_SIZE), [groups, needle, page]);
 
@@ -196,6 +212,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     preference.addEventListener('change', onChange);
     return () => preference.removeEventListener('change', onChange);
   }, []);
+  const framing = useRef('');
+  const frameKey = filter + ':' + (focused ? groupKey(focused) : '');
   useEffect(() => {
     const element = canvas.current;
     if (!groups || !element) return;
@@ -206,8 +224,9 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       switchToCanvas();
     };
     try {
-      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas);
-      if (pose.current) renderer.restore(pose.current);
+      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas, landmarks.current);
+      if (pose.current && framing.current === frameKey) renderer.restore(pose.current);
+      framing.current = frameKey;
       renderer.highlight(selection.current);
       cloud.current = renderer;
       syncControls();
@@ -224,7 +243,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       renderer?.dispose();
       cloud.current = undefined;
     };
-  }, [groups, renderMode]);
+  }, [groups, renderMode, frameKey]);
 
   return <section className="point-cloud" aria-labelledby="point-cloud-heading">
     <header className="point-cloud-heading">
@@ -234,7 +253,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
           <span aria-live="polite"><strong data-knowledge-point-count={count} data-kb-version={data?.kbVersion} data-snapshot={data?.snapshotSha256}>
             {count?.toLocaleString() ?? '—'}</strong> {t('个知识点', 'points')}</span>
         </div>
-        <p>{t('每个光点对应一条知识。点选查看原文和出处。', 'Each point is an entry. Select one to see its text and source.')}</p>
+        <p>{t('点击分组名称聚焦，点选粒子查看原文和出处。', 'Choose a group to focus. Select a point to read its source.')}</p>
       </div>
       {data && <div className="point-cloud-controls" role="group" aria-label={t('筛选知识点', 'Filter points')}>
         {([['all', t('全部', 'All')], ['archive', t('来源归档', 'Archives')], ['learning', t('通识与术语', 'Learning')]] as const).map(([key, label]) =>
@@ -243,6 +262,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
             setParams(previous => {
               const next = new URLSearchParams(previous);
               next.delete('point');
+              next.delete('pointGroup');
               next.delete('graphCollection');
               next.delete('graphNode');
               if (key === 'all') next.delete('pointsCollection'); else next.set('pointsCollection', key);
@@ -275,9 +295,25 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
             <span className="cloud-label" data-collection={hit.collection}
               style={{ left: hit.labelX * 100 + '%', top: hit.labelY * 100 + '%' }} aria-hidden="true">{i + 1}</span>
           </Fragment>)}
+          <div className="cloud-landmarks" ref={landmarks}>
+            {labeled.map(group => <button hidden type="button" key={groupKey(group)}
+              data-group={choices.indexOf(group)} onClick={() => focusGroup(groupKey(group))}>
+              <span>{group.label}</span> <small>{group.ids.length.toLocaleString()}</small>
+            </button>)}
+          </div>
+          {!active && !manual && <div className="cloud-choose">
+            <select aria-label={t('聚焦品牌或主题', 'Focus on a brand or topic')} value={focused ? groupKey(focused) : ''}
+              onChange={event => focusGroup(event.target.value)}>
+              <option value="">{t('所有分组', 'All groups')}</option>
+              {choices.map(group => <option key={groupKey(group)} value={groupKey(group)} label={focused === group ? group.label : undefined}>
+                {group.label} · {group.ids.length.toLocaleString()}
+              </option>)}
+            </select>
+            {focused && <button type="button" onClick={() => focusGroup('')} aria-label={t('退出聚焦', 'Clear group')}><X size={16} /></button>}
+          </div>}
           <div className="point-cloud-legend">
-            {filter !== 'learning' && <span>{t('来源归档', 'Source archives')}</span>}
-            {filter !== 'archive' && <span data-collection="learning">{t('通识与术语', 'Learning and terminology')}</span>}
+            {(focused?.collection ?? filter) !== 'learning' && <span>{t('来源归档', 'Archive')}</span>}
+            {(focused?.collection ?? filter) !== 'archive' && <span data-collection="learning">{t('通识与术语', 'Learning')}</span>}
           </div>
           {active && <div className="cloud-live" data-tracked={tracked || undefined} aria-hidden="true">
             {status === 'point' ? t('指尖定位', 'Point') : status === 'spread' ? t('张手放大', 'Spread')

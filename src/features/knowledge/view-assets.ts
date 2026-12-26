@@ -1,10 +1,10 @@
 import { filteredCatalog, materialize } from './published-filters';
-import { parseKnowledgeCatalog } from './catalog-validation';
+import { decodeView, inflateView, type DecodeJob } from './decode-view';
 import type { CatalogFilters, KnowledgeCatalog, KnowledgeLibrary } from '../../../shared/knowledge-catalog';
 import { readCatalogFilters } from '../../../shared/knowledge-catalog';
 import type { PointIndex } from './point-index';
 import { readPointStream } from './point-stream';
-import { assertCatalogGeneration, checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
+import { checkedPoints, isViewManifest, libraryPosition, isNewerView, sameRevision,
   type GraphRevision, type KnowledgeViewManifest, type PublishedCatalog } from '../../../shared/knowledge-view';
 
 const bundledView = typeof __AGRIDX_KNOWLEDGE_VIEW__ === 'undefined' ? undefined : __AGRIDX_KNOWLEDGE_VIEW__;
@@ -24,7 +24,7 @@ export const previewManifest = () => current;
 const assetUrl = (name: string) => typeof document === 'undefined'
   ? new URL('/assets/' + name, globalThis.location.href).href
   : new URL('assets/' + name, document.baseURI).href;
-async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
+async function verifiedBytes(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
   if (!/^[a-f0-9]{64}$/.test(sha)) throw new Error('Invalid knowledge asset name');
   const response = await fetch(assetUrl(prefix + sha + '.bin'), { signal, redirect: 'error', credentials: 'omit' });
   if (!response.ok) throw new Error('Missing knowledge asset');
@@ -34,19 +34,57 @@ async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-v
   if (Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('') !== sha) {
     throw new Error('Knowledge asset digest mismatch');
   }
-  // Verify the compressed file before parsing. Feeding bounded views into
-  // gzip lets the reader consume a block before more output is allocated.
-  const packed = new Uint8Array(bytes);
-  let start = 0;
-  const compressed = new ReadableStream<BufferSource>({
-    pull(controller) {
-      const block = packed.subarray(start, start + 64 * 1024);
-      controller.enqueue(block);
-      start += block.length;
-      if (start === packed.length) controller.close();
-    },
-  });
-  return new Response(compressed.pipeThrough(new DecompressionStream('gzip'), { signal }));
+  return bytes;
+}
+
+async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
+  return inflateView(await verifiedBytes(sha, signal, prefix), signal);
+}
+
+// Give the large, one-off JSON parse and ID validation set a short lifetime.
+// Live revisions still diff against existing columns on the main thread.
+async function unpack(job: DecodeJob, signal: AbortSignal) {
+  signal.throwIfAborted();
+  if (typeof document === 'undefined' || typeof Worker === 'undefined') return decodeView(job, signal);
+  let worker: Worker;
+  try {
+    worker = new Worker(new URL('./decode-view.worker.ts', import.meta.url), { type: 'module' });
+  } catch {
+    return decodeView(job, signal);
+  }
+  let sent = false;
+  let abort: () => void;
+  try {
+    const value = await new Promise<Awaited<ReturnType<typeof decodeView>> | null>((resolve, reject) => {
+      abort = () => reject(signal.reason);
+      signal.addEventListener('abort', abort, { once: true });
+      worker.onmessage = ({ data }) => {
+        if (data.ready) {
+          try {
+            worker.postMessage(job, [job.bytes]);
+            sent = true;
+          } catch { resolve(null); }
+        } else if (data.result) resolve(data.result);
+        else reject(new Error(data.error || 'Invalid knowledge asset'));
+      };
+      worker.onmessageerror = () => reject(new Error('Invalid worker response'));
+      worker.onerror = event => {
+        event.preventDefault();
+        if (sent) reject(new Error('Could not decode knowledge asset'));
+        else resolve(null);
+      };
+    });
+    return value ?? decodeView(job, signal);
+  } finally {
+    worker.terminate();
+    signal.removeEventListener('abort', abort!);
+  }
+}
+
+async function unpackAsset(kind: 'catalog', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PublishedCatalog>;
+async function unpackAsset(kind: 'points', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PointIndex>;
+async function unpackAsset(kind: DecodeJob['kind'], view: KnowledgeViewManifest, signal: AbortSignal) {
+  return unpack({ kind, view, bytes: await verifiedBytes(view[kind], signal) }, signal);
 }
 
 export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
@@ -56,15 +94,21 @@ export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'know
 // One immutable catalog is shared by the workbench, library and graph. Only the current
 // page is retained by the UI. Concurrent readers never poison each other on abort.
 const catalogLoads = new WeakMap<KnowledgeViewManifest, Promise<PublishedCatalog>>();
+// A manifest lives for the whole session. Do not let it pin the catalog and
+// its ID index after the last consumer leaves. Keep an in-flight promise strong.
+const catalogRefs = new WeakMap<KnowledgeViewManifest, WeakRef<PublishedCatalog>>();
+const visibleCatalogs = new WeakMap<KnowledgeCatalog['brands'], PublishedCatalog>();
 function readCatalog(view: KnowledgeViewManifest) {
+  const cached = catalogRefs.get(view)?.deref();
+  if (cached) return Promise.resolve(cached);
   let load = catalogLoads.get(view);
   if (!load) {
-    load = loadAsset(view.catalog, AbortSignal.timeout(40_000)).then(value => {
-      const data = value as PublishedCatalog;
-      assertCatalogGeneration(data, view);
-      parseKnowledgeCatalog(data.catalog);
+    load = unpackAsset('catalog', view, AbortSignal.timeout(40_000)).then(data => {
+      catalogRefs.set(view, new WeakRef(data));
+      // The directory and its filtered pages share the brands array.
+      visibleCatalogs.set(data.catalog.brands, data);
       return data;
-    }).catch(error => { catalogLoads.delete(view); throw error; });
+    }).finally(() => { catalogLoads.delete(view); });
     catalogLoads.set(view, load);
   }
   return load;
@@ -138,10 +182,25 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
   const input = AbortSignal.any([signal, decoding.signal]);
   try {
     const [data] = await Promise.all([
-      openAsset(view.points, input).then(response => readPointStream(response, view, input, previous)),
+      previous
+        ? openAsset(view.points, input).then(response => readPointStream(response, view, input, previous))
+        : unpackAsset('points', view, input),
       readCatalog(view),
     ]);
     signal.throwIfAborted();
+    // Structured cloning may copy identical titles. Share exact matches in
+    // the new columns only. One slot per hash bounds temporary allocations.
+    const titles: string[] = [];
+    for (const [index, group] of data.groups.entries()) {
+      if (group === previous?.groups[index]) continue;
+      for (let i = 0; i < group.titles.length; i++) {
+        const title = group.titles[i];
+        let slot = title.length;
+        for (let j = 0; j < title.length; j++) slot = (31 * slot + title.charCodeAt(j)) & 65535;
+        if (titles[slot] === title) group.titles[i] = titles[slot];
+        else titles[slot] = title;
+      }
+    }
     return data;
   } finally {
     // A catalog failure must also stop an in-flight download or decode.

@@ -1,27 +1,27 @@
 /* One neutral set of surfaces for both shells. Keep semantic safety and
    evidence colours, maps and diagnostic content under their own themes. */
 :root [data-ui-version][data-route] {
-  --surface-page: #f6f7fa;
+  --surface-page: #f8faf9;
   --surface-sheet: #fff;
-  --surface-ink: #181c25;
-  --surface-sub: #586273;
-  --surface-rule: #dfe3eb;
-  --surface-track: #e9ecf2;
-  --surface-tint: #e2ecff;
-  --surface-blue: #1158ca;
+  --surface-ink: #18231f;
+  --surface-sub: #55645f;
+  --surface-rule: #e0e7e3;
+  --surface-track: #e8eeeb;
+  --surface-tint: #dcf0e7;
+  --surface-blue: #11634c;
   --surface-shadow: 0 1px 3px #131c3710, 0 8px 28px -15px #131c3715;
   font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 :root.theme-dark [data-ui-version][data-route] {
-  --surface-page: #101115;
-  --surface-sheet: #1d1f26;
-  --surface-ink: #f3f5fa;
-  --surface-sub: #b3bbcc;
-  --surface-rule: #333743;
-  --surface-track: #282b35;
-  --surface-tint: #212f49;
-  --surface-blue: #90baff;
+  --surface-page: #101715;
+  --surface-sheet: #19221f;
+  --surface-ink: #eff7f3;
+  --surface-sub: #adc0b9;
+  --surface-rule: #303d38;
+  --surface-track: #23312b;
+  --surface-tint: #163e33;
+  --surface-blue: #84e0bd;
   --surface-shadow: 0 6px 26px -14px #0007;
 }
 html:root .new-version-shell[data-ui-version='new'][data-route] {
@@ -56,13 +56,12 @@ html:root .fluid-workspace[data-ui-version='old'][data-route] {
   --wb-tint: var(--surface-tint);
 }
 html:root .new-version-shell[data-ui-version] .new-version-header-glass {
-  border: 0; border-radius: 1.25rem;
-  background: color-mix(in srgb, var(--surface-sheet) 89%, transparent);
-  box-shadow: var(--surface-shadow);
+  border: 0; border-radius: 0; border-bottom: 1px solid var(--surface-rule);
+  background: var(--surface-sheet); box-shadow: none; backdrop-filter: none;
 }
 html:root .new-version-shell[data-ui-version] .new-version-header-content {
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1rem;
-  padding: .62rem 1rem;
+  padding: .5rem clamp(1rem, 2vw, 2rem); max-width: 1780px; margin: auto;
 }
 .new-version-header .new-version-tools { grid-column: 3; grid-row: 1; }
 .new-version-header .new-version-brand { grid-column: 1; grid-row: 1; }
@@ -104,14 +103,15 @@ html:root .new-version-shell[data-ui-version] .new-version-nav-toggle {
 }
 @media (min-width: 901px) {
   html:root .new-version-shell[data-ui-version] .new-version-navigation-rail {
-    padding: .65rem 0; border: 0; background: transparent; box-shadow: none;
+    padding: 1.4rem .85rem 5rem; border-radius: 0; border: 0; border-right: 1px solid var(--surface-rule); background: var(--surface-sheet);
+    box-shadow: none; top: 4rem; height: calc(100dvh - 4rem); overflow-y: auto;
   }
   html:lang(en) .new-version-shell[data-ui-version] .new-version-workspace:not(.is-nav-collapsed) {
     grid-template-columns: 13.6rem minmax(0, 1fr);
   }
   html .new-version-shell[data-ui-version] .new-version-navigation { gap: .24rem; min-width: 0; }
   html .new-version-shell[data-ui-version] .new-version-nav-label { white-space: normal; overflow-wrap: anywhere; line-height: 1.4; }
-  html .new-version-shell[data-ui-version] .new-version-nav-item:nth-of-type(6) { margin-top: 1.25rem; }
+
 }
 html .new-version-shell[data-ui-version] .new-version-breadcrumb { padding-bottom: .55rem; color: var(--surface-sub); }
 html .new-version-shell[data-route='/'] .new-version-breadcrumb { display: none; }
@@ -186,8 +186,8 @@ html:root [data-ui-version][data-route='/knowledge'] .knowledge-page .page-conta
   padding-top: 0; container: library / inline-size;
 }
 html:root [data-ui-version][data-route] .knowledge-page .library-collections {
-  position: static; gap: .22rem; padding: .25rem 0; margin: 0 0 1.1rem;
-  align-items: center; border: 0; box-shadow: none; background: transparent;
+  position: static; gap: .22rem; padding: 0 0 .4rem; margin: 0 0 1.35rem;
+  align-items: center; border: 0; border-bottom: 1px solid var(--surface-rule); box-shadow: none; background: transparent;
 }
 html:root [data-ui-version][data-route] .knowledge-page .library-collections button {
   display: inline-flex; align-items: center; justify-content: center; gap: .44rem;
@@ -199,7 +199,7 @@ html:root [data-ui-version][data-route] .knowledge-page .library-collections but
   background-color: var(--surface-track); color: var(--surface-ink);
 }
 html:root [data-ui-version][data-route] .knowledge-page .library-collections button[aria-pressed='true'] {
-  background: var(--surface-sheet); color: var(--surface-blue); font-weight: 625; box-shadow: var(--surface-shadow);
+  background: var(--surface-tint); color: var(--surface-blue); font-weight: 625; box-shadow: none;
 }
 .library-collections :is(select, .library-trail) { display: none; }
 html:root [data-ui-version][data-route] .knowledge-page .knowledge-page-heading {
@@ -383,4 +383,101 @@ html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-empt
   [data-ui-version] :is(.library-collections, .point-cloud-controls, .cloud-bar) button[aria-pressed='true'] {
     outline: 2px solid Highlight;
   }
+}
+
+/* A quiet, contiguous frame. Keep the route itself scrollable on short screens. */
+html:root .new-version-shell[data-ui-version] > .new-version-header {
+  margin: 0; width: 100%; max-width: none; padding: 0; background: var(--surface-sheet);
+}
+html:root .new-version-shell[data-ui-version] .new-version-header-glass { width: 100%; max-width: none; }
+html:root .new-version-shell[data-ui-version] .new-version-nav-item.is-active svg { color: var(--surface-blue); }
+html:root .new-version-shell[data-ui-version] .field-hero h1 { font-size: clamp(2rem, 3.45vw, 3.8rem); line-height: 1.18; }
+html:root .new-version-shell[data-ui-version] .new-version-workspace {
+  width: 100%; margin: 0 auto; gap: 0; max-width: 1780px;
+}
+html:root .new-version-shell[data-ui-version] .new-version-content {
+  padding: clamp(16px, 2vw, 34px) clamp(18px, 2.4vw, 42px) 0;
+}
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .new-version-content { padding-top: .65rem; }
+html:root .new-version-shell[data-ui-version][data-route='/knowledge'] .new-version-breadcrumb { display: none; }
+html:root .new-version-shell[data-ui-version] .knowledge-page .page-container { padding-inline: 0; }
+.nav-caption { display: none; }
+@media (min-width: 901px) {
+  html .new-version-shell .new-version-navigation .nav-caption {
+    display: block; margin: .22rem .85rem .5rem; text-align: start;
+    color: var(--surface-sub); font-size: .76rem; font-weight: 560; letter-spacing: .04em;
+  }
+  html .new-version-shell .new-version-navigation .nav-caption ~ .nav-caption {
+    margin-top: .8rem; padding-top: 1.22rem; border-top: 1px solid var(--surface-rule);
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-workspace:not(.is-nav-collapsed) {
+    grid-template-columns: clamp(12.5rem, 15.8vw, 16.5rem) minmax(0, 1fr);
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-nav-item {
+    gap: .7rem; padding-inline: .85rem; min-height: 43px;
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-navigation .nv-nav-pill,
+  html:root .new-version-shell[data-ui-version] .new-version-navigation .new-version-nav-item { border-radius: .68rem; }
+  html:root .new-version-shell[data-ui-version] .new-version-nav-toggle { left: max(1rem, 50% - 874px); }
+}
+@media (max-width: 900px) {
+  html:root .new-version-shell[data-ui-version] .new-version-content { padding: .95rem .95rem 0; }
+  html:root .new-version-shell[data-ui-version] .new-version-nav-toggle[data-collapsed='true'] { top: .32rem; left: .6rem; }
+}
+@media (min-width:761px) and (max-width:900px) {
+  html:root .new-version-shell[data-ui-version] .new-version-nav-toggle[data-collapsed='true'] { bottom: auto; }
+  .new-version-header .new-version-brand { padding-left: 2.5rem; }
+}
+
+/* Empty conversations present the editor first. A real thread keeps the
+   original scroll boundary and the composer docked below its messages. */
+html:root .new-version-shell[data-route='/chat'] .chat-glass .chat-toolbar {
+  border-bottom: 0; flex-wrap: wrap; gap: .4rem .85rem;
+}
+html:root .new-version-shell[data-route='/chat'] .chat-toolbar .chat-twin-link {
+  margin: 0; padding: .32rem .62rem; background: var(--surface-track); font-size: .77rem;
+}
+html:root .new-version-shell[data-route='/chat'] .chat-start {
+  align-items: stretch; overflow-y: auto; overflow-x: hidden;
+  padding: 0 .4rem 1rem; overscroll-behavior: contain;
+}
+html:root .new-version-shell[data-route='/chat'] .chat-start > .overflow-y-auto {
+  flex: none; overflow: visible; margin-top: auto; padding: 1rem 0 0;
+}
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-message-list {
+  width: 100%; padding: 0 0 1.1rem;
+}
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .new-version-main .chat-start .chat-empty { margin: 0 auto; }
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-empty > div:first-child {
+  display: flex; color: var(--surface-blue); margin-bottom: .9rem;
+}
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-empty > div:first-child > span:not(.thinking-orbs) {
+  background: var(--surface-tint); color: var(--surface-blue); border-radius: 1.25rem;
+}
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-empty > p {
+  margin-top: .6rem; max-width: 38rem; font-size: .93rem;
+}
+html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-start .chat-composer {
+  max-width: 48rem; padding: 1rem 1.2rem .75rem; box-shadow: 0 6px 24px -8px #143b2b22;
+}
+html:root .new-version-shell[data-route='/chat'] .chat-prompts {
+  max-width: 47rem; margin: .9rem auto auto; flex: none; padding-bottom: 5vh;
+}
+html:root .new-version-shell[data-route='/chat'] .chat-prompts > div:first-child { color: var(--surface-sub); padding-left: .7rem; }
+html:root .new-version-shell[data-route='/chat'] .chat-prompts .chat-chip {
+  display: flex; align-items: center; justify-content: space-between; gap: .65rem;
+  min-height: 44px; border: 0; border-radius: .72rem; padding: .65rem .75rem;
+  color: var(--surface-sub); background: transparent; line-height: 1.58;
+}
+html:root .new-version-shell[data-route='/chat'] .chat-prompts .chat-chip:hover {
+  background: var(--surface-tint); color: var(--surface-blue);
+}
+html:root .new-version-shell[data-route='/chat'] .chat-prompts .chat-chip svg { flex: none; }
+@media (max-width: 760px) {
+  html:root .new-version-shell[data-route='/chat'] .chat-toolbar .chat-twin-link { order: 3; }
+  html:root .new-version-shell[data-route='/chat'] .chat-prompts > div:last-child { gap: 0; }
+  html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-thread.chat-start .chat-empty > div:first-child { display: none; }
+}
+@media (max-height: 630px) {
+  html:root .new-version-shell[data-ui-version][data-route='/chat'] .chat-thread.chat-start .chat-empty > div:first-child { display: none; }
 }

@@ -10,7 +10,8 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
   let pixels: ImageData | undefined;
   const projection = new Matrix4();
   const total = positions.length / 3;
-  const phases = new Float32Array(total * 4);
+  // Signed, unit-length phase components only modulate light, never picking.
+  const phases = new Int8Array(total * 4);
 
   for (let i = 0; i < total; i++) {
     const offset = i * 3;
@@ -18,17 +19,19 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
     const radiusPhase = 2 * Math.atan2(z, x) + Math.hypot(x, y, z) * 2.1 + y * 1.4;
     const sparklePhase = x * 87 + y * 151 + z * 59;
     const phaseOffset = i * 4;
-    phases[phaseOffset] = Math.cos(radiusPhase);
-    phases[phaseOffset + 1] = Math.sin(radiusPhase);
-    phases[phaseOffset + 2] = Math.sin(sparklePhase);
-    phases[phaseOffset + 3] = Math.cos(sparklePhase);
+    phases[phaseOffset] = Math.round(127 * Math.cos(radiusPhase));
+    phases[phaseOffset + 1] = Math.round(127 * Math.sin(radiusPhase));
+    phases[phaseOffset + 2] = Math.round(127 * Math.sin(sparklePhase));
+    phases[phaseOffset + 3] = Math.round(127 * Math.cos(sparklePhase));
   }
 
   return {
     resize(width: number, height: number, ratio: number) {
-      canvas.width = Math.max(1, Math.round(width * ratio));
-      canvas.height = Math.max(1, Math.round(height * ratio));
       radius = ratio * focusRadius(width, height);
+      const w = Math.max(1, Math.round(width * ratio)), h = Math.max(1, Math.round(height * ratio));
+      if (pixels?.width === w && pixels.height === h) return;
+      canvas.width = w;
+      canvas.height = h;
       pixels = context.createImageData(canvas.width, canvas.height);
     },
     paint(camera: PerspectiveCamera, points: Object3D, time: number, selected: number, focus?: Focus) {
@@ -42,8 +45,8 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
       const zoom = focus?.zoom ?? 1;
       const brightness = Math.min(1.4, Math.max(.77, Math.sqrt(width * height / (3 * total))));
       data.fill(0);
-      const waveCos = Math.cos(time * 1.48), waveSin = Math.sin(time * 1.48);
-      const glintCos = Math.cos(time * 1.3), glintSin = Math.sin(time * 1.3);
+      const waveCos = Math.cos(time * 1.48) / 127, waveSin = Math.sin(time * 1.48) / 127;
+      const glintCos = Math.cos(time * 1.3) / 127, glintSin = Math.sin(time * 1.3) / 127;
       for (let i = 0; i < total; i++) {
         const offset = i * 3;
         const x = positions[offset], y = positions[offset + 1], z = positions[offset + 2];

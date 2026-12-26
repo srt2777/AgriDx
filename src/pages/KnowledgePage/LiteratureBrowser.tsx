@@ -1,7 +1,7 @@
 import { researchKnowledge } from '@shared/research-knowledge';
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { requestLiterature, resetLiteratureManifest } from '@/features/knowledge/literature-api';
+import { discardLiteraturePages, requestLiterature, resetLiteratureManifest } from '@/features/knowledge/literature-api';
 import type { LiteraturePage } from '@shared/literature';
 import './literature.css';
 
@@ -12,6 +12,7 @@ export default function LiteratureBrowser() {
   const [draft, setDraft] = useState(q), [revision, setRevision] = useState(0);
   const [state, setState] = useState<{key:string; data?:LiteraturePage; error?:boolean}>({key:''});
   useEffect(()=>setDraft(q),[q]);
+  useEffect(() => discardLiteraturePages, []);
   useEffect(()=>{
     const controller = new AbortController(); let active=true;
     setState({key});

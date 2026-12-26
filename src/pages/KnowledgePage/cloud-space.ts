@@ -9,13 +9,30 @@ function hash(value: string) {
   return (n ^ n >>> 15) >>> 0;
 }
 
-/** Stable identity-based layout. Stream and colour are independent of
- * insertion order. Each position is an indexed entry, including the halo. */
-export function cloudSpace(groups: readonly PointColumns[]) {
+const tau = 2 * Math.PI;
+type Slot = readonly [x: number, y: number, z: number, radius: number];
+const slots: Slot[] = [
+  [0, .03, 0, 1.52], [-2.14, .72, .04, .66], [2.12, -.7, .12, .58],
+  [2.04, .82, -.26, .47], [-2.12, -.76, -.12, .43],
+];
+
+export function rankedGroups(groups: readonly PointColumns[]) {
+  return groups.filter(group => group.ids.length).sort((a, b) =>
+    b.ids.length - a.ids.length || (a.label < b.label ? -1 : a.label > b.label ? 1 : 0));
+}
+
+/** Large groups occupy separate spirals. Smaller ones lie along an outer
+ * ellipse. The order of the columns still exactly matches picking and search.
+ * Each collection has its own ranking so hiding it never shifts the other. */
+export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
   const count = groups.reduce((n, group) => n + group.ids.length, 0);
   const position = new Float32Array(count * 3);
   const tints = new Uint8Array(count * 3);
-  const tau = Math.PI * 2;
+  const anchors = new Map<PointColumns, Slot>();
+  const ranks = new Map<PointColumns, number>();
+  for (const collection of ['archive', 'learning'] as const) {
+    rankedGroups(groups.filter(g => g.collection === collection)).forEach((g, i) => ranks.set(g, i));
+  }
   let at = 0, state = 1;
   const random = () => {
     state ^= state << 13;
@@ -25,39 +42,58 @@ export function cloudSpace(groups: readonly PointColumns[]) {
   };
   for (const group of groups) {
     const archive = group.collection === 'archive';
+    const rank = ranks.get(group) ?? 0;
     const phase = hash(group.label) / 4294967296;
+    const orbit = !archive && !isolate;
+    const satellite = !orbit && rank >= slots.length;
+    const angle = (rank - slots.length) * 2.39996 + .52;
+    const anchor: Slot = satellite
+      ? [Math.cos(angle) * 2.78, Math.sin(angle) * 1.38, .48 * Math.sin(3 * angle), .09 + phase * .12]
+      : slots[rank] ?? slots[0];
+    const [cx, cy, cz, size] = anchor;
+    if (!orbit && !satellite) anchors.set(group, anchor);
+    const tilt = rank === 0 ? .63 : .32 + phase * .95;
+    const sin = Math.sin(tilt), cos = Math.cos(tilt);
+    const spin = rank === 0 ? .24 : (phase - .5) * 1.6;
+    const sx = Math.sin(spin), sy = Math.cos(spin);
     for (const id of group.ids) {
       state = hash(id) || 1;
-      const a = random() * tau, family = random();
-      const dust = family < .075, arc = family >= .075 && family < .14;
-      const layer = family < .36 ? 1 : 0;
-      // Sample a folded ribbon in 3D. Keep the same strands at any zoom,
-      // density and snapshot. The sparse outer orbits also contain only IDs.
-      const threads = arc ? 7 : archive ? 40 : 5;
-      const lane = Math.round(random() * threads) / threads;
-      const q = (lane * 2 - 1) * (archive ? 1 : .89);
-      const twist = 2 * a + .44 * Math.sin(3 * a) + .65 + layer * 1.15;
-      const u = Math.cos(a), v = Math.sin(a);
-      const bend = Math.sin(2 * a + .36);
-      const noise = dust ? .49 : arc ? .002 : random() < .86 ? .0035 : .048;
-      const scatter = () => (random() + random() + random() - 1.5) * noise;
-      const r = (arc ? 1.46 + q * .16 : 1 + .45 * q * Math.cos(twist)) +
-        .06 * Math.cos(3 * a + .35) + .06 * bend + scatter();
-      position[at] = u * r * 1.19;
-      position[at + 1] = .17 * bend + .05 * Math.sin(3 * a) +
-        (arc ? .28 * Math.sin(2 * a + q) + .1 : .41 * q * Math.sin(twist) + .08 * Math.sin(4 * q + 2 * a)) + scatter();
-      position[at + 2] = v * r;
-      // Blue-violet to ice and mint. Amber is reserved for learning entries.
-      const hue = .5 + .5 * Math.sin(a - .96 + q * .42 + phase * .18);
-      const shine = random() ** 3 * (dust ? .55 : 1);
-      tints[at] = archive ? 34 + 93 * (1 - hue) + 126 * shine : 255;
-      tints[at + 1] = archive ? Math.min(255, 82 + 159 * hue + 68 * shine) : 176 + 55 * shine;
-      tints[at + 2] = archive ? Math.min(255, 254 - 20 * hue + 24 * shine) : 97 + 59 * shine;
+      const family = random();
+      const dust = family < .13;
+      const strand = family > .8;
+      const arm = Math.floor(random() * 4);
+      const wave = random();
+      const r = dust ? Math.sqrt(wave) * 1.24 : .034 + wave ** .86;
+      const offset = (random() + random() + random() - 1.5) * (strand ? .025 : .42);
+      const a = dust ? tau * random() :
+        arm * tau / 4 + 4.9 * Math.sqrt(r) + .78 * r + offset + (strand ? Math.floor(random() * 6) * .113 : 0);
+      const ax = Math.cos(a) * r, ay = Math.sin(a) * r;
+      const az = (random() + random() + random() - 1.5) * (dust ? .7 : .085 + .15 * (1 - r)) + .055 * Math.sin(a * 2.6);
+      if (orbit) {
+        // The warm orbits are learning entries. No synthetic background stars.
+        const theta = random() * tau;
+        const lane = Math.floor(phase * 5) - 2;
+        const radius = 1.93 + .19 * lane + (dust ? .48 : .036) * offset;
+        position[at] = Math.cos(theta) * radius;
+        position[at + 1] = Math.sin(theta) * (1.3 - lane * .08) + lane * .18 * Math.cos(theta);
+        position[at + 2] = Math.sin(theta) * .77 + lane * .28;
+      } else {
+        const yy = ay * cos - az * sin;
+        position[at] = cx + (ax * sy - yy * sx) * size;
+        position[at + 1] = cy + (ax * sx + yy * sy) * size;
+        position[at + 2] = cz + (ay * sin + az * cos) * size;
+      }
+      const ice = Math.min(1, random() ** 4 * .88 + .74 * Math.max(0, 1 - r * 3));
+      const hue = rank === 0 ? .5 + .5 * Math.cos(a + r * .9) : rank % 2;
+      tints[at] = archive ? Math.min(255, 43 + 111 * hue + ice * 180) : 255;
+      tints[at + 1] = archive ? Math.min(255, 225 - 114 * hue + ice * 139) : 167 + ice * 69;
+      tints[at + 2] = archive ? 255 : 81 + ice * 95;
       at += 3;
     }
   }
-  return { position, tints, count };
+  return { position, tints, count, anchors };
 }
+
 
 export interface CloudHit extends XY {
   id: string;
