@@ -19,6 +19,7 @@ const vertexShader = /* glsl */ `
   uniform vec3 selectedPosition;
   varying vec3 light;
   varying float brightness;
+  varying float flare;
   void main() {
     vec4 view = modelViewMatrix * vec4(position, 1.);
     vec4 clip = projectionMatrix * view;
@@ -31,34 +32,38 @@ const vertexShader = /* glsl */ `
     gl_Position = clip;
 
     float radius = length(position);
-    float wave = pow(.5 + .5 * cos(radius * 12. - time * 2.4), 12.);
-    float glint = pow(.5 + .5 * sin(dot(position, vec3(43., 69., 31.)) + time), 10.);
+    // A current of light sweeps the spiral. Positions remain identical
+    // to the points projected for picking, including during playback.
+    float phase = 2. * atan(position.z, position.x) + radius * 2.1 + position.y * 1.4;
+    float wave = pow(.5 + .5 * cos(phase - time * 1.48), 7.);
+    float glint = pow(.5 + .5 * sin(dot(position, vec3(87., 151., 59.)) + time * 1.3), 14.);
     float selected = step(distance(position, selectedPosition), .000001);
     float depth = clamp(3.1 / max(.1, -view.z), .54, 1.56);
-    float power = .78 + .27 * wave + .28 * glint + .19 * detail;
-    float nearCore = 1. - smoothstep(.10, .58, radius);
-    brightness = min(1., (.33 + .51 * wave + .28 * glint) * depth * intensity +
-      .34 * detail + selected);
-    power += .14 * nearCore;
-    light = mix(tint * power, vec3(1., .94, .72), selected);
-    gl_PointSize = clamp(size * depth * (1. + .36 * wave + .32 * glint + .45 * detail),
-      1.1, size * 3.) + selected * size * 3.;
+    float power = .88 + .25 * wave + .28 * glint + .19 * detail;
+    flare = max(selected, smoothstep(.93, 1., glint) * smoothstep(.92, 1., wave));
+    brightness = min(1., (.32 + .35 * wave + .22 * glint) * depth * intensity +
+      .34 * detail + selected + .52 * flare);
+    light = mix(tint * power, vec3(1., .97, .86), selected);
+    gl_PointSize = clamp(size * depth * (1. + .32 * wave + .24 * glint + .45 * detail),
+      1.1, size * 3.) + flare * size * 1.65 + selected * size * 3.;
   }
 `;
 const fragmentShader = /* glsl */ `
   varying vec3 light;
   varying float brightness;
+  varying float flare;
   void main() {
     vec2 d = 2. * gl_PointCoord - 1.;
     float r = dot(d, d);
-    float glow = (.68 * exp(-9. * r) + .32 * exp(-3. * r)) * (1. - smoothstep(.6, 1., r));
-    gl_FragColor = vec4(light, glow * brightness);
+    float core = exp(-(9. + flare * 12.) * r);
+    float glow = (.7 * core + .3 * exp(-3. * r)) * (1. - smoothstep(.6, 1., r));
+    gl_FragColor = vec4(light + .5 * flare * core, glow * brightness);
   }
 `;
 
 export interface CloudPose { x: number; y: number; zoom: number; time: number }
 
-export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void) {
+export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void, labels?: HTMLElement | null) {
   const renderer = mode === 'gpu' ? new WebGLRenderer({
     canvas, alpha: true, antialias: false, failIfMajorPerformanceCaveat: true,
   }) : undefined;
@@ -84,7 +89,11 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   }
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
-  const { position, tints, count } = cloudSpace(groups);
+  const { position, tints, count, anchors } = cloudSpace(groups, groups.every(g => g.collection === 'learning'));
+  const markers = Array.from(labels?.querySelectorAll('button') ?? [], button => {
+    const slot = anchors.get(groups[Number(button.dataset.group)]);
+    return { button, slot, x: 0, y: 0 };
+  });
   const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, count > 80_000 ? 0 : 1);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
@@ -109,14 +118,43 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   let controlled = false;
   let lastInput = -Infinity;
   function setDistance() {
-    camera.position.z = Math.max(1.9, Math.min(10, zoom * Math.max(3.58, 4.27 / camera.aspect)));
+    const span = groups.length === 1 ? 4.3 : 6.75;
+    camera.position.z = Math.max(1.9, Math.min(12, zoom * Math.max(4.18, span / camera.aspect)));
   }
   function reset() {
     zoom = 1;
     setDistance();
-    points.rotation.set(.68, .26, -.18);
-    points.position.y = .135;
+    points.rotation.set(.06, -.04, 0);
+    points.position.y = 0;
     wake();
+  }
+  // Project a handful of group anchors with the same camera as the IDs.
+  // Never measure the DOM or update React state in the animation loop.
+  const projected = new Vector3();
+  function labelGroups() {
+    if (!markers.length || controlled || focus) return;
+    for (let i = 0; i < markers.length; i++) {
+      const marker = markers[i];
+      const { button, slot } = marker;
+      if (!slot) { button.hidden = true; continue; }
+      projected.set(slot[0], slot[1], slot[2]).applyMatrix4(points.matrixWorld).project(camera);
+      const x = (1 + projected.x) * width / 2;
+      const y = (1 - projected.y) * height / 2;
+      const compact = width < 620;
+      const half = compact ? 43 : 75;
+      let hide = x < half || x > width - half || y < 58 || y > height - 55 ||
+        projected.z > 1 || projected.z < -1 || (compact && i > 2);
+      for (let j = 0; j < i && !hide; j++) {
+        const other = markers[j];
+        if (!other.button.hidden && Math.abs(x - other.x) < 2 * half && Math.abs(y - other.y) < 60) hide = true;
+      }
+      if (button.hidden !== hide) button.hidden = hide;
+      if (!hide && (Math.abs(x - marker.x) > .25 || Math.abs(y - marker.y) > .25)) {
+        marker.x = x;
+        marker.y = y;
+        button.style.transform = 'translate(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px) translate(-50%, 21px)';
+      }
+    }
   }
   function draw(now: number) {
     frame = 0;
@@ -136,15 +174,22 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       elapsed += dt;
       // Glints remain live while aiming. No particle can slide out from
       // under a stationary finger, even if the camera temporarily loses it.
-      if (!controlled && !focus && now - lastInput > 900) points.rotation.y += dt * .105;
+      if (!controlled && !focus && now - lastInput > 900) {
+        const easeIn = Math.min(1, (now - lastInput - 900) / 800);
+        // Bounded parallax gives a sense of depth without hiding whole groups.
+        points.rotation.y += dt * easeIn * .062 * Math.cos(elapsed * .36);
+        points.rotation.x = Math.max(-1.54, Math.min(1.54,
+          points.rotation.x + dt * easeIn * .026 * Math.cos(elapsed * .44)));
+      }
       material.uniforms.time.value = elapsed;
     }
-    if (dirty || moving && now - lastPaint >= (renderer ? 1000 / 65 : controlled ? 110 : 48)) {
+    if (dirty || moving && now - lastPaint >= (renderer ? 1000 / 36 : controlled ? 110 : 48)) {
       if (renderer && gl) {
         renderer.render(scene, camera);
         fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
         fenceAt = now;
       } else painter?.paint(camera, points, elapsed, selectedIndex, focus);
+      labelGroups();
       lastPaint = now;
       dirty = false;
     }
@@ -166,12 +211,15 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   const stopResize = observeCloudSize(canvas, (nextWidth, nextHeight) => {
     width = nextWidth;
     height = nextHeight;
-    const dpr = Math.min(devicePixelRatio, renderer ? 1.75 : 1.5);
+    // Bound the backing store on high-DPI desktop screens without
+    // reducing the number of entries or changing pointer coordinates.
+    const cap = Math.sqrt((renderer ? 1_800_000 : 1_200_000) / (width * height));
+    const dpr = Math.min(devicePixelRatio, renderer ? 1.5 : 1.35, cap);
     renderer?.setPixelRatio(dpr);
     renderer?.setSize(width, height, false);
     painter?.resize(width, height, dpr);
     const density = Math.max(.24, Math.min(1.3, width * height / Math.max(count * 3, 1)));
-    material.uniforms.size.value = Math.max(2.85, Math.min(3.45, width / 275)) * dpr * Math.pow(density, .14);
+    material.uniforms.size.value = Math.max(2.95, Math.min(3.75, width / 260)) * dpr * Math.pow(density, .14);
     material.uniforms.intensity.value = Math.pow(density, .14);
     material.uniforms.screenSize.value.set(width, height);
     camera.aspect = width / height;
@@ -256,6 +304,12 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       material.dispose();
       if (fence && gl) gl.deleteSync(fence);
       renderer?.dispose();
+      // A filter may reuse this exact node. Release the backing store and
+      // the WebGL context only once React has actually removed the canvas.
+      if (!canvas.isConnected) {
+        renderer?.forceContextLoss();
+        canvas.width = canvas.height = 1;
+      }
     },
   };
 }

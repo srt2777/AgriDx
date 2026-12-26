@@ -13,19 +13,13 @@ import './knowledge-taxonomy.css';
 
 const KnowledgeGraph3D = lazy(() => import('./KnowledgeGraph3D'));
 
-interface KnowledgeGraphProps {
-  catalog: KnowledgeCatalog | null;
-  directoryFailed: boolean;
-  retryDirectory: () => void;
-  lang: string;
-}
-
-export default function KnowledgeGraph({ catalog, directoryFailed, retryDirectory, lang }: KnowledgeGraphProps) {
+export default function KnowledgeGraph({ lang }: { lang: string }) {
   const { t } = useUiCopy(lang);
   const [params, setParams] = useSearchParams();
   const collection = params.get('pointsCollection') ?? params.get('graphCollection');
   const selectedId = params.get('graphNode') ?? '';
   const [directoryOpen, setDirectoryOpen] = useState(Boolean(selectedId));
+  const { catalog, failed: directoryFailed, retry: retryDirectory } = useKnowledgeCatalog('', directoryOpen);
   const selectNode = (id: string) => setParams(previous => {
     const next = new URLSearchParams(previous);
     if (id) next.set('graphNode', id); else next.delete('graphNode');

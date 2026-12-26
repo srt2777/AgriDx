@@ -33,9 +33,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
+        // Keep React and helpers used on every page out of the optional 3D bundles.
+        onlyExplicitManualChunks: true,
         manualChunks(id) {
           if (!id.includes('node_modules')) return;
-          if (id.includes('postprocessing') || id.includes('@react-three/postprocessing')) return 'postfx';
+          if (id.includes('postprocessing') || id.includes('/n8ao/')) return 'postfx';
           if (id.includes('node_modules/three/') || id.includes('three-stdlib')) return 'three';
           if (id.includes('@react-three/')) return 'r3f';
         },

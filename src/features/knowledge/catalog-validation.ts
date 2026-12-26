@@ -1,6 +1,6 @@
 import { isManualCollectionStats, type KnowledgeCatalog } from '../../../shared/knowledge-catalog';
 import { isCommonFramework } from '../../../shared/common-knowledge';
-import { isRecord } from '../../lib/api-client';
+import { isRecord } from '../../lib/is-record';
 import { isRiskCoverage, isRoleCoverage } from './catalog-distributions';
 
 const isCount = (value: unknown) => typeof value === 'number' && Number.isSafeInteger(value) && value >= 0;

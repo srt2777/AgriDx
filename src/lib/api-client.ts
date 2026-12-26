@@ -7,9 +7,7 @@ export class ApiError extends Error {
   }
 }
 
-export function isRecord(value: unknown): value is Record<string, unknown> {
-  return value !== null && typeof value === 'object' && !Array.isArray(value);
-}
+export { isRecord } from './is-record';
 
 /** Reads transport data as unknown: each feature owns validation of its protocol. */
 export async function requestJson(

@@ -6,9 +6,9 @@ import { parseKnowledgeCatalog } from './catalog-validation';
 export { parseKnowledgeCatalog };
 
 const CACHE_TTL = 5 * 60_000;
-const CACHE_LIMIT = 32;
+const CACHE_LIMIT = 8;
 const MACHINE_ROWS_LIMIT = 5_000;
-const catalogCache = new Map<string, { catalog: KnowledgeCatalog; expires: number }>();
+const catalogCache = new Map<string, { catalog: WeakRef<KnowledgeCatalog>; expires: number }>();
 
 subscribeKnowledgeGeneration(() => catalogCache.clear());
 
@@ -23,13 +23,14 @@ export function getCachedKnowledgeCatalog(query: string): KnowledgeCatalog | nul
   const key = cacheKey(query);
   const cached = catalogCache.get(key);
   if (!cached) return null;
-  if (cached.expires <= Date.now()) {
+  const catalog = cached.catalog.deref();
+  if (!catalog || cached.expires <= Date.now()) {
     catalogCache.delete(key);
     return null;
   }
   catalogCache.delete(key);
   catalogCache.set(key, cached);
-  return cached.catalog;
+  return catalog;
 }
 
 export function clearCachedKnowledgeCatalog(query: string): void {
@@ -47,12 +48,17 @@ export async function requestKnowledgeCatalog(query: string, signal: AbortSignal
   signal.throwIfAborted();
   const key = cacheKey(query);
   catalogCache.delete(key);
-  catalogCache.set(key, { catalog, expires: Date.now() + CACHE_TTL });
+  catalogCache.set(key, { catalog: new WeakRef(catalog), expires: Date.now() + CACHE_TTL });
   // One large model can contain several thousand full evidence texts. Keep the
   // most recent selection, but do not retain dozens of other large selections.
   let rows = 0;
   for (const [cachedKey, item] of [...catalogCache].reverse()) {
-    const length = item.catalog.selected?.entries.length ?? 0;
+    const value = item.catalog.deref();
+    if (!value || item.expires <= Date.now()) {
+      catalogCache.delete(cachedKey);
+      continue;
+    }
+    const length = value.selected?.entries.length ?? 0;
     if (length && cachedKey !== key && rows + length > MACHINE_ROWS_LIMIT) catalogCache.delete(cachedKey);
     else rows += length;
   }

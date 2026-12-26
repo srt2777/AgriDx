@@ -156,13 +156,6 @@ export default function ExhibitionPage() {
   const [input] = useState<WorldInput>(() => ({ actions: new Map() }));
   const searchInput = useRef<HTMLInputElement>(null);
   const catalogTrigger = useRef<HTMLButtonElement>(null);
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      preloadPage('/knowledge');
-      preloadPage('/chat');
-    }, 2500);
-    return () => window.clearTimeout(timer);
-  }, []);
   const stopInput = useCallback(() => {
     input.actions.clear();
     input.wake?.();
@@ -366,7 +359,7 @@ export default function ExhibitionPage() {
       <div className="expo-main">
         <div className="campus-heading">
           <div><p>SIJIA · CAMPUS</p><h1>{t('农机大厅', 'Agricultural machinery campus')}</h1></div>
-          <div className="campus-heading-actions"><button type="button" onClick={() => document.getElementById('campus-equipment-catalog')?.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth' })}>{t('装备目录', 'Equipment directory')}<ArrowDown size={15}/></button><Link to="/workspace/assets">{t('农机对象', 'Machine objects')}<ArrowUpRight size={15}/></Link></div>
+          <div className="campus-heading-actions"><Link to="/"><ArrowLeft size={15} />{t('返回工作台', 'Dashboard')}</Link><button type="button" onClick={() => document.getElementById('campus-equipment-catalog')?.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth' })}>{t('装备目录', 'Equipment directory')}<ArrowDown size={15}/></button><Link to="/workspace/assets">{t('农机对象', 'Machine objects')}<ArrowUpRight size={15}/></Link></div>
         </div>
         <section
           ref={stage}

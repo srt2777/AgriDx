@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useEffectEvent, useMemo, useRef, useState } from 'react';
+import { Fragment, useEffect, useEffectEvent, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { requestJson, requestResponse } from '@/lib/api-client';
@@ -7,14 +7,16 @@ import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { announceGraphRevision, fetchPreviewRevision, previewManifest, readPreviewPointIndex } from '@/features/knowledge/view-assets';
 import { isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
-import { findPoints, type PointIndex } from '@/features/knowledge/point-index';
+import { rankedGroups } from './cloud-space';
+import { findPoints, type PointColumns, type PointIndex } from '@/features/knowledge/point-index';
 import { LibraryCard } from './KnowledgeLibraryBrowser';
 import { createKnowledgePointCloud, type CloudPose } from './knowledge-point-cloud';
-import { ArrowUpRight, Focus, Hand, Minus, Pause, Play, Plus, RotateCcw, ScanLine, VideoOff, X } from 'lucide-react';
+import { ArrowUpRight, Focus, Hand, Maximize2, Minimize2, Minus, Pause, Play, Plus, RotateCcw, ScanLine, Search, VideoOff, X } from 'lucide-react';
 import { useCloudControls } from './useCloudControls';
 import { trackingArea } from './hand-focus';
 import './knowledge-graph-3d.css';
 
+const groupKey = (group: PointColumns) => group.collection + '/' + group.label;
 const PAGE_SIZE = 10;
 const REVISION_INTERVAL = 15_000;
 function usePoints() {
@@ -111,18 +113,55 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   const filter = collection === 'archive' || collection === 'learning' ? collection : 'all';
   const pointId = params.get('point') ?? '';
   const detail = useRef<HTMLDivElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const [expanded, setExpanded] = useState(false);
+  // Expand the same canvas into the browser's top layer. This also works
+  // in embedded views where the Fullscreen API can silently be unavailable.
+  useLayoutEffect(() => {
+    const element = panel.current;
+    if (!expanded || !element) return;
+    const trigger = element.querySelector<HTMLButtonElement>('.cloud-expand');
+    const collapse = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setExpanded(false);
+    };
+    element.popover = 'manual';
+    element.showPopover();
+    trigger?.focus({ preventScroll: true });
+    document.addEventListener('keydown', collapse);
+    return () => {
+      document.removeEventListener('keydown', collapse);
+      element.hidePopover();
+      element.removeAttribute('popover');
+      trigger?.focus({ preventScroll: true });
+    };
+  }, [expanded]);
   const select = (id: string) => {
     setParams(previous => {
       const next = new URLSearchParams(previous);
       next.set('point', id);
       return next;
     }, { replace: true, preventScrollReset: true });
+    setExpanded(false);
     requestAnimationFrame(() => detail.current?.scrollIntoView({ block: 'nearest' }));
   };
-  const groups = useMemo(() => data?.groups.filter(group => filter !== 'archive' && filter !== 'learning' || group.collection === filter), [data, filter]);
+  const groupId = params.get('pointGroup');
+  const choices = useMemo(() => rankedGroups(data?.groups.filter(g => filter === 'all' || g.collection === filter) ?? []), [data, filter]);
+  const focused = choices.find(group => groupKey(group) === groupId);
+  const groups = useMemo(() => focused ? [focused] : data && choices, [focused, data, choices]);
+  const landmarks = useRef<HTMLDivElement>(null);
+  const labeled = useMemo(() => focused ? [] : choices.filter(g => g.collection === (filter === 'learning' ? 'learning' : 'archive')).slice(0, 5), [choices, focused, filter]);
   const count = groups?.reduce((total, group) => total + group.ids.length, 0);
   const [search, setSearch] = useState('');
   const [page, setPage] = useState(0);
+  function focusGroup(key: string) {
+    setPage(0);
+    setParams(previous => {
+      const next = new URLSearchParams(previous);
+      if (key) next.set('pointGroup', key); else next.delete('pointGroup');
+      next.delete('point');
+      return next;
+    }, { replace: true, preventScrollReset: true });
+  }
   const needle = search.trim();
   const matches = useMemo(() => findPoints(groups, needle, page, PAGE_SIZE), [groups, needle, page]);
 
@@ -173,6 +212,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     preference.addEventListener('change', onChange);
     return () => preference.removeEventListener('change', onChange);
   }, []);
+  const framing = useRef('');
+  const frameKey = filter + ':' + (focused ? groupKey(focused) : '');
   useEffect(() => {
     const element = canvas.current;
     if (!groups || !element) return;
@@ -183,8 +224,9 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       switchToCanvas();
     };
     try {
-      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas);
-      if (pose.current) renderer.restore(pose.current);
+      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode, switchToCanvas, landmarks.current);
+      if (pose.current && framing.current === frameKey) renderer.restore(pose.current);
+      framing.current = frameKey;
       renderer.highlight(selection.current);
       cloud.current = renderer;
       syncControls();
@@ -201,116 +243,163 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       renderer?.dispose();
       cloud.current = undefined;
     };
-  }, [groups, renderMode]);
+  }, [groups, renderMode, frameKey]);
 
   return <section className="point-cloud" aria-labelledby="point-cloud-heading">
     <header className="point-cloud-heading">
-      <div><h1 id="point-cloud-heading">{t('知识图谱', 'Knowledge graph')}</h1><p>{t('每个光点对应一条知识。点击查看原文和出处。', 'Each point represents one entry. Select a point or search by title or ID to see the text and source.')}</p></div>
-      <div aria-live="polite"><strong data-knowledge-point-count={count} data-kb-version={data?.kbVersion} data-snapshot={data?.snapshotSha256}>{count?.toLocaleString() ?? '—'}</strong> {t('个知识点', 'knowledge points')}</div>
+      <div>
+        <div className="cloud-title">
+          <h1 id="point-cloud-heading">{t('知识图谱', 'Knowledge graph')}</h1>
+          <span aria-live="polite"><strong data-knowledge-point-count={count} data-kb-version={data?.kbVersion} data-snapshot={data?.snapshotSha256}>
+            {count?.toLocaleString() ?? '—'}</strong> {t('个知识点', 'points')}</span>
+        </div>
+        <p>{t('点击分组名称聚焦，点选粒子查看原文和出处。', 'Choose a group to focus. Select a point to read its source.')}</p>
+      </div>
+      {data && <div className="point-cloud-controls" role="group" aria-label={t('筛选知识点', 'Filter points')}>
+        {([['all', t('全部', 'All')], ['archive', t('来源归档', 'Archives')], ['learning', t('通识与术语', 'Learning')]] as const).map(([key, label]) =>
+          <button key={key} type="button" aria-pressed={filter === key} onClick={() => {
+            setPage(0);
+            setParams(previous => {
+              const next = new URLSearchParams(previous);
+              next.delete('point');
+              next.delete('pointGroup');
+              next.delete('graphCollection');
+              next.delete('graphNode');
+              if (key === 'all') next.delete('pointsCollection'); else next.set('pointsCollection', key);
+              return next;
+            }, { replace: true, preventScrollReset: true });
+          }}>{label}</button>)}
+      </div>}
     </header>
     {failed && <p role="alert">{data ? t('暂时无法刷新，当前显示最近一次读取的图谱。', 'Refresh failed. Showing the last loaded graph.') : t('知识点云加载失败。', 'The point cloud failed to load.')} <button type="button" className="catalog-action" onClick={retry}>{t('重试', 'Retry')}</button></p>}
     {!data && !failed && <p role="status">{t('正在读取知识索引…', 'Loading the knowledge index…')}</p>}
-    {data && <><div className="point-cloud-controls" role="group" aria-label={t('点云显示控制', 'Point cloud controls')}>
-      {([['all', t('全部知识', 'All entries')], ['archive', t('来源归档', 'Source archives')], ['learning', t('通识与术语', 'Learning and terminology')]] as const).map(([key, label]) =>
-        <button key={key} type="button" aria-pressed={filter === key} onClick={() => {
-          setPage(0);
-          setParams(previous => {
-            const next = new URLSearchParams(previous);
-            next.delete('point');
-            next.delete('graphCollection');
-            next.delete('graphNode');
-            if (key === 'all') next.delete('pointsCollection'); else next.set('pointsCollection', key);
-            return next;
-          }, { replace: true, preventScrollReset: true });
-        }}>{label}</button>)}
-      <span className="cloud-divider" />
-      <button type="button" disabled={graphicsFailed} aria-pressed={manual} onClick={controls.toggleLens}>
-        <Focus aria-hidden="true" />{t('局部放大', 'Lens')}</button>
-      <button type="button" disabled={graphicsFailed} aria-pressed={active} className="cloud-hand-toggle"
-        aria-describedby="cloud-camera-note" onClick={controls.toggleCamera}>
-        {active ? <VideoOff aria-hidden="true" /> : <Hand aria-hidden="true" />}{active ? t('关闭手控', 'Stop camera') : t('手势控制', 'Hand control')}</button>
-      <div className="cloud-tools">
-        <button type="button" disabled={graphicsFailed} aria-pressed={playing} onClick={() => setPlaying(value => !value)}>
-          {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
-          <span>{playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}</span></button>
-        <button type="button" disabled={graphicsFailed} onClick={() => controls.zoom(.8)} aria-label={t('放大点云', 'Zoom in')}><Plus aria-hidden="true" /></button>
-        <button type="button" disabled={graphicsFailed} onClick={() => controls.zoom(1.25)} aria-label={t('缩小点云', 'Zoom out')}><Minus aria-hidden="true" /></button>
-        <button type="button" disabled={graphicsFailed} onClick={controls.reset} aria-label={t('重置视角并关闭手控', 'Reset view and stop camera')}><RotateCcw aria-hidden="true" /></button>
+    {data && <>
+    <div ref={panel} className="cloud-panel" onBlur={event => {
+      if (expanded && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setExpanded(false);
+    }}>
+      <div className="cloud-field">
+        <div className="point-cloud-stage" data-renderer={renderMode} data-aiming={active || manual || undefined}>
+          <canvas key={renderMode} ref={canvas} role="img" tabIndex={graphicsFailed ? -1 : 0}
+            aria-label={t('知识粒子点云，可拖动旋转或点击条目', 'Knowledge particle cloud. Drag to rotate or select a point.')}
+            aria-describedby="cloud-point-instructions" {...controls.handlers} />
+          {graphicsFailed && <p role="status">{t('设备暂时无法绘制点云，仍可通过下方搜索浏览全部条目。', 'The graphics device could not draw the cloud. Search below to browse all entries.')}</p>}
+          <div className="cloud-reticle" ref={cursor} aria-hidden="true" hidden><i /><b /><span className="cloud-vector" /></div>
+          <output className="cloud-magnification" ref={scale} aria-live="off" hidden />
+          {hits.length > 0 && <svg className="cloud-leaders" aria-hidden="true">
+            {hits.map(hit => <line key={hit.id} data-collection={hit.collection}
+              x1={hit.x * 100 + '%'} y1={hit.y * 100 + '%'} x2={hit.labelX * 100 + '%'} y2={hit.labelY * 100 + '%'} />)}
+          </svg>}
+          {hits.map((hit, i) => <Fragment key={hit.id}>
+            <span className="cloud-target" data-collection={hit.collection}
+              style={{ left: hit.x * 100 + '%', top: hit.y * 100 + '%' }} aria-hidden="true" />
+            <span className="cloud-label" data-collection={hit.collection}
+              style={{ left: hit.labelX * 100 + '%', top: hit.labelY * 100 + '%' }} aria-hidden="true">{i + 1}</span>
+          </Fragment>)}
+          <div className="cloud-landmarks" ref={landmarks}>
+            {labeled.map(group => <button hidden type="button" key={groupKey(group)}
+              data-group={choices.indexOf(group)} onClick={() => focusGroup(groupKey(group))}>
+              <span>{group.label}</span> <small>{group.ids.length.toLocaleString()}</small>
+            </button>)}
+          </div>
+          {!active && !manual && <div className="cloud-choose">
+            <select aria-label={t('聚焦品牌或主题', 'Focus on a brand or topic')} value={focused ? groupKey(focused) : ''}
+              onChange={event => focusGroup(event.target.value)}>
+              <option value="">{t('所有分组', 'All groups')}</option>
+              {choices.map(group => <option key={groupKey(group)} value={groupKey(group)} label={focused === group ? group.label : undefined}>
+                {group.label} · {group.ids.length.toLocaleString()}
+              </option>)}
+            </select>
+            {focused && <button type="button" onClick={() => focusGroup('')} aria-label={t('退出聚焦', 'Clear group')}><X size={16} /></button>}
+          </div>}
+          <div className="point-cloud-legend">
+            {(focused?.collection ?? filter) !== 'learning' && <span>{t('来源归档', 'Archive')}</span>}
+            {(focused?.collection ?? filter) !== 'archive' && <span data-collection="learning">{t('通识与术语', 'Learning')}</span>}
+          </div>
+          {active && <div className="cloud-live" data-tracked={tracked || undefined} aria-hidden="true">
+            {status === 'point' ? t('指尖定位', 'Point') : status === 'spread' ? t('张手放大', 'Spread')
+              : status === 'palm' ? t('握拳旋转', 'Rotate') : fallback ? t('轮廓模式', 'Outline')
+              : status === 'out' ? t('等待手势', 'Paused') : t('识别中', 'Scanning')}
+          </div>}
+        </div>
+        <div className="cloud-bar" role="group" aria-label={t('图谱操作', 'Graph actions')}>
+          <button type="button" className="cloud-hand-toggle" disabled={graphicsFailed} aria-pressed={active}
+            aria-describedby="cloud-camera-note" onClick={controls.toggleCamera}>
+            {active ? <VideoOff aria-hidden="true" /> : <Hand aria-hidden="true" />}{active ? t('关闭手控', 'Stop camera') : t('手势控制', 'Hand control')}</button>
+          <button type="button" disabled={graphicsFailed} aria-pressed={manual} onClick={controls.toggleLens}
+            aria-label={t('局部放大', 'Lens')} title={t('局部放大', 'Lens')}>
+            <Focus aria-hidden="true" /><span>{t('局部放大', 'Lens')}</span></button>
+          <span className="cloud-divider" aria-hidden="true" />
+          <div className="cloud-tools">
+            <button type="button" disabled={graphicsFailed} aria-pressed={playing} onClick={() => setPlaying(value => !value)}
+              title={playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}
+              aria-label={playing ? t('暂停动效', 'Pause motion') : t('运行动效', 'Play motion')}>
+              {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}</button>
+            <button type="button" disabled={graphicsFailed} onClick={() => controls.zoom(.8)} aria-label={t('放大点云', 'Zoom in')} title={t('放大点云', 'Zoom in')}><Plus aria-hidden="true" /></button>
+            <button type="button" disabled={graphicsFailed} onClick={() => controls.zoom(1.25)} aria-label={t('缩小点云', 'Zoom out')} title={t('缩小点云', 'Zoom out')}><Minus aria-hidden="true" /></button>
+            <button type="button" disabled={graphicsFailed} onClick={controls.reset} aria-label={t('重置视角并关闭手控', 'Reset view and stop camera')} title={t('重置视角并关闭手控', 'Reset view and stop camera')}><RotateCcw aria-hidden="true" /></button>
+            {typeof HTMLElement.prototype.showPopover === 'function' && <button type="button" className="cloud-expand"
+              aria-expanded={expanded} onClick={() => setExpanded(value => !value)}
+              aria-label={expanded ? t('收起图谱', 'Collapse graph') : t('展开图谱', 'Expand graph')}
+              title={expanded ? t('收起图谱', 'Collapse graph') : t('展开图谱', 'Expand graph')}>
+              {expanded ? <Minimize2 aria-hidden="true" /> : <Maximize2 aria-hidden="true" />}</button>}
+          </div>
+        </div>
       </div>
-    </div>
-    <div className="point-cloud-stage" data-renderer={renderMode} data-aiming={active || manual || undefined}>
-      <canvas key={renderMode} ref={canvas} role="img" tabIndex={graphicsFailed ? -1 : 0}
-        aria-label={t('知识粒子点云，可拖动旋转或点击条目', 'Knowledge particle cloud. Drag to rotate or select a point.')}
-        aria-describedby="cloud-point-instructions" {...controls.handlers} />
-      {graphicsFailed && <p role="status">{t('设备暂时无法绘制点云，仍可通过下方搜索浏览全部条目。', 'The graphics device could not draw the cloud. Search below to browse all entries.')}</p>}
-      <div className="cloud-reticle" ref={cursor} aria-hidden="true" hidden><i /><b /><span className="cloud-vector" /></div>
-      <output className="cloud-magnification" ref={scale} aria-live="off" hidden />
-      {hits.length > 0 && <svg className="cloud-leaders" aria-hidden="true">
-        {hits.map(hit => <line key={hit.id} data-collection={hit.collection}
-          x1={hit.x * 100 + '%'} y1={hit.y * 100 + '%'} x2={hit.labelX * 100 + '%'} y2={hit.labelY * 100 + '%'} />)}
-      </svg>}
-      {hits.map((hit, i) => <Fragment key={hit.id}>
-        <span className="cloud-target" data-collection={hit.collection}
-          style={{ left: hit.x * 100 + '%', top: hit.y * 100 + '%' }} aria-hidden="true" />
-        <span className="cloud-label" data-collection={hit.collection}
-          style={{ left: hit.labelX * 100 + '%', top: hit.labelY * 100 + '%' }} aria-hidden="true">{i + 1}</span>
-      </Fragment>)}
-      <div className="point-cloud-legend">
-        {filter !== 'learning' && <span>{t('来源归档', 'Source archives')}</span>}
-        {filter !== 'archive' && <span data-collection="learning">{t('通识与术语', 'Learning and terminology')}</span>}
+      <div className="cloud-operation" data-camera={status}>
+        <div className="cloud-camera-view" data-tracked={tracked || undefined} hidden={!active}>
+          <video ref={video} muted playsInline onLoadedMetadata={event => {
+            // Keep the live preview and pose feedback in view on first grant.
+            // Never scroll for an individual gesture or a later recognition.
+            const panel = event.currentTarget.closest('.cloud-operation');
+            if (panel && panel.getBoundingClientRect().bottom > window.innerHeight - 68) {
+              panel.scrollIntoView({ block: 'nearest' });
+            }
+          }} aria-label={t('手势定位预览', 'Hand position preview')} />
+          <span className="cloud-working-area" aria-hidden="true" style={{
+            left: trackingArea.left * 100 + '%', top: trackingArea.top * 100 + '%',
+            width: trackingArea.width * 100 + '%', height: trackingArea.height * 100 + '%',
+          }} />
+          <svg className="cloud-hand-outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path ref={outline} vectorEffect="non-scaling-stroke" />
+          </svg>
+          <span className="cloud-finger" ref={marker} hidden />
+        </div>
+        <div>
+          <p id="cloud-point-instructions">{active ? null : manual
+            ? t('移动或拖动瞄准，滚轮、双指或加减键调整倍率。按 Esc 退出。', 'Move or drag the lens. Use the wheel, pinch or +/− to magnify. Esc exits.')
+            : t('拖动旋转，双指缩放。方向键定位，回车查看。', 'Drag to rotate or pinch to explore. Aim with arrow keys and open with Enter.')}
+            <span role="status">{cameraMessage}</span>
+          </p>
+          <small id="cloud-camera-note">{active
+            ? fallback
+              ? t('仅检测与背景不同的轮廓。请固定镜头，使用静止背景。', 'Only changed outlines are tracked. Keep the camera and background still.')
+              : t('指尖定位，张手放大，握拳转动。虚线框对应全图。画面仅在本机处理。', 'Point, spread or drag with a fist. The dashed frame maps to the graph. Video stays on your device.')
+            : t('开启手控后才请求摄像头。画面仅在本机处理，不保存、不上传。', 'Hand control asks for camera access only when enabled. No video is saved or uploaded.')}</small>
+        </div>
+        {active && status !== 'starting' && <div className="cloud-camera-actions">
+          {fallback && <button type="button" className="cloud-recalibrate" onClick={controls.calibrate}
+            disabled={status === 'calibrating'}><ScanLine aria-hidden="true" />{t('重新校准', 'Recalibrate')}</button>}
+          <button type="button" onClick={fallback ? controls.recognize : controls.contours}>
+            {fallback ? t('重试手部识别', 'Retry tracking') : t('切换到轮廓模式', 'Use outline mode')}
+          </button>
+        </div>}
+        {(status === 'blocked' || status === 'unavailable') &&
+          <a className="catalog-action" href={window.location.href} target="_blank" rel="noopener noreferrer">{t('在新窗口打开', 'Open in new window')}</a>}
+        {!active && status !== 'off' && <button type="button" onClick={controls.stop} aria-label={t('关闭摄像头提示', 'Dismiss camera notice')}><X aria-hidden="true" /></button>}
       </div>
-    </div>
-    <div className="cloud-operation" data-camera={status}>
-      <div className="cloud-camera-view" data-tracked={tracked || undefined} hidden={!active}>
-        <video ref={video} muted playsInline onLoadedMetadata={event => {
-          // Keep the live preview and pose feedback in view on first grant.
-          // Never scroll for an individual gesture or a later recognition.
-          const panel = event.currentTarget.closest('.cloud-operation');
-          if (panel && panel.getBoundingClientRect().bottom > window.innerHeight - 68) {
-            panel.scrollIntoView({ block: 'nearest' });
-          }
-        }} aria-label={t('手势定位预览', 'Hand position preview')} />
-        <span className="cloud-working-area" aria-hidden="true" style={{
-          left: trackingArea.left * 100 + '%', top: trackingArea.top * 100 + '%',
-          width: trackingArea.width * 100 + '%', height: trackingArea.height * 100 + '%',
-        }} />
-        <svg className="cloud-hand-outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <path ref={outline} vectorEffect="non-scaling-stroke" />
-        </svg>
-        <span className="cloud-finger" ref={marker} hidden />
-      </div>
-      <div>
-        <p id="cloud-point-instructions">{active ? null : manual
-          ? t('移动或拖动瞄准，滚轮、双指或加减键调整倍率。按 Esc 退出。', 'Move or drag the lens. Use the wheel, pinch or +/− to magnify. Esc exits.')
-          : t('拖动旋转，双指展开局部。方向键定位，回车查看。', 'Drag to rotate or pinch to explore. Aim with arrow keys and open with Enter.')}
-          <span role="status">{cameraMessage}</span>
-        </p>
-        <small id="cloud-camera-note">{active
-          ? fallback
-            ? t('仅检测与背景不同的轮廓。请固定镜头，使用静止背景。', 'Only changed outlines are tracked. Keep the camera and background still.')
-            : t('指尖定位，张手放大，握拳转动。虚线框对应全图。画面仅在本机处理。', 'Point, spread or drag with a fist. The dashed frame maps to the graph. Video stays on your device.')
-          : t('开启手控后才请求摄像头。画面只在本机处理，不保存、不上传。', 'Hand control asks for camera access only when enabled. No video is saved or uploaded.')}</small>
-      </div>
-      {active && status !== 'starting' && <div className="cloud-camera-actions">
-        {fallback && <button type="button" className="cloud-recalibrate" onClick={controls.calibrate}
-          disabled={status === 'calibrating'}><ScanLine aria-hidden="true" />{t('重新校准', 'Recalibrate')}</button>}
-        <button type="button" onClick={fallback ? controls.recognize : controls.contours}>
-          {fallback ? t('重试手部识别', 'Retry tracking') : t('切换到轮廓模式', 'Use outline mode')}
-        </button>
+      {(manual || active) && <div className="cloud-reading" aria-label={t('焦点附近的知识', 'Knowledge near the focus')}>
+        {hits.length ? hits.map((hit, i) =>
+          <button type="button" key={hit.id} onClick={() => select(hit.id)} data-collection={hit.collection}>
+            <b>{i + 1}</b><span>{hit.title}<small>{hit.label} · {hit.id}</small></span><ArrowUpRight aria-hidden="true" />
+          </button>) : <p>{t('在光点上稍停，查看附近条目。', 'Hold over a point to see the nearest entries.')}</p>}
       </div>}
-      {(status === 'blocked' || status === 'unavailable') &&
-        <a className="catalog-action" href={window.location.href} target="_blank" rel="noopener noreferrer">{t('在新窗口打开', 'Open in new window')}</a>}
-      {!active && status !== 'off' && <button type="button" onClick={controls.stop} aria-label={t('关闭摄像头提示', 'Dismiss camera notice')}><X aria-hidden="true" /></button>}
     </div>
-    {(manual || active) && <div className="cloud-reading" aria-label={t('焦点附近的知识', 'Knowledge near the focus')}>
-      {hits.length ? hits.map((hit, i) =>
-        <button type="button" key={hit.id} onClick={() => select(hit.id)} data-collection={hit.collection}>
-          <b>{i + 1}</b><span>{hit.title}<small>{hit.label} · {hit.id}</small></span><ArrowUpRight aria-hidden="true" />
-        </button>) : <p>{t('在光点上稍停，查看附近条目。', 'Hold over a point to see the nearest entries.')}</p>}
-    </div>}
     <div className="point-cloud-search">
-      <label htmlFor="point-cloud-query">{t('检索知识点', 'Find a knowledge point')}</label>
-      <input id="point-cloud-query" value={search} maxLength={100} type="search" placeholder={t('标题、编号、品牌或主题', 'Title, ID, brand or topic')} onChange={event => { setSearch(event.target.value); setPage(0); }} />
+      <label htmlFor="point-cloud-query"><Search size={17} aria-hidden="true" />
+        <span className="sr-only">{t('检索知识点', 'Find a knowledge point')}</span>
+        <input id="point-cloud-query" value={search} maxLength={100} type="search"
+          placeholder={t('搜索知识点、条目编号、品牌或主题', 'Search by title, ID, brand or topic')} onChange={event => { setSearch(event.target.value); setPage(0); }} />
+      </label>
       {needle && <><p role="status">{t(`找到 ${matches.total.toLocaleString()} 条`, `${matches.total.toLocaleString()} entries found`)}</p>
         <ul>{matches.rows.map(({ id, title, label }) => <li key={id}><button type="button" aria-pressed={pointId === id} onClick={() => select(id)}><span>{title}</span><small>{id} · {label}</small></button></li>)}</ul>
         {matches.total > PAGE_SIZE && <nav className="library-pagination" aria-label={t('知识点搜索分页', 'Point search pages')}>

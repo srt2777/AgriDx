@@ -203,6 +203,26 @@ test('放大镜固定中心和边界，反投影保持可逆，点击返回绘�
   assert.deepEqual(initial.tints, refreshed.tints.slice(3));
 });
 
+test('光带和外圈只使用条目编号，筛选不改动原有位置，亮色不溢出', () => {
+  const group = (collection: 'archive' | 'learning') => ({
+    collection, label: collection, uppercaseIds: false,
+    ids: Array.from({ length: 4096 }, (_, i) => collection + i),
+    titles: Array<string>(4096).fill('示例'),
+  });
+  const archive = group('archive'), learning = group('learning');
+  const all = cloudSpace([archive, learning]), subset = cloudSpace([learning]);
+  assert.equal(all.count, archive.ids.length + learning.ids.length);
+  assert.equal(all.position.length, all.count * 3);
+  assert.ok(all.position.every(Number.isFinite));
+  assert.deepEqual(all.position.slice(archive.ids.length * 3), subset.position);
+  assert.deepEqual(all.tints.slice(archive.ids.length * 3), subset.tints);
+  for (let i = 0; i < all.count; i++) {
+    const at = i * 3;
+    if (i < archive.ids.length) assert.ok(all.tints[at + 1] >= 82 && all.tints[at + 2] >= 234);
+    else assert.equal(all.tints[at], 255);
+  }
+});
+
 test('the lens and renderer know the surface size even when the observer only reports changes', () => {
   const previous = Object.getOwnPropertyDescriptor(globalThis, 'ResizeObserver');
   const sizes: number[][] = [];
@@ -358,4 +378,58 @@ test('渲染阻塞只暂停镜头，下一张连续采集帧保留瞄准点，�
   camera.stop();
   assert.equal(stopped, 1);
   assert.equal(video.srcObject, null);
+});
+
+test('孤立跳点与倒序回调不移动指针，连续新位置在下一次确认后跟上', () => {
+  for (const hz of [15, 24, 30, 60]) {
+    const focus = createHandFocus(), orbit = createHandOrbit(), step = 1000 / hz;
+    const next = (x: number, i: number) => {
+      const aim = focus.update(point(x), i * step)!;
+      assert.equal(orbit.move(aim, i * step), undefined);
+      return aim;
+    };
+    const start = next(.3, 0);
+    const bad = next(.47, 1);
+    assert.ok(bad.held);
+    near(bad.x, start.x);
+    near(next(.3, 2).x, start.x);
+    near(next(.82, 1.5).x, start.x);
+    assert.ok(next(.72, 3).held);
+    const recovered = next(.72, 4);
+    assert.ok(!recovered.held && recovered.x > .64);
+    near(next(.72, 5).x, .72, .038);
+  }
+});
+
+test('张手遮住一指时倍率不跳，主动收拢继续缩小，恢复指向不带动视角', () => {
+  const focus = createHandFocus(), orbit = createHandOrbit();
+  const next = (hand: HandSample, i: number) => {
+    const aim = focus.update(hand, i * 33)!;
+    assert.equal(orbit.move(aim, i * 33), undefined);
+    return aim;
+  };
+  const open = { palm: { x: .5, y: .56 }, quality: 1, fingers: 5, openness: .77 };
+  const partial = { ...open, fingers: 4, openness: .61 };
+  const first = next(point(.19), 0);
+  next(open, 1);
+  for (let i = 2; i < 14; i++) near(next(open, i).x, first.x);
+  const settled = next(open, 14);
+  near(next(partial, 15).zoom, settled.zoom);
+  near(next(open, 16).zoom, settled.zoom);
+  near(next(partial, 17).zoom, settled.zoom);
+  assert.ok(next(partial, 18).zoom < settled.zoom - .3);
+  next(point(.75), 19);
+  const returned = next(point(.75), 20);
+  near(returned.x, .75);
+  near(returned.zoom, 1);
+  near(next(point(.75), 21).x, .75);
+});
+
+test('握拳静止时小幅来回抖动不拨转，缓慢拖动保留完整位移', () => {
+  const orbit = createHandOrbit();
+  const drag = (x: number, i: number) => orbit.move({ x, y: .4, mode: 'palm', zoom: 1, held: false }, i * 33);
+  for (let i = 0; i < 30; i++) assert.equal(drag(.4 + (i % 3 - 1) * .003, i), undefined);
+  let total = 0;
+  for (let i = 30; i < 60; i++) total += drag(.397 + (i - 29) * .001, i)?.x ?? 0;
+  near(total, .03 * Math.PI * 1.6);
 });

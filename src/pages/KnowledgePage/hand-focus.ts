@@ -39,30 +39,39 @@ export function createHandFocus() {
   let vx = 0, vy = 0, extent = 0, previousExtent = 0;
   let offset: XY = { x: 0, y: 0 };
   let nextMode: Aim['mode'] | undefined;
-  let possibleOcclusion = false;
+  let reducedSpan: number | undefined;
+  let fingers = 0;
+  let lastFrame = -Infinity;
 
   function reset() {
     last = raw = filtered = shown = outlier = nextMode = undefined;
-    possibleOcclusion = false;
+    reducedSpan = undefined;
+    fingers = 0;
+    lastFrame = -Infinity;
     vx = vy = extent = previousExtent = 0;
     offset = { x: 0, y: 0 };
   }
   function hold(now: number): Aim | undefined {
     if (last !== undefined && now - last <= holdMs && shown) return { ...shown, held: true };
     reset();
+    lastFrame = now;
   }
   function update(sample: HandSample | undefined, now: number, mirror = true): Aim | undefined {
-    if (!Number.isFinite(now) || (last !== undefined && now <= last)) return shown;
+    if (!Number.isFinite(now) || now <= lastFrame) return shown;
+    lastFrame = now;
     if (!sample || sample.quality < .56 ||
         ![sample.quality, sample.palm.x, sample.palm.y, sample.openness, sample.fingers,
           sample.tip?.x ?? 0, sample.tip?.y ?? 0].every(Number.isFinite)) {
       nextMode = outlier = undefined;
-      possibleOcclusion = false;
+      reducedSpan = undefined;
       return hold(now);
     }
     // A late video callback still contains a hand. Slow software rendering
     // must not be mistaken for evidence that it left the frame.
-    if (last !== undefined && now - last > frameTimeoutMs) reset();
+    if (last !== undefined && now - last > frameTimeoutMs) {
+      reset();
+      lastFrame = now;
+    }
     const palm = graphPosition(sample.palm, mirror);
     const mode = sample.fingers === 1 && sample.tip ? 'point'
       : sample.fingers >= 2 ? 'spread' : 'palm';
@@ -71,6 +80,7 @@ export function createHandFocus() {
     // fingertip as a pointing hand unfolds. Rebase subsequent palm movement.
     if (switching && nextMode !== mode) {
       nextMode = mode;
+      outlier = reducedSpan = undefined;
       return { ...shown!, held: true };
     }
     nextMode = undefined;
@@ -78,52 +88,80 @@ export function createHandFocus() {
     if (switching && shown && mode !== 'point') {
       offset = { x: shown.x - palm.x, y: shown.y - palm.y };
     } else if (mode === 'point') offset = { x: 0, y: 0 };
-    const target = { x: clamp(origin.x + offset.x), y: clamp(origin.y + offset.y) };
+    const target = switching && shown && mode !== 'point' ? { x: shown.x, y: shown.y }
+      : { x: clamp(origin.x + offset.x), y: clamp(origin.y + offset.y) };
     let value = mode === 'spread' ? clamp(sample.openness) : 0;
-    // A temporarily occluded outer finger can halve the apparent span
-    // without changing the pose. Confirm an abrupt collapse on the
-    // next frame, while keeping ordinary aperture changes immediate.
-    if (!switching && shown && mode === 'spread' && previousExtent - value > .24 && !possibleOcclusion) {
-      possibleOcclusion = true;
-      value = previousExtent;
-    } else possibleOcclusion = false;
+    // The wrist and fingertip are different reference frames. A switch must
+    // not convert the distance between them into a swipe or a slow drift.
+    if (switching) {
+      raw = filtered = target;
+      vx = vy = 0;
+      outlier = reducedSpan = undefined;
+    }
     if (!raw || !filtered || !shown || last === undefined) {
+      fingers = sample.fingers;
       extent = previousExtent = value;
       last = now;
       filtered = raw = target;
       return shown = { ...target, zoom: 1 + extent * (maxFocusZoom - 1), mode, held: false };
     }
     const dt = clamp((now - last) / 1000, .006, .09);
-    if (!switching && distance(raw, target) > Math.max(.19, 4.4 * dt) &&
-        (!outlier || distance(outlier, target) > .11)) {
+    const step = distance(raw, target);
+    const jump = Math.min(.16, Math.max(mode === 'point' ? .068 : .125, 2.48 * dt));
+    const dx = target.x - raw.x, dy = target.y - raw.y;
+    const continuing = (v: XY) => {
+      const travel = Math.hypot(v.x, v.y);
+      return travel > .015 && step < 3.2 * travel &&
+        dx * v.x + dy * v.y > .91 * step * travel;
+    };
+    // One bad detection used to fling the camera and start a reverse swipe.
+    // Accept a fast, coherent stroke, or confirm a new location just once.
+    if (step > jump && !continuing({ x: vx * dt, y: vy * dt }) &&
+        (!outlier || distance(outlier, target) > .065 &&
+          !continuing({ x: outlier.x - raw.x, y: outlier.y - raw.y }))) {
       outlier = target;
       return hold(now);
     }
     outlier = undefined;
-    const velocityBlend = alpha(dt, 4);
-    vx = blend(vx, (target.x - raw.x) / dt, velocityBlend);
-    vy = blend(vy, (target.y - raw.y) / dt, velocityBlend);
+    // Partially covered fingers change the span before the hand actually
+    // closes. Confirm the drop once; never put the short sample in the filter.
+    const drop = previousExtent - value;
+    if (!switching && mode === 'spread' && drop > (sample.fingers < fingers ? .075 : .21) &&
+        (reducedSpan === undefined || value > reducedSpan + .09)) {
+      reducedSpan = value;
+      value = previousExtent;
+    } else {
+      reducedSpan = undefined;
+      fingers = sample.fingers;
+    }
+    const velocityBlend = alpha(dt, 3.2);
+    vx = blend(vx, dx / dt, velocityBlend);
+    vy = blend(vy, dy / dt, velocityBlend);
     const speed = Math.hypot(vx, vy);
     const travel = distance(filtered, target);
     // A slow fist drag can leave a sub-pixel filter tail for seconds. Settle
     // the remaining travel on a repeated palm sample, then stop scheduling
     // rotation. An isolated outlier still has to pass the guard above.
-    const settled = mode === 'palm' && !switching && distance(raw, target) < .00065 && travel < .06;
-    const follow = settled ? 1 : alpha(dt, 1.25 + Math.min(29, 15 * Math.max(0, speed - .08) + 72 * Math.max(0, travel - .009)));
+    const settled = mode === 'palm' && !switching && step < .00065 && travel < .06;
+    const follow = settled ? 1 : alpha(dt, .88 + Math.min(32,
+      24 * Math.max(0, speed - .15) + 99 * Math.max(0, travel - .016)));
     filtered = { x: blend(filtered.x, target.x, follow), y: blend(filtered.y, target.y, follow) };
     raw = target;
     last = now;
     const motion = distance(shown, filtered);
-    const deadband = (mode === 'point' ? .0065 : .009) / (1 + 3 * Math.max(0, speed - .1));
+    const deadband = (mode === 'point' ? .0065 : .009) / (1 + 3 * Math.max(0, speed - .15));
     const fraction = motion > deadband + .00065 ? 1 - deadband / motion : 0;
-    extent = blend(extent, value, alpha(dt, 2 + Math.min(15, 3.5 * Math.abs(value - previousExtent) / dt)));
+    // Follow deliberate changes quickly. Deriving the cutoff from successive
+    // raw samples instead would amplify alternating detector noise at high FPS.
+    const apertureRate = 1.45 + Math.min(17, Math.max(0, Math.abs(value - extent) - .045) * 78);
+    extent = mode === 'spread' ? blend(extent, value, alpha(dt, apertureRate)) : 0;
     previousExtent = value;
     if (extent < .015 && value === 0) extent = 0;
     if (extent > .985 && value === 1) extent = 1;
     const zoom = 1 + extent * (maxFocusZoom - 1);
     return shown = {
-      x: blend(shown.x, filtered.x, fraction),
-      y: blend(shown.y, filtered.y, fraction),
+      x: switching ? target.x : blend(shown.x, filtered.x, fraction),
+      y: switching ? target.y : blend(shown.y, filtered.y, fraction),
       zoom: !extent || extent === 1 || Math.abs(zoom - shown.zoom) > .11 ? zoom : shown.zoom,
       mode, held: false,
     };

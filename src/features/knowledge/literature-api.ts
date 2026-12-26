@@ -9,7 +9,14 @@ export function loadLiteratureManifest() {
   }).catch(error => { manifestPromise = undefined; throw error; });
   return manifestPromise;
 }
-export function resetLiteratureManifest() { manifestPromise = undefined; }
+export function discardLiteraturePages() {
+  cache.clear();
+  cachedBytes = 0;
+}
+export function resetLiteratureManifest() {
+  manifestPromise = undefined;
+  discardLiteraturePages();
+}
 export async function requestLiterature(params: URLSearchParams, signal: AbortSignal) {
   const manifest = await loadLiteratureManifest();
   async function load(file: LiteratureFile) {
@@ -22,7 +29,10 @@ export async function requestLiterature(params: URLSearchParams, signal: AbortSi
     const encoding = literaturePayloadEncoding(file, bytes.byteLength, digest);
     const text = encoding === 'identity' ? new TextDecoder('utf-8', {fatal:true}).decode(bytes)
       : await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
-    while (cache.size && cachedBytes + text.length*2 > 24*1024*1024) {
+    signal.throwIfAborted();
+    const budget = 8 * 1024 * 1024;
+    if (text.length * 2 > budget) return text;
+    while (cache.size && cachedBytes + text.length * 2 > budget) {
       const key = cache.keys().next().value!; cachedBytes -= cache.get(key)!.length*2; cache.delete(key);
     }
     if (cache.has(file.sha256)) cachedBytes -= cache.get(file.sha256)!.length*2;

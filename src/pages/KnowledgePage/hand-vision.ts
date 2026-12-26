@@ -20,7 +20,7 @@ export function startHandVision(ready: () => void, result: (sample: HandSample |
   const motion = createFingerMotion();
   let moving = false, assisted = false, timed = 0;
   let pending: { image?: Luma; time: number; sent: number; region: ReturnType<typeof search.region>; generation: number } | undefined;
-  let frameLimit = 512, late = 0, tracking = false;
+  let frameLimit = 512, late = 0, tracking = false, fastFrames = 0;
   let direct = typeof VideoFrame !== 'undefined';
   let timeout = window.setTimeout(fail, 35_000);
   function stop() {
@@ -61,7 +61,11 @@ export function startHandVision(ready: () => void, result: (sample: HandSample |
     if (elapsed > 60 && timed > 0) assisted = true;
     if (elapsed < 40 && timed > 4) assisted = false;
     timed++;
-    if (elapsed > 150) frameLimit = 352;
+    // Do not downsize on model warm-up. Avoid oscillating at the threshold
+    // on phones, and restore detail after sustained recovery.
+    fastFrames = elapsed < 52 ? fastFrames + 1 : 0;
+    if (elapsed > 150 && timed > 1) frameLimit = 352;
+    else if (fastFrames >= 24) frameLimit = 512;
     if (elapsed > 340) {
       if (++late >= 6) fail();
       return;
@@ -81,7 +85,10 @@ export function startHandVision(ready: () => void, result: (sample: HandSample |
       moving = false;
       motion.confirm();
     }
-    if (reacquire) return;
+    if (reacquire) {
+      motion.confirm();
+      return;
+    }
     search.observe(!!sample);
     result(sample, request.time);
   };
@@ -107,7 +114,7 @@ export function startHandVision(ready: () => void, result: (sample: HandSample |
     timeout = window.setTimeout(fail, 4000);
     // Transfer the decoder's frame directly on browsers that support it.
     // Crops and oversized frames still use the bounded bitmap path.
-    if (direct && w === video.videoWidth && h === video.videoHeight && Math.max(w, h) <= 768) {
+    if (direct && frameLimit === 512 && w === video.videoWidth && h === video.videoHeight && Math.max(w, h) <= 768) {
       let bitmap: VideoFrame | undefined;
       try {
         bitmap = new VideoFrame(video);
