@@ -1,0 +1,1 @@
+let e;function t(){return e||(typeof document>"u"||typeof getComputedStyle!="function"?"system-ui, sans-serif":(e=getComputedStyle(document.documentElement).getPropertyValue("--ui-font").trim(),e||"system-ui, sans-serif"))}export{t as c};
