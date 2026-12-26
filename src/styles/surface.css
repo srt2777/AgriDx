@@ -252,7 +252,13 @@ html:root [data-ui-version] .knowledge-page .manual-collection-stats > div:nth-c
   .library-collections .library-trail {
     display: flex; align-items: center; gap: .4rem; flex-shrink: 0; font-size: .875rem; color: var(--surface-sub);
   }
-  html:root [data-ui-version][data-route] .knowledge-page .library-collections button { display: none; }
+  html:root [data-ui-version][data-route] .knowledge-workbench-page .library-collections button { display: none; }
+  html:root [data-ui-version][data-route] .knowledge-page:not(.knowledge-workbench-page) .library-collections {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .15rem;
+  }
+  html:root [data-ui-version][data-route] .knowledge-page:not(.knowledge-workbench-page) .library-collections button {
+    padding: .5rem 0; font-size: .82rem;
+  }
   html:root [data-ui-version][data-route] .knowledge-page .library-collections select {
     display: block; padding: .35rem .65rem; border: 0; border-radius: .8rem;
     background: var(--surface-sheet); color: var(--surface-ink); min-width: 0; min-height: 42px; font-size: .9rem;
@@ -352,12 +358,6 @@ html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-empt
   border-radius: .9rem !important;
 }
 @media (max-width: 600px) {
-  html:root .fluid-workspace[data-ui-version='old'][data-route='/chat'] .old-chat-compact-mode select {
-    width: 7.65rem; padding-inline: .45rem;
-  }
-  html:root:lang(en) .fluid-workspace[data-ui-version='old'][data-route='/chat'] .old-chat-compact-mode select {
-    width: 9.9rem;
-  }
   html:root .fluid-workspace[data-ui-version='old'] .dev-preview-status {
     align-self: center; margin: 0 auto .32rem; padding-block: 0; transform: none;
     max-width: calc(100% - 1.5rem);

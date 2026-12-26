@@ -1,6 +1,6 @@
 {
   "name": "agri-fault-diagnosis",
-  "version": "4.1.477",
+  "version": "4.1.478",
   "private": true,
   "type": "module",
   "scripts": {

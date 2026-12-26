@@ -1,7 +1,7 @@
 import { useUiCopy } from '@/ui/useUiCopy';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, ChevronRight, Search } from 'lucide-react';
+import { BookOpen, ChevronRight, SlidersHorizontal } from 'lucide-react';
 import type { KnowledgeLibrary, KnowledgeOrganization, LibraryEntry, LibraryKind } from '@shared/knowledge-catalog';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { KnowledgePeek } from '@/components/CardPeek';
@@ -15,7 +15,7 @@ export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: Lib
   const category = terminology ? t('术语参考', 'Terminology reference') : entry.collection === 'learning' ? t('通识学习', 'General learning') : t('来源归档', 'Source archive');
   return <details className="evidence-entry" open={open} onToggle={event => setOpen(event.currentTarget.open)}>
     <summary><BookOpen size={20} strokeWidth={1.4} /><div><h3>{format(entry.title)}</h3>
-      <span>{entry.entryId}{separator}{category}{(version === 'new' || format(entry.entryType) !== category) && <>{separator}{format(entry.entryType)}</>}</span>
+      <span>{entry.entryId}{separator}{category}{format(entry.entryType) !== category && <>{separator}{format(entry.entryType)}</>}</span>
     </div>{version === 'new' && <KnowledgePeek kind={entry.collection === 'learning' ? 'learning' : 'archive'} caption={entry.entryType} />}<ChevronRight size={18} className="evidence-toggle" /></summary>
     {open && <div className="evidence-entry-body">
       <dl className="evidence-provenance">
@@ -42,27 +42,41 @@ export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: Lib
 export default function KnowledgeLibraryBrowser({ library, organization, filters, lang, onChange }: {
   library: KnowledgeLibrary;
   organization?: KnowledgeOrganization;
-  filters: { kind?: string; topic?: string; entryType?: string; entry?: string };
+  filters: { role?: string; kind?: string; topic?: string; entryType?: string; entry?: string };
   lang: string;
   onChange: (values: { q?: string; page?: string; collection?: string; kind?: string; topic?: string; entryType?: string; role?: string }) => void;
 }) {
   const { t, format, separator } = useUiCopy(lang);
+  const [showFilters, setShowFilters] = useState(Boolean(filters.kind || filters.topic || filters.entryType || library.collection !== 'all'));
   const pages = Math.max(1, Math.ceil(library.total / library.pageSize));
   const kinds: { id: LibraryKind; label: string }[] = [
     { id: 'archive', label: t('来源归档', 'Source archives') },
     { id: 'general', label: t('通用原理', 'General principles') },
     { id: 'terminology', label: t('农业术语', 'Agricultural terminology') },
   ];
+  const roleLabels: Record<string, string> = {
+    symptom: t('现象', 'Symptom'), cause: t('原因', 'Cause'), check: t('检查', 'Check'),
+    action: t('处理', 'Action'), retest: t('复检', 'Retest'),
+  };
   const topics = organization?.topics.filter(topic => topic.kind === filters.kind) ?? [];
   return <section className="unified-library" aria-labelledby="unified-library-heading">
-    <div className="catalog-evidence-heading"><h2 id="unified-library-heading">{t('知识目录', 'Knowledge catalog')}</h2>
-      <span>{t(`当前 ${library.total.toLocaleString()} 条 · 第 ${library.page} / ${pages} 页`, `${library.total.toLocaleString()} entries · Page ${library.page} / ${pages}`)}</span></div>
+    <div className="catalog-evidence-heading library-result-heading">
+      <h2 id="unified-library-heading">{library.query ? t('搜索结果', 'Search results') : t('知识目录', 'Knowledge catalog')}</h2>
+      <span>{t(`${library.total.toLocaleString()} 条 · 第 ${library.page} / ${pages} 页`, `${library.total.toLocaleString()} entries · Page ${library.page} / ${pages}`)}</span>
+      {organization && <button type="button" aria-expanded={showFilters} aria-controls="knowledge-filters" onClick={() => setShowFilters(value => !value)}>
+        <SlidersHorizontal size={15} aria-hidden="true" />{library.collection === 'archive' ? t('来源归档', 'Archives') : library.collection === 'learning' ? t('通识学习', 'Learning') : t('筛选', 'Filters')}
+      </button>}
+    </div>
+    {filters.role && <button type="button" className="catalog-reset" onClick={() => onChange({ role: '' })}>
+      {t('清除角色筛选', 'Clear role filter')} · {roleLabels[filters.role] ?? filters.role} ×
+    </button>}
     {filters.entry && <Link className="catalog-action" to="/knowledge">{t('浏览全部知识', 'Browse all entries')}</Link>}
-    {organization && <div className="library-organizer" aria-label={t('按资料分类', 'Browse by collection')}>
-      <label><span>{t('资料分类', 'Collection')}</span><select value={filters.kind ?? ''} onChange={event => {
+    {organization && <div id="knowledge-filters" hidden={!showFilters} className="library-organizer" aria-label={t('按资料分类', 'Browse by collection')}>
+      <label><span>{t('资料分类', 'Collection')}</span><select value={filters.kind ?? (library.collection === 'learning' ? 'learning' : '')} onChange={event => {
         const kind = event.target.value;
-        onChange({ collection: kind ? kind === 'archive' ? 'archive' : 'learning' : 'all', kind, topic: '', entryType: '', role: '' });
-      }}><option value="">{t('全部分类', 'All collections')}</option>{kinds.map(({ id, label }) => <option value={id} key={id}>{label} ({organization.counts[id].toLocaleString()})</option>)}</select></label>
+        onChange({ collection: kind ? kind === 'archive' ? 'archive' : 'learning' : 'all', kind: kind === 'learning' ? '' : kind, topic: '', entryType: '', role: '' });
+      }}><option value="">{t('全部知识', 'All knowledge')}</option>
+      <option value="learning">{t('通识学习', 'General learning')}</option>{kinds.map(({ id, label }) => <option value={id} key={id}>{label} ({organization.counts[id].toLocaleString()})</option>)}</select></label>
       {(filters.kind === 'general' || filters.kind === 'terminology') && <label><span>{t('主题', 'Topic')}</span><select value={filters.topic ?? ''} onChange={event => onChange({ topic: event.target.value })}>
         <option value="">{t('全部主题', 'All topics')}</option>{topics.map(topic => <option value={topic.name} key={topic.name}>{format(topic.name)} ({topic.count})</option>)}
       </select></label>}
@@ -70,15 +84,6 @@ export default function KnowledgeLibraryBrowser({ library, organization, filters
         <option value="">{t('全部类型', 'All types')}</option>{organization.archiveTypes.map(type => <option value={type.name} key={type.name}>{format(type.name)} ({type.count})</option>)}
       </select></label>}
     </div>}
-    <form className="library-search" key={library.query} onSubmit={event => {
-      event.preventDefault();
-      onChange({ q: String(new FormData(event.currentTarget).get('q') ?? '').trim() });
-    }}>
-      <label className="sr-only" htmlFor="library-query">{t('搜索全部知识正文、标题或编号', 'Search knowledge text, titles or IDs')}</label>
-      <input id="library-query" name="q" type="search" maxLength={100} defaultValue={library.query} placeholder={t('搜索正文、标题、编号或学习主题', 'Search text, title, ID or learning topic')} />
-      <button type="submit" className="catalog-action"><Search size={16} />{t('搜索', 'Search')}</button>
-      {library.query && <button type="button" className="catalog-reset" onClick={() => onChange({ q: '' })}>{t('清除', 'Clear')}</button>}
-    </form>
     {library.entries.length ? library.entries.map(entry => <LibraryCard key={entry.entryId} entry={entry} lang={lang} initiallyOpen={Boolean(filters.entry)} />)
       : <div className="catalog-empty"><BookOpen size={25} /><p>{t('没有找到匹配条目，请更换关键词或资料类型。', 'No matching entries. Try another keyword or collection.')}</p></div>}
     <nav className="library-pagination" aria-label={t('知识目录分页', 'Knowledge library pagination')}>

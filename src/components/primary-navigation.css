@@ -1,0 +1,13 @@
+.primary-nav-group > button { width: 100%; text-align: start; cursor: pointer; }
+.primary-nav-group > button svg:last-child { margin-inline-start: auto; }
+.primary-nav-group > button[aria-expanded="true"] svg:last-child { transform: rotate(180deg); }
+.primary-nav-children { margin: 4px 0 0 9px; padding-inline-start: 5px; border-inline-start: 1px solid var(--border); }
+.primary-nav-children[hidden] { display: none; }
+.primary-nav-children a { width: 100%; }
+.primary-nav-children a svg { flex-shrink: 0; }
+.primary-nav-setting { display: flex; align-items: center; justify-content: space-between; padding: 3px 12px; color: var(--muted-foreground); font-size: 13px; }
+.new-version-shell[data-ui-version='new'] .new-version-navigation-rail { max-height: calc(100dvh - 48px); overflow-y: auto; scrollbar-width: thin; }
+.new-version-shell[data-ui-version='new'] .primary-nav-children .new-version-nav-item { white-space: normal; padding: 7px 8px; gap: 8px; text-align: start; line-height: 1.4; }
+@media (max-width: 900px) {
+  .new-version-shell[data-ui-version='new'] .new-version-navigation-rail { max-height: 100dvh; }
+}

@@ -20,3 +20,20 @@ export function modernLocation(pathname: string): { sectionPath: string; breadcr
   if (current) return { sectionPath: current.path, breadcrumbs: current.path === '/' ? [home] : [home, current] };
   return { sectionPath: '/', breadcrumbs: [home, { path, zh: path === '/version-history' ? '版本历史记录' : '页面', en: path === '/version-history' ? 'Version history' : 'Page' }] };
 }
+
+const history = { path: '/version-history', zh: '版本历史', en: 'Version history' } as const;
+
+/** Keep the full command palette and campus order independent of the two sidebars. */
+export const PRIMARY_LINKS = [
+  { path: '/', zh: '首页', en: 'Home' },
+  { path: '/chat', zh: '智能诊断', en: 'Diagnosis' },
+  { path: '/knowledge', zh: '知识库', en: 'Knowledge base' },
+] as const;
+
+export const NAV_GROUPS = [
+  { id: 'machines', zh: '农机管理', en: 'Machines', links: MODERN_DESTINATIONS.filter(item => item.path.startsWith('/workspace/')) },
+  { id: 'more', zh: '更多', en: 'More', links: [
+    ...MODERN_DESTINATIONS.filter(item => !item.path.startsWith('/workspace/') && !PRIMARY_LINKS.some(link => link.path === item.path)),
+    history,
+  ] },
+] as const;

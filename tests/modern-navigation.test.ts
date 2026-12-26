@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { MODERN_DESTINATIONS, modernLocation } from '../src/lib/modern-navigation';
+import { MODERN_DESTINATIONS, modernLocation, NAV_GROUPS, PRIMARY_LINKS } from '../src/lib/modern-navigation';
 import { COMMAND_ROUTES } from '../src/lib/command-routes';
 import { WORLD_ZONES, pavilionDestination } from '../src/pages/ExhibitionPage/world-navigation';
 
@@ -25,12 +25,12 @@ test('hall and primary features share the same destination order and current sec
   assert.deepEqual(modernLocation('/hall').breadcrumbs.map(item => item.path), ['/']);
   assert.equal(modernLocation('/knowledge?collection=archive').sectionPath, '/knowledge');
 });
-test('fault detection is a top-level modern destination with its own route and nav icon', () => {
+test('fault detection remains a destination with its own route and nav icon', () => {
   assert.equal(modernLocation('/fault-detection').sectionPath, '/fault-detection');
   assert.deepEqual(modernLocation('/fault-detection').breadcrumbs.map(item => item.path), ['/', '/fault-detection']);
   const app = readFileSync('src/app.tsx', 'utf8');
   assert.match(app, /path="fault-detection"/);
-  const shell = readFileSync('src/components/NewVersionShell.tsx', 'utf8');
+  const shell = readFileSync('src/components/PrimaryNavigation.tsx', 'utf8');
   assert.match(shell, /'\/fault-detection': Activity/);
 });
 test('other child pages retain their parent navigation and expose a usable parent path', () => {
@@ -42,6 +42,14 @@ test('the hall has no second header, main landmark, global feature list or versi
   assert.doesNotMatch(hall, /<header className="expo-header"|<main|expo-zone-nav|expo-direct-links|<VersionSwitch|setUiVersion|<SiteStatusBar/);
   const shell = readFileSync('src/components/NewVersionShell.tsx', 'utf8');
   assert.equal((shell.match(/<Outlet/g) ?? []).length, 1);
-  assert.match(shell, /MODERN_DESTINATIONS\.map/);
+  assert.match(shell, /<PrimaryNavigation /);
   assert.match(shell, /new-version-navigation-rail/);
+});
+
+test('both shells offer the same five choices and expose each destination once', () => {
+  assert.deepEqual([...PRIMARY_LINKS, ...NAV_GROUPS].map(row => row.zh), ['首页', '智能诊断', '知识库', '农机管理', '更多']);
+  assert.deepEqual(NAV_GROUPS[0].links.map(row => row.path), ['/workspace/assets', '/workspace/data', '/workspace/commands', '/workspace/records']);
+  assert.deepEqual([...PRIMARY_LINKS, ...NAV_GROUPS.flatMap(group => [...group.links])].map(row => row.path).sort(),
+    [...MODERN_DESTINATIONS.map(row => row.path), '/version-history'].sort());
+  assert.match(readFileSync('src/ui/WorkspaceShell.tsx', 'utf8'), /<PrimaryNavigation classic/);
 });

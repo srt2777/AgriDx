@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { MANUAL_COLLECTION_TYPES, type ManualCollectionStats } from '@shared/knowledge-catalog';
-import { liveManualIndexUrl, type ManualProgressFeed } from '@/hooks/useLiveManualProgress';
-import ManualPageLookup from './ManualPageLookup';
+import type { ManualProgressFeed } from '@/hooks/useLiveManualProgress';
 
 interface Props {
   stats: ManualCollectionStats;
@@ -98,6 +97,5 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
         </time> {t('上海时间', 'Shanghai time')}
       </p>}
     </section>}
-    {ledger && <ManualPageLookup translate={t} formatCount={formatCount} liveIndex={liveManualIndexUrl(live)} />}
   </div>;
 }

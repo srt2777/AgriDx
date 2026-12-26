@@ -161,3 +161,11 @@ html[data-ui-version='old'] .nv-toast[data-type='error'] { color: var(--radix-re
 .fluid-workspace[data-ui-version='old'] .classic-not-found-code { font-size: 24px !important; }
 
 html[data-ui-version='old'] .dev-preview-status { position: relative; inset: auto; flex-shrink: 0; align-self: flex-end; margin: 4px 16px 8px; max-width: calc(100% - 32px); }
+
+/* The single search frame supplies the border and focus ring for its input. */
+.fluid-workspace[data-ui-version='old'] .knowledge-search input { border: 0 !important; background: transparent !important; }
+.fluid-workspace[data-ui-version='old'] .knowledge-search button[type='submit']:hover { background-color: var(--radix-grass-10) !important; }
+.fluid-workspace[data-ui-version='old'] .library-result-heading h2 { font-size: 18px !important; }
+.fluid-workspace[data-ui-version='old'] :is(.library-result-heading, .archive-summary-actions) button {
+  padding-inline: 6px; background: transparent; color: var(--fluid-green);
+}

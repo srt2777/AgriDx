@@ -1,5 +1,5 @@
 import { sha256Hex } from '../../../shared/sha256';
-import { compactAnswerBoundaries } from '../../features/chat/presentation';
+import { compactAnswerBoundaries, offerOverheatWorkspace } from '../../features/chat/presentation';
 import { AnswerFeedback } from './AnswerFeedback';
 import { EvidenceReview } from './EvidenceReview';
 import { useUiCopy } from '@/ui/useUiCopy';
@@ -293,7 +293,7 @@ export default function ChatPage() {
     <label className={`inline-flex min-h-11 cursor-pointer items-center gap-2${version === 'old' ? ' rounded-md border border-border px-3 py-2' : ''}`}><input type="checkbox" checked={includeTelemetry} onChange={event => setIncludeTelemetry(event.target.checked)} disabled={isLoading || memory.busy} />{t('携带仿真监测摘要', 'Attach simulated monitoring summary')}</label>
     {includeTelemetry && <div className="min-w-0 rounded-md border border-amber-500/40 bg-amber-500/5 px-3 py-2"><p>{t('发送前预览；将发送给所选模型服务。', 'Preview before sending; it will be sent to the selected model service.')}</p><pre className="mt-1 max-h-20 overflow-auto whitespace-pre-wrap">{telemetrySummary?.text}</pre><p className="mt-1 font-medium">{t('以下为仿真演示数据，不是真实设备读数，不得据此给出确定性故障结论。', 'Simulation demo data, not real device readings; do not use it for a definitive fault conclusion.')}</p></div>}
   </>;
-  const clearControl = <AlertDialog>
+  const clearControl = !isEmpty && <AlertDialog>
     <AlertDialogTrigger asChild>
       <Button variant={version === 'new' ? 'ghost' : 'secondary'} size={version === 'new' ? 'icon' : 'sm'} className="chat-clear shrink-0" aria-label={t('清空对话', 'Clear conversation')} title={t('清空对话', 'Clear conversation')} disabled={isEmpty || isLoading || memory.busy}>
         <Trash2 className="h-4 w-4" />
@@ -312,7 +312,7 @@ export default function ChatPage() {
     </AlertDialogContent>
   </AlertDialog>;
   const extraControl = <details ref={version === 'new' ? extrasRef : undefined} className={version === 'new' ? 'chat-input-extras is-popover' : 'chat-input-extras mb-2 text-xs'}>
-    <summary className="cursor-pointer py-1">{version === 'new' ? t('补充资料', 'Add details') : t('补充发动机、故障码或文本报告（选填）', 'Add engine, fault codes or a text report (optional)')}{version === 'new' && (engineModel.trim() || faultCodeInput.trim()) && <span className="chat-extras-active">{t('已填写', 'Added')}</span>}</summary>
+    <summary className="cursor-pointer py-1">{t('补充资料', 'Add details')}</summary>
     <div className={version === 'new' ? 'chat-input-extras-panel' : undefined}>
       <div className="mt-2 grid gap-2 sm:grid-cols-2">
         <label>{t('发动机型号', 'Engine model')}<input value={engineModel} onChange={event => setEngineModel(event.target.value)} maxLength={100} disabled={isLoading || memory.busy} className="mt-1 h-10 w-full rounded-md border border-border bg-background px-3 text-sm" /></label>
@@ -329,8 +329,8 @@ export default function ChatPage() {
     </Link>
   );
   const examples = isEmpty && (
-    <div className="chat-prompts mt-6 w-full">
-      <div className="mb-3 text-xs font-medium text-wheat">{version === 'new' ? t('可以这样问', 'You can ask') : t('示例问题', 'Example questions')}</div>
+    <details className="chat-prompts mt-5 w-full">
+      <summary className="cursor-pointer py-2 text-center text-sm text-primary">{t('示例问题', 'Example questions')}</summary>
       <div className="grid gap-2 md:grid-cols-2">
         {content.CHAT_QUICK_QUESTIONS.map((q) => (
           <button
@@ -343,32 +343,13 @@ export default function ChatPage() {
           </button>
         ))}
       </div>
-    </div>
+    </details>
   );
 
   return (
     <div ref={workspaceRef} className={`flex h-[calc(100dvh-5.625rem)] flex-col chat-glass${version === 'new' ? ' is-premium' : ''}`}>
-      {version === 'old' && twinLink}
-      {version === 'old' ? <LiquidGlass
-        variant="regular"
-        className="chat-bar-glass"
-        contentClassName="chat-bar-content flex items-center justify-between border-b border-border/60 px-4 py-3 md:px-6"
-      >
-        <div className="flex items-center gap-2 min-w-0">
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary">
-            <Bot className="h-4 w-4" />
-          </div>
-          <div className="min-w-0">
-            <div className="truncate text-sm font-semibold text-foreground">{t('司稼 · 智能诊断', 'Sijia · Diagnosis')}</div>
-            <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground" role="status">
-              <span title={configurationHint}>{serviceStatus}</span>
-            </div>
-          </div>
-        </div>
-        {clearControl}
-      </LiquidGlass> : <div className="chat-toolbar">
-        <strong className="chat-toolbar-title" data-shared-target="diagnosis">{t('司稼 · 智能诊断', 'Sijia · Diagnosis')}</strong>
-        {twinLink}
+      {version === 'new' && <div className="chat-toolbar">
+        <strong className="chat-toolbar-title" data-shared-target="diagnosis">{t('智能诊断', 'Diagnosis')}</strong>
         <div className="chat-toolbar-actions">
           <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
             <Settings2 className="h-4 w-4" aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
@@ -385,25 +366,18 @@ export default function ChatPage() {
         </div>
       </div>}
 
-      {/* Classic compact header: the three resident rows above (answer-mode row,
-          telemetry row and current-model bar) were removed. Their controls now
-          live only in the floating bar below and in its overlay panel, so the
-          message list keeps the freed height. Nothing is deleted: modeControl,
-          telemetryControl and MachineContext are rendered verbatim below. */}
       <div className={version === 'new' ? `chat-workspace${contextOpen ? '' : ' is-context-closed'}` : 'relative flex min-h-0 flex-1 flex-col'}>
       {version === 'old' && <div className="old-chat-compact-bar">
-        <span className="old-chat-compact-plate" title={plate || t('尚未指定车型 · 可先描述现象', 'No model specified · describe the symptom first')}>{plate || t('尚未指定车型 · 可先描述现象', 'No model specified · describe the symptom first')}</span>
-        <label className="old-chat-compact-mode">
-          <span className="sr-only">{t('回答模式', 'Answer mode')}</span>
-          <select id="diagnosis-mode-compact" aria-label={t('回答模式', 'Answer mode')} value={diagnosisMode} disabled={isLoading || memory.busy} onChange={e => setDiagnosisMode(e.target.value as DiagnosisMode)}>
-            <option value="auto">{t('自动协调', 'Automatic')}</option>
-            <option value="knowledge_only">{t('仅本地知识库', 'Local knowledge only')}</option>
-            <option value="ai_assisted" disabled={typeof llmHealth !== 'object' || !llmHealth.configured || llmHealth.allowExternalAi === false}>{t('AI 辅助分析', 'AI-assisted analysis')}</option>
-          </select>
-        </label>
-        <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="old-chat-compact-trigger shrink-0 gap-1" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}><Settings2 className="h-4 w-4" /><span className="old-chat-compact-trigger-label">{t('机型与记录', 'Machine & history')}</span></Button>
+        <span className="old-chat-compact-plate" title={plate}>{plate || t('未选择机型', 'No model selected')}</span>
+        {includeTelemetry && <span className="text-xs">{t('仿真已附', 'Sim on')}</span>}
+        <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="old-chat-compact-trigger shrink-0 gap-1"
+          aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
+          <Settings2 className="h-4 w-4" aria-hidden="true" />{t('机型与记录', 'Machine & history')}
+        </Button>
+        {clearControl}
       </div>}
       {version === 'old' && contextOpen && <aside ref={contextPanelRef} id="chat-machine-context" className="old-chat-compact-panel" aria-label={t('机型与记录', 'Machine and history')}>
+        <p className="mb-2 text-xs text-muted-foreground" role="status" title={configurationHint}>{serviceStatus}</p>
         <div className="old-chat-compact-panel-section">{modeControl}</div>
         <div className="old-chat-compact-panel-section">{telemetryControl}</div>
         <MachineContext framed onClose={() => { setContextOpen(false); contextTriggerRef.current?.focus(); }} {...contextProps} />
@@ -476,6 +450,8 @@ export default function ChatPage() {
                 ) : (
                   <DiagnosticAnswer message={msg} question={messages[position - 1]?.role === 'user' ? messages[position - 1].content : ''} t={t} onAnswer={handleQuickQuestion} disabled={isLoading || memory.busy || sendBlocked} />
                 )}
+                {msg.role === 'assistant' && position === messages.length - 1 && messages[position - 1]?.role === 'user'
+                  && offerOverheatWorkspace(messages[position - 1].content) && twinLink}
                 {msg.role === 'assistant' && voice.hasVoiceControls(msg.id) && (
                   <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-border/50 pt-2 text-xs">
                     {voice.playingMessageId === msg.id ? (

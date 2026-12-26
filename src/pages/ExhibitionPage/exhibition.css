@@ -1618,3 +1618,12 @@
 .expo-zone-actions > .expo-fault-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 11px 15px; border: 1px solid var(--border); border-radius: 7px; background: var(--accent); color: var(--foreground); font-size: 12px; }
 .expo-zone-card { max-height: calc(100% - 180px); overflow-y: auto; overscroll-behavior: contain; }
 .expo-header { border-bottom-color: color-mix(in srgb, var(--wheat) 35%, var(--border)); }
+
+/* Let the park fill the stage until someone asks for the map or starts driving. */
+.expo-world-bottom.is-compact { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 780px) {
+  .expo-world-bottom:has(.expo-map-toggle[aria-pressed='true']) .expo-mini-map {
+    display: block;
+    justify-self: center;
+  }
+}

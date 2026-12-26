@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState, type Ref } from 'react';
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { ChevronRight, History, PanelLeftClose, PanelLeftOpen, Search, X, Globe } from 'lucide-react';
+import { Link, Outlet, useLocation } from 'react-router-dom';
+import { ChevronRight, PanelLeftClose, PanelLeftOpen, Search, X, Globe } from 'lucide-react';
 import { useLang, setLang } from '@/hooks/useLang';
 import { publicAsset } from '@/lib/public-asset';
-import { preloadPage } from '@/lib/page-loaders';
+import { PrimaryNavigation } from '@/components/PrimaryNavigation';
 import { openCommandPalette } from '@/lib/command-routes';
 import { useTheme } from '@/hooks/useTheme';
-import ThemeSwitch from '@/components/ThemeSwitch';
 import VersionSwitch from '@/components/VersionSwitch';
 import CommandPalette from '@/components/CommandPalette';
 import { useUiCopy } from './useUiCopy';
@@ -55,14 +54,7 @@ export function WorkspaceShell({ mainContentRef }: { mainContentRef?: Ref<HTMLEl
       </button>
     </div>
     <button type="button" className="fluid-search" onClick={() => { dialog.current?.close(); openCommandPalette(); }}><Search size={16} /><span>{t('搜索', 'Search')}</span><kbd>⌘ K</kbd></button>
-    <nav className="fluid-nav" aria-label={t('主要导航', 'Main navigation')}>
-      {(['workspace', 'knowledge'] as const).map(group => <details key={group} open className="fluid-group"><summary>{group === 'workspace' ? t('农机工作台', 'Field workspace') : t('知识与诊断', 'Knowledge & diagnosis')}<ChevronRight size={14} /></summary>
-        {destinations.filter(item => item.group === group).map(({ path, zh, en, icon: Icon }) => <NavLink key={path} to={path} end={path === '/'} onClick={() => dialog.current?.close()} onPointerEnter={() => preloadPage(path, 'old')} onFocus={() => preloadPage(path, 'old')} className={({ isActive }) => `fluid-row${isActive ? ' is-active' : ''}`}><Icon size={17} strokeWidth={1.7} /><span>{t(zh, en)}</span></NavLink>)}
-      </details>)}
-      <details open className="fluid-group"><summary>{t('项目', 'Project')}<ChevronRight size={14} /></summary>
-        <NavLink to="/version-history" onClick={() => dialog.current?.close()} className={({ isActive }) => `fluid-row${isActive ? ' is-active' : ''}`}><History size={17} strokeWidth={1.6} /><span>{t('版本历史记录', 'Version history')}</span></NavLink>
-      </details>
-    </nav>
+    <PrimaryNavigation classic onFollow={() => dialog.current?.close()} />
   </>;
 
   return <MotionConfig reducedMotion="user"><div className={`classic-version-shell fluid-workspace${collapsed ? ' is-collapsed' : ''}`} data-ui-version="old" data-route={pathname}>
@@ -74,7 +66,7 @@ export function WorkspaceShell({ mainContentRef }: { mainContentRef?: Ref<HTMLEl
         <button type="button" className="fluid-icon fluid-desktop-toggle" onClick={() => setCollapsed(!collapsed)} aria-label={collapsed ? t('展开侧边栏', 'Expand sidebar') : t('收起侧边栏', 'Collapse sidebar')} aria-expanded={!collapsed}><PanelLeftOpen size={18} /></button>
         <button ref={mobileTrigger} type="button" className="fluid-icon fluid-mobile-toggle" onClick={() => dialog.current?.showModal()} aria-label={t('打开导航', 'Open navigation')} aria-haspopup="dialog"><PanelLeftOpen size={18} /></button>
         <span className="fluid-breadcrumb"><span>司稼</span><ChevronRight size={14} /><strong>{title ? t(title.zh, title.en) : t('版本历史记录', 'Version history')}</strong></span>
-        <div className="fluid-tools"><VersionSwitch /><ThemeSwitch /><button type="button" className="fluid-icon fluid-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}><Globe size={16} /><span>{lang === 'zh' ? 'EN' : '中'}</span></button></div>
+        <div className="fluid-tools"><VersionSwitch /><button type="button" className="fluid-icon fluid-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}><Globe size={16} /><span>{lang === 'zh' ? 'EN' : '中'}</span></button></div>
       </header>
       <main id="main-content" className="fluid-main" tabIndex={-1} ref={mainContentRef}>{!mainContentRef && <Outlet />}</main>
       <SiteStatusBar />

@@ -1,23 +1,20 @@
 import { ClassicDisclosure } from '@/ui/ClassicDisclosure';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Archive, ArrowRight, BookOpen, Check, ChevronRight, Files, GraduationCap, Layers, Loader2, Orbit, Search, Tractor, TriangleAlert } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, ChevronDown, ChevronRight, Files, Orbit, Tractor, Loader2, Search, TriangleAlert } from 'lucide-react';
 import KnowledgeGraph from './KnowledgeGraph';
 import MachineEvidenceList from './MachineEvidenceList';
 import CommonFrameworkBrowser from './CommonFrameworkBrowser';
 import KnowledgeLibraryBrowser from './KnowledgeLibraryBrowser';
-import ManualCollectionProgress from './ManualCollectionProgress';
 import { useLang } from '@/hooks/useLang';
 import { useUiVersion } from '@/hooks/useUiVersion';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
-import { useLiveManualProgress } from '@/hooks/useLiveManualProgress';
+import { liveManualIndexUrl, useLiveManualProgress } from '@/hooks/useLiveManualProgress';
 import type { CatalogEntry } from '@shared/knowledge-catalog';
 import { CATALOG_FILTER_KEYS } from '@shared/knowledge-catalog';
 import { LiquidGlass } from '@/components/ui/liquid-glass';
-import { lazy, Suspense } from 'react';
-import { useKnowledgeSummary } from '@/hooks/useKnowledgeSummary';
+import { lazy, Suspense, useState, useEffect } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
-import { catalogDistributions } from '@/features/knowledge/catalog-distributions';
 import collectedManuals from '../../../知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json';
 import knowledgeVersion from '../../../知识库/整理后的知识库/农用拖拉机知识库/kb-version.json';
 import '@/control-glass.css';
@@ -25,7 +22,8 @@ import './catalog-distributions.css';
 import './knowledge-organize.css';
 
 const LiteratureBrowser = lazy(() => import('./LiteratureBrowser'));
-const CatalogDistributions = lazy(() => import('./CatalogDistributions'));
+const ArchiveDetails = lazy(() => import('./ArchiveDetails'));
+const ManualPageLookup = lazy(() => import('./ManualPageLookup'));
 const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
 const BUNDLED_COUNTS = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__
   ? { manualCollection: collectedManuals, archivedEntries: knowledgeVersion.counts.archive }
@@ -40,32 +38,36 @@ export default function KnowledgePage() {
   const literatureView = params.get('view') === 'literature';
   const graphView = params.get('view') === 'graph';
   const machineView = !literatureView && !graphView && (params.get('view') === 'machine' || ['brand', 'model', 'component', 'part', 'symptom', 'configuration', 'driveConfiguration', 'emissionStage'].some(key => params.has(key)));
+  const manualView = params.get('view') === 'manuals' && !machineView;
+  const libraryView = !literatureView && !graphView && !machineView && !manualView;
+  const [detailsOpen, setDetailsOpen] = useState(false);
+  useEffect(() => { setDetailsOpen(false); }, [params]);
   const filters = ['brand', 'model', 'component', 'part'] as const;
   const query = new URLSearchParams();
   CATALOG_FILTER_KEYS.forEach(key => { const value = params.get(key); if (value) query.set(key, value); });
-  if (!machineView && !graphView) query.set('collection', params.get('collection') || 'all');
+  if (libraryView) query.set('collection', params.get('collection') || 'all');
   else ['collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page'].forEach(key => query.delete(key));
   if (literatureView) { for (const key of [...query.keys()]) query.delete(key); }
-  const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString(), !graphView);
-  const summary = useKnowledgeSummary(catalog?.totals.entries, !graphView);
-  const { literatureCount, researchCount } = summary;
+  const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString(), !graphView && !literatureView && (!manualView || detailsOpen || !BUNDLED_COUNTS));
   const bundledCollection = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
-  const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && !graphView && !machineView && !literatureView, bundledCollection);
+  const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && (libraryView || manualView), bundledCollection);
   const collectionStats = liveProgress?.stats ?? bundledCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archivedEntries = catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries;
-  const archiveStats = [
-    [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已核验手册（册）', 'Verified manuals')],
-    [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('已收集原件（页）', 'Collected PDF pages')],
-    [archivedEntries, t('全库正式归档（条）', 'Published entries across the archive')],
-    [collectionStats?.reviewedDrafts, t('本轮已验证待入库（条）', 'Checked entries awaiting publication in this batch')],
-  ] as const;
+  const keyword = params.get('q') ?? '';
+  const updateLibrary = (values: Record<string, string | undefined>) => {
+    const next = new URLSearchParams(params);
+    next.delete('page');
+    next.delete('entry');
+    for (const [key, value] of Object.entries(values)) { if (value) next.set(key, value); else next.delete(key); }
+    setParams(next);
+  };
+  const activeView = graphView ? 'graph' : machineView ? 'machine' : manualView ? 'manuals' : literatureView ? 'literature' : 'all';
   const brand = catalog?.brands.find(item => item.id === params.get('brand'));
   const model = brand?.models.find(item => item.id === params.get('model'));
   const component = model?.components.find(item => item.id === params.get('component'));
   const part = component?.parts.find(item => item.id === params.get('part'));
   const selected = catalog?.selected;
-  const distributions = catalog ? catalogDistributions(catalog) : { roles: null, risk: null };
   const updateFilter = (key: typeof filters[number], value: string) => {
     const next = new URLSearchParams(params);
     next.set('view', 'machine');
@@ -84,81 +86,79 @@ export default function KnowledgePage() {
   const scopeLabel = model?.scope === 'exact' ? t('具体型号目录 · 配置仍需核对', 'Specific-model directory · check configuration') : model?.scope === 'series' ? t('系列资料 · 不等同于全部型号', 'Series documents · not every individual model') : t('完整型号待核实', 'Complete model needs verification');
 
   const tabs = [
-    ['all', Layers, t('归档与学习', 'Overview')], ['archive', Archive, t('来源归档', 'Archives')],
-    ['learning', GraduationCap, t('通识学习', 'Learning')], ['literature', Files, t('农业文献', 'Literature')],
-    ['graph', Orbit, t('知识图谱', 'Graph')], ['machine', Tractor, t('按机型与部件浏览', 'Models & parts')],
+    ['all', Search, t('知识检索', 'Search')], ['machine', Tractor, t('机型资料', 'Models')],
+    ['manuals', BookOpen, t('手册查页', 'Manuals')], ['literature', Files, t('农业文献', 'Literature')],
+    ['graph', Orbit, t('知识图谱', 'Graph')],
   ] as const;
-  const selectedTab = literatureView ? 'literature' : graphView ? 'graph' : machineView ? 'machine' : params.get('collection') || 'all';
-  const browse = (id: string) => setParams(id === 'machine' || id === 'graph' || id === 'literature' ? { view: id } : { collection: id });
+  const browse = (id: string) => setParams(id === 'all' ? { collection: 'all' } : { view: id });
   return <div className={`knowledge-page ${graphView ? 'knowledge-workbench-page' : ''}`}>
     <div className="page-container">
-      <nav className="library-collections" aria-label={t('知识浏览方式', 'Knowledge browsing mode')}>
-        {tabs.map(([id, Icon, label]) => <button key={id} type="button" aria-pressed={selectedTab === id}
-          onClick={() => browse(id)}><Icon size={16} aria-hidden="true" />{label}</button>)}
-        <Link className="library-trail" to="/knowledge"><BookOpen size={16} aria-hidden="true" />{t('知识库', 'Library')}<ChevronRight size={14} aria-hidden="true" /></Link>
-        <select aria-label={t('切换知识视图', 'Change knowledge view')} value={selectedTab} onChange={event => browse(event.target.value)}>
-          {tabs.map(([id, , label]) => <option key={id} value={id}>{id === 'graph' ? t('图谱', 'Graph') : label}</option>)}
-        </select>
-      </nav>
-      {!graphView && <header className="knowledge-page-heading">
-        <div><h1 data-shared-target={version === 'new' ? 'knowledge' : undefined}>{t('知识库', 'Knowledge base')}</h1>
-          <p>{t('按品牌、机型和部件检索。每条知识保留来源、核验状态和适用范围。', 'Browse by brand, model or part. Entries include sources, verification and scope.')}</p></div>
-        <Link className="knowledge-graph-link" to="/knowledge?view=graph"><Orbit size={18} aria-hidden="true" />
-          {t('探索图谱', 'Explore graph')}<ArrowRight size={15} aria-hidden="true" /></Link>
+      {!graphView && <header className="knowledge-title-row">
+        <h1 data-shared-target={version === 'new' ? 'knowledge' : undefined}>{t('知识库', 'Knowledge base')}</h1>
+        <Link className="knowledge-graph-link" to="/knowledge?view=graph"><Orbit size={17} aria-hidden="true" />{t('知识图谱', 'Knowledge graph')}</Link>
       </header>}
+      {libraryView && <form className="library-search knowledge-search" role="search" key={keyword} onSubmit={event => {
+        event.preventDefault();
+        updateLibrary({ q: String(new FormData(event.currentTarget).get('q') ?? '').trim() });
+      }}>
+        <label className="sr-only" htmlFor="library-query">{t('搜索知识正文、标题或编号', 'Search knowledge text, titles or IDs')}</label>
+        <Search size={19} aria-hidden="true" />
+        <input id="library-query" name="q" type="search" maxLength={100} defaultValue={keyword}
+          placeholder={t('机型、故障现象或故障码', 'Model, symptom or code')} />
+        {keyword && <button type="button" className="knowledge-clear" onClick={() => updateLibrary({ q: '' })}>{t('清除', 'Clear')}</button>}
+        <button type="submit">{t('搜索', 'Search')}</button>
+      </form>}
+      <nav className="library-collections" aria-label={t('知识浏览方式', 'Knowledge browsing mode')}>
+        {tabs.filter(([id]) => graphView || id !== 'graph').map(([id, Icon, label]) => <button key={id} type="button" aria-pressed={id === activeView}
+          onClick={() => browse(id)}><Icon size={16} aria-hidden="true" />{label}</button>)}
+        {graphView && <>
+          <Link className="library-trail" to="/knowledge"><BookOpen size={16} aria-hidden="true" />{t('知识库', 'Library')}<ChevronRight size={14} aria-hidden="true" /></Link>
+          <select aria-label={t('切换知识视图', 'Change knowledge view')} value={activeView} onChange={event => browse(event.target.value)}>
+            {tabs.map(([id, , label]) => <option key={id} value={id}>{label}</option>)}
+          </select>
+        </>}
+      </nav>
 
-      {!graphView && <>
-      <section className="manual-collection-overview" aria-labelledby="manual-collection-heading">
-        <h2 id="manual-collection-heading">{t('拖拉机手册与知识条目', 'Tractor manuals and knowledge')}</h2>
-        <div className="catalog-stats manual-collection-stats" aria-live="polite">
-          {archiveStats.map(([value, label]) => <div key={label}><strong>{value === undefined ? '—' : formatCount(value)}</strong><span>{label}</span></div>)}
-        </div>
-        {archivedEntries !== undefined && !machineView && !literatureView && <div className="manual-archive-goal">
-          <div><span id="manual-archive-goal-label">{t('正式归档目标', 'Published archive goal')}</span>
-            <strong>{formatCount(archivedEntries)} / {formatCount(MANUAL_ARCHIVE_TARGET)}</strong></div>
-          <progress aria-labelledby="manual-archive-goal-label" value={Math.min(archivedEntries, MANUAL_ARCHIVE_TARGET)} max={MANUAL_ARCHIVE_TARGET} />
-        </div>}
-        {collectionStats?.processing && <p>{t(
-          '原件先按页拆分，再从正文逐项提取可独立检索的知识。每条核对机型、适用条件和原页，完成去重、Agent 检索验证和审核后发布。',
-          'Original manuals are first split into pages, then into individually searchable facts. Model, applicability, and source pages are checked before deduplication, Agent retrieval tests, review, and publication.',
-        )}</p>}
-        {collectionStats && <p>{t(
-          `手册与待入库数据清点于 ${collectionStats.asOf}，含齐套分卷 ${formatCount(collectionStats.completeSplitManuals)} 册。全库正式归档数读取当前发布索引。`,
-          `Manual and review counts as of ${collectionStats.asOf}, including ${formatCount(collectionStats.completeSplitManuals)} complete multi-volume manuals. The archive total comes from the current published index.`,
-        )}</p>}
-        {collectionStats && !machineView && !literatureView && (collectionStats.byType || collectionStats.processing) &&
-          <ManualCollectionProgress stats={collectionStats} live={liveProgress} translate={t} formatCount={formatCount} />}
-      </section>
-      <div className="catalog-stats" aria-live="polite">
-        {[
-          [summary.total, t('归档与学习记录（不含书目）', 'Archive and learning records excluding bibliography')],
-          [researchCount, t('正文研究知识（非维修规程）', 'Research notes, not repair procedures')],
-          [literatureCount, t('农业文献（未核验全文）', 'Literature metadata, full text unverified')],
-          [catalog?.totals.entries, t('归档与学习条目', 'Archive and learning entries')],
-          [catalog?.totals.learningEntries, t('通识学习', 'General learning entries')],
-          [catalog?.totals.models, t('型号 / 系列目录', 'Model / series directories')],
-        ].map(([value, label]) => <div key={String(label)}><strong>{typeof value === 'number' ? value.toLocaleString() : '—'}</strong><span>{label}</span></div>)}
-      </div>
-
-      {summary.failed && <p role="status">{t('文献统计读取失败，暂不显示合计。', 'Literature count unavailable; total is not shown.')} <button type="button" onClick={summary.retry}>{t('重试统计', 'Retry counts')}</button></p>}
-      {!literatureView && <ErrorBoundary fallback={<p role="alert">{t('分布图加载失败，请刷新后重试。目录仍可继续浏览。', 'Distribution charts failed to load. Refresh to retry; the catalog remains available.')}</p>}>
-        <Suspense fallback={<p role="status">{t('正在加载标注分布…', 'Loading annotation distributions…')}</p>}>
-          <CatalogDistributions {...distributions} loading={loading} failed={failed} retry={retry} lang={lang} params={params} />
+      {manualView && <ErrorBoundary fallback={<p role="alert">{t('手册查页加载失败，请刷新重试。', 'Unable to load page lookup. Refresh to retry.')}</p>}>
+        <Suspense fallback={<p role="status">{t('正在打开手册查页…', 'Opening manual lookup…')}</p>}>
+          <ManualPageLookup translate={t} formatCount={formatCount} liveIndex={liveManualIndexUrl(liveProgress)} />
         </Suspense>
-      </ErrorBoundary>}</>}
+      </ErrorBoundary>}
+
+      {(libraryView || manualView) && <section className="archive-overview" aria-label={t('归档进度', 'Archive progress')}>
+        <dl className="archive-totals" aria-live="polite">
+          <div><dt>{t('已核验手册', 'Manuals')}</dt>
+            <dd><strong>{collectionStats ? formatCount(collectionStats.wholeManuals + collectionStats.completeSplitManuals) : '—'}</strong>{t(' 册', '')}</dd></div>
+          <div><dt>{t('原件页数', 'PDF pages')}</dt>
+            <dd><strong>{collectionStats ? formatCount(collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages) : '—'}</strong>{t(' 页', '')}</dd></div>
+          <div><dt>{t('正式归档', 'Published')}</dt>
+            <dd><strong>{archivedEntries === undefined ? '—' : formatCount(archivedEntries)}</strong>{t(' 条', '')}</dd></div>
+        </dl>
+        <div className="archive-summary-actions">
+          {archivedEntries !== undefined && <div className="manual-archive-goal">
+            <span id="manual-archive-goal-label">{t(`目标 ${MANUAL_ARCHIVE_TARGET / 10000} 万条`, `Target ${MANUAL_ARCHIVE_TARGET / 1000}k`)}</span>
+            <progress aria-labelledby="manual-archive-goal-label" value={Math.min(archivedEntries, MANUAL_ARCHIVE_TARGET)} max={MANUAL_ARCHIVE_TARGET} />
+            <strong>{(archivedEntries * 100 / MANUAL_ARCHIVE_TARGET).toFixed(1)}%</strong>
+          </div>}
+          <button type="button" aria-expanded={detailsOpen} aria-controls="archive-details" onClick={() => setDetailsOpen(value => !value)}>
+            {detailsOpen ? t('收起数据', 'Hide details') : t('详细数据', 'Details')}<ChevronDown size={15} aria-hidden="true" />
+          </button>
+        </div>
+        <div id="archive-details" hidden={!detailsOpen}>
+          {detailsOpen && <ErrorBoundary fallback={<p role="alert">{t('详细数据加载失败，请刷新重试。', 'Unable to load details. Refresh to retry.')}</p>}>
+            <Suspense fallback={<p role="status">{t('正在读取详细数据…', 'Loading details…')}</p>}>
+              <ArchiveDetails {...{ catalog, collectionStats, archivedEntries, liveProgress, loading, failed, retry, lang, params, formatCount }} />
+            </Suspense>
+          </ErrorBoundary>}
+        </div>
+      </section>}
 
       {literatureView && <ErrorBoundary fallback={<p role="alert">文献检索暂时不可用，请刷新重试。</p>}><Suspense fallback={<p role="status">正在加载文献检索…</p>}><LiteratureBrowser /></Suspense></ErrorBoundary>}
 
       {graphView && <KnowledgeGraph lang={lang} />}
 
-      {!loading && !failed && !graphView && !literatureView && !machineView && catalog?.library && <KnowledgeLibraryBrowser library={catalog.library} organization={catalog.organization}
-        filters={{ kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined, entry: params.get('entry') ?? undefined }} lang={lang} onChange={values => {
-        const next = new URLSearchParams(params);
-        next.delete('page');
-        next.delete('entry');
-        for (const [key, value] of Object.entries(values)) { if (value) next.set(key, value); else next.delete(key); }
-        setParams(next);
-      }} />}
+      {!loading && !failed && libraryView && catalog?.library && <KnowledgeLibraryBrowser library={catalog.library} organization={catalog.organization}
+        filters={{ role: params.get('role') ?? undefined, kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined, entry: params.get('entry') ?? undefined }} lang={lang} onChange={updateLibrary} />}
 
       {machineView && !loading && !failed && catalog?.common && <CommonFrameworkBrowser framework={catalog.common} lang={lang}
         diagnosisState={{ ...machineState(), configurationText: ['configuration', 'driveConfiguration', 'emissionStage'].map(key => params.get(key)).filter(Boolean).join(' ') }} onSymptomChange={id => {

@@ -122,3 +122,16 @@
 .new-version-shell .wb-page .wb-eyebrow{color:var(--wb-blue)}
 .new-version-shell .wb-page .wb-data-management>.wb-panel{box-shadow:none!important;background:transparent}
 @media(prefers-reduced-motion:reduce){.new-version-shell .wb-page :is(button,.wb-button){transition:none}}
+
+.wb-overview-stats { border-top: 1px solid var(--border); }
+.wb-overview-stats > summary { padding: 16px 0; font-size: 14px; font-weight: 600; cursor: pointer; }
+.wb-overview-stats[open] > :not(summary) { margin-bottom: 16px; }
+
+.wb-quick-actions { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.wb-quick-actions a { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; font-size: 13px; color: var(--wb-blue); }
+.wb-quick-actions a:hover { text-decoration: underline; }
+@media (max-width: 460px) {
+  .wb-quick-actions { gap: 0 12px; }
+  .wb-quick-actions a { font-size: 12px; }
+  .wb-quick-actions a svg { display: none; }
+}
