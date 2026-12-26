@@ -1,4 +1,5 @@
 import { hasIndexedReference, referenceVerification } from './evidence';
+import { customBuildMentioned, matchingCompactEngine } from './compact-pump';
 import { sriModelEngines } from './sri-engines';
 import { MANUAL_TOPIC } from './manual-topic';
 import { manualRevisionToken } from './manual-issue';
@@ -39,6 +40,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   沭河: ['沭河', 'shuhe'],
   鸿鹄: ['鸿鹄', '国科鸿鹄', 'honghu'],
   东方红: ['东方红', 'yto'],
+  NorTrac: ['nortrac', 'nor trac'],
   常发: ['常发', 'changfa'],
   沃得: ['沃得', '悍沃'],
   奔野: ['奔野', 'benye'],
@@ -487,7 +489,8 @@ function readInstalledEngines(text: string) {
     (token: string, start: number) => {
       if (!/\d/.test(token)) return token;
       const name = token.toUpperCase();
-      const known = indexedEngineNames.has(name);
+      const known = indexedEngineNames.has(name) ||
+        /^(?:TY395|SL3100ABT)$/.test(name) && /ME3[025][04](?![a-z0-9])/i.test(text);
       const before = text.slice(0, start);
       const after = text.slice(start + token.length);
       const labelled = /(?:发动机|柴油机)(?:型号|机型|代号)?\s*[:：=]?\s*(?:为|是|采用)?\s*$/.test(before);
@@ -562,7 +565,16 @@ function buildUnknownModelPatterns() {
 
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+  const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean
+    // Instrument labels in the ME manual aren't a second tractor. A code
+    // explicitly presented as a vehicle keeps its normal identity checks.
+    .replace(/(?<![a-z0-9./-])ZB106[AB](?![a-z0-9./-])/gi, (code: string, offset: number, query: string) => {
+      const prefix = query.slice(0, offset);
+      const suffix = query.slice(offset + code.length);
+      const panel = /(?:组合)?仪表(?:盘|型号|代号)?\s*$/.test(prefix) || /^\s*(?:组合)?仪表/.test(suffix);
+      const vehicle = /(?:整机|机型|型号|车辆|拖拉机)\s*[:：]?\s*$/.test(prefix) || /^\s*(?:拖拉机|车型|机型)/.test(suffix);
+      return panel && !vehicle ? ' '.repeat(code.length) : code;
+    });
   // An explicit workshop tool ID is distinct from the MF350 or MF355 tractor.
   const namedTools = sourceText.replace(
     /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:M-?F|MS|PD|KM-?F|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|M-2001|\d{1,3})(?![a-z0-9-])/gi,
@@ -707,6 +719,9 @@ function modelMentions(text: string): ModelMention[] {
     // A complete military lubricant specification is an oil standard, not a tractor model.
     .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+    // NorTrac40XT and NorTrac 40XT 4WD each name one tractor. Keep
+    // the original offsets and the entire suffix on unknown variants.
+    .replace(/(?<![a-z0-9])nor\s*trac(?=[\s-]*[45]0XT(?![a-z0-9._/-]))/gi, label => ' '.repeat(label.length))
     // Printed chapter pages are part of a named handbook lookup.
     .replace(/(?<![a-z0-9-])(?:Index-\d{1,2}|\d{2,3}[A-Z]?-\d{1,2})(?![a-z0-9-])/gi, (label, offset: number, source: string) => {
       if (!/手册|说明书|\bmanual\b/i.test(source) || !/索引|目录|页码|印刷|第.{0,10}页|哪页|\bindex\b/i.test(source)) return label;
@@ -858,6 +873,7 @@ export interface ResolvedScope {
   driveConfigurations: ('2WD' | '4WD')[];
   excludedPowershiftEditions?: ('full' | 'partial')[];
   engineModels?: string[];
+  customBuild?: boolean;
   engineSerial?: string;
   engineBrand?: '上柴' | '东方红';
   engineFuels?: NonNullable<KnowledgeChunk['requiredEngineFuel']>[];
@@ -1017,7 +1033,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const manualNumbers = publicationIdsIn(documentQuery);
   // The full LR nameplate includes its slash suffix. Keep variants distinct.
   const namedEngines = queryIdentity.match(/\bLR[A-Z0-9-]*\d[A-Z0-9-]*\/\d+\b/gi) ?? [];
-  const engineModels = [context.engineModel, ...namedEngines, ...readInstalledEngines(queryIdentity).names].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
+  const compactCodes = /ME3[025][04](?![a-z0-9])/i.test(queryIdentity) || /^ME3[025][04]$/i.test(context.model?.trim() ?? '') ?
+    queryIdentity.match(/(?<![a-z0-9_-])(?:JD390|ZN390T|TY395|SL3100ABT)(?![a-z0-9_-])/gi) ?? [] : [];
+  const customBuild = customBuildMentioned(queryIdentity);
+  const engineModels = [context.engineModel, ...compactCodes, ...namedEngines, ...readInstalledEngines(queryIdentity).names].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
   const queryBrands = brandsIn(queryIdentity);
   const explicitBrand = context.brand?.trim();
   const contextBrands = brandsIn(explicitBrand || '');
@@ -1049,8 +1068,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     excludedPowershiftEditions.add(excludeFull ? 'full' : 'partial');
   }
   const driveConfigurations: ('2WD' | '4WD')[] = [];
-  if (/\b2wd\b|两驱|二驱|两轮驱动|二轮驱动/i.test(configurationText)) driveConfigurations.push('2WD');
-  if (/\b4wd\b|四驱|四轮驱动/i.test(configurationText) ||
+  // A choice in a question about drivetrain type is not an assertion
+  // of *both* configurations. Preserve other explicit claims and exclusions.
+  const driveText = configurationText.replace(/(?:两驱|二驱|四驱|[两二四]轮驱动)\s*还是\s*(?:两驱|二驱|四驱|[两二四]轮驱动)/g, pair =>
+    /(?:ME3[025][04])(?![a-z0-9])/i.test(configurationText) &&
+    !/(?:改装|换成|不是|并非|不确定|混用|通用|都能|选配|前桥|前轮|后轮|气压|胎压|轮距|保养|怎么)/.test(configurationText) && /(?:两|二)/.test(pair) && /四/.test(pair)
+      ? ' '.repeat(pair.length) : pair);
+  if (/\b2wd\b|两驱|二驱|两轮驱动|二轮驱动/i.test(driveText)) driveConfigurations.push('2WD');
+  if (/\b4wd\b|四驱|四轮驱动/i.test(driveText) ||
       equipmentMentioned(configurationText, /\bmfwd\b|机械前轮驱动/i)) driveConfigurations.push('4WD');
   const type = context.machineType?.trim();
   const tractorContext = Boolean(type && /^(拖拉机|tractor|新能源农机|new-energy|无人农机|autonomous)$/i.test(type));
@@ -1083,8 +1108,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // verified specification for the named model when no drive was supplied.
   if (!driveConfigurations.length && knownDrives?.size === 1 && knownDrives.has('4WD') &&
       /前驱桥|前驱动桥/.test(configurationText)) driveConfigurations.push('4WD');
-  const driveConflict = hardwareDrive && driveConfigurations.length === 1 && knownDrives?.size === 1 &&
-    !knownDrives.has(driveConfigurations[0]);
+  const compactNorTrac = brand === 'NorTrac' && models.length === 1 && /^[45]0xt$/.test(models[0]);
+  const compactYto = brand === '东方红' && models.length === 1 && /^me3[025][04]$/.test(models[0]);
+  const driveConflict = (hardwareDrive && driveConfigurations.length === 1 || compactYto || compactNorTrac) && knownDrives?.size === 1 &&
+    driveConfigurations.some(drive => !knownDrives.has(drive));
   // The export FT4 and European Stage V books both list 5075EN and the same starting serial.
   const incompatibleFt4 = manualNumbers.includes('OMTR150096') &&
     /(?:Stage|fase|阶段)\s*(?:V|5|IV|4)\b|欧[五四]|欧洲第五阶段|(?:并非|不是|非|不确定|未确认)\s*FT4\b/i.test(queryIdentity);
@@ -1778,7 +1805,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
   if (j5 && models.length === 1) serviceOptions.push(...j5SpecificationOptions(configurationText, models[0]));
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -1835,6 +1862,14 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
         scope.engineModels?.some(name => !engines[scope.models[0]].includes(name)))) return undefined;
   }
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
+  if (scope.customBuild && (chunk.sourceId === 'SRC-YTO-ME30-35-RU' || chunk.sourceId === 'SRC-NORTRAC-YFXT40-50OMAN-EN')) return undefined;
+  if (chunk.sourceId === 'SRC-YTO-ME30-35-RU') {
+    // Page 8 lists engines by model pair. Page 10 lists two different
+    // pumps for the first pair, so the actual engine must be known there.
+    if (engine && !scope.engineModels?.includes(engine)) return undefined;
+    if (scope.engineModels?.length && (scope.models.length !== 1 ||
+        !matchingCompactEngine(scope.models[0], scope.engineModels))) return undefined;
+  }
   if (chunk.requiredEngineSerialRange && !engineSerialMatches(scope.engineSerial, chunk.requiredEngineSerialRange)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
   if (chunk.powershiftEdition && scope.excludedPowershiftEditions?.includes(chunk.powershiftEdition)) return undefined;

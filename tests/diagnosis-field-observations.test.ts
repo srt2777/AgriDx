@@ -1098,3 +1098,95 @@ test('支承与拖斗制动先回答是否安全，伤人时优先救援', async
     assert.equal(result.coordination?.route, 'safe', text);
   }
 });
+
+test('小四轮的“提升没劲”沿着升降问，能区分过程抖动、空载失效和带载异常', async () => {
+  const { send, queries } = dialog();
+  const weak = await send('小厂拼的小四轮，提升没劲');
+  assert.match(weak.ask, /完全不动.*慢.*抖/);
+  const shakes = await send('就是后面那个，抬到一半一直哆嗦');
+  assert.match(shakes.r.understanding, /停用.*提升过程中抖动/);
+  assert.match(shakes.ask, /空.*挂上农具.*不用再试/);
+  assert.doesNotMatch(shakes.r.understanding, /完全没有动作|泵坏|转速下降|非法拼装/);
+  const loaded = await send('挂上农具才抖');
+  assert.match(loaded.r.understanding, /挂上农具才抖/);
+  assert.doesNotMatch(loaded.ask, /空着也抖/);
+  assert.ok(queries.every(q => !/油缸|泵|密封|阀|故障原因/.test(q)));
+  const correction = await send('不对，我说的是升得很慢，不抖');
+  assert.match(correction.r.understanding, /提升缓慢/);
+  assert.doesNotMatch(correction.r.understanding, /抖|完全没有动作/);
+  const home = dialog();
+  await home.send('手搓的拖拉机，提升没劲');
+  const both = await home.send('挂不挂农具都抬不起来');
+  assert.match(both.r.understanding, /空载.*油位/);
+  assert.doesNotMatch(both.r.understanding, /空载能升|泵坏/);
+  const contrast = await dialog().send('这手搓的车，没带东西能升上去，一挂犁就不行');
+  assert.match(contrast.r.understanding, /空载能升.*适配/);
+});
+
+test('提升过程中抖动有对象和动作，不能从整车振动、提速或否认中推断', () => {
+  for (const q of ['农具抬升时抖动', '车后面犁举到一半一颤一颤的', '就是液压那个，抬起来一跳一跳的', '后面挂的农具一抬就抖']) {
+    assert.equal(observeTurn(undefined, q)?.observed.motion, '提升过程中抖动', q);
+  }
+  for (const q of ['车身抖，提升没毛病', '提起来抖是怎么回事', '手扶机把手抖得厉害', '后悬挂抬起来没有抖', '犁地时，转速提升后方向盘抖']) {
+    assert.notEqual(observeTurn(undefined, q)?.observed.motion, '提升过程中抖动', q);
+  }
+  assert.equal(observeTurn(undefined, '带犁没劲')?.family, 'power');
+  assert.notEqual(observeTurn(undefined, '转速回中位后还往上走')?.family, 'suspended');
+  assert.notEqual(observeTurn(undefined, '后悬挂回中后就停了，没有继续升')?.family, 'suspended');
+});
+
+test('危险优先，悬挂手柄回中仍动、人在下方、疑似油液喷射和人员受压分别处置', async () => {
+  const { send } = dialog();
+  await send('我的后提升有问题');
+  const moving = await send('杆回中立了还一直往上升');
+  assert.match(moving.r.understanding, /回中.*撤离.*安全停机/);
+  assert.doesNotMatch(moving.r.topic, /无法下降/);
+  for (const [q, expected] of [
+    ['手柄回中位后，后悬挂还在往上走', 'suspended'],
+    ['后边那个一抬就抖，我在下面看可以吗', 'suspended'],
+    ['后面犁抬着抖，管子喷到手上了', 'injury'],
+    ['后悬挂回中不停，液压管喷到手上了', 'injury'],
+    ['我的小四轮，升起来一直在抖。人被压了', 'crush'],
+  ] as const) {
+    const report = observeTurn(undefined, q);
+    assert.equal(report?.family, expected, q);
+    assert.ok(fieldDanger(report), q);
+  }
+});
+
+test('电解液接触和液压注入伤立即分流，不等查手册、型号或模型', async () => {
+  for (const q of ['电瓶酸液进眼睛了', '眼里溅了电瓶水', '电解液弄到手上了，怎么办', '电瓶里的水喷到脸上了']) {
+    const { send, queries } = dialog();
+    const { r } = await send(q);
+    assert.match(r.understanding, /立即.*流动水.*冲洗.*急救/);
+    assert.doesNotMatch(r.understanding, /高压液体|试车/);
+    assert.equal(r.questions.length, 0);
+    assert.deepEqual(queries, []);
+    const later = await send('冲了几下，不痛了，能不能等一会儿');
+    assert.match(later.r.understanding, /冲洗.*急救/);
+  }
+  for (const q of ['手心被针孔油射流射进去了，有个小眼不痛', '手指被液压油射伤了，是否需要立刻就医', '油管喷伤了我的手']) {
+    const { send, queries } = dialog({ diagnosisMode: 'knowledge_only' });
+    const { r } = await send(q);
+    assert.match(r.understanding, /注入伤.*急救/);
+    assert.equal(r.questions.length, 0);
+    assert.deepEqual(queries, []);
+  }
+  for (const q of ['电瓶电眼变暗', '电瓶漏液，但没溅到眼睛', '液压油没喷到手上', '电瓶水差点溅到眼睛']) {
+    assert.ok(!['acid', 'injury'].includes(observeTurn(undefined, q)?.family ?? ''), q);
+  }
+});
+
+test('有人站在提升机具上或水温过高仍想行车时，先保安全', () => {
+  for (const [q, expected] of [
+    ['提升时抖动，上面站着人，怎么办', 'suspended'],
+    ['农具上坐着一个人，还能提升吗', 'suspended'],
+    ['仪表显示水温很高还能继续开吗', 'heat'],
+    ['手扶拖拉机水温表指示很高，能继续跑吗', 'heat'],
+  ] as const) {
+    const report = observeTurn(undefined, q);
+    assert.equal(report?.family, expected, q);
+    assert.ok(fieldDanger(report), q);
+  }
+  assert.notEqual(observeTurn(undefined, '提升时抖动，上面没有人')?.family, 'suspended');
+});

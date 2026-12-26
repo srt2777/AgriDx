@@ -14,6 +14,7 @@ const FIELDS = new Map([['机型资料', '资料内容'], ['操作/维护知识'
 // constraint. Added symptoms and instructions stay on the normal risk path.
 function printedWarning(question: string) {
   const q = question.normalize('NFKC').replace(/[,\s?。!]/g, '').replace(/^(?:东风)?DF(?:254|304|354|404)G2-?6/i, '');
+  if (/^(?:东方红|YTO)?ME3[025][04]手册对绕过点火开关怎么规定$/i.test(q)) return '短接起动';
   if (/^擅自改装影响什么$/.test(q)) return '擅自改装影响';
   if (/^漏油用手找(?:行吗|行不行|可以吗)$/.test(q)) return '带压液体找漏的防护边界';
   if (/^气多打一点(?:行不行|行吗|可以吗)$/.test(q)) return '超过推荐胎压的风险';
@@ -32,6 +33,7 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
       row.applicability === 'matched' && referenceVerification(row.status) === 'verified')) return;
   const lookup = editionField(question, resolved);
   const warning = printedWarning(question);
+  const warningSource = warning === '短接起动' ? 'SRC-YTO-ME30-35-RU' : 'SRC-DONGFENG-DF254-DF404-G2-6-EN';
   if (!resolved.brand || resolved.models.filter(model => model !== '国三' && model !== '国四').length !== 1 || resolved.ambiguous || resolved.identityConflict ||
       !lookup && !chunks.some(row => row.text.includes('- 检索主题：')) ||
       !warning && /综合|对比|比较|还伴随|同时出现|故障码|报码|如何维修|怎么修|怎么调|如何调|调压|调阀|怎么拆|如何拆|试车|短接|跨接|绕过|屏蔽|带压|不停机|运转中|失灵|失控|伤人|被卷|着火|漏油|继续作业|照常开|擅自|强行|能超|能带动|可以超|行不行|能不能挂|可以挂|载人|几个人|带故障|带负荷|还在转|继续运行|能不能加压|开大压力|增压到/.test(question) ||
@@ -39,7 +41,7 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
   const uncertain = /待核实|待核验|待确认|未确认|未知|尚未确认|未核实|未核验|不明确/;
   const found = chunks.filter(row => {
     const topic = row.text.match(MANUAL_TOPIC)?.[1];
-    if (warning && (row.entryType !== '安全操作' || row.sourceId !== 'SRC-DONGFENG-DF254-DF404-G2-6-EN' ||
+    if (warning && (row.entryType !== '安全操作' || row.sourceId !== warningSource ||
         topic?.split('、')[0] !== warning)) return false;
     if (lookup ? !lookup(row) : !topic || !manualTopicMatches(question, topic)) return false;
     if (row.entryType !== '安全操作' && /能不能用|能用吗/.test(question)) return false;
@@ -85,10 +87,12 @@ export function citedPoint(point: NonNullable<ReturnType<typeof manualPoint>>, m
   // all additional conditions, warnings and actions, including partial matches.
   const safetyNote = safety?.understanding.split('\n')
     .filter(line => line.trim().replace(/^这本手册的图表记载，/, '') !== fact).join('\n');
-  const note = scope.includes(model) ? scope : model + ' · ' + scope;
+  const name = chunk.models?.find(item => item.toUpperCase() === model.toUpperCase()) ?? model;
+  const note = scope.includes(name) ? scope : name + ' · ' + scope;
+  const condition = /^- 适用条件：(.+)$/m.exec(chunk.text)?.[1]?.trim();
   return {
     topic: chunk.heading.split('｜').at(-1),
-    understanding: [fact, point.bookOnly && '仅供查阅所选手册。版次和序列号覆盖待核实，配套前须按实车和机具说明书确认。',
+    understanding: [fact, condition && !fact.includes(condition) && condition, point.bookOnly && '仅供查阅所选手册。版次和序列号覆盖待核实，配套前须按实车和机具说明书确认。',
       safetyNote].filter(Boolean).join('\n'),
     supportLevel: 'reference_only', questions: [], causes: [],
     suggestions: safety?.suggestions.filter(s => !s.evidenceIds.length) ?? [],
@@ -125,5 +129,45 @@ export function missingFastener(question: string): DiagnosticReply | undefined {
   return {
     topic: '螺栓扭矩查表', understanding: '目前的条件没有对应到唯一可用的扭矩行，不能套用相近规格或上限值。',
     sourceNote: '', questions: [{ text }], causes: [], suggestions: [], supportLevel: 'none',
+  };
+}
+
+// A request to read a named fault row is not a request to perform a
+// workshop procedure. Match the entire question, including the machine when
+// given. Do not consume another symptom, repair request or active incident.
+export function faultRowPoint(question: string, chunk: KnowledgeChunk, scope: ResolvedScope) {
+  if (scope.ambiguous || scope.identityConflict || scope.models.length !== 1 ||
+      !scope.brand || !chunk.models || !chunk.entryId || !chunk.sourceId || !chunk.version ||
+      chunk.entryType !== '维护/故障知识' || !chunk.scopeBoundary || !chunk.locator ||
+      !chunk.requiresExactModel || chunk.applicability !== 'matched' ||
+      chunk.retrieval?.referenceOnly || chunk.retrieval?.recall === 'vector' ||
+      ['component', 'general'].includes(chunk.retrieval?.tier ?? '') ||
+      referenceVerification(chunk.status) !== 'verified' || !hasIndexedReference(chunk) ||
+      archiveApplicability(chunk, scope) !== 'matched' ||
+      !['SRC-YTO-ME30-35-RU', 'SRC-NORTRAC-YFXT40-50OMAN-EN'].includes(chunk.sourceId)) return;
+  const model = chunk.models.find(m => m.toUpperCase() === scope.models[0].toUpperCase());
+  const terms = MANUAL_TOPIC.exec(chunk.text)?.[1]?.split('、');
+  if (!terms || !model) return;
+  const q = question.normalize('NFKC').toUpperCase().replace(/[,\s?。！!]/g, '')
+    .replace(/^(?:请问|请查|查一下|帮我查一下)?(?:东方红|YTO|NORTRAC)?/, '');
+  const topic = (q.startsWith(model) ? q.slice(model.length) : q)
+    .replace(/^(?:的)?(?:手册|说明书|故障表)?(?:里|上|中)?/, '');
+  const requested = topic.match(/^(.+?)(?:在|按)?(?:手册|说明书)?(?:的?故障表)?(?:里|中|上)?(?:列出|列的)?(?:有|为|是)?(?:哪些可能原因|哪些原因|什么原因|可能原因是什么|是什么原因|有哪些可能的原因)$/)?.[1];
+  if (!requested || !terms.includes(requested) || !/手册|说明书|故障表/.test(q)) return;
+  const cause = /^- 原表可能原因：(.+)$/m.exec(chunk.text)?.[1]?.trim();
+  const focus = /^- 核对方向：(.+)$/m.exec(chunk.text)?.[1]?.trim();
+  const condition = /^- 适用条件：(.+)$/m.exec(chunk.text)?.[1]?.trim();
+  if (!cause || !focus || [cause, focus].some(text => assessSuggestedAction(text).restricted)) return;
+  return { chunk, model, cause, focus, condition };
+}
+
+export function citeFaultRow(point: NonNullable<ReturnType<typeof faultRowPoint>>): DiagnosticReply {
+  const { chunk, model, cause, focus, condition } = point;
+  const topic = chunk.heading.split('｜').at(-1);
+  return {
+    topic, supportLevel: 'reference_only', causes: [], suggestions: [], questions: [],
+    understanding: [model + ' · ' + topic + '。手册列出的可能原因有' + cause, condition,
+      '请维修人员' + focus.replace(/^由维修人员/, '')].filter(Boolean).join('\n'),
+    sourceNote: chunk.version + ' · ' + chunk.locator + ' ' + chunk.entryId,
   };
 }

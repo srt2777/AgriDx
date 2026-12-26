@@ -1,3 +1,4 @@
+import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
 import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
@@ -342,7 +343,20 @@ export function resolveDiagnosticContext(
     const chartValue = !switchVehicle && scope.model && last?.role === 'assistant' &&
       last.content.includes('挡位车速') &&
       /^(?:[A-F]R?[1-8]|\d{2}[A-Z]{3}(?:20)?\d{2}|SRI\s*\d{3,4}(?:\s*mm)?|(?:30|40|50)\s*km\/h)[。！!?？]*$/i.test(text.normalize('NFKC').trim());
-    const model = chartValue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
+    const machine = scope.model ?? (switchedMachine ? undefined : explicitScope.model);
+    // This is an answer to the immediately preceding nameplate question,
+    // not a second machine. Recheck the original request, not just the
+    // assistant text, and leave corrections or danger on the normal path.
+    const pumpValue = !switchVehicle && !pendingIdentity.size && last?.role === 'assistant' &&
+      last.content.includes('发动机铭牌') && machine && /^ME30[04]$/i.test(machine) &&
+      compactPumpInquiry(history.slice(Math.max(index - 2, 0), index + 1), machine.toUpperCase());
+    if (pumpValue && 'reply' in pumpValue) {
+      // An explicit “JD390 还是 ZN390T 不知道” supplies no new identity.
+      // The strict follow-up parser already excluded symptoms and corrections.
+      currentDeclaration = '';
+      continue;
+    }
+    const model = chartValue || pumpValue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
     const machineType = declaredMachineType(text);
     const replacedMachine = switchVehicle || /换成/.test(message.content) ||
       Boolean(machineType && scope.machineType && machineType !== scope.machineType);

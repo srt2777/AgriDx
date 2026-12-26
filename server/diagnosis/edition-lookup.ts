@@ -1,3 +1,4 @@
+import { compactPumpInquiry } from '../knowledge/compact-pump';
 import { kubotaInquiry } from './kubota-inquiry';
 import { compactPowerField, compactPowerInquiry } from './compact-power';
 import type { DiagnosticReply } from '../../shared/diagnosis';
@@ -82,6 +83,9 @@ function prompt(d: Details) {
 export function editionInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
     { question: string; query: string; reply?: undefined } | { reply: DiagnosticReply; question?: undefined; query?: undefined } | undefined {
   const model = scope.model?.trim();
+  if (model && /^ME30[04]$/i.test(model) && canonicalBrand(scope.brand) === '东方红' && !scope.engineModel) {
+    return compactPumpInquiry(history, model.toUpperCase());
+  }
   if (model?.toUpperCase() === '2025R') return compactPowerInquiry(history, scope);
   if (model && /^M7040(?:SUD?)?$/i.test(model)) return kubotaInquiry(history, scope);
   if (!model || !/^(?:3010|3020|4020|4120|4320|4520|4720)$/.test(model) || canonicalBrand(scope.brand) !== '约翰迪尔') return;
