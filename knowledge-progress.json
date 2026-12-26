@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T09:08:52+08:00",
+  "observedAt": "2026-12-26T11:04:15+08:00",
   "stats": {
     "asOf": "2026-12-26",
     "wholeManuals": 2341,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T09:08:52+08:00",
+        "observedAt": "2026-12-26T11:04:15+08:00",
         "pagesWithCandidates": 648238,
         "pagesAwaitingRecognition": 12674,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 22212,
+        "pagesWithFormalCitations": 22351,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-504e0bbbef55c4911246a00057a4821c358af736287c49379b4dd9991eed517c.json",
+  "indexAsset": "assets/manual-page-ledger-796aed610ba06d31ecfee1f620d67b30a65ec4070359e0a4e060cb266dbdccda.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3058,6 +3058,38 @@
       "fully_split_pages": 0,
       "formal_source_commit": "724655bb0863148fb476352cd6fb0bf694c702b2",
       "at": "2026-12-26T09:08:52+08:00"
+    },
+    "deere-tyres-omta30581-h3-20261226": {
+      "approved_entries": 1353,
+      "alternate_citations": 10088,
+      "reference_pages": 34,
+      "fully_split_pages": 0,
+      "formal_source_commit": "568f48d079ade9e25765def79d83c6236056be9d",
+      "at": "2026-12-26T11:04:15+08:00"
+    },
+    "deere-tyres-omta30775-g3-20261226": {
+      "approved_entries": 564,
+      "alternate_citations": 3035,
+      "reference_pages": 40,
+      "fully_split_pages": 0,
+      "formal_source_commit": "568f48d079ade9e25765def79d83c6236056be9d",
+      "at": "2026-12-26T11:04:15+08:00"
+    },
+    "deere-tyres-omre593213-j1-20261226": {
+      "approved_entries": 95,
+      "alternate_citations": 3572,
+      "reference_pages": 36,
+      "fully_split_pages": 0,
+      "formal_source_commit": "568f48d079ade9e25765def79d83c6236056be9d",
+      "at": "2026-12-26T11:04:15+08:00"
+    },
+    "deere-tyres-omre592061-h8-20261226": {
+      "approved_entries": 640,
+      "alternate_citations": 3575,
+      "reference_pages": 29,
+      "fully_split_pages": 0,
+      "formal_source_commit": "568f48d079ade9e25765def79d83c6236056be9d",
+      "at": "2026-12-26T11:04:15+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
