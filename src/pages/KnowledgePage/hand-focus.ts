@@ -122,7 +122,10 @@ export function createHandFocus() {
         (!outlier || distance(outlier, target) > .065 &&
           !continuing({ x: outlier.x - raw.x, y: outlier.y - raw.y }))) {
       outlier = target;
-      return hold(now);
+      // We have a valid hand, just not a confirmed move. A slow camera can
+      // take longer than holdMs between samples. Keep the reticle for this
+      // frame without extending the last accepted pose or the loss timeout.
+      return { ...shown, held: true };
     }
     outlier = undefined;
     // Partially covered fingers change the span before the hand actually

@@ -450,3 +450,24 @@ test('张手静止时单帧误判不放大，连续张开仍在下一帧响应�
     assert.ok(sample(15, 1, 5).zoom > 5.5);
   }
 });
+
+test('低帧率时有效张手的大幅位移先确认再移动，不把慢帧判成手离开', () => {
+  const hand = (x: number): HandSample => ({
+    fingers: 5, openness: .8, quality: 1, palm: { x, y: .5 },
+  });
+  const f = createHandFocus();
+  const start = f.update(hand(.5), 0)!;
+  const jump = f.update(hand(.68), 280);
+  assert.ok(jump?.held);
+  near(jump.x, start.x);
+  near(jump.zoom, start.zoom);
+  const next = f.update(hand(.68), 535)!;
+  assert.ok(!next.held && next.x < .29);
+  assert.equal(f.update(undefined, 800), undefined);
+
+  // A delayed isolated detection cannot prolong a genuinely missing hand.
+  f.update(hand(.5), 1000);
+  assert.ok(f.update(hand(.68), 1250)?.held);
+  assert.equal(f.update(undefined, 1290), undefined);
+  near(f.update(hand(.35), 2600)!.x, graphPosition({ x: .35, y: .5 }).x);
+});

@@ -182,10 +182,13 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     }
     const dt = Math.max(0, Math.min((now - previous) / 1000, .06));
     previous = now;
-    const moving = animate();
+    // A software redraw projects every point on the main thread. During
+    // control, spend that budget on actual input and camera frames instead
+    // of polling for glints. Lens/rotation changes still wake the renderer.
+    const moving = animate() && (!painter || !controlled);
     if (moving) {
       elapsed += dt;
-      // Glints remain live while aiming. No particle can slide out from
+      // GPU glints remain live while aiming. No particle can slide out from
       // under a stationary finger, even if the camera temporarily loses it.
       if (!controlled && !focus && now - lastInput > 900) {
         const easeIn = Math.min(1, (now - lastInput - 900) / 800);
@@ -196,7 +199,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       }
       material.uniforms.time.value = elapsed;
     }
-    if (dirty || moving && now - lastPaint >= (renderer ? 1000 / 36 : controlled ? 110 : 48)) {
+    if (dirty || moving && now - lastPaint >= (renderer ? 1000 / 36 : 48)) {
       if (renderer && gl) {
         renderer.render(scene, camera);
         fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
@@ -268,8 +271,10 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       wake();
     },
     control(active: boolean) {
+      const resume = painter && controlled && !active;
       controlled = active;
       lastInput = performance.now();
+      if (resume && animate()) wake();
     },
     focus(value?: Focus) {
       if (value?.x === focus?.x && value?.y === focus?.y && value?.zoom === focus?.zoom) return;
