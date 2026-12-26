@@ -1,3 +1,4 @@
+import { axleBook, axleSubjects } from './axle-chart';
 import { sriSpeedSubjects } from './sri-speed';
 import { rimTreadSubjects } from './rim-tread';
 import { frontTreadSubjects, matchesTreadCell } from './front-tread';
@@ -180,6 +181,7 @@ export function weightChartSubjects(text: string): Set<string> {
  * A speed rating shared by several columns never determines the load index.
  * Keep these base values out of working-pressure and correction questions. */
 export function pressureChartSubjects(text: string): Set<string> {
+  if (axleBook.test(text)) return axleSubjects(text);
   const selectors = new Set<string>();
   if (!/胎压|轮胎(?:的)?(?:充气)?压力|充气压力/.test(text)) return selectors;
   const q = text.normalize('NFKC').toLowerCase();
@@ -217,6 +219,7 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   }
   if (/^轮辋(?:表型|胎号|栏)/.test(term)) return (tread ?? rimTreadSubjects(query)).has(term.toLowerCase());
   if (/^轮距(?:表型|胎号|胎行|档)/.test(term)) return matchesTreadCell(term, tread ?? frontTreadSubjects(query));
+  if (/^胎载(?:指数|布置)/.test(term)) return (pressures ?? axleSubjects(query)).has(term);
   if (/^胎压(?:规格|等级|组别|轴荷)/.test(term)) {
     const selectors = pressures ?? pressureChartSubjects(query);
     if (term.startsWith('胎压轴荷')) return term.slice(4).split(',').some(kg => selectors.has('胎压轴荷' + kg));

@@ -1,3 +1,4 @@
+import { axleReading, axleReference } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
@@ -189,7 +190,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       const subjectMatch = Boolean(subject) && groups.every(group =>
         group.some(term => matchesManualLookupTerm(subject, normalizedSubject, term)));
       const scopedFilter = airFilterLookup && chunk.applicability === 'matched' && isAirFilterManualEntry(chunk);
-      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界', subjectMatch, scopedFilter });
+      candidates.push({ chunk, text: axleReading(chunk, question, terms, answer), score, boundary: field.label === '图表边界', subjectMatch, scopedFilter });
     }
   }
   candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) ||
@@ -582,7 +583,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => {
     const chart = diagram && first === diagram.chunk &&
-      (rimTreadReference(first, scope.model) ?? sriSpeedReference(first, scope.model))?.citation;
+      (rimTreadReference(first, scope.model) ?? sriSpeedReference(first, scope.model) ?? axleReference(first, scope.model))?.citation;
     if (chart) return chart;
     const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
     const conditions = first.singleFaultRow ? scopeLines.filter(line => !scopeLines.some(other => other !== line && other.startsWith(line))) : scopeLines;
@@ -597,7 +598,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : bookOnly && !first.trialSample ? '这本手册的图表记载，' : '';
   if (reviewedReference && coordination.route === 'local') {
     reply.understanding = figureCondition + plain(reviewedReference.text);
-    if (bookOnly || decal || first.trialSample) reply.supportLevel = 'reference_only';
+    if (bookOnly || decal || first.trialSample || diagram && axleReference(first, scope.model)) reply.supportLevel = 'reference_only';
     reply.sourceNote = citation();
     return reply;
   }

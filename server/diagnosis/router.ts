@@ -1,3 +1,4 @@
+import { axleEntry, axleSubjects } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosisCandidateAssessment, DiagnosticCoverageKey, DiagnosticRiskLevel, DiagnosisMode, RouteReason } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
@@ -124,10 +125,13 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const point = !isAssisted && !tyreField && !input.reportedDanger && !input.clarificationNeeded && !input.faultCodeClarification &&
     !input.scope.faultCodes?.length && !input.scope.engineModel && !requestedFaultCodes(input.currentQuery, []).length
     ? manualPoint(input.currentQuery, input.retrieved, resolved) : undefined;
-  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? (!isAssisted && only?.entryType === '机型资料' &&
+  const axle = only?.entryId && axleEntry.test(only.entryId) && !input.reportedDanger && !input.clarificationNeeded &&
+    !input.faultCodeClarification && !input.scope.engineModel && axleSubjects(input.currentQuery).size > 0;
+  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? (!isAssisted && only &&
+    (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
-    (only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery).size === 3 ||
+    (axle || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery).size === 3 ||
       only.entryId?.includes('-SRI-') && sriSpeedSubjects(input.currentQuery).size === 3) &&
     archiveApplicability(only, resolved) === 'matched'
     ? diagramReference(input.currentQuery, [only])?.chunk : undefined);
