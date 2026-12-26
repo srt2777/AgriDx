@@ -75,3 +75,60 @@
   font: inherit;
 }
 .machine-evidence-tools .catalog-evidence-heading { margin-bottom: .75rem; }
+
+.knowledge-page:not(.knowledge-workbench-page) > .page-container { max-width: 1120px; }
+.knowledge-title-row, .archive-summary-actions, .archive-totals, .knowledge-graph-link,
+.archive-summary-actions button, .library-result-heading button {
+  display: flex; align-items: center; gap: 8px;
+}
+.knowledge-title-row { justify-content: space-between; margin: 0 0 16px; }
+.knowledge-title-row h1 { margin: 0; font-size: clamp(24px, 3vw, 32px); font-weight: 650; letter-spacing: -.035em; }
+.knowledge-graph-link, .archive-summary-actions button, .library-result-heading button {
+  min-height: 40px; color: var(--primary); font-size: 14px; cursor: pointer;
+}
+.knowledge-graph-link:hover, .archive-summary-actions button:hover, .library-result-heading button:hover { text-decoration: underline; }
+.knowledge-page .library-search.knowledge-search {
+  align-items: center; gap: 10px; flex-wrap: nowrap; margin: 0 0 14px; padding: 6px 6px 6px 16px;
+  border: 1px solid var(--input); border-radius: 14px; color: var(--muted-foreground); background: var(--card);
+}
+.knowledge-search:focus-within { box-shadow: 0 0 0 2px var(--ring); }
+.knowledge-page .library-search.knowledge-search input {
+  flex: 1 1 0; width: 0; min-width: 0; padding: 6px 0; font-size: 16px; color: var(--foreground);
+  border: 0; outline: 0; background: transparent; box-shadow: none;
+}
+.knowledge-search button { min-height: 42px; font-size: 14px; cursor: pointer; }
+.knowledge-page .knowledge-search button[type='submit'] {
+  background: var(--primary); color: var(--primary-foreground); padding: 0 22px; border-radius: 9px; font-weight: 600;
+}
+.knowledge-page .knowledge-search input::-webkit-search-cancel-button { display: none; }
+[data-ui-version] .knowledge-page .library-collections { margin-bottom: 12px; gap: 4px; }
+[data-ui-version] .knowledge-page .library-collections button { min-height: 40px; font-size: 14px; padding: 7px 14px; }
+.knowledge-page > .page-container > .manual-page-lookup { margin: 24px 0 16px; }
+.archive-overview { margin: 4px 0 12px; padding: 0 0 6px; border-bottom: 1px solid var(--border); }
+.archive-totals { flex-wrap: wrap; gap: 4px 22px; padding-top: 6px; font-size: 14px; color: var(--muted-foreground); }
+.archive-totals > div { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.archive-totals dd { margin: 0; }
+.archive-totals strong { font-size: 16px; font-weight: 600; color: var(--foreground); font-variant-numeric: tabular-nums; }
+.archive-summary-actions { justify-content: space-between; gap: 12px; }
+.archive-summary-actions button { margin-inline-start: auto; gap: 4px; }
+.archive-summary-actions button[aria-expanded='true'] svg { transform: rotate(180deg); }
+.archive-summary-actions .manual-archive-goal {
+  display: flex; align-items: center; gap: 10px; margin: 0; flex: 1; max-width: 380px; font-size: 13px; color: var(--muted-foreground);
+}
+.archive-summary-actions .manual-archive-goal progress { width: 0; flex: 1; height: 7px; margin: 0; }
+.archive-summary-actions .manual-archive-goal strong { font-weight: 500; }
+#archive-details { padding-block: 16px; }
+.knowledge-page .library-result-heading { justify-content: flex-start; padding-bottom: 10px; gap: 10px; }
+.knowledge-page .library-result-heading h2 { margin: 0; font-size: 18px; }
+.knowledge-page .library-result-heading button { margin-inline-start: auto; }
+.knowledge-page .library-organizer[hidden] { display: none; }
+@media (max-width: 600px) {
+  .knowledge-page .library-search.knowledge-search { gap: 6px; padding-left: 10px; }
+  .knowledge-page .knowledge-search button[type='submit'] { padding: 0 12px; }
+  .archive-totals { justify-content: space-between; gap: 8px; }
+  .archive-totals > div { display: block; font-size: 12px; }
+  .archive-summary-actions { margin-top: 4px; gap: 16px; }
+  .archive-summary-actions .manual-archive-goal { gap: 6px; font-size: 12px; }
+  .knowledge-page .library-result-heading { gap: 6px; }
+  .knowledge-page .library-result-heading h2 { font-size: 16px; }
+}

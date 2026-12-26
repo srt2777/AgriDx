@@ -172,12 +172,6 @@
   flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   padding-left: 4px; font-size: 12px; font-weight: 600;
 }
-.fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-mode { flex: none; display: flex; }
-.fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-mode select {
-  width: 124px; min-height: 32px !important; padding: 4px 8px !important; font-size: 12px !important;
-  border: 1px solid var(--border) !important; border-radius: 999px !important;
-  background: color-mix(in srgb, var(--card) 88%, transparent) !important;
-}
 .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-trigger {
   min-height: 32px !important; height: 32px !important; border-radius: 999px !important;
   padding-inline: 10px !important; font-size: 12px !important;
@@ -245,8 +239,6 @@ html.glass-off .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat
   .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-bar {
     width: calc(100% - 16px); gap: 6px; padding: 5px 6px;
   }
-  .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-mode select { width: 104px; }
-  .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-trigger-label { display: none; }
   .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-trigger { padding-inline: 8px !important; }
   .fluid-workspace[data-ui-version='old'][data-route='/chat'] .chat-glass .old-chat-compact-panel {
     width: calc(100% - 16px); padding: 12px; top: 54px;

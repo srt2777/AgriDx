@@ -1,44 +1,40 @@
-import { Fragment, useEffect, useRef, useState, type Ref } from 'react';
-import { preloadPage } from '@/lib/page-loaders';
+import { useEffect, useState, type Ref } from 'react';
 import { publicAsset } from '@/lib/public-asset';
-import { BookOpen, Boxes, Globe, House, MessageSquare, PanelLeftClose, PanelLeftOpen, Wrench, Activity, Tractor, Database, SlidersHorizontal, ListChecks } from 'lucide-react';
-import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { Globe, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
+import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useLang, setLang } from '@/hooks/useLang';
 import { CommandButton } from '@/components/CommandPalette';
 import { SiteStatusBar } from '@/components/SiteStatusBar';
-import DemoNote from '@/components/DemoNote';
 import VersionSwitch from '@/components/VersionSwitch';
-import ThemeSwitch from '@/components/ThemeSwitch';
-import { beginSharedTransition } from '@/lib/shared-transition';
+import { PrimaryNavigation } from './PrimaryNavigation';
 import { PREMIUM_MOTION_ENABLED } from '@/components/motion/flag';
-import { MODERN_DESTINATIONS, modernLocation } from '@/lib/modern-navigation';
-import { GlidingSelection } from '@/components/GlidingSelection';
+import { modernLocation } from '@/lib/modern-navigation';
 import './new-version-shell.css';
 
-const NAV_ICONS = { '/': House, '/knowledge': BookOpen, '/chat': MessageSquare, '/models': Wrench, '/fault-detection': Activity, '/workspace/assets': Tractor, '/workspace/data': Database, '/workspace/commands': SlidersHorizontal, '/workspace/records': ListChecks, '/showroom': Boxes } as const;
+const mobileQuery = '(max-width: 900px)';
+
+function sidebarCollapsed() {
+  if (window.matchMedia(mobileQuery).matches) return true;
+  try { return localStorage.getItem('agridx-modern-sidebar-collapsed') === 'true'; }
+  catch { return false; }
+}
 
 /** Shared chrome for the modern workspace. */
 export function NewVersionShell({ mainContentRef }: { mainContentRef?: Ref<HTMLElement> }) {
-  const [navigationCollapsed, setNavigationCollapsed] = useState(() => {
-    try {
-      const saved = localStorage.getItem('agridx-modern-sidebar-collapsed');
-      return window.matchMedia('(max-width: 900px)').matches || saved === 'true';
-    } catch { return false; }
-  });
+  const [navigationCollapsed, setNavigationCollapsed] = useState(sidebarCollapsed);
   useEffect(() => {
-    try { localStorage.setItem('agridx-modern-sidebar-collapsed', String(navigationCollapsed)); } catch { /* The toggle also works without storage. */ }
+    if (window.matchMedia(mobileQuery).matches) return;
+    try { localStorage.setItem('agridx-modern-sidebar-collapsed', String(navigationCollapsed)); } catch { /* Storage is optional. */ }
   }, [navigationCollapsed]);
   useEffect(() => {
-    const mobile = window.matchMedia('(max-width: 900px)');
-    const closeForMobile = () => { if (mobile.matches) setNavigationCollapsed(true); };
-    mobile.addEventListener('change', closeForMobile);
-    return () => mobile.removeEventListener('change', closeForMobile);
+    const mobile = window.matchMedia(mobileQuery);
+    const syncLayout = () => setNavigationCollapsed(sidebarCollapsed());
+    mobile.addEventListener('change', syncLayout);
+    return () => mobile.removeEventListener('change', syncLayout);
   }, []);
   const lang = useLang();
   const location = useLocation();
-  const navigate = useNavigate();
   const place = modernLocation(location.pathname);
-  const navRef = useRef<HTMLElement>(null);
   const t = (zh: string, en: string) => lang === 'zh' ? zh : en;
 
   return (
@@ -57,8 +53,6 @@ export function NewVersionShell({ mainContentRef }: { mainContentRef?: Ref<HTMLE
         <div className="new-version-tools">
           <CommandButton className={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined} />
           <VersionSwitch exhibition />
-          <DemoNote />
-          <ThemeSwitch />
           <button type="button" className="new-version-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}>
             <Globe size={16} />
             <span>{lang === 'zh' ? 'EN' : '中'}</span>
@@ -70,31 +64,9 @@ export function NewVersionShell({ mainContentRef }: { mainContentRef?: Ref<HTMLE
       </button>
       <div className={`new-version-workspace${navigationCollapsed ? ' is-nav-collapsed' : ''}`}>
         <aside id="modern-primary-navigation" className="new-version-navigation-rail" hidden={navigationCollapsed}>
-          <nav ref={navRef} className="new-version-navigation" aria-label={t('主要功能', 'Main navigation')}>
-            <GlidingSelection rootRef={navRef} activeSelector=".new-version-nav-item.is-active" className="nv-nav-pill" watch={`${location.pathname}:${navigationCollapsed}`} />
-            {MODERN_DESTINATIONS.map(item => {
-              const active = place.sectionPath === item.path;
-              const Icon = NAV_ICONS[item.path];
-              return <Fragment key={item.path}>
-                {item.path === '/' && <span className="nav-caption">{t('工作空间', 'Workspace')}</span>}
-                {item.path === '/workspace/assets' && <span className="nav-caption">{t('设备与数据', 'Equipment & data')}</span>}
-                <Link to={item.path}
-                  aria-current={active ? location.pathname === item.path ? 'page' : 'location' : undefined}
-                  onPointerEnter={() => preloadPage(item.path, 'new')}
-                  onFocus={() => preloadPage(item.path, 'new')}
-                  onClick={event => {
-                    if (window.matchMedia('(max-width: 900px)').matches) setNavigationCollapsed(true);
-                    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0 || location.pathname === item.path) return;
-                    event.preventDefault();
-                    beginSharedTransition(null, () => navigate(item.path));
-                  }}
-                  className={`new-version-nav-item${active ? ' is-active' : ''}`}>
-                  <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
-                  <span className="new-version-nav-label">{t(item.zh, item.en)}</span>
-                </Link>
-              </Fragment>;
-            })}
-          </nav>
+          <PrimaryNavigation collapsed={navigationCollapsed} onFollow={() => {
+            if (window.matchMedia(mobileQuery).matches) setNavigationCollapsed(true);
+          }} />
         </aside>
         <div className="new-version-content">
           <nav className="new-version-breadcrumb" aria-label={t('当前位置', 'Breadcrumb')}><ol>{place.breadcrumbs.map((crumb, index) => <li key={crumb.path}>{index === place.breadcrumbs.length - 1 ? <span aria-current="page">{t(crumb.zh, crumb.en)}</span> : <Link to={crumb.path}>{t(crumb.zh, crumb.en)}</Link>}</li>)}</ol></nav>

@@ -48,3 +48,11 @@ export function compactAnswerBoundaries(scope: string, answer: string): string[]
   }
   return result;
 }
+
+/** Offer a specialist workspace only for a reported engine/coolant symptom. */
+export function offerOverheatWorkspace(question: string): boolean {
+  return question.split(/[，。！？,.;\n]/).some(clause =>
+    !/(?:没有|并未|并不|不是|未出现|排除|\b(?:not|no|never|isn't)\b)/i.test(clause) &&
+    /(?:发动机|柴油机|引擎|水箱|水温|冷却液|冷却水).{0,8}(?:过热|高温|偏高|过高|太高|很高|开锅|报警|红区|飙升)|水温高|\b(?:engine|coolant|radiator)\b.{0,18}\b(?:overheat\w*|boiling|too hot|high temperature)\b|\bhigh (?:engine|coolant) temperature\b/i.test(clause)
+  );
+}

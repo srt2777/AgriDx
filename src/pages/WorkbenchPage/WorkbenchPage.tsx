@@ -68,14 +68,13 @@ export default function WorkbenchPage() {
   useWorkbenchReveal(pathname);
   const route = workbenchRoutes.find(r => r.path === pathname) ?? workbenchRoutes[0];
   const subtitles: Record<string, [string, string]> = {
-    '/': ['从农机对象出发，让数据、知识与检查形成完整工作流。', 'Connect machine context, observations, knowledge and inspection.'],
     '/workspace/assets': ['按品牌、型号和部件组织资料，明确每一次查询的适用范围。', 'Organize evidence by brand, model and component.'],
     '/workspace/data': ['在同一处接入数据、导入文件并查看趋势与统计。', 'Connect sources, import files and explore trends in one place.'],
     '/workspace/commands': ['选择对象、配置任务、读取响应，再进入下一步。', 'Select an object, configure a task and inspect its response.'],
     '/workspace/records': ['保留本浏览器的操作轨迹与人工检查记录。', 'Keep local activity and user-reported inspection notes.'],
   };
-  const sub = subtitles[pathname] ?? subtitles['/'];
-  return <div className="wb-page"><header className="wb-page-heading"><div><p className="wb-eyebrow">SIJIA / FIELD WORKSPACE</p><h1>{route[lang]}</h1><p>{sub[lang === 'zh' ? 0 : 1]}</p></div><div className="wb-actions"><Link className="wb-button" to="/knowledge"><Search size={16} />{t('查阅知识库', 'Browse knowledge base')}</Link><Link className="wb-button wb-primary" to="/chat" state={{ machineType: '拖拉机', brand: work.brand?.name ?? '', model: work.model?.name ?? '', engineModel: '', faultCodes: [] }}>{t('开始诊断', 'Start diagnosis')}<ArrowRight size={16} /></Link></div></header>
+  const sub = subtitles[pathname];
+  return <div className="wb-page"><header className="wb-page-heading"><div><h1>{route[lang]}</h1>{sub && <p>{sub[lang === 'zh' ? 0 : 1]}</p>}</div><div className="wb-actions"><Link className="wb-button" to="/knowledge"><Search size={16} />{t('查阅知识库', 'Browse knowledge base')}</Link><Link className="wb-button wb-primary" to="/chat" state={{ machineType: '拖拉机', brand: work.brand?.name ?? '', model: work.model?.name ?? '', engineModel: '', faultCodes: [] }}>{t('开始诊断', 'Start diagnosis')}<ArrowRight size={16} /></Link></div></header>
     {work.storageError && <p className="wb-notice" role="alert">{t('浏览器未能保存更改：当前数据仅在内存中，请先导出，避免刷新丢失。', 'Browser storage failed. Changes are in memory only; export before refreshing.')}</p>}
     {!work.ready && <p className="wb-notice" role="status">{t('正在读取本地数据，读取完成前暂不能保存。', 'Loading local data; saving is paused until it finishes.')}</p>}
     {work.migrationCorruptRaw !== null && <p className="wb-notice" role="alert">{t('旧的本地数据损坏，未被覆盖；可先导出恢复材料，再重试迁移。', 'Saved local data is damaged and was not overwritten. Export the recovery copy, then retry migration.')} <button type="button" onClick={work.exportLegacyRecovery}>{t('导出恢复材料', 'Export recovery copy')}</button> <button type="button" onClick={() => void work.retryMigration()}>{t('重试迁移', 'Retry migration')}</button></p>}
@@ -86,19 +85,44 @@ export default function WorkbenchPage() {
 }
 
 function Overview() {
+  const { lang, t } = useCopy(), work = useWorkbench();
+  const [showStats, setShowStats] = useState(false);
+  return <>
+    <nav className="wb-quick-actions" aria-label={t('常用操作', 'Quick actions')}>
+      {workbenchRoutes.filter(item => ['/workspace/data', '/workspace/commands', '/workspace/records'].includes(item.path)).map(item =>
+        <Link key={item.path} to={item.path}><item.icon size={16} aria-hidden="true" />{item[lang]}</Link>)}
+    </nav>
+    <div className="wb-grid-two">
+      <Panel title={t('当前农机', 'Current machine')} action={<Link to="/workspace/assets">{t('管理农机', 'Manage machines')}<ArrowRight size={15} /></Link>}>
+        <ObjectPicker />
+        {work.model && <>
+          <dl className="wb-definition">
+            <div><dt>{t('归档证据', 'Archived entries')}</dt><dd>{work.model.entryCount}</dd></div>
+            <div><dt>{t('来源数量', 'Sources')}</dt><dd>{work.model.sourceCount}</dd></div>
+            <div><dt>{t('结构部件', 'Components')}</dt><dd>{work.model.components.length}</dd></div>
+          </dl>
+          <p className="wb-muted">{t('机型选择仅限定资料范围，仿真数据不能代表实车读数。', 'Machine selection sets the scope of references. Simulated data does not represent live vehicle readings.')}</p>
+        </>}
+      </Panel>
+      <Panel title={t('最近活动', 'Recent activity')} action={<Link to="/workspace/records">{t('全部记录', 'All records')}</Link>}><ActivityList activities={work.data.activities.slice(0, 4)} /></Panel>
+    </div>
+    <details className="wb-overview-stats" onToggle={event => setShowStats(event.currentTarget.open)}>
+      <summary>{t('查看工作台统计与采集趋势', 'Workspace statistics and trends')}</summary>
+      {showStats && <OverviewStats />}
+    </details>
+  </>;
+}
+
+function OverviewStats() {
   const { lang, t } = useCopy(), work = useWorkbench(), telemetry = useTelemetry({ modelId: 'diesel', partId: 'engine', window: '5m' });
   const totals = work.catalog?.totals;
   const summary = useKnowledgeSummary(totals?.entries);
-  const steps = [{ path: '/workspace/assets', zh: '选择农机', en: 'Select machine', text: t('品牌 · 型号 · 部件', 'Brand · model · part') }, { path: '/workspace/data', zh: '整理与分析', en: 'Prepare & analyze', text: t('接入 · 导入 · 趋势', 'Connect · import · trends') }, { path: '/chat', zh: '检索与诊断', en: 'Find evidence', text: t('现象 · 来源 · 建议', 'Symptoms · sources · advice') }, { path: '/workspace/records', zh: '记录与复核', en: 'Record & review', text: t('人工检查 · 导出', 'User checks · export') }];
   return <>
     <div className="wb-metrics">{[{ label: t('知识库', 'Knowledge base'), value: summary.total, note: t('归档、通识与研究摘录（不含书目）', 'Archive, learning and research notes; excludes bibliography'), icon: FileText }, { label: t('维修资料型号', 'Repair catalog models'), value: totals?.models, note: t('已有资料的型号或系列 · 非全机覆盖', 'Models or series with repair references; not full coverage'), icon: Tractor }, { label: t('仿真监测点', 'Simulated monitoring points'), value: fleetSummary.points, note: t(`${fleetSummary.devices} 台模拟设备 / ${fleetSummary.signalTypes} 种信号 · 未连接实车`, `${fleetSummary.devices} simulated devices / ${fleetSummary.signalTypes} signal types · no vehicle connected`), icon: Activity }, { label: t('本地数据集', 'Local datasets'), value: work.data.datasets.length, note: t('仅保存在本浏览器', 'Stored in this browser'), icon: Database }].map(({ label, value, note, icon: Icon }) => <div className="wb-metric" key={label}><div><span>{label}</span><Icon size={19} /></div><strong>{typeof value === 'number' ? <ScrollCount value={value} /> : '—'}</strong><small>{note}</small></div>)}</div>
     <p className="wb-muted">{t('归档与学习', 'Archive and learning')} {totals?.entries.toLocaleString() ?? '—'} · {t('正文研究知识', 'Research notes')} {summary.researchCount.toLocaleString()} · {t('文献元数据（未核验全文）', 'Literature metadata (full text unverified)')} {summary.literatureCount?.toLocaleString() ?? '—'}。<Link to="/knowledge">{t('查看知识库', 'Open knowledge base')}</Link></p>
     <p className="wb-muted">{t(`维修资料目录覆盖 ${totals?.models ?? '—'} 个型号或系列，仅统计已有资料的型号。`, `Repair catalog: ${totals?.models ?? '—'} models or series, based on available references.`)} <Link to="/workspace/assets">{t('检索型号档案', 'Browse model archive')}</Link> · <Link to="/workspace/data?source=fleet">{t('查看机群仿真', 'Explore fleet simulation')}</Link></p>
     {summary.failed && <p className="wb-notice" role="status">{t('文献统计读取失败，归档与学习统计仍可查看。', 'Literature count unavailable; archive and learning counts remain available.')} <button type="button" onClick={summary.retry}>{t('重试统计', 'Retry counts')}</button></p>}
-    <Panel title={t('一条清楚的工作路径', 'A connected workflow')} eyebrow="WORKFLOW" action={<span className="wb-tag">{t('4 个环节', '4 stages')}</span>}><div className="wb-workflow">{steps.map((s, i) => <Link to={s.path} key={s.path}><span className="wb-step-number">0{i + 1}</span><strong>{s[lang]}</strong><small>{s.text}</small><ChevronRight size={17} /></Link>)}</div></Panel>
-    <div className="wb-grid-two"><Panel title={t('采集趋势速览', 'Collection trend')} eyebrow="OBSERVATIONS" action={<Link to="/workspace/data">{t('查看全部', 'Explore all')} <ArrowRight size={15} /></Link>}><SourceNotice state={telemetry.connectionState} />{telemetry.series[0] ? <TrendChart points={telemetry.series[0].windowPoints} unit={telemetry.series[0].channel.unit} label={telemetry.series[0].channel.name[lang]} sampleMs={telemetry.catalog?.sampleMs} /> : <Empty>{t('正在等待演示采集源；没有样本时不填充虚构读数。', 'Waiting for the simulation source. No values are invented.')}</Empty>}</Panel>
-      <Panel title={t('对象与资料覆盖', 'Objects & evidence coverage')} eyebrow="MACHINE CONTEXT" action={<Link to="/workspace/assets">{t('管理选择', 'Select object')}<ArrowRight size={15} /></Link>}><ObjectPicker /><div className="wb-context-card"><Tractor size={34} /><div><strong>{work.model?.name ?? t('尚未选择型号', 'No model selected')}</strong><p>{work.brand?.name ?? t('先建立明确的查询上下文', 'Start with a clear machine context')}</p></div></div><dl className="wb-definition"><div><dt>{t('归档证据', 'Archived entries')}</dt><dd>{work.model?.entryCount ?? '—'}</dd></div><div><dt>{t('来源数量', 'Sources')}</dt><dd>{work.model?.sourceCount ?? '—'}</dd></div><div><dt>{t('结构部件', 'Components')}</dt><dd>{work.model?.components.length ?? '—'}</dd></div></dl><p className="wb-muted">{t('这里选择资料适用对象，不会将仿真通道绑定为该型号的真实读数。', 'This selects evidence scope, not a physical connection to simulated channels.')}</p></Panel></div>
-    <div className="wb-grid-two"><Panel title={t('快捷工作区', 'Quick workspaces')} eyebrow="TOOLS"><div className="wb-shortcuts">{workbenchRoutes.filter(r => ['/workspace/commands', '/fault-detection', '/models', '/knowledge'].includes(r.path)).map(r => <Link to={r.path} key={r.path}><r.icon size={22} /><strong>{r[lang]}</strong><ArrowRight size={16} /></Link>)}</div></Panel><Panel title={t('最近活动', 'Recent activity')} eyebrow="ACTIVITY" action={<Link to="/workspace/records">{t('全部记录', 'All records')}</Link>}><ActivityList activities={work.data.activities.slice(0, 4)} /></Panel></div>
+    <Panel title={t('采集趋势速览', 'Collection trend')} eyebrow="OBSERVATIONS" action={<Link to="/workspace/data">{t('查看全部', 'Explore all')} <ArrowRight size={15} /></Link>}><SourceNotice state={telemetry.connectionState} />{telemetry.series[0] ? <TrendChart points={telemetry.series[0].windowPoints} unit={telemetry.series[0].channel.unit} label={telemetry.series[0].channel.name[lang]} sampleMs={telemetry.catalog?.sampleMs} /> : <Empty>{t('正在等待演示采集源；没有样本时不填充虚构读数。', 'Waiting for the simulation source. No values are invented.')}</Empty>}</Panel>
   </>;
 }
 function ObjectPicker() {

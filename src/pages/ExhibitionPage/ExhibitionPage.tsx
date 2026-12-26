@@ -14,7 +14,6 @@ import {
   ArrowLeft,
   ArrowRight,
   ArrowUp,
-  ArrowUpRight,
   BookOpen,
   Check,
   ChevronRight,
@@ -141,6 +140,7 @@ export default function ExhibitionPage() {
   const [destination, setDestination] = useState<{ id: ZoneId; revision: number } | null>(null);
   const [reset, setReset] = useState(0);
   const [position, setPosition] = useState(initialDriveState);
+  const [mapOpen, setMapOpen] = useState(false);
   const [catalogOpen, setCatalogOpen] = useState(false);
   const { catalog, loading, failed, retry } = useKnowledgeCatalog('', catalogOpen);
   const [tractorOpen, setTractorOpen] = useState(false);
@@ -340,6 +340,7 @@ export default function ExhibitionPage() {
       setNotice(t('可使用浏览器菜单进入全屏。', 'Use your browser menu to enter full screen.'));
     }
   }
+  const showMap = mode === 'drive' || mapOpen;
   const selectedZone = WORLD_ZONES.find((zone) => zone.id === selected);
   const equipment = HALL_EXAMPLE_DEVICES.find(item => item.id === equipmentId);
   const equipmentZone = HALL_ZONES.find(item => item.id === equipment?.zone);
@@ -359,7 +360,7 @@ export default function ExhibitionPage() {
       <div className="expo-main">
         <div className="campus-heading">
           <div><p>SIJIA · CAMPUS</p><h1>{t('农机大厅', 'Agricultural machinery campus')}</h1></div>
-          <div className="campus-heading-actions"><Link to="/"><ArrowLeft size={15} />{t('返回工作台', 'Dashboard')}</Link><button type="button" onClick={() => document.getElementById('campus-equipment-catalog')?.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth' })}>{t('装备目录', 'Equipment directory')}<ArrowDown size={15}/></button><Link to="/workspace/assets">{t('农机对象', 'Machine objects')}<ArrowUpRight size={15}/></Link></div>
+          <div className="campus-heading-actions"><Link to="/"><ArrowLeft size={15} />{t('返回工作台', 'Dashboard')}</Link><button type="button" onClick={() => document.getElementById('campus-equipment-catalog')?.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth' })}>{t('装备目录', 'Equipment directory')}<ArrowDown size={15}/></button></div>
         </div>
         <section
           ref={stage}
@@ -593,8 +594,8 @@ export default function ExhibitionPage() {
               </Link>
             </FloatingPanel>
           )}</AnimatePresence>
-          <div className="expo-world-bottom">
-            <div className="expo-mini-map" aria-label={t('园区示意地图', 'Campus schematic map')}>
+          <div className={`expo-world-bottom${showMap ? '' : ' is-compact'}`}>
+            {showMap && <div className="expo-mini-map" aria-label={t('园区示意地图', 'Campus schematic map')}>
               <span className="expo-map-title">
                 <MapIcon size={12} />
                 {t('园区导览', 'CAMPUS MAP')}
@@ -630,12 +631,13 @@ export default function ExhibitionPage() {
                   <Navigation size={11} fill="currentColor" />
                 </span>
               </div>
-            </div>
+            </div>}
             <LiquidGlass lens variant="clear" displacementScale={30} className="expo-dock-glass" contentClassName="expo-world-dock" role="group" aria-label={t('空间控制', 'World controls')}>
-              <button type="button" aria-pressed={mode === 'overview' && !focus} onClick={overview}>
-                <Compass size={17} />
-                <span>{t('园区总览', 'Overview')}</span>
-              </button>
+              {mode === 'drive' || focus ? <button type="button" onClick={overview}>
+                <Compass size={17} /><span>{t('园区总览', 'Overview')}</span>
+              </button> : <button type="button" className="expo-map-toggle" aria-pressed={mapOpen} onClick={() => setMapOpen(value => !value)}>
+                <MapIcon size={17} /><span>{t('地图', 'Map')}</span>
+              </button>}
               <button type="button" className="nv-liquid-cta" aria-pressed={mode === 'drive'} onClick={startDrive}>
                 <Navigation size={16} />
                 <span>{t('驾驶漫游', 'Explore')}</span>
@@ -648,7 +650,7 @@ export default function ExhibitionPage() {
               <button ref={catalogTrigger} type="button" aria-expanded={catalogOpen} aria-controls="world-catalog" aria-label={t('查找资料', 'Find evidence')} title={t('查找资料', 'Find evidence')} onClick={() => { stopInput(); setMode('overview'); setCatalogOpen(value => !value); }}><Search size={17} /></button>
               <button type="button" onClick={() => void fullscreen()} aria-label={t('切换全屏', 'Toggle full screen')} title={t('切换全屏', 'Toggle full screen')}><Maximize size={17} /></button>
             </LiquidGlass>
-            <div className="expo-world-hint" aria-live="polite">
+            {showMap && <div className="expo-world-hint" aria-live="polite">
               {nearby ? (
                 <>
                   <i />
@@ -670,7 +672,7 @@ export default function ExhibitionPage() {
                   <small>{t('点击展区，发现更多', 'SELECT A ZONE TO DISCOVER MORE')}</small>
                 </>
               )}
-            </div>
+            </div>}
           </div>
           {mode === 'drive' && (
             <div
