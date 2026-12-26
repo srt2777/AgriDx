@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import { loadArchive } from '../server/knowledge/archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
@@ -36,11 +36,30 @@ interface Manifest {
 }
 const digest = (value: string | Uint8Array) => createHash('sha256').update(value).digest('hex');
 const manifest = JSON.parse(fs.readFileSync(`${index}/采集记录/20261015_新增2000条正文知识.json`, 'utf8')) as Manifest;
-const entries = readArchiveEntries(index).trim().split(/\r?\n/).map((s) => JSON.parse(s) as Entry);
 const sources = new Map((JSON.parse(fs.readFileSync(`${index}/sources.json`, 'utf8')) as Source[]).map((s) => [s.source_id, s]));
 const batchIds = new Set(manifest.entries.map((p) => p.entry_id));
-const batch = entries.filter((e) => batchIds.has(e.entry_id));
-const chunks = new Map(loadArchive().chunks.map((chunk) => [chunk.entryId!, chunk]));
+
+// Inspect every row, but don't keep unrelated editions or the full JSONL strings alive
+// while the catalog and retrieval snapshot are in use.
+function selectBatch(read: (file: string) => string) {
+  const rows: Entry[] = [];
+  let total = 0;
+  const excluded: string[] = [];
+  for (const file of archiveEntryFiles(index)) {
+    for (const line of read(file).split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      const entry = JSON.parse(line) as Entry;
+      total++;
+      if (batchIds.has(entry.entry_id)) rows.push(entry);
+      if (entry.entry_id.startsWith('KB2000-') && ['SRC-CHC-NX510-FEB2024', 'SRC-QX-QY210PRO-V01'].includes(entry.source_id)) {
+        excluded.push(entry.entry_id);
+      }
+    }
+  }
+  return { rows, total, excluded };
+}
+const { rows: batch, total, excluded } = selectBatch(file => fs.readFileSync(`${index}/${file}`, 'utf8'));
+const chunks = new Map(loadArchive().chunks.filter(chunk => batchIds.has(chunk.entryId!)).map(chunk => [chunk.entryId!, chunk]));
 
 test('the 2000-entry expansion preserves the baseline repository bytes and all existing fact documents', () => {
   assert.equal(manifest.added_entries, 2000);
@@ -100,6 +119,16 @@ test('each new fact retains an explicit source, original page, scope and truthfu
   }
 });
 
+test('browser snapshots carry the same 2000 fact bodies as server retrieval', () => {
+  const snapshot = createKnowledgeSnapshot();
+  const browser = selectBatch(file => snapshot[`/${index}/${file}`]);
+  assert.equal(browser.total, total);
+  assert.deepEqual(browser.rows, batch);
+  for (const path of new Set(batch.map((e) => e.knowledge_path))) {
+    assert.equal(snapshot[`/${path}`], fs.readFileSync(path, 'utf8'), path);
+  }
+});
+
 test('every added fact is reachable in its existing model and component without fabricating part associations', () => {
   loadKnowledgeCatalog();
   const hierarchy = JSON.parse(fs.readFileSync(`${index}/hierarchy.json`, 'utf8')) as {
@@ -123,16 +152,9 @@ test('every added fact is reachable in its existing model and component without 
   }
 });
 
-test('browser snapshots carry the same 2000 fact bodies as server retrieval and keep scope conflicts excluded', () => {
-  const snapshot = createKnowledgeSnapshot();
-  const browserEntries = archiveEntryFiles(index).flatMap(file => snapshot[`/${index}/${file}`]
-    .split(/\r?\n/).filter((line: string) => line.trim()).map((line: string) => JSON.parse(line) as Entry));
-  assert.deepEqual(browserEntries.filter((e: Entry) => batchIds.has(e.entry_id)), batch);
-  for (const path of new Set(batch.map((e) => e.knowledge_path))) {
-    assert.equal(snapshot[`/${path}`], fs.readFileSync(path, 'utf8'), path);
-  }
+test('retrieval includes the new facts and keeps scope conflicts excluded', () => {
   loadKnowledgeBase();
-  assert.equal(stats().archivedEntries, entries.length);
+  assert.equal(stats().archivedEntries, total);
   for (const source of manifest.sources_reviewed) {
     const entry = batch.find((e) => e.entry_id === source.entry_ids[0])!;
     const metadata = sources.get(entry.source_id)!;
@@ -170,5 +192,5 @@ test('the reconciled collection has exactly 2000 tractor facts and excludes inde
     assert.ok(!/配套|导航|辅助转向/.test(`${source.document_type ?? ''} ${source.role ?? ''}`), entry.entry_id);
     assert.ok(!['SRC-CHC-NX510-FEB2024', 'SRC-QX-QY210PRO-V01'].includes(entry.source_id), entry.entry_id);
   }
-  assert.ok(!entries.some(entry => entry.entry_id.startsWith('KB2000-') && ['SRC-CHC-NX510-FEB2024', 'SRC-QX-QY210PRO-V01'].includes(entry.source_id)));
+  assert.deepEqual(excluded, []);
 });
