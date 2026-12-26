@@ -55,7 +55,7 @@
 
 ### 关联 PR
 
-- 见分支 `codex/sijia-atlas-ui-20261226` 的合入记录。
+- [PR #720](https://github.com/srt2777/AgriDx/pull/720)。
 
 ### 部署记录
 

@@ -22,7 +22,7 @@ export default function FieldDesk() {
   ];
   return <div className="expo-page field-desk" data-ui-version="new">
     <section className="field-hero" aria-labelledby="desk-heading">
-      <img src={publicAsset('field-morning.webp')} fetchPriority="high" alt="" width="2172" height="724" />
+      <img src={publicAsset('images/field-morning.webp')} fetchPriority="high" alt="" width="2172" height="724" />
       <div>
         <span className="field-eyebrow">SIJIA</span>
         <h1 id="desk-heading">{zh ? '农机工作台' : 'Field desk'}</h1>

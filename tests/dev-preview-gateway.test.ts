@@ -57,3 +57,17 @@ test('JavaScript与GLB使用正确MIME，HEAD和上游失败保留边界', async
   assert.equal((await servePreview(new Request('https://preview.example/'), async () => new Response('', { status: 302 }))).status, 502);
   assert.equal((await servePreview(new Request('https://preview.example/'), async () => { throw new Error('network'); })).status, 502);
 });
+
+test('农机工作台的首屏配图可通过开发网关读取', async () => {
+  const desk = readFileSync(new URL('../src/pages/ExhibitionPage/FieldDesk.tsx', import.meta.url), 'utf8');
+  const src = desk.match(/publicAsset\(['"]([^'"]+\.webp)['"]\)/)?.[1];
+  assert.ok(src);
+  const image = readFileSync(new URL(`../public/${src}`, import.meta.url));
+  const response = await servePreview(new Request(`https://preview.example/${src}`), async url => {
+    assert.equal(new URL(url).pathname, `/srt2777/AgriDx/dev-preview-built/${src}`);
+    return new Response(image);
+  });
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('content-type'), 'image/webp');
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()), image);
+});
