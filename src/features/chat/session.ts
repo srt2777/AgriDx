@@ -4,6 +4,7 @@ import type { DiagnosticReply } from '../../../shared/diagnosis';
 import { isDiagnosisMode } from '../../../shared/diagnosis';
 import { KNOWLEDGE_ROLES } from '../../../shared/knowledge-catalog';
 import { isRecord } from '../../lib/api-client';
+import { MAX_QUESTION_LENGTH } from './limits';
 
 export interface ChatMessage {
   id: string;
@@ -34,7 +35,7 @@ export interface ChatSession {
 
 export const STORAGE_KEY = '__app_srt27_chat_history';
 export const META_KEY = '__app_srt27_chat_meta';
-export const MAX_QUESTION_LENGTH = 2000;
+export { MAX_QUESTION_LENGTH };
 export const MAX_ATTACHMENT_BYTES = 16_384;
 export interface DiagnosticTextAttachment { name: string; text: string }
 export const MACHINE_TYPES_ZH = ['拖拉机', '联合收割机', '插秧机', '植保机', '新能源农机', '无人农机', '其他'];

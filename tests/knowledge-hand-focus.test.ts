@@ -433,3 +433,41 @@ test('握拳静止时小幅来回抖动不拨转，缓慢拖动保留完整位�
   for (let i = 30; i < 60; i++) total += drag(.397 + (i - 29) * .001, i)?.x ?? 0;
   near(total, .03 * Math.PI * 1.6);
 });
+
+test('张手静止时单帧误判不放大，连续张开仍在下一帧响应，慢帧不叠加等待', () => {
+  for (const hz of [15, 30, 60]) {
+    const f = createHandFocus();
+    const sample = (i: number, openness: number, fingers = 4) =>
+      f.update({ palm: { x: .5, y: .5 }, quality: .9, fingers, openness }, i * 1000 / hz)!;
+    const start = sample(0, .32);
+    sample(1, .33);
+    near(sample(2, .89, 5).zoom, start.zoom);
+    near(sample(3, .32).zoom, start.zoom);
+    near(sample(4, .64).zoom, start.zoom);
+    assert.ok(sample(5, .74).zoom > start.zoom + .9);
+    assert.ok(sample(6, .84).zoom > start.zoom + 1.5);
+    sample(7, .84);
+    assert.ok(sample(15, 1, 5).zoom > 5.5);
+  }
+});
+
+test('低帧率时有效张手的大幅位移先确认再移动，不把慢帧判成手离开', () => {
+  const hand = (x: number): HandSample => ({
+    fingers: 5, openness: .8, quality: 1, palm: { x, y: .5 },
+  });
+  const f = createHandFocus();
+  const start = f.update(hand(.5), 0)!;
+  const jump = f.update(hand(.68), 280);
+  assert.ok(jump?.held);
+  near(jump.x, start.x);
+  near(jump.zoom, start.zoom);
+  const next = f.update(hand(.68), 535)!;
+  assert.ok(!next.held && next.x < .29);
+  assert.equal(f.update(undefined, 800), undefined);
+
+  // A delayed isolated detection cannot prolong a genuinely missing hand.
+  f.update(hand(.5), 1000);
+  assert.ok(f.update(hand(.68), 1250)?.held);
+  assert.equal(f.update(undefined, 1290), undefined);
+  near(f.update(hand(.35), 2600)!.x, graphPosition({ x: .35, y: .5 }).x);
+});

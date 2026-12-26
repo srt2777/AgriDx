@@ -1,7 +1,7 @@
 import { fleetSummary } from '../../../shared/fleet-simulation';
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Activity, ArrowRight, Check, ChevronRight, Database, Download, FileText, Info, RefreshCw, Search, ShieldCheck, Tractor, Trash2, Workflow } from 'lucide-react';
+import { Activity, ArrowRight, Check, ChevronRight, Database, Download, FileText, Info, Orbit, RefreshCw, Search, ShieldCheck, Tractor, Trash2, Workflow } from 'lucide-react';
 import { useLang } from '@/hooks/useLang';
 import { useTelemetry } from '@/hooks/useTelemetry';
 import { useWorkbench } from '@/features/workbench/WorkbenchContext';
@@ -89,6 +89,7 @@ function Overview() {
   const [showStats, setShowStats] = useState(false);
   return <>
     <nav className="wb-quick-actions" aria-label={t('常用操作', 'Quick actions')}>
+      <Link to="/knowledge?view=graph"><Orbit size={16} aria-hidden="true" />{t('知识图谱', 'Knowledge graph')}</Link>
       {workbenchRoutes.filter(item => ['/workspace/data', '/workspace/commands', '/workspace/records'].includes(item.path)).map(item =>
         <Link key={item.path} to={item.path}><item.icon size={16} aria-hidden="true" />{item[lang]}</Link>)}
     </nav>

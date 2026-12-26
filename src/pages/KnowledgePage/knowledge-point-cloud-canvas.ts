@@ -16,7 +16,7 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
   for (let i = 0; i < total; i++) {
     const offset = i * 3;
     const x = positions[offset], y = positions[offset + 1], z = positions[offset + 2];
-    const radiusPhase = 2 * Math.atan2(z, x) + Math.hypot(x, y, z) * 2.1 + y * 1.4;
+    const radiusPhase = 2 * Math.atan2(y, x) - 7.1 * Math.sqrt(Math.hypot(x, y, z)) + z * 2;
     const sparklePhase = x * 87 + y * 151 + z * 59;
     const phaseOffset = i * 4;
     phases[phaseOffset] = Math.round(127 * Math.cos(radiusPhase));
@@ -43,6 +43,11 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
       const { width, height, data } = pixels;
       const cx = width * (focus?.x ?? .5), cy = height * (focus?.y ?? .5);
       const zoom = focus?.zoom ?? 1;
+      // Screen-space radius after magnification. Match the shader without
+      // another square root per point or a separate overlay canvas.
+      const edge = .39 + .085 * (zoom - 1);
+      const inverseSpan = zoom > 1 ? 1 / (zoom - 1) : 0;
+      const strength = Math.min(1, zoom - 1);
       const brightness = Math.min(1.4, Math.max(.77, Math.sqrt(width * height / (3 * total))));
       data.fill(0);
       const waveCos = Math.cos(time * 1.48) / 127, waveSin = Math.sin(time * 1.48) / 127;
@@ -58,7 +63,9 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
         const dx = sx - cx, dy = sy - cy;
         const scale = zoom > 1 ? lensScale(dx * dx + dy * dy, radius, zoom) : 1;
         const px = Math.round(cx + dx * scale), py = Math.round(cy + dy * scale);
-        const detail = (scale - 1) / Math.max(1, zoom - 1);
+        const inward = (scale - 1) * inverseSpan;
+        const detail = inward * strength;
+        const rim = scale > 1 ? Math.max(0, 1 - Math.abs(1 - inward - edge) * 11) * strength : 0;
         const selectedPoint = i === selected;
         const phaseOffset = i * 4;
         // Only time changes per frame. The phase offsets belong to the points.
@@ -68,8 +75,9 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
         const glintFourth = glintBase * glintBase * glintBase * glintBase;
         const wave = waveCube * waveCube * waveBase;
         const glint = glintFourth * glintFourth * glintFourth * glintBase * glintBase;
+        const sweep = rim * rim * (.45 + .55 * wave);
         const light = Math.min(.98, (.31 + .47 * wave + .32 * glint) * brightness *
-          Math.min(1.55, 3.1 / depth) + .54 * detail);
+          Math.min(1.55, 3.1 / depth) + .54 * detail + .47 * sweep);
         // A single write for ordinary samples keeps the fallback responsive
         // on a CPU. Small highlights only surround existing bright points.
         if (!selectedPoint && !pointExtent && detail < .18 && (total > 240_000 || light < .87)) {
@@ -89,9 +97,9 @@ export function createCanvasPointPainter(canvas: HTMLCanvasElement, positions: F
         // Ease the halo in continuously, even for a large lens.
         const radiusSquared = selectedPoint ? 25 : 1 + Math.max(0, detail - .59) * 8;
         const halo = pointExtent || selectedPoint ? 1 : Math.min(1, Math.max(0, (detail - .18) * 2.4, (light - .87) * 7));
-        const red = selectedPoint ? 255 : tints[offset];
-        const green = selectedPoint ? 245 : tints[offset + 1];
-        const blue = selectedPoint ? 219 : tints[offset + 2];
+        const red = selectedPoint ? 255 : Math.min(255, tints[offset] + sweep * 97);
+        const green = selectedPoint ? 245 : Math.min(255, tints[offset + 1] + sweep * 54);
+        const blue = selectedPoint ? 219 : Math.min(255, tints[offset + 2] + sweep * 26);
         for (let dy = -extent; dy <= extent; dy++) {
           const row = py + dy;
           if (row < 0 || row >= height) continue;

@@ -4,7 +4,7 @@ import { parseKnowledgeCatalog } from './catalog-validation';
 import { readPointStream } from './point-stream';
 
 export interface DecodeJob {
-  kind: 'catalog' | 'points';
+  kind: 'catalog' | 'points' | 'verify-catalog';
   view: KnowledgeViewManifest;
   bytes: ArrayBuffer;
 }
@@ -45,6 +45,9 @@ export async function decodeView({ kind, bytes, view }: DecodeJob, signal: Abort
   signal.throwIfAborted();
   assertCatalogGeneration(data, view);
   parseKnowledgeCatalog(data.catalog);
+  // A graph only needs the integrity check. Do not clone an entire
+  // machine directory back into the page just to discard it there.
+  if (kind === 'verify-catalog') return true as const;
   shareComponentData(data.catalog.brands);
   return data;
 }
