@@ -1,3 +1,5 @@
+import { axleInquiry } from './axle-inquiry';
+import { axleEntry, axleReference } from '../knowledge/axle-chart';
 import { sha256Hex } from '../../shared/sha256';
 import { chooseCompleteAnswer } from '../../agent/learning/answer-rewards';
 import { isAnswerStyle, type AnswerStyle } from '../../shared/answer-preference';
@@ -241,13 +243,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // a changed machine and any explicit request for AI on the ordinary path.
     const canReadChart = canIntake && !report && !context.completedLookup;
     const sri = canReadChart ? sriInquiry(history, scope) : undefined;
-    const chart = sri ?? (canReadChart ? rimInquiry(history, scope) : undefined);
+    const axle = canReadChart && !context.switchedMachine ? axleInquiry(history, scope) : undefined;
+    const chart = axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined);
+    const chartTopic = axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';
     // A tyre marking next to the repeated model can look like a second
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
     const boltQuery = canReadChart && !chart && !context.switchedMachine ? gradeFollowUp(history) : undefined;
     const edition = canReadChart && !chart && !boltQuery && !context.switchedMachine ? editionInquiry(history, scope) : undefined;
-    const query = boltQuery ?? edition?.query ?? (chart?.reply ? (sri ? '挡位车速查表' : '轮距查表') : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
+    const query = boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
     const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
@@ -345,7 +349,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
     const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
-      row.entryId?.includes(sri ? '-SRI-' : '-RIM-') && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+      (axle ? axleEntry.test(row.entryId ?? '') : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
     if (canClarify && (chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
@@ -427,7 +431,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       // the original source boundary in the evidence panel and in history.
       if (displayed.length === 1 && payload.provider === 'knowledge-base' && payload.knowledgeSources.length === 1) {
         const row = displayed[0];
-        const reference = rimTreadReference(row, scope.model) ?? sriSpeedReference(row, scope.model);
+        const axle = axleReference(row, scope.model);
+        // Only this exact citation may abbreviate supporting pages. The
+        // evidence panel and saved sources still carry the full locator.
+        if (axle && row.entryId && row.applicability === 'matched' && hasIndexedReference(row) &&
+            referenceVerification(row.status) === 'verified' && payload.diagnosticReply?.sourceNote === axle.citation) {
+          usedIds.add(row.entryId);
+        }
+        const reference = rimTreadReference(row, scope.model) ?? sriSpeedReference(row, scope.model) ?? axle;
         if (reference && row.applicability === 'matched' && row.entryId && usedIds.has(row.entryId) &&
             payload.diagnosticReply?.sourceNote === reference.citation) {
           payload.knowledgeSources[0].answerScope = reference.conditions;
@@ -506,8 +517,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const replyPlan = (route = coordination) => {
       if (chart?.reply && route.route === 'local') return chart.reply;
       if (chartMiss && route.route === 'local') return {
-        topic: sri ? '挡位车速查表' : '轮距查表',
-        understanding: sri ? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :
+        topic: chartTopic,
+        understanding: axle ? '没有与这些条件完全吻合的已核验表值。请核对随车手册印次、序列号范围和胎侧标记，不要按邻近档位估算。' : sri ? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :
           '没有找到与这组轮胎、轮辋和手册版次同时吻合的轮距。请核对胎侧有没有 VF、IF 或其他后缀，以及图上的位置号。',
         questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
       };
@@ -533,6 +544,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
         priorReports: memory?.priorReports,
       });
+      if (axle?.question && reply.supportLevel === 'reference_only' && axleEntry.test(displayed[0]?.entryId ?? '')) {
+        reply.topic = scope.model + ' 轮胎查表';
+      }
       if (sri?.question && reply.supportLevel === 'reference_only' && displayed[0]?.entryId?.includes('-SRI-')) {
         reply.topic = scope.model + ' 挡位车速';
       }

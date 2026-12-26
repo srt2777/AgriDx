@@ -1,3 +1,4 @@
+import { axleBook, axleEntry, axleIndexKeys } from './axle-chart';
 /**
  * 本地轻量 RAG
  *
@@ -44,6 +45,7 @@ let positionsByEntryId = new Map<string, number[]>();
 let positionsByExactCell = new Map<string, number[]>();
 let sriChartManuals = new Set<string>();
 let rimChartManuals = new Set<string>();
+let axleChartManuals = new Set<string>();
 let positionsByBrand = new Map<string, number[]>();
 let positionsByModel = new Map<string, number[]>();
 let seriesPendingPositions: number[] = [];
@@ -157,7 +159,8 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     // A separately cited edition has its own validated figure line but
     // no primary search terms. Use that exact cell, never its sibling's.
     requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)) ??
-      (figures.length === 1 && sriSpeedIndexKeys(figures[0]) ? figures[0] : undefined),
+      (figures.length === 1 && (sriSpeedIndexKeys(figures[0]) || axleEntry.test(chunk.entryId ?? '') && axleIndexKeys(figures[0]))
+        ? figures[0] : undefined),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
     // Match every discriminator read by archiveApplicability, including
@@ -239,6 +242,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   positionsByExactCell = new Map();
   sriChartManuals = new Set();
   rimChartManuals = new Set();
+  axleChartManuals = new Set();
   positionsByBrand = new Map();
   positionsByModel = new Map();
   seriesPendingPositions = [];
@@ -257,9 +261,10 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (!manual) return;
     const groups = view.requiredSubjects;
     const rim = rimTreadIndexKey(groups);
-    const keys = rim ? [rim] : sriSpeedIndexKeys(groups);
+    const axle = axleEntry.test(view.chunk.entryId ?? '') ? axleIndexKeys(groups) : undefined;
+    const keys = rim ? [rim] : axle ?? sriSpeedIndexKeys(groups);
     if (!keys) return;
-    (rim ? rimChartManuals : sriChartManuals).add(manual);
+    (rim ? rimChartManuals : axle ? axleChartManuals : sriChartManuals).add(manual);
     for (const key of keys) {
       const matches = positionsByExactCell.get(key) ?? [];
       if (matches.at(-1) !== position) matches.push(position);
@@ -871,7 +876,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
   const weightSubjects = weightChartSubjects(subjectQuery);
-  const pressureSubjects = pressureChartSubjects(subjectQuery);
+  const pressureSubjects = pressureChartSubjects(axleBook.test(query) ? query : subjectQuery);
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
   const rimTread = rimTreadSubjects(subjectQuery);
   const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
@@ -963,11 +968,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     scope.manualNumbers?.length === 1 && rimChartManuals.has(scope.manualNumbers[0]);
   const exactSriCell = !requestedIds.size && sri.size === 3 && scope.models.length === 1 &&
     scope.manualNumbers?.length === 1 && sriChartManuals.has(scope.manualNumbers[0]);
-  const exactCell = exactRimCell || exactSriCell;
+  const exactAxleCell = !requestedIds.size && pressureSubjects.size > 0 && scope.models.length === 1 &&
+    scope.manualNumbers?.length === 1 && axleChartManuals.has(scope.manualNumbers[0]);
+  const exactCell = exactRimCell || exactSriCell || exactAxleCell;
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
     : exactCell
-      ? positionsByExactCell.get([...(exactRimCell ? rimTread : sri)].join('＋')) ?? []
+      ? positionsByExactCell.get([...(exactRimCell ? rimTread : exactAxleCell ? pressureSubjects : sri)].join('＋')) ?? []
       : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
@@ -999,6 +1006,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // A standalone rear-wheel or ground-speed cell request must not pick
     // up unrelated repair instructions elsewhere in the same manual.
+    // The shared table index also contains 7210R-era tyre entries. Do
+    // not let a requested ID, a similar grade or a vector bypass this gate.
+    const axle = axleEntry.test(c.entryId ?? '');
+    if (axle !== exactAxleCell || axle && (!indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
+        !scope.machineSerial || scope.manualIssues?.length !== 1 || scope.manualIssues[0] !== c.requiredManualIssue ||
+        c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
         (!exactRimCell || !scope.brand || scope.nonEnglishManual ||

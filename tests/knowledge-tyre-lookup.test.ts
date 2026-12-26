@@ -1,3 +1,4 @@
+import { axleIndexKeys, axleSubjects } from '../server/knowledge/axle-chart';
 import { changesMachine } from '../shared/machine-change';
 import { rimTreadSubjects, rimTreadLocator } from '../server/knowledge/rim-tread';
 import assert from 'node:assert/strict';
@@ -48,4 +49,37 @@ test('6R 轮辋识别保存胎号、位置与前桥版本，拒绝混合或超�
 test('另换一台车和换车胎、车轮不能混淆', () => {
   for (const text of ['我另换一台拖拉机', '另外个车，换成 7R', '换辆车', '换个车问', '另一辆车']) assert.ok(changesMachine(text));
   for (const text of ['我得换个车轮', '另外一个车胎', '换车胎', '换个车灯', '方向盘歪了']) assert.equal(changesMachine(text), false);
+});
+
+test('7R 210 的胎侧标记、整桥档位和联装列必须全部命中，不借 7210R 的压力表', () => {
+  const text = '后轮第48组VF650/75R42三联胎，载荷指数170，速度级别D，实测轴荷4536kg，基准胎压是多少？';
+  const selectors = ['胎压规格后vf650/75r42三联胎', '胎压组别48', '胎压等级170d', '胎压轴荷4536'];
+  assert.deepEqual([...axleSubjects(text)], selectors);
+  assert.equal(sevenRTyreField('7R 210，' + text, { brand: '约翰迪尔' }), undefined);
+  assert.equal(sevenRTyreField('7R，' + text, machine), 'pressure');
+  assert.equal(axleSubjects(text.replace('VF650/75R42', 'LSW1000/45R32')).size, 4);
+  assert.equal(axleSubjects(text.replace('VF650/75R42', '320/105R54')).size, 4);
+  const keys = axleIndexKeys([[selectors[0]], [selectors[1]], [selectors[2], '胎压等级170b'], ['胎压轴荷4536,4763']]);
+  assert.equal(keys?.length, 8);
+  assert.ok(keys?.includes(selectors.join('＋')));
+  assert.ok(!keys?.some(key => key.includes('4537')));
+  for (const unsafe of ['，转向发飘', '，制动异常', '，Mitas', '，特瑞堡', '，仿佛是双胎', '，实测轴荷4800kg',
+    '，犁沟内', '，还能继续吗', '，怎么打气', '，前装载机', '，速度级别B', '，另一个是170A8']) {
+    assert.equal(axleSubjects(text + unsafe).size, 0, unsafe);
+  }
+  for (const invalid of [text.replace('后轮', '前轮'), text.replace('VF', 'HD'), text.replace('kg', 'lb'),
+    text.replace('轴荷', '单胎重量'), text.replace('轴荷', '整机重量'), text.replace('170', '170或171'),
+    text.replace('4536kg', '约4536kg'), text.replace('速度级别D，', ''), text.replace('载荷指数170，', '')]) {
+    assert.equal(axleSubjects(invalid).size, 0, invalid);
+  }
+});
+
+test('按原表每胎载荷查值，不把整桥重量或非额定胎压当成载荷指数', () => {
+  const text = '双胎，载荷指数180，最大额定胎压下每条轮胎的最大载荷是多少？';
+  assert.deepEqual([...axleSubjects(text)], ['胎载指数180', '胎载布置双胎']);
+  assert.deepEqual(axleIndexKeys([['胎载指数179', '胎载指数180'], ['胎载布置双胎']]),
+    ['胎载指数179＋胎载布置双胎', '胎载指数180＋胎载布置双胎']);
+  for (const invalid of [text.replace('每条轮胎', '整车'), text.replace('最大额定胎压', '60 kPa'),
+    text.replace('每条轮胎', '整桥'), text.replace('双胎', '单胎或双胎'), text.replace('指数180', '指数180至185'),
+    text + '，外侧轮胎漏气', text + '，轴荷5500公斤']) assert.equal(axleSubjects(invalid).size, 0, invalid);
 });

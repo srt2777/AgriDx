@@ -2308,3 +2308,101 @@ test('版次、市场和燃料相冲突时不引用其他配置，缺驾驶室�
   assert.match(missing.diagnosticReply!.questions[0].text, /驾驶室/);
   assert.equal(missing.knowledgeSources.length, 0);
 });
+
+test('同值跨册共用一条，随车版本决定来源、原页及适用范围，不能用邻格或跨版异值', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const field = '前轮320/85R38单胎，载荷指数143，速度级别B，实测轴荷3855kg，原表基准胎压是多少？';
+  const identity = { brand: '约翰迪尔', model: '8R 230', machineType: '拖拉机' };
+  for (const [header, source, page, printed] of [
+    ['随车手册欧洲版 OMTA30775 G3，整机序列号240001，', 'SRC-JD-OMTA30775-G3-EU', '223', '80A-1'],
+    ['随车手册英文出口版 OMRE593213 J1，整机序列号200001，', 'SRC-JD-OMRE593213-J1-EXPORT', '217', '80A-1'],
+  ]) {
+    for (const diagnosisMode of ['auto', 'knowledge_only']) {
+      const answer = await service(parseDiagnosticRequest({ ...identity, diagnosisMode, messages: [{ role: 'user', content: header + field }] }));
+      assert.equal(answer.knowledgeSources.length, 1);
+      const row = answer.knowledgeSources[0];
+      assert.equal(row.entryId, 'KB-JD-OMTA30775-G3-TP-P223-001');
+      assert.equal(row.usage, 'answer-evidence');
+      assert.equal(row.sourceId, source);
+      assert.match(row.answerScope!, /8R 230，随车/);
+      assert.match(row.answerScope!, new RegExp(header.match(/\d{6}，$/)![0].slice(0, -1)));
+      assert.equal(answer.diagnosisTrace?.aiAttempts, 0);
+      assert.equal(answer.diagnosticReply?.supportLevel, 'reference_only');
+      assert.match(answer.diagnosticReply!.understanding, /3855 kg，原表基准胎压 179 kPa/);
+      assert.ok(answer.diagnosticReply?.sourceNote.includes('物理第' + page + '页，印刷第' + printed + '页'));
+    }
+    for (const wrong of [
+      header + field.replace('3855', '3856'), header + field.replace('单胎', '三联胎'),
+      header + field.replace('320/85R38', 'IF320/85R38'), header + field + '，带前装载机',
+      header + field + '，Trelleborg', header + field + '，已经爆胎', header + field.replace('速度级别B', '速度级别D'),
+      header.replace(/整机序列号\d+，/, '') + field, header.replace(/整机序列号\d+/, '整机序列号199999') + field,
+      header.replace(/G3|J1/, 'Z8') + field, header.replace(/G3|J1/, '') + field,
+      header + '前轮第43组420/85R34单胎，载荷指数142，速度级别A8，实测轴荷2267kg，基准胎压是多少？',
+      header + 'KB-JD-OMTA30775-G3-TP-P223-001，' + field.replace('3855', '3910'),
+    ]) assert.ok(!retrieve(wrong, 5, identity).some(row => /-(?:TP|LOAD)-P/.test(row.entryId ?? '')), wrong);
+  }
+});
+
+test('7R 的口语追问只补缺项，保存准确的单个轴荷，轮胎破损或换车时结束查表', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const machine = { brand: '约翰迪尔', model: '7R 210', machineType: '拖拉机' };
+  const messages: { role: 'user' | 'assistant'; content: string }[] = [];
+  const send = async (content: string) => {
+    messages.push({ role: 'user', content });
+    const response = await service(parseDiagnosticRequest({ ...machine, messages }));
+    messages.push({ role: 'assistant', content: response.choices[0].message.content });
+    return response;
+  };
+  for (const [q, want] of [
+    ['我这台前轮打几个气啊？', '完整规格'], ['VF380/80R38', '同一侧'], ['单胎', '载荷指数'],
+    ['154D', '实测轴荷'], ['2041公斤', '手册封面'], ['OMTA30581 H3', '整机序列号'],
+  ]) {
+    const response = await send(q);
+    assert.equal(response.knowledgeSources.length, 0);
+    assert.equal(response.diagnosticReply?.questions.length, 1);
+    assert.ok(response.diagnosticReply?.questions[0].text.includes(want), response.choices[0].message.content);
+  }
+  const answer = await send('135001');
+  assert.equal(answer.knowledgeSources[0]?.entryId, 'KB-JD-OMTA30581-H3-TP-P207-009');
+  assert.equal(answer.knowledgeSources[0]?.usage, 'answer-evidence');
+  assert.match(answer.diagnosticReply!.understanding, /整桥轴荷 2041 kg，原表基准胎压 83 kPa/);
+  assert.match(answer.diagnosticReply!.understanding, /另查修正/);
+  messages.splice(-2);
+  const stop = await send('不知道');
+  assert.deepEqual(stop.knowledgeSources, []);
+  assert.match(stop.diagnosticReply!.understanding, /不能套用/);
+  messages.splice(-2);
+  const hazard = await send('轮胎开裂了，还能继续开吗？');
+  assert.equal(hazard.coordination?.route, 'safe');
+  assert.deepEqual(hazard.knowledgeSources, []);
+  messages.splice(-2);
+  const changed = await send('换了台8R 230，整机序列号240001');
+  assert.doesNotMatch(changed.choices[0].message.content, /83 kPa/);
+  assert.ok(!changed.knowledgeSources.some(row => row.entryId?.includes('OMTA30581')));
+});
+
+test('核对载荷指数、安装方式、跨机型限制及整机序列号边界', async () => {
+  const identity = { machineType: '拖拉机', brand: '约翰迪尔', model: '7R 210' };
+  const front = '随车手册北美版 OMTA30581 H3，整机序列号140000，前轮第42组320/85R38单胎，载荷指数143，速度级别A8，实测轴荷1814kg，基准胎压是多少？';
+  assert.equal(retrieve(front, 5, identity)[0]?.entryId, 'KB-JD-OMTA30581-H3-TP-P206-001');
+  for (const q of [front.replace('140000', '140001'), front.replace('140000', '135000'), front.replace('北美版', '欧洲版'),
+    front.replace('第42组', '第43组')]) assert.ok(!retrieve(q, 5, identity).some(row => row.entryId?.includes('-TP-')));
+  for (const model of ['7R 310', '7R 350', '7210R']) {
+    assert.ok(!retrieve(front, 5, { ...identity, model }).some(row => row.entryId?.includes('-TP-')));
+  }
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const header = '欧洲版随车手册 OMTA30775 G3，整机序列号240001，';
+  for (const [q, expected] of [
+    ['后轮三联胎，载荷指数137，最大额定胎压下每条轮胎最大载荷多少？', /每条轮胎最多承载 1886 kg/],
+    ['双胎，载荷指数190，最大额定胎压下每条轮胎最大载荷多少？', /6820 kg.*179 和胎侧指数/],
+    ['后轮第47组380/90R50三联胎，载荷指数151，速度级别A8，实测轴荷3856kg，原表基准胎压是多少？', /3856 kg，原表基准胎压 41 kPa/],
+  ] as const) {
+    const response = await service(parseDiagnosticRequest({ ...identity, model: '8R 230', messages: [{ role: 'user', content: header + q }] }));
+    assert.equal(response.knowledgeSources.length, 1);
+    assert.match(response.diagnosticReply!.understanding, expected);
+    assert.equal(response.knowledgeSources[0]?.usage, 'answer-evidence');
+  }
+});
