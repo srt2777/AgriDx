@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { loadKnowledgeBase } from '../server/knowledge/retriever';
+import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 import { tractorCards } from '../server/knowledge/card-archive';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import type { DiagnosticRequest } from '../server/diagnosis/request';
@@ -94,6 +94,32 @@ test('NorTrac 连写和分写保留完整型号，前驱动桥与螺栓条件不
       const miss = await local(mode)(q);
       assert.doesNotMatch(miss.text, /7 L|77\.7|6211N|J20A/, q);
       assert.ok(!miss.refs.some(r => r.sourceId === 'SRC-NORTRAC-YFXT40-50OMAN-EN'));
+    }
+  }
+});
+
+test('按条目和原始双机型标题回查液压泵时，每台车及发动机都须匹配', () => {
+  loadKnowledgeBase();
+  for (const model of ['ME300', 'ME304']) {
+    const context = { machineType: '拖拉机', brand: '东方红', model };
+    for (const [engine, suffix, other] of [['ZN390T', '004', 'JD390'], ['JD390', '005', 'ZN390T']]) {
+      const id = 'KB-YTO-ME30-35-RU-FIELD-P010-' + suffix;
+      const query = '查阅 ' + id;
+      const heading = engine + ' 液压泵型号和旋向（ME300、ME304）';
+      for (const detail of [heading, '实装发动机型号 ' + engine]) {
+        const hit = retrieve(query + '，' + detail, 1, context)[0];
+        assert.equal(hit?.entryId, id, detail);
+        assert.equal(hit?.sourceId, 'SRC-YTO-ME30-35-RU');
+        assert.equal(hit?.engineModel, engine);
+      }
+      const lookup = query + '，' + heading;
+      assert.equal(retrieve(lookup, 1, { ...context, model: 'ME300/ME304' })[0]?.entryId, id);
+      assert.deepEqual(retrieve(lookup, 1, { ...context, model: 'ME324' }), []);
+      assert.deepEqual(retrieve(lookup, 1, { ...context, engineModel: other }), []);
+      for (const detail of ['', other, heading + '，另有 ' + other, heading + '，ME324', '拼装机，' + heading,
+        heading.replace('ME304', 'ME324'), heading.replace('ME300', 'ME320'), heading.replace('旋向', '安装')]) {
+        assert.deepEqual(retrieve(query + '，' + detail, 1, context), [], query + detail);
+      }
     }
   }
 });

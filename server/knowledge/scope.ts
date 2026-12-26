@@ -61,6 +61,21 @@ const BRAND_ALIASES: Record<string, string[]> = {
 };
 
 let indexedEngineNames = new Set<string>();
+// Only a verbatim, verified group title can explain a second model in
+// a lookup. A similar heading, a different ID or any extra words cannot.
+let compactGroupLookups = new Set<string>();
+function compactHeadings(chunks: KnowledgeChunk[]) {
+  const keys: string[] = [];
+  for (const row of chunks) {
+    if (row.sourceId !== 'SRC-YTO-ME30-35-RU' || !hasIndexedReference(row) || !row.entryId ||
+        referenceVerification(row.status) !== 'verified' || row.models?.length !== 2) continue;
+    const prefix = row.entryId + '｜';
+    if (!row.heading.startsWith(prefix) || !row.heading.endsWith('（' + row.models.join('、') + '）')) continue;
+    const title = row.heading.slice(prefix.length);
+    keys.push(title, '查阅 ' + row.entryId + '，' + title);
+  }
+  return keys;
+}
 let indexedManualReference: RegExp | undefined;
 let indexedReferenceIds = new Set<string>();
 
@@ -287,6 +302,7 @@ export function collectIndexedModels(chunks: KnowledgeChunk[]) {
   return {
     manualReferences,
     inquiryTopics: collectInquiryTopics(chunks),
+    compactGroupLookups: compactHeadings(chunks),
     engineNames: [...new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] :
       Object.values(sriModelEngines(chunk) ?? {}).flat()))],
     referenceIds: [...new Set(chunks.flatMap(chunk => [chunk.entryId, chunk.sourceId]).filter((id): id is string => Boolean(id)))],
@@ -304,6 +320,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
 export function configureModelVocabulary(data: ReturnType<typeof collectIndexedModels>, sources: readonly ArchiveSource[]): void {
   const nextReportIndex = indexTrialReports(sources, data.trials);
   indexedEngineNames = new Set(data.engineNames);
+  compactGroupLookups = new Set(data.compactGroupLookups);
   const numericBrands = new Map<string, Set<string>>();
   for (const source of sources) {
     const brand = source.brand && canonicalBrand(source.brand);
@@ -1046,12 +1063,18 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const contextModels = explicitModel ? [...new Set(declaredModels({
     model: normalizeNationalEmissions(explicitModel).replace(/国三|国四/g, ''),
   }).filter(Boolean).map(canonicalModel))] : [];
-  const queryModels = modelsIn(queryIdentity);
-  const models = contextModels.length ? contextModels : queryModels;
+  // In a registered heading JD390 is the engine, not a third tractor.
+  // Keep the engine check and require the row to support the entire pair.
+  const groupTitle = compactGroupLookups.has(query.trim());
+  const queryModels = modelsIn(groupTitle ?
+    queryIdentity.replace(/\b(?:JD390|ZN390T)\b/g, ' ') : queryIdentity);
   // This pair is an explicitly documented product alias, not a shared-manual model range.
   const modelIdentity = (model: string) => model === 'qy210pro' ? 'qybd2.5sd' : model;
   const contextIdentities = new Set(contextModels.map(modelIdentity));
-  const modelConflict = contextIdentities.size > 0 && queryModels
+  const printedGroup = contextIdentities.size === 1 && queryModels.length === 2 &&
+    queryModels.some(model => contextIdentities.has(modelIdentity(model))) && groupTitle;
+  const models = contextModels.length && !printedGroup ? contextModels : queryModels;
+  const modelConflict = !printedGroup && contextIdentities.size > 0 && queryModels
     .filter((model) => model !== '国三' && model !== '国四')
     .some((model) => !contextIdentities.has(modelIdentity(model)));
   const brandConflict = Boolean(explicitBrand && queryBrands.some((queryBrand) => queryBrand !== brand));
@@ -1867,8 +1890,12 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
     // Page 8 lists engines by model pair. Page 10 lists two different
     // pumps for the first pair, so the actual engine must be known there.
     if (engine && !scope.engineModels?.includes(engine)) return undefined;
-    if (scope.engineModels?.length && (scope.models.length !== 1 ||
-        !matchingCompactEngine(scope.models[0], scope.engineModels))) return undefined;
+    // A printed heading can name both tractors. Only match a group when
+    // the row specifies one engine, that engine fits every named machine
+    // and the row's allowed-model check below covers the whole group.
+    const supplied = scope.engineModels;
+    if (supplied?.length && (!scope.models.length || (!engine && scope.models.length > 1) ||
+        !scope.models.every(machine => matchingCompactEngine(machine, supplied)))) return undefined;
   }
   if (chunk.requiredEngineSerialRange && !engineSerialMatches(scope.engineSerial, chunk.requiredEngineSerialRange)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
