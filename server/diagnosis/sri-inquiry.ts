@@ -21,10 +21,15 @@ type Step = keyof typeof fields;
 type Details = Partial<Record<Step, string>>;
 type Intake = { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined };
 const splitByFactory = /^OMAL(?:226005|226045|225932|225902|226029|229676|225926|229717|226282) /;
+// These MX charts distinguish factory fitment even for regular gears.
+// The handover question about a later installation is a different axis.
+const mxFactoryBook = /^OMAL234(?:790|820|828) /;
 const datedCovers = new Map([
   ['OMAL243791', '10JUL2026'], ['OMAL243722', '10JUL2026'], ['OMAL243816', '10JUL2026'],
   ['OMAL243767', '10JUL2026'], ['OMAL243731', '10JUL2026'], ['OMAL243692', '10JUL2026'],
   ['OMAL243877', '03JUL2026'], ['OMAL243842', '30JUN2026'],
+  ['OMAL234790', '07AUG2026'], ['OMAL234820', '07AUG2026'], ['OMAL234828', '07AUG2026'],
+  ['OMAL234641', '07AUG2026'], ['OMAL234699', '07AUG2026'],
 ]);
 // The catalogue identifies the download. It is not the ISSUE on the
 // cover. Ask for the latter and keep the question intact.
@@ -54,8 +59,9 @@ function next(d: Details): Step | undefined {
   const order: Step[] = ['gear', 'mode', 'transmission', 'rating', 'count', 'book'];
   if (d.book && d.rating === '40 km/h 版' && d.count === '24/24' &&
     /^(?:POWRQUAD|AUTOQUAD)PLUS$/.test(d.transmission ?? '')) {
-    if (splitByFactory.test(d.book)) order.push('factory');
-    if (datedCovers.has(d.book.split(' ')[0]) && !d.book.startsWith('OMAL243842 ')) order.push('installation');
+    if (splitByFactory.test(d.book) || mxFactoryBook.test(d.book) && d.transmission === 'AUTOQUADPLUS') order.push('factory');
+    else if (d.book.startsWith('OMAL243') && datedCovers.has(d.book.split(' ')[0]) &&
+        !d.book.startsWith('OMAL243842 ')) order.push('installation');
   }
   if (d.book?.startsWith('OMAL232873 ') && d.transmission === 'POWRQUAD' &&
       d.rating === '40 km/h 版' && d.count === '24/24') order.push('factory');
@@ -130,9 +136,10 @@ function parse(step: Step, raw: string, ordinal?: string) {
 export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model).toUpperCase();
   if (!model || canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
-  const hasTables = /^6M(?:95|105|110|115|125|130|140|145|150|155|165|175|180|185|195|200|220|240|H155)$/.test(model) ||
+  const hasTables = /^6R(?:110|120|130|140|150|145|155|165|175|195|215)$/.test(model) ||
+    /^6M(?:95|105|110|115|125|130|140|145|150|155|165|175|180|185|195|200|220|240|H155)$/.test(model) ||
     /^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R|(?:090|095|100|105|110|115)[MR]C|(?:105|115|125)[MR]|(?:140|210)M|155MH)$/.test(model);
-  if (!hasTables && model !== '6M210' && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
+  if (!hasTables && model !== '6M210' && model !== '6R185' && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
   const d: Details = {};
   const label = model + ' 挡位车速';
   let start = history.length - 1;
@@ -183,13 +190,21 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       }
       return;
     }
+    // A free-text 6R model can be absent from the local model registry.
+    // Do not carry the selector of the previous tractor into its lookup.
+    if ([...original.matchAll(/\b6R\s*\d{3}\b/gi)].some(hit => archiveModelKey(hit[0]) !== model.toLowerCase())) {
+      return reply('问题里的 6R 型号和已选机型不一致。请先对一下机身标牌，确认要查哪台车。');
+    }
     const given = resolveScope(original, scope);
     if (given.identityConflict || given.ambiguous || given.nonEnglishManual ||
         given.models.length !== 1 || given.models[0] !== model.toLowerCase()) return;
     if ((shortened || marker) && given.manualIssues?.length) return;
     const finish = (question: string, index: number): Intake | undefined => {
-      if (!/\bOMAL232873\s+(?:(?:ISSUE|版次|版本)\s*)?J5\b/i.test(question) ||
-          ![...selectors].some(key => /^表速配置pw4024x[sc]$/.test(key))) {
+      const powrQuad = /\bOMAL232873\s+(?:(?:ISSUE|版次|版本)\s*)?J5\b/i.test(question) &&
+        [...selectors].some(key => /^表速配置pw4024x[sc]$/.test(key));
+      const autoQuad = /\bOMAL234(?:790|820|828)\s+(?:(?:ISSUE|版次|版本)\s*)?07AUG2026\b/i.test(question) &&
+        [...selectors].some(key => /^表速配置aq4024x[sc]$/.test(key));
+      if (!powrQuad && !autoQuad) {
         return index === history.length - 1 ? { question } : undefined;
       }
       if (index === history.length - 1) return reply('挡位和手册已记下。', 'factory');
@@ -223,6 +238,9 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   const match = /^(常规|普通|爬行)?((?:[A-F](?:区|段|组|范围)?)?R?[1-8]|[A-D](?:区|段|组|范围)?R)?[挡档](?:一般|大概|正常|理论上|到底|能|可以|是|的|下|车速|速度|时速)*(?:跑多快|走多快|能跑多少|跑多少|走多少|跑几码|车速多少|多少)(?:公里|码|啊|呀|呢|来着)?$/.exec(first);
   if (!match) return;
   if (!hasTables) {
+    if (model === '6R185' && start === history.length - 1) {
+      return reply('已核验的分挡表题没有列出 6R 185。请核对手册编号和车速表列明的机型，不能按 6R 175 或 6R 195 的读数估算。');
+    }
     if (model === '6M210' && start === history.length - 1) {
       return reply('当前已核验的车速表没有覆盖 6M 210。请核对机身型号及随车手册封面编号，不能按相邻机型估算。');
     }

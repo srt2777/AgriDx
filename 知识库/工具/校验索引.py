@@ -297,7 +297,12 @@ def check_conditions(record):
                 'scope.condition', f'{field}条件无效', field)
 
 
-def check_evidence_market(record, source):
+def check_evidence_publication(record, source):
+    if 'required_manual_issue' in record:
+        issue = record['required_manual_issue']
+        require(valid_manual_issue(issue) and issue in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I) and
+                source.get('required_manual_issue', issue) == issue,
+                'scope.condition', '条目指定版次须与来源版次一致', 'required_manual_issue')
     if 'required_market' in record:
         market = record['required_market']
         require(market in ('AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA', 'EXPORT') and check_models(record.get('models')) and
@@ -341,7 +346,7 @@ def check_models(models):
 
 EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
                   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'emission_stage',
-                  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source'}
+                  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'corroborates_web_source'}
 
 
 MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|52121611/\d{2}|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
@@ -452,7 +457,7 @@ def check_editions(entry, primary, sources, body):
         require(source and source.get('brand') == primary.get('brand') and sid not in used_sources,
                 'entry.source', f'分册来源未登记、重复或品牌不同：{sid}', 'edition_evidence')
         used_sources.add(sid)
-        check_evidence_market(edition, source)
+        check_evidence_publication(edition, source)
         check_single_row(edition, edition['summary'])
         models = edition.get('models')
         require(check_models(models) and check_models(source.get('models')) and set(models) <= set(source['models']),
@@ -831,11 +836,6 @@ class ArchiveAudit:
                 require(serial_limit(source.get('minimum_machine_serial'), entry['maximum_machine_serial'],
                                      source.get('maximum_machine_serial')),
                         'scope.serial', '条目终止整机序列号超出来源范围', 'maximum_machine_serial')
-            if 'required_manual_issue' in entry:
-                require(valid_manual_issue(entry['required_manual_issue']) and
-                        entry['required_manual_issue'] in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I) and
-                        source.get('required_manual_issue', entry['required_manual_issue']) == entry['required_manual_issue'],
-                        'scope.condition', '条目指定版次须与来源版次一致', 'required_manual_issue')
             if 'required_manual_number' in entry:
                 require(entry['required_manual_number'] in manual_numbers(source),
                         'scope.condition', '手册编号须与来源版本一致', 'required_manual_number')
@@ -846,7 +846,7 @@ class ArchiveAudit:
                 require(entry['required_brake_system'] == 'air' and check_models(entry.get('models')),
                         'scope.condition', '气刹条目须标注已知制动系统及精确适用机型', 'required_brake_system')
             check_conditions(entry)
-            check_evidence_market(entry, source)
+            check_evidence_publication(entry, source)
             for field in ['configuration', 'drive_configuration', 'emission_stage']:
                 require(not entry.get(field) or not source.get(field) or entry[field] == source[field],
                         'scope.condition', f'条目与来源的{field}条件冲突', field)

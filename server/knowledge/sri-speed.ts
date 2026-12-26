@@ -44,7 +44,7 @@ export function sriSpeedSubjects(text: string): ReadonlySet<string> {
       mode === 'c' && (factory === 'n' || syncro && gear.startsWith('d'))) return empty;
   // Reject extra values, uncertainty, actual observations, repair requests
   // and instructions. Do not turn an underspecified question into a reading.
-  const rest = q.replace(/\b(?:john\s*deere|jd|6mh\s*155|6m\s*0?\d{2,3}|6\d{3}(?:[mr][hc]?))\b/g, ' ')
+  const rest = q.replace(/\b(?:john\s*deere|jd|6mh\s*155|6[rm]\s*0?\d{2,3}|6\d{3}(?:[mr][hc]?))\b/g, ' ')
     .replace(/约翰迪尔|迪尔|拖拉机|欧洲(?:\/出口)?版|欧版|北美(?:\/出口)?版|英文版|英语|英文|随车|操作|使用|说明书|手册|原表|查表|查一下|请查|请问|表列|表内|理论|地面速度|行驶速度|时速|车速|表速|挡速|跑多快|变速箱|传动|轮胎|读数|数值|对应|多少|什么|是多少|版本|版|为|是|的|在|时|[\s,，。?、:()]/g, '');
   if (rest) return empty;
   return new Set(['表速配置' + kind + rate + count + factory + mode, '表速胎径' + sri, '表速挡位' + gear]);

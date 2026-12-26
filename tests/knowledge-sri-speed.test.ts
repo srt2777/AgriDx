@@ -4,6 +4,7 @@ import { sriConflictingRow, sriSpeedReading, sriSpeedIndexKeys, sriSpeedReferenc
 import { matchesManualLookupTerm } from '../server/knowledge/evidence';
 import { validManualIssue } from '../server/knowledge/manual-issue';
 import { archiveModelKey } from '../server/knowledge/scope';
+import { sriMissReason } from '../server/knowledge/sri-availability';
 import { sriInquiry } from '../server/diagnosis/sri-inquiry';
 import { resolveDiagnosticContext, type DiagnosticHistoryMessage } from '../server/knowledge/conversation';
 
@@ -332,4 +333,51 @@ test('旧表与传动规格不一致时只解释精确命中项，不能替换�
   assert.equal(sriConflictingRow({ ...row, applicability: 'pending' }, q), false);
   assert.equal(sriConflictingRow({ ...row, text: row.text.replace('边界', '查值') }, q), false);
   assert.equal(sriConflictingRow({ ...row, text: row.text + '\n' + row.text }, q), false);
+});
+
+test('6R 表格保留完整封面日期，AutoQuad PLUS 40 的原配情况独立于当前挡位', () => {
+  const mx = { ...model, model: '6R 110' };
+  const request = '6R 110 随车手册 OMAL234790 07AUG2026。AutoQuad PLUS 40 km/h 版 24/24，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
+  assert.equal(key(request), '表速配置aq4024xs＋表速胎径700＋表速挡位a1');
+  assert.match(followModel(mx, request)?.reply?.questions[0].text ?? '', /出厂时有没有配/);
+  const short = request.replace('07AUG2026', '07AUG26');
+  assert.match(followModel(mx, short)?.reply?.questions[0].text ?? '', /完整日期/);
+  const answered = followModel(mx, short, '封面是 07AUG2026', '出厂未配爬行变速箱')?.question;
+  assert.ok(answered?.includes('OMAL234790 07AUG2026'));
+  assert.equal(key(answered!), '表速配置aq4024ns＋表速胎径700＋表速挡位a1');
+  assert.equal(followModel(mx, request, '后装爬行变速箱')?.question, undefined);
+  assert.equal(followModel(mx, request.replace('常规挡', '爬行挡'), '出厂未配爬行变速箱')?.question, undefined);
+  assert.match(followModel(mx, request.replace('6R 110', '6R 120'))?.reply?.understanding ?? '', /型号和已选机型不一致/);
+  assert.equal(followModel(mx, request.replace('40 km/h', '50 km/h'))?.question, request.replace('40 km/h', '50 km/h').normalize('NFKC'));
+  assert.match(followModel({ ...model, model: '6R 185' }, '我这车一挡能跑多快')?.reply?.understanding ?? '', /没有列出 6R 185/);
+});
+
+test('6R 口语追问区分出厂配置和后装，其他表按原字段查证', () => {
+  const mx = { ...model, model: '6R 110' };
+  const start = ['我这车一挡能跑多快', 'A1', '常规挡', 'AutoQuad PLUS', '40', '24/24', 'OMAL234790 07AUG2026'];
+  const prompt = followModel(mx, ...start)?.reply?.questions[0];
+  assert.deepEqual(prompt?.options, ['出厂配爬行变速箱', '出厂未配爬行变速箱', '不清楚']);
+  const answer = followModel(mx, ...start, '原厂带的', '700')?.question;
+  assert.equal(key(answer ?? ''), '表速配置aq4024ws＋表速胎径700＋表速挡位a1');
+  const mr = { ...model, model: '6R 195' };
+  const direct = followModel(mr, '常规挡能跑多快', 'BR2', 'DirectDrive', '50', '24/24', 'OMAL234699 07AUG2026', '975')?.question;
+  assert.equal(key(direct ?? ''), '表速配置dd5024xs＋表速胎径975＋表速挡位br2');
+});
+
+test('6R 的待核原因只说明所查分册、表题和条件，不能落到相邻传动或挡位', () => {
+  const q = '欧洲版 OMAL234790 07AUG2026。AutoQuad PLUS 50 km/h 版 24/24，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
+  assert.match(sriMissReason(q, '6R 110') ?? '', /50D-16.*限速脚注/);
+  assert.match(sriMissReason(q.replace('欧洲版', '北美版'), '6R 110') ?? '', /市场不一致/);
+  assert.equal(sriMissReason(q.replace('07AUG2026', '07AUG26'), '6R 110'), undefined);
+  assert.equal(sriMissReason(q.replace('700', '750'), '6R 110'), undefined);
+  assert.equal(sriMissReason(q.replace('A1', 'A8'), '6R 110'), undefined);
+  assert.equal(sriMissReason(q.replace('OMAL234790', 'OMAL219392'), '6R 110'), undefined);
+  assert.equal(sriMissReason(q.replace('理论车速是多少', '行驶速度突然下降要怎么修'), '6R 110'), undefined);
+  const na = q.replace('欧洲版 OMAL234790', '北美版 OMAL234828');
+  assert.match(sriMissReason(na, '6R 150') ?? '', /封面.*出版目录/);
+  const six = q.replace('OMAL234790', 'OMAL234699').replace('50 km', '40 km')
+    .replace('AutoQuad PLUS', 'DirectDrive').replace('700', '925').replace('A1', 'CR7');
+  assert.match(sriMissReason(six, '6R 195') ?? '', /50D-19.*两个单位/);
+  assert.equal(sriMissReason(six.replace('CR7', 'CR6'), '6R 195'), undefined);
+  assert.equal(sriMissReason(six, '6R 165'), undefined);
 });
