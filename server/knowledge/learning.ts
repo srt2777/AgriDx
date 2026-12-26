@@ -30,6 +30,8 @@ export function loadLearningEntries(root = process.cwd()): LearningEntry[] {
   const ids = new Set<string>();
   const conceptUris = new Set<string>();
   for (const index of LEARNING_INDEXES) {
+    // These indexed names always use "/" on Windows, Node and the browser snapshot.
+    const directory = index.slice(0, index.lastIndexOf('/'));
     const rows: unknown[] = fs.readFileSync(path.join(root, index), 'utf8').split(/\r?\n/).filter(line => line.trim()).map(line => JSON.parse(line));
     if (!rows.length) throw new Error(`通识索引为空：${index}`);
     for (const row of rows) {
@@ -43,6 +45,7 @@ export function loadLearningEntries(root = process.cwd()): LearningEntry[] {
         typeof relative !== 'string' || !/^docs\/tractor-knowledge\/(?:(?:expansion-(?:5000|875)|small-tractor)\/)?\d{2}\.md$/.test(relative)) {
         throw new Error(`通识索引编号、定位或用途无效：${String(id)}`);
       }
+      if (relative.slice(0, relative.lastIndexOf('/')) !== directory) throw new Error(`通识正文目录不符：${id}`);
       if (!documents.has(relative)) {
         const file = fs.realpathSync(path.resolve(root, relative));
         const within = path.relative(boundary, file);
@@ -64,7 +67,6 @@ export function loadLearningEntries(root = process.cwd()): LearningEntry[] {
       }
       if (terminology) conceptUris.add(item.source_uri as string);
       const field = index.includes('/small-tractor/');
-      if (path.posix.dirname(relative) !== path.posix.dirname(index)) throw new Error(`通识正文目录不符：${id}`);
       const guidance = field ? { ...references.get(String(item.source_id)), section: item.source_locator } : undefined;
       if (guidance && (item.source_kind !== 'public-guidance' || !isGuidanceCitation(guidance) ||
           typeof item.source_anchor !== 'string' || !item.source_anchor.trim() || typeof item.review !== 'string' || !item.review.trim())) {
