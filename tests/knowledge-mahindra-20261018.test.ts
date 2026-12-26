@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 
@@ -10,7 +10,7 @@ const manifest = JSON.parse(fs.readFileSync(`${index}/采集记录/20261018_两�
   added_entries: number; stages: { entry_ids: string[] }[];
 };
 const ids = manifest.stages.flatMap(s => s.entry_ids);
-const archive = loadArchive().chunks;
+const archive = readOnlyArchive();
 const batch = archive.filter(c => ids.includes(c.entryId ?? ''));
 loadKnowledgeBase();
 

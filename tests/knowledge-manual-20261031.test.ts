@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { buildDiagnosticReply } from '../server/diagnosis/reply';
 import { decideCoordination } from '../server/knowledge/coordination';
@@ -9,7 +9,7 @@ import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 
 const sourceId = 'SRC-NH-T1254B-T1404B-91783224';
-const batch = loadArchive().chunks.filter(chunk => chunk.sourceId === sourceId);
+const batch = readOnlyArchive().filter(chunk => chunk.sourceId === sourceId);
 loadKnowledgeBase();
 
 test('说明书两批有236个独立编号、人工选页、逐项候选及型号边界', () => {

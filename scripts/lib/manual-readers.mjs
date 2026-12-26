@@ -60,3 +60,15 @@ export const manualReaders = Object.freeze([
   'wode-air-brake-scope.test.ts',
   'yto-shifeng-manual-lookup.test.ts',
 ]);
+
+// Historical batches compare a standalone loadArchive() with the retriever.
+// Keep the second data set out of the manual readers' process. Members share
+// the fixture in tests/helpers/read-only-archive.ts and never mutate it.
+export const batchReaders = Object.freeze([
+  'knowledge-continuation-20261016.test.ts',
+  'knowledge-mahindra-20261018.test.ts',
+  'knowledge-mahindra-20261019.test.ts',
+  'knowledge-manual-20261031.test.ts',
+  'knowledge-sync10-20261017.test.ts',
+  'lf1504-expansion.test.ts',
+]);

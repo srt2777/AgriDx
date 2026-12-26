@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
 
 const index = '知识库/整理后的知识库/农用拖拉机知识库';
 const record = JSON.parse(fs.readFileSync(`${index}/采集记录/20261015_LF1504缺口补充.json`, 'utf8')) as { entry_ids: string[] };
-const archive = loadArchive().chunks;
+const archive = readOnlyArchive();
 const batch = archive.filter(chunk => record.entry_ids.includes(chunk.entryId ?? ''));
 const context = { machineType: '拖拉机', brand: '东方红', model: 'LF1504' };
 loadKnowledgeBase();
