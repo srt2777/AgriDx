@@ -2,9 +2,18 @@ import type { KnowledgeChunk } from './types';
 
 type SpeedScope = Pick<KnowledgeChunk, 'entryId' | 'requiredManualNumber' | 'engineModel' | 'models' | 'scopeBoundary'>;
 
-// These ten publications list the engine options by exact tractor model.
+// Only these editions use the later specification tables. They change
+// both the engine variants and the aftertreatment exceptions. Keep this
+// scope local to their wheel charts, including secondary citations.
+function laterRim(view: SpeedScope) {
+  return !!view.entryId && /-RIM-P\d+-\d+$/.test(view.entryId) &&
+    /^OMAL(?:219(?:392|616|620|652)|226(?:029|282))$/.test(view.requiredManualNumber ?? '');
+}
+
+// The earlier publications list the engine options by exact tractor model.
 // Only their indexed speed and wheel tables have this validated layout.
 export function hasSeries6TableScope(view: SpeedScope) {
+  if (laterRim(view)) return true;
   return !!view.entryId && /-(?:SRI|RIM)-P\d+-\d+$/.test(view.entryId) &&
     /^OMAL(?:2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/.test(view.requiredManualNumber ?? '');
 }
@@ -26,7 +35,10 @@ export function sriModelEngines(view: SpeedScope): Record<string, string[]> | un
     const matches = segments.filter(piece => piece.startsWith(prefix));
     if (matches.length !== 1) return {};
     const engines = matches[0].slice(prefix.length).split(' 或 ');
-    if (engines.some(name => !/^(?:4045HL(?:289|490|496|497|500)|6068HL286)$/.test(name))) return {};
+    const pattern = laterRim(view)
+      ? /^(?:4045HL(?:289|50[0-6]|55[56])|6068HL(?:289|49[89]|501|504|506|508|555))$/
+      : /^(?:4045HL(?:289|490|496|497|500)|6068HL286)$/;
+    if (engines.some(name => !pattern.test(name)) || new Set(engines).size !== engines.length) return {};
     if (engines.some(needsNoAftertreatment) && !lines[0].includes('仅用于无尾气净化系统的对应机型。')) return {};
     result[model.toLowerCase()] = engines;
   }
@@ -34,7 +46,7 @@ export function sriModelEngines(view: SpeedScope): Record<string, string[]> | un
 }
 
 function needsNoAftertreatment(name: string) {
-  return name === '4045HL289' || name === '6068HL286';
+  return name === '4045HL289' || name === '6068HL286' || name === '6068HL289';
 }
 
 export function sriEngineDescription(engines?: readonly string[]) {

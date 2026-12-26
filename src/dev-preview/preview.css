@@ -13,7 +13,7 @@
   border-radius: 20px;
   background: var(--card);
   color: var(--foreground);
-  font: 11px/1.6 system-ui, sans-serif;
+  font: 11px/1.6 var(--ui-font);
   box-shadow: 0 2px 12px #0003;
 }
 .dev-preview-status button {
@@ -29,3 +29,22 @@
 .dev-preview-status .preview-privacy-toggle { padding: 0 3px; background: transparent; }
 .preview-privacy { position: absolute; bottom: calc(100% + 10px); left: 0; right: 0; padding: 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); font-size: 12px; line-height: 1.7; }
 @media (max-width: 540px) { .dev-preview-status { flex-wrap: wrap; justify-content: center; gap: 4px 8px; } }
+
+/* A full-screen scene has no shell header. Reserve its rightmost controls
+   for the preview links and keep the steering pad free. */
+body:has(.showroom-page) .dev-preview-status {
+  inset: calc(.5rem + env(safe-area-inset-top)) .5rem auto auto;
+  transform: none; height: 44px; gap: .25rem; padding: 0;
+  color: var(--surface-ink); background: transparent; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none;
+}
+body:has(.showroom-page) .dev-preview-status :is(a,.preview-privacy-toggle) {
+  display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+  border-radius: var(--field-radius); color: var(--surface-blue); background: var(--surface-sheet); border: 1px solid var(--surface-rule);
+}
+body:has(.showroom-page) .dev-preview-status :is(a,.preview-privacy-toggle):hover { background: var(--surface-tint); }
+body:has(.showroom-page) .dev-preview-status > span, body:has(.showroom-page) .dev-preview-status a > span { display: none; }
+body:has(.showroom-page) .dev-preview-status .preview-privacy {
+  position: fixed; inset: calc(4rem + env(safe-area-inset-top)) .5rem auto auto;
+  max-width: calc(100vw - 1rem); color: var(--surface-ink); background: var(--surface-sheet);
+  border-radius: var(--field-panel-radius); box-shadow: var(--field-popover-shadow);
+}

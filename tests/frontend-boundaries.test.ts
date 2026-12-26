@@ -11,7 +11,7 @@ import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
 
 const layoutSource = readFileSync(new URL('../src/components/Layout.tsx', import.meta.url), 'utf8');
 const appSource = readFileSync(new URL('../src/app.tsx', import.meta.url), 'utf8');
-const oldShellSource = readFileSync(new URL('../src/ui/WorkspaceShell.tsx', import.meta.url), 'utf8');
+const shellSource = readFileSync(new URL('../src/components/NewVersionShell.tsx', import.meta.url), 'utf8');
 
 function memoryStorage(initial: Record<string, string> = {}) {
   const values = new Map(Object.entries(initial));
@@ -177,22 +177,21 @@ test('四级目录拒绝畸形嵌套数组与选择结果，不让成功HTTP造�
   assert.throws(() => parseKnowledgeCatalog({ ...catalog, totals: { ...catalog.totals, sources: -1 } }));
 });
 
-test('旧版独立侧栏，新版大厅与功能路由共用同一外框', () => {
-  assert.match(oldShellSource, /<PrimaryNavigation classic/);
+test('首页、知识库、诊断与工作台只挂载一个新版外框', () => {
+  assert.match(shellSource, /<PrimaryNavigation /);
   const sidebarLinks = [...PRIMARY_LINKS, ...NAV_GROUPS.flatMap(group => [...group.links])];
   for (const route of ['/knowledge', '/chat', '/models', '/version-history']) {
     assert.match(appSource, new RegExp(`path="${route.slice(1)}"`), `missing route ${route}`);
-    assert.ok(sidebarLinks.some(item => item.path === route), `classic shell does not link ${route}`);
+    assert.ok(sidebarLinks.some(item => item.path === route), `missing link ${route}`);
   }
-  assert.match(layoutSource, /<WorkbenchProvider>[\s\S]*\{uiVersion === 'new' \? <NewVersionShell mainContentRef=\{mainContentRef\} \/> : <WorkspaceShell mainContentRef=\{mainContentRef\} \/>\}/);
-  assert.match(layoutSource, /const mainContentRef = knowledgeContent \? attachKnowledge : undefined;/);
-  assert.match(layoutSource, /\{knowledgeContent && createPortal\(outlet, knowledgeContent\)\}/);
-  assert.equal((layoutSource.match(/createPortal\(/g) ?? []).length, 1);
-  assert.doesNotMatch(layoutSource, /return <Outlet \/>/);
-
-  assert.match(oldShellSource, /data-ui-version="old"/);
-  assert.doesNotMatch(oldShellSource, /data-ui-version="new"|new-version-shell/);
-  assert.match(oldShellSource, /<Outlet \/>/);
+  for (const section of ['overview', 'assets', 'data', 'commands', 'records']) {
+    assert.ok(appSource.includes(`'${section}'`));
+    assert.ok(sidebarLinks.some(item => item.path === `/workspace/${section}`));
+  }
+  assert.match(layoutSource, /<WorkbenchProvider><NewVersionShell \/><\/WorkbenchProvider>/);
+  assert.doesNotMatch(layoutSource + shellSource, /uiVersion|WorkspaceShell|createPortal|mainContentRef|VersionSwitch/);
+  assert.match(shellSource, /data-ui-version="new"/);
+  assert.equal(shellSource.match(/<Outlet \/>/g)?.length, 1);
 });
 
 const streamEnvelope = { ...answer, provider: 'deepseek', model: 'stream-model', answerMode: 'general-guidance', knowledgeChunks: 2 };

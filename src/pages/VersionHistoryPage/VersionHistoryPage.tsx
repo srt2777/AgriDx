@@ -1,3 +1,4 @@
+import ListPager from '@/components/ListPager';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -7,8 +8,7 @@ import { ArrowLeft, ChevronDown, ExternalLink, History } from 'lucide-react';
 import history from 'virtual:agridx-version-history';
 import { version } from '../../../package.json';
 import { useLang } from '@/hooks/useLang';
-import { useUiVersion } from '@/hooks/useUiVersion';
-import { UI_RELEASES } from '@/lib/ui-versions';
+import { UI_RELEASE } from '@/lib/ui-versions';
 import { gatewayHashStatus, gatewayMeetsRequirements, type GatewayIdentity } from '../../dev-preview/gateway-compat';
 import './version-history.css';
 
@@ -28,10 +28,13 @@ function Markdown({ children }: { children: string }) {
   }}>{children}</ReactMarkdown>;
 }
 
+const HISTORY_PAGE_SIZE = 20;
+
 export default function VersionHistoryPage() {
   const lang = useLang();
-  const uiVersion = useUiVersion();
   const [includeLegacy, setIncludeLegacy] = useState(false);
+  const [search, setSearch] = useState('');
+  const [page, setPage] = useState(1);
   const [expanded, setExpanded] = useState<Set<string>>(() => new Set());
   const [gateway, setGateway] = useState<GatewayIdentity | null>(null);
   useEffect(() => {
@@ -45,7 +48,12 @@ export default function VersionHistoryPage() {
   const commit = typeof __AGRIDX_BUILD_COMMIT__ !== 'undefined' ? __AGRIDX_BUILD_COMMIT__ : '';
   const requirements = typeof __AGRIDX_GATEWAY_REQUIRED__ === 'undefined' ? { minimumSchema: 2, capabilities: ['onboarding', 'modelList', 'validationState', 'readiness', 'customEndpoint'], sourceHash: '' } : __AGRIDX_GATEWAY_REQUIRED__;
   const gatewayHash = gatewayHashStatus(gateway, requirements.sourceHash);
-  const releases = history.releases.filter(item => !item.draft && (includeLegacy || !item.legacy));
+  const filter = search.trim().toLowerCase();
+  const releases = history.releases.filter(item => !item.draft && (includeLegacy || !item.legacy) &&
+    (!filter || [item.version, item.date, item.summary, item.details, item.knowledge, item.compatibility, item.verification,
+      item.deployment, ...item.prs].some(text => text?.toLowerCase().includes(filter))));
+  const active = Math.min(page, Math.max(1, Math.ceil(releases.length / HISTORY_PAGE_SIZE)));
+  const offset = (active - 1) * HISTORY_PAGE_SIZE;
   const drafts = history.releases.filter(item => item.draft);
   return <section className="version-history-page" aria-labelledby="history-title">
     <Link className="history-back" to="/"><ArrowLeft size={18} />{t('返回首页', 'Back to home')}</Link>
@@ -55,7 +63,7 @@ export default function VersionHistoryPage() {
       <p>{t('每次更新的内容、资料变化与验证记录，按版本完整保留。', 'Changes, knowledge updates and recorded verification for each version.')}</p>
     </header>
     <div className="history-build" aria-label={t('当前构建', 'Current build')}>
-      <div><span>{t('当前界面版本', 'Current UI version')}</span><strong>{UI_RELEASES[uiVersion]}</strong></div>
+      <div><span>{t('当前界面版本', 'Current UI version')}</span><strong>{UI_RELEASE}</strong></div>
       <div><span>{t('当前项目构建版本', 'Project build version')}</span><strong>v{version}</strong></div>
       <div><span>{t('构建提交', 'Build commit')}</span>{commit
         ? <a href={'https://github.com/' + history.repository + '/commit/' + commit} target="_blank" rel="noopener noreferrer"><code>{commit}</code><ExternalLink size={14} /></a>
@@ -68,17 +76,22 @@ export default function VersionHistoryPage() {
         : t(`开发网关 ${gateway?.gatewayVersion || '版本未知'} 未满足前端要求（schema ≥ ${requirements.minimumSchema}），需重新部署网关。`, `Development gateway ${gateway?.gatewayVersion || 'unknown'} does not meet frontend requirements (schema ≥ ${requirements.minimumSchema}); redeploy the gateway.`)}</p>}
     </div>
     <div className="history-toolbar">
-      <span>{t('版本从新到旧', 'Newest first')}{separator}{releases.length}</span>
-      <label><input type="checkbox" checked={includeLegacy} onChange={event => setIncludeLegacy(event.target.checked)} />{t('包含 v2 历史', 'Include v2 history')}</label>
+      <span role="status">{t('版本从新到旧', 'Newest first')}{separator}{releases.length}</span>
+      <input type="search" value={search} maxLength={100} aria-label={t('搜索版本记录', 'Search version history')}
+        onChange={event => { setSearch(event.target.value); setPage(1); }}
+        placeholder={t('版本号、日期或改动', 'Version, date or change')} />
+      <label><input type="checkbox" checked={includeLegacy} onChange={event => { setIncludeLegacy(event.target.checked); setPage(1); }} />{t('包含 v2 历史', 'Include v2 history')}</label>
+      <ListPager label={t('版本记录分页', 'Version pages')} page={active} size={HISTORY_PAGE_SIZE} count={releases.length} onChange={setPage} />
     </div>
-    <div className="history-list">{releases.map(item => <article className="history-entry" key={item.id}>
+    {!releases.length && <p>{t('没有找到匹配的版本记录。', 'No matching version found.')}</p>}
+    <div className="history-list">{releases.slice(offset, offset + HISTORY_PAGE_SIZE).map(item => <article className="history-entry" key={item.id}>
       <div className="history-entry-heading">
         <h2>{item.version}</h2>
         <div>{item.version === version && <span className="history-current">{t('当前构建', 'Current build')}</span>}<span className="history-kind">{item.kind ? labels[item.kind]?.[lang === 'zh' ? 0 : 1] || item.kind : t('类型未记录', 'Type not recorded')}</span></div>
         {item.date ? <time dateTime={item.date}>{item.date}</time> : <span className="history-date">{t('日期未记录', 'Date not recorded')}</span>}
       </div>
       <p className="history-summary">{item.summary || missing}</p>
-      <details className="history-details" onToggle={event => {
+      <details className="history-details" open={expanded.has(item.id)} onToggle={event => {
         const open = event.currentTarget.open;
         setExpanded(previous => { const next = new Set(previous); if (open) next.add(item.id); else next.delete(item.id); return next; });
       }}>

@@ -19,7 +19,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-serif);
+    font-family: var(--ui-font);
   }
 }
 
@@ -60,46 +60,7 @@
 :root { --zone-tone: 30%; --success-surface: color-mix(in srgb, var(--success) 12%, var(--card)); --warning-surface: color-mix(in srgb, var(--warning) 12%, var(--card)); }
 :root.theme-dark { --zone-tone: 80%; }
 .prose { --tw-prose-body: var(--foreground); --tw-prose-headings: var(--foreground); --tw-prose-lead: var(--muted-foreground); --tw-prose-links: var(--primary); --tw-prose-bold: var(--foreground); --tw-prose-counters: var(--muted-foreground); --tw-prose-bullets: var(--primary); --tw-prose-hr: var(--border); --tw-prose-quotes: var(--foreground); --tw-prose-quote-borders: var(--input); --tw-prose-captions: var(--muted-foreground); --tw-prose-code: var(--foreground); --tw-prose-pre-code: var(--foreground); --tw-prose-pre-bg: var(--muted); --tw-prose-th-borders: var(--input); --tw-prose-td-borders: var(--border); }
-.brand-wordmark { display: flex; flex-direction: column; gap: 4px; line-height: 1.1; white-space: nowrap; }
-.brand-wordmark strong { font-size: 18px; font-weight: 650; letter-spacing: -.04em; }
-.brand-wordmark > span { font-size: 10px; letter-spacing: .1em; color: var(--muted-foreground); }
-.college-mark { display: block; width: 45px; height: 45px; overflow: hidden; flex: none; border-radius: 50%; background: #fff; }
-.college-mark img { height: 100%; width: 100%; object-fit: cover; object-position: left; }
-.college-mark-dark img { object-position: right; }
-.glass-home .hero-title { font-size: clamp(2.25rem, 4.1vw, 3.3rem); line-height: 1.22; }
-.hero-evidence-note { display: flex; align-items: center; gap: 8px; margin-top: 22px; font-size: 11px; color: var(--muted-foreground); }
-.status-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--primary); }
-.knowledge-section { background: var(--agri-surface); }
-.knowledge-path { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); background: var(--agri-raised); border: 1px solid var(--agri-line); border-radius: 22px; overflow: hidden; }
-.knowledge-path-step { padding: 28px; position: relative; }
-.knowledge-path-step + .knowledge-path-step { border-left: 1px solid var(--agri-line); }
-.knowledge-step-no { display: block; font-size: 11px; letter-spacing: .12em; color: var(--primary); margin-bottom: 25px; }
-.knowledge-path-step strong { display: block; font-size: 24px; font-weight: 550; }
-.knowledge-path-step p { font-size: 12px; color: var(--muted-foreground); margin-top: 10px; }
-.knowledge-path-step > svg { position: absolute; right: 22px; top: 30px; color: var(--muted-foreground); }
-.knowledge-preview-footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-top: 26px; }
-.knowledge-live-count { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 740px; font-size: 12px; color: var(--primary); }
-.knowledge-live-count > .knowledge-live-figures { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.knowledge-live-count > .knowledge-live-note { display: block; flex-basis: 100%; color: var(--muted-foreground); padding-left: 26px; font-size: 11px; }
-.research-section { background: var(--agri-surface); }
-.research-heading { display: flex; justify-content: space-between; gap: 28px; }
-.research-heading > svg { color: var(--primary); flex: none; margin-top: 38px; }
-.research-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
-.research-paper { display: flex; flex-direction: column; padding: 28px; background: var(--agri-raised); border-radius: 20px; border: 1px solid var(--agri-line); }
-.research-paper-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 10px; color: var(--muted-foreground); margin-bottom: 24px; }
-.research-paper-meta > span:first-child { color: var(--primary); border: 1px solid var(--agri-line); padding: 3px 8px; border-radius: 20px; }
-.research-paper h3 { font-size: 17px; line-height: 1.55; letter-spacing: -.02em; }
-.research-paper h3 a:hover { color: var(--primary); }
-.research-paper p { margin-top: 18px; color: var(--muted-foreground); font-size: 13px; }
-.research-paper-boundary { margin: 20px 0; padding-top: 18px; border-top: 1px solid var(--agri-line); color: var(--muted-foreground); font-size: 11px; line-height: 1.8; }
-.research-paper .hero-text-link { margin-top: auto; font-size: 12px; }
-.glass-home .research-verification-note { font-size: 12px; color: var(--muted-foreground); margin-top: 28px; }
-.capability-details { border-block: 1px solid var(--agri-line); }
-.capability-details > summary { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; cursor: pointer; font-size: 15px; font-weight: 550; list-style: none; }
-.capability-details > summary::-webkit-details-marker, .evidence-entry > summary::-webkit-details-marker { display: none; }
-.capability-details[open] > summary > svg { transform: rotate(180deg); }
-.capability-details > section { padding: 44px 0 !important; background: transparent !important; }
-.capability-details > section > div { padding-inline: 0; }
+.evidence-entry > summary::-webkit-details-marker { display: none; }
 
 .knowledge-page { background: var(--agri-paper); padding-block: 24px 80px; }
 .knowledge-page h1, .knowledge-page h2, .knowledge-page h3 { font-family: var(--font-sans); text-wrap: balance; }
@@ -114,7 +75,7 @@
 .catalog-stats > div { display: flex; flex-direction: column; align-items: center; min-width: 0; gap: 8px; padding-inline: 16px; text-align: center; }
 .catalog-stats > div + div { border-left: 1px solid var(--agri-line); }
 .catalog-stats strong {
-  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-family: var(--ui-font);
   font-size: 32px;
   font-weight: 600;
   font-variant-numeric: lining-nums tabular-nums;
@@ -172,10 +133,9 @@
 .component-coverage > button.selected, .component-coverage > button:hover { background: var(--accent); border-color: var(--primary); }
 .component-coverage .coverage-gap { background: transparent; border-style: dashed; }
 .component-coverage .coverage-gap strong, .component-coverage .coverage-gap > span > svg { color: var(--muted-foreground); }
-.catalog-gaps { display: flex; align-items: flex-start; gap: 12px; margin-top: 26px; padding: 20px; background: var(--agri-surface); border-radius: 12px; }
-.catalog-gaps > svg { flex: none; margin-top: 2px; color: var(--primary); }
-.catalog-gaps strong { font-size: 13px; font-weight: 550; }
-.catalog-gaps ul, .catalog-boundaries ul { padding-left: 17px; margin-top: 10px; color: var(--muted-foreground); font-size: 12px; line-height: 1.9; list-style: disc; }
+.catalog-gaps > ul { margin: 0; padding: 0 1.5rem 1rem 2.9rem; font-size: var(--ui-label); color: var(--surface-sub); line-height: var(--ui-leading); }
+.catalog-gaps li + li { margin-top: .5rem; }
+.catalog-boundaries ul { padding-left: 17px; margin-top: 10px; color: var(--muted-foreground); font-size: 12px; line-height: 1.9; list-style: disc; }
 .catalog-evidence { padding-top: 38px; }
 .catalog-evidence-heading { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 14px; padding-bottom: 22px; }
 .catalog-evidence-heading h2 { font-size: 21px; font-weight: 550; }
@@ -197,6 +157,8 @@
 .evidence-provenance a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
 .evidence-entry-body .prose { font-size: 13px; line-height: 1.9; }
 .evidence-entry-body .prose h2 { font-size: 18px; }
+.evidence-entry-body .withheld-evidence { padding: 12px 15px; border-inline-start: 3px solid currentColor; background: color-mix(in srgb, var(--destructive) 9%, transparent); line-height: 1.65; }
+.evidence-entry-body .withheld-original > summary { display: list-item; cursor: pointer; font-weight: 600; padding-block: 10px; }
 .evidence-entry-footer { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 16px; border-top: 1px solid var(--agri-line); padding-top: 18px; margin-top: 24px; }
 .evidence-entry-footer > span { display: inline-flex; align-items: center; gap: 7px; color: var(--muted-foreground); font-size: 10px; line-height: 1.8; }
 .evidence-entry-footer .hero-text-link { font-size: 12px; }
@@ -207,34 +169,10 @@
 .catalog-boundaries p { max-width: 900px; font-size: 13px; line-height: 1.9; color: var(--muted-foreground); margin-top: 16px; }
 
 @media (max-width: 1023px) {
-  .research-grid { gap: 14px; }
-  .research-paper { padding: 22px; }
   .catalog-selectors, .component-coverage { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .knowledge-path-step { padding: 24px; }
-  .knowledge-preview-footer { align-items: flex-start; }
   .catalog-onboarding { gap: 36px; }
 }
 @media (max-width: 767px) {
-  .college-mark { width: 38px; height: 38px; }
-  .brand-wordmark strong { font-size: 16px; }
-  .brand-wordmark > span { font-size: 9px; letter-spacing: .08em; }
-  .site-header .brand-lockup { gap: 9px; }
-  .glass-home .hero-title { font-size: clamp(30px,7.7vw,44px); }
-  .hero-evidence-note { font-size: 10px; }
-  .knowledge-path { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .knowledge-path-step { padding: 22px; }
-  .knowledge-path-step:nth-child(3) { border-left: 0; }
-  .knowledge-path-step:nth-child(n+3) { border-top: 1px solid var(--agri-line); }
-  .knowledge-step-no { margin-bottom: 18px; }
-  .knowledge-path-step strong { font-size: 22px; }
-  .knowledge-preview-footer { flex-direction: column; gap: 8px; }
-  .knowledge-live-count { font-size: 11px; }
-  .research-grid { grid-template-columns: 1fr; gap: 18px; }
-  .research-paper { padding: 24px; }
-  .research-paper-meta { margin-bottom: 18px; }
-  .research-paper h3 { font-size: 18px; }
-  .research-heading > svg { display: none; }
-  .capability-details > summary { font-size: 13px; gap: 12px; }
   .knowledge-page { padding-top: 8px; }
   .knowledge-page-heading { margin-block: 22px 28px; gap: 0; }
   .knowledge-page-heading p { font-size: 13px; margin-top: 16px; }
@@ -254,7 +192,6 @@
   .component-coverage > button { padding: 16px; gap: 10px; }
   .component-coverage > button > span { font-size: 12px; }
   .component-coverage strong { font-size: 14px; }
-  .catalog-gaps { padding: 18px; }
   .catalog-evidence-heading h2 { font-size: 19px; }
   .evidence-entry > summary { padding: 18px 16px; gap: 12px; }
   .evidence-entry-body { padding: 0 16px 18px; }

@@ -630,6 +630,16 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
   return recognized ? { resolved, ambiguity, requests, clarification } : undefined;
 }
 
+// Direct document view only. This is not a ranked diagnostic search and
+// leaves review and source checks to manualReferenceReply.
+export function manualEntryViews(entryId: string): KnowledgeChunk[] {
+  const snapshot = peekRetrievalData();
+  if (!snapshot) return [];
+  prepareSnapshot(snapshot);
+  return (positionsByEntryId.get(entryId) ?? []).flatMap(position =>
+    (editionsByPosition.get(position) ?? [index[position]]).map(view => view.chunk));
+}
+
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
 export function loadKnowledgeBase(): { fileCount: number; chunkCount: number } {
   const snapshot = loadRetrievalData();

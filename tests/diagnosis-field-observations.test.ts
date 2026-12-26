@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createDiagnosticService, PLANNER_COMMIT, type DiagnosticMemory } from '../server/diagnosis/service';
 import { resolveDiagnosticContext } from '../server/knowledge/conversation';
+import { conditionFamily } from '../server/diagnosis/field-conditions';
 import { fieldReply, observeTurn } from '../server/diagnosis/field-observations';
 import type { DiagnosticRequest } from '../server/diagnosis/request';
 import { configureIndexedModels } from '../server/knowledge/scope';
@@ -958,4 +959,20 @@ test('rear pair answers the wheel question without establishing a dual tyre inst
   assert.match(rear.ask, /胎侧/);
   assert.doesNotMatch(rear.r.understanding, /后轮双胎|已确认双胎/);
   assert.match((await send('轮胎都瘪了')).ask, /安全/);
+});
+
+test('口语描述水温上升时先让人车安全停稳，不能把暖机、否认当作过热', async () => {
+  for (const observation of ['我的拖拉机干一会儿活水温就上去了，咋回事啊？', '一带犁水温表的指针就往上窜', '冷却液温度一直往上走']) {
+    for (const fields of [{}, { brand: '约翰迪尔', model: '6135M' }]) {
+      const { send } = dialog(fields);
+      const first = await send(observation);
+      assert.match(first.r.understanding, /安全停车.*不要开盖/);
+      assert.match(first.ask, /安全位置停稳/);
+      assert.doesNotMatch(first.r.understanding, /进入红区|已经开锅|水泵损坏/);
+      assert.match((await send('已经安全停稳')).ask, /水温表|红区|报警/);
+    }
+  }
+  for (const example of ['暖机时水温慢慢上来了', '水温没上去', '水温一直上不去', '如果水温上去了', '水温升到正常范围', '不是水温上去了']) {
+    assert.notEqual(conditionFamily(example), 'hot', example);
+  }
 });

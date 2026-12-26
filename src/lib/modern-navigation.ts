@@ -5,6 +5,7 @@ export const MODERN_DESTINATIONS = [
   { path: '/chat', zh: '司稼 · 智能诊断', en: 'Sijia · Diagnosis' },
   { path: '/models', zh: '模型工坊', en: 'Model studio' },
   { path: '/fault-detection', zh: '故障检测演示', en: 'Fault detection demo' },
+  { path: '/workspace/overview', zh: '工作台总览', en: 'Workspace overview' },
   { path: '/workspace/assets', zh: '农机对象', en: 'Machine objects' },
   { path: '/workspace/data', zh: '数据中心', en: 'Data center' },
   { path: '/workspace/commands', zh: '指令与响应', en: 'Commands & responses' },
@@ -23,7 +24,7 @@ export function modernLocation(pathname: string): { sectionPath: string; breadcr
 
 const history = { path: '/version-history', zh: '版本历史', en: 'Version history' } as const;
 
-/** Keep the full command palette and campus order independent of the two sidebars. */
+/** Keep the full command palette and campus order independent of navigation groups. */
 export const PRIMARY_LINKS = [
   { path: '/', zh: '首页', en: 'Home' },
   { path: '/chat', zh: '智能诊断', en: 'Diagnosis' },

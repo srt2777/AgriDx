@@ -97,7 +97,7 @@
 .cloud-live { display: flex; align-items: center; inset: 1.1rem 1.1rem auto auto; gap: .45rem; }
 .cloud-live::before { background: #ffd596; box-shadow: none; }
 .cloud-live[data-tracked]::before { background: #52e5b9; box-shadow: 0 0 .6rem #52e5b9; }
-.cloud-magnification { inset: auto 1.1rem .5rem auto; font: 570 .9rem/1.6 ui-monospace, monospace; }
+.cloud-magnification { inset: auto 1.1rem .5rem auto; font: 570 .9rem/1.6 var(--ui-mono); }
 .cloud-bar {
   justify-content: center;
   flex-wrap: wrap;
@@ -194,7 +194,7 @@ html:has(.cloud-panel:popover-open) { overflow: hidden; }
 .cloud-label[data-collection='learning'], .cloud-target[data-collection='learning'] { color: var(--learning); }
 .cloud-target { outline: 1px solid currentColor; height: .34rem; width: .34rem; background-color: white; }
 .cloud-label {
-  display: grid; place-items: center; font: 700 12px/1 ui-monospace, monospace;
+  display: grid; place-items: center; font: 700 12px/1 var(--ui-mono);
   height: 21px; width: 21px; outline: 1px solid currentColor; background-color: #071c36;
 }
 .cloud-operation {

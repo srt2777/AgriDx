@@ -1,7 +1,7 @@
 .knowledge-engine-shell {
   color: var(--nv-text, #dddcd4);
   background: var(--nv-card, #0e1211);
-  font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-family: var(--ui-mono);
   font-variant-numeric: tabular-nums;
 }
 /** Light theme: warm paper to match the dynamic graph; overrides the dark --nv-* fallbacks. */

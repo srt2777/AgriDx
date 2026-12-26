@@ -51,16 +51,12 @@ html.theme-dark .new-version-shell[data-ui-version="new"] {
   margin: 0 0 5px;
   color: var(--field-blue);
   font:
-    650 10px/1.5 Arial,
-    sans-serif;
+    650 10px/1.5 var(--ui-font);
   letter-spacing: 1.6px;
 }
 .new-version-shell .campus-heading h1 {
   font:
-    650 clamp(27px, 3vw, 41px) / 1.2 "Inter",
-    "PingFang SC",
-    "Microsoft YaHei",
-    sans-serif;
+    650 clamp(27px, 3vw, 41px) / 1.2 var(--ui-font);
   letter-spacing: -0.04em;
 }
 .campus-heading-actions {
@@ -131,7 +127,7 @@ html.theme-dark .new-version-shell[data-ui-version="new"] {
   line-height: 1.6;
 }
 .campus-equipment-search span {
-  font: 11px/1.5 Arial;
+  font: 11px/1.5 var(--ui-font);
   white-space: nowrap;
 }
 .campus-equipment-search:focus-within {
@@ -248,14 +244,12 @@ html.theme-dark .new-version-shell[data-ui-version="new"] {
 .new-version-shell .taxonomy-heading > strong {
   color: var(--field-blue);
   font:
-    600 26px/1.25 Arial,
-    sans-serif;
+    600 26px/1.25 var(--ui-font);
   text-align: right;
 }
 .new-version-shell .taxonomy-heading > strong small {
   font:
-    11px/1.5 "PingFang SC",
-    sans-serif;
+    11px/1.5 var(--ui-font);
   color: var(--field-sub);
 }
 .new-version-shell .taxonomy-search {
@@ -317,7 +311,7 @@ html.theme-dark .new-version-shell[data-ui-version="new"] {
   color: var(--field-sub);
 }
 .new-version-shell .knowledge-engine-shell {
-  font-family: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-family: var(--ui-font);
   border-block: 1px solid var(--field-line);
 }
 .new-version-shell .knowledge-engine-shell .engine-controls {

@@ -1,13 +1,13 @@
-import { ClassicDisclosure } from '@/ui/ClassicDisclosure';
+import { manualReferenceQuestion } from '@shared/manual-reference';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, BookOpen, Check, ChevronDown, ChevronRight, Files, Orbit, Tractor, Loader2, Search, TriangleAlert } from 'lucide-react';
+import ModelDirectory from './ModelDirectory';
 import KnowledgeGraph from './KnowledgeGraph';
 import MachineEvidenceList from './MachineEvidenceList';
 import CommonFrameworkBrowser from './CommonFrameworkBrowser';
 import KnowledgeLibraryBrowser from './KnowledgeLibraryBrowser';
 import { useLang } from '@/hooks/useLang';
-import { useUiVersion } from '@/hooks/useUiVersion';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
 import { liveManualIndexUrl, useLiveManualProgress } from '@/hooks/useLiveManualProgress';
 import type { CatalogEntry } from '@shared/knowledge-catalog';
@@ -32,7 +32,6 @@ const MANUAL_ARCHIVE_TARGET = 500_000;
 
 export default function KnowledgePage() {
   const lang = useLang();
-  const version = useUiVersion();
   const { t, format, separator } = useUiCopy(lang);
   const [params, setParams] = useSearchParams();
   const literatureView = params.get('view') === 'literature';
@@ -79,11 +78,16 @@ export default function KnowledgePage() {
     if (value) next.set(key, value);
     setParams(next);
   };
+  const configuration = ['configuration', 'driveConfiguration', 'emissionStage']
+    .map(key => params.get(key)).filter(Boolean).join(' ');
   const machineState = (entry?: CatalogEntry) => ({
     machineType: model?.machineType === '待核实' ? '' : model?.machineType,
     brand: brand?.name,
     model: model?.scope === 'exact' ? model.name : '',
-    question: entry ? t(`关于${brand?.name || ''}${model?.name || ''}的“${entry.title}”，${INFORMATION_TYPES.has(entry.entryType) ? '请说明资料来源、适用范围与需要补充核实的信息。' : '请结合适用资料说明故障表现、排查顺序及处置策略。'}${model?.scope !== 'exact' ? '完整型号与配置待确认，请先提示我需要补充哪些信息。' : ''}`, `For ${brand?.name || ''} ${model?.name || ''}: ${entry.title}. ${INFORMATION_TYPES.has(entry.entryType) ? 'Explain the source, applicability and information that needs verification.' : 'Explain symptoms, troubleshooting and action from applicable sources.'}${model?.scope !== 'exact' ? ' The complete model and configuration need confirmation; ask me what is missing first.' : ''}`) + ` ${['configuration', 'driveConfiguration', 'emissionStage'].map(key => params.get(key)).filter(Boolean).join(' ')}` : '',
+    question: entry ? (
+      (model?.scope === 'exact' && manualReferenceQuestion(entry, lang, configuration)) ||
+      [t(`关于${brand?.name || ''}${model?.name || ''}的“${entry.title}”，${INFORMATION_TYPES.has(entry.entryType) ? '请说明资料来源、适用范围与需要补充核实的信息。' : '请结合适用资料说明故障表现、排查顺序及处置策略。'}${model?.scope !== 'exact' ? '完整型号与配置待确认，请先提示我需要补充哪些信息。' : ''}`, `For ${brand?.name || ''} ${model?.name || ''}: ${entry.title}. ${INFORMATION_TYPES.has(entry.entryType) ? 'Explain the source, applicability and information that needs verification.' : 'Explain symptoms, troubleshooting and action from applicable sources.'}${model?.scope !== 'exact' ? ' The complete model and configuration need confirmation; ask me what is missing first.' : ''}`), configuration].filter(Boolean).join(' ')
+    ) : '',
   });
   const scopeLabel = model?.scope === 'exact' ? t('具体型号目录 · 配置仍需核对', 'Specific-model directory · check configuration') : model?.scope === 'series' ? t('系列资料 · 不等同于全部型号', 'Series documents · not every individual model') : t('完整型号待核实', 'Complete model needs verification');
 
@@ -96,7 +100,7 @@ export default function KnowledgePage() {
   return <div className={`knowledge-page ${graphView ? 'knowledge-workbench-page' : ''}`}>
     <div className="page-container">
       {!graphView && <header className="knowledge-title-row">
-        <h1 data-shared-target={version === 'new' ? 'knowledge' : undefined}>{t('知识库', 'Knowledge base')}</h1>
+        <h1 data-shared-target="knowledge">{t('知识库', 'Knowledge base')}</h1>
         <Link className="knowledge-graph-link" to="/knowledge?view=graph"><Orbit size={17} aria-hidden="true" />{t('知识图谱', 'Knowledge graph')}</Link>
       </header>}
       {libraryView && <form className="library-search knowledge-search" role="search" key={keyword} onSubmit={event => {
@@ -162,23 +166,14 @@ export default function KnowledgePage() {
       {!loading && !failed && libraryView && catalog?.library && <KnowledgeLibraryBrowser library={catalog.library} organization={catalog.organization}
         filters={{ role: params.get('role') ?? undefined, kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined, entry: params.get('entry') ?? undefined }} lang={lang} onChange={updateLibrary} />}
 
-      {machineView && !loading && !failed && catalog?.common && <CommonFrameworkBrowser framework={catalog.common} lang={lang}
-        diagnosisState={{ ...machineState(), configurationText: ['configuration', 'driveConfiguration', 'emissionStage'].map(key => params.get(key)).filter(Boolean).join(' ') }} onSymptomChange={id => {
-          const next = new URLSearchParams(params);
-          next.set('view', 'machine');
-          next.delete('component'); next.delete('part');
-          if (id) next.set('symptom', id); else next.delete('symptom');
-          setParams(next);
-        }} />}
-
       {machineView && <section className="catalog-filter-section" aria-labelledby="catalog-select-heading">
         <LiquidGlass variant="regular" className="catalog-browser catalog-filter-glass" contentClassName="catalog-filter-content">
         <div className="catalog-browser-top"><h2 id="catalog-select-heading"><Search size={18} />{t('找到你的农机', 'Find your machine')}</h2><button onClick={() => setParams({ view: 'machine' })} className="catalog-reset">{t('重置选择', 'Reset selection')}</button></div>
         <div className="catalog-selectors">
           <label><span>01 {t('品牌', 'Brand')}</span><select aria-label={t('知识浏览品牌', 'Knowledge brand')} value={brand?.id || ''} onChange={event => updateFilter('brand', event.target.value)} disabled={loading}><option value="">{t('选择品牌', 'Choose a brand')}</option>{catalog?.brands.map(item => <option key={item.id} value={item.id}>{item.name}{separator}{item.entryCount}{t(' 条', ' entries')}</option>)}</select></label>
-          <label><span>02 {t('型号 / 系列', 'Model / series')}</span><select aria-label={t('知识浏览型号', 'Knowledge model')} value={model?.id || ''} onChange={event => updateFilter('model', event.target.value)} disabled={!brand || loading}><option value="">{t('选择目录，核对范围', 'Choose & check scope')}</option>{brand?.models.map(item => <option key={item.id} value={item.id}>{item.name}{item.scope === 'series' ? t('（系列）', ' (series)') : item.scope === 'pending' ? t('（待核实）', ' (unconfirmed)') : ''}</option>)}</select></label>
-          <label><span>03 {t('组件', 'Component')}</span><select aria-label={t('知识浏览组件', 'Knowledge component')} value={component?.id || ''} onChange={event => updateFilter('component', event.target.value)} disabled={!model || loading}><option value="">{t('查看全部组件', 'All components')}</option>{model?.components.map(item => <option key={item.id} value={item.id}>{item.name}{separator}{item.entryCount ? t(`${item.entryCount} 条`, `${item.entryCount} entries`) : t('待补资料', 'Missing evidence')}</option>)}</select></label>
-          <label><span>04 {t('零部件', 'Part')}</span><select aria-label={t('知识浏览零部件', 'Knowledge part')} value={part?.id || ''} onChange={event => updateFilter('part', event.target.value)} disabled={!component || !component.parts.length || loading}><option value="">{component && !component.parts.length ? t('待细分零部件', 'Parts not yet identified') : t('查看全部零部件', 'All identified parts')}</option>{component?.parts.map(item => <option key={item.id} value={item.id}>{item.name}{separator}{item.entryCount}{t(' 条', ' entries')}</option>)}</select></label>
+          <label><span>02 {t('型号 / 系列', 'Model / series')}</span><select aria-label={t('知识浏览型号', 'Knowledge model')} value={model?.id || ''} onChange={event => updateFilter('model', event.target.value)} disabled={!brand || loading}><option value="">{t('选择型号或系列', 'Choose & check scope')}</option>{brand?.models.map(item => <option key={item.id} value={item.id}>{item.name}{item.scope === 'series' ? t('（系列）', ' (series)') : item.scope === 'pending' ? t('（待核实）', ' (unconfirmed)') : ''}</option>)}</select></label>
+          <label><span>03 {t('组件', 'Component')}</span><select aria-label={t('知识浏览组件', 'Knowledge component')} value={component?.id || ''} onChange={event => updateFilter('component', event.target.value)} disabled={!model || loading}><option value="">{t('全部组件', 'All components')}</option>{model?.components.map(item => <option key={item.id} value={item.id}>{item.name}{separator}{item.entryCount ? t(`${item.entryCount} 条`, `${item.entryCount} entries`) : t('待补资料', 'Missing evidence')}</option>)}</select></label>
+          <label><span>04 {t('零部件', 'Part')}</span><select aria-label={t('知识浏览零部件', 'Knowledge part')} value={part?.id || ''} onChange={event => updateFilter('part', event.target.value)} disabled={!component || !component.parts.length || loading}><option value="">{component && !component.parts.length ? t('待细分零部件', 'Parts not yet identified') : t('全部零部件', 'All identified parts')}</option>{component?.parts.map(item => <option key={item.id} value={item.id}>{item.name}{separator}{item.entryCount}{t(' 条', ' entries')}</option>)}</select></label>
         </div>
         {model && <div className="catalog-selectors common-conditions">
           {[
@@ -196,26 +191,49 @@ export default function KnowledgePage() {
         </LiquidGlass>
       </section>}
 
-      {version === 'new' && machineView && brand && <div className="catalog-model-grid" aria-label={t('型号或系列', 'Models or series')}>{brand.models.map(item => <button type="button" key={item.id} aria-pressed={model?.id === item.id} onClick={() => updateFilter('model', item.id)}><strong>{item.name}</strong><small>{item.scope === 'series' ? t('系列', 'Series') : item.scope === 'pending' ? t('待核实', 'Unconfirmed') : t('具体型号', 'Specific model')}</small></button>)}</div>}
+      {machineView && !loading && !failed && catalog?.common && <details className="directory-fold"
+        key={params.get('symptom') || 'common'} open={!!params.get('symptom')}>
+        <summary><BookOpen size={17} aria-hidden="true" />{t('按症状查找相关系统', 'Find a system by symptom')}<ChevronDown size={16} aria-hidden="true" /></summary>
+        <CommonFrameworkBrowser framework={catalog.common} lang={lang}
+        diagnosisState={{ ...machineState(), configurationText: configuration }} onSymptomChange={id => {
+          const next = new URLSearchParams(params);
+          next.set('view', 'machine');
+          next.delete('component'); next.delete('part');
+          if (id) next.set('symptom', id); else next.delete('symptom');
+          setParams(next);
+        }} />
+      </details>}
+
+      {machineView && brand && !model && !loading && !failed &&
+        <ModelDirectory key={brand.id} brand={brand} select={id => updateFilter('model', id)} />}
 
       {!graphView && loading && <div className="catalog-state" role="status"><Loader2 className="animate-spin" size={24} /><p>{t('读取适用资料与覆盖范围…', 'Loading documents and coverage…')}</p><div className="catalog-skeleton" aria-hidden="true"><span /><span /><span /></div></div>}
       {!graphView && !literatureView && failed && <div className="catalog-state" role="alert"><TriangleAlert size={26} /><h2>{t('暂时无法读取知识目录', 'Knowledge catalog is unavailable')}</h2><p>{t('目录未加载，不展示推测的数量或故障策略。请重试。', 'No catalog is loaded, so no estimated counts or strategies are shown. Please retry.')}</p><button onClick={retry} className="catalog-action">{t('重新加载', 'Retry')}</button></div>}
 
-      {machineView && !loading && !failed && !model && <section className="catalog-onboarding"><div><BookOpen size={30} strokeWidth={1.3} /><h2>{t('先选品牌，再确认完整机型。', 'Choose a brand, then confirm the machine.')}</h2><p>{t('从故障表现向下查部件，也可以从零部件资料向上理解影响。系列资料、型号未确认资料与具体型号分别显示，来源没有明确的关系会保留缺口。', 'Trace symptoms down to components, or explore part evidence to understand higher-level effects. Series, unconfirmed and specific-model documents stay distinct; unsupported relationships remain gaps.')}</p></div><div className="catalog-brand-pills">{catalog?.brands.map(item => <button onClick={() => updateFilter('brand', item.id)} key={item.id} aria-pressed={brand?.id === item.id}>{item.name}<ChevronRight size={15} /></button>)}</div></section>}
+      {machineView && !loading && !failed && !brand && <section className="catalog-onboarding"><div><BookOpen size={30} strokeWidth={1.3} /><h2>{t('先选品牌，再确认完整机型。', 'Choose a brand, then confirm the machine.')}</h2><p>{t('从故障表现向下查部件，也可以从零部件资料向上理解影响。系列资料、型号未确认资料与具体型号分别显示，来源没有明确的关系会保留缺口。', 'Trace symptoms down to components, or explore part evidence to understand higher-level effects. Series, unconfirmed and specific-model documents stay distinct; unsupported relationships remain gaps.')}</p></div><div className="catalog-brand-pills">{catalog?.brands.map(item => <button onClick={() => updateFilter('brand', item.id)} key={item.id}>{item.name}<ChevronRight size={15} /></button>)}</div></section>}
 
       {machineView && !loading && !failed && model && <>
         <section className="catalog-selection-heading"><div><div className="catalog-breadcrumb">{[brand?.name, model.name, component?.name, part?.name].filter(Boolean).map((name, index) => <span key={`${name}-${index}`}>{index > 0 && <ChevronRight size={13} />}{name}</span>)}</div><h2>{part?.name || component?.name || model.name}<span className={`scope-badge ${model.scope === 'exact' ? 'scope-specific' : ''}`}>{scopeLabel}</span></h2><p>{t('型号与配置必须与现场铭牌核对；机型目录存在，不等于零部件及整机性能已全覆盖。', 'Check the full model and configuration against the machine plate. A directory does not imply complete part or whole-machine coverage.')}</p></div><Link to="/chat" state={machineState()} className="catalog-action">{model.scope === 'exact' ? t('带机型去诊断', 'Diagnose this model') : t('带品牌去诊断', 'Diagnose this brand')}<ArrowRight size={16} /></Link></section>
 
-        <div className="component-coverage" aria-label={t('组件资料覆盖', 'Component coverage')}>{model.components.map(item => <button key={item.id} onClick={() => updateFilter('component', component?.id === item.id ? '' : item.id)} aria-pressed={component?.id === item.id} className={`${component?.id === item.id ? 'selected' : ''} ${item.entryCount === 0 ? 'coverage-gap' : ''}`}><span>{item.entryCount ? <Check size={15} /> : <TriangleAlert size={15} />}{item.name}</span><strong>{item.entryCount ? t(`${item.entryCount} 条资料`, `${item.entryCount} entries`) : t('待补资料', 'Missing evidence')}</strong><small>{t(`维护/故障 ${item.faultCount} · 已定位 ${item.parts.length} 类零部件`, `${item.faultCount} maintenance/fault · ${item.parts.length} identified part types`)}</small>{item.unresolvedPartCount > 0 && <small>{t(`${item.unresolvedPartCount} 条尚未明确零部件`, `${item.unresolvedPartCount} entries do not identify a part`)}</small>}</button>)}</div>
+        <details className="directory-fold" key={component?.id ?? 'coverage'} open={!component}>
+          <summary><Tractor size={17} aria-hidden="true" />{t('查看各系统资料', 'View system coverage')}<ChevronDown size={16} aria-hidden="true" /></summary>
+          <div className="component-coverage" aria-label={t('组件资料覆盖', 'Component coverage')}>{model.components.map(item => <button key={item.id} onClick={() => updateFilter('component', component?.id === item.id ? '' : item.id)} aria-pressed={component?.id === item.id} className={`${component?.id === item.id ? 'selected' : ''} ${item.entryCount === 0 ? 'coverage-gap' : ''}`}><span>{item.entryCount ? <Check size={15} /> : <TriangleAlert size={15} />}{item.name}</span><strong>{item.entryCount ? t(`${item.entryCount} 条资料`, `${item.entryCount} entries`) : t('待补资料', 'Missing evidence')}</strong><small>{t(`维护/故障 ${item.faultCount} · 已定位 ${item.parts.length} 类零部件`, `${item.faultCount} maintenance/fault · ${item.parts.length} identified part types`)}</small>{item.unresolvedPartCount > 0 && <small>{t(`${item.unresolvedPartCount} 条尚未明确零部件`, `${item.unresolvedPartCount} entries do not identify a part`)}</small>}</button>)}</div>
+        </details>
 
-        {selected?.gaps.length ? <aside className="catalog-gaps"><TriangleAlert size={18} /><div><strong>{t('当前层级的资料缺口', 'Evidence gaps at this level')}</strong><ul>{selected.gaps.map(gap => <li key={gap}>{gap}</li>)}</ul></div></aside> : null}
+        {selected?.gaps.length ? <details className="directory-fold catalog-gaps" key={query.toString()}>
+          <summary><TriangleAlert size={17} aria-hidden="true" />
+            {t(`当前范围有 ${selected.gaps.length} 项资料待补`, `${selected.gaps.length} gaps in this selection`)}
+            <ChevronDown size={16} aria-hidden="true" />
+          </summary>
+          <ul>{selected.gaps.map(gap => <li key={gap}>{gap}</li>)}</ul>
+        </details> : null}
 
         <section className="catalog-evidence" aria-labelledby="catalog-evidence-heading"><div className="catalog-evidence-heading"><h2 id="catalog-evidence-heading">{selected?.entries.length && selected.entries.every(entry => INFORMATION_TYPES.has(entry.entryType)) ? t('资料状态与适用范围', 'Document status & applicability') : t('故障、维护与安全资料', 'Fault, maintenance & safety evidence')}</h2><span>{t('按原始资料呈现 · 保留适用边界', 'From archived documents · scope preserved')}</span></div>
           {selected?.entries.length ? <MachineEvidenceList key={query.toString()} entries={selected.entries} diagnosisStateFor={machineState} /> : <div className="catalog-empty"><BookOpen size={25} /><p>{t('这一层级暂无已归档资料，请换一个组件或零部件查看。', 'No archived evidence at this level. Try another component or part.')}</p></div>}
         </section>
       </>}
 
-      {!graphView && <aside className="catalog-boundaries"><ClassicDisclosure><div className="section-eyebrow">{t('覆盖可以核对', 'COVERAGE CAN BE CHECKED')}</div><h2>{t('先标清缺口，再谈覆盖。', 'Name the gaps before claiming coverage.')}</h2><p>{t('总量分别包含来源归档、通识与文献记录。文献元数据不等于已读全文，也不等于已核验的维修知识或机型覆盖。', 'Counts distinguish archives, learning notes and literature records. Bibliographic metadata is not verified full text, repair evidence or model coverage.')}</p>{catalog?.limitations.length ? <ul>{catalog.limitations.map(limit => <li key={limit}>{limit}</li>)}</ul> : null}</ClassicDisclosure></aside>}
+      {!graphView && <aside className="catalog-boundaries"><details className="catalog-applicability"><summary>{t('资料适用范围', 'Applicability')}</summary><div className="section-eyebrow">{t('覆盖可以核对', 'COVERAGE CAN BE CHECKED')}</div><h2>{t('先标清缺口，再谈覆盖。', 'Name the gaps before claiming coverage.')}</h2><p>{t('总量分别包含来源归档、通识与文献记录。文献元数据不等于已读全文，也不等于已核验的维修知识或机型覆盖。', 'Counts distinguish archives, learning notes and literature records. Bibliographic metadata is not verified full text, repair evidence or model coverage.')}</p>{catalog?.limitations.length ? <ul>{catalog.limitations.map(limit => <li key={limit}>{limit}</li>)}</ul> : null}</details></aside>}
     </div>
   </div>;
 }

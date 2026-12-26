@@ -1,61 +1,103 @@
 import { useId } from 'react';
 
-/** Small vector studies for the three destinations. No observer, canvas or textures. */
+const zinc = '#dcebe2';
+const ivory = '#f6fbf6';
+const cut = '#104837';
+const sun = '#edac3c';
+const marks = [0, 60, 120, 180, 240, 300];
+
+/** Illustrated like a parts manual. The moving layers use the same scale
+ * as the card, with no extra images, listeners or rendering loop. */
 export function FieldArt({ kind }: { kind: 'book' | 'orbit' | 'parts' }) {
   const id = useId();
-  const fill = `url(#${id})`;
-  return <svg className="field-art" aria-hidden="true" viewBox="0 0 152 132" fill="none">
+  const paint = `url(#${id}-paint)`;
+  const edge = `url(#${id}-edge)`;
+  const metal = `url(#${id}-metal)`;
+  return <svg className="field-art" aria-hidden="true" viewBox="0 0 152 132" fill="none"
+    strokeLinecap="round" strokeLinejoin="round">
     <defs>
-      <linearGradient id={id} x1="0" y1="0" x2=".85" y2=".9">
-        <stop stopColor="var(--art-light)" /><stop offset=".52" stopColor="var(--art-mid)" />
+      <linearGradient id={`${id}-paint`} x2=".75" y2="1">
+        <stop stopColor="var(--art-light)" /><stop offset=".55" stopColor="var(--art-mid)" />
         <stop offset="1" stopColor="var(--art-deep)" />
       </linearGradient>
+      <linearGradient id={`${id}-edge`}>
+        <stop stopColor={cut} /><stop offset=".3" stopColor="var(--art-mid)" />
+        <stop offset=".7" stopColor="var(--art-deep)" /><stop offset="1" stopColor={cut} />
+      </linearGradient>
+      <linearGradient id={`${id}-metal`} x2=".8" y2=".9">
+        <stop stopColor={ivory} /><stop offset=".46" stopColor={zinc} />
+        <stop offset="1" stopColor="#84b8a6" />
+      </linearGradient>
     </defs>
-    {kind === 'book' && <g strokeLinejoin="round">
-      <path fill="#105842" opacity=".13" d="M7 88 74 54 146 87 79 124Z" />
-      <path fill="#10614f" d="M8 76 79 40 145 75V82L78 117 8 82Z" />
-      <path fill="#a4d6c5" d="M13 65 78 37 140 63V81L78 112 13 80Z" />
-      <path fill="#edfffa" d="m78 90 62-27v18l-62 31Z" />
-      <path stroke="#1a836a" opacity=".4" d="m15 75 63 31 60-30M15 70l63 30 60-30" />
-      <path fill="#158e73" d="m12 60 67-36 62 35v5l-63 33-66-32Z" />
+    <g stroke="var(--art-line)" strokeWidth="1" opacity=".48">
+      <path d="M10 32h10m-5-5v10m116 67h10m-5-5v10" />
+      <path strokeDasharray="2 5" d="m5 92 139-70M34 122l113-57" />
+    </g>
+
+    {kind === 'book' && <>
+      <path fill={cut} opacity=".14" d="m7 89 66-34 72 35-66 35z" />
+      <path fill={edge} stroke={cut} d="M10 61q-4 2-4 8v12q0 4 5 6l68 33 64-34v-6Z" />
+      <path fill={metal} d="m16 82 63 31 60-31V65l-60 28-63-28Z" />
+      <path fill={ivory} d="m79 93 60-29v18l-60 31Z" />
+      <path stroke="#75a594" strokeWidth=".9" d="m23 81 56 27 58-30M26 78l53 26 56-30" />
+      <path fill={sun} stroke="#b37423" strokeWidth=".7" d="m99 93 12-6v20l-6-2-6 8Z" />
+      <path fill={edge} d="m10 60 63-36 71 34v6L79 99 10 65Z" />
       <g className="art-detail">
-        <path fill={fill} stroke="#effff3" strokeWidth="1.4" d="M11 57 76 22q4-2 8 0l58 34-65 35Z" />
-        <path stroke="#ddfff9" strokeWidth="1.7" d="m23 51 64 35" />
-        <path stroke="white" strokeLinecap="round" strokeWidth="2.2" d="m64 42 35 19m-41-15 24 13" />
-        <path fill="#fce497" d="m100 44 11-6 10 6-11 6Z" />
+        <path fill={paint} stroke={zinc} strokeWidth="1.3" d="M9 59 71 24q3-2 6 0l67 34-65 35Z" />
+        <path stroke={zinc} strokeWidth="1.25" d="m21 53 68 35" />
+        <g transform="matrix(.94 .48 -.85 .47 71 26)" stroke={ivory} strokeWidth="2.5">
+          <path fill={sun} stroke="none" d="M9 5h39v4H9zM50 5h10v4H50z" />
+          <path d="M13 33V17h20l5 15 17 3 2 8h-5M26 45h13M21 18v12m15 2H25m21 0v-8m-36-8h26" />
+          <circle cx="17" cy="42" r="10" /><circle cx="17" cy="42" r="3" />
+          <circle cx="46" cy="45" r="7" /><path d="M9 55h50" strokeWidth="1.5" />
+        </g>
       </g>
-      <path fill="#f5af59" d="m98 96 15-8v19l-8-2-7 9Z" />
-    </g>}
-    {kind === 'orbit' && <>
-      <circle cx="76" cy="65" r="54" fill={fill} opacity=".09" />
-      <g stroke="var(--art-deep)" strokeWidth="1" opacity=".55">
-        <circle cx="76" cy="65" r="52" strokeDasharray="2 4" />
-        <ellipse cx="76" cy="65" rx="64" ry="21" transform="rotate(35 76 65)" />
-        <ellipse cx="76" cy="65" rx="58" ry="25" transform="rotate(96 76 65)" />
-      </g>
-      <circle cx="76" cy="65" r="35" fill={fill} opacity=".26" />
-      <circle cx="76" cy="65" r="26" fill={fill} />
-      <path d="M54 59q4-16 23-17" stroke="white" strokeWidth="3" strokeLinecap="round" opacity=".64" />
-      <g className="art-detail">
-        <ellipse cx="76" cy="65" rx="71" ry="19" stroke="var(--art-mid)" strokeWidth="1.6" transform="rotate(-25 76 65)" />
-        <path fill="white" d="M10 91q13 10 69-14t61-45Q140 55 80 80T10 91Z" />
-        <circle cx="119" cy="31" r="10" fill={fill} /><circle cx="31" cy="92" r="9" fill={fill} />
-      </g>
-      <circle cx="88" cy="118" r="5" fill="#f3af65" /><circle cx="27" cy="25" r="4" fill="var(--art-mid)" />
     </>}
-    {kind === 'parts' && <g strokeLinejoin="round">
-      <ellipse fill="var(--art-deep)" opacity=".13" cx="76" cy="109" rx="50" ry="13" />
-      <path stroke="var(--art-deep)" opacity=".55" strokeDasharray="3 3" d="M76 6v120M28 37v66m96-66v66" />
-      {[96, 67, 37].map((y, i) => <g key={y} transform={`translate(76 ${y})`}>
+
+    {kind === 'orbit' && <g transform="translate(76 66)">
+      <circle r="54" fill="var(--art-line)" fillOpacity=".05" stroke="var(--art-line)" strokeDasharray="2 4" />
+      <path d="m-54-15 32-30 45 3 32 25-5 46-39 23-46-12-24-29Z" stroke="var(--art-line)" opacity=".48" />
+      <g stroke="var(--art-line)" strokeWidth="1.4">
+        <path d="M-54-15 11 52 23-42-35 40-22-45 50 29-59 11 55-17-35 40" />
+        <path d="M-54-15 0 0l50 29M-22-45 0 0l55-17" />
+      </g>
+      <g fill={paint} stroke={zinc} strokeWidth="1.8">
+        <circle cx="-54" cy="-15" r="8" /><circle cx="11" cy="52" r="7" />
+        <circle cx="23" cy="-42" r="9" /><circle cx="50" cy="29" r="8" />
+        <circle cx="-59" cy="11" r="4" /><circle cx="-22" cy="-45" r="5" />
+        <circle cx="-35" cy="40" r="6" fill={sun} /><circle cx="55" cy="-17" r="6" fill={sun} />
+      </g>
+      <g className="art-detail">
+        {Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30})`}
+          d="M-6-25-4-32H4L6-25Z" fill="var(--art-deep)" />)}
+        <circle r="27" fill={paint} stroke={cut} strokeWidth="1.5" />
+        <circle r="22" stroke={zinc} strokeWidth="1.2" />
+        <g fill={cut}>{marks.map(a => <circle key={a} transform={`rotate(${a})`} cy="-17" r="2.5" />)}</g>
+        <circle r="12" fill={metal} /><circle r="8" fill={cut} />
+        <path fill={sun} d="m0-6 5 3v6L0 6l-5-3v-6Z" />
+      </g>
+    </g>}
+
+    {kind === 'parts' && <>
+      <ellipse fill={cut} opacity=".13" cx="77" cy="112" rx="51" ry="12" />
+      <path stroke="var(--art-line)" strokeDasharray="3 4" d="M76 6v118M29 38v62m94-62v62M47 30v63m58-63v63" />
+      {[90, 63, 35].map((y, i) => <g key={y} transform={`translate(76 ${y})`}>
         <g className={i === 2 ? 'art-detail' : undefined}>
-          <path fill={fill} d="M-48-5v10a48 18 0 0 0 96 0V-5Z" />
-          <ellipse cy="-5" rx="48" ry="18" stroke="#fff1cc" strokeWidth="1.3" fill={i === 1 ? '#bb8555' : '#ffdfa0'} />
-          <ellipse cy="-5" rx="28" ry="11" fill={fill} />
-          <path d="M-26-1a28 11 0 0 1 52 0A28 11 0 0 1-26-1" fill="#72422b" opacity=".62" />
-          <path stroke="#fff6df" opacity=".76" d="M-44 3q8 9 36 10M-44 7q8 9 36 10" />
-          <path stroke="#8c5433" strokeWidth="3" strokeLinecap="round" d="M-38-5h2m72 0h2M-1 9h2m-2-28h2" />
+          <path d="M-47 0v10a47 17 0 0 0 94 0V0Z" fill={edge} stroke={cut} />
+          <path d="M-45 9a46 16 0 0 0 90 0" stroke={zinc} opacity=".54" />
+          <ellipse rx="47" ry="17" stroke={i === 1 ? '#d48b27' : ivory} strokeWidth="1.3" fill={i === 1 ? sun : metal} />
+          <g transform="scale(1 .36)" fill={cut}>{marks.map(a => <circle key={a}
+            transform={`rotate(${a})`} cx="37" r="4.4" />)}</g>
+          <ellipse rx="26" ry="9" fill={cut} />
+          <ellipse cy="3" rx="23" ry="6" fill={paint} />
+          {i !== 1 && <>
+            <path fill={edge} stroke={cut} d="M-23-12V0a23 8 0 0 0 46 0v-12Z" />
+            <ellipse cy="-12" rx="23" ry="8" fill={paint} stroke={zinc} />
+            <ellipse cy="-12" rx="13" ry="5" fill={cut} stroke={zinc} />
+            <path d="M-17-5v9m6-7v9m6-8v9m6-9v9" stroke={ivory} opacity=".5" />
+          </>}
         </g>
       </g>)}
-    </g>}
+    </>}
   </svg>;
 }

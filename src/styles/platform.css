@@ -1,0 +1,319 @@
+/* App controls. Content charts, warning colours and WebGL imagery retain their own scales. */
+:root { --control-height: 2.5rem; --page-gap: clamp(1rem, 1.6vw, 1.45rem); }
+html { color-scheme: light; }
+html.theme-dark { color-scheme: dark; }
+body { color: var(--surface-ink); background: var(--surface-page); }
+html:root .new-version-shell[data-ui-version] {
+  --nv-text-xs: var(--ui-caption);
+  --nv-text-sm: var(--ui-label);
+  --nv-text-md: var(--ui-body);
+  --nv-text-lg: var(--ui-section);
+  --nv-text-xl: var(--ui-title);
+  --nv-leading: var(--ui-leading);
+  --nv-heading-leading: var(--ui-heading-leading);
+}
+:root :where(button, summary, [role='button'], select, input[type=checkbox], input[type=radio]):not(:disabled) {
+  cursor: pointer;
+}
+:root :where(button, input, textarea, select):disabled { cursor: not-allowed; }
+:root :where(input[type=radio], input[type=checkbox], input[type=range], progress) { accent-color: var(--field-action); }
+html :is(.new-version-shell, .dev-console, [role=alertdialog], [role=dialog]) :is(a,button,input,select,textarea,summary):focus-visible {
+  outline: 2px solid var(--ring); outline-offset: 3px;
+}
+html .new-version-shell :is(.point-cloud,.cloud-toolbar,.parts-stage,.expo-world-stage) :is(button,input):focus-visible {
+  outline-color: currentColor;
+}
+html [data-slot='button'] {
+  font-family: var(--ui-font); font-weight: var(--ui-medium); font-size: var(--ui-label);
+  line-height: 1.45; letter-spacing: 0; border-radius: var(--field-radius); box-shadow: none;
+  text-decoration: none;
+}
+html [data-slot='button']:where([data-size=default],[data-size=lg]) { min-height: var(--control-height); }
+html [data-slot='button']:where([data-size=sm]) { min-height: 2.25rem; }
+html [data-slot='button'][data-variant=default] { background: var(--field-action); color: var(--field-on-action); }
+html [data-slot='button'][data-variant=default]:enabled:hover { background: var(--field-hover); }
+html [data-slot='button'][data-variant=secondary] { background: var(--surface-track); color: var(--surface-ink); }
+html [data-slot='button'][data-variant=outline] {
+  background: var(--surface-sheet); color: var(--surface-sub); border: 1px solid var(--surface-rule);
+}
+html [data-slot='button']:is([data-variant=secondary],[data-variant=outline],[data-variant=ghost]):enabled:hover {
+  color: var(--surface-blue); background: var(--surface-tint);
+}
+html .new-version-shell[data-ui-version] .new-version-content :where(.model-page, .ct-page, .wb-page, .chat-context, .chat-input-extras-panel, .chat-settings-panel, .fault-page, .version-history-page, .knowledge-page) :is(input:not([type]), input[type=text], input[type=search], input[type=number], input[type=date], select, textarea):not(.chat-draft):not(.point-cloud *) {
+  font-family: var(--ui-font); font-size: var(--ui-label); color: var(--surface-ink);
+  background: var(--surface-sheet); box-shadow: none; border: 1px solid var(--surface-rule);
+  border-radius: var(--field-radius); min-height: var(--control-height); min-width: 0;
+}
+html .new-version-shell :where(label, .ct-form, .chat-fields, .wb-page, .catalog-selectors) :is(input:not([type=checkbox],[type=radio],[type=range]), select, textarea) {
+  padding-inline: .72rem;
+}
+html :is(.new-version-shell, .dev-console) :is(input, select, textarea)[aria-invalid=true] { border-color: var(--destructive); }
+html :is(.new-version-shell, .dev-console) ::placeholder { color: var(--surface-sub); opacity: .88; }
+
+/* Shared page hierarchy from detail headings back to the top-level routes. */
+html:root .new-version-shell[data-ui-version] .new-version-main h1:not(.chat-toolbar-title) {
+  font-size: var(--ui-title); font-weight: var(--ui-strong); line-height: var(--ui-heading-leading); letter-spacing: -.018em;
+}
+html:root .new-version-shell[data-ui-version] .new-version-main .field-hero h1 {
+  font-size: var(--ui-hero); line-height: 1.2; font-weight: 680;
+}
+html .new-version-shell[data-ui-version] .new-version-main :is(.ct-page, .wb-page, .fault-page, .version-history-page, .model-page) {
+  width: 100%; margin-inline: auto; padding: .35rem 0 3rem;
+}
+html .new-version-shell .new-version-content :is(.fault-heading,.history-heading,.ct-hero,.wb-page-heading,.model-heading) {
+  margin-block: .3rem var(--page-gap); color: var(--surface-ink);
+}
+html .new-version-shell .new-version-content .wb-page-heading { margin-bottom: 0; }
+html .new-version-shell .new-version-main :is(.fault-heading,.ct-hero,.model-heading,.history-heading,.wb-page-heading) h1 {
+  margin: .35rem 0 .5rem;
+}
+html .new-version-shell .new-version-main :is(.fault-heading,.ct-hero,.model-heading,.history-heading,.wb-page-heading) :is(h1 + p, .ct-muted) {
+  font-size: var(--ui-label); line-height: var(--ui-leading); color: var(--surface-sub); margin: .5rem 0 0;
+}
+html .new-version-shell .new-version-content :is(.wb-panel-heading h2,.fault-panel h2,.ct-panel h2,.history-entry h2, .model-page h2, .archive-overview h2, .field-desk h2, .catalog-evidence h2, .catalog-browser h2) {
+  font-size: var(--ui-subhead); line-height: var(--ui-heading-leading); font-weight: var(--ui-strong); color: var(--surface-ink);
+}
+html .new-version-shell .new-version-content :is(.ct-eyebrow,.wb-eyebrow,.history-eyebrow,.fault-eyebrow,.fault-heading div > p:first-child,.model-heading > p:first-child,.section-eyebrow) {
+  font: var(--ui-strong) .75rem/1.5 var(--ui-font); letter-spacing: .08em; color: var(--surface-blue);
+}
+html .new-version-shell .new-version-content :is(.history-back,.fault-back) { display: none; }
+html .new-version-shell[data-ui-version] .new-version-main :is(.wb-panel, .wb-metric, .fo-card, .history-build, .fault-panel, .ct-panel, .parts-panel, .parts-knowledge, .parts-stage-card, .model-page > section, .catalog-browser, .catalog-state, .catalog-onboarding > div, .catalog-empty, .catalog-boundaries, .manual-collection-overview, .catalog-distribution) {
+  background: var(--surface-sheet); color: var(--surface-ink); border: 1px solid var(--surface-rule);
+  box-shadow: var(--surface-shadow); border-radius: var(--field-panel-radius);
+}
+html .new-version-shell .new-version-content :is(.history-entry,.history-build,.wb-panel,.ct-panel,.fault-panel,.fault-heading,.ct-hero,.catalog-browser,.chat-context) {
+  min-width: 0; overflow-wrap: anywhere;
+}
+html .new-version-shell .new-version-content :is(.history-build,.wb-panel,.fault-panel,.ct-panel,.catalog-boundaries) {
+  padding: clamp(1rem, 1.6vw, 1.5rem);
+}
+html .new-version-shell .new-version-content .ct-boundary,
+html .new-version-shell .new-version-content .fault-simulation {
+  border-radius: var(--field-radius); border: 1px solid var(--surface-rule);
+  border-inline-start: 3px solid var(--field-accent); color: var(--surface-ink);
+  background: var(--field-amber-fill); padding: .85rem 1rem; font-size: var(--ui-label);
+}
+html .new-version-shell .new-version-content :is(.wb-page,.ct-page,.fault-page,.parts-panel,.history-toolbar,.knowledge-page) :where(button,.wb-button):not(.point-cloud *, .taxonomy-map *, .knowledge-page .library-collections *, .parts-stage *, .catalog-action, .kb-graph *, .wb-page [role=switch]) {
+  font-family: var(--ui-font); font-weight: var(--ui-medium); letter-spacing: 0;
+}
+html .new-version-shell .new-version-content :is(.wb-page,.ct-toolbar,.ct-actions,.ct-panel,.fault-controls,.fault-heading,.parts-panel,.parts-knowledge,.fo-filters,.catalog-brand-pills,.catalog-model-grid,.library-filter,.catalog-selectors) :is(button,.wb-button):not([role=switch],.wb-icon,.parts-stage *,.fo-point) {
+  border-radius: var(--field-radius); min-height: var(--control-height); line-height: 1.45;
+  font-size: var(--ui-label); border-color: var(--surface-rule); box-shadow: none;
+}
+html .new-version-shell .new-version-content :is(.wb-page,.fault-controls,.ct-actions,.parts-panel,.catalog-brand-pills,.catalog-model-grid) :is(button,.wb-button)[aria-pressed=true] {
+  color: var(--surface-blue); background: var(--surface-tint); border-color: var(--surface-tint);
+}
+html .new-version-shell .new-version-content :is(.wb-page .wb-primary,.knowledge-title-row .knowledge-graph-link,.knowledge-search button[type=submit],.field-input button) {
+  border: 1px solid transparent; background: var(--field-action); border-radius: var(--field-radius);
+  color: var(--field-on-action); min-height: var(--control-height); font-size: var(--ui-label); font-weight: var(--ui-medium);
+}
+html .new-version-shell .new-version-content :is(.wb-page .wb-primary,.knowledge-graph-link,.knowledge-search button[type=submit],.field-input button):hover {
+  background: var(--field-hover); color: var(--field-on-action);
+}
+html .new-version-shell .new-version-content :is(.catalog-applicability, .wb-page, .ct-page, .fault-page, .history-detail-body) summary {
+  color: var(--surface-ink); font-family: var(--ui-font); font-weight: var(--ui-medium);
+}
+html .new-version-shell .new-version-content :is(.ct-page,.wb-page,.fault-page,.catalog-filters,.parts-panel,.catalog-evidence,.model-page) label {
+  font-size: var(--ui-label); color: var(--surface-sub); line-height: 1.5;
+}
+html .new-version-shell .new-version-content .wb-page {
+  --wb-bg: var(--surface-page); --wb-card: var(--surface-sheet); --wb-text: var(--surface-ink);
+  --wb-muted: var(--surface-sub); --wb-line: var(--surface-rule); --wb-blue: var(--surface-blue);
+  --wb-green: var(--surface-blue); --wb-tint: var(--surface-tint); gap: var(--page-gap);
+  background: transparent; font-variant-numeric: tabular-nums;
+}
+html .new-version-shell .new-version-content .catalog-applicability[open] > summary { margin-bottom: 1rem; }
+html .new-version-shell .new-version-content :is(.archive-overview, .knowledge-search) { border-radius: var(--field-panel-radius); }
+html .new-version-shell .new-version-content .field-hero { border-radius: var(--field-panel-radius); }
+html .new-version-shell .new-version-content .field-tools a { border-radius: var(--field-panel-radius); }
+html .new-version-shell .new-version-content .field-tools strong { font-size: var(--ui-subhead); font-weight: var(--ui-strong); }
+html .new-version-shell .new-version-content .field-directory h2 { font-size: var(--ui-body); }
+
+/* One compact app bar. On touch screens a native modal replaces the rail. */
+html .new-version-shell .new-version-header .new-version-wordmark strong { color: var(--surface-ink); }
+html .new-version-shell .new-version-header .new-version-header-glass { overflow: visible; }
+html .new-version-shell[data-ui-version] .new-version-breadcrumb { color: var(--surface-sub); font-size: var(--ui-caption); }
+html .new-version-shell[data-ui-version] .new-version-navigation .primary-nav-children {
+  margin-inline-start: 1.35rem; padding-inline-start: .4rem; border-inline-start: 1px solid var(--surface-rule);
+}
+html .new-version-shell[data-ui-version] .new-version-navigation .primary-nav-children .new-version-nav-item {
+  min-height: 2.55rem; padding-inline: .68rem; font-size: var(--ui-label);
+}
+html .new-version-shell[data-ui-version] .new-version-navigation .new-version-nav-item { font-size: var(--ui-label); }
+html .new-version-shell[data-ui-version] .primary-nav-setting { color: var(--surface-sub); }
+html .new-version-shell[data-ui-version] .primary-nav-setting button {
+  border: 1px solid var(--surface-rule); border-radius: var(--field-radius);
+  background: var(--surface-sheet); color: var(--surface-sub); width: 2.35rem; height: 2.35rem;
+}
+html:has(dialog.navigation-drawer[open]) { overflow: hidden; }
+.navigation-drawer {
+  border: 0; padding: 0; margin: 0; height: 100dvh; max-height: 100dvh;
+  width: min(83vw, 19rem); max-width: 100%; color: var(--surface-ink); background: var(--surface-sheet);
+  box-shadow: var(--field-popover-shadow);
+}
+.navigation-drawer::backdrop { background: rgb(5 24 17 / 36%); }
+.navigation-drawer-sheet { min-height: 100%; padding: max(.65rem, env(safe-area-inset-top)) .85rem max(2rem, env(safe-area-inset-bottom)); }
+.navigation-drawer-heading {
+  display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; padding-left: .85rem;
+}
+.navigation-drawer-heading strong { font-size: var(--ui-subhead); letter-spacing: .08em; }
+.navigation-drawer-heading button { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--field-radius); }
+@media (max-width: 900px) {
+  html:root .new-version-shell[data-ui-version] .navigation-drawer .new-version-navigation {
+    width: 100%; flex-direction: column; align-items: stretch; gap: .3rem; overflow: visible;
+  }
+  html:root .new-version-shell[data-ui-version] .navigation-drawer .new-version-nav-item {
+    display: flex; justify-content: flex-start; align-items: center; gap: .7rem; width: 100%;
+    min-height: 44px; padding-inline: .82rem; text-align: left; flex-direction: row; white-space: normal;
+  }
+  html:root .new-version-shell[data-ui-version] .navigation-drawer .new-version-nav-label {
+    display: inline; overflow-wrap: anywhere; white-space: normal;
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-header-content {
+    padding-block: .25rem; min-height: 3.25rem; gap: .3rem; padding-inline: .55rem;
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-header :is(.command-launch,.new-version-language) {
+    min-width: 44px; min-height: 44px; width: 44px; height: 44px; padding: 0;
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-nav-toggle[data-collapsed=true] {
+    position: fixed; top: .25rem; left: .32rem; right: auto; bottom: auto;
+    height: 44px; width: 44px; padding: 0; border: 0; background: transparent; box-shadow: none;
+  }
+  html:root .new-version-shell[data-ui-version] .new-version-header .new-version-brand { padding-left: 2.65rem; }
+  .new-version-header .dev-preview-status { border: 0; justify-self: end; gap: 0; padding: 0; }
+  .new-version-header .dev-preview-status .preview-privacy { position: fixed; top: 3.65rem; inset-inline: auto .8rem; }
+}
+@media (max-width: 430px) {
+  html:root .new-version-shell[data-ui-version] .new-version-header .new-version-brand { gap: .35rem; }
+  .new-version-header .new-version-wordmark::after { display: none; }
+}
+html .new-version-header .dev-preview-status :is(a, .preview-privacy-toggle) {
+  display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-height: 36px;
+  border-radius: var(--field-radius); flex-shrink: 0; font-size: var(--ui-caption);
+}
+html .new-version-header .dev-preview-status :is(a, .preview-privacy-toggle):hover { background: var(--surface-track); }
+@media (max-width: 900px) {
+  html .new-version-header .dev-preview-status :is(a, .preview-privacy-toggle) { min-width: 44px; min-height: 44px; }
+}
+@media (max-width: 560px) {
+  .new-version-header .dev-preview-status > a span { display: none; }
+}
+@media (max-width: 359px) {
+  html:root .new-version-shell[data-ui-version] .new-version-header-content { padding-inline: .2rem; gap: 0; }
+  html:root .new-version-shell[data-ui-version] .new-version-header .new-version-brand { padding-left: 2.84rem; }
+  html:root .new-version-shell[data-ui-version] .new-version-header .new-version-language span { display: none; }
+}
+/* Browsing uses the same controls in the machine directory and release log.
+   Keep the full designation visible on the card, including series suffixes. */
+html .new-version-main :is(.directory-tools, .history-toolbar) {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem;
+  font-size: var(--ui-label); color: var(--surface-sub);
+}
+.new-version-main .directory-tools h2 {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .7rem;
+  color: var(--surface-ink); font-size: var(--ui-section); margin: 0 auto 0 0;
+}
+.new-version-main .directory-tools h2 small {
+  font-size: var(--ui-label); font-weight: 400; color: var(--surface-sub);
+}
+.new-version-main :is(.directory-tools,.history-toolbar) input[type=search] {
+  width: min(100%, 15rem); padding: .5rem .8rem; line-height: 1.5;
+}
+.new-version-main .list-pager {
+  display: inline-flex; max-width: 100%; align-items: stretch; gap: .375rem;
+  font-variant-numeric: tabular-nums;
+}
+html .new-version-shell .new-version-content .list-pager button {
+  display: inline-grid; place-items: center; min-height: var(--control-height);
+  width: var(--control-height); flex-shrink: 0; padding: 0; color: var(--surface-blue);
+  background: var(--surface-sheet); border: 1px solid var(--surface-rule);
+  border-radius: var(--field-radius);
+}
+html .new-version-shell .new-version-content .list-pager button:disabled { opacity: .46; }
+html .new-version-shell .new-version-content .list-pager button:enabled:hover {
+  background: var(--surface-tint); border-color: var(--surface-blue);
+}
+.new-version-main .list-pager select { width: auto; flex: 1; padding: .25rem .45rem; }
+.new-version-main .directory-fold {
+  margin: 0 0 1rem; border-radius: var(--field-panel-radius);
+  border: 1px solid var(--surface-rule); background: var(--surface-sheet);
+}
+.new-version-main .directory-fold > summary {
+  min-height: 3.25rem; display: flex; align-items: center; gap: .65rem;
+  padding: .7rem 1rem; font-size: var(--ui-body); color: var(--surface-ink);
+  font-weight: var(--ui-medium); border-radius: inherit; list-style: none;
+}
+.new-version-main .directory-fold > summary::-webkit-details-marker { display: none; }
+.new-version-main .directory-fold > summary:hover { background: var(--surface-tint); }
+.new-version-main .directory-fold > summary svg { color: var(--surface-blue); flex: none; }
+.new-version-main .directory-fold > summary svg:last-child { margin-left: auto; }
+.new-version-main .directory-fold[open] > summary svg:last-child { transform: rotate(180deg); }
+.new-version-main .directory-fold > .common-framework {
+  background: transparent; border: 0; margin: 0; padding: .5rem 1rem 1.25rem;
+}
+.new-version-main .directory-fold > .component-coverage { padding: .5rem 1rem 1rem; margin: 0; }
+.new-version-main .directory-fold > .component-coverage button {
+  border-radius: var(--field-radius); background: var(--surface-page); color: var(--surface-ink);
+}
+.new-version-main .directory-fold > .component-coverage button:is(.selected,:hover) {
+  border-color: var(--surface-blue); background: var(--surface-tint); color: var(--surface-blue);
+}
+.new-version-main .directory-fold.catalog-gaps > summary { font-size: var(--ui-label); }
+.new-version-main .directory-fold.catalog-gaps > summary svg:first-child { color: var(--field-amber-ink); }
+.new-version-main .knowledge-page .catalog-evidence { padding-top: .75rem; }
+.new-version-main .knowledge-page .catalog-selection-heading { padding-block: .4rem 1.25rem; }
+.new-version-main .knowledge-page .catalog-selection-heading h2 { gap: .5rem .9rem; font-size: var(--ui-section); }
+.new-version-main .knowledge-page .scope-badge {
+  background: var(--surface-track); color: var(--surface-sub); padding: .3rem .55rem; border-radius: .4rem;
+  font-weight: var(--ui-medium); font-size: var(--ui-caption); line-height: 1.5;
+}
+.new-version-main .knowledge-page .catalog-selection-heading p,
+.new-version-main .knowledge-page .component-coverage small { font-size: var(--ui-caption); }
+.new-version-main .knowledge-page .component-coverage strong { font-size: var(--ui-label); }
+.new-version-main .knowledge-page .component-coverage .coverage-gap { border-style: dashed; }
+.new-version-main .catalog-model-grid button strong { font-size: var(--ui-body); overflow-wrap: anywhere; }
+.new-version-main .knowledge-page .evidence-provenance { background: var(--surface-page); }
+.new-version-main .knowledge-page .evidence-provenance dt { font-size: var(--ui-caption); color: var(--surface-sub); }
+.new-version-main .knowledge-page .evidence-provenance dd { font-size: var(--ui-label); color: var(--surface-ink); }
+@media (max-width: 640px) {
+  .new-version-main .directory-tools h2,
+  .new-version-main :is(.directory-tools,.history-toolbar) input[type=search] { flex: 1 0 100%; }
+  .new-version-main .list-pager { width: 100%; }
+  .new-version-main .list-pager select { text-align: center; }
+  html .new-version-shell[data-ui-version] .new-version-content :is(.directory-tools,.history-toolbar) :is(select,input[type=search],button) {
+    font-size: var(--ui-body); min-height: 2.75rem;
+  }
+  .new-version-main .directory-fold > :is(.common-framework,.component-coverage) { padding-inline: .75rem; }
+}
+html:root :is(.command-palette-panel,.nv-shortcuts-panel,.demo-note-panel) {
+  color: var(--surface-ink); background: var(--surface-sheet); border: 1px solid var(--surface-rule);
+  box-shadow: var(--field-popover-shadow); border-radius: var(--field-panel-radius); backdrop-filter: none;
+}
+html .command-palette .command-palette-panel .command-palette-field:focus-within {
+  outline: 2px solid var(--ring); outline-offset: 2px;
+}
+html .command-palette .command-palette-panel .command-palette-field input:focus-visible {
+  outline: none; box-shadow: none;
+}
+html:root :is(.command-palette-field, .command-palette button, .nv-shortcuts-panel button, .demo-note-panel button) {
+  border-radius: var(--field-radius);
+}
+html:root :is(.command-palette-title, .demo-note-panel p, .command-palette button, .command-empty) {
+  font-size: var(--ui-label); letter-spacing: normal; line-height: var(--ui-leading);
+}
+html .command-palette-field input { font-size: var(--ui-body); }
+html .command-palette-panel { max-height: 80dvh; overflow: auto; overscroll-behavior: contain; }
+html .command-palette-panel button[aria-selected=true] { background: var(--surface-tint); color: var(--surface-blue); }
+@media (pointer: coarse) {
+  :root { --control-height: 2.75rem; }
+  html .new-version-shell .new-version-main :is(input:not([type=range],[type=checkbox],[type=radio]),textarea,select):not(.point-cloud *) {
+    font-size: 1rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .navigation-drawer[open] { animation: open-drawer .16s ease-out; }
+  @keyframes open-drawer { from { transform: translateX(-2rem); opacity: .3; } }
+}
+@media (forced-colors: active) {
+  :is(button, a)[aria-pressed=true], [aria-current=page], .chat-composer { outline: 1px solid CanvasText; }
+}

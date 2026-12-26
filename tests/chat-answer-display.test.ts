@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { DEFAULT_FOLDED_ANSWER_EXTRAS, isAnswerExtraFoldedByDefault } from '../src/features/chat/presentation';
+import { DEFAULT_FOLDED_ANSWER_EXTRAS, isAnswerExtraFoldedByDefault, separateServiceNotice } from '../src/features/chat/presentation';
 
 const chatPageSource = readFileSync(new URL('../src/pages/ChatPage/ChatPage.tsx', import.meta.url), 'utf8');
 
@@ -40,7 +40,7 @@ test('依据行与来源说明收进依据折叠区，默认不可见', () => {
 
 test('回答正文仍在折叠区之外默认显示', () => {
   const evidenceDetailsIndex = chatPageSource.indexOf('className="chat-evidence mt-4');
-  for (const marker of ['{reply.understanding}', "t('可能原因，仍需核实'", "t('建议先做'", "t('再确认一下'"]) {
+  for (const marker of ['{finding}', "t('可能原因，仍需核实'", "t('建议先做'", "t('再确认一下'"]) {
     const index = chatPageSource.indexOf(marker);
     assert.notEqual(index, -1, `应保留正文部分：${marker}`);
     assert.ok(index < evidenceDetailsIndex, `正文部分应在折叠区之前：${marker}`);
@@ -55,4 +55,13 @@ test('同册共同适用范围只展示一次，保留小数、不同配置和�
   assert.deepEqual(compactAnswerBoundaries([a,b,b].join('\n'), ''), [a, '铸轮限 2.55 m。不得混用。']);
   assert.deepEqual(compactAnswerBoundaries([a,b].join('\n'), a), ['铸轮限 2.55 m。不得混用。']);
   assert.deepEqual(compactAnswerBoundaries('仅限 A。不得拆装。\n仅限 B。不得拆装。', ''), ['仅限 A。不得拆装。', '仅限 B。不得拆装。']);
+});
+
+test('只拆出已知的尾部服务状态，保留原结论、风险和完整配置', () => {
+  const finding = '限 OMAL219616 L4 版本 1。单胎轮距小于 1520 mm 禁止运行。';
+  const notice = '当前服务端未配置外部 AI 密钥，本次没有调用外部模型。';
+  assert.deepEqual(separateServiceNotice(finding + ' ' + notice), { finding, notice });
+  for (const text of [notice, finding, notice + finding, finding + '当前服务端未配置外部 AI 密钥，请核对。']) {
+    assert.deepEqual(separateServiceNotice(text), { finding: text });
+  }
 });

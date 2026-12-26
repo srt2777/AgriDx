@@ -1,3 +1,4 @@
+import { X } from 'lucide-react';
 /**
  * AgriDx interactive kiosk: the showroom's diagnosis demo.
  * Reuses the live in-app diagnosis API (src/features/chat/api.ts →
@@ -58,7 +59,7 @@ export default function DiagnosisKiosk({ lang, onClose }: { lang: 'zh' | 'en'; o
           <span className="showroom-kiosk-live">{lang === 'zh' ? '实时接口 /api/chat' : 'Live API /api/chat'}</span>
         </div>
         <button type="button" className="showroom-icon-btn" onClick={onClose} aria-label={lang === 'zh' ? '关闭' : 'Close'}>
-          ✕
+          <X size={17} aria-hidden="true" />
         </button>
       </div>
       <p className="showroom-kiosk-note">

@@ -1,3 +1,4 @@
+import { canvasFont } from '../../lib/canvas-font';
 /**
  * Showroom 3D scene: the field, the T70, the four zones, weather and the
  * camera/drive rig. WebGL2 via React Three Fiber; quality tiers switch
@@ -59,15 +60,15 @@ function kioskTexture(): THREE.CanvasTexture {
     ctx.fillStyle = '#0e2a22';
     ctx.fillRect(0, 0, 1024, 576);
     ctx.fillStyle = '#7ad7ff';
-    ctx.font = 'bold 54px "PingFang SC", sans-serif';
+    ctx.font = `bold 54px ${canvasFont()}`;
     ctx.fillText('司稼 · 智能诊断', 48, 88);
     ctx.fillStyle = '#e8f4ee';
-    ctx.font = '30px "PingFang SC", sans-serif';
+    ctx.font = `30px ${canvasFont()}`;
     ctx.fillText('故障输入 → 知识库检索 → 诊断与维修建议', 48, 150);
     ctx.fillStyle = '#2e7d46';
     ctx.fillRect(48, 190, 420, 150);
     ctx.fillStyle = '#ffffff';
-    ctx.font = '28px "PingFang SC", sans-serif';
+    ctx.font = `28px ${canvasFont()}`;
     ctx.fillText('鸿鹄 T70 · 作业监测', 72, 240);
     ctx.fillText('发动机 正常 · 液压 正常', 72, 290);
     ctx.fillStyle = '#123f2e';
@@ -78,7 +79,7 @@ function kioskTexture(): THREE.CanvasTexture {
     ctx.fillStyle = '#886423';
     ctx.fillRect(48, 380, 928, 130);
     ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 34px "PingFing SC", sans-serif';
+    ctx.font = `bold 34px ${canvasFont()}`;
     ctx.fillText('点 击 屏 幕 开 始 诊 断 演 示', 48, 460);
   });
 }
@@ -88,10 +89,10 @@ function boardTexture(lines: string[], title: string): THREE.CanvasTexture {
     ctx.fillStyle = '#fbfaf6';
     ctx.fillRect(0, 0, 768, 512);
     ctx.fillStyle = '#20553f';
-    ctx.font = 'bold 46px "PingFang SC", sans-serif';
+    ctx.font = `bold 46px ${canvasFont()}`;
     ctx.fillText(title, 40, 80);
     ctx.fillStyle = '#33413c';
-    ctx.font = '30px "PingFang SC", sans-serif';
+    ctx.font = `30px ${canvasFont()}`;
     lines.forEach((line, i) => ctx.fillText(line, 40, 150 + i * 52));
   });
 }

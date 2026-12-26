@@ -1,3 +1,5 @@
+import { parseManualReference } from '../../shared/manual-reference';
+import { manualReferenceReply } from './manual-reference';
 import { axleInquiry } from './axle-inquiry';
 import { isAxleEntry, axleReference } from '../knowledge/axle-chart';
 import { sha256Hex } from '../../shared/sha256';
@@ -29,7 +31,7 @@ import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegrati
 import { identifyPlannerTopic, isPlannerTopic, plannerStepAliases } from './plannerPlans';
 import type { PlannerCheckpoint, PlannerCheckpointCommit } from '../memory/store';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, type KnowledgeChunk } from '../knowledge/retriever';
+import { manualEntryViews, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, type KnowledgeChunk } from '../knowledge/retriever';
 import { buildRoleFlow } from '../knowledge/roles';
 import { memoryPrompt, recentMessages } from '../memory/context';
 import type { LlmRouter } from '../llm/router';
@@ -75,6 +77,7 @@ export interface DiagnosticDependencies {
   literatureSearch?: LiteratureSearch;
   cardArchive?: CardArchive;
   retrieve?: typeof retrieve;
+  manualEntries?: typeof manualEntryViews;
   /** Static previews can fetch evidence after identity and history resolution.
    * The regular server already has its complete immutable snapshot in memory. */
   prepareRetrieval?: (query: string, context: RetrievalContext, signal?: AbortSignal) => Promise<void>;
@@ -190,6 +193,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
   return async ({ history, machineType, brand, model, engineModel, faultCodes, diagnosisMode, telemetrySummary, answerStyle }, memory, signal, onDelta) => {
     const style = isAnswerStyle(answerStyle) ? answerStyle : 'balanced';
     const question = history.at(-1)!.content;
+    const manual = parseManualReference(question);
+    if (manual) {
+      // Resolve a stable ID in the active snapshot, independently of any
+      // edition or model names printed in the directory title.
+      await dependencies.prepareRetrieval?.('查阅 ' + manual.entryId, { brand, model }, signal);
+      signal?.throwIfAborted();
+      return manualReferenceReply(manual, (dependencies.manualEntries ?? manualEntryViews)(manual.entryId), { brand, model });
+    }
     if (dependencies.cardArchive) {
       const cards = await cardLookupReply(question, dependencies.cardArchive, signal);
       if (cards) return cards;
@@ -220,9 +231,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     }
     const { symptomQuery, clarificationNeeded } = context;
     // A model-specific temperature complaint already has a cooling-system
-    // path with safety guidance and scoped evidence. Keep informal intake
-    // for an unidentified machine. Red-zone or steam reports always win.
-    const scopedCooling = context.fieldReport?.family === 'hot' && !!context.scope.model;
+    // path with safety guidance and scoped evidence. A rising gauge alone still
+    // needs a safety check even with a known model. Red-zone or steam reports always win.
+    const scopedCooling = context.fieldReport?.family === 'hot' && !context.fieldReport.risingGauge && !!context.scope.model;
     const report = pendingReturn || scopedCooling ? undefined : context.fieldReport;
     const activeTopic = pendingReturn ? prior!.topicKey : identifyPlannerTopic(context.topicRoot) ?? (prior && !prior.topicPending && plannerConversationHints(prior).isFeedback(currentQuery) ? prior.topicKey : undefined);
     const sameTopic = prior && activeTopic === prior.topicKey && !/(?:换(?:个|一个)|另(?:一个|外一个|一)?|新的?)(?:故障|问题)/.test(currentQuery);

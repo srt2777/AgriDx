@@ -1,6 +1,6 @@
 import { Activity, BookOpen, Boxes, Database, LayoutDashboard, ListChecks, SlidersHorizontal, Tractor, MessageSquare } from 'lucide-react';
 export const workbenchRoutes = [
-  { path: '/', zh: '工作台总览', en: 'Overview', icon: LayoutDashboard, group: 'workspace' },
+  { path: '/workspace/overview', zh: '工作台总览', en: 'Workspace overview', icon: LayoutDashboard, group: 'workspace' },
   { path: '/workspace/assets', zh: '农机对象', en: 'Machine objects', icon: Tractor, group: 'workspace' },
   { path: '/workspace/data', zh: '数据中心', en: 'Data center', icon: Database, group: 'workspace' },
   { path: '/workspace/commands', zh: '指令与响应', en: 'Commands & responses', icon: SlidersHorizontal, group: 'workspace' },

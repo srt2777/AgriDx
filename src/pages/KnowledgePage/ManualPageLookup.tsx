@@ -21,7 +21,15 @@ interface Props {
 async function readLedger(url: string): Promise<Ledger> {
   const response = await fetch(url, { credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(12_000) });
   if (!response.ok) throw new Error('Ledger asset unavailable');
-  const data = await response.json() as Ledger;
+  const expected = /\/manual-page-ledger-([a-f0-9]{64})\.json$/.exec(url)?.[1];
+  let data: Ledger;
+  if (expected) {
+    const bytes = await response.arrayBuffer();
+    const digest = await crypto.subtle.digest('SHA-256', bytes);
+    const actual = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, '0')).join('');
+    if (actual !== expected) throw new Error('Ledger snapshot mismatch');
+    data = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes)) as Ledger;
+  } else data = await response.json() as Ledger;
   if (data.schema !== 1 || !Array.isArray(data.manuals) || !Number.isFinite(Date.parse(data.asOf))) {
     throw new Error('Unknown ledger format');
   }

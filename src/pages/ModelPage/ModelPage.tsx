@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/button';
 import ModelLoading from '@/components/ModelLoading';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { lazy, Suspense, useEffect, useRef, useState, type ChangeEvent } from 'react';
@@ -8,7 +9,6 @@ import SceneLoading from '@/components/SceneLoading';
 import { TRACTOR_COMPONENTS, TRACTOR_MODEL_URL, type TractorComponent } from '@/components/tractor-model-info';
 import { ModelPeek } from '@/components/CardPeek';
 import { useLang } from '@/hooks/useLang';
-import { useUiVersion } from '@/hooks/useUiVersion';
 import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import ModelGeneration from '@/features/modeling/ModelGeneration';
 
@@ -23,8 +23,8 @@ type ReferencePhoto = { angle: string; url: string; name: string; size: number }
 
 export default function ModelPage() {
   const lang = useLang();
-  const version = useUiVersion();
   const { t, format, separator } = useUiCopy(lang);
+  const [locator, setLocator] = useState(false);
   const [component, setComponent] = useState<TractorComponent>('all');
   const [focusRequest, setFocusRequest] = useState(0);
   const [exploded, setExploded] = useState(false);
@@ -95,22 +95,24 @@ export default function ModelPage() {
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  return <div className={`mx-auto px-4 pb-16 md:px-6 ${version === 'new' ? 'model-page max-w-[1240px] pt-4 md:pt-6' : 'max-w-6xl pt-10 md:pt-16'}`}>
-    <div className="mb-8 max-w-3xl">
-      <p className="text-xs font-semibold tracking-[.14em] text-primary">{t('司稼 · 模型工坊', 'SIJIA · MODEL STUDIO')}</p>
-      <h1 className="mt-3 text-3xl font-semibold tracking-tight text-foreground md:text-4xl" data-shared-target={version === 'new' ? 'models' : undefined}>{t('看清结构，再对资料。', 'See the structure, then check the evidence.')}</h1>
-      <p className="mt-4 text-sm leading-7 text-muted-foreground">{version === 'new'
-        ? t('在柴油拖拉机内部观察发动机联动，结合透视与拆解查看结构；也可切换鸿鹄 T70 电动部件模型。维修结论仍需核对对应机型资料。', 'Inspect the moving engine inside the diesel tractor using x-ray and exploded views, or switch to the electric Honghu T70 parts model. Repair decisions require model-specific evidence.')
-        : t('整机和部件都是示意。维修结论仍要回到对应机型的资料。', 'The machine and its parts are a schematic. Repair decisions still follow model-specific evidence.')}</p>
-      {version === 'new' && <span className="wheat-line mt-5 w-56" aria-hidden="true" />}
+  return <div className="model-page mx-auto max-w-[1240px] px-4 pb-16 pt-4 md:px-6 md:pt-6">
+    <div className="model-heading mb-6 max-w-3xl">
+      <p className="text-xs font-semibold tracking-[.14em] text-primary">{t('整机与部件', 'MACHINE AND PARTS')}</p>
+      <h1 className="mt-3 text-3xl font-semibold tracking-tight text-foreground md:text-4xl" data-shared-target="models">{t('模型工坊', 'Model studio')}</h1>
+      <p className="mt-4 text-sm leading-7 text-muted-foreground">{t('切换鸿鹄 T70 和柴油拖拉机，观察部件联动、透视与拆解。维修时请核对本机手册。', 'Inspect the moving engine inside the diesel tractor using x-ray and exploded views, or switch to the electric Honghu T70 parts model. Repair decisions require model-specific evidence.')}</p>
+      <span className="wheat-line mt-5 w-56" aria-hidden="true" />
     </div>
-    {version === 'new' && !customModel ? <Suspense fallback={<ModelLoading />}><PartsStudio onImport={selectModel} /></Suspense> : <div className="grid gap-5 lg:grid-cols-[1.65fr_1fr]">
+    {!customModel && <div className="model-view-picker mb-4 flex flex-wrap gap-2" role="group" aria-label={t('查看方式', 'Model view')}>
+      <Button variant={locator ? 'outline' : 'default'} aria-pressed={!locator} onClick={() => setLocator(false)}><Layers3 size={16} />{t('联动与拆解', 'Motion and disassembly')}</Button>
+      <Button variant={locator ? 'default' : 'outline'} aria-pressed={locator} onClick={() => setLocator(true)}><Focus size={16} />{t('整机与部件定位', 'Machine and part locator')}</Button>
+    </div>}
+    {!locator && !customModel ? <Suspense fallback={<ModelLoading />}><PartsStudio onImport={selectModel} /></Suspense> : <div className="grid gap-5 lg:grid-cols-[1.65fr_1fr]">
       <section className="min-w-0 overflow-hidden rounded-3xl border border-border bg-card">
         <div className="flex items-center justify-between border-b border-border px-5 py-4">
           <span className="flex min-w-0 items-center gap-2 text-sm font-medium"><Box className="size-4 text-primary" /><span className="truncate">{customModel?.name ?? t('原创拖拉机结构示意', 'Original tractor schematic')}</span></span>
           <span className="shrink-0 rounded-full bg-primary/10 px-2.5 py-1 text-[10px] text-primary">{customModel ? t('本地预览', 'Local preview') : format('GLB · 0.65 MB')}</span>
         </div>
-        <div className="model-stage h-[350px] sm:h-[420px] lg:h-[480px]" data-component={component}><DeferredScene fallback={<SceneLoading />}><TractorViewer controls studio={version === 'new'} modelUrl={customModel?.url ?? TRACTOR_MODEL_URL} component={component} exploded={exploded} onComponentChange={setComponent} focusRequest={focusRequest} /></DeferredScene></div>
+        <div className="model-stage h-[350px] sm:h-[420px] lg:h-[480px]" data-component={component}><DeferredScene fallback={<SceneLoading />}><TractorViewer controls studio modelUrl={customModel?.url ?? TRACTOR_MODEL_URL} component={component} exploded={exploded} onComponentChange={setComponent} focusRequest={focusRequest} /></DeferredScene></div>
         <div className="flex flex-wrap items-center gap-3 border-t border-border px-5 py-4 text-xs">
           <a href={TRACTOR_MODEL_URL} download className="flex items-center gap-1.5 font-medium text-primary"><Download className="size-3.5" />{t('下载示意模型', 'Download schematic GLB')}</a>
           <label className="flex cursor-pointer items-center gap-1.5 text-muted-foreground hover:text-primary"><Upload className="size-3.5" />{t('导入 GLB 预览', 'Import GLB')}<input type="file" accept=".glb" className="sr-only" aria-label={t('导入 GLB 模型', 'Import GLB model')} onChange={selectModel} /></label>
@@ -121,7 +123,7 @@ export default function ModelPage() {
         <p className="flex items-center gap-2 text-sm font-semibold"><Layers3 className="size-4 text-primary" />{t('从整机到组件', 'From machine to component')}</p>
         <p className="mt-3 text-xs leading-6 text-muted-foreground">{customModel ? t('本地模型的组件名称与尺寸尚未核验，先查看整体结构。', 'Component names and dimensions of the local model are not verified. Inspect its overall geometry first.') : t('选中组件，观察位置关系；展开示意查看被外壳遮挡的结构。模型没有绑定真实故障或实车尺寸。', 'Select a component or expand the schematic to inspect concealed structures. The model is not bound to real faults or measured dimensions.')}</p>
         {!customModel && <p className="mt-3 text-xs leading-6 text-primary">{t('点击模型或热点选择部件，视角会自动聚焦。拖动旋转，滚动缩放。', 'Click the model or a hotspot to select a component and focus the view. Drag to rotate and scroll to zoom.')}</p>}
-        <div className="mt-5 grid grid-cols-2 gap-2">{TRACTOR_COMPONENTS.map(item => <button type="button" key={item.id} disabled={!!customModel && item.id !== 'all'} aria-pressed={component === item.id} onClick={() => { setComponent(item.id); if (item.id !== 'all') setFocusRequest(previous => previous + 1); }} className={`model-part min-w-0 break-words rounded-xl border px-3 py-3 text-left text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-35 ${component === item.id ? 'is-on border-primary/40 bg-primary/10 text-primary' : 'border-border text-muted-foreground hover:border-primary/30'}`}>{t(item.zh, item.en)}{version === 'new' && <ModelPeek id={item.id} caption={t(item.zh, item.en)} />}</button>)}</div>
+        <div className="mt-5 grid grid-cols-2 gap-2">{TRACTOR_COMPONENTS.map(item => <button type="button" key={item.id} disabled={!!customModel && item.id !== 'all'} aria-pressed={component === item.id} onClick={() => { setComponent(item.id); if (item.id !== 'all') setFocusRequest(previous => previous + 1); }} className={`model-part min-w-0 break-words rounded-xl border px-3 py-3 text-left text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-35 ${component === item.id ? 'is-on border-primary/40 bg-primary/10 text-primary' : 'border-border text-muted-foreground hover:border-primary/30'}`}>{t(item.zh, item.en)}<ModelPeek id={item.id} caption={t(item.zh, item.en)} /></button>)}</div>
         <div aria-live="polite" aria-atomic="true" className="mt-4 rounded-xl border border-primary/15 bg-primary/5 p-4">
           <p className="text-xs font-semibold text-foreground">{customModel ? t('本地模型 · 整机', 'Local model · Whole machine') : t(selectedComponent.zh, selectedComponent.en)}</p>
           <p className="mt-2 break-words text-xs leading-6 text-muted-foreground">{customModel ? t('当前导入模型仅支持整机预览。部件分类、热点与聚焦需要先核验模型结构。', 'The imported model supports whole-machine preview. Component selection, hotspots and focus require its structure to be verified first.') : t(selectedComponent.descriptionZh, selectedComponent.descriptionEn)}</p>

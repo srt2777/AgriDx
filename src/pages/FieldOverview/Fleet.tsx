@@ -12,7 +12,7 @@ import {
 } from './snapshot';
 
 type Copy = (...labels: string[]) => string;
-const colors = { working: '#3384e9', standby: '#f3b34e', offline: '#becbdb' };
+const colors = { working: 'var(--field-action)', standby: 'var(--field-accent)', offline: 'var(--surface-rule)' };
 
 export function FleetStatus({ t, inspect }: { t: Copy; inspect: (status: Status) => void }) {
   let offset = 0;
@@ -83,6 +83,10 @@ export function FleetTable({
   const [search, setSearch] = useState('');
   const [selected, setSelected] = useState<Machine | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
+  const columns = [
+    t('农机 / 编号', 'Machine / ID'), t('作业地块', 'Plot'), t('当前状态', 'Status'),
+    t('作业面积', 'Area'), t('作业时长', 'Hours'), t('详情', 'Details'),
+  ];
   const rows = machines.filter(
     (m) =>
       (filter === 'all' || m.status === filter) &&
@@ -121,25 +125,18 @@ export function FleetTable({
         </div>
       </div>
       <div className="fo-table-scroll">
-        <table>
-          <thead>
-            <tr>
-              {[
-                t('农机 / 编号', 'Machine / ID'),
-                t('作业地块', 'Plot'),
-                t('当前状态', 'Status'),
-                t('作业面积', 'Area'),
-                t('作业时长', 'Hours'),
-                t('详情', 'Details'),
-              ].map((head) => (
-                <th key={head}>{head}</th>
+        <table role="table" aria-label={t('农机台账', 'Fleet register')}>
+          <thead role="rowgroup">
+            <tr role="row">
+              {columns.map((head) => (
+                <th key={head} role="columnheader" scope="col">{head}</th>
               ))}
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {rows.map((m) => (
-              <tr key={m.id}>
-                <td>
+              <tr key={m.id} role="row">
+                <td role="cell">
                   <div className="fo-machine-id">
                     <i>
                       <Tractor size={18} />
@@ -150,18 +147,18 @@ export function FleetTable({
                     </span>
                   </div>
                 </td>
-                <td>{m.plot}</td>
-                <td>
+                <td role="cell"><span className="fo-mobile-key" aria-hidden="true">{columns[1]}</span>{m.plot}</td>
+                <td role="cell">
                   <span className={`fo-state ${m.status}`}>
                     <i />
                     {t(...statusNames[m.status])}
                   </span>
                 </td>
-                <td>
+                <td role="cell"><span className="fo-mobile-key" aria-hidden="true">{columns[3]}</span>
                   {m.area.toFixed(1)} {t('亩', 'mu')}
                 </td>
-                <td>{m.hours.toFixed(1)} h</td>
-                <td>
+                <td role="cell"><span className="fo-mobile-key" aria-hidden="true">{columns[4]}</span>{m.hours.toFixed(1)} h</td>
+                <td role="cell">
                   <button
                     type="button"
                     className="fo-open"

@@ -1,3 +1,5 @@
+import { risingCoolantGauge } from '../../../shared/coolant-observation';
+
 /**
  * 回答正文之外的附带信息，默认收进折叠区，只在用户手动展开时显示。
  * 正文（理解、可能原因、建议、追问）始终直接显示；这里只决定展示层，
@@ -49,6 +51,14 @@ export function compactAnswerBoundaries(scope: string, answer: string): string[]
   return result;
 }
 
+// A saved answer may carry a transport notice after the last finding.
+// Only separate a complete, known notice, never safety or evidence text.
+export function separateServiceNotice(understanding: string) {
+  const notice = /(?:当前服务端未配置外部 AI 密钥|当前环境只启用本地知识检索|当前 AI 配置无效)，本次没有调用外部模型。$/.exec(understanding);
+  if (!notice || !understanding.slice(0, notice.index).trim()) return { finding: understanding };
+  return { finding: understanding.slice(0, notice.index).trimEnd(), notice: notice[0] };
+}
+
 /** Offer a specialist workspace only for a reported engine/coolant symptom. */
 export function offerOverheatWorkspace(question: string): boolean {
   return question.split(/[，。！？,.;\n]/).some(clause => {
@@ -56,6 +66,6 @@ export function offerOverheatWorkspace(question: string): boolean {
     const engine = /(?:发动机|柴油机|引擎|水箱|冷却液|冷却水)(?:一直|又|总是|有点|好像)?(?:过热|高温|开锅)/;
     const temperature = /(?:水温|(?:发动机|柴油机|冷却液|冷却水)温度).{0,5}(?:高|过热|开锅|报警|红区|飙升)/;
     const english = /\b(?:engine|coolant|radiator)\b.{0,18}\b(?:overheat\w*|boiling|too hot|high temperature)\b|\bhigh (?:engine|coolant) temperature\b/i;
-    return engine.test(clause) || temperature.test(clause) || english.test(clause);
+    return risingCoolantGauge(clause) || engine.test(clause) || temperature.test(clause) || english.test(clause);
   });
 }

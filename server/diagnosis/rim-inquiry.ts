@@ -7,7 +7,9 @@ const questions = {
   wheel: { text: '你想查前面两个轮子，还是后面两个轮子？', options: ['前轮', '后轮', '不清楚'] },
   tyre: { text: '已有照片或记录里，胎侧那串尺寸怎么写？保留斜杠、字母和后缀，看不清就说不清楚。' },
   entry: { text: '要查出厂交付时的轮距，还是图上某个位置的轮距？有位置号就告诉我几号。', options: ['出厂交付', '不清楚'] },
-  front: { text: '前轮表标题写了哪种前桥？标题没按桥型分表，就选“前轮未分桥型表”。看不清可选“不清楚”。', options: ['二段式前桥', '三段式前桥版本 1', '三段式前桥版本 2', '前轮未分桥型表', '不清楚'] },
+  front: { text: '前轮表标题是哪种前桥？标了三段式但没分版本，选“三段式前桥未分版本表”。看不清选“不清楚”。', options: ['二段式前桥', '三段式前桥版本 1', '三段式前桥版本 2', '三段式前桥未分版本表', '前轮未分桥型表', '不清楚'] },
+  axleVersion: { text: '三段式前桥的表头写的是版本 1、版本 2，还是没有区分版本？转向限位器和轮距可能不同。', options: ['版本 1', '版本 2', '未分版本表', '不清楚'] },
+  issue: { text: '请看随车手册封面，ISSUE 后面的代号是什么？目录上的代号不能代替封面印次。' },
   rear: { text: '已有资料能确认是法兰式后桥吗？', options: ['法兰式后桥', '不清楚'] },
   frontRim: { text: '资料写的是哪种标准轮辋？数字是总位置数。', options: ['2 位标准轮辋', '8 位标准轮辋', '16 位标准轮辋', '不清楚'] },
   frontTable: { text: '这张前轮表一共有几个位置？', options: ['2 位轮辋', '8 位轮辋', '16 位轮辋', '不清楚'] },
@@ -19,6 +21,23 @@ type Step = keyof typeof questions;
 type Details = Partial<Record<Step, string>>;
 const compact = (v: string) => v.normalize('NFKC').trim().replace(/[。?!]+$/, '').replace(/\s+/g, '').toUpperCase();
 const unsure = /^(?:不太清楚|不清楚|不知道|没看清|看不清|记不清|不确定|没有|没有照片|没带|没带手册|手边没有|先跳过|跳过|算了)$/;
+
+// Some download directories use D0 for scanned L4 volumes. The
+// catalogue alone cannot establish which printing is on the machine.
+const coverHint = /\b(OMAL219(?:616|620|652))\s*(?:(?:ISSUE|版本|版次)\s*)?D0\b/i;
+
+function limitedBook(value: string) {
+  const hint = coverHint.exec(value);
+  if (hint && hint[0] === value) return hint[1];
+  return /^(OMAL\d{6})$/.exec(value)?.[1];
+}
+
+function coverAnswer(book: string, text: string) {
+  const raw = compact(text);
+  const found = /^(?:补充:)?(?:(OMAL\d{6}))?(?:(?:ISSUE|版次|印次|版本):?)?([A-Z]\d{1,2})$/.exec(raw);
+  if (!found || found[1] && found[1] !== book || found[2] === 'D0' && coverHint.test(book + 'D0')) return;
+  return book + ' ' + found[2];
+}
 
 function wheel(text: string) {
   if (/^(?:前|前头|前面|前边|前轮|前轮胎|前胎|前面两个|前面的|前边的|前面那俩)$/.test(text)) return '前';
@@ -32,6 +51,7 @@ function next(d: Details): Step | undefined {
 }
 
 function answer(step: Step, value: string, d: Details) {
+  if (step === 'issue') return;
   if (step === 'wheel') return wheel(value);
   if (step === 'tyre') {
     const m = /^(?:胎侧|胎上|胎壁|轮胎|前胎|后胎)?(?:写着|写的(?:是)?|标的(?:是)?|是)?(480\/70R-38|(?:VF|IF)?\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:R|-)\d{2}(?:\.\d+)?(?:-(?:R[1-4]|I3))?)$/.exec(value);
@@ -72,6 +92,26 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     },
   });
   const stop = () => reply('先不猜数值。轮距是同一车桥左右车轮中心的距离。之后有胎侧和轮辋记录再核对，不用开车或拆轮。');
+  // Missing axle version: only restore a complete chart question.
+  // An explicit unversioned heading must never default to version 1.
+  const axle = /(?:三|3)(?:段|节|件|片)式?前(?:桥|轴)(?=\s*(?:[，,、]|(?:2|8|16)\s*位))/;
+  // Respect a spoken pause before an explicit version. Keep the user’s
+  // punctuation intact when appending an edition or asking for details.
+  if (axle.test(original) && !rimTreadSubjects(original).size) {
+    const specify = (variant: string) => original.replace(axle, '三段式前桥' + variant);
+    if (!rimTreadSubjects(specify('版本 1')).size || !rimTreadSubjects(specify('版本 2')).size) return;
+    const stated = resolveScope(original, scope);
+    if (stated.ambiguous || stated.identityConflict || stated.nonEnglishManual ||
+        stated.models.length !== 1 || stated.models[0] !== model.toLowerCase()) return;
+    if (start === history.length - 1) return reply('还需核对前桥版本。', 'axleVersion');
+    if (!history[start + 1].content.includes(questions.axleVersion.text)) return;
+    const value = compact(history[start + 2].content).replace(/^补充:/, '');
+    if (unsure.test(value)) return start === history.length - 3 ? stop() : undefined;
+    const variant = /^(?:三段式前桥)?(?:(?:版本|第|V)?([12一二])(?:版)?|(未分版本表|表头未分版本))$/.exec(value);
+    if (!variant) return;
+    original = specify(variant[2] ? '未分版本表' : /[1一]/.test(variant[1]) ? '版本 1' : '版本 2');
+    start += 2;
+  }
   // A tyre code and position count do not distinguish the two flanged
   // rear charts. Only fill this field in a complete, otherwise valid query.
   const missingGrade = /(?<!\d)(2|16)\s*(?:个)?(?:位置|位)\s*(?:的)?\s*(轮辋|轮圈|钢圈)/;
@@ -94,7 +134,7 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   // local, without converting a chart value into permission to fit or drive.
   // Match only an isolated chart request, never a follow-up incident.
   if (start === history.length - 1 && /轮距/.test(first) && /轮辋|轮圈|钢圈/.test(first) &&
-      /^(?:[\dA-Z./(),、\- ]|欧洲|出口|北美|版|随车|手册|。|二段式|三段式|法兰式?|前轮未分桥型表|桥|轴|前|后|胎|轮|距|位|置|普通|标准|重型|重载|非|或|辋|圈|钢|交付|出厂|时|的|是多少|多少|是|\?|能上路吗|能装吗)+$/.test(first)) {
+      /^(?:[\dA-Z./(),、\- ]|欧洲|出口|北美|版|随车|手册|。|二段式|三段式|未分版本表|版本|法兰式?|前轮未分桥型表|桥|轴|前|后|胎|轮|距|位|置|普通|标准|重型|重载|非|或|辋|圈|钢|交付|出厂|时|的|是多少|多少|是|\?|能上路吗|能装吗)+$/.test(first)) {
     if (/(?:能上路|能装)吗$/.test(first)) return reply('轮距表只列尺寸，不能据此确认能否安装或上路。请先按随车手册核对准用轮胎与轮辋组合、整车外宽和当地通行限制。');
     if (/非标准/.test(first)) return reply('非标准偏置不能套用标准轮辋的轮距表。请按轮辋件号核对厂家提供的对应资料。');
     if (/前(?:轮|胎|桥|轴)/.test(first) && /后(?:轮|胎|桥|轴)/.test(first)) return reply('这次同时写了前后轮的条件。请一次只查同一车桥，并核对胎侧标记。');
@@ -112,11 +152,31 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
         stated.otherMarketEdition && (!stated.northAmericanEdition || stated.incompatibleNorthAmericanMarket) ||
         stated.models.length !== 1 || stated.models[0] !== model.toLowerCase()) return;
     const manuals = manualNumbersIn(original);
+    const hint = coverHint.exec(original);
+    if (manuals.length === 1 && (hint || !stated.manualIssues?.length && /^OMAL(?:219(?:392|616|620|652)|226(?:029|282))$/.test(manuals[0]))) {
+      if (start === history.length - 1) return reply('已记下手册编号 ' + manuals[0] + '，还需核对印次。', 'issue');
+      if (start !== history.length - 3 || !history[start + 1].content.includes(questions.issue.text)) return;
+      const last = history[start + 2].content;
+      if (unsure.test(compact(last))) return stop();
+      const full = coverAnswer(manuals[0], last);
+      if (!full) return;
+      return { question: original.replace(hint?.[0] ?? /OMAL\d{6}/i, full) };
+    }
     if (manuals.length === 1 && stated.manualIssues?.length === 1 && start === history.length - 1) return { question: original };
     if (manuals.length > 1 || stated.manualIssues?.length) return;
     if (start === history.length - 1) return reply('轮胎和轮辋条件已记下，再核对随车手册的版次。', 'book');
-    if (start !== history.length - 3 || !history[start + 1].content.includes(questions.book.text)) return;
+    if (!history[start + 1].content.includes(questions.book.text)) return;
     const value = compact(history[start + 2].content);
+    const partial = limitedBook(value);
+    if (partial) {
+      if (start === history.length - 3) return reply('已记下手册编号 ' + partial + '，还需核对印次。', 'issue');
+      if (start !== history.length - 5 || !history[start + 3].content.includes(questions.issue.text)) return;
+      const last = history[start + 4].content;
+      if (unsure.test(compact(last))) return stop();
+      const book = coverAnswer(partial, last);
+      return book ? { question: '随车手册 ' + book + '。' + original } : undefined;
+    }
+    if (start !== history.length - 3) return;
     if (unsure.test(value)) return stop();
     const book = answer('book', value, {});
     if (!book || manuals.length && !book.startsWith(manuals[0] + ' ')) return;
@@ -133,8 +193,9 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (!match && !/^(?:前|后)?轮距$/.test(spoken)) return;
   const d: Details = { wheel: match?.[1] ?? (/^[前后]/.test(spoken) ? spoken[0] : undefined) };
   let unavailable = false;
+  let pending: string | undefined;
   for (let i = start + 2; i < history.length; i += 2) {
-    const step = next(d);
+    const step = pending ? 'issue' : next(d);
     if (!step || !history[i - 1].content.includes(questions[step].text)) return;
     if (/\d\s+\d/.test(history[i].content.normalize('NFKC'))) return;
     // Chat buttons send “补充：前轮”. Only unwrap an actual option for
@@ -144,14 +205,25 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     const supplied = raw.startsWith('补充:') && prompt.options?.some(option => compact(option) === raw.slice(3))
       ? raw.slice(3) : raw;
     if (unsure.test(supplied) && i === history.length - 1) { unavailable = true; break; }
+    if (pending) {
+      const cover = coverAnswer(pending, supplied);
+      if (!cover) return;
+      pending = undefined;
+      d.book = cover;
+      continue;
+    }
     // A short spoken answer can cover successive prompts together.
     // Consume every clause, in order, or hand the entire turn back to
     // routing. Never strip an accident report, correction or restriction.
     const parts = supplied.split(/[,、;。]/);
     if (parts.length > 5 || parts.some(part => !part)) return;
-    for (const part of parts) {
+    for (const [index, part] of parts.entries()) {
       const field = next(d);
       if (!field) return;
+      if (field === 'book' && index === parts.length - 1) {
+        pending = limitedBook(part);
+        if (pending) break;
+      }
       const filled = answer(field, part, d);
       if (!filled) return;
       d[field] = filled;
@@ -159,6 +231,7 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   }
   const step = next(d);
   if (unavailable) return stop();
+  if (pending) return reply('已记下手册编号 ' + pending + '，还需核对印次。', 'issue');
   if (step) {
     const details = [d.wheel && d.wheel + '轮', d.tyre, d.entry, d.front ?? d.rear, d.frontRim ?? d.frontTable ?? d.rearRim].filter(Boolean);
     return reply(details.length ? '已记下' + details.join('，') + '。'

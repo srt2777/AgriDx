@@ -1,53 +1,27 @@
-# UI 专区
+# 司稼 · 农机工作台
 
-本轮仅更新旧版，新版保留原首页、展厅和顶栏。此目录集中保存设计规范、来源、验证记录和截图；业务代码继续沿用现有架构。
+首页和功能页共用一套导航、字体、表单及交互状态。首页的手册、知识图谱、部件拆解分别采用带拖拉机标识的手册、齿轮点阵和分解轮毂。农田绿表示主操作，金色提示需要关注的信息，风险和错误另有文字与图标。材料图、天气及模型保留各自的数据含义。
 
-## 文件
+![农机工作台](screenshots/home.webp)
 
-- [旧版外框](../src/ui/WorkspaceShell.tsx)：侧栏、搜索、主题语言切换、手机抽屉。
-- [布局](../src/ui/workspace.css)和[视觉规范](../src/ui/classic-system.css)：仅作用于旧版。
-- [Radix 色阶](../src/ui/radix-tokens.css)：来自 `@radix-ui/colors`，用 `node ui/generate-colors.mjs` 重新生成。
-- [文案规则](../src/ui/copy.ts)：简化旧版界面文案；共享页面的新版文字不变，原始知识和版本日志不改写。
-- [验证记录](VALIDATION.md)与[截图](screenshots/)。
+## 从目录查到原表
 
-## 设计约定
+依次选品牌、机型、系统、部件。候选型号按每页 12 项浏览，输入部分型号可过滤。精确型号排在系列之前。选定后按当前范围显示资料，症状查询、系统覆盖和缺口清单按需展开。
 
-| 项目 | 本轮约定 |
+![知识库](screenshots/knowledge.webp)
+
+## 从资料到对话
+
+从知识条点「围绕这条资料提问」，确认机型后再发送。对话正文保留参数、单位、条件和处置风险，点击书本图标查看引用。输入框允许换行，Enter 发送，Shift 加 Enter 换行。遇到信息不足的现场描述，优先问当下最能缩小范围的问题。
+
+![连续对话](screenshots/conversation.webp)
+
+| 按机型查阅已核验的表格 | 农机对象与操作入口 |
 | --- | --- |
-| 文案 | 移除旧版界面中点；使用“农机知识”“设备信息”等常用名称；去掉重复说明 |
-| 配色 | Radix Sage 中性色、Grass 强调色；Red 错误、Amber 警告、Blue 链接 |
-| 色阶用途 | 1–2 底色、3–5 控件状态、6–8 边线与焦点、9–10 实色操作、11–12 文字 |
-| 字号 | 12、14、24px 三档；以字重和间距表达层级 |
-| 线条 | 需要时使用 0.5px；不使用卡片左侧彩色竖线 |
-| 圆角和阴影 | 容器 8px、常规控件 4px；对齐嵌套间距；移除装饰阴影 |
-| 动效 | 关闭旧版装饰性动画和过渡，减少动态设置始终生效；保留用户操作的模型查看 |
-| 信息组织 | 常用功能直接进入；设备信息、资料边界、项目研究在相应位置展开，无新增确认步骤 |
-| 新旧版隔离 | 旧版外框标记 `data-ui-version="old"`；所有配色与视觉覆盖限定在该外框 |
+| ![手机查阅](screenshots/entry.webp) | ![手机台账](screenshots/fleet.webp) |
 
-学院标识、说明书图片和三维模型保留原资源与署名，未把原始资料改写为界面配色或文案。语义色规范见 [Radix 官方用途说明](https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale)和[配色组合](https://www.radix-ui.com/colors/docs/palette-composition/composing-a-palette)，许可证见 [MIT](licenses/radix-colors-MIT.txt)。
+## 修改入口
 
-## 用户指定参考
-
-- [Michael Filipiuk 侧栏整理](https://x.com/michaelfilipiuk/status/2113239967006855524)：已看部分视频画面，参考分组和视觉节奏。
-- [Fluid Functionalism Sidebar](https://www.fluidfunctionalism.com/docs/sidebar?preset=sa1FQfCxG4)：参考文字导航、分组、轻选中态和手机抽屉；未移植源码，未加入拖动改宽或悬停预览。
-- [Open Claude UI](https://openclaudeui.com/)：参考内容优先和控件层级，未使用其品牌或专有字体。最终色阶按用户后续要求统一为 Radix。
-
-## 截图
-
-旧版知识页：
-
-![旧版知识页](screenshots/knowledge-light.png)
-
-旧版模型工坊：
-
-![旧版模型工坊](screenshots/model-classic.png)
-
-手机导航与诊断：
-
-![手机导航](screenshots/mobile-navigation.png)
-
-![手机诊断](screenshots/chat-mobile.png)
-
-新版保留核对：
-
-![新版原界面](screenshots/new-interface-unchanged.png)
+- [字体与数字](../src/typography.css)和[画布字体](../src/lib/canvas-font.ts)使用现有系统字形，短编号、单位和故障码保持可读。
+- [颜色、边框和表面](../src/styles/surface.css)与[控件状态](../src/styles/platform.css)覆盖焦点、禁用、选中、深色和触摸。图表区分数据系列与警示语义。
+- [首页插图](../src/pages/ExhibitionPage/FieldArt.tsx)、[页面导航](../docs/modern-navigation.md)、[智能诊断](../src/pages/ChatPage/ChatPage.tsx)、[验证记录](VALIDATION.md)。

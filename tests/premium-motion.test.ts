@@ -52,7 +52,7 @@ test('新版 surfaces keep the five animations behind the flag and restore the q
   assert.match(studio, /parts-detail/);
   assert.match(chat, /ThinkingOrbs/);
   assert.match(chat, /useDiagnosisOrb/);
-  assert.match(chat, /minLoadingMs: version === 'new' && PREMIUM_MOTION_ENABLED \? 900 : 0/);
+  assert.doesNotMatch(chat, /minLoadingMs:/);
   assert.match(fallback, /ThinkingOrbs/);
   assert.match(fallback, /scene-fallback-ring/);
 });

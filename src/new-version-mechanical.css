@@ -1,73 +1,65 @@
-/* Modern workspace: cool steel surfaces and blue instrumentation. */
-.new-version-shell[data-ui-version='new'] {
-  --steel-bg: #e9eff5; --steel-panel: #f4f8fb; --steel-line: #a8bccd;
-  --steel-text: #193044; --steel-muted: #566d80; --steel-accent: #246f9f;
-  --steel-active: #d3e8f5; --steel-highlight: rgb(255 255 255 / 80%);
-  --nv-background: var(--steel-bg); --nv-surface: #e1ebf3; --nv-card: var(--steel-panel);
-  --nv-text: var(--steel-text); --nv-muted: var(--steel-muted); --nv-border: var(--steel-line);
-  --nv-primary: #246f9f; --nv-on-primary: #fff;
-  --hub-background: var(--steel-bg); --hub-surface: #e1ebf3; --hub-card: var(--steel-panel);
-  --hub-foreground: var(--steel-text); --hub-muted: var(--steel-muted); --hub-border: var(--steel-line);
-  --hub-primary: var(--steel-accent); --hub-primary-foreground: #fff;
-  background: var(--steel-bg); color: var(--steel-text);
+/* Painted panels and markings on the workspace. Use the same paint in all
+   modules, including portals that live outside the main navigation tree. */
+html:root, html:root .new-version-shell[data-ui-version], html:root .dev-console {
+  --steel-bg: var(--surface-page);
+  --steel-panel: var(--surface-sheet);
+  --steel-line: var(--surface-rule);
+  --steel-text: var(--surface-ink);
+  --steel-muted: var(--surface-sub);
+  --steel-accent: var(--surface-blue);
+  --steel-active: var(--surface-tint);
+  --hub-background: var(--surface-page);
+  --hub-surface: var(--surface-track);
+  --hub-card: var(--surface-sheet);
+  --hub-foreground: var(--surface-ink);
+  --hub-muted: var(--surface-sub);
+  --hub-border: var(--surface-rule);
+  --hub-input: var(--surface-rule);
+  --hub-primary: var(--field-action);
+  --hub-primary-foreground: var(--field-on-action);
+  --hub-accent: var(--surface-tint);
+  --hub-accent-foreground: var(--surface-blue);
+  --background: var(--surface-page);
+  --foreground: var(--surface-ink);
+  --card: var(--surface-sheet);
+  --card-foreground: var(--surface-ink);
+  --popover: var(--surface-sheet);
+  --popover-foreground: var(--surface-ink);
+  --muted: var(--surface-track);
+  --muted-foreground: var(--surface-sub);
+  --secondary: var(--surface-track);
+  --secondary-foreground: var(--surface-ink);
+  --primary: var(--field-action);
+  --primary-foreground: var(--field-on-action);
+  --input: var(--surface-rule);
+  --border: var(--surface-rule);
+  --accent: var(--surface-tint);
+  --accent-foreground: var(--surface-blue);
+  --ring: var(--surface-blue);
+  --radius: var(--field-radius);
+  --agri-paper: var(--surface-page);
+  --agri-surface: var(--surface-track);
+  --agri-raised: var(--surface-sheet);
+  --agri-line: var(--surface-rule);
+  --agri-forest: var(--field-action);
+  --agri-leaf: var(--surface-blue);
 }
-html.theme-dark .new-version-shell[data-ui-version='new'] {
-  --steel-bg: #091521; --steel-panel: #14293a; --steel-line: #35566d;
-  --steel-text: #e3eef6; --steel-muted: #a8bece; --steel-accent: #7dc7f0;
-  --steel-active: #193f5a; --steel-highlight: rgb(205 232 248 / 12%);
-  --nv-background: var(--steel-bg); --nv-surface: #102333; --nv-card: var(--steel-panel);
-  --nv-text: var(--steel-text); --nv-muted: var(--steel-muted); --nv-border: var(--steel-line);
-  --nv-primary: var(--steel-accent); --nv-on-primary: #0b1c2b;
-  --hub-background: var(--steel-bg); --hub-surface: #102333; --hub-card: var(--steel-panel);
-  --hub-foreground: var(--steel-text); --hub-muted: var(--steel-muted); --hub-border: var(--steel-line);
-  --hub-primary: var(--steel-accent); --hub-primary-foreground: #0b1c2b;
+.new-version-shell .new-version-brand .new-version-wordmark { display: inline-flex; align-items: center; gap: 8px; }
+.new-version-wordmark::after, .navigation-drawer-heading strong::after {
+  content: ''; display: inline-block; width: 11px; height: 12px; margin-inline-start: .22rem;
+  transform: skewX(-21deg); background: linear-gradient(90deg, var(--field-accent) 37%, transparent 37% 57%, var(--surface-blue) 57%);
 }
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] {
-  --nv-background: var(--steel-bg); --nv-surface: #e1ebf3; --nv-card: var(--steel-panel);
-  --nv-text: var(--steel-text); --nv-muted: var(--steel-muted); --nv-border: var(--steel-line);
-  --nv-primary: var(--steel-accent); --nv-on-primary: #fff;
-  --hub-background: var(--steel-bg); --hub-surface: #e1ebf3; --hub-card: var(--steel-panel);
-  --hub-foreground: var(--steel-text); --hub-muted: var(--steel-muted); --hub-border: var(--steel-line);
-  --hub-primary: var(--steel-accent); --hub-primary-foreground: #fff;
+.new-version-shell .new-version-navigation .new-version-nav-item {
+  position: relative; transition: background-color .16s, color .16s;
 }
-.new-version-shell[data-ui-version='new'] :is(.new-version-header-glass, .new-version-navigation-rail, .new-version-nav-toggle),
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] :is(.new-version-header-glass, .new-version-navigation-rail, .new-version-nav-toggle) {
-  color: var(--steel-text); border: 1px solid var(--steel-line);
-  background: linear-gradient(155deg, var(--steel-highlight), transparent 45%), var(--steel-panel);
-  box-shadow: inset 0 1px 0 var(--steel-highlight), 0 4px 12px rgb(2 19 33 / 10%);
+.new-version-shell .new-version-navigation .new-version-nav-item.is-active::after {
+  content: ''; display: block; position: absolute; inset-inline-start: .2rem;
+  height: 40%; width: 3px; background: var(--surface-blue); border-radius: 2px;
 }
-.new-version-shell[data-ui-version='new'] .new-version-header-glass { border-bottom: 2px solid var(--steel-accent); }
-.new-version-shell[data-ui-version='new'] .new-version-wordmark strong { letter-spacing: .08em; }
-.new-version-shell[data-ui-version='new'] .new-version-navigation { gap: 8px; }
-.new-version-shell[data-ui-version='new'] .new-version-nav-item,
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] .new-version-nav-item { color: var(--steel-muted); transition: background 250ms ease-out, color 250ms ease-out, transform 250ms ease-out; }
-.new-version-shell[data-ui-version='new'] .new-version-nav-item:hover,
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] .new-version-nav-item:hover { background: var(--steel-active); color: var(--steel-text); transform: translateX(2px); }
-.new-version-shell[data-ui-version='new'] .new-version-nav-item.is-active,
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] .new-version-nav-item.is-active { background: var(--steel-active); color: var(--steel-text); box-shadow: inset 3px 0 var(--steel-accent); }
-.new-version-shell[data-ui-version='new'] :is(.chat-glass, .catalog-browser, .catalog-stats, .catalog-distribution, .evidence-entry, .parts-panel, .parts-stage-card, .parts-knowledge, .model-control-glass, .history-build, .not-found-card),
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] :is(.chat-glass, .catalog-browser, .catalog-stats, .catalog-distribution, .evidence-entry, .parts-panel, .parts-stage-card, .parts-knowledge, .model-control-glass, .history-build, .not-found-card) {
-  background: var(--steel-panel); border-color: var(--steel-line); box-shadow: inset 0 1px 0 var(--steel-highlight);
+.new-version-shell .new-version-navigation .new-version-nav-item.is-active svg { color: var(--surface-blue); }
+.new-version-shell .new-version-navigation .new-version-nav-item:focus-visible,
+.new-version-shell :is(.campus-equipment-list,.catalog-model-grid) button:focus-visible {
+  outline: 2px solid var(--ring); outline-offset: 2px;
 }
-.new-version-shell[data-ui-version='new'] .expo-page,
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] .expo-page {
-  --background: var(--steel-bg); --foreground: var(--steel-text); --card: var(--steel-panel);
-  --muted-foreground: var(--steel-muted); --border: var(--steel-line); --primary: var(--steel-accent);
-  --md-on-surface: var(--steel-text); --md-on-surface-variant: var(--steel-muted);
-  --md-primary: var(--steel-accent); color: var(--steel-text); background: var(--steel-bg);
-}
-.new-version-shell[data-ui-version='new'] :is(.expo-world-stage, .campus-equipment-catalog, .expo-zone-card, .expo-catalog, .expo-dock-glass, .expo-guide-glass),
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] :is(.expo-world-stage, .campus-equipment-catalog, .expo-zone-card, .expo-catalog, .expo-dock-glass, .expo-guide-glass) { background: var(--steel-panel); border-color: var(--steel-line); }
-.new-version-shell[data-ui-version='new'] :is(.new-version-nav-item, .campus-equipment-list button, .catalog-model-grid button, .chat-chip):focus-visible { outline-color: var(--steel-accent); }
-.new-version-shell[data-ui-version='new'] .new-version-nav-item.is-active svg { color: var(--steel-accent); }
-@media (prefers-reduced-motion: no-preference) {
-  .new-version-shell[data-ui-version='new'] .new-version-header-glass { position: relative; overflow: hidden; }
-  .new-version-shell[data-ui-version='new'] .new-version-header-glass::after { content: ''; position: absolute; bottom: 0; left: -25%; width: 25%; height: 2px; background: linear-gradient(90deg, transparent, var(--steel-accent), transparent); animation: steel-sweep 9s ease-in-out infinite; pointer-events: none; }
-  @keyframes steel-sweep { 0%, 12% { transform: translateX(0); opacity: 0; } 20% { opacity: .8; } 60%, 100% { transform: translateX(500%); opacity: 0; } }
-}
-html.theme-dark .new-version-shell[data-ui-version='new'],
-html:not(.theme-dark) .new-version-shell[data-ui-version='new'] { background: var(--steel-bg); color: var(--steel-text); }
-.new-version-shell[data-ui-version='new'] .new-version-breadcrumb { color: var(--steel-muted); }
-.new-version-shell[data-ui-version='new'] .new-version-nav-toggle { color: var(--steel-accent); }
-.new-version-shell[data-ui-version='new'] :is(.expo-world-stage, .parts-stage-card) { border: 1px solid var(--steel-line); }
-.new-version-shell[data-ui-version='new'][data-route='/chat'] .new-version-workspace { align-items: stretch; min-height: 0; }
+.new-version-shell .new-version-breadcrumb { color: var(--surface-sub); }
+.new-version-shell :is(.parts-stage-card, .expo-world-stage) { border: 1px solid var(--surface-rule); }

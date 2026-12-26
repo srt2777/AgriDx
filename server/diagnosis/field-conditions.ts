@@ -1,3 +1,4 @@
+import { risingCoolantGauge } from '../../shared/coolant-observation';
 import type { FieldReport } from './field-observations';
 
 type Family = FieldReport['family'];
@@ -79,6 +80,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (/(?:脚刹|刹车|制动)(?!灯|片|油|开关|踏板开关).{0,4}(?:不好使|不顶用|踩不下|踩不住|失效|失灵|刹不牢|刹不死|不管事|停不下来)/.test(t) && !/(?:不是|并非|没说)(?:脚刹|刹车|制动)/.test(t)) return 'brakes';
   if (steeringHeavy.test(t) && !noSteeringIssue.test(t) && !/(?:不是|并非|没说)(?:方向|转向)/.test(t)) return 'steering';
   if (/(?:轮子|轮胎|钢圈|车轮|轱辘|轮毂).{0,7}(?:螺丝|螺母|螺栓).{0,4}(?:不见|松了|掉了|少了|断了)/.test(t)) return 'wheelIssue';
+  if (risingCoolantGauge(t)) return 'hot';
   if (hot.test(t) && !/不高|没高|不算高|高吗|多高|标准|正常值|最高|限值/.test(t)) return 'hot';
   if (/(?:干活?|开|跑|使用|干着干着|车|行驶|发动机|机子).{0,10}(?:自己|突然|自动|就|老|总)(?:熄火|灭火|灭了|熄了)/.test(t) &&
       !/灯|屏|仪表|火苗|钥匙|正常停|自动启停|(?:没(?:有)?|不会|不是|从未)(?:自己|突然|自动|老是)?(?:熄火|灭火|灭了|熄了)/.test(t)) return 'stall';
@@ -134,6 +136,9 @@ export function conditionFollowUp(t: string, last?: Family) {
 
 /** Keep the difference between an observation, a comparison and an inference. */
 export function captureConditions(s: FieldReport, t: string, prior?: FieldReport) {
+  if (s.family === 'hot' && (risingCoolantGauge(t) || (prior?.family === 'hot' && prior.risingGauge))) {
+    s.risingGauge = true;
+  }
   const o = s.observed;
   if (s.family === 'suspended' && /(?:已经|已)?放(?:在|到)?地上了|已(?:经)?落地/.test(t) &&
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) {

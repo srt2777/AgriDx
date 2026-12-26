@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { isManualCollectionStats, type ManualCollectionStats } from '@shared/knowledge-catalog';
+import { isManualCollectionStats, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 
 const ARTIFACTS = 'https://raw.githubusercontent.com/srt2777/AgriDx/dev-preview-built/';
 const REFRESH_INTERVAL = 60_000;
@@ -20,6 +20,7 @@ export interface ManualProgressFeed {
 }
 
 let latestFeed: ManualProgressFeed | undefined;
+const relayed = new WeakSet<ManualProgressFeed>();
 
 const count = (value: unknown): value is number =>
   typeof value === 'number' && Number.isSafeInteger(value) && value >= 0;
@@ -53,7 +54,38 @@ function isFeed(value: unknown): value is ManualProgressFeed {
 }
 
 export function liveManualIndexUrl(feed: ManualProgressFeed | undefined): string | undefined {
-  return feed && new URL(feed.indexAsset, ARTIFACTS).href;
+  if (!feed) return;
+  return relayed.has(feed) ? '/' + feed.indexAsset : new URL(feed.indexAsset, ARTIFACTS).href;
+}
+
+// A browser may not reach raw.githubusercontent.com even while its site
+// gateway can. Keep the same validation and cancellation for both origins.
+export async function readManualProgress(signal: AbortSignal, books: number, pages: number,
+    earliest: number, request: typeof fetch = fetch): Promise<ManualProgressFeed | undefined> {
+  for (const origin of [ARTIFACTS, '/']) {
+    if (signal.aborted) return;
+    const attempt = new AbortController();
+    const cancel = () => attempt.abort();
+    signal.addEventListener('abort', cancel, { once: true });
+    const timer = setTimeout(cancel, 4500);
+    try {
+      const response = await request(origin + 'knowledge-progress.json?t=' + Date.now(), {
+        signal: attempt.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer', redirect: 'error',
+      });
+      if (!response.ok) continue;
+      const data: unknown = await response.json();
+      if (attempt.signal.aborted || !isFeed(data) || Date.parse(data.observedAt) < earliest) continue;
+      if (data.stats.wholePhysicalPages + data.stats.splitPhysicalPages !== pages ||
+          data.stats.wholeManuals + data.stats.completeSplitManuals !== books) continue;
+      if (origin === '/') relayed.add(data);
+      return data;
+    } catch {
+      // A failed relay leaves the last validated snapshot intact.
+    } finally {
+      clearTimeout(timer);
+      signal.removeEventListener('abort', cancel);
+    }
+  }
 }
 
 export function useLiveManualProgress(enabled: boolean, baseline: ManualCollectionStats | undefined) {
@@ -72,16 +104,10 @@ export function useLiveManualProgress(enabled: boolean, baseline: ManualCollecti
       current = controller;
       const deadline = window.setTimeout(() => controller.abort(), 10_000);
       try {
-        const response = await fetch(`${ARTIFACTS}knowledge-progress.json?t=${Date.now()}`, {
-          signal: controller.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer',
-        });
-        if (!response.ok) return;
-        const next: unknown = await response.json();
-        if (!active || !isFeed(next)) return;
-        if (next.stats.wholePhysicalPages + next.stats.splitPhysicalPages !== baselinePages ||
-            next.stats.wholeManuals + next.stats.completeSplitManuals !== baselineBooks) return;
+        const next = await readManualProgress(controller.signal, baselineBooks!, baselinePages!,
+          baselineTime ? Date.parse(baselineTime) : 0);
+        if (!active || !next) return;
         const incoming = Date.parse(next.observedAt);
-        if (baselineTime && incoming < Date.parse(baselineTime)) return;
         const prior = latestFeed;
         if (!prior || prior.stats.wholePhysicalPages + prior.stats.splitPhysicalPages !== baselinePages ||
             prior.stats.wholeManuals + prior.stats.completeSplitManuals !== baselineBooks ||

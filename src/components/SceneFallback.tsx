@@ -63,7 +63,7 @@ function Pavilion({ x, y, roof, color, label }: { x: number; y: number; roof: 'f
           <rect x="-40" y="-34" width="80" height="8" fill={color} />
         </>
       )}
-      <text x="0" y="18" textAnchor="middle" fill="var(--hub-foreground)" fontSize="14" fontFamily="sans-serif">{label}</text>
+      <text x="0" y="18" textAnchor="middle" fill="var(--hub-foreground)" fontSize="14" fontFamily="var(--ui-font)">{label}</text>
     </g>
   );
 }
@@ -84,8 +84,8 @@ function HallPlan() {
         <g key={zone.id} transform={`translate(${zone.x} ${zone.y})`}>
           <rect width="270" height="120" rx="12" fill="#f7fbfe" stroke={zone.color} strokeWidth="3" />
           <circle cx="48" cy="60" r="22" fill={zone.color} opacity="0.85" />
-          <text x="48" y="66" textAnchor="middle" fill="#102033" fontSize="16" fontFamily="sans-serif">{zone.id}</text>
-          <text x="86" y="56" fill="#1d3346" fontSize="16" fontFamily="sans-serif">{zone.name}</text>
+          <text x="48" y="66" textAnchor="middle" fill="#102033" fontSize="16" fontFamily="var(--ui-font)">{zone.id}</text>
+          <text x="86" y="56" fill="#1d3346" fontSize="16" fontFamily="var(--ui-font)">{zone.name}</text>
           <rect x="86" y="70" width="70" height="22" rx="4" fill={zone.color} opacity="0.35" />
           <rect x="166" y="74" width="46" height="14" rx="3" fill="#243240" />
         </g>

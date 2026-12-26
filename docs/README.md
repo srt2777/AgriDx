@@ -4,7 +4,7 @@
 
 | 要找什么 | 代码或资料在哪里 | 配套说明 |
 | --- | --- | --- |
-| 页面路由与新旧界面 | [路由入口](../src/app.tsx)、[页面](../src/pages/)、[旧版公共界面](../src/ui/) | [UI 专区](../ui/README.md)、[新版导航](modern-navigation.md) |
+| 页面与导航 | [路由](../src/app.tsx)、[工作台外框](../src/components/NewVersionShell.tsx)、[功能页](../src/pages/) | [界面设计与验收](../ui/README.md)、[入口与深链接](modern-navigation.md) |
 | 三维农田展场、园区和模型工坊 | [农田展场](../src/pages/ShowroomPage/)、[新版园区](../src/pages/ExhibitionPage/)、[模型工坊](../src/pages/ModelPage/)、[三维能力模块](../src/features/modeling/)、[静态资源](../public/) | [农田展场笔记](../src/pages/ShowroomPage/SHOWROOM-NOTES.md)、[园区装备陈列](campus-equipment-merge.md) |
 | 聊天、诊断和证据 | [聊天前端](../src/features/chat/)、[聊天路由](../server/routes/chat.ts)、[诊断编排](../server/diagnosis/service.ts)、[共享协议](../shared/chat.ts) | [诊断路由](diagnosis-router.md)、[诊断交互](diagnosis-interaction.md) |
 | 模型、记忆、规划和工具 | [模型供应商](../server/llm/)、[记忆](../server/memory/)、[规划接入](../server/diagnosis/plannerIntegration.ts)、[Agent 内核](../agent/) | [Agent 参与路线](agent-development.md)、[诊断记忆](diagnostic-memory.md)、[Planner](planner.md)、[工具执行](../agent/README.md) |

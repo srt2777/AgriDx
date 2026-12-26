@@ -1,10 +1,14 @@
 /**
  * 3D 智能农机装备农田展场 — standalone route /#/showroom (fullscreen,
- * outside the app shell, following the /field-overview precedent).
+ * with the shared workspace controls).
  *
  * Tractor chase camera, field driving, weather and four interactive exhibits.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  ArrowLeft, Camera, CircleHelp, Cloud, CloudDrizzle, CloudFog, CloudLightning, CloudRain, CloudRainWind,
+  CloudSnow, CloudSun, Sun, Volume2, VolumeX, Wind, X,
+} from 'lucide-react';
 import { Link } from 'react-router-dom';
 import './showroom.css';
 import { useLang } from '@/hooks/useLang';
@@ -15,6 +19,14 @@ import { blendWeather, nanjingForecastUrl, nextWeatherId, parseNanjingLive, WEAT
 import type { BlendedWeather } from './showroom-weather';
 import { planGuideRoute } from './showroom-drive';
 import { createSim } from './showroom-state';
+
+function WeatherMark({ id }: { id: WeatherId }) {
+  const Icon = {
+    sunny: Sun, cloudy: CloudSun, overcast: Cloud, fog: CloudFog, drizzle: CloudDrizzle,
+    rain: CloudRain, moderate: CloudRainWind, storm: CloudLightning, windy: Wind, snow: CloudSnow,
+  }[id];
+  return <Icon size={18} aria-hidden="true" />;
+}
 
 export default function ShowroomPage() {
   const lang = useLang();
@@ -339,7 +351,9 @@ export default function ShowroomPage() {
 
       {/* Top navigation */}
       <header className="showroom-topbar">
-        <Link className="showroom-back" to="/">{zh ? '‹ 大厅' : '‹ Hub'}</Link>
+        <Link className="showroom-back" to="/" aria-label={zh ? '返回首页' : 'Back home'}>
+          <ArrowLeft size={18} aria-hidden="true" /><span>{zh ? '首页' : 'Home'}</span>
+        </Link>
         <strong className="showroom-title">{zh ? '智能农机装备农田展场' : 'Smart Agri-Machinery Farm Showroom'}</strong>
         <nav className="showroom-zonenav" aria-label={zh ? '展区' : 'Zones'}>
           {SHOWROOM_ZONES.map((item) => (
@@ -348,6 +362,15 @@ export default function ShowroomPage() {
             </button>
           ))}
         </nav>
+        <select className="showroom-zone-select" aria-label={zh ? '选择展区' : 'Select zone'}
+          value={focusZone ?? ''} onChange={event => {
+            const choice = SHOWROOM_ZONES.find(item => item.id === event.target.value);
+            if (choice) onZoneSelect(choice.id);
+            else setFocusZone(null);
+          }}>
+          <option value="">{zh ? '展区' : 'Zones'}</option>
+          {SHOWROOM_ZONES.map(item => <option key={item.id} value={item.id}>{zh ? item.zh : item.en}</option>)}
+        </select>
         <div className="showroom-top-actions">
           <span className="showroom-backend" title={zh ? 'R3F 9 尚无稳定的 WebGPURenderer 绑定，本场景用 WebGL2 渲染；WebGPU 仅作能力探测（见实现笔记）。' : 'R3F 9 has no stable WebGPURenderer binding; this scene renders on WebGL2. WebGPU is probed only.'}>
             {webgpu === 'available' ? 'WebGPU ✓' : webgpu === 'unavailable' ? 'WebGL2' : '…'}
@@ -355,17 +378,17 @@ export default function ShowroomPage() {
           <span className="showroom-physics" title={zh ? '驾驶物理：Rapier 射线车辆控制器（每轮射线 + 刚体碰撞）；初始化失败时退回运动学模型。' : 'Drive physics: Rapier raycast vehicle; kinematic fallback if init fails.'}>
             {rapierReady ? 'Rapier ✓' : 'Rapier…'}
           </span>
-          <button type="button" onClick={() => setSoundOn((v) => !v)} aria-pressed={soundOn} title={zh ? '环境音（雨声/风声），默认关闭' : 'Ambient sound, off by default'}>
-            {soundOn ? '🔊' : '🔇'}
+          <button type="button" onClick={() => setSoundOn((v) => !v)} aria-pressed={soundOn} aria-label={zh ? '环境音' : 'Ambient sound'} title={zh ? '环境音（雨声/风声），默认关闭' : 'Ambient sound, off by default'}>
+            {soundOn ? <Volume2 size={18} aria-hidden="true" /> : <VolumeX size={18} aria-hidden="true" />}
           </button>
-          <button type="button" onClick={() => setHelpOpen((v) => !v)} aria-label={zh ? '操作说明' : 'Help'}>?</button>
+          <button type="button" onClick={() => setHelpOpen((v) => !v)} aria-label={zh ? '操作说明' : 'Help'}><CircleHelp size={18} aria-hidden="true" /></button>
         </div>
       </header>
 
       {/* Weather panel — Nanjing (Open-Meteo live, local preset fallback) */}
       <section className="showroom-weather" aria-label={zh ? '天气与监测' : 'Weather'}>
-        <button type="button" className="showroom-weather-summary" onClick={() => setWeatherOpen((v) => !v)}>
-          <span className="showroom-weather-icon">{displayWeather.icon}</span>
+        <button type="button" className="showroom-weather-summary" aria-expanded={weatherOpen} onClick={() => setWeatherOpen((v) => !v)}>
+          <span className="showroom-weather-icon"><WeatherMark id={displayWeather.id} /></span>
           <span><strong>{displayWeather.tempC.toFixed(0)}°C</strong> {zh ? displayWeather.zh : displayWeather.en}</span>
           <span className="showroom-weather-city">{zh ? NANJING.nameZh : NANJING.nameEn}{weatherMode === 'live' ? (zh ? ' · 实时' : ' · Live') : (zh ? ' · 演示' : ' · Demo')}</span>
           <span className={`showroom-suit suit-${suitability}`}>{zh ? SUITABILITY_COPY[suitability].zh : SUITABILITY_COPY[suitability].en}</span>
@@ -386,8 +409,8 @@ export default function ShowroomPage() {
             </p>
             <div className="showroom-weather-switch">
               {WEATHER_PRESETS.map((preset) => (
-                <button key={preset.id} type="button" className={weatherId === preset.id ? 'active' : ''} onClick={() => { setLive(null); setWeatherMode('demo'); requestWeather(preset.id); }} title={zh ? preset.zh : preset.en}>
-                  {preset.icon}
+                <button key={preset.id} type="button" className={weatherId === preset.id ? 'active' : ''} onClick={() => { setLive(null); setWeatherMode('demo'); requestWeather(preset.id); }} aria-label={zh ? preset.zh : preset.en} aria-pressed={weatherId === preset.id} title={zh ? preset.zh : preset.en}>
+                  <WeatherMark id={preset.id} />
                 </button>
               ))}
             </div>
@@ -468,20 +491,25 @@ export default function ShowroomPage() {
 
       {/* Quality + photo */}
       <div className="showroom-quality">
+        <select aria-label={zh ? '显示画质' : 'Quality'} value={quality}
+          onChange={event => setQuality(event.target.value as QualityId)}>
+          {(Object.keys(QUALITY_TIERS) as QualityId[]).map(id =>
+            <option key={id} value={id}>{zh ? QUALITY_TIERS[id].zh : QUALITY_TIERS[id].en}</option>)}
+        </select>
         {(Object.keys(QUALITY_TIERS) as QualityId[]).map((id) => (
-          <button key={id} type="button" className={quality === id ? 'active' : ''} onClick={() => setQuality(id)}>
+          <button key={id} type="button" className={quality === id ? 'active' : ''} aria-pressed={quality === id} onClick={() => setQuality(id)}>
             {zh ? QUALITY_TIERS[id].zh : QUALITY_TIERS[id].en}
           </button>
         ))}
-        <button type="button" onClick={() => setPhotoRequest((n) => n + 1)} title={zh ? '高质量出图：3840×2160 PNG（离屏高分辨率渲染）' : 'Photo mode: 3840×2160 PNG'}>
-          📷 4K
+        <button type="button" aria-label={zh ? '导出 4K 图像' : 'Save 4K image'} onClick={() => setPhotoRequest((n) => n + 1)} title={zh ? '高质量出图：3840×2160 PNG（离屏高分辨率渲染）' : 'Photo mode: 3840×2160 PNG'}>
+          <Camera size={17} aria-hidden="true" /><span>4K</span>
         </button>
       </div>
 
       {/* Zone card */}
       {zone && (
         <article className="showroom-card">
-          <button type="button" className="showroom-icon-btn" onClick={() => setFocusZone(null)} aria-label={zh ? '关闭' : 'Close'}>✕</button>
+          <button type="button" className="showroom-icon-btn" onClick={() => setFocusZone(null)} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
           <span className="showroom-card-tag" style={{ background: zone.color }}>{zh ? zone.taglineZh : zone.taglineEn}</span>
           <h2>{zh ? zone.zh : zone.en}</h2>
           <p>{zh ? zone.bodyZh : zone.bodyEn}</p>
@@ -495,8 +523,8 @@ export default function ShowroomPage() {
       {/* T70 part card */}
       {part && (
         <article className="showroom-card showroom-part-card">
-          <button type="button" className="showroom-icon-btn" onClick={() => setPartId(null)} aria-label={zh ? '关闭' : 'Close'}>✕</button>
-          <span className="showroom-card-tag" style={{ background: '#2e7d46' }}>{zh ? '鸿鹄 T70 · 部件' : 'Honghu T70 · Part'}</span>
+          <button type="button" className="showroom-icon-btn" onClick={() => setPartId(null)} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
+          <span className="showroom-card-tag">{zh ? '鸿鹄 T70 · 部件' : 'Honghu T70 · Part'}</span>
           <h2>{zh ? part.zh : part.en}</h2>
           <p>{zh ? part.detailZh : part.detailEn}</p>
         </article>
@@ -506,13 +534,13 @@ export default function ShowroomPage() {
 
       {helpOpen && (
         <div className="showroom-help" role="dialog" aria-label={zh ? '操作说明' : 'Controls'}>
-          <button type="button" className="showroom-icon-btn" onClick={() => setHelpOpen(false)} aria-label={zh ? '关闭' : 'Close'}>✕</button>
+          <button type="button" className="showroom-icon-btn" onClick={() => setHelpOpen(false)} aria-label={zh ? '关闭' : 'Close'}><X size={17} aria-hidden="true" /></button>
           <h2>{zh ? '操作说明' : 'Controls'}</h2>
           <ul>
             <li>{zh ? '↑/↓ 或 W/S 前进后退，←/→ 或 A/D 转向，空格刹车；触屏使用左下摇杆' : '↑/↓ or W/S to drive, ←/→ or A/D to steer, Space to brake. Use the joystick on touchscreens.'}</li>
             <li>{zh ? '点击展区查看介绍，可选择自动驾驶前往，方向键或摇杆可接管' : 'Select a zone for details. Start auto-drive from its card and take over with the keys or joystick.'}</li>
             <li>{zh ? '露天农田展场：沿土路驾驶，Shift 加速（最高约 8.8 m/s），雨雪天路面较滑' : 'Open-air farm field: drive along the dirt track, Shift to boost (top ≈ 8.8 m/s), slippery when wet or snowy'}</li>
-            <li>{zh ? '右上角切换天气（实时模式取南京 Open-Meteo，断网自动回演示模式并标明；雨天可开关屏幕雨滴）；📷 4K 出一张 3840×2160 展板图' : 'Top right switches weather (live Nanjing via Open-Meteo; offline it falls back to demo mode and says so; screen droplets toggle in rain); 📷 4K exports a 3840×2160 still'}</li>
+            <li>{zh ? '右上角切换天气（实时模式取南京 Open-Meteo，断网自动回演示模式并标明；雨天可开关屏幕雨滴）；<Camera size={17} aria-hidden="true" /><span>4K</span> 出一张 3840×2160 展板图' : 'Top right switches weather (live Nanjing via Open-Meteo; offline it falls back to demo mode and says so; screen droplets toggle in rain); <Camera size={17} aria-hidden="true" /><span>4K</span> exports a 3840×2160 still'}</li>
             <li>{zh ? '农田分块种水稻/小麦/玉米（不同生长阶段），低画质自动减少作物密度保流畅；链接加 ?weather=rain 可直接进指定天气驾驶' : 'The field grows rice, wheat and corn in plots at different stages; low quality thins the crops to hold frame rate; add ?weather=rain to a link to start driving in that weather'}</li>
           </ul>
         </div>

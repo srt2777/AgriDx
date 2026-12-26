@@ -2,12 +2,11 @@
 .agri-liquid-glass :is(button, a)[data-glass-pressed] {
   transform: translate(var(--lg-press-x, 0), var(--lg-press-y, 0)) scale(.965, .95);
 }
-.agri-liquid-glass :is(.site-tool-button, .site-nav-item, .model-icon-button, .model-view-button, .ui-version-switch button) {
+.agri-liquid-glass :is(.model-icon-button, .model-view-button) {
   transition: transform 360ms cubic-bezier(.2, .8, .2, 1.15), color 160ms ease, background-color 160ms ease;
 }
 .agri-liquid-glass[data-glass-pressed] > .liquid-glass-shine::after { opacity: .5; }
 .agri-liquid-glass[data-glass-pressed] > .liquid-glass-shine { box-shadow: inset 0 1px 0 rgb(255 255 255 / 90%), inset 0 -1px 0 rgb(255 255 255 / 45%); }
-.site-mobile-menu { --ui-panel-origin: calc(100% - 24px) 0%; }
 .route-content-reveal { animation: route-content-enter var(--motion-hover, 220ms) var(--motion-ease-out, cubic-bezier(.16, 1, .3, 1)) backwards; }
 .route-home-reveal { animation: route-home-enter var(--motion-hover, 220ms) var(--motion-ease-out, cubic-bezier(.16, 1, .3, 1)) backwards; }
 .route-shell-reveal { animation: route-shell-enter var(--motion-enter, 520ms) var(--motion-ease-out, cubic-bezier(.16, 1, .3, 1)) both; }

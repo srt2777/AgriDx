@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { ChatKnowledgeSource } from '../../../shared/chat';
-import { matchesEvidenceFilter, reviewEvidence, type EvidenceFilter } from '@/features/chat/evidence-review';
+import { evidenceLocation, matchesEvidenceFilter, reviewEvidence, type EvidenceFilter } from '@/features/chat/evidence-review';
 
 type Props = { sources: ChatKnowledgeSource[]; t: (zh: string, en: string) => string };
 export function EvidenceReview({ sources, t }: Props) {
@@ -27,7 +27,7 @@ export function EvidenceReview({ sources, t }: Props) {
         <dl className="my-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
           <div><dt>{t('来源标记', 'Provenance')}</dt><dd className="font-medium text-foreground">{review.provenance === 'verified' ? t('已索引 · 标记已核验', 'Indexed · marked reviewed') : review.provenance === 'general' ? t('通识 · 非具体机型手册', 'General · not a model manual') : review.provenance === 'failed' ? t('核验失败 · 需回查来源', 'Verification failed · inspect source') : t('核验或索引信息不足', 'Review or indexing information missing')}</dd></div>
           <div><dt>{t('适用范围', 'Applicability')}</dt><dd className="font-medium text-foreground">{review.scope === 'matched' ? t('标记匹配 · 仍需核对配置', 'Marked matched · check configuration') : review.scope === 'general' ? t('通用参考 · 非本机适用证明', 'General reference · no model proof') : t('待核对机型与配置', 'Check model and configuration')}</dd></div>
-          <div><dt>{t('原文定位', 'Source location')}</dt><dd className="font-medium text-foreground">{review.location === 'not-applicable' ? t('通识（无手册页码）', 'General knowledge (no manual pages)') : review.location === 'present' ? [source.pages?.pdf ? t(`PDF第${source.pages.pdf}页`, `PDF p. ${source.pages.pdf}`) : '', source.pages?.printed ? t(`印刷第${source.pages.printed}页`, `Printed p. ${source.pages.printed}`) : '', source.locator].filter(Boolean).join(' · ') : t('缺少页码或定位', 'Page or locator missing')}</dd></div>
+          <div><dt>{t('原文定位', 'Source location')}</dt><dd className="font-medium text-foreground">{review.location === 'not-applicable' ? t('通识（无手册页码）', 'General knowledge (no manual pages)') : review.location === 'present' ? evidenceLocation(source, t) : t('缺少页码或定位', 'Page or locator missing')}</dd></div>
           <div><dt>{t('引用用途', 'Use in this reply')}</dt><dd className="font-medium text-foreground">{review.usage === 'answer-evidence' ? t('资料分析依据 · 非确诊', 'Evidence analysis · not a diagnosis') : review.usage === 'prompt-context' ? t('AI参考上下文 · 非逐句支持证明', 'AI context · not claim verification') : review.usage === 'reference-only' ? t('仅供参考 · 非本机操作依据', 'Reference only · not machine instructions') : t('用途未记录', 'Use was not recorded')}</dd></div>
         </dl>
         {review.needsReview && <p className="evidence-review-note">{t('先补齐待核对项；不要据此直接执行维修。', 'Resolve the pending checks before relying on this source for repairs.')}</p>}
