@@ -2318,6 +2318,17 @@ test('同值跨册共用一条，随车版本决定来源、原页及适用范�
     ['随车手册欧洲版 OMTA30775 G3，整机序列号240001，', 'SRC-JD-OMTA30775-G3-EU', '223', '80A-1'],
     ['随车手册英文出口版 OMRE593213 J1，整机序列号200001，', 'SRC-JD-OMRE593213-J1-EXPORT', '217', '80A-1'],
   ]) {
+    const byId = header + '查阅 KB-JD-OMTA30775-G3-TP-P223-001';
+    assert.equal(retrieve('版次 ' + header.match(/(?:G3|J1)/)![0] + '，' + byId, 1, identity)[0]?.sourceId, source);
+    assert.deepEqual(retrieve('版次 Z8，' + byId, 1, identity), []);
+    const cited = retrieve(byId, 1, identity);
+    assert.equal(cited[0]?.sourceId, source);
+    assert.match(cited[0]?.locator ?? '', new RegExp('^PDF物理第' + page + '(?:、|页)'));
+    for (const unsafe of [
+      byId + '，' + field.replace('3855', '3910'), byId + '，轮胎已经爆了',
+      byId.replace(/整机序列号\d+，/, ''), byId.replace(/G3，|J1，/, 'Z8，'),
+      byId + ' 和 KB-JD-OMTA30775-G3-TP-P223-002',
+    ]) assert.ok(!retrieve(unsafe, 5, identity).some(row => /-(?:TP|LOAD)-P/.test(row.entryId ?? '')), unsafe);
     for (const diagnosisMode of ['auto', 'knowledge_only']) {
       const answer = await service(parseDiagnosticRequest({ ...identity, diagnosisMode, messages: [{ role: 'user', content: header + field }] }));
       assert.equal(answer.knowledgeSources.length, 1);

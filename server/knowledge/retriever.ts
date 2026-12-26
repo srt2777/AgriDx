@@ -970,6 +970,11 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     scope.manualNumbers?.length === 1 && sriChartManuals.has(scope.manualNumbers[0]);
   const exactAxleCell = !requestedIds.size && pressureSubjects.size > 0 && scope.models.length === 1 &&
     scope.manualNumbers?.length === 1 && axleChartManuals.has(scope.manualNumbers[0]);
+  // A single bare reference may be opened with its complete machine and
+  // edition context. An ID in a measurement or repair request cannot
+  // substitute for the tyre, load index, speed rating or axle reading.
+  const axleById = requestedIds.size === 1 && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
+    !subjectQuery.replace(/查阅|查找|查看|查询|摘录|解释|解读|学习|北美版|欧洲版|英文出口版|随车|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
   const exactCell = exactRimCell || exactSriCell || exactAxleCell;
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
@@ -1004,13 +1009,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const c = indexed.chunk;
     if (mountingFigures.length && !requestedIds.size &&
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
-    // A standalone rear-wheel or ground-speed cell request must not pick
-    // up unrelated repair instructions elsewhere in the same manual.
-    // The shared table index also contains 7210R-era tyre entries. Do
-    // not let a requested ID, a similar grade or a vector bypass this gate.
+    // Standalone lookups must not pick up another table or a repair
+    // procedure. Even direct citations require a matched edition.
     const axle = axleEntry.test(c.entryId ?? '');
-    if (axle !== exactAxleCell || axle && (!indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
-        !scope.machineSerial || scope.manualIssues?.length !== 1 || scope.manualIssues[0] !== c.requiredManualIssue ||
+    if (!axle && exactAxleCell) continue;
+    if (axle && ((!exactAxleCell && !axleById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
+        !scope.machineSerial || !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
