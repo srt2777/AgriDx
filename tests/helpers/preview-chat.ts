@@ -66,7 +66,7 @@ const controller = new AbortController();
 controller.abort();
 await assert.rejects(previewFetch('/api/health', { signal: controller.signal }), { name: 'AbortError' });
 const health = await (await previewFetch('/api/health')).json();
-assert.equal(health.knowledge.learningEntries, 6875);
+assert.equal(health.knowledge.learningEntries, 6971);
 assert.equal(health.llm.configured, false);
 // Simulate the browser and a deployed same-origin gateway, without a real key.
 const originalFetch = globalThis.fetch;

@@ -6,14 +6,15 @@ import { hasIndexedReference, referenceVerification } from '../server/knowledge/
 import { buildSystemPrompt, hasDiagnosticEvidence } from '../server/knowledge/systemPrompt';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { decideDiagnosisRoute } from '../server/diagnosis/router';
+import { isGuidanceCitation } from '../shared/guidance';
 import { loadArchive } from '../server/knowledge/archive';
 
 loadKnowledgeBase();
 
-test('6875条学习资料逐条可按编号检索，区分6000条原理通识与875条术语参考', () => {
+test('6971条学习资料逐条可按编号检索，区分6000条原理通识、875条术语参考与96条小型拖拉机通识', () => {
   const snapshot = loadKnowledgeSnapshot();
   const learning = snapshot.chunks.filter(chunk => chunk.entryType === '通识学习');
-  assert.equal(learning.length, 6875);
+  assert.equal(learning.length, 6971);
   for (const original of learning) {
     const found = retrieve(`查阅 ${original.entryId!.toLowerCase()}`);
     assert.equal(found.length, 1, original.entryId);
@@ -106,4 +107,60 @@ test('不启用模型时实际展示通识正文，危险操作继续走安全�
   const unsafe = await service({ history: [{ role: 'user', content: '查阅TK-1001，高压共轨怎么拆卸' }], diagnosisMode: 'ai_assisted' });
   assert.equal(unsafe.coordination?.route, 'safe');
   assert.doesNotMatch(unsafe.choices[0].message.content, /有效效率以燃料低热值为分母/);
+});
+
+test('小型拖拉机通识可回到公开原始资料，既不冒充原厂手册也不借用具体车的参数', async () => {
+  const docs = loadKnowledgeSnapshot().chunks.filter(x => x.guidance !== undefined);
+  assert.equal(docs.length, 96);
+  const used = new Set<string>();
+  for (const k of docs) {
+    assert.ok(k.entryId && isGuidanceCitation(k.guidance));
+    used.add(k.guidance.id);
+    assert.equal(k.sourceId, undefined);
+    assert.equal(k.pages, undefined);
+    assert.equal(k.diagnosticEvidence, false);
+    assert.equal(k.generalEvidence, undefined);
+    assert.equal(retrieve('查阅 ' + k.entryId)[0].generalEvidence, true);
+    assert.equal(isGuidanceCitation({ ...k.guidance, url: 'https://evil.example.org' }), false);
+  }
+  assert.equal(used.size, 8);
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('provider') },
+    { config: { logDecisions: false } });
+  for (const [content, id] of [
+    ['手扶机起步能捏一边转向吗', 'TK-6900'], ['手搓拖拉机能下地干活吗', 'TK-6879'],
+    ['传动轴那个护罩都坏了，还能转一会儿吗', 'TK-6938'], ['手扶机挂拖斗能不能拉人', 'TK-6911'],
+    ['小四轮的差速锁锁着能拐弯吗', 'TK-6959'], ['手扶拖拉机旋耕刀还在土里能转弯吗', 'TK-6967'],
+    ['我家手扶拖拉机拉绳启动，绳子能绕手上吗', 'TK-6951'], ['小厂的四轮拖拉机怎么保养啊', 'TK-6888'],
+  ]) {
+    const d = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
+    assert.deepEqual(d.knowledgeSources.map(s => [s.entryId, s.usage]), [[id, 'answer-evidence']], content);
+    assert.ok(isGuidanceCitation(d.knowledgeSources[0].guidance), content);
+    assert.equal(d.diagnosticReply?.supportLevel, 'general');
+    assert.match(d.diagnosticReply!.sourceNote!, /无手册页码/);
+    assert.equal(d.diagnosticReply?.understanding, retrieve('查阅 ' + id)[0].text.trim());
+  }
+  for (const content of ['久保田 LX2620 手扶起步要注意什么', '东方红 LF804S 能不能用火烤油底壳',
+    '手扶拖拉机起步要不要捏一边转向把，有人被卷住了', '小拖拉机，油管又爆了，要不要调高安全阀',
+    '小四轮油底壳被烤着火了怎么灭火', '我家这个小四轮 000123.04 能不能绕过联锁']) {
+    const d = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
+    assert.equal(d.knowledgeSources.some(s => s.guidance && s.usage === 'answer-evidence'), false, content);
+  }
+});
+
+test('已启用模型时单条通识仍在本地回复，手册核验门槛保持不变', async () => {
+  let attempts = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { attempts++; assert.fail('provider'); },
+  }, { config: { logDecisions: false } });
+  for (const content of ['查阅 TK-6876', '小厂的四轮拖拉机怎么保养啊', '小四轮的差速锁锁着能拐弯吗']) {
+    const result = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
+    assert.equal(result.coordination?.route, 'local');
+    assert.equal(result.coordination?.reason, 'public_guidance');
+    assert.notEqual(result.coordination?.evidenceLevel, 'direct_reference');
+    assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+    assert.equal(result.knowledgeSources.length, 1);
+    assert.equal(result.knowledgeSources[0].usage, 'answer-evidence');
+    assert.equal(result.knowledgeSources[0].diagnosticEvidence, false);
+  }
+  assert.equal(attempts, 0);
 });

@@ -1,3 +1,4 @@
+import { isGuidanceCitation } from '../../../shared/guidance';
 import { useState } from 'react';
 import type { ChatKnowledgeSource } from '../../../shared/chat';
 import { evidenceLocation, matchesEvidenceFilter, reviewEvidence, type EvidenceFilter } from '@/features/chat/evidence-review';
@@ -37,6 +38,9 @@ export function EvidenceReview({ sources, t }: Props) {
           {!!source.models?.length && <p>{t('型号：', 'Models: ')}{source.models.join('、')}</p>}
           {source.engineModel && <p>{t('发动机：', 'Engine: ')}{source.engineModel}</p>}
           {!!source.faultCodes?.length && <p>{t('故障码：', 'Codes: ')}{source.faultCodes.join('、')}</p>}
+          {isGuidanceCitation(source.guidance) && source.entryType === '通识学习' && source.generalEvidence &&
+            <p><a className="text-primary underline" href={source.guidance.url} target="_blank" rel="noreferrer">
+              {source.guidance.title}</a> · {source.guidance.section}</p>}
           {source.locator && <p>{t('原始定位：', 'Original locator: ')}{source.locator}</p>}
           {source.status && <p>{t('原始核验说明：', 'Original review status: ')}{source.status}</p>}
           {source.retrieval && <p>{t('检索层级：', 'Retrieval tier: ')}{source.retrieval.tier} · {source.retrieval.basis.join('；')}</p>}

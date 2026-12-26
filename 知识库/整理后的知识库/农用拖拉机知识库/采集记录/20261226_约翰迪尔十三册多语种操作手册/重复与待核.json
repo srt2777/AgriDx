@@ -1,0 +1,53 @@
+[
+  {
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=5E-904",
+    "payload": {
+      "downloadId": 476062,
+      "publicationType": "Operator's Manual",
+      "productName": "OMSJ34997",
+      "marketingCode": "3A"
+    },
+    "download": "https://techpubs.deere.com/api/download/free",
+    "description": "5E-850、5E-854、5E-904、5E-954、5E-1000、5E-1004、5E-1100、5E-1104、5E-1200 和 5E-1204 拖拉机，操作手册 -: (Edição Europeia)",
+    "catalog_version": "D0",
+    "acquired": "2026-12-26T22:54:10+08:00",
+    "sha256": "ad74862f82b27292ed2e324f7c5e676032112d23085e33c48a9cdb6dc05b6fbb",
+    "bytes": 7699527,
+    "physical_pages": 168,
+    "eligibility": "与既有手册原件逐字节同指纹，不增加册数、页数或知识条。"
+  },
+  {
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=6B-1204",
+    "payload": {
+      "downloadId": 452686,
+      "publicationType": "Operator's Manual",
+      "productName": "OMSU54855",
+      "marketingCode": "3A"
+    },
+    "download": "https://techpubs.deere.com/api/download/free",
+    "description": "JD954、JD1104、JD1204-A、JD1354-A 和 JD1404-A 拖拉机512125（JD954）510023（JD1104）511589（JD1204-A）510201（JD1354-A）512891（JD1404-A，4045发动机） 512911（JD1404-A，6068 发动机） -: (中国版本)",
+    "catalog_version": "L1",
+    "acquired": "2026-12-26T22:54:13+08:00",
+    "sha256": "be07a8d55199e9ba8e295681c6e8e571aac4d5ff97d2842fa15250b6c4190991",
+    "bytes": 13053655,
+    "physical_pages": 192,
+    "eligibility": "与既有手册原件逐字节同指纹，不增加册数、页数或知识条。"
+  },
+  {
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R",
+    "payload": {
+      "downloadId": 673743,
+      "publicationType": "Operator's Manual",
+      "productName": "OMTR139948",
+      "marketingCode": ""
+    },
+    "download": "https://techpubs.deere.com/api/download/free",
+    "description": "Tractor utilitario compacto 2026R (RS000001- (MY2025-)) (Exportación)",
+    "catalog_version": "J4",
+    "acquired": "2026-12-26T23:12:24+08:00",
+    "sha256": "05d12e8e9bbe7f1d809f42aeb29c6292f0af6d7ed834eef37cfad98ed42d7693",
+    "bytes": 5853742,
+    "physical_pages": 164,
+    "eligibility": "隔离，产品目录列 2026R，原件封面列 2025R。未计入册数、页数、手册来源和正式条目。"
+  }
+]

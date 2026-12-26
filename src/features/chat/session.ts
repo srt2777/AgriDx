@@ -1,3 +1,4 @@
+import { isGuidanceCitation } from '../../../shared/guidance';
 import { isAnswerStyle } from '../../../shared/answer-preference';
 import type { AnswerMode, ChatProvider, ChatRequest, ChatResponse, FallbackReason, MachineContext } from '../../../shared/chat';
 import type { DiagnosticReply } from '../../../shared/diagnosis';
@@ -95,6 +96,10 @@ export function parseChatMetadata(value: unknown): Pick<ChatMessage, 'diagnostic
     result.knowledgeSources = value.knowledgeSources.filter(source => isRecord(source) && text(source.source) && text(source.heading))
       .map(source => {
         const item: ChatResponse['knowledgeSources'][number] = { source: source.source, heading: source.heading };
+        if (isGuidanceCitation(source.guidance) && source.entryType === '通识学习' && source.generalEvidence === true) {
+          const { id, title, url, section, retrievedAt } = source.guidance;
+          item.guidance = { id, title, url, section, retrievedAt };
+        }
         for (const field of ['entryId', 'entryType', 'evidenceLabel', 'sourceId', 'locator', 'version', 'status', 'sourceTitle', 'scopeBoundary', 'answerScope', 'engineModel'] as const) {
           if (text(source[field])) item[field] = source[field];
         }
@@ -121,7 +126,7 @@ export function parseChatMetadata(value: unknown): Pick<ChatMessage, 'diagnostic
   if (isRecord(coordination) && isDiagnosisMode(coordination.requestedMode) && isDiagnosisMode(coordination.effectiveMode)
     && oneOf(coordination.route, ['local', 'clarify', 'ai', 'safe']) && text(coordination.reason, 100)
     && oneOf(coordination.evidenceLevel, ['none', 'partial', 'direct_reference']) && typeof coordination.llmConfigured === 'boolean') {
-    const allowedReasons = ['identity_conflict', 'identity_required', 'server_local_only', 'invalid_config', 'local_requested', 'direct_reference', 'llm_not_configured', 'insufficient_evidence', 'synthesis_requested', 'ai_requested', 'provider_unavailable', 'llm_config_invalid', 'high_risk_insufficient_evidence', 'high_risk_restricted', 'unknown_operation_risk', 'knowledge_conflict', 'output_rejected'] as const;
+    const allowedReasons = ['identity_conflict', 'identity_required', 'server_local_only', 'invalid_config', 'local_requested', 'public_guidance', 'direct_reference', 'llm_not_configured', 'insufficient_evidence', 'synthesis_requested', 'ai_requested', 'provider_unavailable', 'llm_config_invalid', 'high_risk_insufficient_evidence', 'high_risk_restricted', 'unknown_operation_risk', 'knowledge_conflict', 'output_rejected'] as const;
     if (oneOf(coordination.reason, allowedReasons)) result.coordination = {
       requestedMode: coordination.requestedMode, effectiveMode: coordination.effectiveMode, route: coordination.route,
       reason: coordination.reason, evidenceLevel: coordination.evidenceLevel, llmConfigured: coordination.llmConfigured,

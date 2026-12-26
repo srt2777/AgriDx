@@ -4,7 +4,7 @@
 默认只需Python标准库；--visuals额外需要matplotlib及Noto Sans CJK字体。
 """
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import hashlib
 import json
 from pathlib import Path
@@ -90,7 +90,8 @@ def generate(date, visuals):
         generic_count += sum(bool(part.strip()) for part in re.split(r'^##\s+.*$', text, flags=re.M))
     learning_paths = [REPO / 'docs/tractor-knowledge/index.jsonl',
                       REPO / 'docs/tractor-knowledge/expansion-5000/index.jsonl',
-                      REPO / 'docs/tractor-knowledge/expansion-875/index.jsonl']
+                      REPO / 'docs/tractor-knowledge/expansion-875/index.jsonl',
+                      REPO / 'docs/tractor-knowledge/small-tractor/index.jsonl']
     learning_entries = [json.loads(line) for file in learning_paths
                         for line in file.read_text('utf8').splitlines() if line.strip()]
     assert len({entry['entry_id'] for entry in learning_entries}) == len(learning_entries)
@@ -102,9 +103,19 @@ def generate(date, visuals):
               'brand_labels': len(by_brand), 'generic_chunks': generic_count,
               'retrieval_chunks': len(entries) + len(learning_entries) + generic_count,
               'information_or_scope_entries': sum(by_type[t] for t in INFO_TYPES)}
+    manual_inventory = INDEX / '采集记录/拖拉机手册清点.json'
+    inventory = json.loads(manual_inventory.read_text('utf8'))
+    totals.update(manuals=inventory['wholeManuals'] + inventory['completeSplitManuals'],
+                  physical_pages=inventory['wholePhysicalPages'] + inventory['splitPhysicalPages'],
+                  cited_pages=inventory['processing']['pageLedger']['pagesWithFormalCitations'])
+    assert sum(row['manuals'] for row in inventory['byType'].values()) == totals['manuals']
+    assert sum(row['physicalPages'] for row in inventory['byType'].values()) == totals['physical_pages']
+    by_source = defaultdict(list)
+    for entry in entries:
+        by_source[entry['source_id']].append(entry)
     catalog = []
     for source in sources:
-        related = [e for e in entries if e['source_id'] == source['source_id']]
+        related = by_source[source['source_id']]
         catalog.append({**{k: source.get(k) for k in ['source_id', 'brand', 'model', 'version', 'version_date', 'pdf_metadata_date', 'scope_boundary', 'status']},
                         'content_group': content_group(source), 'storage_group': storage_group(source),
                         'source_path': source['path'], 'source_url': source['url'],
@@ -114,8 +125,8 @@ def generate(date, visuals):
                'repository_version': json.loads((REPO / 'package.json').read_text('utf8'))['version'],
                'scope': '仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索',
                'input_sha256': {p.relative_to(REPO).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-                                for p in [sources_path, *archive_entry_files(INDEX), *learning_paths]},
-               'totals': totals, 'brands': [{'label': b, 'sources': source_brands[b], 'entries': n}
+                                for p in [sources_path, *archive_entry_files(INDEX), *learning_paths, manual_inventory]},
+               'totals': totals, 'inventory': inventory, 'brands': [{'label': b, 'sources': source_brands[b], 'entries': n}
                                          for b, n in sorted(by_brand.items(), key=lambda x: (-x[1], x[0]))],
                'entry_types': dict(by_type), 'source_purposes': dict(purposes),
                'entries_by_source_purpose': dict(purpose_entries), 'storage': dict(storage),
@@ -138,7 +149,9 @@ def generate(date, visuals):
 
 ## 一眼看懂
 
-**{totals['sources']}个来源 → {totals['knowledge_documents']}个人读归档知识正文文件 → {totals['archived_entries']}条归档索引。** 另有{totals['learning_entries']}条通识学习资料，共{totals['total_library_entries']}条统一知识目录记录；加{generic_count}个通用信息收集片段，当前预期加载{totals['retrieval_chunks']}个片段。通识保留原核验状态与diagnostic_evidence=false，不作为本机维修操作或参数依据；来源、正文文件、条目和片段是不同单位。
+[手册清点](整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json) 共 **{totals['manuals']:,} 册、{totals['physical_pages']:,} 页**，其中 {totals['cited_pages']:,} 页已有正式引用。引用一处不表示整页拆分完成。尚未归档的页面只计入手册清单。
+
+**正式归档 {totals['archived_entries']:,} 条**，关联 {totals['sources']:,} 个来源和 {totals['knowledge_documents']:,} 份知识正文。另有 {totals['learning_entries']:,} 条学习资料，合计 {totals['total_library_entries']:,} 个目录条目。加上 {generic_count} 个信息收集提示，检索时共有 {totals['retrieval_chunks']:,} 个片段。通识保留原核验状态与 diagnostic_evidence=false，不作为本机维修操作或参数依据。
 
 存放形式为**{storage['仓库PDF原件']}份PDF原件＋{storage['PDF链接＋来源记录']}份外链PDF来源记录＋{storage['仓库网页快照']}份网页快照＋{storage.get('网页链接＋来源记录', 0)}份网页链接及来源记录＋{storage.get('视频链接＋来源记录', 0)}份视频链接及来源记录＋{storage.get('其他存放方式', 0)}份其他存放记录**；{storage['仓库PDF原件'] + storage['PDF链接＋来源记录']}个PDF资料来源包含{storage['PDF链接＋来源记录']}个仅链接记录，不能将PDF资料来源数当作仓库PDF全文数。
 
@@ -205,7 +218,7 @@ flowchart LR
 
 ## 更新与核验
 
-概要及图表由[生成脚本](工具/生成总览.py)从sources.json与entries.jsonl派生；机器JSON记录输入SHA256，后续索引变化后重新生成。汇总文件不加入维修检索，不构成新事实来源。
+概要及图表由[生成脚本](工具/生成总览.py)按来源、分片索引、学习资料与手册清点统计。机器 JSON 记录输入 SHA256，后续索引变化后重新生成。汇总文件不加入维修检索，不构成新事实来源。
 
 ```bash
 python3 知识库/工具/生成总览.py --date {date} --visuals
@@ -246,13 +259,17 @@ def render(data, date):
     fig.text(.06, .95, '现有知识库 · 结构与数量', fontsize=25, color=ink)
     fig.text(.06, .916, f'{date}  |  统计当前已入库资料，图表不表示市场保有量', fontsize=12, color=muted)
     t = data['totals']
-    fig.text(.06, .866, f"{t['sources']} 来源     {t['archived_entries']} 归档条目     {t['knowledge_documents']} 正文文件     {t['retrieval_chunks']} 检索片段", fontsize=20, color=green)
+    fig.text(.06, .866, f"{t['manuals']:,} 册     {t['physical_pages']:,} 页     {t['archived_entries']:,} 条归档     {t['learning_entries']:,} 条学习资料", fontsize=19, color=green)
     ax = fig.add_axes([.18, .21, .30, .58])
-    brands = list(reversed(data['brands']))
+    brands = list(data['brands'])
+    if len(brands) > 15:
+        brands = brands[:14] + [{'label': f'其余 {len(brands) - 14} 个标签',
+                                 'entries': sum(b['entries'] for b in brands[14:])}]
+    brands.reverse()
     bars = ax.barh([b['label'] for b in brands], [b['entries'] for b in brands], color=green, height=.66)
     ax.bar_label(bars, padding=5, fontsize=10)
     ax.set_xlim(0, max(b['entries'] for b in brands) * 1.2)
-    ax.set_title('品牌／发布方标签：条目数', loc='left', fontsize=14, color=ink, pad=14)
+    ax.set_title('归档条目 · 按品牌或发布方', loc='left', fontsize=14, color=ink, pad=14)
     ax.tick_params(axis='y', labelsize=10, length=0)
     ax.tick_params(axis='x', labelsize=9, colors=muted)
     ax.grid(axis='x', alpha=.12)
@@ -264,7 +281,7 @@ def render(data, date):
     bars = ax.barh([g for g, _ in groups], [n for _, n in groups], color=muted, height=.6)
     ax.bar_label(bars, padding=4, fontsize=11)
     ax.set_xlim(0, max(n for _, n in groups) * 1.22)
-    ax.set_title('资料用途：来源数', loc='left', fontsize=14, color=ink, pad=14)
+    ax.set_title('资料来源 · 按用途', loc='left', fontsize=14, color=ink, pad=14)
     ax.tick_params(length=0, labelsize=10)
     for spine in ax.spines.values():
         spine.set_visible(False)
@@ -279,9 +296,9 @@ def render(data, date):
     for spine in ax.spines.values():
         spine.set_visible(False)
     store = data['storage']
-    fig.text(.06, .115, f"存放：{store['仓库PDF原件']}份PDF原件  ＋  {store['PDF链接＋来源记录']}份外链PDF来源记录  ＋  {store['仓库网页快照']}份网页快照  ＋  {store.get('视频链接＋来源记录', 0)}份视频记录", fontsize=14, color=ink)
+    fig.text(.06, .115, f"归档来源　{store['仓库PDF原件']}份PDF原件  ＋  {store['PDF链接＋来源记录']}份外链PDF来源记录  ＋  {store['仓库网页快照']}份网页快照  ＋  {store.get('网页链接＋来源记录', 0)}份网页记录  ＋  {store.get('视频链接＋来源记录', 0)}份视频记录", fontsize=11, color=ink)
     fig.text(.06, .075, f"{t['information_or_scope_entries']}条属于资料信息或系统边界；条目数量不是维修结论或诊断准确率。", fontsize=12, color=muted)
-    fig.text(.06, .042, '统计依据：sources.json、entries.jsonl；原始品牌标签不合并，研究候选不计入维修检索。', fontsize=10, color=muted)
+    fig.text(.06, .042, '统计使用来源索引、归档分片、学习资料与手册清点记录。各品牌分项详见机器总览。', fontsize=10, color=muted)
     fig.savefig(out / '知识库概览.png', dpi=170, facecolor=fig.get_facecolor())
     fig.savefig(out / '知识库概览.svg', facecolor=fig.get_facecolor())
     svg = out / '知识库概览.svg'
@@ -293,16 +310,16 @@ def render(data, date):
         ('怎么读', ['从知识库README进入品牌目录，再看知识卡编号段落与证据页。',
                   '机器索引只定位同一个Markdown正文，sources.json保存版本和适用限制。',
                   '原件、来源记录、知识卡、条目索引、采集研究分别存放；概要不进入维修检索。']),
-        ('数量口径', [f"{t['sources']}来源、{t['knowledge_documents']}个人读正文、{t['archived_entries']}条归档索引；另有{t['generic_chunks']}个信息收集片段，共{t['retrieval_chunks']}片段。",
-                    f"{store['仓库PDF原件']+store['PDF链接＋来源记录']}个PDF资料来源包含{store['仓库PDF原件']}份仓库原件和{store['PDF链接＋来源记录']}份链接记录，另有{store['仓库网页快照']}份网页快照、{store.get('视频链接＋来源记录', 0)}份视频链接。",
+        ('数量口径', [f"{t['archived_entries']:,} 条归档加 {t['learning_entries']:,} 条通识和术语。再加 {t['generic_chunks']} 个收集提示，检索片段共 {t['retrieval_chunks']:,} 个。",
+                    f"收集 {t['manuals']:,} 册、{t['physical_pages']:,} 个物理页，已有正式引用 {t['cited_pages']:,} 页。引用一处不代表整页拆完。",
                     f"{t['information_or_scope_entries']}条为资料信息或适用边界，不把所有条目当作维修事实。"]),
         ('不能省略的条件', ['国三、旧版和培训资料不能替代近期国四随车整机手册。',
                          '美国／北美手册须核对市场、CAB／ROPS、驱动、变速和机型后缀。',
                          '配套导航是辅助转向系统资料，不能替代无人整机安全运行手册。',
                          'PDF元数据日期不是出版日期；未知排放、版次和配置保持未知。',
                          '只核对选定证据页；未完成全书审校、厂家复核、实车验证或准确率评测。']),
-        ('研究与后续', [f"{data['research']['reports']}篇第三方报告、{data['research']['evidence_records']}条型号证据、{data['research']['candidate_spellings']}种型号／排放写法候选仅作采集线索。",
-                    '不从这些数量推断全国保有量、使用排名或同样数量的独立实车。',
+        ('研究与后续', [f"早期批次的 {data['research']['reports']} 篇第三方报告、{data['research']['evidence_records']}条型号证据、{data['research']['candidate_spellings']}种型号／排放写法候选仅作采集线索。",
+                    '新增国内购机公示、芬兰登记数据与公开问诊线索，分组保留各自统计口径。',
                     '维护入口：知识库/现有知识库概要.md、总览数据.json、条目整理规范.md。'])]
     y = .79
     for heading, lines in blocks:
@@ -312,7 +329,7 @@ def render(data, date):
             summary.text(.08, y, '• ' + line, fontsize=13, color=ink)
             y -= .033
         y -= .027
-    summary.text(.07, .04, 'GitHub：srt2777/AgriDx-v3  |  事实与证据仍以原知识卡、来源记录为准。', fontsize=10, color=muted)
+    summary.text(.07, .04, 'GitHub  srt2777/AgriDx  |  事实与证据仍以原知识卡、来源记录为准。', fontsize=10, color=muted)
     with PdfPages(out / '现有知识库概要.pdf', metadata={'Title': '现有知识库概要', 'Author': 'AgriDx'}) as pdf:
         pdf.savefig(summary)
         pdf.savefig(fig)

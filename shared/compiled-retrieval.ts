@@ -11,7 +11,7 @@ import { sameRevision, type KnowledgeViewManifest } from './knowledge-view';
 type Evidence = Pick<KnowledgeChunk, 'heading' | 'text' | 'entryId' | 'locator' | 'pages' | 'indexedReference' | 'faultCodes' | 'trialSample'>;
 type Scope = Omit<KnowledgeChunk, keyof Evidence>;
 export type RetrievalProfile = [Scope, string];
-export type PackedView = [number, Evidence, Omit<IndexedChunk, 'chunk' | 'applicabilityKey'>];
+export type PackedView = [number, Evidence & Pick<KnowledgeChunk, 'scopeBoundary'>, Omit<IndexedChunk, 'chunk' | 'applicabilityKey'>];
 export type PackedFact = PackedView[];
 export interface CompiledRetrieval extends Omit<RetrievalData, 'chunks' | 'prepared' | 'causal' | 'vectorScan'> {
   schema: 1;
@@ -31,8 +31,15 @@ export interface CompiledRetrieval extends Omit<RetrievalData, 'chunks' | 'prepa
 
 export function packView(view: IndexedChunk, profiles: RetrievalProfile[], ids: Map<string, number>): PackedView {
   const { chunk, applicabilityKey, ...terms } = view;
-  const { heading, text, entryId, locator, pages, indexedReference, faultCodes, trialSample, ...scope } = chunk;
-  const record: RetrievalProfile = [scope, applicabilityKey];
+  const { heading, text, entryId, locator, pages, indexedReference, faultCodes, trialSample, scopeBoundary, ...scope } = chunk;
+  // Only SPN/FMI tables use the original boundary text for whole-part market
+  // filtering. All other boundary checks require an entry ID and happen on
+  // the selected row. Preserve their applicability key and load the complete
+  // wording with the evidence instead of expanding every edition at startup.
+  const record: RetrievalProfile = [
+    scope.spnFmiTable && scopeBoundary !== undefined ? { ...scope, scopeBoundary } : scope,
+    applicabilityKey,
+  ];
   const key = JSON.stringify(record);
   let index = ids.get(key);
   if (index === undefined) {
@@ -40,7 +47,8 @@ export function packView(view: IndexedChunk, profiles: RetrievalProfile[], ids: 
     ids.set(key, index);
     profiles.push(record);
   }
-  return [index, { heading, text, entryId, locator, pages, indexedReference, faultCodes, trialSample }, terms];
+  return [index, { heading, text, entryId, locator, pages, indexedReference, faultCodes, trialSample,
+    ...(!scope.spnFmiTable && scopeBoundary !== undefined ? { scopeBoundary } : {}) }, terms];
 }
 
 export function unpackView(row: PackedView, profiles: RetrievalProfile[]): IndexedChunk {
@@ -50,6 +58,10 @@ export function unpackView(row: PackedView, profiles: RetrievalProfile[]): Index
       typeof evidence?.text !== 'string' || typeof evidence.heading !== 'string' ||
       typeof terms?.heading !== 'string' || typeof terms.haystack !== 'string') throw new Error('Invalid compiled knowledge record');
   const [scope, applicabilityKey] = profile;
+  if (Object.hasOwn(evidence, 'scopeBoundary') &&
+      (scope.scopeBoundary !== undefined || scope.spnFmiTable || typeof evidence.scopeBoundary !== 'string')) {
+    throw new Error('Invalid or conflicting evidence boundary');
+  }
   const chunk = { ...scope, ...evidence };
   return { chunk, applicabilityKey, heading: terms.heading, haystack: terms.haystack, requiredSubjects: terms.requiredSubjects,
     ...(terms.manualTopic ? { manualTopic: terms.manualTopic } : {}),

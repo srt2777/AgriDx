@@ -96,6 +96,7 @@ export interface CatalogSelection {
 
 export interface LearningEntry {
   learningKind?: 'terminology';
+  guidance?: import('./guidance').GuidanceCitation;
   sourceUrl?: string;
   collection: 'learning';
   entryId: string;

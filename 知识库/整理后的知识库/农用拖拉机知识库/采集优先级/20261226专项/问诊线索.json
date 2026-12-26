@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-26",
+  "kind": "development_regression",
+  "diagnostic_evidence": false,
+  "training_data": false,
+  "issues": [
+    {
+      "key": "FLD-01",
+      "url": "https://a.nongjitong.com/product/yto_lf904_tractor.html",
+      "name": "东方红 LX904-N(G4) 商品页",
+      "scope": "机主另提国三，配置不一致，不能据商品标题写入机型。",
+      "observations": [
+        "入春气温还低，早上难启动",
+        "觉得干活使不上劲"
+      ]
+    },
+    {
+      "key": "FLD-02",
+      "url": "https://a.nongjitong.com/product/1812.html",
+      "name": "雷沃 M904-D 商品页",
+      "scope": "机主只提雷沃904，油嘴损坏属于其推断，不作维修结论。",
+      "observations": [
+        "液压油管不止一次爆裂"
+      ]
+    },
+    {
+      "key": "FLD-03",
+      "url": "https://a.nongjitong.com/product/7011.html",
+      "name": "约翰迪尔904 商品页",
+      "scope": "部分发言人明确说6B-954，其他发言不能归到该机型。",
+      "observations": [
+        "6B-954 觉得没劲",
+        "新车总脱挡，也见漏油",
+        "前桥十字轴承异常，询问怎么拆"
+      ]
+    },
+    {
+      "key": "FLD-04",
+      "url": "https://a.nongjitong.com/product/johndeere_6b_954_tractor.html",
+      "name": "约翰迪尔6B-954 商品页",
+      "scope": "型号不一定与标题相同。",
+      "observations": [
+        "动力不足",
+        "能不能用怠速油门带着干活"
+      ]
+    },
+    {
+      "key": "FLD-05",
+      "url": "https://a.nongjitong.com/product/41249.html",
+      "name": "雷沃 M704-B(G4) 商品页",
+      "scope": "评论未明确具体型号，两处类似表述合成一个场景。",
+      "observations": [
+        "变速箱突然卡死"
+      ]
+    },
+    {
+      "key": "FLD-06",
+      "url": "https://greentractortalk.com/threads/2025r-pto-runs-20-30-seconds-then-whole-machine-dies.200376",
+      "name": "Green Tractor Talk 2025R",
+      "scope": "机主自述2015年款。不据年份猜手册。",
+      "observations": [
+        "启动正常，接上动力输出轴约二十秒后掉转速，来不及断开会熄火"
+      ]
+    },
+    {
+      "key": "FLD-07",
+      "url": "https://www.tractorbynet.com/forums/threads/loss-of-power-when-pto-is-engaged.379434/",
+      "name": "TractorByNet Ford 2120 HSS",
+      "scope": "发言人给出机型。",
+      "observations": [
+        "割草上坡行走和动力输出轴同时变慢"
+      ]
+    },
+    {
+      "key": "FLD-08",
+      "url": "https://www.tractorbynet.com/forums/threads/loss-of-power-stalling-in-the-cold.389238/",
+      "name": "TractorByNet BX25D",
+      "scope": "发言人给出机型，不能据此判断燃油结蜡。",
+      "observations": [
+        "冬天铲雪时失去动力，随后熄火"
+      ]
+    },
+    {
+      "key": "FLD-09",
+      "url": "https://www.orangetractortalks.com/forums/threads/b2601-not-starting.68453/",
+      "name": "OrangeTractorTalks B2601",
+      "scope": "帖子标题机型，主熔丝额定值仅为车主自述。",
+      "observations": [
+        "以前偶尔打不着，现在起动机不转，一启动就烧主保险"
+      ]
+    },
+    {
+      "key": "FLD-10",
+      "url": "https://www.orangetractortalks.com/forums/threads/b2601-electrical-problem.72622/",
+      "name": "OrangeTractorTalks B2601",
+      "scope": "发言人自述2018年款，禁止尝试其绕过联锁的操作。",
+      "observations": [
+        "仪表、车灯和预热指示都亮，起动机完全没反应"
+      ]
+    },
+    {
+      "key": "FLD-11",
+      "url": "https://forums.yesterdaystractors.com/threads/mf-165-and-hydraulic-problems.430427/",
+      "name": "Yesterday’s Tractors MF 165",
+      "scope": "机主提到 Multi-Power。已有违规操作，不能作为排障步骤。",
+      "observations": [
+        "悬挂臂难降，有时会自己慢慢抬起来"
+      ]
+    },
+    {
+      "key": "FLD-12",
+      "url": "https://forums.yesterdaystractors.com/threads/mf-165-hydraulic-problems.1096693",
+      "name": "Yesterday’s Tractors MF 165",
+      "scope": "不能由装载机能举升推断泵正常。",
+      "observations": [
+        "装载机能举升，犁耕的深度调节反应不对"
+      ]
+    }
+  ]
+}

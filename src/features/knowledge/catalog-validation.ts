@@ -1,4 +1,5 @@
 import { isManualCollectionStats, type KnowledgeCatalog } from '../../../shared/knowledge-catalog';
+import { isGuidanceCitation } from '../../../shared/guidance';
 import { isCommonFramework } from '../../../shared/common-knowledge';
 import { isRecord } from '../../lib/is-record';
 import { isRiskCoverage, isRoleCoverage } from './catalog-distributions';
@@ -58,6 +59,7 @@ function isLibrary(value: unknown): boolean {
     if (!isRecord(entry) || (value.collection !== 'all' && entry.collection !== value.collection)) return false;
     if (entry.collection === 'archive') return isEntry(entry) && typeof entry.brand === 'string' && isStrings(entry.models);
     return entry.collection === 'learning' && entry.entryType === '通识学习' && entry.diagnosticEvidence === false &&
+      (entry.guidance === undefined || entry.learningKind === undefined && isGuidanceCitation(entry.guidance)) &&
       (entry.learningKind === undefined || entry.learningKind === 'terminology' && typeof entry.sourceUrl === 'string' &&
         /^http:\/\/aims\.fao\.org\/aos\/agrovoc\/c_[a-zA-Z0-9]+$/.test(entry.sourceUrl)) &&
       ['entryId', 'title', 'content', 'topic', 'status', 'knowledgePath'].every(key => typeof entry[key] === 'string');
