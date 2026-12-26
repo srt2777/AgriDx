@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-26T16:56:50+08:00",
+  "observedAt": "2026-12-26T18:35:12+08:00",
   "stats": {
     "asOf": "2026-12-26",
     "wholeManuals": 2341,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-26T16:56:50+08:00",
+        "observedAt": "2026-12-26T18:35:12+08:00",
         "pagesWithCandidates": 648240,
         "pagesAwaitingRecognition": 12672,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 22808,
+        "pagesWithFormalCitations": 23008,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-877cfebd1d554bd490f66b98406ba63f130341fed4ad14e66c7b1d68ee7e28c5.json",
+  "indexAsset": "assets/manual-page-ledger-161d5413ec48bddfc97bf269568e418b0c035e32c15354f90ac192fa97489eca.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3226,6 +3226,86 @@
       "fully_split_pages": 0,
       "formal_source_commit": "89d6e18cbb9c177e64837c449ac7441a824f2141",
       "at": "2026-12-26T16:56:50+08:00"
+    },
+    "deere-6mr-213126-rim-20261226": {
+      "approved_entries": 1727,
+      "alternate_citations": 4997,
+      "reference_pages": 25,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-213150-rim-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 6839,
+      "reference_pages": 28,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-213158-rim-20261226": {
+      "approved_entries": 1118,
+      "alternate_citations": 4354,
+      "reference_pages": 22,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-212524-rim-20261226": {
+      "approved_entries": 1117,
+      "alternate_citations": 3998,
+      "reference_pages": 24,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-212500-rim-20261226": {
+      "approved_entries": 469,
+      "alternate_citations": 5541,
+      "reference_pages": 24,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-212532-rim-20261226": {
+      "approved_entries": 482,
+      "alternate_citations": 3274,
+      "reference_pages": 16,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-222827-rim-20261226": {
+      "approved_entries": 934,
+      "alternate_citations": 2376,
+      "reference_pages": 16,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-222851-rim-20261226": {
+      "approved_entries": 0,
+      "alternate_citations": 3310,
+      "reference_pages": 16,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-216252-rim-20261226": {
+      "approved_entries": 339,
+      "alternate_citations": 884,
+      "reference_pages": 14,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
+    },
+    "deere-6mr-216276-rim-20261226": {
+      "approved_entries": 263,
+      "alternate_citations": 1564,
+      "reference_pages": 15,
+      "fully_split_pages": 0,
+      "formal_source_commit": "85cf1c3d70ea3e053ccb076b0916d001c880d48c",
+      "at": "2026-12-26T18:35:12+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
