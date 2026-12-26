@@ -28,23 +28,28 @@ const vertexShader = /* glsl */ `
     float r = min(1., length(delta) / lensRadius);
     float scale = lens.z / (1. + (lens.z - 1.) * r);
     float detail = (scale - 1.) / max(1., lens.z - 1.);
+    // The illuminated band follows the projected lens, never the source
+    // coordinates. Opening the hand sweeps it out over the existing points.
+    float edge = .39 + .085 * (lens.z - 1.);
+    float rim = max(0., 1. - abs(r * scale - edge) * 11.) * min(1., lens.z - 1.);
     clip.xy += 2. * delta * (scale - 1.) / screenSize * clip.w;
     gl_Position = clip;
 
     float radius = length(position);
     // A current of light sweeps the spiral. Positions remain identical
     // to the points projected for picking, including during playback.
-    float phase = 2. * atan(position.z, position.x) + radius * 2.1 + position.y * 1.4;
+    float phase = 2. * atan(position.y, position.x) - 7.1 * sqrt(radius) + position.z * 2.;
     float wave = pow(.5 + .5 * cos(phase - time * 1.48), 7.);
     float glint = pow(.5 + .5 * sin(dot(position, vec3(87., 151., 59.)) + time * 1.3), 14.);
     float selected = step(distance(position, selectedPosition), .000001);
     float depth = clamp(3.1 / max(.1, -view.z), .54, 1.56);
-    float power = .88 + .25 * wave + .28 * glint + .19 * detail;
+    float sweep = rim * rim * (.45 + .55 * wave);
+    float power = .86 + .29 * wave + .28 * glint + .19 * detail + .38 * sweep;
     flare = max(selected, smoothstep(.93, 1., glint) * smoothstep(.92, 1., wave));
     brightness = min(1., (.32 + .35 * wave + .22 * glint) * depth * intensity +
-      .34 * detail + selected + .52 * flare);
-    light = mix(tint * power, vec3(1., .97, .86), selected);
-    gl_PointSize = clamp(size * depth * (1. + .32 * wave + .24 * glint + .45 * detail),
+      .34 * detail + selected + .52 * flare + .47 * sweep);
+    light = mix(tint * power + vec3(.38, .21, .1) * sweep, vec3(1., .97, .86), selected);
+    gl_PointSize = clamp(size * depth * (1. + .32 * wave + .24 * glint + .45 * detail + .38 * sweep),
       1.1, size * 3.) + flare * size * 1.65 + selected * size * 3.;
   }
 `;
@@ -57,6 +62,9 @@ const fragmentShader = /* glsl */ `
     float r = dot(d, d);
     float core = exp(-(9. + flare * 12.) * r);
     float glow = (.7 * core + .3 * exp(-3. * r)) * (1. - smoothstep(.6, 1., r));
+    // Diffraction spikes share the selected / glint sprite and draw call.
+    float rays = max(0., 1. - 9. * min(abs(d.x), abs(d.y))) * max(0., 1. - r);
+    glow = max(glow, rays * rays * flare * .64);
     gl_FragColor = vec4(light + .5 * flare * core, glow * brightness);
   }
 `;
@@ -64,9 +72,14 @@ const fragmentShader = /* glsl */ `
 export interface CloudPose { x: number; y: number; zoom: number; time: number }
 
 export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly PointColumns[], animate: () => boolean, mode: 'gpu' | 'canvas', preferCanvas?: () => void, labels?: HTMLElement | null) {
-  const renderer = mode === 'gpu' ? new WebGLRenderer({
-    canvas, alpha: true, antialias: false, failIfMajorPerformanceCaveat: true,
-  }) : undefined;
+  // A transparent particle field has no occluding surfaces. Allocate only
+  // the colour buffer and only on this canvas. A failed context switches
+  // directly to the 2D path, without constructing a partially bound renderer.
+  const context = mode === 'gpu' ? canvas.getContext('webgl2', {
+    alpha: true, depth: false, stencil: false, antialias: false, failIfMajorPerformanceCaveat: true,
+  }) : null;
+  if (mode === 'gpu' && !context) throw new Error('WebGL 2 unavailable');
+  const renderer = context ? new WebGLRenderer({ canvas, context, alpha: true, depth: false }) : undefined;
   // Present at most one render ahead. On a busy GPU a second draw call
   // can stall the video callback for many frames. Poll without blocking,
   // retain the newest pose, and let slow software drivers use the CPU path.
@@ -99,7 +112,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   geometry.setAttribute('position', new BufferAttribute(position, 3));
   geometry.setAttribute('tint', new BufferAttribute(tints, 3, true));
   const material = new ShaderMaterial({
-    vertexShader, fragmentShader, transparent: true, depthWrite: false,
+    vertexShader, fragmentShader, transparent: true, depthWrite: false, depthTest: false,
     uniforms: {
       time: { value: 0 }, size: { value: 1 }, intensity: { value: 1 },
       screenSize: { value: new Vector2(1, 1) }, lens: { value: new Vector3(0, 0, 1) },

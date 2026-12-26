@@ -13,7 +13,7 @@ export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: Lib
   const { t, format, separator } = useUiCopy(lang);
   const terminology = entry.collection === 'learning' && entry.learningKind === 'terminology';
   const category = terminology ? t('术语参考', 'Terminology reference') : entry.collection === 'learning' ? t('通识学习', 'General learning') : t('来源归档', 'Source archive');
-  return <details className="evidence-entry" open={open} onToggle={event => setOpen(event.currentTarget.open)}>
+  return <details className="evidence-entry" data-collection={entry.collection} open={open} onToggle={event => setOpen(event.currentTarget.open)}>
     <summary><BookOpen size={20} strokeWidth={1.4} /><div><h3>{format(entry.title)}</h3>
       <span>{entry.entryId}{separator}{category}{format(entry.entryType) !== category && <>{separator}{format(entry.entryType)}</>}</span>
     </div>{version === 'new' && <KnowledgePeek kind={entry.collection === 'learning' ? 'learning' : 'archive'} caption={entry.entryType} />}<ChevronRight size={18} className="evidence-toggle" /></summary>

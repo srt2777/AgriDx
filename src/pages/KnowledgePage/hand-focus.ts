@@ -41,12 +41,14 @@ export function createHandFocus() {
   let nextMode: Aim['mode'] | undefined;
   let reducedSpan: number | undefined;
   let fingers = 0;
+  let steadySpan = false;
   let lastFrame = -Infinity;
 
   function reset() {
     last = raw = filtered = shown = outlier = nextMode = undefined;
     reducedSpan = undefined;
     fingers = 0;
+    steadySpan = false;
     lastFrame = -Infinity;
     vx = vy = extent = previousExtent = 0;
     offset = { x: 0, y: 0 };
@@ -126,7 +128,16 @@ export function createHandFocus() {
     // Partially covered fingers change the span before the hand actually
     // closes. Confirm the drop once; never put the short sample in the filter.
     const drop = previousExtent - value;
-    if (!switching && mode === 'spread' && drop > (sample.fingers < fingers ? .075 : .21) &&
+    // A stray fingertip can also inflate the span of a stationary hand.
+    // Confirm only the first abrupt increase. Do not delay a continuing
+    // opening motion, position updates or a slow camera.
+    const suddenRise = steadySpan && !switching && now - last <= 110 &&
+      -drop > (sample.fingers > fingers ? .10 : .21);
+    steadySpan = !switching && mode === 'spread' && Math.abs(drop) < .045;
+    if (suddenRise) {
+      reducedSpan = undefined;
+      value = previousExtent;
+    } else if (!switching && mode === 'spread' && drop > (sample.fingers < fingers ? .075 : .21) &&
         (reducedSpan === undefined || value > reducedSpan + .09)) {
       reducedSpan = value;
       value = previousExtent;

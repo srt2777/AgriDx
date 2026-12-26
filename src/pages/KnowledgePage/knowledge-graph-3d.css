@@ -58,8 +58,9 @@
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background: radial-gradient(ellipse 47% 60% at 50% 50%, #17335c, #0a1835 51%, transparent),
-    radial-gradient(ellipse at 29% 26%, #171a39, transparent 42%), #030714;
+  background: radial-gradient(ellipse 33% 52% at 46% 44%, #0b4961ab, #102c5391 50%, transparent),
+    radial-gradient(ellipse 42% 58% at 64% 52%, #442878a6, transparent 69%),
+    radial-gradient(ellipse at 25% 28%, #181d40, transparent 40%), #030714;
   container-type: inline-size;
   --archive: #72daff;
   --learning: #ffc279;
@@ -155,13 +156,15 @@ html:has(.cloud-panel:popover-open) { overflow: hidden; }
   width: calc(2.2rem + var(--spread, 0) * 2.6rem);
   aspect-ratio: 1;
   outline: 1px solid currentColor;
-  box-shadow: 0 0 1.2rem #60daff6b, inset 0 0 1.3rem #7ddcff42, 0 0 0 2px #101a3944;
+  box-shadow: 0 0 0 3px #05183399, inset 0 0 0 1px #05183399,
+    0 0 1.2rem #60daff6b, inset 0 0 1.3rem #7ddcff42;
 }
 .cloud-reticle::before, .cloud-reticle::after, .cloud-reticle i, .cloud-reticle b {
   content: ''; position: absolute; inset: 50% auto auto 50%; translate: -50% -50%; border-radius: 50%;
 }
-.cloud-reticle::before { width: 4px; height: 4px; background: white; box-shadow: 0 0 .4rem #b6e8ff; }
-.cloud-reticle::after { width: 130%; height: 130%; outline: 1px dashed currentColor; opacity: .66; }
+.cloud-reticle::before { width: 4px; height: 4px; background: white; box-shadow: 0 0 0 2px #051833c2, 0 0 .4rem #b6e8ff; }
+.cloud-reticle::after { width: 130%; height: 130%; outline: 1px solid currentColor; opacity: .8;
+  mask-image: repeating-conic-gradient(transparent 0deg 14deg, black 14deg 76deg, transparent 76deg 90deg); }
 .cloud-reticle i, .cloud-reticle b { width: 90%; height: 90%; outline: 2px solid currentColor; }
 .cloud-reticle i { clip-path: polygon(-10% 45%, 110% 45%, 110% 55%, -10% 55%); }
 .cloud-reticle b { clip-path: polygon(45% -10%, 55% -10%, 55% 110%, 45% 110%); }
@@ -187,7 +190,7 @@ html:has(.cloud-panel:popover-open) { overflow: hidden; }
 .cloud-leaders { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; }
 .cloud-leaders line { stroke: var(--archive); stroke-width: 1.15; }
 .cloud-leaders line[data-collection='learning'] { stroke: var(--learning); }
-.cloud-label, .cloud-target { color: var(--archive); box-shadow: 0 0 .5rem #88e7ff88; }
+.cloud-label, .cloud-target { color: var(--archive); box-shadow: 0 0 0 2px #051833aa, 0 0 .5rem #88e7ff88; }
 .cloud-label[data-collection='learning'], .cloud-target[data-collection='learning'] { color: var(--learning); }
 .cloud-target { outline: 1px solid currentColor; height: .34rem; width: .34rem; background-color: white; }
 .cloud-label {
@@ -303,10 +306,16 @@ body:has(.auto-update-status) .cloud-operation { scroll-margin-block-end: 8rem; 
 }
 .cloud-landmarks button::after {
   margin-bottom: 17px; width: 7px; height: 7px; border-radius: 50%;
-  box-shadow: 0 0 6px #fff, 0 0 16px 6px #81d6ff9c; background: white;
+  box-shadow: 0 0 5px #fff, 0 0 0 4px #7dd3ff40, 0 0 0 5px #c8eaff66, 0 0 19px 7px #81d6ffac;
+  background: white;
 }
 .cloud-landmarks button:not([hidden]):is(:focus-visible, :hover) {
   background: #214572; border-color: #a4eaff; outline: 1px solid #a4eaff;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cloud-landmarks button::after { transition: scale .26s ease-out; transform-origin: left center; }
+  .cloud-landmarks button:is(:hover,:focus-visible)::after { scale: 1.48; }
+  .cloud-landmarks button, .cloud-bar button { transition: border-color .18s, color .18s, background-color .18s; }
 }
 .cloud-choose { top: .9rem; right: .95rem; gap: 0; padding: 0 .6rem; overflow: hidden; }
 .cloud-choose:not(:has(button)) { max-width: 8rem; }

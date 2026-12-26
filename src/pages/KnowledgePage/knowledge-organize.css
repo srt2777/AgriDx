@@ -77,7 +77,7 @@
 .machine-evidence-tools .catalog-evidence-heading { margin-bottom: .75rem; }
 
 .knowledge-page:not(.knowledge-workbench-page) > .page-container { max-width: 1120px; }
-.knowledge-title-row, .archive-summary-actions, .archive-totals, .knowledge-graph-link,
+.knowledge-title-row, .archive-summary-actions, .knowledge-graph-link,
 .archive-summary-actions button, .library-result-heading button {
   display: flex; align-items: center; gap: 8px;
 }
@@ -104,18 +104,12 @@
 [data-ui-version] .knowledge-page .library-collections { margin-bottom: 12px; gap: 4px; }
 [data-ui-version] .knowledge-page .library-collections button { min-height: 40px; font-size: 14px; padding: 7px 14px; }
 .knowledge-page > .page-container > .manual-page-lookup { margin: 24px 0 16px; }
-.archive-overview { margin: 4px 0 12px; padding: 0 0 6px; border-bottom: 1px solid var(--border); }
-.archive-totals { flex-wrap: wrap; gap: 4px 22px; padding-top: 6px; font-size: 14px; color: var(--muted-foreground); }
-.archive-totals > div { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
-.archive-totals dd { margin: 0; }
-.archive-totals strong { font-size: 16px; font-weight: 600; color: var(--foreground); font-variant-numeric: tabular-nums; }
-.archive-summary-actions { justify-content: space-between; gap: 12px; }
 .archive-summary-actions button { margin-inline-start: auto; gap: 4px; }
 .archive-summary-actions button[aria-expanded='true'] svg { transform: rotate(180deg); }
 .archive-summary-actions .manual-archive-goal {
-  display: flex; align-items: center; gap: 10px; margin: 0; flex: 1; max-width: 380px; font-size: 13px; color: var(--muted-foreground);
+  display: flex; align-items: center; gap: 10px; margin: 0; flex: 1; font-size: 13px; color: var(--muted-foreground);
 }
-.archive-summary-actions .manual-archive-goal progress { width: 0; flex: 1; height: 7px; margin: 0; }
+.archive-summary-actions .manual-archive-goal progress { width: 0; flex: 1; height: 5px; margin: 0; }
 .archive-summary-actions .manual-archive-goal strong { font-weight: 500; }
 #archive-details { padding-block: 16px; }
 .knowledge-page .library-result-heading { justify-content: flex-start; padding-bottom: 10px; gap: 10px; }
@@ -125,10 +119,29 @@
 @media (max-width: 600px) {
   .knowledge-page .library-search.knowledge-search { gap: 6px; padding-left: 10px; }
   .knowledge-page .knowledge-search button[type='submit'] { padding: 0 12px; }
-  .archive-totals { justify-content: space-between; gap: 8px; }
-  .archive-totals > div { display: block; font-size: 12px; }
-  .archive-summary-actions { margin-top: 4px; gap: 16px; }
   .archive-summary-actions .manual-archive-goal { gap: 6px; font-size: 12px; }
   .knowledge-page .library-result-heading { gap: 6px; }
   .knowledge-page .library-result-heading h2 { font-size: 16px; }
+}
+
+.knowledge-page .archive-overview {
+  background-color: var(--surface-sheet); border: 1px solid var(--surface-rule);
+  border-radius: 1.1rem; margin-block: .8rem 1.4rem; padding: .9rem 1.25rem .45rem;
+}
+.knowledge-page .archive-totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; padding: 0; }
+.archive-totals > div { font-size: .8rem; line-height: 1.6; color: var(--surface-sub); }
+.archive-totals dd { margin: 0; font-variant-numeric: tabular-nums; }
+.archive-totals > div + div { border-left: 1px solid var(--surface-rule); padding-left: 12%; }
+.knowledge-page .archive-totals strong {
+  display: inline-block; font-weight: 630; font-size: clamp(1rem, 2.3vw, 1.55rem);
+  letter-spacing: -.035em; line-height: 1.38; color: var(--surface-ink);
+}
+.archive-totals > div:last-child dd strong { color: var(--surface-blue); }
+.knowledge-page .archive-summary-actions { justify-content: space-between; margin-top: .48rem; gap: 1.2rem; }
+@container library (max-width: 32rem) {
+  .knowledge-page .archive-overview { padding: .65rem .65rem .18rem; margin-bottom: .9rem; }
+  .knowledge-page .archive-totals > div { font-size: .74rem; }
+  .archive-totals > div + div { padding-left: 6%; }
+  .knowledge-page .archive-summary-actions { margin-top: .18rem; gap: .5rem; }
+  .knowledge-page .archive-summary-actions button { font-size: .78rem; }
 }

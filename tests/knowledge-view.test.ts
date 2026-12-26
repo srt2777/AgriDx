@@ -9,6 +9,7 @@ import { test } from 'node:test';
 import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, isViewManifest, libraryPosition,
   type KnowledgeViewManifest, type PublishedCatalog } from '../shared/knowledge-view';
 import { encodeKnowledgePoints, type KnowledgePoints } from '../shared/knowledge-points';
+import { decodeView } from '../src/features/knowledge/decode-view';
 import { indexPoints } from '../src/features/knowledge/point-index';
 import { fetchPreviewRevision, publishedCatalog, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
 import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
@@ -153,6 +154,11 @@ test('压缩点云及目录同版校验，定位单条按需加载，损坏后�
   corrupt = '';
   const invalid = save({ ...published, catalog: { ...published.catalog, brands: [null] } });
   await assert.rejects(readPreviewPoints({ ...view, catalog: invalid }, signal), /Invalid knowledge catalog/);
+  await assert.rejects(readPreviewPointIndex({ ...streamed, catalog: invalid }, signal), /Invalid knowledge catalog/);
+  const receipt = await decodeView({ kind: 'verify-catalog', view,
+    bytes: new Uint8Array(files.get(view.catalog)!).buffer }, signal);
+  assert.equal(receipt, true, 'a cold graph receives validation only, not another catalog');
+  assert.equal((await publishedCatalog('entry=B', signal, revised))?.library?.entries[0].title, '后桥');
   const broken = save({ ...published, directory: save(['B', 'C', 'A']) });
   await assert.rejects(publishedCatalog('entry=B', signal, { ...view, catalog: broken }), /differ/);
   await assert.rejects(publishedCatalog('entry=A', AbortSignal.abort(), view), /abort/i);

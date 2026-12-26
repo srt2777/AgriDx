@@ -54,6 +54,8 @@ export default function KnowledgePage() {
   const collectionStats = liveProgress?.stats ?? bundledCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archivedEntries = catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries;
+  const manualCount = collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals;
+  const pageCount = collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages;
   const keyword = params.get('q') ?? '';
   const updateLibrary = (values: Record<string, string | undefined>) => {
     const next = new URLSearchParams(params);
@@ -128,11 +130,11 @@ export default function KnowledgePage() {
       {(libraryView || manualView) && <section className="archive-overview" aria-label={t('归档进度', 'Archive progress')}>
         <dl className="archive-totals" aria-live="polite">
           <div><dt>{t('已核验手册', 'Manuals')}</dt>
-            <dd><strong>{collectionStats ? formatCount(collectionStats.wholeManuals + collectionStats.completeSplitManuals) : '—'}</strong>{t(' 册', '')}</dd></div>
+            <dd><strong key={manualCount}>{manualCount !== undefined ? formatCount(manualCount) : '—'}</strong>{t(' 册', '')}</dd></div>
           <div><dt>{t('原件页数', 'PDF pages')}</dt>
-            <dd><strong>{collectionStats ? formatCount(collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages) : '—'}</strong>{t(' 页', '')}</dd></div>
+            <dd><strong key={pageCount}>{pageCount !== undefined ? formatCount(pageCount) : '—'}</strong>{t(' 页', '')}</dd></div>
           <div><dt>{t('正式归档', 'Published')}</dt>
-            <dd><strong>{archivedEntries === undefined ? '—' : formatCount(archivedEntries)}</strong>{t(' 条', '')}</dd></div>
+            <dd><strong key={archivedEntries}>{archivedEntries === undefined ? '—' : formatCount(archivedEntries)}</strong>{t(' 条', '')}</dd></div>
         </dl>
         <div className="archive-summary-actions">
           {archivedEntries !== undefined && <div className="manual-archive-goal">

@@ -235,10 +235,10 @@ const content = {
     { name: { zh: '项目迭代与验证记录', en: 'Project changes & validation' }, href: 'https://github.com/Changjie29/AgriDx-v3/blob/main/CHANGELOG.md' },
   ],
   CHAT_QUICK_QUESTIONS: [
-    { zh: '拖拉机发动机水温过高怎么办？', en: 'Tractor engine overheating, what to do?' },
-    { zh: '拖拉机启动困难、排白烟，可能原因？', en: 'Hard start with white smoke, possible causes?' },
-    { zh: '液压提升无力、油温偏高，怎么排查？', en: 'Weak hydraulics with high oil temperature?' },
-    { zh: '联合收割机脱粒滚筒堵塞如何处理？', en: 'How to clear a combine drum blockage?' },
+    { label: { zh: '水温过高', en: 'Overheating' }, zh: '拖拉机发动机水温过高怎么办？', en: 'Tractor engine overheating, what to do?' },
+    { label: { zh: '启动冒白烟', en: 'White smoke' }, zh: '拖拉机启动困难、排白烟，可能原因？', en: 'Hard start with white smoke, possible causes?' },
+    { label: { zh: '提升无力', en: 'Weak lift' }, zh: '液压提升无力、油温偏高，怎么排查？', en: 'Weak hydraulics with high oil temperature?' },
+    { label: { zh: '滚筒堵塞', en: 'Blocked drum' }, zh: '联合收割机脱粒滚筒堵塞如何处理？', en: 'How to clear a combine drum blockage?' },
   ],
   CHAT_WELCOME: {
     title: { zh: '司稼 · 拖拉机智能运维智能体', en: 'Sijia · Tractor Intelligent O&M Agent' },

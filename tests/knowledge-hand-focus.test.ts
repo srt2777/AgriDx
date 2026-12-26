@@ -433,3 +433,20 @@ test('握拳静止时小幅来回抖动不拨转，缓慢拖动保留完整位�
   for (let i = 30; i < 60; i++) total += drag(.397 + (i - 29) * .001, i)?.x ?? 0;
   near(total, .03 * Math.PI * 1.6);
 });
+
+test('张手静止时单帧误判不放大，连续张开仍在下一帧响应，慢帧不叠加等待', () => {
+  for (const hz of [15, 30, 60]) {
+    const f = createHandFocus();
+    const sample = (i: number, openness: number, fingers = 4) =>
+      f.update({ palm: { x: .5, y: .5 }, quality: .9, fingers, openness }, i * 1000 / hz)!;
+    const start = sample(0, .32);
+    sample(1, .33);
+    near(sample(2, .89, 5).zoom, start.zoom);
+    near(sample(3, .32).zoom, start.zoom);
+    near(sample(4, .64).zoom, start.zoom);
+    assert.ok(sample(5, .74).zoom > start.zoom + .9);
+    assert.ok(sample(6, .84).zoom > start.zoom + 1.5);
+    sample(7, .84);
+    assert.ok(sample(15, 1, 5).zoom > 5.5);
+  }
+});

@@ -1,11 +1,55 @@
-import { lazy } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, BookOpen, Box, ChevronRight, MessageCircle, Orbit, Scan, Tractor } from 'lucide-react';
+import { lazy, useId, useState } from 'react';
+import { LayoutGroup } from 'framer-motion';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { ArrowUpRight, ChevronRight, MessagesSquare, Scan, Search, Tractor, Wheat } from 'lucide-react';
+import { LiquidSelection } from '@/components/ui/liquid-selection';
+import { MAX_QUESTION_LENGTH } from '@/features/chat/limits';
+import { useUpdateBlocker } from '@/features/updates/useUpdateBlocker';
 import { useLang } from '@/hooks/useLang';
 import { publicAsset } from '@/lib/public-asset';
+import { fieldIntent, type FieldMode } from './field-intent';
+import { FieldArt } from './FieldArt';
 import './field-desk.css';
 
 const Campus = lazy(() => import('./ExhibitionPage'));
+
+function FieldPrompt({ zh }: { zh: boolean }) {
+  const navigate = useNavigate();
+  const group = useId();
+  const [mode, setMode] = useState<FieldMode>('diagnosis');
+  const [drafts, setDrafts] = useState({ diagnosis: '', search: '' });
+  useUpdateBlocker('/', Boolean(drafts.diagnosis.trim() || drafts.search.trim()));
+  const search = mode === 'search';
+  const choices = [
+    ['diagnosis', MessagesSquare, zh ? '智能诊断' : 'Diagnose'],
+    ['search', Search, zh ? '查资料' : 'Search'],
+  ] as const;
+  const hint = search ? (zh ? '输入机型、部件或故障码' : 'Model or fault code')
+    : (zh ? '例如，拖拉机启动后冒黑烟' : 'Black smoke on start');
+  return <form className="field-prompt" onSubmit={event => {
+    event.preventDefault();
+    const { path, state } = fieldIntent(mode, drafts[mode]);
+    navigate(path, { state });
+  }}>
+    <LayoutGroup id={group}>
+      <div className="field-modes" role="group" aria-label={zh ? '选择任务' : 'Choose a task'}>
+        {choices.map(([id, Icon, title]) => <button type="button" key={id} aria-pressed={mode === id}
+          onClick={() => setMode(id)}>
+          {mode === id && <LiquidSelection />}
+          <Icon size={16} aria-hidden="true" /><span>{title}</span>
+        </button>)}
+      </div>
+    </LayoutGroup>
+    <div className="field-input">
+      <input type={search ? 'search' : 'text'} enterKeyHint={search ? 'search' : 'go'}
+        aria-label={search ? (zh ? '搜索知识库' : 'Search knowledge') : (zh ? '描述农机故障' : 'Describe the symptom')}
+        value={drafts[mode]} autoComplete="off" placeholder={hint} maxLength={search ? 100 : MAX_QUESTION_LENGTH}
+        onChange={event => setDrafts({ ...drafts, [mode]: event.currentTarget.value })} />
+      <button type="submit">{search ? (zh ? '搜索' : 'Find') : (zh ? '去诊断' : 'Review')}
+        <ChevronRight size={17} aria-hidden="true" /></button>
+    </div>
+  </form>;
+}
 
 export default function FieldDesk() {
   const [params] = useSearchParams();
@@ -13,24 +57,20 @@ export default function FieldDesk() {
   if (params.get('view') === 'campus' || params.has('equipment')) return <Campus />;
 
   const tools = [
-    { to: '/knowledge?view=machine', Icon: BookOpen, title: zh ? '查机型与手册' : 'Find a manual',
-      copy: zh ? '按品牌、型号与部件查找原文' : 'Browse by make, model and part' },
-    { to: '/knowledge?view=graph', Icon: Orbit, title: zh ? '探索知识图谱' : 'Knowledge graph',
-      copy: zh ? '按品牌聚焦，点选条目看出处' : 'Focus on a brand and trace a source' },
-    { to: '/models', Icon: Box, title: zh ? '拆看整机结构' : 'Explore a machine',
-      copy: zh ? '旋转三维模型，查看零部件' : 'Rotate a model and inspect parts' },
-  ];
+    { to: '/knowledge?view=machine', art: 'book', title: zh ? '机型手册' : 'Manuals',
+      copy: zh ? '按品牌和型号查原文' : 'Find sources by model' },
+    { to: '/knowledge?view=graph', art: 'orbit', title: zh ? '知识图谱' : 'Knowledge graph',
+      copy: zh ? '从品牌星团探索知识点' : 'Explore points by brand' },
+    { to: '/models', art: 'parts', title: zh ? '整机拆解' : 'Machine models',
+      copy: zh ? '旋转模型，查看零部件' : 'Rotate and inspect parts' },
+  ] as const;
   return <div className="expo-page field-desk" data-ui-version="new">
     <section className="field-hero" aria-labelledby="desk-heading">
       <img src={publicAsset('images/field-morning.webp')} fetchPriority="high" alt="" width="2172" height="724" />
-      <div>
-        <span className="field-eyebrow">SIJIA</span>
+      <div className="field-intro">
+        <span className="field-eyebrow"><Wheat size={20} aria-hidden="true" />SIJIA</span>
         <h1 id="desk-heading">{zh ? '农机工作台' : 'Field desk'}</h1>
-        <p>{zh ? '从一个故障现象开始，逐步排查原因。' : 'Start with a symptom.'}</p>
-        <div className="field-actions">
-          <Link to="/chat"><MessageCircle size={17} />{zh ? '开始诊断' : 'Diagnose'}</Link>
-          <Link to="/?view=campus"><Scan size={17} />{zh ? '三维漫游' : '3D tour'}</Link>
-        </div>
+        <FieldPrompt zh={zh} />
       </div>
     </section>
     <section aria-labelledby="desk-tools">
@@ -39,17 +79,18 @@ export default function FieldDesk() {
         <Link to="/knowledge">{zh ? '浏览知识库' : 'Knowledge base'}<ChevronRight size={15} /></Link>
       </div>
       <div className="field-tools">
-        {tools.map(({ to, Icon, title, copy }) => <Link to={to} key={to}>
-          <span><Icon size={23} strokeWidth={1.7} /><ArrowUpRight size={17}/></span>
+        {tools.map(({ to, art, title, copy }) => <Link to={to} key={to} data-art={art}>
+          <FieldArt kind={art} />
           <strong>{title}</strong><small>{copy}</small>
+          <ArrowUpRight className="field-link-mark" size={18} aria-hidden="true" />
         </Link>)}
       </div>
     </section>
     <div className="field-directory">
       <Tractor size={24} aria-hidden="true" />
-      <div><h2>{zh ? '装备目录' : 'Equipment directory'}</h2>
-        <p>{zh ? '在三维园区中定位示例农机' : 'Locate example machines on the 3D campus'}</p></div>
-      <Link to="/?equipment=all">{zh ? '查看目录' : 'Open directory'}<ArrowRight size={16} /></Link>
+      <h2>{zh ? '装备展示' : 'Equipment'}</h2>
+      <Link to="/?equipment=all">{zh ? '装备目录' : 'Directory'}<ChevronRight size={16} /></Link>
+      <Link to="/?view=campus"><Scan size={16} />{zh ? '三维漫游' : '3D tour'}</Link>
     </div>
   </div>;
 }

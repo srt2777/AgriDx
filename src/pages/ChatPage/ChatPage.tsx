@@ -5,7 +5,7 @@ import { EvidenceReview } from './EvidenceReview';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
 import { useRef, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
-import { Send, Trash2, Loader2, Bot, User, Sparkles, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer } from 'lucide-react';
+import { Send, Trash2, Loader2, Bot, User, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -328,22 +328,23 @@ export default function ChatPage() {
       <Thermometer size={16} aria-hidden="true" />{t('发动机过热 · 认知孪生演示', 'Engine overheating · Cognitive twin')}<ArrowUpRight size={15} aria-hidden="true" />
     </Link>
   );
+  const hasDraft = Boolean(input.trim() || attachment);
   const examples = isEmpty && (
-    <details className="chat-prompts mt-5 w-full">
-      <summary className="cursor-pointer py-2 text-center text-sm text-primary">{t('示例问题', 'Example questions')}</summary>
-      <div className="grid gap-2 md:grid-cols-2">
-        {content.CHAT_QUICK_QUESTIONS.map((q) => (
-          <button
-            key={pick(q, lang)}
-            onClick={() => handleQuickQuestion(pick(q, lang))}
-            disabled={isLoading || memory.busy}
-            className="chat-chip rounded-md border border-border/60 bg-card p-3 text-left text-sm text-foreground transition-all hover:border-primary/40 hover:bg-accent/50 hover:text-primary disabled:opacity-50"
-          >
-            <span>{pick(q, lang)}</span><ArrowUpRight size={16} aria-hidden="true" />
-          </button>
-        ))}
-      </div>
-    </details>
+    <div className="chat-prompts" role="group" aria-label={t('填入示例问题', 'Insert a sample question')}
+      data-has-draft={hasDraft}>
+      {content.CHAT_QUICK_QUESTIONS.map(q => (
+        <button type="button" key={q.zh} title={pick(q, lang)}
+          onClick={() => {
+            voiceDraftRef.current = false;
+            setInput(pick(q, lang));
+            textareaRef.current?.focus();
+          }}
+          disabled={hasDraft || isLoading || memory.busy || voice.isTranscribing || voice.isRecording}
+          className="chat-chip">
+          {pick(q.label, lang)}
+        </button>
+      ))}
+    </div>
   );
 
   return (
@@ -393,11 +394,17 @@ export default function ChatPage() {
               <div className="mb-4 flex items-center justify-center">
                 {version === 'new' && PREMIUM_MOTION_ENABLED
                   ? <ThinkingOrbs state="listening" label={t('待命', 'Listening')} />
-                  : <span className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary"><Sparkles className="h-7 w-7" /></span>}
+                  : <svg className="diagnosis-signal" viewBox="0 0 104 72" aria-hidden="true">
+                    <path fill="currentColor" opacity=".08" d="M18 36C18 9 49-2 75 13s4 58-22 54S18 56 18 36Z" />
+                    <path fill="currentColor" opacity=".09" d="M30 58C9 32 45 8 61 5s42 35 18 51-39 15-49 2Z" />
+                    {[6, 16, 30, 44, 25, 39, 24, 14, 6].map((height, i) =>
+                      <rect key={i} x={17 + i * 8} y={36 - height / 2} width="5" height={height} rx="2.5"
+                        fill={i === 5 ? '#d49a39' : 'currentColor'} style={{ animationDelay: (i * 46) + 'ms' }} />)}
+                  </svg>}
               </div>
               <h2 className="font-serif text-xl font-bold text-foreground">{t('农机遇到了什么问题？', 'What’s happening with your machine?')}</h2>
               <p className="mt-2 max-w-md text-sm text-muted-foreground">{t(
-                '说说你看到或听到的异常。知道机型、故障码或当时的工况，也可以一起告诉我。',
+                '说说哪里不对劲。知道机型、故障码或当时的工况，也可以一起告诉我。',
                 'Start with what you see or hear. Include the model, fault code or operating conditions if you know them.',
               )}</p>
 

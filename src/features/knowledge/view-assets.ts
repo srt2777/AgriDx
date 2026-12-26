@@ -83,7 +83,7 @@ async function unpack(job: DecodeJob, signal: AbortSignal) {
 
 async function unpackAsset(kind: 'catalog', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PublishedCatalog>;
 async function unpackAsset(kind: 'points', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PointIndex>;
-async function unpackAsset(kind: DecodeJob['kind'], view: KnowledgeViewManifest, signal: AbortSignal) {
+async function unpackAsset(kind: 'catalog' | 'points', view: KnowledgeViewManifest, signal: AbortSignal) {
   return unpack({ kind, view, bytes: await verifiedBytes(view[kind], signal) }, signal);
 }
 
@@ -175,6 +175,19 @@ export async function readPreviewPoints(view: KnowledgeViewManifest, signal: Abo
   return checkedPoints(data, view);
 }
 
+async function checkGraphCatalog(view: KnowledgeViewManifest, signal: AbortSignal) {
+  if (catalogRefs.get(view)?.deref()) return;
+  const pending = catalogLoads.get(view);
+  if (pending) {
+    await pending;
+    return;
+  }
+  const bytes = await verifiedBytes(view.catalog, signal);
+  if (await unpack({ kind: 'verify-catalog', view, bytes }, signal) !== true) {
+    throw new Error('Invalid graph catalog receipt');
+  }
+}
+
 /** The graph reads straight into its display columns. The JSON API above
  * continues to expose ordinary [id, title] pairs for other callers. */
 export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
@@ -185,7 +198,7 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
       previous
         ? openAsset(view.points, input).then(response => readPointStream(response, view, input, previous))
         : unpackAsset('points', view, input),
-      readCatalog(view),
+      checkGraphCatalog(view, input),
     ]);
     signal.throwIfAborted();
     // Structured cloning may copy identical titles. Share exact matches in

@@ -60,15 +60,18 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
       state = hash(id) || 1;
       const family = random();
       const dust = family < .13;
-      const strand = family > .8;
+      // Thin, bright lanes sit inside the softer arms. They share their
+      // geometry and colours with picking, filtering and the 2D fallback.
+      const strand = family > .74;
       const arm = Math.floor(random() * 4);
       const wave = random();
       const r = dust ? Math.sqrt(wave) * 1.24 : .034 + wave ** .86;
-      const offset = (random() + random() + random() - 1.5) * (strand ? .025 : .42);
+      const offset = (random() + random() + random() - 1.5) * (strand ? .019 : .31);
       const a = dust ? tau * random() :
-        arm * tau / 4 + 4.9 * Math.sqrt(r) + .78 * r + offset + (strand ? Math.floor(random() * 6) * .113 : 0);
+        arm * tau / 4 + 5.6 * Math.sqrt(r) + .82 * r + offset + (strand ? (Math.floor(random() * 5) - 2) * .126 : 0);
       const ax = Math.cos(a) * r, ay = Math.sin(a) * r;
-      const az = (random() + random() + random() - 1.5) * (dust ? .7 : .085 + .15 * (1 - r)) + .055 * Math.sin(a * 2.6);
+      const depth = dust ? .7 : strand ? .032 : .09 + .14 * (1 - r);
+      const az = (random() + random() + random() - 1.5) * depth + .065 * Math.sin(a * 3 + r);
       if (orbit) {
         // The warm orbits are learning entries. No synthetic background stars.
         const theta = random() * tau;
@@ -83,7 +86,8 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
         position[at + 1] = cy + (ax * sx + yy * sy) * size;
         position[at + 2] = cz + (ay * sin + az * cos) * size;
       }
-      const ice = Math.min(1, random() ** 4 * .88 + .74 * Math.max(0, 1 - r * 3));
+      const shimmer = strand && !orbit ? .34 : 0;
+      const ice = Math.min(1, random() ** 4 * .88 + shimmer + .84 * Math.max(0, 1 - r * 3));
       const hue = rank === 0 ? .5 + .5 * Math.cos(a + r * .9) : rank % 2;
       tints[at] = archive ? Math.min(255, 43 + 111 * hue + ice * 180) : 255;
       tints[at + 1] = archive ? Math.min(255, 225 - 114 * hue + ice * 139) : 167 + ice * 69;

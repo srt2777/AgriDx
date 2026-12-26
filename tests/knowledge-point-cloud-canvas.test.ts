@@ -34,3 +34,31 @@ test('the compatibility renderer paints all visible knowledge points on one canv
     assert.ok(alpha(53), 'the selected point has a wider glow');
   }
 });
+
+test('放大光带复用像素，光效跟随焦点而不改变拾取位置', () => {
+  let writes = 0;
+  const image = { width: 100, height: 100, data: new Uint8ClampedArray(40_000) };
+  const canvas = { width: 0, height: 0, getContext: () => ({
+    createImageData: () => { writes++; return image; },
+    putImageData: (value: ImageData) => assert.equal(value, image),
+  }) };
+  const camera = new PerspectiveCamera(48, 1, .1, 30);
+  camera.position.z = 3.1;
+  const group = new Object3D();
+  const position = new Float32Array([.44, 0, 0]);
+  const painter = createCanvasPointPainter(canvas as unknown as HTMLCanvasElement, position, new Uint8Array([50, 100, 255]), 0);
+  painter.resize(100, 100, 1);
+  const focus = { x: .5, y: .5, zoom: 2 };
+  const red = (column: number) => image.data[(50 * 100 + column) * 4];
+  painter.paint(camera, group, 0, -1);
+  assert.equal(red(66), 50);
+  painter.paint(camera, group, 0, -1, focus);
+  assert.ok(red(73) > 50);
+  assert.equal(red(66), 0);
+  painter.paint(camera, group, 1, -1, focus);
+  assert.ok(red(73) > 50);
+  painter.paint(camera, group, 1, -1);
+  assert.equal(red(66), 50);
+  assert.equal(red(73), 0);
+  assert.equal(writes, 1);
+});

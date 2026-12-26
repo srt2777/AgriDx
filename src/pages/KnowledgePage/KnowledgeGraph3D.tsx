@@ -306,7 +306,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
               onChange={event => focusGroup(event.target.value)}>
               <option value="">{t('所有分组', 'All groups')}</option>
               {choices.map(group => <option key={groupKey(group)} value={groupKey(group)} label={focused === group ? group.label : undefined}>
-                {group.label} · {group.ids.length.toLocaleString()}
+                {group.label + ' · ' + group.ids.length.toLocaleString()}
               </option>)}
             </select>
             {focused && <button type="button" onClick={() => focusGroup('')} aria-label={t('退出聚焦', 'Clear group')}><X size={16} /></button>}
