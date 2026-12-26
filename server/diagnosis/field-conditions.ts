@@ -24,9 +24,13 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (/(?:刹车|制动)灯.{0,4}(?:不亮|没亮)/.test(t) && /(?:刹车|制动)(?:没有|没|并没|未)(?:失灵|失效|问题)/.test(t) &&
       !/踩到底|踩不住|刹不|跑偏|停不下|拖不住/.test(t)) return 'brakeLamp';
   if (/^(?:车上|拖拉机|我的车|车|后面)?(?:刹车|制动)灯(?:不亮|没亮|坏了|不亮了)(?:(?:但是|但|可|不过)?(?:刹车|制动)(?:没问题|正常|好使|没事))?$/.test(t)) return 'brakeLamp';
-  if (/^(?:如果|假如|万一).{0,12}(?:卷到人|卷入人|有人.{0,12}卷入|人被.{0,12}(?:缠住|卷进|卷入))/.test(t) &&
+  if (/^(?:如果|假如|万一).{0,12}(?:卷到人|卷入人|我被?(?:卷|绞)(?:进|入)|有人.{0,12}卷入|人被.{0,12}(?:缠住|卷进|卷入))/.test(t) &&
       !/刚才|现在|正在|已经|救命/.test(t)) return 'rescueQuestion';
   if (/^(?:手册|说明书|规程|培训|安全标识)/.test(t) && !/刚刚|刚才|现在|已经|正在/.test(t)) return;
+  // A short first-person emergency can interrupt a manual lookup. It need
+  // not repeat the shaft name. Exclude reports of a near miss or an exercise.
+  if (/(?:我|他|她|有人|工友|师傅|司机)(?:自己|的?手臂?|的?腿|的?衣服|的?袖子)?(?:已经|现在|刚刚|刚才|正在)?(?:被|给)?(?:卷|绞)(?:进去了|进来了|进去了?怎么办|进了|入了|住了)/.test(t) &&
+      !noIncident.test(t) && !/差点|险些|没被|并没|没人|救援演练|不是我|说的是|举例|草|绳|秸秆/.test(t)) return 'entrapment';
   const likelyExposure = last === 'leak' || last === 'spray' || /高压油|液压油|油管|压力油|被喷/.test(t);
   // A small or invisible wound does not rule out a high pressure injection.
   // Negate contact itself, not separate comments about pain or bleeding.

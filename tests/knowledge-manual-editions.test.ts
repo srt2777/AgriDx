@@ -2256,3 +2256,55 @@ test('同一表格读数按手中分册引用，保留对应物理页、印刷�
     }
   }
 });
+
+test('同型号的手册参数随原册变化，问清之前不猜默认版次或驾驶室', async () => {
+  let requests = 0;
+  const ask = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { requests++; throw Error('unexpected call'); } },
+    { config: { logDecisions: false } });
+  for (const [model, question, page, selector, id, value, forbidden] of [
+    ['3010', '我这车发动机离合器踏板自由行程隔多久检查一次？', '76', 'OMR28874 A1', '28874-356', /600 小时.*提前检查/, /200 小时/],
+    ['3010', '离合器踏板自由行程应该是多少？', '77', 'OMR28875 I0', '28875-378', /1 英寸.*1900 转/, /5\/8 英寸/],
+    ['3010', '火花塞间隙多少英寸？', '66', 'OMR28874 A1', '28874-315', /0\.025 英寸.*线规/, /0\.015|拆下/],
+    ['3020', '这拖拉机动力输出轴到额定转速，发动机应当多少转？', '5', 'OMR34407 K3', '34407-030', /1900 转.*双速后 PTO 540/, /2100 转/],
+    ['4020', '汽油发动机排量是多大？', '4', 'OMR46934 L9', '46934-006', /360 立方英寸/, /340|362|404/],
+    ['4020', '分电器触点间隙是多少？', '4', 'OMR48273 H1', '48273-006', /0\.022 英寸/, /0\.016|火花塞/],
+    ['4320', '我这车带驾驶室，冷却液容量多少升？', '103', 'OMLVU19002 J7', '19002-345', /带驾驶室.*8\.25 升/, /8\.4 升/],
+    ['4720', '我这车带驾驶室，冷却系统容量多少升？', '103', 'OMLVU17927 J7', '17927-246', /带驾驶室.*8\.4 升/, /8\.25 升/],
+  ] as const) {
+    const request = { machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: 'auto' as const };
+    const first = { role: 'user' as const, content: model + ' ' + question };
+    const pending = await ask({ ...request, history: [first] });
+    assert.equal(pending.knowledgeSources.length, 0, question);
+    assert.match(pending.diagnosticReply!.questions[0].text, /手册封面/);
+    const last = await ask({ ...request, history: [first,
+      { role: 'assistant', content: pending.choices[0].message.content }, { role: 'user', content: selector }] });
+    assert.equal(last.knowledgeSources.length, 1, question);
+    assert.ok(last.knowledgeSources[0].entryId?.endsWith(id));
+    assert.equal(last.knowledgeSources[0].pages?.pdf, page);
+    assert.ok(last.diagnosticReply?.sourceNote.includes(selector));
+    assert.match(last.diagnosticReply!.understanding, value);
+    assert.doesNotMatch(last.diagnosticReply!.understanding, forbidden);
+    if (model === '3020') {
+      assert.equal(last.coordination?.route, 'safe');
+      assert.match(last.diagnosticReply!.understanding, /安全停机/);
+    }
+  }
+  assert.equal(requests, 0);
+});
+test('版次、市场和燃料相冲突时不引用其他配置，缺驾驶室要追问', async () => {
+  const ask = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('unexpected call'); } },
+    { config: { logDecisions: false } });
+  for (const [model, content] of [
+    ['3010', 'OMR28874 I0 火花塞间隙多大？'],
+    ['3010', '汽油版 OMR28875 I0 火花塞间隙多大？'],
+    ['4320', '欧洲版 OMLVU17927 J7 带驾驶室冷却系统容量多少升？'],
+    ['4020', 'OMR48273 L9 汽油发动机排量多少？'],
+  ]) {
+    const answer = await ask({ brand: '约翰迪尔', model, diagnosisMode: 'knowledge_only', history: [{ role: 'user', content }] });
+    assert.match(answer.diagnosticReply!.understanding, /不一致/);
+    assert.equal(answer.knowledgeSources.length, 0);
+  }
+  const missing = await ask({ brand: '约翰迪尔', model: '4320', history: [{ role: 'user', content: 'OMLVU19002 J7 冷却系统容量多大？' }] });
+  assert.match(missing.diagnosticReply!.questions[0].text, /驾驶室/);
+  assert.equal(missing.knowledgeSources.length, 0);
+});

@@ -3,6 +3,7 @@ import type { KnowledgeChunk } from '../knowledge/types';
 import { archiveApplicability, type ResolvedScope } from '../knowledge/scope';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { MANUAL_TOPIC, manualTopicMatches } from '../knowledge/manual-topic';
+import { editionField } from './edition-lookup';
 import { assessSuggestedAction } from './answerGuard';
 
 const CONTENT = /^- (资料内容|操作\/维护内容|安全内容)：([^\n\r]+)$/gm;
@@ -11,15 +12,17 @@ const FIELDS = new Map([['机型资料', '资料内容'], ['操作/维护知识'
 // Use only a single, edition-matched, approved paragraph. Keep tables,
 // evidence conflicts, real breakdowns and ongoing diagnostic steps on their
 // usual paths. A topic marker by itself is never proof of review.
-export function manualPoint(question: string, chunks: readonly KnowledgeChunk[], resolved: ResolvedScope) {
+export function manualPoint(question: string, chunks: readonly KnowledgeChunk[], resolved: ResolvedScope):
+    { chunk: KnowledgeChunk; fact: string; bookOnly: boolean; citation?: string } | undefined {
+  const lookup = editionField(question, resolved);
   if (!resolved.brand || resolved.models.filter(model => model !== '国三' && model !== '国四').length !== 1 || resolved.ambiguous || resolved.identityConflict ||
-      !chunks.some(row => row.text.includes('- 检索主题：')) ||
+      !lookup && !chunks.some(row => row.text.includes('- 检索主题：')) ||
       /综合|对比|比较|还伴随|同时出现|故障码|报码|如何维修|怎么修|怎么调|如何调|调压|调阀|怎么拆|如何拆|试车|短接|跨接|绕过|屏蔽|带压|不停机|运转中|失灵|失控|伤人|被卷|着火|漏油|继续作业|照常开|擅自|强行|能超|能带动|可以超|行不行|能不能挂|可以挂|载人|几个人|带故障|带负荷|还在转|继续运行|能不能加压|开大压力|增压到/.test(question) ||
       assessSuggestedAction(question).restricted) return;
   const uncertain = /待核实|待核验|待确认|未确认|未知|尚未确认|未核实|未核验|不明确/;
   const found = chunks.filter(row => {
     const topic = row.text.match(MANUAL_TOPIC)?.[1];
-    if (!topic || !manualTopicMatches(question, topic)) return false;
+    if (lookup ? !lookup(row) : !topic || !manualTopicMatches(question, topic)) return false;
     if (row.entryType !== '安全操作' && /能不能用|能用吗/.test(question)) return false;
     if (!row.entryId || !row.sourceId || !row.version?.trim() || !row.scopeBoundary?.trim() ||
         !row.requiresExactModel || !row.locator || !hasIndexedReference(row) ||
@@ -44,6 +47,11 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
   });
   if (found.length !== 1) return;
   const chunk = found[0];
+  if (lookup) {
+    const item = lookup(chunk);
+    if (!item || assessSuggestedAction(item.fact).restricted) return;
+    return { chunk, ...item, bookOnly: false };
+  }
   const rows = [...chunk.text.matchAll(CONTENT)];
   if (rows.length !== 1 || rows[0][1] !== FIELDS.get(chunk.entryType ?? '')) return;
   const fact = rows[0][2].trim();
@@ -61,7 +69,7 @@ export function citedPoint(point: NonNullable<ReturnType<typeof manualPoint>>, m
       safety?.understanding].filter(Boolean).join('\n'),
     supportLevel: 'reference_only', questions: [], causes: [],
     suggestions: safety?.suggestions.filter(s => !s.evidenceIds.length) ?? [],
-    sourceNote: note + ' · ' + chunk.locator + ' ' + chunk.entryId,
+    sourceNote: (point.citation ?? note + ' · ' + chunk.locator) + ' ' + chunk.entryId,
   };
 }
 
