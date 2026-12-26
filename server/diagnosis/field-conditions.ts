@@ -4,7 +4,7 @@ import type { FieldReport } from './field-observations';
 type Family = FieldReport['family'];
 const rotating = /(?:旋耕刀|旋耕机|刀轴|传动轴|输出轴|转的那根轴|(?:后面|后边|后头|车后)(?:那根|那个|的)?轴|万向节)/;
 const person = /人|衣服|衣裳|袖子|衣袖|袖口|裤脚|裤腿|头发|手臂|胳膊|腿|手套|衣角|师傅|司机|我爸|我妈|大爷|同事|工友/;
-const caught = /缠住|缠上|缠着|缠了|裹住|裹着|卷入|卷进|绞住|绞进|绞到|卡住了|被卷|卷到|卷着|被缠/;
+const caught = /卷住|缠住|缠上|缠着|缠了|裹住|裹着|卷入|卷进|绞住|绞进|绞到|卡住了|被卷|卷到|卷着|被缠/;
 const implement = /农具|机具|犁|旋耕机|悬挂|铲斗|提升臂|装载机/;
 const noIncident = /(?:防止|避免|预防|怎样防护|防护要求|假如|如果|万一|演习|培训|警示标|什么意思|怎么办才不会)/;
 const loadContrast = /(?:空(?:的|着|载)|(?:不|没|没有)挂(?:犁|东西|农具)).{0,5}(?:能|可以|正常|没事).{0,10}(?:带|挂|加).{0,9}(?:不行|上不|起不|抬不|提不|升不|慢)/;
@@ -52,7 +52,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if ((shaft || /机器|拖拉机|打捆机|收割机/.test(t)) && caught.test(t)) {
     const actual = !/(?:如果|万一|防止|避免|假如|演习|培训|预防|差点|险些|禁止|安全标识)/.test(t);
     const material = /(?:卷|裹|绞|缠).{0,4}(?:草|绳|藤|杂物|秸秆)|被(?:草|绳|藤|杂物|秸秆)缠/.test(t);
-    const caughtPerson = /(?:衣服|袖口|衣袖|裤腿|手套|头发|裤脚|衣角|胳膊).{0,10}(?:裹住|被卷|卷进|缠上|绞住|卷入|缠住)|(?:卷进|缠住|绞住|缠上|裹住|卷入).{0,3}(?:了人|衣服|衣袖|裤腿|袖口|胳膊)/.test(t);
+    const caughtPerson = /(?:衣服|袖口|衣袖|裤腿|手套|头发|裤脚|衣角|胳膊).{0,10}(?:裹住|被卷|卷进|缠上|绞住|卷入|缠住)|(?:卷住|卷进|缠住|绞住|缠上|裹住|卷入).{0,3}(?:了人|衣服|衣袖|裤腿|袖口|胳膊)/.test(t);
     if (actual && person.test(t) && (!material || caughtPerson) &&
         !/(?:没人|没有人|人没|人没有|不是人|没被|没有被|没缠|没卷|未被|无人|没.{0,2}卷到人)/.test(t)) return 'entrapment';
     if (actual && /草|绳|秸秆|藤|杂物/.test(t)) return 'rotation';

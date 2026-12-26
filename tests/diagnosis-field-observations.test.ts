@@ -1027,6 +1027,12 @@ test('人员压夹或卷缠优先，救援不延迟到机型、检索或下一�
     }
     assert.equal(queries.length, 0, query);
   }
+  const wrapped = dialog();
+  assert.match((await wrapped.send('传动轴把人卷住了')).r.understanding, /急救.*消防救援/);
+  assert.equal(wrapped.queries.length, 0);
+  const assembled = await dialog().send('小厂攒的拖拉机没铭牌');
+  assert.match(assembled.r.understanding, /停用.*厂家规模不能判断/);
+  assert.doesNotMatch(assembled.r.understanding, /自行组装|已违法/);
   assert.notEqual(observeTurn(undefined, '旋耕机没有压到人，车轮陷住了')?.family, 'crush');
   assert.equal(observeTurn(undefined, '如果农具压住人怎么办')?.family, 'crushQuestion');
   assert.equal(observeTurn(undefined, '手扶拖拉机换旋耕机后不好使，报修要说啥')?.family, 'unclear');

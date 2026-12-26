@@ -889,6 +889,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   if (s.family === 'unidentified') {
     const o = s.observed;
     if (/手搓|拼装|自己(?:攒|组装|拼)|自攒|自制/.test(t) && !/(?:不是|并非|没有)(?:拼装|手搓|自己|自攒|自制)/.test(t)) o.assembly = '自行组装';
+    else if (/小厂(?:里|家)?(?:攒|组装|拼的)/.test(t) && !/不是小厂|并非小厂/.test(t)) o.assembly = '组装情况待核实';
     if (/手扶|扶着把|扶把走|跟着走/.test(t) && !/不是手扶|没把手/.test(t)) o.layout = '手扶式';
     else if (/坐着(?:用|开)|方向盘|小四轮/.test(t) && !/不是小四轮|没有方向盘/.test(t)) o.layout = /小四轮/.test(t) ? '小四轮' : '坐式操作';
     if (/旋耕机|旋耕刀/.test(t)) o.implement = '带旋耕机';
@@ -1071,6 +1072,7 @@ function focusAdvice(s: FieldReport) {
     return s.family === 'steeringCode' ? '不用重启找报码。若转向异常，请安全停车并联系救援。' : '记不住代码也可以，先从你见到的变化说起。';
   }
   if (s.family === 'rotation' && o.motion) return '你提到' + o.motion + '。' + reminders.rotation;
+  if (s.family === 'unidentified' && o.assembly === '组装情况待核实') return '先停用，核实整机来历和安全状态。价格或厂家规模不能判断车辆是否合法。只说已经知道的情况。';
   if (s.family === 'unidentified' && o.assembly) return '先停用并核实来历、登记和安全状态。非法拼装的拖拉机禁止使用。只按已有情况描述，不用发动或试车。';
   if (s.family === 'lift' && o.symptom === '耕深调节异常') {
     return '先区分入土深浅不稳定和调节没有响应。不要据此认定液压泵损坏，人要远离悬起的农具和连杆。';

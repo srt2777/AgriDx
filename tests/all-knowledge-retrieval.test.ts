@@ -146,3 +146,21 @@ test('小型拖拉机通识可回到公开原始资料，既不冒充原厂手�
     assert.equal(d.knowledgeSources.some(s => s.guidance && s.usage === 'answer-evidence'), false, content);
   }
 });
+
+test('已启用模型时单条通识仍在本地回复，手册核验门槛保持不变', async () => {
+  let attempts = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { attempts++; assert.fail('provider'); },
+  }, { config: { logDecisions: false } });
+  for (const content of ['查阅 TK-6876', '小厂的四轮拖拉机怎么保养啊', '小四轮的差速锁锁着能拐弯吗']) {
+    const result = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
+    assert.equal(result.coordination?.route, 'local');
+    assert.equal(result.coordination?.reason, 'public_guidance');
+    assert.notEqual(result.coordination?.evidenceLevel, 'direct_reference');
+    assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+    assert.equal(result.knowledgeSources.length, 1);
+    assert.equal(result.knowledgeSources[0].usage, 'answer-evidence');
+    assert.equal(result.knowledgeSources[0].diagnosticEvidence, false);
+  }
+  assert.equal(attempts, 0);
+});

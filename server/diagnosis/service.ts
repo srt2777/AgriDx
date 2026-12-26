@@ -399,6 +399,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const selectedPoint = point && (point.bookOnly ? !coordination.directEligibleIds?.length &&
       coordination.candidates?.some(row => row.entryId === point.chunk.entryId && row.modelMatch === 'unknown' && row.relevance.level === 'high') :
       coordination.directEligibleIds?.length === 1 && coordination.directEligibleIds[0] === point.chunk.entryId) ? point : undefined;
+    // A single reviewed public card answers its precise generic question.
+    // Do not label it direct manual evidence, promote eligibility or pass
+    // it to a provider. Clarifications and safety decisions retain priority.
+    if (publicCard && coordination.effectiveMode === 'auto' &&
+        (coordination.route === 'local' || coordination.route === 'ai')) {
+      coordination = { ...coordination, route: 'local', reason: 'public_guidance', aiRequired: false };
+    }
     let displayed = admissible;
     const trace: DiagnosisTrace = { retrievalCount: skipRetrieval ? 0 : 1, aiAttempts: 0, aiSuccesses: 0, aiProvider: null,
       scoreMethod: 'keyword-weighted-overlap', contextChars: 0, sentKnowledgeIds: [],

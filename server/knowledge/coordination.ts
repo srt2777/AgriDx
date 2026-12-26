@@ -41,6 +41,7 @@ export const ROUTE_MESSAGES: Record<RouteReason, string> = {
   server_local_only: '网站当前设置为仅使用本地知识库，不调用外部 AI。',
   invalid_config: '回答模式配置有误，已安全切换为仅本地资料。',
   local_requested: '按你的选择，仅使用本地知识库。',
+  public_guidance: '本题按公开资料提供通用说明，具体参数和操作以匹配的本机资料为准。',
   direct_reference: '找到相关且覆盖当前问题的匹配资料，直接展示资料排查建议及适用限制；资料审校不代表故障确诊或实车验证。',
   llm_not_configured: '本次需要进一步分析，但尚未配置外部 AI；先展示本地资料和追问。',
   insufficient_evidence: '未找到可直接支持诊断的资料，尝试外部 AI 提供待验证的通用分析。',

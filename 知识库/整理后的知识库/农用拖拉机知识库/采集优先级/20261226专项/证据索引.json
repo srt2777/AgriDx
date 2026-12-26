@@ -6,38 +6,68 @@
       "url": "https://nyt.hubei.gov.cn/bmdt/ztzl/wqzt/njgjbtzl/whs/dxhq/202606/t20260622_5961702.shtml",
       "title": "2026年度东西湖区第一批享受农机购置与应用补贴的购机者信息表",
       "unit": "公示样本中的轮式拖拉机记录行",
-      "count": 12
+      "count": 12,
+      "publication_date": null,
+      "observation": "2026 第一批",
+      "region": "湖北省武汉市东西湖区",
+      "stage": "购机补贴享受名单",
+      "settlement_verified": false
     },
     {
       "id": "CN-P2",
       "url": "https://jgdq.gov.cn/jgdq/c100828/202609/c13_346297.shtml",
-      "title": "加格达奇区 2026 年度公示（页面样本）",
+      "title": "2026年加格达奇区享受农机购置与应用补贴的购机者信息表（第三批公示）",
       "unit": "公示样本中的轮式拖拉机记录行",
-      "count": 20
+      "count": 20,
+      "publication_date": "2026-09-29",
+      "observation": "2026 第三批",
+      "region": "黑龙江省加格达奇区",
+      "stage": "购机补贴享受名单公示",
+      "settlement_verified": false
     },
     {
       "id": "CN-P3",
       "url": "https://nyt.hubei.gov.cn/bmdt/ztzl/wqzt/njgjbtzl/qjs/202601/t20260126_5863979.shtml",
       "title": "潜江市2025年度享受农机购置与应用补贴的购机者信息表的公示",
       "unit": "公示样本中的轮式拖拉机记录行",
-      "count": 200
+      "count": 200,
+      "publication_date": null,
+      "observation": "2025 年度",
+      "region": "湖北省潜江市",
+      "stage": "购机补贴享受名单公示",
+      "settlement_verified": false
     },
     {
       "id": "CN-R0",
       "url": "https://njhs.moa.gov.cn/nyjxhqk/202511/t20251120_6479055.htm",
       "title": "2024 年全国农业机械化发展统计公报",
       "count": 2056.46,
-      "unit": "全国拖拉机拥有量，万台"
+      "unit": "全国拖拉机拥有量，万台",
+      "publication_date": "2025-11-20",
+      "observation": "2024 年度",
+      "region": "中国",
+      "stage": "官方统计公报，仅有全国总量",
+      "settlement_verified": null
     },
     {
       "id": "CN-R2",
       "url": "https://nongji1958.com/node/85524",
-      "title": "2024 年百马力拖拉机补贴销量报道"
+      "title": "10大补贴畅销1004拖拉机2025年价格",
+      "publication_date": "2025-02-27",
+      "observation": "2024 年度",
+      "region": "中国，报道口径",
+      "stage": "补贴销量报道",
+      "settlement_verified": null
     },
     {
       "id": "CN-R3",
       "url": "https://nongji1958.com/node/85451",
-      "title": "2024 年九十马力拖拉机补贴销量报道"
+      "title": "10大畅销904和久保田M954-KQ拖拉机2025年价格",
+      "publication_date": "2025-02-27",
+      "observation": "2024 年度",
+      "region": "中国，报道口径",
+      "stage": "补贴销量报道",
+      "settlement_verified": null
     },
     {
       "id": "FI-01",
@@ -47,11 +77,18 @@
       "unit": "芬兰在交通登记状态的拖拉机，台，按来源分类剔除四轮全地形车",
       "count": 362098,
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "changes": "翻译类别并摘录总数和4个车型"
+      "changes": "翻译类别并摘录总数和4个车型",
+      "publication_date": null,
+      "observation": "2026-09-30",
+      "region": "芬兰",
+      "stage": "按公开统计分类的交通登记",
+      "settlement_verified": null
     }
   ],
   "observations": 83,
   "public_rows": 232,
   "groups_independent": true,
-  "diagnostic_evidence": false
+  "diagnostic_evidence": false,
+  "method": "公示按表内机型原文汇总轮式拖拉机记录行，保留全部后缀。不同表不跨表合并，不以机主身份去重或核销。报道按明确机型与统计年度单列，不与公示相加。仅保存汇总，无个人资料。",
+  "limits": "公示名单未逐笔核实兑付。无明确日期时保留 null。样本覆盖率、漏报、转卖、存续和各地实际在用量未知。"
 }
