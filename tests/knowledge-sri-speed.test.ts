@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sriSpeedIndexKeys, sriSpeedReference, sriSpeedSubjects } from '../server/knowledge/sri-speed';
+import { sriSpeedReading, sriSpeedIndexKeys, sriSpeedReference, sriSpeedSubjects } from '../server/knowledge/sri-speed';
 import { matchesManualLookupTerm } from '../server/knowledge/evidence';
 import { validManualIssue } from '../server/knowledge/manual-issue';
 import { archiveModelKey } from '../server/knowledge/scope';
@@ -215,4 +215,48 @@ test('short gear and cover replies preserve the user-declared tractor without a 
   assert.equal(key(send('SRI 850 mm').answer!.question!), '表速配置pq3016xs＋表速胎径850＋表速挡位a1');
   const change = resolveDiagnosticContext([...before, { role: 'user', content: '换一台，约翰迪尔 6M 220' }], {});
   assert.equal(change.scope.model, '6m220');
+});
+
+test('6M 的目录标记不能代替印次，PowrQuad 的出厂状态须逐本核实', () => {
+  const query = '欧洲版随车手册 OMAL232873 J5。PowrQuad 40 km/h 版 24/24，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
+  const short = query.replace('J5', '01OCT25');
+  const withCreeper = query.replace('SRI', '出厂配爬行变速箱，SRI');
+  const without = withCreeper.replace('出厂配', '出厂未配');
+  assert.match(follow(short)?.reply?.questions[0].text ?? '', /ISSUE/);
+  assert.match(follow(short, 'J5')?.reply?.questions[0].text ?? '', /出厂/);
+  assert.equal(key(follow(short, 'J5', '出厂就有')!.question!), key(withCreeper));
+  assert.equal(key(follow(query, '出厂时没有')!.question!), key(without));
+  assert.equal(follow(query, '不清楚')?.reply?.questions.length, 0);
+  assert.equal(follow(query, '现在刹不住'), undefined);
+  assert.equal(follow(short, 'OMAL219616 L4'), undefined);
+  assert.equal(follow(short, '01OCT25'), undefined);
+  assert.equal(follow(short, 'J 5'), undefined);
+  assert.equal(follow(withCreeper)?.question, withCreeper.normalize('NFKC'));
+  assert.equal(follow(without)?.question, without.normalize('NFKC'));
+  const earlier = query.replace('232873 J5', '219616 L4');
+  assert.equal(follow(earlier)?.question, earlier.normalize('NFKC'));
+  assert.match(follow(earlier.replace('L4', 'D0'))?.reply?.questions[0].text ?? '', /ISSUE/);
+  assert.equal(follow(earlier.replace('L4', 'D0'), 'ISSUE L4')?.question, earlier.normalize('NFKC'));
+  const turns = ['A1挡一般能跑多快', '常规挡，PowrQuad，40公里，24/24', 'OMAL232873 01OCT25'];
+  assert.match(follow(...turns)?.reply?.questions[0].text ?? '', /ISSUE/);
+  assert.equal(key(follow(...turns, 'J5', '出厂没有', '700')!.question!), key(without));
+  assert.equal(follow(...turns, 'OMAL219616 L4'), undefined);
+});
+
+test('爬行限制须来自所选分册，发动机提示只列实车对应的机型', () => {
+  const note = '切换爬行传动前须停稳并踩下离合器，超过 1000 rpm 禁止接合。D 段及以上、入土且需高牵引力的机具作业禁用。';
+  const cell = '仅限约翰迪尔 6110M、6155M 的 OMAL232873 J5 英文欧洲／出口版随车手册，' +
+    '封面列 4045U、4045G、6068U、6068G，按随车配置核对，变速箱与轮胎按原表。' +
+    '适用年款及范围为 仅开放式驾驶台 MY20 起。6110M 配 4045G 或 4045U，6155M 配 6068G 或 6068U。爬行限制：' + note;
+  const row = {
+    source: '', heading: '', text: '', entryId: 'KB-JD-6M-OMAL226029-A0-SRI-P96-065',
+    requiredManualNumber: 'OMAL232873', requiredManualIssue: 'J5', locator: 'PDF物理第93页，印刷第50D-3页',
+    models: ['6110M', '6155M'], requiredMarket: 'EU' as const, scopeBoundary: cell,
+  };
+  assert.match(sriSpeedReference(row, '6110m')!.conditions, /4 缸 4045G 或 4045U，仅开放式驾驶台 MY20 起/);
+  assert.match(sriSpeedReference(row, '6155M')!.conditions, /6 缸 6068G 或 6068U/);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: cell.replace('6155M 配 6068G', '6155M 配 4045G') }, '6155M'), undefined);
+  assert.equal(sriSpeedReading(row, '爬行挡。'), '爬行挡。' + note);
+  assert.equal(sriSpeedReading(row, '常规挡。'), '常规挡。');
+  assert.equal(sriSpeedReading({ ...row, scopeBoundary: '' }, '爬行挡。'), '爬行挡。');
 });

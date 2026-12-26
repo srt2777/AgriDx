@@ -3,7 +3,7 @@ import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnos
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
-import { sriSpeedReference } from '../knowledge/sri-speed';
+import { sriSpeedReading, sriSpeedReference, sriSpeedSubjects } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyLiftMechanismLookup, isMasseyLightingLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyPtoProcedureMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
@@ -146,7 +146,9 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     isManualDirectoryLookup(question);
   const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
     .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
-  if ((!isMasseyLiftMechanismLookup(question) && !isMasseyLightingLookup(question) && !/(?:喇叭怎么按|方向盘怎么伸缩)[?？]?$|哪|多少|调速器(?:是)?怎么控制|几(?:缸|级|气门|倍|号|个|种|类|根|块|片|面|段|颗|枚|针|安|组|路|处|页|章|节|只|支|点|次|回|(?:整)?圈|槽|声|格|齿|孔|秒|分钟|小时|升|毫升|毫米|厘米|度|牛米)|有没有规定|有何规定|拧多紧|(?:高度|尺寸|厚度)范围|多高|多长|多大|多厚|多重|多久|何时|什么|为何|为什么|由谁|承办方是谁|找谁|联系谁|向谁(?:咨询|了解|询问)|谁(?:检查|控深)|怎么(?:安排|排列|处理|处置|防护|关闭|取电|插销|核对|复核|观察|查|对(?:应|照)?|操作|看|说|写|印的|分|选|变化|解释)|怎样|如何|有何(?:不同|[^。！？?]{0,12}要求)|是否|是不是|会不会|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中|(?:扭矩|力矩|间隙)[?？]\s*$/.test(question)) ||
+  const speedLookup = question.includes('跑多快') && chunks.some(row => row.entryId?.includes('-SRI-')) &&
+    sriSpeedSubjects(question).size === 3;
+  if ((!speedLookup && !isMasseyLiftMechanismLookup(question) && !isMasseyLightingLookup(question) && !/(?:喇叭怎么按|方向盘怎么伸缩)[?？]?$|哪|多少|调速器(?:是)?怎么控制|几(?:缸|级|气门|倍|号|个|种|类|根|块|片|面|段|颗|枚|针|安|组|路|处|页|章|节|只|支|点|次|回|(?:整)?圈|槽|声|格|齿|孔|秒|分钟|小时|升|毫升|毫米|厘米|度|牛米)|有没有规定|有何规定|拧多紧|(?:高度|尺寸|厚度)范围|多高|多长|多大|多厚|多重|多久|何时|什么|为何|为什么|由谁|承办方是谁|找谁|联系谁|向谁(?:咨询|了解|询问)|谁(?:检查|控深)|怎么(?:安排|排列|处理|处置|防护|关闭|取电|插销|核对|复核|观察|查|对(?:应|照)?|操作|看|说|写|印的|分|选|变化|解释)|怎样|如何|有何(?:不同|[^。！？?]{0,12}要求)|是否|是不是|会不会|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中|(?:扭矩|力矩|间隙)[?？]\s*$/.test(question)) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       (!directoryOnly && assessSuggestedAction(question).restricted)) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
@@ -190,7 +192,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       const subjectMatch = Boolean(subject) && groups.every(group =>
         group.some(term => matchesManualLookupTerm(subject, normalizedSubject, term)));
       const scopedFilter = airFilterLookup && chunk.applicability === 'matched' && isAirFilterManualEntry(chunk);
-      candidates.push({ chunk, text: axleReading(chunk, question, terms, answer), score, boundary: field.label === '图表边界', subjectMatch, scopedFilter });
+      candidates.push({ chunk, text: sriSpeedReading(chunk, axleReading(chunk, question, terms, answer)), score, boundary: field.label === '图表边界', subjectMatch, scopedFilter });
     }
   }
   candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) ||

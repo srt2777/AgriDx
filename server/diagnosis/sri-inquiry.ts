@@ -11,6 +11,7 @@ const fields = {
   rating: { text: '这台车资料写的是哪个速度版本？用设计速度就行，不用开车试。', options: ['30 km/h 版', '40 km/h 版', '50 km/h 版', '不清楚'] },
   count: { text: '配置表的前进和倒车挡数写的是哪一组？', options: ['16/16', '20/20', '24/24', '不清楚'] },
   book: { text: '随车说明书封面上，OM 开头的编号和版次怎么写？有 ISSUE 就看后面的代号，印日期就照封面写。' },
+  coverIssue: { text: '请看这本随车手册封面，ISSUE 后面的代号是什么？目录标记不能确定印次。' },
   coverDate: { text: '请看随车手册封面，把带四位年份的完整日期发给我。只看目录里的两位年份还不能确定版次。' },
   installation: { text: '这台车的爬行变速箱是出厂就有，还是后来装的？两种配置的车速表不同。', options: ['出厂配爬行变速箱', '后装爬行变速箱', '不清楚'] },
   factory: { text: '出厂时有没有配爬行变速箱？即使查常规挡，出厂配置不同也分两张表。', options: ['出厂配爬行变速箱', '出厂未配爬行变速箱', '不清楚'] },
@@ -25,11 +26,15 @@ const datedCovers = new Map([
   ['OMAL243767', '10JUL2026'], ['OMAL243731', '10JUL2026'], ['OMAL243692', '10JUL2026'],
   ['OMAL243877', '03JUL2026'], ['OMAL243842', '30JUN2026'],
 ]);
+// The catalogue identifies the download. It is not the ISSUE on the
+// cover. Ask for the latter and keep the question intact.
+const catalogMarker = /\b(?:(OMAL2196(?:16|52))\s*(?:ISSUE\s*)?D0|(OMAL232873)\s*01OCT25)\b/i;
+const needsIssue = /^OMAL(?:219616|219652|232873)$/;
 const shortIssue = /\b(OMAL\d{6})\s+(?:ISSUE\s+)?(\d{2}[A-Z]{3}\d{2})\b/i;
 function catalogDate(book: string, issue: string) {
   return datedCovers.get(book.toUpperCase())?.replace(/20(\d{2})$/, '$1') === issue.toUpperCase();
 }
-const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749)$/;
+const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749|219616|219652|232873)$/;
 const compact = (text: string) => text.normalize('NFKC').toUpperCase().replace(/\s/g, '').replace(/[。?！!]+$/g, '');
 const digit = (n: string) => n.replace(/[一二三四五六七八](?=[档挡]|$)/g, c => String('一二三四五六七八'.indexOf(c) + 1));
 const gearRow = /^([A-F])(?:区段|区|组|段|范围)?(?:那个|的)?(R?[1-8])(?:档|挡)?$/;
@@ -41,6 +46,8 @@ function next(d: Details): Step | undefined {
     if (splitByFactory.test(d.book)) order.push('factory');
     if (datedCovers.has(d.book.split(' ')[0]) && !d.book.startsWith('OMAL243842 ')) order.push('installation');
   }
+  if (d.book?.startsWith('OMAL232873 ') && d.transmission === 'POWRQUAD' &&
+      d.rating === '40 km/h 版' && d.count === '24/24') order.push('factory');
   order.push('sri');
   return order.find(step => !d[step]);
 }
@@ -49,6 +56,13 @@ function parseBook(value: string) {
   const m = /^(OMAL\d{6})(?:ISSUE|版次)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}20\d{2})$/.exec(value);
   if (!m || !validManualIssue(m[2])) return;
   if (datedCovers.get(m[1]) === m[2] || supported.test(m[1]) && m[2].length < 4) return m[1] + ' ' + m[2];
+}
+
+function readCoverIssue(book: string, text: string) {
+  if (brokenNumbers(text) || /(?<![A-Z])[A-Z]\s+\d/i.test(text.normalize('NFKC'))) return;
+  const issue = compact(text).replace(/^(?:封面是|写的是|是)/, '');
+  const value = parseBook(issue.startsWith('OMAL') ? issue : book + issue);
+  if (value?.startsWith(book + ' ') && !catalogMarker.test(value)) return value;
 }
 
 function brokenNumbers(raw: string) {
@@ -89,6 +103,8 @@ function parse(step: Step, raw: string, ordinal?: string) {
       if (/^(?:原厂|出厂)(?:装的?|就有)$/.test(value)) return '出厂配爬行变速箱';
       break;
     case 'factory':
+      if (/^(?:出厂(?:时)?(?:就有|有|带的)|原厂带的)$/.test(value)) return '出厂配爬行变速箱';
+      if (/^(?:出厂(?:时)?(?:没有|没带|不带|没装)|原厂没配)$/.test(value)) return '出厂未配爬行变速箱';
       if (/^出厂(?:配|未配)爬行变速箱$/.test(value)) return value;
       break;
     case 'sri': {
@@ -112,11 +128,13 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       history[start - 2].role === 'user' && history.length - start < 19) start -= 2;
   if (start < 0) return;
   const firstMessage = history[start].content.normalize('NFKC');
-  const shortened = firstMessage.match(shortIssue);
+  const marker = firstMessage.match(catalogMarker);
+  const withoutMarker = marker ? firstMessage.replace(catalogMarker, marker[1] ?? marker[2]) : firstMessage;
+  const shortened = withoutMarker.match(shortIssue);
   if (shortened && !catalogDate(shortened[1], shortened[2])) return;
   // A catalog year is only a cue to ask for the cover. Do not promote
   // an abbreviated date, even when there is just one indexed edition.
-  const original = shortened ? firstMessage.replace(shortIssue, '$1') : firstMessage;
+  const original = shortened ? withoutMarker.replace(shortIssue, '$1') : withoutMarker;
   if (!/跑|走|车速|速度|时速|表速|挡速|几码/.test(original)) return;
   const reply = (text: string, step?: Step): Intake => ({
     reply: { topic: label, understanding: label + '。' + text, supportLevel: 'none', causes: [], suggestions: [],
@@ -129,7 +147,8 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       return reply('封面日期 ' + date + ' 和已核验的 ' + book + ' 版次不符。请按随车手册核对完整编号与日期，先不套用其他版本的车速。');
     }
   };
-  if (sriSpeedSubjects(original).size === 3) {
+  const selectors = sriSpeedSubjects(original);
+  if (selectors.size === 3) {
     const books = manualNumbersIn(original);
     if (shortened && (books.length !== 1 || /\b\d{2}[A-Z]{3}(?:20)?\d{2}\b/i.test(original))) return;
     if (books.length > 1 || books.length && !supported.test(books[0]) && !datedCovers.has(books[0])) return;
@@ -144,19 +163,35 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     const given = resolveScope(original, scope);
     if (given.identityConflict || given.ambiguous || given.nonEnglishManual ||
         given.models.length !== 1 || given.models[0] !== model.toLowerCase()) return;
-    if (shortened && given.manualIssues?.length) return;
-    if (books.length === 1 && given.manualIssues?.length === 1 && start === history.length - 1) return { question: original };
+    if ((shortened || marker) && given.manualIssues?.length) return;
+    const finish = (question: string, index: number): Intake | undefined => {
+      if (!/\bOMAL232873\s+(?:(?:ISSUE|版次|版本)\s*)?J5\b/i.test(question) ||
+          ![...selectors].some(key => /^表速配置pw4024x[sc]$/.test(key))) {
+        return index === history.length - 1 ? { question } : undefined;
+      }
+      if (index === history.length - 1) return reply('挡位和手册已记下。', 'factory');
+      if (index !== history.length - 3 || !history[index + 1].content.includes(fields.factory.text)) return;
+      const value = compact(history[index + 2].content).replace(/^补充:/, '');
+      if (/^(?:不知道|不清楚|没看清|没有记录)$/.test(value)) return stop();
+      const option = parse('factory', value);
+      if (!option) return;
+      const result = question + '，' + option;
+      return sriSpeedSubjects(result).size ? { question: result } : reply('爬行挡与出厂配置对不上，请核对原有配置记录。');
+    };
+    if (books.length === 1 && given.manualIssues?.length === 1) return finish(original, start);
     if (given.manualIssues?.length) return;
     const needsDate = books.length === 1 && datedCovers.has(books[0]);
-    const field = needsDate ? 'coverDate' : 'book';
+    const issueOnly = books.length === 1 && needsIssue.test(books[0]);
+    const field = needsDate ? 'coverDate' : issueOnly ? 'coverIssue' : 'book';
     if (start === history.length - 1) return reply('挡位和配置已记下，还需确认随车版本。', field);
-    if (start !== history.length - 3 || !history[start + 1].content.includes(fields[field].text)) return;
-    const last = history.at(-1)!.content;
+    if (!history[start + 1].content.includes(fields[field].text)) return;
+    const last = history[start + 2].content;
     if (/^(?:不清楚|不知道|没带|没有手册)$/.test(compact(last))) return stop();
-    const book = needsDate ? readCoverDate(books[0], last) :
+    const book = needsDate ? readCoverDate(books[0], last) : issueOnly ? readCoverIssue(books[0], last) :
       brokenNumbers(last) ? undefined : parse('book', compact(last));
-    if (book && (!books.length || book.startsWith(books[0] + ' '))) return { question: books.length ?
-      original.replace(/\bOMAL\d{6}\b/i, book) : '随车手册 ' + book + '。' + original };
+    if (book && !catalogMarker.test(book) && (!books.length || book.startsWith(books[0] + ' '))) return finish(books.length ?
+      original.replace(/\bOMAL\d{6}\b/i, book) : '随车手册 ' + book + '。' + original, start + 2);
+    if (start !== history.length - 3) return;
     return needsDate ? coverMismatch(books[0], last) : undefined;
   }
   const first = digit(compact(original).replace(/[,、]/g, '')
@@ -176,7 +211,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (match[1]) d.mode = parse('mode', match[1] + '挡');
   let pendingBook: string | undefined;
   for (let i = start + 2; i < history.length; i += 2) {
-    const step = pendingBook ? 'coverDate' : next(d);
+    const step = pendingBook ? (needsIssue.test(pendingBook) ? 'coverIssue' : 'coverDate') : next(d);
     const written = history[i].content;
     if (!step || !history[i - 1].content.includes(fields[step].text) || brokenNumbers(written)) return;
     let value = compact(history[i].content);
@@ -184,12 +219,21 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     if (value.startsWith('补充:') && field.options?.some(o => compact(o) === value.slice(3))) value = value.slice(3);
     if (/^(?:不知道|没看清|不太清楚|不清楚|没记住|看不清|没有记录|没带手册|算了|先跳过)$/.test(value)) return stop();
     if (pendingBook) {
-      d.book = readCoverDate(pendingBook, written);
+      d.book = needsIssue.test(pendingBook) ? readCoverIssue(pendingBook, written) : readCoverDate(pendingBook, written);
       if (!d.book) return i === history.length - 1 ? coverMismatch(pendingBook, written) : undefined;
       pendingBook = undefined;
       continue;
     }
     const abbreviated = step === 'book' && /^(OMAL\d{6})(?:(?:ISSUE)?(\d{2}[A-Z]{3}\d{2}))?$/.exec(value);
+    const hint = step === 'book' && catalogMarker.exec(value);
+    if (hint && hint[0] === value) {
+      pendingBook = hint[1] ?? hint[2];
+      continue;
+    }
+    if (abbreviated && needsIssue.test(abbreviated[1]) && !abbreviated[2]) {
+      pendingBook = abbreviated[1];
+      continue;
+    }
     if (abbreviated && datedCovers.has(abbreviated[1]) && (!abbreviated[2] || catalogDate(abbreviated[1], abbreviated[2]))) {
       pendingBook = abbreviated[1];
       continue;
@@ -202,7 +246,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       d[key] = field;
     }
   }
-  if (pendingBook) return reply('手册编号已记下，' + pendingBook + '。', 'coverDate');
+  if (pendingBook) return reply('手册编号已记下，' + pendingBook + '。', needsIssue.test(pendingBook) ? 'coverIssue' : 'coverDate');
   const step = next(d);
   if (step) {
     const remembered = [d.mode, d.gear ?? (ordinal && ordinal + ' 挡'), d.transmission, d.rating, d.count, d.book, d.factory ?? d.installation].filter(Boolean);
