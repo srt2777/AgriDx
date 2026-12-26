@@ -48,7 +48,7 @@ RULES = {
     'body.field': ('body_format', 'warning', '人工检查该格式中明确出现但为空或重复的字段；不要求统一步骤模板。'),
     'body.placeholder': ('body_format', 'warning', '对照证据补充占位正文；资料缺口类可保留明确待补说明。'),
     'body.encoding': ('body_format', 'warning', '核对替换字符或异常控制字符，必要时回看扫描图像。'),
-    'body.length': ('body_format', 'warning', '核对1200字符截断是否损失条件；不要自动删减事实。'),
+    'body.length': ('body_format', 'warning', '按实际引用的分册核对读数、适用条件和页码，检查完整片段能否装入当前提示词预算。保留原始事实。'),
     'body.status': ('verification', 'warning', '人工核对正文与索引核验状态，保留原文本及未完成事项。'),
     'status.unspecified': ('verification', 'info', '现有严格解析器无法分类；保留原状态，人工核对后再考虑结构化映射。'),
     'snapshot.changed': ('execution', 'error', '输入在扫描期间变化；暂停使用本报告并重新运行。'),
@@ -141,7 +141,7 @@ def body_checks(entry, body, path, line):
     if '\ufffd' in body or re.search(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', body):
         add('body.encoding', '正文含替换字符或异常控制字符')
     if len(body.encode('utf-16-le')) // 2 > 1200:
-        add('body.length', '正文超过现有诊断提示词的1200字符上限')
+        add('body.length', '整段卡片正文超过 1200 个 UTF-16 代码单元的复核阈值，需检查分册和实际检索内容')
     if entry['entry_type'] != '资料缺口' and re.search(
             r'(?im)^\s*(?:-\s*)?(?:(?:' + '|'.join(labels) + r')[：:]\s*)?(?:TODO|TBD|N/A|待补|待整理|暂无)\s*[。.]?\s*$', body):
         add('body.placeholder', '正文或已标注字段仍为占位内容')

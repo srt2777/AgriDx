@@ -20,6 +20,16 @@ from knowledge_quality import RULES, body_checks, fingerprint, markdown_report, 
 
 
 class QualityTests(unittest.TestCase):
+    def test_review_length_applies_to_the_whole_card_in_utf16(self):
+        entry = dict(entry_id='KB-L', source_id='SRC-L', locator='第 1 页', entry_type='机型资料')
+        for text, warn in [('甲' * 1200, False), ('甲' * 1201, True), ('甲' * 1199 + '🚜', True)]:
+            rows = [row for row in body_checks(entry, text, 'test.md', 1)[0] if row['rule_id'] == 'body.length']
+            self.assertEqual(len(rows), int(warn))
+            if warn:
+                self.assertEqual(rows[0]['severity'], 'warning')
+                self.assertIn('复核阈值', rows[0]['message'])
+                self.assertNotIn('提示词的1200字符上限', rows[0]['message'])
+
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory(prefix='agridx-quality-')
         self.addCleanup(self.temporary.cleanup)
