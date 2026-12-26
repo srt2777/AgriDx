@@ -686,6 +686,15 @@ function modelMentions(text: string): ModelMention[] {
       /安装(?:点|图)|图号|平面图|示意图|图\s*TL108[01]/i.test(query) &&
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
   const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(withoutKubotaDecalIds(machineText)))))
+    // Printed bearing designations can look like machine identities.
+    // Preserve explicit models, offsets and the unmodified search text.
+    .replace(/(?<![A-Z0-9._/-])(?:K223020|NF205)(?![A-Z0-9._/-])/gi, (code, start: number, question: string) => {
+      const before = question.slice(0, start), after = question.slice(start + code.length);
+      if (/(?:车型|机型|型号|拖拉机|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(before) ||
+          /^\s*(?:型)?(?:机型|型号|拖拉机|tractors?\b)/i.test(after)) return code;
+      return /^\s*(?:滚针|圆柱滚子)?轴承/.test(after) || /轴承(?:代号|编号)?\s*[:：=]?\s*$/.test(before)
+        ? ' '.repeat(code.length) : code;
+    })
     // In a gear label such as 前进B3挡, B3 names the ratio rather than the machine.
     .replace(/((?:前进|倒车|倒退)\s*)((?:[LH]\s*[-‐–]\s*)?[A-D]\s*(?:[1-9]|R))(?=\s*(?:挡|档))/gi,
       (_match, direction: string, gear: string) => direction + ' '.repeat(gear.length))

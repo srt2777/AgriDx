@@ -4410,6 +4410,13 @@
       "base": "4.1.483",
       "version": "4.1.484",
       "date": "2026-12-27"
+    },
+    {
+      "id": "kb-small-tractor-manuals-20261227",
+      "kind": "knowledge",
+      "base": "4.1.484",
+      "version": "4.1.485",
+      "date": "2026-12-27"
     }
   ]
 }
