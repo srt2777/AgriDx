@@ -74,6 +74,10 @@ export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope:
     if (where.ambiguous || where.identityConflict || where.nonEnglishManual || where.models.length !== 1 ||
         where.models[0] !== model || books.length > 1 || books.some(book => !axleBook.test(book)) ||
         (where.manualIssues?.length ?? 0) > 1) return;
+    if (f.side === '前' && f.mount === '三联胎') {
+      if (i !== history.length - 1) return;
+      return reply('当前收录的三联胎表值只适用于后轮。请核对前后轮和同一侧轮胎数量，前轮不能套用后轮的表值。');
+    }
     const load = f.type === 'load';
     const step: Step | undefined = !load && !f.side ? 'side' : !load && !f.size ? 'size' : !f.mount ? 'mount' :
       !f.index ? 'index' : !load && !f.speed ? 'speed' : !load && !f.kg ? 'kg' :

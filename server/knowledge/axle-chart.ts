@@ -42,7 +42,7 @@ export function readAxleFields(text: string): AxleFields | undefined {
   // Any extra unit, number, qualifier or second topic blocks a numeric answer.
   q = q.replace(/北美版|欧洲版|欧版|英文出口版|出口版|英文版?|美版|随车|随机|原车|操作手册|使用说明书|说明书|手册|拖拉机|这台车?|我的|我想|我这|帮我|麻烦|请问|请查|看一下|查一下|看看|核对|查表|原表|表里|表上|表中|表列|胎侧|实测|称重|称了|装的|安装|装了|配置|轮胎|标的|写的|标注|规格|型号|胎号|标记|读数|对应|数值|应该|是|为|的|查|多少|几公斤|几千克|公斤|千克|多重|多大|呢|啊|呀|嘛|[\s,。?!、:()]/g, '');
   if (q || each && !load || load && (!each || pressure || tyre || speed || kg || group) ||
-      rating && !load || (side?.[1] ?? side?.[2]) === '前' && mount?.[1] === '三联') return;
+      rating && !load) return;
   return { type: load ? 'load' : pressure ? 'pressure' : undefined, side: side?.[1] ?? side?.[2],
     size: tyre?.[1].replace(/\s/g, ''), mount: mount ? mount[1] + '胎' : undefined,
     index: index?.[1], speed: speed?.[1], kg: kg?.[1], group: group?.[1] ?? group?.[2] };
@@ -51,7 +51,7 @@ export function readAxleFields(text: string): AxleFields | undefined {
 export function axleSubjects(text: string): Set<string> {
   const result = new Set<string>();
   const f = readAxleFields(text);
-  if (!f?.type || !f.mount || !f.index) return result;
+  if (!f?.type || !f.mount || !f.index || f.side === '前' && f.mount === '三联胎') return result;
   if (f.type === 'load') {
     result.add('胎载指数' + f.index);
     result.add('胎载布置' + f.mount);

@@ -2343,6 +2343,14 @@ test('同值跨册共用一条，随车版本决定来源、原页及适用范�
       assert.match(answer.diagnosticReply!.understanding, /3855 kg，原表基准胎压 179 kPa/);
       assert.ok(answer.diagnosticReply?.sourceNote.includes('物理第' + page + '页，印刷第' + printed + '页'));
     }
+    for (const content of [header + field.replace('单胎', '三联胎'),
+      header + '前轮三联胎，载荷指数137，最大额定胎压下每条轮胎最大载荷多少？']) {
+      const miss = await service(parseDiagnosticRequest({ ...identity, messages: [{ role: 'user', content }] }));
+      assert.equal(miss.coordination?.route, 'local');
+      assert.equal(miss.diagnosisTrace?.aiAttempts, 0);
+      assert.deepEqual(miss.knowledgeSources, []);
+      assert.match(miss.diagnosticReply!.understanding, /三联胎表值只适用于后轮/);
+    }
     for (const wrong of [
       header + field.replace('3855', '3856'), header + field.replace('单胎', '三联胎'),
       header + field.replace('320/85R38', 'IF320/85R38'), header + field + '，带前装载机',
@@ -2375,6 +2383,13 @@ test('7R 的口语追问只补缺项，保存准确的单个轴荷，轮胎破�
     assert.equal(response.diagnosticReply?.questions.length, 1);
     assert.ok(response.diagnosticReply?.questions[0].text.includes(want), response.choices[0].message.content);
   }
+  const saved = messages.slice();
+  messages.splice(4);
+  const miss = await send('三条');
+  assert.equal(miss.diagnosisTrace?.aiAttempts, 0);
+  assert.deepEqual(miss.knowledgeSources, []);
+  assert.match(miss.diagnosticReply!.understanding, /三联胎表值只适用于后轮/);
+  messages.splice(0, messages.length, ...saved);
   const answer = await send('135001');
   assert.equal(answer.knowledgeSources[0]?.entryId, 'KB-JD-OMTA30581-H3-TP-P207-009');
   assert.equal(answer.knowledgeSources[0]?.usage, 'answer-evidence');
