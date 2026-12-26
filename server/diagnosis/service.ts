@@ -1,3 +1,4 @@
+import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
 import { manualReferenceReply } from './manual-reference';
 import { axleInquiry } from './axle-inquiry';
@@ -266,6 +267,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
+    // Resolve the original words before redirecting a very specific question
+    // to an entry. The ID lookup must not erase a model or old session scope.
+    const target = unidentified && !fieldDanger(report) && !controller && !chart && !edition && !context.switchedMachine &&
+      !context.completedLookup ? smallTractorTarget(currentQuery) : undefined;
+    const lookupScope = target ? resolveScope(query, scope) : undefined;
+    const useGuidance = !!target && (!report || report.family === 'unidentified' ||
+      report.family === 'start' && ['TK-6893', 'TK-6894', 'TK-6950'].includes(target)) && lookupScope?.openArchive && !lookupScope.models.length &&
+      !lookupScope.manualNumbers?.length && !requestedFaultCodes(query, []).length;
+    const evidenceQuery = useGuidance ? `查阅 ${target}` : query;
     const askModel = unidentified && !!controller && /^\d{6}\.\d{2}$/.test(controller.number) && !report &&
       (isBareControllerQuestion(currentQuery) || !!context.unavailableLookupTurns);
     // A bare question about an unread display or an unquoted word has no
@@ -293,9 +303,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       : query;
     const summarize = unidentified && report?.purpose === 'summary' && report.turns > 1 &&
       !/查阅|对比|手册|资料|说明书|参数|原理|步骤|代码|故障码|报码|[a-z0-9]/i.test(fieldWords);
-    const askFirst = !!chart?.reply || !!edition?.reply || askModel || (locationOnly || missingReading || noCodeSeen || summarize || unidentified && !!report &&
+    const askFirst = !useGuidance && (!!chart?.reply || !!edition?.reply || askModel || (locationOnly || missingReading || noCodeSeen || summarize || unidentified && !!report &&
       !/查阅|对比|手册|资料|说明书|参数|原因|原理|步骤|排查|维修|故障码|报码|[a-z0-9]/i.test(fieldWords)) &&
-      !requestedFaultCodes(currentQuery, []).length;
+      !requestedFaultCodes(currentQuery, []).length);
     // A bare size question contains no tyre, manual or axle selector. Ask
     // for the wheel first, without fetching every shard for the whole family.
     // Keep any extra words (including symptoms) on the normal safety path.
@@ -314,14 +324,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const brakeEmergency = report?.family === 'brakes' && report.observed.parked !== '已停稳' &&
       /刹不住|停不住车|(?:现在|正在|突然|一下子|完全|彻底).{0,6}(?:没(?:有)?刹车|(?:刹车|制动)(?:失灵|失效))/.test(currentQuery);
     // Keep the router, planner and session ownership checks in all cases.
-    const rescue = report?.family === 'entrapment' || report?.family === 'injury' || brakeEmergency;
+    const rescue = report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || brakeEmergency;
     const skipRetrieval = rescue || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
-      await dependencies.prepareRetrieval(query, scope, signal);
+      await dependencies.prepareRetrieval(evidenceQuery, scope, signal);
       signal?.throwIfAborted();
     }
     // A denied identity is an explicit exception: do not query or cite the old machine.
-    const retrieved = skipRetrieval ? [] : search(query, config.topK, scope);
+    const retrieved = skipRetrieval ? [] : search(evidenceQuery, config.topK, scope);
     const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
@@ -377,6 +387,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const excluded = new Set(coordination.excludedKnowledgeIds ?? []);
     const admissible = retrieved.filter(chunk => referenceVerification(chunk.status) !== 'failed' &&
       (!chunk.entryId || !excluded.has(chunk.entryId)));
+    const publicCard = useGuidance && !telemetrySummary && !stopReason &&
+      (coordination.route !== 'safe' || coordination.reason === 'high_risk_insufficient_evidence') && !planner?.questions?.length && !faultCodeClarification &&
+      !faultCodeAmbiguity.length && admissible.length === 1 && admissible[0].entryId === target && coordination.route !== 'clarify'
+      ? guidanceReply(admissible[0]) : undefined;
     const point = !prior && !chart && !controller && !telemetrySummary && !stopReason && !faultCodeAmbiguity.length &&
       !faultCodeClarification && !clarificationNeeded && !fieldDanger(report) && !askFirst && !planner?.questions?.length &&
       (edition?.question || admissible.some(row => row.text.includes('- 检索主题：'))) && coordination.effectiveMode !== 'ai_assisted' &&
@@ -396,6 +410,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       ...(chunk.generalEvidence ? { generalEvidence: true as const } : {}),
       evidenceKind: chunk.entryType === '通识学习' ? 'general-knowledge' as const : chunk.entryId ? 'archive' as const : 'prompt' as const,
       evidenceLabel: evidenceLabel(chunk),
+      ...(chunk.guidance ? { guidance: { ...chunk.guidance } } : {}),
       locator: chunk.locator, version: chunk.version, applicability: chunk.applicability, status: chunk.status,
       ...(chunk.retrieval ? { retrieval: { ...chunk.retrieval, basis: [...chunk.retrieval.basis] } } : {}),
       referenceVerification: referenceVerification(chunk.status), sourceIndexed: hasIndexedReference(chunk),
@@ -459,6 +474,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           payload.knowledgeSources[0].answerScope = reference.conditions;
         }
       }
+      // A general answer can quote only the selected, validated guidance.
+      // Keep its non-manual status even when the entire lead is grounded.
+      if (publicCard && displayed.length === 1 && displayed[0].entryId && displayed[0].guidance &&
+          payload.provider === 'knowledge-base' && payload.diagnosticReply?.supportLevel === 'general' &&
+          payload.diagnosticReply.understanding.startsWith(displayed[0].text.trim()) &&
+          payload.diagnosticReply.sourceNote === publicCard.sourceNote) usedIds.add(displayed[0].entryId);
       const promptIds = new Set(trace.sentKnowledgeIds);
       for (const source of payload.knowledgeSources) source.usage = source.entryId && usedIds.has(source.entryId)
         ? 'answer-evidence' : source.entryId && promptIds.has(source.entryId) && payload.provider !== 'knowledge-base'
@@ -649,7 +670,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       const readBack = editionPrompt && safety ? { ...editionPrompt,
         understanding: editionPrompt.understanding + '\n' + safety.understanding,
         suggestions: safety.suggestions.filter(s => !s.evidenceIds.length) } : editionPrompt;
-      const diagnosticReply = readBack ?? boltClarification ?? (selectedPoint
+      // A public precaution may answer a generic question. Do not replace
+      // emergency triage or drop any independent safety instructions.
+      const caution = publicCard && safety ? { ...publicCard,
+        suggestions: safety.suggestions.filter(item => !item.evidenceIds.length),
+      } : publicCard;
+      const diagnosticReply = readBack ?? boltClarification ?? caution ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
       if (diagnosticReply === guided || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
@@ -673,7 +699,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         : route.reason === 'llm_not_configured' ? '当前服务端未配置外部 AI 密钥，本次没有调用外部模型。'
         : route.reason === 'server_local_only' ? '当前环境只启用本地知识检索，本次没有调用外部模型。'
         : route.reason === 'llm_config_invalid' || route.reason === 'invalid_config' ? '当前 AI 配置无效，本次没有调用外部模型。' : '';
-      if (unavailable) diagnosticReply.understanding += unavailable;
+      // The route and provider metadata remain visible outside the answer.
+      const localGuide = diagnosticReply === caution && !failed && !rejected &&
+        (route.reason === 'llm_not_configured' || route.reason === 'server_local_only');
+      if (unavailable && !localGuide) diagnosticReply.understanding += unavailable;
       const content = renderDiagnosticReply(diagnosticReply);
       return finish({
         choices: [{ message: { role: 'assistant', content } }], diagnosticReply,

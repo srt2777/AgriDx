@@ -178,6 +178,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
 function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
   return { ...chunk,
+    ...(chunk.guidance ? { guidance: { ...chunk.guidance } } : {}),
     models: chunk.models ? [...chunk.models] : undefined,
     faultCodes: chunk.faultCodes ? [...chunk.faultCodes] : undefined,
     roles: chunk.roles ? [...chunk.roles] : undefined,
@@ -692,6 +693,7 @@ function applyVectorRecall(args: {
     }
     if (scoredSources.has(c) || componentSources.has(c)) continue;
     const learning = c.entryType === '通识学习' && c.diagnosticEvidence === false;
+    if (c.guidance && (!scope.openArchive || scope.brand || scope.models.length)) continue;
     if (learning ? learningAdded >= VECTOR_ONLY_LEARNING_LIMIT : archiveAdded >= VECTOR_ONLY_ARCHIVE_LIMIT) continue;
     const applicability = learning ? undefined : archiveApplicability(c, scope);
     if (!learning && c.entryId && !applicability) continue;
@@ -1085,6 +1087,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // The local file preamble describes editing the sample, not diagnostic evidence.
     if (!c.entryId && c.heading === '(概述)') continue;
     const learning = c.entryType === '通识学习' && c.diagnosticEvidence === false;
+    if (c.guidance && (!scope.openArchive || namedScope || context.engineModel || context.faultCodes?.length || scope.manualNumbers?.length)) continue;
     // A vocabulary edge is not a mechanical cause. Use these records for explicit
     // term/ID lookups, keeping symptom-based ranking on the original evidence set.
     if (c.learningKind === 'terminology' && !requestedIds.size &&
@@ -1295,6 +1298,7 @@ export function describeSource(chunk: KnowledgeChunk): string {
     `整理批次：${chunk.version}｜核验状态：${chunk.status}`,
     `正文定位：${chunk.source}#${chunk.entryId?.toLowerCase()}`,
     `用途限制：${chunk.scopeBoundary}`,
+    ...(chunk.guidance ? [`公开来源：${chunk.guidance.id}｜${chunk.guidance.title}｜${chunk.guidance.section}｜${chunk.guidance.url}`] : []),
     ...(chunk.learningKind === 'terminology' ? [`资料来源：FAO AGROVOC｜概念：${chunk.sourceUrl}`] : []),
     chunk.generalEvidence
       ? '证据性质：通识（无手册页码）。本问题未指定品牌／型号，按用户2026-10-22决定作为通识证据参与分析；不是任何具体手册的说法，不能冒充原厂步骤或专用参数。'

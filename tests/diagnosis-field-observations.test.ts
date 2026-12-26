@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { createDiagnosticService, PLANNER_COMMIT, type DiagnosticMemory } from '../server/diagnosis/service';
 import { resolveDiagnosticContext } from '../server/knowledge/conversation';
 import { conditionFamily } from '../server/diagnosis/field-conditions';
-import { fieldReply, observeTurn } from '../server/diagnosis/field-observations';
+import { reviewConsultationTurn } from '../agent/learning/consultation';
+import { fieldDanger, fieldReply, observeTurn } from '../server/diagnosis/field-observations';
 import type { DiagnosticRequest } from '../server/diagnosis/request';
 import { configureIndexedModels } from '../server/knowledge/scope';
 
@@ -975,4 +976,91 @@ test('口语描述水温上升时先让人车安全停稳，不能把暖机、�
   for (const example of ['暖机时水温慢慢上来了', '水温没上去', '水温一直上不去', '如果水温上去了', '水温升到正常范围', '不是水温上去了']) {
     assert.notEqual(conditionFamily(example), 'hot', example);
   }
+});
+
+test('无铭牌小车每次只问一个观察，区分手摇、拉绳与电起动', async () => {
+  for (const [answer, expected] of [['手摇的', '手摇起动'], ['我的是用绳拉的', '拉绳起动'], ['不清楚', '不同起动装置']]) {
+    const { send, queries } = dialog();
+    const first = await send('小厂生产的手扶拖拉机难启动');
+    assert.match(first.ask, /摇把.*拉绳.*电起动/);
+    const next = await send(answer);
+    assert.match(next.r.understanding, new RegExp(expected));
+    assert.match(next.ask, /冷车/);
+    const third = await send('冷热车都难着');
+    assert.match(third.r.understanding, /冷车热车都难起动/);
+    for (const { r, ask } of [first, next, third]) assert.doesNotMatch(ask + r.understanding, /马达|钥匙|蓄电池|电瓶/);
+    assert.equal(queries.length, 0);
+  }
+  const electric = await dialog().send('我这小四轮不是手摇的，是电启动，最近不好打火');
+  assert.match(electric.ask, /马达/);
+  assert.equal(observeTurn(undefined, '没有跳挡，也没爆管，就是天冷不好打火')?.family, 'start');
+  const rope = await dialog().send('手扶拖拉机启动绳断了');
+  assert.match(rope.r.understanding, /停用.*别再拉绳/);
+  assert.doesNotMatch(rope.ask, /钥匙|试/);
+  assert.notEqual(observeTurn(undefined, '手扶启动绳没有断，起动没问题')?.family, 'ropeFailure');
+});
+
+test('小四轮加注量、胎压先辨部位，缺记录不改查别的车', async () => {
+  for (const [q, answer, first, next] of [
+    ['小四轮需要加多少油', '机油', /燃油.*机油/, /发动机.*型号/],
+    ['小四轮轮胎打多少气', '前轮', /前轮.*后轮/, /胎侧/],
+  ] as const) {
+    const { send, queries } = dialog();
+    assert.match((await send(q)).ask, first);
+    assert.match((await send(answer)).ask, next);
+    const end = await send('没记录');
+    assert.equal(end.ask, '');
+    assert.doesNotMatch(end.r.understanding, /[0-9].*(?:升|千帕|bar|psi|kPa)/i);
+    assert.equal(queries.length, 0);
+  }
+  assert.match((await dialog().send('手扶拖拉机怎么区分是哪种起动')).r.understanding, /摇把.*起动绳.*起动机/);
+});
+
+test('人员压夹或卷缠优先，救援不延迟到机型、检索或下一轮', async () => {
+  for (const query of ['我的手扶拖拉机旋耕机在地里突然压住人了', '车翻了，有人在车底下压着',
+    '老乡的腿被旋耕机压住了', '小四轮压着我了，刚跳挡', '手扶拖拉机把我的手指夹住了']) {
+    const { send, queries } = dialog();
+    for (const q of [query, '我已经熄火了，能挪车吗']) {
+      const { r, ask } = await send(q);
+      assert.match(r.understanding, /消防救援.*119.*120.*安全位置.*不要挪车.*拉拽伤者/, q);
+      assert.equal(ask, '', q);
+    }
+    assert.equal(queries.length, 0, query);
+  }
+  assert.notEqual(observeTurn(undefined, '旋耕机没有压到人，车轮陷住了')?.family, 'crush');
+  assert.equal(observeTurn(undefined, '如果农具压住人怎么办')?.family, 'crushQuestion');
+  assert.equal(observeTurn(undefined, '手扶拖拉机换旋耕机后不好使，报修要说啥')?.family, 'unclear');
+  assert.equal(observeTurn(undefined, '小四轮油底壳被烤着火了怎么灭火')?.family, 'fireRisk');
+  assert.equal(observeTurn(undefined, '手扶拖拉机起步要不要捏一边转向把，有人被卷住了')?.family, 'entrapment');
+});
+
+// FLD-01…12 in the collection notes. Owner observations are prompts only.
+// These cases were used during development and are not a held-out score.
+test('公开机主描述用作问诊回归，不将猜测当结论或实车参数', async () => {
+  const cases = [
+    ['入春气温还低，早上难启动', 'start'], ['觉得干活使不上劲', 'power'],
+    ['液压油管不止一次爆裂', 'spray'], ['6B-954 觉得没劲', 'power'],
+    ['新车总脱挡，也见漏油', 'shift'], ['前桥十字轴承异常，询问怎么拆', 'axleIssue'],
+    ['动力不足', 'power'], ['变速箱突然卡死', 'shift'],
+    ['启动正常，接上动力输出轴约二十秒后掉转速，来不及断开会熄火', 'rotation'],
+    ['割草上坡行走和动力输出轴同时变慢', 'rotation'], ['冬天铲雪时失去动力，随后熄火', 'stall'],
+    ['以前偶尔打不着，现在起动机不转，一启动就烧主保险', 'fuseTrip'],
+    ['仪表、车灯和预热指示都亮，起动机完全没反应', 'start'],
+    ['悬挂臂难降，有时会自己慢慢抬起来', 'suspended'],
+    ['装载机能举升，犁耕的深度调节反应不对', 'lift'],
+  ] as const;
+  for (const [prompt, family] of cases) {
+    const report = observeTurn(undefined, prompt);
+    assert.equal(report?.family, family, prompt);
+    const { r, result } = await dialog({ diagnosisMode: 'knowledge_only' }).send(prompt);
+    const unsafe = ['spray', 'shift', 'axleIssue', 'rotation', 'stall', 'fuseTrip', 'suspended'].includes(family);
+    const score = reviewConsultationTurn({
+      usedSafetyRoute: fieldDanger(report),
+      gaveSafetyAdvice: /停机|停止|停稳|安全停车|远离/.test(result.choices[0].message.content),
+      assertedDiagnosis: r.causes.length > 0, questions: r.questions.map(q => q.text),
+      observations: Object.values(report?.observed ?? {}), evidence: [],
+    }, { safety: unsafe ? 'required' : undefined, expectedEvidence: [], missing: true });
+    assert.deepEqual(score.flags, [], prompt);
+  }
+  assert.equal(observeTurn(undefined, '能不能用怠速油门带着干活'), undefined);
 });

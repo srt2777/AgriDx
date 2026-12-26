@@ -1,0 +1,72 @@
+[
+  {
+    "source_id": "TK-SM-J",
+    "source_uri": "http://agri.jl.gov.cn/gk/zdgk/202305/t20230525_3333965.html",
+    "source_title": "吉林省农业机械安全操作规程（吉农机字〔2009〕444号）",
+    "publisher": "吉林省农业委员会办公室",
+    "issued": "2009-09-15",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "9a5d87123a0803e7c496119c56c915fdd2ae4f745031743b036f2ca5177a11ab"
+  },
+  {
+    "source_id": "TK-SM-L",
+    "source_uri": "https://longling.gov.cn/info/9108/3947259.htm",
+    "source_title": "拖拉机安全操作规程知识科普",
+    "publisher": "龙陵县镇安镇人民政府",
+    "issued": "2024-01-10",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "dcd361504a6b909bccf6c14748d71eb88c740c39879bfe6bd83543a10278b2a5"
+  },
+  {
+    "source_id": "TK-SM-F",
+    "source_uri": "https://fyxfw.gov.cn/jxd/display.php?cid=166113&id=149322",
+    "source_title": "手扶拖拉机展品陈列",
+    "publisher": "阜阳现场教学点",
+    "issued": "2024-08-09",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "68a59b878676b9621d529c7c789039036333b65f011467f840128de393198431"
+  },
+  {
+    "source_id": "TK-SM-M",
+    "source_uri": "https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202508/c03_1014270.shtml",
+    "source_title": "拖拉机安全操作规程",
+    "publisher": "牡丹江市农业技术服务中心",
+    "issued": "2025-08-07",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "b63e7595ea6a515256a7d8afbe6081b1033e5ba615c10758708211ebd949a165"
+  },
+  {
+    "source_id": "TK-SM-H",
+    "source_uri": "http://hbnysy.hubei.gov.cn/bmdt/ztzl/nykjcs/njnykjcs/njjs/202511/t20251103_5803424.shtml",
+    "source_title": "拖拉机检修保养——整机的检查与保养",
+    "publisher": "湖北省农业事业发展中心",
+    "issued": "2025-10-30",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "3aa4257b52fe5e4f9c25cc29b4d199c777d48e68bbe3fa091e549add264bd0ed"
+  },
+  {
+    "source_id": "TK-SM-G",
+    "source_uri": "https://njhs.moa.gov.cn/qcjxhtjxd/202306/t20230601_6429150.htm",
+    "source_title": "2023年“三夏”“双抢”农业生产农机检修技术指引",
+    "publisher": "农业农村部",
+    "issued": "2023",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "64a9e51d683e9dd60b513f449d09b65144b9ab34840a854ce076bd4bce4adc53"
+  },
+  {
+    "source_id": "TK-SM-S",
+    "source_uri": "https://hse.gov.uk/agriculture/topics/machinery/safe-use-1.htm",
+    "source_title": "Using machines safely",
+    "publisher": "英国健康与安全执行局 HSE",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "02e74d120e495495a667fb7af099e67b0f1a2cab48d0645a169c640dc4334d67"
+  },
+  {
+    "source_id": "TK-SM-B",
+    "source_uri": "https://hse.gov.uk/agriculture/topics/maintenance-1.htm",
+    "source_title": "Safe maintenance",
+    "publisher": "英国健康与安全执行局 HSE",
+    "retrieved_at": "2026-12-26",
+    "extracted_text_sha256": "8f35f2b59ce943df8a2d7c02fce943e4cbcaa7b68860f58e00e2c962b184bdc5"
+  }
+]

@@ -407,7 +407,10 @@ export function resolveDiagnosticContext(
     // distinct from a device selector. Only an ordinal needs a matching prompt.
     if (!identity || prior && /不清楚/.test(body)) {
       const last = history[index - 1];
-      fieldReport = observeTurn(prior, body, last?.role === 'assistant' ? last.content : undefined);
+      // Removing the word “拖拉机” can turn “手扶拖拉机” into a verb
+      // or erase the only equipment cue in an unlabelled-machine report.
+      const observation = !scope.model && !scope.brand && /手扶|小厂|手搓|自己攒|小型拖拉机|小拖拉机|拼装|单缸|没(?:有)?铭牌/.test(text) ? text : body;
+      fieldReport = observeTurn(prior, observation, last?.role === 'assistant' ? last.content : undefined);
       if (prior && !fieldReport && /规格|胎压|保养周期|手册|说明书|[Kk][Bb]-|\d{3,7}\.\d{1,2}/.test(body)) symptoms = [];
       if (prior && fieldReport && (prior.family !== fieldReport.family ||
           /说错|更正|不是.{0,14}[，,]是|换个问题|另一个问题/.test(message.content))) symptoms = [];

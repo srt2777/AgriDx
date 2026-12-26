@@ -68,6 +68,29 @@ test('相同范围可复用检索元数据，独立编号、原文、页码和�
   assert.equal(profiles.length, 2);
 });
 
+test('选中分片才载入逐条适用条件，旧格式和英文出口版故障码预筛选保持一致', () => {
+  const profiles: RetrievalProfile[] = [], ids = new Map<string, number>();
+  for (const scopeBoundary of ['仅适用于前轴', '仅适用于后轴', '', undefined]) {
+    const indexed = prepareChunk({ ...fact, scopeBoundary });
+    const packed = packView(indexed, profiles, ids);
+    assert.equal(packed[1].scopeBoundary, scopeBoundary);
+    assert.deepEqual(roundTrip(unpackView(roundTrip(packed), profiles)), roundTrip(indexed));
+  }
+  assert.equal(profiles.length, 1);
+  assert.equal(profiles[0][0].scopeBoundary, undefined);
+  const old = packView(prepareChunk(fact), profiles, ids);
+  const legacy: RetrievalProfile[] = [[{ ...profiles[0][0], scopeBoundary: '旧版适用条件' }, profiles[0][1]]];
+  assert.equal(unpackView(old, legacy).chunk.scopeBoundary, '旧版适用条件');
+  assert.throws(() => unpackView([0, { ...old[1], scopeBoundary: '冲突' }, old[2]], legacy), /boundary/);
+
+  const code = prepareChunk({ ...fact, scopeBoundary: '英文出口版', spnFmiTable: true });
+  const packed = packView(code, profiles, ids);
+  assert.equal(profiles[packed[0]][0].scopeBoundary, '英文出口版');
+  assert.equal(packed[1].scopeBoundary, undefined);
+  assert.deepEqual(roundTrip(unpackView(roundTrip(packed), profiles)), roundTrip(code));
+  assert.throws(() => unpackView([packed[0], { ...packed[1], scopeBoundary: '' }, packed[2]], profiles), /boundary/);
+});
+
 test('同数异版、分片缺损、混入其他编号、错误的诊断标记均不能作为完整检索索引', async () => {
   const { data, files, read } = fixture();
   for (const bad of [{ ...data, vectors: { hashes: [], frequencies: [], norms: [] } }, { ...data, snapshotSha256: '4'.repeat(64) }, { ...data, parts: ['first'] },

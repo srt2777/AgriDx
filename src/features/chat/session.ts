@@ -1,3 +1,4 @@
+import { isGuidanceCitation } from '../../../shared/guidance';
 import { isAnswerStyle } from '../../../shared/answer-preference';
 import type { AnswerMode, ChatProvider, ChatRequest, ChatResponse, FallbackReason, MachineContext } from '../../../shared/chat';
 import type { DiagnosticReply } from '../../../shared/diagnosis';
@@ -95,6 +96,10 @@ export function parseChatMetadata(value: unknown): Pick<ChatMessage, 'diagnostic
     result.knowledgeSources = value.knowledgeSources.filter(source => isRecord(source) && text(source.source) && text(source.heading))
       .map(source => {
         const item: ChatResponse['knowledgeSources'][number] = { source: source.source, heading: source.heading };
+        if (isGuidanceCitation(source.guidance) && source.entryType === '通识学习' && source.generalEvidence === true) {
+          const { id, title, url, section, retrievedAt } = source.guidance;
+          item.guidance = { id, title, url, section, retrievedAt };
+        }
         for (const field of ['entryId', 'entryType', 'evidenceLabel', 'sourceId', 'locator', 'version', 'status', 'sourceTitle', 'scopeBoundary', 'answerScope', 'engineModel'] as const) {
           if (text(source[field])) item[field] = source[field];
         }

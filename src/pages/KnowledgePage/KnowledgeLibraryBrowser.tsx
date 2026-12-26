@@ -27,6 +27,9 @@ export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: Lib
           <div><dt>{t('使用范围', 'Use')}</dt><dd>{terminology
             ? t('中英文术语与词表关系查阅；上位和关联词不表示部件组成、故障因果或机型适配。', 'Chinese/English vocabulary and thesaurus relationships; broader or related terms do not prove components, fault causes or model applicability.')
             : t('参与问答的原理解释与待验证分析；未逐条原厂或实车核验，不作为本机维修操作或参数依据。', 'Used in answers for general principles and tentative analysis; not individually OEM or vehicle verified, or evidence for model-specific repairs or parameters.')}</dd></div>
+          {entry.guidance && <div><dt>{t('公开资料', 'Public guidance')}</dt><dd>
+            <a href={entry.guidance.url} target="_blank" rel="noreferrer">{entry.guidance.title}</a>{separator}{entry.guidance.section}
+          </dd></div>}
           {terminology && entry.sourceUrl && <div><dt>{t('概念来源', 'Concept source')}</dt><dd><a href={entry.sourceUrl} target="_blank" rel="noreferrer">FAO AGROVOC</a></dd></div>}
         </> : <>
           <div><dt>{t('资料来源 / 定位', 'Source / locator')}</dt><dd>{entry.sourceUrl ? <a href={entry.sourceUrl} target="_blank" rel="noreferrer">{entry.sourceId}</a> : entry.sourceId}{separator}{entry.locator}{separator}{entry.version}</dd></div>

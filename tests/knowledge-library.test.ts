@@ -132,7 +132,7 @@ test('统一目录在原始换行及强制CRLF加载下逐页覆盖全部原编�
 });
 
 test('共同正文搜索保留类别隔离、中文关键词、大小写不敏感的编号及空结果分页', () => {
-  for (const id of ['TK-0001', 'TK-1001', 'TK-6000', 'KB-YTO-LF-MANUAL-007']) {
+  for (const id of ['TK-0001', 'TK-1001', 'TK-6000', 'TK-6875', 'TK-6876', 'KB-YTO-LF-MANUAL-007']) {
     const library = getKnowledgeCatalog({ collection: 'all', q: id.toLowerCase() }).library!;
     assert.equal(library.total, 1, id);
     assert.equal(library.entries[0].entryId, id);
@@ -144,7 +144,7 @@ test('共同正文搜索保留类别隔离、中文关键词、大小写不敏�
   assert.deepEqual([empty.page, empty.total, empty.entries.length], [1, 0, 0]);
   const last = getKnowledgeCatalog({ collection: 'learning', page: '999999' }).library!;
   assert.equal(last.page, Math.ceil(learningCount / last.pageSize));
-  assert.equal(last.entries.at(-1)!.entryId, 'TK-6875');
+  assert.equal(last.entries.at(-1)!.entryId, 'TK-6971');
 });
 
 test('累计统计包含通识检索，保留维修证据集合与具体机型优先级', () => {

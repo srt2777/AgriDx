@@ -15,6 +15,8 @@ const FILES = {
   role_review_queue: `${KB_ROOT}/role-review-queue.jsonl`,
   learning_index: 'docs/tractor-knowledge/index.jsonl',
   learning_expansion: 'docs/tractor-knowledge/expansion-5000/index.jsonl',
+  learning_small_tractor: 'docs/tractor-knowledge/small-tractor/index.jsonl',
+  learning_public_sources: 'docs/tractor-knowledge/small-tractor/sources.json',
   learning_terminology: 'docs/tractor-knowledge/expansion-875/index.jsonl',
   terminology_source: 'docs/tractor-knowledge/expansion-875/source-concepts.json',
 };
@@ -41,7 +43,7 @@ export function computeKbState(dir = rootDir) {
   const lineCount = rel => text(dir, rel).split('\n').filter(Boolean).length;
   const counts = {
     archive: entries.split('\n').filter(Boolean).length,
-    learning: lineCount(FILES.learning_index) + lineCount(FILES.learning_expansion) + lineCount(FILES.learning_terminology),
+    learning: lineCount(FILES.learning_index) + lineCount(FILES.learning_expansion) + lineCount(FILES.learning_terminology) + lineCount(FILES.learning_small_tractor),
     sources: JSON.parse(text(dir, FILES.sources)).length,
     markdown_files: md.length,
   };
