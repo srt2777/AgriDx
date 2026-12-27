@@ -1,9 +1,11 @@
+import { unballastedSubjects } from './unballasted';
 import { archiveModelKey } from './scope';
 import type { KnowledgeChunk } from './types';
 
 const tableId = /^KB-JD-OM(?:AL|SU|TR)\d{5,6}-[A-Z]\d-(?:WPOS|ALIM)-P\d+-\d{3}$/;
+const weightId = /^KB-JD-OM(?:AR|RE)\d{6}-[A-Z]\d-W[89]-P\d+-\d{3}$/;
 export function isWheelTable(row: Pick<KnowledgeChunk, 'entryId'>) {
-  return !!row.entryId && tableId.test(row.entryId);
+  return !!row.entryId && (tableId.test(row.entryId) || weightId.test(row.entryId));
 }
 
 export function wheelTableKeys(groups?: readonly (readonly string[])[]) {
@@ -19,6 +21,7 @@ const position = /^(多位置后轮|多位置mfwd前轮|悬浮式前桥多位置
 const limit = /^(驱动前桥普通行驶(?:不超过|≤)40km\/h|驱动前桥前装载作业(?:不超过|≤)10km\/h|后桥行驶(?:不超过|≤)40km\/h)每轴(?:两|2)条轮胎((?:if|vf)?(?:\d{3}\/\d{2}|\d{1,2}(?:\.\d)?)r\d{2}(?:\.\d+)?(?:-r[1-4])?)sri(\d{3,4})(?:mm|毫米)li(\d{3}(?:a8(?:\/[bd])?|d|b))(?:的)?(?:允许轴荷|允许的轴荷|轴荷上限)(?:是|为)?(?:多少|多大|几公斤)$/;
 
 export function wheelTableSubjects(question: string): Set<string> {
+  if (question.includes('配重')) return unballastedSubjects(question);
   const empty = new Set<string>();
   if (!/(?:隔套|轴荷上限|允许的?轴荷)/.test(question)) return empty;
   const text = question.normalize('NFKC').toLowerCase().trim();
@@ -51,10 +54,12 @@ export function wheelTableReference(row: KnowledgeChunk, model?: string) {
   if (!isWheelTable(row) || !model || !manual || !issue ||
       !locator || !/^PDF物理第[1-9]\d*页，印刷第\d+[A-Z]?-\d+页$/.test(locator) ||
       row.sourceId !== 'SRC-JD-' + manual + '-' + issue + '-' + requiredMarket) return;
-  const market = requiredMarket === 'EU' ? '欧洲版' : requiredMarket === 'NA' ? '北美版' :
+  const weight = weightId.test(entryId!);
+  const market = weight && requiredMarket === 'EXPORT' ? '英文出口版' : requiredMarket === 'EU' ? '欧洲版' : requiredMarket === 'NA' ? '北美版' :
     requiredMarket === 'AU' ? '澳大利亚版' : undefined;
   const name = row.models?.find(item => archiveModelKey(item) === archiveModelKey(model));
-  if (!market || !name || Boolean(lower) !== (manual === 'OMTR124423') || (upper && !lower)) return;
+  if (!market || !name || (!weight && Boolean(lower) !== (manual === 'OMTR124423')) || (upper && !lower)) return;
+  if (weight && (!/^OM(?:AR|RE)\d{6}$/.test(manual) || !/^[89]\d{3}R?$/.test(name))) return;
   const range = lower ? '，整机序列号 ' + lower + (upper ? ' 至 ' + upper : ' 起') : '';
   const identity = '随车' + market + ' ' + manual + ' ' + issue + range + '。';
   if (!row.scopeBoundary?.split('\n').some(line => line.startsWith('限约翰迪尔 ') && line.includes(identity))) return;

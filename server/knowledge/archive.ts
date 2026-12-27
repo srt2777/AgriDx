@@ -710,6 +710,24 @@ function snapshotStrings() {
   return share;
 }
 
+// On a body-only reload the logical JSONL digest was already checked.
+// Find nonblank rows in that same input. Defer UTF-8 decoding until the
+// owning card actually needs validation. Line breaks are ASCII in UTF-8.
+// A cold load still benefits from decoding and splitting whole parts.
+function* unchangedIndexLines(part: Buffer): Generator<string | Buffer> {
+  let start = 0;
+  while (start < part.length) {
+    const lf = part.indexOf(10, start);
+    const end = lf < 0 ? part.length : lf && part[lf - 1] === 13 ? lf - 1 : lf;
+    if (end > start) {
+      if (part[start] === 123) yield part.subarray(start, end);
+      else yield part.toString('utf8', start, end);
+    }
+    if (lf < 0) break;
+    start = lf + 1;
+  }
+}
+
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
 function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>, snapshot?: SnapshotRows) {
   const sources: unknown = JSON.parse(sourcesText);
@@ -819,8 +837,9 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     }
     return absolute;
   }
-  for (const part of parts) for (const line of part.toString().split(/\r?\n/)) {
-    if (!line.trim()) continue;
+  for (const part of parts) for (const raw of priorRows && typeof part !== 'string'
+    ? unchangedIndexLines(part) : part.toString().split(/\r?\n/)) {
+    if (typeof raw === 'string' && !raw.trim()) continue;
     const previous = priorRows?.next().value;
     if (previous && snapshot?.sameIndex) {
       const [fingerprint, prior] = previous;
@@ -832,6 +851,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
         continue;
       }
     }
+    const line = raw.toString();
     const value: unknown = JSON.parse(line);
     requireStrings(value, ['entry_id', 'source_id', 'brand', 'model', 'title', 'knowledge_path', 'locator', 'status', 'entry_type'], 'entries.jsonl');
     const entry = value as ArchiveEntry;

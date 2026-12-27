@@ -1,3 +1,4 @@
+import { weightColumnRiskText } from '../knowledge/unballasted';
 import { isWheelTable, wheelTableSubjects } from '../knowledge/wheel-table';
 import { figureLabelReference } from '../knowledge/figure-legend';
 import { clutchServiceRisk } from './symptom-inquiry';
@@ -239,7 +240,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     candidate.retrieval?.recall !== 'vector' &&
     (!candidate.retrieval?.referenceOnly || candidate.relevance.level === 'high') &&
     TECHNICAL.has(input.retrieved[index].entryType ?? '') && candidate.riskLevel === 'high');
-  const riskLevel: DiagnosticRiskLevel = (input.reportedDanger || HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || clutchServiceRisk(input.currentQuery) || pumpServiceRisk(input.currentQuery) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
+  const riskLevel: DiagnosticRiskLevel = (input.reportedDanger || HIGH_RISK.test(`${weightColumnRiskText(input.query)}\n${weightColumnRiskText(input.currentQuery)}`) || clutchServiceRisk(input.currentQuery) || pumpServiceRisk(input.currentQuery) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
     : usable.length && usable.every(candidate => candidate.riskLevel === 'low') ? 'low' : 'unknown';
   const reliable = usable.some(candidate => candidate.sourceIndexed && candidate.referenceVerification === 'verified' && candidate.modelMatch === 'exact' && candidate.relevance.level === 'high');
   // 2026-10-22: for an open question (no brand/model) 通识 entries count as partial, never direct, evidence.
