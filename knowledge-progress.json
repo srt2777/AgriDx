@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T08:19:47+08:00",
+  "observedAt": "2026-12-27T09:46:26+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T08:19:47+08:00",
+        "observedAt": "2026-12-27T09:46:26+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23743,
+        "pagesWithFormalCitations": 23757,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-d90e6c8a6380516056369b73446885302b20d4f5dabad5f98d656107c6f3fdfd.json",
+  "indexAsset": "assets/manual-page-ledger-1e131d57d41b741e6b006458aa084b34d25e205c0c6c39ab4192806d9c2ffbfc.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3409,6 +3409,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "a1c82f95765af2884d1912dfa068845f3614688f",
       "at": "2026-12-27T08:19:47+08:00"
+    },
+    "kb-small-tractor-care-20261227": {
+      "approved_entries": 133,
+      "updated_entries": 4,
+      "reference_pages": 14,
+      "fully_split_pages": 0,
+      "formal_source_commit": "50781acc23c7cfae0ce19d0b674fb015ab3bf4f5",
+      "at": "2026-12-27T09:46:26+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
