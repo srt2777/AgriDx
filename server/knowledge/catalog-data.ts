@@ -137,7 +137,8 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
     }
     components.set(component.id, component);
   }
-  const byId = new Map(chunks.map((chunk) => [chunk.entryId!, chunk]));
+  const byId = new Map<string, KnowledgeChunk>();
+  for (const chunk of chunks) byId.set(chunk.entryId!, chunk);
   const links = new Map<string, HierarchyRecord>();
   for (const record of index.entries) {
     const chunk = byId.get(record.entry_id);
@@ -151,18 +152,20 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
       throw new Error(`分册导航须有对应分册证据及组件：${record.entry_id}`);
     }
     for (const view of evidenceEditions(chunk)) {
-      const seen = new Set<string>();
-      const text = `${view.heading}\n${view.text}`;
-      for (const link of linksForSource(record, view.sourceId!)) {
+      const parts = linksForSource(record, view.sourceId!);
+      const seen = parts.length > 1 ? new Set<string>() : undefined;
+      let text: string | undefined;
+      for (const link of parts) {
         const component = components.get(link.component_id);
-        if (!component || seen.has(link.component_id) || !Array.isArray(link.part_ids) ||
-            new Set(link.part_ids).size !== link.part_ids.length) {
+        if (!component || seen?.has(link.component_id) || !Array.isArray(link.part_ids) ||
+            (link.part_ids.length > 1 && new Set(link.part_ids).size !== link.part_ids.length)) {
           throw new Error(`分层导航组件关联无效：${record.entry_id}`);
         }
-        seen.add(link.component_id);
+        seen?.add(link.component_id);
         for (const partId of link.part_ids) {
+          const body = text ??= `${view.heading}\n${view.text}`;
           const part = component.parts.find(candidate => candidate.id === partId);
-          if (!part?.evidence_terms.some(term => text.includes(term))) {
+          if (!part?.evidence_terms.some(term => body.includes(term))) {
             throw new Error(`零件关联须在原知识段中有依据：${record.entry_id}/${view.sourceId}/${partId}`);
           }
         }
@@ -310,18 +313,42 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById,
     modelLibraryRows: new WeakMap() };
   const recentModels = new Map<string, KnowledgeCatalog>();
+  // Keep a row budget as well as a model limit. A family with many
+  // editions can otherwise leave hundreds of thousands of rendered
+  // records live after scrolling through a few consecutive models.
+  let recentRows = 0;
+  function navigation(filters: CatalogFilters, key?: string) {
+    const selected = (key ? recentModels.get(key) : undefined) ?? selectKnowledgeCatalog(state, filters);
+    if (key) {
+      if (!recentModels.delete(key)) recentRows += selected.selected?.entries.length ?? 0;
+      recentModels.set(key, selected);
+      while (recentModels.size > 1 && (recentModels.size > 24 || recentRows > 20_000)) {
+        const oldest = recentModels.keys().next().value!;
+        recentRows -= recentModels.get(oldest)!.selected?.entries.length ?? 0;
+        recentModels.delete(oldest);
+      }
+    }
+    return selected;
+  }
   return (filters = {}) => {
     // A new search or page does not change the selected model's navigation.
     // Reuse it only within this immutable snapshot and bound retained responses.
     const key = filters.brand && filters.model && !filters.component && !filters.part && !filters.symptom &&
       !filters.configuration && !filters.driveConfiguration && !filters.emissionStage
       ? JSON.stringify([canonicalCatalogBrand(filters.brand), filters.model]) : undefined;
-    const selected = (key ? recentModels.get(key) : undefined) ?? selectKnowledgeCatalog(state, filters);
-    if (key) {
-      recentModels.delete(key);
-      recentModels.set(key, selected);
-      if (recentModels.size > 24) recentModels.delete(recentModels.keys().next().value!);
+    // Agent tools often consume just the page of matches. Do not build a
+    // model's entire navigation and copy every body until a caller actually
+    // reads it. Keep invalid scopes on the eager validation path, and pin
+    // brand and model before returning in case the caller reuses its filters.
+    if (key && filters.q && !recentModels.has(key) &&
+        state.chunksByModel.get(canonicalCatalogBrand(filters.brand)!)?.has(filters.model!)) {
+      const modelScope = { brand: filters.brand, model: filters.model };
+      let view: KnowledgeCatalog | undefined;
+      const expand = () => view ??= navigation(modelScope, key);
+      return { ...state.catalog, get common() { return expand().common; },
+        get selected() { return expand().selected; }, library: selectLibrary(state, filters) };
     }
+    const selected = navigation(filters, key);
     return filters.collection || filters.kind || filters.topic || filters.entryType || filters.entry || filters.q || filters.page || filters.role
       ? { ...selected, library: selectLibrary(state, filters) } : selected;
   };
@@ -358,7 +385,14 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
     for (let position = 0; position < rows.length; position++) {
       const row = rows[position];
       const add = (candidate: SearchableLibraryEntry) => {
-        for (const token of knowledgeIdTokens(searchableText(candidate))) occurrences.push({ token, position });
+        // Reading a pasted ID must not populate the full-text cache for
+        // the entire collection. A RegExp match can also hold its parent
+        // string in V8. Keep only the independent, short ASCII identifier.
+        const text = candidate.searchable ?? librarySearchText(candidate.entry);
+        const id = candidate.entry.entryId.toLowerCase();
+        for (const token of knowledgeIdTokens(text)) {
+          occurrences.push({ token: token === id ? id : token.split('').join(''), position });
+        }
       };
       add(row);
       row.editions?.forEach(add);

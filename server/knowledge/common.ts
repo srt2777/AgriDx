@@ -45,8 +45,13 @@ export function validateCommonDefinition(value: unknown, chunks: KnowledgeChunk[
   const systems = new Map(value.systems.map(x => [x.id, x]));
   const performances = new Map(value.systems.flatMap(x => x.performanceTargets.map(p => [p.id, x] as const)));
   const symptoms = new Map(value.symptoms.map(x => [x.id, x]));
-  const byId = new Map(chunks.map(x => [x.entryId, x]));
-  const associations = new Map(hierarchy.map(x => [x.entry_id, x.components]));
+  // Only records explicitly linked by this framework participate here.
+  // The catalog independently checks coverage of the entire hierarchy.
+  const referenced = new Set(value.links.map(link => link.entryId));
+  const byId = new Map<string, KnowledgeChunk>();
+  const associations = new Map<string, HierarchyLink[]>();
+  for (const chunk of chunks) if (chunk.entryId && referenced.has(chunk.entryId)) byId.set(chunk.entryId, chunk);
+  for (const row of hierarchy) if (referenced.has(row.entry_id)) associations.set(row.entry_id, row.components);
   for (const system of value.systems) {
     if (system.componentIds.some(id => !componentIds.includes(id))) throw new Error(`通用系统组件不存在：${system.id}`);
   }

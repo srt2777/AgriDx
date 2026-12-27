@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { readSnapshotArchive } from './archive';
 import { buildKnowledgeCatalog } from './catalog-data';
-import { configureIndexedModels } from './scope';
+import { collectIndexedModels, configureModelVocabulary } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
 import { buildRetrievalOrganization, linksForSource, type HierarchyRecord, type RetrievalOrganization } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
@@ -142,13 +142,17 @@ function readCatalogInputs() {
 
 function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, learning: ReturnType<typeof loadLearningEntries>,
   learningDigest: string, hierarchyText: string, hierarchyDigest: string, commonText: string, commonDigest: string) {
-  const hierarchy: unknown = JSON.parse(hierarchyText);
+  // The hierarchy contains no card content. Keep one immutable parse
+  // across card-only updates, but validate all links against the new rows.
+  const hierarchy: unknown = published?.hierarchyDigest === hierarchyDigest
+    ? published.hierarchy : freezeData(JSON.parse(hierarchyText));
   const commonData: unknown = JSON.parse(commonText);
   const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
   // without additional disk reads or an independent hierarchy/alias registry.
   const hierarchyEntries = (hierarchy as { entries: HierarchyRecord[] }).entries;
-  const retrievalOrganization = freezeData(buildRetrievalOrganization(hierarchyEntries, commonData as CommonFrameworkDefinition));
+  const retrievalOrganization: RetrievalOrganization = published?.hierarchyDigest === hierarchyDigest && published.commonDigest === commonDigest
+    ? published.retrievalOrganization : freezeData(buildRetrievalOrganization(hierarchyEntries, commonData as CommonFrameworkDefinition));
   const manualSourceIds = freezeData(archive.sources.filter(source =>
     /整机|使用.*(?:说明|手册)|维修手册|保养说明书|保养手册/.test(source.document_type ?? ''))
     .map(source => source.source_id));
@@ -159,7 +163,12 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   let digest: string | undefined;
   const reportDigest = () => digest ??= computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization);
   const snapshotSha256 = snapshotSha256FromDigests({ 'hierarchy.json': hierarchyDigest, ...archive.indexDigests });
-  return { archive, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
+  // The vocabulary is a function of the validated archive, including all
+  // secondary editions. Keep its descriptors private and re-install them
+  // on every reload, including after a standalone archive read.
+  const vocabulary: ReturnType<typeof collectIndexedModels> = published?.archive === archive ? published.vocabulary :
+    collectIndexedModels(archive.chunks.flatMap(evidenceEditions));
+  return { archive, vocabulary, hierarchy, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
     retrievalOrganization, manualSourceIds, reportDigest, snapshotSha256 };
 }
 
@@ -192,11 +201,24 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   const semantic = JSON.stringify(semanticBefore) === JSON.stringify(semanticAfter) ? semanticAfter : { reason: '载入知识快照期间语义审核报告或来源发生变化。' };
   const entryNodes = new Map<string, string[]>();
   const sourceModels = new Map(archive.sources.map(source => [source.source_id, source.model]));
-  const entryModels = new Map<string, readonly string[]>();
-  for (const chunk of archive.chunks) {
-    if (!chunk.entryId) continue;
-    const models = evidenceEditions(chunk).flatMap(view => view.models ?? [sourceModels.get(view.sourceId!)].filter((model): model is string => Boolean(model)));
-    entryModels.set(chunk.entryId, Object.freeze([...new Set(models)]));
+  // Only graph exports and community reports consume this reverse lookup.
+  // Build it on demand from this generation, never from the current global.
+  let entryModels: ReadonlyMap<string, readonly string[]> | undefined;
+  function modelsForEntries() {
+    const rows = new Map<string, readonly string[]>();
+    for (const chunk of archive.chunks) {
+      if (!chunk.entryId) continue;
+      const models = new Set<string>();
+      for (const view of evidenceEditions(chunk)) {
+        if (view.models) for (const model of view.models) models.add(model);
+        else {
+          const fallback = sourceModels.get(view.sourceId!);
+          if (fallback) models.add(fallback);
+        }
+      }
+      rows.set(chunk.entryId, Object.freeze([...models]));
+    }
+    return rows;
   }
   if (semantic.report) {
     const byEntry = new Map(hierarchyEntries.map(item => [item.entry_id, item]));
@@ -215,7 +237,8 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     }
   }
   const next: KnowledgeSnapshot = Object.freeze({
-    kbVersion, snapshotSha256, get snapshotSha() { return reportDigest(); }, entryModels,
+    kbVersion, snapshotSha256, get snapshotSha() { return reportDigest(); },
+    get entryModels() { return entryModels ??= modelsForEntries(); },
     chunks, getEntry: (entryId: string) => entriesById.get(entryId),
     fileCount: fileCount + archive.fileCount + new Set(learning.map(entry => entry.knowledgePath)).size, archivedEntries: archive.chunks.length,
     learningEntries: learning.length,
@@ -224,13 +247,21 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
       baseCatalog ??= freezeData(selectCatalog());
       const selected = selectCatalog(filters);
       if (selected === baseCatalog) return catalog ??= freezeData({ ...selected, ...catalogMetadata });
+      if (filters.q && filters.model && selected.library) {
+        // Spreading a model lookup here would immediately invoke its getters.
+        // Base fields and metadata are already frozen for this generation.
+        // Freeze both navigation branches on first read, including JSON output.
+        return Object.freeze({ ...baseCatalog, get common() { return freezeData(selected.common); },
+          get selected() { return freezeData(selected.selected); },
+          library: freezeData(selected.library), ...catalogMetadata });
+      }
       return freezeData({ ...selected, ...catalogMetadata });
     },
   });
   // The archive loader's standalone API still configures models by default. Here it
   // is deferred until hierarchy/catalog validation succeeds, preserving old scope
   // recognition as well as old data when any input is invalid.
-  configureIndexedModels(archive.chunks.flatMap(evidenceEditions), archive.sources);
+  configureModelVocabulary(candidate.vocabulary, archive.sources);
   published = candidate;
   current = next;
   return next;

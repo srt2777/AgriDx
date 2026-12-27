@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { isRimTreadEntry, rimPageParts } from './rim-tread';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
-import { readArchiveEntryParts } from './archive-index.mjs';
+import { archiveEntryFiles, readArchiveEntryParts } from './archive-index.mjs';
 import { hashArchiveParts, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
@@ -546,12 +546,34 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
   });
 }
 
-function archiveInputs(archiveRoot: string) {
+// Preserve the UTF-8 replacement and BOM semantics of readArchiveEntryParts.
+// Retain valid raw bytes so unchanged reloads can hash the disk input directly.
+// Changed data is always parsed from the very same read as its digest.
+const validUtf8 = typeof process !== 'undefined' ? process.getBuiltinModule?.('node:buffer')?.isUtf8 : undefined;
+
+function readCardBytes(file: string): string | Buffer {
+  const bytes = fs.readFileSync(file);
+  return typeof bytes === 'string' || validUtf8?.(bytes) ? bytes : bytes.toString('utf8');
+}
+
+function snapshotParts(directory: string) {
+  const files = archiveEntryFiles(directory);
+  const parts: (string | Buffer)[] = [];
+  for (const [i, file] of files.entries()) {
+    const raw = readCardBytes(path.join(directory, file));
+    parts.push(raw);
+    if (raw.length && i + 1 < files.length &&
+        (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10)) parts.push('\n');
+  }
+  return parts;
+}
+
+function archiveInputs<T extends (string | Buffer)[]>(archiveRoot: string, readParts: (directory: string) => T) {
   const index = path.join(archiveRoot, '农用拖拉机知识库');
   return {
     sourcesText: fs.readFileSync(path.join(index, 'sources.json'), 'utf8'),
     rolesText: readRoleSidecar(index),
-    parts: readArchiveEntryParts(index),
+    parts: readParts(index),
   };
 }
 
@@ -563,14 +585,14 @@ function documentReader(archiveRoot: string) {
     if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
       throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
     }
-    return fs.readFileSync(file).toString('utf8');
+    return readCardBytes(file);
   };
 }
 
 /** Standalone readers still get independent records, including the original
  * index text on demand. Snapshot consumers never need to join every part. */
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
-  const inputs = archiveInputs(archiveRoot);
+  const inputs = archiveInputs(archiveRoot, readArchiveEntryParts);
   const result = validateArchive(inputs, documentReader(archiveRoot));
   if (options.configureModels !== false) configureIndexedModels(result.chunks.flatMap(evidenceEditions), result.sources);
   return { ...result, indexTexts: {
@@ -579,7 +601,12 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
   }, entryParts: inputs.parts };
 }
 
-interface VerifiedDocument { id: string; digest: string }
+interface VerifiedDocument {
+  id: string;
+  digest: string;
+  // All primary and alternate sources used anywhere in this file.
+  dependencies: Map<string, string>;
+}
 interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   indexDigests: { 'sources.json': string; 'entries.jsonl': string };
   rolesDigest: string;
@@ -593,7 +620,7 @@ interface SnapshotArchive extends ReturnType<typeof validateArchive> {
  * are checked again before every read, even if the content is identical.
  * On a changed body, validate the exact bytes just read, never a second read. */
 export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive {
-  const inputs = archiveInputs(ARCHIVE_ROOT);
+  const inputs = archiveInputs(ARCHIVE_ROOT, snapshotParts);
   const indexDigests = {
     'sources.json': hashKnowledgeSnapshotInput(inputs.sourcesText),
     'entries.jsonl': hashArchiveParts(inputs.parts),
@@ -601,20 +628,34 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const rolesDigest = hashKnowledgeSnapshotInput(inputs.rolesText);
   const read = documentReader(ARCHIVE_ROOT);
   const cwd = process.cwd();
-  const bodies = new Map<string, string>();
+  const bodies = new Map<string, string | Buffer>();
   const documents = new Map<string, VerifiedDocument>();
   let sameIndex: SnapshotArchive | undefined;
   if (previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
-      indexDigests['entries.jsonl'] === previous.indexDigests['entries.jsonl'] &&
-      indexDigests['sources.json'] === previous.indexDigests['sources.json']) {
+      indexDigests['entries.jsonl'] === previous.indexDigests['entries.jsonl']) {
+    const sameSources = indexDigests['sources.json'] === previous.indexDigests['sources.json'];
+    // A newly checked page or a revised manual need not reparse the
+    // unrelated cards. Always validate the entire source registry below
+    // if its bytes changed, even when no existing row uses the new source.
+    const currentSources = new Map<string, string>();
+    if (!sameSources) {
+      const items: unknown = JSON.parse(inputs.sourcesText);
+      if (Array.isArray(items)) for (const source of items) {
+        if (source && typeof source.source_id === 'string') {
+          currentSources.set(source.source_id, hashKnowledgeSnapshotInput(JSON.stringify(source)));
+        }
+      }
+    }
     for (const [file, prior] of previous.documents) {
       const body = read(file, prior.id);
-      if (hashKnowledgeSnapshotInput(body) === prior.digest) documents.set(file, prior);
+      const stable = sameSources || (prior.dependencies.size > 0 &&
+        [...prior.dependencies].every(([id, hash]) => currentSources.get(id) === hash));
+      if (stable && hashKnowledgeSnapshotInput(body) === prior.digest) documents.set(file, prior);
       else bodies.set(file, body);
     }
-    if (!bodies.size) return previous;
-    // The logical row order, all sources and the sidecar are identical.
-    // Only changed files need new sections. Preserve the exact bytes checked.
+    if (sameSources && !bodies.size) return previous;
+    // The logical row order and the role sidecar are identical.
+    // Reparse changed cards and every card linked to a changed source.
     if (Object.isFrozen(previous.chunks)) sameIndex = previous;
   }
   const rows = new Map<string, KnowledgeChunk>();
@@ -626,7 +667,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const data = validateArchive(inputs, (file, id) => {
     const body = bodies.get(file) ?? read(file, id);
     bodies.delete(file);
-    documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body) });
+    documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body), dependencies: new Map() });
     return body;
   }, { rows, reusable, documents, sameIndex });
   return { ...data, fileCount: documents.size, indexDigests, rolesDigest, rows, documents, cwd };
@@ -778,7 +819,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     }
     return absolute;
   }
-  for (const part of parts) for (const line of part.split(/\r?\n/)) {
+  for (const part of parts) for (const line of part.toString().split(/\r?\n/)) {
     if (!line.trim()) continue;
     const previous = priorRows?.next().value;
     if (previous && snapshot?.sameIndex) {
@@ -817,7 +858,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     const file = resolveCard(entry.knowledge_path);
     let document = documents.get(file);
     if (!document) {
-      const sections = parseArchiveSections(read(file, entry.entry_id));
+      const sections = parseArchiveSections(read(file, entry.entry_id).toString());
       // Every indexed section of this file uses the same checked path and introduction.
       const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
         .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
@@ -833,8 +874,15 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       // role overrides and edition order. The full document includes inherited
       // applicability even if the individual heading did not change.
       const editions = Array.isArray(entry.edition_evidence) ? entry.edition_evidence : [];
-      const inputs = [snapshot.documents.get(file)!.digest, sourceDigests.get(entry.source_id)!];
-      for (const view of editions) inputs.push(sourceDigests.get(view?.source_id) ?? '');
+      const document = snapshot.documents.get(file)!;
+      const primaryDigest = sourceDigests.get(entry.source_id)!;
+      document.dependencies.set(entry.source_id, primaryDigest);
+      const inputs = [document.digest, primaryDigest];
+      for (const view of editions) {
+        const digest = sourceDigests.get(view?.source_id) ?? '';
+        if (digest) document.dependencies.set(view.source_id, digest);
+        inputs.push(digest);
+      }
       fingerprint = hashKnowledgeSnapshotInput(inputs.join('') + '\n' + line);
       const prior = snapshot.reusable?.get(fingerprint);
       if (prior && Object.isFrozen(prior)) {

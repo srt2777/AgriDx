@@ -25,6 +25,8 @@ export interface CompiledRetrieval extends Omit<RetrievalData, 'chunks' | 'prepa
   /** Canonical ordinal for each file position. Never resolve ties by load order. */
   ordinals: number[];
   tableRows?: Record<string, number[]>;
+  /** Manual -> sorted [part, ...caption buckets]. No duplicate label strings. */
+  figures?: Record<string, number[][]>;
   ranges: { profiles: number[]; global: boolean; learning: number; archived: number; brands: string[]; models: string[] }[];
   sources: ArchiveSource[];
   causal: KnowledgeCausalEdges;
@@ -108,6 +110,33 @@ export function tableParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, '
   const ids = direct === undefined && cell.startsWith('轮辋表型') && cell.includes('＋轮辋胎号')
     ? data.tableRows[rimTyreKey(manual, cell)] : direct;
   return modelParts(data, scope.models[0], ids);
+}
+
+// This is a prefilter for transport only. Buckets can collide. Retain
+// every matching shard, including alternate and ambiguous illustrations.
+// The full key, model, issue, market and serial are checked after loading.
+export function figureBucket(key: string): number {
+  let value = 0;
+  for (let i = 0; i < key.length; i++) value = (Math.imul(value, 31) + key.charCodeAt(i)) & 0xffff;
+  return value;
+}
+
+export function figureParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, 'models' | 'manualNumbers'>, key: string) {
+  if (!key || !data.figures || scope.models.length !== 1 || scope.manualNumbers?.length !== 1) return;
+  const indexes = data.figures[scope.manualNumbers[0]];
+  if (!Array.isArray(indexes) || !indexes.length) return;
+  const target = figureBucket(key);
+  const candidates: number[] = [];
+  let prior = -1;
+  for (const row of indexes) {
+    if (!Array.isArray(row) || row.length < 2 || !Number.isSafeInteger(row[0]) ||
+        !data.ranges[row[0]] || row[0] <= prior) return;
+    prior = row[0];
+    if (row.includes(target, 1)) candidates.push(prior);
+  }
+  // On a miss (e.g. a wrong page) read only this book's illustration
+  // shards. They still go through the same no-substitution checks.
+  return candidates.length ? candidates : indexes.map(row => row[0]);
 }
 
 export function controllerRowKey(manual: string, controller: string) {

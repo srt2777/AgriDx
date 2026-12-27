@@ -11,7 +11,7 @@ import { buildVectorIndex, compileVectorStatistics, rankVectorCandidates } from 
 import { collectIndexedModels } from '../server/knowledge/scope';
 import { prepareChunk } from '../server/knowledge/retriever';
 import { isControllerCell } from '../server/knowledge/fault-codes';
-import { compiledReader, controllerParts, controllerRowKey, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
+import { compiledReader, controllerParts, controllerRowKey, figureBucket, figureParts, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
 import type { KnowledgeViewManifest } from '../shared/knowledge-view';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
@@ -362,4 +362,21 @@ test('只在单册单机型且控制器、主码、后缀齐全时加载控制�
     data.tableRows[key] = parts;
     assert.equal(controllerParts(data, scope, [code]), undefined);
   }
+});
+
+test('图注仅缩小传输范围，保留同名和碰撞分片，旧版及越界索引回退', () => {
+  const { data } = fixture();
+  const scope = { models: ['b'], manualNumbers: ['OMX'] };
+  const key = '45-3:s:a';
+  const value = figureBucket(key);
+  assert.equal(figureParts(data, scope, key), undefined);
+  data.figures = { OMX: [[0, value], [1, value]] };
+  assert.deepEqual(figureParts(data, scope, key), [0, 1]);
+  data.figures.OMX[0] = [0, (value + 1) % 65536];
+  assert.deepEqual(figureParts(data, scope, key), [1]);
+  assert.deepEqual(figureParts(data, scope, 'n:其它名称'), [0, 1]);
+  assert.equal(figureParts(data, { ...scope, models: [] }, key), undefined);
+  assert.equal(figureParts(data, { ...scope, manualNumbers: ['OMY'] }, key), undefined);
+  data.figures.OMX.push([2, value]);
+  assert.equal(figureParts(data, scope, key), undefined);
 });

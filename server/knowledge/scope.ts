@@ -66,6 +66,13 @@ let indexedEngineNames = new Set<string>();
 // Only a verbatim, verified group title can explain a second model in
 // a lookup. A similar heading, a different ID or any extra words cannot.
 let compactGroupLookups = new Set<string>();
+let vocabularyGeneration = 0;
+
+// Independent archive loads can change the recognized machine vocabulary
+// even while the snapshot backing the retriever remains the same.
+export function referenceVocabulary(id: string): number | undefined {
+  return indexedReferenceIds.has(id) ? vocabularyGeneration : undefined;
+}
 function compactHeadings(chunks: KnowledgeChunk[]) {
   const keys: string[] = [];
   for (const row of chunks) {
@@ -136,13 +143,13 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // Only registered complete IDs are removed; similar unknown models remain visible.
   clean = clean.replace(/(?<![a-z0-9_-])[a-z0-9]+(?:-[a-z0-9]+)+(?![a-z0-9_-])/gi,
     (reference) => indexedReferenceIds.has(reference.toUpperCase()) ? ' '.repeat(reference.length) : reference);
-  // A quoted relay (K301) or the K1 position on a printed diagram is
+  // A quoted relay (K301) or a slot like F1 on a printed diagram is
   // not a second engine/model/issue. Keep the original offsets and retain
   // every independent identity declaration outside the narrow citation.
   if (/图[中里上示注]/.test(clean)) {
     clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*[“「"])(可变速后动力输出轴(?:540|1000)E?|(?:540|1000)E转\/分位置|播种机折叠)(?=[”」"])/gi,
       (_, lead: string, caption: string) => lead + ' '.repeat(caption.length));
-    clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*(?:标号|标记|代号|编号|序号)?\s*)(K\d)(?=\s*(?:表示什么|指什么|代表什么|是啥|是什么|什么意思|对应什么))/gi,
+    clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*(?:标号|标记|代号|编号|序号)?\s*)([A-Z]\d)(?=\s*(?:表示什么|指什么|代表什么|是啥|是什么|什么意思|对应什么))/gi,
       (_, lead: string, slot: string) => lead + ' '.repeat(slot.length));
     clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*[“「"])(K\d{2,3})(?=(?:起动机)?继电器[”」"])/gi,
       (_, lead: string, relay: string) => lead + ' '.repeat(relay.length));
@@ -366,6 +373,7 @@ export function configureModelVocabulary(data: ReturnType<typeof collectIndexedM
     }
   }
   indexedBrands.clear();
+  vocabularyGeneration++;
   indexedReferenceIds = new Set(data.referenceIds);
   // Optional for previous version-1 manifests. Do not keep another edition's
   // questions when reloading an archive without this manual.
@@ -1085,6 +1093,23 @@ export function trialScopeForQuery(query: string) {
 // Some Deere publications print a calendar date in place of an ISSUE code.
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
+  // A printed part name may contain a PTO speed, thread, relay or
+  // pin number that resembles a machine model. Mask only a closed
+  // caption in a standalone reverse question. Identity in the prefix
+  // and any other clauses must remain visible to the scope checks.
+  if (/图[中里上注示]/.test(query)) {
+    query = query.replace(/(图[中里上注示](?:中|里|上)?的?\s*[“「"])([^”」"\r\n]{1,100})(?=[”」"]\s*(?:是哪个标号|在哪一页|在哪页|哪个标号|对应什么标号|是哪个字母)[呢啊]?[?？。！!]*\s*$)/gi,
+      (_, prefix: string, caption: string) => {
+        const slot = /^(?:(?:Softkey,\s*)?PTO Speed\s*(?:540|1000)E?|动力输出轴转速挡\s*(?:540|1000)E?|(?:540|1000) End|F\d+ - Not Used)$/i;
+        const part = /^(?:(?:Spring Locking Pin|弹簧锁销)\s*[(（]L\d+[)）]|[A-Za-z -]+ Relay \(K\d+\)|(?:Load-Sense|Pressure|Return) Port \(M\d+ x [0-9.]+ thread\))$/i;
+        const screw = /^(?:(?:Cap Screw(?: and Washer)?, )?M\d+(?: x \d+){0,2}(?: (?:Flange Head |Hex Head )?Cap Screws?)? \(\d+ (?:Used|per side)\)|M\d+ Cap Screws)$/i;
+        if (slot.test(caption) || part.test(caption) || screw.test(caption)) return prefix + ' '.repeat(caption.length);
+        return prefix + caption
+          .replace(/^电动多功能操纵杆$/, '电控多功能操纵杆')
+          .replace(/\bPin\b(?=$|\s+(?:Diameter|Hole|Outlet|Connector|Shaft|with|and)\b)/gi, '销')
+          .replace(/\b(?:Electrical(?:ly)?|Electric(?=\s+Fuel Shutoff))\b/gi, '电气');
+      });
+  }
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);
   const documentQuery = withoutReferences(query, true);
   const manualNumbers = publicationIdsIn(documentQuery);

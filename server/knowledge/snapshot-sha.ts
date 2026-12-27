@@ -40,9 +40,13 @@ export function hashKnowledgeSnapshotRows(...tables: (readonly unknown[])[]): st
 
 // Part boundaries already carry the exact line separators of the logical
 // index. Feeding each part into the same hash avoids a giant joined string.
-export function hashArchiveParts(parts: readonly string[]): string {
+export function hashArchiveParts(parts: readonly (string | Uint8Array)[]): string {
   const hash = typeof process !== 'undefined' && process.getBuiltinModule?.('node:crypto')?.createHash('sha256');
-  if (!hash) return hashKnowledgeSnapshotInput(parts.join(''));
+  if (!hash) {
+    const decoder = new TextDecoder('utf-8', { ignoreBOM: true });
+    return hashKnowledgeSnapshotInput(parts.map(part =>
+      typeof part === 'string' ? part : decoder.decode(part)).join(''));
+  }
   for (const part of parts) hash.update(part);
   return hash.digest('hex');
 }

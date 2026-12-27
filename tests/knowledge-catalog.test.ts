@@ -54,6 +54,24 @@ function requestCatalog(query: string | URLSearchParams) {
   });
 }
 
+test('model query keeps the original scope for deferred navigation and still rejects a missing model', () => {
+  const brand = catalog.brands.find(row => row.models.length)!;
+  const model = brand.models[0].name;
+  const filters = { brand: brand.name, model, q: '判定范围' };
+  const page = getKnowledgeCatalog(filters);
+  filters.model = 'absent-model';
+  assert.throws(() => getKnowledgeCatalog(filters), RangeError);
+  const full = getKnowledgeCatalog({ brand: brand.name, model });
+  assert.deepEqual(page.selected, full.selected);
+  assert.deepEqual(page.common, full.common);
+  assert.equal(page.library!.query, '判定范围');
+  assert.equal(Object.keys(page).includes('selected'), true);
+  for (const section of [page, page.library, page.library!.entries, page.common, page.selected, page.selected!.entries]) {
+    assert.ok(section && Object.isFrozen(section));
+  }
+  assert.deepEqual(JSON.parse(JSON.stringify(page)), JSON.parse(JSON.stringify({ ...full, library: page.library })));
+});
+
 test('catalogue adds learning and archive counts while preserving archive-only hierarchy and evidence counts', () => {
   assert.equal(catalog.totals.entries, archive.length + 7019);
   assert.equal(catalog.totals.archivedEntries, archive.length);

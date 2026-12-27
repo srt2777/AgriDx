@@ -1,8 +1,9 @@
+import { figureLabelQuery } from '../../server/knowledge/figure-legend';
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
 import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
 import { requestedFaultCodes, asksForPrintedFaultCodeComparison } from '../../server/knowledge/fault-codes';
-import { compiledReader, controllerParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
+import { compiledReader, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
 import { loadAsset } from '../features/knowledge/view-assets';
@@ -53,8 +54,12 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
     if (data.tableRows && !requested.size && !context.faultCodes?.length && !scope.trial &&
         !scope.ambiguous && !scope.identityConflict && !scope.customBuild && scope.models.length === 1 &&
         scope.manualNumbers?.length === 1 && scope.manualIssues?.length === 1) {
-      const rim = rimTreadSubjects(query, scope.models[0]);
-      exact = tableParts(data, scope, requested, rim.size ? rim : sriSpeedSubjects(query));
+      const label = !scope.engineModels?.length && figureLabelQuery(query, scope.models[0]);
+      if (label) exact = figureParts(data, scope, label);
+      if (!exact) {
+        const rim = rimTreadSubjects(query, scope.models[0]);
+        exact = tableParts(data, scope, requested, rim.size ? rim : sriSpeedSubjects(query));
+      }
       if (!exact && scope.brand === '约翰迪尔' && !scope.engineModels?.length &&
           /\d[.．]\d/.test(query) && !asksForPrintedFaultCodeComparison(query)) {
         exact = controllerParts(data, scope, requestedFaultCodes(query, []));
