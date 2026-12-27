@@ -89,14 +89,26 @@ export interface FaultCodeClarification {
   question: string;
 }
 
-/** A P code and an SPN/FMI code may be printed in one row. A different controller or FMI selects a different row. */
+/** A single printed cell must have distinct numbers with one controller. */
+export function isControllerCell(codes: unknown): codes is string[] {
+  return Array.isArray(codes) && codes.length >= 1 && codes.length <= 28 &&
+    codes.every(code => typeof code === 'string' && /^[A-Z][A-Z0-9]{1,7} \d{1,7}\.\d{1,2}$/.test(code)) &&
+    new Set(codes.map(code => code.split(' ')[0])).size === 1 && new Set(codes.map(faultCodeKey)).size === codes.length;
+}
+
+/** A P code may accompany a dotted code. Never infer a numeric range. */
 export function matchesSingleFaultRow(codes: readonly string[], request: FaultCodeQuery): boolean {
   if (request.incomplete) return false;
   const number = faultCodeKey(request.number);
   if (codes.length === 1 && printedSpnFmi.test(codes[0])) {
     return request.spnFmi === true && !request.controller && faultCodeKey(codes[0]) === number;
   }
-  const qualified = codes.find(code => code.includes('.'))?.split(' ');
+  const qualified = codes.find(code => {
+    if (!code.includes('.')) return false;
+    const [controller, value] = code.split(' ');
+    return value && (!request.controller || controller === request.controller) &&
+      (!request.number.includes('.') || faultCodeKey(value) === number);
+  })?.split(' ');
   if (!qualified || request.controller && qualified[0] !== request.controller) return false;
   if (request.number.includes('.')) return Boolean(request.controller || request.spnFmi) && faultCodeKey(qualified[1]) === number;
   return codes.some(code => faultCodeKey(code) === number);

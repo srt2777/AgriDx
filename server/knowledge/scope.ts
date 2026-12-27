@@ -927,6 +927,8 @@ export interface ResolvedScope {
   regionalManualMarket?: keyof typeof regionalManualLabels | 'conflict';
   nonEnglishManual?: boolean;
   incompatibleChineseExport?: boolean;
+  incompatibleChinaEdition?: boolean;
+  incompatibleDtcExport?: boolean;
   confirmedExport?: boolean;
   ambiguous: boolean;
   identityConflict: boolean;
@@ -983,6 +985,7 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
   let serial: string | undefined;
   for (const label of labels) {
     const before = text.slice(0, label.index);
+    if (/(?:没(?:有)?(?:确认|核对|看清)|未(?:确认|核对|看清)|不(?:是|确定|清楚)|并非|可能|好像|大概|估计|记不清|看不清|说不准|疑似|假设|猜的)(?:是|为|这台车的|的|是否是)?\s*$/i.test(before)) return undefined;
     if (/(?:排除|不适用|假设|如果|手册(?:注明|标注|的|上|封面)?|封面|适用|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
     const suffix = text.slice(label.index + label[0].length);
     const pinLabel = /^pin$/i.test(label[0]);
@@ -991,6 +994,7 @@ function explicitMachineSerial(text: string, identifier = machineIdentifier): st
     const actual = value[1].toUpperCase();
     if (serial && serial !== actual) return undefined;
     const after = suffix.slice(value[0].length);
+    if (/^\s*(?:左右|不确定|未核对|可能不对|记不清|没看清|不一定|没核实|没确认|还未确认|我不确定)/.test(after)) return undefined;
     if (new RegExp('^\\s*(?:起|以上|以下|以前|以后|及以|之前|之后|范围|and after|or later|[~～–—至到]|(?:或|和|与|、|，|,|/|or)\\s*' + identifier + '(?![a-z\\d]))', 'i').test(after)) return undefined;
     serial = actual;
   }
@@ -1180,10 +1184,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     /\bX\d{3}[A-Z]\b|\b\d{4}、\s*\d{4}\b/.test(configurationText);
   const frontLoader = (loader.test(configurationText) || loaderConnector) && !absentLoader.test(configurationText) &&
     !/(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|带|装|挂)?(?:该|任何)?装载机|后(?:置|部)?装载机|后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
-  const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出(?:轴|箱)|\s*PTO)|\bfront[ -]PTO\b/i);
+  const frontPtoName = /前(?:置)?(?:动力输出(?:轴|箱)|\s*PTO)|\bfront[ -]PTO\b/i;
   // These Chinese export manuals share the same tests for installed options.
   // The publication, printed issue and serial requirements stay on each record.
-  const pairedChineseManual = brand === '约翰迪尔' && manualNumbers.length === 1 &&
+  const controllerBook = brand === '约翰迪尔' && manualNumbers.length === 1 &&
+    ['OMRE594847', 'OMRE589196', 'OMRE589198', 'OMRE558745', 'OMRE299306',
+      'OMRE321411', 'OMAR276070', 'OMRE346470', 'OMRE560330', 'OMRE317090'].includes(manualNumbers[0]);
+  const pairedChineseManual = controllerBook || brand === '约翰迪尔' && manualNumbers.length === 1 &&
     ['OMRE312193', 'OMRE346368', 'OMAR309179', 'OMRE346369', 'OMAR287624', 'OMAR291051', 'OMAR309197', 'OMRE312223'].includes(manualNumbers[0]);
   // A guess, a question about an option, or a quoted manual heading does
   // not establish that this tractor has the assembly. The fault attached
@@ -1197,6 +1204,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       '|' + option + '\\s*(?:吗|么|呢[？?]|有没有|装没装|配没配|是否配备|不确定|不清楚|记不清|未确认|没装|没配|[?？])', 'i').test(observed);
   };
   const onChineseDiagnosticBook = (name: RegExp) => pairedChineseManual && installed(name);
+  const frontPto = controllerBook ? installed(frontPtoName) : equipmentMentioned(configurationText, frontPtoName);
   const frontAxleSuspension = installed(
     /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
   const frontHitch = installed(/前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
@@ -1231,6 +1239,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const nonEnglishManual = chineseManual || thirdLanguage;
   const incompatibleChineseExport = thirdLanguage || genericEnglishExportEdition ||
     /英文(?:版|手册|说明书)|英语版|\bEnglish[ -](?:language\s+manual|edition)\b|(?:不是|并非|不确定|未核对|未确认|可能|假设)\s*(?:是|是否是|是否)?\s*(?:随车手册|(?:简体)?中文(?:出口)?版|OM[A-Z]+\s*\d+|[A-Z]\d{1,2}版)/i.test(documentQuery);
+  // The number and issue identify the supplied booklet. A Chinese translation
+  // is available for more than one market, so reject conflicting declarations.
+  const conflictingRegion = incompatibleChineseExport || europeanEdition || japaneseEdition ||
+    /(?:欧盟|欧洲|日本|北美|美国|加拿大|俄罗斯|澳洲|澳大利亚|新西兰|南美|墨西哥|阿根廷)(?:版|市场|规格|交付)|美版|日版|欧版|\b(?:North American|US|AU|EU|Japanese|Australian)\s+(?:edition|market)\b/i.test(documentQuery);
+  const incompatibleChinaEdition = conflictingRegion || /出口(?:机型|版|市场)|非国行|\bexport\b|(?:不确定|不是|并非|可能|未确认|没核对|不是按|不清楚|不属于|假设).{0,8}(?:中国|国内|国行|随车手册|OM[A-Z]+[0-9]+)/i.test(documentQuery);
+  const incompatibleDtcExport = conflictingRegion || /国内(?:版|市场|机型)|中国(?:版|市场|机型)|国行|非出口|(?:不确定|不是|并非|可能|未确认|没核对|不清楚|不属于|假设).{0,8}出口/i.test(documentQuery);
   const confirmedExport = /出口(?:机型|版|市场)/.test(documentQuery) &&
     !/(?:不是|并非|不确定|未核对|未确认|可能|假设|不清楚|不属于|不知|没有|国内|国行|中国(?:版|市场)).{0,12}出口|出口.{0,12}(?:国内版|国内市场|中国版|国行|不确定|未确认)/.test(documentQuery);
   const australianMarket = /(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版|\bAustralian\s+(?:edition|market)\b/i;
@@ -1258,7 +1272,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const namedDifferentRegion = /(?:北美|美国|欧洲|欧盟|加拿大|日本|澳大利亚|澳洲|新西兰|俄罗斯|中国|国内)(?:版|市场|交付|规格)|国行|欧版|日版|澳版|\b(?:North American|US|European|Canadian|Japanese|Australian|New Zealand|Russian|Chinese)\s+(?:edition|market)\b/i;
   const regionalManualMarket = regionalCandidates.length > 1 || regionalMarketWithoutConfirmation.test(queryIdentity) ||
     namedDifferentRegion.test(queryIdentity) ? 'conflict' : regionalCandidates[0];
-  const airConditioning = equipmentMentioned(configurationText, /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i);
+  const acName = /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i;
+  const airConditioning = controllerBook ? installed(acName) : equipmentMentioned(configurationText, acName);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|(?:没有|无)(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
@@ -1283,6 +1298,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const omar232114 = manualNumbers.includes('OMAR232114');
   const incompatibleQuad = omar232114 && (/\bCommandQuad\b/i.test(configurationText) ||
     deereIvt.test(configurationText) || deerePowerShift.test(configurationText));
+  const dtcQuad = controllerBook && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText) &&
+    !/\b(?:CommandQuad|e23|e19)\b|手动换[挡档]|动力换[挡档]/i.test(configurationText);
   const deereActiveSeat = /\bActive[ -]?Seat\b|主动座椅/i;
   const deereJdLink = /\bJD\s*Link\b|JDLink远程信息系统/i;
   const deereAutoTrac = /\bAuto\s*Trac\b|自动转向(?:系统)?/i;
@@ -1807,6 +1824,15 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_scu', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/豪华液压控制单元(?:\s*SCU\b)?/i)],
     ['deere_autopowr', manualNumbers[0] === 'OMAR287624' && onChineseDiagnosticBook(/\bAutoPowr\b(?:\s*变速箱)?/i) &&
       !/(?:全)?动力换[挡档]变速箱|手动换[档挡]变速箱|\b(?:PowerShift|e23|e[ -]?19|PowrQuad|AutoQuad|CommandQuad)\b/i.test(configurationText)],
+    ['deere_dtc_sco', controllerBook && installed(/选装(?:的)?选择控制阀控制单元\s*SCO\b/i)],
+    ['deere_dtc_scu', controllerBook && installed(/选择控制阀控制单元\s*SCU\b/i)],
+    ['deere_dtc_hydraulic', controllerBook && installed(/附加液压控制单元\s*SCO\b/i)],
+    ['deere_dtc_roof', controllerBook && installed(/车顶照明控制单元/)],
+    ['deere_dtc_cab_suspension', controllerBook && installed(/驾驶室悬[架挂]/)],
+    ['deere_dtc_air_brakes', controllerBook && installed(/气(?:压)?制动(?:系统)?|气刹/)],
+    ['deere_dtc_power_quad', dtcQuad && installed(powrQuad) && !autoQuad.test(configurationText)],
+    ['deere_dtc_auto_quad', dtcQuad && installed(powrQuad) !== installed(autoQuad) &&
+      !(powrQuad.test(configurationText) && autoQuad.test(configurationText))],
     ['deere_l3_scv', onChineseDiagnosticBook(/选择控制阀|\bSCV\b/i)],
     ['deere_l3_ims', onChineseDiagnosticBook(/农具管理系统|\bIMS\b/i)],
     ['deere_f5_powrquad', deereF5 && equipmentMentioned(configurationText, f5PowrQuad) &&
@@ -1815,9 +1841,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_f5_tls', deereF5 && equipmentMentioned(configurationText, f5Tls) && !deniedOption(f5Tls)],
     ['deere_f5_front_brakes', deereF5 && equipmentMentioned(configurationText, f5Brakes) && !deniedOption(f5Brakes)],
     ['deere_f5_optional_scv', deereF5 && equipmentMentioned(configurationText, f5Valve) && !deniedOption(f5Valve)],
-    ['deere_ivt', (!deereF5 || !f5PowrQuad.test(configurationText) && !f5OtherQuad.test(configurationText)) && brand === '约翰迪尔' && equipmentMentioned(configurationText, deereIvt) &&
+    ['deere_ivt', (!deereF5 || !f5PowrQuad.test(configurationText) && !f5OtherQuad.test(configurationText)) && brand === '约翰迪尔' && installed(deereIvt) &&
       !deniedOption(deereIvt) && !deerePowerShift.test(configurationText) && !deerePtq.test(configurationText)],
-    ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && equipmentMentioned(configurationText, deerePtq) &&
+    ['deere_ptq', !incompatibleQuad && brand === '约翰迪尔' && installed(deerePtq) &&
       !deniedOption(deerePtq) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     ['deere_rear_pto', brand === '约翰迪尔' && installed(deereRearPto) &&
       !deniedOption(deereRearPto)],
@@ -1839,7 +1865,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
   if (j5 && models.length === 1) serviceOptions.push(...j5SpecificationOptions(configurationText, models[0]));
-  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, confirmedExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, incompatibleChinaEdition, incompatibleDtcExport, confirmedExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -1852,6 +1878,10 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   if (chunk.requiredEngineBrand && chunk.requiredEngineBrand !== scope.engineBrand) return undefined;
   if (chunk.requiredEngineFuel && scope.engineFuels?.length && !scope.engineFuels.includes(chunk.requiredEngineFuel)) return undefined;
   const market = chunk.requiredMarket;
+  if (market === 'CN' && (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
+      scope.incompatibleChinaEdition || scope.customBuild)) return undefined;
+  if (chunk.controllerRow && (scope.customBuild || scope.models.length !== 1 || scope.manualNumbers?.length !== 1 ||
+      market === 'EXPORT' && scope.incompatibleDtcExport)) return undefined;
   if ((market === 'AR' || market === 'MX' || market === 'SA') &&
       (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
         scope.nonEnglishManual || scope.regionalManualMarket && scope.regionalManualMarket !== market)) return undefined;

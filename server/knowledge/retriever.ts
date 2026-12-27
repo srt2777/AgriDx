@@ -58,6 +58,8 @@ let manualSeriesScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
 let faultRangeViews: { range: NonNullable<ReturnType<typeof documentedFaultCodeRange>>; chunk: KnowledgeChunk }[] = [];
 let singleRowViews: KnowledgeChunk[] = [];
+const controllerBooks = new Set<string>();
+const controllerModels = new Set<string>();
 let spnFmiTables: KnowledgeChunk[] = [];
 let threeFieldCodeScopes: KnowledgeChunk[] = [];
 let integerCodeScopes: KnowledgeChunk[] = [];
@@ -233,6 +235,13 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   preparedSnapshot = snapshot;
   const manualIds = new Set(snapshot?.manualSourceIds);
   const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
+  controllerBooks.clear();
+  controllerModels.clear();
+  for (const { chunk } of allViews) {
+    if (!chunk.controllerRow || !chunk.requiredManualNumber || referenceVerification(chunk.status) !== 'verified') continue;
+    controllerBooks.add(chunk.requiredManualNumber);
+    for (const key of archiveModelKeys(chunk)) controllerModels.add(key);
+  }
   singleRowViews = allViews.map(item => item.chunk).filter(chunk => chunk.singleFaultRow && referenceVerification(chunk.status) === 'verified');
   const scopes = new Map<string, KnowledgeChunk>();
   for (const item of allViews) {
@@ -417,6 +426,32 @@ export function getFaultCodeDiagnostics(query: string, context: RetrievalContext
   return { ambiguity: evidence?.ambiguity ?? [], clarification: evidence?.clarification };
 }
 
+/**
+ * An unsupported code is a lookup miss, not a diagnosis. Offer a field the
+ * driver can read, without returning any candidate explanation or range.
+ */
+export function unmatchedControllerReading(query: string, context: RetrievalContext) {
+  if (!controllerBooks.size || !/\d{1,7}[.．]\d{1,2}/.test(query) ||
+      !/(?:仪表|屏幕|报码|报错|故障码|错误码|代码|控制单元|控制器|什么(?:意思|含义)|啥意思)/.test(query)) return;
+  const readings = requestedFaultCodes(query, context.faultCodes ?? []);
+  // A bare reading must have a display label. Do not promote an
+  // arbitrary decimal or a quantity to a fault code.
+  const bare = !readings.length && /(?:仪表(?:盘)?报|故障码|报码|错误码)\s*[:：]?\s*(\d{1,7}\.\d{1,2})(?=\s*(?:是什么|什么意思|啥意思|[？?。！!]|$))/.exec(query);
+  const reading = bare ? { number: bare[1], controller: undefined } : readings.length === 1 ? readings[0] : undefined;
+  if (!reading || !/^\d{1,7}\.\d{1,2}$/.test(reading.number)) return;
+  const scope = resolveScope(query, context);
+  if (scope.brand !== '约翰迪尔' || scope.models.length !== 1 || scope.identityConflict || scope.ambiguous) return;
+  if (!controllerModels.has(scope.models[0]) && !scope.manualNumbers?.some(number => controllerBooks.has(number))) return;
+  const code = reading.controller ? reading.controller + ' ' + reading.number : reading.number;
+  if (scope.customBuild) {
+    return { kind: 'modified', code, lead: '改装车要按实际安装的控制器认码。', prompt: '仪表或控制器铭牌上写的厂家和型号是什么？' };
+  }
+  if (!reading.controller) {
+    return { kind: 'digits', code, lead: '这串数字要和控制器代号一起核对。', prompt: '数字左边还有哪些字母或数字？看不到的话，说说同屏的图标也行。' };
+  }
+  return { kind: 'unmatched', code, lead: '暂未匹配到这台车的同版报码行。', prompt: '报码时车有什么变化，还是只有仪表提示？' };
+}
+
 /** Look up the missing field only. No code meaning, limit or source is
  * returned. A subsequent answer must still pass the normal retrieval gate. */
 export function nextControllerQuestion(request: FaultCodeQuery, query: string, context: RetrievalContext) {
@@ -424,12 +459,14 @@ export function nextControllerQuestion(request: FaultCodeQuery, query: string, c
   if (!request.controller || !candidates || !context.model || !context.brand || context.faultCodes?.length) return;
   const scope = resolveScope(query, context);
   if (scope.models.length !== 1 || scope.manualNumbers?.length !== 1 || new Set(scope.manualIssues).size !== 1 ||
-      scope.incompatibleChineseExport || scope.regionalManualMarket || scope.electric) return;
+      scope.incompatibleChineseExport || scope.electric) return;
   const questions = new Map<string, { text: string; options?: string[] }>();
   for (const { chunk, controller } of candidates) {
+    if (scope.regionalManualMarket && !(chunk.controllerRow && chunk.requiredMarket === 'CN')) continue;
     if (!chunk.singleFaultRow || controller !== request.controller || !chunk.faultCodes ||
         !matchesSingleFaultRow(chunk.faultCodes, request) || chunk.entryType === '资料核验' ||
-        chunk.requiredMarket !== 'EXPORT' || !chunk.version?.includes('简体中文出口版') ||
+        !(chunk.requiredMarket === 'EXPORT' && chunk.version?.includes('简体中文出口版') ||
+          chunk.controllerRow && chunk.requiredMarket === 'CN' && chunk.version?.includes('中国版')) ||
         chunk.requiredManualNumber !== scope.manualNumbers[0] || chunk.requiredManualIssue !== scope.manualIssues?.[0] ||
         referenceVerification(chunk.status) !== 'verified' ||
         !(chunk.status?.startsWith('自动复核通过') || chunk.status === '引用选页已核对。')) continue;
@@ -443,7 +480,9 @@ export function nextControllerQuestion(request: FaultCodeQuery, query: string, c
       delete identity.maximumMachineSerial;
     }
     if (archiveApplicability(identity, scope) !== 'matched') continue;
-    const option = chunk.requiredAttachment === 'front_hitch' && !scope.frontHitch ||
+    const option = chunk.controllerRow && (chunk.requiredAttachment === 'front_pto' && !scope.frontPto ||
+        chunk.requiredAttachment === 'air_conditioning' && !scope.airConditioning) ? chunk.requiredAttachment :
+      chunk.requiredAttachment === 'front_hitch' && !scope.frontHitch ||
         chunk.requiredAttachment === 'front_axle_suspension' && !scope.frontAxleSuspension
       ? chunk.requiredAttachment : chunk.requiredServiceOption && !scope.serviceOptions?.includes(chunk.requiredServiceOption)
         ? chunk.requiredServiceOption : undefined;
@@ -546,8 +585,16 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
     const isDisplayCode = request.number.startsWith('ERROR-');
     const isThreeFieldCode = request.number.includes('/');
     const known = chunksByFaultNumber.get(isDotted ? faultCodeKey(request.number) : request.number);
+    // With missing serial or a stated market, a legacy row without a book
+    // must not stand in for the driver's as-yet unidentified controller book.
+    const needsEdition = isDotted && !scope.manualNumbers?.length && scope.models.length === 1 &&
+      (!scope.machineSerial || /(?:中国版|国行|出口版|出口市场)/.test(query)) && known?.some(({ controller, chunk }) =>
+        chunk.controllerRow && controller === request.controller && chunk.brand === scope.brand &&
+        archiveModelKeys(chunk).includes(scope.models[0]));
     const eligible = (known ?? []).flatMap(({ controller, chunk }) => {
+      if (needsEdition && !chunk.requiredManualNumber) return [];
       if (chunk.entryType === '资料核验' && (!compareOriginal || !request.controller)) return [];
+      if (chunk.controllerRow && requests.some(item => !item.controller)) return [];
       if (chunk.singleFaultRow) {
         if (!requests.every(item => matchesSingleFaultRow(chunk.faultCodes!, item)) || archiveApplicability(chunk, scope) !== 'matched') return [];
       } else if (request.controller && controller !== request.controller) return [];

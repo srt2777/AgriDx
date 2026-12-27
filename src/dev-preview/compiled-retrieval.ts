@@ -1,7 +1,8 @@
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
 import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
-import { compiledReader, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
+import { requestedFaultCodes, asksForPrintedFaultCodeComparison } from '../../server/knowledge/fault-codes';
+import { compiledReader, controllerParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
 import { loadAsset } from '../features/knowledge/view-assets';
@@ -54,6 +55,10 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
         scope.manualNumbers?.length === 1 && scope.manualIssues?.length === 1) {
       const rim = rimTreadSubjects(query, scope.models[0]);
       exact = tableParts(data, scope, requested, rim.size ? rim : sriSpeedSubjects(query));
+      if (!exact && scope.brand === '约翰迪尔' && !scope.engineModels?.length &&
+          /\d[.．]\d/.test(query) && !asksForPrintedFaultCodeComparison(query)) {
+        exact = controllerParts(data, scope, requestedFaultCodes(query, []));
+      }
     }
     const selection = exact ?? relevantParts(data, scope, requested,
       scope.trial ? undefined : profile => !!archiveApplicability(profile, scope));

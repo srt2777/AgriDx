@@ -38,7 +38,7 @@ import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegrati
 import { identifyPlannerTopic, isPlannerTopic, plannerStepAliases } from './plannerPlans';
 import type { PlannerCheckpoint, PlannerCheckpointCommit } from '../memory/store';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { manualEntryViews, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, type KnowledgeChunk } from '../knowledge/retriever';
+import { manualEntryViews, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, unmatchedControllerReading, type KnowledgeChunk } from '../knowledge/retriever';
 import { buildRoleFlow } from '../knowledge/roles';
 import { memoryPrompt, recentMessages } from '../memory/context';
 import type { LlmRouter } from '../llm/router';
@@ -421,7 +421,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       !clarificationNeeded && !retrieved.some(chunk => chunk.singleFaultRow);
     const codeDetail = needsCodeDetail && !skipRetrieval && !dependencies.retrieve
       ? nextControllerQuestion(controller, query, scope) : undefined;
-    const missingCodeScope = needsCodeDetail &&
+    const readingMiss = canIntake && !stopReason && !skipRetrieval && !dependencies.retrieve &&
+      !faultCodeAmbiguity.length && !faultCodeClarification && !retrieved.some(chunk => chunk.faultCodes?.length) &&
+      !planner?.questions?.length ? unmatchedControllerReading(lookupQuestion, scope) : undefined;
+    const missingCodeScope = !!readingMiss || needsCodeDetail &&
       (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery) ||
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
@@ -677,6 +680,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       if (sri?.question && reply.supportLevel === 'reference_only' && displayed[0]?.entryId?.includes('-SRI-')) {
         reply.topic = scope.model + ' 挡位车速';
+      }
+      if (readingMiss && (!controller || readingMiss.kind !== 'unmatched') &&
+          route.route === 'local' && !reply.causes.length && !reply.suggestions.some(item => item.kind === 'professional')) {
+        return { ...reply, topic: readingMiss.code, supportLevel: 'none' as const, suggestions: [], background: undefined,
+          understanding: readingMiss.code + '。' + readingMiss.lead,
+          questions: [{ text: readingMiss.prompt }], sourceNote: '只看已经记录的提示，不用重新开机。' };
       }
       if (controller && missingCodeScope &&
           (route.route === 'local' || route.route === 'clarify' && route.reason === 'identity_required') &&

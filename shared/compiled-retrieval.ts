@@ -107,9 +107,28 @@ export function tableParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, '
   // diagram, axle and position, so another row can never stand in for it.
   const ids = direct === undefined && cell.startsWith('轮辋表型') && cell.includes('＋轮辋胎号')
     ? data.tableRows[rimTyreKey(manual, cell)] : direct;
+  return modelParts(data, scope.models[0], ids);
+}
+
+export function controllerRowKey(manual: string, controller: string) {
+  return manual + '｜控制器' + controller;
+}
+
+/** All rows of the named controller, including alternative editions. This
+ * narrows asset reads only. Applicability and exact codes are checked later. */
+export function controllerParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, 'models' | 'manualNumbers'>,
+  requests: readonly { controller?: string; number: string; incomplete?: boolean }[]) {
+  if (!data.tableRows || scope.models.length !== 1 || scope.manualNumbers?.length !== 1 ||
+      requests.length !== 1 || !requests[0].controller || requests[0].incomplete ||
+      !/^[0-9]{1,7}[.][0-9]{1,2}$/.test(requests[0].number)) return;
+  const key = controllerRowKey(scope.manualNumbers[0], requests[0].controller);
+  return modelParts(data, scope.models[0], data.tableRows[key]);
+}
+
+function modelParts(data: CompiledRetrieval, model: string, ids?: number[]) {
   if (!Array.isArray(ids) || !ids.length || ids.some((i, at) =>
     !Number.isSafeInteger(i) || !data.ranges[i] || at && i <= ids[at - 1])) return;
-  const candidates = ids.filter(i => data.ranges[i].models.includes(scope.models[0]));
+  const candidates = ids.filter(i => data.ranges[i].models.includes(model));
   return candidates.length ? candidates : undefined;
 }
 

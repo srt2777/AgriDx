@@ -14,7 +14,7 @@ import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import type { ArchiveSource } from '../../server/knowledge/archive';
 import { rimTreadIndexKey } from '../../server/knowledge/rim-tread';
 import { sriSpeedIndexKeys } from '../../server/knowledge/sri-speed';
-import { packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
+import { controllerRowKey, packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
 
 /** Compile only public, validated evidence. Neither diagnostic questions nor
  * browser sessions are inputs, and no original PDF is embedded. */
@@ -71,9 +71,14 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     const fact = editions.map(view => packView(prepareChunk(view), profiles, ids));
     // Include secondary manuals as well as the main one. A table row may
     // straddle a shard boundary and each edition may list different models.
-    for (const [profile, , terms] of fact) {
+    for (const [profile, evidence, terms] of fact) {
       const manual = profiles[profile][0].requiredManualNumber;
       if (!manual) continue;
+      if (profiles[profile][0].controllerRow && evidence.faultCodes?.length) {
+        const key = controllerRowKey(manual, evidence.faultCodes[0].split(' ')[0]);
+        const ids = tableRows[key] ??= [];
+        if (ids.at(-1) !== parts.length) ids.push(parts.length);
+      }
       const rim = rimTreadIndexKey(terms.requiredSubjects);
       const keys = rim ? [rim] : sriSpeedIndexKeys(terms.requiredSubjects);
       for (const key of keys ?? []) {

@@ -9,7 +9,7 @@ import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn, serialIsInEdition } from './scope';
 import { isArchiveId } from './evidence';
-import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
+import { documentedFaultCodes, documentedSpnFmiRows, isControllerCell } from './fault-codes';
 import { trialSampleFor } from './trial-reports';
 
 const ARCHIVE_ROOT = path.resolve(process.cwd(), '知识库/整理后的知识库');
@@ -25,6 +25,7 @@ const NON_DIAGNOSTIC_ENTRY_TYPES = ['系统适用边界', '资料索引', '资�
 interface EvidenceScope {
   source_id: string;
   same_row_codes?: string[];
+  controller_row_codes?: string[];
   engine_model?: string;
   required_engine_serial_range?: KnowledgeChunk['requiredEngineSerialRange'];
   required_engine_brand?: '上柴' | '东方红';
@@ -252,7 +253,7 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
       source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
     throw new Error('条目指定版次与来源不符：' + id);
   }
-  if (entry.required_market !== undefined && (!['AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA', 'EXPORT'].includes(entry.required_market) ||
+  if (entry.required_market !== undefined && (!['AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA', 'EXPORT', 'CN'].includes(entry.required_market) ||
       !entry.models?.length || !entry.required_manual_number || source.required_market && source.required_market !== entry.required_market)) {
     throw new Error(`条目市场限定须注明精确机型、手册编号并符合来源范围：${id}`);
   }
@@ -276,6 +277,23 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
       throw new Error('SPN/FMI 原表须有精确机型、单一已核物理页及印刷页：' + entry.entry_id);
     }
     faultCodes = rows.map(row => row.code);
+  }
+  if (entry.controller_row_codes !== undefined) {
+    const codes = entry.controller_row_codes;
+    const points = text.split('\n').filter(line => line.startsWith('- 手册要点：'));
+    const labels = text.split('\n').filter(line => /^[-*]\s+(?:诊断)?故障码[：:]/.test(line));
+    if (!isControllerCell(codes) || entry.same_row_codes !== undefined || rows.length ||
+        entry.entry_type !== '维护/故障知识' || !entry.models?.length || !entry.required_manual_number ||
+        !entry.required_manual_issue || entry.required_manual_issue !== source.required_manual_issue ||
+        !source.minimum_machine_serial || source.allow_reference_without_machine_serial ||
+        !source.required_market || !['CN', 'EXPORT'].includes(source.required_market) ||
+        !source.manual_pdf_pages || !pages?.printed || !pages.pdf || !source.verified_pdf_pages?.[pages.pdf] ||
+        !/^PDF物理第[1-9]\d*页，印刷第\d+-\d+页$/.test(entry.locator) ||
+        labels.length !== 1 || labels[0] !== '- 故障码：' + codes.join('、') ||
+        points.length !== 1 || !points[0].startsWith('- 手册要点：' + (codes.length === 1 ? codes[0] : '本栏各码') + ' 对应“') ||
+        faultCodes.length !== codes.length || faultCodes.some((code, i) => code !== codes[i])) {
+      throw new Error('控制器码栏须逐码对应同一原表行、版次和已核页码：' + entry.entry_id);
+    }
   }
   if (entry.same_row_codes !== undefined) {
     const codes = entry.same_row_codes;
@@ -331,7 +349,8 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     sourceTitle: source.title,
     sourceDocumentType: source.document_type,
     ...(faultCodes.length ? { faultCodes } : {}),
-    ...(entry.same_row_codes ? { singleFaultRow: true as const } : {}),
+    ...(entry.same_row_codes || entry.controller_row_codes ? { singleFaultRow: true as const } : {}),
+    ...(entry.controller_row_codes ? { controllerRow: true as const } : {}),
     ...(rows.length ? { spnFmiTable: true as const } : {}),
     ...(faultCodes.length && /^- 报码释义：[A-Z][A-Z0-9]+[ \t]+\d+\.\d+/m.test(text) ? { controllerCodeTable: true as const } : {}),
     pages,
@@ -342,7 +361,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
-  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'corroborates_web_source']);
+  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'controller_row_codes', 'corroborates_web_source']);
 
 // A shared rim reading can be on different pages for different models.
 // One page may be a data row for one model and a footnote for another.
@@ -425,6 +444,13 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       throw new Error(`分册证据来源、机型或字段无效：${entry.entry_id}/${edition.source_id}`);
     }
     validateEvidenceScope(edition, source, entry.entry_id);
+    if (entry.controller_row_codes !== undefined || edition.controller_row_codes !== undefined) {
+      if (!isControllerCell(edition.controller_row_codes) ||
+          JSON.stringify(edition.controller_row_codes) !== JSON.stringify(entry.controller_row_codes) ||
+          !primaryText.split('\n').includes('- 手册要点：' + edition.summary)) {
+        throw new Error('分册控制器码栏、显示项和说明必须逐项与已核主行一致：' + entry.entry_id);
+      }
+    }
     const webSupplement = edition.corroborates_web_source === true;
     if (edition.corroborates_web_source !== undefined) {
       const primaryKeys = new Set(primaryModels.map(archiveModelKey));
@@ -499,6 +525,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
         line.slice(boundaryLabel.length).split('｜', 1)[0].split(/[＋、]/).includes(code)))
       : [];
     const text = [`- 手册要点：${edition.summary}`, ...editionFigures,
+      ...(edition.controller_row_codes ? ['- 故障码：' + edition.controller_row_codes.join('、')] : []),
       ...(comparisonCodes.length ? [`- 故障码：${comparisonCodes.join('、')}`] : []),
       ...(troubleshooting.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       (sameCell ? prefix : citation).replace('- 分册依据：', '- 依据 ')].join('\n');
@@ -662,7 +689,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const exportLabel = source.version.includes('简体中文出口版') ? '简体中文出口版' : '英文出口版';
-      const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : market === 'EXPORT' ? exportLabel : undefined;
+      const regionalLabel = market === 'AR' ? '阿根廷版' : market === 'MX' ? '墨西哥及出口版' : market === 'SA' ? '南美洲版' : market === 'EXPORT' ? exportLabel : market === 'CN' ? '中国版' : undefined;
       const identifiable = regionalLabel ? source.version.includes(regionalLabel) && sourceManuals(source).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'AU' ? /澳大利亚版/.test(source.version) :
         market === 'NA' ? /北美(?:出口)?版/.test(source.version) && sourceManuals(source).some(id => /^OM[A-Z]+\d+$/.test(id)) :

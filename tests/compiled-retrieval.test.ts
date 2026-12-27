@@ -10,7 +10,8 @@ import test from 'node:test';
 import { buildVectorIndex, compileVectorStatistics, rankVectorCandidates } from '../server/knowledge/vectorRecall';
 import { collectIndexedModels } from '../server/knowledge/scope';
 import { prepareChunk } from '../server/knowledge/retriever';
-import { compiledReader, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
+import { isControllerCell } from '../server/knowledge/fault-codes';
+import { compiledReader, controllerParts, controllerRowKey, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
 import type { KnowledgeViewManifest } from '../shared/knowledge-view';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
@@ -327,5 +328,38 @@ test('完整表格问题按同册同行加载跨片位置，其他查询沿用�
   for (const part of [[1, 0], [0, 0], [-1], [0, 2], []]) {
     data.tableRows[key] = part;
     assert.equal(tableParts(data, scope, new Set(), fields), undefined);
+  }
+});
+
+test('控制器码组须在同栏，控制器、数值去重与内容长度都受限', () => {
+  assert.equal(isControllerCell(['ECU 000651.05', 'ECU 000656.13']), true);
+  assert.equal(isControllerCell(Array.from({ length: 28 }, (_, i) => 'HCU ' + (201 + i) + '.04')), true);
+  for (const invalid of [undefined, [], ['1550.5'], ['ECU 651.5', 'ECU 000651.05'],
+    ['ECU 651.5', 'ICU 651.5'], ['ECU 651.5-656.13'], ['ECU 651.123'], ['ECU 651.5', 651.6],
+    Array.from({ length: 29 }, (_, i) => 'ACU ' + i + '.04')]) {
+    assert.equal(isControllerCell(invalid), false);
+  }
+});
+
+test('只在单册单机型且控制器、主码、后缀齐全时加载控制器分片', () => {
+  const { data } = fixture();
+  const scope = { models: ['b'], manualNumbers: ['OMRE594847'] };
+  const code = { controller: 'ECU', number: '000656.13' };
+  const key = controllerRowKey(scope.manualNumbers[0], code.controller);
+  assert.equal(controllerParts(data, scope, [code]), undefined);
+  data.tableRows = { [key]: [0, 1] };
+  for (const range of data.ranges) range.models = ['b'];
+  assert.deepEqual(controllerParts(data, scope, [code]), [0, 1]);
+  data.ranges[1].models = ['a'];
+  assert.deepEqual(controllerParts(data, scope, [code]), [0]);
+  for (const request of [[], [code, code], [{ ...code, controller: 'ICU' }], [{ ...code, number: '000656' }],
+    [{ number: code.number }], [{ ...code, incomplete: true }]]) assert.equal(controllerParts(data, scope, request), undefined);
+  for (const ask of [{ models: ['a', 'b'] }, { models: ['c'] }, { manualNumbers: ['OMRE589196'] },
+    { manualNumbers: [...scope.manualNumbers, 'OMRE589196'] }]) {
+    assert.equal(controllerParts(data, { ...scope, ...ask }, [code]), undefined);
+  }
+  for (const parts of [[], [0, 0], [1, 0], [-1], [2], [0.1]]) {
+    data.tableRows[key] = parts;
+    assert.equal(controllerParts(data, scope, [code]), undefined);
   }
 });

@@ -164,7 +164,7 @@ function unavailableDetail(text: string) {
 function editionAnswer(text: string) {
   if (manualNumbersIn(text).length !== 1) return false;
   const rest = text.normalize('NFKC').replace(/\bOM[A-Z]+[ -]?\d+[A-Z]?\b/ig, '')
-    .replace(/简体中文|简中|中文|英文|英语|英语版|出口|北美|欧洲|手册|操作|说明书|随车|编号|版本|印次|版|补充|就是|上面|写着|是|的|[\s.,。:：]/g, '');
+    .replace(/简体中文|简中|中文|英文|英语|英语版|出口|中国版|国内版|北美|欧洲|手册|操作|说明书|随车|编号|版本|印次|版|补充|就是|上面|写着|是|的|[\s.,。:：]/g, '');
   return /^(?:[A-Z]\d)?$/i.test(rest);
 }
 
@@ -259,6 +259,7 @@ export function resolveDiagnosticContext(
     const corrected = correctionText(message.content.trim());
     const declaration = removeDeniedIdentities(corrected, switchedMachine ? scope : { ...explicitScope, ...scope });
     const text = declaration.text;
+    const lastDeclaration = currentDeclaration;
     currentDeclaration = text;
     for (const field of declaration.denied) pendingIdentity.add(field);
     if (declaration.denied.has('brand') && scope.model) pendingIdentity.add('model');
@@ -280,7 +281,14 @@ export function resolveDiagnosticContext(
       const knownModel = scope.model || (switchedMachine ? undefined : explicitScope.model);
       const last = history[index - 1];
       const prompt = last?.role === 'assistant' ? last.content : undefined;
-      const reading = symptoms[0];
+      // The symptom tokenizer intentionally removes the cover and serial.
+      // When the full code and booklet were already in one user message,
+      // bind the very next answer to that original declaration. A switch,
+      // another code, a denial or a non-field answer must not inherit it.
+      const original = manualNumbersIn(lastDeclaration).length === 1 && !manualNumbersIn(symptoms[0]).length
+        ? controllerReport(lastDeclaration) : undefined;
+      const reading = original && original.controller === code.controller && original.number === code.number
+        ? lastDeclaration : symptoms[0];
       // Chat option buttons send the same short answer with a UI prefix.
       // Strip it only for the pending code's literal field parsers.
       const detail = text.replace(/^补充[：:]\s*/, '');
