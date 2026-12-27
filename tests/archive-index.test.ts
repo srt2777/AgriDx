@@ -120,3 +120,16 @@ test('6110M 查阅原编号时区分印次与实车型号，旧版次和未通�
     assert.deepEqual(retrieve(query, 3, model), [], query);
   }
 });
+
+test('挡泥板条目只允许按完整适用范围单独查阅，不能用 ID 代替查表条件', () => {
+  loadKnowledgeBase();
+  const model = { brand: '约翰迪尔', model: '6110R', machineType: '拖拉机' };
+  const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001';
+  const question = '欧洲版，查阅 ' + id + '，随车手册 OMAL225902 L1';
+  assert.equal(retrieve(question, 1, model)[0]?.entryId, id);
+  assert.equal(retrieve('版次 L1，' + question, 1, model)[0]?.entryId, id);
+  for (const query of ['版次 L2，' + question, question + '，怎么拆', question + '，要调多少', question + '，前轮距 174 厘米',
+    question.replace('欧洲版', '北美版'), question.replace(' L1', ' L2'), '查阅 ' + id]) {
+    assert.deepEqual(retrieve(query, 3, model), [], query);
+  }
+});
