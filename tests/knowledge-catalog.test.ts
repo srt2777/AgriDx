@@ -1,6 +1,6 @@
+import { readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import assert from 'node:assert/strict';
 import http from 'node:http';
-import { readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
 import type { CatalogCounts, CatalogEntry, KnowledgeCatalog } from '../shared/knowledge-catalog';
 import { KNOWLEDGE_ROLES } from '../shared/knowledge-catalog';
@@ -148,7 +148,7 @@ test('series ranges, missing manuals and navigation systems remain distinct from
 });
 
 test('every advertised part has matching evidence and counts are independently deduplicated', () => {
-  const hierarchy: { entries: HierarchyRecord[] } = JSON.parse(readFileSync('知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json', 'utf8'));
+  const hierarchy: { entries: HierarchyRecord[] } = JSON.parse(readArchiveHierarchy('知识库/整理后的知识库/农用拖拉机知识库'));
   const byId = new Map(hierarchy.entries.map(record => [record.entry_id, record]));
   const sourceModels = new Map(sources.map(source => [source.source_id, source.model]));
   const expected = new Map<string, Set<string>>();

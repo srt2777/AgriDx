@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { iterateArchiveEntryParts } from '../server/knowledge/archive-index.mjs';
+import { iterateArchiveEntryParts, readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import { isMain, main, rootDir } from './lib/process.mjs';
 
 // 知识库独立版本：YYYY.MM.N，与项目 SemVer 分开。内容哈希变了而 kb_version 未升即报错。
@@ -55,7 +55,8 @@ export function archiveVersionState(indexDirectory) {
 export function computeKbState(dir = rootDir) {
   const entries = archiveVersionState(path.join(dir, KB_ROOT));
   const content_hash = Object.fromEntries(Object.entries(FILES).map(([key, rel]) =>
-    [key, key === 'entries' ? entries.digest : sha(text(dir, rel))]));
+    [key, key === 'entries' ? entries.digest : sha(key === 'hierarchy'
+      ? readArchiveHierarchy(path.join(dir, KB_ROOT)).replace(/\r\n/g, '\n') : text(dir, rel))]));
   const md = markdownFiles(dir, KB_ROOT).sort();
   content_hash.markdown = sha(md.map(rel => `${rel}\n${sha(text(dir, rel))}`).join('\n'));
   const learningMd = markdownFiles(dir, 'docs/tractor-knowledge').sort();

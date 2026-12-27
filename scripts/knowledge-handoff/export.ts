@@ -1,3 +1,4 @@
+import { readArchiveHierarchy } from '../../server/knowledge/archive-index.mjs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -82,7 +83,7 @@ async function main() {
   const kb = JSON.parse(read(KB_VERSION_FILE));
   validateKbVersion(kb, computeKbState());
   const { chunks, sources, indexTexts } = loadArchive(undefined, { configureModels: false });
-  const hierarchy = read(KB_ROOT + '/hierarchy.json');
+  const hierarchy = readArchiveHierarchy(KB_ROOT).replace(/\r\n/g, '\n');
   const snapshot = computeSnapshotSha256FromContents({ 'hierarchy.json': hierarchy,
     'entries.jsonl': indexTexts['entries.jsonl'].replace(/\r\n/g, '\n'), 'sources.json': indexTexts['sources.json'].replace(/\r\n/g, '\n') });
   const navigation = JSON.parse(hierarchy);

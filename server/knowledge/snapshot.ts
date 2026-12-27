@@ -1,3 +1,4 @@
+import { readArchiveHierarchy } from './archive-index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { readSnapshotArchive } from './archive';
@@ -128,7 +129,7 @@ function splitByHeading(relPath: string, content: string): KnowledgeChunk[] {
 // Share only the validated immutable archive and its derived catalog. Metadata,
 // semantic report, learned entries and ordinary files are read for every reload.
 function readCatalogInputs() {
-  const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json')).toString('utf8');
+  const hierarchyText = readArchiveHierarchy(INDEX_ROOT);
   const hierarchyDigest = hashKnowledgeSnapshotInput(hierarchyText);
   const commonText = fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8');
   const commonDigest = hashKnowledgeSnapshotInput(commonText.replace(/\r\n/g, '\n'));

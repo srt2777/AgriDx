@@ -1,3 +1,4 @@
+import { readArchiveHierarchy } from './server/knowledge/archive-index.mjs';
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { getKnowledgeCatalog } from './server/knowledge/catalog.ts';
@@ -5,7 +6,7 @@ import { getKnowledgeCatalog } from './server/knowledge/catalog.ts';
 // Run from the target checkout with node --import tsx --input-type=module - batch.jsonl < this-file.
 const rows = readFileSync(process.argv[2], 'utf8').trim().split('\n').map(JSON.parse);
 const directory = '知识库/整理后的知识库/农用拖拉机知识库';
-const hierarchy = JSON.parse(readFileSync(directory + '/hierarchy.json', 'utf8'));
+const hierarchy = JSON.parse(readArchiveHierarchy(directory));
 const sourceModels = new Map(JSON.parse(readFileSync(directory + '/sources.json', 'utf8'))
   .map(source => [source.source_id, source.models ?? []]));
 const links = new Map(hierarchy.entries.map(row => [row.entry_id, row.components]));

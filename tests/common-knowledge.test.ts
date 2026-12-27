@@ -1,3 +1,4 @@
+import { readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
@@ -92,7 +93,7 @@ test('显式配置、驱动与排放只返回有相同元数据的证据，未�
 });
 
 test('通用关联拒绝虚构依据、错误组件、资料背景与重复编号', () => {
-  const hierarchy = JSON.parse(fs.readFileSync(`${root}/hierarchy.json`, 'utf8'));
+  const hierarchy = JSON.parse(readArchiveHierarchy(root));
   const validate = (input: CommonFrameworkDefinition) => {
     // Include every linked record of the actual input, including any mutated ID.
     const ids = new Set(input.links.map(link => link.entryId));

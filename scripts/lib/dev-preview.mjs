@@ -3,22 +3,26 @@ import path from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { rootDir } from './process.mjs';
 import { readSemanticReport } from './semantic-report.mjs';
-import { archiveEntryFiles } from '../../server/knowledge/archive-index.mjs';
+import { archiveEntryFiles, readArchiveHierarchy } from '../../server/knowledge/archive-index.mjs';
 
 /** Collect indexed Markdown and its indexes; exclude secrets and original manuals. */
 export function createKnowledgeSnapshot(root = rootDir) {
   const index = '知识库/整理后的知识库/农用拖拉机知识库';
   const snapshot = {};
-  const add = (relative) => {
+  const read = (relative) => {
     const file = realpathSync(path.resolve(root, relative));
     const boundary = path.relative(realpathSync(root), file);
     if (boundary.startsWith(`..${path.sep}`) || boundary === '..' || path.isAbsolute(boundary)) {
       throw new Error(`Knowledge snapshot escapes the checkout: ${relative}`);
     }
-    snapshot[`/${relative.replace(/\\/g, '/')}`] = readFileSync(file).toString('utf8');
+    return readFileSync(file).toString('utf8');
+  };
+  const add = (relative) => {
+    snapshot[`/${relative.replace(/\\/g, '/')}`] = read(relative);
   };
   const entryFiles = archiveEntryFiles(path.join(root, index)).map(name => `${index}/${name}`);
-  for (const file of [...entryFiles, `${index}/entry-roles.jsonl`, `${index}/sources.json`, `${index}/hierarchy.json`, `${index}/通用框架.json`]) add(file);
+  for (const file of [...entryFiles, `${index}/entry-roles.jsonl`, `${index}/sources.json`, `${index}/通用框架.json`]) add(file);
+  snapshot[`/${index}/hierarchy.json`] = readArchiveHierarchy(path.join(root, index), name => read(`${index}/${name}`));
   // Public metadata travels with the same immutable browser snapshot as the catalog.
   for (const file of ['kb-version.json', '采集记录/拖拉机手册清点.json']) {
     if (existsSync(path.join(root, index, file))) add(`${index}/${file}`);

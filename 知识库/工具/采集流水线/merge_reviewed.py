@@ -10,7 +10,7 @@ import sys
 import unicodedata
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from archive_index import archive_entry_rows, plan_archive_append
+from archive_index import archive_entry_rows, plan_archive_append, plan_hierarchy_append
 
 
 KNOWLEDGE = Path('知识库')
@@ -153,10 +153,9 @@ def prepare(repo, packages):
     if unsupported_links:
         raise ValueError('组件未知或零件缺少正文依据:\n' + '\n'.join(unsupported_links))
 
-    hierarchy['entries'].extend(new_links)
+    output_files.update(plan_hierarchy_append(repo / INDEX, new_links))
     output_files.update(plan_archive_append(repo / INDEX, new_entries))
-    for path, value in [(sources_path, list(sources.values())), (hierarchy_path, hierarchy)]:
-        output_files[path] = (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+    output_files[sources_path] = (json.dumps(list(sources.values()), ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     return output_files, {
         'entries': len(new_entries), 'sources': len({entry['source_id'] for entry in new_entries}),
         'archive_total': len(prior_entries), 'entry_ids': [entry['entry_id'] for entry in new_entries],
@@ -173,7 +172,8 @@ def main():
     if args.write:
         for path, content in files.items():
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(content)
+            with path.open('xb' if path.parent.name == 'hierarchy.d' else 'wb') as stream:
+                stream.write(content)
     print(json.dumps({**report, 'written': args.write}, ensure_ascii=False, indent=2))
 
 

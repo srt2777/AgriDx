@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 from common import model_id, normalized, page_text, sha256_file, unique
-from archive_index import append_archive_entries
+from archive_index import append_archive_entries, archive_hierarchy, append_hierarchy_links
 
 REPO = Path(__file__).resolve().parents[3]
 INDEX = REPO / '知识库/整理后的知识库/农用拖拉机知识库'
@@ -69,7 +69,7 @@ def promote(staged, html_dir):
     sources = json.loads((INDEX / 'sources.json').read_text(encoding='utf-8'))
     existing = {source['source_id'] for source in sources}
     roles_path = INDEX / 'entry-roles.jsonl'
-    hierarchy = json.loads((INDEX / 'hierarchy.json').read_text(encoding='utf-8'))
+    hierarchy = archive_hierarchy(INDEX)
     known_entries = {item['entry_id'] for item in hierarchy['entries']}
     new_entries, new_roles, new_links = [], [], []
     ORIGIN.mkdir(parents=True, exist_ok=True)
@@ -167,9 +167,7 @@ def promote(staged, html_dir):
             handle.write('\n')
         for item in queued:
             handle.write(json.dumps(item, ensure_ascii=False) + '\n')
-    hierarchy['updated_at'] = '2026-10-28'
-    hierarchy['entries'].extend(new_links)
-    (INDEX / 'hierarchy.json').write_text(json.dumps(hierarchy, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    append_hierarchy_links(INDEX, new_links, '2026-10-28')
     print(json.dumps({'sources': len(grouped(rows)), 'entries': len(new_entries), 'roles': len(new_roles)}, ensure_ascii=False))
 
 

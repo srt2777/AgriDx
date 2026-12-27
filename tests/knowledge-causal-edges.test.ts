@@ -9,7 +9,7 @@ import { readCatalogRelations } from '../server/knowledge/relations';
 import { computeSnapshotSha256, computeSnapshotSha256FromContents, hashKnowledgeSnapshotRows } from '../server/knowledge/snapshot-sha';
 import { createHash } from 'node:crypto';
 import { sha256Hex, sha256TextParts } from '../shared/sha256';
-import { archiveEntryFiles, readArchiveEntryParts } from '../server/knowledge/archive-index.mjs';
+import { archiveEntryFiles, readArchiveEntryParts, archiveHierarchyFiles, readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { evidenceEditions } from '../server/knowledge/types';
 import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
@@ -63,7 +63,7 @@ test('shared SHA-256 matches the standard vectors and the disk computation', () 
   assert.equal(sha256Hex('abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq'), '248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1');
   const fromDisk = computeSnapshotSha256(INDEX_ROOT);
   const fromMemory = computeSnapshotSha256FromContents({
-    'hierarchy.json': readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8'),
+    'hierarchy.json': readArchiveHierarchy(INDEX_ROOT),
     'entries.jsonl': readArchiveEntryParts(INDEX_ROOT),
     'sources.json': readFileSync(path.join(INDEX_ROOT, 'sources.json'), 'utf8'),
   });
@@ -90,7 +90,7 @@ test('snapshot SHA is deterministic and moves on any index-file change', () => {
   const root = mkdtempSync(path.join(tmpdir(), 'causal-sha-'));
   try {
     mkdirSync(root, { recursive: true });
-    for (const name of ['hierarchy.json', ...archiveEntryFiles(INDEX_ROOT), 'sources.json']) {
+    for (const name of [...archiveHierarchyFiles(INDEX_ROOT), ...archiveEntryFiles(INDEX_ROOT), 'sources.json']) {
       const destination = path.join(root, name);
       mkdirSync(path.dirname(destination), { recursive: true });
       copyFileSync(path.join(INDEX_ROOT, name), destination);

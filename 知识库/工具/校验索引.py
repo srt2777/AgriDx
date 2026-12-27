@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 # The legacy command without -B must also leave the knowledge tree untouched.
 sys.dont_write_bytecode = True
 
-from archive_index import archive_entry_files
+from archive_index import archive_entry_files, archive_hierarchy_files
 from knowledge_quality import (IncrementalCache, RULES_VERSION, SCHEMA_VERSION, STATES,
                                atomic_write, body_checks, finding, fingerprint,
                                markdown_report, reference_verification, safe_output)
@@ -1137,8 +1137,12 @@ class ArchiveAudit:
             try:
                 from 校验通用框架 import validate_common_framework
                 self.track(common_path)
-                self.track(self.index / 'hierarchy.json')
+                navigation = archive_hierarchy_files(self.index)
+                for file in navigation:
+                    self.track(file)
                 common_summary = validate_common_framework(self.repo)
+                if navigation != archive_hierarchy_files(self.index):
+                    self.emit('snapshot.changed', '扫描期间分层导航分片变化', path=self.relative(common_path))
             except (ValueError, OSError, KeyError, TypeError) as error:
                 self.emit('index.json', f'通用框架：{error}', path=self.relative(common_path))
         for relative in self.changed_paths():

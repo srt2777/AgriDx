@@ -1,3 +1,4 @@
+import { readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import { indexSearchBlock } from '../shared/library-search-index';
 import { exportCompiledRetrieval } from './lib/export-compiled-retrieval';
 import { createHash } from 'node:crypto';
@@ -19,7 +20,7 @@ const directory = process.argv[2];
 const builtAt = process.argv[3] ?? new Date().toISOString();
 const root = '知识库/整理后的知识库/农用拖拉机知识库';
 const sourceText = readFileSync(join(root, 'sources.json'), 'utf8');
-const hierarchy = readFileSync(join(root, 'hierarchy.json'), 'utf8');
+const hierarchy = readArchiveHierarchy(root);
 const definition = readFileSync(join(root, '通用框架.json'), 'utf8');
 const byId = new Map((JSON.parse(hierarchy).entries as HierarchyRecord[]).map(row => [row.entry_id, row]));
 const common: unknown = JSON.parse(definition);
@@ -111,7 +112,7 @@ for (let page = 1; (page - 1) * pageSize < entries; page++) {
 if (records.length) shards.push(emit(records));
 if (terms.length) finishBlock();
 if (sourceText !== readFileSync(join(root, 'sources.json'), 'utf8') ||
-    hierarchy !== readFileSync(join(root, 'hierarchy.json'), 'utf8') ||
+    hierarchy !== readArchiveHierarchy(root) ||
     definition !== readFileSync(join(root, '通用框架.json'), 'utf8')) throw new Error('Catalog inputs changed during export');
 if (titles.size || ids.length !== entries) throw new Error('Incomplete graph index');
 const searchIndex = emit({ version: 1, blocks: search, bytes: bitsets });
