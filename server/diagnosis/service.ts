@@ -21,6 +21,7 @@ import { editionInquiry } from './edition-lookup';
 import { smallTyreInquiry } from './small-tyres';
 import { rimInquiry } from './rim-inquiry';
 import { sriInquiry } from './sri-inquiry';
+import { sriMissReason } from '../knowledge/sri-availability';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
 import { fieldDanger, fieldReply, observedTerms } from './field-observations';
@@ -549,7 +550,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       // Related cards stay out of the model prompt, diagnostic decisions and planner evidence.
       const scopedModel = scope.model || currentQuery.match(/(?<![a-z0-9-])(?=[a-z0-9-]*[a-z])(?=[a-z0-9-]*\d)[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])/i)?.[0];
-      if (!boltClarification && !selectedPoint && !edition && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
+      if (!boltClarification && !selectedPoint && !edition && !chart && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
           (coordination.route === 'local' || coordination.route === 'ai') && coordination.riskLevel !== 'high') {
         try {
           const related = await dependencies.cardArchive.search(currentQuery, signal, { brand: scope.brand, model: scopedModel });
@@ -576,7 +577,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       if (chartMiss && route.route === 'local') return {
         topic: chartTopic,
-        understanding: axle ? '没有与这些条件完全吻合的已核验表值。请核对随车手册印次、序列号范围和胎侧标记，不要按邻近档位估算。' : sri ? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :
+        understanding: axle ? '没有与这些条件完全吻合的已核验表值。请核对随车手册印次、序列号范围和胎侧标记，不要按邻近档位估算。' :
+          sri ? sriMissReason(query, scope.model) ?? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :
           '没有找到与这组轮胎、轮辋和手册版次同时吻合的轮距。请核对胎侧有没有 VF、IF 或其他后缀，以及图上的位置号。',
         questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
       };

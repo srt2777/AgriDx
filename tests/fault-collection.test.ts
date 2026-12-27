@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import { loadArchive } from '../server/knowledge/archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
@@ -25,17 +25,34 @@ interface Component { id: string; name: string; parts: { id: string; evidence_te
 interface ManifestSource {
   source_id: string; original_pdf_path: string; selected_rows: number; pdf_pages: number[]; entry_ids: string[];
 }
-const entries = readArchiveEntries(root).split(/\r?\n/)
-  .filter((line) => line.trim()).map((line) => JSON.parse(line) as Entry);
-const batch = entries.filter((entry) => entry.collection_id === collectionId);
+// Keep only the target rows, even when the rest of the archive grows.
+// Parse every line so a malformed row outside the batch still fails.
+const batch: Entry[] = [];
+let archiveCount = 0;
+const files = archiveEntryFiles(root);
+for (const file of files) {
+  const raw = fs.readFileSync(`${root}/${file}`).toString('utf8');
+  for (const line of raw.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const entry = JSON.parse(line) as Entry;
+    archiveCount++;
+    if (entry.collection_id === collectionId) batch.push(entry);
+  }
+}
+const caseIds = new Set(batch.map(entry => entry.entry_id));
 const sources = new Map((JSON.parse(fs.readFileSync(`${root}/sources.json`, 'utf8')) as Source[])
   .map((source) => [source.source_id, source]));
-const hierarchy = JSON.parse(fs.readFileSync(`${root}/hierarchy.json`, 'utf8')) as {
-  components: Component[]; entries: { entry_id: string; components: Link[] }[];
-};
-const components = new Map(hierarchy.components.map((component) => [component.id, component]));
-const links = new Map(hierarchy.entries.map((entry) => [entry.entry_id, entry.components]));
-const chunks = new Map(loadArchive().chunks.map((chunk) => [chunk.entryId, chunk]));
+function caseLinks() {
+  const hierarchy = JSON.parse(fs.readFileSync(`${root}/hierarchy.json`, 'utf8')) as {
+    components: Component[]; entries: { entry_id: string; components: Link[] }[];
+  };
+  const components = new Map(hierarchy.components.map((component) => [component.id, component]));
+  const links = new Map(hierarchy.entries.filter(entry => caseIds.has(entry.entry_id)).map((entry) => [entry.entry_id, entry.components]));
+  return { components, links };
+}
+const { components, links } = caseLinks();
+const chunks = new Map(loadArchive().chunks.filter(chunk => chunk.entryId && caseIds.has(chunk.entryId))
+  .map(chunk => [chunk.entryId, chunk]));
 const manifest = JSON.parse(fs.readFileSync(`${root}/采集记录/20261014_故障处理1000条.json`, 'utf8')) as {
   collection_id: string; added_fault_cases: number; sources: ManifestSource[];
 };
@@ -63,7 +80,7 @@ function identity(entry: Entry) {
   const componentName = entry.locator.match(/^故障表\/([^；]+)；/)?.[1];
   // Locators may retain an original source section name such as 电气与仪表.
   // When they use the catalog's component name, that name must agree too.
-  const locatorComponent = hierarchy.components.find((item) => item.name === componentName);
+  const locatorComponent = Array.from(components.values()).find((item) => item.name === componentName);
   if (locatorComponent) assert.equal(component.id, locatorComponent.id, entry.entry_id);
   return { symptom, cause, component };
 }
@@ -170,12 +187,20 @@ test('every new case is reachable through its source model and evidence-backed c
 
 test('health and the development website snapshot include all 1000 cases and their original Markdown cards', () => {
   loadKnowledgeBase();
-  assert.equal(stats().archivedEntries, entries.length);
+  assert.equal(stats().archivedEntries, archiveCount);
   const snapshot = createKnowledgeSnapshot();
-  const snapshotEntries = archiveEntryFiles(root).flatMap(file => snapshot[`/${root}/${file}`]
-    .split(/\r?\n/).filter((line: string) => line.trim()).map((line: string) => JSON.parse(line) as Entry));
-  assert.equal(snapshotEntries.filter((entry: Entry) => entry.collection_id === collectionId).length, 1000);
-  assert.deepEqual(snapshotEntries, entries);
+  // Compare the entire content of every shard, including ordering and
+  // whitespace, without materialising a second archive of parsed objects.
+  let cases = 0;
+  for (const file of files) {
+    const name = `${root}/${file}`;
+    const text = snapshot[`/${name}`];
+    assert.ok(text === fs.readFileSync(name).toString('utf8'), name);
+    for (const line of text.split(/\r?\n/)) {
+      if (line.trim() && JSON.parse(line).collection_id === collectionId) cases++;
+    }
+  }
+  assert.equal(cases, 1000);
   for (const file of new Set(batch.map((entry) => entry.knowledge_path))) {
     assert.equal(snapshot[`/${file}`], fs.readFileSync(file, 'utf8'), file);
   }

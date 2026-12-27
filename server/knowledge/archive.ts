@@ -342,7 +342,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
-  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source']);
+  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'corroborates_web_source']);
 
 // A shared rim reading can be on different pages for different models.
 // One page may be a data row for one model and a footnote for another.

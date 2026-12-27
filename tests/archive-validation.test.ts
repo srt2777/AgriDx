@@ -171,6 +171,20 @@ test('same PDF reading reuses only the verified lookup, never its scope, page or
   assert.equal(other.requiredManualIssue, second.required_manual_issue);
   assert.equal(other.requiredManualNumber, view.required_manual_number);
   assert.deepEqual(other.models, ['TESTMODEL']);
+  // One chart can require a revision without changing the conditions
+  // for older entries that cite a different part of the same manual.
+  const editionBook = { ...second, required_manual_issue: undefined };
+  const byIssue = (issue: string) => ({ ...entry, edition_evidence: [{ ...view, required_manual_issue: issue }] });
+  f.write([first, editionBook], [byIssue('08JUN2025')]);
+  assert.equal(load().editionEvidence?.[0].requiredManualIssue, '08JUN2025');
+  assert.equal(load().requiredManualIssue, '10JUL2026');
+  for (const issue of ['10JUL2026', '08JUN202', '31JUN2025', '']) {
+    f.write([first, editionBook], [byIssue(issue)]);
+    assert.throws(load, /条目指定版次与来源不符/);
+  }
+  f.write([first, { ...second, version: second.version + ' 09JUN2025' }], [byIssue('09JUN2025')]);
+  assert.throws(load, /条目指定版次与来源不符/);
+  f.write([first, second], [entry]);
   for (const broken of [doc.replace(lookup, ''), doc + lookup, doc.replace('1.5 km/h', '1.6 km/h'),
     doc.replace('同表同值', '同表同值｜附加条件'), doc + '- 分册图表查值：' + second.source_id + '｜额外主题｜' + view.summary]) {
     fs.writeFileSync(f.document, broken);
