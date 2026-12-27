@@ -78,3 +78,41 @@ test('小型拖拉机实库查表保留整机、轮位、胎种和原页，遇�
   assert.equal(medical.mode, 'safe');
   assert.match(medical.text, /立即联系当地急救/);
 });
+
+test('NorTrac 保养回答逐页引用，油品差异不推成实车选油结论', async () => {
+  loadKnowledgeBase();
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => assert.fail('provider') },
+    { cardArchive: tractorCards, config: { logDecisions: false } });
+  for (const [model, q, id, pages, check] of [
+    ['40XT', '散热器液位多久看一次', '061-009', '61、65', /每班.*严禁在热机或带压时开盖/],
+    ['50XT', '柴油用空后再加油为什么难启动', '079-004', '79', /可能.*空气.*禁止自行拆高压管/],
+    ['50XT', '低温用什么柴油', '095-002', '95、78', /写法不同.*不能单独用于选油.*1-D/],
+    ['40XT', '喷油泵和调速器用油怎么核对', '095-004', '95、76、78', /30 weight.*不能按表格直接选油.*15W\/40/],
+    ['50XT', '驱动前桥用什么油', '095-008', '95、77', /80\/90.*不能.*混加.*J20A/],
+  ] as const) {
+    const content = 'NorTrac ' + model + '，' + q + '？';
+    const d = await service({ history: [{ role: 'user', content }], machineType: '拖拉机', diagnosisMode: 'auto' });
+    assert.equal(d.diagnosisTrace?.aiAttempts, 0, content);
+    assert.match(d.diagnosticReply!.understanding, check);
+    const evidence = d.knowledgeSources.filter(s => s.usage === 'answer-evidence');
+    assert.deepEqual(evidence.map(s => s.entryId), ['KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P' + id]);
+    assert.ok(evidence[0].locator?.includes('PDF物理第' + pages + '页'));
+  }
+});
+
+test('只说换台车不检索旧机型，带出险情仍先提示停车', async () => {
+  let lookups = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('external'); } },
+    { config: { logDecisions: false }, retrieve: () => { lookups++; return []; } });
+  const ask = (content: string) => service({ model: '40XT', brand: 'NorTrac', machineType: '拖拉机', diagnosisMode: 'auto',
+    history: [{ role: 'user', content: 'NorTrac 40XT 发动机冒黑烟' }, { role: 'assistant', content: '什么时候？' },
+      { role: 'user', content }] });
+  for (const v of ['另一台车呢？', '换一台', '换个拖拉机', '那另外一台呢']) {
+    const d = await ask(v);
+    assert.deepEqual(d.knowledgeSources, [], v);
+    assert.equal(d.diagnosticReply?.questions.length, 1, v);
+    assert.match(d.diagnosticReply!.questions[0].text, /表现/, v);
+  }
+  assert.equal(lookups, 0);
+  assert.equal((await ask('另一台车刹不住了')).coordination?.route, 'safe');
+});

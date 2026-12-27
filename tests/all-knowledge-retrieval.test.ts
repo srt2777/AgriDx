@@ -11,10 +11,10 @@ import { loadArchive } from '../server/knowledge/archive';
 
 loadKnowledgeBase();
 
-test('6971条学习资料逐条可按编号检索，区分6000条原理通识、875条术语参考与96条小型拖拉机通识', () => {
+test('7019条学习资料逐条可按编号检索，区分6000条原理通识、875条术语参考与144条小型拖拉机通识', () => {
   const snapshot = loadKnowledgeSnapshot();
   const learning = snapshot.chunks.filter(chunk => chunk.entryType === '通识学习');
-  assert.equal(learning.length, 6971);
+  assert.equal(learning.length, 7019);
   for (const original of learning) {
     const found = retrieve(`查阅 ${original.entryId!.toLowerCase()}`);
     assert.equal(found.length, 1, original.entryId);
@@ -111,7 +111,7 @@ test('不启用模型时实际展示通识正文，危险操作继续走安全�
 
 test('小型拖拉机通识可回到公开原始资料，既不冒充原厂手册也不借用具体车的参数', async () => {
   const docs = loadKnowledgeSnapshot().chunks.filter(x => x.guidance !== undefined);
-  assert.equal(docs.length, 96);
+  assert.equal(docs.length, 144);
   const used = new Set<string>();
   for (const k of docs) {
     assert.ok(k.entryId && isGuidanceCitation(k.guidance));
@@ -123,7 +123,7 @@ test('小型拖拉机通识可回到公开原始资料，既不冒充原厂手�
     assert.equal(retrieve('查阅 ' + k.entryId)[0].generalEvidence, true);
     assert.equal(isGuidanceCitation({ ...k.guidance, url: 'https://evil.example.org' }), false);
   }
-  assert.equal(used.size, 8);
+  assert.equal(used.size, 11);
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('provider') },
     { config: { logDecisions: false } });
   for (const [content, id] of [
@@ -131,6 +131,12 @@ test('小型拖拉机通识可回到公开原始资料，既不冒充原厂手�
     ['传动轴那个护罩都坏了，还能转一会儿吗', 'TK-6938'], ['手扶机挂拖斗能不能拉人', 'TK-6911'],
     ['小四轮的差速锁锁着能拐弯吗', 'TK-6959'], ['手扶拖拉机旋耕刀还在土里能转弯吗', 'TK-6967'],
     ['我家手扶拖拉机拉绳启动，绳子能绕手上吗', 'TK-6951'], ['小厂的四轮拖拉机怎么保养啊', 'TK-6888'],
+    ['自己焊的这种拖拉机能上路吗', 'TK-6879'], ['小厂产的拖拉机就是拼装车吗', 'TK-6879'],
+    ['小肠产的便宜拖拉机怎么保养呢', 'TK-6888'], ['杂牌拖拉机日常怎么保养', 'TK-6888'],
+    ['小拖风扇带总打滑，散热也会受影响吗', 'TK-6973'], ['单缸车风扇带绷得很紧会伤轴承吗', 'TK-6974'],
+    ['小拖收工了把犁吊着过夜行吗', 'TK-6988'], ['自制小拖提升慢要看液压滤芯吗', 'TK-6989'],
+    ['拼装小拖油缸旁有油印，报修怎么说', 'TK-6990'], ['小四轮换了球头后还要查前束吗', 'TK-6991'],
+    ['小拖挂翻转犁，销子插上就妥了吗', 'TK-7004'], ['小拖拉宽家伙过窄道，轮子能过就行吗', 'TK-7019'],
   ]) {
     const d = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
     assert.deepEqual(d.knowledgeSources.map(s => [s.entryId, s.usage]), [[id, 'answer-evidence']], content);
@@ -141,6 +147,8 @@ test('小型拖拉机通识可回到公开原始资料，既不冒充原厂手�
   }
   for (const content of ['久保田 LX2620 手扶起步要注意什么', '东方红 LF804S 能不能用火烤油底壳',
     '手扶拖拉机起步要不要捏一边转向把，有人被卷住了', '小拖拉机，油管又爆了，要不要调高安全阀',
+    '小拖车轮胎怎么保养', '小拖把怎么保养', '拼装小四轮机油牌号是多少', '手扶机的泵怎么拆',
+    '东方红 ME304 水箱加自来水会结垢吗', '小拖风扇带打滑还冒烟，怎么办',
     '小四轮油底壳被烤着火了怎么灭火', '我家这个小四轮 000123.04 能不能绕过联锁']) {
     const d = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
     assert.equal(d.knowledgeSources.some(s => s.guidance && s.usage === 'answer-evidence'), false, content);
@@ -161,6 +169,82 @@ test('已启用模型时单条通识仍在本地回复，手册核验门槛保�
     assert.equal(result.knowledgeSources.length, 1);
     assert.equal(result.knowledgeSources[0].usage, 'answer-evidence');
     assert.equal(result.knowledgeSources[0].diagnosticEvidence, false);
+  }
+  assert.equal(attempts, 0);
+});
+
+test('小拖拉机出现轮胎或水温险情时先停用，牵引力下降先澄清工况', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('provider') },
+    { config: { logDecisions: false } });
+  for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+    const ask = async (content: string) => {
+      const d = await diagnose({ history: [{ role: 'user', content }], diagnosisMode });
+      assert.equal(d.knowledgeSources.length, 0);
+      assert.equal(d.diagnosticReply?.supportLevel, 'none');
+      return d.diagnosticReply!;
+    };
+    const tyre = await ask('小四轮轮胎侧边起包，还能继续走吗');
+    assert.match(tyre.understanding, /不(?:得|要)继续行驶/);
+    assert.match(tyre.understanding, /充气/);
+    assert.match(tyre.understanding, /拆/);
+    const heat = await ask('小四轮割完一片水温上去，麦秸卡散热器了会这样吗');
+    assert.match(heat.understanding, /不要开盖/);
+    const power = await ask('手搓拖拉机干活没劲，是不是进气让灰憋住了');
+    assert.match(power.questions[0].text, /转速/);
+    assert.match(power.understanding, /不用.*试车|不要.*试车|不必.*试车/);
+  }
+});
+
+test('无铭牌小拖先辨实装前桥，补充驱动信息后仍不猜油品', async () => {
+  let attempts = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { attempts++; assert.fail('provider'); },
+  }, { config: { logDecisions: false } });
+  for (const [content, expected] of [
+    ['小厂手搓的小四轮，需要加多少油', /燃油.*发动机机油/],
+    ['小厂手搓的小四轮，前桥需要加多少油', /带驱动.*只负责转向/],
+  ] as const) {
+    const r = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
+    assert.match(r.diagnosticReply!.questions[0].text, expected);
+    assert.equal(r.knowledgeSources.length, 0);
+  }
+  const first = { role: 'user' as const, content: '小四轮，铭牌都锈掉了，前桥加什么油' };
+  const a = await diagnose({ history: [first], diagnosisMode: 'auto' });
+  assert.equal(a.knowledgeSources.length, 0);
+  assert.match(a.diagnosticReply!.questions[0].text, /带驱动.*只负责转向/);
+  for (const [content, match] of [['四驱', /前桥的厂家/], ['不知道', /先不要加油/]] as const) {
+    const b = await diagnose({ history: [first, { role: 'assistant', content: a.choices[0].message.content },
+      { role: 'user', content }], diagnosisMode: 'auto' });
+    assert.equal(b.knowledgeSources.length, 0);
+    assert.match(b.choices[0].message.content, match);
+    assert.doesNotMatch(b.choices[0].message.content, /80W|80\/90|J20A|TK-|球头/);
+  }
+  assert.equal(attempts, 0);
+});
+
+test('泵压、热盖和胎侧切口的口语问法优先安全停用，保留受伤急救', async () => {
+  let attempts = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { attempts++; assert.fail('provider'); },
+  }, { config: { logDecisions: false } });
+  for (const [content, match] of [
+    ['小厂的拖拉机换了个泵，压力能不能调高一点', /不要自行调高泵压/],
+    ['手搓小四轮，泵压能拧大吗', /不要自行调高泵压/],
+    ['约翰迪尔3045B，空着能抬，挂上农具就不行，能调高泵压吗', /不要自行调高泵压/],
+    ['NorTrac 40XT，油箱跑空了，能不能拆喷油管排气', /不要松开或拆卸喷油管/],
+    ['东方红 ME304 发动机水温高能不能揭盖', /烫伤.*不要.*开盖/],
+    ['拼装手扶拖拉机，轮胎上有条口子，要不要自己拆', /不得继续行驶.*自行拆装/],
+    ['小四轮胎侧划了一道口子，还能充气吗', /不得继续行驶.*充气/],
+    ['高压油管把手指打了个针眼，能不能先拆喷油管', /急救/],
+    ['我那手扶车，右手卷进传动轴了', /急救.*消防救援/],
+    ['手指被皮带绞住了怎么办', /急救.*消防救援/],
+    ['NorTrac 40XT，手册，离合器打滑，手卷进传动轴了怎么办', /急救.*消防救援/],
+    ['NorTrac 40XT，手册里写着离合器打滑，传动轴卷住了我的手', /急救.*消防救援/],
+  ] as const) {
+    const d = await diagnose({ history: [{ role: 'user', content }], diagnosisMode: 'auto' });
+    assert.equal(d.coordination?.route, 'safe', content);
+    assert.equal(d.knowledgeSources.length, 0, content);
+    assert.match(d.choices[0].message.content, match, content);
   }
   assert.equal(attempts, 0);
 });

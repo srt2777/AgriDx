@@ -8,6 +8,9 @@ const publicLinks = new Map<string, string>([
   ['TK-SM-G', 'https://njhs.moa.gov.cn/qcjxhtjxd/202306/t20230601_6429150.htm'],
   ['TK-SM-S', 'https://hse.gov.uk/agriculture/topics/machinery/safe-use-1.htm'],
   ['TK-SM-B', 'https://hse.gov.uk/agriculture/topics/maintenance-1.htm'],
+  ['TK-SM-A', 'https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml'],
+  ['TK-SM-X', 'http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html'],
+  ['TK-SM-Y', 'https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html'],
 ]);
 
 export interface GuidanceCitation {

@@ -4,6 +4,7 @@ export const manualReaders = Object.freeze([
   'agent-context-tools.test.ts',
   'archive-index.test.ts',
   'catalog-distributions.test.ts',
+  'compact-tractor-faults.test.ts',
   'deere-5e-config-lookup.test.ts',
   'deere-6e-fault-lookup.test.ts',
   'deere-6m-h1-indicator.test.ts',
@@ -73,10 +74,14 @@ export const manualReaders = Object.freeze([
 // Keep the second data set out of the manual readers' process. Members share
 // the fixture in tests/helpers/read-only-archive.ts and never mutate it.
 export const batchReaders = Object.freeze([
+  'common-knowledge.test.ts',
   'knowledge-continuation-20261016.test.ts',
+  'knowledge-expansion-2000.test.ts',
   'knowledge-mahindra-20261018.test.ts',
   'knowledge-mahindra-20261019.test.ts',
   'knowledge-manual-20261031.test.ts',
   'knowledge-sync10-20261017.test.ts',
   'lf1504-expansion.test.ts',
+  'tractor-repair-20261014.test.ts',
+  'tractor-repair-batch.test.ts',
 ]);

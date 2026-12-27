@@ -332,8 +332,8 @@ function recognize(t: string): Family | undefined {
   // A manual number in the same turn does not turn a live overheating
   // situation into a request for a specification.
   const hotSystem = /水温(?:表(?:上)?(?:显示|指示|读数)?)?(?:太|过|偏|很|很是|特别|一直|有点)?高|冷却液温度.{0,3}高|发动机过热|开锅了|水箱开锅|热机|热车|水箱还烫|水箱很烫|还没(?:有)?冷却|还在冒汽/.test(t);
-  const openCap = /(?:开|拧|拆|掀|松)(?:开|下|掉|动|一下)?(?:散热器|水箱|冷却液)?(?:的)?盖|(?:水箱|散热器)盖.{0,6}(?:开|拧|拆|掀|松)/.test(t);
-  if (hotSystem && (openCap && /我|能不能|能否|可以|可不可以|能开|能拧|想|打开吗|怎么|现在|正要|准备|还没|还在/.test(t) ||
+  const openCap = /(?:开|拧|拆|掀|松|揭)(?:开|下|掉|动|一下)?(?:散热器|水箱|冷却液)?(?:的)?盖|(?:水箱|散热器)盖.{0,6}(?:开|拧|拆|掀|松|揭)/.test(t);
+  if (hotSystem && (openCap && /我|能不能|能否|可以|可不可以|能开|能拧|能揭|想|打开吗|揭盖吗|怎么|现在|正要|准备|还没|还在/.test(t) ||
       /还没(?:有)?停|没停稳|还在开|正在作业|正在干活|能不能继续|(?:还?能|还?可以|能否)(?:再|继续)(?:开|跑|走|用|行驶|干|作业)/.test(t))) return 'heat';
   if (/冷却液|水箱|散热器|水温/.test(t) && steam(t) ||
       hasRed(t) && /开锅了|(?:水温|冷却液温度).{0,10}(?:红格|红区|到顶|爆表)/.test(t)) return 'heat';
@@ -704,7 +704,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   const currentRisk = fragments.length > 1 && !/^(?:假设|假如|如果|万一|培训|举例|说明书|手册|如何防止|怎么预防)/.test(t)
     ? fragments.map(part => hazardFromReport(part, last)).find(value => value === 'crush' || value === 'injury' || value === 'acid' || value === 'entrapment' || value === 'spray' || value === 'fuseTrip' || value === 'axleIssue' ||
       value === 'shift' || value === 'stall' || value === 'brakes') : undefined;
-  const hazard = !explicitLookup.test(t) || equipmentIncident || /(?:人|现在|突发|紧急|正在|救命|受伤|衣袖|卷进|绞住|射进|喷到|喷伤|射伤|进眼|眼睛|眼里)/.test(t) ? hazardFromReport(t, last) ?? currentRisk : undefined;
+  const hazard = !explicitLookup.test(t) || equipmentIncident || /(?:人|现在|突发|紧急|正在|救命|受伤|衣袖|卷进|卷入|卷住|绞进|绞住|射进|喷到|喷伤|射伤|进眼|眼睛|眼里)/.test(t) ? hazardFromReport(t, last) ?? currentRisk : undefined;
   const possible = recognize(t);
   const deniedRotation = /(?:不是|并非|不在|说错了不是)(?:那个|后面|带|传动轴|输出轴|动力输出|转的)/.test(t) &&
     /悬挂|提升|抬不起来/.test(t) && !/缠住|卷入|受伤|人.{0,3}下面/.test(t);

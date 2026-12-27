@@ -1,7 +1,7 @@
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from './conversation';
 
-const assembled = /拼装|手搓|小厂拼|自己(?:拼|攒|组装)|自制|自攒|改装|换装|移植|改过|改成|换过发动机|配错/;
+const assembled = /拼装|手搓|小厂拼|自己(?:拼|攒|组装|焊|造)|自制|自攒|改装|换装|移植|改过|改成|换过发动机|配错/;
 export const customBuildMentioned = (text: string) => assembled.test(text);
 
 const engineFamilies = [
@@ -95,4 +95,43 @@ export function compactPumpInquiry(history: readonly DiagnosticHistoryMessage[],
   }
   const question = '东方红 ' + machine + ' 配 ' + selected + ' 发动机的液压泵型号和旋向';
   return { query: question, question };
+}
+
+/** Keep live pressure work out of catalogue and part-number lookups. */
+export function pumpServiceRisk(question: string) {
+  const t = question.normalize('NFKC').replace(/\s+/g, '');
+  if (/(?:拆|松|卸|拧开|断开)[^，。！？]{0,9}(?:喷油管|喷油器油管|高压(?:燃油|柴油|油)管)|(?:喷油管|喷油器油管|高压(?:燃油|柴油|油)管)[^，。！？]{0,9}(?:拆|拧|松开|卸|断开)/.test(t)) return 'line';
+  if (/(?:泵|液压|提升器|溢流阀|安全阀)/.test(t) &&
+      /(?:压力|泵压|油压|溢流阀|安全阀).{0,10}(?:调高|调大|往上调|拧紧|加大|上调|提高|拧大)|(?:调高|调大|加大|往上调|上调|提高|拧大).{0,10}(?:压力|泵压|油压|溢流阀|安全阀)/.test(t)) return 'setting';
+}
+
+/** An inexpensive factory build is not by itself a modified tractor.
+ * Ask for one missing identifier. Do not infer a lubricant from appearance. */
+export function smallTractorOilInquiry(history: readonly DiagnosticHistoryMessage[]): DiagnosticReply | undefined {
+  const t = history.at(-1)?.content.normalize('NFKC').replace(/\s/g, '') ?? '';
+  const verify = '按已有的铭牌照片或随车记录看，前桥是带驱动的，还是只负责转向？';
+  const reply = (understanding: string, question?: string): DiagnosticReply => ({
+    topic: '实装总成用油', understanding, supportLevel: 'none', suggestions: [], causes: [],
+    questions: question ? [{ text: question }] : [], sourceNote: '只核对适用资料，尚未给出用油参数。',
+  });
+  if (history.at(-2)?.role === 'assistant' && history.at(-2)?.content.includes(verify)) {
+    const a = t.replace(/[，。！？,.?!]/g, '');
+    if (/^(?:是|这台是)?(?:四驱|四轮驱动|带驱动|前桥带驱动|只负责转向|只转向|不带驱动|两驱|后驱)$/.test(a)) {
+      return reply('已记下你说的前桥类型。驱动形式本身还不能确定油品，中央传动、轮边或转向机构也可能各有要求。',
+        '有这根前桥的厂家、型号或配套说明书吗？只说手头已有的记录就好。');
+    }
+    if (/^(?:不清楚|不知道|没资料|看不清|没铭牌|没有)$/.test(a)) {
+      return reply('先不要加油或混油。请供货方或维修人员按实装前桥和对应油腔核实规格，不能按相似拖拉机猜。');
+    }
+  }
+  if (!/(?:小四轮|小型拖拉机|小拖拉机|手扶|小厂|单缸|拼装|手搓|自制|自己(?:焊|攒|拼|造)|杂牌|没(?:有)?铭牌|铭牌.{0,6}(?:看不清|锈|丢))/.test(t) ||
+      !/(?:加|用|换|添|补|选|买)(?:哪种|啥|什么|哪样|多少)(?:机|齿轮|润滑|液压)?油|(?:机油|齿轮油|液压油|润滑油|用油).{0,5}(?:牌号|黏度|粘度|规格|型号|加多少|用多少)/.test(t) ||
+      /漏|伤|响|烫|起火|着火|冒|抖|热|坏|报警|加错|没油|不动|发红|油灯|压力|怎么拆|调压|刹车|制动|故障|突然|继续|能开|能用|转向失|能走|带压|运转|缺|见底|试车|开锅|开盖|[a-z\d]/i.test(t)) return;
+  if (/前桥/.test(t)) {
+    return reply('先核实前桥结构和要加油的部位。只知道是小拖拉机，不能确定前桥油品或用量。核实前不要混加。', verify);
+  }
+  const part = t.match(/变速箱|液压系统|提升器|后桥|喷油泵|发动机|柴油机/)?.[0];
+  if (part) return reply('要按实际装车的' + part + '和对应油腔查资料。整车外观、售价或相近机型都不能确定用油规格。先不要混加。',
+    '现有记录里有' + part + '的厂家和型号吗？');
+  return reply('不同油腔可能使用不同油品。先不要凭颜色、价格或相似机型补油。', '你想问发动机、变速箱、车桥，还是液压系统的用油？');
 }

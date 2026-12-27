@@ -1,0 +1,20 @@
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":61,"locator":"4.1.1 第 3 项","issue":"电池混入液位通用句，本机 4.8 明确密封免维护。","action":"保留第 75 页免维护原条，不发布开盖或加水建议。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":61,"locator":"4.1.1 第 4 项、4.1.3 第 2 项","issue":"班保、200 小时段要求按表润滑，各油点周期并不统一。","action":"仅按表 4-1 保存明确部位，不推断全部润滑点均为同一周期。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":62,"locator":"4.1.2 第 3 项与 4.10","issue":"按压挠度 15～20 mm 与施力 29.4～49.0 N 时约 15±3 mm 的条件和范围不同，英制对应也不精确。","action":"保留检查周期，不推荐具体挠度。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":62,"locator":"4.1.2 第 5 项与表 4-1 第 6、7 行","issue":"离合与制动踏板自由行程在 50 小时段和每班栏均出现，不能推出唯一调节周期。","action":"不据此给出数值或实操步骤。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":62,"locator":"4.1.4 第 2 项","issue":"fuel air separator 的命名和所在位置不清，暂不等同于独立油水分离器或柴油滤芯。","action":"不据此给出数值或实操步骤。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":62,"locator":"4.1.4 第 4 项","issue":"方向盘空转角的译法不清，保留第 10 项自由行程。","action":"不据此给出数值或实操步骤。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":63,"locator":"第 8 项与 4.1.5、表 4-1 第 22、27、30、31 行","issue":"变速箱、提升器和前驱动桥的换油周期及细分部位在不同段落未统一。","action":"不指定唯一换油周期。保留明确的油位检查、油品差异和保养项目。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":63,"locator":"第 11 项、4.1.5 第 3 项、表 4-1 第 28～29 行及 4.20","issue":"400 和 800 小时段均记载排放或冲洗和重新加注，表列 1600 小时，专节另有 2 年或按工时的规定。","action":"相同配比已有原条。不得将任何单个周期直接用作唯一更换周期。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":64,"locator":"4.1.7 第 2 项与 4.20 注意事项 1","issue":"一处写 hygrometer，另一处写 hydrometer。加注和更换的表达也不同。","action":"限核对防冻能力，不推荐具体仪表或直接混加。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":76,"locator":"4.9 第 3 项","issue":"给出压缩气体的上限但未完整列出作业距离、保护和滤芯适配要求。","action":"不把原文压力上限当成建议工作压力。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":76,"locator":"4.9 重要事项倒数第 2 句","issue":"同段出现 clean the oil，但没有明确是哪种滤清结构。","action":"不据此给出数值或实操步骤。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":77,"locator":"4.17","issue":"与 4.7 的提升器停放、读尺与换油三项重复。","action":"保留物理第 75 页已有三条，不新增。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":77,"locator":"4.19","issue":"前后轮压力数值与规格表一致。","action":"保留已有含原配胎规格的两条，不去掉适用条件另建条目。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":79,"locator":"4.22 第 3、4 项","issue":"文中涉及喷油泵排气，但缺少足以确认各型泵放气部位和安全隔离的图示。","action":"保留低压侧现象，不提供喷油泵放气操作。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":79,"locator":"4.23.1 和图 4-5","issue":"踏板自由行程标值需与专节、实机和量测基准复核，图注与文字还出现 steering tie rod。","action":"不提供调节数值、杆件认定和调节步骤。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":80,"locator":"4.23.1 续文 NOTE","issue":"原文涉及高速急制动试验。","action":"不向用户提供该操作，仅提示停用和专业检验。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":81,"locator":"原印 4.23.42","issue":"节号和配垫计算式排版存在疑点。","action":"仅识别适用情形及尺寸定义，不输出配垫数值或拆装工序。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":82,"locator":"5.2 第 2、3 项","issue":"端子防腐和电池存放条件在 4.8 已收录。拆电池、换油后运行等处的写作次序不能直接用作连续工序。","action":"不重复计数，不编排启机顺序。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":83,"locator":"5.2 第 2、4、5 项和 5.3","issue":"燃油排放或添加剂、驻车制动置中及支撑卸荷须结合防溜措施、支撑点和封存流程，不能逐句照搬。","action":"不据此给出数值或实操步骤。"}
+{"source":"SRC-NORTRAC-YFXT40-50OMAN-EN","page":83,"locator":"5.3 第 2～4 项和末段","issue":"常规存放、防锈处理缺失等情形的启动频次不同，且需解除封堵、恢复电池、燃油与支承等条件。电池每月充电与物理第 75 页重复。","action":"不输出无条件起动、行驶频率或重复充电条。"}

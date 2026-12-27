@@ -104,6 +104,54 @@
 | [TK-6969](08.md#tk-6969) | 旋耕机太轻，能让人站上去压着耕吗？ | [TK-SM-J](http://agri.jl.gov.cn/gk/zdgk/202305/t20230525_3333965.html) · 5.4.4 |
 | [TK-6970](08.md#tk-6970) | 旋耕机挡泥防护件老挂草，能拆掉接着干吗？ | [TK-SM-J](http://agri.jl.gov.cn/gk/zdgk/202305/t20230525_3333965.html) · 5.4.6 |
 | [TK-6971](08.md#tk-6971) | 小拖拉机夜里干活灯突然灭了，能摸黑干完吗？ | [TK-SM-J](http://agri.jl.gov.cn/gk/zdgk/202305/t20230525_3333965.html) · 4.4.4.4 |
+| [TK-6972](09.md#tk-6972) | 小四轮秋收忙一阵就水温高，秸秆能把哪儿堵住？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 一（一） |
+| [TK-6973](09.md#tk-6973) | 水冷小拖的风扇皮带打滑，会不会影响散热？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 二（二） |
+| [TK-6974](09.md#tk-6974) | 小拖风扇皮带拉得越紧越好吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 二（二） |
+| [TK-6975](09.md#tk-6975) | 小水冷机的水管外皮有细裂口，需要查什么？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 二（二） |
+| [TK-6976](09.md#tk-6976) | 小四轮一直加自来水，怎么水箱越用越不散热？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 二（二） |
+| [TK-6977](09.md#tk-6977) | 小拖冷却液刚加够，静置后液位又降了怎么办？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）1（2） |
+| [TK-6978](09.md#tk-6978) | 小拖收完一片地就没劲，进气这边先想哪一处？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 一（二） |
+| [TK-6979](09.md#tk-6979) | 小拖的空气滤芯破了，用气吹干净还能装回去吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 一（二） |
+| [TK-6980](09.md#tk-6980) | 小拖空滤一直堵着，除了劲小还有什么影响？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 一（二） |
+| [TK-6981](09.md#tk-6981) | 小柴油机滤杯底下积水，拖着不管会怎样？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 二（一）1 |
+| [TK-6982](09.md#tk-6982) | 小四轮换完机油，第二次看油尺反倒高了，算正常吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）1（1） |
+| [TK-6983](09.md#tk-6983) | 小拖一年只用两季，换油怎么记才有依据？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 二（一） |
+| [TK-6984](10.md#tk-6984) | 小四轮后桥油像奶茶，能只补一点新油吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 三（一） |
+| [TK-6985](10.md#tk-6985) | 小履带换过一边履带，光看两边一样松可以吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）2（5） |
+| [TK-6986](10.md#tk-6986) | 小四轮打黄油容易漏掉哪些地方？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 三（一） |
+| [TK-6987](10.md#tk-6987) | 小厂拖拉机黄油嘴丢了一个，剩下的打满行吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）1（1） |
+| [TK-6988](10.md#tk-6988) | 小四轮收工能把犁吊在半空放一夜吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 三（二） |
+| [TK-6989](10.md#tk-6989) | 小四轮提升变慢，液压滤芯也值得查吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 三（二） |
+| [TK-6990](10.md#tk-6990) | 小拖液压那块有油印，报修要说清哪些位置？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 三（二） |
+| [TK-6991](10.md#tk-6991) | 小四轮换完转向拉杆球头还要复核什么？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）2（2） |
+| [TK-6992](10.md#tk-6992) | 小履带车检修，除了松紧还要看哪些连接处？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）2（5） |
+| [TK-6993](10.md#tk-6993) | 小四轮离合器用了很多年，委托检修该看哪些易损件？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）2（3） |
+| [TK-6994](10.md#tk-6994) | 小四轮两块刹车踏板一高一低，检修要对什么？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）2（4） |
+| [TK-6995](10.md#tk-6995) | 小四轮胎侧鼓了包，放掉点气就能继续跑吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 三（三） |
+| [TK-6996](11.md#tk-6996) | 旋耕机刀轴接头晃，检修时花键和轴套要一起看吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）1（1） |
+| [TK-6997](11.md#tk-6997) | 手扶拖拉机的旋耕刀轴边上有油印，报修时说哪头？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）1（2） |
+| [TK-6998](11.md#tk-6998) | 小拖换完旋耕刀，装得很紧还要对刀片方向吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）1（3） |
+| [TK-6999](11.md#tk-6999) | 旋耕机的万向节套上了，还缺一道什么检查？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）1（3） |
+| [TK-7000](11.md#tk-7000) | 旋耕刀停在地里，小拖能直接往前起步吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）2（1） |
+| [TK-7001](11.md#tk-7001) | 小四轮带旋耕机，下地时能一下子落到底吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）2（1） |
+| [TK-7002](11.md#tk-7002) | 旋耕时能不能让人站在后面看漏没漏耕？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（三）3（3） |
+| [TK-7003](11.md#tk-7003) | 翻转犁的犁壁螺栓越紧越保险吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（二）1（3） |
+| [TK-7004](11.md#tk-7004) | 小拖挂翻转犁，挂接销插进去就行吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（二）1（5） |
+| [TK-7005](11.md#tk-7005) | 翻转犁头一铧切得宽，怎么判断是不是调齐了？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（二）2（5） |
+| [TK-7006](11.md#tk-7006) | 翻转犁到地头，能拐弯的时候顺带提起来吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（二）3（3） |
+| [TK-7007](11.md#tk-7007) | 拖拉机转场能在翻转犁架上顺便带几袋肥吗？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（二）3（4） |
+| [TK-7008](12.md#tk-7008) | 小厂拖拉机灯还亮，线皮磨破能先干活吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 四（二） |
+| [TK-7009](12.md#tk-7009) | 小四轮入冬做电路保养，有什么容易漏掉的设备？ | [TK-SM-X](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html) · 二（一）1（3） |
+| [TK-7010](12.md#tk-7010) | 院里停小拖，下雨能一直露天淋着吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 五（一） |
+| [TK-7011](12.md#tk-7011) | 小四轮过完泥地，底盘夹缝的草泥不清有什么影响？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 一（一） |
+| [TK-7012](12.md#tk-7012) | 小拖要闲放一季，传动带和链条也有封存要求吗？ | [TK-SM-A](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml) · 五（二） |
+| [TK-7013](12.md#tk-7013) | 小四轮停一下等人，踩住离合不摘挡行吗？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 一·7 |
+| [TK-7014](12.md#tk-7014) | 小拖转场时能让帮工搭在后面的机具上吗？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 一·9 |
+| [TK-7015](12.md#tk-7015) | 小厂新拖拉机还没磨合，交车就能带犁干重活吗？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 一·5 |
+| [TK-7016](12.md#tk-7016) | 扶把作业头发长，扎成马尾就够了吗？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 三·4 |
+| [TK-7017](12.md#tk-7017) | 小四轮停好车，车身上的反光标志还要管吗？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 三·7 |
+| [TK-7018](12.md#tk-7018) | 小拖配的机具要人跟着操作，站哪儿才合适？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 三·6 |
+| [TK-7019](12.md#tk-7019) | 小四轮拖着宽农具过窄路，只看车轮能过去够吗？ | [TK-SM-Y](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html) · 三·2 |
 
 ## 原始资料
 
@@ -115,3 +163,6 @@
 - TK-SM-G　[2023年“三夏”“双抢”农业生产农机检修技术指引](https://njhs.moa.gov.cn/qcjxhtjxd/202306/t20230601_6429150.htm)　农业农村部
 - TK-SM-S　[Using machines safely](https://hse.gov.uk/agriculture/topics/machinery/safe-use-1.htm)　英国健康与安全执行局 HSE
 - TK-SM-B　[Safe maintenance](https://hse.gov.uk/agriculture/topics/maintenance-1.htm)　英国健康与安全执行局 HSE
+- TK-SM-A　[牡丹江地区入秋拖拉机检修与管护建议](https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml)　牡丹江市农业技术服务中心
+- TK-SM-X　[2026年农业生产常用农机具检修技术指引](http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html)　农业农村部农业机械化总站，西安市农业农村局转载
+- TK-SM-Y　[农机安全生产知识宣传](https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html)　勐海县勐混镇人民政府
