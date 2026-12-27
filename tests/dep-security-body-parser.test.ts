@@ -30,7 +30,9 @@ let port = 0;
 function waitForReady(proc: ChildProcess): Promise<number> {
   return new Promise((resolve, reject) => {
     let buffer = '';
-    const timer = setTimeout(() => reject(new Error('dep-security-server did not become ready in 60s')), 60_000);
+    // The child validates the entire knowledge archive before emitting
+    // READY. This deadline is independent of all HTTP request assertions.
+    const timer = setTimeout(() => reject(new Error('dep-security-server did not become ready in 90s')), 90_000);
     proc.stdout?.on('data', (chunk: Buffer) => {
       buffer += chunk.toString('utf8');
       const match = buffer.match(/READY (\d+)/);

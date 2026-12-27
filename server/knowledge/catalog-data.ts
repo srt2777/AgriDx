@@ -137,7 +137,8 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
     }
     components.set(component.id, component);
   }
-  const byId = new Map(chunks.map((chunk) => [chunk.entryId!, chunk]));
+  const byId = new Map<string, KnowledgeChunk>();
+  for (const chunk of chunks) byId.set(chunk.entryId!, chunk);
   const links = new Map<string, HierarchyRecord>();
   for (const record of index.entries) {
     const chunk = byId.get(record.entry_id);
@@ -151,18 +152,20 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
       throw new Error(`分册导航须有对应分册证据及组件：${record.entry_id}`);
     }
     for (const view of evidenceEditions(chunk)) {
-      const seen = new Set<string>();
-      const text = `${view.heading}\n${view.text}`;
-      for (const link of linksForSource(record, view.sourceId!)) {
+      const parts = linksForSource(record, view.sourceId!);
+      const seen = parts.length > 1 ? new Set<string>() : undefined;
+      let text: string | undefined;
+      for (const link of parts) {
         const component = components.get(link.component_id);
-        if (!component || seen.has(link.component_id) || !Array.isArray(link.part_ids) ||
-            new Set(link.part_ids).size !== link.part_ids.length) {
+        if (!component || seen?.has(link.component_id) || !Array.isArray(link.part_ids) ||
+            (link.part_ids.length > 1 && new Set(link.part_ids).size !== link.part_ids.length)) {
           throw new Error(`分层导航组件关联无效：${record.entry_id}`);
         }
-        seen.add(link.component_id);
+        seen?.add(link.component_id);
         for (const partId of link.part_ids) {
+          const body = text ??= `${view.heading}\n${view.text}`;
           const part = component.parts.find(candidate => candidate.id === partId);
-          if (!part?.evidence_terms.some(term => text.includes(term))) {
+          if (!part?.evidence_terms.some(term => body.includes(term))) {
             throw new Error(`零件关联须在原知识段中有依据：${record.entry_id}/${view.sourceId}/${partId}`);
           }
         }

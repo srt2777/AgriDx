@@ -6,7 +6,8 @@ import path from 'node:path';
 import { initializeEnvironment } from './config/environment';
 import { createDiagnosticService, type DiagnosticService } from './diagnosis/service';
 import { getGraphVersion, getKnowledgeCatalog } from './knowledge/catalog';
-import { loadKnowledgeBase, stats } from './knowledge/retriever';
+import { stats } from './knowledge/retriever';
+import { loadKnowledgeSnapshot } from './knowledge/snapshot';
 import { getLlmRouter, type LlmStatus } from './llm/router';
 import { telemetryFromEnvironment, type TelemetryRuntime } from './telemetry/runtime';
 
@@ -25,10 +26,10 @@ export interface ServerRuntime {
 /** Explicit startup composition; importing the app factory performs no initialization. */
 export function createServerRuntime(): ServerRuntime {
   initializeEnvironment();
-  // The snapshot checks the full hierarchy, common definitions and sources
-  // before serving chat or health. Reuse its lazy selector on the first
-  // catalog request so a chat-only server never builds the navigation tree.
-  loadKnowledgeBase();
+  // Validate every source, card and hierarchy link before listening.
+  // Health and catalog do not need the text search structures. Retrieval
+  // prepares them on first use, from this same immutable generation.
+  loadKnowledgeSnapshot();
   const llm = getLlmRouter();
   const rootDirectory = process.cwd();
   const version: string = JSON.parse(fs.readFileSync(path.resolve(rootDirectory, 'package.json'), 'utf8')).version;

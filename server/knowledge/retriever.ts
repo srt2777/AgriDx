@@ -768,6 +768,9 @@ function applyVectorRecall(args: {
   // 服务层传给检索的 query 自带“东方红 LF1504 拖拉机”前缀，只剩通用词时
   // （如“量子纠缠”），短篇只要含“拖拉机”就能过阈值，造成无中生有的召回。
   // 多取一些候选再按上限截断：前排被关键词命中占满时，后排的仅向量命中仍有机会。
+  // Ranking cannot add a result outside the eligibility mask. Avoid
+  // building the full index for an empty set (e.g. an excluded edition).
+  if (!eligiblePositions.length) return;
   const ranked = rankVectorCandidates(preparedSnapshot?.vectorScan ?? getVectorIndex(), vectorQuery, eligiblePositions, 40);
   let archiveAdded = 0;
   let learningAdded = 0;

@@ -2,15 +2,15 @@ import { spawn } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { appendSummary, knowledgeCounts } from './lib/github-test-summary.mjs';
-import { build } from './build.mjs';
 import { checkVersion } from './check-version.mjs';
 import { checkKbVersion, KB_VERSION_FILE } from './kb-version.mjs';
 import { checkTractorLearning } from './check-tractor-learning.mjs';
 import { runTests } from './run-tests.mjs';
 import { rootDir, run } from './lib/process.mjs';
 
-// Keep mutations and tests sequential. Lint and type checking read the same
-// sources independently. Wait for both and fail closed on either error.
+// The two builds write to disjoint, ignored output directories. Both
+// already run the full TypeScript compiler. Check the Vite project and
+// lint sources alongside them, then run the tests on their own.
 function check(args) {
   return new Promise((resolve, reject) => {
     const child = spawn(process.execPath, args, { cwd: rootDir, stdio: 'inherit', shell: false });
@@ -31,13 +31,14 @@ async function verify() {
   checkTractorLearning();
   run(process.execPath, ['--import', 'tsx', 'scripts/knowledge-review/verify-component-history.ts']);
   const results = await Promise.allSettled([
-    check(['scripts/typecheck.mjs']),
+    check(['scripts/build.mjs', '--client']),
+    check(['scripts/build.mjs', '--server']),
+    check(['node_modules/typescript/bin/tsc', '-p', 'tsconfig.node.json', '--noEmit']),
     check(['node_modules/eslint/bin/eslint.js', '.', '--cache', '--cache-location',
       'node_modules/.eslintcache', '--report-unused-disable-directives']),
   ]);
   for (const result of results) if (result.status === 'rejected') throw result.reason;
   runTests();
-  build([]);
   appendSummary('**完整验证通过** · 版本、知识库哈希、类型、测试、代码规范和构建均已完成。');
   console.log('[verify] 版本、知识库版本、前后端类型、测试、lint 和完整构建全部通过。');
 }

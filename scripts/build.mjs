@@ -6,7 +6,7 @@ export function build(args = process.argv.slice(2)) {
   }
   if (args[0] !== '--server') {
     console.log('[build] 构建前端 → dist/');
-    runPackageBin('typescript', 'tsc', ['-b', 'tsconfig.app.json']);
+    runPackageBin('typescript', 'tsc', ['-b', 'tsconfig.app.json', '--force']);
     runPackageBin('vite', 'vite', ['build']);
   }
   if (args[0] !== '--client') {

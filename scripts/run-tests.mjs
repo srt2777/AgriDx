@@ -1,17 +1,18 @@
 import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { tmpdir } from 'node:os';
-import { batchReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
+import { batchReaders, calculationReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
 import { isMain, main, rootDir, run } from './lib/process.mjs';
 
 export function testWorkers(files, isolated = false) {
   if (isolated) return files;
-  const readers = new Set([...manualReaders, ...batchReaders, ...catalogReaders].map(name => path.join(rootDir, 'tests', name)));
-  if (readers.size !== manualReaders.length + batchReaders.length + catalogReaders.length || [...readers].some(file => !files.includes(file))) {
+  const readers = new Set([...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders].map(name => path.join(rootDir, 'tests', name)));
+  if (readers.size !== manualReaders.length + batchReaders.length + catalogReaders.length + calculationReaders.length || [...readers].some(file => !files.includes(file))) {
     throw new Error('只读手册测试清单有重复或缺失的文件，请核对 scripts/lib/manual-readers.mjs');
   }
   return [path.join(rootDir, 'scripts/test-manual-readers.mjs'), path.join(rootDir, 'scripts/test-batch-readers.mjs'),
-    path.join(rootDir, 'scripts/test-catalog-readers.mjs'), ...files.filter(file => !readers.has(file))];
+    path.join(rootDir, 'scripts/test-catalog-readers.mjs'), path.join(rootDir, 'scripts/test-pure-readers.mjs'),
+    ...files.filter(file => !readers.has(file))];
 }
 
 // Node sorts the --test paths after expansion. Start the full browser

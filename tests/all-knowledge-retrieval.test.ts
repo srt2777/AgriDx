@@ -8,7 +8,6 @@ import { createDiagnosticService } from '../server/diagnosis/service';
 import { decideDiagnosisRoute } from '../server/diagnosis/router';
 import { isGuidanceCitation } from '../shared/guidance';
 import { pumpServiceRisk } from '../server/knowledge/compact-pump';
-import { loadArchive } from '../server/knowledge/archive';
 
 loadKnowledgeBase();
 
@@ -83,7 +82,10 @@ test('纯通识及归档信息参与AI上下文，但不升级为直接维修证
     assert.deepEqual(response.diagnosisTrace?.sentKnowledgeIds, ['TK-1001']);
     assert.equal(response.answerMode, 'knowledge-grounded', '2026-10-22: open question counts TK as 通识 evidence');
     assert.deepEqual(response.coordination?.directEligibleIds, []);
-    const info = loadArchive().chunks.find(chunk => chunk.entryType === '资料索引')!;
+    // The router receives a live archive reference, not a second corpus
+    // that would also replace the model vocabulary during this test.
+    const info = loadKnowledgeSnapshot().chunks.find(chunk => chunk.entryId && chunk.entryType === '资料索引')!;
+    assert.ok(info.indexedReference);
     const indexed = { ...info, applicability: 'matched' as const, relevance: { score: 100, method: 'keyword-weighted-overlap' as const, calibrated: false as const } };
     const decision = decideDiagnosisRoute({ query: '资料来源', currentQuery: '资料来源', scope: { brand: info.brand, model: info.models?.[0] ?? info.model }, retrieved: [indexed], clarificationNeeded: false, llmConfigured: true });
     assert.ok(!decision.excludedKnowledgeIds?.includes(info.entryId!));
