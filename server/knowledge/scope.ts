@@ -325,7 +325,27 @@ const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+
 export function collectIndexedModels(chunks: KnowledgeChunk[]) {
   // Only registered manual numbers are references; dotted model suffixes remain identities.
   // Preserve first occurrence order while parsing each edition only once.
-  const versions = new Set(chunks.map(chunk => chunk.version ?? ''));
+  // Preserve first-seen order without allocating several complete
+  // copies of the edition list and its (frequently repeated) model names.
+  const versions = new Set<string>();
+  const engines = new Set<string>();
+  const ids = new Set<string>();
+  const models = new Set<string>();
+  const codes = new Set<string>();
+  const trials: { trialSample: NonNullable<KnowledgeChunk['trialSample']> }[] = [];
+  for (const chunk of chunks) {
+    versions.add(chunk.version ?? '');
+    if (chunk.entryId) ids.add(chunk.entryId);
+    if (chunk.sourceId) ids.add(chunk.sourceId);
+    if (chunk.engineModel) engines.add(chunk.engineModel.toUpperCase());
+    else {
+      const byModel = sriModelEngines(chunk);
+      if (byModel) for (const names of Object.values(byModel)) for (const name of names) engines.add(name);
+    }
+    for (const model of declaredModels(chunk)) models.add(model);
+    if (chunk.faultCodes) for (const code of chunk.faultCodes) codes.add(code);
+    if (chunk.trialSample) trials.push({ trialSample: chunk.trialSample });
+  }
   const manualReferences = [...new Set([...versions].flatMap(version => [
     ...manualNumbersIn(version),
     ...(version.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
@@ -334,12 +354,11 @@ export function collectIndexedModels(chunks: KnowledgeChunk[]) {
     manualReferences,
     inquiryTopics: collectInquiryTopics(chunks),
     compactGroupLookups: compactHeadings(chunks),
-    engineNames: [...new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] :
-      Object.values(sriModelEngines(chunk) ?? {}).flat()))],
-    referenceIds: [...new Set(chunks.flatMap(chunk => [chunk.entryId, chunk.sourceId]).filter((id): id is string => Boolean(id)))],
-    models: [...new Set(chunks.flatMap(declaredModels))],
-    faultCodes: [...new Set(chunks.flatMap(chunk => chunk.faultCodes ?? []))],
-    trials: chunks.flatMap(({ trialSample }) => trialSample ? [{ trialSample }] : []),
+    engineNames: [...engines],
+    referenceIds: [...ids],
+    models: [...models],
+    faultCodes: [...codes],
+    trials,
   };
 }
 
@@ -775,6 +794,10 @@ function modelMentions(text: string): ModelMention[] {
     // hide it from machine recognition between a labelled SRI and axle limit.
     .replace(/(\bsri\s*\d{3,4}\s*(?:mm|毫米)[，,\s]*li\s*)(\d{3}(?:a8(?:\/[bd])?|[bd]))(?=[，,\s]*(?:的)?(?:允许的?轴荷|轴荷上限))/gi,
       (_match, label: string, grade: string) => label + ' '.repeat(grade.length))
+    // In an unballasted weight lookup the inch designation is a tyre,
+    // e.g. 20.8R42 is not an additional 8R tractor. Keep named models.
+    .replace(/((?:未加|无|没装|不加)配重[，,\s]*)(\d{2}\.\d\s*R\s*\d{2})(?=[，,\s]*(?:单胎|双胎|三联胎|三胎|无悬挂|带悬挂|有\s*PTO|仅分悬挂))/gi,
+      (_match, label: string, size: string) => label + ' '.repeat(size.length))
     // In a labeled tire size, the radial notation can overlap a tractor family.
     .replace(/((?:(?:前|后)(?:轮)?胎|轮胎|[前后]轮)\s*(?:规格)?\s*[:：]?\s*)(\d{2}\.\d\s*R\s*[-‐‑–]?\s*\d{2})(?![a-z0-9.])/gi,
       (_match, label: string, size: string) => label + ' '.repeat(size.length))

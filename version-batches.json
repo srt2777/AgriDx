@@ -4536,6 +4536,13 @@
       "base": "4.1.501",
       "version": "4.1.502",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-unballasted-20261227",
+      "kind": "knowledge",
+      "base": "4.1.502",
+      "version": "4.1.503",
+      "date": "2026-12-28"
     }
   ]
 }

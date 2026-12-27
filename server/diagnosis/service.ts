@@ -684,6 +684,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           questions: [{ text: question }], causes: [], suggestions: [], supportLevel: 'none' as const, sourceNote: '',
         };
       }
+      if (wheelMiss && route.route === 'local' && wheel?.question?.includes('配重')) return {
+        topic: '未加配重表核对',
+        understanding: '未匹配到这台车在该手册配置下的重量栏。表中重量仅供参考，实际重量需称量。',
+        questions: [{ text: '请先确认完整机型和随车手册的编号、印次。' }],
+        causes: [], suggestions: [], supportLevel: 'none' as const, sourceNote: '',
+      };
       if (wheelMiss && route.route === 'local') return {
         topic: '整机轮胎表核对',
         understanding: '没有完全匹配的已核验表值。相近的轮胎规格或相邻栏位不能代用。',

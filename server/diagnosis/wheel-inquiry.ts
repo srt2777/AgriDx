@@ -41,8 +41,41 @@ function missing(text: string) {
   }
 }
 
+function weightInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext, model: string): Intake | undefined {
+  const topic = model + ' 未加配重表';
+  const prev = history.at(-2);
+  const resume = prev?.role === 'assistant' && prev.content.includes(topic) && history.at(-3)?.role === 'user';
+  const question = history.at(resume ? -3 : -1)!.content.normalize('NFKC').trim();
+  if (!question.includes('配重')) return;
+  if (!resume && wheelTableSubjects(question).size === 3) return { question };
+  // Ask for a missing selector only when replacing just this one field
+  // makes the rest of the lookup unambiguous.
+  const pounds = model.startsWith('9');
+  const prompt = pounds ? '表中写的是单胎、双胎还是三联胎？' : '手册的轮胎组号是多少？请核对 47 组或 48 组。';
+  const offset = question.search(pounds ? /(?:\d{3}\/\d{2}|\d{2}\.\d)r\d{2}/i : /\d{3}\/\d{2}\/?r\d{2}/i);
+  if (offset < 0) return;
+  const insert = (detail: string) => pounds
+    ? question.replace(/(?:\d{3}\/\d{2}|\d{2}\.\d)r\d{2}/i, value => value + ' ' + detail)
+    : question.slice(0, offset) + detail + ' 组 ' + question.slice(offset);
+  if (wheelTableSubjects(insert(pounds ? '单胎' : '47')).size !== 3) return;
+  const identity = resolveScope(question, scope);
+  if (identity.ambiguous || identity.identityConflict || identity.customBuild || identity.nonEnglishManual ||
+      identity.models.length !== 1 || identity.models[0] !== model.toLowerCase() ||
+      identity.manualNumbers?.length !== 1 || identity.manualIssues?.length !== 1) return;
+  if (!resume) return { reply: { topic, understanding: topic + '。还差一项才能定位表格。',
+    supportLevel: 'none', questions: [{ text: prompt }], suggestions: [], causes: [], sourceNote: '' } };
+  if (!prev.content.includes(prompt)) return;
+  const answer = history.at(-1)!.content.normalize('NFKC').trim().replace(/\s/g, '');
+  const match = (pounds ? /^(单胎|双胎|三胎|三联胎)[。.]?$/ : /^(?:第)?(47|48)(?:组)?[。.]?$/).exec(answer);
+  if (!match) return;
+  const completed = insert(match[1]);
+  return wheelTableSubjects(completed).size === 3 ? { question: completed } : undefined;
+}
+
 export function wheelInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model).toUpperCase();
+  if (model && /^[89]\d{3}R?$/.test(model) && canonicalBrand(scope.brand) === '约翰迪尔' &&
+      !scope.engineModel && !scope.faultCodes?.length && history.at(-1)?.role === 'user') return weightInquiry(history, scope, model);
   if (!model || !/^[56]\d{3}[RM][CL]?$/.test(model) || canonicalBrand(scope.brand) !== '约翰迪尔' ||
       scope.engineModel || scope.faultCodes?.length || history.at(-1)?.role !== 'user') return;
   const topic = model + ' 整机轮胎表';
