@@ -7,8 +7,9 @@ import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { buildCausalEdges, causalEdgesForChunks, formatCausalEdgesForPrompt, getCausalEdges } from '../server/knowledge/causal';
 import { readCatalogRelations } from '../server/knowledge/relations';
 import { computeSnapshotSha256, computeSnapshotSha256FromContents, hashKnowledgeSnapshotRows } from '../server/knowledge/snapshot-sha';
-import { sha256Hex } from '../shared/sha256';
-import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { createHash } from 'node:crypto';
+import { sha256Hex, sha256TextParts } from '../shared/sha256';
+import { archiveEntryFiles, readArchiveEntryParts } from '../server/knowledge/archive-index.mjs';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { evidenceEditions } from '../server/knowledge/types';
 import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
@@ -63,10 +64,21 @@ test('shared SHA-256 matches the standard vectors and the disk computation', () 
   const fromDisk = computeSnapshotSha256(INDEX_ROOT);
   const fromMemory = computeSnapshotSha256FromContents({
     'hierarchy.json': readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8'),
-    'entries.jsonl': readArchiveEntries(INDEX_ROOT),
+    'entries.jsonl': readArchiveEntryParts(INDEX_ROOT),
     'sources.json': readFileSync(path.join(INDEX_ROOT, 'sources.json'), 'utf8'),
   });
   assert.equal(fromMemory, fromDisk);
+});
+
+test('browser snapshot digest consumes UTF-8 shards without joining the complete archive', () => {
+  const cases = [[], [''], ['🚜', '前桥'], ['\uFEFF', '位置\r', '\n'], ['\uD83D', '', '\uDE9C'], ['末页\uD83D']];
+  for (const count of [55, 56, 63, 64, 65, 65527, 65528, 65534, 65535, 65536, 65537, 131071]) {
+    cases.push(['x'.repeat(count)], ['A'.repeat(count) + '🚜', '前桥', '\r\n']);
+  }
+  for (const parts of cases) {
+    const expected = createHash('sha256').update(parts.join(''), 'utf8').digest('hex');
+    assert.equal(sha256TextParts(parts.values()), expected);
+  }
 });
 
 test('snapshot SHA is deterministic and moves on any index-file change', () => {

@@ -24,14 +24,28 @@ export function archiveEntryFiles(indexDirectory) {
 }
 
 /** Preserve raw text in the unpartitioned archive and separate rows at part boundaries. */
-export function readArchiveEntryParts(indexDirectory) {
+export function* iterateArchiveEntryParts(indexDirectory) {
   const files = archiveEntryFiles(indexDirectory);
-  return files.map((file, index) => {
+  for (const [index, file] of files.entries()) {
     // Decode the large CJK shards from a Buffer. This preserves UTF-8/BOM
     // semantics without the slow large-string path in Node's sync reader.
     const contents = fs.readFileSync(path.join(indexDirectory, file)).toString('utf8');
-    return contents && index + 1 < files.length && !contents.endsWith('\n') ? contents + '\n' : contents;
-  });
+    yield contents && index + 1 < files.length && !contents.endsWith('\n') ? contents + '\n' : contents;
+  }
+}
+
+/** Yield one logical JSONL record at a time. Keep whitespace-only lines
+ * visible to consumers that validate JSON, as split(/\r?\n/).filter(Boolean) does. */
+export function* iterateArchiveLines(indexDirectory) {
+  for (const part of iterateArchiveEntryParts(indexDirectory)) {
+    for (const line of part.split(/\r?\n/)) {
+      if (line) yield line;
+    }
+  }
+}
+
+export function readArchiveEntryParts(indexDirectory) {
+  return Array.from(iterateArchiveEntryParts(indexDirectory));
 }
 
 export function readArchiveEntries(indexDirectory) {

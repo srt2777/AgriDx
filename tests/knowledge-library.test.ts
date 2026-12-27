@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { observeSnapshotReads } from './helpers/snapshot-read';
 import path from 'node:path';
 import { test } from 'node:test';
-import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { iterateArchiveLines } from '../server/knowledge/archive-index.mjs';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { LEARNING_INDEXES } from '../server/knowledge/learning';
@@ -11,7 +11,11 @@ import { retrieve, stats } from '../server/knowledge/retriever';
 import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
 
 const archiveIndex = '知识库/整理后的知识库/农用拖拉机知识库';
-const archiveCount = readArchiveEntries(archiveIndex).trim().split(/\r?\n/).length;
+let archiveCount = 0;
+for (const line of iterateArchiveLines(archiveIndex)) {
+  assert.ok(line.trim());
+  archiveCount++;
+}
 const learningCount = LEARNING_INDEXES.reduce((count, file) => count + fs.readFileSync(file, 'utf8').trim().split(/\r?\n/).length, 0);
 const totalCount = archiveCount + learningCount;
 
@@ -33,10 +37,22 @@ function archiveSections(file: string) {
 }
 
 function verifyLibraryRecords() {
-  const texts = [readArchiveEntries(archiveIndex), ...LEARNING_INDEXES.map(file => fs.readFileSync(file, 'utf8'))];
-  const rows = texts.flatMap(text => text.trim().split(/\r?\n/).map(line => JSON.parse(line)));
-  const expected = new Map(rows.map(row => [row.entry_id, row]));
-  assert.equal(expected.size, totalCount);
+  // Each collection preserves its original index order even when the two
+  // collections are interleaved. Compare every row to its corresponding
+  // record immediately and retain only IDs for the global duplicate check.
+  interface Reference {
+    entry_id: string;
+    title: string;
+    knowledge_path: string;
+    models: string[];
+    edition_evidence?: { source_id: string; locator: string; summary: string; models: string[] }[];
+  }
+  function* learningLines() {
+    for (const file of LEARNING_INDEXES) {
+      for (const line of fs.readFileSync(file, 'utf8').trim().split(/\r?\n/)) yield line;
+    }
+  }
+  const records = { archive: iterateArchiveLines(archiveIndex), learning: learningLines() };
   const ids = new Set<string>();
   const collections = { archive: 0, learning: 0 };
   const documents = new Map<string, Map<string, string>>();
@@ -60,8 +76,10 @@ function verifyLibraryRecords() {
       assert.ok(!ids.has(entry.entryId), entry.entryId);
       ids.add(entry.entryId);
       collections[entry.collection]++;
-      const index = expected.get(entry.entryId)!;
-      assert.ok(index, entry.entryId);
+      const record = records[entry.collection].next();
+      assert.ok(!record.done, entry.entryId);
+      const index: Reference = JSON.parse(record.value);
+      assert.equal(entry.entryId, index.entry_id);
       assert.equal(entry.title, index.title);
       assert.equal(entry.knowledgePath, index.knowledge_path);
       const body = entry.content.replace(/\r\n/g, '\n');
@@ -79,24 +97,25 @@ function verifyLibraryRecords() {
       assert.ok(section, heading);
       sections.delete(heading);
       if (index.edition_evidence?.length) {
-        const citations = section.split('\n').filter(line => line.startsWith('- 分册依据：'));
+        const lines = section.split('\n');
+        const citations = lines.filter(line => line.startsWith('- 分册依据：'));
         assert.equal(citations.length, index.edition_evidence.length);
         for (const edition of index.edition_evidence) {
           const reference = `- 分册依据：${edition.source_id}｜${edition.locator}`;
           assert.ok(citations.some(line => line === reference || line.startsWith(reference + '｜')), reference);
           if (citations.includes(reference + '｜同表同值')) {
-            const figures = section.split('\n').filter(line => line.startsWith('- 图表查值：'));
+            const figures = lines.filter(line => line.startsWith('- 图表查值：'));
             assert.equal(figures.length, 1, reference);
             assert.equal(figures[0].split('｜')[1], edition.summary, reference);
             assert.ok(edition.models.every((name: string) => index.models.includes(name)), reference);
           }
         }
-        const otherFigures = section.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
+        const otherFigures = lines.filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
         for (const line of otherFigures) {
           const [sourceId, , answer] = line.replace(/^- 分册图表(?:查值|边界)：/, '').split('｜');
           assert.ok(index.edition_evidence.some((view: {source_id: string; summary: string}) => view.source_id === sourceId && answer && view.summary.includes(answer)), line);
         }
-        const otherFaultRows = section.split('\n').filter(line => line.startsWith('- 分册故障表：'));
+        const otherFaultRows = lines.filter(line => line.startsWith('- 分册故障表：'));
         for (const row of otherFaultRows) {
           const [sourceId, ...fields] = row.slice('- 分册故障表：'.length).split('｜');
           assert.ok(index.edition_evidence.some((view: { source_id: string }) => view.source_id === sourceId), row);
@@ -104,31 +123,59 @@ function verifyLibraryRecords() {
           assert.ok(fields.every(text => text.trim()), row);
         }
         const editionLines = new Set([...citations, ...otherFigures, ...otherFaultRows]);
-        const primary = section.split('\n').filter(line => !editionLines.has(line)).join('\n').trim();
+        const primary = lines.filter(line => !editionLines.has(line)).join('\n').trim();
         assert.equal(body, primary, entry.entryId);
       } else {
         assert.equal(body, section, entry.entryId);
       }
     }
   }
-  assert.deepEqual(ids, new Set(expected.keys()));
+  assert.equal(records.archive.next().done, true);
+  assert.equal(records.learning.next().done, true);
+  assert.equal(ids.size, totalCount);
   assert.deepEqual(collections, { archive: archiveCount, learning: learningCount });
 }
 
 test('统一目录在原始换行及强制CRLF加载下逐页覆盖全部原编号、唯一正文和类别', t => {
   verifyLibraryRecords();
+  const before = loadKnowledgeSnapshot();
+  const entry = before.chunks.find(row => row.entryId && row.sourceId)!;
+  const digest = before.snapshotSha256;
+  const rawRegistry = fs.readFileSync(path.join(archiveIndex, 'sources.json'), 'utf8');
   const read = fs.readFileSync;
   const mock = observeSnapshotReads(t, (...args) => {
     const data = read(...args);
     return typeof data === 'string' ? data.replace(/\r?\n/g, '\r\n') : data;
   });
   try {
-    reloadKnowledgeSnapshot();
+    const after = reloadKnowledgeSnapshot();
+    assert.notEqual(after, before);
+    assert.equal(after.getEntry(entry.entryId!), entry);
+    assert.equal(before.snapshotSha256, digest);
+    assert.equal(after.snapshotSha256 === digest, rawRegistry === rawRegistry.replace(/\r?\n/g, '\r\n'));
     verifyLibraryRecords();
   } finally {
     mock.mock.restore();
     reloadKnowledgeSnapshot();
   }
+});
+
+test('翻页后按编号区分主册、分册与通识，继续按机型过滤', () => {
+  const id = 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-001';
+  const learning = getKnowledgeCatalog({ collection: 'learning', q: 'TK-0001' }).library!;
+  assert.equal(learning.entries[0].entryId, 'TK-0001');
+  assert.equal(getKnowledgeCatalog({ collection: 'learning', entry: id }).library!.total, 0);
+  const primary = getKnowledgeCatalog({ entry: id }).library!.entries[0];
+  const q = id + ' SRC-JD-OMETN78776-L3-EU';
+  const alternate = getKnowledgeCatalog({ q, brand: '约翰迪尔', model: '6140R' }).library!.entries[0];
+  if (primary.collection !== 'archive' || alternate.collection !== 'archive') assert.fail('应保留分册证据');
+  assert.equal(primary.entryId, alternate.entryId);
+  assert.equal(primary.sourceId, 'SRC-JD-OMAL211531-L3-NA');
+  assert.match(primary.locator, /物理第290/);
+  assert.equal(alternate.sourceId, 'SRC-JD-OMETN78776-L3-EU');
+  assert.match(alternate.locator, /物理第300/);
+  assert.equal(getKnowledgeCatalog({ q, brand: '约翰迪尔', model: '6110M' }).library!.total, 0);
+  assert.equal(getKnowledgeCatalog({ entry: id }).library!.entries[0].entryId, id);
 });
 
 test('共同正文搜索保留类别隔离、中文关键词、大小写不敏感的编号及空结果分页', () => {

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ARCHIVE_ENTRY_INDEX, readArchiveEntryParts } from './archive-index.mjs';
-import { sha256Hex } from '../../shared/sha256';
+import { ARCHIVE_ENTRY_INDEX, iterateArchiveEntryParts } from './archive-index.mjs';
+import { sha256Hex, sha256TextParts } from '../../shared/sha256';
 
 /**
  * Snapshot identity for the graph: one SHA over exactly the three index files
@@ -19,36 +19,45 @@ const INDEX_RELATIVE = '知识库/整理后的知识库/农用拖拉机知识库
 const nativeHash = typeof process !== 'undefined' ? process.getBuiltinModule?.('node:crypto')?.hash : undefined;
 
 export function hashKnowledgeSnapshotInput(content: string | Uint8Array): string {
-  return nativeHash ? nativeHash('sha256', content, 'hex') : sha256Hex(content);
+  if (nativeHash) return nativeHash('sha256', content, 'hex');
+  return typeof content === 'string' && content.length > 65_536 ? sha256TextParts([content]) : sha256Hex(content);
 }
 
 /** Hash successive JSON arrays without holding a second archive-sized string.
  * Chunk at whole rows so Unicode, escaping and the legacy digest stay exact. */
 export function hashKnowledgeSnapshotRows(...tables: (readonly unknown[])[]): string {
   const hash = typeof process !== 'undefined' && process.getBuiltinModule?.('node:crypto')?.createHash('sha256');
-  if (!hash) return hashKnowledgeSnapshotInput(tables.map(table => JSON.stringify(table)).join(''));
-  for (const table of tables) {
-    hash.update('[');
-    for (let start = 0; start < table.length; start += 512) {
-      if (start) hash.update(',');
-      hash.update(JSON.stringify(table.slice(start, start + 512)).slice(1, -1));
-    }
-    hash.update(']');
-  }
+  const rows = serializedRows(tables);
+  if (!hash) return sha256TextParts(rows);
+  for (const row of rows) hash.update(row);
   return hash.digest('hex');
+}
+
+function* serializedRows(tables: readonly (readonly unknown[])[]) {
+  for (const table of tables) {
+    yield '[';
+    for (let start = 0; start < table.length; start += 512) {
+      if (start) yield ',';
+      yield JSON.stringify(table.slice(start, start + 512)).slice(1, -1);
+    }
+    yield ']';
+  }
 }
 
 // Part boundaries already carry the exact line separators of the logical
 // index. Feeding each part into the same hash avoids a giant joined string.
-export function hashArchiveParts(parts: readonly (string | Uint8Array)[]): string {
+export function hashArchiveParts(parts: Iterable<string | Uint8Array>): string {
   const hash = typeof process !== 'undefined' && process.getBuiltinModule?.('node:crypto')?.createHash('sha256');
   if (!hash) {
-    const decoder = new TextDecoder('utf-8', { ignoreBOM: true });
-    return hashKnowledgeSnapshotInput(parts.map(part =>
-      typeof part === 'string' ? part : decoder.decode(part)).join(''));
+    return sha256TextParts(decodedArchiveParts(parts));
   }
   for (const part of parts) hash.update(part);
   return hash.digest('hex');
+}
+
+function* decodedArchiveParts(parts: Iterable<string | Uint8Array>) {
+  const decoder = new TextDecoder('utf-8', { ignoreBOM: true });
+  for (const part of parts) yield typeof part === 'string' ? part : decoder.decode(part);
 }
 
 export function snapshotSha256FromDigests(digests: Record<typeof SNAPSHOT_INDEX_FILES[number], string>): string {
@@ -73,11 +82,13 @@ export function computeSnapshotSha256FromContents(contents: Partial<Record<strin
 
 export function computeSnapshotSha256(indexRoot: string): string | null {
   try {
-    const contents: Record<string, Buffer | string[]> = {};
+    const digests = {} as Record<typeof SNAPSHOT_INDEX_FILES[number], string>;
     for (const name of SNAPSHOT_INDEX_FILES) {
-      contents[name] = name === ARCHIVE_ENTRY_INDEX ? readArchiveEntryParts(indexRoot) : fs.readFileSync(path.join(indexRoot, name));
+      digests[name] = name === ARCHIVE_ENTRY_INDEX
+        ? hashArchiveParts(iterateArchiveEntryParts(indexRoot))
+        : hashKnowledgeSnapshotInput(fs.readFileSync(path.join(indexRoot, name)));
     }
-    return computeSnapshotSha256FromContents(contents);
+    return snapshotSha256FromDigests(digests);
   } catch {
     return null;
   }

@@ -131,12 +131,19 @@ function readCatalogInputs() {
   const hierarchyText = fs.readFileSync(path.join(INDEX_ROOT, 'hierarchy.json')).toString('utf8');
   const hierarchyDigest = hashKnowledgeSnapshotInput(hierarchyText);
   const commonText = fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8');
-  const commonDigest = hashKnowledgeSnapshotInput(commonText);
+  const commonDigest = hashKnowledgeSnapshotInput(commonText.replace(/\r\n/g, '\n'));
   const archive = readSnapshotArchive(published?.archive);
   const learning = freezeData(loadLearningEntries());
   const learningDigest = hashKnowledgeSnapshotInput(JSON.stringify(learning));
-  if (published && published.archive === archive && hierarchyDigest === published.hierarchyDigest &&
-      commonDigest === published.commonDigest && learningDigest === published.learningDigest) return published;
+  if (published && published.archive.chunks === archive.chunks && published.archive.sources === archive.sources &&
+      hierarchyDigest === published.hierarchyDigest && commonDigest === published.commonDigest &&
+      learningDigest === published.learningDigest) {
+    if (published.archive === archive) return published;
+    // Source JSON with different line endings still has a new raw digest.
+    // Keep all validated data and leave the old snapshot's identity untouched.
+    const snapshotSha256 = snapshotSha256FromDigests({ 'hierarchy.json': hierarchyDigest, ...archive.indexDigests });
+    return { ...published, archive, snapshotSha256 };
+  }
   return buildCatalogInputs(archive, learning, learningDigest, hierarchyText, hierarchyDigest, commonText, commonDigest);
 }
 

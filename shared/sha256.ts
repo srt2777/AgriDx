@@ -32,6 +32,63 @@ export function sha256Hex(input: string | Uint8Array): string {
   view.setUint32(paddedLength - 8, Math.floor(bitLen / 0x100000000), false);
   view.setUint32(paddedLength - 4, bitLen >>> 0, false);
 
+  return digestBlocks([view]);
+}
+
+// The preview reads one shard at a time. Keep a single shared buffer
+// for complete blocks, then pad only the final partial buffer. The view
+// is consumed synchronously before the next piece reuses these bytes.
+function* textBlocks(parts: Iterable<string>): Generator<DataView> {
+  const encoder = new TextEncoder();
+  const buffer = new Uint8Array(64 * 1024);
+  const full = new DataView(buffer.buffer);
+  let used = 0, total = 0, pending = '';
+  for (const value of parts) {
+    if (!value) continue;
+    const text = pending + value;
+    const last = text.charCodeAt(text.length - 1);
+    pending = last >= 0xd800 && last <= 0xdbff ? text.slice(-1) : '';
+    const end = text.length - pending.length;
+    for (let start = 0; start < end;) {
+      // Do not encode half a UTF-16 pair at a slice boundary.
+      let next = Math.min(end, start + buffer.length);
+      const unit = text.charCodeAt(next - 1);
+      if (next < end && unit >= 0xd800 && unit <= 0xdbff) next--;
+      const bytes = encoder.encode(text.slice(start, next));
+      total += bytes.length;
+      for (let offset = 0; offset < bytes.length;) {
+        const count = Math.min(bytes.length - offset, buffer.length - used);
+        buffer.set(bytes.subarray(offset, offset + count), used);
+        used += count;
+        offset += count;
+        if (used === buffer.length) {
+          yield full;
+          used = 0;
+        }
+      }
+      start = next;
+    }
+  }
+  // TextEncoder replaces an unmatched final high surrogate with U+FFFD.
+  const rest = encoder.encode(pending);
+  const size = Math.ceil((used + rest.length + 9) / 64) * 64;
+  const tail = new Uint8Array(size);
+  tail.set(buffer.subarray(0, used));
+  tail.set(rest, used);
+  tail[used + rest.length] = 0x80;
+  const view = new DataView(tail.buffer);
+  const bits = (total + rest.length) * 8;
+  view.setUint32(size - 8, Math.floor(bits / 0x100000000), false);
+  view.setUint32(size - 4, bits >>> 0, false);
+  yield view;
+}
+
+/** Same UTF-8 digest as sha256Hex(parts.join('')), without a full copy. */
+export function sha256TextParts(parts: Iterable<string>): string {
+  return digestBlocks(textBlocks(parts));
+}
+
+function digestBlocks(views: Iterable<DataView>): string {
   let h0 = 0x6a09e667;
   let h1 = 0xbb67ae85;
   let h2 = 0x3c6ef372;
@@ -41,45 +98,47 @@ export function sha256Hex(input: string | Uint8Array): string {
   let h6 = 0x1f83d9ab;
   let h7 = 0x5be0cd19;
   const w = new Array<number>(64);
-  for (let block = 0; block < paddedLength; block += 64) {
-    for (let t = 0; t < 16; t++) w[t] = view.getUint32(block + t * 4, false);
-    for (let t = 16; t < 64; t++) {
-      const s0 = rotr(w[t - 15], 7) ^ rotr(w[t - 15], 18) ^ (w[t - 15] >>> 3);
-      const s1 = rotr(w[t - 2], 17) ^ rotr(w[t - 2], 19) ^ (w[t - 2] >>> 10);
-      w[t] = (w[t - 16] + s0 + w[t - 7] + s1) | 0;
+  for (const view of views) {
+    for (let block = 0; block < view.byteLength; block += 64) {
+      for (let t = 0; t < 16; t++) w[t] = view.getUint32(block + t * 4, false);
+      for (let t = 16; t < 64; t++) {
+        const s0 = rotr(w[t - 15], 7) ^ rotr(w[t - 15], 18) ^ (w[t - 15] >>> 3);
+        const s1 = rotr(w[t - 2], 17) ^ rotr(w[t - 2], 19) ^ (w[t - 2] >>> 10);
+        w[t] = (w[t - 16] + s0 + w[t - 7] + s1) | 0;
+      }
+      let a = h0;
+      let b = h1;
+      let c = h2;
+      let d = h3;
+      let e = h4;
+      let f = h5;
+      let g = h6;
+      let h = h7;
+      for (let t = 0; t < 64; t++) {
+        const s1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
+        const ch = (e & f) ^ (~e & g);
+        const temp1 = (h + s1 + ch + K[t] + w[t]) | 0;
+        const s0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
+        const maj = (a & b) ^ (a & c) ^ (b & c);
+        const temp2 = (s0 + maj) | 0;
+        h = g;
+        g = f;
+        f = e;
+        e = (d + temp1) | 0;
+        d = c;
+        c = b;
+        b = a;
+        a = (temp1 + temp2) | 0;
+      }
+      h0 = (h0 + a) | 0;
+      h1 = (h1 + b) | 0;
+      h2 = (h2 + c) | 0;
+      h3 = (h3 + d) | 0;
+      h4 = (h4 + e) | 0;
+      h5 = (h5 + f) | 0;
+      h6 = (h6 + g) | 0;
+      h7 = (h7 + h) | 0;
     }
-    let a = h0;
-    let b = h1;
-    let c = h2;
-    let d = h3;
-    let e = h4;
-    let f = h5;
-    let g = h6;
-    let h = h7;
-    for (let t = 0; t < 64; t++) {
-      const s1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
-      const ch = (e & f) ^ (~e & g);
-      const temp1 = (h + s1 + ch + K[t] + w[t]) | 0;
-      const s0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
-      const maj = (a & b) ^ (a & c) ^ (b & c);
-      const temp2 = (s0 + maj) | 0;
-      h = g;
-      g = f;
-      f = e;
-      e = (d + temp1) | 0;
-      d = c;
-      c = b;
-      b = a;
-      a = (temp1 + temp2) | 0;
-    }
-    h0 = (h0 + a) | 0;
-    h1 = (h1 + b) | 0;
-    h2 = (h2 + c) | 0;
-    h3 = (h3 + d) | 0;
-    h4 = (h4 + e) | 0;
-    h5 = (h5 + f) | 0;
-    h6 = (h6 + g) | 0;
-    h7 = (h7 + h) | 0;
   }
   return [h0, h1, h2, h3, h4, h5, h6, h7]
     .map((value) => (value >>> 0).toString(16).padStart(8, '0'))

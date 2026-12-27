@@ -4550,6 +4550,13 @@
       "base": "4.1.503",
       "version": "4.1.504",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-stream-checks-20261228",
+      "kind": "maintenance",
+      "base": "4.1.504",
+      "version": "4.1.505",
+      "date": "2026-12-28"
     }
   ]
 }
