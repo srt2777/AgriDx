@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T16:44:39+08:00",
+  "observedAt": "2026-12-27T18:06:21+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T16:44:39+08:00",
+        "observedAt": "2026-12-27T18:06:21+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 24645,
+        "pagesWithFormalCitations": 25403,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-a3bd1b1b955b4dda621aa144ce61bf433d84edcbda4cf62bb2dc24c2de7ee5db.json",
+  "indexAsset": "assets/manual-page-ledger-f4248976f491e7afab100c5c7f2405973b8f8b82b6174079f536b4d9bfd6e7b9.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3464,6 +3464,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "1fe78ca35381e428cd71883c4cdda7540ff168e9",
       "at": "2026-12-27T16:44:39+08:00"
+    },
+    "kb-jd-6-front-fenders-20261227": {
+      "approved_entries": 8886,
+      "alternate_citations": 14385,
+      "reference_pages": 758,
+      "fully_split_pages": 0,
+      "formal_source_commit": "12a7b230d7b88c25020b42de110cb79e08ee975b",
+      "at": "2026-12-27T18:06:21+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
