@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T22:58:49+08:00",
+  "observedAt": "2026-12-27T23:28:49+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T22:58:49+08:00",
+        "observedAt": "2026-12-27T23:28:49+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 43226,
+        "pagesWithFormalCitations": 43500,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-2abfc56f15270bd8f1b2b3cbd809daaa72f5ee67e183021ed20b82acd3d3e2f6.json",
+  "indexAsset": "assets/manual-page-ledger-8204e2ee674f39e645fb29c13195c7621b96bd7d2143930cf5a52b4ac0061a41.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3496,6 +3496,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "35806476b20e8ef766c13999ffafbe06c841f8b4",
       "at": "2026-12-27T22:58:49+08:00"
+    },
+    "kb-jd-fleet-axle-20261227": {
+      "approved_entries": 3778,
+      "alternate_citations": 16410,
+      "reference_pages": 274,
+      "fully_split_pages": 0,
+      "formal_source_commit": "f44c6642fdc7dddba4a73e59bf388e0bd18afbf6",
+      "at": "2026-12-27T23:28:49+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
