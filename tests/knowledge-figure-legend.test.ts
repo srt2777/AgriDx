@@ -86,7 +86,9 @@ test('英文图注按整名支持原文和中文查找，中文底本保留配�
 
 test('图注内销、螺钉、继电器和转速挡不能冒充机号、机型或动力类型', () => {
   for (const term of ['Pin', 'Electrical', '电动多功能操纵杆', 'Softkey, PTO Speed 1000', '动力输出轴转速挡 1000E',
-    'M16 x 45 Hex Head Cap Screw (4 Used)', 'Headlights Relay (K27)', '弹簧锁销（L12491）']) {
+    'Electric Heating Element', 'Fuel Cooler (only for 5075E)', '5060E,5070E, and 5080E 4-Cylinders Engine Tractors',
+    'Electric Fuel Shut-Off', '9-Pin Harness', 'Fuses F01PLB', 'Relay K02PLB', 'Relays/diodes K03', '继电器 K02', 'Pin in Vertical (Float) Position',
+    'Cap Screws, M22', 'M20 螺栓', 'M16 x 45 Hex Head Cap Screw (4 Used)', 'Headlights Relay (K27)', '弹簧锁销（L12491）']) {
     const q = prefix + '图注里“' + term + '”在哪一页？';
     const info = resolveScope(q, identity);
     assert.deepEqual(info.models, ['9230'], term);

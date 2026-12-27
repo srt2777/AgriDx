@@ -25,6 +25,7 @@ sys.dont_write_bytecode = True
 from archive_index import archive_entry_rows
 from knowledge_quality import atomic_write, safe_output
 import knowledge_semantic as semantic
+from semantic_relations import protection_reasons, section_protections
 from knowledge_semantic import scan, validator
 
 KB_ROOT = Path('知识库/整理后的知识库/农用拖拉机知识库')
@@ -39,9 +40,15 @@ relation 取 duplicate|complementary|scope_variant|conflict|unrelated|uncertain�
 
 
 def norm(text):
+    # Neither the identifiers nor Unicode composition cross a newline.
+    return ''.join(map(_norm_line, text.split('\n')))
+
+
+@functools.lru_cache(maxsize=8192)
+def _norm_line(text):
     text = unicodedata.normalize('NFKC', text).lower()
     text = re.sub(r'(src|kb)[-\w]+', '', text)
-    return re.sub(r'[\s\W_]+', '', text)
+    return re.sub(r'[\W_]+', '', text)
 
 
 def shingles(text, n=3):
@@ -65,13 +72,20 @@ def load_entries(repo, *, indexed=None):
     for eid, entry in entries.items():
         ids_by_path[entry['knowledge_path']].add(eid)
 
-    sections = re.compile(r'^##+ ([^\n]*)\n(.*?)(?=^##+ |\Z)', re.S | re.M)
+    sections = re.compile(r'^##+ ', re.M)
     bodies = {}
     for path, ids in ids_by_path.items():
         lengths = {len(eid) for eid in ids}
         text = (repo / path).read_text(encoding='utf8')
-        for match in sections.finditer(text):
-            heading, body = match.groups()
+        # Search for headings once. A final unterminated header still
+        # ends the preceding body, but has no body of its own.
+        headings = list(sections.finditer(text))
+        for i, match in enumerate(headings):
+            end = headings[i + 1].start() if i + 1 < len(headings) else len(text)
+            position = text.find('\n', match.end(), end)
+            if position == -1:
+                continue
+            heading, body = text[match.end():position], text[position + 1:end]
             for length in lengths:
                 eid = heading[:length]
                 if len(eid) == length and eid in ids:
@@ -90,8 +104,14 @@ def template_key(entry):
 
 
 def fold_templates(entries):
+    # A source with only one model cannot form a scope-variant cluster.
+    different_models = collections.defaultdict(set)
+    for e in entries.values():
+        different_models[e['source_id']].add(e.get('model'))
     groups = collections.defaultdict(list)
     for eid, e in entries.items():
+        if len(different_models[e['source_id']]) < 2:
+            continue
         groups[(e['source_id'], template_key(e))].append(eid)
     clusters, member_of = [], {}
     for (source, _), ids in groups.items():
@@ -110,14 +130,17 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
     # Sorted pairs repeatedly revisit the same cards after the set LRU
     # has evicted them. Intern exact trigrams once and retain compact IDs.
     # Unlike hashes, dictionary indices cannot merge distinct strings.
-    vocabulary = {}
+    vocabulary = collections.defaultdict(itertools.count().__next__)
     encoded = {}
+
+    def encode(eid):
+        if eid not in encoded:
+            grams = shingles(normalized.get(eid, ''))
+            encoded[eid] = array.array('I', map(vocabulary.__getitem__, grams))
+        return encoded[eid]
 
     @functools.lru_cache(maxsize=16384)
     def sh(eid):
-        if eid not in encoded:
-            grams = shingles(normalized.get(eid, ''))
-            encoded[eid] = array.array('I', (vocabulary.setdefault(g, len(vocabulary)) for g in grams))
         return set(encoded[eid])
 
     pairs = {}
@@ -133,18 +156,19 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
             exact[normalized[eid]].append(eid)
     exact_pairs = ((a, b, [], None) for ids in exact.values() for a, b in itertools.combinations(ids, 2))
     for a, b, reasons, cosine in itertools.chain(candidates, exact_pairs):
-        a, b = sorted((a, b))
+        if a > b:
+            a, b = b, a
         if (a, b) in pairs or a not in entries or b not in entries:
             continue
         if member_of.get(a) and member_of.get(a) == member_of.get(b):
             continue  # 同模板簇：范围变体，整簇只审一次
-        left, right = sh(a), sh(b)
+        left, right = encode(a), encode(b)
         # Intersection cannot exceed the smaller set and union cannot
         # be smaller than the larger one. Equality must still be checked.
         n, m = len(left), len(right)
         if max(n, m) and min(n, m) / max(n, m) < threshold:
             continue
-        score = jaccard(left, right)
+        score = jaccard(sh(a), sh(b))
         if score < threshold:
             continue
         # Exact-only pairs never had relation reasons. Defer only the lexical
@@ -248,12 +272,13 @@ def screen(repo, threshold):
 
     This mode has no embeddings, reviewer, file writes or relation report. Keep
     the complete archive audit and stable-input check. Evaluate the original
-    relation classifier for cross-source candidates that survive the original
+    relation safety checks for cross-source candidates that survive the original
     template and Jaccard filters. Same-source pairs keep their own tier.
     """
     audit = validator.ArchiveAudit(repo, {}, None, False)
-    ensure_valid(audit.run())
-    sources, records = audit.read_indices()
+    report, sources, records = audit.run_with_records()
+    ensure_valid(report)
+    del report
     by_source = {row['source_id']: row for row in sources}
     by_id = {row['entry_id']: row for _, row in records}
 
@@ -266,12 +291,15 @@ def screen(repo, threshold):
     candidates = semantic.lexical_candidates(recall, semantic.DEFAULT_TOP_K, pairs_only=True)
     del recall
 
-    @functools.lru_cache(maxsize=4096)
-    def full(identity):
-        return feature(identity, False)
+    @functools.lru_cache(maxsize=16384)
+    def protections(identity):
+        row = by_id[identity]
+        return section_protections(row, audit.document(row['knowledge_path'])[identity])
 
     def reasons_for(a, b):
-        return semantic.classify(full(a), full(b))['reasons']
+        # Same safety tier as classify(). Only differences in numbers,
+        # negations and safety constraints can yield a conflict candidate.
+        return protection_reasons(protections(a), protections(b))
 
     entries = load_entries(repo, indexed=by_id)
     clusters, member_of = fold_templates(entries)
