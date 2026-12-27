@@ -1,3 +1,4 @@
+import { decodeSearchIndex, mayContain, searchProbes } from '../../../shared/library-search-index';
 import { isCommonDefinition } from '../../../shared/common-knowledge';
 import { canonicalCatalogBrand, type CatalogEntry, type CatalogFilters, type KnowledgeCatalog,
   type KnowledgeLibrary, type LibraryEntry } from '../../../shared/knowledge-catalog';
@@ -90,31 +91,76 @@ function asCatalogEntry(entry: LibraryEntry): CatalogEntry {
   return evidence;
 }
 
-async function findLibrary(data: PublishedCatalog, ids: string[], scope: PublishedFilters, filters: CatalogFilters,
-  read: ReadAsset, signal: AbortSignal): Promise<KnowledgeLibrary> {
-  const query = filters.q?.trim() ?? '';
-  const terms = libraryTerms(query);
+const searchIndexes = new WeakMap<PublishedCatalog, Uint8Array[]>();
+
+async function optionalIndex(data: PublishedCatalog, read: ReadAsset, signal: AbortSignal) {
+  if (!data.searchIndex) return;
+  const cached = searchIndexes.get(data);
+  if (cached) return cached;
+  try {
+    const raw = await read(data.searchIndex, signal);
+    signal.throwIfAborted();
+    const bits = decodeSearchIndex(raw, data.search);
+    if (bits) searchIndexes.set(data, bits);
+    return bits;
+  } catch {
+    // Older deployments or an unavailable accelerator still have complete
+    // text shards. Never fall back on an abort or on a missing text shard.
+    signal.throwIfAborted();
+  }
+}
+
+// Only the latest completed selection can be reused across pages. The
+// array contains 0 for a miss and edition + 1 for a hit. No bodies or
+// normalized text are retained. The catalog is the generation boundary.
+type Selection = { editions: Uint32Array; total: number };
+const recent = new WeakMap<PublishedCatalog, Selection & { key: string }>();
+
+async function matchLibrary(data: PublishedCatalog, ids: string[], scope: PublishedFilters, filters: CatalogFilters,
+  read: ReadAsset, signal: AbortSignal): Promise<Selection> {
+  const terms = libraryTerms(filters.q?.trim() ?? '');
   const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
-  const matches: RowRef[] = [];
+  const key = JSON.stringify({ ...filters, page: undefined });
+  const last = recent.get(data);
+  if (last && last.key === key) return last;
+  const editions = new Uint32Array(ids.length);
+  let total = 0;
   const single = filters.entry ? ids.indexOf(filters.entry) : undefined;
   const idTerm = terms.length === 1 && isKnowledgeIdTerm(terms[0]) ? terms[0] : undefined;
   const mentions = new Map<number, Set<number>>();
   if (idTerm) {
     for (const [position, edition, token] of scope.mentions) {
       if (!token.startsWith(idTerm)) continue;
-      const editions = mentions.get(position) ?? new Set<number>();
-      editions.add(edition);
-      mentions.set(position, editions);
+      const candidates = mentions.get(position) ?? new Set<number>();
+      candidates.add(edition);
+      mentions.set(position, candidates);
     }
   }
   const size = data.rowsPerSearchBlock;
+  const scan = terms.length > 0 && !idTerm;
+  const eligible = scope.profiles.map(profile => matchesLibraryFilters(profile, filters, brand));
+  const blocks: number[] = [];
+  // Evaluate the cheap filters first. A secondary edition can be the
+  // only matching model, so testing just the primary would lose records.
   for (let offset = 0; offset < ids.length; offset += size) {
+    if (single !== undefined && (single < offset || single >= offset + size)) continue;
+    const end = Math.min(offset + size, ids.length);
+    for (let i = single ?? offset; i < end; i++) {
+      if (eligible[scope.primary[i]] || scope.alternatives[i]?.some(index => eligible[index])) {
+        blocks.push(offset);
+        break;
+      }
+      if (single !== undefined) break;
+    }
+  }
+  const probes = scan && blocks.length > 3 ? searchProbes(terms) : [];
+  const index = probes.length ? await optionalIndex(data, read, signal) : undefined;
+  for (const offset of blocks) {
     signal.throwIfAborted();
     const end = Math.min(offset + size, ids.length);
-    if (typeof single === 'number' && (single < offset || single >= end)) continue;
-    // Keep normalized search strings only until this block has been examined.
-    const scan = terms.length > 0 && !idTerm;
+    if (index && !mayContain(index[offset / size], probes)) continue;
     const block = scan ? await read(data.search[offset / size], signal) as LibraryText[] : undefined;
+    signal.throwIfAborted();
     if (scan && (!Array.isArray(block) || block.length !== end - offset)) throw new Error('Invalid search block');
     for (let position = offset; position < end; position++) {
       if (filters.entry && position !== single) continue;
@@ -124,24 +170,37 @@ async function findLibrary(data: PublishedCatalog, ids: string[], scope: Publish
       const row = block?.[position - offset];
       for (let edition = 0; edition <= (additional?.length ?? 0); edition++) {
         if (!matchId && !mentions.get(position)?.has(edition)) continue;
-        const profile = scope.profiles[edition ? additional[edition - 1] : scope.primary[position]];
-        if (!matchesLibraryFilters(profile, filters, brand)) continue;
+        if (!eligible[edition ? additional[edition - 1] : scope.primary[position]]) continue;
         if (block) {
           const text = Array.isArray(row) ? row[edition] : !edition ? row : undefined;
           if (typeof text !== 'string') throw new Error('Incomplete edition search record');
           if (!terms.every(term => text.includes(term))) continue;
         }
-        matches.push({ position, edition });
-        break; // One library row per ID, even when several editions match.
+        editions[position] = edition + 1;
+        total++;
+        break;
       }
     }
   }
-  const { pageSize } = data;
-  const page = Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(matches.length / pageSize)));
-  const selected = matches.slice((page - 1) * pageSize, page * pageSize);
-  const entries = await materialize(data, selected, read, signal, ids);
-  return { collection: filters.collection ?? 'all', query, page, pageSize, total: matches.length, entries };
+  signal.throwIfAborted();
+  if (scan) recent.set(data, { key, editions, total });
+  return { editions, total };
 }
+
+async function findLibrary(data: PublishedCatalog, ids: string[], scope: PublishedFilters, filters: CatalogFilters,
+  read: ReadAsset, signal: AbortSignal): Promise<KnowledgeLibrary> {
+  const { editions, total } = await matchLibrary(data, ids, scope, filters, read, signal);
+  const { pageSize } = data;
+  const page = Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(total / pageSize)));
+  const selected: RowRef[] = [];
+  let skip = (page - 1) * pageSize;
+  for (let position = 0; position < editions.length && selected.length < pageSize; position++) {
+    if (editions[position] && skip-- <= 0) selected.push({ position, edition: editions[position] - 1 });
+  }
+  const entries = await materialize(data, selected, read, signal, ids);
+  return { collection: filters.collection ?? 'all', query: filters.q?.trim() ?? '', page, pageSize, total, entries };
+}
+
 
 export async function filteredCatalog(data: PublishedCatalog, ids: string[], filters: CatalogFilters, read: ReadAsset,
   signal: AbortSignal): Promise<KnowledgeCatalog> {

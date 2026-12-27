@@ -70,6 +70,16 @@ export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope:
   const input = original.match(/序列号/g)?.length === 1 ? original.replace(blank, '$1') : original;
   let question = input.replace(/(?:该|一般|要)?打(?:几个|多少)气/, '基准胎压是多少')
     .replace(/^(?:我这(?:个|台)?|请问一下|我想问一下|麻烦问下|就是那个|那个)+/, '');
+  // A stated unknown is a request for clarification. Only consume a
+  // complete field in this intake. A second value, range or qualifier
+  // must never turn a conflicted estimate into an exact table lookup.
+  const unknownAxle = /(^|[,;、])\s*(?:实测)?(?:整桥)?轴荷\s*[:=]?\s*(?:暂时|还)?(?:不清楚?|不知道|未知|不确定|没称过?|没量过?|没测过?|没有记录)\s*(?=[,;、。?!]|$)/;
+  if (unknownAxle.test(question)) {
+    const pending = question.replace(unknownAxle, '$1');
+    const fields = readAxleFields(pending);
+    if (fields?.type !== 'pressure' || fields.kg) return;
+    question = pending;
+  }
   for (let i = start; i < history.length; i += 2) {
     const f = readAxleFields(question);
     if (!f?.type) return;
