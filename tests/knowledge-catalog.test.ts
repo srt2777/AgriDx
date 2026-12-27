@@ -68,7 +68,6 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   assert.equal(catalog.selected, undefined);
   assert.ok(catalog.limitations.some((line) => line.includes('尚未实现')));
   assert.ok(catalog.limitations.some((line) => line.includes('分层计数不可相加')));
-  const shortestBody = archive.reduce((minimum, chunk) => Math.min(minimum, chunk.text.length), Infinity);
   const candidateStrings = new Set<string>();
   JSON.stringify(catalog, (key, value: unknown) => {
     if (key.length >= shortestBody) candidateStrings.add(key);
