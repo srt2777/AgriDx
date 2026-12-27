@@ -1,3 +1,4 @@
+import { engineRequest, engineRows, isEngineRow } from './engine-trouble';
 import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
 import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
@@ -48,6 +49,7 @@ let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new Map<string, number[]>();
 // Per-edition legend keys are intentionally separate from symptom recall.
 // null records a non-unique key: never resolve ambiguity by document order.
+let engineTables = new Map<string, KnowledgeChunk[]>();
 let figureLabels = new Map<string, IndexedChunk | null>();
 let positionsByExactCell = new Map<string, number[]>();
 let sriChartManuals = new Set<string>();
@@ -275,6 +277,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   spnFmiTables = [];
   positionsByEntryId = new Map();
   positionsByExactCell = new Map();
+  engineTables = new Map();
   figureLabels = new Map();
   sriChartManuals = new Set();
   rimChartManuals = new Set();
@@ -296,6 +299,12 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   const indexChart = (view: IndexedChunk, position: number) => {
     const manual = view.chunk.requiredManualNumber;
     if (!manual) return;
+    if (isEngineRow(view.chunk)) {
+      const rows = engineTables.get(manual) ?? [];
+      rows.push(view.chunk);
+      engineTables.set(manual, rows);
+      return;
+    }
     if (isFigureLabel(view.chunk)) {
       if (referenceVerification(view.chunk.status) !== 'verified' || !hasIndexedReference(view.chunk)) return;
       for (const term of figureLabelKeys(view.chunk)) {
@@ -1003,6 +1012,17 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const vectorQuery = symptomText.replace(GENERIC_QUERY_WORDS, ' ');
   const { tokens: qTokens, groups } = symptomTokens(vectorQuery);
   const scope = citation?.scope ?? resolveScope(query, context);
+  if (!requestedIds.size && !context.faultCodes?.length && scope.manualNumbers?.length === 1) {
+    const rows = engineTables.get(scope.manualNumbers[0]);
+    const req = rows && engineRequest(query, scope);
+    if (rows && req) {
+      const group = engineRows(rows, req, scope, limit);
+      if (group.length) return group.map(row => cloneChunk({ ...row, applicability: 'matched',
+        retrieval: { tier: row.models && row.models.length > 1 ? 'series' : 'exact',
+          basis: ['按随车手册、版次与完整故障现象核对原表'], referenceOnly: false, recall: 'keyword' },
+        relevance: { score: 100, method: 'keyword-weighted-overlap', calibrated: false } }));
+    }
+  }
   const namedScope = Boolean(scope.brand || scope.models.some(model => !['国三', '国四'].includes(model)));
   const organization = snapshot.retrievalOrganization;
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
@@ -1162,7 +1182,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // Standalone lookups must not pick up another table or a repair
     // procedure. Even direct citations require a matched edition.
-    if (isFigureLabel(c) && (requestedIds.size !== 1 || !scope.brand || scope.models.length !== 1 ||
+    if ((isFigureLabel(c) || isEngineRow(c)) && (requestedIds.size !== 1 || !scope.brand || scope.models.length !== 1 ||
         scope.customBuild || scope.engineModels?.length || context.faultCodes?.length ||
         scope.manualNumbers?.length !== 1 || scope.manualNumbers[0] !== c.requiredManualNumber ||
         !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||

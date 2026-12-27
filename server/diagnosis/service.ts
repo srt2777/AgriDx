@@ -1,3 +1,5 @@
+import { engineGroup, engineInquiry } from './engine-inquiry';
+import { isEngineRow, TROUBLE_LIMIT } from '../knowledge/engine-trouble';
 import { wheelInquiry } from './wheel-inquiry';
 import { isWheelTable } from '../knowledge/wheel-table';
 import { figureLabelQuery, isFigureLabel } from '../knowledge/figure-legend';
@@ -290,7 +292,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         nonstandardPartQuestion(currentQuery, scope.model) : undefined;
     const faultBook = !customPart && canIntake && !clutchRisk && !pumpRisk && !tyreFailure(currentQuery) && !fieldDanger(report) &&
       !context.switchedMachine && !chart && !boltQuery ? symptomInquiry(history, scope) : undefined;
-    const edition = customPart ? { reply: customPart } : faultBook ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
+    const engine = !customPart && !faultBook && canIntake && !clutchRisk && !pumpRisk && !fieldDanger(report) &&
+      !context.switchedMachine && !chart && !boltQuery ? engineInquiry(history, scope) : undefined;
+    const edition = customPart ? { reply: customPart } : faultBook ?? engine ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
       smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined);
     // Diagnostic context may repeat the same page and slot as a topic.
     // Preserve the original standalone wording and its identity gates.
@@ -385,14 +389,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A denied identity is an explicit exception: do not query or cite the old machine.
     // Do not cite a weak keyword match to an unrelated public card.
     // The catalogue still supports exploratory and explicit ID search.
-    const limit = request ? Math.max(config.topK, SYMPTOM_LIMIT) : config.topK;
+    const limit = engine?.question ? Math.max(config.topK, TROUBLE_LIMIT) : request ? Math.max(config.topK, SYMPTOM_LIMIT) : config.topK;
     const found = skipRetrieval ? [] : search(searchQuery, limit, scope).filter(row =>
       !row.guidance || (useGuidance && row.entryId === target) || /(?:^|[^\w-])TK-\d{4}(?![\w-])/i.test(currentQuery) &&
         !!row.entryId && currentQuery.toUpperCase().includes(row.entryId));
-    const set = request ? symptomGroup(request, found, resolveScope(query, scope)) : undefined;
+    const engineSet = engine?.question && !controller && !skipRetrieval
+      ? engineGroup(lookupQuestion, found, resolveScope(query, scope)) : undefined;
+    const set = engineSet ?? (request ? symptomGroup(request, found, resolveScope(query, scope)) : undefined);
     // A top hit from a partial or conflicting set cannot represent a whole table or its nth item.
-    const incomplete = request && !set && (!!request.ordinal || found.some(c => matchesSymptom(request, c)));
-    const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.slice(0, config.topK);
+    const incomplete = engine?.question && !engineSet || request && !set && (!!request.ordinal || found.some(c => matchesSymptom(request, c)));
+    const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.filter(c => !isEngineRow(c) || /KB-JD-OM[A-Z]+\d+-/i.test(currentQuery)).slice(0, config.topK);
     const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;

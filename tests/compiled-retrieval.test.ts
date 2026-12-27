@@ -181,6 +181,10 @@ test('从同一快照生成实际压缩分片，复核摘要、机型、分册�
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   const { data } = fixture();
   const other = Array.from({ length: 1200 }, (_, i) => ({ ...fact, entryId: 'KB-OTHER-' + i, models: ['Z1100'] }));
+  Object.assign(other[3], { requiredManualNumber: 'OMRE579770', requiredManualIssue: 'J5',
+    text: '- 图表查值：夹式双胎＋钢后轮＋外轮距｜见手册' });
+  Object.assign(other[4], { requiredManualNumber: 'OMRE579770', requiredManualIssue: 'I0',
+    text: '- 图表查值：胎压规格＋胎压轴荷｜其他印次' });
   const chunks = [other[0], { ...fact, editionEvidence: [alternate] }, ...other.slice(1), hint, learning];
   const { fileCount, manualSourceIds, retrievalOrganization, causal } = data;
   const archive = { ...revision, chunks, archivedEntries: other.length + 1, fileCount, manualSourceIds, retrievalOrganization, causal };
@@ -192,6 +196,10 @@ test('从同一快照生成实际压缩分片，复核摘要、机型、分册�
   };
   const expected = { ...view, archivedEntries: other.length + 1, chunks: chunks.length };
   const published = await readRetrievalIndex(root, expected, read);
+  const location = published.locationsById[published.vocabulary.referenceIds.indexOf(other[3].entryId)];
+  assert.ok(location >= 0);
+  assert.deepEqual(published.tableRows?.['OMRE579770｜轮胎表｜outerTread'], [location]);
+  assert.equal(published.tableRows?.['OMRE579770｜轮胎表｜pressure'], undefined);
   const load = compiledReader(published, expected);
   const selection = relevantParts(published, { models: ['b'] }, new Set());
   assert.ok(selection.length < published.parts.length);

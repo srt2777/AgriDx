@@ -1,3 +1,4 @@
+import { engineReadout } from './engine-inquiry';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { archiveApplicability, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
@@ -93,7 +94,7 @@ export function symptomGroup(req: Request, chunks: KnowledgeChunk[], scope: Reso
   return { req, group, title, follow, items, count: results.length };
 }
 
-type Section = NonNullable<ReturnType<typeof symptomGroup>>;
+export type Section = NonNullable<ReturnType<typeof symptomGroup>>;
 
 export function admissibleGroup(section: Section, routing: CoordinationDecision) {
   return routing.effectiveMode !== 'ai_assisted' && routing.route !== 'clarify' &&
@@ -112,6 +113,7 @@ export function symptomReadout(section: Section, safety?: DiagnosticReply): Diag
       '这组已核对的分项只有 ' + section.count + ' 项，未列第 ' + ordinal + ' 项。'].filter(Boolean).join('\n'),
     questions: [{ text: '要查看哪一项，也可以直接说现象。' }], sourceNote: '',
   };
+  if (book.group === 'ENGINE') return engineReadout(section, safety);
   const pages = [...new Set(items.flatMap(({ chunk }) => /^PDF物理第([\d、]+)页/.exec(chunk.locator!)?.[1].split('、') ?? []))];
   const boundary = items[0].chunk.scopeBoundary!.split('\n').at(-1)!.split('。').slice(3).filter(Boolean).join('。');
   // The safety plan sometimes repeats just one line from the same table.

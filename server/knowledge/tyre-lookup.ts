@@ -42,20 +42,29 @@ export function sevenRTyreField(question: string, scope: RetrievalContext): Tyre
   if (tread) return 'outerTread';
 }
 
+/** Index the whole J5 row family, including every eligible material and
+ * load column. Never select a value from the directory itself. */
+export function tyreChartField(chunk: KnowledgeChunk): TyreField | undefined {
+  if (chunk.requiredManualNumber !== 'OMRE579770' || chunk.requiredManualIssue !== 'J5') return;
+  const row = chunk.text.match(/^- 图表查值：([^｜\n]+)｜/m)?.[1];
+  if (!row) return;
+  if (row.startsWith('胎压规格') && row.includes('＋胎压轴荷')) return 'pressure';
+  if (row.includes('夹式双胎') && row.includes('外轮距')) return 'outerTread';
+  if (/外侧轮胎规格|外侧轮胎尺寸/.test(row)) return 'outerSize';
+}
+
 /** Select the field only. Table selectors must still match the complete
  * question, and the Router independently checks applicability and risk. */
 export function tyreFieldMatches(field: TyreField, chunk: KnowledgeChunk, question: string): boolean {
-  if (chunk.requiredManualNumber !== 'OMRE579770' || chunk.requiredManualIssue !== 'J5') return false;
-  const row = chunk.text.match(/^- 图表查值：([^｜\n]+)｜/m)?.[1];
-  if (!row) return false;
-  if (field === 'pressure') return row.startsWith('胎压规格') && row.includes('＋胎压轴荷');
+  if (tyreChartField(chunk) !== field) return false;
   if (field === 'outerTread') {
+    const row = chunk.text.match(/^- 图表查值：([^｜\n]+)｜/m)![1];
     const steel = /钢(?:制)?(?:后)?轮/.test(question);
     const cast = /铸(?:铁|造)?(?:后)?轮/.test(question);
     if (steel === cast || /或|还是|不确定|未确认|可能|不是|不装|没有|并非|不清楚|不带|非夹|前轮/.test(question)) return false;
-    return row.includes('夹式双胎') && row.includes('外轮距') && row.includes(steel ? '钢后轮' : '铸后轮');
+    return row.includes(steel ? '钢后轮' : '铸后轮');
   }
-  return /外侧轮胎规格|外侧轮胎尺寸/.test(row);
+  return true;
 }
 
 /** Narrow only a single table lookup. Unknown words keep the full set

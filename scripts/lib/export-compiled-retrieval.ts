@@ -1,3 +1,5 @@
+import { tyreChartField } from '../../server/knowledge/tyre-lookup';
+import { engineTerms, isEngineRow } from '../../server/knowledge/engine-trouble';
 import { wheelTableKeys } from '../../server/knowledge/wheel-table';
 import { figureLabelKeys } from '../../server/knowledge/figure-legend';
 import { exportRetrievalManifest } from '../../shared/retrieval-manifest';
@@ -84,6 +86,18 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     if (chunk.entryId) {
       if (locations.has(chunk.entryId)) throw new Error('Duplicate compiled knowledge identity');
       locations.set(chunk.entryId, parts.length);
+    }
+    for (const view of editions) {
+      const field = tyreChartField(view);
+      if (field && field !== 'outerSize') {
+        const ids = tableRows[view.requiredManualNumber + '｜轮胎表｜' + field] ??= [];
+        if (ids.at(-1) !== parts.length) ids.push(parts.length);
+      }
+      if (!isEngineRow(view) || !view.requiredManualNumber) continue;
+      for (const term of engineTerms(view.text)) {
+        const ids = tableRows[view.requiredManualNumber + '｜排查｜' + term] ??= [];
+        if (ids.at(-1) !== parts.length) ids.push(parts.length);
+      }
     }
     const fact = editions.map(view => packView(prepareChunk(view), profiles, ids));
     // Include secondary manuals as well as the main one. A table row may
