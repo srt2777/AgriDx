@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T09:46:26+08:00",
+  "observedAt": "2026-12-27T10:39:43+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T09:46:26+08:00",
+        "observedAt": "2026-12-27T10:39:43+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23757,
+        "pagesWithFormalCitations": 23771,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-1e131d57d41b741e6b006458aa084b34d25e205c0c6c39ab4192806d9c2ffbfc.json",
+  "indexAsset": "assets/manual-page-ledger-50433a4a99db207daa3bcf233863d984b18e6512cf10372b1d94bb60f9ae7ed1.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3417,6 +3417,13 @@
       "fully_split_pages": 0,
       "formal_source_commit": "50781acc23c7cfae0ce19d0b674fb015ab3bf4f5",
       "at": "2026-12-27T09:46:26+08:00"
+    },
+    "kb-jd-compact-symptoms-20261227": {
+      "approved_entries": 337,
+      "reference_pages": 14,
+      "fully_split_pages": 0,
+      "formal_source_commit": "8babf633a7c6bc50fffadcde7a317dd87e404edc",
+      "at": "2026-12-27T10:39:43+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
