@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { createKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
@@ -59,7 +59,7 @@ function selectBatch(read: (file: string) => string) {
   return { rows, total, excluded };
 }
 const { rows: batch, total, excluded } = selectBatch(file => fs.readFileSync(`${index}/${file}`, 'utf8'));
-const chunks = new Map(loadArchive().chunks.filter(chunk => batchIds.has(chunk.entryId!)).map(chunk => [chunk.entryId!, chunk]));
+const chunks = new Map(readOnlyArchive().filter(chunk => batchIds.has(chunk.entryId!)).map(chunk => [chunk.entryId!, chunk]));
 
 test('the 2000-entry expansion preserves the baseline repository bytes and all existing fact documents', () => {
   assert.equal(manifest.added_entries, 2000);

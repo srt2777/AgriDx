@@ -56,6 +56,12 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (/^(?:车上|拖拉机|我的车|车|后面)?(?:刹车|制动)灯(?:不亮|没亮|坏了|不亮了)(?:(?:但是|但|可|不过)?(?:刹车|制动)(?:没问题|正常|好使|没事))?$/.test(t)) return 'brakeLamp';
   if (/^(?:如果|假如|万一).{0,12}(?:卷到人|卷入人|我被?(?:卷|绞)(?:进|入)|有人.{0,12}卷入|人被.{0,12}(?:缠住|卷进|卷入))/.test(t) &&
       !/刚才|现在|正在|已经|救命/.test(t)) return 'rescueQuestion';
+  // In a short emergency the operator may omit 我 or 人 entirely.
+  // Do not confuse 手册、手柄 or 手扶拖拉机 with a hand in the shaft.
+  const handCaught = /手(?:指头?|掌|腕)?(?:刚刚|刚才|已经|现在|正)?(?:被|让|给)?(?:传动轴|万向节|动力输出轴|刀轴|皮带|机器|旋耕机)?(?:卷|绞|缠|裹)(?:住|进|入|到|上)|(?:卷|绞|缠|裹)(?:住|进|入|到)(?:了)?(?:我的|他的|她的)?(?:左|右|两只)?手(?!扶|册|柄|把|刹|动|绳|摇|轮)/.test(t);
+  const activeHand = !/^(?:手册|说明书|规程|培训|安全标识)/.test(t) ||
+    /现在|刚才|刚刚|正在|救命|受伤|我的手|(?:卷|绞|缠|裹)(?:住|进|入|到).{0,8}了(?:怎么办|咋办|怎么救|快救|救命|$)/.test(t);
+  if (activeHand && handCaught && !noIncident.test(t) && !/差点|险些|未被|没被|未(?:卷|绞|缠)|没有被|没(?:有)?(?:卷|绞|缠)|演练|举例|说的是|用手(?:卷|缠)|手(?:卷|缠)(?:上|住)(?:草|绳|胶带)/.test(t)) return 'entrapment';
   if (/^(?:手册|说明书|规程|培训|安全标识)/.test(t) && !/刚刚|刚才|现在|已经|正在/.test(t)) return;
   // A short first-person emergency can interrupt a manual lookup. It need
   // not repeat the shaft name. Exclude reports of a near miss or an exercise.

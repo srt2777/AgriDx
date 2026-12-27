@@ -1959120,6 +1959120,1352 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-001",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-002",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-003",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-004",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-005",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-006",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-007",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-008",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-009",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-010",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-011",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-013",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P061-014",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-002",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-004",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-005",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-007",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-008",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-009",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-011",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-012",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-013",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-014",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P062-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-003",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-004",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-005",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-006",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-009",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-010",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-012",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-013",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-014",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-015",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-016",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P063-018",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-001",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-002",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-004",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-005",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-006",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-007",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P064-008",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-003",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-004",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-005",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-006",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-007",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-008",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-009",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-011",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-013",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-014",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-015",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P065-016",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-002",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-004",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-005",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-006",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-007",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-008",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P076-009",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-006",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P077-007",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-002",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-004",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-005",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-009",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "radiator-cap"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P078-010",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-002",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-003",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-004",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-005",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-006",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P079-007",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P080-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P080-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P080-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P081-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P081-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P081-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P081-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-002",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-003",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-005",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-006",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P082-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-002",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-004",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-005",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-006",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-007",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P083-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P084-001",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P084-002",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P084-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P084-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        },
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P084-005",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NORTRAC-YFXT40-50OMAN-EN-FIELD-P084-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

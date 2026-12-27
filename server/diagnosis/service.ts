@@ -16,7 +16,7 @@ import { queryWithoutIdentity, withoutReportedSpeedChange, resolveScope, type Re
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
 import { manualPoint, citedPoint, faultRowPoint, citeFaultRow, gradeFollowUp, missingFastener } from './manual-point';
-import { nonstandardPartQuestion } from '../knowledge/compact-pump';
+import { nonstandardPartQuestion, pumpServiceRisk, smallTractorOilInquiry } from '../knowledge/compact-pump';
 import { editionInquiry } from './edition-lookup';
 import { smallTyreInquiry } from './small-tyres';
 import { rimInquiry } from './rim-inquiry';
@@ -265,8 +265,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
     const boltQuery = canReadChart && !chart && !context.switchedMachine ? gradeFollowUp(history) : undefined;
-    const customPart = canIntake && !fieldDanger(report) && !context.switchedMachine && !chart && !boltQuery
-      ? nonstandardPartQuestion(currentQuery, scope.model) : undefined;
+    const pumpRisk = pumpServiceRisk(currentQuery);
+    // Keep the existing multi-turn quantity check for an unspecified oil
+    // compartment. A named front axle needs its own drive-type question.
+    const oilAmount = report?.family === 'oilAmount' && !/前桥/.test(currentQuery);
+    const customPart = canIntake && !oilAmount && !pumpRisk && !tyreFailure(currentQuery) && !fieldDanger(report) && !context.switchedMachine && !chart && !boltQuery
+      ? (!scope.brand && !scope.model && !context.completedLookup ? smallTractorOilInquiry(history) : undefined) ??
+        nonstandardPartQuestion(currentQuery, scope.model) : undefined;
     const edition = customPart ? { reply: customPart } : canReadChart && !chart && !boltQuery && !context.switchedMachine ?
       smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined;
     const query = boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
@@ -275,7 +280,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const unidentified = canIntake && !scope.brand && !scope.model;
     // Resolve the original words before redirecting a very specific question
     // to an entry. The ID lookup must not erase a model or old session scope.
-    const target = unidentified && !fieldDanger(report) && !controller && !chart && !edition && !context.switchedMachine &&
+    // A reported tyre failure must keep the stop-first response even when the words match a public card.
+    const target = unidentified && !fieldDanger(report) && !tyreFailure(currentQuery) && !pumpRisk && !controller && !chart && !edition && !context.switchedMachine &&
       !context.completedLookup ? smallTractorTarget(currentQuery) : undefined;
     const lookupScope = target ? resolveScope(query, scope) : undefined;
     const useGuidance = !!target && (!report || report.family === 'unidentified' ||
@@ -331,13 +337,21 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       /刹不住|停不住车|(?:现在|正在|突然|一下子|完全|彻底).{0,6}(?:没(?:有)?刹车|(?:刹车|制动)(?:失灵|失效))/.test(currentQuery);
     // Keep the router, planner and session ownership checks in all cases.
     const rescue = report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
-    const skipRetrieval = rescue || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    // A bare vehicle switch contains no symptom or identity worth searching.
+    // Restrict this to the current turn. A new hazard still enters the router.
+    const newVehicle = unidentified && context.switchedMachine &&
+      /^(?:那|现在|再问|我问)?(?:另(?:外)?一?[台辆个]|换一?[台辆个]|换车|现在换成)(?:车|拖拉机|机器|设备)?(?:了|呢|啊|呀|呢怎么办)?$/.test(currentQuery.replace(/[\s，,。？?!！]/g, ''));
+    const skipRetrieval = newVehicle || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
       await dependencies.prepareRetrieval(evidenceQuery, scope, signal);
       signal?.throwIfAborted();
     }
     // A denied identity is an explicit exception: do not query or cite the old machine.
-    const retrieved = skipRetrieval ? [] : search(evidenceQuery, config.topK, scope);
+    // Do not cite a weak keyword match to an unrelated public card.
+    // The catalogue still supports exploratory and explicit ID search.
+    const retrieved = skipRetrieval ? [] : search(evidenceQuery, config.topK, scope).filter(row =>
+      !row.guidance || (useGuidance && row.entryId === target) || /(?:^|[^\w-])TK-\d{4}(?![\w-])/i.test(currentQuery) &&
+        !!row.entryId && currentQuery.toUpperCase().includes(row.entryId));
     const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
@@ -382,7 +396,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
     const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
       (axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
-    if (canClarify && (chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    if (canClarify && (newVehicle || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const boltClarification = canIntake && canClarify && !chart && !controller && !stopReason && !fieldDanger(report) &&
@@ -565,6 +579,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return payload;
     };
     const replyPlan = (route = coordination) => {
+      if (newVehicle && route.route === 'local' && !stopReason && !planner?.questions?.length) return {
+        topic: '另一台拖拉机', understanding: '这台车单独判断，上一台的型号、报码和配置不沿用。',
+        questions: [{ text: '这台车有什么表现？说看到或听到的现象就行。' }],
+        supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
+      };
       if (chart?.reply && route.route === 'local') return chart.reply;
       if (chartMiss && sri && route.route === 'local' && retrieved.some(row =>
         referenceVerification(row.status) === 'pending' && hasIndexedReference(row) && sriConflictingRow(row, query))) {

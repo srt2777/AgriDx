@@ -1,3 +1,4 @@
+import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { axleReading, axleReference } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { PriorDeviceReport } from '../../shared/memory';
@@ -431,6 +432,18 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.supportLevel = 'none';
     reply.sourceNote = '这是现场安全提示，未据此判定故障原因或给出轮胎参数。';
     reply.suggestions.push({ text: '让人员远离轮胎和轮辋，请具备资质的轮胎维修人员现场处理。', kind: 'professional', evidenceIds: [], priority: 1 });
+    return reply;
+  }
+  const pumpRisk = pumpServiceRisk(current);
+  if (coordination.route === 'safe' && pumpRisk) {
+    reply.understanding = pumpRisk === 'line'
+      ? '不要松开或拆卸喷油管排气。高压燃油可能穿透皮肤。先按本机规程安全停机，远离泄漏处，禁止用手试漏。'
+      : '不要自行调高泵压或阀的设定值。先安全停机，远离可能下落的机具和带压管路。换过泵或提升无力都不能证明需要加压。';
+    reply.supportLevel = 'none';
+    reply.sourceNote = '现场安全提示，尚未判定故障原因。';
+    reply.suggestions.push({ text: pumpRisk === 'line'
+      ? '请合格人员按实际柴油机的规程核实低压油路。若燃油可能射入皮肤，立即就医并说明高压注入风险。'
+      : '请维修人员核对实装泵、阀和管路的额定值及匹配情况。', kind: 'professional', evidenceIds: [], priority: 1 });
     return reply;
   }
   const tyreField = sevenRTyreField(current, scope);

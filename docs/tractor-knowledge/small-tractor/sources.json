@@ -68,5 +68,32 @@
     "publisher": "英国健康与安全执行局 HSE",
     "retrieved_at": "2026-12-26",
     "extracted_text_sha256": "8f35f2b59ce943df8a2d7c02fce943e4cbcaa7b68860f58e00e2c962b184bdc5"
+  },
+  {
+    "source_id": "TK-SM-A",
+    "source_uri": "https://nyncj.mdj.gov.cn/mdjsnyncj/c100584/202608/c03_1057864.shtml",
+    "source_title": "牡丹江地区入秋拖拉机检修与管护建议",
+    "publisher": "牡丹江市农业技术服务中心",
+    "issued": "2026-08-19",
+    "retrieved_at": "2026-12-27",
+    "extracted_text_sha256": "41deb204727b522fff4ff5ac0a5fe011cd4c5e37518a654913c76aae8109c021"
+  },
+  {
+    "source_id": "TK-SM-X",
+    "source_uri": "http://nyncj.xa.gov.cn/nyfw/nync/nyzb/2036984341427920898.html",
+    "source_title": "2026年农业生产常用农机具检修技术指引",
+    "publisher": "农业农村部农业机械化总站，西安市农业农村局转载",
+    "issued": "2026-03-09",
+    "retrieved_at": "2026-12-27",
+    "extracted_text_sha256": "e0d8c539cddcc3961a59e82d6221ceb1d72091aa581db23122d80841946cff84"
+  },
+  {
+    "source_id": "TK-SM-Y",
+    "source_uri": "https://www.ynmh.gov.cn/mhz/fdzdgknr/bmfw/nczh/520006238.html",
+    "source_title": "农机安全生产知识宣传",
+    "publisher": "勐海县勐混镇人民政府",
+    "issued": "2026-12-16",
+    "retrieved_at": "2026-12-27",
+    "extracted_text_sha256": "8d0fda8f7b4c3f6a420fe587603e98cbedb886746052953e8962405caa80e6ed"
   }
 ]

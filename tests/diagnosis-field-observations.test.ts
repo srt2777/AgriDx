@@ -1030,6 +1030,17 @@ test('人员压夹或卷缠优先，救援不延迟到机型、检索或下一�
   const wrapped = dialog();
   assert.match((await wrapped.send('传动轴把人卷住了')).r.understanding, /急救.*消防救援/);
   assert.equal(wrapped.queries.length, 0);
+  for (const q of ['手卷进传动轴了怎么办', '手指被皮带绞住了', '传动轴卷住了我的手', '手册，离合器打滑，手卷进传动轴了怎么办']) {
+    const urgent = dialog();
+    const turn = await urgent.send(q);
+    assert.match(turn.r.understanding, /急救.*消防救援.*不要靠近.*倒转.*拉拽/, q);
+    assert.equal(turn.ask, '', q);
+    assert.equal(urgent.queries.length, 0, q);
+  }
+  for (const q of ['差点手卷进传动轴了', '我的手没有卷进传动轴，草缠住了', '手扶拖拉机传动轴缠上草',
+    '传动轴把手柄卷住了', '手册中说如何防止手卷进传动轴', '说明书里写着手卷入传动轴，是什么意思']) {
+    assert.notEqual(observeTurn(undefined, q)?.family, 'entrapment', q);
+  }
   const assembled = await dialog().send('小厂攒的拖拉机没铭牌');
   assert.match(assembled.r.understanding, /停用.*厂家规模不能判断/);
   assert.doesNotMatch(assembled.r.understanding, /自行组装|已违法/);

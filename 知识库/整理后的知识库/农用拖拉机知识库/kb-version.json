@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "kb_version": "2026.12.350",
+  "kb_version": "2026.12.351",
   "released": "2026-12-27",
-  "project_version": "4.1.488",
+  "project_version": "4.1.489",
   "counts": {
-    "archive": 201738,
-    "learning": 6971,
+    "archive": 201871,
+    "learning": 7019,
     "sources": 548,
     "markdown_files": 1385
   },
   "content_hash": {
-    "entries": "ecba46991ae029567e0e5d0363ccc319dfae54b87cfaa38f5d150579d0e86648",
-    "sources": "56f2ba6d55b0b9403e9cea483909cec472d7ecdffdd4e5fc3357f0169a67f64d",
-    "hierarchy": "b8c8efabff813a3a26c6dd5f8bc8f2dedfd9061090fabdb319dd5b4c63b8de39",
+    "entries": "94d5b62fd8b98e4b2095ed0906aaafcb92011332da2682d6f9b382683aa2fb4e",
+    "sources": "0a2dcfa6a3983e8e9b80110a5c49f1506a91251f39921af7865e905ada2b48f8",
+    "hierarchy": "2fc58e1eee4067b13e8b99aed783fd206f7fb536e4ddbfb9cad9d4966686f714",
     "entry_roles": "d721675d47ff0b849249ef18a2075299ca2067d003c182486705166651272328",
     "role_review_queue": "120d3085a8857de57c49f63fd32b899724d45387700b3b38a1e80d26320edc16",
     "learning_index": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "learning_expansion": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
-    "learning_small_tractor": "09d4a58a68b3dac073b6632139e74245afb40a389435b154173d7052521aa36b",
-    "learning_public_sources": "debec7f652735f9a6e69ca0062b7533b8f76ab2455c97d44abcc393216ec494a",
+    "learning_small_tractor": "4f854160a80bd49a699a2aaddbe8ad21acd8fae43ae01968c8085178d2e7cadf",
+    "learning_public_sources": "f465dbd225c8aa911a1f727b465a735c869062506734935a2111930dc87733f8",
     "learning_terminology": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e",
     "terminology_source": "4e46f51952a624aaf64564699e56e31ba8bca070e7ed826d0513192c89dac0bd",
-    "markdown": "3adb294cffb47cc43d7a2c8d91dba62562f45bd95419934643ac01863a95a3d2",
-    "learning_markdown": "08f3fce4bff57aec94ac834814d1db708616d06cf2c82878f847fcf9ba0d8229"
+    "markdown": "860d8f4583a8bb82c819b7164ccba67a373b4a360c462664d44dcf2cec4832f3",
+    "learning_markdown": "3d27c97ca4b36fed0e61d5475e8c6d4820ae8ed5180b266aa98cb2e87d122e5b"
   }
 }

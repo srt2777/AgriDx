@@ -4,6 +4,8 @@ import type { RetrievalContext } from './scope';
 export type TyreField = 'outerSize' | 'outerTread' | 'pressure';
 
 export function tyreFailure(question: string): boolean {
+  // A cut in the tyre is not a request for the nominal pressure.
+  if (/(?:轮胎|车胎|外胎|前胎|后胎|胎侧|胎面|胎壁|轮胎侧边)(?:上面?|边上|侧面|侧边|那里|这边|那边)?(?:有|划|破|开|割|裂|豁|拉)(?:了|着)?(?:一|两)?(?:条|个|道)?(?:大|小|长|深)?(?:豁口|裂口|口子|裂缝|裂纹)/.test(question)) return true;
   // Spoken reports often call the tyre 前轮 or 后轮. A bulge mentioned
   // after a size or pressure question must override the lookup too.
   if (/(?:[前后]轮|车轮|轮胎|胎侧|胎压|打(?:多大|多少|几个)气|充多少气)/.test(question) &&

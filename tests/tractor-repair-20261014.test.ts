@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import { before, test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 import { beforeNovemberEditionReview } from './helpers/historical-manual-editions-20261122';
@@ -60,8 +60,8 @@ const entries = indexText.trim().split(/\r?\n/).map((line) => JSON.parse(line) a
 const batch = entries.filter((entry) => entry.entry_id.includes(batchMarker));
 const sources = new Map((JSON.parse(fs.readFileSync(`${indexRoot}/sources.json`, 'utf8')) as Source[])
   .map((source) => [source.source_id, source]));
-const hierarchy = JSON.parse(fs.readFileSync(`${indexRoot}/hierarchy.json`, 'utf8')) as Hierarchy;
-const chunks = new Map(loadArchive().chunks.map((chunk) => [chunk.entryId, chunk]));
+const batchIds = new Set(batch.map(entry => entry.entry_id));
+const chunks = new Map(readOnlyArchive().filter(chunk => batchIds.has(chunk.entryId!)).map(chunk => [chunk.entryId, chunk]));
 const ledger = JSON.parse(fs.readFileSync(`${indexRoot}/采集记录/20261014_新增维修知识100条.json`, 'utf8')) as {
   added_entries: number;
   distinct_original_symptoms: number;
@@ -142,6 +142,7 @@ test('every new repair paragraph retains six fields, actual source pages and hon
 });
 
 test('new navigation links have direct paragraph evidence and return the sole source body', () => {
+  const hierarchy = JSON.parse(fs.readFileSync(`${indexRoot}/hierarchy.json`, 'utf8')) as Hierarchy;
   const components = new Map(hierarchy.components.map((component) => [component.id, component]));
   for (const entry of batch) {
     const links = hierarchy.entries.filter((record) => record.entry_id === entry.entry_id);

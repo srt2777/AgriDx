@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { before, test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import {
   formatForPrompt,
   loadKnowledgeBase,
@@ -63,7 +63,7 @@ test('the 100-entry repair batch has six complete fields and preserves evidence 
   const indexed = fs.readFileSync(`${indexRoot}/entries.jsonl`, 'utf8')
     .trim().split(/\r?\n/).map((line) => JSON.parse(line) as Entry);
   const batch = indexed.filter((entry) => batchCards.has(cardName(entry.knowledge_path)));
-  const archive = loadArchive().chunks;
+  const archive = readOnlyArchive();
   const chunks = new Map(archive.map((chunk) => [chunk.entryId, chunk]));
 
   assert.equal(batch.length, 100);
