@@ -95,6 +95,12 @@ test('audited report loader rejects stale content and excludes raw files from ou
     const source='[]', body='manual body', entry=JSON.stringify({knowledge_path:`${base}/card.md`})+'\n';
     const files:Record<string,string>={ [`${base}/sources.json`]:hash(source), [`${base}/entries.jsonl`]:hash(entry), [`${base}/card.md`]:hash(body) };
     for(const [name,content] of [[`${base}/sources.json`,source],[`${base}/entries.jsonl`,entry],[`${base}/card.md`,body]]) writeFileSync(path.join(root,name),content);
+    // A real archive has more rows than V8 accepts in a single call.
+    const part = `${base}/entries.d/part-000001.jsonl`;
+    mkdirSync(path.dirname(path.join(root, part)));
+    const repeated = entry.repeat(160_000);
+    writeFileSync(path.join(root, part), repeated);
+    files[part] = hash(repeated);
     const sorted=Object.fromEntries(Object.entries(files).sort(([a],[b])=>a<b?-1:a>b?1:0));
     const report={schema_version:1,blocked:false,review_state:'pending',summary:{candidates:0},snapshot:{sha256:hash(JSON.stringify(sorted)),files},relations:[]};
     writeFileSync(path.join(root,'docs/knowledge-semantic-report.json'),JSON.stringify(report));

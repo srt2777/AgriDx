@@ -352,3 +352,19 @@ test('explicit starter weakness still retrieves the corresponding archived entry
   const { found } = retrieveConversation([user('东方红 LF904S 起动机转动无力')]);
   assert.ok(found.some(chunk => /启动机|起动机/.test(chunk.heading)));
 });
+
+test('broad symptoms exclude exact-only steering rows while a scoped direct citation still resolves', () => {
+  const machine = { brand: '约翰迪尔', machineType: '拖拉机', model: '6110M' };
+  const id = 'KB-JD-6M-OMAL219616-L4-RIM-FND-P342-001';
+  const exact = `欧洲版，查阅 ${id}，随车手册 OMAL219616 L4`;
+  const options = { vectorRecall: false };
+  const hit = retrieve(exact, 1, machine, options)[0];
+  assert.equal(hit?.entryId, id);
+  assert.equal(hit.sourceId, 'SRC-JD-OMAL219616-L4-EU');
+  assert.match(hit.locator!, /物理第342/);
+  assert.match(hit.text, /A-1-OUT、A4-C1、TIRE、UP、IN/);
+  const vague = retrieve('转弯的时候好像有点蹭前面的挡泥板', 12, machine, options);
+  assert.ok(vague.every(row => !row.entryId?.includes('-RIM-FND-')));
+  const wrong = retrieve(exact, 3, { ...machine, model: '6155R' }, options);
+  assert.ok(wrong.every(row => row.entryId !== id));
+});

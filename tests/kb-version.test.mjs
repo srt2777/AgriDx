@@ -1,10 +1,40 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkKbVersion, computeKbState, nextKbVersion, validateKbVersion } from '../scripts/kb-version.mjs';
+import { createHash } from 'node:crypto';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { archiveVersionState, checkKbVersion, computeKbState, nextKbVersion, validateKbVersion } from '../scripts/kb-version.mjs';
 import { validateLatestChangelog } from '../scripts/check-version.mjs';
 
 test('committed kb-version.json matches knowledge content', () => {
   assert.match(checkKbVersion(), /^20\d{2}\.\d{2}\.\d+$/);
+});
+
+test('version hashing keeps logical shard order, line boundaries and exact UTF-8 content', t => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'agridx-version-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  function expectState(logical) {
+    const normalized = logical.replace(/\r\n/g, '\n');
+    assert.deepEqual(archiveVersionState(dir), {
+      count: normalized.split('\n').filter(Boolean).length,
+      digest: createHash('sha256').update(normalized, 'utf8').digest('hex'),
+    });
+  }
+  const index = path.join(dir, 'entries.jsonl');
+  writeFileSync(index, '');
+  expectState('');
+  const first = '\uFEFF{"标题":"前桥🚜"}\r\n\n \n{"资料":1}\r';
+  writeFileSync(index, first);
+  expectState(first);
+  const parts = path.join(dir, 'entries.d');
+  mkdirSync(parts);
+  writeFileSync(path.join(parts, 'part-000003.jsonl'), '末行');
+  writeFileSync(path.join(parts, 'part-000002.jsonl'), '');
+  writeFileSync(path.join(parts, 'part-000001.jsonl'), '中间\r\n\r\n无换行');
+  expectState(first + '\n中间\r\n\r\n无换行\n末行');
+  writeFileSync(path.join(parts, 'part-000003.jsonl'), '末行\n');
+  expectState(first + '\n中间\r\n\r\n无换行\n末行\n');
 });
 
 test('changed content without a kb_version bump fails', () => {

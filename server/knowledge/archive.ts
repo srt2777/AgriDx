@@ -610,6 +610,7 @@ interface VerifiedDocument {
 interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   indexDigests: { 'sources.json': string; 'entries.jsonl': string };
   rolesDigest: string;
+  sourceDataDigest: string;
   rows: ReadonlyMap<string, KnowledgeChunk>;
   documents: Map<string, VerifiedDocument>;
   cwd: string;
@@ -625,7 +626,13 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
     'sources.json': hashKnowledgeSnapshotInput(inputs.sourcesText),
     'entries.jsonl': hashArchiveParts(inputs.parts),
   };
-  const rolesDigest = hashKnowledgeSnapshotInput(inputs.rolesText);
+  // For parsed JSON/JSONL only, CRLF and LF are the same separator.
+  // Newlines inside a valid JSON string are escaped, so these replacements
+  // cannot change a source, role, condition or locator. Keep indexDigests
+  // byte-exact for graph identity and still check every card on every reload.
+  const rolesDigest = hashKnowledgeSnapshotInput(inputs.rolesText.replace(/\r\n/g, '\n'));
+  const sourceDataDigest = inputs.sourcesText.includes('\r\n')
+    ? hashKnowledgeSnapshotInput(inputs.sourcesText.replace(/\r\n/g, '\n')) : indexDigests['sources.json'];
   const read = documentReader(ARCHIVE_ROOT);
   const cwd = process.cwd();
   const bodies = new Map<string, string | Buffer>();
@@ -633,7 +640,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   let sameIndex: SnapshotArchive | undefined;
   if (previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
       indexDigests['entries.jsonl'] === previous.indexDigests['entries.jsonl']) {
-    const sameSources = indexDigests['sources.json'] === previous.indexDigests['sources.json'];
+    const sameSources = sourceDataDigest === previous.sourceDataDigest;
     // A newly checked page or a revised manual need not reparse the
     // unrelated cards. Always validate the entire source registry below
     // if its bytes changed, even when no existing row uses the new source.
@@ -653,7 +660,10 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       if (stable && hashKnowledgeSnapshotInput(body) === prior.digest) documents.set(file, prior);
       else bodies.set(file, body);
     }
-    if (sameSources && !bodies.size) return previous;
+    if (sameSources && !bodies.size) {
+      return indexDigests['sources.json'] === previous.indexDigests['sources.json']
+        ? previous : { ...previous, indexDigests };
+    }
     // The logical row order and the role sidecar are identical.
     // Reparse changed cards and every card linked to a changed source.
     if (Object.isFrozen(previous.chunks)) sameIndex = previous;
@@ -670,7 +680,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
     documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body), dependencies: new Map() });
     return body;
   }, { rows, reusable, documents, sameIndex });
-  return { ...data, fileCount: documents.size, indexDigests, rolesDigest, rows, documents, cwd };
+  return { ...data, fileCount: documents.size, indexDigests, rolesDigest, sourceDataDigest, rows, documents, cwd };
 }
 
 interface SnapshotRows {

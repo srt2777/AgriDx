@@ -37,18 +37,17 @@ interface CatalogState {
   links: Map<string, HierarchyRecord>;
   chunksByModel: Map<string, Map<string, KnowledgeChunk[]>>;
   commonDefinition: CommonFrameworkDefinition;
-  library: LibraryRow[];
-  libraryById: Map<string, LibraryRow>;
+  library: ReturnType<typeof catalogLibrary>;
   modelLibraryRows: WeakMap<KnowledgeChunk[], readonly LibraryRow[]>;
   categoryPage?: { collection: KnowledgeLibrary['collection']; kind: CatalogFilters['kind']; matches: SearchableLibraryEntry[] };
 }
 
 /** Group the existing records exactly once; no facts, causal edges or applicability are inferred. */
-function organizeLibrary(archived: LibraryEntry[], learning: LearningEntry[]): KnowledgeOrganization {
+function organizeLibrary(archived: KnowledgeChunk[], learning: LearningEntry[]): KnowledgeOrganization {
   const counts: KnowledgeOrganization['counts'] = { archive: archived.length, general: 0, terminology: 0 };
   const archiveTypes = new Map<string, number>();
   const topics = new Map<string, { kind: 'general' | 'terminology'; name: string; count: number }>();
-  for (const entry of archived) archiveTypes.set(entry.entryType, (archiveTypes.get(entry.entryType) ?? 0) + 1);
+  for (const entry of archived) archiveTypes.set(entry.entryType!, (archiveTypes.get(entry.entryType!) ?? 0) + 1);
   for (const entry of learning) {
     const kind = entry.learningKind === 'terminology' ? 'terminology' : 'general';
     counts[kind]++;
@@ -295,23 +294,9 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
       '1w+按可独立定位的索引条目累计；数量达到目标不代表独立故障种类、机型覆盖或实车验证程度。',
     ],
   };
-  const archiveEntry = (chunk: KnowledgeChunk): LibraryEntry => ({ ...asEntry(chunk), collection: 'archive',
-    brand: chunk.brand!, models: modelsOf(chunk, sources) });
-  const archived = chunks.map(archiveEntry);
-  catalog.organization = organizeLibrary(archived, learning);
-  // Interleave both collections so the common entrance immediately exposes both.
-  const combined: LibraryEntry[] = [];
-  for (let index = 0; index < Math.max(archived.length, learning.length); index++) {
-    if (archived[index]) combined.push(archived[index]);
-    if (learning[index]) combined.push(learning[index]);
-  }
-  const searchable = (entry: LibraryEntry): SearchableLibraryEntry => ({ entry });
-  const editions = new Map(chunks.filter(chunk => chunk.editionEvidence).map(chunk =>
-    [chunk.entryId, chunk.editionEvidence!.map(view => searchable(archiveEntry(view)))]));
-  const library = combined.map(entry => ({ entry, editions: editions.get(entry.entryId) }));
-  const libraryById = new Map(library.map(row => [row.entry.entryId, row]));
-  const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById,
-    modelLibraryRows: new WeakMap() };
+  catalog.organization = organizeLibrary(chunks, learning);
+  const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition,
+    library: catalogLibrary(chunks, learning, sources), modelLibraryRows: new WeakMap() };
   const recentModels = new Map<string, KnowledgeCatalog>();
   // Keep a row budget as well as a model limit. A family with many
   // editions can otherwise leave hundreds of thousands of rendered
@@ -354,19 +339,86 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   };
 }
 
+/** Keep the interleaved archive/learning order without projecting every
+ * edition for a page of 20 titles. The slot and ID caches belong to this
+ * immutable generation. An old catalog can still serve its own pages. */
+function catalogLibrary(chunks: KnowledgeChunk[], learning: LearningEntry[], sources: Map<string, SourceMetadata>) {
+  const pairs = Math.min(chunks.length, learning.length);
+  const total = chunks.length + learning.length;
+  const entries: LibraryRow[] = [];
+  let complete = false;
+  let positions: Map<string, number> | undefined;
+  const archiveEntry = (chunk: KnowledgeChunk): LibraryEntry => ({ ...asEntry(chunk), collection: 'archive',
+    brand: chunk.brand!, models: modelsOf(chunk, sources) });
+  function sourceAt(position: number): KnowledgeChunk | LearningEntry {
+    if (position < pairs * 2) {
+      const index = Math.floor(position / 2);
+      return position % 2 ? learning[index] : chunks[index];
+    }
+    return chunks.length > pairs ? chunks[position - pairs] : learning[position - pairs];
+  }
+  function project(position: number, keep: boolean): LibraryRow {
+    if (entries[position]) return entries[position];
+    const item = sourceAt(position);
+    const row: LibraryRow = 'collection' in item ? { entry: item } : {
+      entry: archiveEntry(item),
+      editions: keep ? item.editionEvidence?.map(view => ({ entry: archiveEntry(view) })) : undefined,
+    };
+    // Plain pages expose only the primary row. Do not retain a partial
+    // projection that could hide alternate editions from later searches.
+    if (keep) entries[position] = row;
+    return row;
+  }
+  function all() {
+    if (!complete) {
+      for (let position = 0; position < total; position++) project(position, true);
+      complete = true;
+    }
+    return entries;
+  }
+  let general: LibraryRow[] | undefined;
+  function learningOnly() {
+    return general ??= learning.map((_, index) => project(index < pairs ? index * 2 + 1 : pairs + index, true));
+  }
+  function get(id: string) {
+    if (!positions) {
+      positions = new Map<string, number>();
+      for (let position = 0; position < total; position++) {
+        positions.set(entries[position]?.entry.entryId ?? sourceAt(position).entryId!, position);
+      }
+    }
+    const position = positions.get(id);
+    return position === undefined ? undefined : project(position, true);
+  }
+  function page(start: number, end: number) {
+    const selected: LibraryEntry[] = [];
+    for (let position = start; position < Math.min(total, end); position++) {
+      selected.push(project(position, false).entry);
+    }
+    return selected;
+  }
+  // Standalone callers can pass mutable arrays. Preserve their original
+  // eager projection. Published snapshot arrays are frozen before selection.
+  if (!Object.isFrozen(chunks) || !Object.isFrozen(learning)) all();
+  return { all, get, page, total, learningOnly };
+}
+
 function libraryCandidates(state: CatalogState, filters: CatalogFilters, brand?: string): readonly LibraryRow[] {
   if (filters.entry) {
-    const row = state.libraryById.get(filters.entry);
+    const row = state.library.get(filters.entry);
     return row ? [row] : [];
   }
-  if (!filters.model) return state.library;
+  if (!filters.model) {
+    return filters.collection === 'learning' || filters.kind === 'general' || filters.kind === 'terminology' || filters.topic
+      ? state.library.learningOnly() : state.library.all();
+  }
   const views = brand ? state.chunksByModel.get(brand)?.get(filters.model) : undefined;
   if (!views) return [];
   const existing = state.modelLibraryRows.get(views);
   if (existing) return existing;
   // Keep the existing row order and the set of IDs from every applicable edition.
   const ids = new Set(views.map(chunk => chunk.entryId!));
-  const candidates = [...ids].map(id => state.libraryById.get(id)!);
+  const candidates = [...ids].map(id => state.library.get(id)!);
   state.modelLibraryRows.set(views, candidates);
   return candidates;
 }
@@ -430,7 +482,7 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
     !filters.entry && !filters.role && terms.length === 0;
   const prior = category && state.categoryPage;
   const listing = prior && prior.collection === collection && prior.kind === filters.kind ? prior.matches : undefined;
-  const matches = unfiltered ? state.library : listing ?? [];
+  const matches = listing ?? [];
   if (!unfiltered && !listing) {
     const candidates = citation ? libraryCandidates(state, { entry: citation.entry })
       : narrowByKnowledgeId(libraryCandidates(state, filters, brand), terms);
@@ -442,9 +494,11 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   }
   const pageSize = 20;
   const requested = Number(filters.page ?? '1');
-  const page = Math.min(Number.isSafeInteger(requested) && requested > 0 ? requested : 1, Math.max(1, Math.ceil(matches.length / pageSize)));
-  return { collection, query, page, pageSize, total: matches.length,
-    entries: matches.slice((page - 1) * pageSize, page * pageSize).map(item => item.entry) };
+  const total = unfiltered ? state.library.total : matches.length;
+  const page = Math.min(Number.isSafeInteger(requested) && requested > 0 ? requested : 1, Math.max(1, Math.ceil(total / pageSize)));
+  const start = (page - 1) * pageSize;
+  return { collection, query, page, pageSize, total,
+    entries: unfiltered ? state.library.page(start, start + pageSize) : matches.slice(start, start + pageSize).map(item => item.entry) };
 }
 
 export function asEntry(chunk: KnowledgeChunk): CatalogEntry {

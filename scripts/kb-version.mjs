@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { iterateArchiveEntryParts } from '../server/knowledge/archive-index.mjs';
 import { isMain, main, rootDir } from './lib/process.mjs';
 
 // 知识库独立版本：YYYY.MM.N，与项目 SemVer 分开。内容哈希变了而 kb_version 未升即报错。
@@ -32,17 +32,37 @@ function markdownFiles(dir, rel) {
   });
 }
 
+// Hash the logical JSONL stream in order. Part boundaries already include
+// the joining LF, so CRLF normalization is local even for a trailing CR.
+// Match split('\n').filter(Boolean), including whitespace-only records.
+export function archiveVersionState(indexDirectory) {
+  const hash = createHash('sha256');
+  let count = 0;
+  for (const raw of iterateArchiveEntryParts(indexDirectory)) {
+    const part = raw.replace(/\r\n/g, '\n');
+    hash.update(part, 'utf8');
+    let start = 0;
+    while (start < part.length) {
+      const end = part.indexOf('\n', start);
+      if (end !== start) count++;
+      if (end < 0) break;
+      start = end + 1;
+    }
+  }
+  return { count, digest: hash.digest('hex') };
+}
+
 export function computeKbState(dir = rootDir) {
-  const entries = readArchiveEntries(path.join(dir, KB_ROOT)).replace(/\r\n/g, '\n');
+  const entries = archiveVersionState(path.join(dir, KB_ROOT));
   const content_hash = Object.fromEntries(Object.entries(FILES).map(([key, rel]) =>
-    [key, sha(key === 'entries' ? entries : text(dir, rel))]));
+    [key, key === 'entries' ? entries.digest : sha(text(dir, rel))]));
   const md = markdownFiles(dir, KB_ROOT).sort();
   content_hash.markdown = sha(md.map(rel => `${rel}\n${sha(text(dir, rel))}`).join('\n'));
   const learningMd = markdownFiles(dir, 'docs/tractor-knowledge').sort();
   content_hash.learning_markdown = sha(learningMd.map(rel => `${rel}\n${sha(text(dir, rel))}`).join('\n'));
   const lineCount = rel => text(dir, rel).split('\n').filter(Boolean).length;
   const counts = {
-    archive: entries.split('\n').filter(Boolean).length,
+    archive: entries.count,
     learning: lineCount(FILES.learning_index) + lineCount(FILES.learning_expansion) + lineCount(FILES.learning_terminology) + lineCount(FILES.learning_small_tractor),
     sources: JSON.parse(text(dir, FILES.sources)).length,
     markdown_files: md.length,

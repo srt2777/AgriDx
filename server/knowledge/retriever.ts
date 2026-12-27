@@ -56,6 +56,11 @@ let sriChartManuals = new Set<string>();
 let rimChartManuals = new Set<string>();
 let wheelTableManuals = new Set<string>();
 let axleChartManuals = new Set<string>();
+// Keep the original snapshot offsets for both vector ranking and citations.
+// A row requiring a direct reference or a full table lookup can never be
+// admitted by the broad question path. Mixed editions still need ranking.
+let exactOnly = new Uint8Array(0);
+let generalPositions: number[] = [];
 let positionsByBrand = new Map<string, number[]>();
 let positionsByModel = new Map<string, number[]>();
 let seriesPendingPositions: number[] = [];
@@ -202,6 +207,14 @@ function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
   };
 }
 
+function requiresDirectLookup(view: IndexedChunk): boolean {
+  const { chunk } = view;
+  const topic = view.requiredSubjects?.[0]?.[0];
+  return !!(chunk.entryId?.includes('-RIM-FND-') || topic?.startsWith('轮辋表型') ||
+    topic?.startsWith('表速配置') || isFigureLabel(chunk) || isEngineRow(chunk) ||
+    isWheelTable(chunk) || isAxleEntry(chunk));
+}
+
 /** Prepare scoring metadata once for each successfully published immutable snapshot. */
 function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   if (preparedSnapshot === snapshot) return;
@@ -283,6 +296,8 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   rimChartManuals = new Set();
   wheelTableManuals = new Set();
   axleChartManuals = new Set();
+  exactOnly = new Uint8Array(nextIndex.length);
+  generalPositions = [];
   positionsByBrand = new Map();
   positionsByModel = new Map();
   seriesPendingPositions = [];
@@ -335,6 +350,12 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     if (chartViews) {
       for (const view of chartViews) indexChart(view, position);
     } else if (chunk.requiredManualNumber) indexChart(nextIndex[position], position);
+    if (chunk.singleFaultRow || isFigureLabel(chunk) ||
+        (chartViews ? chartViews.every(requiresDirectLookup) : requiresDirectLookup(nextIndex[position]))) {
+      exactOnly[position] = 1;
+    } else {
+      generalPositions.push(position);
+    }
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
       positions.push(position);
@@ -898,7 +919,7 @@ function symptomTokens(text: string): { tokens: Map<string, number>; groups: rea
 /** Restrict the scan before ranking, then apply the same full applicability checks to each hit. */
 function scopedPositions(scope: ResolvedScope, includeLearning: boolean): Iterable<number> {
   const models = scope.models.filter(model => model !== '国三' && model !== '国四');
-  if (!scope.brand && models.length === 0) return index.keys();
+  if (!scope.brand && models.length === 0) return generalPositions;
   const byBrand = scope.brand ? positionsByBrand.get(scope.brand) ?? [] : undefined;
   let candidates = byBrand;
   for (const model of models) {
@@ -907,7 +928,12 @@ function scopedPositions(scope: ResolvedScope, includeLearning: boolean): Iterab
       candidates = [...exact, ...seriesPendingPositions];
     }
   }
-  return [...new Set([...(candidates ?? []), ...(includeLearning ? learningPositions : [])])].sort((a, b) => a - b);
+  // Choose the same shortest posting list as before. Filter only after
+  // that decision, without removing a single exact lookup from its index.
+  const result = new Set<number>();
+  for (const position of candidates ?? []) if (!exactOnly[position]) result.add(position);
+  if (includeLearning) for (const position of learningPositions) if (!exactOnly[position]) result.add(position);
+  return [...result].sort((a, b) => a - b);
 }
 
 /**
