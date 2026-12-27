@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { graphTaxonomyNodes, taxonomyNodes, type TaxonomyNode } from '../src/pages/KnowledgePage/knowledge-taxonomy-data';
 import { membershipPath } from '../src/pages/KnowledgePage/knowledge-graph-path';
-import { buildGraphifyCatalog } from '../scripts/export-graphify';
+import { buildGraphifyCatalog, graphifyJson } from '../scripts/export-graphify';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { evidenceEditions } from '../server/knowledge/types';
 
@@ -49,6 +49,26 @@ test('Graphify export preserves visible catalog identities and evidence without 
       if (view.sourceId === fact.sourceId) assert.equal(node.id, `entry:${fact.entryId}`);
       for (const model of view.models ?? snapshot.entryModels.get(view.entryId!)!) {
         assert.ok(edgeKeys.has(JSON.stringify([JSON.stringify([view.brand, model]), node.id])));
+      }
+    }
+  }
+});
+
+test('Graphify 分段输出保留节点、关联、转义与顺序，包括空表和跨段边界', () => {
+  for (const size of [0, 1, 255, 256, 257, 513]) {
+    const nodes = Array.from({ length: size }, (_, i) => ({ id: '型号"\\' + i, name: '图组\n位置 ' + i }));
+    const links = nodes.slice(1).map(({ id }, i) => ({ source: nodes[i].id, target: id }));
+    const data = { directed: true, multigraph: false,
+      graph: { schema_version: 1, origin: 'test', kb_version: null, limitations: '测试' }, nodes, links };
+    const parts = [...graphifyJson(data)];
+    assert.equal(parts.join(''), JSON.stringify(data));
+    for (const [key, rows] of [['nodes', nodes], ['links', links]] as const) {
+      const start = parts.indexOf(',"' + key + '":[');
+      assert.ok(start > 0);
+      const groups = parts.slice(start + 1, parts.indexOf(']', start + 1));
+      assert.equal(groups.length, Math.ceil(rows.length / 256));
+      for (const [index, group] of groups.entries()) {
+        assert.deepEqual(JSON.parse('[' + group.replace(/^,/, '') + ']'), rows.slice(index * 256, (index + 1) * 256));
       }
     }
   }

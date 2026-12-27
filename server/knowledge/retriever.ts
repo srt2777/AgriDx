@@ -910,7 +910,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
   // A tyre suffix such as -I3 or -R4 can be mistaken for a model by
   // identity stripping. Use the original query for this bounded grammar.
-  const rimTread = rimTreadSubjects(query);
+  const rimTread = rimTreadSubjects(query, scope.models.length === 1 ? scope.models[0] : undefined);
   const treadSubjects = rimTread.size ? rimTread : rearTread.size ? rearTread : frontTreadSubjects(subjectQuery);
   // Read the unstripped question. B1 in a gear context would otherwise
   // have been removed as a possible second tractor model.

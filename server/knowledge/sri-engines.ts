@@ -1,3 +1,4 @@
+import { cabRimBook, cabRimEdition, cabRimModel } from './cab-rims';
 import { clusterBook } from './rim-cluster';
 import type { KnowledgeChunk } from './types';
 
@@ -57,10 +58,35 @@ function openStationEngines(view: SpeedScope): Record<string, string[]> {
   return result;
 }
 
+function cabRim(view: SpeedScope) {
+  return !!view.entryId && /-RIM-P\d+-\d+$/.test(view.entryId) && cabRimBook.test(view.requiredManualNumber ?? '');
+}
+
+function cabEngines(view: SpeedScope): Record<string, string[]> {
+  const book = view.requiredManualNumber ?? '';
+  const edition = cabRimEdition(book);
+  if (!edition || !view.models?.length) return {};
+  const lines = view.scopeBoundary?.split('\n').filter(line =>
+    line.startsWith('仅限约翰迪尔 ') && line.includes(' 的 ' + book + ' ' + edition.issue + ' 英文') &&
+    line.includes('适用年款及范围为 带驾驶室 ' + edition.year + ' 起。'));
+  if (lines?.length !== 1) return {};
+  const rows = lines[0].split(/[。，]/);
+  const result: Record<string, string[]> = {};
+  for (const model of view.models) {
+    const series = cabRimModel(book, model);
+    if (!series) return {};
+    const prefix = model + ' ' + series.frame + ' 配 ';
+    const matches = rows.filter(row => row.startsWith(prefix));
+    if (matches.length !== 1 || matches[0] !== prefix + series.engines.join(' 或 ')) return {};
+    result[model.toLowerCase().replace(/\s+/g, '')] = series.engines;
+  }
+  return result;
+}
+
 // The earlier publications list the engine options by exact tractor model.
 // Only their indexed speed and wheel tables have this validated layout.
 export function hasSeries6TableScope(view: SpeedScope) {
-  if (laterRim(view) || sixCylinderSpeed(view) || openStationRim(view)) return true;
+  if (laterRim(view) || sixCylinderSpeed(view) || openStationRim(view) || cabRim(view)) return true;
   return !!view.entryId && /-(?:SRI|RIM)-P\d+-\d+$/.test(view.entryId) &&
     /^OMAL(?:2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/.test(view.requiredManualNumber ?? '');
 }
@@ -69,6 +95,7 @@ export function hasSeries6TableScope(view: SpeedScope) {
 // cover, another model's row or a neighbouring edition cannot fill a missing row.
 export function sriModelEngines(view: SpeedScope): Record<string, string[]> | undefined {
   if (view.engineModel || !hasSeries6TableScope(view)) return;
+  if (cabRim(view)) return cabEngines(view);
   if (openStationRim(view)) return openStationEngines(view);
   const subject = view.entryId?.includes('-RIM-P') ? '轮辋' : '变速箱';
   const lines = view.scopeBoundary?.split('\n').filter(line =>

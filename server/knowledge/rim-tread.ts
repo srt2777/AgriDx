@@ -14,11 +14,11 @@ function normalizeRimQuestion(text: string): string {
  * Accept only a single unambiguous chart reading. Repeated identity-free
  * text is normal when the request and its topic both contain the question.
  */
-export function rimTreadSubjects(text: string): Set<string> {
+export function rimTreadSubjects(text: string, model?: string): Set<string> {
   const empty = new Set<string>();
   if (!/轮辋|轮圈|钢圈/.test(text) || !/轮距|前轮距|后轮距/.test(text)) return empty;
   let q = normalizeRimQuestion(text).toLowerCase();
-  if (clusterHint.test(q)) return clusterSubjects(q);
+  if (clusterHint.test(q)) return clusterSubjects(q, model);
   const take = (pattern: RegExp, key: (x: RegExpExecArray) => string) => {
     const values = new Set([...q.matchAll(pattern)].map(key));
     q = q.replace(pattern, ' ');
@@ -56,16 +56,30 @@ export function rimTreadIndexKey(groups?: readonly (readonly string[])[]) {
   return groups.map(group => group[0]).join('＋');
 }
 
+// A cab chart can share every cited page across all models in an edition.
+// Expand the paired page lists before running the usual per-model checks.
+// Mismatched lengths and empty elements must fail closed.
+export function rimPageParts(locator: string): string[] {
+  const group = /^PDF物理第([1-9]\d*(?:、[1-9]\d*)+)页，印刷第([A-Z0-9、-]+)页（([^（）；]+)）$/.exec(locator);
+  if (!group) return locator.split('；');
+  const pages = group[1].split('、'), printed = group[2].split('、');
+  if (pages.length !== printed.length || printed.some(p => !/^[A-Z0-9]+(?:-[A-Z0-9]+)*$/.test(p))) return [];
+  return pages.map((p, i) => 'PDF物理第' + p + '页，印刷第' + printed[i] + '页（' + group[3] + '）');
+}
+
+const rimModel = (name: string) => name.toUpperCase().replace(/\s+/g, '');
+
 /** Each locator contains the complete list of models supported on that page. */
 export function rimTreadLocator(locator: string | undefined, model: string) {
-  return locator?.split('；').flatMap(part => {
+  if (locator === undefined) return;
+  return rimPageParts(locator).flatMap(part => {
     const tagged = /^(PDF物理第[0-9]+页，印刷第[A-Z0-9-]+页)（([^（）]+)）$/.exec(part);
-    return tagged?.[2].split('、').includes(model.toUpperCase()) ? [tagged[1]] : [];
+    return tagged?.[2].split('、').some(name => rimModel(name) === rimModel(model)) ? [tagged[1]] : [];
   }).join('；');
 }
 
 export function isRimTreadEntry(id: string | undefined) {
-  return !!id && /^KB-JD-6(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+-RIM-P\d+-\d+$/.test(id);
+  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-P\d+-\d+$/.test(id);
 }
 
 interface TreadReference {
@@ -83,8 +97,9 @@ interface TreadReference {
  * Keep limits that depend on this edition, including the masked range. */
 export function rimTreadReference(row: TreadReference, model?: string) {
   const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, engineModel } = row;
-  if (!model || !isRimTreadEntry(entryId) || !manual || !issue || !locator ||
-      !row.models?.includes(model.toUpperCase())) return;
+  if (!model || !isRimTreadEntry(entryId) || !manual || !issue || !locator) return;
+  const match = row.models?.find(name => rimModel(name) === rimModel(model));
+  if (!match) return;
   const scope = row.scopeBoundary?.split('\n').find(line =>
     line.startsWith('仅限约翰迪尔 ') && line.includes(' 的 ' + manual + ' ' + issue + ' 英文'));
   const region = row.requiredMarket === 'EU'
@@ -92,7 +107,7 @@ export function rimTreadReference(row: TreadReference, model?: string) {
     : row.requiredMarket === 'NA' ? '北美版' : undefined;
   const fixed = scope?.match(/英文(?:欧洲(?:／出口)?|北美)版随车手册，(\d+ 缸 [A-Z0-9]+)，/)?.[1];
   const engine = engineModel ? fixed?.endsWith(' ' + engineModel) && fixed
-    : sriEngineDescription(sriModelEngines(row)?.[model.toLowerCase()]);
+    : sriEngineDescription(sriModelEngines(row)?.[rimModel(match).toLowerCase()]);
   if (!region || !scope?.includes(manual + ' ' + issue + ' 英文' + region + '随车手册') || !engine) return;
   const axle = scope.match(/本节所引前桥 ([0-9A-Z/]+)。/)?.[1];
   const years = scope.match(/适用年款及范围为 ([^。]+)。/)?.[1];
@@ -100,7 +115,7 @@ export function rimTreadReference(row: TreadReference, model?: string) {
   const position = scope.includes('只查原表交付栏') ? '交付栏不代表当前装法' : '位置号按原表图示';
   const rim = scope.includes('非标准轮辋不适用') ? '，限标准轮辋偏置'
     : scope.includes('前轮未分桥型表') ? '，须按随车表核实前桥' : '';
-  const conditions = '仅限约翰迪尔 ' + model.toUpperCase() + ' ' + region + '（' + engine +
+  const conditions = '仅限约翰迪尔 ' + match + ' ' + region + '（' + engine +
     (years ? '，' + years : '') + (axle ? '，前桥 ' + axle : '') + '）' + rim + '。' + position + '。';
   return { conditions, citation: conditions + '英文手册 ' + manual + ' ' + issue + '，' + locator + ' ' + entryId };
 }

@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { closeSync, mkdirSync, openSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
@@ -45,12 +45,32 @@ export function buildGraphifyCatalog() {
       limitations: '目录归属与资料关联不代表维修因果、兼容性或实车核验。' }, nodes, links };
 }
 
+/** Keep the node-link wire format, even beyond V8's maximum string length.
+ * Each group is serialized as a JSON array, including its original escaping. */
+export function* graphifyJson({ nodes, links, ...header }: ReturnType<typeof buildGraphifyCatalog>) {
+  yield JSON.stringify(header).slice(0, -1);
+  for (const [name, records] of [['nodes', nodes], ['links', links]] as const) {
+    yield ',"' + name + '":[';
+    for (let offset = 0; offset < records.length; offset += 256) {
+      const part = JSON.stringify(records.slice(offset, offset + 256));
+      yield (offset ? ',' : '') + part.slice(1, -1);
+    }
+    yield ']';
+  }
+  yield '}';
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const argv = process.argv.slice(2);
   if (argv.length !== 2 || argv[0] !== '--out' || !argv[1].trim()) throw new Error('用法：npm run knowledge:graphify -- --out graphify-out/graph.json');
   const file = path.resolve(argv[1]);
   const graph = buildGraphifyCatalog();
   mkdirSync(path.dirname(file), { recursive: true });
-  writeFileSync(file, JSON.stringify(graph), { flag: 'wx' });
+  const fd = openSync(file, 'wx');
+  try {
+    for (const part of graphifyJson(graph)) writeFileSync(fd, part);
+  } finally {
+    closeSync(fd);
+  }
   console.log(`已导出 ${graph.nodes.length} 个节点和 ${graph.links.length} 条资料关联：${file}`);
 }

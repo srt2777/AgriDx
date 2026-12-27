@@ -1,6 +1,6 @@
 import { validManualIssue } from './manual-issue';
 import fs from 'node:fs';
-import { isRimTreadEntry } from './rim-tread';
+import { isRimTreadEntry, rimPageParts } from './rim-tread';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
 import { readArchiveEntryParts } from './archive-index.mjs';
@@ -351,7 +351,7 @@ function rimPages(view: { locator: string; models?: string[] }, source: ArchiveS
   const pages = new Set<string>();
   const invalid = () => new Error('轮辋表须逐机型核对物理页与印刷页：' + id + '/' + source.source_id);
   if (!byModel.size || !Number.isInteger(source.manual_pdf_pages)) throw invalid();
-  for (const part of view.locator.split('；')) {
+  for (const part of rimPageParts(view.locator)) {
     const row = /^PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）$/.exec(part);
     if (!row || Number(row[1]) > source.manual_pdf_pages! ||
         !source.verified_pdf_pages?.[row[1]]?.replace(/\s/g, '').includes('印刷第' + row[2] + '页')) throw invalid();

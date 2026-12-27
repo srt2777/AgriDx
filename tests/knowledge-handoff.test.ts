@@ -95,3 +95,16 @@ test('年款轮距表的型号匹配不能截断后缀，6M 和 6R 都带上本�
     assert.equal(row.citation.locatorsByModel?.[second.toLowerCase()], 'PDF物理第2页，印刷第80A-2页');
   }
 });
+
+test('驾驶室轮距表交接保留原始合写定位并逐项配对物理页和印刷页', () => {
+  const entryId = 'KB-JD-6M-OMAL243692-10JUL2026-RIM-P491-001';
+  const locator = 'PDF物理第491、492、483页，印刷第80A-14、80A-15、80A-6页（6M 95、6M 105）';
+  const chart = { ...view, entryId, heading: entryId + '｜轮距', entryType: '机型资料', locator,
+    indexedReference: { entryId, sourceId: view.sourceId! }, models: ['6M 95', '6M 105'] };
+  const { citation } = projectView(chart, catalog(), true);
+  assert.equal(citation.locator, locator);
+  assert.deepEqual(citation.pages.map(p => [p.pdf, p.printed]), [['491', '80A-14'], ['492', '80A-15'], ['483', '80A-6']]);
+  assert.equal(citation.locatorsByModel?.['6m95'], citation.locatorsByModel?.['6m105']);
+  assert.equal(citation.locatorsByModel?.['6m95'], 'PDF物理第491页，印刷第80A-14页；PDF物理第492页，印刷第80A-15页；PDF物理第483页，印刷第80A-6页');
+  assert.throws(() => projectView({ ...chart, locator: locator.replace('、80A-6', '') }, catalog(), true), /缺少机型对应页/);
+});

@@ -24,6 +24,7 @@ export interface CompiledRetrieval extends Omit<RetrievalData, 'chunks' | 'prepa
   locationsById: number[];
   /** Canonical ordinal for each file position. Never resolve ties by load order. */
   ordinals: number[];
+  tableRows?: Record<string, number[]>;
   ranges: { profiles: number[]; global: boolean; learning: number; archived: number; brands: string[]; models: string[] }[];
   sources: ArchiveSource[];
   causal: KnowledgeCausalEdges;
@@ -80,6 +81,36 @@ export function vectorDictionary({ hashes, frequencies }: VectorStatistics) {
     }
     return hashes[lo] === hash ? frequencies[lo] : undefined;
   } };
+}
+
+/** One directory key per book and table row, not one per position.
+ * The normal ranker still selects the exact column and applicable edition. */
+export function tableRowKey(manual: string, cell: string) {
+  return manual + '｜' + cell.slice(0, cell.lastIndexOf('＋'));
+}
+
+export function rimTyreKey(manual: string, cell: string) {
+  return manual + '｜' + cell.split('＋')[1];
+}
+
+/** Restrict only complete, single-book questions with a known index row.
+ * Older snapshots and missing/invalid pointers fall back to the normal search. */
+export function tableParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, 'models' | 'manualNumbers'>,
+  requested: Set<string>, fields: ReadonlySet<string>) {
+  if (!data.tableRows || requested.size || scope.models.length !== 1 ||
+      scope.manualNumbers?.length !== 1 || fields.size !== 3) return;
+  const manual = scope.manualNumbers[0];
+  const cell = [...fields].join('＋');
+  const direct = data.tableRows[tableRowKey(manual, cell)];
+  // A mistyped rim part must not force the browser to fetch an entire book.
+  // All exact hits contain this tyre. The ranker still checks the part,
+  // diagram, axle and position, so another row can never stand in for it.
+  const ids = direct === undefined && cell.startsWith('轮辋表型') && cell.includes('＋轮辋胎号')
+    ? data.tableRows[rimTyreKey(manual, cell)] : direct;
+  if (!Array.isArray(ids) || !ids.length || ids.some((i, at) =>
+    !Number.isSafeInteger(i) || !data.ranges[i] || at && i <= ids[at - 1])) return;
+  const candidates = ids.filter(i => data.ranges[i].models.includes(scope.models[0]));
+  return candidates.length ? candidates : undefined;
 }
 
 /** A superset of all eligible evidence, before the regular retriever applies

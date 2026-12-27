@@ -12,7 +12,9 @@ import { causalEdgesForSnapshot } from '../../server/knowledge/causal';
 import type { KnowledgeChunk } from '../../server/knowledge/types';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import type { ArchiveSource } from '../../server/knowledge/archive';
-import { packView, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
+import { rimTreadIndexKey } from '../../server/knowledge/rim-tread';
+import { sriSpeedIndexKeys } from '../../server/knowledge/sri-speed';
+import { packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
 
 /** Compile only public, validated evidence. Neither diagnostic questions nor
  * browser sessions are inputs, and no original PDF is embedded. */
@@ -24,6 +26,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     return sha;
   };
   const perPart = 600;
+  const tableRows: Record<string, number[]> = Object.create(null);
   const ranges: CompiledRetrieval['ranges'] = [];
   const identities: KnowledgeChunk[] = [];
   const locations = new Map<string, number>();
@@ -66,6 +69,21 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       locations.set(chunk.entryId, parts.length);
     }
     const fact = editions.map(view => packView(prepareChunk(view), profiles, ids));
+    // Include secondary manuals as well as the main one. A table row may
+    // straddle a shard boundary and each edition may list different models.
+    for (const [profile, , terms] of fact) {
+      const manual = profiles[profile][0].requiredManualNumber;
+      if (!manual) continue;
+      const rim = rimTreadIndexKey(terms.requiredSubjects);
+      const keys = rim ? [rim] : sriSpeedIndexKeys(terms.requiredSubjects);
+      for (const key of keys ?? []) {
+        const row = tableRowKey(manual, key);
+        for (const label of rim ? [row, rimTyreKey(manual, key)] : [row]) {
+          const ids = tableRows[label] ??= [];
+          if (ids.at(-1) !== parts.length) ids.push(parts.length);
+        }
+      }
+    }
     texts[position] = fact.length > 1 ? fact[0][2].heading : fact[0][2].haystack;
     rows.push(fact);
     if (rows.length === perPart) flush();
@@ -76,7 +94,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
   const { kbVersion, snapshotSha256, fileCount, archivedEntries, learningEntries, retrievalOrganization, manualSourceIds } = snapshot;
   const data: CompiledRetrieval = { schema: 1, kbVersion, snapshotSha256, count: snapshot.chunks.length, fileCount,
     archivedEntries, learningEntries, retrievalOrganization, manualSourceIds, sources,
-    profiles, parts, perPart, vocabulary, locationsById, ranges, ordinals: order.map(row => row.position),
+    profiles, parts, perPart, vocabulary, locationsById, ranges, tableRows, ordinals: order.map(row => row.position),
     vectors: compileVectorStatistics(texts), causal: causalEdgesForSnapshot(snapshot) };
   return exportRetrievalManifest(data, emit);
 }

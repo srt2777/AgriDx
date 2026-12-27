@@ -1,5 +1,7 @@
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
-import { compiledReader, relevantParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
+import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
+import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
+import { compiledReader, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import { archiveApplicability, configureModelVocabulary, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
 import { loadAsset } from '../features/knowledge/view-assets';
@@ -45,7 +47,15 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
     const { data, activate } = registry;
     const scope = resolveScope(query, context);
     // Trial samples are evidence-level fields and must be checked on the rows.
-    const selection = relevantParts(data, scope, requestedEntryIds(query),
+    const requested = requestedEntryIds(query);
+    let exact: number[] | undefined;
+    if (data.tableRows && !requested.size && !context.faultCodes?.length && !scope.trial &&
+        !scope.ambiguous && !scope.identityConflict && !scope.customBuild && scope.models.length === 1 &&
+        scope.manualNumbers?.length === 1 && scope.manualIssues?.length === 1) {
+      const rim = rimTreadSubjects(query, scope.models[0]);
+      exact = tableParts(data, scope, requested, rim.size ? rim : sriSpeedSubjects(query));
+    }
+    const selection = exact ?? relevantParts(data, scope, requested,
       scope.trial ? undefined : profile => !!archiveApplicability(profile, scope));
     const next = await activate(load, selection);
     timeout.throwIfAborted();

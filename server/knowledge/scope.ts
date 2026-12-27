@@ -1,3 +1,4 @@
+import { cabRimBook } from './cab-rims';
 import { clusterBook } from './rim-cluster';
 import { hasIndexedReference, referenceVerification } from './evidence';
 import { customBuildMentioned, matchingCompactEngine } from './compact-pump';
@@ -731,7 +732,7 @@ function modelMentions(text: string): ModelMention[] {
     // WF8X1 and L32X1 look like machine families. Only a labelled
     // arrangement code on a wheel chart is a diagram. Keep bare names,
     // model labels and unknown suffixes for the ordinary identity check.
-    .replace(/((?:图组|轮辋图号|轮辋组号|图号|rim\s*cluster)\s*[:：]?\s*)((?:WF8|LI16|L32)[x×][1-9])(?![a-z0-9.-]|\s*(?:型|机型|拖拉机|型号|tractor))/gi,
+    .replace(/((?:图组|轮辋图号|轮辋组号|图号|rim\s*cluster)\s*[:：]?\s*)((?:WF8|I8|LI16|RF16|L32)[x×][1-9])(?![a-z0-9.-]|\s*(?:型|机型|拖拉机|型号|tractor))/gi,
       (_match, label: string, diagram: string) =>
         label + (/轮距|轮辋|轮圈|钢圈/i.test(text) ? ' '.repeat(diagram.length) : diagram))
     // In a labeled tire size, the radial notation can overlap a tractor family.
@@ -1892,6 +1893,8 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   // open-station charts to a cabbed tractor or an unverified build.
   if (chunk.entryId?.includes('-RIM-P') && clusterBook.test(chunk.requiredManualNumber ?? '') &&
       (scope.configurations.includes('CAB') || scope.customBuild || scope.nonEnglishManual)) return undefined;
+  if (chunk.entryId?.includes('-RIM-P') && cabRimBook.test(chunk.requiredManualNumber ?? '') &&
+      (scope.cabExcluded || scope.configurations.includes('ROPS') || scope.customBuild || scope.nonEnglishManual)) return undefined;
   if (!engine && (chunk.entryId?.includes('-SRI-P') || chunk.entryId?.includes('-RIM-P'))) {
     const engines = sriModelEngines(chunk);
     if (engines && (scope.models.length !== 1 || !engines[scope.models[0]]?.length ||

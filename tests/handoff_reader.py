@@ -7,7 +7,20 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts/knowledge-handoff'))
-from reader import digest, encode, group_plan, make_index, match, sha256
+from reader import digest, encode, group_plan, make_index, match, sha256, valid_model_locator
+
+
+class PairedLocators(unittest.TestCase):
+    def test_shared_cab_table_needs_model_and_ordered_physical_printed_pairs(self):
+        raw = 'PDF物理第491、483页，印刷第80A-14、80A-6页（6M 95、6M 105）'
+        first, second = 'PDF物理第491页，印刷第80A-14页', 'PDF物理第483页，印刷第80A-6页'
+        selected = first + '；' + second
+        self.assertTrue(valid_model_locator(raw, '6m95', selected))
+        self.assertTrue(valid_model_locator(raw, '6M 105', selected))
+        self.assertFalse(valid_model_locator(raw, '6MH 105', selected))
+        for invalid in (first, second + '；' + first, selected.replace('80A-14', '80A-6'), None):
+            self.assertFalse(valid_model_locator(raw, '6M 95', invalid))
+        self.assertFalse(valid_model_locator(raw.replace('、483', ''), '6M 95', selected))
 
 
 def example(key, source, model, lane='evidence'):
