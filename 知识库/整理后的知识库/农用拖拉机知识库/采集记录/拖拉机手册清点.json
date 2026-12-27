@@ -25,11 +25,11 @@
     "candidateSections": 380060,
     "distinctTextSegments": 176246,
     "pageLedger": {
-      "observedAt": "2026-12-27T19:16:51+08:00",
+      "observedAt": "2026-12-27T20:14:36+08:00",
       "pagesWithCandidates": 651956,
       "pagesAwaitingRecognition": 12681,
       "pagesAwaitingTextRepair": 2906,
-      "pagesWithFormalCitations": 43226,
+      "pagesWithFormalCitations": 43500,
       "pagesWithDraftCitations": 0
     }
   }

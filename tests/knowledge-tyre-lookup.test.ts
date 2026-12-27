@@ -10,6 +10,17 @@ import { matchesManualLookupTerm } from '../server/knowledge/evidence';
 const machine = { model: '7210R', brand: '约翰迪尔', machineType: '拖拉机' };
 const pressure = '前轮42组380/85R34单胎，载荷指数145，速度级别A8，实测轴荷1814kg，原表基准胎压是多少？';
 
+test('7230R 的独立轴荷表不落入 OMRE579770 的 J5 专用查表规则', () => {
+  const model = { ...machine, model: '7230R' };
+  const question = '后轮第47组IF710/70R38双胎，载荷指数178，实测轴荷5443kg，原表基准胎压是多少？';
+  for (const book of ['OMRE346524 L3', 'OMRE346563 L3', 'OMRE560402 L3']) {
+    const q = '约翰迪尔 7230R，随车手册 ' + book + '，' + question;
+    assert.equal(sevenRTyreField(q, model), undefined);
+    assert.equal(axleSubjects(q.slice(q.indexOf('随车'))).size, 4);
+  }
+  assert.equal(sevenRTyreField('随车手册 OMRE579770 J5，' + question, model), 'pressure');
+});
+
 test('7R 外胎规格、轮距和轴荷查表保持独立', () => {
   assert.equal(sevenRTyreField('7R 外侧轮胎规格？', {}), 'outerSize');
   assert.equal(sevenRTyreField('后双胎外侧胎多大？', machine), 'outerSize');

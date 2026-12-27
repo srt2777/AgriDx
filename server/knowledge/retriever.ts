@@ -1,5 +1,5 @@
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
-import { axleBook, isAxleEntry, axleIndexKeys } from './axle-chart';
+import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
 /**
  * 本地轻量 RAG
  *
@@ -1164,7 +1164,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
     if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
-        !scope.machineSerial || !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
+        axleNeedsSerial(c.requiredManualNumber) !== Boolean(scope.machineSerial) ||
+        !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;
     // A bare, fully scoped archive reference is a request to read the
     // printed entry. In an actual question an ID must never substitute

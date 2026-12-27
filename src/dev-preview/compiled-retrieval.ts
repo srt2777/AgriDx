@@ -1,6 +1,7 @@
 import { figureLabelQuery } from '../../server/knowledge/figure-legend';
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
+import { axleSubjects } from '../../server/knowledge/axle-chart';
 import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
 import { requestedFaultCodes, asksForPrintedFaultCodeComparison } from '../../server/knowledge/fault-codes';
 import { compiledReader, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
@@ -56,6 +57,10 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
         scope.manualNumbers?.length === 1 && scope.manualIssues?.length === 1) {
       const label = !scope.engineModels?.length && figureLabelQuery(query, scope.models[0]);
       if (label) exact = figureParts(data, scope, label);
+      if (!exact) {
+        const axle = axleSubjects(query);
+        if (axle.size === 4) exact = tableParts(data, scope, requested, axle);
+      }
       if (!exact) {
         const rim = rimTreadSubjects(query, scope.models[0]);
         exact = tableParts(data, scope, requested, rim.size ? rim : sriSpeedSubjects(query));
