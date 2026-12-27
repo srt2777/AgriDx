@@ -24,11 +24,36 @@ export const previewManifest = () => current;
 const assetUrl = (name: string) => typeof document === 'undefined'
   ? new URL('/assets/' + name, globalThis.location.href).href
   : new URL('assets/' + name, document.baseURI).href;
+// A new conversation can depend on dozens of immutable parts. A single
+// transient failure should not discard every other successful read. Retry
+// only that public GET, with the original deadline and digest.
+async function fetchPart(url: string, signal: AbortSignal): Promise<ArrayBuffer> {
+  const options = { signal, redirect: 'error', credentials: 'omit' } as const;
+  signal.throwIfAborted();
+  let response: Response | undefined;
+  try {
+    response = await fetch(url, options);
+    if (response.ok) return await response.arrayBuffer();
+  } catch (error) {
+    signal.throwIfAborted();
+    if (!(error instanceof TypeError)) throw error;
+  }
+  if (response && !response.ok) {
+    await response.body?.cancel().catch(() => {});
+    if (![408, 502, 503, 504].includes(response.status)) throw new Error('Missing knowledge asset');
+  }
+  signal.throwIfAborted();
+  const retry = await fetch(url, { ...options, cache: 'reload' });
+  if (!retry.ok) {
+    await retry.body?.cancel().catch(() => {});
+    throw new Error('Missing knowledge asset');
+  }
+  return retry.arrayBuffer();
+}
+
 async function verifiedBytes(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
   if (!/^[a-f0-9]{64}$/.test(sha)) throw new Error('Invalid knowledge asset name');
-  const response = await fetch(assetUrl(prefix + sha + '.bin'), { signal, redirect: 'error', credentials: 'omit' });
-  if (!response.ok) throw new Error('Missing knowledge asset');
-  const bytes = await response.arrayBuffer();
+  const bytes = await fetchPart(assetUrl(prefix + sha + '.bin'), signal);
   const hash = await crypto.subtle.digest('SHA-256', bytes);
   signal.throwIfAborted();
   if (Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('') !== sha) {

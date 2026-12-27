@@ -147,7 +147,14 @@ function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorInd
   let frequency = new Uint32Array(1024);
   let occurrences = new Uint16Array(1024);
   const touched: number[] = [];
-  const documents: { ids: Uint32Array; counts: Uint16Array }[] = [];
+  // Store consecutive documents in bounded slabs. A separate pair of
+  // typed arrays per document would keep hundreds of thousands of buffer
+  // objects alive until all document frequencies are available.
+  const slabs: { ids: Uint32Array; counts: Uint16Array; start: number }[] = [];
+  const lengths = new Uint32Array(texts.length);
+  let slab = -1;
+  let at = 0;
+  let document = 0;
   let longest = 0;
   function locate(hash: number): number {
     const mask = slots.length - 1;
@@ -189,25 +196,35 @@ function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorInd
   };
   for (const text of texts) {
     visitFeatures(text, record);
-    const ids = new Uint32Array(touched);
-    const counts = new Uint16Array(ids.length);
-    for (let i = 0; i < ids.length; i++) {
-      counts[i] = occurrences[ids[i]];
-      occurrences[ids[i]] = 0;
+    const length = touched.length;
+    if (slab < 0 || at + length > slabs[slab].ids.length) {
+      const capacity = Math.max(length, Math.min(262144, 128 * total));
+      slabs.push({ ids: new Uint32Array(capacity), counts: new Uint16Array(capacity), start: document });
+      slab++;
+      at = 0;
     }
-    documents.push({ ids, counts });
-    longest = Math.max(longest, ids.length);
+    const { ids, counts } = slabs[slab];
+    lengths[document++] = length;
+    for (let i = 0; i < length; i++) {
+      const id = touched[i];
+      ids[at] = id;
+      counts[at++] = occurrences[id];
+      occurrences[id] = 0;
+    }
+    longest = Math.max(longest, length);
     touched.length = 0;
   }
 
   const idf = new Float64Array(used);
   const cursor = new Uint32Array(used);
   const documentFrequency = new Map<number, number>();
+  const keys: number[] = [];
   let size = 0;
   for (let id = 0; id < used; id++) {
     const hash = hashes[id];
     const df = frequency[id];
-    documentFrequency.set(hash, df);
+    if (!lengthsOnly) documentFrequency.set(hash, df);
+    else if (df >= 2) keys.push(hash);
     if (df < 2) continue;
     idf[id] = Math.log((total + 1) / (df + 1)) + 1;
     cursor[id] = size;
@@ -218,31 +235,40 @@ function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorInd
   const docIds = new Int32Array(lengthsOnly ? 0 : size);
   const weights = new Float32Array(lengthsOnly ? 0 : size);
   const scratch = new Float64Array(longest);
-  for (let doc = 0; doc < documents.length; doc++) {
-    const { ids, counts } = documents[doc];
-    let norm = 0;
-    for (let i = 0; i < ids.length; i++) {
-      const weight = (1 + Math.log(counts[i])) * idf[ids[i]];
-      scratch[i] = weight;
-      norm += weight * weight;
-    }
-    norm = Math.sqrt(norm) || 1;
-    if (lengthsOnly) {
-      norms.push(norm);
-      continue;
-    }
-    for (let i = 0; i < ids.length; i++) {
-      if (scratch[i] === 0) continue;
-      const at = cursor[ids[i]]++;
-      docIds[at] = doc;
-      weights[at] = scratch[i] / norm;
+  // The capped frequency is an integer. Keep the same log, summation
+  // order and final Float32 rounding as the per-document implementation.
+  const tf = new Float64Array(256);
+  for (let i = 1; i < tf.length; i++) tf[i] = 1 + Math.log(i);
+  for (let part = 0; part < slabs.length; part++) {
+    const { ids, counts, start } = slabs[part];
+    const end = slabs[part + 1]?.start ?? texts.length;
+    let offset = 0;
+    for (let doc = start; doc < end; doc++) {
+      const length = lengths[doc];
+      let norm = 0;
+      for (let i = 0; i < length; i++) {
+        const count = counts[offset + i];
+        const weight = (count < tf.length ? tf[count] : 1 + Math.log(count)) * idf[ids[offset + i]];
+        scratch[i] = weight;
+        norm += weight * weight;
+      }
+      norm = Math.sqrt(norm) || 1;
+      if (lengthsOnly) {
+        norms.push(norm);
+      } else {
+        for (let i = 0; i < length; i++) {
+          if (scratch[i] === 0) continue;
+          const at = cursor[ids[offset + i]]++;
+          docIds[at] = doc;
+          weights[at] = scratch[i] / norm;
+        }
+      }
+      offset += length;
     }
   }
   if (lengthsOnly) {
-    // Sorted parallel arrays keep the browser from allocating a Map and a
-    // separate pair object for every vocabulary item. Only query terms look up DF.
-    const keys = [...documentFrequency.keys()].filter(key => documentFrequency.get(key)! >= 2).sort((a, b) => a - b);
-    return { norms, hashes: keys, frequencies: keys.map(key => documentFrequency.get(key)!) };
+    keys.sort((a, b) => a - b);
+    return { norms, hashes: keys, frequencies: keys.map(hash => frequency[slots[locate(hash)] - 1]) };
   }
   const postings: VectorIndex['postings'] = new Map();
   for (let id = 0; id < used; id++) {

@@ -1,3 +1,5 @@
+import { wheelInquiry } from './wheel-inquiry';
+import { isWheelTable } from '../knowledge/wheel-table';
 import { figureLabelQuery, isFigureLabel } from '../knowledge/figure-legend';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
@@ -269,10 +271,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const axle = canReadChart && !fender && !context.switchedMachine ? axleInquiry(history, scope) : undefined;
     // An explicitly supplied engine is an additional constraint for a full
     // wheel-chart lookup. Never use it to fill gaps in the dialogue.
-    const chart = fender ?? axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined) ??
+    const wheel = canReadChart && !context.switchedMachine ? wheelInquiry(history, scope) : undefined;
+    const chart = wheel ?? fender ?? axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined) ??
       (localIntake && !report && !context.completedLookup && !context.switchedMachine && history.length === 1
         ? standaloneCluster(currentQuery, scope) : undefined);
-    const chartTopic = fender ? '前挡泥板与转向限位查表' : axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';
+    const chartTopic = wheel ? '整机轮胎表核对' : fender ? '前挡泥板与转向限位查表' : axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';
     // A tyre marking next to the repeated model can look like a second
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
@@ -440,12 +443,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     if (section && coordination.route === 'ai' && canClarify) {
       coordination = { ...coordination, route: 'local', reason: section.items.length ? 'direct_reference' : 'planner_clarify', aiRequired: false };
     }
-    const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
+    const wheelMiss = !!wheel?.question && !stopReason && !planner?.questions?.length &&
+      !retrieved.some(row => isWheelTable(row) && row.applicability === 'matched' &&
+        referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+    const chartMiss = !wheel && !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
       (fender ? row.entryId?.includes('-RIM-FND-') : axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
     const labelMiss = labelRequest && !stopReason && !planner?.questions?.length &&
       !retrieved.some(row => isFigureLabel(row) && row.applicability === 'matched' &&
         referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
-    if (canClarify && (newVehicle || incomplete || labelMiss || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    if (canClarify && (newVehicle || incomplete || labelMiss || wheelMiss || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const boltClarification = canIntake && canClarify && !chart && !controller && !stopReason && !fieldDanger(report) &&
@@ -672,6 +678,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           questions: [{ text: question }], causes: [], suggestions: [], supportLevel: 'none' as const, sourceNote: '',
         };
       }
+      if (wheelMiss && route.route === 'local') return {
+        topic: '整机轮胎表核对',
+        understanding: '没有完全匹配的已核验表值。相近的轮胎规格或相邻栏位不能代用。',
+        questions: [{ text: '请核对拖拉机型号、随车手册编号、版次和市场。封面有没有整机序列号范围？' }],
+        causes: [], suggestions: [], supportLevel: 'none' as const, sourceNote: '',
+      };
       if (chart?.reply && route.route === 'local') return chart.reply;
       if (chartMiss && sri && route.route === 'local' && retrieved.some(row =>
         referenceVerification(row.status) === 'pending' && hasIndexedReference(row) && sriConflictingRow(row, query))) {
@@ -829,7 +841,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       tableReply = section ? symptomReadout(section, safety) : undefined;
       const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? caution ?? faultReference ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
-      if (diagnosticReply === guided || labelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (diagnosticReply === guided || labelMiss || wheelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'

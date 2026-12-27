@@ -1,3 +1,4 @@
+import { wheelTableSubjects } from '../../server/knowledge/wheel-table';
 import { figureLabelQuery } from '../../server/knowledge/figure-legend';
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
 import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
@@ -57,6 +58,10 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
         scope.manualNumbers?.length === 1 && scope.manualIssues?.length === 1) {
       const label = !scope.engineModels?.length && figureLabelQuery(query, scope.models[0]);
       if (label) exact = figureParts(data, scope, label);
+      if (!exact && !scope.engineModels?.length) {
+        const wheels = wheelTableSubjects(query);
+        if (wheels.size === 3) exact = tableParts(data, scope, requested, wheels);
+      }
       if (!exact) {
         const axle = axleSubjects(query);
         if (axle.size === 4) exact = tableParts(data, scope, requested, axle);

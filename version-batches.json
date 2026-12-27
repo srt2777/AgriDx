@@ -4522,6 +4522,13 @@
       "base": "4.1.499",
       "version": "4.1.500",
       "date": "2026-12-27"
+    },
+    {
+      "id": "kb-jd-wheel-position-load-20261227",
+      "kind": "knowledge",
+      "base": "4.1.500",
+      "version": "4.1.501",
+      "date": "2026-12-27"
     }
   ]
 }

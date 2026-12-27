@@ -1,0 +1,72 @@
+import type { DiagnosticReply } from '../../shared/diagnosis';
+import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
+import { archiveModelKey, canonicalBrand, resolveScope, type RetrievalContext } from '../knowledge/scope';
+import { wheelTableSubjects } from '../knowledge/wheel-table';
+
+type Intake = { question?: string; reply?: DiagnosticReply };
+const details = {
+  spacer: {
+    text: '这组车轮有隔套吗？没有就说无隔套，有的话请报隔套厚度，带上毫米。',
+    format: /^(?:无|没有|不带)(?:隔套)?$|^(30|44|60|111)(?:mm|毫米)(?:隔套)?$/i,
+    before: /[a-h]\s*(?:位|栏|列)/i,
+    field: (value: string) => value ? value + ' mm 隔套' : '无隔套',
+  },
+  column: {
+    text: '轮距图上对应哪个位置？请报 A 到 H 的字母。',
+    format: /^([a-h])(?:位|栏|列|位置)?$/i,
+    before: /(?:的)?(?:轮距|中心线间距)/,
+    field: (value: string) => value.toUpperCase() + ' 位',
+  },
+  index: {
+    text: '轮胎的载荷指数 LI 和速度符号怎么写？请把数字后的字母和斜杠一起抄下。',
+    format: /^(?:li)?(\d{3}(?:a8(?:\/[bd])?|[bd]))$/i,
+    before: /(?:的)?(?:允许的?轴荷|轴荷上限)/,
+    field: (value: string) => 'LI ' + value.toUpperCase(),
+  },
+};
+
+// Ask only for a single missing field, and only for a row whose remaining
+// selectors form a complete request. No placeholder ever goes to retrieval.
+function missing(text: string) {
+  const noSpacer = !/隔套/.test(text);
+  const noIndex = !/LI\s*\d/i.test(text);
+  for (const name of ['spacer', 'column', 'index'] as const) {
+    const field = details[name];
+    if (name === 'spacer' && !noSpacer || name === 'column' && noSpacer || name === 'index' && !noIndex) continue;
+    const offset = text.search(field.before);
+    if (offset < 0) continue;
+    const insert = (value: string) => text.slice(0, offset) + '，' + field.field(value) + '，' + text.slice(offset);
+    const probe = name === 'index' ? '100D' : name === 'column' ? 'A' : '';
+    if (wheelTableSubjects(insert(probe)).size === 3) return { field, insert };
+  }
+}
+
+export function wheelInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
+  const model = scope.model && archiveModelKey(scope.model).toUpperCase();
+  if (!model || !/^[56]\d{3}[RM][CL]?$/.test(model) || canonicalBrand(scope.brand) !== '约翰迪尔' ||
+      scope.engineModel || scope.faultCodes?.length || history.at(-1)?.role !== 'user') return;
+  const topic = model + ' 整机轮胎表';
+  const previous = history.at(-2);
+  const resume = previous?.role === 'assistant' && previous.content.includes(topic) && history.at(-3)?.role === 'user';
+  const question = history.at(resume ? -3 : -1)!.content.normalize('NFKC').trim();
+  if (!/多位置|允许的?轴荷|轴荷上限/.test(question)) return;
+  if (!resume && wheelTableSubjects(question).size === 3) return { question };
+  const step = missing(question);
+  if (!step) return;
+  const identity = resolveScope(question, scope);
+  if (identity.ambiguous || identity.identityConflict || identity.customBuild || identity.nonEnglishManual ||
+      identity.models.length !== 1 || identity.models[0] !== model.toLowerCase() ||
+      identity.manualNumbers?.length !== 1 || identity.manualIssues?.length !== 1) return;
+  const reply = (understanding: string, ask = false): Intake => ({
+    reply: { topic, understanding: topic + '。' + understanding, supportLevel: 'none',
+      questions: ask ? [{ text: step.field.text }] : [], suggestions: [], causes: [], sourceNote: '' },
+  });
+  if (!resume) return reply('还差一项才能确定表格里的读数。', true);
+  if (!previous.content.includes(step.field.text)) return;
+  const raw = history.at(-1)!.content.normalize('NFKC').trim().replace(/\s/g, '').replace(/[。.]$/, '');
+  if (/^(?:不清楚|不知道|不知道了|暂时不清楚|没看清)$/.test(raw)) return reply('缺少这个条件，请先核对记录，不套用相邻档位。');
+  const match = step.field.format.exec(raw);
+  if (!match) return;
+  const completed = step.insert(match[1] ?? '');
+  return wheelTableSubjects(completed).size === 3 ? { question: completed } : undefined;
+}
