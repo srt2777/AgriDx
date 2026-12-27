@@ -127,17 +127,37 @@ def fold_templates(entries):
 def classify(relations, entries, member_of, threshold, *, reasons_for=None):
     normalized = {}
 
-    # Sorted pairs repeatedly revisit the same cards after the set LRU
-    # has evicted them. Intern exact trigrams once and retain compact IDs.
-    # Unlike hashes, dictionary indices cannot merge distinct strings.
+    # Same-source comparisons dominate for long tables. Each source gets
+    # a local bit position for each distinct trigram, without hashing or
+    # truncation. Cap the mask width to keep very large sources bounded.
+    # Cross-source and wider rows use the same global exact sets as before.
     vocabulary = collections.defaultdict(itertools.count().__next__)
     encoded = {}
+    masks = {}
+    per_source = {}
+    cap = 12288
 
     def encode(eid):
         if eid not in encoded:
             grams = shingles(normalized.get(eid, ''))
             encoded[eid] = array.array('I', map(vocabulary.__getitem__, grams))
         return encoded[eid]
+
+    def mask(eid, source):
+        if eid not in masks:
+            if source not in per_source:
+                per_source[source] = collections.defaultdict(itertools.count().__next__)
+            positions = per_source[source]
+            if len(positions) >= cap:
+                return None
+            slots = list(map(positions.__getitem__, encoded[eid]))
+            if len(positions) >= cap:
+                return None
+            packed = bytearray((len(positions) + 7) // 8)
+            for slot in slots:
+                packed[slot >> 3] |= 1 << (slot & 7)
+            masks[eid] = int.from_bytes(packed, 'little')
+        return masks[eid]
 
     @functools.lru_cache(maxsize=16384)
     def sh(eid):
@@ -168,7 +188,12 @@ def classify(relations, entries, member_of, threshold, *, reasons_for=None):
         n, m = len(left), len(right)
         if max(n, m) and min(n, m) / max(n, m) < threshold:
             continue
-        score = jaccard(sh(a), sh(b))
+        source = entries[a]['source_id']
+        if source == entries[b]['source_id'] and (ma := mask(a, source)) is not None and (mb := mask(b, source)) is not None:
+            shared = (ma & mb).bit_count()
+            score = shared / (n + m - shared) if shared else 0.0
+        else:
+            score = jaccard(sh(a), sh(b))
         if score < threshold:
             continue
         # Exact-only pairs never had relation reasons. Defer only the lexical

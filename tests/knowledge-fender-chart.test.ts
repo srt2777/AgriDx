@@ -80,3 +80,45 @@ test('答复保留机型、市场、款年、前桥和读数页，完整定位�
   assert.equal(rimTreadReference(row, '6110M'), undefined);
   assert.equal(rimTreadReference({ ...row, requiredMarket: 'NA' }, '6110R'), undefined);
 });
+
+const historyBook = '约翰迪尔 6110R，随车手册 OMAL219396 L6 欧洲版，';
+const scopeLine = '三段式前桥版本 1，735，固定式挡泥板，前胎 11.2R24，SRI 525，前轮距 1528 mm，';
+const plate = historyBook + scopeLine + '挡泥板安装位置是多少？';
+
+test('限位表值和位置组分开，保留对应机型前桥类别和原印毫米', () => {
+  const pos = ['挡泥表型xb3b40p', '挡泥胎号11.2r24s525', '挡泥轮距1528'];
+  assert.deepEqual(read(plate), pos);
+  assert.deepEqual(read(plate.replace('挡泥板安装位置', '转向限位表值')), ['挡泥表型xb3b40s', pos[1], pos[2]]);
+  assert.deepEqual(read(plate.replace('mm', '毫米')), pos);
+  assert.deepEqual(read(plate.replace('735', '740')), []);
+  assert.deepEqual([...rimTreadSubjects(plate.replace('6110R', '6120R').replace('735', '740'), '6120R')], pos);
+  for (const value of ['三段式', '版本 1', '固定式', 'mm', '11.2R24', 'SRI 525', '735', 'L6']) {
+    assert.deepEqual(read(plate.replace(value, '')), [], value);
+  }
+  for (const extra of ['我想自行调大限位', '转向突然失控', '已经断了', 'SRI 550', '740', '转向限位',
+    '后轮', '前装载机加了配重', '怎么拆', '换了台车', 'L4', '15.2R24', 'OMAL219392']) {
+    assert.deepEqual(read(plate + extra), [], extra);
+  }
+});
+
+test('无 SRI 的原表只能使用原有栏目，双单位版本必须符合选列条件', () => {
+  const early = '6140R 随车手册 OMETN78776 L3，前胎 340/85R28，前轮距 1714 mm，挡泥板位置是多少？';
+  assert.deepEqual([...rimTreadSubjects(early, '6140R')], ['挡泥表型xeep', '挡泥胎号340/85r28', '挡泥轮距1714']);
+  for (const extra of ['转向限位', '固定式', 'SRI 625', '两段式前桥', '英寸']) {
+    assert.equal(rimTreadSubjects(early + extra, '6140R').size, 0);
+  }
+  const later = '6110M 随车手册 OMAL219616 L4，两段式前桥版本 2，730，固定式前挡泥板，前胎 270/80R36，SRI 650，前轮距 152 cm（59.9 英寸），转向限位表值是多少？';
+  assert.deepEqual([...rimTreadSubjects(later, '6110M')], ['挡泥表型xa2f73s', '挡泥胎号270/80r36s650', '挡泥轮距152x59.9']);
+  for (const omit of ['版本 2', '730', '固定式', '59.9 英寸', '152 cm', 'SRI 650']) {
+    assert.equal(rimTreadSubjects(later.replace(omit, ''), '6110M').size, 0);
+  }
+});
+
+test('辨认手册后按表头追问，机型、危险和不确定情况中断查值', () => {
+  const turns = ['想查前挡泥板位置', 'OMAL219396 L6', '三段式前桥', '1', '735', '固定式', '11.2R24', '525', '1528 毫米'];
+  const full = chat(...turns);
+  assert.deepEqual(read(full?.question ?? ''), read(plate));
+  assert.equal(chat(...turns.slice(0, -1), '不清楚')?.reply?.questions.length, 0);
+  assert.equal(chat(...turns.slice(0, -1), '转向失控'), undefined);
+  assert.equal(chat(...turns.slice(0, -1), '6120R'), undefined);
+});

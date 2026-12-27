@@ -20,6 +20,23 @@ def entry(eid, source, model, body, title='Rear PTO'):
 
 
 class PrereviewTest(unittest.TestCase):
+    def test_local_masks_and_large_vocabulary_equal_literal_shingles(self):
+        # Repeated grams, differing positions across manuals, exactly 0.8,
+        # and two comparisons after a single manual exceeds the bit budget.
+        wide = ''.join(chr(0x4e00 + i) for i in range(12500))
+        bodies = ['abcdef', 'abcdefg', 'ab' * 52, 'baba', wide, wide + '维护', wide[1234:],
+                  'xy', 'xyzz', 'abcdefg', '维护', '维护时先停机']
+        entries = {str(i).zfill(2): entry(str(i).zfill(2), 'first' if i < 7 else 'next', 'M', text)
+                   for i, text in enumerate(bodies)}
+        grams = {key: pr.shingles(pr.norm(value['body'])) for key, value in entries.items()}
+        queries = [{'left_entry_id': a, 'right_entry_id': b} for a in entries for b in entries if a < b]
+        for threshold in (0.0, 0.8, 1.0):
+            expected = {(a, b): round(score, 4) for a in entries for b in entries if a < b
+                        and (score := pr.jaccard(grams[a], grams[b])) >= threshold}
+            for order in (queries, list(reversed(queries))):
+                obtained = pr.classify(order, entries, {}, threshold)
+                self.assertEqual({(pair['a'], pair['b']): pair['jaccard'] for pair in obtained}, expected)
+
     def test_shared_check_inputs_keep_guard_and_line_boundaries(self):
         import re
         import unicodedata

@@ -1,3 +1,4 @@
+import { steeringFields, steeringKeys } from './steering-chart';
 import { fenderHint, fenderIndexKeys, fenderSubjects } from './fender-chart';
 import { clusterHint, clusterSubjects } from './rim-cluster';
 import { hasSeries6TableScope, sriEngineDescription, sriModelEngines } from './sri-engines';
@@ -17,7 +18,11 @@ function normalizeRimQuestion(text: string): string {
  */
 export function rimTreadSubjects(text: string, model?: string): Set<string> {
   const empty = new Set<string>();
-  if (fenderHint.test(text) && /sri/i.test(text)) return fenderSubjects(text, model);
+  if (fenderHint.test(text)) {
+    const steering = steeringFields(text, model);
+    if (steering) return steeringKeys(steering) ?? empty;
+    if (/sri/i.test(text)) return fenderSubjects(text, model);
+  }
   if (!/轮辋|轮圈|钢圈/.test(text) || !/轮距|前轮距|后轮距/.test(text)) return empty;
   let q = normalizeRimQuestion(text).toLowerCase();
   if (clusterHint.test(q)) return clusterSubjects(q, model);
@@ -82,7 +87,7 @@ export function rimTreadLocator(locator: string | undefined, model: string) {
 }
 
 export function isRimTreadEntry(id: string | undefined) {
-  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-)?P\d+-\d+$/.test(id);
+  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:(?:OMAL\d{6}|OMETN\d{5})-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-)?P\d+-\d+$/.test(id);
 }
 
 interface TreadReference {
