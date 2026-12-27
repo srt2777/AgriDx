@@ -4445,6 +4445,13 @@
       "base": "4.1.488",
       "version": "4.1.489",
       "date": "2026-12-27"
+    },
+    {
+      "id": "kb-jd-compact-symptoms-20261227",
+      "kind": "knowledge",
+      "base": "4.1.489",
+      "version": "4.1.490",
+      "date": "2026-12-27"
     }
   ]
 }

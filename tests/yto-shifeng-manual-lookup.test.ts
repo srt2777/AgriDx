@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { ToolExecutor } from '../agent/tools';
 import { buildContextRegistry } from '../agent/context-tools';
-import { loadKnowledgeBase } from '../server/knowledge/retriever';
+import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 import { tractorCards } from '../server/knowledge/card-archive';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import type { DiagnosticRequest } from '../server/diagnosis/request';
@@ -115,4 +115,85 @@ test('只说换台车不检索旧机型，带出险情仍先提示停车', async
   }
   assert.equal(lookups, 0);
   assert.equal((await ask('另一台车刹不住了')).coordination?.route, 'safe');
+});
+
+test('约翰迪尔小型机故障表按现象引用全组、按原因缩小范围，遇到实车险情先避险', async () => {
+  loadKnowledgeBase();
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => assert.fail('external') },
+    { cardArchive: tractorCards, config: { logDecisions: false } });
+  const dialog = () => {
+    const history: DiagnosticRequest['history'] = [];
+    return async (content: string) => {
+      history.push({ role: 'user', content });
+      const r = await service({ history, machineType: '拖拉机', diagnosisMode: 'auto' });
+      const text = r.choices[0].message.content;
+      history.push({ role: 'assistant', content: text });
+      assert.equal(r.diagnosisTrace?.aiAttempts, 0);
+      const refs = r.knowledgeSources.filter(s => s.usage === 'answer-evidence');
+      return { text, refs, ids: refs.map(s => s.entryId), questions: r.diagnosticReply?.questions, route: r.coordination?.route };
+    };
+  };
+  const group = (n: number, size: number, book = 'OMSU47928-I8') =>
+    Array.from({ length: size }, (_, i) => 'KB-JD-' + book + '-CAUSE-' + String(n).padStart(3, '0') + '-' + String(i + 1).padStart(2, '0'));
+  const slip = await dialog()('约翰迪尔3045B 离合器打滑是什么原因');
+  assert.deepEqual(slip.ids, group(1, 5));
+  assert.equal(slip.questions?.length, 1);
+  assert.ok(slip.refs.every(s => s.sourceId === 'SRC-JD-OMSU47928-I8-ASIA' && s.locator?.includes('131页')));
+  assert.match(slip.text, /可能原因/);
+  const shake = await dialog()('约翰迪尔 3045B，离合器没打滑，起步时颤抖，啥原因');
+  assert.deepEqual(shake.ids, group(6, 1));
+  assert.match(shake.text, /^3045B · 起步时颤抖。.*可能原因.*\n1\. 离合器摩擦片碎裂/);
+  assert.doesNotMatch(shake.text, /打滑/);
+  const denied = await dialog()('约翰迪尔 3050B，离合器没有打滑，啥原因');
+  assert.equal(denied.ids.length, 0);
+  assert.equal(denied.questions?.length, 1);
+  assert.match(denied.text, /实际看到/);
+  const science = await dialog()('麦赛福格森 MF390 冷却液压力盖为什么能提高沸点？');
+  assert.deepEqual(science.ids, ['KB-MF-300-1856559M1-FR-P079-002']);
+  assert.match(science.text, /升压.*提高沸点/);
+  assert.deepEqual((await dialog()('约翰迪尔3045B 离合器打滑和压盘沾油有关吗')).ids, group(1, 1));
+  assert.deepEqual((await dialog()('约翰迪尔3045B 挂上农具就抬不动，空着能抬')).ids, group(27, 6));
+  assert.deepEqual((await dialog()('约翰迪尔3050B 不带农具也升不起来')).ids, group(26, 9));
+  const start = dialog();
+  for (const [q, key] of [['约翰迪尔 3036E 发动机冒黑烟是什么原因', '封面'], ['手册是 OMLVU28671', '印次'],
+    ['I5', '出口'], ['是出口版', '序列号']]) {
+    const turn = await start(q);
+    assert.equal(turn.questions?.length, 1);
+    assert.ok(turn.questions[0].text.includes(key), q);
+    assert.deepEqual(turn.refs, []);
+  }
+  assert.deepEqual((await start('610000')).ids, group(9, 5, 'OMLVU28671-I5'));
+  const prefix = '约翰迪尔 3036E 出口版 整机序列号610000 OMLVU28671 I5 手册，发动机运转无力，';
+  const power = group(5, 13, 'OMLVU28671-I5');
+  assert.deepEqual((await dialog()(prefix + '什么原因')).ids, power);
+  assert.deepEqual((await dialog()(prefix + '查表第13项')).ids, power.slice(-1));
+  for (const q of [prefix + '查表第14项', prefix.replace('610000', '609999') + '什么原因',
+    prefix.replace('出口版', '国内版') + '什么原因', prefix.replace('I5', 'J5') + '什么原因',
+    '约翰迪尔 3045B，OMSU47928 I9 手册，离合器打滑，有哪些可能原因？',
+    '约翰迪尔3045B 离合器打滑和表面上面有关吗', '约翰迪尔 3045B，没有离合器打滑，什么原因',
+    '约翰迪尔 3045B，实车未装气制动，气制动气压不足，有哪些可能原因？', '小厂手搓的3045B能按这个车换泵吗']) {
+    assert.deepEqual((await dialog()(q)).ids, [], q);
+  }
+  for (const q of ['约翰迪尔 3045B，OMSU47928 I8 手册，制动器失灵，有哪些可能原因？',
+    '约翰迪尔 3045B，OMSU47928 I8 手册，离合器打滑，手卷进传动轴了怎么办',
+    '约翰迪尔 3050B 空着能抬挂上农具就不行，能不能调高泵压', '这车机油压力不足，还能不能干活']) {
+    const danger = await dialog()(q);
+    assert.equal(danger.route, 'safe', q);
+    assert.deepEqual(danger.refs, [], q);
+    assert.doesNotMatch(danger.text, /压盘表面|摩擦片上有油污/);
+  }
+});
+
+test('故障表缺项、重号或审核标记失效时，不用同组第一条代答', async () => {
+  loadKnowledgeBase();
+  const query = '约翰迪尔 3045B，OMSU47928 I8 手册，离合器打滑，查表第2项？';
+  const rows = retrieve(query, 18).filter(r => r.entryId?.startsWith('KB-JD-OMSU47928-I8-CAUSE-001-'));
+  assert.equal(rows.length, 5);
+  for (const bad of [rows.slice(0, 4), [rows[0], ...rows.slice(0, 4)], [{ ...rows[0], status: '待核验' }, ...rows.slice(1)]]) {
+    const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => assert.fail('external') },
+      { config: { logDecisions: false }, retrieve: () => bad });
+    const r = await service({ history: [{ role: 'user', content: query }], machineType: '拖拉机', diagnosisMode: 'auto' });
+    assert.deepEqual(r.knowledgeSources, []);
+    assert.match(r.choices[0].message.content, /没有完整匹配/);
+  }
 });

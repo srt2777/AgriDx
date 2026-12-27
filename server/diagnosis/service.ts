@@ -10,11 +10,13 @@ import { cardLookupReply, relatedCardLinks, type CardArchive } from '../../share
 import { researchKnowledgeReply } from '../../shared/research-knowledge';
 import { literatureChatReply, type LiteratureSearch } from '../../shared/literature-archive';
 import type { ChatResponse, DiagnosisTrace } from '../../shared/chat';
-import type { DiagnosisCandidateAssessment } from '../../shared/diagnosis';
+import type { DiagnosisCandidateAssessment, DiagnosticReply } from '../../shared/diagnosis';
 import type { LongTermEntry, SessionDetail, PriorDeviceReport } from '../../shared/memory';
 import { queryWithoutIdentity, withoutReportedSpeedChange, resolveScope, type RetrievalContext } from '../knowledge/scope';
 import { requestedFaultCodes } from '../knowledge/fault-codes';
 import { detailLead } from '../knowledge/controller-details';
+import { clutchServiceRisk, symptomInquiry } from './symptom-inquiry';
+import { symptomRequest, symptomGroup, matchesSymptom, admissibleGroup, symptomReadout, SYMPTOM_LIMIT } from './symptom-table';
 import { manualPoint, citedPoint, faultRowPoint, citeFaultRow, gradeFollowUp, missingFastener } from './manual-point';
 import { nonstandardPartQuestion, pumpServiceRisk, smallTractorOilInquiry } from '../knowledge/compact-pump';
 import { editionInquiry } from './edition-lookup';
@@ -265,6 +267,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
     const boltQuery = canReadChart && !chart && !context.switchedMachine ? gradeFollowUp(history) : undefined;
+    const clutchRisk = clutchServiceRisk(currentQuery);
     const pumpRisk = pumpServiceRisk(currentQuery);
     // Keep the existing multi-turn quantity check for an unspecified oil
     // compartment. A named front axle needs its own drive-type question.
@@ -272,8 +275,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const customPart = canIntake && !oilAmount && !pumpRisk && !tyreFailure(currentQuery) && !fieldDanger(report) && !context.switchedMachine && !chart && !boltQuery
       ? (!scope.brand && !scope.model && !context.completedLookup ? smallTractorOilInquiry(history) : undefined) ??
         nonstandardPartQuestion(currentQuery, scope.model) : undefined;
-    const edition = customPart ? { reply: customPart } : canReadChart && !chart && !boltQuery && !context.switchedMachine ?
-      smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined;
+    const faultBook = !customPart && canIntake && !clutchRisk && !pumpRisk && !tyreFailure(currentQuery) && !fieldDanger(report) &&
+      !context.switchedMachine && !chart && !boltQuery ? symptomInquiry(history, scope) : undefined;
+    const edition = customPart ? { reply: customPart } : faultBook ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
+      smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined);
     const query = boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
     const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);
@@ -341,17 +346,31 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // Restrict this to the current turn. A new hazard still enters the router.
     const newVehicle = unidentified && context.switchedMachine &&
       /^(?:那|现在|再问|我问)?(?:另(?:外)?一?[台辆个]|换一?[台辆个]|换车|现在换成)(?:车|拖拉机|机器|设备)?(?:了|呢|啊|呀|呢怎么办)?$/.test(currentQuery.replace(/[\s，,。？?!！]/g, ''));
-    const skipRetrieval = newVehicle || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    const skipRetrieval = newVehicle || clutchRisk || rescue || !!pumpRisk || clarificationNeeded || (askFirst && !requestedModelSearch) || missingTyreModel || !!context.unavailableLookupTurns && !!controller;
+    // Expand only a complete request for an indexed symptom table. The
+    // additional matching rows never enlarge the external prompt or a search
+    // that cannot be resolved as one complete, verified symptom group.
+    const request = !skipRetrieval && canIntake && (!edition || !!faultBook?.question) && !chart && !controller &&
+      !fieldDanger(report) && !boltQuery && !askFirst
+      ? symptomRequest(context.switchedMachine ? currentQuery : lookupQuestion, scope) : undefined;
+    // The operator can pause between "空着能抬" and "挂上农具就不行".
+    // Keep the full original report for the router and applicability checks.
+    const searchQuery = request?.fold ? evidenceQuery + ' ' + request.subject : evidenceQuery;
     if (dependencies.prepareRetrieval && !skipRetrieval) {
-      await dependencies.prepareRetrieval(evidenceQuery, scope, signal);
+      await dependencies.prepareRetrieval(searchQuery, scope, signal);
       signal?.throwIfAborted();
     }
     // A denied identity is an explicit exception: do not query or cite the old machine.
     // Do not cite a weak keyword match to an unrelated public card.
     // The catalogue still supports exploratory and explicit ID search.
-    const retrieved = skipRetrieval ? [] : search(evidenceQuery, config.topK, scope).filter(row =>
+    const limit = request ? Math.max(config.topK, SYMPTOM_LIMIT) : config.topK;
+    const found = skipRetrieval ? [] : search(searchQuery, limit, scope).filter(row =>
       !row.guidance || (useGuidance && row.entryId === target) || /(?:^|[^\w-])TK-\d{4}(?![\w-])/i.test(currentQuery) &&
         !!row.entryId && currentQuery.toUpperCase().includes(row.entryId));
+    const set = request ? symptomGroup(request, found, resolveScope(query, scope)) : undefined;
+    // A top hit from a partial or conflicting set cannot represent a whole table or its nth item.
+    const incomplete = request && !set && (!!request.ordinal || found.some(c => matchesSymptom(request, c)));
+    const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.slice(0, config.topK);
     const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
@@ -394,9 +413,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       (askModel || !!context.completedLookup || isBareControllerQuestion(currentQuery) ||
         !!scope.model && isBareControllerQuestion(queryWithoutIdentity(currentQuery)) || !!codeDetail);
     const canClarify = coordination.route === 'local' || coordination.route === 'ai' && coordination.effectiveMode === 'auto';
+    const section = set && !stopReason && !planner?.questions?.length && !faultCodeAmbiguity.length &&
+      !faultCodeClarification && admissibleGroup(set, coordination) ? set : undefined;
+    if (section && coordination.route === 'ai' && canClarify) {
+      coordination = { ...coordination, route: 'local', reason: section.items.length ? 'direct_reference' : 'planner_clarify', aiRequired: false };
+    }
     const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
       (axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
-    if (canClarify && (newVehicle || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    if (canClarify && (newVehicle || incomplete || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const boltClarification = canIntake && canClarify && !chart && !controller && !stopReason && !fieldDanger(report) &&
@@ -428,6 +452,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       coordination = { ...coordination, route: 'local', reason: 'public_guidance', aiRequired: false };
     }
     let displayed = admissible;
+    let tableReply: DiagnosticReply | undefined;
     const trace: DiagnosisTrace = { retrievalCount: skipRetrieval ? 0 : 1, aiAttempts: 0, aiSuccesses: 0, aiProvider: null,
       scoreMethod: 'keyword-weighted-overlap', contextChars: 0, sentKnowledgeIds: [],
       timings: { retrievalMs, decisionMs, externalAiMs: 0, totalMs: 0 },
@@ -478,6 +503,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       payload.diagnosisTrace = trace;
       const usedIds = new Set([...(payload.diagnosticReply?.background ?? []), ...(payload.diagnosticReply?.causes ?? []), ...(payload.diagnosticReply?.suggestions ?? [])]
         .flatMap(item => item.evidenceIds));
+      // A compact citation points to the whole checked section. Count only
+      // the rows actually printed, with their original per-item locators.
+      if (tableReply && section && payload.provider === 'knowledge-base' &&
+          payload.diagnosticReply?.sourceNote === tableReply.sourceNote &&
+          payload.diagnosticReply.understanding === tableReply.understanding) {
+        for (const item of section.items) if (tableReply.understanding.includes(item.value)) usedIds.add(item.chunk.entryId!);
+      }
       // A value in the lead paragraph has no cause or suggestion slot. Only
       // count its checked, explicit citation, never every retrieved source.
       for (const row of displayed) {
@@ -564,7 +596,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       // Related cards stay out of the model prompt, diagnostic decisions and planner evidence.
       const scopedModel = scope.model || currentQuery.match(/(?<![a-z0-9-])(?=[a-z0-9-]*[a-z])(?=[a-z0-9-]*\d)[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])/i)?.[0];
-      if (!boltClarification && !selectedPoint && !edition && !chart && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
+      if (!section && !incomplete && !boltClarification && !selectedPoint && !edition && !chart && dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
           (coordination.route === 'local' || coordination.route === 'ai') && coordination.riskLevel !== 'high') {
         try {
           const related = await dependencies.cardArchive.search(currentQuery, signal, { brand: scope.brand, model: scopedModel });
@@ -582,6 +614,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       if (newVehicle && route.route === 'local' && !stopReason && !planner?.questions?.length) return {
         topic: '另一台拖拉机', understanding: '这台车单独判断，上一台的型号、报码和配置不沿用。',
         questions: [{ text: '这台车有什么表现？说看到或听到的现象就行。' }],
+        supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
+      };
+      if (incomplete && route.route === 'local' && !stopReason && !planner?.questions?.length) return {
+        topic: '核对故障表', understanding: '当前资料没有完整匹配这一组故障表，不能用其他行推断。',
+        questions: [{ text: '随车手册上这一项的故障现象是怎么写的？' }],
         supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
       };
       if (chart?.reply && route.route === 'local') return chart.reply;
@@ -707,17 +744,18 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         reason: rejected ? 'output_rejected' as const : 'provider_unavailable' as const,
         aiRequired: false, ...(rejected ? { outputIssues } : {}) } : coordination;
       const fallbackReason = failed ? 'provider_unavailable' as const : route.reason === 'llm_not_configured' ? 'not_configured' as const : undefined;
-      if (!selectedPoint && (route.reason === 'direct_reference' || tyreField && route.effectiveMode !== 'ai_assisted')) {
+      if (!section && !selectedPoint && (route.reason === 'direct_reference' || tyreField && route.effectiveMode !== 'ai_assisted')) {
         const directIds = new Set(route.directEligibleIds ?? []);
         displayed = admissible.filter(chunk => chunk.entryId && directIds.has(chunk.entryId));
       }
-      const row = !prior && !selectedPoint && !chart && !controller && !telemetrySummary && !stopReason &&
+      const row = !section && !incomplete && !prior && !selectedPoint && !chart && !controller && !telemetrySummary && !stopReason &&
         !faultCodeAmbiguity.length && !faultCodeClarification && !clarificationNeeded && !planner?.questions?.length &&
         route.effectiveMode !== 'ai_assisted' && route.route === 'local' && !fieldDanger(intake) &&
         route.directEligibleIds?.length === 1 && admissible[0]?.entryId === route.directEligibleIds[0] &&
         admissible[0].entryType === '维护/故障知识' && /手册|说明书|故障表/.test(lookupQuestion)
         ? faultRowPoint(lookupQuestion, admissible[0], resolveScope(query, scope)) : undefined;
-      if (selectedPoint) displayed = [selectedPoint.chunk];
+      if (section) displayed = section.items.map(item => item.chunk);
+      else if (selectedPoint) displayed = [selectedPoint.chunk];
       if (row) displayed = [row.chunk];
       if (boltClarification || edition?.reply) displayed = [];
       const safety = route.route === 'safe' ? replyPlan(route) : undefined;
@@ -731,7 +769,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         suggestions: safety.suggestions.filter(item => !item.evidenceIds.length),
       } : publicCard;
       const faultReference = row ? citeFaultRow(row) : undefined;
-      const diagnosticReply = readBack ?? boltClarification ?? caution ?? faultReference ?? (selectedPoint
+      tableReply = section ? symptomReadout(section, safety) : undefined;
+      const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? caution ?? faultReference ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
       if (diagnosticReply === guided || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {

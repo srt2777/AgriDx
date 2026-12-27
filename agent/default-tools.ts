@@ -22,7 +22,7 @@ const object = (properties: Record<string, InputSchema>, required: string[] = []
 export function build_default_registry(): ToolRegistry {
   const reg = new ToolRegistry();
   reg.register('calculator', '计算基础四则运算和取余；需要精确算术时使用，不用于查询厂家参数或执行代码。返回有限数字 JSON。', object({ expression: { type: 'string', description: '算式，例如 (12 + 3) * 2，仅支持 + - * / % 和括号', minLength: 1, maxLength: 2000 } }, ['expression']), ({ expression }) => calculator(expression));
-  reg.register('search_knowledge', '需要查找农机症状与手册依据时使用，保留来源、适用范围及核验状态。不要用于确诊坏件、生成无依据参数或实车操作。若返回 faultCodeAmbiguity，先向用户核对仪表显示的控制器前缀。按相关性返回含来源、范围和正文的 JSON；若条目标记 detailRequired，将 entryId 和 sourceId 一并传给 get_knowledge_entry 读取该册完整正文。', object({
+  reg.register('search_knowledge', '需要查找农机症状与手册依据时使用，保留来源、适用范围及核验状态。不要用于确诊坏件、生成无依据参数或实车操作。若返回 faultCodeAmbiguity，先向用户核对仪表显示的控制器前缀。按相关性返回含来源、范围和正文的 JSON；omittedReferences 只提供未展示正文的检索线索。遇到 detailRequired 时，将 entryId 和 sourceId 一并传给 get_knowledge_entry 核对该册正文、范围及页码再引用。', object({
     query: { type: 'string', minLength: 1, maxLength: 2000, description: '症状与问题，尽量包含完整机型' },
     limit: { type: 'integer', minimum: 1, maximum: 5, description: '最多返回条数，默认1' }, context,
   }, ['query']), ({ query, limit = 1, context = {} }) => {
@@ -52,6 +52,24 @@ export function build_default_registry(): ToolRegistry {
           }
         }
         break;
+      }
+    }
+    // Keep the first result intact. If ranked entries don't all fit, let
+    // the caller fetch each remaining source separately. An ID is never
+    // evidence by itself. Do not increase the text or retrieval budget.
+    if (response.omittedEntries > 0 && response.chunks.length) {
+      // Only keep consecutively ranked references that can be resolved
+      // by the detail tool. Supplemental matches may not have both IDs.
+      const limit = chunks.findIndex(row => !row.entryId || !row.sourceId);
+      const end = limit < 0 ? chunks.length : limit;
+      for (let count = end; count > response.chunks.length; count--) {
+        for (let keep = response.chunks.length; keep >= 1; keep--) {
+          const omittedReferences = chunks.slice(keep, count).map(({ entryId, sourceId, locator, applicability, status }) =>
+            ({ entryId, sourceId, locator, applicability, status, detailRequired: true }));
+          const compact = { ...response, chunks: response.chunks.slice(0, keep), omittedEntries: chunks.length - keep,
+            omittedReferences };
+          if (Array.from(serialize(compact)).length <= MAX_TOOL_OUTPUT) return compact;
+        }
       }
     }
     return response;

@@ -1,3 +1,4 @@
+import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { printedFieldRequest } from '../knowledge/manual-topic';
 import { isAxleEntry, axleSubjects } from '../knowledge/axle-chart';
@@ -158,7 +159,19 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
       row.requiredManualNumber === resolved.manualNumbers?.[0] && hasIndexedReference(row) &&
       referenceVerification(row.status) === 'verified' && row.applicability === 'matched' &&
       archiveApplicability(row, resolved) === 'matched'))?.chunk : undefined;
-  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? specification ?? (!isAssisted && only &&
+  // This is a principle printed on a chart, not a request to open a cap
+  // or diagnose overheating. Do not grant other "why" questions this route.
+  const cooling = !isAssisted && !point && !tyreField && !input.reportedDanger && !input.clarificationNeeded &&
+    !input.faultCodeClarification && !input.scope.engineModel && !input.scope.faultCodes?.length &&
+    resolved.models.length === 1 && resolved.brand === '麦赛福格森' &&
+    /^(?:麦赛福格森)?(?:MF3\d\d)?(?:冷却液压力盖|水箱盖|散热器盖)(?:为什么|为何)能?提高沸点$/i.test(
+      input.currentQuery.normalize('NFKC').replace(/[,\s?。!]/g, ''))
+    ? input.retrieved.filter(c => c.entryType === '机型资料' && c.sourceId === 'SRC-MF-300-1856559M1-FR' &&
+      !c.retrieval?.referenceOnly && c.applicability === 'matched' && archiveApplicability(c, resolved) === 'matched' &&
+      hasIndexedReference(c) && referenceVerification(c.status) === 'verified' && /^- 图表查值：.*压力盖.*沸点/m.test(c.text))
+    : [];
+  const principle = cooling.length === 1 ? diagramReference(input.currentQuery, cooling)?.chunk : undefined;
+  const chart = (point?.bookOnly ? undefined : point?.chunk) ?? specification ?? principle ?? (!isAssisted && only &&
     (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
@@ -222,7 +235,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     candidate.retrieval?.recall !== 'vector' &&
     (!candidate.retrieval?.referenceOnly || candidate.relevance.level === 'high') &&
     TECHNICAL.has(input.retrieved[index].entryType ?? '') && candidate.riskLevel === 'high');
-  const riskLevel: DiagnosticRiskLevel = (input.reportedDanger || HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || pumpServiceRisk(input.currentQuery) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
+  const riskLevel: DiagnosticRiskLevel = (input.reportedDanger || HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || clutchServiceRisk(input.currentQuery) || pumpServiceRisk(input.currentQuery) || tyreFailure(input.currentQuery) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
     : usable.length && usable.every(candidate => candidate.riskLevel === 'low') ? 'low' : 'unknown';
   const reliable = usable.some(candidate => candidate.sourceIndexed && candidate.referenceVerification === 'verified' && candidate.modelMatch === 'exact' && candidate.relevance.level === 'high');
   // 2026-10-22: for an open question (no brand/model) 通识 entries count as partial, never direct, evidence.

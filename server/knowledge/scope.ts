@@ -919,6 +919,7 @@ export interface ResolvedScope {
   regionalManualMarket?: keyof typeof regionalManualLabels | 'conflict';
   nonEnglishManual?: boolean;
   incompatibleChineseExport?: boolean;
+  confirmedExport?: boolean;
   ambiguous: boolean;
   identityConflict: boolean;
   tractorArchive: boolean;
@@ -1222,6 +1223,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const nonEnglishManual = chineseManual || thirdLanguage;
   const incompatibleChineseExport = thirdLanguage || genericEnglishExportEdition ||
     /英文(?:版|手册|说明书)|英语版|\bEnglish[ -](?:language\s+manual|edition)\b|(?:不是|并非|不确定|未核对|未确认|可能|假设)\s*(?:是|是否是|是否)?\s*(?:随车手册|(?:简体)?中文(?:出口)?版|OM[A-Z]+\s*\d+|[A-Z]\d{1,2}版)/i.test(documentQuery);
+  const confirmedExport = /出口(?:机型|版|市场)/.test(documentQuery) &&
+    !/(?:不是|并非|不确定|未核对|未确认|可能|假设|不清楚|不属于|不知|没有|国内|国行|中国(?:版|市场)).{0,12}出口|出口.{0,12}(?:国内版|国内市场|中国版|国行|不确定|未确认)/.test(documentQuery);
   const australianMarket = /(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版|\bAustralian\s+(?:edition|market)\b/i;
   const uncertainAustralianMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?(?:(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版)|\b(?:not|possibly)\s+(?:an?\s+)?Australian\s+(?:edition|market)\b/i;
   const conflictingAustralianMarket = /(?:中国|国内|欧洲|欧盟|日本|北美|美国|加拿大|俄罗斯|新西兰)(?:版|市场|交付)|国行|美版|日版|欧版|\b(?:Chinese|European|Japanese|North American|New Zealand)\s+(?:edition|market)\b/i;
@@ -1828,7 +1831,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
   if (j5 && models.length === 1) serviceOptions.push(...j5SpecificationOptions(configurationText, models[0]));
-  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), ...(customBuild && { customBuild }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, incompatibleChineseExport, confirmedExport, japaneseEdition, incompatibleJapaneseMarket, australianEdition, australianNewZealandEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -1885,6 +1888,10 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
         scope.engineModels?.some(name => !engines[scope.models[0]].includes(name)))) return undefined;
   }
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
+  if (chunk.sourceId === 'SRC-JD-OMSU47928-I8-ASIA' || chunk.sourceId === 'SRC-JD-OMLVU28671-I5-EXPORT') {
+    if (scope.customBuild || scope.models.length > 1 || scope.incompatibleChineseExport ||
+        chunk.requiredMarket === 'EXPORT' && !scope.confirmedExport) return undefined;
+  }
   if (scope.customBuild && (chunk.sourceId === 'SRC-YTO-ME30-35-RU' || chunk.sourceId === 'SRC-NORTRAC-YFXT40-50OMAN-EN')) return undefined;
   if (chunk.sourceId === 'SRC-YTO-ME30-35-RU') {
     // Page 8 lists engines by model pair. Page 10 lists two different

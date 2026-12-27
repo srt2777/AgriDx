@@ -14,6 +14,7 @@ type Slot = 'starter' | 'layout' | 'assembly' | 'other' | 'load' | 'measure' | '
   'engineSound' | 'gauge' | 'warning' | 'change' | 'exhaust' | 'parked' | 'implement' | 'tool';
 export interface FieldReport {
   risingGauge?: boolean;
+  lowOilPressure?: boolean;
   family: Family;
   observed: Partial<Record<Slot, string>>;
   skipped: Slot[];
@@ -229,6 +230,14 @@ const explicitLookup = /(?:坏了|故障车|故障拖拉机|坏车)(?:该|要)?(
 // which implement is fitted. Keep a drop in engine speed in the power branch.
 const spontaneousDrop = /(?:抬|提|升).{0,5}(?:起来|上去).{0,10}(?:一会儿?|自己|自动|自行).{0,5}又?下来/;
 const sinking = /(?:抬|升|提)(?:起(?:来)?|上(?:来|去)?)?(?:它|了|就|又|自己|马上|往下|慢慢|一直|一会儿?){1,6}(?:掉|落|下沉)|升上去又.{0,3}下/;
+function pressureDrop(t: string) {
+  // A lookup of a printed alarm, a low oil level and an actual pressure
+  // loss are different observations. Never ask for a restart to compare.
+  const stripped = t.replace(/(?:不是|并非|没(?:有)?(?:出现过?)?|未见|否认)(?:发动机)?机油压力(?:过|太|很|偏)?(?:低|不足|为零|不够|没了)/g, '');
+  return !explicitLookup.test(t) &&
+    /机油压力(?:明显|过|太|很|偏|特别|一直|突然|有点)?(?:低(?!温)|不足|不够|为零|没了|掉到零)/.test(stripped);
+}
+
 const oilSymbol = /油壶|机油(?:压力)?(?:灯|报警|警告)/;
 const rearTool = /(?:后面|后边|后头|后部).{0,7}(?:挂|带).{0,4}(?:东西|机器|机子|家伙|农具|旋耕机|犁)/;
 const slowLift = /(?:抬|升|提).{0,5}(?:很慢|太慢|慢吞吞|得慢|慢了)|(?:慢慢|一点点).{0,4}(?:往上|抬|升)/;
@@ -342,6 +351,7 @@ function recognize(t: string): Family | undefined {
   if (/水温.{0,6}(?:高了|太高|过高|有点高|很高|一直高|偏高|往上窜|快到红区|接近红区|差点进红区)/.test(t) && !explicitLookup.test(t)) return 'hot';
   if (/方向盘.{0,4}(?:发抖|抖动|抖得|一抖一抖|抖$|震动)/.test(t)) return 'steeringShake';
   if (/(?:农具|犁|铲斗|悬挂|提升器).{0,12}(?:放不下|降不下|落不下|掉不下|卡在半空|悬在上面)/.test(t)) return 'suspended';
+  if (pressureDrop(t)) return 'oilLight';
   if (oilAlert(t) && /红灯|是红的|亮(?:了|着)?|警告|报警/.test(t)) return 'oilLight';
   if (reportedWheelIssue(t)) return 'wheelIssue';
   if (/仪表(?:盘)?.{0,12}(?:一亮一亮|闪个不停|一闪一闪|一直闪)/.test(t)) return 'display';
@@ -840,6 +850,7 @@ export function observeTurn(prior: FieldReport | undefined, statement: string, p
   const s: FieldReport = prior && (!family || family === last)
     ? { family: prior.family, observed: { ...prior.observed }, skipped: [...prior.skipped], turns: prior.turns + 1 }
     : { family: family!, observed: {}, skipped: [], turns: 1 };
+  if (s.family === 'oilLight' && (pressureDrop(t) || prior?.family === 'oilLight' && prior.lowOilPressure)) s.lowOilPressure = true;
   if (prior && last === 'noise' && s.family === 'wheelIssue') {
     if (prior.observed.when) s.observed.when = prior.observed.when;
     if (prior.observed.parked) s.observed.parked = prior.observed.parked;
@@ -1063,6 +1074,9 @@ const reminders: Record<Family, string> = {
 
 function focusAdvice(s: FieldReport) {
   const o = s.observed;
+  if (s.family === 'oilLight' && s.lowOilPressure) {
+    return '机油压力低可能损伤发动机。按本机规程安全停车、关闭发动机，不要再启动。请合格人员核实实际油压和报警原因，不能只按缺油处理。';
+  }
   if (s.family === 'hot' && s.risingGauge) {
     if (o.parked !== '已停稳') return '水温表在往上走，先停止作业，按本机规程安全停车、停机。远离蒸汽和风扇，热机或带压时不要开盖。';
     const gauge = o.gauge ? '你记得当时' + o.gauge + '。' : '';

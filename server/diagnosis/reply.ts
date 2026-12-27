@@ -1,3 +1,4 @@
+import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { axleReading, axleReference } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
@@ -432,6 +433,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.supportLevel = 'none';
     reply.sourceNote = '这是现场安全提示，未据此判定故障原因或给出轮胎参数。';
     reply.suggestions.push({ text: '让人员远离轮胎和轮辋，请具备资质的轮胎维修人员现场处理。', kind: 'professional', evidenceIds: [], priority: 1 });
+    return reply;
+  }
+  if (coordination.route === 'safe' && clutchServiceRisk(current)) {
+    reply.understanding = '先按本机规程安全停机，防止车辆移动。不要自行分离车身或拆压盘，车体移位和弹簧释放都可能伤人。仅凭打滑不能决定换件。';
+    reply.sourceNote = '现场安全提示。';
+    reply.supportLevel = 'none';
+    reply.suggestions.push({ text: '由合格维修人员按实车结构和对应工装要求核对。', kind: 'professional', evidenceIds: [], priority: 1 });
     return reply;
   }
   const pumpRisk = pumpServiceRisk(current);
