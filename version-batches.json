@@ -4529,6 +4529,13 @@
       "base": "4.1.500",
       "version": "4.1.501",
       "date": "2026-12-27"
+    },
+    {
+      "id": "kb-jd-engine-electrical-20261227",
+      "kind": "knowledge",
+      "base": "4.1.501",
+      "version": "4.1.502",
+      "date": "2026-12-28"
     }
   ]
 }

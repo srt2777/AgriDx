@@ -1,0 +1,6101 @@
+{
+  "batch": "kb-jd-engine-electrical-20261227",
+  "at": "2026-12-27T22:33:32+08:00",
+  "manuals": [
+    {
+      "book": "OMAL179671",
+      "issue": "A2",
+      "hash": "6fe427a557f0eb1b3e89bf0922e81653b1bfc9300b9c2e1c93f1bed3bf41a6af",
+      "source_id": "SRC-JD-OMAL179671-A2-EU",
+      "pages": 240,
+      "before": {
+        "214": 0,
+        "215": 0
+      },
+      "citepages": {
+        "214": 22,
+        "215": 16
+      },
+      "newly_cited": [
+        214,
+        215
+      ],
+      "refs": 38,
+      "primary": 0,
+      "alt": 38,
+      "questions": 152,
+      "review": 2
+    },
+    {
+      "book": "OMAL179703",
+      "issue": "A2",
+      "hash": "73c7d7dba82f9098de7f022c956762cb94ec8ec91e4b9d14eeb9dff784b89268",
+      "source_id": "SRC-JD-OMAL179703-A2-EU",
+      "pages": 242,
+      "before": {
+        "216": 0,
+        "217": 0
+      },
+      "citepages": {
+        "216": 22,
+        "217": 16
+      },
+      "newly_cited": [
+        216,
+        217
+      ],
+      "refs": 38,
+      "primary": 0,
+      "alt": 38,
+      "questions": 152,
+      "review": 2
+    },
+    {
+      "book": "OMAL179804",
+      "issue": "L3",
+      "hash": "38a2b07a14a6fe5ed97de27ac5dff5037a6394dfbd7659c7a20de88c661a37e0",
+      "source_id": "SRC-JD-OMAL179804-L3-NA",
+      "pages": 248,
+      "before": {
+        "222": 0,
+        "223": 0
+      },
+      "citepages": {
+        "222": 21,
+        "223": 11
+      },
+      "newly_cited": [
+        222,
+        223
+      ],
+      "refs": 32,
+      "primary": 0,
+      "alt": 32,
+      "questions": 32,
+      "review": 2
+    },
+    {
+      "book": "OMAL200158",
+      "issue": "B2",
+      "hash": "9643b19693a6773cedf7b1cdf1b53516bfd84ffd3e581224fac8c6ee10cd9144",
+      "source_id": "SRC-JD-OMAL200158-B2-EU",
+      "pages": 236,
+      "before": {
+        "200": 0,
+        "201": 0
+      },
+      "citepages": {
+        "200": 23,
+        "201": 15
+      },
+      "newly_cited": [
+        200,
+        201
+      ],
+      "refs": 38,
+      "primary": 5,
+      "alt": 33,
+      "questions": 228,
+      "review": 2
+    },
+    {
+      "book": "OMAL200244",
+      "issue": "B2",
+      "hash": "009ff68adc987e3ad1a1b8583f0ad3ec2f1a59a24abf1957d0da6e3e3bb0be4c",
+      "source_id": "SRC-JD-OMAL200244-B2-EU",
+      "pages": 192,
+      "before": {
+        "169": 0,
+        "170": 0
+      },
+      "citepages": {
+        "169": 23,
+        "170": 15
+      },
+      "newly_cited": [
+        169,
+        170
+      ],
+      "refs": 38,
+      "primary": 0,
+      "alt": 38,
+      "questions": 152,
+      "review": 2
+    },
+    {
+      "book": "OMAL211531",
+      "issue": "L3",
+      "hash": "79d017f40f8c56c8a7fe6defc49045caf491dda2e3d46f59aeb6af9992f828c7",
+      "source_id": "SRC-JD-OMAL211531-L3-NA",
+      "pages": 538,
+      "before": {
+        "460": 0,
+        "461": 0
+      },
+      "citepages": {
+        "460": 23,
+        "461": 15
+      },
+      "newly_cited": [
+        460,
+        461
+      ],
+      "refs": 38,
+      "primary": 1,
+      "alt": 37,
+      "questions": 190,
+      "review": 2
+    },
+    {
+      "book": "OMAL212500",
+      "issue": "K3",
+      "hash": "17a7cb8e1dbe256933f2778a1feb35b2b79cd3cf21e7109a929eb28b78837b7e",
+      "source_id": "SRC-JD-OMAL212500-K3-EU",
+      "pages": 524,
+      "before": {
+        "459": 0,
+        "460": 0
+      },
+      "citepages": {
+        "459": 22,
+        "460": 15
+      },
+      "newly_cited": [
+        459,
+        460
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 111,
+      "review": 2
+    },
+    {
+      "book": "OMAL212524",
+      "issue": "L4",
+      "hash": "fbca6d2559146d409524294d632d934ff3566ea162bb5f65f1a0139feef130cd",
+      "source_id": "SRC-JD-OMAL212524-L4-EU",
+      "pages": 556,
+      "before": {
+        "478": 0,
+        "479": 0,
+        "480": 0
+      },
+      "citepages": {
+        "478": 19,
+        "479": 8,
+        "480": 10
+      },
+      "newly_cited": [
+        478,
+        479,
+        480
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 148,
+      "review": 3
+    },
+    {
+      "book": "OMAL212532",
+      "issue": "L4",
+      "hash": "70792e1779b71eb4a92fec538fc9d4f59b9719243eb7d86adffa8daa865ff1ef",
+      "source_id": "SRC-JD-OMAL212532-L4-NA",
+      "pages": 520,
+      "before": {
+        "438": 0,
+        "439": 0,
+        "440": 0
+      },
+      "citepages": {
+        "438": 19,
+        "439": 8,
+        "440": 10
+      },
+      "newly_cited": [
+        438,
+        439,
+        440
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 111,
+      "review": 3
+    },
+    {
+      "book": "OMAL213126",
+      "issue": "L5",
+      "hash": "02d53f6f40f08c9f611d363e2e93a1e5b55e4de231d02e7b711801210396214b",
+      "source_id": "SRC-JD-OMAL213126-L5-EU",
+      "pages": 442,
+      "before": {
+        "365": 0,
+        "366": 0
+      },
+      "citepages": {
+        "365": 22,
+        "366": 15
+      },
+      "newly_cited": [
+        365,
+        366
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 185,
+      "review": 2
+    },
+    {
+      "book": "OMAL213150",
+      "issue": "L4",
+      "hash": "e2a1ee8a215378f2ca1fa478da9e27991380c3ff1f383e703d57d5e8b152e8d2",
+      "source_id": "SRC-JD-OMAL213150-L4-EU",
+      "pages": 494,
+      "before": {
+        "401": 0,
+        "402": 0,
+        "403": 0
+      },
+      "citepages": {
+        "401": 19,
+        "402": 8,
+        "403": 10
+      },
+      "newly_cited": [
+        401,
+        402,
+        403
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 185,
+      "review": 3
+    },
+    {
+      "book": "OMAL213158",
+      "issue": "F4",
+      "hash": "3ee86c7fc5bca4b509cffc20482e2ce6f4a28600d0f6fa5fcef14675a38d0fc1",
+      "source_id": "SRC-JD-OMAL213158-F4-NA",
+      "pages": 430,
+      "before": {
+        "347": 0,
+        "348": 0
+      },
+      "citepages": {
+        "347": 22,
+        "348": 15
+      },
+      "newly_cited": [
+        347,
+        348
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 148,
+      "review": 2
+    },
+    {
+      "book": "OMAL213162",
+      "issue": "L5",
+      "hash": "4b001b0ba7a489df724538e90959cec65d68aa9dde0d6b587820a3cea3b15fed",
+      "source_id": "SRC-JD-OMAL213162-L5-EU",
+      "pages": 362,
+      "before": {
+        "314": 0,
+        "315": 0
+      },
+      "citepages": {
+        "314": 22,
+        "315": 15
+      },
+      "newly_cited": [
+        314,
+        315
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 74,
+      "review": 2
+    },
+    {
+      "book": "OMAL213186",
+      "issue": "L4",
+      "hash": "7c7a0aac46dee376a6aabc82e60c5b24756b322166f0a36f02f811a8a214da11",
+      "source_id": "SRC-JD-OMAL213186-L4-EU",
+      "pages": 394,
+      "before": {
+        "336": 0,
+        "337": 0,
+        "338": 0
+      },
+      "citepages": {
+        "336": 19,
+        "337": 8,
+        "338": 10
+      },
+      "newly_cited": [
+        336,
+        337,
+        338
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 74,
+      "review": 3
+    },
+    {
+      "book": "OMAL213190",
+      "issue": "L4",
+      "hash": "b6701a0640b6b6040fafffc7c32045e4a6e233ffc9af1832c58a86e2c474f3f4",
+      "source_id": "SRC-JD-OMAL213190-L4-NA",
+      "pages": 410,
+      "before": {
+        "337": 0,
+        "338": 0,
+        "339": 0
+      },
+      "citepages": {
+        "337": 19,
+        "338": 8,
+        "339": 10
+      },
+      "newly_cited": [
+        337,
+        338,
+        339
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 74,
+      "review": 3
+    },
+    {
+      "book": "OMAL216252",
+      "issue": "J3",
+      "hash": "0b36c699fc4324e887b9b625cf0990d3f9b937bb50103f31826c6b80dd26e621",
+      "source_id": "SRC-JD-OMAL216252-J3-EU",
+      "pages": 360,
+      "before": {
+        "302": 0,
+        "303": 0
+      },
+      "citepages": {
+        "302": 22,
+        "303": 15
+      },
+      "newly_cited": [
+        302,
+        303
+      ],
+      "refs": 37,
+      "primary": 1,
+      "alt": 36,
+      "questions": 222,
+      "review": 2
+    },
+    {
+      "book": "OMAL216276",
+      "issue": "L4",
+      "hash": "d426955ce14fe19e04dec31545943671c3dd157c4e2fcb0338c16b4de2f21734",
+      "source_id": "SRC-JD-OMAL216276-L4-EU",
+      "pages": 394,
+      "before": {
+        "323": 0,
+        "324": 0,
+        "325": 0
+      },
+      "citepages": {
+        "323": 19,
+        "324": 8,
+        "325": 10
+      },
+      "newly_cited": [
+        323,
+        324,
+        325
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 222,
+      "review": 3
+    },
+    {
+      "book": "OMAL218252",
+      "issue": "L4",
+      "hash": "04ecedfacba7d3598ca73b2d7f307e966afc89517560b3f6f9e50573d1ea93b5",
+      "source_id": "SRC-JD-OMAL218252-L4-NA",
+      "pages": 768,
+      "before": {
+        "670": 0,
+        "671": 0,
+        "672": 0
+      },
+      "citepages": {
+        "670": 19,
+        "671": 8,
+        "672": 10
+      },
+      "newly_cited": [
+        670,
+        671,
+        672
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 222,
+      "review": 3
+    },
+    {
+      "book": "OMAL219392",
+      "issue": "L4",
+      "hash": "87e1a6d11f081da36fa3aec5655dc1c2eb22ec8b432be5e17de66925108e4da1",
+      "source_id": "SRC-JD-OMAL219392-L4-NA",
+      "pages": 728,
+      "before": {
+        "640": 0,
+        "641": 0,
+        "642": 0
+      },
+      "citepages": {
+        "640": 19,
+        "641": 8,
+        "642": 10
+      },
+      "newly_cited": [
+        640,
+        641,
+        642
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 111,
+      "review": 3
+    },
+    {
+      "book": "OMAL219616",
+      "issue": "L4",
+      "hash": "bdeaaffae0ee0293eddd253f376ddfb28f20f3cfbbdf2b709b3a59f6c97bcef2",
+      "source_id": "SRC-JD-OMAL219616-L4-EU",
+      "pages": 962,
+      "before": {
+        "801": 0,
+        "802": 0,
+        "803": 0
+      },
+      "citepages": {
+        "801": 19,
+        "802": 8,
+        "803": 10
+      },
+      "newly_cited": [
+        801,
+        802,
+        803
+      ],
+      "refs": 37,
+      "primary": 1,
+      "alt": 36,
+      "questions": 259,
+      "review": 3
+    },
+    {
+      "book": "OMAL219652",
+      "issue": "L4",
+      "hash": "becd9c66b02ff96808b378b086a03c7f4befd7dd473e39a7636e9b026ced629e",
+      "source_id": "SRC-JD-OMAL219652-L4-NA",
+      "pages": 730,
+      "before": {
+        "640": 0,
+        "641": 0,
+        "642": 0
+      },
+      "citepages": {
+        "640": 19,
+        "641": 8,
+        "642": 10
+      },
+      "newly_cited": [
+        640,
+        641,
+        642
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 111,
+      "review": 3
+    },
+    {
+      "book": "OMAL222827",
+      "issue": "G6",
+      "hash": "a4c8e659c6971dca9bf78f65d86fff50ac211fef9043352de67f43c80b70d9bb",
+      "source_id": "SRC-JD-OMAL222827-G6-EU",
+      "pages": 458,
+      "before": {
+        "399": 0,
+        "400": 0
+      },
+      "citepages": {
+        "399": 22,
+        "400": 15
+      },
+      "newly_cited": [
+        399,
+        400
+      ],
+      "refs": 37,
+      "primary": 1,
+      "alt": 36,
+      "questions": 222,
+      "review": 2
+    },
+    {
+      "book": "OMAL222851",
+      "issue": "G6",
+      "hash": "985f4c41f76c5a1396b0243ac61ca387573a911ee61bc8a28883ef3722348286",
+      "source_id": "SRC-JD-OMAL222851-G6-EU",
+      "pages": 464,
+      "before": {
+        "403": 0,
+        "404": 0
+      },
+      "citepages": {
+        "403": 22,
+        "404": 15
+      },
+      "newly_cited": [
+        403,
+        404
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 222,
+      "review": 2
+    },
+    {
+      "book": "OMAL224866",
+      "issue": "L1",
+      "hash": "278a3b4b1de63b174f0dc293b89ab3def09b03825254f63f037888c6d463bb18",
+      "source_id": "SRC-JD-OMAL224866-L1-EU",
+      "pages": 580,
+      "before": {
+        "520": 0,
+        "521": 0
+      },
+      "citepages": {
+        "520": 19,
+        "521": 18
+      },
+      "newly_cited": [
+        520,
+        521
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 74,
+      "review": 2
+    },
+    {
+      "book": "OMAL225902",
+      "issue": "L1",
+      "hash": "22cbffb992879f5917068668b4865eaec88e3312625c6ed4bb7da7193590b363",
+      "source_id": "SRC-JD-OMAL225902-L1-EU",
+      "pages": 840,
+      "before": {
+        "751": 0,
+        "752": 0
+      },
+      "citepages": {
+        "751": 19,
+        "752": 18
+      },
+      "newly_cited": [
+        751,
+        752
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 148,
+      "review": 2
+    },
+    {
+      "book": "OMAL225926",
+      "issue": "L4",
+      "hash": "7e388e31d234236dc92963e9aaffefa394fccf3a1238d32bf094420cb4f652a2",
+      "source_id": "SRC-JD-OMAL225926-L4-EU",
+      "pages": 840,
+      "before": {
+        "751": 0,
+        "752": 0
+      },
+      "citepages": {
+        "751": 19,
+        "752": 18
+      },
+      "newly_cited": [
+        751,
+        752
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 148,
+      "review": 2
+    },
+    {
+      "book": "OMAL225932",
+      "issue": "L4",
+      "hash": "2b8d05e7143193e31ca08cbeb46a87abd29b2730e43e82ddaea4781e8bc429bb",
+      "source_id": "SRC-JD-OMAL225932-L4-NA",
+      "pages": 792,
+      "before": {
+        "700": 0,
+        "701": 0
+      },
+      "citepages": {
+        "700": 19,
+        "701": 18
+      },
+      "newly_cited": [
+        700,
+        701
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 111,
+      "review": 2
+    },
+    {
+      "book": "OMAL225960",
+      "issue": "L4",
+      "hash": "7d0b7cb6a9bc7c91c100d942613a4d355342de88ae1ae2bde55dfa24d28f99e1",
+      "source_id": "SRC-JD-OMAL225960-L4-EU",
+      "pages": 836,
+      "before": {
+        "749": 0,
+        "750": 0
+      },
+      "citepages": {
+        "749": 19,
+        "750": 18
+      },
+      "newly_cited": [
+        749,
+        750
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 185,
+      "review": 2
+    },
+    {
+      "book": "OMAL225966",
+      "issue": "L1",
+      "hash": "4b7d2f681df2c58081c51d813bdacfb05b1ed1a15b51e6967a8782b8471fa62c",
+      "source_id": "SRC-JD-OMAL225966-L1-NA",
+      "pages": 848,
+      "before": {
+        "751": 0,
+        "752": 0
+      },
+      "citepages": {
+        "751": 19,
+        "752": 18
+      },
+      "newly_cited": [
+        751,
+        752
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 222,
+      "review": 2
+    },
+    {
+      "book": "OMAL225969",
+      "issue": "L1",
+      "hash": "6bb4d025ea8a0d13cbe01bb46bc522ea15de66440157d93d0a6ef2a9d91acde7",
+      "source_id": "SRC-JD-OMAL225969-L1-NA",
+      "pages": 836,
+      "before": {
+        "745": 0,
+        "746": 0
+      },
+      "citepages": {
+        "745": 19,
+        "746": 18
+      },
+      "newly_cited": [
+        745,
+        746
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 222,
+      "review": 2
+    },
+    {
+      "book": "OMAL226005",
+      "issue": "A0",
+      "hash": "7fd3a409a28e0fa9d3c78b7035b59b325e9e178d375cc434d39a0e86374ec418",
+      "source_id": "SRC-JD-OMAL226005-A0-EU",
+      "pages": 632,
+      "before": {
+        "544": 0,
+        "545": 0
+      },
+      "citepages": {
+        "544": 22,
+        "545": 18
+      },
+      "newly_cited": [
+        544,
+        545
+      ],
+      "refs": 40,
+      "primary": 0,
+      "alt": 40,
+      "questions": 200,
+      "review": 2
+    },
+    {
+      "book": "OMAL226029",
+      "issue": "A0",
+      "hash": "47da702db171d5f8a5d78cb530a7ca4ec7dc7c7f9fbf37b3f815752862f0fc38",
+      "source_id": "SRC-JD-OMAL226029-A0-EU",
+      "pages": 704,
+      "before": {
+        "588": 0,
+        "589": 0
+      },
+      "citepages": {
+        "588": 22,
+        "589": 18
+      },
+      "newly_cited": [
+        588,
+        589
+      ],
+      "refs": 40,
+      "primary": 2,
+      "alt": 38,
+      "questions": 280,
+      "review": 2
+    },
+    {
+      "book": "OMAL226045",
+      "issue": "I9",
+      "hash": "50045dcfe4a00cd765e67ec3c3cd96eab11f73aac3299c2d4bf976f4667f7d85",
+      "source_id": "SRC-JD-OMAL226045-I9-NA",
+      "pages": 612,
+      "before": {
+        "527": 0,
+        "528": 0
+      },
+      "citepages": {
+        "527": 22,
+        "528": 18
+      },
+      "newly_cited": [
+        527,
+        528
+      ],
+      "refs": 40,
+      "primary": 0,
+      "alt": 40,
+      "questions": 160,
+      "review": 2
+    },
+    {
+      "book": "OMAL226049",
+      "issue": "A0",
+      "hash": "064524701049b2480a6e4fe356ad71fc53162c8511b587d08c9c70491096952b",
+      "source_id": "SRC-JD-OMAL226049-A0-EU",
+      "pages": 540,
+      "before": {
+        "479": 0,
+        "480": 0
+      },
+      "citepages": {
+        "479": 22,
+        "480": 18
+      },
+      "newly_cited": [
+        479,
+        480
+      ],
+      "refs": 40,
+      "primary": 0,
+      "alt": 40,
+      "questions": 120,
+      "review": 2
+    },
+    {
+      "book": "OMAL226089",
+      "issue": "I9",
+      "hash": "300817c0e3ebcd98eea396a6346ba38fdda97096a07b65137040a6273b844a4b",
+      "source_id": "SRC-JD-OMAL226089-I9-NA",
+      "pages": 536,
+      "before": {
+        "467": 0,
+        "468": 0
+      },
+      "citepages": {
+        "467": 22,
+        "468": 18
+      },
+      "newly_cited": [
+        467,
+        468
+      ],
+      "refs": 40,
+      "primary": 0,
+      "alt": 40,
+      "questions": 120,
+      "review": 2
+    },
+    {
+      "book": "OMAL226282",
+      "issue": "A0",
+      "hash": "5ea269c594681e048e9bb8d6d899718e840ac74409decb4821428702d7c9e3d0",
+      "source_id": "SRC-JD-OMAL226282-A0-EU",
+      "pages": 476,
+      "before": {
+        "413": 0,
+        "414": 0
+      },
+      "citepages": {
+        "413": 22,
+        "414": 18
+      },
+      "newly_cited": [
+        413,
+        414
+      ],
+      "refs": 40,
+      "primary": 0,
+      "alt": 40,
+      "questions": 240,
+      "review": 2
+    },
+    {
+      "book": "OMAL228760",
+      "issue": "L1",
+      "hash": "7456be3f8fc35a21f1407ae19e467e7af6ca42c8d96ba8875cedfc6b0fcb9284",
+      "source_id": "SRC-JD-OMAL228760-L1-NA",
+      "pages": 588,
+      "before": {
+        "518": 0,
+        "519": 0
+      },
+      "citepages": {
+        "518": 19,
+        "519": 18
+      },
+      "newly_cited": [
+        518,
+        519
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 74,
+      "review": 2
+    },
+    {
+      "book": "OMAL229676",
+      "issue": "J5",
+      "hash": "552aefba440599524d5b281f17bf836b94dad07ecca2a61e7079894e4fb36b9a",
+      "source_id": "SRC-JD-OMAL229676-J5-EU",
+      "pages": 660,
+      "before": {
+        "601": 0,
+        "602": 0,
+        "603": 0
+      },
+      "citepages": {
+        "601": 21,
+        "602": 15,
+        "603": 3
+      },
+      "newly_cited": [
+        601,
+        602,
+        603
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 117,
+      "review": 3
+    },
+    {
+      "book": "OMAL229717",
+      "issue": "K5",
+      "hash": "704d4ba123ad52af308aae60b0b0256cc816025a278f2dd12ea48ddc01940a48",
+      "source_id": "SRC-JD-OMAL229717-K5-NA",
+      "pages": 644,
+      "before": {
+        "577": 0,
+        "578": 0,
+        "579": 0
+      },
+      "citepages": {
+        "577": 21,
+        "578": 15,
+        "579": 3
+      },
+      "newly_cited": [
+        577,
+        578,
+        579
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 117,
+      "review": 3
+    },
+    {
+      "book": "OMAL229725",
+      "issue": "J5",
+      "hash": "5843c27ae2eb5eddf7c15d27e162fcd22cbe8931de8e27dee1aaf7e0f4852997",
+      "source_id": "SRC-JD-OMAL229725-J5-EU",
+      "pages": 612,
+      "before": {
+        "549": 0,
+        "550": 0,
+        "551": 0
+      },
+      "citepages": {
+        "549": 21,
+        "550": 15,
+        "551": 3
+      },
+      "newly_cited": [
+        549,
+        550,
+        551
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL229749",
+      "issue": "J5",
+      "hash": "3ef9a42eca8157991292aef33443962d61cd0428a96bb137b07df1e23a3d10cb",
+      "source_id": "SRC-JD-OMAL229749-J5-EU",
+      "pages": 752,
+      "before": {
+        "663": 0,
+        "664": 0,
+        "665": 0
+      },
+      "citepages": {
+        "663": 21,
+        "664": 15,
+        "665": 3
+      },
+      "newly_cited": [
+        663,
+        664,
+        665
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 195,
+      "review": 3
+    },
+    {
+      "book": "OMAL229766",
+      "issue": "K5",
+      "hash": "bde90833088eae2a48e202929365b93f79a04ca84d0c2b7440af7cc7e18770a3",
+      "source_id": "SRC-JD-OMAL229766-K5-NA",
+      "pages": 616,
+      "before": {
+        "548": 0,
+        "549": 0,
+        "550": 0
+      },
+      "citepages": {
+        "548": 19,
+        "549": 17,
+        "550": 3
+      },
+      "newly_cited": [
+        548,
+        549,
+        550
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL232870",
+      "issue": "K5",
+      "hash": "d56419f9aa290288ea5026cdaf3b3ae2bc06172c6786daa6774f72a94e401a1f",
+      "source_id": "SRC-JD-OMAL232870-K5-NA",
+      "pages": 596,
+      "before": {
+        "530": 0,
+        "531": 0,
+        "532": 0
+      },
+      "citepages": {
+        "530": 21,
+        "531": 15,
+        "532": 3
+      },
+      "newly_cited": [
+        530,
+        531,
+        532
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL232873",
+      "issue": "J5",
+      "hash": "0edb6da92904efb4079fe6309f4268aa7f4c25741f9f1e926a16e8a5921cbfce",
+      "source_id": "SRC-JD-OMAL232873-J5-EU",
+      "pages": 684,
+      "before": {
+        "606": 0,
+        "607": 0,
+        "608": 0
+      },
+      "citepages": {
+        "606": 21,
+        "607": 15,
+        "608": 3
+      },
+      "newly_cited": [
+        606,
+        607,
+        608
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 312,
+      "review": 3
+    },
+    {
+      "book": "OMAL234641",
+      "issue": "07AUG2026",
+      "hash": "843ad3c67572236b4f2c7445ef4f615ea62d6b6ed6f034324091958b0ad18b69",
+      "source_id": "SRC-JD-OMAL234641-07AUG2026-NA",
+      "pages": 804,
+      "before": {
+        "735": 0,
+        "736": 0,
+        "737": 0
+      },
+      "citepages": {
+        "735": 19,
+        "736": 17,
+        "737": 3
+      },
+      "newly_cited": [
+        735,
+        736,
+        737
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 234,
+      "review": 3
+    },
+    {
+      "book": "OMAL234699",
+      "issue": "07AUG2026",
+      "hash": "7f910583f38b0256b08eab1da02d8d08760a4dca939a813520b89df76710a901",
+      "source_id": "SRC-JD-OMAL234699-07AUG2026-EU",
+      "pages": 792,
+      "before": {
+        "727": 0,
+        "728": 0,
+        "729": 0
+      },
+      "citepages": {
+        "727": 19,
+        "728": 17,
+        "729": 3
+      },
+      "newly_cited": [
+        727,
+        728,
+        729
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 273,
+      "review": 3
+    },
+    {
+      "book": "OMAL234828",
+      "issue": "07AUG2026",
+      "hash": "34496e56817237e8725aaa2d54b3d7028abe996ab2b98ff7cc1441c9d3988b32",
+      "source_id": "SRC-JD-OMAL234828-07AUG2026-NA",
+      "pages": 748,
+      "before": {
+        "691": 0,
+        "692": 0,
+        "693": 0
+      },
+      "citepages": {
+        "691": 19,
+        "692": 17,
+        "693": 3
+      },
+      "newly_cited": [
+        691,
+        692,
+        693
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL243692",
+      "issue": "10JUL2026",
+      "hash": "f302eedefd0172f1e77664545510dee64e91e07b2eb513938fb78fc63910cf94",
+      "source_id": "SRC-JD-OMAL243692-10JUL2026-EU",
+      "pages": 824,
+      "before": {
+        "760": 0,
+        "761": 0,
+        "762": 0
+      },
+      "citepages": {
+        "760": 21,
+        "761": 15,
+        "762": 3
+      },
+      "newly_cited": [
+        760,
+        761,
+        762
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL243722",
+      "issue": "10JUL2026",
+      "hash": "084bfe01e6f823fdef3bb60e43996a0f84a6d2886522a95f4e56ba2734144cf5",
+      "source_id": "SRC-JD-OMAL243722-10JUL2026-EU",
+      "pages": 832,
+      "before": {
+        "767": 0,
+        "768": 0,
+        "769": 0
+      },
+      "citepages": {
+        "767": 21,
+        "768": 15,
+        "769": 3
+      },
+      "newly_cited": [
+        767,
+        768,
+        769
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL243731",
+      "issue": "10JUL2026",
+      "hash": "f18680ce8e7f694158204a64dbe1e212dc05de32068cd50e99f05c3e2035a0ae",
+      "source_id": "SRC-JD-OMAL243731-10JUL2026-NA",
+      "pages": 840,
+      "before": {
+        "775": 0,
+        "776": 0,
+        "777": 0
+      },
+      "citepages": {
+        "775": 21,
+        "776": 15,
+        "777": 3
+      },
+      "newly_cited": [
+        775,
+        776,
+        777
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 156,
+      "review": 3
+    },
+    {
+      "book": "OMAL243767",
+      "issue": "10JUL2026",
+      "hash": "c4cc7a433ee9987c6f96772052ccd01d02b7d0ff2dcd51a5ca5fd2663b92f1b0",
+      "source_id": "SRC-JD-OMAL243767-10JUL2026-EU",
+      "pages": 824,
+      "before": {
+        "760": 0,
+        "761": 0,
+        "762": 0
+      },
+      "citepages": {
+        "760": 21,
+        "761": 15,
+        "762": 3
+      },
+      "newly_cited": [
+        760,
+        761,
+        762
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 117,
+      "review": 3
+    },
+    {
+      "book": "OMAL243791",
+      "issue": "10JUL2026",
+      "hash": "0644e96d66c287f76231f50896a7e96a00d6382b0fdbf47be3b355d5abe3aa5d",
+      "source_id": "SRC-JD-OMAL243791-10JUL2026-EU",
+      "pages": 844,
+      "before": {
+        "773": 0,
+        "774": 0,
+        "775": 0
+      },
+      "citepages": {
+        "773": 21,
+        "774": 15,
+        "775": 3
+      },
+      "newly_cited": [
+        773,
+        774,
+        775
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 195,
+      "review": 3
+    },
+    {
+      "book": "OMAL243816",
+      "issue": "10JUL2026",
+      "hash": "b856e6affc32b4096c550d0f623bf78227d7a416d6791894a0733478b06c1824",
+      "source_id": "SRC-JD-OMAL243816-10JUL2026-NA",
+      "pages": 844,
+      "before": {
+        "775": 0,
+        "776": 0,
+        "777": 0
+      },
+      "citepages": {
+        "775": 21,
+        "776": 15,
+        "777": 3
+      },
+      "newly_cited": [
+        775,
+        776,
+        777
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 117,
+      "review": 3
+    },
+    {
+      "book": "OMAL243842",
+      "issue": "30JUN2026",
+      "hash": "3555636ca66af0721482e0bfbb44624871b166fb1129d92c3e94c1be9c4c592e",
+      "source_id": "SRC-JD-OMAL243842-30JUN2026-EU",
+      "pages": 936,
+      "before": {
+        "855": 0,
+        "856": 0,
+        "857": 0
+      },
+      "citepages": {
+        "855": 21,
+        "856": 15,
+        "857": 3
+      },
+      "newly_cited": [
+        855,
+        856,
+        857
+      ],
+      "refs": 39,
+      "primary": 0,
+      "alt": 39,
+      "questions": 351,
+      "review": 3
+    },
+    {
+      "book": "OMAL243877",
+      "issue": "03JUL2026",
+      "hash": "57fa9f7fd06c7c12509496e860831adccbbede5ac0b309cb0680b56f710a7c0d",
+      "source_id": "SRC-JD-OMAL243877-03JUL2026-EU",
+      "pages": 1060,
+      "before": {
+        "961": 0,
+        "962": 0,
+        "963": 0
+      },
+      "citepages": {
+        "961": 21,
+        "962": 15,
+        "963": 3
+      },
+      "newly_cited": [
+        961,
+        962,
+        963
+      ],
+      "refs": 39,
+      "primary": 39,
+      "alt": 0,
+      "questions": 468,
+      "review": 3
+    },
+    {
+      "book": "OMAR229550",
+      "issue": "A8",
+      "hash": "69fcf374095d1dc2bea4a31b049fee4c0b0f33914395f6b23b724a58ecc6c1f8",
+      "source_id": "SRC-JD-OMAR229550-A8-NA",
+      "pages": 378,
+      "before": {
+        "302": 0,
+        "303": 0,
+        "304": 0,
+        "305": 0,
+        "313": 0
+      },
+      "citepages": {
+        "302": 15,
+        "303": 9,
+        "304": 8,
+        "305": 20,
+        "313": 11
+      },
+      "newly_cited": [
+        302,
+        303,
+        304,
+        305,
+        313
+      ],
+      "refs": 63,
+      "primary": 0,
+      "alt": 63,
+      "questions": 189,
+      "review": 5
+    },
+    {
+      "book": "OMAR232114",
+      "issue": "L7",
+      "hash": "e69675a8ee25a3315622fc0dbbf63b21286c79921d918431ca65b972deb534f8",
+      "source_id": "SRC-JD-OMAR232114-L7-EU",
+      "pages": 482,
+      "before": {
+        "404": 0,
+        "405": 0,
+        "406": 0,
+        "407": 0,
+        "408": 0,
+        "416": 0,
+        "417": 0
+      },
+      "citepages": {
+        "404": 15,
+        "405": 8,
+        "406": 20,
+        "407": 15,
+        "408": 10,
+        "416": 2,
+        "417": 12
+      },
+      "newly_cited": [
+        404,
+        405,
+        406,
+        407,
+        408,
+        416,
+        417
+      ],
+      "refs": 82,
+      "primary": 14,
+      "alt": 68,
+      "questions": 328,
+      "review": 7
+    },
+    {
+      "book": "OMAR259982",
+      "issue": "A8",
+      "hash": "e7242a697a764194442152dafdffd16b7e97743f375206f07681ab68af926849",
+      "source_id": "SRC-JD-OMAR259982-A8-NA",
+      "pages": 496,
+      "before": {
+        "402": 0,
+        "403": 0,
+        "404": 0,
+        "405": 0,
+        "406": 0,
+        "414": 0
+      },
+      "citepages": {
+        "402": 15,
+        "403": 10,
+        "404": 4,
+        "405": 19,
+        "406": 5,
+        "414": 11
+      },
+      "newly_cited": [
+        402,
+        403,
+        404,
+        405,
+        406,
+        414
+      ],
+      "refs": 64,
+      "primary": 1,
+      "alt": 63,
+      "questions": 320,
+      "review": 6
+    },
+    {
+      "book": "OMAR259985",
+      "issue": "A8",
+      "hash": "ce063410af91d3fde6f7ce0b4ad4b95727639418082f5c6ff18c9627aa5c7c39",
+      "source_id": "SRC-JD-OMAR259985-A8-EXPORT",
+      "pages": 494,
+      "before": {
+        "402": 0,
+        "403": 0,
+        "404": 0,
+        "405": 0,
+        "406": 0,
+        "414": 0
+      },
+      "citepages": {
+        "402": 15,
+        "403": 10,
+        "404": 4,
+        "405": 19,
+        "406": 5,
+        "414": 11
+      },
+      "newly_cited": [
+        402,
+        403,
+        404,
+        405,
+        406,
+        414
+      ],
+      "refs": 64,
+      "primary": 0,
+      "alt": 64,
+      "questions": 320,
+      "review": 6
+    },
+    {
+      "book": "OMAR259991",
+      "issue": "A8",
+      "hash": "4981191237cd54c186170dac8f21ae61476bd767fee3e3fb4d5da1aaca71d61e",
+      "source_id": "SRC-JD-OMAR259991-A8-EU",
+      "pages": 478,
+      "before": {
+        "388": 0,
+        "389": 0,
+        "390": 0,
+        "391": 0,
+        "392": 0,
+        "400": 0
+      },
+      "citepages": {
+        "388": 19,
+        "389": 5,
+        "390": 4,
+        "391": 19,
+        "392": 5,
+        "400": 11
+      },
+      "newly_cited": [
+        388,
+        389,
+        390,
+        391,
+        392,
+        400
+      ],
+      "refs": 63,
+      "primary": 2,
+      "alt": 61,
+      "questions": 315,
+      "review": 6
+    },
+    {
+      "book": "OMAR276055",
+      "issue": "L3",
+      "hash": "24cdedb1540e7035630945e6f3e0717026595e5aac38534bc2d0a48f537408e9",
+      "source_id": "SRC-JD-OMAR276055-L3-EXPORT",
+      "pages": 472,
+      "before": {
+        "390": 0,
+        "391": 0,
+        "392": 0,
+        "399": 0,
+        "400": 0
+      },
+      "citepages": {
+        "390": 19,
+        "391": 8,
+        "392": 19,
+        "399": 4,
+        "400": 4
+      },
+      "newly_cited": [
+        390,
+        391,
+        392,
+        399,
+        400
+      ],
+      "refs": 54,
+      "primary": 1,
+      "alt": 53,
+      "questions": 324,
+      "review": 5
+    },
+    {
+      "book": "OMAR276067",
+      "issue": "C1",
+      "hash": "f96ce27e7bf2f0f46bcb39ba616ffb8b57c3fe99a85604894125e2cf9f157900",
+      "source_id": "SRC-JD-OMAR276067-C1-EXPORT",
+      "pages": 392,
+      "before": {
+        "317": 0,
+        "318": 0,
+        "319": 0,
+        "326": 0,
+        "327": 0
+      },
+      "citepages": {
+        "317": 18,
+        "318": 7,
+        "319": 22,
+        "326": 4,
+        "327": 4
+      },
+      "newly_cited": [
+        317,
+        318,
+        319,
+        326,
+        327
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 165,
+      "review": 5
+    },
+    {
+      "book": "OMER444695",
+      "issue": "B9",
+      "hash": "c2c6a7ac2d04dc8642552b58214149f27b56e4c4f03374979e7562900de8dbbd",
+      "source_id": "SRC-JD-OMER444695-B9-NA",
+      "pages": 332,
+      "before": {
+        "285": 0,
+        "286": 0,
+        "287": 0,
+        "290": 0,
+        "291": 0
+      },
+      "citepages": {
+        "285": 21,
+        "286": 24,
+        "287": 20,
+        "290": 6,
+        "291": 10
+      },
+      "newly_cited": [
+        285,
+        286,
+        287,
+        290,
+        291
+      ],
+      "refs": 81,
+      "primary": 0,
+      "alt": 81,
+      "questions": 486,
+      "review": 5
+    },
+    {
+      "book": "OMER525732",
+      "issue": "F1",
+      "hash": "0c0d4eee250477ac0f13d95e60d969f07453a26ec847a12e50f4fcf1ec4e1b75",
+      "source_id": "SRC-JD-OMER525732-F1-EU",
+      "pages": 400,
+      "before": {
+        "343": 0,
+        "344": 0,
+        "345": 0,
+        "348": 0,
+        "349": 0
+      },
+      "citepages": {
+        "343": 20,
+        "344": 22,
+        "345": 23,
+        "348": 5,
+        "349": 10
+      },
+      "newly_cited": [
+        343,
+        344,
+        345,
+        348,
+        349
+      ],
+      "refs": 80,
+      "primary": 64,
+      "alt": 16,
+      "questions": 880,
+      "review": 5
+    },
+    {
+      "book": "OMER525754",
+      "issue": "J9",
+      "hash": "5c615b94898fedc31d8d77439c83375512f6da4ab38c5d99e533dd89e70ad878",
+      "source_id": "SRC-JD-OMER525754-J9-NA",
+      "pages": 336,
+      "before": {
+        "289": 0,
+        "290": 0,
+        "291": 0,
+        "294": 0,
+        "295": 0
+      },
+      "citepages": {
+        "289": 21,
+        "290": 24,
+        "291": 20,
+        "294": 6,
+        "295": 10
+      },
+      "newly_cited": [
+        289,
+        290,
+        291,
+        294,
+        295
+      ],
+      "refs": 81,
+      "primary": 0,
+      "alt": 81,
+      "questions": 486,
+      "review": 5
+    },
+    {
+      "book": "OMER568715",
+      "issue": "C2",
+      "hash": "1b28087bf4663cc0cc90c1ded8161056f38fe4441a1e4c9771d518c68d442f66",
+      "source_id": "SRC-JD-OMER568715-C2-EU",
+      "pages": 396,
+      "before": {
+        "340": 0,
+        "341": 0,
+        "342": 0,
+        "345": 0,
+        "346": 0
+      },
+      "citepages": {
+        "340": 20,
+        "341": 22,
+        "342": 23,
+        "345": 5,
+        "346": 10
+      },
+      "newly_cited": [
+        340,
+        341,
+        342,
+        345,
+        346
+      ],
+      "refs": 80,
+      "primary": 0,
+      "alt": 80,
+      "questions": 320,
+      "review": 5
+    },
+    {
+      "book": "OMER568736",
+      "issue": "C2",
+      "hash": "ff9ec1edc4ff10934de89573d8d15d7fbfff12ae5fa33be83f90afa35593e6f5",
+      "source_id": "SRC-JD-OMER568736-C2-EXPORT",
+      "pages": 392,
+      "before": {
+        "339": 0,
+        "340": 0,
+        "341": 0,
+        "344": 0,
+        "345": 0
+      },
+      "citepages": {
+        "339": 20,
+        "340": 22,
+        "341": 23,
+        "344": 5,
+        "345": 10
+      },
+      "newly_cited": [
+        339,
+        340,
+        341,
+        344,
+        345
+      ],
+      "refs": 80,
+      "primary": 0,
+      "alt": 80,
+      "questions": 320,
+      "review": 5
+    },
+    {
+      "book": "OMETN78776",
+      "issue": "L3",
+      "hash": "75408c89ced74b0086751956d0414eb112dea655d189636e9f200eee1514985d",
+      "source_id": "SRC-JD-OMETN78776-L3-EU",
+      "pages": 570,
+      "before": {
+        "501": 0,
+        "502": 0
+      },
+      "citepages": {
+        "501": 23,
+        "502": 15
+      },
+      "newly_cited": [
+        501,
+        502
+      ],
+      "refs": 38,
+      "primary": 0,
+      "alt": 38,
+      "questions": 190,
+      "review": 2
+    },
+    {
+      "book": "OMETN78900",
+      "issue": "L4",
+      "hash": "618300aa660284dfe9bf10be63aea3172f36a8105a271e8b69d1bb1342a573e2",
+      "source_id": "SRC-JD-OMETN78900-L4-EU",
+      "pages": 628,
+      "before": {
+        "542": 0,
+        "543": 0,
+        "544": 0
+      },
+      "citepages": {
+        "542": 19,
+        "543": 8,
+        "544": 10
+      },
+      "newly_cited": [
+        542,
+        543,
+        544
+      ],
+      "refs": 37,
+      "primary": 0,
+      "alt": 37,
+      "questions": 185,
+      "review": 3
+    },
+    {
+      "book": "OML224046",
+      "issue": "09NOV2026",
+      "hash": "8163027f9ab37b28b8642f8c26f9b7397246d3bd95615a8375f8368cdb6d6a08",
+      "source_id": "SRC-JD-OML224046-09NOV2026-SA",
+      "pages": 388,
+      "before": {
+        "340": 0,
+        "341": 0,
+        "344": 0
+      },
+      "citepages": {
+        "340": 11,
+        "341": 14,
+        "344": 7
+      },
+      "newly_cited": [
+        340,
+        341,
+        344
+      ],
+      "refs": 32,
+      "primary": 8,
+      "alt": 24,
+      "questions": 160,
+      "review": 3
+    },
+    {
+      "book": "OMLVU34060",
+      "issue": "D8",
+      "hash": "0e5100baf0e41021a5dd934cd9221f41a6b4f9f382e787e1b2a8f63fb72de86d",
+      "source_id": "SRC-JD-OMLVU34060-D8-EU",
+      "pages": 148,
+      "before": {
+        "124": 0,
+        "125": 0,
+        "126": 0,
+        "127": 0
+      },
+      "citepages": {
+        "124": 19,
+        "125": 14,
+        "126": 10,
+        "127": 13
+      },
+      "newly_cited": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "refs": 56,
+      "primary": 0,
+      "alt": 56,
+      "questions": 56,
+      "review": 4
+    },
+    {
+      "book": "OMR554275",
+      "issue": "I5",
+      "hash": "fc82c2afe1d1b097a10f664e887d84d2e5326880582ff6344aa261777480bb06",
+      "source_id": "SRC-JD-OMR554275-I5-SA",
+      "pages": 220,
+      "before": {
+        "173": 0,
+        "174": 0,
+        "175": 0,
+        "180": 0
+      },
+      "citepages": {
+        "173": 22,
+        "174": 22,
+        "175": 17,
+        "180": 14
+      },
+      "newly_cited": [
+        173,
+        174,
+        175,
+        180
+      ],
+      "refs": 75,
+      "primary": 0,
+      "alt": 75,
+      "questions": 225,
+      "review": 4
+    },
+    {
+      "book": "OMRE199128",
+      "issue": "I0",
+      "hash": "9e2b4b91fce085d6133d8960ee11c2bbf96fdf474c9b5471138f7186f2ec1026",
+      "source_id": "SRC-JD-OMRE199128-I0-NA",
+      "pages": 322,
+      "before": {
+        "270": 0,
+        "271": 0,
+        "272": 0,
+        "273": 0,
+        "278": 0
+      },
+      "citepages": {
+        "270": 20,
+        "271": 19,
+        "272": 19,
+        "273": 11,
+        "278": 9
+      },
+      "newly_cited": [
+        270,
+        271,
+        272,
+        273,
+        278
+      ],
+      "refs": 78,
+      "primary": 0,
+      "alt": 78,
+      "questions": 312,
+      "review": 5
+    },
+    {
+      "book": "OMRE226033",
+      "issue": "H3",
+      "hash": "f957a291a223d28e1199751505bff6aa035e8685ed632ced54a94a59a9bc549c",
+      "source_id": "SRC-JD-OMRE226033-H3-NA",
+      "pages": 252,
+      "before": {
+        "208": 0,
+        "209": 0,
+        "210": 0,
+        "214": 0
+      },
+      "citepages": {
+        "208": 23,
+        "209": 14,
+        "210": 20,
+        "214": 14
+      },
+      "newly_cited": [
+        208,
+        209,
+        210,
+        214
+      ],
+      "refs": 71,
+      "primary": 0,
+      "alt": 71,
+      "questions": 142,
+      "review": 4
+    },
+    {
+      "book": "OMRE312191",
+      "issue": "L3",
+      "hash": "064b0703c536ad5ff8cbd0de7cef9d1da8e6c3ac67e3a3fedb507e033a13a00d",
+      "source_id": "SRC-JD-OMRE312191-L3-EXPORT",
+      "pages": 420,
+      "before": {
+        "359": 0,
+        "360": 0,
+        "361": 0,
+        "368": 0,
+        "369": 0
+      },
+      "citepages": {
+        "359": 23,
+        "360": 13,
+        "361": 17,
+        "368": 6,
+        "369": 5
+      },
+      "newly_cited": [
+        359,
+        360,
+        361,
+        368,
+        369
+      ],
+      "refs": 64,
+      "primary": 3,
+      "alt": 61,
+      "questions": 320,
+      "review": 5
+    },
+    {
+      "book": "OMRE317037",
+      "issue": "L3",
+      "hash": "76a748e79a0bd7fc05857b9a52d27df5c752730c232a3138fdd3e6377df2d392",
+      "source_id": "SRC-JD-OMRE317037-L3-NA",
+      "pages": 478,
+      "before": {
+        "411": 0,
+        "412": 0,
+        "413": 0,
+        "420": 0,
+        "421": 0
+      },
+      "citepages": {
+        "411": 19,
+        "412": 8,
+        "413": 18,
+        "420": 4,
+        "421": 4
+      },
+      "newly_cited": [
+        411,
+        412,
+        413,
+        420,
+        421
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 318,
+      "review": 5
+    },
+    {
+      "book": "OMRE317087",
+      "issue": "L3",
+      "hash": "292bd02c642710e55d4762aceac80f76e5751316ce6d24e771e7f63b6263265a",
+      "source_id": "SRC-JD-OMRE317087-L3-EXPORT",
+      "pages": 466,
+      "before": {
+        "402": 0,
+        "403": 0,
+        "404": 0,
+        "411": 0,
+        "412": 0
+      },
+      "citepages": {
+        "402": 19,
+        "403": 8,
+        "404": 18,
+        "411": 4,
+        "412": 4
+      },
+      "newly_cited": [
+        402,
+        403,
+        404,
+        411,
+        412
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 318,
+      "review": 5
+    },
+    {
+      "book": "OMRE317093",
+      "issue": "L3",
+      "hash": "df74b9f34e7f55a17779512fa64b3ed0d1c543bf43844fa0e8074b1b83bd368c",
+      "source_id": "SRC-JD-OMRE317093-L3-NA",
+      "pages": 388,
+      "before": {
+        "331": 0,
+        "332": 0,
+        "333": 0,
+        "339": 0,
+        "340": 0
+      },
+      "citepages": {
+        "331": 19,
+        "332": 9,
+        "333": 19,
+        "339": 4,
+        "340": 4
+      },
+      "newly_cited": [
+        331,
+        332,
+        333,
+        339,
+        340
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 165,
+      "review": 5
+    },
+    {
+      "book": "OMRE325893",
+      "issue": "L3",
+      "hash": "8f5f45cde7712cd9b21fc40e3fa542e056037c4b1e646a581583b41b885b244f",
+      "source_id": "SRC-JD-OMRE325893-L3-NA",
+      "pages": 424,
+      "before": {
+        "362": 0,
+        "363": 0,
+        "364": 0,
+        "371": 0,
+        "372": 0
+      },
+      "citepages": {
+        "362": 23,
+        "363": 13,
+        "364": 17,
+        "371": 6,
+        "372": 5
+      },
+      "newly_cited": [
+        362,
+        363,
+        364,
+        371,
+        372
+      ],
+      "refs": 64,
+      "primary": 0,
+      "alt": 64,
+      "questions": 320,
+      "review": 5
+    },
+    {
+      "book": "OMRE325897",
+      "issue": "L3",
+      "hash": "aacb33a59843306d0efed1c9f2e3eab6ec68f07cc6991bf206906d71d6b81646",
+      "source_id": "SRC-JD-OMRE325897-L3-NA",
+      "pages": 354,
+      "before": {
+        "293": 0,
+        "294": 0,
+        "295": 0,
+        "301": 0,
+        "302": 0
+      },
+      "citepages": {
+        "293": 23,
+        "294": 12,
+        "295": 17,
+        "301": 6,
+        "302": 5
+      },
+      "newly_cited": [
+        293,
+        294,
+        295,
+        301,
+        302
+      ],
+      "refs": 63,
+      "primary": 1,
+      "alt": 62,
+      "questions": 189,
+      "review": 5
+    },
+    {
+      "book": "OMRE339143",
+      "issue": "L3",
+      "hash": "6d4e13acaf3328d57fa5317bb99980b65905626419ca6caf0aa89af8c022234e",
+      "source_id": "SRC-JD-OMRE339143-L3-NA",
+      "pages": 470,
+      "before": {
+        "409": 0,
+        "410": 0,
+        "411": 0,
+        "417": 0,
+        "418": 0
+      },
+      "citepages": {
+        "409": 19,
+        "410": 6,
+        "411": 18,
+        "417": 6,
+        "418": 4
+      },
+      "newly_cited": [
+        409,
+        410,
+        411,
+        417,
+        418
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 159,
+      "review": 5
+    },
+    {
+      "book": "OMRE346324",
+      "issue": "L3",
+      "hash": "ce1355106af101b140ad22f71adcf41c703da5cc0b3db7c33f35844be4f8299f",
+      "source_id": "SRC-JD-OMRE346324-L3-EU",
+      "pages": 484,
+      "before": {
+        "413": 0,
+        "414": 0,
+        "415": 0,
+        "421": 0,
+        "422": 0
+      },
+      "citepages": {
+        "413": 23,
+        "414": 13,
+        "415": 17,
+        "421": 6,
+        "422": 5
+      },
+      "newly_cited": [
+        413,
+        414,
+        415,
+        421,
+        422
+      ],
+      "refs": 64,
+      "primary": 0,
+      "alt": 64,
+      "questions": 256,
+      "review": 5
+    },
+    {
+      "book": "OMRE346326",
+      "issue": "L3",
+      "hash": "d3300467ca7ada95a3a0788f81cf48765100821b19d6ba9ea7b3b735ba5b7f86",
+      "source_id": "SRC-JD-OMRE346326-L3-EU",
+      "pages": 384,
+      "before": {
+        "318": 0,
+        "319": 0,
+        "320": 0,
+        "326": 0
+      },
+      "citepages": {
+        "318": 22,
+        "319": 11,
+        "320": 18,
+        "326": 12
+      },
+      "newly_cited": [
+        318,
+        319,
+        320,
+        326
+      ],
+      "refs": 63,
+      "primary": 1,
+      "alt": 62,
+      "questions": 189,
+      "review": 4
+    },
+    {
+      "book": "OMRE346377",
+      "issue": "L3",
+      "hash": "55388ea167d6f05fecef741ef0e3069c8454268c63438f55bdb5c07888ebef45",
+      "source_id": "SRC-JD-OMRE346377-L3-EXPORT",
+      "pages": 460,
+      "before": {
+        "393": 0,
+        "394": 0,
+        "395": 0,
+        "400": 0,
+        "401": 0
+      },
+      "citepages": {
+        "393": 23,
+        "394": 12,
+        "395": 17,
+        "400": 6,
+        "401": 5
+      },
+      "newly_cited": [
+        393,
+        394,
+        395,
+        400,
+        401
+      ],
+      "refs": 63,
+      "primary": 0,
+      "alt": 63,
+      "questions": 189,
+      "review": 5
+    },
+    {
+      "book": "OMRE346473",
+      "issue": "L3",
+      "hash": "cef1403efca5f0b8ae51b296f0cf7e9f2a5c82604f2ef653ef0ea544563f46de",
+      "source_id": "SRC-JD-OMRE346473-L3-EXPORT",
+      "pages": 512,
+      "before": {
+        "447": 0,
+        "448": 0,
+        "449": 0,
+        "456": 0,
+        "457": 0
+      },
+      "citepages": {
+        "447": 19,
+        "448": 8,
+        "449": 18,
+        "456": 4,
+        "457": 4
+      },
+      "newly_cited": [
+        447,
+        448,
+        449,
+        456,
+        457
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 318,
+      "review": 5
+    },
+    {
+      "book": "OMRE346524",
+      "issue": "L3",
+      "hash": "a3cea17e211cedbd3b04070b27566211427331b2d7b0006f0a07d9efa51b0e1f",
+      "source_id": "SRC-JD-OMRE346524-L3-EU",
+      "pages": 598,
+      "before": {
+        "508": 0,
+        "509": 0,
+        "510": 0,
+        "517": 0,
+        "518": 0
+      },
+      "citepages": {
+        "508": 20,
+        "509": 8,
+        "510": 17,
+        "517": 4,
+        "518": 4
+      },
+      "newly_cited": [
+        508,
+        509,
+        510,
+        517,
+        518
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 265,
+      "review": 5
+    },
+    {
+      "book": "OMRE346563",
+      "issue": "L3",
+      "hash": "89814985246837bae7affc004a5d3589f9da430c547fba019d7342bf5aeb1be4",
+      "source_id": "SRC-JD-OMRE346563-L3-EXPORT",
+      "pages": 594,
+      "before": {
+        "506": 0,
+        "507": 0,
+        "508": 0,
+        "515": 0,
+        "516": 0
+      },
+      "citepages": {
+        "506": 20,
+        "507": 8,
+        "508": 17,
+        "515": 4,
+        "516": 4
+      },
+      "newly_cited": [
+        506,
+        507,
+        508,
+        515,
+        516
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 265,
+      "review": 5
+    },
+    {
+      "book": "OMRE558746",
+      "issue": "L3",
+      "hash": "6da2ade23027c9d60ca8632d8efd1b4f91c4f4b3e812fe8f622ca6f3cf493552",
+      "source_id": "SRC-JD-OMRE558746-L3-EXPORT",
+      "pages": 352,
+      "before": {
+        "294": 0,
+        "295": 0,
+        "296": 0,
+        "302": 0,
+        "303": 0
+      },
+      "citepages": {
+        "294": 21,
+        "295": 27,
+        "296": 10,
+        "302": 8,
+        "303": 4
+      },
+      "newly_cited": [
+        294,
+        295,
+        296,
+        302,
+        303
+      ],
+      "refs": 70,
+      "primary": 0,
+      "alt": 70,
+      "questions": 140,
+      "review": 5
+    },
+    {
+      "book": "OMRE558762",
+      "issue": "L3",
+      "hash": "5b3a19dde823c73c54327d991609755c665f8c40e5637bcb6ca867ea92c5723e",
+      "source_id": "SRC-JD-OMRE558762-L3-EU",
+      "pages": 522,
+      "before": {
+        "445": 0,
+        "446": 0,
+        "447": 0,
+        "448": 0,
+        "455": 0,
+        "456": 0
+      },
+      "citepages": {
+        "445": 17,
+        "446": 7,
+        "447": 15,
+        "448": 5,
+        "455": 2,
+        "456": 9
+      },
+      "newly_cited": [
+        445,
+        446,
+        447,
+        448,
+        455,
+        456
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 275,
+      "review": 6
+    },
+    {
+      "book": "OMRE560318",
+      "issue": "L3",
+      "hash": "1113e70c2d9e159e6f8c7d04e4e02affea475e4a3317184168c6b18dc48a35ba",
+      "source_id": "SRC-JD-OMRE560318-L3-NA",
+      "pages": 496,
+      "before": {
+        "425": 0,
+        "426": 0,
+        "427": 0,
+        "433": 0,
+        "434": 0
+      },
+      "citepages": {
+        "425": 23,
+        "426": 13,
+        "427": 17,
+        "433": 6,
+        "434": 5
+      },
+      "newly_cited": [
+        425,
+        426,
+        427,
+        433,
+        434
+      ],
+      "refs": 64,
+      "primary": 0,
+      "alt": 64,
+      "questions": 320,
+      "review": 5
+    },
+    {
+      "book": "OMRE560319",
+      "issue": "L3",
+      "hash": "8780e274146ae14429f822076d1bd1145392ef0eba10797acd6503d79199fceb",
+      "source_id": "SRC-JD-OMRE560319-L3-NA",
+      "pages": 472,
+      "before": {
+        "396": 0,
+        "397": 0,
+        "398": 0,
+        "403": 0,
+        "404": 0
+      },
+      "citepages": {
+        "396": 23,
+        "397": 12,
+        "398": 17,
+        "403": 6,
+        "404": 5
+      },
+      "newly_cited": [
+        396,
+        397,
+        398,
+        403,
+        404
+      ],
+      "refs": 63,
+      "primary": 0,
+      "alt": 63,
+      "questions": 189,
+      "review": 5
+    },
+    {
+      "book": "OMRE560331",
+      "issue": "L3",
+      "hash": "a5b810dc519973337753b812244412631db85ca4ee02929949802eaada0d85ff",
+      "source_id": "SRC-JD-OMRE560331-L3-EXPORT",
+      "pages": 436,
+      "before": {
+        "378": 0,
+        "379": 0,
+        "380": 0,
+        "386": 0,
+        "387": 0
+      },
+      "citepages": {
+        "378": 19,
+        "379": 9,
+        "380": 19,
+        "386": 4,
+        "387": 4
+      },
+      "newly_cited": [
+        378,
+        379,
+        380,
+        386,
+        387
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 165,
+      "review": 5
+    },
+    {
+      "book": "OMRE560341",
+      "issue": "L3",
+      "hash": "bde8895b8feaf70c74fe021efb275c7fce688eb760dfe4ec68fb4cb6b74b097a",
+      "source_id": "SRC-JD-OMRE560341-L3-NA",
+      "pages": 434,
+      "before": {
+        "369": 0,
+        "370": 0,
+        "371": 0,
+        "377": 0,
+        "378": 0
+      },
+      "citepages": {
+        "369": 19,
+        "370": 9,
+        "371": 19,
+        "377": 4,
+        "378": 4
+      },
+      "newly_cited": [
+        369,
+        370,
+        371,
+        377,
+        378
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 165,
+      "review": 5
+    },
+    {
+      "book": "OMRE560402",
+      "issue": "L3",
+      "hash": "9738967ce3fb4fc3d5407cf5dc8d5826c7deb6c9c69529ebe38dedd064862840",
+      "source_id": "SRC-JD-OMRE560402-L3-NA",
+      "pages": 602,
+      "before": {
+        "499": 0,
+        "500": 0,
+        "501": 0,
+        "508": 0,
+        "509": 0
+      },
+      "citepages": {
+        "499": 20,
+        "500": 8,
+        "501": 17,
+        "508": 4,
+        "509": 4
+      },
+      "newly_cited": [
+        499,
+        500,
+        501,
+        508,
+        509
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 265,
+      "review": 5
+    },
+    {
+      "book": "OMRE564172",
+      "issue": "L3",
+      "hash": "e000d1f9b8dbf8980130e2e0e7adecdae983bc850197f016957ad5c362174171",
+      "source_id": "SRC-JD-OMRE564172-L3-NA",
+      "pages": 510,
+      "before": {
+        "435": 0,
+        "436": 0,
+        "437": 0,
+        "444": 0,
+        "445": 0
+      },
+      "citepages": {
+        "435": 19,
+        "436": 8,
+        "437": 18,
+        "444": 4,
+        "445": 4
+      },
+      "newly_cited": [
+        435,
+        436,
+        437,
+        444,
+        445
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 318,
+      "review": 5
+    },
+    {
+      "book": "OMRE573065",
+      "issue": "L3",
+      "hash": "d3e089f74e384ef894fc0d2bdb76ef281b05eab174c89012062e8dc4959518f9",
+      "source_id": "SRC-JD-OMRE573065-L3-NA",
+      "pages": 636,
+      "before": {
+        "568": 0,
+        "569": 0,
+        "570": 0,
+        "577": 0,
+        "578": 0
+      },
+      "citepages": {
+        "568": 20,
+        "569": 7,
+        "570": 16,
+        "577": 6,
+        "578": 4
+      },
+      "newly_cited": [
+        568,
+        569,
+        570,
+        577,
+        578
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 265,
+      "review": 5
+    },
+    {
+      "book": "OMRE573317",
+      "issue": "D4",
+      "hash": "399c81f95de6bdc678094a546baaf972a6675d5f474c5b21af0c7b8091d0040e",
+      "source_id": "SRC-JD-OMRE573317-D4-NA",
+      "pages": 356,
+      "before": {
+        "299": 0,
+        "300": 0,
+        "301": 0,
+        "306": 0,
+        "307": 0
+      },
+      "citepages": {
+        "299": 21,
+        "300": 22,
+        "301": 17,
+        "306": 7,
+        "307": 7
+      },
+      "newly_cited": [
+        299,
+        300,
+        301,
+        306,
+        307
+      ],
+      "refs": 74,
+      "primary": 0,
+      "alt": 74,
+      "questions": 148,
+      "review": 5
+    },
+    {
+      "book": "OMRE573841",
+      "issue": "L3",
+      "hash": "023af6bb863b3f0dba1d2de3a4f2a1672b031531a6c4d3aefabd54c8efc83bcd",
+      "source_id": "SRC-JD-OMRE573841-L3-NA",
+      "pages": 690,
+      "before": {
+        "615": 0,
+        "616": 0,
+        "617": 0,
+        "618": 0,
+        "625": 0,
+        "626": 0
+      },
+      "citepages": {
+        "615": 18,
+        "616": 5,
+        "617": 18,
+        "618": 4,
+        "625": 4,
+        "626": 5
+      },
+      "newly_cited": [
+        615,
+        616,
+        617,
+        618,
+        625,
+        626
+      ],
+      "refs": 54,
+      "primary": 8,
+      "alt": 46,
+      "questions": 378,
+      "review": 6
+    },
+    {
+      "book": "OMRE573881",
+      "issue": "L3",
+      "hash": "364253ba3f43214726c7ef3f49cb6107e277c69bd6af452e074b8e13f938aa6c",
+      "source_id": "SRC-JD-OMRE573881-L3-NA",
+      "pages": 500,
+      "before": {
+        "440": 0,
+        "441": 0,
+        "442": 0,
+        "448": 0,
+        "449": 0
+      },
+      "citepages": {
+        "440": 19,
+        "441": 6,
+        "442": 18,
+        "448": 6,
+        "449": 4
+      },
+      "newly_cited": [
+        440,
+        441,
+        442,
+        448,
+        449
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 159,
+      "review": 5
+    },
+    {
+      "book": "OMRE574832",
+      "issue": "L3",
+      "hash": "a0018c3f4484fcd1f803944925930cd9e3094f46fddd70af2f25dfca40eee2ca",
+      "source_id": "SRC-JD-OMRE574832-L3-NA",
+      "pages": 660,
+      "before": {
+        "585": 0,
+        "586": 0,
+        "587": 0,
+        "594": 0,
+        "595": 0
+      },
+      "citepages": {
+        "585": 20,
+        "586": 7,
+        "587": 16,
+        "594": 6,
+        "595": 4
+      },
+      "newly_cited": [
+        585,
+        586,
+        587,
+        594,
+        595
+      ],
+      "refs": 53,
+      "primary": 0,
+      "alt": 53,
+      "questions": 318,
+      "review": 5
+    },
+    {
+      "book": "OMRE578532",
+      "issue": "L3",
+      "hash": "6f00f126ced51272cfcc29791f0e6ba52013c0f476a4db4eb9a1ee9a4d96c11a",
+      "source_id": "SRC-JD-OMRE578532-L3-EXPORT",
+      "pages": 368,
+      "before": {
+        "310": 0,
+        "311": 0,
+        "312": 0,
+        "318": 0,
+        "319": 0
+      },
+      "citepages": {
+        "310": 21,
+        "311": 27,
+        "312": 10,
+        "318": 8,
+        "319": 4
+      },
+      "newly_cited": [
+        310,
+        311,
+        312,
+        318,
+        319
+      ],
+      "refs": 70,
+      "primary": 0,
+      "alt": 70,
+      "questions": 140,
+      "review": 5
+    },
+    {
+      "book": "OMRE578538",
+      "issue": "H5",
+      "hash": "b1c2f25f71e9b90ace287b222c3df1b9b26c7f4183d54e21edbd815db0cfa802",
+      "source_id": "SRC-JD-OMRE578538-H5-NA",
+      "pages": 370,
+      "before": {
+        "312": 0,
+        "313": 0,
+        "314": 0,
+        "319": 0,
+        "320": 0
+      },
+      "citepages": {
+        "312": 21,
+        "313": 22,
+        "314": 17,
+        "319": 7,
+        "320": 7
+      },
+      "newly_cited": [
+        312,
+        313,
+        314,
+        319,
+        320
+      ],
+      "refs": 74,
+      "primary": 0,
+      "alt": 74,
+      "questions": 148,
+      "review": 5
+    },
+    {
+      "book": "OMRE578590",
+      "issue": "H5",
+      "hash": "ab5d49a842dc24dfdcd5b80b7f47972857bbf9d8ec5c54bed2197ce5b236ca5d",
+      "source_id": "SRC-JD-OMRE578590-H5-EU",
+      "pages": 504,
+      "before": {
+        "450": 0,
+        "451": 0,
+        "452": 0,
+        "458": 0,
+        "459": 0
+      },
+      "citepages": {
+        "450": 18,
+        "451": 7,
+        "452": 22,
+        "458": 4,
+        "459": 4
+      },
+      "newly_cited": [
+        450,
+        451,
+        452,
+        458,
+        459
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 165,
+      "review": 5
+    },
+    {
+      "book": "OMRE578604",
+      "issue": "H5",
+      "hash": "7651ce22c581daa98363c0857a4d9bd3e9c4a0f15b93ac5f44fb722107770f1f",
+      "source_id": "SRC-JD-OMRE578604-H5-EXPORT",
+      "pages": 520,
+      "before": {
+        "464": 0,
+        "465": 0,
+        "466": 0,
+        "472": 0,
+        "473": 0
+      },
+      "citepages": {
+        "464": 1,
+        "465": 4,
+        "466": 12,
+        "472": 3,
+        "473": 2
+      },
+      "newly_cited": [
+        464,
+        465,
+        466,
+        472,
+        473
+      ],
+      "refs": 22,
+      "primary": 0,
+      "alt": 22,
+      "questions": 66,
+      "review": 5
+    },
+    {
+      "book": "OMRE578612",
+      "issue": "H5",
+      "hash": "ff64ba9704f2c98e3cd050fe4a9886dadba08fe51ab6426162bdb81fcd55c4c0",
+      "source_id": "SRC-JD-OMRE578612-H5-NA",
+      "pages": 512,
+      "before": {
+        "448": 0,
+        "449": 0,
+        "450": 0,
+        "456": 0,
+        "457": 0
+      },
+      "citepages": {
+        "448": 18,
+        "449": 7,
+        "450": 22,
+        "456": 4,
+        "457": 4
+      },
+      "newly_cited": [
+        448,
+        449,
+        450,
+        456,
+        457
+      ],
+      "refs": 55,
+      "primary": 0,
+      "alt": 55,
+      "questions": 165,
+      "review": 5
+    },
+    {
+      "book": "OMRE578662",
+      "issue": "H5",
+      "hash": "45c541892c4102bdd8fc8921e7a14f8eeac275ee1ba020bc808630d683983ede",
+      "source_id": "SRC-JD-OMRE578662-H5-EU",
+      "pages": 552,
+      "before": {
+        "496": 0,
+        "497": 0,
+        "498": 0,
+        "505": 0,
+        "506": 0
+      },
+      "citepages": {
+        "496": 23,
+        "497": 24,
+        "498": 17,
+        "505": 5,
+        "506": 4
+      },
+      "newly_cited": [
+        496,
+        497,
+        498,
+        505,
+        506
+      ],
+      "refs": 73,
+      "primary": 11,
+      "alt": 62,
+      "questions": 438,
+      "review": 5
+    },
+    {
+      "book": "OMRE579745",
+      "issue": "J5",
+      "hash": "e78da716b5d3ae93aea0da3fedc2378cd4f36f8ddf831f973a918b6855e865cd",
+      "source_id": "SRC-JD-OMRE579745-J5-EU",
+      "pages": 712,
+      "before": {
+        "639": 0,
+        "640": 0,
+        "641": 0,
+        "648": 0,
+        "649": 0
+      },
+      "citepages": {
+        "639": 19,
+        "640": 6,
+        "641": 23,
+        "648": 5,
+        "649": 4
+      },
+      "newly_cited": [
+        639,
+        640,
+        641,
+        648,
+        649
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 342,
+      "review": 5
+    },
+    {
+      "book": "OMRE579782",
+      "issue": "H5",
+      "hash": "ea4d3d7d3bdc82441bcc1f1f7a57687c93483d75192d1a01efb369fe6f363bfa",
+      "source_id": "SRC-JD-OMRE579782-H5-NA",
+      "pages": 704,
+      "before": {
+        "628": 0,
+        "629": 0,
+        "630": 0,
+        "637": 0,
+        "638": 0
+      },
+      "citepages": {
+        "628": 19,
+        "629": 6,
+        "630": 23,
+        "637": 5,
+        "638": 4
+      },
+      "newly_cited": [
+        628,
+        629,
+        630,
+        637,
+        638
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 342,
+      "review": 5
+    },
+    {
+      "book": "OMRE592061",
+      "issue": "H8",
+      "hash": "15d2c639ba23b1bfd0bc0c113ad1d68518f317bd0ffc3126a022f93af6021651",
+      "source_id": "SRC-JD-OMRE592061-H8-NA",
+      "pages": 532,
+      "before": {
+        "467": 0,
+        "468": 0,
+        "469": 0,
+        "470": 0,
+        "476": 0
+      },
+      "citepages": {
+        "467": 4,
+        "468": 13,
+        "469": 11,
+        "470": 13,
+        "476": 13
+      },
+      "newly_cited": [
+        467,
+        468,
+        469,
+        470,
+        476
+      ],
+      "refs": 54,
+      "primary": 4,
+      "alt": 50,
+      "questions": 378,
+      "review": 5
+    },
+    {
+      "book": "OMRE597243",
+      "issue": "H0",
+      "hash": "b2f5b655320150255dd4deda4620da6a394f306eb3ef83ee007daed0ea8a3d06",
+      "source_id": "SRC-JD-OMRE597243-H0-EXPORT",
+      "pages": 500,
+      "before": {
+        "443": 0,
+        "444": 0,
+        "445": 0,
+        "446": 0,
+        "452": 0,
+        "453": 0
+      },
+      "citepages": {
+        "443": 14,
+        "444": 11,
+        "445": 11,
+        "446": 9,
+        "452": 9,
+        "453": 3
+      },
+      "newly_cited": [
+        443,
+        444,
+        445,
+        446,
+        452,
+        453
+      ],
+      "refs": 57,
+      "primary": 6,
+      "alt": 51,
+      "questions": 399,
+      "review": 6
+    },
+    {
+      "book": "OMRE597269",
+      "issue": "H0",
+      "hash": "ba941ba76f5a84ebbb41c0a209b9d8828e098eac65f3a15d56c674a1b0838072",
+      "source_id": "SRC-JD-OMRE597269-H0-EU",
+      "pages": 492,
+      "before": {
+        "437": 0,
+        "438": 0,
+        "439": 0,
+        "440": 0,
+        "446": 0,
+        "447": 0
+      },
+      "citepages": {
+        "437": 14,
+        "438": 11,
+        "439": 11,
+        "440": 9,
+        "446": 9,
+        "447": 3
+      },
+      "newly_cited": [
+        437,
+        438,
+        439,
+        440,
+        446,
+        447
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 399,
+      "review": 6
+    },
+    {
+      "book": "OMSJ16026",
+      "issue": "10JUL2026",
+      "hash": "d7e6e382fc97d9e2f567a9424e062d993586d8c2669378286f664380acb8cb55",
+      "source_id": "SRC-JD-OMSJ16026-10JUL2026-EXPORT",
+      "pages": 296,
+      "before": {
+        "220": 0,
+        "221": 0,
+        "222": 0,
+        "223": 0,
+        "227": 0
+      },
+      "citepages": {
+        "220": 20,
+        "221": 22,
+        "222": 22,
+        "223": 12,
+        "227": 9
+      },
+      "newly_cited": [
+        220,
+        221,
+        222,
+        223,
+        227
+      ],
+      "refs": 85,
+      "primary": 0,
+      "alt": 85,
+      "questions": 255,
+      "review": 5
+    },
+    {
+      "book": "OMSJ17178",
+      "issue": "L3",
+      "hash": "7f69bbfd73a325ed304128585b1fed2f484d4b8c94e13452ce0d4da25d663b72",
+      "source_id": "SRC-JD-OMSJ17178-L3-NA",
+      "pages": 284,
+      "before": {
+        "232": 0,
+        "233": 0,
+        "234": 0,
+        "239": 0
+      },
+      "citepages": {
+        "232": 25,
+        "233": 13,
+        "234": 22,
+        "239": 10
+      },
+      "newly_cited": [
+        232,
+        233,
+        234,
+        239
+      ],
+      "refs": 70,
+      "primary": 0,
+      "alt": 70,
+      "questions": 210,
+      "review": 4
+    },
+    {
+      "book": "OMSJ19681",
+      "issue": "D6",
+      "hash": "1039facee145f8c4186281d55eeca979873dc139785c7e695a6a8db9451775bd",
+      "source_id": "SRC-JD-OMSJ19681-D6-EXPORT",
+      "pages": 182,
+      "before": {
+        "151": 0,
+        "152": 0,
+        "153": 0,
+        "158": 0
+      },
+      "citepages": {
+        "151": 23,
+        "152": 13,
+        "153": 21,
+        "158": 13
+      },
+      "newly_cited": [
+        151,
+        152,
+        153,
+        158
+      ],
+      "refs": 70,
+      "primary": 0,
+      "alt": 70,
+      "questions": 140,
+      "review": 4
+    },
+    {
+      "book": "OMSJ20905",
+      "issue": "09JUL2026",
+      "hash": "62c4a1b3f0a666bf6ef475b93769fe776200b6032d6043c78ea275983692104f",
+      "source_id": "SRC-JD-OMSJ20905-09JUL2026-EXPORT",
+      "pages": 306,
+      "before": {
+        "237": 0,
+        "238": 0,
+        "239": 0,
+        "244": 0
+      },
+      "citepages": {
+        "237": 20,
+        "238": 22,
+        "239": 17,
+        "244": 13
+      },
+      "newly_cited": [
+        237,
+        238,
+        239,
+        244
+      ],
+      "refs": 72,
+      "primary": 5,
+      "alt": 67,
+      "questions": 504,
+      "review": 4
+    },
+    {
+      "book": "OMSJ25842",
+      "issue": "C5",
+      "hash": "57205993f8a4824662ebe56cf4c06a799f3ffcbc0884d37a03d01f0a1713ec0e",
+      "source_id": "SRC-JD-OMSJ25842-C5-EXPORT",
+      "pages": 304,
+      "before": {
+        "255": 0,
+        "257": 0,
+        "258": 0,
+        "259": 0,
+        "260": 0
+      },
+      "citepages": {
+        "255": 9,
+        "257": 20,
+        "258": 21,
+        "259": 20,
+        "260": 12
+      },
+      "newly_cited": [
+        255,
+        257,
+        258,
+        259,
+        260
+      ],
+      "refs": 82,
+      "primary": 0,
+      "alt": 82,
+      "questions": 246,
+      "review": 5
+    },
+    {
+      "book": "OMSJ29833",
+      "issue": "L3",
+      "hash": "5475b0334753fc87224b011aaa0d048533d55220e089410c096f3aa2d6859865",
+      "source_id": "SRC-JD-OMSJ29833-L3-NA",
+      "pages": 306,
+      "before": {
+        "253": 0,
+        "254": 0,
+        "255": 0,
+        "260": 0
+      },
+      "citepages": {
+        "253": 25,
+        "254": 13,
+        "255": 22,
+        "260": 10
+      },
+      "newly_cited": [
+        253,
+        254,
+        255,
+        260
+      ],
+      "refs": 70,
+      "primary": 1,
+      "alt": 69,
+      "questions": 280,
+      "review": 4
+    },
+    {
+      "book": "OMSJ32078",
+      "issue": "E5",
+      "hash": "9c11cca772940afde8e3b6b2e518f5c5b0d744a01c9c0245804c71dcd0e851eb",
+      "source_id": "SRC-JD-OMSJ32078-E5-NA",
+      "pages": 226,
+      "before": {
+        "191": 0,
+        "192": 0,
+        "193": 0
+      },
+      "citepages": {
+        "191": 19,
+        "192": 10,
+        "193": 13
+      },
+      "newly_cited": [
+        191,
+        192,
+        193
+      ],
+      "refs": 42,
+      "primary": 31,
+      "alt": 11,
+      "questions": 126,
+      "review": 3
+    },
+    {
+      "book": "OMSJ42016",
+      "issue": "E5",
+      "hash": "0a0e6667ad0807ba36c21d6e06a1a866988b159ebab86927f9c478c0a10edba2",
+      "source_id": "SRC-JD-OMSJ42016-E5-NA",
+      "pages": 336,
+      "before": {
+        "276": 0,
+        "277": 0,
+        "278": 0,
+        "279": 0,
+        "285": 0
+      },
+      "citepages": {
+        "276": 20,
+        "277": 21,
+        "278": 20,
+        "279": 12,
+        "285": 10
+      },
+      "newly_cited": [
+        276,
+        277,
+        278,
+        279,
+        285
+      ],
+      "refs": 83,
+      "primary": 1,
+      "alt": 82,
+      "questions": 332,
+      "review": 5
+    },
+    {
+      "book": "OMSJ42839",
+      "issue": "K3",
+      "hash": "73367e9f559be7067f02baea0d5f35873dcfa0d506b5433a0d1bd6384046ec0b",
+      "source_id": "SRC-JD-OMSJ42839-K3-NA",
+      "pages": 188,
+      "before": {
+        "159": 0,
+        "160": 0,
+        "161": 0
+      },
+      "citepages": {
+        "159": 20,
+        "160": 12,
+        "161": 11
+      },
+      "newly_cited": [
+        159,
+        160,
+        161
+      ],
+      "refs": 43,
+      "primary": 1,
+      "alt": 42,
+      "questions": 129,
+      "review": 3
+    },
+    {
+      "book": "OMSJ44348",
+      "issue": "12NOV2026",
+      "hash": "f19ae3865919ecd3d2c1a879c1ad34eaf728aa627311cba6e13e5c1016550cf8",
+      "source_id": "SRC-JD-OMSJ44348-12NOV2026-EXPORT",
+      "pages": 346,
+      "before": {
+        "260": 0,
+        "261": 0,
+        "262": 0,
+        "263": 0,
+        "269": 0
+      },
+      "citepages": {
+        "260": 20,
+        "261": 21,
+        "262": 20,
+        "263": 12,
+        "269": 9
+      },
+      "newly_cited": [
+        260,
+        261,
+        262,
+        263,
+        269
+      ],
+      "refs": 82,
+      "primary": 0,
+      "alt": 82,
+      "questions": 328,
+      "review": 5
+    },
+    {
+      "book": "OMSJ46110",
+      "issue": "09JUL2026",
+      "hash": "38d126595eba1de3fce3b77f493249958f295f6676a4794bf92997d9c1aff48f",
+      "source_id": "SRC-JD-OMSJ46110-09JUL2026-EXPORT",
+      "pages": 208,
+      "before": {
+        "179": 0,
+        "180": 0,
+        "181": 0,
+        "186": 0
+      },
+      "citepages": {
+        "179": 20,
+        "180": 22,
+        "181": 17,
+        "186": 13
+      },
+      "newly_cited": [
+        179,
+        180,
+        181,
+        186
+      ],
+      "refs": 72,
+      "primary": 0,
+      "alt": 72,
+      "questions": 144,
+      "review": 4
+    },
+    {
+      "book": "OMSJ47662",
+      "issue": "23OCT2026",
+      "hash": "062f6a0d4afee5eb46e8eece720fa23625f5bef6b93c7776ddfaa140c41b56bc",
+      "source_id": "SRC-JD-OMSJ47662-23OCT2026-NA",
+      "pages": 292,
+      "before": {
+        "238": 0,
+        "239": 0,
+        "240": 0,
+        "241": 0,
+        "246": 0,
+        "247": 0
+      },
+      "citepages": {
+        "238": 21,
+        "239": 21,
+        "240": 19,
+        "241": 12,
+        "246": 8,
+        "247": 2
+      },
+      "newly_cited": [
+        238,
+        239,
+        240,
+        241,
+        246,
+        247
+      ],
+      "refs": 83,
+      "primary": 0,
+      "alt": 83,
+      "questions": 332,
+      "review": 6
+    },
+    {
+      "book": "OMSU23161",
+      "issue": "A2",
+      "hash": "b328153af2be85c57ab6940151e0aa11ade2cdd7a3e7777b96c9edb888eddeb3",
+      "source_id": "SRC-JD-OMSU23161-A2-EXPORT",
+      "pages": 196,
+      "before": {
+        "162": 0,
+        "163": 0,
+        "164": 0,
+        "169": 0
+      },
+      "citepages": {
+        "162": 19,
+        "163": 21,
+        "164": 15,
+        "169": 13
+      },
+      "newly_cited": [
+        162,
+        163,
+        164,
+        169
+      ],
+      "refs": 68,
+      "primary": 5,
+      "alt": 63,
+      "questions": 204,
+      "review": 4
+    },
+    {
+      "book": "OMSU28964",
+      "issue": "F1",
+      "hash": "e62b30c08985846410177ed40494ab5ea1aa9131e3b9eeca67606002a035bc63",
+      "source_id": "SRC-JD-OMSU28964-F1-EU",
+      "pages": 214,
+      "before": {
+        "173": 0,
+        "174": 0,
+        "175": 0,
+        "176": 0,
+        "181": 0
+      },
+      "citepages": {
+        "173": 21,
+        "174": 22,
+        "175": 21,
+        "176": 12,
+        "181": 9
+      },
+      "newly_cited": [
+        173,
+        174,
+        175,
+        176,
+        181
+      ],
+      "refs": 85,
+      "primary": 0,
+      "alt": 85,
+      "questions": 85,
+      "review": 5
+    },
+    {
+      "book": "OMSU30710",
+      "issue": "L3",
+      "hash": "55b435efcf804ed3e7ac173da095a71ab7ba1b37a9df0ddfd0cd789edf3af634",
+      "source_id": "SRC-JD-OMSU30710-L3-NA",
+      "pages": 294,
+      "before": {
+        "239": 0,
+        "240": 0,
+        "241": 0,
+        "242": 0
+      },
+      "citepages": {
+        "239": 23,
+        "240": 26,
+        "241": 21,
+        "242": 14
+      },
+      "newly_cited": [
+        239,
+        240,
+        241,
+        242
+      ],
+      "refs": 84,
+      "primary": 0,
+      "alt": 84,
+      "questions": 336,
+      "review": 4
+    },
+    {
+      "book": "OMSU38638",
+      "issue": "H4",
+      "hash": "9791fafb3b1dad0730964a6537ec36b3850aa12072f06f951f3ab9c34d06789d",
+      "source_id": "SRC-JD-OMSU38638-H4-NA",
+      "pages": 300,
+      "before": {
+        "247": 0,
+        "248": 0,
+        "249": 0,
+        "251": 0
+      },
+      "citepages": {
+        "247": 21,
+        "248": 22,
+        "249": 21,
+        "251": 14
+      },
+      "newly_cited": [
+        247,
+        248,
+        249,
+        251
+      ],
+      "refs": 78,
+      "primary": 0,
+      "alt": 78,
+      "questions": 312,
+      "review": 4
+    },
+    {
+      "book": "OMSU48353",
+      "issue": "E6",
+      "hash": "7c78af9e020c3846e8c71ec040ca19a4feb8e7bdd03f647e1933718ec2e93e9a",
+      "source_id": "SRC-JD-OMSU48353-E6-AR",
+      "pages": 306,
+      "before": {
+        "259": 0,
+        "260": 0,
+        "261": 0,
+        "266": 0
+      },
+      "citepages": {
+        "259": 22,
+        "260": 24,
+        "261": 22,
+        "266": 14
+      },
+      "newly_cited": [
+        259,
+        260,
+        261,
+        266
+      ],
+      "refs": 82,
+      "primary": 2,
+      "alt": 80,
+      "questions": 492,
+      "review": 4
+    },
+    {
+      "book": "OMSU53448",
+      "issue": "D8",
+      "hash": "6ddd58e29e783958489dd32c3daa5fea3ba4deb84688cb5bf3ce21b52a9506de",
+      "source_id": "SRC-JD-OMSU53448-D8-NA",
+      "pages": 300,
+      "before": {
+        "248": 0,
+        "249": 0,
+        "250": 0,
+        "251": 0,
+        "252": 0,
+        "255": 0,
+        "256": 0
+      },
+      "citepages": {
+        "248": 21,
+        "249": 23,
+        "250": 20,
+        "251": 22,
+        "252": 11,
+        "255": 4,
+        "256": 1
+      },
+      "newly_cited": [
+        248,
+        249,
+        250,
+        251,
+        252,
+        255,
+        256
+      ],
+      "refs": 102,
+      "primary": 0,
+      "alt": 102,
+      "questions": 408,
+      "review": 7
+    },
+    {
+      "book": "OMSU54538",
+      "issue": "C1",
+      "hash": "890b6d516d45d33c8a10313de9032343a5e0f841d46f4ea2a36a74194a37dd09",
+      "source_id": "SRC-JD-OMSU54538-C1-NA",
+      "pages": 300,
+      "before": {
+        "240": 0,
+        "241": 0,
+        "242": 0,
+        "243": 0,
+        "244": 0,
+        "247": 0,
+        "248": 0
+      },
+      "citepages": {
+        "240": 21,
+        "241": 23,
+        "242": 23,
+        "243": 22,
+        "244": 7,
+        "247": 7,
+        "248": 1
+      },
+      "newly_cited": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        247,
+        248
+      ],
+      "refs": 104,
+      "primary": 0,
+      "alt": 104,
+      "questions": 312,
+      "review": 7
+    },
+    {
+      "book": "OMSU55509",
+      "issue": "F0",
+      "hash": "00d5c566d818f56e76ecaf3689512e9b927196c9f770b0ef554a50009e4bba5d",
+      "source_id": "SRC-JD-OMSU55509-F0-NA",
+      "pages": 280,
+      "before": {
+        "226": 0,
+        "227": 0,
+        "228": 0,
+        "229": 0,
+        "230": 0,
+        "231": 0
+      },
+      "citepages": {
+        "226": 21,
+        "227": 23,
+        "228": 20,
+        "229": 23,
+        "230": 12,
+        "231": 1
+      },
+      "newly_cited": [
+        226,
+        227,
+        228,
+        229,
+        230,
+        231
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 300,
+      "review": 6
+    },
+    {
+      "book": "OMSU56559",
+      "issue": "C1",
+      "hash": "35acd37d49bfbff58bedfa63ede63359e28f1eec5057a7990487f4ef0c0fe664",
+      "source_id": "SRC-JD-OMSU56559-C1-EU",
+      "pages": 340,
+      "before": {
+        "286": 0,
+        "287": 0,
+        "288": 0,
+        "289": 0,
+        "290": 0,
+        "293": 0,
+        "294": 0
+      },
+      "citepages": {
+        "286": 21,
+        "287": 23,
+        "288": 20,
+        "289": 22,
+        "290": 11,
+        "293": 4,
+        "294": 1
+      },
+      "newly_cited": [
+        286,
+        287,
+        288,
+        289,
+        290,
+        293,
+        294
+      ],
+      "refs": 102,
+      "primary": 0,
+      "alt": 102,
+      "questions": 408,
+      "review": 7
+    },
+    {
+      "book": "OMSU56808",
+      "issue": "C1",
+      "hash": "4f937f1637647d12568581eed7c95c015441c57cbf3981468522252fbde55f28",
+      "source_id": "SRC-JD-OMSU56808-C1-EU",
+      "pages": 340,
+      "before": {
+        "289": 0,
+        "290": 0,
+        "291": 0,
+        "292": 0,
+        "293": 0,
+        "296": 0,
+        "297": 0
+      },
+      "citepages": {
+        "289": 21,
+        "290": 23,
+        "291": 20,
+        "292": 23,
+        "293": 8,
+        "296": 4,
+        "297": 1
+      },
+      "newly_cited": [
+        289,
+        290,
+        291,
+        292,
+        293,
+        296,
+        297
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 400,
+      "review": 7
+    },
+    {
+      "book": "OMSU56834",
+      "issue": "C1",
+      "hash": "459206f928ee28548402e082dc1b9bbe488bae7ef5251bc571ca7e310369848a",
+      "source_id": "SRC-JD-OMSU56834-C1-EU",
+      "pages": 340,
+      "before": {
+        "289": 0,
+        "290": 0,
+        "291": 0,
+        "292": 0,
+        "293": 0,
+        "296": 0,
+        "297": 0
+      },
+      "citepages": {
+        "289": 21,
+        "290": 23,
+        "291": 20,
+        "292": 23,
+        "293": 8,
+        "296": 4,
+        "297": 1
+      },
+      "newly_cited": [
+        289,
+        290,
+        291,
+        292,
+        293,
+        296,
+        297
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 400,
+      "review": 7
+    },
+    {
+      "book": "OMSU56837",
+      "issue": "C1",
+      "hash": "0abb572aaa9653a3220fbaf8807b26fb27dba3304b3bf26b83828072b0ebe34f",
+      "source_id": "SRC-JD-OMSU56837-C1-NA",
+      "pages": 328,
+      "before": {
+        "272": 0,
+        "273": 0,
+        "274": 0,
+        "275": 0,
+        "276": 0,
+        "279": 0,
+        "280": 0
+      },
+      "citepages": {
+        "272": 21,
+        "273": 23,
+        "274": 20,
+        "275": 23,
+        "276": 8,
+        "279": 4,
+        "280": 1
+      },
+      "newly_cited": [
+        272,
+        273,
+        274,
+        275,
+        276,
+        279,
+        280
+      ],
+      "refs": 100,
+      "primary": 6,
+      "alt": 94,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU56840",
+      "issue": "C1",
+      "hash": "58680ab713bc1f0de8095d54ece6b097b067e1094daf5850d03d9d63be1d83c8",
+      "source_id": "SRC-JD-OMSU56840-C1-NA",
+      "pages": 340,
+      "before": {
+        "275": 0,
+        "276": 0,
+        "277": 0,
+        "278": 0,
+        "279": 0,
+        "282": 0,
+        "283": 0
+      },
+      "citepages": {
+        "275": 21,
+        "276": 23,
+        "277": 20,
+        "278": 23,
+        "279": 8,
+        "282": 4,
+        "283": 1
+      },
+      "newly_cited": [
+        275,
+        276,
+        277,
+        278,
+        279,
+        282,
+        283
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU57365",
+      "issue": "C6",
+      "hash": "e49504c60d54b9c9ccf02a76fb58658fe2d4ceda00c22ab69cda8138f0f70e74",
+      "source_id": "SRC-JD-OMSU57365-C6-AU",
+      "pages": 202,
+      "before": {
+        "167": 0,
+        "168": 0,
+        "169": 0,
+        "170": 0,
+        "176": 0
+      },
+      "citepages": {
+        "167": 20,
+        "168": 21,
+        "169": 20,
+        "170": 12,
+        "176": 9
+      },
+      "newly_cited": [
+        167,
+        168,
+        169,
+        170,
+        176
+      ],
+      "refs": 82,
+      "primary": 0,
+      "alt": 82,
+      "questions": 82,
+      "review": 5
+    },
+    {
+      "book": "OMSU60197",
+      "issue": "F3",
+      "hash": "5f2d093b114bf5513a44f26c8dc4f6da405ca29ebea496da9e2c4b49ec25599a",
+      "source_id": "SRC-JD-OMSU60197-F3-NA",
+      "pages": 324,
+      "before": {
+        "265": 0,
+        "266": 0,
+        "267": 0,
+        "268": 0,
+        "269": 0,
+        "272": 0,
+        "273": 0
+      },
+      "citepages": {
+        "265": 21,
+        "266": 23,
+        "267": 20,
+        "268": 23,
+        "269": 8,
+        "272": 4,
+        "273": 1
+      },
+      "newly_cited": [
+        265,
+        266,
+        267,
+        268,
+        269,
+        272,
+        273
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 400,
+      "review": 7
+    },
+    {
+      "book": "OMSU61433",
+      "issue": "K1",
+      "hash": "35ef7dc22c6a7f0b899ddd2b6f32fb1b14907abedcc3487ff32d215973993f31",
+      "source_id": "SRC-JD-OMSU61433-K1-EXPORT",
+      "pages": 188,
+      "before": {
+        "160": 0,
+        "161": 0,
+        "162": 0,
+        "163": 0,
+        "166": 0,
+        "167": 0
+      },
+      "citepages": {
+        "160": 13,
+        "161": 21,
+        "162": 23,
+        "163": 13,
+        "166": 8,
+        "167": 5
+      },
+      "newly_cited": [
+        160,
+        161,
+        162,
+        163,
+        166,
+        167
+      ],
+      "refs": 83,
+      "primary": 0,
+      "alt": 83,
+      "questions": 332,
+      "review": 6
+    },
+    {
+      "book": "OMSU61712",
+      "issue": "F0",
+      "hash": "3d9983c6e1afb757fa6335a3da4ef3172e3a289abf9f06e529eff207c6dd225e",
+      "source_id": "SRC-JD-OMSU61712-F0-NA",
+      "pages": 360,
+      "before": {
+        "298": 0,
+        "299": 0,
+        "300": 0,
+        "301": 0,
+        "302": 0,
+        "305": 0,
+        "306": 0
+      },
+      "citepages": {
+        "298": 21,
+        "299": 23,
+        "300": 20,
+        "301": 23,
+        "302": 8,
+        "305": 4,
+        "306": 1
+      },
+      "newly_cited": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        305,
+        306
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU63188",
+      "issue": "C1",
+      "hash": "64563d426cc426332638b1f5da995560b864911697ff41df37760ec6bc37765e",
+      "source_id": "SRC-JD-OMSU63188-C1-NA",
+      "pages": 364,
+      "before": {
+        "302": 0,
+        "303": 0,
+        "304": 0,
+        "305": 0,
+        "306": 0,
+        "309": 0,
+        "310": 0
+      },
+      "citepages": {
+        "302": 21,
+        "303": 23,
+        "304": 20,
+        "305": 23,
+        "306": 8,
+        "309": 4,
+        "310": 1
+      },
+      "newly_cited": [
+        302,
+        303,
+        304,
+        305,
+        306,
+        309,
+        310
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU63221",
+      "issue": "C1",
+      "hash": "0f8e1b465ec58b67afd683996b0ecc936db18e872f351835ce2d05b192a73901",
+      "source_id": "SRC-JD-OMSU63221-C1-NA",
+      "pages": 356,
+      "before": {
+        "301": 0,
+        "302": 0,
+        "303": 0,
+        "304": 0,
+        "305": 0,
+        "308": 0,
+        "309": 0
+      },
+      "citepages": {
+        "301": 21,
+        "302": 23,
+        "303": 20,
+        "304": 23,
+        "305": 8,
+        "308": 4,
+        "309": 1
+      },
+      "newly_cited": [
+        301,
+        302,
+        303,
+        304,
+        305,
+        308,
+        309
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU63227",
+      "issue": "C1",
+      "hash": "3eecc91ff82a400405f06db97cc9c31696b99f05017ea061ab6971611ba4cf26",
+      "source_id": "SRC-JD-OMSU63227-C1-EU",
+      "pages": 332,
+      "before": {
+        "282": 0,
+        "283": 0,
+        "284": 0,
+        "285": 0,
+        "286": 0,
+        "289": 0,
+        "290": 0
+      },
+      "citepages": {
+        "282": 21,
+        "283": 23,
+        "284": 20,
+        "285": 23,
+        "286": 8,
+        "289": 4,
+        "290": 1
+      },
+      "newly_cited": [
+        282,
+        283,
+        284,
+        285,
+        286,
+        289,
+        290
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 400,
+      "review": 7
+    },
+    {
+      "book": "OMSU63255",
+      "issue": "C1",
+      "hash": "8e207202eca3d187e53a856046679409a4bad408f8508edcbb4fcbc28387af54",
+      "source_id": "SRC-JD-OMSU63255-C1-NA",
+      "pages": 320,
+      "before": {
+        "268": 0,
+        "269": 0,
+        "270": 0,
+        "271": 0,
+        "272": 0,
+        "275": 0,
+        "276": 0
+      },
+      "citepages": {
+        "268": 21,
+        "269": 23,
+        "270": 20,
+        "271": 23,
+        "272": 8,
+        "275": 4,
+        "276": 1
+      },
+      "newly_cited": [
+        268,
+        269,
+        270,
+        271,
+        272,
+        275,
+        276
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU63258",
+      "issue": "C1",
+      "hash": "6cd174c66aaadc3886bfca30fc07d8060c02db81190fc947134514d1d0cbce4d",
+      "source_id": "SRC-JD-OMSU63258-C1-NA",
+      "pages": 284,
+      "before": {
+        "228": 0,
+        "229": 0,
+        "230": 0,
+        "231": 0,
+        "232": 0,
+        "233": 0
+      },
+      "citepages": {
+        "228": 21,
+        "229": 23,
+        "230": 20,
+        "231": 23,
+        "232": 12,
+        "233": 1
+      },
+      "newly_cited": [
+        228,
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 300,
+      "review": 6
+    },
+    {
+      "book": "OMSU63301",
+      "issue": "I1",
+      "hash": "50f8f910b9fa95bf3e373a19ff51aa513fe79f4d007a6a5a9602fa9fab72b924",
+      "source_id": "SRC-JD-OMSU63301-I1-NA",
+      "pages": 300,
+      "before": {
+        "240": 0,
+        "241": 0,
+        "242": 0,
+        "243": 0,
+        "244": 0,
+        "247": 0,
+        "248": 0
+      },
+      "citepages": {
+        "240": 21,
+        "241": 23,
+        "242": 23,
+        "243": 22,
+        "244": 7,
+        "247": 7,
+        "248": 1
+      },
+      "newly_cited": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        247,
+        248
+      ],
+      "refs": 104,
+      "primary": 0,
+      "alt": 104,
+      "questions": 312,
+      "review": 7
+    },
+    {
+      "book": "OMSU63500",
+      "issue": "B3",
+      "hash": "38570eeaad02bdf1b60e62bb67e329e3ff3ec6eb720950feda3556e0a320c426",
+      "source_id": "SRC-JD-OMSU63500-B3-EU",
+      "pages": 332,
+      "before": {
+        "281": 0,
+        "282": 0,
+        "283": 0,
+        "284": 0,
+        "285": 0,
+        "288": 0,
+        "289": 0
+      },
+      "citepages": {
+        "281": 21,
+        "282": 23,
+        "283": 20,
+        "284": 23,
+        "285": 8,
+        "288": 4,
+        "289": 1
+      },
+      "newly_cited": [
+        281,
+        282,
+        283,
+        284,
+        285,
+        288,
+        289
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 400,
+      "review": 7
+    },
+    {
+      "book": "OMSU64425",
+      "issue": "F3",
+      "hash": "d25d109905a5336c58073d4a04bc61f4df4a15e20863d1756d575252e57fb944",
+      "source_id": "SRC-JD-OMSU64425-F3-NA",
+      "pages": 316,
+      "before": {
+        "260": 0,
+        "261": 0,
+        "262": 0,
+        "263": 0,
+        "264": 0,
+        "267": 0,
+        "268": 0
+      },
+      "citepages": {
+        "260": 21,
+        "261": 23,
+        "262": 20,
+        "263": 23,
+        "264": 8,
+        "267": 4,
+        "268": 1
+      },
+      "newly_cited": [
+        260,
+        261,
+        262,
+        263,
+        264,
+        267,
+        268
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU64465",
+      "issue": "B2",
+      "hash": "9cc68191ac6190cbaec86957b02536834314b7610f78ad0d65483009112be0bc",
+      "source_id": "SRC-JD-OMSU64465-B2-NA",
+      "pages": 276,
+      "before": {
+        "223": 0,
+        "224": 0,
+        "225": 0,
+        "226": 0,
+        "227": 0,
+        "228": 0
+      },
+      "citepages": {
+        "223": 21,
+        "224": 23,
+        "225": 20,
+        "226": 23,
+        "227": 12,
+        "228": 1
+      },
+      "newly_cited": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 300,
+      "review": 6
+    },
+    {
+      "book": "OMSU64760",
+      "issue": "B2",
+      "hash": "3967c97deaa25362f8515c030d10a8455b02e5190476e21ee1f52ef88a1864e4",
+      "source_id": "SRC-JD-OMSU64760-B2-NA",
+      "pages": 356,
+      "before": {
+        "297": 0,
+        "298": 0,
+        "299": 0,
+        "300": 0,
+        "301": 0,
+        "304": 0,
+        "305": 0
+      },
+      "citepages": {
+        "297": 21,
+        "298": 23,
+        "299": 20,
+        "300": 23,
+        "301": 8,
+        "304": 4,
+        "305": 1
+      },
+      "newly_cited": [
+        297,
+        298,
+        299,
+        300,
+        301,
+        304,
+        305
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU64775",
+      "issue": "B2",
+      "hash": "4c44ade156060bad63ea9624d7bc2250da463fe8ba9e1dc10bab887975938f48",
+      "source_id": "SRC-JD-OMSU64775-B2-NA",
+      "pages": 348,
+      "before": {
+        "297": 0,
+        "298": 0,
+        "299": 0,
+        "300": 0,
+        "301": 0,
+        "304": 0,
+        "305": 0
+      },
+      "citepages": {
+        "297": 21,
+        "298": 23,
+        "299": 20,
+        "300": 23,
+        "301": 8,
+        "304": 4,
+        "305": 1
+      },
+      "newly_cited": [
+        297,
+        298,
+        299,
+        300,
+        301,
+        304,
+        305
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMSU65846",
+      "issue": "B2",
+      "hash": "414edfad77975b4d86a6acc545e47935cc72266fb7ccf84a56ffe8934a18e80f",
+      "source_id": "SRC-JD-OMSU65846-B2-AR",
+      "pages": 252,
+      "before": {
+        "206": 0,
+        "207": 0,
+        "208": 0,
+        "209": 0,
+        "212": 0,
+        "213": 0
+      },
+      "citepages": {
+        "206": 10,
+        "207": 22,
+        "208": 21,
+        "209": 12,
+        "212": 2,
+        "213": 12
+      },
+      "newly_cited": [
+        206,
+        207,
+        208,
+        209,
+        212,
+        213
+      ],
+      "refs": 79,
+      "primary": 0,
+      "alt": 79,
+      "questions": 316,
+      "review": 6
+    },
+    {
+      "book": "OMSU65868",
+      "issue": "C2",
+      "hash": "5952b2031a87de4dbff683e1e64b21a18c24579f85f6afd7807b459e0e82019d",
+      "source_id": "SRC-JD-OMSU65868-C2-AR",
+      "pages": 276,
+      "before": {
+        "228": 0,
+        "229": 0,
+        "230": 0,
+        "231": 0
+      },
+      "citepages": {
+        "228": 22,
+        "229": 14,
+        "230": 20,
+        "231": 12
+      },
+      "newly_cited": [
+        228,
+        229,
+        230,
+        231
+      ],
+      "refs": 68,
+      "primary": 0,
+      "alt": 68,
+      "questions": 340,
+      "review": 4
+    },
+    {
+      "book": "OMSU65872",
+      "issue": "C2",
+      "hash": "05109eb9e78a0373e23375d3c71f5f2a72cbdf98c8edeeb18bff8dfff2346dd2",
+      "source_id": "SRC-JD-OMSU65872-C2-NA",
+      "pages": 288,
+      "before": {
+        "227": 0,
+        "228": 0,
+        "229": 0,
+        "230": 0,
+        "231": 0,
+        "235": 0,
+        "236": 0
+      },
+      "citepages": {
+        "227": 20,
+        "228": 24,
+        "229": 22,
+        "230": 18,
+        "231": 15,
+        "235": 1,
+        "236": 4
+      },
+      "newly_cited": [
+        227,
+        228,
+        229,
+        230,
+        231,
+        235,
+        236
+      ],
+      "refs": 104,
+      "primary": 6,
+      "alt": 98,
+      "questions": 416,
+      "review": 7
+    },
+    {
+      "book": "OMSU71401",
+      "issue": "D6",
+      "hash": "8f052549914a7c5f248735556ccae21a2b3c54f51bb1f7a1128f987be1ef3691",
+      "source_id": "SRC-JD-OMSU71401-D6-NA",
+      "pages": 188,
+      "before": {
+        "158": 0,
+        "159": 0,
+        "160": 0
+      },
+      "citepages": {
+        "158": 19,
+        "159": 12,
+        "160": 11
+      },
+      "newly_cited": [
+        158,
+        159,
+        160
+      ],
+      "refs": 42,
+      "primary": 0,
+      "alt": 42,
+      "questions": 84,
+      "review": 3
+    },
+    {
+      "book": "OMTA17289",
+      "issue": "H0",
+      "hash": "5f844359e785e2efa00f0e51c4b00dd063564ac9be8cd0bc6966507c79ecffa4",
+      "source_id": "SRC-JD-OMTA17289-H0-NA",
+      "pages": 476,
+      "before": {
+        "419": 0,
+        "420": 0,
+        "421": 0,
+        "422": 0,
+        "427": 0
+      },
+      "citepages": {
+        "419": 18,
+        "420": 6,
+        "421": 18,
+        "422": 5,
+        "427": 10
+      },
+      "newly_cited": [
+        419,
+        420,
+        421,
+        422,
+        427
+      ],
+      "refs": 57,
+      "primary": 23,
+      "alt": 34,
+      "questions": 456,
+      "review": 5
+    },
+    {
+      "book": "OMTA17292",
+      "issue": "H0",
+      "hash": "dcebdc361d8ee700f0d910f8433c5fc2853e09bf6bc21b6ce10166e562afbf84",
+      "source_id": "SRC-JD-OMTA17292-H0-EXPORT",
+      "pages": 480,
+      "before": {
+        "429": 0,
+        "430": 0,
+        "431": 0,
+        "432": 0,
+        "437": 0
+      },
+      "citepages": {
+        "429": 18,
+        "430": 6,
+        "431": 18,
+        "432": 5,
+        "437": 10
+      },
+      "newly_cited": [
+        429,
+        430,
+        431,
+        432,
+        437
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 456,
+      "review": 5
+    },
+    {
+      "book": "OMTA17295",
+      "issue": "H0",
+      "hash": "d9577f7fb0fda22eb33f501cc5493c903eb664b5173700b4109e0c562006c946",
+      "source_id": "SRC-JD-OMTA17295-H0-EU",
+      "pages": 476,
+      "before": {
+        "427": 0,
+        "428": 0,
+        "429": 0,
+        "430": 0,
+        "435": 0
+      },
+      "citepages": {
+        "427": 18,
+        "428": 6,
+        "429": 18,
+        "430": 5,
+        "435": 10
+      },
+      "newly_cited": [
+        427,
+        428,
+        429,
+        430,
+        435
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 399,
+      "review": 5
+    },
+    {
+      "book": "OMTA21460",
+      "issue": "03SEP2026",
+      "hash": "7e296bb2c470eb273fa7e6cff429106d4ffd5ecf6b598f8230c6358618551e13",
+      "source_id": "SRC-JD-OMTA21460-03SEP2026-NA",
+      "pages": 362,
+      "before": {
+        "295": 0,
+        "296": 0,
+        "297": 0,
+        "298": 0,
+        "306": 0
+      },
+      "citepages": {
+        "295": 19,
+        "296": 17,
+        "297": 19,
+        "298": 10,
+        "306": 10
+      },
+      "newly_cited": [
+        295,
+        296,
+        297,
+        298,
+        306
+      ],
+      "refs": 75,
+      "primary": 0,
+      "alt": 75,
+      "questions": 300,
+      "review": 5
+    },
+    {
+      "book": "OMTA22619",
+      "issue": "G1",
+      "hash": "23724631822312d07deb5f035c75df14312d42b911638baba0487f7cfa35a704",
+      "source_id": "SRC-JD-OMTA22619-G1-NA",
+      "pages": 476,
+      "before": {
+        "417": 0,
+        "418": 0,
+        "419": 0,
+        "420": 0,
+        "425": 0
+      },
+      "citepages": {
+        "417": 18,
+        "418": 6,
+        "419": 18,
+        "420": 5,
+        "425": 10
+      },
+      "newly_cited": [
+        417,
+        418,
+        419,
+        420,
+        425
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 456,
+      "review": 5
+    },
+    {
+      "book": "OMTA22621",
+      "issue": "G1",
+      "hash": "b020f0dc037733f88411efc9a2b06fd5f1fda957ba4af9b6a6eb3087fdda3ebb",
+      "source_id": "SRC-JD-OMTA22621-G1-EU",
+      "pages": 476,
+      "before": {
+        "424": 0,
+        "425": 0,
+        "426": 0,
+        "427": 0,
+        "432": 0
+      },
+      "citepages": {
+        "424": 18,
+        "425": 6,
+        "426": 18,
+        "427": 5,
+        "432": 10
+      },
+      "newly_cited": [
+        424,
+        425,
+        426,
+        427,
+        432
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 399,
+      "review": 5
+    },
+    {
+      "book": "OMTA22622",
+      "issue": "G1",
+      "hash": "0ffd347e376b8a8180b4b62b98e239c5ed0af79913e356202d3e6501949fa48f",
+      "source_id": "SRC-JD-OMTA22622-G1-EXPORT",
+      "pages": 476,
+      "before": {
+        "425": 0,
+        "426": 0,
+        "427": 0,
+        "428": 0,
+        "433": 0
+      },
+      "citepages": {
+        "425": 18,
+        "426": 6,
+        "427": 18,
+        "428": 5,
+        "433": 10
+      },
+      "newly_cited": [
+        425,
+        426,
+        427,
+        428,
+        433
+      ],
+      "refs": 57,
+      "primary": 0,
+      "alt": 57,
+      "questions": 456,
+      "review": 5
+    },
+    {
+      "book": "OMTA30299",
+      "issue": "15OCT2026",
+      "hash": "326c32a090de9100a9a0b763d3559caf0e411464c4eb18235e3b2311f20ed39a",
+      "source_id": "SRC-JD-OMTA30299-15OCT2026-EXPORT",
+      "pages": 308,
+      "before": {
+        "190": 0,
+        "191": 0,
+        "192": 0,
+        "193": 0,
+        "194": 0,
+        "195": 0,
+        "196": 0,
+        "200": 0,
+        "201": 0
+      },
+      "citepages": {
+        "190": 12,
+        "191": 11,
+        "192": 6,
+        "193": 9,
+        "194": 2,
+        "195": 9,
+        "196": 10,
+        "200": 7,
+        "201": 16
+      },
+      "newly_cited": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        200,
+        201
+      ],
+      "refs": 82,
+      "primary": 45,
+      "alt": 37,
+      "questions": 574,
+      "review": 9
+    },
+    {
+      "book": "OMTA30319",
+      "issue": "15OCT2026",
+      "hash": "eae0a168920d658894369bcfec40be894cf7f8cb862ae6fabc3b26778304b9d1",
+      "source_id": "SRC-JD-OMTA30319-15OCT2026-EXPORT",
+      "pages": 220,
+      "before": {
+        "183": 0,
+        "184": 0,
+        "185": 0,
+        "186": 0,
+        "189": 0,
+        "190": 0
+      },
+      "citepages": {
+        "183": 13,
+        "184": 21,
+        "185": 23,
+        "186": 13,
+        "189": 8,
+        "190": 5
+      },
+      "newly_cited": [
+        183,
+        184,
+        185,
+        186,
+        189,
+        190
+      ],
+      "refs": 83,
+      "primary": 9,
+      "alt": 74,
+      "questions": 581,
+      "review": 6
+    },
+    {
+      "book": "OMTR111935",
+      "issue": "C1",
+      "hash": "11d5bb22cf47831fd16223bc550db3240afd141bf3150e6db76fdebae18fdc7c",
+      "source_id": "SRC-JD-OMTR111935-C1-AU",
+      "pages": 164,
+      "before": {
+        "135": 0,
+        "136": 0,
+        "137": 0,
+        "138": 0,
+        "139": 0
+      },
+      "citepages": {
+        "135": 1,
+        "136": 9,
+        "137": 13,
+        "138": 15,
+        "139": 14
+      },
+      "newly_cited": [
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "refs": 52,
+      "primary": 6,
+      "alt": 46,
+      "questions": 104,
+      "review": 5
+    },
+    {
+      "book": "OMTR111942",
+      "issue": "I0",
+      "hash": "633da7996edec1c6202200ea4d6a85720ca472fc77c8bdd4fcc2823a82683623",
+      "source_id": "SRC-JD-OMTR111942-I0-EU",
+      "pages": 156,
+      "before": {
+        "126": 0,
+        "127": 0,
+        "128": 0,
+        "129": 0
+      },
+      "citepages": {
+        "126": 19,
+        "127": 13,
+        "128": 14,
+        "129": 13
+      },
+      "newly_cited": [
+        126,
+        127,
+        128,
+        129
+      ],
+      "refs": 59,
+      "primary": 0,
+      "alt": 59,
+      "questions": 118,
+      "review": 4
+    },
+    {
+      "book": "OMTR117503",
+      "issue": "I0",
+      "hash": "58fef1ce8cce0763806aa183ba1bb3f5a38f32db6fdd6ec45bbe59e7cfdb9c3a",
+      "source_id": "SRC-JD-OMTR117503-I0-EU",
+      "pages": 152,
+      "before": {
+        "127": 0,
+        "128": 0,
+        "129": 0,
+        "130": 0
+      },
+      "citepages": {
+        "127": 19,
+        "128": 13,
+        "129": 15,
+        "130": 13
+      },
+      "newly_cited": [
+        127,
+        128,
+        129,
+        130
+      ],
+      "refs": 60,
+      "primary": 0,
+      "alt": 60,
+      "questions": 60,
+      "review": 4
+    },
+    {
+      "book": "OMTR122856",
+      "issue": "E2",
+      "hash": "8f6abea49fa6ca74d7d3afd203e4c2bb23c6420a90d8b5f89fe3ff8be6bd4d58",
+      "source_id": "SRC-JD-OMTR122856-E2-EU",
+      "pages": 156,
+      "before": {
+        "129": 0,
+        "130": 0,
+        "131": 0,
+        "132": 0
+      },
+      "citepages": {
+        "129": 19,
+        "130": 13,
+        "131": 15,
+        "132": 13
+      },
+      "newly_cited": [
+        129,
+        130,
+        131,
+        132
+      ],
+      "refs": 60,
+      "primary": 0,
+      "alt": 60,
+      "questions": 60,
+      "review": 4
+    },
+    {
+      "book": "OMTR123180",
+      "issue": "G2",
+      "hash": "13143a2cc6ae0c975e44ac2ae547a34f2294539375d3825abaa0254f5f68674b",
+      "source_id": "SRC-JD-OMTR123180-G2-EU",
+      "pages": 164,
+      "before": {
+        "133": 0,
+        "134": 0,
+        "135": 0,
+        "136": 0,
+        "137": 0
+      },
+      "citepages": {
+        "133": 1,
+        "134": 9,
+        "135": 13,
+        "136": 15,
+        "137": 14
+      },
+      "newly_cited": [
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "refs": 52,
+      "primary": 0,
+      "alt": 52,
+      "questions": 104,
+      "review": 5
+    },
+    {
+      "book": "OMTR123267",
+      "issue": "F2",
+      "hash": "8b938bb130821c9c014cd88284129cbcb6fe7adee0827624027aeab6f505b5e3",
+      "source_id": "SRC-JD-OMTR123267-F2-EU",
+      "pages": 156,
+      "before": {
+        "126": 0,
+        "127": 0,
+        "128": 0,
+        "129": 0
+      },
+      "citepages": {
+        "126": 19,
+        "127": 13,
+        "128": 14,
+        "129": 13
+      },
+      "newly_cited": [
+        126,
+        127,
+        128,
+        129
+      ],
+      "refs": 59,
+      "primary": 0,
+      "alt": 59,
+      "questions": 118,
+      "review": 4
+    },
+    {
+      "book": "OMTR123275",
+      "issue": "F2",
+      "hash": "508608047e5aafd11fc518e3087c6e6ecb9e33f48104792fa4a9673b6b9d81e3",
+      "source_id": "SRC-JD-OMTR123275-F2-AU",
+      "pages": 148,
+      "before": {
+        "118": 0,
+        "119": 0,
+        "120": 0,
+        "121": 0,
+        "122": 0
+      },
+      "citepages": {
+        "118": 1,
+        "119": 10,
+        "120": 15,
+        "121": 12,
+        "122": 13
+      },
+      "newly_cited": [
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "refs": 51,
+      "primary": 0,
+      "alt": 51,
+      "questions": 102,
+      "review": 5
+    },
+    {
+      "book": "OMTR124423",
+      "issue": "F3",
+      "hash": "7cb4c0f0166228253a30f822da48d514738c7c395ca9fc4a513a401be4202573",
+      "source_id": "SRC-JD-OMTR124423-F3-NA",
+      "pages": 324,
+      "before": {
+        "266": 0,
+        "267": 0,
+        "268": 0,
+        "269": 0,
+        "270": 0,
+        "273": 0,
+        "274": 0
+      },
+      "citepages": {
+        "266": 21,
+        "267": 23,
+        "268": 20,
+        "269": 23,
+        "270": 8,
+        "273": 4,
+        "274": 1
+      },
+      "newly_cited": [
+        266,
+        267,
+        268,
+        269,
+        270,
+        273,
+        274
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 400,
+      "review": 7
+    },
+    {
+      "book": "OMTR125908",
+      "issue": "K3",
+      "hash": "4207cfd6391f653ac1279d4618e5daa2e210a31052c054b0bc17e60baa7c9963",
+      "source_id": "SRC-JD-OMTR125908-K3-EU",
+      "pages": 296,
+      "before": {
+        "244": 0,
+        "245": 0,
+        "246": 0,
+        "247": 0,
+        "248": 0,
+        "251": 0,
+        "252": 0
+      },
+      "citepages": {
+        "244": 21,
+        "245": 23,
+        "246": 20,
+        "247": 23,
+        "248": 8,
+        "251": 4,
+        "252": 1
+      },
+      "newly_cited": [
+        244,
+        245,
+        246,
+        247,
+        248,
+        251,
+        252
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 300,
+      "review": 7
+    },
+    {
+      "book": "OMTR129310",
+      "issue": "G5",
+      "hash": "62b00211ea670073625304cfba1ea50bbd9120aea9c56b427c6a2979217b4cf2",
+      "source_id": "SRC-JD-OMTR129310-G5-NA",
+      "pages": 328,
+      "before": {
+        "271": 0,
+        "272": 0,
+        "273": 0,
+        "274": 0,
+        "275": 0,
+        "278": 0,
+        "279": 0
+      },
+      "citepages": {
+        "271": 21,
+        "272": 23,
+        "273": 20,
+        "274": 23,
+        "275": 8,
+        "278": 4,
+        "279": 1
+      },
+      "newly_cited": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        278,
+        279
+      ],
+      "refs": 100,
+      "primary": 0,
+      "alt": 100,
+      "questions": 500,
+      "review": 7
+    },
+    {
+      "book": "OMTR132545",
+      "issue": "09NOV2026",
+      "hash": "900228d363de8d4ae7aa9870a5c0d7c1abc781a0cd8f6529b3b1a1f0826a92f9",
+      "source_id": "SRC-JD-OMTR132545-09NOV2026-SA",
+      "pages": 296,
+      "before": {
+        "245": 0,
+        "246": 0,
+        "247": 0,
+        "248": 0,
+        "252": 0,
+        "253": 0
+      },
+      "citepages": {
+        "245": 12,
+        "246": 13,
+        "247": 19,
+        "248": 15,
+        "252": 3,
+        "253": 6
+      },
+      "newly_cited": [
+        245,
+        246,
+        247,
+        248,
+        252,
+        253
+      ],
+      "refs": 68,
+      "primary": 16,
+      "alt": 52,
+      "questions": 340,
+      "review": 6
+    },
+    {
+      "book": "OMTR133472",
+      "issue": "E6",
+      "hash": "060bc9309369aa9ab279d29943dff8064fa86e0bf05759a58f3a363cc46b1f26",
+      "source_id": "SRC-JD-OMTR133472-E6-SA",
+      "pages": 332,
+      "before": {
+        "284": 0,
+        "285": 0,
+        "286": 0,
+        "287": 0,
+        "292": 0,
+        "293": 0
+      },
+      "citepages": {
+        "284": 15,
+        "285": 14,
+        "286": 20,
+        "287": 15,
+        "292": 3,
+        "293": 6
+      },
+      "newly_cited": [
+        284,
+        285,
+        286,
+        287,
+        292,
+        293
+      ],
+      "refs": 73,
+      "primary": 5,
+      "alt": 68,
+      "questions": 365,
+      "review": 6
+    },
+    {
+      "book": "OMTR134964",
+      "issue": "F3",
+      "hash": "6118fc63b37b5d52af9c1cc6913ca85f059853790e482fd7dfa9d9b6504b6d30",
+      "source_id": "SRC-JD-OMTR134964-F3-MX",
+      "pages": 292,
+      "before": {
+        "242": 0,
+        "243": 0,
+        "244": 0,
+        "245": 0
+      },
+      "citepages": {
+        "242": 22,
+        "243": 14,
+        "244": 20,
+        "245": 12
+      },
+      "newly_cited": [
+        242,
+        243,
+        244,
+        245
+      ],
+      "refs": 68,
+      "primary": 2,
+      "alt": 66,
+      "questions": 408,
+      "review": 4
+    },
+    {
+      "book": "OMTR134974",
+      "issue": "F3",
+      "hash": "1369beaac0a1e5f281cb2ca95a4f095f87e2d88eb5ba119d6f95bd23d4646f09",
+      "source_id": "SRC-JD-OMTR134974-F3-AR",
+      "pages": 284,
+      "before": {
+        "235": 0,
+        "236": 0,
+        "237": 0,
+        "238": 0
+      },
+      "citepages": {
+        "235": 22,
+        "236": 14,
+        "237": 20,
+        "238": 12
+      },
+      "newly_cited": [
+        235,
+        236,
+        237,
+        238
+      ],
+      "refs": 68,
+      "primary": 0,
+      "alt": 68,
+      "questions": 136,
+      "review": 4
+    },
+    {
+      "book": "OMTR138934",
+      "issue": "I3",
+      "hash": "5cecca8067caab0c4ab8a041488b0b10c47c5479c1457aef64e3b9bc28ecf367",
+      "source_id": "SRC-JD-OMTR138934-I3-NA",
+      "pages": 308,
+      "before": {
+        "244": 0,
+        "245": 0,
+        "246": 0,
+        "247": 0,
+        "248": 0,
+        "251": 0,
+        "252": 0
+      },
+      "citepages": {
+        "244": 21,
+        "245": 23,
+        "246": 23,
+        "247": 22,
+        "248": 7,
+        "251": 7,
+        "252": 1
+      },
+      "newly_cited": [
+        244,
+        245,
+        246,
+        247,
+        248,
+        251,
+        252
+      ],
+      "refs": 104,
+      "primary": 0,
+      "alt": 104,
+      "questions": 312,
+      "review": 7
+    },
+    {
+      "book": "OMTR140005",
+      "issue": "J4",
+      "hash": "13dbbd7bfda008ffc7e3243913824f3ef92b1b4008e30a1ce0b4263f989654c8",
+      "source_id": "SRC-JD-2026R-OMTR140005-J4-EU",
+      "pages": 156,
+      "before": {
+        "131": 0,
+        "132": 0,
+        "133": 0,
+        "134": 0
+      },
+      "citepages": {
+        "131": 19,
+        "132": 13,
+        "133": 15,
+        "134": 13
+      },
+      "newly_cited": [
+        131,
+        132,
+        133,
+        134
+      ],
+      "refs": 60,
+      "primary": 0,
+      "alt": 60,
+      "questions": 60,
+      "review": 4
+    },
+    {
+      "book": "OMTR144311",
+      "issue": "H5",
+      "hash": "2f96c240943af108ae1f8e30fb3e8d7c25216e1418f7c52209d3430884b5c600",
+      "source_id": "SRC-JD-OMTR144311-H5-EU",
+      "pages": 160,
+      "before": {
+        "132": 0,
+        "133": 0,
+        "134": 0,
+        "135": 0,
+        "136": 0
+      },
+      "citepages": {
+        "132": 15,
+        "133": 8,
+        "134": 17,
+        "135": 10,
+        "136": 4
+      },
+      "newly_cited": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "refs": 54,
+      "primary": 1,
+      "alt": 53,
+      "questions": 108,
+      "review": 5
+    },
+    {
+      "book": "OMTR145064",
+      "issue": "L5",
+      "hash": "0b4bbccc4c06b993b17f887da8781ae54864b42e1edd107ce1165b03dcb61bec",
+      "source_id": "SRC-JD-OMTR145064-L5-EU",
+      "pages": 288,
+      "before": {
+        "234": 0,
+        "235": 0,
+        "236": 0,
+        "237": 0,
+        "242": 0,
+        "243": 0
+      },
+      "citepages": {
+        "234": 9,
+        "235": 20,
+        "236": 15,
+        "237": 18,
+        "242": 3,
+        "243": 8
+      },
+      "newly_cited": [
+        234,
+        235,
+        236,
+        237,
+        242,
+        243
+      ],
+      "refs": 73,
+      "primary": 1,
+      "alt": 72,
+      "questions": 146,
+      "review": 6
+    },
+    {
+      "book": "OMTR146284",
+      "issue": "F6",
+      "hash": "6271cc021cdd7cfe05dea86c2e17b655e400763e1cf780cc65bc04713ebd947c",
+      "source_id": "SRC-JD-OMTR146284-F6-NA",
+      "pages": 176,
+      "before": {
+        "147": 0,
+        "148": 0,
+        "149": 0,
+        "150": 0
+      },
+      "citepages": {
+        "147": 18,
+        "148": 10,
+        "149": 16,
+        "150": 10
+      },
+      "newly_cited": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "refs": 54,
+      "primary": 0,
+      "alt": 54,
+      "questions": 108,
+      "review": 4
+    },
+    {
+      "book": "OMTR146366",
+      "issue": "F6",
+      "hash": "6e1b2f58bbfa2ac0c1deca43d4fe74c3c91b97cbca13ab937a40e50213ec7ace",
+      "source_id": "SRC-JD-OMTR146366-F6-NA",
+      "pages": 172,
+      "before": {
+        "144": 0,
+        "145": 0,
+        "146": 0,
+        "147": 0
+      },
+      "citepages": {
+        "144": 18,
+        "145": 10,
+        "146": 16,
+        "147": 10
+      },
+      "newly_cited": [
+        144,
+        145,
+        146,
+        147
+      ],
+      "refs": 54,
+      "primary": 0,
+      "alt": 54,
+      "questions": 54,
+      "review": 4
+    },
+    {
+      "book": "OMTR146860",
+      "issue": "E6",
+      "hash": "326ded3952dcdafa5952c959ea58afb422a443f045b707a6615ff7ffd41d262d",
+      "source_id": "SRC-JD-OMTR146860-E6-SA",
+      "pages": 416,
+      "before": {
+        "360": 0,
+        "361": 0,
+        "362": 0,
+        "363": 0,
+        "368": 0,
+        "369": 0
+      },
+      "citepages": {
+        "360": 18,
+        "361": 6,
+        "362": 18,
+        "363": 6,
+        "368": 8,
+        "369": 5
+      },
+      "newly_cited": [
+        360,
+        361,
+        362,
+        363,
+        368,
+        369
+      ],
+      "refs": 61,
+      "primary": 4,
+      "alt": 57,
+      "questions": 427,
+      "review": 6
+    },
+    {
+      "book": "OMTR151712",
+      "issue": "L5",
+      "hash": "8adbc2b15baefc0c8a4ddbc4379289022015acf84c97d59d63677867cc71d5cf",
+      "source_id": "SRC-JD-OMTR151712-L5-AU",
+      "pages": 400,
+      "before": {
+        "341": 0,
+        "342": 0,
+        "343": 0,
+        "344": 0,
+        "345": 0,
+        "349": 0,
+        "350": 0
+      },
+      "citepages": {
+        "341": 19,
+        "342": 20,
+        "343": 16,
+        "344": 13,
+        "345": 18,
+        "349": 3,
+        "350": 1
+      },
+      "newly_cited": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        349,
+        350
+      ],
+      "refs": 90,
+      "primary": 13,
+      "alt": 77,
+      "questions": 630,
+      "review": 7
+    },
+    {
+      "book": "OMTR153518",
+      "issue": "A6",
+      "hash": "3b509bd7990022d0b609e3a2ff933e035423e393c434afcb268a32df5601d98d",
+      "source_id": "SRC-JD-OMTR153518-A6-NA",
+      "pages": 272,
+      "before": {
+        "224": 0,
+        "225": 0,
+        "226": 0,
+        "227": 0,
+        "228": 0,
+        "229": 0,
+        "230": 0
+      },
+      "citepages": {
+        "224": 20,
+        "225": 21,
+        "226": 16,
+        "227": 13,
+        "228": 19,
+        "229": 4,
+        "230": 1
+      },
+      "newly_cited": [
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "refs": 94,
+      "primary": 0,
+      "alt": 94,
+      "questions": 282,
+      "review": 7
+    },
+    {
+      "book": "OMTR153525",
+      "issue": "A6",
+      "hash": "5733af9605c8fb4fe6e9ae3d45a917a43684b495d0e6cb7eccd0c9348b8ff738",
+      "source_id": "SRC-JD-OMTR153525-A6-NA",
+      "pages": 284,
+      "before": {
+        "229": 0,
+        "230": 0,
+        "231": 0,
+        "232": 0,
+        "233": 0,
+        "234": 0,
+        "238": 0,
+        "239": 0
+      },
+      "citepages": {
+        "229": 19,
+        "230": 19,
+        "231": 17,
+        "232": 18,
+        "233": 14,
+        "234": 5,
+        "238": 4,
+        "239": 1
+      },
+      "newly_cited": [
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        238,
+        239
+      ],
+      "refs": 97,
+      "primary": 1,
+      "alt": 96,
+      "questions": 388,
+      "review": 8
+    },
+    {
+      "book": "OMTR153655",
+      "issue": "F6",
+      "hash": "146892e6e791bdbec8f11d3c0288828a78bc41c0cc809ef238c554b82c12393d",
+      "source_id": "SRC-JD-OMTR153655-F6-NA",
+      "pages": 164,
+      "before": {
+        "135": 0,
+        "136": 0,
+        "137": 0,
+        "138": 0,
+        "139": 0
+      },
+      "citepages": {
+        "135": 10,
+        "136": 6,
+        "137": 14,
+        "138": 8,
+        "139": 4
+      },
+      "newly_cited": [
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "refs": 42,
+      "primary": 7,
+      "alt": 35,
+      "questions": 126,
+      "review": 5
+    },
+    {
+      "book": "OMTR159839",
+      "issue": "10SEP2026",
+      "hash": "d8ba2ed25bdcccb9b05c4c64d155316d70311690c5a768e35b40b8a4f3dc891a",
+      "source_id": "SRC-JD-OMTR159839-10SEP2026-NA",
+      "pages": 316,
+      "before": {
+        "261": 0,
+        "262": 0,
+        "263": 0,
+        "264": 0,
+        "265": 0,
+        "269": 0,
+        "270": 0
+      },
+      "citepages": {
+        "261": 20,
+        "262": 21,
+        "263": 16,
+        "264": 13,
+        "265": 19,
+        "269": 4,
+        "270": 1
+      },
+      "newly_cited": [
+        261,
+        262,
+        263,
+        264,
+        265,
+        269,
+        270
+      ],
+      "refs": 94,
+      "primary": 0,
+      "alt": 94,
+      "questions": 282,
+      "review": 7
+    }
+  ],
+  "formal_before": 263040,
+  "formal_after": 263405,
+  "independent": 365,
+  "alternate": 11348,
+  "reference_pages": 856,
+  "full_pages": 0,
+  "first_citations_after": 44716,
+  "head": "9430b3717aa227937a6683e03d0e7d910484a9ad",
+  "base_tree": "990902712a4c46bba4d06add76765183512071a9",
+  "applicability_checks": {
+    "unit_passed": 77,
+    "failed": 0,
+    "guards_passed": 1369
+  },
+  "kb_version": "2026.12.364",
+  "snapshot_sha256": "00c09e229cccd7cd4f290c882afe0996ea2151a159a1a179523021a26b318b15",
+  "graph": {
+    "sha256": "60fd4fdd5e6dbb4e32945a8ab00c53b77f377fb93ba204b3646a1daddc412e4a",
+    "nodes": 499033,
+    "links": 1739297,
+    "primary_and_secondary_evidence": 11713,
+    "entries": 365,
+    "checked_catalog_links": 49560,
+    "confirmed_exclusion": true
+  },
+  "automatic_review": "通过",
+  "agent": {
+    "mode": "auto",
+    "calls": 0,
+    "queries": 3273,
+    "pairs": 812,
+    "guards": 1369,
+    "guard_misses": 0,
+    "views": 11713,
+    "failed": 0,
+    "max": 2221,
+    "groups": 23,
+    "sets": 2656,
+    "aliases": 252,
+    "factor": 365,
+    "n": 11713,
+    "entries": 365,
+    "books": 190,
+    "models": 49560,
+    "sha256": "b8385542dedc19b3290dc095dda87affd76402db1a823f83ee9e7282bbe5fc8a"
+  },
+  "validation": {
+    "sources": 659,
+    "errors": 0,
+    "warnings": 7048,
+    "new_warnings": 248
+  },
+  "files": {
+    "分册对照.jsonl": "23c6db6a066ec2e274288e8c37563fe84d662f782b1ff25a0b1d5768bc7dd771",
+    "原件选页.jsonl": "07c2b43f50830870812fed98b4a5b0b88d69f397000892c5b9b11bc4b46d3a74",
+    "同册同义.jsonl": "56cd1e09ca9b79327183fea4171d8d3ad839a390cb6ef68f03a3cc601d4e585d",
+    "图像核查.jsonl": "b243f9dde072a9363d3ad3a9a890318e36520e560765be28fbae2447e1cc8885",
+    "排查复核.jsonl": "32d0fb0c767437da4ff4cc127397a8398c76fc9cfe02569ff31ffbb5bf4d742a",
+    "暂缓.jsonl": "7d1c2db651ec157f8cc43d14353c8dac3890ff3a6ac8be0b2c3b41d9a36e3b18"
+  },
+  "code": {
+    "scripts/lib/export-compiled-retrieval.ts": "7bf9a6f2069a79b531b803dac0b93ad8083b4947a934a8a8d8e8e2cf04448b16",
+    "scripts/run-tests.mjs": "4c63cd17df4bab7ade4d3ce0fcbcca89838a825a86506a07f577e5c9f3b16ee6",
+    "server/diagnosis/engine-inquiry.ts": "48123e57fb4322a43afc9873dce168a3a125b27102f93606e7f830f302b38e8d",
+    "server/diagnosis/service.ts": "507de9174027d600ca20e5f8a6a015f0d388e3e0e9a6fbbf63a0e760c661b23a",
+    "server/diagnosis/symptom-table.ts": "22d16f9c43bdfad6db851c7d6f66531ee925b430ced843709c1725e9e9f39756",
+    "server/knowledge/engine-trouble.ts": "9ee516a22ec772cd23b5b54bab2e230cdf6ba072c10fb17558c59aa327f56cef",
+    "server/knowledge/retriever.ts": "4b6b4b9f5082c7933db398d705d5e117df3cae6c0ab2f782721368879fb8e379",
+    "server/knowledge/tyre-lookup.ts": "a1917559a8123d87e2abcb866acf39d0db8f79a48a61dec4a92eaa225c2985a4",
+    "shared/compiled-retrieval.ts": "ed01b37add8e211284c785cf8897d6b49598aecbb02cd6d7490658a08717a719",
+    "src/dev-preview/compiled-retrieval.ts": "4293de1a74cda1abc928242d42057dd47bd19a1abe0fa4ef406415b8057ccb1c",
+    "tests/compiled-retrieval.test.ts": "1b33b36dbecf55ae1d881e7e20c5698691dc5b4e05c191c1ec35bb93dde10de4",
+    "tests/knowledge-engine-trouble.test.ts": "ec412921616cc7d74468eedd8cd9cfcdc562e88cde5d3cec7ad87e76867b2403",
+    "tests/manual-reader-runner.test.mjs": "2631286318257334fe10f973a4610ecb00dedf4e04c5dfe2573c45e8ec707606"
+  },
+  "browser": {
+    "n": 2164,
+    "modes": [
+      "knowledge_only",
+      "auto"
+    ],
+    "per_mode": {
+      "lookups": 812,
+      "guards": 230,
+      "followups": 40
+    },
+    "models": 285,
+    "manuals": 190,
+    "external": 0,
+    "failed": 0
+  },
+  "volume": {
+    "independent": 365,
+    "references": 11713,
+    "model_hits": 49560,
+    "queries": 11713,
+    "model_queries": 49560,
+    "alternate": 11348,
+    "engine": 281,
+    "electrical": 84,
+    "books": 190,
+    "models": 285,
+    "pairs": 812,
+    "main_books": 42,
+    "pages": 856,
+    "sets": 2656
+  }
+}

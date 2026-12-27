@@ -1,6 +1,6 @@
 import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
-import { tmpdir } from 'node:os';
+import { availableParallelism, tmpdir, totalmem } from 'node:os';
 import { batchReaders, calculationReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
 import { isMain, main, rootDir, run } from './lib/process.mjs';
 
@@ -27,6 +27,17 @@ export function scheduleWorkers(workers) {
   return workers.map(file => early.get(file) ?? file);
 }
 
+// Full archive tests allocate many short-lived objects while verifying
+// each independent generation. Leave small machines, user heap settings,
+// coverage and isolated runs alone. This changes neither test selection
+// nor the number of workers, their deadlines or their old-space limits.
+export function testHeapOptions({ ci, bytes, cores, flags, coverage, isolated }) {
+  const workers = Math.max(1, cores - 1);
+  if (!ci || isolated || coverage || /(?:max[-_](?:semi|old)[-_]space[-_]size|test[-_]coverage)/.test(flags)) return [];
+  if (bytes < Math.max(10, 5 * workers) * 1024 ** 3) return [];
+  return ['--max-semi-space-size=32'];
+}
+
 export function runTests({ isolated = false } = {}) {
   const testsDir = path.join(rootDir, 'tests');
   const files = readdirSync(testsDir, { withFileTypes: true })
@@ -39,7 +50,16 @@ export function runTests({ isolated = false } = {}) {
     ? ['--test-reporter=spec', '--test-reporter-destination=stdout',
       '--test-reporter=./scripts/lib/github-test-summary.mjs', '--test-reporter-destination=stdout'] : [];
   const workers = testWorkers(files, isolated);
-  const args = ['--import', 'tsx', '--test', ...reporters, ...(isolated ? workers : scheduleWorkers(workers))];
+  const memory = totalmem();
+  const heap = testHeapOptions({
+    ci: process.env.GITHUB_ACTIONS === 'true',
+    bytes: Math.min(memory, process.constrainedMemory?.() || memory),
+    cores: availableParallelism(),
+    flags: [process.env.NODE_OPTIONS, ...process.execArgv].join(' '),
+    coverage: !!process.env.NODE_V8_COVERAGE,
+    isolated,
+  });
+  const args = [...heap, '--import', 'tsx', '--test', ...reporters, ...(isolated ? workers : scheduleWorkers(workers))];
   // Each worker still has a fresh heap and module graph. Share only V8's
   // compiled code within this run, and leave coverage instrumentation alone.
   if (process.env.NODE_COMPILE_CACHE || process.env.NODE_DISABLE_COMPILE_CACHE ||

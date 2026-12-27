@@ -155,7 +155,7 @@ export function controllerParts(data: CompiledRetrieval, scope: Pick<ResolvedSco
   return modelParts(data, scope.models[0], data.tableRows[key]);
 }
 
-function modelParts(data: CompiledRetrieval, model: string, ids?: number[]) {
+export function modelParts(data: CompiledRetrieval, model: string, ids?: number[]) {
   if (!Array.isArray(ids) || !ids.length || ids.some((i, at) =>
     !Number.isSafeInteger(i) || !data.ranges[i] || at && i <= ids[at - 1])) return;
   const candidates = ids.filter(i => data.ranges[i].models.includes(model));

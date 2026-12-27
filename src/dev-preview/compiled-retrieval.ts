@@ -1,3 +1,5 @@
+import { standaloneTyreField } from '../../server/knowledge/tyre-lookup';
+import { engineRequest } from '../../server/knowledge/engine-trouble';
 import { wheelTableSubjects } from '../../server/knowledge/wheel-table';
 import { figureLabelQuery } from '../../server/knowledge/figure-legend';
 import { readRetrievalDirectory, readRetrievalManifest } from '../../shared/retrieval-manifest';
@@ -5,9 +7,9 @@ import { rimTreadSubjects } from '../../server/knowledge/rim-tread';
 import { axleSubjects } from '../../server/knowledge/axle-chart';
 import { sriSpeedSubjects } from '../../server/knowledge/sri-speed';
 import { requestedFaultCodes, asksForPrintedFaultCodeComparison } from '../../server/knowledge/fault-codes';
-import { compiledReader, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
+import { compiledReader, modelParts, controllerParts, figureParts, relevantParts, tableParts, type CompiledRetrieval } from '../../shared/compiled-retrieval';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
-import { archiveApplicability, configureModelVocabulary, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
+import { archiveApplicability, configureModelVocabulary, queryWithoutIdentity, requestedEntryIds, resolveScope, type RetrievalContext } from '../../server/knowledge/scope';
 import { loadAsset } from '../features/knowledge/view-assets';
 
 let current: RetrievalData | undefined;
@@ -58,6 +60,16 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
         scope.manualNumbers?.length === 1 && scope.manualIssues?.length === 1) {
       const label = !scope.engineModels?.length && figureLabelQuery(query, scope.models[0]);
       if (label) exact = figureParts(data, scope, label);
+      if (!exact && !scope.engineModels?.length && scope.manualNumbers[0] === 'OMRE579770' && scope.manualIssues[0] === 'J5') {
+        // Use the same identity-stripped selector as the canonical ranker.
+        // Incomplete questions, damage, and mixed intents use normal routing.
+        const field = standaloneTyreField(queryWithoutIdentity(query).normalize('NFKC').toLowerCase(), context);
+        if (field) exact = modelParts(data, scope.models[0], data.tableRows[scope.manualNumbers[0] + '｜轮胎表｜' + field]);
+      }
+      if (!exact) {
+        const lookup = engineRequest(query, scope);
+        if (lookup) exact = modelParts(data, scope.models[0], data.tableRows[lookup.number + '｜排查｜' + lookup.subject]);
+      }
       if (!exact && !scope.engineModels?.length) {
         const wheels = wheelTableSubjects(query);
         if (wheels.size === 3) exact = tableParts(data, scope, requested, wheels);
