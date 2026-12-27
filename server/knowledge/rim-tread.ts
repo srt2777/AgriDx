@@ -1,3 +1,4 @@
+import { clusterHint, clusterSubjects } from './rim-cluster';
 import { hasSeries6TableScope, sriEngineDescription, sriModelEngines } from './sri-engines';
 
 /** Spoken ownership and a pause before the version carry no chart values.
@@ -17,6 +18,7 @@ export function rimTreadSubjects(text: string): Set<string> {
   const empty = new Set<string>();
   if (!/轮辋|轮圈|钢圈/.test(text) || !/轮距|前轮距|后轮距/.test(text)) return empty;
   let q = normalizeRimQuestion(text).toLowerCase();
+  if (clusterHint.test(q)) return clusterSubjects(q);
   const take = (pattern: RegExp, key: (x: RegExpExecArray) => string) => {
     const values = new Set([...q.matchAll(pattern)].map(key));
     q = q.replace(pattern, ' ');

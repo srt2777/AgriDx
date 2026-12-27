@@ -1,3 +1,4 @@
+import { clusterBook } from './rim-cluster';
 import { hasIndexedReference, referenceVerification } from './evidence';
 import { customBuildMentioned, matchingCompactEngine } from './compact-pump';
 import { sriModelEngines } from './sri-engines';
@@ -727,6 +728,12 @@ function modelMentions(text: string): ModelMention[] {
     // In a gear label such as 前进B3挡, B3 names the ratio rather than the machine.
     .replace(/((?:前进|倒车|倒退)\s*)((?:[LH]\s*[-‐–]\s*)?[A-D]\s*(?:[1-9]|R))(?=\s*(?:挡|档))/gi,
       (_match, direction: string, gear: string) => direction + ' '.repeat(gear.length))
+    // WF8X1 and L32X1 look like machine families. Only a labelled
+    // arrangement code on a wheel chart is a diagram. Keep bare names,
+    // model labels and unknown suffixes for the ordinary identity check.
+    .replace(/((?:图组|轮辋图号|轮辋组号|图号|rim\s*cluster)\s*[:：]?\s*)((?:WF8|LI16|L32)[x×][1-9])(?![a-z0-9.-]|\s*(?:型|机型|拖拉机|型号|tractor))/gi,
+      (_match, label: string, diagram: string) =>
+        label + (/轮距|轮辋|轮圈|钢圈/i.test(text) ? ' '.repeat(diagram.length) : diagram))
     // In a labeled tire size, the radial notation can overlap a tractor family.
     .replace(/((?:(?:前|后)(?:轮)?胎|轮胎|[前后]轮)\s*(?:规格)?\s*[:：]?\s*)(\d{2}\.\d\s*R\s*[-‐‑–]?\s*\d{2})(?![a-z0-9.])/gi,
       (_match, label: string, size: string) => label + ' '.repeat(size.length))
@@ -1881,6 +1888,10 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
   const engine = chunk.engineModel?.toUpperCase();
   if (!engine && scope.engineModels?.length && chunk.entryId?.includes('-SRI-P') &&
       chunk.scopeBoundary?.includes('封面列 ')) return undefined;
+  // A serial range or an engine family alone does not extend the
+  // open-station charts to a cabbed tractor or an unverified build.
+  if (chunk.entryId?.includes('-RIM-P') && clusterBook.test(chunk.requiredManualNumber ?? '') &&
+      (scope.configurations.includes('CAB') || scope.customBuild || scope.nonEnglishManual)) return undefined;
   if (!engine && (chunk.entryId?.includes('-SRI-P') || chunk.entryId?.includes('-RIM-P'))) {
     const engines = sriModelEngines(chunk);
     if (engines && (scope.models.length !== 1 || !engines[scope.models[0]]?.length ||

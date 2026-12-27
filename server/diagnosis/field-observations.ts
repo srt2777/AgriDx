@@ -292,6 +292,10 @@ const wheelNoise = /咯噔咯噔|咣当咣当|怪响|异响|怪声|咔咔|哐哐
 const wheelSigns = /不(?:太|大|怎么)?对(?:劲|了|头|$)|不正常|有(?:点|些)?(?:毛病|问题|怪)|怪怪的|不太好使|晃|摆动|发抖|在抖|一抖一抖|瘪|漏气|没气|松动|鼓包|起包|破损|露出帘线|脱层/;
 const removeDeniedSigns = (t: string) => t.replace(/(?:不是|没(?:有)?|并未|不)(?:在|看见|听见|听到|看到|发现|觉得)?(?:什么|啥|很|太)?(?:轮子|轮胎|轱辘|车轮)?(?:晃动?|抖动?|瘪|漏气|松动|异响|怪响|鼓包|破损|爆胎|响|问题|毛病|不对劲)/g, '');
 function reportedWheelIssue(t: string) {
+  // A live wheel hazard in the same message takes precedence over a
+  // dimension lookup. Exclude hypothetical conditions and denied signs.
+  if (/轮距/.test(t) && !/(?:如果|假如|假设|预防|防止|避免|会不会|没(?:有)?|并未|不是)(?:发生)?(?:前轮|后轮|轮子|轱辘|车轮|车胎|轮胎)(?:晃|松|摆|抖|鼓包|漏气)/.test(t) &&
+      /(?:前轮|后轮|轮子|轱辘|车轮|车胎|轮胎)(?:(?:现在|突然|刚才|一直|已经)?在?(?:晃(?:动)?|松动?|摆动|发抖|鼓包|漏气|破损)(?:了|起来|得厉害)|(?:现在|一直|还|正在)在?(?:晃|摆动|发抖|漏气))/.test(removeDeniedSigns(t))) return true;
   if (explicitLookup.test(t) || /安装方向|方向盘|转向灯|轮距|轮胎尺寸|传动轴|前轮驱动|后轮驱动|驱动开关|车轮转速传感器|换过轮胎|换了轮胎|轮子在刨土|轮子没怎么转/.test(t)) return false;
   if (/(?:不是|不在)(?:前|后|左|右)?(?:轮子|轱辘|车轮|轮胎|车胎)(?:的问题|的毛病|那边|是)/.test(t)) return false;
   return t.split(/(?:发动机|后悬挂|悬挂|液压|农具|提升器|旋耕机|变速箱|仪表|方向盘|刹车灯)/).some(part => {
