@@ -1,3 +1,5 @@
+import { clusterInquiry } from './cluster-inquiry';
+import { clusterHint } from '../knowledge/rim-cluster';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { canonicalBrand, manualNumbersIn, resolveScope, type RetrievalContext } from '../knowledge/scope';
@@ -77,6 +79,10 @@ export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   const model = scope.model?.trim().toUpperCase();
   if (!model || !/^6(?:(?:105|110|115|120|125|130|135|145|155|175|195)[RM]|140M|155RH|215R|(?:090|095|100|105|110|115)[MR]C)$/.test(model) ||
       canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
+  const clustered = clusterInquiry(history, scope, model);
+  // Never reinterpret a rejected part/diagram question as an older chart.
+  if (clustered || clusterHint.test(history.at(-1)?.content ?? '') ||
+      history.at(-2)?.content.includes(model + ' 轮距图组')) return clustered;
   const label = model + ' 轮距';
   let start = history.length - 1;
   while (start >= 2 && history[start - 1].role === 'assistant' && history[start - 1].content.includes(label) &&

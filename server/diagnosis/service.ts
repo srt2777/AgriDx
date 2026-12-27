@@ -22,6 +22,7 @@ import { nonstandardPartQuestion, pumpServiceRisk, smallTractorOilInquiry } from
 import { editionInquiry } from './edition-lookup';
 import { smallTyreInquiry } from './small-tyres';
 import { rimInquiry } from './rim-inquiry';
+import { standaloneCluster } from './cluster-inquiry';
 import { sriInquiry, unlistedSriLookup } from './sri-inquiry';
 import { sriMissReason } from '../knowledge/sri-availability';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
@@ -253,16 +254,21 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // With no machine, code or lookup target there is no admissible model
     // evidence yet. A bounded observation question needs neither the global
     // text shards nor an external generation. The safety router still runs.
-    const canIntake = !prior && !tyreField && !scope.engineModel &&
+    const localIntake = !prior && !tyreField &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
+    const canIntake = localIntake && !scope.engineModel;
     // A chart question uses only confirmed user fields. Keep a new danger,
     // a changed machine and any explicit request for AI on the ordinary path.
     const canReadChart = canIntake && !report && !context.completedLookup;
     const sri = canReadChart ? sriInquiry(history, scope) ??
       (history.length === 1 && !context.switchedMachine ? unlistedSriLookup(currentQuery, scope) : undefined) : undefined;
     const axle = canReadChart && !context.switchedMachine ? axleInquiry(history, scope) : undefined;
-    const chart = axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined);
+    // An explicitly supplied engine is an additional constraint for a full
+    // wheel-chart lookup. Never use it to fill gaps in the dialogue.
+    const chart = axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined) ??
+      (localIntake && !report && !context.completedLookup && !context.switchedMachine && history.length === 1
+        ? standaloneCluster(currentQuery, scope) : undefined);
     const chartTopic = axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';
     // A tyre marking next to the repeated model can look like a second
     // vehicle. While gathering fields, route the current observation alone.

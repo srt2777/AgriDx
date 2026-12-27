@@ -1,3 +1,4 @@
+import { clusterBook } from './rim-cluster';
 import type { KnowledgeChunk } from './types';
 
 type SpeedScope = Pick<KnowledgeChunk, 'entryId' | 'requiredManualNumber' | 'engineModel' | 'models' | 'scopeBoundary'>;
@@ -19,10 +20,47 @@ function sixCylinderSpeed(view: SpeedScope) {
     sixCylinderSpeedBook.test(view.requiredManualNumber ?? '');
 }
 
+// Open-station wheel tables combine the diagram's axle code with
+// the cover and vehicle overview. They use engine family identifiers,
+// not the engine-type codes used by older rim charts.
+function openStationRim(view: SpeedScope) {
+  return !!view.entryId && /-RIM-P\d+-\d+$/.test(view.entryId) &&
+    clusterBook.test(view.requiredManualNumber ?? '');
+}
+
+function openStationEngines(view: SpeedScope): Record<string, string[]> {
+  const book = view.requiredManualNumber;
+  const isNA = book === 'OMAL232870';
+  const issue = isNA ? 'K5' : 'J5';
+  const lines = view.scopeBoundary?.split('\n').filter(line =>
+    line.startsWith('仅限约翰迪尔 ') && line.includes(' 的 ' + book + ' ' + issue + ' 英文') &&
+    line.includes('发动机按车架识别表与封面逐型核对，轮辋与轮胎按原表。') &&
+    line.includes('适用年款及范围为 开放式驾驶台 MY20 起。'));
+  if (lines?.length !== 1 || !view.models?.length) return {};
+  const segments = lines[0].split(/[。，]/);
+  const result: Record<string, string[]> = {};
+  for (const model of view.models) {
+    // 6145M is inconsistent between axle and engine tables in both
+    // printings. K5's cover also excludes the G-only configurations.
+    if (!(isNA ? /^6(?:110|120|130|155)M$/ : /^6(?:110|120|125|130|135|140|155)M$/).test(model)) return {};
+    const prefix = model + ' 配 ';
+    const rows = segments.filter(row => row.startsWith(prefix));
+    if (rows.length !== 1) return {};
+    const engines = rows[0].slice(prefix.length).split(' 或 ');
+    const family = model === '6140M' || model === '6155M' ? '6068' : '4045';
+    const allowG = !isNA && (model === '6110M' || model === '6125M' || model === '6140M' || model === '6155M');
+    const allowU = model !== '6125M' && model !== '6140M';
+    if (new Set(engines).size !== engines.length ||
+        engines.some(name => !(allowU && name === family + 'U' || allowG && name === family + 'G'))) return {};
+    result[model.toLowerCase()] = engines;
+  }
+  return result;
+}
+
 // The earlier publications list the engine options by exact tractor model.
 // Only their indexed speed and wheel tables have this validated layout.
 export function hasSeries6TableScope(view: SpeedScope) {
-  if (laterRim(view) || sixCylinderSpeed(view)) return true;
+  if (laterRim(view) || sixCylinderSpeed(view) || openStationRim(view)) return true;
   return !!view.entryId && /-(?:SRI|RIM)-P\d+-\d+$/.test(view.entryId) &&
     /^OMAL(?:2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/.test(view.requiredManualNumber ?? '');
 }
@@ -31,6 +69,7 @@ export function hasSeries6TableScope(view: SpeedScope) {
 // cover, another model's row or a neighbouring edition cannot fill a missing row.
 export function sriModelEngines(view: SpeedScope): Record<string, string[]> | undefined {
   if (view.engineModel || !hasSeries6TableScope(view)) return;
+  if (openStationRim(view)) return openStationEngines(view);
   const subject = view.entryId?.includes('-RIM-P') ? '轮辋' : '变速箱';
   const lines = view.scopeBoundary?.split('\n').filter(line =>
     line.startsWith('仅限约翰迪尔 ') && line.includes(' 的 ' + view.requiredManualNumber + ' ') &&

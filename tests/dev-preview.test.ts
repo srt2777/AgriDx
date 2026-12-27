@@ -13,9 +13,6 @@ import express from 'express';
 import { build } from 'vite';
 import { knowledgeSnapshotPlugin, createKnowledgeSnapshot, partitionKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
-import { loadKnowledgeBase } from '../server/knowledge/retriever';
-import { createDiagnosticService } from '../server/diagnosis/service';
-import { parseDiagnosticRequest } from '../server/diagnosis/request';
 import { createReadOnlyFileSystem } from '../src/dev-preview/filesystem.mjs';
 import browserPath from '../src/dev-preview/path.mjs';
 import type { ChatResponse } from '../shared/chat';
@@ -177,6 +174,13 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     });
     const { answers, health } = JSON.parse(readFileSync(path.join(directory, 'chat-results.json'), 'utf8'));
     assert.equal(answers.length, requests.length);
+    // Each runtime needs the complete evidence index. Compute the server
+    // responses before creating the preview and server catalog oracles.
+    execFileSync(process.execPath, ['--import', 'tsx', 'tests/helpers/preview-oracle.ts', directory], {
+      input: JSON.stringify(requests), stdio: ['pipe', 'inherit', 'inherit'],
+    });
+    const baseline: ChatResponse[] = JSON.parse(readFileSync(path.join(directory, 'server-answers.json'), 'utf8'));
+    assert.equal(baseline.length, requests.length);
     const { previewFetch } = await import(pathToFileURL(path.join(directory, 'api.mjs')).href);
     assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
     let snapshotRequests = 0;
@@ -328,12 +332,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       baseFields.clear();
       await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
     }
-    loadKnowledgeBase();
-    const provider = { hasAnyConfigured: () => false, chat: async () => { throw new Error('Must not call an external model'); } };
-    const diagnose = createDiagnosticService(provider);
-    for (const [index, body] of requests.entries()) {
+    for (const [index, expected] of baseline.entries()) {
       const actual = answers[index];
-      const expected = await diagnose({ ...parseDiagnosticRequest(body), diagnosisMode: 'knowledge_only' });
       assert.ok(expected.diagnosticReply);
       assert.doesNotMatch(actual.diagnosticReply.understanding, /本次没有调用外部 AI/);
       assert.equal(actual.coordination.effectiveMode, 'knowledge_only');
