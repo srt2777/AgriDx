@@ -1,3 +1,4 @@
+import { isTravelCell, travelReading, travelRequest } from '../server/knowledge/electronic-speed';
 import { isWebAxle, webAxleRequest, webAxleReading } from '../server/knowledge/electronic-axle';
 import { selectionBand } from '../server/knowledge/table-selection';
 import { readFileSync } from 'node:fs';
@@ -505,4 +506,68 @@ test('原厂电子手册限定整机、轴荷和安装形式，保留实车限�
   ]) assert.ok(!retrieve(q, 4, {}, { vectorRecall: false }).some(isWebAxle), q);
   assert.deepEqual(retrieve(sample, 4, { model: '9400' }), []);
   assert.deepEqual(retrieve(sample, 4, { faultCodes: ['E01'] }), []);
+});
+
+
+const travelExamples: ElectronicCase[] = readFileSync(
+  '知识库/改动记录/2026-12-28-约翰迪尔十册电子手册挡位车速/查值复核.jsonl', 'utf8',
+).trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('各挡车速保留原变速箱、轮胎、方向与转速，逐组查询到原厂表行列', () => {
+  const keys = new Set<string>();
+  const columns = new Map<string, ElectronicCase>();
+  for (const item of travelExamples) {
+    const key = travelRequest(item.question)?.key;
+    assert.ok(key && !keys.has(key), item.entry_id);
+    keys.add(key);
+    columns.set(selectionBand(key), item);
+  }
+  assert.equal(keys.size, 2884);
+  assert.equal(columns.size, 64);
+  const errors: string[] = [];
+  for (const item of columns.values()) {
+    const found = retrieve(item.question, 5, {}, { vectorRecall: false });
+    const row = found[0];
+    const [, table, , line, col] = item.point;
+    if (found.length !== 1 || row?.entryId !== item.entry_id || row.sourceId !== item.source_id ||
+        row.applicability !== 'matched' || !row.locator?.endsWith('表 ' + table + '，第 ' + line + ' 行第 ' + col + ' 列') ||
+        !travelReading(item.question, row)?.text.includes(item.expected)) {
+      errors.push(item.entry_id + ' ' + JSON.stringify(resolveScope(item.question, {})));
+    }
+  }
+  assert.equal(errors.length, 0, [errors.length, ...errors.slice(0, 2), ...errors.slice(-1)].join('\n'));
+});
+
+test('十册手册车速查值限制版本、整机号和机械配置，并保留来源及实车限制', async () => {
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cases = new Map<string, ElectronicCase>();
+  for (const item of travelExamples) if (!cases.has(item.source_id)) cases.set(item.source_id, item);
+  assert.equal(cases.size, 10);
+  const misses: string[] = [];
+  for (const item of cases.values()) {
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(item.question)], diagnosisMode });
+      const reply = answer.diagnosticReply;
+      if (answer.knowledgeSources.length !== 1 || answer.knowledgeSources[0]?.entryId !== item.entry_id ||
+          !reply?.sourceNote.includes(item.entry_id) || !reply.understanding.includes(item.expected) ||
+          !JSON.stringify(reply).includes('安全限速')) {
+        misses.push([item.entry_id, diagnosisMode, answer.coordination?.reason, answer.knowledgeSources[0]?.entryId,
+          reply?.understanding?.slice(0, 100)].join(' '));
+      }
+    }
+  }
+  assert.equal(misses.length, 0, misses.join('\n'));
+  assert.equal(external, 0);
+  const sample = travelExamples[0].question;
+  assert.equal(retrieve(sample.replace('rpm', '转/分').replace('挡理论车速', '档时速'), 1)[0]?.entryId, travelExamples[0].entry_id);
+  for (const query of [
+    sample.replace('265203', '265202'), sample.replace('整机号 265203', ''), sample.replace('6405', '6605'),
+    sample.replace('18.4-34', '18.4-36'), sample.replace('12/4', '12/12'), sample.replace('2300', '2200'),
+    sample.replace('普通A1', '标准爬行A1'), sample + '有异响', sample + '已经改装', sample + '刹不住了怎么办？',
+  ]) assert.ok(!retrieve(query, 3, {}, { vectorRecall: false }).some(isTravelCell), query);
+  assert.deepEqual(retrieve(sample, 3, { model: '6230' }), []);
+  assert.deepEqual(retrieve(sample, 3, { faultCodes: ['ECU 123'] }), []);
 });
