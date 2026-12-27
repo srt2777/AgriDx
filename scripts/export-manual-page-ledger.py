@@ -85,6 +85,101 @@ def export_pages(db, verified_blank, verified_splits):
     return manuals, totals, exported_blank, exported_splits
 
 
+# Older sources point directly at a PDF. A 来源记录.md hash must never
+# identify the PDF, even when the model name and page count agree.
+PDF_PAGES = re.compile(r'PDF\s*(?:物理)?\s*第?\s*(\d[\d、，,～~\-–—\s]*?)\s*页', re.I)
+
+
+def physical_references(locator, page_count):
+    """Count each explicit physical page once per entry, never a printed page."""
+    pages = set()
+    for spec in PDF_PAGES.findall(locator):
+        for span in re.split(r'[、，,]', spec):
+            pair = re.fullmatch(r'\s*(\d+)(?:\s*[～~\-–—]\s*(\d+))?\s*', span)
+            if not pair:
+                raise ValueError(f'原件页码格式不明：{span}')
+            first = int(pair[1])
+            last = int(pair[2] or pair[1])
+            if not 1 <= first <= last <= page_count:
+                raise ValueError(f'原件引用页越界：{span}')
+            pages.update(range(first, last + 1))
+    return pages
+
+
+def direct_pdf_citations(manuals, directory=COLLECTION_DIR.parent, root=Path(__file__).resolve().parents[1]):
+    """Read only formal indexes. Record (PDF SHA, physical page, entry ID) once."""
+    dimensions = {book[0]: book[5][-1][0] for book in manuals}
+    if len(dimensions) != len(manuals):
+        raise ValueError('台账中原件摘要重复')
+    refs, sources = {}, {}
+    records = json.loads((directory / 'sources.json').read_text(encoding='utf-8'))
+    base = (root / '知识库/原始农机说明书').resolve()
+    for item in records:
+        path = Path(item['path'])
+        digest = item.get('sha256')
+        if path.suffix.lower() != '.pdf' or digest not in dimensions:
+            continue
+        pdf = (root / path).resolve(strict=True)
+        if base not in pdf.parents or path.is_absolute() or item.get('pdf_pages') != dimensions[digest]:
+            raise ValueError(f'原件路径或页数与台账不符：{path}')
+        checksum = sha256()
+        with pdf.open('rb') as data:
+            for block in iter(lambda: data.read(1024 * 1024), b''):
+                checksum.update(block)
+        if pdf.stat().st_size != item.get('bytes') or checksum.hexdigest() != digest:
+            raise ValueError(f'原件与来源登记不符：{path}')
+        source_id = item['source_id']
+        if source_id in sources:
+            raise ValueError(f'来源编号重复：{source_id}')
+        sources[source_id] = digest
+        refs.setdefault(digest, {})
+    if not refs:
+        return refs
+    files = [directory / 'entries.jsonl']
+    files.extend(sorted((directory / 'entries.d').glob('part-??????.jsonl')))
+    for path in files:
+        with path.open(encoding='utf-8') as data:
+            for line in data:
+                if not line.strip():
+                    continue
+                row = json.loads(line)
+                for view in (row, *(row.get('edition_evidence') or ())):
+                    digest = sources.get(view['source_id'])
+                    if digest:
+                        for page in physical_references(view['locator'], dimensions[digest]):
+                            refs[digest].setdefault(page, set()).add(row['entry_id'])
+    return refs
+
+
+def reconcile_direct_pdfs(manuals, refs):
+    """Fill missing citations without reducing existing counts or promoting split status."""
+    new_pages = added = 0
+    for book in manuals:
+        cited = refs.get(book[0])
+        if not cited:
+            continue
+        runs = []
+        previous = 0
+        for end, state, formal, draft, *rest in book[5]:
+            for page in range(previous + 1, end + 1):
+                count = len(cited.get(page, ()))
+                if count and state == 4:
+                    raise ValueError(f'已确认空白页存在正式引用：{book[0]} 第 {page} 页')
+                # Some source ledgers may already include these links. The
+                # direct PDF count is a lower bound, never an additive delta.
+                actual = max(count, formal)
+                new_pages += bool(actual and not formal)
+                added += actual - formal
+                status = [state, actual, draft, *rest]
+                if runs and runs[-1][1:] == status:
+                    runs[-1][0] = page
+                else:
+                    runs.append([page, *status])
+            previous = end
+        book[5] = runs
+    return new_pages, added
+
+
 def write_json(path, value, *, indented=False):
     tmp = path.with_suffix('.tmp')
     tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2 if indented else None,
@@ -164,6 +259,10 @@ def main():
     if not 0 <= args.ocr_pages <= pages:
         raise ValueError('OCR 页数超出已登记范围')
 
+    # Validate the original database against its own summary first. The
+    # supplemental references come from the matching checkout's formal index.
+    cited_pages, links = reconcile_direct_pdfs(manuals, direct_pdf_citations(manuals))
+    totals['pagesWithFormalCitations'] += cited_pages
     counts_file = COLLECTION_DIR / '拖拉机手册清点.json'
     counts = json.loads(counts_file.read_text(encoding='utf-8'))
     if (counts['wholeManuals'] + counts['completeSplitManuals'] != summary['manuals']
@@ -184,7 +283,8 @@ def main():
     else:
         write_json(output / '拖拉机手册逐页进度.json', index)
         write_json(output / '拖拉机手册清点.json', counts, indented=True)
-    print(json.dumps({'pdfFiles': len(manuals), 'physicalPages': pages, **totals}, ensure_ascii=False))
+    print(json.dumps({'pdfFiles': len(manuals), 'physicalPages': pages, **totals,
+                      'directPdfPagesAdded': cited_pages, 'directPdfLinksAdded': links}, ensure_ascii=False))
 
 
 if __name__ == '__main__':

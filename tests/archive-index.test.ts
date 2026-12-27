@@ -29,6 +29,10 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   const archived = peekKnowledgeSnapshot()!.chunks.filter(chunk => chunk.indexedReference && chunk.entryType !== '通识学习');
   const archiveById = new Map(archived.map(chunk => [chunk.entryId, chunk]));
   assert.equal(archiveById.size, archived.length);
+  // Preserve the primary span before the separate CAB/ROPS model references.
+  assert.deepEqual(archiveById.get('KB-LX2620-013')?.pages, { pdf: '108—109', printed: '106—107' });
+  assert.deepEqual(archiveById.get('KB-LX2620-014')?.pages, { pdf: '115—116', printed: '113—114' });
+  assert.deepEqual(archiveById.get('KB-LX2620-015')?.pages, { pdf: '104—105、116', printed: '102—103、114' });
   // Source model ranges repeat across entries. Scope aliases are fixed for this snapshot.
   const rangeModelsBySource = new Map<string, Set<string>>();
   const scopes = new Map<string, ReturnType<typeof resolveScope>>();
