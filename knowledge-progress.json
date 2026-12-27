@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T05:58:09+08:00",
+  "observedAt": "2026-12-27T08:19:47+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T05:58:09+08:00",
+        "observedAt": "2026-12-27T08:19:47+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23653,
+        "pagesWithFormalCitations": 23743,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-5acb5c48532a2f432fa881aa2e923ae57d4ef94eb721b715e3fc9dadbdef8907.json",
+  "indexAsset": "assets/manual-page-ledger-d90e6c8a6380516056369b73446885302b20d4f5dabad5f98d656107c6f3fdfd.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3401,6 +3401,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "f333c39e808c9ed17c1525dd32a68597c65913a4",
       "at": "2026-12-27T05:58:09+08:00"
+    },
+    "kb-jd-6r-travel-20261227": {
+      "approved_entries": 3679,
+      "alternate_citations": 5548,
+      "reference_pages": 90,
+      "fully_split_pages": 0,
+      "formal_source_commit": "a1c82f95765af2884d1912dfa068845f3614688f",
+      "at": "2026-12-27T08:19:47+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
