@@ -1,3 +1,4 @@
+import { figureLabelReference } from '../knowledge/figure-legend';
 import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { printedFieldRequest } from '../knowledge/manual-topic';
@@ -51,7 +52,7 @@ const HIGH_RISK = /制动|刹车|刹不住|刹不灵|转向|方向盘|方向重|
 // actions stop an otherwise ordinary, unknown-risk diagnostic discussion.
 const INTRUSIVE_REQUEST = /拆卸|拆装|怎么拆|如何拆|怎么换|如何换|怎么调|如何调|调压|带电测量|拆解|disassembl|dismantl/i;
 const PARAMETER_REQUEST = /故障码.*(?:含义|意思|解释)|(?:含义|解释).*故障码|(?:压力|扭矩|间隙|电压|温度).*(?:标准|多少|参数)|(?:标准|规定).*(?:压力|扭矩|间隙|电压|温度)/;
-const SYNTHESIS_REQUEST = /综合|比较|对比|多种故障|多个故障|一起分析/;
+const SYNTHESIS_REQUEST = /综合|比较|对比(?!度)|多种故障|多个故障|一起分析/;
 
 function exactLookup(question: string, found: KnowledgeChunk[], scope: RetrievalContext, resolved: ResolvedScope, query: string): KnowledgeChunk | undefined {
   const samples = found.filter(chunk => chunk.trialSample && hasIndexedReference(chunk) &&
@@ -175,7 +176,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
-    (axle || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery, input.scope.model).size === 3 ||
+    (axle || figureLabelReference(input.currentQuery, only, input.scope.model) || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery, input.scope.model).size === 3 ||
       only.entryId?.includes('-SRI-') && sriSpeedSubjects(input.currentQuery).size === 3) &&
     archiveApplicability(only, resolved) === 'matched'
     ? diagramReference(input.currentQuery, [only], input.scope.model)?.chunk : undefined);

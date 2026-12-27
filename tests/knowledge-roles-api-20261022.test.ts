@@ -3,8 +3,9 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
-import { loadArchive, loadRoleSidecar, parsePages } from '../server/knowledge/archive';
+import { rawArchiveRows } from './helpers/raw-archive-rows';
+import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { loadRoleSidecar, parsePages } from '../server/knowledge/archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { retrieve } from '../server/knowledge/retriever';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
@@ -14,13 +15,17 @@ const INDEX = '知识库/整理后的知识库/农用拖拉机知识库';
 const sidecar = fs.readFileSync(`${INDEX}/entry-roles.jsonl`, 'utf8').split(/\r?\n/).filter(Boolean).map((l) => JSON.parse(l));
 // The original entries.jsonl and all appended parts can carry inline roles.
 // Read the raw rows independently of the loader's role assignment.
-const inline = archiveEntryFiles(INDEX).flatMap(file =>
-  fs.readFileSync(path.join(INDEX, file)).toString('utf8').split(/\r?\n/).filter(Boolean)
-    .map(line => JSON.parse(line)).filter(entry => entry.roles?.length),
-);
+const inline = [];
+for (const row of rawArchiveRows()) {
+  if (row.roles?.length) inline.push({ entry_id: row.entry_id, roles: row.roles });
+}
 
 test('服务端加载 entry-roles.jsonl，每条角色与旁路文件一致，队列中的 AI 建议不被加载', () => {
-  const chunks = loadArchive(undefined, { configureModels: false }).chunks;
+  // Exercise the published archive used by both role filtering and chat.
+  // The standalone loader is checked separately in knowledge-entry-roles.
+  const snapshot = loadKnowledgeSnapshot();
+  const chunks = snapshot.chunks.filter(chunk => chunk.indexedReference && chunk.entryType !== '通识学习');
+  assert.equal(chunks.length, snapshot.archivedEntries);
   const byId = new Map(chunks.map((c) => [c.entryId, c]));
   for (const record of sidecar) assert.deepEqual(byId.get(record.entry_id)?.roles, record.roles);
   for (const record of inline) assert.deepEqual(byId.get(record.entry_id)?.roles, record.roles);

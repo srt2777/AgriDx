@@ -1,3 +1,4 @@
+import { figureLabelReference, isFigureLabel } from '../knowledge/figure-legend';
 import { rimTreadSubjects } from '../knowledge/rim-tread';
 import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
@@ -142,6 +143,11 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 /** Match the subject of a published figure across all eligible editions. Each
  * group names one required feature; alternatives are the terms a reader uses for it. */
 export function diagramReference(question: string, chunks: readonly KnowledgeChunk[], model?: string) {
+  if (chunks.length === 1 && isFigureLabel(chunks[0])) {
+    const label = figureLabelReference(question, chunks[0], model);
+    if (label && !assessSuggestedAction(label.text).restricted) return label;
+    return;
+  }
   // A parked machine's next scheduled use sets the storage duration. Keep a request to
   // operate through a fault subject to the usual action exclusions.
   const storageQuestion = /长期封存|封存处理/.test(question) && /拆下(?:蓄电池|电瓶)/.test(question)
@@ -620,6 +626,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     const chart = diagram && first === diagram.chunk &&
       (rimTreadReference(first, scope.model) ?? sriSpeedReference(first, scope.model) ?? axleReference(first, scope.model))?.citation;
     if (chart) return chart;
+    if (diagram && first === diagram.chunk && isFigureLabel(first)) {
+      return [first.requiredManualNumber, first.requiredManualIssue, first.locator, first.entryId].filter(Boolean).join(' ');
+    }
     const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
     // A controller row's own boundary repeats the model and book, and
     // adds the equipment restriction. Keep it attached to the cited edition.
@@ -638,7 +647,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const bookOnly = !!diagram && first === diagram.chunk && !exact.includes(first);
   const figureCondition = bookOnly && configurationReferences.includes(first)
     ? `这本手册的图表仅用于${first.configuration === 'CAB' ? '驾驶室' : first.configuration === 'ROPS' ? '防翻架' : first.driveConfiguration === '4WD' ? '四轮驱动' : '两轮驱动'}配置，须先核对实车。`
-    : bookOnly && !first.trialSample ? '这本手册的图表记载，' : '';
+    : bookOnly && !first.trialSample && !isFigureLabel(first) ? '这本手册的图表记载，' : '';
   if (reviewedReference && coordination.route === 'local') {
     reply.understanding = figureCondition + plain(reviewedReference.text);
     if (bookOnly || decal || first.trialSample || diagram && axleReference(first, scope.model)) reply.supportLevel = 'reference_only';

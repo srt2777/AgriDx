@@ -223,6 +223,22 @@ test('紧凑筛选按分册选择型号和出处，搜索正文仍按编号去�
   assert.equal((await lookup({ q: '前桥' })).library?.total, 1);
   assert.equal((await lookup({ q: '前桥', collection: 'learning' })).library?.total, 0);
   assert.equal((await lookup({ kind: 'general' })).library?.entries[0].entryId, 'C');
+  // A full citation resolves one edition even when both numeric
+  // labels and source IDs are prefixes of other rows.
+  const id = 'KB-TEST-FIG-1';
+  published.shards = [save([[{ ...primary, entryId: id, sourceId: 'SRC-TEST-10' },
+    { ...second, entryId: id, sourceId: 'SRC-TEST-1' }], learning, { ...other, entryId: id + '0', sourceId: 'SRC-TEST-1' }])];
+  const cite = async (q: string, conditions: CatalogFilters = {}) => (await filteredCatalog(
+    published, [id, 'C', id + '0'], { ...conditions, q }, key => { queries.push(key); return read(key); },
+    new AbortController().signal)).library!;
+  queries.length = 0;
+  const one = await cite('src-test-1 kb-test-fig-1');
+  assert.equal(one.total, 1);
+  assert.equal(one.entries[0].content, second.content);
+  assert.equal((await cite(id + ' SRC-TEST-1', { brand: '测试', model: 'M' })).total, 0);
+  assert.equal((await cite(id + ' SRC-TEST-1', { entry: id + '0' })).total, 0);
+  assert.equal((await cite(id + ' SRC-TEST-2')).total, 0);
+  assert.ok(!queries.includes(published.search[0]));
   await assert.rejects(lookup({ brand: '测试', model: 'M1' }), /没有归档/);
   await assert.rejects(lookup({ brand: '测试', model: 'X', component: 'front', part: 'wrong' }), /零部件/);
 });

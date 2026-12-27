@@ -1,3 +1,4 @@
+import { figureLabelKeys, figureLabelQuery, isFigureLabel } from './figure-legend';
 import { axleBook, isAxleEntry, axleIndexKeys } from './axle-chart';
 /**
  * 本地轻量 RAG
@@ -44,6 +45,9 @@ let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new Map<string, number[]>();
+// Per-edition legend keys are intentionally separate from symptom recall.
+// null records a non-unique key: never resolve ambiguity by document order.
+let figureLabels = new Map<string, IndexedChunk | null>();
 let positionsByExactCell = new Map<string, number[]>();
 let sriChartManuals = new Set<string>();
 let rimChartManuals = new Set<string>();
@@ -269,6 +273,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   spnFmiTables = [];
   positionsByEntryId = new Map();
   positionsByExactCell = new Map();
+  figureLabels = new Map();
   sriChartManuals = new Set();
   rimChartManuals = new Set();
   axleChartManuals = new Set();
@@ -288,6 +293,14 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   const indexChart = (view: IndexedChunk, position: number) => {
     const manual = view.chunk.requiredManualNumber;
     if (!manual) return;
+    if (isFigureLabel(view.chunk)) {
+      if (referenceVerification(view.chunk.status) !== 'verified' || !hasIndexedReference(view.chunk)) return;
+      for (const term of figureLabelKeys(view.chunk)) {
+        const key = manual + ':' + term;
+        figureLabels.set(key, figureLabels.has(key) ? null : view);
+      }
+      return;
+    }
     const groups = view.requiredSubjects;
     const rim = rimTreadIndexKey(groups);
     const axle = isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
@@ -984,6 +997,21 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
   const requestedIds = requestedEntryIds(query);
+  const labelQuery = !requestedIds.size && figureLabelQuery(query, scope.models[0]);
+  if (labelQuery) {
+    // No nearest-neighbour fallback between different printed pages. The
+    // scope gate still checks the serial range and publication of this view.
+    if (scope.models.length !== 1 || !scope.brand || scope.customBuild || scope.engineModels?.length ||
+        scope.identityConflict || scope.ambiguous || context.faultCodes?.length ||
+        scope.manualNumbers?.length !== 1 || !scope.manualIssues?.length) return [];
+    const label = figureLabels.get(scope.manualNumbers[0] + ':' + labelQuery)?.chunk;
+    if (!label || scope.manualIssues.some(issue => issue !== label.requiredManualIssue) ||
+        archiveApplicability(label, scope) !== 'matched') return [];
+    return [cloneChunk({ ...label, applicability: 'matched',
+      retrieval: { tier: label.models && label.models.length > 1 ? 'series' : 'exact',
+        basis: ['按随车册、版次与图注原文核对标号和页码'], referenceOnly: false, recall: 'keyword' },
+      relevance: { score: 100, method: 'keyword-weighted-overlap', calibrated: false } })];
+  }
   const tyreCell = !requestedIds.size && scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770'
     ? standaloneTyreField(subjectQuery, context) : undefined;
   const isolatedCell = !requestedIds.size && scope.manualNumbers?.length === 1 && scope.manualNumbers[0] === 'OMRE579770'
@@ -1065,7 +1093,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     let indexed = index[position];
     // These entries interpret a particular printed code row. An unrecognized or incomplete
     // display value must not fall through to a nearby row by shared words or vector similarity.
-    if (indexed.chunk.singleFaultRow && !requestedIds.size) continue;
+    if ((indexed.chunk.singleFaultRow || isFigureLabel(indexed.chunk)) && !requestedIds.size) continue;
     const editions = editionsByPosition.get(position);
     if (editions) {
       // Disjoint model ranges give at most one matched view. For an open question,
@@ -1091,6 +1119,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // Standalone lookups must not pick up another table or a repair
     // procedure. Even direct citations require a matched edition.
+    if (isFigureLabel(c) && (requestedIds.size !== 1 || !scope.brand || scope.models.length !== 1 ||
+        scope.customBuild || scope.engineModels?.length || context.faultCodes?.length ||
+        scope.manualNumbers?.length !== 1 || scope.manualNumbers[0] !== c.requiredManualNumber ||
+        !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
+        applicabilityFor(indexed) !== 'matched' ||
+        subjectQuery.replace(/查阅|查看|查询|检索|随车|简体中文出口版|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, ''))) continue;
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
     if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||

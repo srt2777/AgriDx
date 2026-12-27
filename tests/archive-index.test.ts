@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
+import { rawArchiveRows } from './helpers/raw-archive-rows';
 import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
@@ -19,10 +19,7 @@ const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAt
 // Compare the immutable generation with a separate parse of every index row.
 test('indexes each archived entry exactly once and preserves the 9 existing chunks', () => {
   loadKnowledgeBase();
-  const indexed = readArchiveEntries('知识库/整理后的知识库/农用拖拉机知识库')
-    .trim().split(/\r?\n/).map((line) => JSON.parse(line) as {
-      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string; required_manual_number?: string; required_brake_system?: 'air';
-    });
+  let rowCount = 0;
   const sources = JSON.parse(fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/sources.json', 'utf8')) as {
     source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string;
   }[];
@@ -31,15 +28,13 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   const sourceById = new Map(sources.map(source => [source.source_id, source]));
   const archived = peekKnowledgeSnapshot()!.chunks.filter(chunk => chunk.indexedReference && chunk.entryType !== '通识学习');
   const archiveById = new Map(archived.map(chunk => [chunk.entryId, chunk]));
-  assert.equal(stats().archivedEntries, indexed.length);
-  assert.equal(stats().chunks, indexed.length + stats().learningEntries + 9);
   assert.equal(archiveById.size, archived.length);
-  assert.equal(archived.length, indexed.length);
   // Source model ranges repeat across entries. Scope aliases are fixed for this snapshot.
   const rangeModelsBySource = new Map<string, Set<string>>();
   const scopes = new Map<string, ReturnType<typeof resolveScope>>();
   const checkedLookups = new Set<string>();
-  for (const { entry_id, source_id, title, brand, model, models, entry_type, required_manual_number, required_brake_system } of indexed) {
+  for (const { entry_id, source_id, title, brand, model, models, entry_type, required_manual_number, required_brake_system } of rawArchiveRows()) {
+    rowCount++;
     const record = archiveById.get(entry_id);
     assert.ok(record, `Expected exactly one indexed record for ${entry_id}`);
     archiveById.delete(entry_id);
@@ -104,6 +99,9 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
       checkedLookups.add(lookupKey);
     }
   }
+  assert.equal(stats().archivedEntries, rowCount);
+  assert.equal(stats().chunks, rowCount + stats().learningEntries + 9);
+  assert.equal(archived.length, rowCount);
   assert.equal(archiveById.size, 0);
 });
 

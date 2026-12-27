@@ -32,6 +32,15 @@ export function libraryTerms(query: string) { return normalizeSearch(query).spli
 
 export const isKnowledgeIdTerm = (term: string) => /^kb-[a-z0-9-]{4,120}$/.test(term);
 
+// A knowledge/source pair is a citation. Never expand -1 to -10,
+// -11, etc. A lone token or ordinary mixed keyword search remains partial.
+export function libraryCitation(terms: readonly string[]) {
+  if (terms.length !== 2) return;
+  const entry = terms.find(isKnowledgeIdTerm);
+  const source = terms.find(term => /^src-[a-z0-9][a-z0-9-]*$/.test(term));
+  if (entry && source) return { entry: entry.toUpperCase(), source: source.toUpperCase() };
+}
+
 /** Advance by one to keep embedded references inside hyphenated IDs. */
 export function* knowledgeIdTokens(searchable: string) {
   for (let at = searchable.indexOf('kb-'); at >= 0; at = searchable.indexOf('kb-', at + 1)) {
