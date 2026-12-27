@@ -67,6 +67,10 @@ test('目录校验失败不会切换检索、统计、目录或型号识别，�
   const previous = loadKnowledgeSnapshot();
   const beforeReply = retrieve(question);
   const targetSource = beforeReply.find(chunk => chunk.sourceId)!.sourceId;
+  const crossBook = previous.chunks.find(c => c.editionEvidence?.some(e => e.sourceId !== targetSource))!;
+  const secondary = crossBook.editionEvidence!.find(e => e.sourceId !== targetSource)!;
+  const unrelated = previous.chunks.find(c => c.entryId && c.sourceId && c.sourceId !== targetSource &&
+    c.sourceId !== secondary.sourceId && !c.editionEvidence?.length)!;
   const beforeStats = stats();
   const beforeScope = queryWithoutIdentity('SM-SNAPSHOT.98765 启动困难');
   const original = fs.readFileSync;
@@ -77,6 +81,7 @@ test('目录校验失败不会切换检索、统计、目录或型号识别，�
     if (file === path.join(index, 'sources.json')) {
       const sources = JSON.parse(String(data));
       sources.find((source: { source_id: string }) => source.source_id === targetSource).version = 'SM-SNAPSHOT.98765';
+      sources.find((source: { source_id: string }) => source.source_id === secondary.sourceId).title = '分册标题变更';
       return JSON.stringify(sources);
     }
     if (invalid && file === path.join(index, 'hierarchy.json')) {
@@ -95,6 +100,10 @@ test('目录校验失败不会切换检索、统计、目录或型号识别，�
   invalid = false;
   const next = reloadKnowledgeSnapshot();
   assert.notEqual(next, previous);
+  const changed = next.getEntry(crossBook.entryId!)?.editionEvidence?.find(e => e.sourceId === secondary.sourceId);
+  assert.equal(changed?.sourceTitle, '分册标题变更');
+  assert.notEqual(secondary.sourceTitle, changed?.sourceTitle);
+  assert.equal(next.getEntry(unrelated.entryId!), unrelated);
   assert.equal(getKnowledgeCatalog(), next.getCatalog());
   assert.equal(stats().archivedEntries, next.getCatalog().totals.archivedEntries);
   assert.ok(retrieve(question).some(chunk => chunk.sourceId === targetSource && chunk.version === 'SM-SNAPSHOT.98765'),

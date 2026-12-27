@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { readSnapshotArchive } from './archive';
 import { buildKnowledgeCatalog } from './catalog-data';
-import { configureIndexedModels } from './scope';
+import { collectIndexedModels, configureModelVocabulary } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
 import { buildRetrievalOrganization, linksForSource, type HierarchyRecord, type RetrievalOrganization } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
@@ -159,7 +159,12 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   let digest: string | undefined;
   const reportDigest = () => digest ??= computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization);
   const snapshotSha256 = snapshotSha256FromDigests({ 'hierarchy.json': hierarchyDigest, ...archive.indexDigests });
-  return { archive, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
+  // The vocabulary is a function of the validated archive, including all
+  // secondary editions. Keep its descriptors private and re-install them
+  // on every reload, including after a standalone archive read.
+  const vocabulary: ReturnType<typeof collectIndexedModels> = published?.archive === archive ? published.vocabulary :
+    collectIndexedModels(archive.chunks.flatMap(evidenceEditions));
+  return { archive, vocabulary, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
     retrievalOrganization, manualSourceIds, reportDigest, snapshotSha256 };
 }
 
@@ -238,7 +243,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   // The archive loader's standalone API still configures models by default. Here it
   // is deferred until hierarchy/catalog validation succeeds, preserving old scope
   // recognition as well as old data when any input is invalid.
-  configureIndexedModels(archive.chunks.flatMap(evidenceEditions), archive.sources);
+  configureModelVocabulary(candidate.vocabulary, archive.sources);
   published = candidate;
   current = next;
   return next;

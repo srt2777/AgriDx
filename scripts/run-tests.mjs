@@ -13,6 +13,18 @@ export function testWorkers(files, isolated = false) {
     path.join(rootDir, 'scripts/test-catalog-readers.mjs'), ...files.filter(file => !readers.has(file))];
 }
 
+// Node sorts the --test paths after expansion. Start the full browser
+// preview and both reload suites early, so lighter files can finish in
+// parallel. Each entry point imports exactly one suite in its own process.
+export function scheduleWorkers(workers) {
+  const early = new Map([
+    ['dev-preview.test.ts', 'test-browser-preview.mjs'],
+    ['knowledge-snapshot.test.ts', 'test-manual-snapshot.mjs'],
+    ['knowledge-snapshot-version.test.ts', 'test-version-snapshot.mjs'],
+  ].map(([file, entry]) => [path.join(rootDir, 'tests', file), path.join(rootDir, 'scripts', entry)]));
+  return workers.map(file => early.get(file) ?? file);
+}
+
 export function runTests({ isolated = false } = {}) {
   const testsDir = path.join(rootDir, 'tests');
   const files = readdirSync(testsDir, { withFileTypes: true })
@@ -24,7 +36,8 @@ export function runTests({ isolated = false } = {}) {
   const reporters = process.env.GITHUB_ACTIONS === 'true' && process.env.GITHUB_STEP_SUMMARY
     ? ['--test-reporter=spec', '--test-reporter-destination=stdout',
       '--test-reporter=./scripts/lib/github-test-summary.mjs', '--test-reporter-destination=stdout'] : [];
-  run(process.execPath, ['--import', 'tsx', '--test', ...reporters, ...testWorkers(files, isolated)]);
+  const workers = testWorkers(files, isolated);
+  run(process.execPath, ['--import', 'tsx', '--test', ...reporters, ...(isolated ? workers : scheduleWorkers(workers))]);
 }
 
 if (isMain(import.meta.url)) main(() => runTests({ isolated: process.argv.includes('--isolated') }), 'test');

@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { batchReaders, catalogReaders, manualReaders } from '../scripts/lib/manual-readers.mjs';
 import { rootDir } from '../scripts/lib/process.mjs';
-import { testWorkers } from '../scripts/run-tests.mjs';
+import { scheduleWorkers, testWorkers } from '../scripts/run-tests.mjs';
 
 const readerFiles = [...manualReaders, ...batchReaders, ...catalogReaders].map((name) => path.join(rootDir, 'tests', name));
 
@@ -37,4 +37,23 @@ test('重新加载、冷启动和修改全局配置的测试保留进程隔离',
   ].map(name => path.join(rootDir, 'tests', name));
   const workers = testWorkers([...readerFiles, ...isolated]);
   assert.deepEqual(workers.slice(3), isolated);
+});
+
+test('前置预览和重载测试仍各自隔离，入口逐一映射，不漏跑或重复任何文件', () => {
+  const tests = path.join(rootDir, 'tests');
+  const files = readdirSync(tests).filter(name => /\.test\.(ts|mjs)$/.test(name)).map(name => path.join(tests, name));
+  const workers = testWorkers(files);
+  const scheduled = scheduleWorkers(workers);
+  assert.equal(new Set(scheduled).size, workers.length);
+  assert.equal(scheduled.length, workers.length);
+  const changed = scheduled.filter((file, i) => file !== workers[i]);
+  assert.equal(changed.length, 3);
+  for (const [index, file] of scheduled.entries()) {
+    if (file === workers[index]) continue;
+    assert.equal(path.dirname(file), path.join(rootDir, 'scripts'));
+    const entry = readFileSync(file, 'utf8').replace(/^\/\/.*$/gm, '').trim();
+    assert.equal(entry, "import '../tests/" + path.basename(workers[index]) + "';");
+  }
+  assert.equal(path.basename([...scheduled].sort()[0]), 'test-batch-readers.mjs');
+  assert.equal(path.basename([...scheduled].sort()[1]), 'test-browser-preview.mjs');
 });
