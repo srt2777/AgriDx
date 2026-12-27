@@ -37,3 +37,19 @@ test('reviewed manual wording and source page notes must match before restoring 
   const sourceText = readFileSync(sources, 'utf8').replace('"234": "220C-1 钢制轮盘', '"235": "220C-1 钢制轮盘');
   assert.throws(() => beforeNovemberEditionReview(sources, sourceText), /Reviewed record changed: SRC-JD-6M-OMAL232272/);
 });
+
+test('December tractor parameters preserve the original four sources and reject altered page notes', () => {
+  const path = `${root}/sources.json`;
+  const text = readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
+  const records = ['SRC-YTO-LF-MANUAL', 'SRC-JD-6E-G4-OMTR115296', 'SRC-JD-5E-D0-OMSJ34997', 'SRC-JD-6B-L1-OMSU54855'];
+  const restored = beforeNovemberEditionReview(path, text);
+  assert.equal(text.split('2026-12-28 核对本轮引用原件选页及行列，新增 ').length - 1, records.length);
+  assert.ok(!restored.includes('2026-12-28 核对本轮引用原件选页及行列，新增 '));
+  for (const id of records) {
+    const part = text.indexOf('"source_id": "' + id + '"');
+    const offset = text.indexOf('2026-12-28 核对本轮引用原件选页及行列，新增 ', part);
+    assert.ok(part >= 0 && offset > part && offset < text.indexOf('\n  }', part));
+    const damaged = text.slice(0, offset) + '修改' + text.slice(offset + 2);
+    assert.throws(() => beforeNovemberEditionReview(path, damaged), new RegExp('Reviewed record changed: ' + id));
+  }
+});

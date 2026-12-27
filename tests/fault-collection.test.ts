@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
+import { archiveEntryFiles, readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
 import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
@@ -43,7 +43,7 @@ const caseIds = new Set(batch.map(entry => entry.entry_id));
 const sources = new Map((JSON.parse(fs.readFileSync(`${root}/sources.json`, 'utf8')) as Source[])
   .map((source) => [source.source_id, source]));
 function caseLinks() {
-  const hierarchy = JSON.parse(fs.readFileSync(`${root}/hierarchy.json`, 'utf8')) as {
+  const hierarchy = JSON.parse(readArchiveHierarchy(root)) as {
     components: Component[]; entries: { entry_id: string; components: Link[] }[];
   };
   const components = new Map(hierarchy.components.map((component) => [component.id, component]));
@@ -204,7 +204,7 @@ test('health and the development website snapshot include all 1000 cases and the
   for (const file of new Set(batch.map((entry) => entry.knowledge_path))) {
     assert.equal(snapshot[`/${file}`], fs.readFileSync(file, 'utf8'), file);
   }
-  assert.equal(snapshot[`/${root}/hierarchy.json`], fs.readFileSync(`${root}/hierarchy.json`, 'utf8'));
+  assert.equal(snapshot[`/${root}/hierarchy.json`], readArchiveHierarchy(root));
   assert.equal(snapshot[`/${root}/sources.json`], fs.readFileSync(`${root}/sources.json`, 'utf8'));
 });
 

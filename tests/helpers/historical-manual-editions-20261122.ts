@@ -20,6 +20,11 @@ const faultReview = JSON.parse(readFileSync(new URL('./historical-6m-faults-2026
 };
 // Eight existing LG rows gained a precisely scoped citation or a second edition.
 const lgReview = JSON.parse(readFileSync(new URL('./historical-lg-editions-20261124.json', import.meta.url), 'utf8')) as { entries: Record<string, Revision>; hierarchy: Record<string, Revision> };
+// December's four original source records carry additional page checks.
+// Validate both sides of each change before running the October proofs.
+const parameterReview = JSON.parse(readFileSync(new URL('./historical-tractor-parameters-20261228.json', import.meta.url), 'utf8')) as {
+  marker: string; records: Record<string, Revision>;
+};
 const sha = (text: string) => createHash('sha256').update(text).digest('hex');
 
 function restoreRecord(current: string, revision: Revision, id: string): string {
@@ -63,6 +68,7 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/sources.json')) {
+    if (text.includes(parameterReview.marker)) text = restoreReviewedFile(path, text, parameterReview.records);
     const kubotaM5 = /^ {2}\{\n {4}"source_id": "SRC-KB-M5-3B79199724",[\s\S]*?^ {2}\}/m;
     // The December glossary review added one independently verified page to this legacy source.
     text = text.replace(kubotaM5, record => record.replace(

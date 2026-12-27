@@ -11,7 +11,7 @@ import { once } from 'node:events';
 import { get, request } from 'node:http';
 import express from 'express';
 import { build } from 'vite';
-import { previewRuntime } from './helpers/preview-fetch.mjs';
+import { assertCatalogBody, catalogComparator, previewRuntime } from './helpers/preview-fetch.mjs';
 import { knowledgeSnapshotPlugin, createKnowledgeSnapshot, partitionKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { createReadOnlyFileSystem } from '../src/dev-preview/filesystem.mjs';
@@ -23,50 +23,15 @@ const transported = (value: unknown) => JSON.parse(JSON.stringify(value));
 
 type ExpectedField = { field: string; bytes: Buffer };
 
-/** Compare the complete HTTP entity as it arrives. A mismatch reports its field
- * and byte offset without asking assert to render a multi-megabyte object diff. */
-function catalogComparator(expected: ExpectedField[], label: string) {
-  let index = 0, fieldOffset = 0, offset = 0;
-  function write(value: Uint8Array) {
-    const bytes = Buffer.from(value.buffer, value.byteOffset, value.byteLength);
-    let start = 0;
-    while (start < bytes.length) {
-      const field = expected[index];
-      if (!field) assert.fail(`${label} has trailing bytes at ${offset}`);
-      const count = Math.min(bytes.length - start, field.bytes.length - fieldOffset);
-      const actual = bytes.subarray(start, start + count);
-      const wanted = field.bytes.subarray(fieldOffset, fieldOffset + count);
-      if (!actual.equals(wanted)) {
-        const mismatch = actual.findIndex((byte, i) => byte !== wanted[i]);
-        assert.fail(`${label} differs in ${field.field} at byte ${offset + mismatch}`);
-      }
-      start += count; fieldOffset += count; offset += count;
-      if (fieldOffset === field.bytes.length) { index++; fieldOffset = 0; }
-    }
-  }
-  function finish() {
-    assert.equal(index, expected.length, `${label} ended at byte ${offset} in ${expected[index]?.field}`);
-  }
-  return { write, finish };
-}
-
-async function assertCatalogBody(response: Response, expected: ExpectedField[], label: string) {
-  assert.equal(response.status, 200, label);
-  assert.match(response.headers.get('content-type') ?? '', /^application\/json\b/, label);
-  assert.ok(response.body, label);
-  const compare = catalogComparator(expected, label);
-  const reader = response.body.getReader();
-  try {
-    for (;;) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      compare.write(value);
-    }
-    compare.finish();
-  } finally {
-    await reader.cancel();
-    reader.releaseLock();
-  }
+// The immutable brand tree is about 15 MB. Use the same oracle bytes
+// across workers for repeated selections, without cloning them per model.
+// Small or varying fields still cross the boundary as independent bytes.
+function expectedBytes(value: unknown) {
+  const json = JSON.stringify(value);
+  if (json.length < 65536) return Buffer.from(json);
+  const bytes = Buffer.from(new SharedArrayBuffer(Buffer.byteLength(json)));
+  assert.equal(bytes.write(json), bytes.length);
+  return bytes;
 }
 
 /** Read the loopback HTTP entity directly without converting every network
@@ -181,11 +146,24 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     const requests = ['5E-1004', '不存在的型号'].map(model => ({
       messages: [{ role: 'user', content: '发动机无法启动' }], machineType: '拖拉机', brand: '约翰迪尔', model,
     }));
+    const cells = [
+      ["约翰迪尔","6E-1004 (G4)","约翰迪尔 6E-1004 (G4) OMTR115296 D6 选项 I SRI 750 前进常规挡 A1 表速多少？","KB-JD-6E-OMTR115296-D6-SRI-P194-0001"],
+      ["约翰迪尔","JD954","约翰迪尔 JD954 整机号 512125 OMSU54855 L1 选项 2 30K 后胎 16.9-34 前进常规挡 A1 挡车速多少？","KB-JD-6B-OMSU54855-L1-SPD-P175-001"],
+      ["约翰迪尔","5E-1000","约翰迪尔 5E-1000 OMSJ34997 D0 12F/4R 后胎 16.9-34 A1 挡行驶速度是多少？","KB-JD-5E-OMSJ34997-D0-SPD-P149-001"],
+      ["东方红","LF804S","东方红 LF804S 2017 年 1 月版 LL1 挡理论车速多少？","KB-YTO-LF-1701-SPEED-LL1-LF804S"],
+    ] as const;
+    const start = requests.length;
+    for (const [brand, model, content] of cells) {
+      requests.push({ messages: [{ role: 'user', content }], machineType: '拖拉机', brand, model });
+    }
     execFileSync(process.execPath, ['--import', 'tsx', 'tests/helpers/preview-chat.ts', directory], {
       input: JSON.stringify(requests), stdio: ['pipe', 'inherit', 'inherit'],
     });
     const { answers, health } = JSON.parse(readFileSync(path.join(directory, 'chat-results.json'), 'utf8'));
     assert.equal(answers.length, requests.length);
+    for (const [index, [, , question, entryId]] of cells.entries()) {
+      assert.equal(answers[start + index].knowledgeSources[0]?.entryId, entryId, question);
+    }
     // Each runtime needs the complete evidence index. Compute the server
     // responses before creating the preview and server catalog oracles.
     execFileSync(process.execPath, ['--import', 'tsx', 'tests/helpers/preview-oracle.ts', directory], {
@@ -193,7 +171,7 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     });
     const baseline: ChatResponse[] = JSON.parse(readFileSync(path.join(directory, 'server-answers.json'), 'utf8'));
     assert.equal(baseline.length, requests.length);
-    const { previewFetch, close } = previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href);
+    const { previewFetch, verifyCatalog, close } = previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href);
     t.after(async () => { await close(); });
     assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
     let snapshotRequests = 0;
@@ -217,11 +195,15 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       snapshotFetch.mock.restore();
       snapshotFetch.mock.resetCalls();
     }
+    // A mismatch at the worker boundary must reject the request.
+    await assert.rejects(verifyCatalog('/api/knowledge/catalog', [
+      { field: 'wrong-prefix', bytes: Buffer.from('!') },
+    ]), /wrong-prefix at byte 0/);
     loadKnowledgeCatalog();
     const catalog = getKnowledgeCatalog();
     assert.match(catalog.kbVersion!, /^20\d{2}\.\d{2}\.\d+$/);
     const baseFields = new Map(Object.entries(catalog).filter(([, value]) => value !== undefined)
-      .map(([key, value]) => [key, { value, bytes: Buffer.from(JSON.stringify(value)) }]));
+      .map(([key, value]) => [key, { value, bytes: expectedBytes(value) }]));
     // Use the canonical service result as an independent oracle for BOTH wire
     // encoders. Reuse expected bytes only for unchanged snapshot fields.
     function expectedFields(selection: KnowledgeCatalog): ExpectedField[] {
@@ -248,7 +230,9 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         const url = '/api/knowledge/catalog?' + query;
         const expected = expectedFields(getKnowledgeCatalog(filters));
         await Promise.all([
-          previewFetch(url).then((response: Response) => assertCatalogBody(response, expected, 'preview ' + url)),
+          method === 'GET'
+            ? previewFetch(url).then((response: Response) => assertCatalogBody(response, expected, 'preview ' + url))
+            : verifyCatalog(url, expected),
           method === 'GET' ? assertCatalogHttp(origin + url, expected) : assertCatalogHttpRepresentation(origin + url, expected),
         ]);
         const size = expected.reduce((sum, field) => sum + field.bytes.length, 0);

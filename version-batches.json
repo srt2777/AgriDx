@@ -4564,6 +4564,13 @@
       "base": "4.1.505",
       "version": "4.1.506",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-cn-drive-matrix-20261228",
+      "kind": "knowledge",
+      "base": "4.1.506",
+      "version": "4.1.507",
+      "date": "2026-12-28"
     }
   ]
 }

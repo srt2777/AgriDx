@@ -65,3 +65,64 @@ def append_archive_entries(index, entries):
     for path, content in plan_archive_append(index, entries).items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(content)
+
+
+def archive_hierarchy_files(index):
+    """原有组件词表和关联在主文件，后续只追加关联分片。"""
+    index = Path(index)
+    files = [index / 'hierarchy.json']
+    try:
+        parts = sorted((index / 'hierarchy.d').iterdir())
+    except FileNotFoundError:
+        parts = []
+    for i, file in enumerate(parts, 1):
+        if file.is_symlink() or not file.is_file() or file.name != f'part-{i:06d}.json' or i > 999999:
+            raise ValueError(f'无效的分层导航分片 {file.name}')
+        files.append(file)
+    return files
+
+
+def archive_hierarchy(index):
+    first, *parts = archive_hierarchy_files(index)
+    data = json.loads(first.read_text(encoding='utf8'))
+    for file in parts:
+        part = json.loads(file.read_text(encoding='utf8'))
+        if (not isinstance(part, dict) or set(part) != {'schema_version', 'updated_at', 'entries'}
+                or type(part['schema_version']) is not int or part['schema_version'] != 1
+                or not isinstance(part['updated_at'], str)
+                or not re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', part['updated_at'])
+                or not isinstance(part['entries'], list) or not part['entries']
+                or any(not isinstance(row, dict) or not isinstance(row.get('entry_id'), str)
+                       or not row['entry_id'] or not isinstance(row.get('components'), list)
+                       for row in part['entries'])):
+            raise ValueError(f'分层导航分片内容异常 {file.name}')
+        data['entries'].extend(part['entries'])
+        data['updated_at'] = max(data['updated_at'], part['updated_at'])
+    return data
+
+
+def plan_hierarchy_append(index, links, updated_at=None):
+    """仅规划增量写入。对未启用导航分片的旧工作树保留原格式。"""
+    files = archive_hierarchy_files(index)
+    if not links:
+        return {}
+    if len(files) == 1:
+        target = files[0]
+        value = json.loads(target.read_text(encoding='utf8'))
+        value['entries'].extend(links)
+        if updated_at:
+            value['updated_at'] = max(value.get('updated_at', ''), updated_at)
+    else:
+        from datetime import datetime, timedelta, timezone
+        if len(files) > 999999:
+            raise ValueError('分层导航分片编号耗尽')
+        target = Path(index) / 'hierarchy.d' / f'part-{len(files):06d}.json'
+        today = datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+        value = {'schema_version': 1, 'updated_at': updated_at or today, 'entries': links}
+    return {target: (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf8')}
+
+
+def append_hierarchy_links(index, links, updated_at=None):
+    for path, content in plan_hierarchy_append(index, links, updated_at).items():
+        with path.open('wb' if path.name == 'hierarchy.json' else 'xb') as stream:
+            stream.write(content)

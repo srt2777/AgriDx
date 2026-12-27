@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import re
 
-from archive_index import archive_entry_rows
+from archive_index import archive_entry_rows, archive_hierarchy
 
 STAGES = {'normal', 'symptom', 'cause', 'check', 'action', 'retest'}
 INFORMATION_TYPES = {'资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界'}
@@ -13,9 +13,11 @@ INFORMATION_TYPES = {'资料索引', '资料核验', '机型资料', '资料缺�
 def validate_common_framework(repo):
     index = repo / '知识库/整理后的知识库/农用拖拉机知识库'
     data = json.loads((index / '通用框架.json').read_text('utf8'))
-    hierarchy = json.loads((index / 'hierarchy.json').read_text('utf8'))
+    hierarchy = archive_hierarchy(index)
     entries = {e['entry_id']: e for e in archive_entry_rows(index)}
     associations = {e['entry_id']: {c['component_id'] for c in e['components']} for e in hierarchy['entries']}
+    if len(associations) != len(hierarchy['entries']) or associations.keys() != entries.keys():
+        raise ValueError('分层导航有重复编号或未与正式索引一一对应')
     components = {c['id'] for c in hierarchy['components']}
 
     def require(condition, message):

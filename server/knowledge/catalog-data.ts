@@ -6,7 +6,7 @@ import type {
 import { canonicalCatalogBrand, KNOWLEDGE_ROLES } from '../../shared/knowledge-catalog';
 import type { ArchiveSource } from './archive';
 import { evidenceEditions, type KnowledgeChunk } from './types';
-import { buildCommonFramework, distinctFactCount, linksForSource, validateCommonDefinition,
+import { buildCommonFramework, linksForSource, validateCommonDefinition,
   type HierarchyLink, type HierarchyRecord } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
@@ -39,6 +39,11 @@ interface CatalogState {
   commonDefinition: CommonFrameworkDefinition;
   library: ReturnType<typeof catalogLibrary>;
   modelLibraryRows: WeakMap<KnowledgeChunk[], readonly LibraryRow[]>;
+  browsing?: {
+    rows: KnowledgeChunk[];
+    components: Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>;
+    displayed: Map<KnowledgeChunk, CatalogEntry>;
+  };
   categoryPage?: { collection: KnowledgeLibrary['collection']; kind: CatalogFilters['kind']; matches: SearchableLibraryEntry[] };
 }
 
@@ -63,43 +68,60 @@ function organizeLibrary(archived: KnowledgeChunk[], learning: LearningEntry[]):
   };
 }
 
-function roleCoverage(chunks: KnowledgeChunk[]): RoleCoverage {
-  const tagged = chunks.filter(chunk => chunk.roles?.length);
-  const taggedIds = new Set(tagged.map(chunk => chunk.entryId));
-  const result: RoleCoverage = {
-    symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: taggedIds.size,
-    untagged: distinctFactCount(chunks.filter(chunk => !INFORMATION_TYPES.has(chunk.entryType!) && !taggedIds.has(chunk.entryId))),
-  };
-  for (const role of KNOWLEDGE_ROLES) {
-    result[role] = distinctFactCount(tagged.filter(chunk => chunk.roles!.includes(role)));
-  }
-  return result;
-}
-
+// Count a fact once even when two manuals give it different roles or
+// applicability. Preserve the first reviewed risk, taking the union of
+// roles across all editions. No arrays of filtered copies per directory.
 function counts(chunks: KnowledgeChunk[]): CatalogCounts {
   const riskCoverage: RiskCoverage = { high: 0, medium: 0, low: 0, reviewed: 0, unreviewed: 0 };
-  const eligible = new Set<string>();
-  const reviewed = new Set<string>();
+  const roleCoverage: RoleCoverage = { symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: 0, untagged: 0 };
+  const sources = new Set<string>();
+  const types = new Set<string>();
+  const flags = new Map<string, number>();
+  const fault = 1, substantive = 2, tagged = 4, eligible = 8, reviewed = 16;
+  let faultCount = 0;
   for (const chunk of chunks) {
-    if (INFORMATION_TYPES.has(chunk.entryType!) || chunk.diagnosticEvidence === false) continue;
     const id = chunk.entryId!;
-    eligible.add(id);
-    // Only archive metadata with a recorded basis counts. Runtime risk heuristics are not annotations.
-    if (chunk.riskLevel && chunk.riskBasis?.trim() && !reviewed.has(id)) {
-      reviewed.add(id);
-      riskCoverage[chunk.riskLevel]++;
+    const type = chunk.entryType!;
+    let bits = flags.get(id) ?? 0;
+    sources.add(chunk.sourceId!);
+    if (type) types.add(type);
+    if (type === '维护/故障知识' && !(bits & fault)) {
+      faultCount++;
+      bits |= fault;
     }
+    if (!INFORMATION_TYPES.has(type)) {
+      if (!(bits & (substantive | tagged))) roleCoverage.untagged++;
+      bits |= substantive;
+      if (chunk.diagnosticEvidence !== false) {
+        if (!(bits & eligible)) riskCoverage.unreviewed++;
+        bits |= eligible;
+        if (chunk.riskLevel && chunk.riskBasis?.trim() && !(bits & reviewed)) {
+          riskCoverage[chunk.riskLevel]++;
+          riskCoverage.reviewed++;
+          riskCoverage.unreviewed--;
+          bits |= reviewed;
+        }
+      }
+    }
+    if (chunk.roles?.length) {
+      if (!(bits & tagged)) {
+        if (bits & substantive) roleCoverage.untagged--;
+        roleCoverage.tagged++;
+        bits |= tagged;
+      }
+      let mask = 32;
+      for (const role of KNOWLEDGE_ROLES) {
+        if (!(bits & mask) && chunk.roles.includes(role)) {
+          roleCoverage[role]++;
+          bits |= mask;
+        }
+        mask *= 2;
+      }
+    }
+    flags.set(id, bits);
   }
-  riskCoverage.reviewed = reviewed.size;
-  riskCoverage.unreviewed = eligible.size - reviewed.size;
-  return {
-    roleCoverage: roleCoverage(chunks),
-    riskCoverage,
-    entryCount: distinctFactCount(chunks),
-    faultCount: distinctFactCount(chunks.filter(chunk => chunk.entryType === '维护/故障知识')),
-    sourceCount: new Set(chunks.map((chunk) => chunk.sourceId)).size,
-    entryTypes: [...new Set(chunks.map((chunk) => chunk.entryType).filter((type): type is string => Boolean(type)))].sort((a, b) => a.localeCompare(b, 'zh-CN')),
-  };
+  return { roleCoverage, riskCoverage, entryCount: flags.size, faultCount, sourceCount: sources.size,
+    entryTypes: [...types].sort((a, b) => a.localeCompare(b, 'zh-CN')) };
 }
 
 function modelScope(name: string): CatalogModel['scope'] {
@@ -515,10 +537,51 @@ export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
   };
 }
 
+// Keep the row lists of just the most recently browsed model. Selecting
+// a new part then reads its own links, instead of filtering a full manual
+// for every click. Each view keeps its own edition and original order.
+function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
+  if (current.browsing?.rows === rows) return current.browsing;
+  const components = new Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>();
+  for (const row of rows) {
+    for (const link of linksForSource(current.links.get(row.entryId!)!, row.sourceId!)) {
+      let component = components.get(link.component_id);
+      if (!component) {
+        component = { all: [], parts: new Map() };
+        components.set(link.component_id, component);
+      }
+      component.all.push(row);
+      for (const id of link.part_ids) {
+        const group = component.parts.get(id) ?? [];
+        group.push(row);
+        component.parts.set(id, group);
+      }
+    }
+  }
+  return current.browsing = { rows, components, displayed: new Map<KnowledgeChunk, CatalogEntry>() };
+}
+
 function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters): KnowledgeCatalog {
+  let displayed: Map<KnowledgeChunk, CatalogEntry> | undefined;
   const { result, selectedRows } = selectCatalogScope(current.catalog, current.commonDefinition, filters,
-    (brand, model) => brand && model ? current.chunksByModel.get(brand)!.get(model)! : current.chunks,
+    (brand, model) => {
+      if (!brand || !model) return current.chunks;
+      const rows = current.chunksByModel.get(brand)!.get(model)!;
+      const view = browseModel(current, rows);
+      displayed = view.displayed;
+      if (!filters.component) return rows;
+      const group = view.components.get(filters.component);
+      return (filters.part ? group?.parts.get(filters.part) : group?.all) ?? [];
+    },
     (row, component, part) => includesLink(linksForSource(current.links.get(row.entryId!)!, row.sourceId!), component, part));
-  if (result.selected) result.selected.entries = selectedRows.map(asEntry);
+  if (result.selected) result.selected.entries = selectedRows.map(row => {
+    // The server freezes published responses deeply. Standalone, mutable
+    // consumers must still receive a new projection on every selection.
+    const prior = displayed?.get(row);
+    if (prior && Object.isFrozen(prior) && Object.isFrozen(row)) return prior;
+    const entry = asEntry(row);
+    if (Object.isFrozen(row)) displayed?.set(row, entry);
+    return entry;
+  });
   return result;
 }

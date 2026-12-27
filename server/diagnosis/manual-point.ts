@@ -1,3 +1,4 @@
+import { domesticReading, isDomesticEntry } from '../knowledge/domestic-table';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { archiveApplicability, type ResolvedScope } from '../knowledge/scope';
@@ -26,7 +27,25 @@ function printedWarning(question: string) {
 // evidence conflicts, real breakdowns and ongoing diagnostic steps on their
 // usual paths. A topic marker by itself is never proof of review.
 export function manualPoint(question: string, chunks: readonly KnowledgeChunk[], resolved: ResolvedScope):
-    { chunk: KnowledgeChunk; fact: string; bookOnly: boolean; citation?: string } | undefined {
+    { chunk: KnowledgeChunk; fact: string; bookOnly: boolean; citation?: string; tableCondition?: string } | undefined {
+  // A validated table lookup can report only the published value. A
+  // series label or a cover identifier never confirms an actual tractor.
+  if (chunks.length === 1 && isDomesticEntry(chunks[0])) {
+    const row = chunks[0];
+    const value = domesticReading(question, row);
+    if (!value || !row.requiresExactModel || !row.locator || !row.version || !row.scopeBoundary ||
+        !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified' ||
+        row.retrieval?.recall !== 'keyword' || row.applicability !== 'matched' ||
+        !resolved.brand || resolved.customBuild || resolved.engineModels?.length ||
+        resolved.models.filter(name => !['国三', '国四'].includes(name)).length !== 1 ||
+        archiveApplicability(row, resolved) !== 'matched' ||
+        assessSuggestedAction(question).restricted || assessSuggestedAction(value.text).restricted) return;
+    const bookOnly = /待核实|待核验|待确认|未确认|未知|尚未确认|未核实|未核验|不明确/.test(row.scopeBoundary);
+    if (row.retrieval.referenceOnly && !bookOnly) return;
+    const edition = row.requiredManualNumber ? [row.requiredManualNumber, row.requiredManualIssue].join(' ') : '2017 年 1 月版';
+    return { chunk: row, fact: value.text, bookOnly, citation: [value.model, edition, row.locator].join(' · '),
+      tableCondition: value.condition };
+  }
   // A chapter or page request names the subject, but needs the directory
   // locator rather than the procedure described on the destination page.
   if (isManualDirectoryLookup(question) && chunks.some(row => row.entryType === '资料索引' &&
@@ -89,10 +108,12 @@ export function citedPoint(point: NonNullable<ReturnType<typeof manualPoint>>, m
     .filter(line => line.trim().replace(/^这本手册的图表记载，/, '') !== fact).join('\n');
   const name = chunk.models?.find(item => item.toUpperCase() === model.toUpperCase()) ?? model;
   const note = scope.includes(name) ? scope : name + ' · ' + scope;
-  const condition = /^- 适用条件：(.+)$/m.exec(chunk.text)?.[1]?.trim();
+  const condition = point.tableCondition ?? /^- 适用条件：(.+)$/m.exec(chunk.text)?.[1]?.trim();
   return {
     topic: chunk.heading.split('｜').at(-1),
-    understanding: [fact, condition && !fact.includes(condition) && condition, point.bookOnly && '仅供查阅所选手册。版次和序列号覆盖待核实，配套前须按实车和机具说明书确认。',
+    understanding: [fact, condition && !fact.includes(condition) && condition, point.bookOnly && (point.tableCondition
+      ? '仅供查阅指定版本。独立印刷日期及实车适用性请再核对。'
+      : '仅供查阅所选手册。版次和序列号覆盖待核实，配套前须按实车和机具说明书确认。'),
       safetyNote].filter(Boolean).join('\n'),
     supportLevel: 'reference_only', questions: [], causes: [],
     suggestions: safety?.suggestions.filter(s => !s.evidenceIds.length) ?? [],

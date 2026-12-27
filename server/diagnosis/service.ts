@@ -1,3 +1,4 @@
+import { domesticRequest, isDomesticEntry } from '../knowledge/domestic-table';
 import { engineGroup, engineInquiry } from './engine-inquiry';
 import { isEngineRow, TROUBLE_LIMIT } from '../knowledge/engine-trouble';
 import { wheelInquiry } from './wheel-inquiry';
@@ -260,7 +261,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // With no machine, code or lookup target there is no admissible model
     // evidence yet. A bounded observation question needs neither the global
     // text shards nor an external generation. The safety router still runs.
-    const localIntake = !prior && !tyreField &&
+    const domestic = !prior && history.length === 1 && !scope.engineModel && !scope.faultCodes?.length &&
+      !telemetrySummary && !clarificationNeeded && !!domesticRequest(currentQuery);
+    const localIntake = !prior && !tyreField && !domestic &&
       !scope.faultCodes?.length && !telemetrySummary && !clarificationNeeded &&
       (diagnosisMode ?? coordinationConfig().defaultMode) !== 'ai_assisted';
     const canIntake = localIntake && !scope.engineModel;
@@ -302,7 +305,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       history.filter(turn => turn.role === 'user').length === 1 && figureLabelQuery(currentQuery, scope.model);
     const query = labelRequest ? currentQuery : boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
     const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
-    const controller = controllerReport(lookupQuestion);
+    const controller = domestic ? undefined : controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
     // Resolve the original words before redirecting a very specific question
     // to an entry. The ID lookup must not erase a model or old session scope.
@@ -399,7 +402,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A top hit from a partial or conflicting set cannot represent a whole table or its nth item.
     const incomplete = engine?.question && !engineSet || request && !set && (!!request.ordinal || found.some(c => matchesSymptom(request, c)));
     const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.filter(c => !isEngineRow(c) || /KB-JD-OM[A-Z]+\d+-/i.test(currentQuery)).slice(0, config.topK);
-    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval
+    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || skipRetrieval || domestic
       ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
     const decisionStart = now();
@@ -475,7 +478,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       ? guidanceReply(admissible[0]) : undefined;
     const point = !prior && !chart && !controller && !telemetrySummary && !stopReason && !faultCodeAmbiguity.length &&
       !faultCodeClarification && !clarificationNeeded && !fieldDanger(report) && !askFirst && !planner?.questions?.length &&
-      (edition?.question || admissible.some(row => row.text.includes('- 检索主题：'))) && coordination.effectiveMode !== 'ai_assisted' &&
+      (edition?.question || domestic && admissible.some(isDomesticEntry) || admissible.some(row => row.text.includes('- 检索主题：'))) && coordination.effectiveMode !== 'ai_assisted' &&
       (coordination.route === 'local' || coordination.route === 'safe' && coordination.reason !== 'unknown_operation_risk')
       ? manualPoint(lookupQuestion, admissible, resolveScope(query, scope)) : undefined;
     const selectedPoint = point && (point.bookOnly ? !coordination.directEligibleIds?.length &&

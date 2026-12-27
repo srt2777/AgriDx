@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { createDiagnosticService } from '../server/diagnosis/service';
+import { domesticCell, isDomesticEntry } from '../server/knowledge/domestic-table';
 import assert from 'node:assert/strict';
 import { before, test } from 'node:test';
 import { resolveDiagnosticContext } from '../server/knowledge/conversation';
@@ -367,4 +370,72 @@ test('broad symptoms exclude exact-only steering rows while a scoped direct cita
   assert.ok(vague.every(row => !row.entryId?.includes('-RIM-FND-')));
   const wrong = retrieve(exact, 3, { ...machine, model: '6155R' }, options);
   assert.ok(wrong.every(row => row.entryId !== id));
+});
+
+const selectionFile = '知识库/改动记录/2026-12-28-国内版挡位车速与东方红整机参数/查值复核.jsonl';
+const selections: { entry_id: string; question: string; source_id: string; expected: string; pdf: number }[] =
+  readFileSync(selectionFile, 'utf8').trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('国内版表格逐条命中本书、本机型及原页，新增选择键不碰撞', () => {
+  assert.equal(selections.length, 1140);
+  const keys = new Set<string>();
+  const misses: string[] = [];
+  for (const item of selections) {
+    const found = retrieve(item.question, 3);
+    const first = found[0];
+    const field = first && domesticCell(first);
+    if (found.length !== 1 || first?.entryId !== item.entry_id || first.sourceId !== item.source_id ||
+        first.applicability !== 'matched' || !first.locator?.includes('物理第' + item.pdf) ||
+        !field?.value.includes(String(item.expected))) {
+      misses.push(item.entry_id + ' ' + JSON.stringify(resolveScope(item.question, {})));
+      continue;
+    }
+    for (const key of field.keys) {
+      assert.ok(!keys.has(key), key);
+      keys.add(key);
+    }
+  }
+  assert.equal(misses.length, 0, [misses.length, ...misses.slice(0, 2),
+    ...misses.slice(-1)].join('\n'));
+  assert.equal(keys.size, 5058);
+});
+
+test('新会话保留完整条件和来源，自动模式与仅知识库均可直接读表', async () => {
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected model request'); },
+  }, { config: { logDecisions: false } });
+  const misses: string[] = [];
+  for (const i of [0, 669, 673, 782, 811, 886, 887, 959, 960, 1009, 1027, 1072, 1090, 1091, 1139]) {
+    const row = selections[i];
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const result = await diagnose({ history: [user(row.question)], diagnosisMode });
+      if (!result.diagnosticReply?.understanding.includes(String(row.expected)) ||
+          !result.diagnosticReply.sourceNote.includes(row.entry_id) ||
+          result.knowledgeSources.length !== 1 || result.knowledgeSources[0]?.entryId !== row.entry_id ||
+          !result.knowledgeSources[0].locator?.includes('物理第' + row.pdf)) {
+        misses.push([i, diagnosisMode, result.coordination?.reason, result.knowledgeSources[0]?.entryId,
+          result.diagnosticReply?.understanding?.slice(0, 50)].join(' '));
+      }
+      if (i === 1090 || i === 1091) assert.equal(result.coordination?.route, 'safe');
+    }
+  }
+  assert.equal(misses.length, 0, misses.join('\n'));
+  assert.equal(external, 0);
+});
+
+test('整机号、配置、机型、市场、版本、改装和安全问题均不得借用邻格', () => {
+  const [six, b, load, five, lf] = [0, 673, 811, 887, 960].map(i => selections[i].question);
+  for (const q of [
+    six.replace('D6', 'C2'), six.replace('I SRI', 'VII SRI'), six.replace('G4', 'G3'),
+    six.replace('750', '751'), six + '现在刹不住，能继续开吗？', b.replace('512125', '512124'),
+    b.replace('JD954', 'JD1404-A'), b.replace('30K', '40K'), b.replace('前进', '倒车'),
+    b.replace('JD954 整机号 512125', 'JD1404-A 整机号 512910 发动机 6068'),
+    load.replace('0.6', '0.65'), five.replace('12F/4R', '12F/12R'), five.replace('D0', 'D1'),
+    lf.replace('LF804S', 'LF1004S'), lf.replace('LL1', '2021 年 1 月版 LL1'), lf + '，已经改装',
+  ]) assert.ok(!retrieve(q, 5, {}, { vectorRecall: false }).some(isDomesticEntry), q);
+  assert.deepEqual(retrieve(six, 3, { brand: '东方红', model: 'LF804S' }), []);
+  assert.deepEqual(retrieve(lf, 3, { model: 'LF954S' }), []);
+  assert.deepEqual(retrieve(b, 3, { faultCodes: ['E01'] }), []);
+  assert.equal(retrieve('我的东方红 LF804S 的车长是多少？', 1)[0]?.sourceId, 'SRC-YTO-LF-MANUAL');
 });

@@ -1,3 +1,4 @@
+import { domesticBand, domesticCell } from '../../server/knowledge/domestic-table';
 import { tyreChartField } from '../../server/knowledge/tyre-lookup';
 import { engineTerms, isEngineRow } from '../../server/knowledge/engine-trouble';
 import { wheelTableKeys } from '../../server/knowledge/wheel-table';
@@ -88,6 +89,11 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       locations.set(chunk.entryId, parts.length);
     }
     for (const view of editions) {
+      const cell = domesticCell(view);
+      if (cell) for (const key of cell.keys) {
+        const ids = tableRows[domesticBand(key)] ??= [];
+        if (ids.at(-1) !== parts.length) ids.push(parts.length);
+      }
       const field = tyreChartField(view);
       if (field && field !== 'outerSize') {
         const ids = tableRows[view.requiredManualNumber + '｜轮胎表｜' + field] ??= [];

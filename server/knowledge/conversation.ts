@@ -1,3 +1,4 @@
+import { domesticRequest } from './domestic-table';
 import { symptomIssue } from '../diagnosis/symptom-inquiry';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
@@ -233,6 +234,19 @@ export function resolveDiagnosticContext(
   // Legacy API already limits its input. Persistent sessions supply the full,
   // bounded user transcript so early symptoms and corrections remain available.
   const users = history.filter((message) => message.role === 'user');
+  // Keep the exact first-turn chart question intact. A gear (e.g. B1)
+  // or a tyre size isn't a second machine. Retain every explicit form
+  // field so conflicting identities still fail the ordinary scope check.
+  if (history.length === 1 && users.length === 1 && !hints) {
+    const query = users[0].content.trim();
+    const request = domesticRequest(query);
+    if (request) return {
+      currentQuery: query, symptomQuery: query, topicRoot: query, query,
+      conditions: [], clarificationNeeded: false,
+      scope: { ...explicitScope, brand: explicitScope.brand?.trim() || request.brand,
+        model: explicitScope.model?.trim() || request.model },
+    };
+  }
   const scope: RetrievalContext = {};
   let symptoms: string[] = [];
   let emissions: string[] = [];

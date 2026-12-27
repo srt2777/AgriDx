@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 
 from common import model_id, sha256_file, unique
-from archive_index import append_archive_entries
+from archive_index import append_archive_entries, append_hierarchy_links
 
 REPO = Path(__file__).resolve().parents[3]
 INDEX = REPO / '知识库/整理后的知识库/农用拖拉机知识库'
@@ -455,22 +455,9 @@ def append_jsonl(path, records):
 
 
 def append_hierarchy(records):
-    path = INDEX / 'hierarchy.json'
-    block = ',\n'.join(
-        '\n'.join('    ' + line if line else '    ' for line in json.dumps({
-            'entry_id': row['entry_id'],
-            'components': links_for(row['text'] + row['body']),
-        }, ensure_ascii=False, indent=2).splitlines())
-        for row in records
-    )
-    text = path.read_text(encoding='utf-8')
-    marker = '\n  ]\n}\n'
-    if not text.endswith(marker):
-        raise SystemExit('hierarchy.json 结尾与预期不符，拒绝写入')
-    text = text[:-len(marker)] + ',\n' + block + marker
-    text = text.replace('"updated_at": "2026-10-28"', '"updated_at": "2026-10-29"', 1)
-    path.write_text(text, encoding='utf-8')
-    json.loads(path.read_text(encoding='utf-8'))
+    links = [{'entry_id': row['entry_id'], 'components': links_for(row['text'] + row['body'])}
+             for row in records]
+    append_hierarchy_links(INDEX, links, '2026-10-29')
 
 
 def source_object(record_path, spec, manual):
