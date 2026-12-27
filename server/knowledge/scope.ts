@@ -1103,11 +1103,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
         const slot = /^(?:(?:Softkey,\s*)?PTO Speed\s*(?:540|1000)E?|动力输出轴转速挡\s*(?:540|1000)E?|(?:540|1000) End|F\d+ - Not Used)$/i;
         const part = /^(?:(?:Spring Locking Pin|弹簧锁销)\s*[(（]L\d+[)）]|[A-Za-z -]+ Relay \(K\d+\)|(?:Load-Sense|Pressure|Return) Port \(M\d+ x [0-9.]+ thread\))$/i;
         const screw = /^(?:(?:Cap Screw(?: and Washer)?, )?M\d+(?: x \d+){0,2}(?: (?:Flange Head |Hex Head )?Cap Screws?)? \(\d+ (?:Used|per side)\)|M\d+ Cap Screws)$/i;
-        if (slot.test(caption) || part.test(caption) || screw.test(caption)) return prefix + ' '.repeat(caption.length);
+        const electrical = /^(?:Fuses? F\d{2}(?:PLB)?|Relays?(?:\/diodes)? K\d{2}(?:PLB)?|熔断器 F\d{2}|继电器 K\d{2}|(?:9-)?Pin (?:Harness|Implement Feedback Connector)|Electric Heating Element|Fuel Cooler \(only for 5075E\)|5060E,5070E, and 5080E 4-Cylinders Engine Tractors)$/i;
+        const fastener = /^(?:Cap Screws, M\d{2}|M\d{2} 螺栓|(?:Float )?Pin in (?:(?:Horizontal|Vertical)(?: \((?:Rigid|Float)\))? Position|(?:Float|Fixed) Position \((?:Vertical|Horizontal)\)))$/i;
+        if (slot.test(caption) || part.test(caption) || screw.test(caption) || electrical.test(caption) || fastener.test(caption)) return prefix + ' '.repeat(caption.length);
         return prefix + caption
           .replace(/^电动多功能操纵杆$/, '电控多功能操纵杆')
-          .replace(/\bPin\b(?=$|\s+(?:Diameter|Hole|Outlet|Connector|Shaft|with|and)\b)/gi, '销')
-          .replace(/\b(?:Electrical(?:ly)?|Electric(?=\s+Fuel Shutoff))\b/gi, '电气');
+          .replace(/\bPin\b(?=$|\s+(?:Diameter|Hole|Outlet|Connector|Shaft|with|and|Lube Fitting|Fitting|Location|Area)\b)/gi, '销')
+          .replace(/\b(?:Electrical(?:ly)?|Electric(?=\s+Fuel Shut[- ]?Off))\b/gi, '电气');
       });
   }
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);

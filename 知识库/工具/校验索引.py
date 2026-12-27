@@ -837,7 +837,7 @@ class ArchiveAudit:
             text = path.read_text('utf8')
             sections = {}
             offset = line = 0
-            for match in re.finditer(r'^##\s+([^\r\n]+)\r?\n([\s\S]*?)(?=^##\s+|\Z)', text, re.M):
+            for match in re.finditer(r'^##\s+([^\r\n]+)\r?\n(.*?)(?=^##\s+|\Z)', text, re.M | re.S):
                 key = match[1].split('｜')[0].strip()
                 require(key not in sections, 'entry.section', f'Markdown标题键重复：{key}', 'heading')
                 body_start = match.start(2) + len(match[2]) - len(match[2].lstrip())
@@ -1057,6 +1057,12 @@ class ArchiveAudit:
         return summary
 
     def run(self):
+        report, _, _ = self.run_with_records()
+        return report
+
+    def run_with_records(self):
+        # Subsequent offline checks can consume the rows we actually audited,
+        # without decoding all index shards and merging role data twice.
         started = time.perf_counter()
         sources, entries = self.read_indices()
         source_map, source_results, checked, seen_sources, seen_entries = {}, {}, [], set(), set()
@@ -1181,7 +1187,7 @@ class ArchiveAudit:
             'performance': {'elapsed_ms': round((time.perf_counter() - started) * 1000, 3),
                             'hashed_files': len(inputs), 'hashed_bytes': self.hash_bytes,
                             'parsed_documents': len(self.documents)},
-        }
+        }, sources, entries
 
 
 def validate(repo=REPO, proofs=None, cache_path=None, full=False):

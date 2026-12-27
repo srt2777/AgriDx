@@ -4508,6 +4508,13 @@
       "base": "4.1.497",
       "version": "4.1.498",
       "date": "2026-12-27"
+    },
+    {
+      "id": "kb-jd-english-atlas-20261227",
+      "kind": "knowledge",
+      "base": "4.1.498",
+      "version": "4.1.499",
+      "date": "2026-12-27"
     }
   ]
 }

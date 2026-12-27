@@ -47,7 +47,17 @@ def retain_numeric_separator(match):
 
 def normalize(value):
     """Normalize presentation while retaining decimal/sign/unit/negative text."""
-    text = unicodedata.normalize('NFKC', str(value or '')).lower()
+    text = str(value or '')
+    if '\n' in text:
+        # A line break blocks composition and numeric separators. It is
+        # itself removed by the presentation map. Many card lines recur.
+        return ''.join(map(_normalize_line, text.split('\n')))
+    return _normalize_line(text)
+
+
+@lru_cache(maxsize=8192)
+def _normalize_line(text):
+    text = unicodedata.normalize('NFKC', text).lower()
     text = text.replace('–', '-').replace('—', '-').replace('−', '-').replace('～', '~')
     # Numeric commas can be decimal or grouping separators. Leave both intact.
     return re.sub(r'[.,]', retain_numeric_separator, text).translate(presentation_character_map())
@@ -68,11 +78,12 @@ def _labelled(line):
 
 
 def _protections(text):
+    composed = unicodedata.normalize('NFKC', text)
     english_negations = re.findall(r"\b(?:never|not|no|cannot|can't|don't|mustn't)\b",
-                                  unicodedata.normalize('NFKC', text).lower())
+                                  composed.lower())
     # Unit prefixes are case-sensitive: MPa and mPa differ by 10^9.
     # Never derive this guard from the lowercased retrieval representation.
-    quantities = re.sub(r'\s+', '', unicodedata.normalize('NFKC', text)).replace('−', '-')
+    quantities = re.sub(r'\s+', '', composed).replace('−', '-')
     text = canonical(text)
     # Keep value and unit together; an unrecognized unit remains in the text
     # and still prevents an exact/semantic equality claim.
@@ -198,14 +209,28 @@ def _result(relation, reasons):
             'recommended_action': actions[relation], 'review_state': 'pending'}
 
 
-def classify(left, right, similarity=None):
-    """Return a review relationship, never a merge decision or truth claim."""
-    protected_left, protected_right = left.get('protected', {}), right.get('protected', {})
+def section_protections(entry, section):
+    # Use the same evidence lines as extract_features, before synonyms,
+    # case folding, field selection or scope-dependent classification.
+    content = '\n'.join(line for line in section.get('body', '').splitlines()
+                        if _labelled(line)[0] not in METADATA_LABELS)
+    return _protections(entry.get('title', '') + '\n' + content)
+
+
+def protection_reasons(protected_left, protected_right):
     different = [key for key in ('numbers', 'negations', 'safety')
                  if protected_left.get(key, []) != protected_right.get(key, [])]
     if different:
         labels = {'numbers': '数值或单位', 'negations': '否定词', 'safety': '安全禁令或必要条件'}
-        return _result('uncertain', [f'{labels[key]}不同，不能由文本或语义相似度抵消。' for key in different])
+        return [f'{labels[key]}不同，不能由文本或语义相似度抵消。' for key in different]
+    return []
+
+
+def classify(left, right, similarity=None):
+    """Return a review relationship, never a merge decision or truth claim."""
+    warnings = protection_reasons(left.get('protected', {}), right.get('protected', {}))
+    if warnings:
+        return _result('uncertain', warnings)
     scope_left, scope_right = left.get('scope', {}), right.get('scope', {})
     scope_changes = [key for key in sorted(set(scope_left) | set(scope_right))
                      if scope_left.get(key) != scope_right.get(key)]

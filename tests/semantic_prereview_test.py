@@ -20,6 +20,33 @@ def entry(eid, source, model, body, title='Rear PTO'):
 
 
 class PrereviewTest(unittest.TestCase):
+    def test_shared_check_inputs_keep_guard_and_line_boundaries(self):
+        import re
+        import unicodedata
+        import semantic_relations as rel
+        item = entry('J-2', 'S-1', 'M3', '')
+        for body in ('- 证据：步骤 32\n- 原表可能原因：禁止接近 12.5 MPa\n- 安全：断电',
+                     '无 1.2 V\n安全 10.0 kPa\n20\n.0，不足 80°F\n１．０',
+                     'aΣ\nΣ1＿A\u0301\u0300\nSRC-A2。\nA，B。🔩\n1.\n7', ''):
+            raw = unicodedata.normalize('NFKC', body).lower()
+            expected = re.sub(r'[\s\W_]+', '', re.sub(r'(src|kb)[-\w]+', '', raw))
+            self.assertEqual(pr.norm(body), expected)
+            raw = raw.replace('–', '-').replace('—', '-').replace('−', '-').replace('～', '~')
+            expected = re.sub(r'[.,]', rel.retain_numeric_separator, raw).translate(rel.presentation_character_map())
+            self.assertEqual(rel.normalize(body), expected)
+            section = {'body': body}
+            self.assertEqual(rel.extract_features(item, {}, section)['protected'],
+                             rel.section_protections(item, section))
+
+    def test_load_entries_keeps_nested_headers_and_trailing_boundary(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'test.md').write_text('## K1｜标题\n文本1\n### 备注\n附加\n'
+                                          '## K2｜标题\n文本2\n## 末尾', encoding='utf8')
+            data = {k: {'knowledge_path': 'test.md'} for k in ('K1', 'K2')}
+            actual = pr.load_entries(root, indexed=data)
+            self.assertEqual([item['body'] for item in actual.values()], ['文本1', '文本2'])
+
     def test_check_only_matches_the_full_report_and_still_audits_the_sources(self):
         from knowledge_semantic_test import ArchiveFixture, BASE
         with tempfile.TemporaryDirectory() as directory:
