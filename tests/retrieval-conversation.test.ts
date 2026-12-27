@@ -1,3 +1,4 @@
+import { isDirectionCell, directionReading, directionRequest } from '../server/knowledge/electronic-direction';
 import { isTravelCell, travelReading, travelRequest } from '../server/knowledge/electronic-speed';
 import { isWebAxle, webAxleRequest, webAxleReading } from '../server/knowledge/electronic-axle';
 import { selectionBand } from '../server/knowledge/table-selection';
@@ -569,5 +570,73 @@ test('十册手册车速查值限制版本、整机号和机械配置，并保�
     sample.replace('普通A1', '标准爬行A1'), sample + '有异响', sample + '已经改装', sample + '刹不住了怎么办？',
   ]) assert.ok(!retrieve(query, 3, {}, { vectorRecall: false }).some(isTravelCell), query);
   assert.deepEqual(retrieve(sample, 3, { model: '6230' }), []);
+  assert.deepEqual(retrieve(sample, 3, { faultCodes: ['ECU 123'] }), []);
+});
+
+
+type DirectionCase = ElectronicCase & { tyre_keys: string[] };
+const directionExamples: DirectionCase[] = readFileSync(
+  '知识库/改动记录/2026-12-28-约翰迪尔电子手册按轮胎和挡位查速度/查值复核.jsonl', 'utf8',
+).trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('轮胎同列共用一个车速条目，机型、手册、挡位和方向共同确定表值', () => {
+  const keys = new Set<string>();
+  const columns = new Map<string, DirectionCase>();
+  for (const item of directionExamples) {
+    for (const tyre of item.tyre_keys) {
+      const question = item.question.replace(item.tyre_keys[0] + ' 轮胎', tyre + ' 轮胎');
+      const key = directionRequest(question)?.key;
+      assert.ok(key && !keys.has(key), item.entry_id);
+      keys.add(key);
+      columns.set(selectionBand(key), { ...item, question });
+    }
+  }
+  assert.equal(keys.size, 6368);
+  assert.equal(columns.size, 341);
+  const errors: string[] = [];
+  for (const item of columns.values()) {
+    const found = retrieve(item.question, 5, {}, { vectorRecall: false });
+    const row = found[0];
+    const [, table, , line, col] = item.point;
+    if (found.length !== 1 || row?.entryId !== item.entry_id || row.sourceId !== item.source_id ||
+        row.applicability !== 'matched' || !row.locator?.endsWith('表 ' + table + '，第 ' + line + ' 行第 ' + col + ' 列') ||
+        !directionReading(item.question, row)?.text.includes(item.expected)) {
+      errors.push(item.entry_id + ' ' + JSON.stringify(resolveScope(item.question, {})));
+    }
+  }
+  assert.equal(errors.length, 0, [errors.length, ...errors.slice(0, 2), ...errors.slice(-1)].join('\n'));
+});
+
+test('十五册轮胎车速分栏经原厂整机号和行驶方向核对，双模式均能引用', async () => {
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cases = new Map<string, DirectionCase>();
+  for (const item of directionExamples) if (!cases.has(item.source_id)) cases.set(item.source_id, item);
+  assert.equal(cases.size, 15);
+  const misses: string[] = [];
+  for (const item of cases.values()) {
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(item.question)], diagnosisMode });
+      const reply = answer.diagnosticReply;
+      if (answer.knowledgeSources.length !== 1 || answer.knowledgeSources[0]?.entryId !== item.entry_id ||
+          !reply?.sourceNote.includes(item.entry_id) || !reply.understanding.includes(item.expected) ||
+          !JSON.stringify(reply).includes('安全限速')) {
+        misses.push([item.entry_id, diagnosisMode, answer.coordination?.reason, answer.knowledgeSources[0]?.entryId,
+          reply?.understanding?.slice(0, 100)].join(' '));
+      }
+    }
+  }
+  assert.equal(misses.length, 0, misses.join('\n'));
+  assert.equal(external, 0);
+  const sample = directionExamples[0].question;
+  assert.equal(retrieve(sample.replace('18.4-46', '20.8R42').replace('挡前进', '档前进'), 1)[0]?.entryId, directionExamples[0].entry_id);
+  for (const query of [
+    sample.replace('40001', '40000'), sample.replace('整机号 40001', ''), sample.replace('9100', '9110'),
+    sample.replace('18.4-46', '18.4-48'), sample.replace('24挡', '12挡'), sample.replace('2100', '2200'),
+    sample.replace('前进', '倒车'), sample + '刹不住了', sample + '有异响', sample + '换了变速箱',
+  ]) assert.ok(!retrieve(query, 3, {}, { vectorRecall: false }).some(isDirectionCell), query);
+  assert.deepEqual(retrieve(sample, 3, { model: '9230' }), []);
   assert.deepEqual(retrieve(sample, 3, { faultCodes: ['ECU 123'] }), []);
 });
