@@ -1,0 +1,626 @@
+{"point":[19,2,5,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"1814(4000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P260-001",55]]}
+{"point":[19,2,6,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"2041(4500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P260-002",55]]}
+{"point":[19,2,7,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"2268(5000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P260-003",55]]}
+{"point":[19,2,8,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"2495(5500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P260-004",60]]}
+{"point":[19,2,9,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"2721(6000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P260-005",70]]}
+{"point":[19,2,11,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"3180(7000)","reading":"95 (0.95)(14)","equivalent":[["KB-JD-7630-L7-P260-007",95]]}
+{"point":[19,2,13,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"3630(8000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-009",120]]}
+{"point":[19,2,14,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"3860(8500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P260-010",130]]}
+{"point":[19,2,15,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"4080(9000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P260-011",140]]}
+{"point":[19,2,16,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"4310(9500)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P260-012",150]]}
+{"point":[19,2,17,2],"manual":"OMAR232106","column":"380/85R34 Single 137A8 or 137B","axle":"4540(10000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P260-013",160]]}
+{"point":[19,2,8,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"2495(5500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P260-017",60]]}
+{"point":[19,2,9,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"2721(6000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P260-018",70]]}
+{"point":[19,2,10,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"2948(6500)","reading":"80(0.80)(12)","equivalent":[["KB-JD-7630-L7-P260-019",80]]}
+{"point":[19,2,11,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"3180(7000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P260-020",95]]}
+{"point":[19,2,12,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"3400(7500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P260-021",105]]}
+{"point":[19,2,13,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"3630(8000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-022",120]]}
+{"point":[19,2,14,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"3860(8500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P260-023",130]]}
+{"point":[19,2,16,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"4310(9500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P260-025",160]]}
+{"point":[19,2,17,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"4540(10000)","reading":"165(1.65)(24)","equivalent":[["KB-JD-7630-L7-P260-026",165]]}
+{"point":[19,2,18,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"4760(10500)","reading":"186(1.86)(27)","equivalent":[["KB-JD-7630-L7-P260-027",186]]}
+{"point":[19,2,19,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"4990(11000)","reading":"200(2.0)(29)","equivalent":[["KB-JD-7630-L7-P260-028",200]]}
+{"point":[19,2,20,6],"manual":"OMAR232106","column":"16.9R30 Single 144A8","axle":"5220(11500)","reading":"215(2.15)(31)","equivalent":[["KB-JD-7630-L7-P260-029",215]]}
+{"point":[20,2,10,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"2948(6500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-001",60]]}
+{"point":[20,2,11,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"3180(7000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-002",75]]}
+{"point":[20,2,12,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"3400(7500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-003",90]]}
+{"point":[20,2,13,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"3630(8000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-004",95]]}
+{"point":[20,2,14,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"3860(8500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-005",110]]}
+{"point":[20,2,15,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"4080(9000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-006",120]]}
+{"point":[20,2,16,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"4310(9500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-007",120]]}
+{"point":[20,2,17,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"4540(10000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-008",130]]}
+{"point":[20,2,18,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"4760(10500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-009",140]]}
+{"point":[20,2,19,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"4990(11000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-010",145]]}
+{"point":[20,2,20,2],"manual":"OMAR232106","column":"420/90R30 Single 142A8","axle":"5220(11500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P238-011",160]]}
+{"point":[20,2,10,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"2948(6500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P260-036",60],["KB-JD-OMRE325992-C1-AXP-P238-012",60]]}
+{"point":[20,2,11,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"3180(7000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P260-037",75],["KB-JD-OMRE325992-C1-AXP-P238-013",75]]}
+{"point":[20,2,12,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"3400(7500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P260-038",90],["KB-JD-OMRE325992-C1-AXP-P238-014",90]]}
+{"point":[20,2,13,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"3630(8000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P260-039",95],["KB-JD-OMRE325992-C1-AXP-P238-015",95]]}
+{"point":[20,2,14,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"3860(8500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P260-040",110],["KB-JD-OMRE325992-C1-AXP-P238-016",110]]}
+{"point":[20,2,15,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"4080(9000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-041",120],["KB-JD-OMRE325992-C1-AXP-P238-017",120]]}
+{"point":[20,2,16,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"4310(9500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-042",120],["KB-JD-OMRE325992-C1-AXP-P238-018",120]]}
+{"point":[20,2,17,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"4540(10000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P260-043",130],["KB-JD-OMRE325992-C1-AXP-P238-019",130]]}
+{"point":[20,2,18,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"4760(10500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P260-044",140],["KB-JD-OMRE325992-C1-AXP-P238-020",140]]}
+{"point":[20,2,19,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"4990(11000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P260-045",145],["KB-JD-OMRE325992-C1-AXP-P238-021",145]]}
+{"point":[20,2,20,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"5220(11500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P260-046",160],["KB-JD-OMRE325992-C1-AXP-P238-022",160]]}
+{"point":[20,2,21,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"5440(12000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P260-047",160],["KB-JD-OMRE325992-C1-AXP-P238-023",160]]}
+{"point":[20,2,22,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"5670(12500)","reading":"190(1.9)(28)","equivalent":[["KB-JD-7630-L7-P260-048",190],["KB-JD-OMRE325992-C1-AXP-P238-024",190]]}
+{"point":[20,2,23,3],"manual":"OMAR232106","column":"420/90R30 Single 147A8","axle":"5900(13000)","reading":"215(2.15)(31)","equivalent":[["KB-JD-7630-L7-P260-049",215],["KB-JD-OMRE325992-C1-AXP-P238-025",215]]}
+{"point":[20,2,12,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"3400(7500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P260-058",60]]}
+{"point":[20,2,13,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"3630(8000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P260-059",70]]}
+{"point":[20,2,14,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"3860(8500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P260-060",75]]}
+{"point":[20,2,15,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"4080(9000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P260-061",80]]}
+{"point":[20,2,16,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"4310(9500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P260-062",90]]}
+{"point":[20,2,17,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"4540(10000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P260-063",95]]}
+{"point":[20,2,18,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"4760(10500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P260-064",110]]}
+{"point":[20,2,19,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"4990(11000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P260-065",110]]}
+{"point":[20,2,20,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"5220(11500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-066",120]]}
+{"point":[20,2,22,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"5670(12500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P260-068",140]]}
+{"point":[20,2,23,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"5900(13000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P260-069",145]]}
+{"point":[20,2,24,4],"manual":"OMAR232106","column":"600/65R28 Single 147A8 or 147B","axle":"6120(13500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P260-070",160]]}
+{"point":[20,2,9,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"2721(6000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P260-090",60]]}
+{"point":[20,2,10,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"2948(6500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P260-091",70]]}
+{"point":[20,2,11,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"3180(7000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P260-092",75]]}
+{"point":[20,2,14,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"3860(8500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P260-095",110]]}
+{"point":[20,2,15,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"4080(9000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-096",120]]}
+{"point":[20,2,17,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"4540(10000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P260-098",130]]}
+{"point":[20,2,18,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"4760(10500)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P260-099",145]]}
+{"point":[20,2,19,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"4990(11000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P260-100",150]]}
+{"point":[20,2,20,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"5220(11500)","reading":"165(1.65)(24)","equivalent":[["KB-JD-7630-L7-P260-101",165]]}
+{"point":[20,2,21,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"5440(12000)","reading":"180(1.8)(26)","equivalent":[["KB-JD-7630-L7-P260-102",180]]}
+{"point":[20,2,22,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"5670(12500)","reading":"190(1.9)(28)","equivalent":[["KB-JD-7630-L7-P260-103",190]]}
+{"point":[20,2,23,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"5900(13000)","reading":"215(2.15)(31)","equivalent":[["KB-JD-7630-L7-P260-104",215]]}
+{"point":[20,2,25,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"6350(14000)","reading":"270(2.7)(39)","equivalent":[["KB-JD-7630-L7-P260-106",270]]}
+{"point":[20,2,26,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"6580(14500)","reading":"276(2.76)(40)","equivalent":[["KB-JD-7630-L7-P260-107",276]]}
+{"point":[20,2,27,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"6800(15000)","reading":"296(2.96)(43)","equivalent":[["KB-JD-7630-L7-P260-108",296]]}
+{"point":[20,2,28,5],"manual":"OMAR232106","column":"480/70R30 Single 152A8","axle":"7030(15500)","reading":"317(3.17)(46)","equivalent":[["KB-JD-7630-L7-P260-109",317]]}
+{"point":[20,2,11,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"3180(7000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P260-116",70],["KB-JD-OMRE325992-C1-AXP-P238-026",70]]}
+{"point":[20,2,12,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"3400(7500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P260-117",75],["KB-JD-OMRE325992-C1-AXP-P238-027",75]]}
+{"point":[20,2,13,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"3630(8000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P260-118",90],["KB-JD-OMRE325992-C1-AXP-P238-028",90]]}
+{"point":[20,2,14,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"3860(8500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P260-119",90],["KB-JD-OMRE325992-C1-AXP-P238-029",90]]}
+{"point":[20,2,15,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"4080(9000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P260-120",105],["KB-JD-OMRE325992-C1-AXP-P238-030",105]]}
+{"point":[20,2,16,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"4310(9500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P260-121",110],["KB-JD-OMRE325992-C1-AXP-P238-031",110]]}
+{"point":[20,2,17,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"4540(10000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P260-122",120],["KB-JD-OMRE325992-C1-AXP-P238-032",120]]}
+{"point":[20,2,18,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"4760(10500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P260-123",125],["KB-JD-OMRE325992-C1-AXP-P238-033",125]]}
+{"point":[20,2,19,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"4990(11000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P260-124",130],["KB-JD-OMRE325992-C1-AXP-P238-034",130]]}
+{"point":[20,2,20,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"5220(11500)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P260-125",145],["KB-JD-OMRE325992-C1-AXP-P238-035",145]]}
+{"point":[20,2,21,6],"manual":"OMAR232106","column":"540/65R30 Single 143A8 or 143B","axle":"5440(12000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P260-126",160],["KB-JD-OMRE325992-C1-AXP-P238-036",160]]}
+{"point":[21,2,6,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"2041(4500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-001",60]]}
+{"point":[21,2,7,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"2268(5000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-002",75]]}
+{"point":[21,2,8,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"2495(5500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-003",90]]}
+{"point":[21,2,9,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"2721(6000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-004",105]]}
+{"point":[21,2,10,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"2948(6500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-005",120]]}
+{"point":[21,2,11,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"3180(7000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-006",125]]}
+{"point":[21,2,12,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"3400(7500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-007",140]]}
+{"point":[21,2,13,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"3630(8000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-008",150]]}
+{"point":[21,2,14,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"3860(8500)","reading":"170(1.7)(25)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-009",170]]}
+{"point":[21,2,15,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"4080(9000)","reading":"200(2.0)(29)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-010",200]]}
+{"point":[21,2,17,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"4540(10000)","reading":"262(2.62)(38)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-011",262]]}
+{"point":[21,2,18,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"4760(10500)","reading":"276(2.76)(40)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-012",276]]}
+{"point":[21,2,19,2],"manual":"OMAR232106","column":"320/80R42 Single 141A8","axle":"4990(11000)","reading":"300(3.0)(44)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P239-013",300]]}
+{"point":[21,2,5,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"1814(4000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-001",55]]}
+{"point":[21,2,6,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"2041(4500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-002",55]]}
+{"point":[21,2,9,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"2721(6000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-005",55]]}
+{"point":[21,2,10,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"2948(6500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P261-006",70]]}
+{"point":[21,2,11,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"3180(7000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P261-007",75]]}
+{"point":[21,2,12,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"3400(7500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P261-008",90]]}
+{"point":[21,2,13,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"3630(8000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P261-009",95]]}
+{"point":[21,2,14,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"3860(8500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P261-010",105]]}
+{"point":[21,2,15,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"4080(9000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P261-011",110]]}
+{"point":[21,2,16,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"4310(9500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-012",120]]}
+{"point":[21,2,17,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"4540(10000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P261-013",130]]}
+{"point":[21,2,18,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"4760(10500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P261-014",140]]}
+{"point":[21,2,19,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"4990(11000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P261-015",145]]}
+{"point":[21,2,20,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"5220(11500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P261-016",160]]}
+{"point":[21,2,21,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"5440(12000)","reading":"170(1.7)(25)","equivalent":[["KB-JD-7630-L7-P261-017",170]]}
+{"point":[21,2,22,4],"manual":"OMAR232106","column":"420/85R34 Single 147A8","axle":"5670(12500)","reading":"190(1.9)(28)","equivalent":[["KB-JD-7630-L7-P261-018",190]]}
+{"point":[22,2,11,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"3180(7000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P261-027",60]]}
+{"point":[22,2,12,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"3400(7500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P261-028",70]]}
+{"point":[22,2,13,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"3630(8000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P261-029",75]]}
+{"point":[22,2,14,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"3860(8500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P261-030",90]]}
+{"point":[22,2,15,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"4080(9000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P261-031",90]]}
+{"point":[22,2,16,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"4310(9500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P261-032",105]]}
+{"point":[22,2,17,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"4540(10000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P261-033",110]]}
+{"point":[22,2,18,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"4760(10500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-034",120]]}
+{"point":[22,2,19,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"4990(11000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-035",120]]}
+{"point":[22,2,20,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"5220(11500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P261-036",130]]}
+{"point":[22,2,21,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"5440(12000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P261-037",140]]}
+{"point":[22,2,22,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"5670(12500)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P261-038",150]]}
+{"point":[22,2,23,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"5900(13000)","reading":"165(1.65)(24)","equivalent":[["KB-JD-7630-L7-P261-039",165]]}
+{"point":[22,2,24,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"6120(13500)","reading":"180(1.8)(26)","equivalent":[["KB-JD-7630-L7-P261-040",180]]}
+{"point":[22,2,25,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"6350(14000)","reading":"190(1.9)(28)","equivalent":[["KB-JD-7630-L7-P261-041",190]]}
+{"point":[22,2,26,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"6580(14500)","reading":"215(2.15)(31)","equivalent":[["KB-JD-7630-L7-P261-042",215]]}
+{"point":[22,2,27,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"6800(15000)","reading":"225(2.25)(33)","equivalent":[["KB-JD-7630-L7-P261-043",225]]}
+{"point":[22,2,28,2],"manual":"OMAR232106","column":"540/65R34 Single 152A8 or 152B","axle":"7030(15500)","reading":"240(2.4)(35)","equivalent":[["KB-JD-7630-L7-P261-044",240]]}
+{"point":[22,2,11,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"3180(7000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-051",55],["KB-JD-OMRE314023-E1-AXP-P232-002",55]]}
+{"point":[22,2,12,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"3400(7500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-052",55],["KB-JD-OMRE314023-E1-AXP-P232-003",55]]}
+{"point":[22,2,13,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"3630(8000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-053",55],["KB-JD-OMRE314023-E1-AXP-P232-004",55]]}
+{"point":[22,2,14,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"3860(8500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P261-054",60],["KB-JD-OMRE314023-E1-AXP-P232-005",60]]}
+{"point":[22,2,15,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"4080(9000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P261-055",70],["KB-JD-OMRE314023-E1-AXP-P232-006",70]]}
+{"point":[22,2,16,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"4310(9500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P261-056",75],["KB-JD-OMRE314023-E1-AXP-P232-007",75]]}
+{"point":[22,2,17,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"4540(10000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-057",80],["KB-JD-OMRE314023-E1-AXP-P232-008",80]]}
+{"point":[22,2,18,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"4760(10500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P261-058",90],["KB-JD-OMRE314023-E1-AXP-P232-009",90]]}
+{"point":[22,2,19,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"4990(11000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P261-059",95],["KB-JD-OMRE314023-E1-AXP-P232-010",95]]}
+{"point":[22,2,20,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"5220(11500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P261-060",105],["KB-JD-OMRE314023-E1-AXP-P232-011",105]]}
+{"point":[22,2,21,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"5440(12000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P261-061",110],["KB-JD-OMRE314023-E1-AXP-P232-012",110]]}
+{"point":[22,2,22,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"5670(12500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-062",120],["KB-JD-OMRE314023-E1-AXP-P232-013",120]]}
+{"point":[22,2,23,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"5900(13000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-063",120],["KB-JD-OMRE314023-E1-AXP-P232-014",120]]}
+{"point":[22,2,24,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"6120(13500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P261-064",125],["KB-JD-OMRE314023-E1-AXP-P232-015",125]]}
+{"point":[22,2,25,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"6350(14000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P261-065",130],["KB-JD-OMRE314023-E1-AXP-P232-016",130]]}
+{"point":[22,2,26,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"6580(14500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P261-066",140],["KB-JD-OMRE314023-E1-AXP-P232-017",140]]}
+{"point":[22,2,27,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"6800(15000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P261-067",145],["KB-JD-OMRE314023-E1-AXP-P232-018",145]]}
+{"point":[22,2,28,3],"manual":"OMAR232106","column":"600/70R30 Single 152A8 or 152B","axle":"7030(15500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P261-068",160],["KB-JD-OMRE314023-E1-AXP-P232-019",160]]}
+{"point":[22,2,5,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"1814(4000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-069",80],["KB-JD-OMRE314023-E1-AXP-P232-020",80]]}
+{"point":[22,2,6,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"2041(4500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-070",80],["KB-JD-OMRE314023-E1-AXP-P232-021",80]]}
+{"point":[22,2,7,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"2268(5000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-071",80],["KB-JD-OMRE314023-E1-AXP-P232-022",80]]}
+{"point":[22,2,8,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"2495(5500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-072",80],["KB-JD-OMRE314023-E1-AXP-P232-023",80]]}
+{"point":[22,2,9,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"2721(6000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-073",80],["KB-JD-OMRE314023-E1-AXP-P232-024",80]]}
+{"point":[22,2,10,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"2948(6500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-074",80],["KB-JD-OMRE314023-E1-AXP-P232-025",80]]}
+{"point":[22,2,11,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"3180(7000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-075",80],["KB-JD-OMRE314023-E1-AXP-P232-026",80]]}
+{"point":[22,2,12,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"3400(7500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-076",80],["KB-JD-OMRE314023-E1-AXP-P232-027",80]]}
+{"point":[22,2,13,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"3630(8000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-077",80],["KB-JD-OMRE314023-E1-AXP-P232-028",80]]}
+{"point":[22,2,14,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"3860(8500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-078",80],["KB-JD-OMRE314023-E1-AXP-P232-029",80]]}
+{"point":[22,2,15,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"4080(9000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-079",80],["KB-JD-OMRE314023-E1-AXP-P232-030",80]]}
+{"point":[22,2,16,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"4310(9500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-080",80],["KB-JD-OMRE314023-E1-AXP-P232-031",80]]}
+{"point":[22,2,17,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"4540(10000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-081",80],["KB-JD-OMRE314023-E1-AXP-P232-032",80]]}
+{"point":[22,2,18,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"4760(10500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-082",80],["KB-JD-OMRE314023-E1-AXP-P232-033",80]]}
+{"point":[22,2,19,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"4990(11000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-083",80],["KB-JD-OMRE314023-E1-AXP-P232-034",80]]}
+{"point":[22,2,20,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"5220(11500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-084",80],["KB-JD-OMRE314023-E1-AXP-P232-035",80]]}
+{"point":[22,2,21,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"5440(12000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-085",80],["KB-JD-OMRE314023-E1-AXP-P232-036",80]]}
+{"point":[22,2,22,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"5670(12500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P261-086",80],["KB-JD-OMRE314023-E1-AXP-P232-037",80]]}
+{"point":[22,2,23,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"5900(13000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P261-087",90],["KB-JD-OMRE314023-E1-AXP-P232-038",90]]}
+{"point":[22,2,24,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"6120(13500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P261-088",95],["KB-JD-OMRE314023-E1-AXP-P232-039",95]]}
+{"point":[22,2,25,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"6350(14000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P261-089",95],["KB-JD-OMRE314023-E1-AXP-P232-040",95]]}
+{"point":[22,2,26,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"6580(14500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P261-090",105],["KB-JD-OMRE314023-E1-AXP-P232-041",105]]}
+{"point":[22,2,27,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"6800(15000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P261-091",110],["KB-JD-OMRE314023-E1-AXP-P232-042",110]]}
+{"point":[22,2,28,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"7030(15500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-092",120],["KB-JD-OMRE314023-E1-AXP-P232-043",120]]}
+{"point":[22,2,29,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"7260(16000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-093",120],["KB-JD-OMRE314023-E1-AXP-P232-044",120]]}
+{"point":[22,2,30,4],"manual":"OMAR232106","column":"IF600/70R30 Single 159A8 or 159B","axle":"7480(16500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P261-094",125],["KB-JD-OMRE314023-E1-AXP-P232-045",125]]}
+{"point":[22,2,5,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"1814(4000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-095",55]]}
+{"point":[22,2,6,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"2041(4500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-096",55]]}
+{"point":[22,2,7,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"2268(5000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-097",55]]}
+{"point":[22,2,8,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"2495(5500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-098",55]]}
+{"point":[22,2,9,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"2721(6000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P261-099",55]]}
+{"point":[22,2,10,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"2948(6500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P261-100",60]]}
+{"point":[22,2,11,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"3180(7000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P261-101",70]]}
+{"point":[22,2,12,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"3400(7500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P261-102",75]]}
+{"point":[22,2,13,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"3630(8000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P261-103",90]]}
+{"point":[22,2,14,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"3860(8500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P261-104",95]]}
+{"point":[22,2,15,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"4080(9000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P261-105",110]]}
+{"point":[22,2,16,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"4310(9500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P261-106",120]]}
+{"point":[22,2,17,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"4540(10000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P261-107",125]]}
+{"point":[22,2,18,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"4760(10500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P261-108",130]]}
+{"point":[22,2,19,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"4990(11000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P261-109",140]]}
+{"point":[22,2,20,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"5220(11500)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P261-110",150]]}
+{"point":[22,2,21,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"5440(12000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P261-111",160]]}
+{"point":[22,2,22,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"5670(12500)","reading":"170(1.7)(25)","equivalent":[["KB-JD-7630-L7-P261-112",170]]}
+{"point":[22,2,23,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"5900(13000)","reading":"190(1.9)(28)","equivalent":[["KB-JD-7630-L7-P261-113",190]]}
+{"point":[22,2,24,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"6120(13500)","reading":"215(2.15)(31)","equivalent":[["KB-JD-7630-L7-P261-114",215]]}
+{"point":[22,2,25,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"6350(14000)","reading":"225(2.25)(33)","equivalent":[["KB-JD-7630-L7-P261-115",225]]}
+{"point":[22,2,26,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"6580(14500)","reading":"255(2.55)(37)","equivalent":[["KB-JD-7630-L7-P261-116",255]]}
+{"point":[22,2,27,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"6800(15000)","reading":"270(2.7)(39)","equivalent":[["KB-JD-7630-L7-P261-117",270]]}
+{"point":[22,2,28,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"7030(15500)","reading":"280(2.8)(41)","equivalent":[["KB-JD-7630-L7-P261-118",280]]}
+{"point":[22,2,29,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"7260(16000)","reading":"300(3.0)(44)","equivalent":[["KB-JD-7630-L7-P261-119",300]]}
+{"point":[22,2,30,5],"manual":"OMAR232106","column":"480/70R34 Single 155A8","axle":"7480(16500)","reading":"310(3.1)(45)","equivalent":[["KB-JD-7630-L7-P261-120",310]]}
+{"point":[24,2,5,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"4540(10000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-001",70]]}
+{"point":[24,2,6,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"4760(10500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-002",75]]}
+{"point":[24,2,7,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"4990(11000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-003",80]]}
+{"point":[24,2,8,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"5220(11500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-004",90]]}
+{"point":[24,2,9,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"5440(12000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-005",90]]}
+{"point":[24,2,10,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"5670(12500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-006",105]]}
+{"point":[24,2,11,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"5900(13000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-007",110]]}
+{"point":[24,2,12,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"6120(13500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-008",110]]}
+{"point":[24,2,14,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"6580(14500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-009",125]]}
+{"point":[24,2,15,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"6800(15000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-010",130]]}
+{"point":[24,2,16,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"7030(15500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-011",140]]}
+{"point":[24,2,17,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"7260(16000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-012",145]]}
+{"point":[24,2,18,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"7480(16500)","reading":"150(1.5)(22)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-013",150]]}
+{"point":[24,2,24,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"8850(19500)","reading":"186(1.86)(27)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-014",186]]}
+{"point":[24,2,26,4],"manual":"OMAR232106","column":"320/90R50 Dual 147A8","axle":"9530(21000)","reading":"210(2.1)(30)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-015",210]]}
+{"point":[24,2,5,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-031",40]]}
+{"point":[24,2,6,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-032",40]]}
+{"point":[24,2,7,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-033",40]]}
+{"point":[24,2,8,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-034",40]]}
+{"point":[24,2,9,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-035",40]]}
+{"point":[24,2,10,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"5670(12500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-036",50]]}
+{"point":[24,2,11,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"5900(13000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-037",55]]}
+{"point":[24,2,12,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"6120(13500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-038",55]]}
+{"point":[24,2,13,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"6350(14000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-039",60]]}
+{"point":[24,2,14,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"6580(14500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-040",70]]}
+{"point":[24,2,15,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"6800(15000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-041",70]]}
+{"point":[24,2,16,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"7030(15500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-042",75]]}
+{"point":[24,2,17,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"7260(16000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-043",75]]}
+{"point":[24,2,18,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"7480(16500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-044",80]]}
+{"point":[24,2,24,6],"manual":"OMAR232106","column":"480/80R42 Dual 151A8","axle":"8850(19500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-045",110]]}
+{"point":[24,2,5,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-016",40]]}
+{"point":[24,2,6,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"4760(10500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-017",50]]}
+{"point":[24,2,7,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-018",55]]}
+{"point":[24,2,8,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"5220(11500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-019",55]]}
+{"point":[24,2,9,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"5440(12000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-020",60]]}
+{"point":[24,2,10,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"5670(12500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-021",70]]}
+{"point":[24,2,11,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"5900(13000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-022",70]]}
+{"point":[24,2,12,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"6120(13500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-023",70]]}
+{"point":[24,2,13,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"6350(14000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-024",80]]}
+{"point":[24,2,16,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"7030(15500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-026",95]]}
+{"point":[24,2,17,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"7260(16000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-027",105]]}
+{"point":[24,2,18,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"7480(16500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-028",110]]}
+{"point":[24,2,24,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"8850(19500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-029",130]]}
+{"point":[24,2,26,7],"manual":"OMAR232106","column":"420/80R46 Dual 151A8","axle":"9530(21000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-030",145]]}
+{"point":[24,2,5,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-046",40]]}
+{"point":[24,2,6,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-047",40]]}
+{"point":[24,2,7,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-048",40]]}
+{"point":[24,2,8,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-049",40]]}
+{"point":[24,2,9,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-050",40]]}
+{"point":[24,2,10,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"5670(12500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-051",40]]}
+{"point":[24,2,11,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"5900(13000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-052",40]]}
+{"point":[24,2,12,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"6120(13500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-053",40]]}
+{"point":[24,2,13,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"6350(14000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-054",50]]}
+{"point":[24,2,14,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"6580(14500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-055",50]]}
+{"point":[24,2,15,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"6800(15000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-056",55]]}
+{"point":[24,2,16,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"7030(15500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-057",55]]}
+{"point":[24,2,17,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"7260(16000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-058",60]]}
+{"point":[24,2,18,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"7480(16500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-059",70]]}
+{"point":[24,2,24,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"8850(19500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-060",90]]}
+{"point":[24,2,26,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"9530(21000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-061",95]]}
+{"point":[24,2,35,8],"manual":"OMAR232106","column":"520/85R38 Dual 155A8","axle":"13605(30000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P262-062",160]]}
+{"point":[25,2,5,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"4540(10000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-001",70]]}
+{"point":[25,2,6,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"4760(10500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-002",70]]}
+{"point":[25,2,7,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"4990(11000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-003",75]]}
+{"point":[25,2,8,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"5220(11500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-004",80]]}
+{"point":[25,2,9,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"5440(12000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-005",90]]}
+{"point":[25,2,10,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"5670(12500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-006",95]]}
+{"point":[25,2,12,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"6120(13500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-007",110]]}
+{"point":[25,2,13,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"6350(14000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-008",110]]}
+{"point":[25,2,14,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"6580(14500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-009",120]]}
+{"point":[25,2,15,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"6800(15000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-010",120]]}
+{"point":[25,2,16,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"7030(15500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-011",125]]}
+{"point":[25,2,17,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"7260(16000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-012",130]]}
+{"point":[25,2,24,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"8850(19500)","reading":"185(1.85)(27)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-013",185]]}
+{"point":[25,2,26,2],"manual":"OMAR232106","column":"320/90R54 Dual 143A8","axle":"9530(21000)","reading":"240(2.4)(35)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-014",240]]}
+{"point":[25,2,5,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-036",40]]}
+{"point":[25,2,6,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-037",40]]}
+{"point":[25,2,7,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-038",40]]}
+{"point":[25,2,8,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-039",40]]}
+{"point":[25,2,9,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-040",40]]}
+{"point":[25,2,10,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"5670(12500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-041",40]]}
+{"point":[25,2,11,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"5900(13000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-042",40]]}
+{"point":[25,2,12,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"6120(13500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-043",50]]}
+{"point":[25,2,13,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"6350(14000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-044",50]]}
+{"point":[25,2,14,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"6580(14500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-045",50]]}
+{"point":[25,2,15,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"6800(15000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P262-046",55]]}
+{"point":[25,2,16,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"7030(15500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P262-047",55]]}
+{"point":[25,2,17,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"7260(16000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P262-048",60]]}
+{"point":[25,2,18,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"7480(16500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P262-049",60]]}
+{"point":[25,2,19,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"7720(17000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-050",70]]}
+{"point":[25,2,20,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"7950(17500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-051",70]]}
+{"point":[25,2,21,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"8170(18000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P262-052",75]]}
+{"point":[25,2,22,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"8400(18500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P262-053",75]]}
+{"point":[25,2,23,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"8630(19000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P262-054",80]]}
+{"point":[25,2,24,5],"manual":"OMAR232106","column":"20.8R42 Dual 155A8","axle":"8850(19500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P262-055",80]]}
+{"point":[25,2,5,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-073",40]]}
+{"point":[25,2,6,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-074",40]]}
+{"point":[25,2,7,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-075",40]]}
+{"point":[25,2,8,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-076",40]]}
+{"point":[25,2,9,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-077",40]]}
+{"point":[25,2,10,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"5670(12500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-078",40]]}
+{"point":[25,2,11,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"5900(13000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-079",40]]}
+{"point":[25,2,12,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"6120(13500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-080",40]]}
+{"point":[25,2,13,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"6350(14000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-081",40]]}
+{"point":[25,2,14,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"6580(14500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-082",50]]}
+{"point":[25,2,15,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"6800(15000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-083",50]]}
+{"point":[25,2,16,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"7030(15500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-084",50]]}
+{"point":[25,2,17,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"7260(16000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P262-085",55]]}
+{"point":[25,2,18,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"7480(16500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P262-086",55]]}
+{"point":[25,2,19,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"7720(17000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P262-087",60]]}
+{"point":[25,2,20,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"7950(17500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-088",70]]}
+{"point":[25,2,21,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"8170(18000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-089",70]]}
+{"point":[25,2,22,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"8400(18500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-090",70]]}
+{"point":[25,2,23,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"8630(19000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P262-091",75]]}
+{"point":[25,2,24,6],"manual":"OMAR232106","column":"520/85R42 Dual 157A8","axle":"8850(19500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P262-092",80]]}
+{"point":[25,2,5,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-001",40],["KB-JD-OMRE314023-E1-AXP-P245-001",40]]}
+{"point":[25,2,6,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-002",40],["KB-JD-OMRE314023-E1-AXP-P245-002",40]]}
+{"point":[25,2,7,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-003",40],["KB-JD-OMRE314023-E1-AXP-P245-003",40]]}
+{"point":[25,2,8,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-004",40],["KB-JD-OMRE314023-E1-AXP-P245-004",40]]}
+{"point":[25,2,9,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-005",40],["KB-JD-OMRE314023-E1-AXP-P245-005",40]]}
+{"point":[25,2,10,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"5670(12500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P262-006",40],["KB-JD-OMRE314023-E1-AXP-P245-006",40]]}
+{"point":[25,2,11,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"5900(13000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-007",50],["KB-JD-OMRE314023-E1-AXP-P245-007",50]]}
+{"point":[25,2,12,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"6120(13500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P262-008",50],["KB-JD-OMRE314023-E1-AXP-P245-008",50]]}
+{"point":[25,2,13,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"6350(14000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P262-009",55],["KB-JD-OMRE314023-E1-AXP-P245-009",55]]}
+{"point":[25,2,14,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"6580(14500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P262-010",55],["KB-JD-OMRE314023-E1-AXP-P245-010",55]]}
+{"point":[25,2,15,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"6800(15000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P262-011",60],["KB-JD-OMRE314023-E1-AXP-P245-011",60]]}
+{"point":[25,2,16,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"7030(15500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-012",70],["KB-JD-OMRE314023-E1-AXP-P245-012",70]]}
+{"point":[25,2,17,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"7260(16000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P262-013",70],["KB-JD-OMRE314023-E1-AXP-P245-013",70]]}
+{"point":[25,2,18,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"7480(16500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P262-014",75],["KB-JD-OMRE314023-E1-AXP-P245-014",75]]}
+{"point":[25,2,19,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"7720(17000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P262-015",75]]}
+{"point":[25,2,20,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"7950(17500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P262-016",80]]}
+{"point":[25,2,21,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"8170(18000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P262-017",90]]}
+{"point":[25,2,22,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"8400(18500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P262-018",90]]}
+{"point":[25,2,23,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"8630(19000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P262-019",95]]}
+{"point":[25,2,24,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"8850(19500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P262-020",105],["KB-JD-OMRE314023-E1-AXP-P245-015",105]]}
+{"point":[25,2,26,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"9530(21000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-015",110]]}
+{"point":[25,2,35,7],"manual":"OMAR232106","column":"480/80R46 Dual 158A8 or 158B","axle":"13605(30000)","reading":"200(2.0)(29)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P263-016",200]]}
+{"point":[26,2,5,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-001",40]]}
+{"point":[26,2,6,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-002",40]]}
+{"point":[26,2,7,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-003",40]]}
+{"point":[26,2,8,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-004",40]]}
+{"point":[26,2,9,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-005",40]]}
+{"point":[26,2,10,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"5670(12500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-006",40]]}
+{"point":[26,2,11,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"5900(13000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-007",40]]}
+{"point":[26,2,12,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"6120(13500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-008",40]]}
+{"point":[26,2,13,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"6350(14000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-009",40]]}
+{"point":[26,2,14,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"6580(14500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-010",40]]}
+{"point":[26,2,15,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"6800(15000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-011",40]]}
+{"point":[26,2,16,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"7030(15500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-012",40]]}
+{"point":[26,2,17,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"7260(16000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-013",40]]}
+{"point":[26,2,18,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"7480(16500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P263-014",50]]}
+{"point":[26,2,19,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"7720(17000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P263-015",50]]}
+{"point":[26,2,20,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"7950(17500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-016",55]]}
+{"point":[26,2,21,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"8170(18000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-017",55]]}
+{"point":[26,2,22,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"8400(18500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P263-018",60]]}
+{"point":[26,2,23,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"8630(19000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-019",70]]}
+{"point":[26,2,24,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"8850(19500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-020",70]]}
+{"point":[26,2,25,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"9080(20000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-021",70]]}
+{"point":[26,2,26,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"9530(21000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P263-022",75]]}
+{"point":[26,2,27,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"9990(22000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P263-023",80]]}
+{"point":[26,2,28,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"10440(23000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P263-024",90]]}
+{"point":[26,2,29,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"10900(24000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P263-025",95]]}
+{"point":[26,2,30,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"11350(25000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P263-026",105]]}
+{"point":[26,2,31,2],"manual":"OMAR232106","column":"620/70R42 Dual 160A8","axle":"11800(26000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P263-027",110]]}
+{"point":[26,2,5,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-028",55]]}
+{"point":[26,2,6,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"4760(10500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-029",55]]}
+{"point":[26,2,7,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-030",55]]}
+{"point":[26,2,8,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"5220(11500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P263-031",60]]}
+{"point":[26,2,9,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"5440(12000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P263-032",60]]}
+{"point":[26,2,10,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"5670(12500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-033",70]]}
+{"point":[26,2,11,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"5900(13000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P263-034",75]]}
+{"point":[26,2,12,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"6120(13500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P263-035",80]]}
+{"point":[26,2,13,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"6350(14000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P263-036",90]]}
+{"point":[26,2,14,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"6580(14500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P263-037",90]]}
+{"point":[26,2,15,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"6800(15000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P263-038",95]]}
+{"point":[26,2,16,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"7030(15500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P263-039",105]]}
+{"point":[26,2,17,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"7260(16000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P263-040",110]]}
+{"point":[26,2,18,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"7480(16500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P263-041",110]]}
+{"point":[26,2,19,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"7720(17000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P263-042",120]]}
+{"point":[26,2,20,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"7950(17500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P263-043",120]]}
+{"point":[26,2,21,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"8170(18000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P263-044",125]]}
+{"point":[26,2,22,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"8400(18500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P263-045",130]]}
+{"point":[26,2,23,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"8630(19000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P263-046",130]]}
+{"point":[26,2,24,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"8850(19500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P263-047",140]]}
+{"point":[26,2,25,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"9080(20000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P263-048",145]]}
+{"point":[26,2,26,3],"manual":"OMAR232106","column":"650/75R38 Single 169A8 or 169B","axle":"9530(21000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P263-049",160]]}
+{"point":[26,2,5,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-099",55],["KB-JD-OMRE314023-E1-AXP-P246-001",55]]}
+{"point":[26,2,6,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"4760(10500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-100",55],["KB-JD-OMRE314023-E1-AXP-P246-002",55]]}
+{"point":[26,2,7,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-101",55],["KB-JD-OMRE314023-E1-AXP-P246-003",55]]}
+{"point":[26,2,8,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"5220(11500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-102",55],["KB-JD-OMRE314023-E1-AXP-P246-004",55]]}
+{"point":[26,2,9,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"5440(12000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-103",55],["KB-JD-OMRE314023-E1-AXP-P246-005",55]]}
+{"point":[26,2,10,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"5670(12500)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P263-104",60],["KB-JD-OMRE314023-E1-AXP-P246-006",60]]}
+{"point":[26,2,11,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"5900(13000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-105",70],["KB-JD-OMRE314023-E1-AXP-P246-007",70]]}
+{"point":[26,2,12,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"6120(13500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-106",70],["KB-JD-OMRE314023-E1-AXP-P246-008",70]]}
+{"point":[26,2,13,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"6350(14000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P263-107",75],["KB-JD-OMRE314023-E1-AXP-P246-009",75]]}
+{"point":[26,2,14,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"6580(14500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P263-108",80],["KB-JD-OMRE314023-E1-AXP-P246-010",80]]}
+{"point":[26,2,15,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"6800(15000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P263-109",90],["KB-JD-OMRE314023-E1-AXP-P246-011",90]]}
+{"point":[26,2,16,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"7030(15500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P263-110",90],["KB-JD-OMRE314023-E1-AXP-P246-012",90]]}
+{"point":[26,2,17,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"7260(16000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P263-111",90],["KB-JD-OMRE314023-E1-AXP-P246-013",90]]}
+{"point":[26,2,18,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"7480(16500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P263-112",95],["KB-JD-OMRE314023-E1-AXP-P246-014",95]]}
+{"point":[26,2,19,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"7720(17000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P263-113",105]]}
+{"point":[26,2,20,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"7950(17500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P263-114",110]]}
+{"point":[26,2,21,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"8170(18000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P263-115",110]]}
+{"point":[26,2,22,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"8400(18500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P263-116",120]]}
+{"point":[26,2,23,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"8630(19000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P263-117",120]]}
+{"point":[26,2,24,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"8850(19500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P263-118",125],["KB-JD-OMRE314023-E1-AXP-P246-015",125]]}
+{"point":[26,2,25,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"9080(20000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P263-119",125]]}
+{"point":[26,2,26,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"9530(21000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P263-120",140],["KB-JD-OMRE314023-E1-AXP-P246-016",140]]}
+{"point":[26,2,27,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"9990(22000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P263-121",145]]}
+{"point":[26,2,28,4],"manual":"OMAR232106","column":"710/70R38 Single 166A8 or 166B","axle":"10440(23000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P263-122",160]]}
+{"point":[26,2,5,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"4540(10000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-123",40],["KB-JD-OMRE314023-E1-AXP-P246-017",40]]}
+{"point":[26,2,6,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"4760(10500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-124",40],["KB-JD-OMRE314023-E1-AXP-P246-018",40]]}
+{"point":[26,2,7,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"4990(11000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-125",40],["KB-JD-OMRE314023-E1-AXP-P246-019",40]]}
+{"point":[26,2,8,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"5220(11500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-126",40],["KB-JD-OMRE314023-E1-AXP-P246-020",40]]}
+{"point":[26,2,9,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"5440(12000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-127",40],["KB-JD-OMRE314023-E1-AXP-P246-021",40]]}
+{"point":[26,2,10,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"5670(12500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-128",40],["KB-JD-OMRE314023-E1-AXP-P246-022",40]]}
+{"point":[26,2,11,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"5900(13000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-129",40],["KB-JD-OMRE314023-E1-AXP-P246-023",40]]}
+{"point":[26,2,12,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"6120(13500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-130",40],["KB-JD-OMRE314023-E1-AXP-P246-024",40]]}
+{"point":[26,2,13,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"6350(14000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-131",40],["KB-JD-OMRE314023-E1-AXP-P246-025",40]]}
+{"point":[26,2,14,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"6580(14500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-132",40],["KB-JD-OMRE314023-E1-AXP-P246-026",40]]}
+{"point":[26,2,15,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"6800(15000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-133",40],["KB-JD-OMRE314023-E1-AXP-P246-027",40]]}
+{"point":[26,2,16,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"7030(15500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-134",40],["KB-JD-OMRE314023-E1-AXP-P246-028",40]]}
+{"point":[26,2,17,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"7260(16000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-135",40],["KB-JD-OMRE314023-E1-AXP-P246-029",40]]}
+{"point":[26,2,18,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"7480(16500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-136",40],["KB-JD-OMRE314023-E1-AXP-P246-030",40]]}
+{"point":[26,2,19,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"7720(17000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-137",40]]}
+{"point":[26,2,20,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"7950(17500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-138",40]]}
+{"point":[26,2,21,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"8170(18000)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-139",40]]}
+{"point":[26,2,22,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"8400(18500)","reading":"40(0.4)(6)","equivalent":[["KB-JD-7630-L7-P263-140",40]]}
+{"point":[26,2,23,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"8630(19000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P263-141",50]]}
+{"point":[26,2,24,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"8850(19500)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P263-142",50],["KB-JD-OMRE314023-E1-AXP-P246-031",50]]}
+{"point":[26,2,25,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"9080(20000)","reading":"50(0.5)(7)","equivalent":[["KB-JD-7630-L7-P263-143",50]]}
+{"point":[26,2,26,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"9530(21000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P263-144",55],["KB-JD-OMRE314023-E1-AXP-P246-032",55]]}
+{"point":[26,2,27,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"9990(22000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P263-145",60]]}
+{"point":[26,2,28,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"10440(23000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-146",70]]}
+{"point":[26,2,29,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"10900(24000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P263-147",70]]}
+{"point":[26,2,30,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"11350(25000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P263-148",75]]}
+{"point":[26,2,31,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"11800(26000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P263-149",80]]}
+{"point":[26,2,35,5],"manual":"OMAR232106","column":"710/70R38 Dual 166A8 or 166B","axle":"13605(30000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P264-001",105]]}
+{"point":[27,2,5,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"4540(10000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-001",75]]}
+{"point":[27,2,6,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"4760(10500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-002",90]]}
+{"point":[27,2,7,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"4990(11000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-003",90]]}
+{"point":[27,2,8,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"5220(11500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-004",95]]}
+{"point":[27,2,9,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"5440(12000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-005",105]]}
+{"point":[27,2,10,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"5670(12500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-006",110]]}
+{"point":[27,2,11,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"5900(13000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-007",120]]}
+{"point":[27,2,12,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"6120(13500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-008",120]]}
+{"point":[27,2,13,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"6350(14000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-009",125]]}
+{"point":[27,2,14,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"6580(14500)","reading":"130(1.3)(19)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-010",130]]}
+{"point":[27,2,15,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"6800(15000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-011",140]]}
+{"point":[27,2,16,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"7030(15500)","reading":"145(1.45)(21)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-012",145]]}
+{"point":[27,2,17,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"7260(16000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-013",150]]}
+{"point":[27,2,18,3],"manual":"OMAR232106","column":"480/80R50 Single 159A8","axle":"7480(16500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-OMRE325992-C1-AXP-P265-014",160]]}
+{"point":[27,2,5,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"4540(10000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P264-001",60]]}
+{"point":[27,2,6,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"4760(10500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P264-002",70]]}
+{"point":[27,2,7,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"4990(11000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P264-003",75]]}
+{"point":[27,2,8,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"5220(11500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P264-004",80]]}
+{"point":[27,2,9,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"5440(12000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P264-005",80]]}
+{"point":[27,2,10,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"5670(12500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P264-006",90]]}
+{"point":[27,2,11,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"5900(13000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P264-007",95]]}
+{"point":[27,2,12,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"6120(13500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P264-008",105]]}
+{"point":[27,2,13,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"6350(14000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P264-009",110]]}
+{"point":[27,2,14,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"6580(14500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-010",120]]}
+{"point":[27,2,15,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"6800(15000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-011",120]]}
+{"point":[27,2,16,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"7030(15500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P264-012",125]]}
+{"point":[27,2,17,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"7260(16000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P264-013",130]]}
+{"point":[27,2,18,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"7480(16500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P264-014",140]]}
+{"point":[27,2,19,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"7720(17000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P264-015",140]]}
+{"point":[27,2,20,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"7950(17500)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P264-016",145]]}
+{"point":[27,2,21,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"8170(18000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P264-017",150]]}
+{"point":[27,2,22,4],"manual":"OMAR232106","column":"520/85R46 Single 158A8","axle":"8400(18500)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P264-018",160]]}
+{"point":[27,2,5,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-019",55]]}
+{"point":[27,2,7,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"4990(11000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P264-021",60]]}
+{"point":[27,2,8,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"5220(11500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P264-022",70]]}
+{"point":[27,2,9,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"5440(12000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P264-023",70]]}
+{"point":[27,2,10,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"5670(12500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P264-024",75]]}
+{"point":[27,2,11,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"5900(13000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P264-025",80]]}
+{"point":[27,2,12,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"6120(13500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P264-026",90]]}
+{"point":[27,2,13,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"6350(14000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P264-027",90]]}
+{"point":[27,2,14,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"6580(14500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P264-028",95]]}
+{"point":[27,2,15,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"6800(15000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P264-029",105]]}
+{"point":[27,2,16,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"7030(15500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P264-030",110]]}
+{"point":[27,2,17,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"7260(16000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P264-031",110]]}
+{"point":[27,2,18,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"7480(16500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-032",120]]}
+{"point":[27,2,19,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"7720(17000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-033",120]]}
+{"point":[27,2,20,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"7950(17500)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P264-034",125]]}
+{"point":[27,2,21,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"8170(18000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P264-035",130]]}
+{"point":[27,2,22,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"8400(18500)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P264-036",140]]}
+{"point":[27,2,23,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"8630(19000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P264-037",145]]}
+{"point":[27,2,24,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"8850(19500)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P264-038",150]]}
+{"point":[27,2,25,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"9080(20000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P264-039",150]]}
+{"point":[27,2,26,5],"manual":"OMAR232106","column":"620/70R46 Single 162A8","axle":"9530(21000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P264-040",160]]}
+{"point":[28,2,5,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-041",55],["KB-JD-OMRE314023-E1-AXP-P247-001",55]]}
+{"point":[28,2,6,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"4760(10500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-042",55],["KB-JD-OMRE314023-E1-AXP-P247-002",55]]}
+{"point":[28,2,7,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-043",55],["KB-JD-OMRE314023-E1-AXP-P247-003",55]]}
+{"point":[28,2,8,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"5220(11500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-044",55],["KB-JD-OMRE314023-E1-AXP-P247-004",55]]}
+{"point":[28,2,9,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"5440(12000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-045",55],["KB-JD-OMRE314023-E1-AXP-P247-005",55]]}
+{"point":[28,2,10,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"5670(12500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P264-046",55],["KB-JD-OMRE314023-E1-AXP-P247-006",55]]}
+{"point":[28,2,11,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"5900(13000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P264-047",60],["KB-JD-OMRE314023-E1-AXP-P247-007",60]]}
+{"point":[28,2,12,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"6120(13500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P264-048",70],["KB-JD-OMRE314023-E1-AXP-P247-008",70]]}
+{"point":[28,2,13,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"6350(14000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P264-049",70],["KB-JD-OMRE314023-E1-AXP-P247-009",70]]}
+{"point":[28,2,14,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"6580(14500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P264-050",75],["KB-JD-OMRE314023-E1-AXP-P247-010",75]]}
+{"point":[28,2,15,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"6800(15000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P264-051",75],["KB-JD-OMRE314023-E1-AXP-P247-011",75]]}
+{"point":[28,2,16,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"7030(15500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P264-052",80],["KB-JD-OMRE314023-E1-AXP-P247-012",80]]}
+{"point":[28,2,17,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"7260(16000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P264-053",90],["KB-JD-OMRE314023-E1-AXP-P247-013",90]]}
+{"point":[28,2,18,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"7480(16500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P264-054",95],["KB-JD-OMRE314023-E1-AXP-P247-014",95]]}
+{"point":[28,2,19,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"7720(17000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P264-055",105]]}
+{"point":[28,2,20,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"7950(17500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P264-056",105]]}
+{"point":[28,2,21,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"8170(18000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P264-057",110]]}
+{"point":[28,2,22,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"8400(18500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P264-058",110]]}
+{"point":[28,2,23,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"8630(19000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-059",120]]}
+{"point":[28,2,24,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"8850(19500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-060",120],["KB-JD-OMRE314023-E1-AXP-P247-015",120]]}
+{"point":[28,2,25,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"9080(20000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P264-061",125]]}
+{"point":[28,2,26,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"9530(21000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P264-062",130],["KB-JD-OMRE314023-E1-AXP-P247-016",130]]}
+{"point":[28,2,27,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"9990(22000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P264-063",140]]}
+{"point":[28,2,28,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"10440(23000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P264-064",150]]}
+{"point":[28,2,29,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"10900(24000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P264-065",160]]}
+{"point":[28,2,31,2],"manual":"OMAR232106","column":"650/85R38 Single 173A8 or 173B","axle":"11800(26000)","reading":"190(1.9)(28)","equivalent":[["KB-JD-7630-L7-P264-067",190]]}
+{"point":[28,2,5,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"4540(10000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-070",120],["KB-JD-OMRE314023-E1-AXP-P247-017",120]]}
+{"point":[28,2,6,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"4760(10500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-071",120],["KB-JD-OMRE314023-E1-AXP-P247-018",120]]}
+{"point":[28,2,7,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"4990(11000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-072",120],["KB-JD-OMRE314023-E1-AXP-P247-019",120]]}
+{"point":[28,2,8,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"5220(11500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-073",120],["KB-JD-OMRE314023-E1-AXP-P247-020",120]]}
+{"point":[28,2,9,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"5440(12000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-074",120],["KB-JD-OMRE314023-E1-AXP-P247-021",120]]}
+{"point":[28,2,10,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"5670(12500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-075",120],["KB-JD-OMRE314023-E1-AXP-P247-022",120]]}
+{"point":[28,2,11,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"5900(13000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-076",120],["KB-JD-OMRE314023-E1-AXP-P247-023",120]]}
+{"point":[28,2,12,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"6120(13500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-077",120],["KB-JD-OMRE314023-E1-AXP-P247-024",120]]}
+{"point":[28,2,13,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"6350(14000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-078",120],["KB-JD-OMRE314023-E1-AXP-P247-025",120]]}
+{"point":[28,2,14,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"6580(14500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-079",120],["KB-JD-OMRE314023-E1-AXP-P247-026",120]]}
+{"point":[28,2,15,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"6800(15000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-080",120],["KB-JD-OMRE314023-E1-AXP-P247-027",120]]}
+{"point":[28,2,16,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"7030(15500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-081",120],["KB-JD-OMRE314023-E1-AXP-P247-028",120]]}
+{"point":[28,2,17,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"7260(16000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-082",120],["KB-JD-OMRE314023-E1-AXP-P247-029",120]]}
+{"point":[28,2,18,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"7480(16500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-083",120],["KB-JD-OMRE314023-E1-AXP-P247-030",120]]}
+{"point":[28,2,19,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"7720(17000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-084",120]]}
+{"point":[28,2,20,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"7950(17500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-085",120]]}
+{"point":[28,2,21,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"8170(18000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-086",120]]}
+{"point":[28,2,22,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"8400(18500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-087",120]]}
+{"point":[28,2,23,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"8630(19000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-088",120]]}
+{"point":[28,2,24,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"8850(19500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-089",120],["KB-JD-OMRE314023-E1-AXP-P247-031",120]]}
+{"point":[28,2,25,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"9080(20000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-090",120]]}
+{"point":[28,2,26,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"9530(21000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-091",120],["KB-JD-OMRE314023-E1-AXP-P247-032",120]]}
+{"point":[28,2,27,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"9990(22000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-092",120]]}
+{"point":[28,2,28,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"10440(23000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-093",120]]}
+{"point":[28,2,29,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"10900(24000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P264-094",120]]}
+{"point":[28,2,30,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"11350(25000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P264-095",125]]}
+{"point":[28,2,31,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"11800(26000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P264-096",130]]}
+{"point":[28,2,32,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"12260(27000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P264-097",140]]}
+{"point":[28,2,33,3],"manual":"OMAR232106","column":"IF650/85R38 Single 179A8 or 179B","axle":"12710(28000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P264-098",150]]}
+{"point":[28,2,5,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-001",55],["KB-JD-OMRE314023-E1-AXP-P248-001",55]]}
+{"point":[28,2,6,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"4760(10500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-002",55],["KB-JD-OMRE314023-E1-AXP-P248-002",55]]}
+{"point":[28,2,7,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-003",55],["KB-JD-OMRE314023-E1-AXP-P248-003",55]]}
+{"point":[28,2,8,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"5220(11500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-004",55],["KB-JD-OMRE314023-E1-AXP-P248-004",55]]}
+{"point":[28,2,9,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"5440(12000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-005",55],["KB-JD-OMRE314023-E1-AXP-P248-005",55]]}
+{"point":[28,2,10,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"5670(12500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-006",55],["KB-JD-OMRE314023-E1-AXP-P248-006",55]]}
+{"point":[28,2,11,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"5900(13000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P265-007",60],["KB-JD-OMRE314023-E1-AXP-P248-007",60]]}
+{"point":[28,2,12,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"6120(13500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-008",70],["KB-JD-OMRE314023-E1-AXP-P248-008",70]]}
+{"point":[28,2,13,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"6350(14000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-009",70],["KB-JD-OMRE314023-E1-AXP-P248-009",70]]}
+{"point":[28,2,14,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"6580(14500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P265-010",75],["KB-JD-OMRE314023-E1-AXP-P248-010",75]]}
+{"point":[28,2,15,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"6800(15000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P265-011",75],["KB-JD-OMRE314023-E1-AXP-P248-011",75]]}
+{"point":[28,2,16,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"7030(15500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P265-012",80],["KB-JD-OMRE314023-E1-AXP-P248-012",80]]}
+{"point":[28,2,17,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"7260(16000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P265-013",90],["KB-JD-OMRE314023-E1-AXP-P248-013",90]]}
+{"point":[28,2,18,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"7480(16500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P265-014",90],["KB-JD-OMRE314023-E1-AXP-P248-014",90]]}
+{"point":[28,2,19,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"7720(17000)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P265-015",95]]}
+{"point":[28,2,21,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"8170(18000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P265-017",110]]}
+{"point":[28,2,22,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"8400(18500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P265-018",110]]}
+{"point":[28,2,23,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"8630(19000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P265-019",120]]}
+{"point":[28,2,24,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"8850(19500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P265-020",120],["KB-JD-OMRE314023-E1-AXP-P248-015",120]]}
+{"point":[28,2,25,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"9080(20000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P265-021",125]]}
+{"point":[28,2,26,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"9530(21000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P265-022",130],["KB-JD-OMRE314023-E1-AXP-P248-016",130]]}
+{"point":[28,2,27,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"9990(22000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P265-023",140]]}
+{"point":[28,2,28,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"10440(23000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P265-024",150]]}
+{"point":[28,2,29,4],"manual":"OMAR232106","column":"710/70R42 Single 168A8","axle":"10900(24000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P265-025",160]]}
+{"point":[28,2,5,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-026",55]]}
+{"point":[28,2,6,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"4760(10500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-027",55]]}
+{"point":[28,2,7,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-028",55]]}
+{"point":[28,2,8,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"5220(11500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-029",55]]}
+{"point":[28,2,9,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"5440(12000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-030",55]]}
+{"point":[28,2,10,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"5670(12500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-031",55]]}
+{"point":[28,2,11,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"5900(13000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P265-032",60]]}
+{"point":[28,2,12,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"6120(13500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-033",70]]}
+{"point":[28,2,13,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"6350(14000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-034",70]]}
+{"point":[28,2,14,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"6580(14500)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P265-035",75]]}
+{"point":[28,2,15,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"6800(15000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P265-036",75]]}
+{"point":[28,2,16,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"7030(15500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P265-037",80]]}
+{"point":[28,2,17,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"7260(16000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P265-038",90]]}
+{"point":[28,2,20,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"7950(17500)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P265-041",105]]}
+{"point":[28,2,21,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"8170(18000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P265-042",110]]}
+{"point":[28,2,22,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"8400(18500)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P265-043",110]]}
+{"point":[28,2,23,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"8630(19000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P265-044",120]]}
+{"point":[28,2,24,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"8850(19500)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P265-045",120]]}
+{"point":[28,2,25,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"9080(20000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P265-046",125]]}
+{"point":[28,2,26,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"9530(21000)","reading":"130(1.3)(19)","equivalent":[["KB-JD-7630-L7-P265-047",130]]}
+{"point":[28,2,27,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"9990(22000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P265-048",140]]}
+{"point":[28,2,28,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"10440(23000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P265-049",150]]}
+{"point":[28,2,29,5],"manual":"OMAR232106","column":"710/70R42 Single 173A8 or 173B","axle":"10900(24000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P265-050",160]]}
+{"point":[28,2,5,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"4540(10000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-055",55],["KB-JD-OMRE314023-E1-AXP-P248-017",55]]}
+{"point":[28,2,6,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"4760(10500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-056",55],["KB-JD-OMRE314023-E1-AXP-P248-018",55]]}
+{"point":[28,2,7,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"4990(11000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-057",55],["KB-JD-OMRE314023-E1-AXP-P248-019",55]]}
+{"point":[28,2,8,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"5220(11500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-058",55],["KB-JD-OMRE314023-E1-AXP-P248-020",55]]}
+{"point":[28,2,9,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"5440(12000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-059",55],["KB-JD-OMRE314023-E1-AXP-P248-021",55]]}
+{"point":[28,2,10,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"5670(12500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-060",55],["KB-JD-OMRE314023-E1-AXP-P248-022",55]]}
+{"point":[28,2,11,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"5900(13000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-061",55],["KB-JD-OMRE314023-E1-AXP-P248-023",55]]}
+{"point":[28,2,12,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"6120(13500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-062",55],["KB-JD-OMRE314023-E1-AXP-P248-024",55]]}
+{"point":[28,2,13,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"6350(14000)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-063",55],["KB-JD-OMRE314023-E1-AXP-P248-025",55]]}
+{"point":[28,2,14,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"6580(14500)","reading":"55(0.55)(8)","equivalent":[["KB-JD-7630-L7-P265-064",55],["KB-JD-OMRE314023-E1-AXP-P248-026",55]]}
+{"point":[28,2,15,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"6800(15000)","reading":"60(0.6)(9)","equivalent":[["KB-JD-7630-L7-P265-065",60],["KB-JD-OMRE314023-E1-AXP-P248-027",60]]}
+{"point":[28,2,16,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"7030(15500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-066",70],["KB-JD-OMRE314023-E1-AXP-P248-028",70]]}
+{"point":[28,2,17,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"7260(16000)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-067",70],["KB-JD-OMRE314023-E1-AXP-P248-029",70]]}
+{"point":[28,2,18,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"7480(16500)","reading":"70(0.7)(10)","equivalent":[["KB-JD-7630-L7-P265-068",70],["KB-JD-OMRE314023-E1-AXP-P248-030",70]]}
+{"point":[28,2,19,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"7720(17000)","reading":"75(0.75)(11)","equivalent":[["KB-JD-7630-L7-P265-069",75]]}
+{"point":[28,2,20,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"7950(17500)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P265-070",80]]}
+{"point":[28,2,21,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"8170(18000)","reading":"80(0.8)(12)","equivalent":[["KB-JD-7630-L7-P265-071",80]]}
+{"point":[28,2,22,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"8400(18500)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P265-072",90]]}
+{"point":[28,2,23,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"8630(19000)","reading":"90(0.9)(13)","equivalent":[["KB-JD-7630-L7-P265-073",90]]}
+{"point":[28,2,24,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"8850(19500)","reading":"95(0.95)(14)","equivalent":[["KB-JD-7630-L7-P265-074",95],["KB-JD-OMRE314023-E1-AXP-P248-031",95]]}
+{"point":[28,2,25,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"9080(20000)","reading":"105(1.05)(15)","equivalent":[["KB-JD-7630-L7-P265-075",105]]}
+{"point":[28,2,26,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"9530(21000)","reading":"110(1.1)(16)","equivalent":[["KB-JD-7630-L7-P265-076",110],["KB-JD-OMRE314023-E1-AXP-P248-032",110]]}
+{"point":[28,2,27,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"9990(22000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P265-077",120]]}
+{"point":[28,2,28,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"10440(23000)","reading":"120(1.2)(17)","equivalent":[["KB-JD-7630-L7-P265-078",120]]}
+{"point":[28,2,29,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"10900(24000)","reading":"125(1.25)(18)","equivalent":[["KB-JD-7630-L7-P265-079",125]]}
+{"point":[28,2,30,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"11350(25000)","reading":"140(1.4)(20)","equivalent":[["KB-JD-7630-L7-P265-080",140]]}
+{"point":[28,2,31,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"11800(26000)","reading":"145(1.45)(21)","equivalent":[["KB-JD-7630-L7-P265-081",145]]}
+{"point":[28,2,32,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"12260(27000)","reading":"150(1.5)(22)","equivalent":[["KB-JD-7630-L7-P265-082",150]]}
+{"point":[28,2,33,6],"manual":"OMAR232106","column":"800/70R38 Single 173A8 or 173B","axle":"12710(28000)","reading":"160(1.6)(23)","equivalent":[["KB-JD-7630-L7-P265-083",160]]}

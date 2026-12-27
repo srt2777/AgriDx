@@ -1,4 +1,4 @@
-import { domesticCell, domesticReading, domesticRequest, isDomesticEntry } from './domestic-table';
+import { indexedCell, cellReading, cellRequest, isIndexedCell } from './table-selection';
 import { engineRequest, engineRows, isEngineRow } from './engine-trouble';
 import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
@@ -51,7 +51,7 @@ let positionsByEntryId = new Map<string, number[]>();
 // Per-edition legend keys are intentionally separate from symptom recall.
 // null records a non-unique key: never resolve ambiguity by document order.
 let engineTables = new Map<string, KnowledgeChunk[]>();
-let domesticTables = new Map<string, KnowledgeChunk | null>();
+let selectedCells = new Map<string, KnowledgeChunk | null>();
 let figureLabels = new Map<string, IndexedChunk | null>();
 let positionsByExactCell = new Map<string, number[]>();
 let sriChartManuals = new Set<string>();
@@ -213,7 +213,7 @@ function requiresDirectLookup(view: IndexedChunk): boolean {
   const { chunk } = view;
   const topic = view.requiredSubjects?.[0]?.[0];
   return !!(chunk.entryId?.includes('-RIM-FND-') || topic?.startsWith('轮辋表型') ||
-    topic?.startsWith('表速配置') || isFigureLabel(chunk) || isEngineRow(chunk) || isDomesticEntry(chunk) ||
+    topic?.startsWith('表速配置') || isFigureLabel(chunk) || isEngineRow(chunk) || isIndexedCell(chunk) ||
     isWheelTable(chunk) || isAxleEntry(chunk));
 }
 
@@ -293,7 +293,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   positionsByEntryId = new Map();
   positionsByExactCell = new Map();
   engineTables = new Map();
-  domesticTables = new Map();
+  selectedCells = new Map();
   figureLabels = new Map();
   sriChartManuals = new Set();
   rimChartManuals = new Set();
@@ -345,10 +345,10 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     }
   };
   for (const [position, { chunk }] of nextIndex.entries()) {
-    const cell = domesticCell(chunk);
+    const cell = indexedCell(chunk);
     if (cell) for (const key of cell.keys) {
       // A second claim to the same cell invalidates this lookup.
-      domesticTables.set(key, domesticTables.has(key) ? null : chunk);
+      selectedCells.set(key, selectedCells.has(key) ? null : chunk);
     }
     // Index only dedicated chart cards. Positions refer to this snapshot,
     // so the usual applicability, verification and evidence checks still run.
@@ -1021,12 +1021,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   if (!limit) return [];
   // Complete, closed table selections have their own index. Returning no
   // result is safer than falling back to a nearby speed or load.
-  const domestic = domesticRequest(query);
-  if (domestic) {
-    const row = domesticTables.get(domestic.key);
-    if (!row || context.faultCodes?.length || context.engineModel || !domesticReading(query, row) ||
-        context.model?.trim() && archiveModelKey(context.model) !== archiveModelKey(domestic.model) ||
-        context.brand?.trim() && canonicalBrand(context.brand) !== domestic.brand ||
+  const selectedCell = cellRequest(query);
+  if (selectedCell) {
+    const row = selectedCells.get(selectedCell.key);
+    if (!row || context.faultCodes?.length || context.engineModel || !cellReading(query, row) ||
+        context.model?.trim() && archiveModelKey(context.model) !== archiveModelKey(selectedCell.model) ||
+        context.brand?.trim() && canonicalBrand(context.brand) !== selectedCell.brand ||
         !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified') return [];
     const scope = resolveScope(query, context);
     if (scope.customBuild || scope.models.filter(model => !['国三', '国四'].includes(model)).length !== 1 ||
@@ -1229,7 +1229,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       selectedEditions.set(position, indexed);
     }
     const c = indexed.chunk;
-    if (isDomesticEntry(c) && !requestedIds.size) continue;
+    if (isIndexedCell(c) && !requestedIds.size) continue;
     if (mountingFigures.length && !requestedIds.size &&
       !masseyMountingFigures(c.heading + '\n' + c.text).some(id => mountingFigures.includes(id))) continue;
     // Standalone lookups must not pick up another table or a repair

@@ -52,6 +52,23 @@ export function archiveVersionState(indexDirectory) {
   return { count, digest: hash.digest('hex') };
 }
 
+// An electronic chapter may serve hundreds of separate table coordinates.
+// Count the manual once and the document URL once, independently of PDFs.
+export function electronicManualCounts(sources) {
+  const manuals = new Set();
+  const chapters = new Set();
+  for (const source of sources) {
+    if (source.storage_type !== 'link_and_html_source_record' || !source.verified_html_chapters) continue;
+    const root = source.url.replace(/\/+$/, '');
+    for (const chapter of Object.values(source.verified_html_chapters)) {
+      if (!chapter.url?.startsWith(root + '/')) continue;
+      manuals.add(root);
+      chapters.add(chapter.url.split('#')[0]);
+    }
+  }
+  return { electronic_manuals: manuals.size, electronic_chapters: chapters.size };
+}
+
 export function computeKbState(dir = rootDir) {
   const entries = archiveVersionState(path.join(dir, KB_ROOT));
   const content_hash = Object.fromEntries(Object.entries(FILES).map(([key, rel]) =>
@@ -62,10 +79,12 @@ export function computeKbState(dir = rootDir) {
   const learningMd = markdownFiles(dir, 'docs/tractor-knowledge').sort();
   content_hash.learning_markdown = sha(learningMd.map(rel => `${rel}\n${sha(text(dir, rel))}`).join('\n'));
   const lineCount = rel => text(dir, rel).split('\n').filter(Boolean).length;
+  const sources = JSON.parse(text(dir, FILES.sources));
   const counts = {
     archive: entries.count,
     learning: lineCount(FILES.learning_index) + lineCount(FILES.learning_expansion) + lineCount(FILES.learning_terminology) + lineCount(FILES.learning_small_tractor),
-    sources: JSON.parse(text(dir, FILES.sources)).length,
+    sources: sources.length,
+    ...electronicManualCounts(sources),
     markdown_files: md.length,
   };
   return { counts, content_hash };

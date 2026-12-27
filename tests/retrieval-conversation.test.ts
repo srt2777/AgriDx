@@ -1,3 +1,5 @@
+import { isWebAxle, webAxleRequest, webAxleReading } from '../server/knowledge/electronic-axle';
+import { selectionBand } from '../server/knowledge/table-selection';
 import { readFileSync } from 'node:fs';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { domesticCell, isDomesticEntry } from '../server/knowledge/domestic-table';
@@ -438,4 +440,69 @@ test('整机号、配置、机型、市场、版本、改装和安全问题均�
   assert.deepEqual(retrieve(lf, 3, { model: 'LF954S' }), []);
   assert.deepEqual(retrieve(b, 3, { faultCodes: ['E01'] }), []);
   assert.equal(retrieve('我的东方红 LF804S 的车长是多少？', 1)[0]?.sourceId, 'SRC-YTO-LF-MANUAL');
+});
+
+type ElectronicCase = { entry_id: string; source_id: string; question: string; expected: string; point: number[] };
+const electronicExamples: ElectronicCase[] = readFileSync(
+  '知识库/改动记录/2026-12-28-约翰迪尔十册电子手册按轴荷查胎压/查值复核.jsonl', 'utf8',
+).trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('每个电子表格值有唯一定位，逐个规格列从服务索引读取原厂手册', () => {
+  const keys = new Set<string>();
+  const columns = new Map<string, ElectronicCase>();
+  for (const item of electronicExamples) {
+    const key = webAxleRequest(item.question)?.key;
+    assert.ok(key && !keys.has(key), item.entry_id);
+    keys.add(key);
+    columns.set(selectionBand(key), item);
+  }
+  assert.equal(keys.size, 4967);
+  assert.equal(columns.size, 288);
+  const errors: string[] = [];
+  for (const item of columns.values()) {
+    const found = retrieve(item.question, 5, {}, { vectorRecall: false });
+    const row = found[0];
+    const [, table, , line, col] = item.point;
+    if (found.length !== 1 || row?.entryId !== item.entry_id || row.sourceId !== item.source_id ||
+        row.applicability !== 'matched' || !row.locator?.endsWith('表 ' + table + '，第 ' + line + ' 行第 ' + col + ' 列') ||
+        !webAxleReading(item.question, row)?.text.includes(item.expected)) {
+      errors.push(item.entry_id + ' ' + JSON.stringify(resolveScope(item.question, {})));
+    }
+  }
+  assert.equal(errors.length, 0, [errors.length, ...errors.slice(0, 2), ...errors.slice(-1)].join('\n'));
+});
+
+test('原厂电子手册限定整机、轴荷和安装形式，保留实车限制与来源', async () => {
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cases = new Map<string, ElectronicCase>();
+  for (const item of electronicExamples) if (!cases.has(item.source_id)) cases.set(item.source_id, item);
+  assert.equal(cases.size, 10);
+  const misses: string[] = [];
+  for (const item of cases.values()) {
+    for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+      const answer = await diagnose({ history: [user(item.question)], diagnosisMode });
+      const reply = answer.diagnosticReply;
+      if (answer.knowledgeSources.length !== 1 || answer.knowledgeSources[0]?.entryId !== item.entry_id ||
+          !reply?.sourceNote.includes(item.entry_id) || !reply.understanding.includes(item.expected) ||
+          !JSON.stringify(reply).includes('胎侧限压')) {
+        misses.push([item.entry_id, diagnosisMode, answer.coordination?.reason, answer.knowledgeSources[0]?.entryId,
+          reply?.understanding?.slice(0, 100)].join(' '));
+      }
+    }
+  }
+  assert.equal(misses.length, 0, misses.join('\n'));
+  assert.equal(external, 0);
+  const sample = electronicExamples[0].question;
+  assert.equal(retrieve(sample.replace('整桥轴荷', '轴荷为').replace('kg', '千克'), 1)[0]?.entryId, electronicExamples[0].entry_id);
+  for (const q of [
+    sample.replace('40001', '40000'), sample.replace('整机号 40001', ''), sample.replace('9100', '9120'),
+    sample.replace('177989', '183678'), sample.replace('4535', '4536'), sample.replace('整桥轴荷', '整车重量'),
+    sample.replace('166A8', '168A8'), sample.replace('单胎', '三胎'), sample.replace('kg', '磅'),
+    sample + '胎侧鼓包还能继续走吗？', sample + '已经改装', sample + '同时漏气',
+  ]) assert.ok(!retrieve(q, 4, {}, { vectorRecall: false }).some(isWebAxle), q);
+  assert.deepEqual(retrieve(sample, 4, { model: '9400' }), []);
+  assert.deepEqual(retrieve(sample, 4, { faultCodes: ['E01'] }), []);
 });

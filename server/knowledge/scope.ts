@@ -1,4 +1,4 @@
-import { domesticRequest } from './domestic-table';
+import { cellRequest } from './table-selection';
 import { cabRimBook } from './cab-rims';
 import { clusterBook } from './rim-cluster';
 import { hasIndexedReference, referenceVerification } from './evidence';
@@ -1124,7 +1124,7 @@ export function trialScopeForQuery(query: string) {
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
   // A complete cell already resolved all of its selectors. Do not treat a
   // tyre, gear, year or pressure as another machine. Preserve form conflicts.
-  query = domesticRequest(query)?.identity ?? query;
+  query = cellRequest(query)?.identity ?? query;
   // A printed part name may contain a PTO speed, thread, relay or
   // pin number that resembles a machine model. Mask only a closed
   // caption in a standalone reverse question. Identity in the prefix

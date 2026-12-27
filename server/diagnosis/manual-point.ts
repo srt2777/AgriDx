@@ -1,4 +1,4 @@
-import { domesticReading, isDomesticEntry } from '../knowledge/domestic-table';
+import { cellReading, isIndexedCell } from '../knowledge/table-selection';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { archiveApplicability, type ResolvedScope } from '../knowledge/scope';
@@ -30,9 +30,9 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
     { chunk: KnowledgeChunk; fact: string; bookOnly: boolean; citation?: string; tableCondition?: string } | undefined {
   // A validated table lookup can report only the published value. A
   // series label or a cover identifier never confirms an actual tractor.
-  if (chunks.length === 1 && isDomesticEntry(chunks[0])) {
+  if (chunks.length === 1 && isIndexedCell(chunks[0])) {
     const row = chunks[0];
-    const value = domesticReading(question, row);
+    const value = cellReading(question, row);
     if (!value || !row.requiresExactModel || !row.locator || !row.version || !row.scopeBoundary ||
         !hasIndexedReference(row) || referenceVerification(row.status) !== 'verified' ||
         row.retrieval?.recall !== 'keyword' || row.applicability !== 'matched' ||
@@ -42,7 +42,7 @@ export function manualPoint(question: string, chunks: readonly KnowledgeChunk[],
         assessSuggestedAction(question).restricted || assessSuggestedAction(value.text).restricted) return;
     const bookOnly = /待核实|待核验|待确认|未确认|未知|尚未确认|未核实|未核验|不明确/.test(row.scopeBoundary);
     if (row.retrieval.referenceOnly && !bookOnly) return;
-    const edition = row.requiredManualNumber ? [row.requiredManualNumber, row.requiredManualIssue].join(' ') : '2017 年 1 月版';
+    const edition = row.requiredManualNumber ? [row.requiredManualNumber, row.requiredManualIssue].filter(Boolean).join(' ') : '2017 年 1 月版';
     return { chunk: row, fact: value.text, bookOnly, citation: [value.model, edition, row.locator].join(' · '),
       tableCondition: value.condition };
   }
