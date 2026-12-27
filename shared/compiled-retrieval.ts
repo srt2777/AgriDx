@@ -100,7 +100,8 @@ export function rimTyreKey(manual: string, cell: string) {
 export function tableParts(data: CompiledRetrieval, scope: Pick<ResolvedScope, 'models' | 'manualNumbers'>,
   requested: Set<string>, fields: ReadonlySet<string>) {
   if (!data.tableRows || requested.size || scope.models.length !== 1 ||
-      scope.manualNumbers?.length !== 1 || fields.size !== 3) return;
+      scope.manualNumbers?.length !== 1 ||
+      (fields.size !== 3 && !(fields.size === 4 && [...fields][0].startsWith('胎压规格')))) return;
   const manual = scope.manualNumbers[0];
   const cell = [...fields].join('＋');
   const direct = data.tableRows[tableRowKey(manual, cell)];

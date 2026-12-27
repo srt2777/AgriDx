@@ -14,6 +14,7 @@ import type { KnowledgeChunk } from '../../server/knowledge/types';
 import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import type { ArchiveSource } from '../../server/knowledge/archive';
 import { rimTreadIndexKey } from '../../server/knowledge/rim-tread';
+import { axleIndexKeys } from '../../server/knowledge/axle-chart';
 import { sriSpeedIndexKeys } from '../../server/knowledge/sri-speed';
 import { controllerRowKey, figureBucket, packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
 
@@ -95,7 +96,11 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
         if (ids.at(-1) !== parts.length) ids.push(parts.length);
       }
       const rim = rimTreadIndexKey(terms.requiredSubjects);
-      const keys = rim ? [rim] : sriSpeedIndexKeys(terms.requiredSubjects);
+      // Keep every load column for the exact tyre, mounting and grade.
+      // Secondary editions and the no-group query must reach every
+      // matching shard. The ranker still requires an exact kg value.
+      const axle = terms.requiredSubjects?.length === 4 ? axleIndexKeys(terms.requiredSubjects) : undefined;
+      const keys = rim ? [rim] : axle ?? sriSpeedIndexKeys(terms.requiredSubjects);
       for (const key of keys ?? []) {
         const row = tableRowKey(manual, key);
         for (const label of rim ? [row, rimTyreKey(manual, key)] : [row]) {

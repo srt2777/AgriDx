@@ -1,7 +1,7 @@
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { archiveModelKey, canonicalBrand, manualNumbersIn, resolveScope, type RetrievalContext } from '../knowledge/scope';
-import { axleBook, axleSubjects, readAxleFields } from '../knowledge/axle-chart';
+import { axleBook, axleNeedsGrade, axleNeedsSerial, axleSubjects, listedAxleModels, readAxleFields } from '../knowledge/axle-chart';
 
 const prompts = {
   side: { text: '要查前轮还是后轮？', options: ['前轮', '后轮', '不清楚'] },
@@ -51,7 +51,7 @@ function detail(key: Step, value: string, load: boolean) {
  * intact. Never use the manual's serial threshold as the machine serial. */
 export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model);
-  if (!model || !/^(?:7r(?:210|230|250|270|290|310|330|350)|8r(?:230|250|280|310|340|370|410)|7(?:210|230|250|270|290|310)r|8(?:245|270|295|320|335|345|370|400)r)$/.test(model) ||
+  if (!model || !listedAxleModels.has(model.toUpperCase()) && !/^(?:7r(?:210|230|250|270|290|310|330|350)|8r(?:230|250|280|310|340|370|410)|7(?:210|230|250|270|290|310)r|8(?:245|270|295|320|335|345|370|400)r)$/.test(model) ||
       canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
   const label = model.toUpperCase() + ' 轮胎查表';
   let start = history.length - 1;
@@ -94,8 +94,8 @@ export function axleInquiry(history: readonly DiagnosticHistoryMessage[], scope:
     }
     const load = f.type === 'load';
     const step: Step | undefined = !load && !f.side ? 'side' : !load && !f.size ? 'size' : !f.mount ? 'mount' :
-      !f.index ? 'index' : !load && !f.speed ? 'speed' : !load && !f.kg ? 'kg' :
-        !books.length || !where.manualIssues?.length ? 'book' : !where.machineSerial ? 'serial' : undefined;
+      !f.index ? 'index' : !load && !f.speed && axleNeedsGrade(books[0], f) ? 'speed' : !load && !f.kg ? 'kg' :
+        !books.length || !where.manualIssues?.length ? 'book' : !where.machineSerial && axleNeedsSerial(books[0]) ? 'serial' : undefined;
     if (!step) {
       if (i !== history.length - 1 || !axleSubjects(question).size) return;
       return { question: /多少|多重|多大|几公斤|几千克|查表/.test(question) ? question : question + '，查表是多少？' };

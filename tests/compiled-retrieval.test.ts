@@ -301,6 +301,25 @@ test('分册只共享完全等价的适用条件，品牌、发动机和出口�
   assert.notEqual(key({ requiredManualNumber: 'OMAL243791' }), key({ requiredManualNumber: 'OMAL243722' }));
 });
 
+test('整桥胎压按原册规格、组别、载荷等级取齐跨片列，未命中的规格仍走常规检索', () => {
+  const { data } = fixture();
+  const scope = { models: ['6090mc'], manualNumbers: ['OMAL216252'] };
+  const fields = new Set(['胎压规格前290/90r38单胎', '胎压组别42', '胎压等级138原表', '胎压轴荷1814']);
+  const key = 'OMAL216252｜胎压规格前290/90r38单胎＋胎压组别42＋胎压等级138原表';
+  assert.equal(tableParts(data, scope, new Set(), fields), undefined);
+  data.tableRows = { [key]: [0, 1] };
+  for (const range of data.ranges) range.models = ['6090mc'];
+  assert.deepEqual(tableParts(data, scope, new Set(), fields), [0, 1]);
+  for (const [from, to] of [['前', '后'], ['单', '双'], ['组别42', '组别*'], ['原表', 'a8']]) {
+    const other = new Set([...fields].map(f => f.replace(from, to)));
+    assert.equal(tableParts(data, scope, new Set(), other), undefined);
+  }
+  const wildcard = new Set([...fields].map(f => f.replace('组别42', '组别*')));
+  data.tableRows[key.replace('组别42', '组别*')] = [0, 1];
+  assert.deepEqual(tableParts(data, scope, new Set(), wildcard), [0, 1]);
+  assert.equal(tableParts(data, scope, new Set(['KB-A']), fields), undefined);
+});
+
 test('完整表格问题按同册同行加载跨片位置，其他查询沿用机型范围', () => {
   const { data } = fixture();
   const fields = new Set(['轮辋表型rf335k8mral242194i8x1', '轮辋胎号800/70r38', '轮辋栏1']);

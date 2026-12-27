@@ -1,3 +1,4 @@
+import { axleBook } from './axle-chart';
 import type { KnowledgeChunk } from './types';
 import type { RetrievalContext } from './scope';
 
@@ -24,8 +25,9 @@ export function sevenRTyreField(question: string, scope: RetrievalContext): Tyre
   if (scope.faultCodes?.length || scope.engineModel || tyreFailure(question.normalize('NFKC')) ||
       /故障|报码|报警|坏了|损坏|漏气|漏油|抖动|异响|跑偏|振动|发热|冒烟|制动|刹车|转向|行驶|还能|继续|带压|危险|怎么修|怎么换|怎么拆|分析|对比|比较|为何|为什么|原因|顺便|另外(?!一?(?:个|辆|台)(?:车|机器|拖拉机|设备))|同时/.test(q)) return;
   if (scope.brand && !/约翰迪尔|john\s*deere|^jd$|^迪尔$/i.test(scope.brand)) return;
-  // The European book has its own exact axle table, independent of the export version.
-  if (/(?:^|[^a-z0-9])OMRE579745(?![a-z0-9])/i.test(question)) return;
+  // A 7230R can have a different pressure table. Let a named axle
+  // publication select its own edition instead of assuming OMRE579770.
+  if (axleBook.test(question.normalize('NFKC'))) return;
   // "7R 210" (new series) is not "7210R" in OMRE579770.
   if (/(?:^|[^a-z0-9])7r\s*\d{3}(?![a-z0-9])/i.test(question) || /^7r\s*\d{3}$/i.test(scope.model?.trim() ?? '')) return;
   if (!/(?:^|[^a-z0-9])7(?:210|230|250|270|290|310)?r(?![a-z0-9])|OMRE579770\b/i.test(question) &&

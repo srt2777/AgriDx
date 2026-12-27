@@ -1,15 +1,69 @@
-import { archiveModelKey, queryWithoutIdentity } from './scope';
+import { archiveModelKey, manualNumbersIn, queryWithoutIdentity } from './scope';
 import type { KnowledgeChunk } from './types';
 
 // A tyre's load index is not a whole-axle reading. Keep these two tables
 // separate, including in the compact, secondary-edition view.
-export const axleBook = /(?:^|[^a-z0-9])OM(?:TA(?:30(?:581|775)|288(?:84|66)|172(?:89|92|95)|226(?:19|2[12])|28(?:689|70[14]))|RE(?:59(?:3213|2061|72(?:43|69))|57(?:3841|9745)))(?![a-z0-9])/i;
+// Some historical tables identify a column by load index alone.
+// Other books have an explicit speed grade. Never guess a missing grade,
+// copy one from a nearby column, or infer a serial range from the model.
+const indexColumns = new Set([
+  'OMAL211531', 'OMAL212500', 'OMAL212524', 'OMAL212532', 'OMAL213126', 'OMAL213150',
+  'OMAL213158', 'OMAL213162', 'OMAL213186', 'OMAL213190', 'OMAL216252', 'OMAL216276',
+  'OMAL217682', 'OMAL218252', 'OMAL219392', 'OMAL219396', 'OMAL222827', 'OMAL222851',
+  'OMETN78776', 'OMETN78900', 'OMRE317037', 'OMRE317087', 'OMRE346473', 'OMRE346524',
+  'OMRE346563', 'OMRE558762', 'OMRE560402', 'OMRE564172',
+]);
+const gradedColumns = new Set([
+  'OMAR276030', 'OMAR276055', 'OMAR287583', 'OMAR287586', 'OMAR287594', 'OMRE299303',
+  'OMRE314023', 'OMRE314063', 'OMRE325992', 'OMRE335713', 'OMRE573317',
+]);
+const boundedSeries = new Set([
+  'OMAR276055', 'OMAR287583', 'OMAR287586', 'OMAR287594', 'OMRE299303', 'OMRE314023',
+  'OMRE314063', 'OMRE317037', 'OMRE317087', 'OMRE325992', 'OMRE335713', 'OMRE346473',
+  'OMRE558762', 'OMRE564172', 'OMRE573317',
+]);
+export const listedAxleModels = new Set([
+  '6090MC', '6090RC', '6095MC', '6095RC', '6100MC', '6100RC',
+  '6105M', '6105MC', '6105R', '6105RC', '6110MC', '6110R',
+  '6110RC', '6115M', '6115MC', '6115R', '6115RC', '6120R',
+  '6125M', '6125R', '6130M', '6130R', '6135R', '6140M',
+  '6140R', '6145R', '6150M', '6150R', '6155R', '6170M',
+  '6170R', '6175R', '6190R', '6195R', '6210R', '6215R',
+  '7200R', '7215R', '7230R', '7260R', '7280R', '7630',
+  '7730', '7830', '7930', '8130', '8225R', '8230',
+  '8235R', '8245R', '8260R', '8270R', '8285R', '8295R',
+  '8310R', '8320R', '8330', '8335R', '8345R', '8360R',
+  '8430', '8530',
+]);
+export function printedAxleBook(code = '') {
+  return indexColumns.has(code) || gradedColumns.has(code);
+}
+
+export function axleNeedsSerial(code = '') {
+  return !printedAxleBook(code) || boundedSeries.has(code);
+}
+
+export function axleNeedsGrade(code = '', fields?: AxleFields) {
+  if (code === 'OMRE558762' && fields?.side === '后') {
+    // This publication mixes index-only and rated columns on the same
+    // page. The printed selectors, including mounting, must agree exactly.
+    return fields.mount === '单胎' && ['620/70r42', '650/65r42', '520/85r46', '620/70r46'].includes(fields.size ?? '') ||
+      fields.mount === '双胎' && fields.size === '620/70r42';
+  }
+  return !indexColumns.has(code);
+}
+
+const previousAxleBook = /(?:^|[^a-z0-9])OM(?:TA(?:30(?:581|775)|288(?:84|66)|172(?:89|92|95)|226(?:19|2[12])|28(?:689|70[14]))|RE(?:59(?:3213|2061|72(?:43|69))|57(?:3841|9745)))(?![a-z0-9])/i;
+export const axleBook = new RegExp(previousAxleBook.source + '|(?:^|[^a-z0-9])(?:' +
+  [...indexColumns, ...gradedColumns].join('|') + ')(?![a-z0-9])', 'i');
+const printedCell = /^KB-JD-OM[A-Z]{2,3}\d{5,6}-[A-Z]\d-AXP-P\d+-\d{3}$/;
 export const axleEntry = /^KB-JD-OM(?:TA(?:30(?:581|775)|288(?:84|66)|172(?:89|92|95)|226(?:19|2[12])|28(?:689|70[14]))|RE(?:59(?:3213|2061|72(?:43|69))|57(?:3841|9745)))-[A-Z]\d-(?:TP|LOAD)-P\d+-\d+$/;
 
 // The EU evidence is attached to the original 7R entry, whose export
 // reference uses a different lookup format. Classify each edition separately.
 export function isAxleEntry(row?: KnowledgeChunk): boolean {
   return !!row?.entryId && (axleEntry.test(row.entryId) ||
+    printedCell.test(row.entryId) && printedAxleBook(row.requiredManualNumber) ||
     row.sourceId === 'SRC-JD-OMRE579745-J5-EU' && row.requiredManualNumber === 'OMRE579745' &&
     /^KB-JD-7R-J5-P\d+-\d+$/.test(row.entryId) && /^- 图表查值：(?:胎压规格|胎载指数)/m.test(row.text));
 }
@@ -63,10 +117,14 @@ export function axleSubjects(text: string): Set<string> {
   if (f.type === 'load') {
     result.add('胎载指数' + f.index);
     result.add('胎载布置' + f.mount);
-  } else if (f.side && f.size && f.speed && f.kg) {
+  } else if (f.side && f.size && f.kg) {
+    if (!f.speed) {
+      const manuals = manualNumbersIn(text);
+      if (manuals.length !== 1 || axleNeedsGrade(manuals[0], f)) return result;
+    }
     result.add('胎压规格' + f.side + f.size + f.mount);
     result.add('胎压组别' + (f.group ?? '*'));
-    result.add('胎压等级' + f.index + f.speed);
+    result.add('胎压等级' + f.index + (f.speed ?? '原表'));
     result.add('胎压轴荷' + f.kg);
   }
   return result;
@@ -81,7 +139,7 @@ export function axleIndexKeys(groups?: readonly (readonly string[])[]) {
   }
   if (groups?.length !== 4 || groups[0].length !== 1 || !groups[0][0].startsWith('胎压规格') ||
       groups[1].length !== 1 || !/^胎压组别\d{2}$/.test(groups[1][0]) ||
-      !groups[2].length || !groups[2].every(t => /^胎压等级\d{3}(?:a8|b|d)$/.test(t)) ||
+      !groups[2].length || !groups[2].every(t => /^胎压等级\d{3}(?:a8|b|d|原表)$/.test(t)) ||
       groups[3].length !== 1 || !/^胎压轴荷\d{4,5}(?:,\d{4,5})*$/.test(groups[3][0])) return;
   const kg = groups[3][0].slice(4).split(',');
   return [groups[1][0], '胎压组别*'].flatMap(group => groups[2].flatMap(grade =>
@@ -97,14 +155,19 @@ export function axleReading(row: KnowledgeChunk, question: string, terms: string
 
 export function axleReference(row: KnowledgeChunk, model?: string) {
   const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, minimumMachineSerial: lo, maximumMachineSerial: hi } = row;
-  if (!entryId || !isAxleEntry(row) || !model || !manual || !issue || !lo || !locator) return;
+  if (!entryId || !isAxleEntry(row) || !model || !manual || !issue || !locator) return;
+  const singlePage = printedCell.test(entryId);
+  if (!lo && (!singlePage || axleNeedsSerial(manual)) || singlePage && (!printedAxleBook(manual) ||
+      Boolean(lo) !== axleNeedsSerial(manual) || !/^PDF物理第[1-9]\d*页，印刷第\d+-\d+页$/.test(locator))) return;
   const name = row.models?.find(item => archiveModelKey(item) === archiveModelKey(model));
   const market = row.requiredMarket === 'EXPORT' ? '英文出口版' : row.requiredMarket === 'EU' ? '欧洲版' :
     row.requiredMarket === 'NA' ? '北美版' : undefined;
   const range = hi ? lo + ' 至 ' + hi : lo + ' 起';
-  const identity = '随车' + market + ' ' + manual + ' ' + issue + '，整机序列号 ' + range + '。';
+  const identity = '随车' + market + ' ' + manual + ' ' + issue + (lo ? '，整机序列号 ' + range : '') + '。';
   const boundary = row.scopeBoundary?.split('\n').find(line => line.startsWith('限约翰迪尔 ') && line.includes(identity));
-  if (!name || !market || !boundary || row.sourceId !== 'SRC-JD-' + manual + '-' + issue + '-' + row.requiredMarket) return;
+  const expected = singlePage && manual === 'OMRE314063' && issue === 'D1' && market === '欧洲版'
+    ? 'SRC-JD-8R-OMRE314063-D1-EU-FACTORY-PDF' : 'SRC-JD-' + manual + '-' + issue + '-' + row.requiredMarket;
+  if (!name || !market || !boundary || row.sourceId !== expected) return;
   const conditions = '约翰迪尔 ' + name + '，' + identity + boundary.split(identity)[1];
   // The first locator(s) point to the value. Retain the full set of
   // supporting pages on the source, without repeating them in the reply.
@@ -121,7 +184,7 @@ export function axleReference(row: KnowledgeChunk, model?: string) {
   const end = pressure
     ? pages.findIndex(([, no]) => paired ? /^8[01]-2$/.test(no) : !/^80[AC]-\d+$/.test(no))
     : paired ? 2 : 1;
-  const selected = end < 0 ? pages : pages.slice(0, end);
+  const selected = singlePage || end < 0 ? pages : pages.slice(0, end);
   if (!selected.length || selected.some(([, no]) => !no)) return;
   const citation = manual + ' ' + issue + '，PDF物理第' + selected.map(([p]) => p).join('、') +
     '页，印刷第' + selected.map(([, no]) => no).join('、') + '页。' + entryId;
