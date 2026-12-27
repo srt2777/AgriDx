@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T22:29:43+08:00",
+  "observedAt": "2026-12-27T22:58:49+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T22:29:43+08:00",
+        "observedAt": "2026-12-27T22:58:49+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 38420,
+        "pagesWithFormalCitations": 43226,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-51be4d5c1319031e41181992956973b55a6213aa078061ebaf368fabab1b77b8.json",
+  "indexAsset": "assets/manual-page-ledger-2abfc56f15270bd8f1b2b3cbd809daaa72f5ee67e183021ed20b82acd3d3e2f6.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3488,6 +3488,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "be0b0f1865e0cf8aa677b69d416da46e4311c8d3",
       "at": "2026-12-27T22:29:43+08:00"
+    },
+    "kb-jd-english-atlas-20261227": {
+      "approved_entries": 9797,
+      "alternate_citations": 5743,
+      "reference_pages": 4806,
+      "fully_split_pages": 0,
+      "formal_source_commit": "35806476b20e8ef766c13999ffafbe06c841f8b4",
+      "at": "2026-12-27T22:58:49+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
