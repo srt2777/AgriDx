@@ -64,7 +64,8 @@ test('the 100-entry repair batch has six complete fields and preserves evidence 
     .trim().split(/\r?\n/).map((line) => JSON.parse(line) as Entry);
   const batch = indexed.filter((entry) => batchCards.has(cardName(entry.knowledge_path)));
   const archive = readOnlyArchive();
-  const chunks = new Map(archive.map((chunk) => [chunk.entryId, chunk]));
+  const ids = new Set(batch.map(entry => entry.entry_id));
+  const chunks = new Map(archive.filter(key => ids.has(key.entryId!)).map(chunk => [chunk.entryId, chunk]));
 
   assert.equal(batch.length, 100);
   assert.equal(new Set(indexed.map((entry) => entry.entry_id)).size, indexed.length);

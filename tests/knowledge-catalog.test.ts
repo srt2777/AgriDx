@@ -5,6 +5,7 @@ import { after, before, test } from 'node:test';
 import type { CatalogCounts, CatalogEntry, KnowledgeCatalog } from '../shared/knowledge-catalog';
 import { KNOWLEDGE_ROLES } from '../shared/knowledge-catalog';
 import { loadArchive } from '../server/knowledge/archive';
+import { packArchive } from './helpers/read-only-archive';
 import type { HierarchyRecord } from '../server/knowledge/common';
 import { evidenceEditions } from '../server/knowledge/types';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
@@ -14,7 +15,16 @@ process.env.GEMINI_API_KEY = '';
 process.env.DEEPSEEK_API_KEY = '';
 process.env.LLM_PROVIDER = 'auto';
 
-const { chunks: archive, sources } = loadArchive();
+// Compute the independent counts before the live catalog is initialized.
+// Iterate the original records a block at a time when comparing evidence.
+function catalogFixture() {
+  const { chunks, sources } = loadArchive();
+  const sourceCount = new Set(chunks.flatMap(evidenceEditions).map(chunk => chunk.sourceId)).size;
+  const faults = chunks.filter(chunk => chunk.entryType === '维护/故障知识').length;
+  const shortestBody = chunks.reduce((minimum, chunk) => Math.min(minimum, chunk.text.length), Infinity);
+  return { archive: packArchive(chunks), sources, sourceCount, faults, shortestBody };
+}
+const { archive, sources, sourceCount, faults, shortestBody } = catalogFixture();
 const catalog = loadKnowledgeCatalog();
 const { default: app } = await import('../server/index');
 let server: http.Server;
@@ -49,8 +59,8 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   assert.equal(catalog.totals.archivedEntries, archive.length);
   assert.equal(catalog.totals.learningEntries, 7019);
   assert.equal(catalog.totals.mappedEntries, archive.length);
-  assert.equal(catalog.totals.sources, new Set(archive.flatMap(evidenceEditions).map(chunk => chunk.sourceId)).size);
-  assert.equal(catalog.totals.faultEntries, archive.filter((chunk) => chunk.entryType === '维护/故障知识').length);
+  assert.equal(catalog.totals.sources, sourceCount);
+  assert.equal(catalog.totals.faultEntries, faults);
   assert.ok(catalog.brands.every(brand => brand.entryTypes?.length));
   assert.equal(catalog.expansion.status, 'reached');
   assert.equal(catalog.expansion.targetLabel, '1w+');
@@ -68,7 +78,7 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   // An archived Markdown body can only occur inside a JSON string. Search
   // those strings instead of rescanning the serialized catalog for each fact.
   const candidates = [...candidateStrings];
-  assert.ok(archive.every(({ text }) => candidates.every(value => !value.includes(text))),
+  for (const { text } of archive) assert.ok(candidates.every(value => !value.includes(text)),
     'directory does not duplicate the fact bodies as the archive grows');
 });
 
@@ -179,7 +189,8 @@ test('every advertised part has matching evidence and counts are independently d
 });
 
 test('search for a shared fact and manual returns the cited body and locator on each applicable model', () => {
-  for (const fact of archive.filter(chunk => chunk.editionEvidence?.length)) {
+  for (const fact of archive) {
+    if (!fact.editionEvidence?.length) continue;
     for (const view of evidenceEditions(fact)) {
       const q = `${view.entryId} ${view.sourceId}`;
       for (const model of view.models!) {

@@ -11,7 +11,7 @@ import { resolveDiagnosticContext } from '../server/knowledge/conversation';
 
 const root = '知识库/整理后的知识库/农用拖拉机知识库';
 const definition: CommonFrameworkDefinition = JSON.parse(fs.readFileSync(`${root}/通用框架.json`, 'utf8'));
-const archive = [...readOnlyArchive()];
+const archive = readOnlyArchive();
 loadKnowledgeCatalog();
 
 test('通用问诊预填不把配置追问变成已确认的四驱条件，仍保留用户选择', () => {
@@ -93,7 +93,12 @@ test('显式配置、驱动与排放只返回有相同元数据的证据，未�
 
 test('通用关联拒绝虚构依据、错误组件、资料背景与重复编号', () => {
   const hierarchy = JSON.parse(fs.readFileSync(`${root}/hierarchy.json`, 'utf8'));
-  const validate = (input: unknown) => validateCommonDefinition(input, archive, hierarchy.entries, hierarchy.components.map((x: { id: string }) => x.id));
+  const validate = (input: CommonFrameworkDefinition) => {
+    // Include every linked record of the actual input, including any mutated ID.
+    const ids = new Set(input.links.map(link => link.entryId));
+    const linked = archive.filter(key => ids.has(key.entryId!));
+    return validateCommonDefinition(input, linked, hierarchy.entries, hierarchy.components.map((x: { id: string }) => x.id));
+  };
   const mutations: ((x: CommonFrameworkDefinition) => void)[] = [
     x => { x.links[0].stages[0].evidenceTerms = ['不存在的性能检测结果']; },
     x => { x.links[0].performanceIds = ['brakes-effectiveness']; },
