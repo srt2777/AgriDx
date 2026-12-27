@@ -1,3 +1,4 @@
+import { rimTreadSubjects } from '../knowledge/rim-tread';
 import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { axleReading, axleReference } from '../knowledge/axle-chart';
@@ -140,7 +141,7 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 
 /** Match the subject of a published figure across all eligible editions. Each
  * group names one required feature; alternatives are the terms a reader uses for it. */
-export function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
+export function diagramReference(question: string, chunks: readonly KnowledgeChunk[], model?: string) {
   // A parked machine's next scheduled use sets the storage duration. Keep a request to
   // operate through a fault subject to the usual action exclusions.
   const storageQuestion = /长期封存|封存处理/.test(question) && /拆下(?:蓄电池|电瓶)/.test(question)
@@ -170,6 +171,10 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
   const boxIds = (text: string) => [...text.matchAll(/\bPLB-([A-Z])(?:-(\d+))?\b/gi)]
     .map(match => [match[1].toUpperCase(), match[2]] as const);
   const requestedBoxes = boxIds(question);
+  // Keep the supplied tractor in the chart lookup. Two versions of
+  // the MW27 frame share a wheel, but their position values differ.
+  const rim = model && chunks.some(chunk => chunk.entryId?.includes('-RIM-'))
+    ? rimTreadSubjects(originalQuery, model) : undefined;
   const requestedFigures = deereFigureNumbers(question);
   const warrantyQuestion = /保修|保证条款|warranty/i.test(subject || question);
   const marketOnly = /^(?:加拿大|美国|北美|澳大利亚|澳洲|欧洲|欧盟|日本|中国|CANADA|USA|EU)$/i;
@@ -189,7 +194,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
         .filter(term => term.length > 1 && !(marketOnly.test(term) && (warrantyQuestion || subject && !normalizedSubject.includes(term))) &&
-          matchesManualLookupTerm(originalQuery, query, term)));
+          matchesManualLookupTerm(originalQuery, query, term, undefined, undefined, rim?.size ? rim : undefined)));
       if (groups.some(group => !group.length)) continue;
       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
       const subjectMatch = Boolean(subject) && groups.every(group =>
@@ -283,7 +288,7 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
     if (!tableLookup || candidate.relevance.level !== 'medium') return false;
     // An authored configuration limit may be requested by its part number alone. Match all
     // groups on that same reviewed card; a medium-relevance positive value remains excluded.
-    const explicitBoundary = diagramReference(input.currentQuery || input.query, [chunk]);
+    const explicitBoundary = diagramReference(input.currentQuery || input.query, [chunk], input.scope.model);
     if (!explicitBoundary?.boundary || !/不能|不可|未列|未提供|不作|不代表|没有给出|需要对应|数值不同/.test(explicitBoundary.text)) return false;
   }
   const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
@@ -311,7 +316,7 @@ function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: 
         ![...question.matchAll(/(?=([\p{Script=Han}]{4}))/gu)].some(match => title.includes(match[1]))) return;
     matchedLookup = true;
   }
-  matchedLookup ||= !!faultTableDescription(chunk) && !!diagramReference(input.currentQuery || input.query, [chunk]);
+  matchedLookup ||= !!faultTableDescription(chunk) && !!diagramReference(input.currentQuery || input.query, [chunk], input.scope.model);
   if (!editionLimitedReference(chunk, input, matchedLookup)) return;
   return faultTableDescription(chunk);
 }
@@ -598,7 +603,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
       namedSpecifications.includes(chunk) || manualIndexReferences.includes(chunk) || publishedSpecifications.includes(chunk) ||
       documentaryBoundaries.includes(chunk) || wiringReferences.includes(chunk) ||
-      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined);
+      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true)), scope.model) : undefined);
   const decal = scope.model && !scope.faultCodes?.length ? safetyDecalReference(question, exact) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || decal?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&

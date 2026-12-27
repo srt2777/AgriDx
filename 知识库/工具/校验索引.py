@@ -380,8 +380,20 @@ def check_electronic_citation(source, locator, body):
     require(chapter.get('url') in links, 'entry.evidence', '电子手册章节或原文链接未登记', 'locator')
 
 
-RIM_ID = re.compile(r'KB-JD-6(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+-RIM-P\d+-\d+')
+RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-P\d+-\d+')
 RIM_PAGE = re.compile(r'PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）')
+
+
+def rim_parts(locator):
+    # Only combine a complete pair of parallel page lists with one shared
+    # model tag. The same per-page evidence checks run after expansion.
+    group = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)+)页，印刷第([A-Z0-9、-]+)页（([^（）；]+)）', locator)
+    if not group:
+        return locator.split('；')
+    pages, prints = group[1].split('、'), group[2].split('、')
+    if len(pages) != len(prints):
+        return []
+    return [f'PDF物理第{p}页，印刷第{f}页（{group[3]}）' for p, f in zip(pages, prints)]
 
 
 def rim_pages(view, source):
@@ -390,7 +402,7 @@ def rim_pages(view, source):
     by_model = {model: set() for model in view.get('models', [])}
     count = source.get('manual_pdf_pages')
     pages = {}
-    for part in view['locator'].split('；'):
+    for part in rim_parts(view['locator']):
         match = RIM_PAGE.fullmatch(part)
         if not match or type(count) is not int or int(match[1]) > count:
             return []

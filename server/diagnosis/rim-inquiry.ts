@@ -77,6 +77,10 @@ function answer(step: Step, value: string, d: Details) {
 export function rimInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
     { reply: DiagnosticReply; question?: undefined } | { question: string; reply?: undefined } | undefined {
   const model = scope.model?.trim().toUpperCase();
+  if (model && /^6MH?\s*\d{2,3}$/.test(model)) {
+    if (scope.faultCodes?.length || scope.engineModel || canonicalBrand(scope.brand) !== '约翰迪尔') return;
+    return clusterInquiry(history, scope, model);
+  }
   if (!model || !/^6(?:(?:105|110|115|120|125|130|135|145|155|175|195)[RM]|140M|155RH|215R|(?:090|095|100|105|110|115)[MR]C)$/.test(model) ||
       canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
   const clustered = clusterInquiry(history, scope, model);

@@ -5,7 +5,7 @@ import { hasIndexedReference, referenceVerification } from '../../server/knowled
 import { documentedSpnFmiRows, faultCodeKey } from '../../server/knowledge/fault-codes';
 import { archiveModelKey, archiveModelKeys, publicationIdsIn } from '../../server/knowledge/scope';
 import { sriModelEngines } from '../../server/knowledge/sri-engines';
-import { isRimTreadEntry, rimTreadLocator } from '../../server/knowledge/rim-tread';
+import { isRimTreadEntry, rimPageParts, rimTreadLocator } from '../../server/knowledge/rim-tread';
 import { evidenceEditions, type KnowledgeChunk } from '../../server/knowledge/types';
 
 export const sha = (s: string | Buffer) => createHash('sha256').update(s).digest('hex');
@@ -78,7 +78,10 @@ export function projectView(view: KnowledgeChunk, catalog: Catalog, primary: boo
     })) : undefined;
   const citation = {
     entryId: view.entryId, sourceId: view.sourceId, card, heading,
-    locator: view.locator, pages: pageReferences(view.locator),
+    locator: view.locator,
+    // Preserve the source string, but expose one physical/print pair per
+    // page even when every model shares the same ordered list.
+    pages: pageReferences(locatorsByModel ? rimPageParts(view.locator).join('；') : view.locator),
     ...(locatorsByModel && { locatorsByModel }),
     url: source.verified_html_chapters?.[view.locator]?.url ?? source.url,
     version: source.version, sourceSha256: digest,

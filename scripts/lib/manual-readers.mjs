@@ -12,6 +12,10 @@ export const manualReaders = Object.freeze([
   'deere-jd5-5e-manual-lookup.test.ts',
   'deere-omar232114-cab.test.ts',
   'diagnosis-ln2104-citations.test.ts',
+  // Both integration suites own their temporary conversation stores. They
+  // only read the shared knowledge generation and close each server in t.after.
+  'diagnosis-recovery.test.ts',
+  'planner-integration.test.ts',
   'dongfeng-hitch-appendices.test.ts',
   'dongfeng-loader-scope.test.ts',
   'dongfeng-ru-manual-lookup.test.ts',

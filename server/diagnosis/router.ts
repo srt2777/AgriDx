@@ -175,10 +175,10 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
-    (axle || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery).size === 3 ||
+    (axle || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery, input.scope.model).size === 3 ||
       only.entryId?.includes('-SRI-') && sriSpeedSubjects(input.currentQuery).size === 3) &&
     archiveApplicability(only, resolved) === 'matched'
-    ? diagramReference(input.currentQuery, [only])?.chunk : undefined);
+    ? diagramReference(input.currentQuery, [only], input.scope.model)?.chunk : undefined);
   const exact = isAssisted ? undefined : chart ?? (tyreField
     ? diagramReference(input.currentQuery, input.retrieved.filter(chunk => tyreFieldMatches(tyreField, chunk, input.currentQuery) &&
       hasReliableManualEvidence([chunk]) && archiveApplicability(chunk, resolved) === 'matched'))?.chunk

@@ -348,7 +348,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const brakeEmergency = report?.family === 'brakes' && report.observed.parked !== '已停稳' &&
       /刹不住|停不住车|(?:现在|正在|突然|一下子|完全|彻底).{0,6}(?:没(?:有)?刹车|(?:刹车|制动)(?:失灵|失效))/.test(currentQuery);
     // Keep the router, planner and session ownership checks in all cases.
-    const rescue = report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
+    // A live wheel hazard can accompany a fully specified chart lookup.
+    // Give the stop instruction before any table download. Denied or
+    // hypothetical signs do not produce a wheelIssue observation.
+    const wheelEmergency = report?.family === 'wheelIssue' && report.observed.parked !== '已停稳' &&
+      /轮距/.test(currentQuery) && fieldDanger(report);
+    const rescue = wheelEmergency || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
     // A bare vehicle switch contains no symptom or identity worth searching.
     // Restrict this to the current turn. A new hazard still enters the router.
     const newVehicle = unidentified && context.switchedMachine &&

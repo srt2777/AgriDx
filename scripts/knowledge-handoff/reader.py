@@ -34,6 +34,20 @@ def model_key(value):
     return {'3022дц.1': '3022dc.1', 'stα30': 'sta30', 'stα35': 'sta35'}.get(key, key)
 
 
+def valid_model_locator(raw, model, selected):
+    """Validate compact shared lists without treating them as ranges."""
+    if not re.match(r'PDF物理第\d+、', raw):
+        return bool(selected) and all(page and page in raw for page in selected.split('；'))
+    group = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)+)页，印刷第([A-Z0-9、-]+)页（([^（）；]+)）', raw)
+    if not group or model_key(model) not in {model_key(m) for m in group[3].split('、')}:
+        return False
+    physical, printed = group[1].split('、'), group[2].split('、')
+    if len(physical) != len(printed) or any(not re.fullmatch(r'[A-Z0-9]+(?:-[A-Z0-9]+)*', p) for p in printed):
+        return False
+    return selected == '；'.join('PDF物理第' + pdf + '页，印刷第' + paper + '页'
+                                for pdf, paper in zip(physical, printed))
+
+
 def digest(file):
     h = sha256()
     with file.open('rb') as stream:
@@ -226,7 +240,7 @@ def match(db, *, brand=None, model=None, code=None, keyword=None, manual=None, s
         locators = view['citation'].get('locatorsByModel')
         if model and locators is not None:
             locator = locators.get(model_key(model))
-            require(locator and all(page in view['citation']['locator'] for page in locator.split('；')),
+            require(valid_model_locator(view['citation']['locator'], model, locator),
                     '机型对应的页码缺失或与原引用不一致')
             result['modelLocator'] = locator
         yield result

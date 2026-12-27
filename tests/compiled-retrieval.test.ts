@@ -10,7 +10,7 @@ import test from 'node:test';
 import { buildVectorIndex, compileVectorStatistics, rankVectorCandidates } from '../server/knowledge/vectorRecall';
 import { collectIndexedModels } from '../server/knowledge/scope';
 import { prepareChunk } from '../server/knowledge/retriever';
-import { compiledReader, packView, relevantParts, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
+import { compiledReader, packView, relevantParts, tableParts, tableRowKey, unpackView, vectorDictionary, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../shared/compiled-retrieval';
 import type { KnowledgeViewManifest } from '../shared/knowledge-view';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
@@ -298,4 +298,34 @@ test('分册只共享完全等价的适用条件，品牌、发动机和出口�
   assert.notEqual(key({ spnFmiTable: true }), key({ spnFmiTable: true, scopeBoundary: '英文出口版' }));
   assert.notEqual(key({ requiredManualIssue: '10JUL2026' }), key({ requiredManualIssue: '11JUL2026' }));
   assert.notEqual(key({ requiredManualNumber: 'OMAL243791' }), key({ requiredManualNumber: 'OMAL243722' }));
+});
+
+test('完整表格问题按同册同行加载跨片位置，其他查询沿用机型范围', () => {
+  const { data } = fixture();
+  const fields = new Set(['轮辋表型rf335k8mral242194i8x1', '轮辋胎号800/70r38', '轮辋栏1']);
+  const scope = { models: ['b'], manualNumbers: ['OMAL243842'] };
+  const key = tableRowKey(scope.manualNumbers[0], [...fields].join('＋'));
+  assert.equal(tableParts(data, scope, new Set(), fields), undefined);
+  data.tableRows = { [key]: [0, 1] };
+  for (const range of data.ranges) range.models = ['b'];
+  assert.deepEqual(tableParts(data, scope, new Set(), fields), [0, 1]);
+  data.ranges[1].models = ['a'];
+  assert.deepEqual(tableParts(data, scope, new Set(), fields), [0]);
+  assert.equal(tableParts(data, scope, new Set(['KB-A']), fields), undefined);
+  assert.equal(tableParts(data, { ...scope, manualNumbers: ['OMAL243877'] }, new Set(), fields), undefined);
+  assert.equal(tableParts(data, { ...scope, models: ['a', 'b'] }, new Set(), fields), undefined);
+  assert.equal(tableParts(data, { ...scope, models: ['other'] }, new Set(), fields), undefined);
+  assert.equal(tableParts(data, scope, new Set(), new Set([...fields].slice(0, 2))), undefined);
+  const typo = new Set([...fields].map(term => term.replace('al242194', 'al999999')));
+  assert.equal(tableParts(data, scope, new Set(), typo), undefined);
+  data.tableRows['OMAL243842｜轮辋胎号800/70r38'] = [0, 1];
+  data.ranges[1].models = ['b'];
+  assert.deepEqual(tableParts(data, scope, new Set(), typo), [0, 1]);
+  data.tableRows[key] = [1];
+  assert.deepEqual(tableParts(data, scope, new Set(), fields), [1]);
+  assert.equal(tableParts(data, { ...scope, manualNumbers: ['OMAL243877'] }, new Set(), typo), undefined);
+  for (const part of [[1, 0], [0, 0], [-1], [0, 2], []]) {
+    data.tableRows[key] = part;
+    assert.equal(tableParts(data, scope, new Set(), fields), undefined);
+  }
 });
