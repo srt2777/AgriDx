@@ -1,0 +1,14 @@
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[58,2,11,1],"printed":"CAB 523839.02 CAB 523839.13","description_sha256":"06476db27e6704a84f3eb67ce2362a3978469f826fee4c91b00a55ec3ae35be9","reason":"仅欧洲版，市场范围待核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[58,2,12,1],"printed":"CAB 523841.03 CAB 523841.04","description_sha256":"f94bef62b721660dcb006f208ee57ef855a666ee80a960851e55d3b52edd3a87","reason":"仅欧洲版，市场范围待核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[58,2,14,1],"printed":"CAB 523922.31","description_sha256":"0d09538157fc674b385e75f888844ccae0ec81606aa7c9e0270237883d2278ba","reason":"仅欧洲版，市场范围待核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[59,2,17,1],"printed":"CCU 000630.14","description_sha256":"c552c50e6c9996e01e9bfc48ab0c5d44d6b75127b7c87f82e2a52c8a08e6bae1","reason":"原表提到目录未列的 9430T"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[62,6,5,1],"printed":"HCU 523950.13","description_sha256":"750495ab71d4c87348642e677e28b84e5c80d4a576e7a681b07e841dac28a3e2","reason":"Purge Counting 与标定步骤的对应关系待核"}
+{"source_id":"SRC-JD-OMAR232106-19-OMVIEW","point":[41,28,6,1],"printed":"CCU 001883.0","description_sha256":"89dff7cbbad1173e104fdcfd1b66c3ca0afbdf1cb7b915da3efeca56b40fb515","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[59,2,13,1],"printed":"CCU 00158.01 CCU 00168.03 CCU 00168.04","description_sha256":"65a164fa3e5d5f90bde5a1376b0b2f8856710a70746cde1c3fcb059fd09a8c86","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[59,2,18,1],"printed":"CCU 00976.14","description_sha256":"ddfb65fd93738dc1bcfbf4f6984830d5e24f82a3778a3f3abe3b0f5930e6cb55","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[61,10,8,1],"printed":"ECU 000651.05 - ECU 000656.13","description_sha256":"0b1891d03780da545495bc29de46da73d95f3b5f20d82d63a885b4c3b9b54e9a","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[63,2,6,1],"printed":"ICU 002000.09 - ICU 002019.09","description_sha256":"7fdc8b523e6262ff325a747d40c5dedf7a2efdd33c71c713059e6721ef3f488d","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[63,2,8,1],"printed":"ICU 002020.09 - ICU 002254.09","description_sha256":"7fdc8b523e6262ff325a747d40c5dedf7a2efdd33c71c713059e6721ef3f488d","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[64,2,21,1],"printed":"PTP 000630.14","description_sha256":"c7a978d94922dbfdfe9c2445d524b0447ace9514faffb24c93138df46de74467","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[66,6,9,1],"printed":"SCU523784.07","description_sha256":"08c1b469185ab0855bbf063dc10a682bbdeba1a55e86e8279e9505cf2d403ddc","reason":"位数、空格、跨行或区间需另核"}
+{"source_id":"SRC-JD-OMAR283044-19-OMVIEW","point":[68,2,5,1],"printed":"SUP 00524013.03","description_sha256":"0321ca19f78916ad43d7d89234844c6452bb2f652d5a073f74513cd2579d9e2f","reason":"位数、空格、跨行或区间需另核"}
