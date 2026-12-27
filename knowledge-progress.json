@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T10:39:43+08:00",
+  "observedAt": "2026-12-27T11:27:08+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T10:39:43+08:00",
+        "observedAt": "2026-12-27T11:27:08+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 23771,
+        "pagesWithFormalCitations": 23880,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-50433a4a99db207daa3bcf233863d984b18e6512cf10372b1d94bb60f9ae7ed1.json",
+  "indexAsset": "assets/manual-page-ledger-00a07fd503b633c4faf6e02421654640b5a25bf248a0aed8be66ed106865c792.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3424,6 +3424,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "8babf633a7c6bc50fffadcde7a317dd87e404edc",
       "at": "2026-12-27T10:39:43+08:00"
+    },
+    "kb-jd-6rm-table-20261227": {
+      "approved_entries": 2064,
+      "alternate_citations": 2460,
+      "reference_pages": 109,
+      "fully_split_pages": 0,
+      "formal_source_commit": "ac45bbe0ca213137679c555c6049f97d84dc3c82",
+      "at": "2026-12-27T11:27:08+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
