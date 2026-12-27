@@ -363,9 +363,17 @@ const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'sc
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'controller_row_codes', 'corroborates_web_source']);
 
+const checkedRimPages = new WeakMap<ArchiveSource, Map<string, string[]>>();
 // A shared rim reading can be on different pages for different models.
 // One page may be a data row for one model and a footnote for another.
 function rimPages(view: { locator: string; models?: string[] }, source: ArchiveSource, id: string) {
+  // Checked page lists repeat across a whole table. The source object
+  // belongs to one archive read, so another edition or reload never reuses
+  // its proofs. Preserve model order and every character of the locator.
+  let entries = checkedRimPages.get(source);
+  const key = JSON.stringify([view.models, view.locator]);
+  const prior = entries?.get(key);
+  if (prior) return prior;
   const byModel = new Map(view.models?.map(model => [model, new Set<string>()]));
   const pages = new Set<string>();
   const invalid = () => new Error('轮辋表须逐机型核对物理页与印刷页：' + id + '/' + source.source_id);
@@ -382,7 +390,10 @@ function rimPages(view: { locator: string; models?: string[] }, source: ArchiveS
     pages.add(row[1]);
   }
   if ([...byModel.values()].some(group => !group.size)) throw invalid();
-  return [...pages];
+  const result = [...pages];
+  if (!entries) checkedRimPages.set(source, entries = new Map());
+  entries.set(key, result);
+  return result;
 }
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
@@ -757,12 +768,22 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   // full card digest, so a change anywhere in the card refreshes its rows.
   const share = snapshot && snapshotStrings();
   const priorRows = snapshot?.sameIndex?.rows.entries();
+  const paths = new Map<string, string>();
+  const cwd = process.cwd();
+  function resolveCard(relative: string) {
+    let absolute = paths.get(relative);
+    if (absolute === undefined) {
+      absolute = path.resolve(cwd, relative);
+      paths.set(relative, absolute);
+    }
+    return absolute;
+  }
   for (const part of parts) for (const line of part.split(/\r?\n/)) {
     if (!line.trim()) continue;
     const previous = priorRows?.next().value;
     if (previous && snapshot?.sameIndex) {
       const [fingerprint, prior] = previous;
-      const file = path.resolve(process.cwd(), prior.source);
+      const file = resolveCard(prior.source);
       if (snapshot.documents.has(file) && snapshot.documents.get(file) === snapshot.sameIndex.documents.get(file)) {
         ids.add(prior.entryId!);
         snapshot.rows.set(fingerprint, prior);
@@ -793,7 +814,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
 
     validateEvidenceScope(entry, source, entry.entry_id);
     if (isRimTreadEntry(entry.entry_id)) rimPages(entry, source, entry.entry_id);
-    const file = path.resolve(process.cwd(), entry.knowledge_path);
+    const file = resolveCard(entry.knowledge_path);
     let document = documents.get(file);
     if (!document) {
       const sections = parseArchiveSections(read(file, entry.entry_id));

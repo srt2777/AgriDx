@@ -153,10 +153,14 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
     /整机|使用.*(?:说明|手册)|维修手册|保养说明书|保养手册/.test(source.document_type ?? ''))
     .map(source => source.source_id));
   freezeData(archive.chunks);
-  const snapshotSha = computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization);
+  // Only community reports consume the row-and-edge digest. Its two
+  // inputs are already frozen, and a reload owns a separate memoized value.
+  // The catalog and retrieval digest still ships with every snapshot.
+  let digest: string | undefined;
+  const reportDigest = () => digest ??= computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization);
   const snapshotSha256 = snapshotSha256FromDigests({ 'hierarchy.json': hierarchyDigest, ...archive.indexDigests });
   return { archive, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
-    retrievalOrganization, manualSourceIds, snapshotSha, snapshotSha256 };
+    retrievalOrganization, manualSourceIds, reportDigest, snapshotSha256 };
 }
 
 /** Read and validate everything before replacing any active consumer's data. */
@@ -170,7 +174,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     fileCount++;
   }
   const candidate = readCatalogInputs();
-  const { archive, learning, selectCatalog, hierarchyEntries, retrievalOrganization, manualSourceIds, snapshotSha, snapshotSha256 } = candidate;
+  const { archive, learning, selectCatalog, hierarchyEntries, retrievalOrganization, manualSourceIds, reportDigest, snapshotSha256 } = candidate;
   // Passing records as arguments to push can overflow the stack on a large archive.
   for (const chunk of archive.chunks) chunks.push(chunk);
   for (const chunk of learningChunks(learning)) chunks.push(chunk);
@@ -211,7 +215,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
     }
   }
   const next: KnowledgeSnapshot = Object.freeze({
-    kbVersion, snapshotSha256, snapshotSha, entryModels,
+    kbVersion, snapshotSha256, get snapshotSha() { return reportDigest(); }, entryModels,
     chunks, getEntry: (entryId: string) => entriesById.get(entryId),
     fileCount: fileCount + archive.fileCount + new Set(learning.map(entry => entry.knowledgePath)).size, archivedEntries: archive.chunks.length,
     learningEntries: learning.length,

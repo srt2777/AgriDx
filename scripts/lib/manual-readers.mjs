@@ -47,6 +47,7 @@ export const manualReaders = Object.freeze([
   'knowledge-manual-editions.test.ts',
   'knowledge-mf300-lift-controls.test.ts',
   'knowledge-organization.test.ts',
+  'knowledge-roles-api-20261022.test.ts',
   'knowledge-sources-normalize-20261021.test.ts',
   'knowledge-taxonomy.test.ts',
   'knowledge-trial-report-scope.test.ts',

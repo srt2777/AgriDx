@@ -27,6 +27,9 @@ function negated(clause: string, index: number, length: number): boolean {
 export function assessSuggestedAction(text: string): { restricted: boolean; reasons: string[] } {
   const reasons = new Set<string>();
   for (const clause of text.split(/[。；;!?！？\n]/)) {
+    // This is the complete, quoted hydraulic hose name printed on
+    // the figure. Never exempt instructions or text appended to it.
+    if (/^图中 [A-Z] 指“跨接软管”$/.test(clause.trim())) continue;
     for (const pattern of DANGEROUS) {
       for (const match of clause.matchAll(new RegExp(pattern.source, pattern.flags))) {
         if (!negated(clause, match.index!, match[0].length)) reasons.add('包含需限制的危险操作');

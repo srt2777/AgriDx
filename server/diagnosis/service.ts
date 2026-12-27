@@ -1,3 +1,4 @@
+import { figureLabelQuery, isFigureLabel } from '../knowledge/figure-legend';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
 import { manualReferenceReply } from './manual-reference';
@@ -288,7 +289,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       !context.switchedMachine && !chart && !boltQuery ? symptomInquiry(history, scope) : undefined;
     const edition = customPart ? { reply: customPart } : faultBook ?? (canReadChart && !chart && !boltQuery && !context.switchedMachine ?
       smallTyreInquiry(history, scope) ?? editionInquiry(history, scope) : undefined);
-    const query = boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
+    // Diagnostic context may repeat the same page and slot as a topic.
+    // Preserve the original standalone wording and its identity gates.
+    const labelRequest = canReadChart && !context.switchedMachine && !chart && !edition && !boltQuery &&
+      history.filter(turn => turn.role === 'user').length === 1 && figureLabelQuery(currentQuery, scope.model);
+    const query = labelRequest ? currentQuery : boltQuery ?? edition?.query ?? (chart?.reply ? chartTopic : chart?.question ?? [context.query, report && observedTerms(report)].filter(Boolean).join(' '));
     const lookupQuestion = boltQuery ?? edition?.question ?? chart?.question ?? (context.completedLookup && !pendingReturn ? context.completedLookup : currentQuery);
     const controller = controllerReport(lookupQuestion);
     const unidentified = canIntake && !scope.brand && !scope.model;
@@ -437,7 +442,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     }
     const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
       (fender ? row.entryId?.includes('-RIM-FND-') : axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
-    if (canClarify && (newVehicle || incomplete || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
+    const labelMiss = labelRequest && !stopReason && !planner?.questions?.length &&
+      !retrieved.some(row => isFigureLabel(row) && row.applicability === 'matched' &&
+        referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+    if (canClarify && (newVehicle || incomplete || labelMiss || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
     const boltClarification = canIntake && canClarify && !chart && !controller && !stopReason && !fieldDanger(report) &&
@@ -538,6 +546,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       // the original source boundary in the evidence panel and in history.
       if (displayed.length === 1 && payload.provider === 'knowledge-base' && payload.knowledgeSources.length === 1) {
         const row = displayed[0];
+        if (isFigureLabel(row) && row.applicability === 'matched' && row.entryId && usedIds.has(row.entryId)) {
+          const boundary = /^- 适用范围：([^\r\n]+)$/m.exec(row.text)?.[1];
+          if (boundary && row.scopeBoundary?.split('\n').includes(boundary)) payload.knowledgeSources[0].answerScope = boundary;
+        }
         const axle = axleReference(row, scope.model);
         const fenderRow = row.entryId?.includes('-RIM-FND-') ? rimTreadReference(row, scope.model) : undefined;
         // Only these exact citations may abbreviate supporting pages. The
@@ -646,6 +658,18 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           topic: chartTopic, understanding: note + '如有转向异常，立即停止危险作业并按本机规程安全停机，勿自行调整或试车。',
           questions: fender.reply?.questions ?? [], causes: [], suggestions: [], supportLevel: 'none' as const,
           sourceNote: '仅核对已有资料，暂不引用其他配置的数值。',
+        };
+      }
+      if (labelMiss && route.route === 'local') {
+        const book = resolveScope(query, scope);
+        const question = !scope.model || !scope.brand ? '铭牌上的品牌和完整机型是什么？'
+          : !book.manualNumbers?.length || !book.manualIssues?.length ? '随车手册封面的册号和版次分别是什么？'
+          : labelRequest.startsWith('n:') ? '这个名称见于哪一页？请注明印刷页或 PDF 页。'
+          : !book.machineSerial ? '请核对版本和页码。若封面限定序列号，整机号的后六位是多少？'
+          : '请核对手册版次和图中标号，你看的是页脚印刷页还是 PDF 页？';
+        return {
+          topic: '图注核对', understanding: '还没有唯一匹配的图注，同一标号在别页可能表示不同部件。',
+          questions: [{ text: question }], causes: [], suggestions: [], supportLevel: 'none' as const, sourceNote: '',
         };
       }
       if (chart?.reply && route.route === 'local') return chart.reply;
@@ -805,7 +829,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       tableReply = section ? symptomReadout(section, safety) : undefined;
       const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? caution ?? faultReference ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
-      if (diagnosticReply === guided || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
+      if (diagnosticReply === guided || labelMiss || chartMiss || missingCodeScope && diagnosticReply.supportLevel === 'none' || tyreFailure(currentQuery) || tyreField && diagnosticReply.supportLevel === 'none') displayed = [];
       if (stopReason && coordination.route !== 'safe') {
         diagnosticReply.understanding = stopReason === 'planner_cancelled' ? '已取消本次诊断。'
           : stopReason === 'planner_paused' ? plannerState?.stopReason === 'no_progress' ? '暂时缺少明确结果，诊断已暂停。' : '已暂停本次诊断；需要时可以说“继续诊断”。'

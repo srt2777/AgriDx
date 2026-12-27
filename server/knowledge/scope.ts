@@ -136,6 +136,17 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // Only registered complete IDs are removed; similar unknown models remain visible.
   clean = clean.replace(/(?<![a-z0-9_-])[a-z0-9]+(?:-[a-z0-9]+)+(?![a-z0-9_-])/gi,
     (reference) => indexedReferenceIds.has(reference.toUpperCase()) ? ' '.repeat(reference.length) : reference);
+  // A quoted relay (K301) or the K1 position on a printed diagram is
+  // not a second engine/model/issue. Keep the original offsets and retain
+  // every independent identity declaration outside the narrow citation.
+  if (/图[中里上示注]/.test(clean)) {
+    clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*[“「"])(可变速后动力输出轴(?:540|1000)E?|(?:540|1000)E转\/分位置|播种机折叠)(?=[”」"])/gi,
+      (_, lead: string, caption: string) => lead + ' '.repeat(caption.length));
+    clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*(?:标号|标记|代号|编号|序号)?\s*)(K\d)(?=\s*(?:表示什么|指什么|代表什么|是啥|是什么|什么意思|对应什么))/gi,
+      (_, lead: string, slot: string) => lead + ' '.repeat(slot.length));
+    clean = clean.replace(/(图[中里上示注](?:中|里|上)?的?\s*[“「"])(K\d{2,3})(?=(?:起动机)?继电器[”」"])/gi,
+      (_, lead: string, relay: string) => lead + ' '.repeat(relay.length));
+  }
   // Exclude only complete metric thread sizes in fastener questions.
   // Keep the pitch and grade intact in the original lookup text.
   if (/螺栓|螺丝|紧固|螺纹|强度|普通装配/.test(clean)) {
@@ -260,8 +271,19 @@ function normalizeNationalEmissions(text: string): string {
 }
 
 /** Explicit lists and parenthetical product names are aliases, never inferred submodels. */
+// The archive shares frozen model arrays across table rows. Mutable
+// request arrays and standalone readers are always normalized independently.
+const frozenModels = new WeakMap<readonly string[], string[]>();
 function declaredModels(chunk: Pick<KnowledgeChunk, 'model' | 'models'>): string[] {
-  if (chunk.models?.length) return chunk.models.map(normalizeModel);
+  if (chunk.models?.length) {
+    if (!Object.isFrozen(chunk.models)) return chunk.models.map(normalizeModel);
+    let normalized = frozenModels.get(chunk.models);
+    if (!normalized) {
+      normalized = chunk.models.map(normalizeModel);
+      frozenModels.set(chunk.models, normalized);
+    }
+    return normalized;
+  }
   const model = chunk.model || '';
   if (model === 'QYBD-2.5SD（QY210 Pro）') return ['qybd2.5sd', 'qy210pro'];
   return model.split(/[/、,，]|-(?=lx)/i).map(normalizeModel);
@@ -494,7 +516,12 @@ function withoutFastenerSizes(text: string): string {
       /快接|公头|母头|[阳阴]接头|\bquick coupling\b/i.test(sentenceBefore + sentenceAfter);
     const wheelTorque = /(?:前轮|轮辋|轮盘)\s*(?:八|十六|8|16)位置\s*$/.test(sentenceBefore) &&
       /^\s*(?:的)?(?:紧固)?(?:扭矩|力矩)/.test(sentenceAfter);
-    return part || wheelTorque || tableCell || torqueTable || torqueContext || assemblyTorque || namedTorqueRow || testFitting ?
+    // “有头螺钉，M20” is a quoted figure name. Keep M20 as a tractor
+    // identity elsewhere, including when it follows an explicit model field.
+    const inFigureLabel = /图[里中上注示]/.test(sentenceBefore) &&
+      (/[“「"]\s*(?:有头)?螺(?:钉|栓|母)\s*[,，]\s*$/.test(sentenceBefore) && /^\s*[”」"]/.test(sentenceAfter) ||
+        /[“「"]\s*$/.test(sentenceBefore) && /^\s*有头螺钉\s*[”」"]/.test(sentenceAfter));
+    return inFigureLabel || part || wheelTorque || tableCell || torqueTable || torqueContext || assemblyTorque || namedTorqueRow || testFitting ?
       ' '.repeat(size.length) : size;
   });
 }

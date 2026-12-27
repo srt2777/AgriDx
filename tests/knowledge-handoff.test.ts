@@ -108,3 +108,17 @@ test('驾驶室轮距表交接保留原始合写定位并逐项配对物理页�
   assert.equal(citation.locatorsByModel?.['6m95'], 'PDF物理第491页，印刷第80A-14页；PDF物理第492页，印刷第80A-15页；PDF物理第483页，印刷第80A-6页');
   assert.throws(() => projectView({ ...chart, locator: locator.replace('、80A-6', '') }, catalog(), true), /缺少机型对应页/);
 });
+
+test('handoff indexes figure names and both page keys from each edition independently', () => {
+  const fig = { ...view, entryId: 'KB-JD-OM1-LEGEND-P37-A', entryType: '机型资料', locator: 'PDF物理第37页，印刷第15-2页',
+    text: '- 图表查值：图例印页15-2、图例物页37＋图例标号A｜图中 A 指“停车指示灯”。见《控制和仪表》。' };
+  const first = retrievalFields(fig);
+  assert.deepEqual(first.allOfAny, [[['图例印页15-2', '图例物页37'], ['图例标号A']]]);
+  assert.ok(first.keywords.includes('停车指示灯'));
+  const alt = { ...fig, sourceId: 'SRC-2', locator: 'PDF物理第52页，印刷第20-3页',
+    text: '- 手册要点：图中 A 指“停车指示灯”。见《仪表》。\n- 依据 SRC-2｜PDF物理第52页，印刷第20-3页｜A—停车指示灯' };
+  const other = retrievalFields(alt);
+  assert.deepEqual(other.allOfAny, [[['图例印页20-3', '图例物页52'], ['图例标号A']]]);
+  assert.ok(other.keywords.includes('停车指示灯') && !other.keywords.includes('图例物页37'));
+  assert.deepEqual(retrievalFields({ ...alt, sourceId: 'SRC-3' }).keywords, []);
+});

@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import type { ArchiveEntry, ArchiveSource } from '../../server/knowledge/archive';
 import { parsePages } from '../../server/knowledge/archive';
 import { hasIndexedReference, referenceVerification } from '../../server/knowledge/evidence';
+import { figureLabelFields } from '../../server/knowledge/figure-legend';
 import { documentedSpnFmiRows, faultCodeKey } from '../../server/knowledge/fault-codes';
 import { archiveModelKey, archiveModelKeys, publicationIdsIn } from '../../server/knowledge/scope';
 import { sriModelEngines } from '../../server/knowledge/sri-engines';
@@ -35,6 +36,11 @@ export function retrievalFields(view: KnowledgeChunk) {
     const groups = value.split('＋').map(group => group.split('、').map(s => s.trim()).filter(Boolean));
     if (label === '检索对象' || label === '检索主题' || label.startsWith('图表')) terms.push(groups);
     for (const item of groups.flat()) keywords.add(item);
+  }
+  const legend = figureLabelFields(view);
+  if (legend) {
+    terms.push(legend.groups);
+    for (const word of [...legend.groups.flat(), ...legend.names]) keywords.add(word);
   }
   // Keep printed tokens as strings. The looser server keys are an extra
   // recall channel, never a replacement for an exact display-code lookup.

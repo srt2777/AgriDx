@@ -15,7 +15,7 @@ export function createKnowledgeSnapshot(root = rootDir) {
     if (boundary.startsWith(`..${path.sep}`) || boundary === '..' || path.isAbsolute(boundary)) {
       throw new Error(`Knowledge snapshot escapes the checkout: ${relative}`);
     }
-    snapshot[`/${relative.replace(/\\/g, '/')}`] = readFileSync(file, 'utf8');
+    snapshot[`/${relative.replace(/\\/g, '/')}`] = readFileSync(file).toString('utf8');
   };
   const entryFiles = archiveEntryFiles(path.join(root, index)).map(name => `${index}/${name}`);
   for (const file of [...entryFiles, `${index}/entry-roles.jsonl`, `${index}/sources.json`, `${index}/hierarchy.json`, `${index}/通用框架.json`]) add(file);
