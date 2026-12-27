@@ -11,6 +11,7 @@ import { once } from 'node:events';
 import { get, request } from 'node:http';
 import express from 'express';
 import { build } from 'vite';
+import { previewRuntime } from './helpers/preview-fetch.mjs';
 import { knowledgeSnapshotPlugin, createKnowledgeSnapshot, partitionKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { createReadOnlyFileSystem } from '../src/dev-preview/filesystem.mjs';
@@ -181,7 +182,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     });
     const baseline: ChatResponse[] = JSON.parse(readFileSync(path.join(directory, 'server-answers.json'), 'utf8'));
     assert.equal(baseline.length, requests.length);
-    const { previewFetch } = await import(pathToFileURL(path.join(directory, 'api.mjs')).href);
+    const { previewFetch, close } = previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href);
+    t.after(async () => { await close(); });
     assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
     let snapshotRequests = 0;
     const snapshotFetch = t.mock.method(globalThis, 'fetch', async (url: string) => {

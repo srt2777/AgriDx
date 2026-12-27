@@ -310,12 +310,20 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById,
     modelLibraryRows: new WeakMap() };
   const recentModels = new Map<string, KnowledgeCatalog>();
+  // Keep a row budget as well as a model limit. A family with many
+  // editions can otherwise leave hundreds of thousands of rendered
+  // records live after scrolling through a few consecutive models.
+  let recentRows = 0;
   function navigation(filters: CatalogFilters, key?: string) {
     const selected = (key ? recentModels.get(key) : undefined) ?? selectKnowledgeCatalog(state, filters);
     if (key) {
-      recentModels.delete(key);
+      if (!recentModels.delete(key)) recentRows += selected.selected?.entries.length ?? 0;
       recentModels.set(key, selected);
-      if (recentModels.size > 24) recentModels.delete(recentModels.keys().next().value!);
+      while (recentModels.size > 1 && (recentModels.size > 24 || recentRows > 20_000)) {
+        const oldest = recentModels.keys().next().value!;
+        recentRows -= recentModels.get(oldest)!.selected?.entries.length ?? 0;
+        recentModels.delete(oldest);
+      }
     }
     return selected;
   }
@@ -374,7 +382,14 @@ function narrowByKnowledgeId(rows: readonly LibraryRow[], terms: readonly string
     for (let position = 0; position < rows.length; position++) {
       const row = rows[position];
       const add = (candidate: SearchableLibraryEntry) => {
-        for (const token of knowledgeIdTokens(searchableText(candidate))) occurrences.push({ token, position });
+        // Reading a pasted ID must not populate the full-text cache for
+        // the entire collection. A RegExp match can also hold its parent
+        // string in V8. Keep only the independent, short ASCII identifier.
+        const text = candidate.searchable ?? librarySearchText(candidate.entry);
+        const id = candidate.entry.entryId.toLowerCase();
+        for (const token of knowledgeIdTokens(text)) {
+          occurrences.push({ token: token === id ? id : token.split('').join(''), position });
+        }
       };
       add(row);
       row.editions?.forEach(add);

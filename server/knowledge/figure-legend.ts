@@ -1,6 +1,22 @@
 import type { KnowledgeChunk } from './types';
 import { queryWithoutIdentity } from './scope';
 
+// For a lookup by ID the retriever has already checked the original
+// manual, model, edition, market and serial. Remove only matched values
+// when deciding whether the remaining question is a standalone citation.
+export function standaloneFigureId(subject: string, issue?: string, serial?: string): boolean {
+  let rest = subject.normalize('NFKC').toLowerCase();
+  if (issue && /^\d{2}[A-Z]{3}\d{4}$/.test(issue)) {
+    rest = rest.replace(/(?:版次\s*)?\b\d{2}[a-z]{3}\d{4}\b/g,
+      date => date.endsWith(issue.toLowerCase()) ? ' ' : date);
+  }
+  if (serial) {
+    rest = rest.replace(/(?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:=#]?\s*([a-z]{1,2}\d{6}|[a-z][a-z0-9]{9}\d{7})(?![a-z0-9._-])/g,
+      (declared, value: string) => value === serial.toLowerCase() ? ' ' : declared);
+  }
+  return !rest.replace(/查阅|查看|查询|检索|随车|简体中文出口版|英文出口版|北美版|欧洲版|澳大利亚版|日本版|日本出口版|阿根廷版|墨西哥及出口版|南美洲版|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
+}
+
 // These names identify an illustration in a specific publication. A caption
 // never establishes what is fitted to a tractor or how to repair it.
 export function isFigureLabel(chunk: KnowledgeChunk): boolean {

@@ -2,9 +2,18 @@ import { diagramReference } from '../server/diagnosis/reply';
 import { assessSuggestedAction } from '../server/diagnosis/answerGuard';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { figureLabelKeys, figureLabelQuery, figureLabelReference } from '../server/knowledge/figure-legend';
+import { figureLabelKeys, figureLabelQuery, figureLabelReference, standaloneFigureId } from '../server/knowledge/figure-legend';
 import { resolveScope } from '../server/knowledge/scope';
 import type { KnowledgeChunk } from '../server/knowledge/types';
+
+test('图注按编号查阅可带市场、日期版次和前缀机号，不能吞掉另一版或额外动作', () => {
+  assert.ok(standaloneFigureId('北美版， 查阅 ，随车手册 ', 'L3'));
+  assert.ok(standaloneFigureId('欧洲版，版次 07aug2026， 查阅 ，随车手册 07aug2026', '07AUG2026'));
+  assert.ok(standaloneFigureId('澳大利亚版， 查阅，随车手册 ，整机序列号 NP000001', 'L3', 'NP000001'));
+  for (const extra of ['，怎么换', '，版次 10jul2026', '，整机序列号 NP000002', '，再看故障码']) {
+    assert.equal(standaloneFigureId('欧洲版，查阅，随车手册 ' + extra, '07AUG2026', 'NP000001'), false);
+  }
+});
 
 const identity = { machineType: '拖拉机', brand: '约翰迪尔', model: '9230' };
 const prefix = '约翰迪尔 9230，整机序列号 013000，随车手册 OMAR309179 F9 简体中文出口版，';

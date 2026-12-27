@@ -1,4 +1,4 @@
-import { figureLabelKeys, figureLabelQuery, isFigureLabel } from './figure-legend';
+import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
 import { axleBook, isAxleEntry, axleIndexKeys } from './axle-chart';
 /**
  * 本地轻量 RAG
@@ -1124,7 +1124,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         scope.manualNumbers?.length !== 1 || scope.manualNumbers[0] !== c.requiredManualNumber ||
         !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         applicabilityFor(indexed) !== 'matched' ||
-        subjectQuery.replace(/查阅|查看|查询|检索|随车|简体中文出口版|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, ''))) continue;
+        !standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial))) continue;
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
     if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
