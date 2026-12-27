@@ -20,7 +20,9 @@ export function buildGraphifyCatalog() {
     source: node.parent, target: node.id, relation: 'catalog_membership', confidence: 'EXTRACTED',
     evidence: '司稼知识目录归属，非故障因果或兼容性',
   }] : []);
-  const seenEntries = new Set<string>();
+  // Multiple models can cite one edition. Reuse its node ID for every
+  // link instead of retaining another concatenated string per model.
+  const evidenceIds = new Map<string, string>();
   const includedModels = new Set(taxonomy.filter(node => node.level === 'model').map(node => node.id));
   for (const brand of catalog.brands) for (const model of brand.models) {
     const modelId = JSON.stringify([brand.id, model.id]);
@@ -28,9 +30,11 @@ export function buildGraphifyCatalog() {
     const selection = snapshot.getCatalog({ brand: brand.id, model: model.id }).selected;
     for (const entry of selection?.entries ?? []) {
       const primary = primarySources.get(entry.entryId);
-      const id = primary && primary !== entry.sourceId ? `entry:${entry.entryId}:${entry.sourceId}` : `entry:${entry.entryId}`;
-      if (!seenEntries.has(id)) {
-        seenEntries.add(id);
+      const key = primary && primary !== entry.sourceId ? `entry:${entry.entryId}:${entry.sourceId}` : `entry:${entry.entryId}`;
+      let id = evidenceIds.get(key);
+      if (id === undefined) {
+        id = key;
+        evidenceIds.set(key, id);
         nodes.push({ id, entry_id: entry.entryId, label: entry.title, node_type: 'evidence', file_type: 'document',
           source_file: entry.knowledgePath, source_id: entry.sourceId, source_title: entry.sourceTitle ?? null,
           source_location: entry.locator, pages: entry.pages ?? null, version: entry.version,

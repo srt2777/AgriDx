@@ -23,7 +23,6 @@ export const manualReaders = Object.freeze([
   'four-parts-gaps.test.ts',
   'four-parts-improve.test.ts',
   'graph-interaction.test.ts',
-  'graphify-catalog.test.ts',
   'knowledge-6m-fault-table-editions.test.ts',
   'knowledge-benye-g4.test.ts',
   'knowledge-changfa-shifeng-scope.test.ts',
@@ -98,6 +97,9 @@ export const batchReaders = Object.freeze([
 // live in private temporary directories. Keep the reports and graph cache
 // separate from retrieval and from the historical archive reader.
 export const catalogReaders = Object.freeze([
+  // The full Graphify export reads only the immutable catalog snapshot.
+  // Avoid retaining all model links alongside the loaded query index.
+  'graphify-catalog.test.ts',
   'knowledge-causal-edges.test.ts',
   'knowledge-community-reports.test.ts',
   'knowledge-relations.test.ts',

@@ -29,26 +29,41 @@ test('Graphify export preserves visible catalog identities and evidence without 
   assert.ok(!graph.nodes.some(node => node.label === '千寻位置' || node.label === 'QY210 Pro' || node.label === 'QYBD-2.5SD'));
   assert.ok(ids.has(JSON.stringify(['learning', 'general'])));
   assert.ok(ids.has(JSON.stringify(['learning', 'terminology'])));
-  assert.ok(graph.links.every(edge => ids.has(edge.source) && ids.has(edge.target)));
-  assert.equal(new Set(graph.links.map(edge => JSON.stringify([edge.source, edge.target, edge.relation]))).size, graph.links.length);
+  // Preserve the exact (relation, source, target) tuple. Nested sets use
+  // the actual node IDs and avoid encoding every link twice as JSON.
+  const targets = new Map<unknown, Map<unknown, Set<unknown>>>();
+  for (const { relation, source, target, confidence } of graph.links) {
+    assert.ok(ids.has(source) && ids.has(target));
+    assert.equal(confidence, 'EXTRACTED');
+    let branch = targets.get(relation);
+    if (!branch) targets.set(relation, branch = new Map());
+    let members = branch.get(source);
+    if (!members) branch.set(source, members = new Set());
+    assert.ok(!members.has(target), 'duplicate graph link');
+    members.add(target);
+  }
+  const relations = [...targets.values()];
   assert.ok(graph.nodes.some(node => node.node_type === 'evidence' && node.source_id && node.source_file && node.source_location));
-  assert.ok(graph.nodes.filter(node => node.node_type === 'evidence').every(node => !Object.hasOwn(node, 'content')));
-  assert.ok(graph.links.every(edge => edge.confidence === 'EXTRACTED'));
-
-  const evidenceNodes = graph.nodes.filter(node => node.node_type === 'evidence');
-  const bySource = new Map(evidenceNodes.map(node => [JSON.stringify([node.entry_id, node.source_id]), node]));
-  assert.equal(bySource.size, evidenceNodes.length);
-  const edgeKeys = new Set(graph.links.map(edge => JSON.stringify([edge.source, edge.target])));
+  const bySource = new Map<unknown, Map<unknown, typeof graph.nodes[number]>>();
+  for (const node of graph.nodes) {
+    if (node.node_type !== 'evidence') continue;
+    assert.ok(!Object.hasOwn(node, 'content'));
+    let entries = bySource.get(node.source_id);
+    if (!entries) bySource.set(node.source_id, entries = new Map());
+    assert.ok(!entries.has(node.entry_id), 'duplicate evidence in one manual');
+    entries.set(node.entry_id, node);
+  }
   const snapshot = loadKnowledgeSnapshot();
   for (const fact of snapshot.chunks.filter(chunk => chunk.entryId && chunk.sourceId && chunk.brand !== '千寻位置' && chunk.diagnosticEvidence !== false)) {
     for (const view of evidenceEditions(fact)) {
-      const node = bySource.get(JSON.stringify([view.entryId, view.sourceId]));
+      const node = bySource.get(view.sourceId)?.get(view.entryId);
       assert.ok(node, `missing manual evidence ${view.entryId}/${view.sourceId}`);
       assert.equal(node.source_location, view.locator);
       assert.deepEqual(node.pages, view.pages ?? null);
       if (view.sourceId === fact.sourceId) assert.equal(node.id, `entry:${fact.entryId}`);
       for (const model of view.models ?? snapshot.entryModels.get(view.entryId!)!) {
-        assert.ok(edgeKeys.has(JSON.stringify([JSON.stringify([view.brand, model]), node.id])));
+        const source = JSON.stringify([view.brand, model]);
+        assert.ok(relations.some(branch => branch.get(source)?.has(node.id)));
       }
     }
   }
