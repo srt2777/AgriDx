@@ -1,3 +1,4 @@
+import { wheelTableSubjects } from './wheel-table';
 import { hasFailedVerification } from '../../shared/evidence-review';
 import { axleBook, axleSubjects } from './axle-chart';
 import { sriSpeedSubjects } from './sri-speed';
@@ -211,6 +212,7 @@ export function pressureChartSubjects(text: string): Set<string> {
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string, weights?: ReadonlySet<string>, pressures?: ReadonlySet<string>,
   tread?: ReadonlySet<string>, speeds?: ReadonlySet<string>): boolean {
+  if (/^整机(?:表型|胎号|栏位)/.test(term)) return (pressures ?? wheelTableSubjects(query)).has(term.toLowerCase());
   if (/^表速(?:配置|胎径|挡位)/.test(term)) return (speeds ?? sriSpeedSubjects(query)).has(term.toLowerCase());
   if (/^档速(?:表型|胎组|胎号|挡位)/.test(term)) {
     return (speeds ?? groundSpeedSubjects(query)).has(term.toLowerCase());

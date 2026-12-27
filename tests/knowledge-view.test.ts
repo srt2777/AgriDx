@@ -12,7 +12,7 @@ import { assertCatalogGeneration, checkedPoints, isGraphRevision, isNewerView, i
 import { encodeKnowledgePoints, type KnowledgePoints } from '../shared/knowledge-points';
 import { decodeView } from '../src/features/knowledge/decode-view';
 import { indexPoints } from '../src/features/knowledge/point-index';
-import { fetchPreviewRevision, publishedCatalog, readDisplayPoints, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
+import { loadAsset, fetchPreviewRevision, publishedCatalog, readDisplayPoints, readPreviewPointIndex, readPreviewPoints } from '../src/features/knowledge/view-assets';
 import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
 
 const revision = { kbVersion: '2026.12.1', snapshotSha256: '1'.repeat(64), archivedEntries: 2, learningEntries: 1 };
@@ -328,4 +328,49 @@ test('正文搜索跳过无关分片，翻页复用命中位置，跨分册不�
     if (key === published.search[5]) throw new Error('text unavailable');
     return read(key);
   }), /text unavailable/);
+});
+
+test('a temporary retrieval shard failure retries just that GET once, within the caller deadline', async t => {
+  const original = Object.getOwnPropertyDescriptor(globalThis, 'document');
+  Object.defineProperty(globalThis, 'document', { configurable: true, value: { baseURI: 'https://site.invalid/app/' } });
+  t.after(() => {
+    if (original) Object.defineProperty(globalThis, 'document', original);
+    else Reflect.deleteProperty(globalThis, 'document');
+  });
+  const payload = { model: '7210R', page: 489 };
+  const bytes = gzipSync(JSON.stringify(payload));
+  const key = createHash('sha256').update(bytes).digest('hex');
+  const url = 'https://site.invalid/app/assets/knowledge-retrieval-' + key + '.bin';
+  const controller = new AbortController();
+  const load = () => loadAsset(key, controller.signal, 'knowledge-retrieval-');
+  let requests = 0;
+  let fault = 'network';
+  t.mock.method(globalThis, 'fetch', async (path: string, options: RequestInit) => {
+    requests++;
+    assert.equal(path, url);
+    assert.equal(options.credentials, 'omit');
+    assert.equal(options.redirect, 'error');
+    assert.equal(options.signal, controller.signal);
+    if (requests > 1) {
+      assert.equal(options.cache, 'reload');
+      if (fault !== '503') return new Response(new Uint8Array(bytes));
+    }
+    if (fault === 'network') throw new TypeError('network failed');
+    if (fault === 'truncated') return new Response('unverified');
+    if (fault === 'abort') {
+      controller.abort();
+      throw new TypeError('aborted network');
+    }
+    return new Response(null, { status: Number(fault) });
+  });
+  for (fault of ['network', '408', '502', '504']) {
+    requests = 0;
+    assert.deepEqual(await load(), payload);
+    assert.equal(requests, 2);
+  }
+  for (fault of ['503', '403', '404', '429', 'truncated', 'abort']) {
+    requests = 0;
+    await assert.rejects(load(), fault === 'truncated' ? /digest mismatch/ : fault === 'abort' ? /abort/i : /Missing knowledge asset/);
+    assert.equal(requests, fault === '503' ? 2 : 1);
+  }
 });

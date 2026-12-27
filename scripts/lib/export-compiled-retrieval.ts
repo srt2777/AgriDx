@@ -1,3 +1,4 @@
+import { wheelTableKeys } from '../../server/knowledge/wheel-table';
 import { figureLabelKeys } from '../../server/knowledge/figure-legend';
 import { exportRetrievalManifest } from '../../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
@@ -100,7 +101,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       // Secondary editions and the no-group query must reach every
       // matching shard. The ranker still requires an exact kg value.
       const axle = terms.requiredSubjects?.length === 4 ? axleIndexKeys(terms.requiredSubjects) : undefined;
-      const keys = rim ? [rim] : axle ?? sriSpeedIndexKeys(terms.requiredSubjects);
+      const keys = rim ? [rim] : axle ?? wheelTableKeys(terms.requiredSubjects) ?? sriSpeedIndexKeys(terms.requiredSubjects);
       for (const key of keys ?? []) {
         const row = tableRowKey(manual, key);
         for (const label of rim ? [row, rimTyreKey(manual, key)] : [row]) {

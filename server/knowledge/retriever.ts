@@ -1,3 +1,4 @@
+import { isWheelTable, wheelTableKeys, wheelTableSubjects } from './wheel-table';
 import { figureLabelKeys, figureLabelQuery, isFigureLabel, standaloneFigureId } from './figure-legend';
 import { axleBook, axleNeedsSerial, isAxleEntry, axleIndexKeys } from './axle-chart';
 /**
@@ -51,6 +52,7 @@ let figureLabels = new Map<string, IndexedChunk | null>();
 let positionsByExactCell = new Map<string, number[]>();
 let sriChartManuals = new Set<string>();
 let rimChartManuals = new Set<string>();
+let wheelTableManuals = new Set<string>();
 let axleChartManuals = new Set<string>();
 let positionsByBrand = new Map<string, number[]>();
 let positionsByModel = new Map<string, number[]>();
@@ -170,7 +172,7 @@ export function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     // no primary search terms. Use that exact cell, never its sibling's.
     requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)) ??
       (figures.length === 1 && (rimTreadIndexKey(figures[0]) || sriSpeedIndexKeys(figures[0]) ||
-        isAxleEntry(chunk) && axleIndexKeys(figures[0]))
+        isAxleEntry(chunk) && axleIndexKeys(figures[0]) || isWheelTable(chunk) && wheelTableKeys(figures[0]))
         ? figures[0] : undefined),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
@@ -276,6 +278,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   figureLabels = new Map();
   sriChartManuals = new Set();
   rimChartManuals = new Set();
+  wheelTableManuals = new Set();
   axleChartManuals = new Set();
   positionsByBrand = new Map();
   positionsByModel = new Map();
@@ -304,9 +307,10 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     const groups = view.requiredSubjects;
     const rim = rimTreadIndexKey(groups);
     const axle = isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
-    const keys = rim ? fenderIndexKeys(groups) ?? [rim] : axle ?? sriSpeedIndexKeys(groups);
+    const wheels = isWheelTable(view.chunk) ? wheelTableKeys(groups) : undefined;
+    const keys = rim ? fenderIndexKeys(groups) ?? [rim] : axle ?? wheels ?? sriSpeedIndexKeys(groups);
     if (!keys) return;
-    (rim ? rimChartManuals : axle ? axleChartManuals : sriChartManuals).add(manual);
+    (rim ? rimChartManuals : axle ? axleChartManuals : wheels ? wheelTableManuals : sriChartManuals).add(manual);
     for (const key of keys) {
       const matches = positionsByExactCell.get(key) ?? [];
       if (matches.at(-1) !== position) matches.push(position);
@@ -1004,7 +1008,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
   const weightSubjects = weightChartSubjects(subjectQuery);
-  const pressureSubjects = pressureChartSubjects(axleBook.test(query) ? query : subjectQuery);
+  const wheelSubjects = wheelTableSubjects(query);
+  const pressureSubjects = wheelSubjects.size ? wheelSubjects : pressureChartSubjects(axleBook.test(query) ? query : subjectQuery);
   const { selectors: rearTread, tableOnly } = rearTreadLookup(subjectQuery);
   // A tyre suffix such as -I3 or -R4 can be mistaken for a model by
   // identity stripping. Use the original query for this bounded grammar.
@@ -1112,18 +1117,20 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     scope.manualNumbers?.length === 1 && rimChartManuals.has(scope.manualNumbers[0]);
   const exactSriCell = !requestedIds.size && sri.size === 3 && scope.models.length === 1 &&
     scope.manualNumbers?.length === 1 && sriChartManuals.has(scope.manualNumbers[0]);
-  const exactAxleCell = !requestedIds.size && pressureSubjects.size > 0 && scope.models.length === 1 &&
+  const exactWheelCell = !requestedIds.size && wheelSubjects.size === 3 && scope.models.length === 1 &&
+    scope.manualNumbers?.length === 1 && wheelTableManuals.has(scope.manualNumbers[0]);
+  const exactAxleCell = !requestedIds.size && !wheelSubjects.size && pressureSubjects.size > 0 && scope.models.length === 1 &&
     scope.manualNumbers?.length === 1 && axleChartManuals.has(scope.manualNumbers[0]);
   // A single bare reference may be opened with its complete machine and
   // edition context. An ID in a measurement or repair request cannot
   // substitute for the tyre, load index, speed rating or axle reading.
   const standaloneById = requestedIds.size === 1 && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
     !subjectQuery.replace(/查阅|查找|查看|查询|摘录|解释|解读|学习|北美版|欧洲版|英文出口版|随车|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
-  const exactCell = exactRimCell || exactSriCell || exactAxleCell;
+  const exactCell = exactRimCell || exactSriCell || exactAxleCell || exactWheelCell;
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
     : exactCell
-      ? positionsByExactCell.get([...(exactRimCell ? rimTread : exactAxleCell ? pressureSubjects : sri)].join('＋')) ?? []
+      ? positionsByExactCell.get([...(exactRimCell ? rimTread : (exactAxleCell || exactWheelCell) ? pressureSubjects : sri)].join('＋')) ?? []
       : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
@@ -1161,6 +1168,15 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         applicabilityFor(indexed) !== 'matched' ||
         !standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial))) continue;
+    const wheel = isWheelTable(c);
+    if (!wheel && exactWheelCell) continue;
+    if (wheel && (!indexed.requiredSubjects || !scope.brand || scope.models.length !== 1 ||
+        scope.customBuild || scope.nonEnglishManual || scope.engineModels?.length || context.faultCodes?.length ||
+        scope.manualNumbers?.length !== 1 || scope.manualNumbers[0] !== c.requiredManualNumber ||
+        !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
+        Boolean(c.minimumMachineSerial) !== Boolean(scope.machineSerial) || applicabilityFor(indexed) !== 'matched' ||
+        !(exactWheelCell || requestedIds.size === 1 &&
+          standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial)))) continue;
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
     if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||

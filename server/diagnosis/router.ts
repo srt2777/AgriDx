@@ -1,3 +1,4 @@
+import { isWheelTable, wheelTableSubjects } from '../knowledge/wheel-table';
 import { figureLabelReference } from '../knowledge/figure-legend';
 import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
@@ -129,6 +130,8 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const point = !isAssisted && !tyreField && !input.reportedDanger && !input.clarificationNeeded && !input.faultCodeClarification &&
     !input.scope.faultCodes?.length && !input.scope.engineModel && !requestedFaultCodes(input.currentQuery, []).length
     ? manualPoint(input.currentQuery, input.retrieved, resolved) : undefined;
+  const wheel = only && isWheelTable(only) && !input.reportedDanger && !input.clarificationNeeded &&
+    !input.faultCodeClarification && !input.scope.engineModel && wheelTableSubjects(input.currentQuery).size === 3;
   const axle = only && isAxleEntry(only) && !input.reportedDanger && !input.clarificationNeeded &&
     !input.faultCodeClarification && !input.scope.engineModel && axleSubjects(input.currentQuery).size > 0;
   // An exact printed specification is a document lookup. A fault row
@@ -176,7 +179,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     (only.entryType === '机型资料' || axle && only.entryType === '操作/维护知识') &&
     only.requiresExactModel && !only.retrieval?.referenceOnly && only.applicability === 'matched' &&
     !UNCERTAIN_SCOPE.test(only.scopeBoundary ?? '') && !input.scope.faultCodes?.length &&
-    (axle || figureLabelReference(input.currentQuery, only, input.scope.model) || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery, input.scope.model).size === 3 ||
+    (axle || wheel || figureLabelReference(input.currentQuery, only, input.scope.model) || only.entryId?.includes('-RIM-') && rimTreadSubjects(input.currentQuery, input.scope.model).size === 3 ||
       only.entryId?.includes('-SRI-') && sriSpeedSubjects(input.currentQuery).size === 3) &&
     archiveApplicability(only, resolved) === 'matched'
     ? diagramReference(input.currentQuery, [only], input.scope.model)?.chunk : undefined);

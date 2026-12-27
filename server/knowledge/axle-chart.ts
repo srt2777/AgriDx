@@ -1,3 +1,4 @@
+import { isWheelTable, wheelTableReference } from './wheel-table';
 import { archiveModelKey, manualNumbersIn, queryWithoutIdentity } from './scope';
 import type { KnowledgeChunk } from './types';
 
@@ -154,6 +155,7 @@ export function axleReading(row: KnowledgeChunk, question: string, terms: string
 }
 
 export function axleReference(row: KnowledgeChunk, model?: string) {
+  if (isWheelTable(row)) return wheelTableReference(row, model);
   const { entryId, requiredManualNumber: manual, requiredManualIssue: issue, locator, minimumMachineSerial: lo, maximumMachineSerial: hi } = row;
   if (!entryId || !isAxleEntry(row) || !model || !manual || !issue || !locator) return;
   const singlePage = printedCell.test(entryId);

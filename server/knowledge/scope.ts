@@ -770,6 +770,11 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/((?:图组|轮辋图号|轮辋组号|图号|rim\s*cluster)\s*[:：]?\s*)((?:WF8|I8|LI16|RF16|L32)[x×][1-9])(?![a-z0-9.-]|\s*(?:型|机型|拖拉机|型号|tractor))/gi,
       (_match, label: string, diagram: string) =>
         label + (/轮距|轮辋|轮圈|钢圈/i.test(text) ? ' '.repeat(diagram.length) : diagram))
+    // The speed-rated load index can look like a tractor (e.g. 178D).
+    // Keep it in the original question for the exact table matcher. Only
+    // hide it from machine recognition between a labelled SRI and axle limit.
+    .replace(/(\bsri\s*\d{3,4}\s*(?:mm|毫米)[，,\s]*li\s*)(\d{3}(?:a8(?:\/[bd])?|[bd]))(?=[，,\s]*(?:的)?(?:允许的?轴荷|轴荷上限))/gi,
+      (_match, label: string, grade: string) => label + ' '.repeat(grade.length))
     // In a labeled tire size, the radial notation can overlap a tractor family.
     .replace(/((?:(?:前|后)(?:轮)?胎|轮胎|[前后]轮)\s*(?:规格)?\s*[:：]?\s*)(\d{2}\.\d\s*R\s*[-‐‑–]?\s*\d{2})(?![a-z0-9.])/gi,
       (_match, label: string, size: string) => label + ' '.repeat(size.length))

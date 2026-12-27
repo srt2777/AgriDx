@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { loadKnowledgeBase, retrieve, retrieveWithDiagnostics, describeSource, stats as knowledgeStats, vectorRecallStats } from '../server/knowledge/retriever';
-import { buildVectorIndex, rankVectorCandidates, vectorFeatureHashes, VECTOR_RECALL_THRESHOLD } from '../server/knowledge/vectorRecall';
+import { compileVectorStatistics, buildVectorIndex, rankVectorCandidates, vectorFeatureHashes, VECTOR_RECALL_THRESHOLD } from '../server/knowledge/vectorRecall';
 import { decideDiagnosisRoute } from '../server/diagnosis/router';
 
 loadKnowledgeBase();
@@ -252,6 +252,11 @@ test('倒排表扩容、冲突、单次出现及长文词频上限均与逐文�
     for (const hash of counts.keys()) expected.set(hash, (expected.get(hash) ?? 0) + 1);
   }
   assert.ok(expected.size > 4096 && [...expected.keys()].some(hash => hash >= 0x80000000));
+  const compiled = compileVectorStatistics(texts);
+  const hashes = [...expected.keys()].filter(key => expected.get(key)! > 1).sort((a, b) => a - b);
+  assert.deepEqual(compiled.hashes, hashes);
+  assert.deepEqual(compiled.frequencies, hashes.map(key => expected.get(key)!));
+  assert.equal(compiled.norms.length, texts.length);
   const { documentFrequency, postings } = buildVectorIndex(texts);
   assert.deepEqual([...documentFrequency], [...expected]);
   const output = new Map<number, { docs: number[]; weights: number[] }>();
@@ -266,6 +271,7 @@ test('倒排表扩容、冲突、单次出现及长文词频上限均与逐文�
       weights.set(hash, weight);
       sum += weight ** 2;
     }
+    assert.equal(compiled.norms[i], Math.sqrt(sum) || 1);
     for (const [hash, weight] of weights) {
       const posting = output.get(hash)!;
       posting.docs.push(i);
@@ -280,4 +286,5 @@ test('倒排表扩容、冲突、单次出现及长文词频上限均与逐文�
     assert.deepEqual([...posting.weights], weights);
   }
   assert.equal(buildVectorIndex([]).postings.size, 0);
+  assert.deepEqual(compileVectorStatistics([]), { norms: [], hashes: [], frequencies: [] });
 });
