@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-27T18:06:21+08:00",
+  "observedAt": "2026-12-27T19:31:45+08:00",
   "stats": {
     "asOf": "2026-12-27",
     "wholeManuals": 2354,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-27T18:06:21+08:00",
+        "observedAt": "2026-12-27T19:31:45+08:00",
         "pagesWithCandidates": 651956,
         "pagesAwaitingRecognition": 12681,
         "pagesAwaitingTextRepair": 2906,
-        "pagesWithFormalCitations": 25403,
+        "pagesWithFormalCitations": 28150,
         "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-f4248976f491e7afab100c5c7f2405973b8f8b82b6174079f536b4d9bfd6e7b9.json",
+  "indexAsset": "assets/manual-page-ledger-fe4a479031c03e35ef28421f35c41318bddf07e8d13881c647a6e85ef8d652bc.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -3472,6 +3472,14 @@
       "fully_split_pages": 0,
       "formal_source_commit": "12a7b230d7b88c25020b42de110cb79e08ee975b",
       "at": "2026-12-27T18:06:21+08:00"
+    },
+    "kb-jd-zh-legend-20261227": {
+      "approved_entries": 6211,
+      "alternate_citations": 4533,
+      "reference_pages": 2747,
+      "fully_split_pages": 0,
+      "formal_source_commit": "6197fb6b203a0012f7a66fbdcc066fa228fa3934",
+      "at": "2026-12-27T19:31:45+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
