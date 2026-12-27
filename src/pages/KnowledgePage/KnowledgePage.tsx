@@ -147,7 +147,7 @@ export default function KnowledgePage() {
             '电子手册 ' + formatCount(webManuals.electronic_manuals) + ' 册 · 已核对 ' + formatCount(webManuals.electronic_chapters) + ' 个章节链接',
             formatCount(webManuals.electronic_manuals) + ' online manuals · ' + formatCount(webManuals.electronic_chapters) + ' verified chapter links',
           )}
-        </p>
+        </p>}
         <div className="archive-summary-actions">
           {archivedEntries !== undefined && <div className="manual-archive-goal">
             <span id="manual-archive-goal-label">{t(`目标 ${MANUAL_ARCHIVE_TARGET / 10000} 万条`, `Target ${MANUAL_ARCHIVE_TARGET / 1000}k`)}</span>
