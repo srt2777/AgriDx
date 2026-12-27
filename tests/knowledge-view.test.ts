@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
 import { filteredCatalog } from '../src/features/knowledge/published-filters';
-import { librarySearchText } from '../shared/catalog-selection';
+import { decodeSearchIndex, indexSearchBlock, mayContain, searchProbes } from '../shared/library-search-index';
+import { libraryTerms, librarySearchText } from '../shared/catalog-selection';
 import { KNOWLEDGE_STAGES } from '../shared/common-knowledge';
 import type { CatalogFilters } from '../shared/knowledge-catalog';
 import { test } from 'node:test';
@@ -224,4 +225,91 @@ test('紧凑筛选按分册选择型号和出处，搜索正文仍按编号去�
   assert.equal((await lookup({ kind: 'general' })).library?.entries[0].entryId, 'C');
   await assert.rejects(lookup({ brand: '测试', model: 'M1' }), /没有归档/);
   await assert.rejects(lookup({ brand: '测试', model: 'X', component: 'front', part: 'wrong' }), /零部件/);
+});
+
+test('正文索引保留任一分册中出现的子串，兼容全角、标点和增补汉字', () => {
+  const text = '７Ｒ-２１０ ACU 000158.04 前轮𠮷祥 报警 320/85R38';
+  const parts = libraryTerms(text);
+  const bits = indexSearchBlock(['初版', ['旧版', parts.join(' ')]]);
+  for (const part of parts) {
+    for (let i = 0; i < part.length; i++) {
+      for (let j = i + 1; j <= part.length; j++) {
+        assert.ok(mayContain(bits, searchProbes([part.slice(i, j)])));
+      }
+    }
+  }
+  assert.ok(mayContain(bits, searchProbes(libraryTerms('ACU　000158.04 前轮'))));
+  assert.ok(!mayContain(bits, searchProbes(['绝不匹配的词组'])));
+  const raw = { version: 1, blocks: ['first'], bytes: [Buffer.from(bits).toString('base64')] };
+  assert.deepEqual(decodeSearchIndex(raw, ['first']), [bits]);
+  assert.equal(decodeSearchIndex(raw, ['changed']), undefined);
+  assert.equal(decodeSearchIndex({ ...raw, bytes: ['AA=='] }, ['first']), undefined);
+  assert.equal(decodeSearchIndex({ ...raw, version: 2 }, ['first']), undefined);
+});
+
+test('正文搜索跳过无关分片，翻页复用命中位置，跨分册不拼接条件，索引异常时回退', async () => {
+  const { files, published, save } = fixture();
+  const read = async (key: string) => JSON.parse(gunzipSync(files.get(key)!).toString());
+  const [primary] = await read(published.shards[0]);
+  const ids = ['A', 'B', 'C', 'D', 'E', 'F'];
+  const blocks = ids.map((entryId, i) => {
+    const entry = { ...primary, entryId, content: ['前轮', '液压泵', '离合器', '变速箱', '前轮气压', '散热器'][i] };
+    return i === 1 ? [entry, { ...entry, models: ['X'], content: '前轮 000158.04', locator: '第 71 页' }] : [entry];
+  });
+  const rows = blocks.map(entries => [entries.map(librarySearchText)]);
+  const bytes = rows.map(row => Buffer.from(indexSearchBlock(row)).toString('base64'));
+  const archive = { collection: 'archive', brand: '测试', models: ['M'], entryType: '机型资料', links: [] };
+  published.filters = save({ primary: ids.map(() => 0), alternatives: { 1: [1] }, mentions: [],
+    profiles: [archive, { ...archive, models: ['X'] }], common: {
+      schemaVersion: 1, purpose: '检索测试', questions: [], links: [],
+      stages: KNOWLEDGE_STAGES.map(id => ({ id, name: id })),
+      systems: [{ id: 'system', name: '系统', performanceTargets: [{ id: 'run', name: '运行' }],
+        componentIds: ['front'], configurationNotes: '限手册列明的型号' }],
+      symptoms: [{ id: 'noise', name: '异响', aliases: [], systemIds: ['system'], performanceIds: ['run'], questions: ['何时发生'] }],
+    } });
+  const model = (name: string) => ({ name, id: name, scope: 'exact' as const, machineType: '拖拉机' as const,
+    entryCount: 1, sourceCount: 1, faultCount: 0, components: [{ id: 'front', name: '前桥', entryCount: 1, faultCount: 0,
+      sourceCount: 1, unresolvedPartCount: 0, parts: [] }] });
+  published.catalog.brands = [{ name: '测试', id: 'test', entryCount: 6, sourceCount: 2, faultCount: 0,
+    models: [model('M'), model('X')] }];
+  published.pageSize = 1;
+  published.catalog.totals.entries = published.catalog.totals.archivedEntries = ids.length;
+  published.catalog.totals.learningEntries = 0;
+  published.directory = save(ids);
+  published.shards = [save(blocks)];
+  published.rowsPerSearchBlock = 1;
+  published.search = rows.map(save);
+  published.searchIndex = save({ version: 1, blocks: published.search, bytes });
+  const reads: string[] = [];
+  const texts = () => reads.filter(key => published.search.includes(key));
+  const lookup = async (filters: CatalogFilters, current = published, signal = new AbortController().signal,
+    load = read) => {
+    reads.length = 0;
+    return (await filteredCatalog(current, ids, filters, key => { reads.push(key); return load(key); }, signal)).library!;
+  };
+  const first = await lookup({ q: '前轮' });
+  assert.equal(first.total, 3);
+  assert.equal(first.entries[0].entryId, 'A');
+  assert.equal(texts().length, 3);
+  const next = await lookup({ q: '前轮', page: 2 });
+  assert.equal(next.entries[0].locator, '第 71 页');
+  assert.equal(texts().length, 0);
+  assert.equal((await lookup({ q: '前轮 液压泵' })).total, 0);
+  assert.equal((await lookup({ q: '前轮', model: 'X', brand: '测试' })).entries[0].locator, '第 71 页');
+  assert.deepEqual(texts(), [published.search[1]]);
+  assert.equal((await lookup({ q: '前轮', model: 'M', brand: '测试' })).total, 2);
+  for (const searchIndex of [undefined, save({ version: 1, blocks: [...published.search].reverse(), bytes }), 'missing']) {
+    assert.equal((await lookup({ q: '前轮' }, { ...published, searchIndex })).total, 3);
+    assert.deepEqual(texts(), published.search);
+  }
+  const controller = new AbortController();
+  await assert.rejects(lookup({ q: '前轮' }, { ...published }, controller.signal, key => {
+    if (key === published.searchIndex) controller.abort();
+    return read(key);
+  }), /abort/i);
+  assert.equal(texts().length, 0);
+  await assert.rejects(lookup({ q: '散热器' }, { ...published }, new AbortController().signal, async key => {
+    if (key === published.search[5]) throw new Error('text unavailable');
+    return read(key);
+  }), /text unavailable/);
 });

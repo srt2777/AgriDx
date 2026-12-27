@@ -1,3 +1,4 @@
+import { indexSearchBlock } from '../shared/library-search-index';
 import { exportCompiledRetrieval } from './lib/export-compiled-retrieval';
 import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
@@ -69,7 +70,13 @@ function profileIndex(entry: LibraryEntry) {
 // without retaining all evidence bodies or reimplementing the diagnostic engine.
 const rowsPerSearchBlock = rowsPerShard * 10;
 const search: string[] = [];
+const bitsets: string[] = [];
 let terms: LibraryText[] = [];
+function finishBlock() {
+  bitsets.push(Buffer.from(indexSearchBlock(terms)).toString('base64'));
+  search.push(emit(terms));
+  terms = [];
+}
 let records: LibraryRecord[] = [];
 for (let page = 1; (page - 1) * pageSize < entries; page++) {
   const library = snapshot.getCatalog({ collection: 'all', page: String(page) }).library!;
@@ -97,17 +104,19 @@ for (let page = 1; (page - 1) * pageSize < entries; page++) {
       terms.push(indexText(entry));
     }
     ids.push(entry.entryId);
-    if (terms.length === rowsPerSearchBlock) { search.push(emit(terms)); terms = []; }
+    if (terms.length === rowsPerSearchBlock) finishBlock();
     if (records.length === rowsPerShard) { shards.push(emit(records)); records = []; }
   }
 }
 if (records.length) shards.push(emit(records));
-if (terms.length) search.push(emit(terms));
+if (terms.length) finishBlock();
 if (sourceText !== readFileSync(join(root, 'sources.json'), 'utf8') ||
     hierarchy !== readFileSync(join(root, 'hierarchy.json'), 'utf8') ||
     definition !== readFileSync(join(root, '通用框架.json'), 'utf8')) throw new Error('Catalog inputs changed during export');
 if (titles.size || ids.length !== entries) throw new Error('Incomplete graph index');
-const published = { catalog, pageSize, rowsPerShard, directory: emit(ids), shards, filters: emit(filters), search, rowsPerSearchBlock };
+const searchIndex = emit({ version: 1, blocks: search, bytes: bitsets });
+const published = { catalog, pageSize, rowsPerShard, directory: emit(ids), shards,
+  filters: emit(filters), search, searchIndex, rowsPerSearchBlock };
 const manifest: KnowledgeViewManifest = { schema: 1, builtAt, ...revision, chunks: snapshot.chunks.length,
   catalog: emit(published), points: emitJson(graphText) };
 if (!isViewManifest(manifest)) throw new Error('Cannot publish an unidentified knowledge generation');

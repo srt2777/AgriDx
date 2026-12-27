@@ -2871,3 +2871,73 @@ test('按用户口述逐步核实轮距信息，区分重载轮辋和普通轮�
   }
   assert.equal(calls, 0);
 });
+
+test('7R 九册按随车版本选取载荷证据，分清单条轮胎载荷和整桥基准胎压', async () => {
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const identity = { brand: '约翰迪尔', model: '7R 210', machineType: '拖拉机' };
+  const markets = { NA: '北美版', EU: '欧洲版', EXPORT: '英文出口版' };
+  for (const [book, issue, market, lo, hi, page] of [
+    ['OMTA17289', 'H0', 'NA', 110101, 125000, 208],
+    ['OMTA17292', 'H0', 'EXPORT', 110101, 125000, 213],
+    ['OMTA17295', 'H0', 'EU', 110101, 125000, 213],
+    ['OMTA22619', 'G1', 'NA', 125001, 130000, 200],
+    ['OMTA22621', 'G1', 'EU', 125001, 130000, 205],
+    ['OMTA22622', 'G1', 'EXPORT', 125001, 130000, 203],
+    ['OMTA28689', 'G2', 'EU', 130001, 135000, 206],
+    ['OMTA28701', 'G2', 'EXPORT', 130001, 135000, 203],
+    ['OMTA28704', 'G2', 'NA', 130001, 135000, 201],
+  ] as const) {
+    const vehicle = market === 'EU' ? { ...identity, model: '7R 230' } : identity;
+    const header = '随车手册' + markets[market] + ' ' + book + ' ' + issue + '，整机序列号' + lo + '，';
+    const query = header + '单胎，负荷指数 137，最大额定胎压下每条轮胎的最大载荷是多少？';
+    const id = 'KB-JD-OMTA30581-H3-LOAD-P203-001';
+    const source = ['SRC-JD', book, issue, market].join('-');
+    if (market === 'EU') assert.ok(!retrieve(query, 3, identity).some(row => row.entryId === id));
+    for (const invalid of [query.replace(issue, 'Z6'), query.replace(String(lo), String(hi + 1)),
+      query.replace(String(lo), String(lo - 1)), query.replace(markets[market], market === 'NA' ? '欧洲版' : '北美版')]) {
+      assert.ok(!retrieve(invalid, 3, vehicle).some(row => row.entryId === id), invalid);
+    }
+    for (const diagnosisMode of ['auto', 'knowledge_only']) {
+      const result = await service(parseDiagnosticRequest({ ...vehicle, diagnosisMode, messages: [{ role: 'user', content: query }] }));
+      assert.deepEqual(result.knowledgeSources.map(row => [row.entryId, row.sourceId, row.usage]), [[id, source, 'answer-evidence']]);
+      assert.equal(result.diagnosisTrace?.aiAttempts, 0);
+      assert.match(result.diagnosticReply!.understanding, /每条轮胎最多承载 2300 kg/);
+      assert.ok(result.diagnosticReply?.sourceNote.includes('物理第' + page + '页，印刷第80-2页'));
+    }
+  }
+  const content = '随车手册英文出口版 OMTA28701 G2，整机序列号130001，前轮第42组380/85R34单胎，载荷指数146，速度级别A8，实测轴荷5900kg，原表基准胎压是多少？';
+  const result = await service(parseDiagnosticRequest({ ...identity, model: '7R 230', messages: [{ role: 'user', content }] }));
+  assert.equal(result.knowledgeSources[0]?.entryId, 'KB-JD-OMTA28701-G2-TP-P206-001');
+  assert.match(result.diagnosticReply!.understanding, /整桥轴荷 5900 kg，原表基准胎压 241 kPa/);
+  assert.ok(result.diagnosticReply?.sourceNote.includes('物理第206页，印刷第80A-1页'));
+});
+
+test('口述轴荷不清时只追问缺项，确认实测重量后在本地按原册查表', async () => {
+  let attempts = 0;
+  const service = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => { attempts++; throw Error('unexpected'); } },
+    { config: { logDecisions: false } });
+  const machine = { brand: '约翰迪尔', model: '7R 230', machineType: '拖拉机' };
+  const start = '随车手册英文出口版 OMTA28701 G2，整机序列号130001，前轮第42组380/85R34单胎，载荷指数146，速度级别A8，';
+  const ask = (messages: { role: 'user' | 'assistant'; content: string }[]) =>
+    service(parseDiagnosticRequest({ ...machine, messages, diagnosisMode: 'auto' }));
+  for (const phrase of ['轴荷不清', '实测轴荷还没称过', '整桥轴荷：不确定', '轴荷还没测']) {
+    const first = { role: 'user' as const, content: start + phrase + '，原表基准胎压是多少？' };
+    const pending = await ask([first]);
+    assert.equal(pending.diagnosticReply?.questions.length, 1);
+    assert.match(pending.diagnosticReply!.questions[0].text, /实测轴荷/);
+    assert.deepEqual(pending.knowledgeSources, []);
+    const reply = { role: 'assistant' as const, content: pending.choices[0].message.content };
+    const stop = await ask([first, reply, { role: 'user', content: '不知道' }]);
+    assert.deepEqual(stop.knowledgeSources, []);
+    assert.doesNotMatch(stop.choices[0].message.content, /kPa/);
+    const answer = await ask([first, reply, { role: 'user', content: '5900公斤' }]);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, 'SRC-JD-OMTA28701-G2-EXPORT');
+    assert.match(answer.diagnosticReply!.understanding, /5900 kg，原表基准胎压 241 kPa/);
+    assert.ok(answer.diagnosticReply?.sourceNote.includes('物理第206页，印刷第80A-1页'));
+  }
+  assert.equal(attempts, 0);
+  for (const phrase of ['实测轴荷5900kg，轴荷不清', '轴荷不清，整车重5900公斤', '轴荷不清，大概5900公斤', '轴荷不清，实测桥荷5900kg']) {
+    assert.ok(!retrieve(start + phrase + '，原表基准胎压是多少？', 3, machine).some(row => row.entryId?.includes('-TP-')));
+  }
+});

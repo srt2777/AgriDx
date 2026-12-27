@@ -27,6 +27,7 @@ export interface PublishedCatalog {
   shards: string[];
   filters: string;
   search: string[];
+  searchIndex?: string;
   rowsPerSearchBlock: number;
 }
 
@@ -125,6 +126,7 @@ export function assertCatalogGeneration(data: PublishedCatalog, expected: Knowle
       data.rowsPerShard % data.pageSize !== 0 || !digest(data.filters) ||
       !count(data.rowsPerSearchBlock) || !data.rowsPerSearchBlock || !Array.isArray(data.search) ||
       data.search.length !== Math.ceil(base.totals.entries / data.rowsPerSearchBlock) || !data.search.every(digest) ||
+      (data.searchIndex !== undefined && !digest(data.searchIndex)) ||
       !digest(data.directory) || !Array.isArray(data.shards) ||
       data.shards.length !== Math.ceil(base.totals.entries / data.rowsPerShard) || !data.shards.every(digest)) {
     throw new Error('Knowledge catalog generation mismatch');
