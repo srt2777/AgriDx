@@ -21,6 +21,7 @@ import { sriModelEngines } from './sri-engines';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
+import { fenderIndexKeys } from './fender-chart';
 import { rimTreadIndexKey, rimTreadLocator, rimTreadSubjects } from './rim-tread';
 import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
@@ -290,7 +291,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     const groups = view.requiredSubjects;
     const rim = rimTreadIndexKey(groups);
     const axle = isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
-    const keys = rim ? [rim] : axle ?? sriSpeedIndexKeys(groups);
+    const keys = rim ? fenderIndexKeys(groups) ?? [rim] : axle ?? sriSpeedIndexKeys(groups);
     if (!keys) return;
     (rim ? rimChartManuals : axle ? axleChartManuals : sriChartManuals).add(manual);
     for (const key of keys) {
@@ -1052,7 +1053,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // A single bare reference may be opened with its complete machine and
   // edition context. An ID in a measurement or repair request cannot
   // substitute for the tyre, load index, speed rating or axle reading.
-  const axleById = requestedIds.size === 1 && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
+  const standaloneById = requestedIds.size === 1 && scope.models.length === 1 && scope.manualNumbers?.length === 1 &&
     !subjectQuery.replace(/查阅|查找|查看|查询|摘录|解释|解读|学习|北美版|欧洲版|英文出口版|随车|操作手册|手册|说明书|知识条目?|[\s,。?!、:()]/g, '');
   const exactCell = exactRimCell || exactSriCell || exactAxleCell;
   const positions = requestedIds.size
@@ -1092,9 +1093,20 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     // procedure. Even direct citations require a matched edition.
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
-    if (axle && ((!exactAxleCell && !axleById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
+    if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
         !scope.machineSerial || !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;
+    // A bare, fully scoped archive reference is a request to read the
+    // printed entry. In an actual question an ID must never substitute
+    // for the front axle, fender type, tyre, SRI and tread position.
+    if (c.entryId?.includes('-RIM-FND-') &&
+        ((!exactRimCell && !standaloneById) || !scope.brand || scope.nonEnglishManual || scope.customBuild ||
+          scope.machineSerial || scope.engineModels?.length || !scope.manualIssues?.length ||
+          (!standaloneById && scope.manualIssues.length !== 1) ||
+          scope.manualIssues.some(issue => issue !== c.requiredManualIssue) || c.requiredManualNumber !== scope.manualNumbers?.[0] ||
+          applicabilityFor(indexed) !== 'matched' || !indexed.requiredSubjects ||
+          (!standaloneById && !indexed.requiredSubjects.every(group =>
+            group.some(term => rimTread.has(term.toLowerCase())))))) continue;
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
         (!exactRimCell || !scope.brand || scope.nonEnglishManual || scope.manualIssues?.length !== 1 ||

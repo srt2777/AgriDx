@@ -21,6 +21,7 @@ import { manualPoint, citedPoint, faultRowPoint, citeFaultRow, gradeFollowUp, mi
 import { nonstandardPartQuestion, pumpServiceRisk, smallTractorOilInquiry } from '../knowledge/compact-pump';
 import { editionInquiry } from './edition-lookup';
 import { smallTyreInquiry } from './small-tyres';
+import { fenderInquiry, fenderMiss } from './fender-inquiry';
 import { rimInquiry } from './rim-inquiry';
 import { standaloneCluster } from './cluster-inquiry';
 import { sriInquiry, unlistedSriLookup } from './sri-inquiry';
@@ -261,15 +262,16 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A chart question uses only confirmed user fields. Keep a new danger,
     // a changed machine and any explicit request for AI on the ordinary path.
     const canReadChart = canIntake && !report && !context.completedLookup;
-    const sri = canReadChart ? sriInquiry(history, scope) ??
+    const fender = canReadChart && !context.switchedMachine ? fenderInquiry(history, scope) : undefined;
+    const sri = canReadChart && !fender ? sriInquiry(history, scope) ??
       (history.length === 1 && !context.switchedMachine ? unlistedSriLookup(currentQuery, scope) : undefined) : undefined;
-    const axle = canReadChart && !context.switchedMachine ? axleInquiry(history, scope) : undefined;
+    const axle = canReadChart && !fender && !context.switchedMachine ? axleInquiry(history, scope) : undefined;
     // An explicitly supplied engine is an additional constraint for a full
     // wheel-chart lookup. Never use it to fill gaps in the dialogue.
-    const chart = axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined) ??
+    const chart = fender ?? axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined) ??
       (localIntake && !report && !context.completedLookup && !context.switchedMachine && history.length === 1
         ? standaloneCluster(currentQuery, scope) : undefined);
-    const chartTopic = axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';
+    const chartTopic = fender ? '前挡泥板与转向限位查表' : axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';
     // A tyre marking next to the repeated model can look like a second
     // vehicle. While gathering fields, route the current observation alone.
     // The safety router always receives the original current turn as well.
@@ -434,7 +436,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       coordination = { ...coordination, route: 'local', reason: section.items.length ? 'direct_reference' : 'planner_clarify', aiRequired: false };
     }
     const chartMiss = !!chart?.question && !retrieved.some(row => row.applicability === 'matched' &&
-      (axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
+      (fender ? row.entryId?.includes('-RIM-FND-') : axle ? isAxleEntry(row) : row.entryId?.includes(sri ? '-SRI-' : '-RIM-')) && referenceVerification(row.status) === 'verified' && hasIndexedReference(row));
     if (canClarify && (newVehicle || incomplete || chartMiss || chart?.reply || edition?.reply || missingCodeScope || guided && !fieldDanger(intake) && askFirst)) {
       coordination = { ...coordination, route: 'local', reason: 'planner_clarify', aiRequired: false };
     }
@@ -537,10 +539,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       if (displayed.length === 1 && payload.provider === 'knowledge-base' && payload.knowledgeSources.length === 1) {
         const row = displayed[0];
         const axle = axleReference(row, scope.model);
-        // Only this exact citation may abbreviate supporting pages. The
+        const fenderRow = row.entryId?.includes('-RIM-FND-') ? rimTreadReference(row, scope.model) : undefined;
+        // Only these exact citations may abbreviate supporting pages. The
         // evidence panel and saved sources still carry the full locator.
-        if (axle && row.entryId && row.applicability === 'matched' && hasIndexedReference(row) &&
-            referenceVerification(row.status) === 'verified' && payload.diagnosticReply?.sourceNote === axle.citation) {
+        if ((axle || fenderRow) && row.entryId && row.applicability === 'matched' && hasIndexedReference(row) &&
+            referenceVerification(row.status) === 'verified' && payload.diagnosticReply?.sourceNote === (axle ?? fenderRow)?.citation) {
           usedIds.add(row.entryId);
         }
         const reference = rimTreadReference(row, scope.model) ?? sriSpeedReference(row, scope.model) ?? axle;
@@ -636,6 +639,15 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         questions: [{ text: '随车手册上这一项的故障现象是怎么写的？' }],
         supportLevel: 'none' as const, suggestions: [], causes: [], sourceNote: '',
       };
+      if (fender && route.route === 'safe' && (fender.reply || chartMiss) && !stopReason &&
+          !fieldDanger(intake) && !route.directEligibleIds?.length) {
+        const note = fender.reply?.understanding ?? fenderMiss(query, scope.model);
+        return {
+          topic: chartTopic, understanding: note + '如有转向异常，立即停止危险作业并按本机规程安全停机，勿自行调整或试车。',
+          questions: fender.reply?.questions ?? [], causes: [], suggestions: [], supportLevel: 'none' as const,
+          sourceNote: '仅核对已有资料，暂不引用其他配置的数值。',
+        };
+      }
       if (chart?.reply && route.route === 'local') return chart.reply;
       if (chartMiss && sri && route.route === 'local' && retrieved.some(row =>
         referenceVerification(row.status) === 'pending' && hasIndexedReference(row) && sriConflictingRow(row, query))) {
@@ -648,7 +660,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       }
       if (chartMiss && route.route === 'local') return {
         topic: chartTopic,
-        understanding: axle ? '没有与这些条件完全吻合的已核验表值。请核对随车手册印次、序列号范围和胎侧标记，不要按邻近档位估算。' :
+        understanding: fender ? fenderMiss(query, scope.model) : axle ? '没有与这些条件完全吻合的已核验表值。请核对随车手册印次、序列号范围和胎侧标记，不要按邻近档位估算。' :
           sri ? sriMissReason(query, scope.model) ?? '这组条件没有可核验的表速。先看挡号有没有 R，再核对变速箱的型号和 SRI 栏。' :
           '没有找到与这组轮胎、轮辋和手册版次同时吻合的轮距。请核对胎侧有没有 VF、IF 或其他后缀，以及图上的位置号。',
         questions: [], suggestions: [], causes: [], supportLevel: 'none' as const, sourceNote: '暂不引用其他配置的数值。',
