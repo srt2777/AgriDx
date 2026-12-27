@@ -14,7 +14,7 @@ export function sriTransmission(name: string): string | undefined {
   return Object.hasOwn(transmissions, key) ? transmissions[key as keyof typeof transmissions] : undefined;
 }
 
-const publication = new RegExp(String.raw`\bomal\s*\d{6}(?:\s*(?:(?:issue|版次|版本)\s*)?${manualRevisionToken})?\b`, 'gi');
+const publication = new RegExp(String.raw`\b(?:omal\s*\d{6}|ometn\s*(?:78776|78900))(?:\s*(?:(?:issue|版次|版本)\s*)?${manualRevisionToken})?\b`, 'gi');
 
 export function sriSpeedSubjects(text: string): ReadonlySet<string> {
   const empty = new Set<string>();
@@ -58,7 +58,7 @@ export function sriSpeedIndexKeys(groups?: readonly (readonly string[])[]) {
   return groups[0].map(spec => [spec, groups[1][0], groups[2][0]].join('＋'));
 }
 
-const speedEntry = new RegExp(String.raw`^KB-JD-6(?:[MR]|MC-RC)-OMAL\d{6}-${manualRevisionToken}-SRI-P\d+-\d+$`);
+const speedEntry = new RegExp(String.raw`^KB-JD-6(?:[MR]|MC-RC)-(?:OMAL\d{6}|OMETN(?:78776|78900))-${manualRevisionToken}-SRI-P\d+-\d+$`);
 // The speed column is measured at rated engine speed. It must never
 // be mistaken for a permissible speed at which to engage the creeper.
 // A pending conflict can explain why a lookup was withheld. It cannot

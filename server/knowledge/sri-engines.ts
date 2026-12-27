@@ -10,10 +10,19 @@ function laterRim(view: SpeedScope) {
     /^OMAL(?:219(?:392|616|620|652)|226(?:029|282))$/.test(view.requiredManualNumber ?? '');
 }
 
+// These 6.8 L tables include several engine variants on a single page.
+// Gate the mapping on the cited book, including a secondary edition.
+export const sixCylinderSpeedBook = /^(?:OMAL(?:211531|2131(?:62|86|90))|OMETN(?:78776|78900))$/;
+
+function sixCylinderSpeed(view: SpeedScope) {
+  return !!view.entryId && /-SRI-P\d+-\d+$/.test(view.entryId) &&
+    sixCylinderSpeedBook.test(view.requiredManualNumber ?? '');
+}
+
 // The earlier publications list the engine options by exact tractor model.
 // Only their indexed speed and wheel tables have this validated layout.
 export function hasSeries6TableScope(view: SpeedScope) {
-  if (laterRim(view)) return true;
+  if (laterRim(view) || sixCylinderSpeed(view)) return true;
   return !!view.entryId && /-(?:SRI|RIM)-P\d+-\d+$/.test(view.entryId) &&
     /^OMAL(?:2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/.test(view.requiredManualNumber ?? '');
 }
@@ -35,7 +44,8 @@ export function sriModelEngines(view: SpeedScope): Record<string, string[]> | un
     const matches = segments.filter(piece => piece.startsWith(prefix));
     if (matches.length !== 1) return {};
     const engines = matches[0].slice(prefix.length).split(' 或 ');
-    const pattern = laterRim(view)
+    const pattern = sixCylinderSpeed(view)
+      ? /^6068HL(?:286|490|495|497)$/ : laterRim(view)
       ? /^(?:4045HL(?:289|50[0-6]|55[56])|6068HL(?:289|49[89]|501|504|506|508|555))$/
       : /^(?:4045HL(?:289|490|496|497|500)|6068HL286)$/;
     if (engines.some(name => !pattern.test(name)) || new Set(engines).size !== engines.length) return {};
