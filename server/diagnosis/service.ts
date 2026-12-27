@@ -22,7 +22,7 @@ import { nonstandardPartQuestion, pumpServiceRisk, smallTractorOilInquiry } from
 import { editionInquiry } from './edition-lookup';
 import { smallTyreInquiry } from './small-tyres';
 import { rimInquiry } from './rim-inquiry';
-import { sriInquiry } from './sri-inquiry';
+import { sriInquiry, unlistedSriLookup } from './sri-inquiry';
 import { sriMissReason } from '../knowledge/sri-availability';
 import { sriConflictingRow, sriSpeedReference } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
@@ -259,7 +259,8 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A chart question uses only confirmed user fields. Keep a new danger,
     // a changed machine and any explicit request for AI on the ordinary path.
     const canReadChart = canIntake && !report && !context.completedLookup;
-    const sri = canReadChart ? sriInquiry(history, scope) : undefined;
+    const sri = canReadChart ? sriInquiry(history, scope) ??
+      (history.length === 1 && !context.switchedMachine ? unlistedSriLookup(currentQuery, scope) : undefined) : undefined;
     const axle = canReadChart && !context.switchedMachine ? axleInquiry(history, scope) : undefined;
     const chart = axle ?? sri ?? (canReadChart ? rimInquiry(history, scope) : undefined);
     const chartTopic = axle ? '轮胎查表' : sri ? '挡位车速查表' : '轮距查表';

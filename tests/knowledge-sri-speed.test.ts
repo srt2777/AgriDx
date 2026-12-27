@@ -5,7 +5,7 @@ import { matchesManualLookupTerm } from '../server/knowledge/evidence';
 import { validManualIssue } from '../server/knowledge/manual-issue';
 import { archiveModelKey } from '../server/knowledge/scope';
 import { sriMissReason } from '../server/knowledge/sri-availability';
-import { sriInquiry } from '../server/diagnosis/sri-inquiry';
+import { sriInquiry, unlistedSriLookup } from '../server/diagnosis/sri-inquiry';
 import { resolveDiagnosticContext, type DiagnosticHistoryMessage } from '../server/knowledge/conversation';
 
 const first = '欧洲版随车手册 OMAL226005 A0。PowrQuad PLUS 30 km/h 版 16/16，SRI 700 mm，常规挡 A1 挡，理论车速是多少？';
@@ -398,4 +398,61 @@ test('6R 表中方向和挡号矛盾时先核对，保留原表配置并只接�
   }
   assert.equal(followModel(mx, q + '方向失灵了')?.question, undefined);
   assert.equal(key(followModel(mx, q.replace('倒车', '前进'))!.question!), '表速配置aq4024ws＋表速胎径700＋表速挡位a1');
+});
+
+test('6R 和 6M 的封面印次与目录标记分开处理，追问时保留车速表的配置', () => {
+  for (const [tractor, book, catalog] of [
+    ['6140R', 'OMETN78900', 'F4'], ['6150M', 'OMAL213186', 'L5'], ['6170M', 'OMAL213190', 'F4'],
+  ]) {
+    const context = { ...model, model: tractor };
+    const prompt = '手册 ' + book + ' ' + catalog + '。PowrQuad PLUS 40 km/h 版 20/20，SRI 925 mm，常规挡 A1 挡，理论车速是多少？';
+    assert.equal(key(prompt), '表速配置pq4020xs＋表速胎径925＋表速挡位a1');
+    assert.match(followModel(context, prompt)?.reply?.questions[0].text ?? '', /ISSUE/);
+    assert.equal(followModel(context, prompt, catalog)?.question, undefined);
+    const final = followModel(context, prompt, '封面是 L4')?.question;
+    assert.ok(final?.includes(book + ' L4'));
+    assert.equal(key(final), key(prompt));
+    assert.equal(key(prompt + '再查 875'), '');
+  }
+});
+
+test('两册 925 列的爬行倒挡无法按英里栏判为零，不能跨机型、印次或区段解释', () => {
+  for (const [book, tractor] of [['OMAL211531 L3', '6140R'], ['OMAL213190 L4', '6150M']]) {
+    const q = '北美版手册 ' + book + '。PowrQuad PLUS 30 km/h 版 16/16，SRI 925 mm，爬行挡 BR2 挡，跑多快？';
+    assert.match(sriMissReason(q, tractor) ?? '', /45-5.*两种单位.*零值/);
+    for (const other of [q.replace('BR2', 'DR2'), q.replace('BR2', 'B2'), q.replace('925', '875'),
+      q.replace(' L', ' F'), q.replace('北美版', '欧洲版'), q.replace('爬行', '常规')]) {
+      assert.doesNotMatch(sriMissReason(other, tractor) ?? '', /零值/);
+    }
+    assert.equal(sriMissReason(q, '6170M'), undefined);
+  }
+  const eu = '欧洲版手册 OMETN78900 L4。AutoQuad PLUS EcoShift 40 km/h 版 20/20，SRI 925 mm，常规挡 A1 挡，跑多快？';
+  assert.match(sriMissReason(eu, '6150R') ?? '', /Amps/);
+  assert.match(sriMissReason(eu.replace('A1', 'ER3'), '6150R') ?? '', /缺少 R/);
+  assert.equal(sriMissReason(eu.replace('A1', 'B1'), '6150R'), undefined);
+  assert.equal(sriMissReason(eu.replace('78900', '78776'), '6150R'), undefined);
+});
+
+test('六缸车速表按当前引用筛选发动机，保留无尾气净化系统的条件', () => {
+  const scopeBoundary = '仅限约翰迪尔 6150M 的 OMAL213186 L4 英文欧洲／出口版随车手册，发动机按规格表逐型核对，变速箱与轮胎按原表。' +
+    '适用范围依随车印次核对。6150M 配 6068HL490 或 6068HL286。6068HL286 仅用于无尾气净化系统的对应机型。';
+  const row = {
+    source: 'manual', heading: 'SRI', text: '', entryId: 'KB-JD-6M-OMAL213162-L5-SRI-P96-001',
+    requiredManualNumber: 'OMAL213186', requiredManualIssue: 'L4', requiredMarket: 'EU' as const,
+    locator: 'PDF物理第99页，印刷第45-4页', models: ['6150M'], scopeBoundary,
+  };
+  assert.match(sriSpeedReference(row, '6150M')?.conditions ?? '', /6 缸 6068HL490 或 6 缸 6068HL286，仅限无尾气净化系统/);
+  assert.equal(sriSpeedReference(row, '6170M'), undefined);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: scopeBoundary.split('。6068HL286')[0] }, '6150M'), undefined);
+  assert.equal(sriSpeedReference({ ...row, scopeBoundary: scopeBoundary.replace('6068HL490', '4045HL490') }, '6150M'), undefined);
+});
+
+test('未知手册号仅对完整、单一的查表问题使用精确查询，不接管故障和危险场景', () => {
+  const q = first.replace('OMAL226005', 'OMAL999999');
+  assert.equal(unlistedSriLookup(q, model)?.question, q);
+  assert.equal(unlistedSriLookup(first, model), undefined);
+  for (const other of [q + '刹车失灵', q + '手册 OMAL225936 A0', q.replace('SRI 700 mm', ''), q + '我怎么修']) {
+    assert.equal(unlistedSriLookup(other, model), undefined);
+  }
+  assert.equal(unlistedSriLookup(q, { ...model, brand: '久保田' }), undefined);
 });

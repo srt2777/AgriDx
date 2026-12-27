@@ -1,5 +1,6 @@
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
+import { sixCylinderSpeedBook } from '../knowledge/sri-engines';
 import { validManualIssue } from '../knowledge/manual-issue';
 import { archiveModelKey, canonicalBrand, manualNumbersIn, resolveScope, type RetrievalContext } from '../knowledge/scope';
 import { sriSpeedSubjects, sriTransmission } from '../knowledge/sri-speed';
@@ -34,19 +35,21 @@ const datedCovers = new Map([
 // The catalogue identifies the download. It is not the ISSUE on the
 // cover. Ask for the latter and keep the question intact.
 const catalogOnly = new Map([
+  ['OMETN78900', 'F4'], ['OMAL213186', 'L5'], ['OMAL213190', 'F4'],
   ['OMAL219616', 'D0'], ['OMAL219652', 'D0'], ['OMAL232873', '01OCT25'],
   ['OMAL213150', 'L5'], ['OMAL212524', 'K3'], ['OMAL212532', 'K3'], ['OMAL216276', 'J3'],
 ]);
 function catalogHint(text: string) {
-  const hit = /\b(OMAL\d{6})\s*(?:ISSUE\s*)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{2})\b/i.exec(text);
+  const hit = /\b(OMAL\d{6}|OMETN\d{5})\s*(?:ISSUE\s*)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{2})\b/i.exec(text);
   return hit && catalogOnly.get(hit[1].toUpperCase()) === hit[2].toUpperCase() ? hit : undefined;
 }
 const needsIssue = /^OMAL(?:219616|219652|232873|2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/;
-const shortIssue = /\b(OMAL\d{6})\s+(?:ISSUE\s+)?(\d{2}[A-Z]{3}\d{2})\b/i;
+const shortIssue = /\b(OMAL\d{6}|OMETN\d{5})\s+(?:ISSUE\s+)?(\d{2}[A-Z]{3}\d{2})\b/i;
 function catalogDate(book: string, issue: string) {
   return datedCovers.get(book.toUpperCase())?.replace(/20(\d{2})$/, '$1') === issue.toUpperCase();
 }
-const supported = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749|219616|219652|232873|2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/;
+const alBooks = /^OMAL(?:226005|22604[59]|226089|2259(?:02|32|60|66)|219396|217682|226029|229676|225926|229725|225969|229717|229766|218252|219392|226282|229749|219616|219652|232873|2131(?:26|50|58)|2125(?:00|24|32)|2228(?:27|51)|2162(?:52|76))$/;
+const supported = (book: string) => alBooks.test(book) || sixCylinderSpeedBook.test(book);
 const compact = (text: string) => text.normalize('NFKC').toUpperCase().replace(/\s/g, '').replace(/[。?！!]+$/g, '');
 const digit = (n: string) => n.replace(/[一二三四五六七八](?=[档挡]|$)/g, c => String('一二三四五六七八'.indexOf(c) + 1));
 const gearRow = /^([A-F])(?:区段|区|组|段|范围)?(?:那个|的)?(R?[1-8]|R)(?:档|挡)?$/;
@@ -70,21 +73,21 @@ function next(d: Details): Step | undefined {
 }
 
 function parseBook(value: string) {
-  const m = /^(OMAL\d{6})(?:ISSUE|版次)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}20\d{2})$/.exec(value);
+  const m = /^(OMAL\d{6}|OMETN\d{5})(?:ISSUE|版次)?([A-Z]\d{1,2}|\d{2}[A-Z]{3}20\d{2})$/.exec(value);
   if (!m || !validManualIssue(m[2])) return;
-  if (datedCovers.get(m[1]) === m[2] || supported.test(m[1]) && m[2].length < 4) return m[1] + ' ' + m[2];
+  if (datedCovers.get(m[1]) === m[2] || supported(m[1]) && m[2].length < 4) return m[1] + ' ' + m[2];
 }
 
 function readCoverIssue(book: string, text: string) {
   if (brokenNumbers(text) || /(?<![A-Z])[A-Z]\s+\d/i.test(text.normalize('NFKC'))) return;
   const issue = compact(text).replace(/^(?:封面是|写的是|是)/, '');
-  const value = parseBook(issue.startsWith('OMAL') ? issue : book + issue);
+  const value = parseBook(/^OM(?:AL|ETN)/.test(issue) ? issue : book + issue);
   if (value?.startsWith(book + ' ') && !catalogHint(value)) return value;
 }
 
 function brokenNumbers(raw: string) {
   const written = raw.normalize('NFKC').toUpperCase();
-  return /\d\s+\d/.test(written.replace(/\b(OMAL\d{6})\s+(?=\d{2}[A-Z]{3}(?:20)?\d{2}\b)/g, '$1'));
+  return /\d\s+\d/.test(written.replace(/\b(OMAL\d{6}|OMETN\d{5})\s+(?=\d{2}[A-Z]{3}(?:20)?\d{2}\b)/g, '$1'));
 }
 
 function readCoverDate(book: string, text: string) {
@@ -131,12 +134,24 @@ function parse(step: Step, raw: string, ordinal?: string) {
   }
 }
 
+// A complete one-turn lookup can use a publication that has no guided
+// questionnaire. Run the normal exact lookup and local miss handling. An
+// unrecognized number is never a reason to generate a value externally.
+export function unlistedSriLookup(text: string, scope: RetrievalContext): Intake | undefined {
+  if (!scope.model || canonicalBrand(scope.brand) !== '约翰迪尔' || !/\bSRI\b/i.test(text) ||
+      scope.faultCodes?.length || scope.engineModel || sriSpeedSubjects(text).size !== 3) return;
+  const books = manualNumbersIn(text);
+  if (books.length !== 1 || supported(books[0]) || datedCovers.has(books[0])) return;
+  return { question: text };
+}
+
 /** This is a printed value lookup. Facts come from the current user's
  * replies. The previous prompt identifies only which field the reply fills. */
 export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext): Intake | undefined {
   const model = scope.model && archiveModelKey(scope.model).toUpperCase();
   if (!model || canonicalBrand(scope.brand) !== '约翰迪尔' || scope.faultCodes?.length || scope.engineModel) return;
-  const hasTables = /^6R(?:110|120|130|140|150|145|155|165|175|195|215)$/.test(model) ||
+  const hasTables = /^(?:6140R|61(?:50|70)[MR]|6190R|6210R)$/.test(model) ||
+    /^6R(?:110|120|130|140|150|145|155|165|175|195|215)$/.test(model) ||
     /^6M(?:95|105|110|115|125|130|140|145|150|155|165|175|180|185|195|200|220|240|H155)$/.test(model) ||
     /^6(?:(?:110|120|130|135|145|155|175|195)[MR]|215R|(?:090|095|100|105|110|115)[MR]C|(?:105|115|125)[MR]|(?:140|210)M|155MH)$/.test(model);
   if (!hasTables && model !== '6M210' && model !== '6R185' && !/^6\d{3}[MR](?:C|H)?$/.test(model)) return;
@@ -193,7 +208,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (hasTables && start === history.length - 1 && /\bsyncro\s*plus\b/i.test(original) &&
       /\bSRI\s*[:=]?\s*\d/i.test(original) && /[挡档]/.test(original)) {
     const books = manualNumbersIn(original);
-    if (books.length === 1 && !supported.test(books[0]) && !datedCovers.has(books[0])) {
+    if (books.length === 1 && !supported(books[0]) && !datedCovers.has(books[0])) {
       return reply('没有查到这册的 SyncroPlus 车速表。请核对随车手册编号和封面印次。');
     }
     if (books.length === 1 && /^OMAL2131(?:26|50|58)$/.test(books[0]) && !selectors.size) return checkSyncro();
@@ -201,7 +216,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
   if (selectors.size === 3) {
     const books = manualNumbersIn(original);
     if (shortened && (books.length !== 1 || /\b\d{2}[A-Z]{3}(?:20)?\d{2}\b/i.test(original))) return;
-    if (books.length > 1 || books.length && !supported.test(books[0]) && !datedCovers.has(books[0])) return;
+    if (books.length > 1 || books.length && !supported(books[0]) && !datedCovers.has(books[0])) return;
     // A complete request for an indexed table on a different machine
     // must not fall through to a guessed numeric answer.
     if (!hasTables) {
@@ -239,7 +254,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     if (books.length === 1 && given.manualIssues?.length === 1) return finish(original, start);
     if (given.manualIssues?.length) return;
     const needsDate = books.length === 1 && datedCovers.has(books[0]);
-    const issueOnly = books.length === 1 && needsIssue.test(books[0]);
+    const issueOnly = books.length === 1 && (needsIssue.test(books[0]) || sixCylinderSpeedBook.test(books[0]));
     const field = needsDate ? 'coverDate' : issueOnly ? 'coverIssue' : 'book';
     if (start === history.length - 1) return reply('挡位和配置已记下，还需确认随车版本。', field);
     if (!history[start + 1].content.includes(fields[field].text)) return;
@@ -248,7 +263,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
     const book = needsDate ? readCoverDate(books[0], last) : issueOnly ? readCoverIssue(books[0], last) :
       brokenNumbers(last) ? undefined : parse('book', compact(last));
     if (book && !catalogHint(book) && (!books.length || book.startsWith(books[0] + ' '))) return finish(books.length ?
-      original.replace(/\bOMAL\d{6}\b/i, book) : '随车手册 ' + book + '。' + original, start + 2);
+      original.replace(/\b(?:OMAL\d{6}|OMETN\d{5})\b/i, book) : '随车手册 ' + book + '。' + original, start + 2);
     if (start !== history.length - 3) return;
     return needsDate ? coverMismatch(books[0], last) : undefined;
   }
@@ -284,7 +299,7 @@ export function sriInquiry(history: readonly DiagnosticHistoryMessage[], scope: 
       pendingBook = undefined;
       continue;
     }
-    const abbreviated = step === 'book' && /^(OMAL\d{6})(?:(?:ISSUE)?(\d{2}[A-Z]{3}\d{2}))?$/.exec(value);
+    const abbreviated = step === 'book' && /^(OMAL\d{6}|OMETN\d{5})(?:(?:ISSUE)?(\d{2}[A-Z]{3}\d{2}))?$/.exec(value);
     const hint = step === 'book' && catalogHint(value);
     if (hint && hint[0] === value) {
       pendingBook = hint[1];

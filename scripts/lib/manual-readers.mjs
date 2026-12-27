@@ -17,6 +17,7 @@ export const manualReaders = Object.freeze([
   'dongfeng-ru-manual-lookup.test.ts',
   'fault-detection.test.ts',
   'four-parts-gaps.test.ts',
+  'four-parts-improve.test.ts',
   'graph-interaction.test.ts',
   'graphify-catalog.test.ts',
   'knowledge-6m-fault-table-editions.test.ts',
@@ -49,6 +50,7 @@ export const manualReaders = Object.freeze([
   'knowledge-yto-1604-hydraulics.test.ts',
   'knowledge-yto-1604-training.test.ts',
   'knowledge-yto-ln2104.test.ts',
+  'knowledge.test.ts',
   'literature.test.ts',
   'ln2104-implement-lookup.test.ts',
   'lovol-dongfeng-jinma-lookup.test.ts',
@@ -84,4 +86,13 @@ export const batchReaders = Object.freeze([
   'lf1504-expansion.test.ts',
   'tractor-repair-20261014.test.ts',
   'tractor-repair-batch.test.ts',
+]);
+
+// These suites query the same published snapshot. Their negative fixtures
+// live in private temporary directories. Keep the reports and graph cache
+// separate from retrieval and from the historical archive reader.
+export const catalogReaders = Object.freeze([
+  'knowledge-causal-edges.test.ts',
+  'knowledge-community-reports.test.ts',
+  'knowledge-relations.test.ts',
 ]);
