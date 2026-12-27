@@ -15,7 +15,7 @@ import { parsePages } from './pages';
 import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedChunk } from './retrieval-data';
-import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, referenceVocabulary, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { MANUAL_TOPIC, manualTopicMatches, printedFieldRequest, reportedFaultTopic } from './manual-topic';
 import { frontTreadSubjects } from './front-tread';
 import { sriModelEngines } from './sri-engines';
@@ -381,6 +381,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   threeFieldCodeScopes = [...threeFieldScopes.values()];
   integerCodeScopes = [...integerScopes.values()];
   generation++;
+  publicCitations.clear();
   retrievalCache.clear();
   manualAvailabilityCache.clear();
 }
@@ -391,6 +392,37 @@ export function releaseCompiledIndex() {
   if (!preparedSnapshot?.prepared) return;
   prepareSnapshot(undefined);
   vectorIndex = undefined;
+}
+
+// Adjacent ID lookups in one publication can share the parsed *public*
+// scope, never an answer. Only cache an exact catalogue context with no
+// user observations. A serial, if present, must be the printed lower bound.
+// Keep ID width and every surrounding byte because parsing uses offsets.
+type CitationInput = { symptomText: string; scope: ResolvedScope };
+const publicCitations = new Map<string, CitationInput>();
+const publicReference = /^(?:(?:北美版|欧洲版|英文出口版|澳大利亚版|日本版|简体中文出口版|中国版|美国版)，)?(?:版次 ([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{4})，)?(?:查阅|查看|查询) (KB-JD-[A-Z0-9-]+)(?:，随车手册 (OM[A-Z]+\d+[A-Z]?)(?: ([A-Z]\d{1,2}|\d{2}[A-Z]{3}\d{4}))?)?(?:，整机序列号 ([A-Z0-9]{6,17}))?$/;
+
+function publicCitation(query: string, context: RetrievalContext, requested: Set<string>): CitationInput | undefined {
+  if (requested.size !== 1 || context.brand !== '约翰迪尔' || !context.model ||
+      context.machineType !== '拖拉机' || context.engineModel || context.faultCodes?.length) return;
+  const match = publicReference.exec(query);
+  if (!match || !requested.has(match[2])) return;
+  const version = referenceVocabulary(match[2]);
+  if (version === undefined) return;
+  const record = chunks[positionsByEntryId.get(match[2])?.[0] ?? -1];
+  if (!record || record.brand !== context.brand || !record.models?.includes(context.model) ||
+      (match[1] && match[1] !== record.requiredManualIssue) ||
+      (match[3] && match[3] !== record.requiredManualNumber) ||
+      (match[4] && match[4] !== record.requiredManualIssue) ||
+      (match[5] && match[5] !== record.minimumMachineSerial)) return;
+  const key = availabilityKey(version + '/' + query.replace(match[2], ' '.repeat(match[2].length)), context);
+  if (!key) return;
+  const prior = publicCitations.get(key);
+  if (prior) return prior;
+  const parsed = { symptomText: queryWithoutIdentity(query), scope: resolveScope(query, context) };
+  if (publicCitations.size >= 128) publicCitations.delete(publicCitations.keys().next().value!);
+  publicCitations.set(key, parsed);
+  return parsed;
 }
 
 function availabilityKey(query: string, context: RetrievalContext): string | undefined {
@@ -958,10 +990,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   }
   if (cached) retrievalCache.delete(cacheKey!);
   // Compute the identity-free text once for keyword, code and vector recall.
-  const symptomText = queryWithoutIdentity(query);
+  const requestedIds = requestedEntryIds(query);
+  const citation = publicCitation(query, context, requestedIds);
+  const symptomText = citation?.symptomText ?? queryWithoutIdentity(query);
   const vectorQuery = symptomText.replace(GENERIC_QUERY_WORDS, ' ');
   const { tokens: qTokens, groups } = symptomTokens(vectorQuery);
-  const scope = resolveScope(query, context);
+  const scope = citation?.scope ?? resolveScope(query, context);
   const namedScope = Boolean(scope.brand || scope.models.some(model => !['国三', '国四'].includes(model)));
   const organization = snapshot.retrievalOrganization;
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
@@ -996,7 +1030,6 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
   const generalAllowed = scope.tractorArchive && !scope.electric && !scope.identityConflict && !scope.ambiguous;
-  const requestedIds = requestedEntryIds(query);
   const labelQuery = !requestedIds.size && figureLabelQuery(query, scope.models[0]);
   if (labelQuery) {
     // No nearest-neighbour fallback between different printed pages. The
@@ -1381,6 +1414,7 @@ export function vectorRecallStats() {
 
 /** Operational invalidation also permits measuring cold retrieval without reloading manuals. */
 export function clearRetrievalCache(): void {
+  publicCitations.clear();
   retrievalCache.clear();
 }
 

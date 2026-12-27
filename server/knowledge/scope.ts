@@ -66,6 +66,13 @@ let indexedEngineNames = new Set<string>();
 // Only a verbatim, verified group title can explain a second model in
 // a lookup. A similar heading, a different ID or any extra words cannot.
 let compactGroupLookups = new Set<string>();
+let vocabularyGeneration = 0;
+
+// Independent archive loads can change the recognized machine vocabulary
+// even while the snapshot backing the retriever remains the same.
+export function referenceVocabulary(id: string): number | undefined {
+  return indexedReferenceIds.has(id) ? vocabularyGeneration : undefined;
+}
 function compactHeadings(chunks: KnowledgeChunk[]) {
   const keys: string[] = [];
   for (const row of chunks) {
@@ -366,6 +373,7 @@ export function configureModelVocabulary(data: ReturnType<typeof collectIndexedM
     }
   }
   indexedBrands.clear();
+  vocabularyGeneration++;
   indexedReferenceIds = new Set(data.referenceIds);
   // Optional for previous version-1 manifests. Do not keep another edition's
   // questions when reloading an archive without this manual.

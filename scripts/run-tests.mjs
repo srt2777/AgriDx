@@ -1,5 +1,6 @@
-import { readdirSync } from 'node:fs';
+import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
+import { tmpdir } from 'node:os';
 import { batchReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
 import { isMain, main, rootDir, run } from './lib/process.mjs';
 
@@ -37,7 +38,20 @@ export function runTests({ isolated = false } = {}) {
     ? ['--test-reporter=spec', '--test-reporter-destination=stdout',
       '--test-reporter=./scripts/lib/github-test-summary.mjs', '--test-reporter-destination=stdout'] : [];
   const workers = testWorkers(files, isolated);
-  run(process.execPath, ['--import', 'tsx', '--test', ...reporters, ...(isolated ? workers : scheduleWorkers(workers))]);
+  const args = ['--import', 'tsx', '--test', ...reporters, ...(isolated ? workers : scheduleWorkers(workers))];
+  // Each worker still has a fresh heap and module graph. Share only V8's
+  // compiled code within this run, and leave coverage instrumentation alone.
+  if (process.env.NODE_COMPILE_CACHE || process.env.NODE_DISABLE_COMPILE_CACHE ||
+      process.env.NODE_V8_COVERAGE || process.env.NODE_OPTIONS?.includes('test-coverage')) {
+    run(process.execPath, args);
+    return;
+  }
+  const cache = mkdtempSync(path.join(tmpdir(), 'agridx-test-compile-'));
+  try {
+    run(process.execPath, args, { env: { ...process.env, NODE_COMPILE_CACHE: cache } });
+  } finally {
+    rmSync(cache, { recursive: true, force: true, maxRetries: 3 });
+  }
 }
 
 if (isMain(import.meta.url)) main(() => runTests({ isolated: process.argv.includes('--isolated') }), 'test');

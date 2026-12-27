@@ -3,7 +3,8 @@ import { pipeline } from 'node:stream/promises';
 import { catalogJsonParts } from '../../shared/catalog-json';
 import { relationJsonChunks } from '../../shared/relation-json';
 import { getLiterature } from '../knowledge/literature';
-import { Router } from 'express';
+import express, { Router } from 'express';
+import { createHash, type Hash } from 'node:crypto';
 import { canonicalCatalogBrand, readCatalogFilters, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import type { ServerRuntime } from '../runtime';
 import { peekKnowledgeSnapshot } from '../knowledge/snapshot';
@@ -12,9 +13,28 @@ import { readCatalogRelations } from '../knowledge/relations';
 import { knowledgePointsJson } from '../knowledge/points';
 import { communityReportJsonChunks, getCommunityReports, pageCommunityReports } from '../knowledge/community-reports';
 
+// Reuse the built-in generators by identity. Applications with their own
+// ETag policy continue to receive the complete entity through res.send().
+const weak = express().set('etag', 'weak').get('etag fn');
+const strong = express().set('etag', 'strong').get('etag fn');
+type Tree = { bytes: Buffer; head?: { prefix: string; hash: Hash; size: number } };
+
+/** Express represents a HEAD as the size and validator for exactly the GET
+ * bytes. Keep one SHA-1 prefix state per immutable brand tree. Selections and
+ * even changes to fields before the tree must still affect the result. */
+function representation(tree: Tree, prefix: string, tail: string, isWeak: boolean) {
+  if (tree.head?.prefix !== prefix) {
+    tree.head = { prefix, hash: createHash('sha1').update(prefix).update(tree.bytes),
+      size: Buffer.byteLength(prefix) + tree.bytes.length };
+  }
+  const size = tree.head.size + Buffer.byteLength(tail);
+  const digest = tree.head.hash.copy().update(tail).digest('base64').slice(0, 27);
+  return { size, tag: (isWeak ? 'W/' : '') + '"' + size.toString(16) + '-' + digest + '"' };
+}
+
 export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], getGraphVersion?: ServerRuntime['getGraphVersion']): Router {
   const router = Router();
-  const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Buffer>();
+  const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Tree>();
   // Check the generation before transferring a potentially multi-megabyte point set.
   router.get('/knowledge/graph-version', (_req, res) => {
     try {
@@ -133,11 +153,29 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog'], get
       }
       let tree = encodedBrandTrees.get(catalog.brands);
       if (!tree) {
-        tree = Buffer.from(JSON.stringify(catalog.brands));
+        tree = { bytes: Buffer.from(JSON.stringify(catalog.brands)) };
         encodedBrandTrees.set(catalog.brands, tree);
       }
-      const parts = catalogJsonParts(catalog, tree).map(part => typeof part === 'string' ? Buffer.from(part) : part);
-      res.type('application/json; charset=utf-8').send(Buffer.concat(parts));
+      const parts = catalogJsonParts(catalog, tree.bytes);
+      const [prefix, , tail] = parts;
+      const generator = req.app.get('etag fn');
+      res.type('application/json; charset=utf-8');
+      if (req.method === 'HEAD' && res.statusCode === 200 && !res.get('ETag') &&
+          (generator === strong || generator === weak) && parts.length === 3 &&
+          typeof prefix === 'string' && typeof tail === 'string') {
+        const { size, tag } = representation(tree, prefix, tail, generator === weak);
+        res.set('ETag', tag);
+        if (req.fresh) {
+          res.status(304).removeHeader('Content-Type');
+          res.removeHeader('Content-Length');
+          res.removeHeader('Transfer-Encoding');
+        } else {
+          res.set('Content-Length', String(size));
+        }
+        res.end();
+        return;
+      }
+      res.send(Buffer.concat(parts.map(part => typeof part === 'string' ? Buffer.from(part) : part)));
     } catch (error) {
       if (error instanceof RangeError) {
         res.status(404).json({ error: error.message, code: 'knowledge_not_found' });
