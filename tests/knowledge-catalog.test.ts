@@ -102,7 +102,7 @@ test('catalogue adds learning and archive counts while preserving archive-only h
 test('part browsing returns original evidence paragraphs and their applicability limits', () => {
   const selected = getKnowledgeCatalog({ brand: '东方红', model: 'LF804S', component: 'electrical', part: 'starter' }).selected!;
   const entryIds = selected.entries.map((entry) => entry.entryId);
-  assert.ok(['KB-YTO-LF-MANUAL-007', 'KB-YTO-LF-MANUAL-008'].every((id) => entryIds.includes(id)),
+  assert.ok(['KB-YTO-LF-MANUAL-007', 'KB-YTO-LF-MANUAL-008', 'KB-YTO-LF-1701-T2-6-100'].every((id) => entryIds.includes(id)),
     'existing starter evidence remains available as the archive grows');
   for (const entry of selected.entries) {
     const fact = archive.find(item => item.entryId === entry.entryId)!;
@@ -113,7 +113,12 @@ test('part browsing returns original evidence paragraphs and their applicability
     assert.equal(entry.locator, chunk.locator);
     assert.equal(entry.version, chunk.version);
     assert.equal(entry.scopeBoundary, chunk.scopeBoundary);
-    assert.match(entry.locator, /PDF.*66/);
+    if (entry.entryId === 'KB-YTO-LF-1701-T2-6-100') {
+      assert.equal(entry.locator, 'PDF物理第14页，印刷第8页（表 2-6）');
+      assert.match(entry.content, /起动电机电压和功率/);
+    } else {
+      assert.match(entry.locator, /PDF.*66/);
+    }
     assert.match(entry.scopeBoundary, /LF804S/);
   }
 });
