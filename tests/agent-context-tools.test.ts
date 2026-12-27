@@ -55,3 +55,31 @@ test('a long maintenance schedule remains retrievable with its complete original
   assert.ok(detail.ok && entry.content.includes('18000') && entry.content.includes('气门挺杆'));
   assert.ok(hit.detailRequired || hit.text === entry.content);
 });
+
+test('达到工具字数上限仍可按原顺序读回制动故障表的每一个来源', async () => {
+  loadKnowledgeBase();
+  for (const model of ['3045B', '3050B']) for (const symptom of ['制动器失灵', '刹不住车']) {
+    const executor = new ToolExecutor(buildContextRegistry());
+    const query = '约翰迪尔 ' + model + '，OMSU47928 I8 手册，' + symptom;
+    const response = await executor.execute('search_knowledge', { query, limit: 5 });
+    assert.ok(response.ok && Array.from(response.content).length <= MAX_TOOL_OUTPUT);
+    const { chunks, omittedReferences, omittedEntries } = JSON.parse(response.content);
+    assert.ok(chunks[0].text && omittedReferences.length > 0 && omittedReferences.length <= omittedEntries);
+    for (const ref of omittedReferences) {
+      assert.equal(ref.detailRequired, true);
+      assert.ok(ref.entryId && ref.sourceId && !ref.text);
+    }
+    const rows = [...chunks, ...omittedReferences];
+    for (const [i, term] of ['油污', '磨损', '自由行程'].entries()) {
+      const { entryId, sourceId, applicability, locator } = rows[i];
+      assert.equal(entryId, 'KB-JD-OMSU47928-I8-CAUSE-021-0' + (i + 1));
+      assert.equal(sourceId, 'SRC-JD-OMSU47928-I8-ASIA');
+      assert.equal(applicability, 'matched');
+      const full = await executor.execute('get_knowledge_entry', { entryId, sourceId });
+      assert.ok(full.ok);
+      const detail = JSON.parse(full.content);
+      assert.equal(detail.locator, locator);
+      assert.ok(detail.models.includes(model) && detail.content.includes(term));
+    }
+  }
+});

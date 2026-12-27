@@ -1,0 +1,263 @@
+{
+  "batch": "kb-jd-compact-symptoms-20261227",
+  "at": "2026-12-27T08:19:24+08:00",
+  "sources": {
+    "SRC-JD-OMSU47928-I8-ASIA": {
+      "sha256": "7e35316af02050cecf8da91bf76ea65cec9be0dc0d2561585a7576926ac72224",
+      "physical": 172,
+      "formal": 205,
+      "pages": [
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 131,
+          "printed": "115-2",
+          "stage": 0,
+          "before": 0,
+          "add": 23,
+          "new_primary": 23,
+          "rgb_sha256": "3ef250898d9331f79c0fe06eda0fafc4f9d3754d4d287fe1c6ef2915c4074b87",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 132,
+          "printed": "115-3",
+          "stage": 0,
+          "before": 0,
+          "add": 20,
+          "new_primary": 20,
+          "rgb_sha256": "9069eeac332aaabbb951b6752bc7a019c956f5cd9ab65ea7c8bbf76bcc9d992b",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 134,
+          "printed": "115-5",
+          "stage": 0,
+          "before": 0,
+          "add": 19,
+          "new_primary": 19,
+          "rgb_sha256": "bc405eca3b088278dc1199614f422d652a82d25240277f2d6d6db96882ba0a39",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 135,
+          "printed": "115-6",
+          "stage": 0,
+          "before": 0,
+          "add": 17,
+          "new_primary": 16,
+          "rgb_sha256": "4f05b9209718d0501816e533b7568aa32122c80df6c1734ebf8b367c559fcdfd",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 136,
+          "printed": "115-7",
+          "stage": 0,
+          "before": 0,
+          "add": 26,
+          "new_primary": 26,
+          "rgb_sha256": "e5350502113a0c4e24db04ce569995f6b167afe4bdff308de23f02a484226bea",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 137,
+          "printed": "115-8",
+          "stage": 0,
+          "before": 0,
+          "add": 13,
+          "new_primary": 8,
+          "rgb_sha256": "78bc598a2214c78582ee0727edc4c647d7cbeddafeba0cbc6e397e4d7360041e",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 138,
+          "printed": "115-9",
+          "stage": 0,
+          "before": 0,
+          "add": 22,
+          "new_primary": 22,
+          "rgb_sha256": "c3951fbcff60e3d1c1bf04199986070f2b5247e05e01911d0c634b9df35f82ba",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 139,
+          "printed": "115-10",
+          "stage": 0,
+          "before": 0,
+          "add": 8,
+          "new_primary": 8,
+          "rgb_sha256": "beb76b919459e1e662f3bd240895e43b00ee7d94c177a832b230b3006a0180bc",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 140,
+          "printed": "115-11",
+          "stage": 0,
+          "before": 0,
+          "add": 26,
+          "new_primary": 26,
+          "rgb_sha256": "b91684ba1a988beb6dd75652d2300ba0f9986c532878279fb4b65ea538db2770",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 141,
+          "printed": "115-12",
+          "stage": 0,
+          "before": 0,
+          "add": 23,
+          "new_primary": 19,
+          "rgb_sha256": "236e2e7bf3fa6d1fdc38ff612168785f2d9aca3f92c2e07c6e57ec74b76c63ce",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMSU47928-I8-ASIA",
+          "physical": 142,
+          "printed": "115-13",
+          "stage": 0,
+          "before": 0,
+          "add": 18,
+          "new_primary": 18,
+          "rgb_sha256": "cf16e21a33ab0868f0afb5bb068948105791ccda3c755955a2d39206e05d3a0d",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        }
+      ],
+      "fresh": [
+        131,
+        132,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "models": [
+        "3045B",
+        "3050B"
+      ]
+    },
+    "SRC-JD-OMLVU28671-I5-EXPORT": {
+      "sha256": "f9dea59f901f7479763bdb841da04b91cfb5dd08f95c8d07d4c02bb6d6df38c6",
+      "physical": 118,
+      "formal": 132,
+      "pages": [
+        {
+          "source_id": "SRC-JD-OMLVU28671-I5-EXPORT",
+          "physical": 103,
+          "printed": "15-2",
+          "stage": 0,
+          "before": 0,
+          "add": 61,
+          "new_primary": 61,
+          "rgb_sha256": "0d058a98c562edd795f0c37155128ae5ea1f9f6e8f02055bd0bc500ab8586787",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMLVU28671-I5-EXPORT",
+          "physical": 104,
+          "printed": "15-3",
+          "stage": 0,
+          "before": 0,
+          "add": 42,
+          "new_primary": 42,
+          "rgb_sha256": "ed3906f2df8c6b401632e41e5df714cba221b17f14e9404fa54859c4376e12b4",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        },
+        {
+          "source_id": "SRC-JD-OMLVU28671-I5-EXPORT",
+          "physical": 105,
+          "printed": "15-4",
+          "stage": 0,
+          "before": 0,
+          "add": 29,
+          "new_primary": 29,
+          "rgb_sha256": "2b88a7edc32fa12793ecb3e34bda4782d1abe29076e26ad1a7c8c0a9fdaebf17",
+          "renderer": "1.26.6",
+          "coverage": "仅本册故障表所引行"
+        }
+      ],
+      "fresh": [
+        103,
+        104,
+        105
+      ],
+      "models": [
+        "3036E"
+      ]
+    }
+  },
+  "first_citations_after": 23771,
+  "newly_cited": 14,
+  "total_new_relations": 347,
+  "fully_split_pages": 0,
+  "formal_before": 201871,
+  "formal_after": 202208,
+  "learning_before": 7019,
+  "learning_after": 7019,
+  "base": "50781acc23c7cfae0ce19d0b674fb015ab3bf4f5",
+  "kb_version": "2026.12.352",
+  "snapshot_sha256": "c3cd5fc2cc43ceaed0112e0f90ae8d441368b739853d1e90718ec3b4d8475a90",
+  "automatic_review": "通过",
+  "qa": {
+    "questions": 970,
+    "modes": [
+      "auto",
+      "knowledge_only"
+    ],
+    "external_calls": 0,
+    "per_mode": {
+      "group_read": 150,
+      "oral_read": 153,
+      "group_safety": 7,
+      "oral_safety": 4,
+      "item_read": 519,
+      "item_safety": 23,
+      "free_read": 11,
+      "free_held": 26,
+      "turn_held": 58,
+      "turn_read": 7,
+      "safety": 12
+    }
+  },
+  "graphify": {
+    "sha256": "1cbc115601d95db9d455545988940bb308c332117e5ead970971bbf6d67abeca",
+    "nodes": 317905,
+    "links": 1069207,
+    "primary_and_secondary_evidence": 337,
+    "entries": 337,
+    "checked_catalog_links": 542,
+    "confirmed_exclusion": true
+  },
+  "files": {
+    "去重清单.jsonl": "46fb6954384494f59709dd59e40077f1e7e64f2e414902788f217ea2461956ae",
+    "拆分证据.json": "c011da872e415ca03ab79028b9289d83ed8c3590834508afbab2cf8203635709",
+    "改动计划.md": "70817cb5d08140fc96e054ca88ed422ae4038142b1427b1fc25fefc758259155",
+    "逐条复核.jsonl": "fc1cc72e70d03871334c74f6ed0f1da7a2ba8fbe255cceefc84d49afa2e3dc4c",
+    "问答验收.jsonl": "4340aed44336bf882e17d2593442bec9e942d4dba83fcbe270021810b74610fb",
+    "制动资料检索.jsonl": "2b14705590fef919fb03487cc550f4480576d51ade384cb1fb6143c9a58c25a0"
+  }
+}

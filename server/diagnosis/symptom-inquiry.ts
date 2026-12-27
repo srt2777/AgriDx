@@ -1,0 +1,118 @@
+import type { DiagnosticReply } from '../../shared/diagnosis';
+import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
+import { customBuildMentioned } from '../knowledge/compact-pump';
+import { resolveScope, type RetrievalContext } from '../knowledge/scope';
+
+const details = {
+  brand: '这台车的厂牌是什么？按车身或原有照片上的标识回答就行。',
+  book: '随车操作手册封面是什么编号？能看到印次也请一起说。',
+  issue: '封面上编号旁边的印次是什么？只说已有信息就行。',
+  market: '这是出口机型还是国内机型？请按已有的随车资料确认。',
+  serial: '已有记录里整机序列号的六位数字是什么？请保留开头的零，不用发动机号。',
+};
+const values = {
+  brand: /^(?:厂牌是?|品牌是?|是)?(?:约翰迪尔|迪尔|JD|JOHNDEERE)$/,
+  book: /^(?:是|手册是?|操作手册是?|编号是?)?(?:OM[A-Z]{1,5}\d{5,7})(?:[A-Z]\d)?$/,
+  issue: /^(?:是|印次是?|版次是?)?[A-Z]\d$/,
+  market: /^(?:是)?(?:出口|国内|中国)(?:机型|版|市场)?$/,
+  serial: /^(?:(?:整机)?序列号(?:是|为)?|是)?\d{6}$/,
+};
+type Field = keyof typeof details;
+const fields = Object.keys(details) as Field[];
+const clean = (s: string) => s.normalize('NFKC').toUpperCase().replace(/[\s,。!?：:]/g, '');
+const observation = /离合|变速|脱挡|传动|轻重载|齿轮|电瓶|发电机|马达|农具|空着能抬|提不|升不|起动|启动|打不着|着车|冒烟|冒[黑白灰蓝]烟|排[黑白灰蓝]烟|没劲|无力|水温|过热|机油|故障表|可能原因|什么原因|啥原因/;
+const operation = /短接|拆|调压|泵压|(?<!机)油压|带压|继续开|怎么修|怎么换|改接|绕过|换件|怎么装|更换|允许|扭矩|危险|受伤|喷水|漏油|被压|刹|方向|转向|制动|报警|故障码|泄漏|失控|失灵/;
+// A cover code such as I5 also matches the general unlisted-model
+// pattern. Reserve a short reply only for this immediate, bounded exchange.
+export function symptomIssue(history: readonly DiagnosticHistoryMessage[], machine?: string): boolean {
+  const last = history.at(-2), now = history.at(-1);
+  return machine?.toUpperCase() === '3036E' && last?.role === 'assistant' && last.content.includes(details.issue) &&
+    now?.role === 'user' && values.issue.test(clean(now.content)) &&
+    history.slice(-8, -2).some(h => h.role === 'user' && /OMLVU\s*28671(?!\d)/i.test(h.content));
+}
+
+function clarify(understanding: string, field?: Field) {
+  const reply: DiagnosticReply = { topic: '随车故障表', supportLevel: 'none', causes: [], suggestions: [],
+    sourceNote: '', understanding, questions: field ? [{ text: details[field] }] : [] };
+  return { reply };
+}
+
+/** Ask one missing field at a time. Only a complete user response to the
+ * immediately preceding question can extend this particular lookup. */
+export function symptomInquiry(history: readonly DiagnosticHistoryMessage[], scope: RetrievalContext):
+  { question: string; query: string; reply?: undefined } | { reply: DiagnosticReply; question?: undefined; query?: undefined } | undefined {
+  const model = scope.model?.toUpperCase();
+  const current = history.at(-1)?.content ?? '';
+  const last = history.at(-2);
+  const pending = last?.role === 'assistant' && fields.some(name => last.content.includes(details[name]));
+  if (pending && customBuildMentioned(current) && !operation.test(current) && !/(?:不是|没有)(?:我)?(?:手搓|自己|拼装|改装|自制)/.test(current)) {
+    return clarify('先停用并核对实装结构。自制或改装车不能按借用的整车型号查原厂故障表。');
+  }
+  if (pending && last?.content.includes(details.brand) && /^(?:东方红|雷沃|久保田|东风|时风|常发|五征)$/.test(clean(current))) {
+    return clarify('厂牌与刚才要查的手册不符，先按这台车实际的厂牌和完整型号核对。');
+  }
+  if (pending && !operation.test(current) && /^(?:我)?(?:还)?(?:不确定|不知道|说不准|不清楚)(?:是不是|是|是否|有没有)?(?:出口版|出口机型|国内版|改装过|原装)$/.test(clean(current))) {
+    return clarify('地区或配置仍待确认，先按已有的整机资料核对，不套用其他版本。');
+  }
+  if (model && /^(?:3045B|3050B)(?:\/(?:3045B|3050B))+$/.test(model) && observation.test(current) && !operation.test(current)) {
+    return { reply: { topic: '核对机型', supportLevel: 'none', causes: [], suggestions: [], sourceNote: '',
+      understanding: '先区分两台车各自的表现和配置。', questions: [{ text: '先看哪个完整型号？' }] } };
+  }
+  if (!model || !['3045B', '3050B', '3036E'].includes(model) || scope.brand && scope.brand !== '约翰迪尔') return;
+  let start = history.length - 1;
+  const parts: string[] = [];
+  while (start >= 2 && parts.length < fields.length && history[start - 1].role === 'assistant') {
+    const key = fields.find(name => history[start - 1].content.includes(details[name]));
+    if (!key || history[start].role !== 'user') break;
+    const value = clean(history[start].content);
+    if (/^(?:不清楚|找不到|没有|暂时不知道|不知道|看不清|不确定|没带)$/.test(value)) {
+      return clarify('缺少适用条件，先保留现象。可以找已有的整机铭牌照片和随车资料，核对后再查表，无需试车。');
+    }
+    if (!values[key].test(value)) return;
+    parts.unshift(key === 'serial' ? '整机序列号' + value.slice(-6) :
+      key === 'market' ? value.replace(/^是/, '').replace(/(出口|国内|中国)$/, '$1版') :
+        key === 'issue' ? value.slice(-2) : key === 'book' ? value.slice(value.indexOf('OM')).replace(/(\d)([A-Z]\d)$/, '$1 $2') :
+          value.replace(/^(?:厂牌是?|品牌是?|是)/, ''));
+    start -= 2;
+  }
+  const question = history[start]?.content;
+  if (!question || history[start].role !== 'user' || question.length > 192 || /KB-|TK-|\d{4,6}\.\d{2}/i.test(question)) return;
+  if (customBuildMentioned(question) && (observation.test(question) || /换泵|选泵|泵型号/.test(question)) &&
+      !operation.test(question) && !/(?:不是|没有)(?:我)?(?:手搓|自己|改装|自制)/.test(question)) {
+    return { reply: { topic: '实装结构', understanding: '改装或自制车的实装总成可能与原厂不同，不能按借用的型号直接判定故障或选件。',
+      questions: [{ text: '出问题的部位原来装的是什么总成？有厂牌、型号或改装记录就说已有的。' }],
+      supportLevel: 'none', suggestions: [], causes: [], sourceNote: '' } };
+  }
+  if (!operation.test(question) && /(?:(?:并非|不是|没有|未见)(?:离合器打滑|起动机不转|电瓶不充电|发动机冒[黑白]烟)|离合器(?:没(?:有)?|不)打滑)[，,]?(?:是|有)?(?:什么原因|啥原因|怎么回事)[?？。!！]*$/.test(question)) {
+    return { reply: { topic: '核实表现', supportLevel: 'none', causes: [], suggestions: [], sourceNote: '',
+      understanding: '已排除刚才说的现象。', questions: [{ text: '那实际看到或听到的是什么情况？' }] } };
+  }
+  if (!observation.test(question) || operation.test(question)) return;
+  const query = [question, ...parts].join('，').replace(/(OMLVU\s*28671)[，,]([A-Z]\d)(?=[，,]|$)/i, '$1 $2');
+  const resolved = resolveScope(query, scope);
+  if (resolved.customBuild || resolved.identityConflict || resolved.ambiguous || resolved.models.length !== 1) return;
+  if (!resolved.brand) return clarify('先核对厂牌，同一组数字或字母可能出现在不同厂家的铭牌上。', 'brand');
+  if (resolved.brand !== '约翰迪尔') return;
+  const numbers = resolved.manualNumbers ?? [], issues = resolved.manualIssues ?? [];
+  const exporting = model === '3036E';
+  const matches = numbers.every(n => n === (exporting ? 'OMLVU28671' : 'OMSU47928')) &&
+    issues.every(issue => issue === (exporting ? 'I5' : 'I8'));
+  if (!matches || exporting && (resolved.incompatibleChineseExport || resolved.regionalManualMarket ||
+      resolved.machineSerial && Number(resolved.machineSerial) < 610000)) {
+    return clarify('所报手册、地区或整机序列号与这份已核对的故障表不符。请核对随车版本，先不按其他版本判断。');
+  }
+  if (exporting) {
+    const need = !numbers.length ? 'book' : !issues.length ? 'issue' : !/出口(?:机型|版|市场)/.test(query) ? 'market' :
+      !resolved.machineSerial ? 'serial' : undefined;
+    if (need) return clarify('已记下 3036E 的现象，查故障表还要核实适用版本。', need);
+  }
+  return parts.length ? { question, query } : undefined;
+}
+
+/** Removing a pressure plate or separating the tractor is workshop work. */
+export function clutchServiceRisk(question: string) {
+  const q = clean(question);
+  return /拆|分开|换(?:下|个|一下|上|主|副)?(?:离合|摩擦|压盘|分离轴承)|卸|自己修|断腰/.test(q) &&
+    /离合器?(?:总成|压盘|片)|(?:拆|卸)(?:下|掉)?压盘|摩擦片|分离轴承|拆(?:下|掉)?(?:主|副)?离合器|拖拉机断腰/.test(q) &&
+    !/不(?:要|用|需|必)拆.*(?:查询|怎么查|哪个型号)/.test(q);
+}
