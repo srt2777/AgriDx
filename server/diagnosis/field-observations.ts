@@ -332,7 +332,7 @@ function recognize(t: string): Family | undefined {
   // A manual number in the same turn does not turn a live overheating
   // situation into a request for a specification.
   const hotSystem = /水温(?:表(?:上)?(?:显示|指示|读数)?)?(?:太|过|偏|很|很是|特别|一直|有点)?高|冷却液温度.{0,3}高|发动机过热|开锅了|水箱开锅|热机|热车|水箱还烫|水箱很烫|还没(?:有)?冷却|还在冒汽/.test(t);
-  const openCap = /(?:开|拧|拆|掀|松|揭)(?:开|下|掉|动|一下)?(?:散热器|水箱|冷却液)?(?:的)?盖|(?:水箱|散热器)盖.{0,6}(?:开|拧|拆|掀|松|揭)/.test(t);
+  const openCap = /(?:开|拧|拆|掀|松|揭)(?:开|下|掉|动|一下)?(?:散热器|水箱|冷却液|防冻液)?(?:的)?(?:压力)?盖|(?:水箱|散热器|冷却液|防冻液)(?:的)?(?:压力)?盖.{0,6}(?:开|拧|拆|掀|松|揭)/.test(t);
   if (hotSystem && (openCap && /我|能不能|能否|可以|可不可以|能开|能拧|能揭|想|打开吗|揭盖吗|怎么|现在|正要|准备|还没|还在/.test(t) ||
       /还没(?:有)?停|没停稳|还在开|正在作业|正在干活|能不能继续|(?:还?能|还?可以|能否)(?:再|继续)(?:开|跑|走|用|行驶|干|作业)/.test(t))) return 'heat';
   if (/冷却液|水箱|散热器|水温/.test(t) && steam(t) ||

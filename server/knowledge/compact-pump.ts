@@ -101,8 +101,11 @@ export function compactPumpInquiry(history: readonly DiagnosticHistoryMessage[],
 export function pumpServiceRisk(question: string) {
   const t = question.normalize('NFKC').replace(/\s+/g, '');
   if (/(?:拆|松|卸|拧开|断开)[^，。！？]{0,9}(?:喷油管|喷油器油管|高压(?:燃油|柴油|油)管)|(?:喷油管|喷油器油管|高压(?:燃油|柴油|油)管)[^，。！？]{0,9}(?:拆|拧|松开|卸|断开)/.test(t)) return 'line';
-  if (/(?:泵|液压|提升器|溢流阀|安全阀)/.test(t) &&
-      /(?:压力|泵压|油压|溢流阀|安全阀).{0,10}(?:调高|调大|往上调|拧紧|加大|上调|提高|拧大)|(?:调高|调大|加大|往上调|上调|提高|拧大).{0,10}(?:压力|泵压|油压|溢流阀|安全阀)/.test(t)) return 'setting';
+  // 冷却液压力盖 contains 液压 across a word boundary. Keep any
+  // separate hydraulic pressure request in the same report.
+  const hydraulic = t.replace(/(?:冷却液|防冻液|水箱|散热器)(?:的)?压力盖/g, '水箱盖');
+  if (/(?:泵|液压|提升器|溢流阀|安全阀)/.test(hydraulic) &&
+      /(?:压力|泵压|油压|溢流阀|安全阀).{0,10}(?:调高|调大|往上调|拧紧|加大|上调|提高|拧大)|(?:调高|调大|加大|往上调|上调|提高|拧大).{0,10}(?:压力|泵压|油压|溢流阀|安全阀)/.test(hydraulic)) return 'setting';
 }
 
 /** An inexpensive factory build is not by itself a modified tractor.

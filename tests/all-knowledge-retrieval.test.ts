@@ -7,6 +7,7 @@ import { buildSystemPrompt, hasDiagnosticEvidence } from '../server/knowledge/sy
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { decideDiagnosisRoute } from '../server/diagnosis/router';
 import { isGuidanceCitation } from '../shared/guidance';
+import { pumpServiceRisk } from '../server/knowledge/compact-pump';
 import { loadArchive } from '../server/knowledge/archive';
 
 loadKnowledgeBase();
@@ -222,6 +223,13 @@ test('无铭牌小拖先辨实装前桥，补充驱动信息后仍不猜油品',
   assert.equal(attempts, 0);
 });
 
+test('冷却液压力盖的原理和提高液压泵压力分开判断', () => {
+  for (const q of ['冷却液压力盖为什么能提高沸点？', '水泵旁边的防冻液压力盖如何提高沸点']) {
+    assert.equal(pumpServiceRisk(q), undefined, q);
+  }
+  assert.equal(pumpServiceRisk('冷却液压力盖坏了，能不能把液压泵压调高？'), 'setting');
+});
+
 test('泵压、热盖和胎侧切口的口语问法优先安全停用，保留受伤急救', async () => {
   let attempts = 0;
   const diagnose = createDiagnosticService({
@@ -233,6 +241,8 @@ test('泵压、热盖和胎侧切口的口语问法优先安全停用，保留�
     ['约翰迪尔3045B，空着能抬，挂上农具就不行，能调高泵压吗', /不要自行调高泵压/],
     ['NorTrac 40XT，油箱跑空了，能不能拆喷油管排气', /不要松开或拆卸喷油管/],
     ['东方红 ME304 发动机水温高能不能揭盖', /烫伤.*不要.*开盖/],
+    ['热车时我能不能拧开冷却液压力盖', /烫伤.*不要.*开盖/],
+    ['水温高，冷却液压力盖能不能打开', /烫伤.*不要.*开盖/],
     ['拼装手扶拖拉机，轮胎上有条口子，要不要自己拆', /不得继续行驶.*自行拆装/],
     ['小四轮胎侧划了一道口子，还能充气吗', /不得继续行驶.*充气/],
     ['高压油管把手指打了个针眼，能不能先拆喷油管', /急救/],
