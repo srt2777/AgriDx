@@ -8635,7 +8635,11 @@
     "tests/knowledge-figure-legend.test.ts": "328cc030f7e9a1222c6787ffc288ebb91c9086d69541f26926516baaee5f174b",
     "server/diagnosis/answerGuard.ts": "9a94af63f46b6fdedbcebe36185ff1d60149b0ec20d0235cd98d4d28018fa257",
     "scripts/knowledge-handoff/records.ts": "e9ebed16c3cf9401b655d0d9b868cd84b51732d21f6340f8daca2d76342632a5",
-    "tests/knowledge-handoff.test.ts": "3f184cb9461a640eeb9f3fd77898a81723ab5038b38ff263502ca0b4bdea6b17"
+    "tests/knowledge-handoff.test.ts": "3f184cb9461a640eeb9f3fd77898a81723ab5038b38ff263502ca0b4bdea6b17",
+    "shared/catalog-selection.ts": "72b2cbe496bb4d320bce04ffe9f0e95241fa005a838d54ae547fe8ddceb0673c",
+    "server/knowledge/catalog-data.ts": "242ca96cca1fb46bcd80b4abe0a09124355e879f72e262dc36053923c325e349",
+    "src/features/knowledge/published-filters.ts": "8631f5c8d66504fc5b5fe93cd66d866b308230042a6cb2a492853bbb38904994",
+    "tests/knowledge-view.test.ts": "f9417ca17a90267de4f9eeba7a5f4900bf16fd0b5a617a0a398ac9eb84d11542"
   },
   "browser": {
     "n": 568,
@@ -8664,5 +8668,14 @@
     "targeted_retest": 32,
     "retest_failures": 0,
     "full_retest": true
+  },
+  "catalog_review": {
+    "initial_run": 52092584163,
+    "commit": "a92a9a7cd54d4f51b32b6fc3307fa763ba7efca8",
+    "case": "KB-JD-OMAR309179-F9-LEGEND-P339-1 SRC-JD-OMAR309179-F9-ZH",
+    "previous_count": 4,
+    "resolved_count": 1,
+    "local_test": "knowledge-catalog.test.ts, knowledge-view.test.ts",
+    "local_failures": 0
   }
 }

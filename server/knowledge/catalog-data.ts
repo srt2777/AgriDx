@@ -10,7 +10,7 @@ import { buildCommonFramework, distinctFactCount, linksForSource, validateCommon
   type HierarchyLink, type HierarchyRecord } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
-import { INFORMATION_TYPES, isKnowledgeIdTerm, knowledgeIdTokens, librarySearchText, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../shared/catalog-selection';
+import { INFORMATION_TYPES, isKnowledgeIdTerm, knowledgeIdTokens, libraryCitation, librarySearchText, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../shared/catalog-selection';
 
 interface PartDefinition { id: string; name: string; evidence_terms: string[] }
 interface ComponentDefinition { id: string; name: string; parts: PartDefinition[] }
@@ -382,10 +382,12 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const collection = filters.collection ?? 'all';
   const query = filters.q?.trim() ?? '';
   const terms = libraryTerms(query);
+  const citation = libraryCitation(terms);
   const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
   const matchesView = (row: SearchableLibraryEntry) =>
     (!filters.entry || row.entry.entryId === filters.entry) && matchesLibraryFilters(row.entry, filters, brand) &&
-    terms.every(term => searchableText(row).includes(term));
+    (citation ? row.entry.collection === 'archive' && row.entry.entryId === citation.entry && row.entry.sourceId === citation.source
+      : terms.every(term => searchableText(row).includes(term)));
   const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   // A page change need not scan the whole collection again. Keep only one
@@ -396,7 +398,9 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const listing = prior && prior.collection === collection && prior.kind === filters.kind ? prior.matches : undefined;
   const matches = unfiltered ? state.library : listing ?? [];
   if (!unfiltered && !listing) {
-    for (const row of narrowByKnowledgeId(libraryCandidates(state, filters, brand), terms)) {
+    const candidates = citation ? libraryCandidates(state, { entry: citation.entry })
+      : narrowByKnowledgeId(libraryCandidates(state, filters, brand), terms);
+    for (const row of candidates) {
       const match = matchesView(row) ? row : row.editions?.find(matchesView);
       if (match) matches.push(match);
     }

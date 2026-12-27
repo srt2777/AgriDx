@@ -2,7 +2,7 @@ import { decodeSearchIndex, mayContain, searchProbes } from '../../../shared/lib
 import { isCommonDefinition } from '../../../shared/common-knowledge';
 import { canonicalCatalogBrand, type CatalogEntry, type CatalogFilters, type KnowledgeCatalog,
   type KnowledgeLibrary, type LibraryEntry } from '../../../shared/knowledge-catalog';
-import { isKnowledgeIdTerm, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../../shared/catalog-selection';
+import { isKnowledgeIdTerm, libraryCitation, libraryTerms, matchesLibraryFilters, selectCatalogScope } from '../../../shared/catalog-selection';
 import type { ArchiveProfile, CatalogProfile, LibraryRecord, LibraryText, PublishedCatalog,
   PublishedFilters } from '../../../shared/knowledge-view';
 
@@ -189,6 +189,21 @@ async function matchLibrary(data: PublishedCatalog, ids: string[], scope: Publis
 
 async function findLibrary(data: PublishedCatalog, ids: string[], scope: PublishedFilters, filters: CatalogFilters,
   read: ReadAsset, signal: AbortSignal): Promise<KnowledgeLibrary> {
+  const query = filters.q?.trim() ?? '';
+  const citation = libraryCitation(libraryTerms(query));
+  if (citation) {
+    // A citation needs only its own evidence shard. Check the actual
+    // edition's source, not an embedded reference or another model.
+    const position = ids.indexOf(citation.entry);
+    const brand = filters.model ? canonicalCatalogBrand(filters.brand) : undefined;
+    const refs = position < 0 || (filters.entry && filters.entry !== citation.entry) ? []
+      : [scope.primary[position], ...(scope.alternatives[position] ?? [])]
+        .flatMap((index, edition) => matchesLibraryFilters(scope.profiles[index], filters, brand) ? [{ position, edition }] : []);
+    const entry = (await materialize(data, refs, read, signal, ids))
+      .find(item => item.collection === 'archive' && item.sourceId === citation.source);
+    return { collection: filters.collection ?? 'all', query, page: 1, pageSize: data.pageSize,
+      total: entry ? 1 : 0, entries: entry ? [entry] : [] };
+  }
   const { editions, total } = await matchLibrary(data, ids, scope, filters, read, signal);
   const { pageSize } = data;
   const page = Math.min(Number(filters.page ?? 1), Math.max(1, Math.ceil(total / pageSize)));
