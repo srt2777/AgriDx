@@ -4543,6 +4543,13 @@
       "base": "4.1.502",
       "version": "4.1.503",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-steering-charts-20261227",
+      "kind": "knowledge",
+      "base": "4.1.503",
+      "version": "4.1.504",
+      "date": "2026-12-28"
     }
   ]
 }

@@ -1,10 +1,11 @@
+import { steeringFields, steeringKeys } from '../knowledge/steering-chart';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { canonicalBrand, type RetrievalContext } from '../knowledge/scope';
 import { fenderBook, fenderFields, fenderHint, fenderModel } from '../knowledge/fender-chart';
 
 const prompts = {
-  book: { text: '随车手册封面上 OMAL 开头的编号和紧跟的印次怎么写？' },
+  book: { text: '随车手册封面上 OMAL 或 OMETN 开头的编号和紧跟的印次怎么写？' },
   issue: { text: '编号后面的印次怎么写？照抄字母和数字即可。' },
   axle: { text: '资料标的是两段式前桥，还是三段式前桥版本 2？',
     options: ['两段式前桥', '三段式前桥版本 2', '不清楚'] },
@@ -26,14 +27,50 @@ export function fenderInquiry(history: readonly DiagnosticHistoryMessage[], scop
   // of questions. A different model or an unrelated turn breaks the chain.
   while (start >= 2 && history[start - 1].role === 'assistant' &&
       history[start - 1].content.includes(label) && history[start - 2].role === 'user' &&
-      history.length - start < 19) start -= 2;
+      history.length - start < 23) start -= 2;
   if (start < 0 || !fenderHint.test(history[start].content)) return;
   const reply = (message: string, step?: Step) => ({ reply: {
     topic: label, understanding: label + '。' + message, supportLevel: 'none' as const, causes: [], suggestions: [],
     questions: step ? [prompts[step]] : [], sourceNote: '按你提供的铭牌和手册信息核对。',
   } });
+  const more = {
+    shaft: { text: '表题注明两段式还是三段式前桥？', options: ['两段式前桥', '三段式前桥', '不清楚'] },
+    chart: { text: '这张表的标题写版本 1 还是版本 2？', options: ['版本 1', '版本 2', '不清楚'] },
+    mm: { text: '表中前轮距是多少毫米？请带上单位。' },
+    dual: { text: '请照抄同一行的前轮距和英寸栏，两个数都带上单位。' },
+    code: { text: '前桥铭牌的类别号是多少？有 HD 后缀也请一起写上。' },
+  };
+  const nextQuestion = { ...prompts, ...more };
   let lookup = history[start].content;
   for (let i = start; i < history.length; i += 2) {
+    const steering = steeringFields(lookup, model);
+    if (steering) {
+      const f = steering;
+      const step = !f.issue ? 'issue' : !f.simple && !f.axle ? 'shaft' :
+        f.versioned && !f.version ? 'chart' : !f.simple && !f.category ? 'code' :
+        !f.simple && !f.style ? 'style' : !f.tyre ? 'tyre' : f.needsSri && !f.sri ? 'sri' :
+        f.dual && (!f.width || !f.inch) ? 'dual' : !f.width ? 'mm' : undefined;
+      if (!step) {
+        if (i !== history.length - 1) return;
+        if (!steeringKeys(f)) return reply('前桥、量纲或表格版本与车型不符。请先对照手册表头和铭牌。');
+        return { question: i > start && !/多少|几号|多长/.test(lookup) ? lookup + '，表列多少？' : lookup };
+      }
+      const prompt = nextQuestion[step];
+      if (i === history.length - 1) {
+        const result = reply('先按本册表头确认查值条件。');
+        return { reply: { ...result.reply, questions: [prompt] } };
+      }
+      if (!history[i + 1]?.content.includes(prompt.text) || history[i + 2]?.role !== 'user') return;
+      let extra = history[i + 2].content.normalize('NFKC').trim().replace(/[。?!]+$/, '');
+      if (/^(?:不知道|不清楚|没看清|没有|记不清|不确定|跳过)$/.test(extra)) {
+        return reply('请先核对手册表头、铭牌和轮胎侧面。不能用相邻行估值。');
+      }
+      if (step === 'sri' && /^\d{3}$/.test(extra)) extra = 'SRI ' + extra;
+      if (step === 'chart' && /^[12一二]$/.test(extra)) extra = '版本 ' + extra;
+      lookup += '，' + extra;
+      if (!steeringFields(lookup, model)) return;
+      continue;
+    }
     const f = fenderFields(lookup, model);
     if (!f) return;
     if (f.book && !fenderBook.test(f.book)) return reply('这本手册没有已核验的对应表，先按随车手册核对。');
@@ -52,19 +89,21 @@ export function fenderInquiry(history: readonly DiagnosticHistoryMessage[], scop
     }
     // The immediately preceding question explicitly asked for the
     // on-board manual. Preserve that scope when the reply is just its ID.
-    if (step === 'book' && /^OMAL\d{6}(?:\s*[,、]?\s*[A-Z]\d{1,2})?$/i.test(extra)) {
+    if (step === 'book' && /^(?:OMAL\d{6}|OMETN\d{5})(?:\s*[,、]?\s*[A-Z]\d{1,2})?$/i.test(extra)) {
       extra = '随车手册 ' + extra;
     }
     if (step === 'sri' && /^\d{3}$/.test(extra)) extra = 'SRI ' + extra;
     if (step === 'axle' && f.axle === 'unconfirmed' && /^(?:版本\s*2|第[二2]版|v2|2)$/i.test(extra)) {
       lookup = lookup.replace(/(?:三|3)(?:段|节|件|片)式?前(?:桥|轴)/g, '$&版本 2');
     } else lookup += '，' + extra;
+    if (step === 'book' && steeringFields(lookup, model)) continue;
     const next = fenderFields(lookup, model);
     if (!next || !next[step] || next[step] === 'unconfirmed') return;
   }
 }
 
 export function fenderMiss(query: string, model?: string) {
+  if (steeringFields(query, model)) return '未找到完全吻合的已核验行。请对照随车手册核对表题、胎号、轮距及位置代号，不要按相邻行调整。';
   const fields = fenderFields(query, model);
   if (/^6175[mr]$/i.test(model ?? '')) return '这批手册的 M60LD 前桥类别在机型规格与表题中不一致。请按实车铭牌和原厂说明核实。';
   if (fields?.book === 'OMAL226045' && fields.axle === '2') return '这册的两段式前桥表中毫米和英寸栏不一致，先不要按表调整。';
