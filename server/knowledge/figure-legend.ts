@@ -27,16 +27,31 @@ function markOf(chunk: KnowledgeChunk): Mark | undefined {
   return { slot: match[3], printed: match[1], physical: match[2], name: match[5], text: match[4] };
 }
 
-function keys(mark: Mark) {
-  const label = 'n:' + normalized(mark.name);
+function names(mark: Mark, chunk: KnowledgeChunk): string[] {
+  // English manuals keep the original printed name at the end of a
+  // bilingual caption. Never infer an alias from a configuration qualifier
+  // in an older Chinese publication. Match a whole reviewed name only.
+  if (!chunk.source?.endsWith('-英文图示标号与名称.md')) return [mark.name];
+  const label = /^([^\r\n]*[\u4e00-\u9fff][^\r\n]*)（([\x20-\x7e]+)）$/.exec(mark.name);
+  return label ? [mark.name, label[1], label[2]] : [mark.name];
+}
+
+function keys(mark: Mark, chunk: KnowledgeChunk) {
+  const p = mark.printed.toLowerCase();
   const slot = 's:' + mark.slot.toLowerCase();
-  return [mark.printed.toLowerCase() + ':' + slot, mark.physical + ':' + slot,
-    mark.printed.toLowerCase() + ':' + label, mark.physical + ':' + label, label];
+  const result = new Set([p + ':' + slot, mark.physical + ':' + slot]);
+  for (const name of names(mark, chunk)) {
+    const label = 'n:' + normalized(name);
+    result.add(p + ':' + label);
+    result.add(mark.physical + ':' + label);
+    result.add(label);
+  }
+  return [...result];
 }
 
 export function figureLabelKeys(chunk: KnowledgeChunk): string[] {
   const mark = markOf(chunk);
-  return mark ? keys(mark) : [];
+  return mark ? keys(mark, chunk) : [];
 }
 
 // The export must use this edition's locator and label. An alternate
@@ -46,13 +61,13 @@ export function figureLabelFields(chunk: KnowledgeChunk) {
   if (!mark) return;
   return {
     groups: [['图例印页' + mark.printed, '图例物页' + mark.physical], ['图例标号' + mark.slot]],
-    names: [mark.name],
+    names: names(mark, chunk),
   };
 }
 
 const page = /^(?:(?:(?:印刷|印刷页|纸质)?第?(\d{1,3}[a-z]?-\d{1,3})页|(?:pdf物理|pdf|物理)第?([1-9]\d{0,3})页)的?)?图(?:中|里|上|示|注)(?:中|里|上)?的?(.+)$/;
 const forward = /^(?:字母|标记|代号|标号|编号|序号|数字)?([a-z][a-z0-9]?|[1-9]\d?)(?:号|这个标号)?(?:指的|表示的|代表的|对应的|标的)?(?:是啥|是哪个|是什么|啥意思|什么意思|代表什么|指什么|表示什么|对应什么|指哪|怎么叫|叫什么)(?:东西|部件|件|零件|元件|位置|开关|名称|意思|含义)?[呢啊嘛]?$/;
-const backward = /^(?:“(.{2,64})”|「([^」]{2,64})」|"([^"]{2,64})"|([^“”「」"]{2,64}?))(?:对应的?是?|标的是?|是|标注为|标成|用)?(?:在哪一?页|在哪页|见哪一?页|是?第几页|哪个(?:标号|字母|编号|代号|数字)|几号|标号是多少)(?:呢|啊)?$/;
+const backward = /^(?:“(.{1,100})”|「([^」]{1,100})」|"([^"]{1,100})"|([^“”「」"]{2,100}?))(?:对应的?是?|标的是?|是|标注为|标成|用)?(?:在哪一?页|在哪页|见哪一?页|是?第几页|哪个(?:标号|字母|编号|代号|数字)|几号|标号是多少)(?:呢|啊)?$/;
 
 /** Only a standalone legend question is eligible. Strip identity on the
  * prefix only: a label like B1 or 15A-2 can otherwise look like a model. */
@@ -61,8 +76,13 @@ export function figureLabelQuery(question: string, model?: string): string | und
   const raw = question.normalize('NFKC').replace(/[‐‑–—]/g, '-').trim();
   const start = raw.search(/(?:(?:印刷页?|纸质|PDF\s*(?:物理)?|物理)?\s*第?\s*\d{1,4}(?:[A-Z]?-\d{1,3})?\s*页\s*的?\s*)?图[中里上示注]/i);
   if (start < 0) return;
-  let prefix = normalized(queryWithoutIdentity(raw.slice(0, start)))
-    .replace(/请问|请帮我查一下|请查|查一下|我这台|这台|我的|拖拉机|随车|操作手册|说明书|手册|简体中文出口版|中文出口版|简体中文|出口版|版次|机型|里的|的|[,。:、]/g, '');
+  // Calendar editions and letter-prefixed serials are identity fields.
+  // Eligibility is checked on the original request, including these values.
+  const before = raw.slice(0, start)
+    .replace(/((?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*)(?:[A-Z]{1,2}\d{6}|[A-Z][A-Z0-9]{9}\d{7})(?![A-Z0-9._-])/gi, ' ')
+    .replace(/(\bOM[A-Z]{1,6}\d{4,9}[A-Z]{0,3}\s+)\d{2}[A-Z]{3}\d{4}(?![a-z0-9])/gi, '$1');
+  let prefix = normalized(queryWithoutIdentity(before))
+    .replace(/请问|请帮我查一下|请查|查一下|我这台|这台|我的|拖拉机|随车|操作手册|说明书|手册|简体中文出口版|中文出口版|简体中文|英文|日本出口版|墨西哥及出口版|澳大利亚版|阿根廷版|南美洲版|欧洲版|北美版|出口版|版次|机型|里的|的|[,。:、]/g, '');
   if (model && prefix === normalized(model)) prefix = '';
   if (prefix) return;
   const match = page.exec(normalized(raw.slice(start)).replace(/[?。!]+$/, ''));
@@ -79,6 +99,6 @@ export function figureLabelReference(question: string, chunk: KnowledgeChunk, mo
       chunk.retrieval?.recall === 'vector') return;
   const mark = markOf(chunk);
   const item = figureLabelQuery(question, model);
-  if (!mark || !item || !keys(mark).includes(item)) return;
+  if (!mark || !item || !keys(mark, chunk).includes(item)) return;
   return { chunk, text: mark.text, score: 100, boundary: false, subjectMatch: true, scopedFilter: false };
 }

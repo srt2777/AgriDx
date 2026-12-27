@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
-import { loadArchive } from '../server/knowledge/archive';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { resolveScope } from '../server/knowledge/scope';
@@ -51,7 +51,7 @@ function caseLinks() {
   return { components, links };
 }
 const { components, links } = caseLinks();
-const chunks = new Map(loadArchive().chunks.filter(chunk => chunk.entryId && caseIds.has(chunk.entryId))
+const chunks = new Map(readOnlyArchive().filter(chunk => chunk.entryId && caseIds.has(chunk.entryId))
   .map(chunk => [chunk.entryId, chunk]));
 const manifest = JSON.parse(fs.readFileSync(`${root}/采集记录/20261014_故障处理1000条.json`, 'utf8')) as {
   collection_id: string; added_fault_cases: number; sources: ManifestSource[];

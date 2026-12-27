@@ -310,18 +310,34 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
   const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById,
     modelLibraryRows: new WeakMap() };
   const recentModels = new Map<string, KnowledgeCatalog>();
-  return (filters = {}) => {
-    // A new search or page does not change the selected model's navigation.
-    // Reuse it only within this immutable snapshot and bound retained responses.
-    const key = filters.brand && filters.model && !filters.component && !filters.part && !filters.symptom &&
-      !filters.configuration && !filters.driveConfiguration && !filters.emissionStage
-      ? JSON.stringify([canonicalCatalogBrand(filters.brand), filters.model]) : undefined;
+  function navigation(filters: CatalogFilters, key?: string) {
     const selected = (key ? recentModels.get(key) : undefined) ?? selectKnowledgeCatalog(state, filters);
     if (key) {
       recentModels.delete(key);
       recentModels.set(key, selected);
       if (recentModels.size > 24) recentModels.delete(recentModels.keys().next().value!);
     }
+    return selected;
+  }
+  return (filters = {}) => {
+    // A new search or page does not change the selected model's navigation.
+    // Reuse it only within this immutable snapshot and bound retained responses.
+    const key = filters.brand && filters.model && !filters.component && !filters.part && !filters.symptom &&
+      !filters.configuration && !filters.driveConfiguration && !filters.emissionStage
+      ? JSON.stringify([canonicalCatalogBrand(filters.brand), filters.model]) : undefined;
+    // Agent tools often consume just the page of matches. Do not build a
+    // model's entire navigation and copy every body until a caller actually
+    // reads it. Keep invalid scopes on the eager validation path, and pin
+    // brand and model before returning in case the caller reuses its filters.
+    if (key && filters.q && !recentModels.has(key) &&
+        state.chunksByModel.get(canonicalCatalogBrand(filters.brand)!)?.has(filters.model!)) {
+      const modelScope = { brand: filters.brand, model: filters.model };
+      let view: KnowledgeCatalog | undefined;
+      const expand = () => view ??= navigation(modelScope, key);
+      return { ...state.catalog, get common() { return expand().common; },
+        get selected() { return expand().selected; }, library: selectLibrary(state, filters) };
+    }
+    const selected = navigation(filters, key);
     return filters.collection || filters.kind || filters.topic || filters.entryType || filters.entry || filters.q || filters.page || filters.role
       ? { ...selected, library: selectLibrary(state, filters) } : selected;
   };

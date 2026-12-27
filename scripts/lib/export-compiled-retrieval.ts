@@ -1,3 +1,4 @@
+import { figureLabelKeys } from '../../server/knowledge/figure-legend';
 import { exportRetrievalManifest } from '../../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
 import { writeFileSync } from 'node:fs';
@@ -14,7 +15,7 @@ import type { RetrievalData } from '../../server/knowledge/retrieval-data';
 import type { ArchiveSource } from '../../server/knowledge/archive';
 import { rimTreadIndexKey } from '../../server/knowledge/rim-tread';
 import { sriSpeedIndexKeys } from '../../server/knowledge/sri-speed';
-import { controllerRowKey, packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
+import { controllerRowKey, figureBucket, packView, rimTyreKey, tableRowKey, type CompiledRetrieval, type PackedFact, type RetrievalProfile } from '../../shared/compiled-retrieval';
 
 /** Compile only public, validated evidence. Neither diagnostic questions nor
  * browser sessions are inputs, and no original PDF is embedded. */
@@ -26,6 +27,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     return sha;
   };
   const perPart = 600;
+  const figures: Record<string, number[][]> = Object.create(null);
   const tableRows: Record<string, number[]> = Object.create(null);
   const ranges: CompiledRetrieval['ranges'] = [];
   const identities: KnowledgeChunk[] = [];
@@ -57,6 +59,19 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
       archived: primary.filter(([, row]) => row.entryId).length - learning,
       brands: [...new Set(views.flatMap(c => canonicalBrand(c.brand) ?? []))],
       models: [...new Set(views.flatMap(archiveModelKeys))] });
+    const labels = new Map<string, Set<number>>();
+    for (const view of views) {
+      const manual = view.requiredManualNumber;
+      if (!manual) continue;
+      const keys = figureLabelKeys(view);
+      if (!keys.length) continue;
+      const buckets = labels.get(manual) ?? new Set<number>();
+      for (const key of keys) buckets.add(figureBucket(key));
+      labels.set(manual, buckets);
+    }
+    for (const [manual, buckets] of labels) {
+      (figures[manual] ??= []).push([parts.length, ...[...buckets].sort((a, b) => a - b)]);
+    }
     parts.push(emit(rows));
     rows = [];
     views = [];
@@ -99,7 +114,7 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
   const { kbVersion, snapshotSha256, fileCount, archivedEntries, learningEntries, retrievalOrganization, manualSourceIds } = snapshot;
   const data: CompiledRetrieval = { schema: 1, kbVersion, snapshotSha256, count: snapshot.chunks.length, fileCount,
     archivedEntries, learningEntries, retrievalOrganization, manualSourceIds, sources,
-    profiles, parts, perPart, vocabulary, locationsById, ranges, tableRows, ordinals: order.map(row => row.position),
+    profiles, parts, perPart, vocabulary, locationsById, ranges, tableRows, figures, ordinals: order.map(row => row.position),
     vectors: compileVectorStatistics(texts), causal: causalEdgesForSnapshot(snapshot) };
   return exportRetrievalManifest(data, emit);
 }

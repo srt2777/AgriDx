@@ -82,6 +82,7 @@ export const manualReaders = Object.freeze([
 // the fixture in tests/helpers/read-only-archive.ts and never mutate it.
 export const batchReaders = Object.freeze([
   'common-knowledge.test.ts',
+  'fault-collection.test.ts',
   'knowledge-continuation-20261016.test.ts',
   'knowledge-expansion-2000.test.ts',
   'knowledge-mahindra-20261018.test.ts',

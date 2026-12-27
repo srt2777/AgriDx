@@ -224,6 +224,14 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
       baseCatalog ??= freezeData(selectCatalog());
       const selected = selectCatalog(filters);
       if (selected === baseCatalog) return catalog ??= freezeData({ ...selected, ...catalogMetadata });
+      if (filters.q && filters.model && selected.library) {
+        // Spreading a model lookup here would immediately invoke its getters.
+        // Base fields and metadata are already frozen for this generation.
+        // Freeze both navigation branches on first read, including JSON output.
+        return Object.freeze({ ...baseCatalog, get common() { return freezeData(selected.common); },
+          get selected() { return freezeData(selected.selected); },
+          library: freezeData(selected.library), ...catalogMetadata });
+      }
       return freezeData({ ...selected, ...catalogMetadata });
     },
   });

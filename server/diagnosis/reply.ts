@@ -145,7 +145,13 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 export function diagramReference(question: string, chunks: readonly KnowledgeChunk[], model?: string) {
   if (chunks.length === 1 && isFigureLabel(chunks[0])) {
     const label = figureLabelReference(question, chunks[0], model);
-    if (label && !assessSuggestedAction(label.text).restricted) return label;
+    if (!label) return;
+    if (!assessSuggestedAction(label.text).restricted) return label;
+    // A section title can sound like an instruction (e.g. disconnecting
+    // a high-pressure hose). Cite the neutral chapter only. Never pass
+    // through an unsafe caption, chapter, or an appended instruction.
+    const chapter = label.text.replace(/(。见《[^《》。\r\n]+?) · [^《》。\r\n]+》。$/, '$1》。');
+    if (chapter !== label.text && !assessSuggestedAction(chapter).restricted) return { ...label, text: chapter };
     return;
   }
   // A parked machine's next scheduled use sets the storage duration. Keep a request to
@@ -557,9 +563,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // A confirmed booklet may answer a documentary specification question. Keep
   // machine information out of diagnosis and keep any restricted-route advice.
   const glossaryLookup = /缩略语|缩写|术语|简称/.test(question) && /意思|定义|什么/.test(question);
+  // Only the exact text of the matched caption can identify a part
+  // such as a case drain. A separate report of leakage is a symptom.
+  const quotedLabel = chunks.length === 1 && isFigureLabel(chunks[0]) &&
+    !!figureLabelReference(question, chunks[0], scope.model);
   const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.faultCodes?.length &&
-    !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(
-      queryWithoutIdentity(question).replace(/维修手册/g, '手册').replace(/保修(?=[、和及与]召回|的?承办方)/g, '质保'))
+    (quotedLabel || !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(
+      queryWithoutIdentity(question).replace(/维修手册/g, '手册').replace(/保修(?=[、和及与]召回|的?承办方)/g, '质保')))
     ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] && matchingDocumentEngine(chunk) &&
       chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
