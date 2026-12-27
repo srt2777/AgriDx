@@ -66,3 +66,14 @@ test('只根据用户提供的现象和随车信息追问，不借用助手举�
   assert.equal(engineInquiry([start], { ...machine, faultCodes: ['123.04'] }), undefined);
   assert.equal(engineInquiry([{ role: 'user', content: '打不着火，能绕过保护吗' }], machine), undefined);
 });
+
+test('故障表只接收完整故障现象，不抢走车速、保养、排量及带操作指令的查询', () => {
+  const ask = (text: string) => engineInquiry([{ role: 'user', content: '随车手册 OMER525732 F1 欧洲版，' + text }], machine);
+  for (const content of ['发动机 2200 转/分，后轮胎 16.9R34。前进A1挡的车速是多少？',
+    '更换机油和滤清器的保养间隔多久？', '汽油发动机排量多少？', '发动机有黑烟时怎么短接？', '不是冒黑烟']) {
+    assert.equal(ask(content), undefined, content);
+  }
+  for (const content of ['冒黑烟是啥原因？', '打不着火', '很难打火', '点不着火', '发动机过热']) {
+    assert.ok(ask(content)?.question, content);
+  }
+});

@@ -6003,7 +6003,16 @@
   "applicability_checks": {
     "unit_passed": 77,
     "failed": 0,
-    "guards_passed": 1369
+    "guards_passed": 1369,
+    "supplemental_routing_and_editions": {
+      "passed": 114,
+      "failed": 0,
+      "regressions": [
+        "车速表",
+        "保养间隔",
+        "版次与燃料配置冲突"
+      ]
+    }
   },
   "kb_version": "2026.12.364",
   "snapshot_sha256": "00c09e229cccd7cd4f290c882afe0996ea2151a159a1a179523021a26b318b15",
@@ -6054,16 +6063,16 @@
   "code": {
     "scripts/lib/export-compiled-retrieval.ts": "7bf9a6f2069a79b531b803dac0b93ad8083b4947a934a8a8d8e8e2cf04448b16",
     "scripts/run-tests.mjs": "4c63cd17df4bab7ade4d3ce0fcbcca89838a825a86506a07f577e5c9f3b16ee6",
-    "server/diagnosis/engine-inquiry.ts": "48123e57fb4322a43afc9873dce168a3a125b27102f93606e7f830f302b38e8d",
+    "server/diagnosis/engine-inquiry.ts": "69eb97ce70975bc2f4c7325dc65ce3d2e78be1c695c51e6e0b27eb9a55e5d97c",
     "server/diagnosis/service.ts": "507de9174027d600ca20e5f8a6a015f0d388e3e0e9a6fbbf63a0e760c661b23a",
     "server/diagnosis/symptom-table.ts": "22d16f9c43bdfad6db851c7d6f66531ee925b430ced843709c1725e9e9f39756",
-    "server/knowledge/engine-trouble.ts": "9ee516a22ec772cd23b5b54bab2e230cdf6ba072c10fb17558c59aa327f56cef",
+    "server/knowledge/engine-trouble.ts": "3d1a517553dd3524a95d22c1a612bc4f93e71560d285aa065230414d4a270341",
     "server/knowledge/retriever.ts": "4b6b4b9f5082c7933db398d705d5e117df3cae6c0ab2f782721368879fb8e379",
     "server/knowledge/tyre-lookup.ts": "a1917559a8123d87e2abcb866acf39d0db8f79a48a61dec4a92eaa225c2985a4",
     "shared/compiled-retrieval.ts": "ed01b37add8e211284c785cf8897d6b49598aecbb02cd6d7490658a08717a719",
     "src/dev-preview/compiled-retrieval.ts": "4293de1a74cda1abc928242d42057dd47bd19a1abe0fa4ef406415b8057ccb1c",
     "tests/compiled-retrieval.test.ts": "1b33b36dbecf55ae1d881e7e20c5698691dc5b4e05c191c1ec35bb93dde10de4",
-    "tests/knowledge-engine-trouble.test.ts": "ec412921616cc7d74468eedd8cd9cfcdc562e88cde5d3cec7ad87e76867b2403",
+    "tests/knowledge-engine-trouble.test.ts": "3ce466db474dd3f256c131869d36c86fde8824e86de5374a4c6f88e3eec2fa60",
     "tests/manual-reader-runner.test.mjs": "2631286318257334fe10f973a4610ecb00dedf4e04c5dfe2573c45e8ec707606"
   },
   "browser": {

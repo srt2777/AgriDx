@@ -5,7 +5,6 @@ import { engineFact, engineRequest, TROUBLE_LIMIT } from '../knowledge/engine-tr
 import { resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
 import type { Section } from './symptom-table';
 
-const symptom = /发动机|马达|起动|启动|运转|高温|水温|冷却液|电瓶|蓄电池|充电|充不|全车|整车|电气系统|熄火|转速|打火|打不|不着|着不了|烟|柴油|机油|油耗|耗油|费油|燃油|没劲|没力|没有劲|动力|出力|敲缸/;
 const book = /OM[A-Z]+\d{5,7}/i;
 const driver = /^(?:车|干活|发动机|爬坡)?(?:没劲儿?|无力|没力气?|打不着火?|不好打火|不好启动|起动困难|启动困难|冒[黑白灰]烟|油耗高|费油|老熄火)(?:了)?(?:是?啥原因|是?什么原因|咋回事|怎么回事)?$/;
 const details = /^(?:整机序列号\s*[A-Z]{0,2}\d{6}[\s,]*)?(?:随车)?(?:操作手册|手册|说明书)?\s*OM[A-Z]+\d{5,7}[\s,]*(?:印次|版次)?\s*(?:[A-Z]\d|\d{2}[A-Z]{3}\d{4})\s*(?:欧洲版|澳大利亚版|北美版|阿根廷版|南美洲版|墨西哥及出口版|英文出口版)?$/i;
@@ -36,7 +35,7 @@ export function engineInquiry(history: DiagnosticHistoryMessage[], scope: Retrie
   }
   if (book.test(question)) {
     const req = engineRequest(question, resolveScope(question, scope));
-    if (req && symptom.test(req.subject)) return { question, query: question };
+    if (req) return { question, query: question };
     return;
   }
   // Existing field intake owns unidentified equipment and urgent reports.
