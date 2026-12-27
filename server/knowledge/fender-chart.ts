@@ -1,0 +1,58 @@
+// Steering stops and front fenders. One row depends on the complete tyre
+// marking (including suffix), SRI, two axle selectors, fender and tread.
+// Preserve the printed inch column. It can disambiguate two equal cm labels.
+export const fenderBook = /^OMAL(?:225(?:902|926|932|960|966|969)|226(?:005|029|045|049|089|282)|23287[03])$/i;
+export const fenderHint = /(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
+export const fenderModel = /^6\d{3}[mr]c?$/i;
+
+export function fenderFields(text: string, model?: string) {
+  let q = text.normalize('NFKC').toLowerCase();
+  if (q.length > 1100 || !fenderHint.test(q)) return;
+  let conflict = false;
+  function take(re: RegExp, read: (m: RegExpExecArray) => string = m => m[1]) {
+    const found = new Set(Array.from(q.matchAll(re), read));
+    if (found.size > 1) conflict = true;
+    q = q.replace(re, ' ');
+    return found.values().next().value;
+  }
+  const named = take(/\b(6\d{3}[mr]c?)\b/g);
+  if (named && model && named !== model.toLowerCase()) return;
+  const book = take(/\b(omal\d{6})(?![a-z0-9.-])/g, m => m[1].toUpperCase());
+  const tyre = take(/(?<![a-z0-9./+-])((?:vf\s*)?\d{2,3}(?:\.\d+)?(?:\/\d{2})?(?:r|-)\d{2}(?:\s*-r[124])?)(?![a-z0-9./+-])/g,
+    m => m[1].replace(/\s/g, ''));
+  const sri = take(/(?<![a-z0-9])sri\s*[:=]?\s*(\d{3})(?![a-z0-9./+-])/g);
+  const width = take(/(?<![a-z0-9./+-])(\d{3})\s*(?:厘米|公分|cm\b)/g);
+  const inch = take(/(?<![a-z0-9./+-])(\d{2}(?:\.\d)?)\s*(?:英寸|in\b\.?)/g);
+  const axle = take(/(?:两|二|2)(?:段|节|件|片)式?前(?:桥|轴)|(?:三|3)(?:段|节|件|片)式?前(?:桥|轴)(?:\s*[,、(]?\s*(?:版本|型式|第|v)\s*[2二](?!\d)\s*(?:型|版)?\s*\)?)?/g,
+    m => /^[三3]/.test(m[0]) ? /[2二]/.test(m[0]) ? '3' : 'unconfirmed' : '2');
+  const issue = take(/(?<![\w./+-])(?:issue\s*)?([a-z]\d{1,2})(?![\w./+-])/g, m => m[1].toUpperCase());
+  const category = take(/(?<![a-z0-9./+-])(73[035]|75[05])(?![a-z0-9./+-])/g);
+  const style = take(/(固定|随动|转动|摆动)式?/g, m => m[1] === '固定' ? 'f' : 'p');
+  const market = take(/欧洲(?:\/出口)?版|欧版|北美(?:\/出口)?版/g, m => m[0].startsWith('北美') ? 'NA' : 'EU');
+  // Whitelist lookup language only. Do not discard unknown measurements,
+  // conditions, added diagnoses, negative statements or adjustment requests.
+  const rest = q.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|位置|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
+  if (rest || conflict) return;
+  return { named, book, issue, market, tyre, sri, width, inch, axle, category, style };
+}
+
+export function fenderSubjects(text: string, model?: string) {
+  const fields = fenderFields(text, model);
+  const keys = new Set<string>();
+  if (!fields) return keys;
+  const { book, tyre, sri, width, inch, axle, category, style } = fields;
+  if (!book || !fenderBook.test(book) || !fields.issue || !tyre || !sri || !width ||
+      !axle || axle === 'unconfirmed' || !category || !style) return keys;
+  const group = category.startsWith('73') ? '73' : category;
+  keys.add('挡泥表型' + axle + style + group);
+  keys.add('挡泥胎号' + tyre + 's' + sri);
+  keys.add('挡泥轮距' + width + (inch ? 'x' + inch : ''));
+  return keys;
+}
+
+export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
+  if (groups?.length !== 3 || groups[0].length !== 1 || groups[1].length !== 1 ||
+      !groups[0][0].startsWith('挡泥表型') || !groups[1][0].startsWith('挡泥胎号') ||
+      !groups[2].length || groups[2].length > 2 || !groups[2].every(t => t.startsWith('挡泥轮距'))) return;
+  return groups[2].map(t => [groups[0][0], groups[1][0], t].join('＋'));
+}

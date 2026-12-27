@@ -1,3 +1,4 @@
+import { fenderHint, fenderIndexKeys, fenderSubjects } from './fender-chart';
 import { clusterHint, clusterSubjects } from './rim-cluster';
 import { hasSeries6TableScope, sriEngineDescription, sriModelEngines } from './sri-engines';
 
@@ -16,6 +17,7 @@ function normalizeRimQuestion(text: string): string {
  */
 export function rimTreadSubjects(text: string, model?: string): Set<string> {
   const empty = new Set<string>();
+  if (fenderHint.test(text) && /sri/i.test(text)) return fenderSubjects(text, model);
   if (!/轮辋|轮圈|钢圈/.test(text) || !/轮距|前轮距|后轮距/.test(text)) return empty;
   let q = normalizeRimQuestion(text).toLowerCase();
   if (clusterHint.test(q)) return clusterSubjects(q, model);
@@ -50,6 +52,7 @@ export function rimTreadSubjects(text: string, model?: string): Set<string> {
 }
 
 export function rimTreadIndexKey(groups?: readonly (readonly string[])[]) {
+  if (groups?.[0]?.[0]?.startsWith('挡泥表型')) return fenderIndexKeys(groups)?.[0];
   if (groups?.length !== 3 || !groups[0]?.[0]?.startsWith('轮辋表型') ||
       !groups[1]?.[0]?.startsWith('轮辋胎号') || !groups[2]?.[0]?.startsWith('轮辋栏') ||
       groups.some(group => group.length !== 1)) return;
@@ -79,7 +82,7 @@ export function rimTreadLocator(locator: string | undefined, model: string) {
 }
 
 export function isRimTreadEntry(id: string | undefined) {
-  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-P\d+-\d+$/.test(id);
+  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-)?P\d+-\d+$/.test(id);
 }
 
 interface TreadReference {
@@ -102,6 +105,17 @@ export function rimTreadReference(row: TreadReference, model?: string) {
   if (!match) return;
   const scope = row.scopeBoundary?.split('\n').find(line =>
     line.startsWith('仅限约翰迪尔 ') && line.includes(' 的 ' + manual + ' ' + issue + ' 英文'));
+  if (entryId?.includes('-RIM-FND-')) {
+    const detail = scope?.split(' 英文')[1]?.split('随车手册，');
+    const market = row.requiredMarket === 'EU' ? '欧洲' : row.requiredMarket === 'NA' ? '北美' : undefined;
+    if (!market || !detail?.[0]?.startsWith(market) || !detail[1]?.endsWith('仅供查表。')) return;
+    const conditions = '仅限约翰迪尔 ' + match + ' ' + detail[0] + '，' + detail[1];
+    // First is the actual value page. Keep the complete table notes,
+    // diagram and applicability pages on the cited evidence object.
+    const page = locator.split('；', 1)[0];
+    if (!/^PDF物理第[1-9][0-9]*页，印刷第[0-9A-Z-]+页$/.test(page)) return;
+    return { conditions, citation: conditions + '英文手册 ' + manual + ' ' + issue + '，' + page + ' ' + entryId };
+  }
   const region = row.requiredMarket === 'EU'
     ? (scope?.includes('英文欧洲／出口版随车手册') ? '欧洲／出口版' : '欧洲版')
     : row.requiredMarket === 'NA' ? '北美版' : undefined;

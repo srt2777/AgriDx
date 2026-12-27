@@ -21,6 +21,7 @@ import { sriModelEngines } from './sri-engines';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
+import { fenderIndexKeys } from './fender-chart';
 import { rimTreadIndexKey, rimTreadLocator, rimTreadSubjects } from './rim-tread';
 import { rearTreadLookup } from './rear-tread';
 import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, masseyMountingFigures, masseyPtoProcedureMatches, matchesManualLookupTerm, pressureChartSubjects, weightChartSubjects, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
@@ -290,7 +291,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
     const groups = view.requiredSubjects;
     const rim = rimTreadIndexKey(groups);
     const axle = isAxleEntry(view.chunk) ? axleIndexKeys(groups) : undefined;
-    const keys = rim ? [rim] : axle ?? sriSpeedIndexKeys(groups);
+    const keys = rim ? fenderIndexKeys(groups) ?? [rim] : axle ?? sriSpeedIndexKeys(groups);
     if (!keys) return;
     (rim ? rimChartManuals : axle ? axleChartManuals : sriChartManuals).add(manual);
     for (const key of keys) {
@@ -1095,6 +1096,14 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (axle && ((!exactAxleCell && !axleById) || !indexed.requiredSubjects || !scope.brand || scope.nonEnglishManual ||
         !scope.machineSerial || !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
         c.requiredManualNumber !== scope.manualNumbers?.[0] || applicabilityFor(indexed) !== 'matched')) continue;
+    // The book and the position are part of this reading. Do not let a
+    // known ID, a fuzzy match or an unrelated rim share stand in for them.
+    if (c.entryId?.includes('-RIM-FND-') &&
+        (!exactRimCell || !scope.brand || scope.nonEnglishManual || scope.customBuild ||
+          scope.machineSerial || scope.engineModels?.length || scope.manualIssues?.length !== 1 ||
+          c.requiredManualIssue !== scope.manualIssues[0] || c.requiredManualNumber !== scope.manualNumbers?.[0] ||
+          applicabilityFor(indexed) !== 'matched' || !indexed.requiredSubjects?.every(group =>
+            group.some(term => rimTread.has(term.toLowerCase()))))) continue;
     if (tyreCell && !tyreFieldMatches(tyreCell, c, subjectQuery)) continue;
     if (!requestedIds.size && indexed.requiredSubjects?.[0]?.[0]?.startsWith('轮辋表型') &&
         (!exactRimCell || !scope.brand || scope.nonEnglishManual || scope.manualIssues?.length !== 1 ||
