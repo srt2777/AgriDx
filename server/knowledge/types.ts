@@ -2,6 +2,7 @@ import type { RetrievalBasis } from '../../shared/diagnosis';
 
 export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv',
   'deere_l3_front_brakes', 'deere_l3_trailer_brakes', 'deere_l3_trailer_lights', 'deere_l3_itec', 'deere_l3_joystick',
+  'deere_dtc_sco', 'deere_dtc_scu', 'deere_dtc_hydraulic', 'deere_dtc_roof', 'deere_dtc_cab_suspension', 'deere_dtc_air_brakes', 'deere_dtc_power_quad', 'deere_dtc_auto_quad',
   'deere_l3_filter', 'deere_l3_rtk', 'deere_l3_manual', 'deere_l3_scv', 'deere_l3_ims', 'deere_autopowr', 'deere_sco', 'deere_scu',
   'deere_rear_pto', 'deere_starfire', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
   'deere_k5_standard_tires', 'deere_k5_cab_dimensions', 'deere_k5_oos_dimensions', 'deere_k5_front_load',
@@ -150,6 +151,8 @@ export interface KnowledgeChunk {
   faultCodes?: string[];
   /** One reviewed table row. Its display variants describe a single condition and action. */
   singleFaultRow?: true;
+  /** All codes appear in one cell of a verified controller table. */
+  controllerRow?: true;
   /** Each printed SPN/FMI pair selects a separate row on this cited page. No controller is documented. */
   spnFmiTable?: true;
   /** A qualified code selects an independently reviewed row within this table. */
@@ -166,7 +169,7 @@ export interface KnowledgeChunk {
   requiredServiceOption?: ServiceOption;
   requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
   requiredManualNumber?: string;
-  requiredMarket?: 'EU' | 'JP' | 'AU' | 'US' | 'NA' | 'AR' | 'MX' | 'SA' | 'EXPORT';
+  requiredMarket?: 'EU' | 'JP' | 'AU' | 'US' | 'NA' | 'AR' | 'MX' | 'SA' | 'EXPORT' | 'CN';
   requiredManualIssue?: string;
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;

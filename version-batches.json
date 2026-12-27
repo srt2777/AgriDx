@@ -4473,6 +4473,13 @@
       "base": "4.1.492",
       "version": "4.1.493",
       "date": "2026-12-27"
+    },
+    {
+      "id": "kb-jd-cn-controller-tables-20261227",
+      "kind": "knowledge",
+      "base": "4.1.493",
+      "version": "4.1.494",
+      "date": "2026-12-27"
     }
   ]
 }

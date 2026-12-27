@@ -523,7 +523,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     code.explicit || !/^M\d{1,2}$/i.test(code.controller ?? '') || !/^\d+\.\d+$/.test(code.number)) : reportedCodes;
   const row = requested.length && exact.length === 1 && exact[0].singleFaultRow &&
     requested.every(item => matchesSingleFaultRow(exact[0].faultCodes ?? [], item)) ? exact[0] : undefined;
-  const rowText = row && fields(row.text).find(field => field.label === '手册要点')?.text;
+  let rowText = row && fields(row.text).find(field => field.label === '手册要点')?.text;
+  if (row?.controllerRow && rowText && row.faultCodes?.length) {
+    // Keep the complete cell in the evidence. Speak only the codes asked about.
+    const printed = row.faultCodes.length === 1 ? row.faultCodes[0] : '本栏各码';
+    const asked = row.faultCodes.filter(code => requested.some(item => matchesSingleFaultRow([code], item)));
+    if (asked.length && rowText.startsWith(printed + ' 对应')) rowText = asked.join('、') + rowText.slice(printed.length);
+  }
   const codePoint = !assessSuggestedAction(question).restricted
     ? row && rowText && !assessSuggestedAction(rowText).restricted ? { chunk: row, text: rowText }
       : requested.length === 1 ? reviewedCodeRow(exact, requested[0]) : undefined
@@ -615,6 +621,14 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       (rimTreadReference(first, scope.model) ?? sriSpeedReference(first, scope.model) ?? axleReference(first, scope.model))?.citation;
     if (chart) return chart;
     const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
+    // A controller row's own boundary repeats the model and book, and
+    // adds the equipment restriction. Keep it attached to the cited edition.
+    if (first.controllerRow) {
+      const condition = fields(first.text).find(field => field.label === '适用范围')?.text;
+      if (condition && scopeLines.includes(condition)) {
+        return [condition, first.locator, first.entryId].filter(Boolean).join(' ');
+      }
+    }
     const conditions = first.singleFaultRow ? scopeLines.filter(line => !scopeLines.some(other => other !== line && other.startsWith(line))) : scopeLines;
     return [conditions.join(' '), first.sourceTitle || first.heading, first.locator, first.entryId].filter(Boolean).join(' ');
   };

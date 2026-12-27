@@ -155,6 +155,7 @@ def check_conditions(record):
     if 'required_service_option' in record:
         require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv',
                 'deere_l3_front_brakes', 'deere_l3_trailer_brakes', 'deere_l3_trailer_lights', 'deere_l3_itec', 'deere_l3_joystick',
+                'deere_dtc_sco', 'deere_dtc_scu', 'deere_dtc_hydraulic', 'deere_dtc_roof', 'deere_dtc_cab_suspension', 'deere_dtc_air_brakes', 'deere_dtc_power_quad', 'deere_dtc_auto_quad',
                 'deere_l3_filter', 'deere_l3_rtk', 'deere_l3_manual', 'deere_l3_scv', 'deere_l3_ims', 'deere_autopowr', 'deere_sco', 'deere_scu',
                 'deere_rear_pto', 'deere_starfire', 'deere_active_seat', 'deere_jdlink', 'deere_powershift', 'deere_autotrac', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
                 'deere_k5_standard_tires', 'deere_k5_cab_dimensions', 'deere_k5_oos_dimensions', 'deere_k5_front_load',
@@ -305,7 +306,7 @@ def check_evidence_publication(record, source):
                 'scope.condition', '条目指定版次须与来源版次一致', 'required_manual_issue')
     if 'required_market' in record:
         market = record['required_market']
-        require(market in ('AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA', 'EXPORT') and check_models(record.get('models')) and
+        require(market in ('AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA', 'EXPORT', 'CN') and check_models(record.get('models')) and
                 record.get('required_manual_number') and source.get('required_market', market) == market,
                 'scope.condition', '条目市场限定须注明精确机型、手册编号并符合来源范围', 'required_market')
 
@@ -346,10 +347,35 @@ def check_models(models):
 
 EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
                   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'emission_stage',
-                  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'corroborates_web_source'}
+                  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_manual_issue', 'required_market', 'same_row_codes', 'controller_row_codes', 'corroborates_web_source'}
 
 
 MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|52121611/\d{2}|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+
+
+def check_controller_row(view, entry, source, body):
+    key = 'controller_row_codes'
+    if key not in entry and key not in view:
+        return
+    codes = view.get(key)
+    require(isinstance(codes, list) and 1 <= len(codes) <= 28 and entry.get(key) == codes and
+            'same_row_codes' not in view and entry.get('entry_type') == '维护/故障知识' and
+            all(isinstance(code, str) and re.fullmatch(r'[A-Z][A-Z0-9]{1,7} [0-9]{1,7}\.[0-9]{1,2}', code) for code in codes),
+            'entry.evidence', '控制器码栏须完整保留同一原表行的报码', key)
+    page = re.fullmatch(r'PDF物理第([1-9][0-9]*)页，印刷第[0-9]+-[0-9]+页', view.get('locator', ''))
+    require(len({code.split()[0] for code in codes}) == 1 and
+            len({tuple(map(int, code.split()[1].split('.'))) for code in codes}) == len(codes) and
+            check_models(view.get('models')) and view.get('required_manual_number') and view.get('required_manual_issue') and
+            source.get('required_manual_issue') == view['required_manual_issue'] and source.get('minimum_machine_serial') and
+            not source.get('allow_reference_without_machine_serial') and source.get('required_market') in ('CN', 'EXPORT') and
+            source.get('manual_pdf_pages') and page and source.get('verified_pdf_pages', {}).get(page[1]),
+            'entry.evidence', '控制器码栏须核对唯一前缀、版次、机型和原印页码', key)
+    printed = '、'.join(codes)
+    fields = [line for line in body.splitlines() if re.match(r'^[-*]\s+(?:诊断)?故障码[：:]', line)]
+    points = [line.removeprefix('- 手册要点：') for line in body.splitlines() if line.startswith('- 手册要点：')]
+    require(fields == ['- 故障码：' + printed] and len(points) == 1 and points[0].startswith((printed if len(codes) == 1 else '本栏各码') + ' 对应“') and
+            (entry is view or view.get('summary') == points[0]),
+            'entry.evidence', '控制器的故障码、手册要点和分册证据须逐项相同', key)
 
 
 def check_single_row(view, point):
@@ -471,6 +497,7 @@ def check_editions(entry, primary, sources, body):
         used_sources.add(sid)
         check_evidence_publication(edition, source)
         check_single_row(edition, edition['summary'])
+        check_controller_row(edition, entry, source, body)
         models = edition.get('models')
         require(check_models(models) and check_models(source.get('models')) and set(models) <= set(source['models']),
                 'scope.models', f'分册机型须为该册精确机型的非空子集：{sid}', 'edition_evidence')
@@ -710,8 +737,8 @@ class ArchiveAudit:
                 pattern = patterns.get(market) if isinstance(market, str) else None
                 if market == 'AU':
                     identifiable = '澳大利亚版' in source['version']
-                elif market in ('AR', 'MX', 'SA', 'EXPORT'):
-                    label = {'AR': '阿根廷版', 'MX': '墨西哥及出口版', 'SA': '南美洲版', 'EXPORT': '简体中文出口版' if '简体中文出口版' in source['version'] else '英文出口版'}[market]
+                elif market in ('AR', 'MX', 'SA', 'EXPORT', 'CN'):
+                    label = {'CN': '中国版', 'AR': '阿根廷版', 'MX': '墨西哥及出口版', 'SA': '南美洲版', 'EXPORT': '简体中文出口版' if '简体中文出口版' in source['version'] else '英文出口版'}[market]
                     identifiable = label in source['version'] and any(re.fullmatch(r'OM[A-Z]+[0-9]+', n) for n in manual_numbers(source))
                 elif market == 'NA':
                     identifiable = (re.search(r'北美(?:出口)?版', source['version']) and
@@ -873,6 +900,7 @@ class ArchiveAudit:
             if RIM_ID.fullmatch(entry['entry_id']):
                 require(rim_pages(entry, source), 'entry.evidence', '轮辋表须逐机型核对物理页与印刷页', 'locator')
             check_editions(entry, source, edition_sources, body)
+            check_controller_row(entry, entry, source, body)
             check_single_row(entry, next((line for line in body.splitlines() if line.startswith('- 手册要点：')), ''))
             require(bool(re.search(r'(?<![A-Za-z0-9_-])' + re.escape(entry['source_id']) + r'(?![A-Za-z0-9_-])', body)),
                     'entry.evidence', '正文没有确切来源编号', 'source_id')
