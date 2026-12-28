@@ -57,3 +57,38 @@ print(len(by_pdf), cited)
   assert.equal(run.status, 0, run.stderr);
   assert.match(run.stdout.trim(), /^\d+ \d+$/);
 });
+
+test('归并选页或重压缩台账不能丢失原件上已有的整页验收记录', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const get = async file => JSON.parse(await readFile(file, 'utf8'));
+  const base = await get('知识库/改动记录/2026-12-28-四组手册交接归并/整页验收沿用.json');
+  const data = await get('知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册逐页进度.json');
+  const byDigest = new Map(data.manuals.map(row => [row[0], row[5]]));
+  let count = 0, restored = 0;
+  for (const [hash, pages] of Object.entries(base.pages)) {
+    const runs = byDigest.get(hash);
+    assert.ok(runs, hash);
+    const repairs = new Map((base.restored[hash] ?? []).map(([page, old, current]) => [page, { old, current }]));
+    let last = 0;
+    for (const [page, state, minimum] of pages) {
+      assert.ok(page > last && state < 2 && minimum > 0);
+      last = page;
+      const row = runs.find(([end]) => end >= page);
+      const label = hash + ' PDF ' + page;
+      assert.ok(row, label);
+      assert.equal(row[4], true, label);
+      assert.ok(row[1] < 2 && row[2] >= minimum, label);
+      const change = repairs.get(page);
+      if (change) {
+        assert.equal(change.old, minimum, label);
+        assert.ok(change.current >= minimum, label);
+        repairs.delete(page);
+        restored++;
+      }
+      count++;
+    }
+    assert.equal(repairs.size, 0);
+  }
+  assert.equal(count, 2524);
+  assert.equal(restored, 204);
+});
