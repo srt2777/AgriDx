@@ -4,7 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { batchReaders, calculationReaders, catalogReaders, manualReaders } from '../scripts/lib/manual-readers.mjs';
 import { rootDir } from '../scripts/lib/process.mjs';
-import { scheduleWorkers, testHeapOptions, testWorkers } from '../scripts/run-tests.mjs';
+import { scheduleWorkers, testHeapOptions, testParallelism, testWorkers } from '../scripts/run-tests.mjs';
 
 const readerFiles = [...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders].map((name) => path.join(rootDir, 'tests', name));
 
@@ -66,4 +66,13 @@ test('全库验证仅在内存充足的 CI 上调整新生代，保留显式参�
     { ci: false }, { isolated: true }, { coverage: true }, { bytes: 8 * 1024 ** 3 }, { cores: 8 },
     { flags: '--max_semi_space_size=12' }, { flags: '--max-old-space-size=2048' }, { flags: '--experimental-test-coverage' },
   ]) assert.deepEqual(testHeapOptions({ ...options, ...patch }), []);
+});
+
+test('只在内存充足的四核 CI 上使用四个独立测试进程', () => {
+  const runner = { ci: true, bytes: 16 * 1024 ** 3, cores: 4, flags: '', isolated: false, coverage: false };
+  assert.deepEqual(testParallelism(runner), ['--test-concurrency=4']);
+  for (const patch of [
+    { ci: false }, { isolated: true }, { coverage: true }, { bytes: 13 * 1024 ** 3 }, { cores: 2 }, { cores: 8 },
+    { flags: '--test-concurrency=2' }, { flags: '--max_old_space_size=2048' }, { flags: '--experimental-test-coverage' },
+  ]) assert.deepEqual(testParallelism({ ...runner, ...patch }), []);
 });
