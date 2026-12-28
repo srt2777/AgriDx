@@ -27,7 +27,10 @@ type ExpectedField = { field: string; bytes: Buffer };
 // across workers for repeated selections, without cloning them per model.
 // Small or varying fields still cross the boundary as independent bytes.
 function expectedBytes(value: unknown) {
-  const json = JSON.stringify(value);
+  return sharedText(JSON.stringify(value));
+}
+
+function sharedText(json: string) {
   if (json.length < 65536) return Buffer.from(json);
   const bytes = Buffer.from(new SharedArrayBuffer(Buffer.byteLength(json)));
   assert.equal(bytes.write(json), bytes.length);
@@ -235,7 +238,23 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         if (value === undefined) continue;
         const base = baseFields.get(field);
         parts.push({ field, bytes: Buffer.from((parts.length ? ',' : '{') + JSON.stringify(field) + ':') });
-        parts.push({ field, bytes: base && base.value === value ? base.bytes : Buffer.from(JSON.stringify(value)) });
+        if (field === 'selected' && selection.selected && selection.selected.entries.length > 512) {
+          // Independent oracle: split the enclosing JSON on the unique empty
+          // entries array, then compare every row. Page boundaries deliberately
+          // differ from the two wire encoders. Shared bytes avoid a 200+ MB
+          // postMessage copy on large multi-edition models.
+          const shell = JSON.stringify({ ...selection.selected, entries: [] }).split('"entries":[]');
+          assert.equal(shell.length, 2);
+          parts.push({ field, bytes: Buffer.from(shell[0] + '"entries":[') });
+          const entries = selection.selected.entries;
+          for (let i = 0; i < entries.length; i += 257) {
+            const text = entries.slice(i, i + 257).map(row => JSON.stringify(row)).join(',');
+            parts.push({ field, bytes: sharedText((i ? ',' : '') + text) });
+          }
+          parts.push({ field, bytes: Buffer.from(']' + shell[1]) });
+        } else {
+          parts.push({ field, bytes: base && base.value === value ? base.bytes : expectedBytes(value) });
+        }
       }
       parts.push({ field: '}', bytes: Buffer.from('}') });
       return parts;
@@ -307,7 +326,9 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         for (const model of brand.models) {
           const filters = { brand: brand.name, model: model.name };
           await assertCatalogSelection(filters, coverage.models === 0 ? 'GET' : 'HEAD');
-          coverage.models++;
+          if (++coverage.models % 500 === 0) {
+            console.log('[catalog] verified %d models, %d MiB peak', coverage.models, Math.round(process.resourceUsage().maxRSS / 1024));
+          }
           for (const component of model.components) {
             const componentFilters = { ...filters, component: component.id };
             // The complete tree was compared above. Check each component and
