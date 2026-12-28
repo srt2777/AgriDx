@@ -2047,3 +2047,95 @@ test('SCV 单作用油缸的接头查阅保留原项号、配置、警告与原�
   const other = await service({ history: [user(query)], ...machine, model: '6145M', diagnosisMode: 'auto' });
   assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
 });
+
+test('国行分项分别定位磨合期检查和轻负荷限速，保留印次及适用机型', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cases = [
+    ['JD5-754-2', 'KB-JD-JD5-OMSJ16405-E5-CN-050-CLAUSE-002', 'SRC-JD-JD5-OMSJ16405-E5-CN',
+      /磨合期 50 工作小时.*检查风扇皮带张紧度/, /OMSJ16405 E5/, /PDF物理第50页/, /紧固进气软管卡箍/],
+    ['8R-2704(G4)', 'KB-JD-8RG4-OMTA30801-G3-CN-079-CLAUSE-001', 'SRC-JD-8RG4-OMTA30801-G3-CN',
+      /轻负荷.*1100—2150 转\/分/, /OMTA30801 G3/, /PDF物理第35页/, /074001至075000/],
+  ] as const;
+  for (const [model, id, source, point, book, page, scope] of cases) {
+    const query = '查阅手册条目 ' + id + ' · ' + source;
+    const request = { history: [user(query)], machineType: '拖拉机', brand: '约翰迪尔', model, diagnosisMode: 'auto' as const };
+    const answer = await service(request);
+    const content = answer.choices[0].message.content;
+    assert.match(content.split('\n')[0], point);
+    for (const expected of [book, page, scope]) assert.match(content, expected);
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+    assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+    const other = await service({ ...request, model: '6145M' });
+    assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+  }
+});
+
+test('北美 IT4 的 5085M 能查到后 SCV 伸缩软管对应接头和同段检查', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const id = 'KB-JD-5085M-196-CARE-006';
+  const source = 'SRC-JD-5085M-5100M-5100MH-5115M-5115ML-OMSU30108';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '5085M' };
+  const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+  const content = answer.choices[0].message.content;
+  assert.match(content.split('\n')[0], /伸出软管连接至上接头（A），缩回软管连接至下接头（B）/);
+  assert.match(content, /拉动软管确认连接牢固/);
+  assert.match(content, /北美版 OMSU30108 H5，IT4/);
+  assert.match(content, /PDF物理第158页/);
+  assert.match(content, /印刷页70-4/);
+  assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  const other = await service({ history: [user(query)], ...machine, model: '5085E', diagnosisMode: 'auto' });
+  assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+});
+
+test('6145R 的 CommandPRO 图示标号可双向查询且不跨版本或改作维修指令', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6145R' };
+  const id = 'KB-JD-6145R-6155R-6175R-6195R-6215R-110-LEGEND-P65-Q';
+  const prefix = '随车手册 OMAL225936 L1，';
+  const forward = prefix + 'PDF 物理第 65 页图中 Q 指什么？';
+  const lookup = (text: string, model = machine.model) =>
+    retrieve(text, 4, { ...machine, model }, { vectorRecall: false }).some(hit => hit.entryId === id);
+  assert.ok(lookup(forward));
+  assert.ok(lookup(prefix + '印刷第 30-4 页图中“最高行驶速度调节轮”是哪个标号？'));
+  assert.ok(!lookup(forward.replace('L1', 'L2')));
+  assert.ok(!lookup(forward.replace('65', '64')));
+  assert.ok(!lookup(forward, '6145M'));
+  assert.ok(!lookup(forward + '还能怎么拆？'));
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await service({ history: [user(forward)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /标记 Q 指“最高行驶速度调节轮”/);
+  assert.match(answer.choices[0].message.content, /OMAL225936 L1/);
+});
+
+test('东方红 LF 的驾驶室工作灯查阅保留总开关联锁、印刷页和完整机型', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const id = 'KB-YTO-LF-1701-P21-006';
+  const source = 'SRC-YTO-LF-MANUAL';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  for (const model of ['LF804S', 'LF904S', 'LF954S', 'LF804-C', 'LF1004S']) {
+    const answer = await service({ history: [user(query)], machineType: '拖拉机',
+      brand: '东方红', model, diagnosisMode: 'auto' });
+    if (model === 'LF804-C' || model === 'LF1004S') {
+      assert.equal(answer.knowledgeSources.length, 0);
+      continue;
+    }
+    const content = answer.choices[0].message.content;
+    assert.match(content, /灯光总开关在 2 位.*工作灯开关 1 位接通后工作灯/);
+    assert.match(content, /2017-01.*PDF物理第21页，印刷第15页/);
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+    assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  }
+});

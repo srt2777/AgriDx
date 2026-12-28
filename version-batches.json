@@ -4851,6 +4851,34 @@
       "base": "4.1.546",
       "version": "4.1.547",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-cn-service-points-20261228",
+      "kind": "knowledge",
+      "base": "4.1.547",
+      "version": "4.1.548",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-conditional-controls-20261228",
+      "kind": "knowledge",
+      "base": "4.1.548",
+      "version": "4.1.549",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-figure-names-20261228",
+      "kind": "knowledge",
+      "base": "4.1.549",
+      "version": "4.1.550",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-yto-lf-panel-201701-20261228",
+      "kind": "knowledge",
+      "base": "4.1.550",
+      "version": "4.1.551",
+      "date": "2026-12-28"
     }
   ]
 }
