@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { loadKnowledgeBase, retrieve, retrieveWithDiagnostics, describeSource, stats as knowledgeStats, vectorRecallStats } from '../server/knowledge/retriever';
+import { directLookupOnly, loadKnowledgeBase, prepareChunk, retrieve, retrieveWithDiagnostics, describeSource, stats as knowledgeStats, vectorRecallStats } from '../server/knowledge/retriever';
 import { compileVectorStatistics, buildVectorIndex, rankVectorCandidates, vectorFeatureHashes, VECTOR_RECALL_THRESHOLD } from '../server/knowledge/vectorRecall';
 import { decideDiagnosisRoute } from '../server/diagnosis/router';
 
@@ -17,6 +17,26 @@ test('首次精确轮距查值不构建全库向量，仍严格区分版次和�
   assert.equal(vectorRecallStats().documents, 0);
   assert.ok(!retrieve(question.replace('L4', 'L1'), 6, machine)
     .some(hit => hit.entryId?.includes('-RIM-')));
+});
+
+test('表格专用入口与普通证据分离，混合分册保留症状召回', () => {
+  const row = { source: '手册', heading: '散热器', text: '- 现象：水温高' };
+  const regular = prepareChunk(row);
+  const exact = { ...regular, requiredSubjects: [['轮辋表型rrn16']] };
+  const code = prepareChunk({ ...row, singleFaultRow: true });
+  assert.equal(directLookupOnly(regular), false);
+  assert.equal(directLookupOnly(exact), true);
+  assert.equal(directLookupOnly(code), true);
+  assert.equal(directLookupOnly(exact, [exact, regular]), false);
+  assert.equal(directLookupOnly(exact, [exact, exact]), true);
+  const texts = ['散热器 水温高', '', '散热器 水温异常'];
+  const inverted = buildVectorIndex(texts);
+  const { hashes, frequencies, norms } = compileVectorStatistics(texts);
+  const forward = { documents: texts.length, documentFrequency: new Map(hashes.map((h, i) => [h, frequencies[i]])),
+    norms, textAt: (i: number) => texts[i] };
+  const ranked = rankVectorCandidates(inverted, '散热器', [0, 2], 3);
+  assert.deepEqual(ranked.map(x => x.index).sort(), [0, 2]);
+  assert.deepEqual(rankVectorCandidates(forward, '散热器', [0, 2], 3), ranked);
 });
 
 test('向量特征哈希：同一文本稳定，不同文本区分，空文本无特征', () => {
