@@ -1,6 +1,6 @@
 import { spokenNameplate, starterFreeSpin } from './operator-language';
 import { cellRequest } from './table-selection';
-import { symptomIssue } from '../diagnosis/symptom-inquiry';
+import { isSymptomDetailAnswer } from '../diagnosis/symptom-inquiry';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
@@ -391,8 +391,15 @@ export function resolveDiagnosticContext(
       currentDeclaration = '';
       continue;
     }
-    const issue = !switchVehicle && !pendingIdentity.size && symptomIssue(history.slice(0, index + 1), machine);
-    const model = chartValue || pumpValue || issue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
+    const tableDetail = !switchVehicle && !pendingIdentity.size && isSymptomDetailAnswer(history.slice(0, index + 1), machine);
+    if (tableDetail) {
+      // The intake consumes this literal response from history and labels it
+      // before retrieval. Leaving a second, unlabelled “610000” in the
+      // symptom text can otherwise create a spurious identity conflict.
+      currentDeclaration = '';
+      continue;
+    }
+    const model = chartValue || pumpValue ? undefined : modelFromText(text, Boolean(brand || scope.brand), Boolean(scope.model));
     const machineType = declaredMachineType(text);
     const replacedMachine = switchVehicle || /换成/.test(message.content) ||
       Boolean(machineType && scope.machineType && machineType !== scope.machineType);

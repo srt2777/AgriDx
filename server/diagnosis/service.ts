@@ -1010,7 +1010,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         suggestions: safety.suggestions.filter(item => !item.evidenceIds.length),
       } : publicCard;
       const faultReference = row ? citeFaultRow(row) : undefined;
-      tableReply = section ? symptomReadout(section, safety) : undefined;
+      tableReply = section ? symptomReadout(section, safety, edition === faultBook && faultBook?.answeredHitch) : undefined;
       const diagnosticReply = tableReply ?? readBack ?? boltClarification ?? caution ?? faultReference ?? (selectedPoint
         ? citedPoint(selectedPoint, scope.model ?? '', safety) : safety ?? replyPlan(route));
       if (safetyPublication && safety && diagnosticReply === safety && !skipRetrieval && !fieldDanger(intake) &&

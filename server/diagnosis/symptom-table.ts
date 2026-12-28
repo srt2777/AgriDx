@@ -163,7 +163,7 @@ export function admissibleGroup(section: Section, routing: CoordinationDecision)
       row.relevance.level === 'high' && !row.excluded));
 }
 
-export function symptomReadout(section: Section, safety?: DiagnosticReply): DiagnosticReply {
+export function symptomReadout(section: Section, safety?: DiagnosticReply, answeredHitch = false): DiagnosticReply {
   if (section.group === 'PRINT') return printedReadout(section, safety);
   const { items, group, title, req: { book, model, explicit, ordinal } } = section;
   if (!items.length) return {
@@ -191,7 +191,9 @@ export function symptomReadout(section: Section, safety?: DiagnosticReply): Diag
     understanding: [precaution, model + ' · ' + title + '。' + label + '，需结合实车核实。',
       ...excerpt, boundary && boundary + '。'].filter(Boolean).join('\n'),
     suggestions: safety?.suggestions.filter(step => !step.evidenceIds.length) ?? [],
-    questions: explicit || safety ? [] : [{ text: section.follow }],
+    // The operator has just distinguished a slow hitch from a complete
+    // failure. Repeating that same table prompt would restart the inquiry.
+    questions: explicit || safety || answeredHitch ? [] : [{ text: section.follow }],
     sourceNote: [book.number + ' ' + book.issue, condition, locator, '故障表 ' + group].join(' · '),
   };
 }

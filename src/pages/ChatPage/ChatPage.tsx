@@ -7,6 +7,7 @@ import { DiagnosticTractor } from './DiagnosticTractor';
 import { ThreadTools } from './ThreadTools';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
+import { safetyOpening } from '../../../shared/diagnostic-presentation';
 import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
 import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer, Activity, ChevronDown } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
@@ -613,9 +614,12 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
   // answer. Keep the complete publication notes and evidence accessible.
   const printedConditions = referenceList && manuals.length > 0 && !!reply?.understanding.includes('\n适用条件为') &&
     manuals.every(source => source.entryId?.startsWith('TF1000-') && source.applicability === 'matched');
+  const { finding: originalFinding, notice } = separateServiceNotice(reply?.understanding ?? '');
+  const opening = message.coordination?.route === 'safe' && reply ? safetyOpening(reply, originalFinding) : undefined;
+  const finding = opening?.finding ?? originalFinding;
   const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
   const generalCauses = reply?.causes.every(cause => cause.basis === 'general_hypothesis');
-  const steps = reply?.suggestions.length ? <section className="chat-steps mt-4">
+  const steps = !opening && reply?.suggestions.length ? <section className="chat-steps mt-4">
     <h3 className="mb-2 font-semibold">{t('建议先做', 'Suggested next steps')}</h3>
     <ol className="list-decimal space-y-2 pl-5">{[...reply.suggestions].sort((a, b) => a.priority - b.priority)
       .map((suggestion, index) => <li key={index} data-urgent={suggestion.priority === 0 || undefined}>{suggestion.text}</li>)}</ol>
@@ -629,7 +633,6 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     'ai-assist': t('AI 辅助', 'AI assisted'),
     'safety-fallback': message.coordination?.route === 'safe' ? t('安全提醒', 'Safety advice') : t('本地回答', 'Local answer'),
   }[badge];
-  const { finding, notice } = separateServiceNotice(reply?.understanding ?? '');
   const safety = badge === 'safety-fallback' && message.coordination?.route === 'safe';
   const alreadyDisclosed = /未配置外部 AI|已尝试外部 AI|当前环境只启用本地|本次没有调用外部/.test(reply?.understanding ?? '');
   const badgeReason = alreadyDisclosed ? undefined : message.fallbackReason === 'not_configured'
@@ -647,7 +650,12 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     t('排放阶段或市场', 'Emission stage or market'),
   ];
   return <div className="chat-answer" data-answer-style={style}>
-    {safety && <p className="chat-safety" role="status">{badgeLabel}{badgeReason && ' · ' + badgeReason}</p>}
+    {opening ? <section className="chat-safety-opening">
+      <p className="chat-safety" role="status">{t('安全提醒', 'Safety advice')}
+        {badgeReason && message.coordination?.reason !== 'high_risk_restricted' && ' · ' + badgeReason}</p>
+      <p>{opening.warning}</p>
+      <p>{opening.advice}</p>
+    </section> : safety && <p className="chat-safety" role="status">{badgeLabel}{badgeReason && ' · ' + badgeReason}</p>}
     {reply ? <>
       <p className="chat-lead whitespace-pre-wrap">{finding}</p>
       {mainBackground && (referenceList
@@ -683,7 +691,7 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
         </> : t('查看依据与核对项', 'View evidence and checks')}</span>
       </summary>
       <div className="chat-evidence-body mt-3 space-y-4 text-xs leading-relaxed text-muted-foreground">
-        <p>{badgeLabel}</p>
+        <p>{badgeLabel}{opening && message.coordination?.reason === 'high_risk_restricted' && badgeReason && ' · ' + badgeReason}</p>
         {notice && <p>{notice}</p>}
         {usedLabels.length > 0 && <p>{t('依据：', 'Evidence: ')}{usedLabels.slice(0, 2).join('；')}{usedLabels.length > 2 ? t(`，另${usedLabels.length - 2}项见详情`, `; ${usedLabels.length - 2} more in details`) : ''}</p>}
         {exhibit ? <><div className="chat-manual-refs">{exhibit.links.map(link => {

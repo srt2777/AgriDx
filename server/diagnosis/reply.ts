@@ -5,6 +5,7 @@ import { clutchServiceRisk } from './symptom-inquiry';
 import { pumpServiceRisk } from '../knowledge/compact-pump';
 import { axleReading, axleReference } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
+import { SAFE_SERVICE, SAFE_STOP, safetyOpening } from '../../shared/diagnostic-presentation';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { spokenEntryId, manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
@@ -875,7 +876,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /起动机|启动机|马达|打火/.test(query) ? '防止车辆意外起动，切勿短接端子或安全开关'
       : /热车/.test(query) ? '发动机和排气部件可能高温，注意防烫伤'
       : '当前情况还涉及未排除的操作风险';
-    reply.understanding = `${system}。先停止危险作业，按本机规程安全停机。不安排试车、拆检或调压。`;
+    reply.understanding = `${system}。${SAFE_STOP}`;
     const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = figureCondition + plain(readOnlyReference.text) + '\n' + reply.understanding;
@@ -894,7 +895,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
         reply.sourceNote = citation();
       }
     }
-    reply.suggestions.push({ text: '远离运动、高温和带压部件，不要绕过安全联锁。请有资质的维修人员到场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
+    reply.suggestions.push({ text: SAFE_SERVICE, kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
     // An explicit fault-table lookup is about the matched symptom. Other
     // candidates can concern a different system on the very same tractor.
@@ -995,20 +996,29 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
 
 /** Natural main answer; routing, provider failures and raw retrieval data belong in details. */
 export function renderDiagnosticReply(reply: DiagnosticReply): string {
-  const sections = [reply.understanding];
+  const opening = safetyOpening(reply);
+  const sections = opening ? [opening.warning + '\n' + opening.advice, opening.finding] : [reply.understanding];
   const cite = (ids: string[]) => {
     const extra = ids.filter(id => !reply.sourceNote.split(/[^0-9A-Z-]+/).includes(id));
     return extra.length ? '（' + extra.join('、') + '）' : '';
   };
   if (reply.background?.length) {
-    const lead = !reply.causes.length && !reply.suggestions.length && !reply.aiSupplement;
+    const lead = !reply.causes.length && (!reply.suggestions.length || !!opening) && !reply.aiSupplement;
+    // A verified fault-table excerpt carries the shared publication and
+    // page in its source note. IDs remain on every structured row and in
+    // the explicit evidence style. Other tables retain their own citations.
+    const family = /^TF1000-[A-Z0-9]+-/.exec(reply.background[0].evidenceIds[0] ?? '')?.[0];
+    const citedTable = family && reply.answerStyle !== 'evidence' && reply.supportLevel === 'reference_only' &&
+      reply.understanding.includes('\n适用条件为') && /\S.+? · PDF\s*(?:物理)?第?\s*\d+/.test(reply.sourceNote) &&
+      reply.sourceNote.split('PDF').length === 2 && reply.background.every(row => row.evidenceIds.length &&
+        row.evidenceIds.every(id => id.startsWith(family) && /^\d{3}$/.test(id.slice(family.length))));
     const label = lead ? '' : reply.supportLevel === 'reference_only' ? '资料参考\n' : '通用原理参考（非本机结论）\n';
-    sections.push(label + reply.background.map(item => '- ' + item.text + cite(item.evidenceIds)).join('\n'));
+    sections.push(label + reply.background.map(item => '- ' + item.text + (citedTable ? '' : cite(item.evidenceIds))).join('\n'));
   }
   if (reply.causes.length) sections.push('可能原因（待验证）\n' +
     reply.causes.map(cause => '- ' + cause.text + cite(cause.evidenceIds)).join('\n'));
   if (reply.aiSupplement) sections.push('AI补充分析（推断，需核对）\n' + reply.aiSupplement);
-  if (reply.suggestions.length) sections.push('建议按以下顺序处理\n' + reply.suggestions.map((suggestion, i) =>
+  if (!opening && reply.suggestions.length) sections.push('建议按以下顺序处理\n' + reply.suggestions.map((suggestion, i) =>
     (i + 1) + '. ' + suggestion.text + cite(suggestion.evidenceIds)).join('\n'));
   if (reply.questions.length) sections.push('需要确认\n' + reply.questions.map((question, i) =>
     (i + 1) + '. ' + question.text).join('\n'));

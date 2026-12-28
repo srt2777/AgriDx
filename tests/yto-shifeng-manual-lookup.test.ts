@@ -163,6 +163,34 @@ test('约翰迪尔小型机故障表按现象引用全组、按原因缩小范�
     assert.deepEqual(turn.refs, []);
   }
   assert.deepEqual((await start('610000')).ids, group(9, 5, 'OMLVU28671-I5'));
+  const oral = dialog();
+  const first = await oral('约翰迪尔3036E，空着能抬，挂上农具就不行');
+  assert.match(first.text, /停机.*远离悬起的农具/);
+  assert.deepEqual(first.refs, []);
+  for (const [q, prompt] of [
+    ['上面写的是OMLVU28671，印次是I5', '出口机型'], ['出口版？', '还没确认'],
+    ['我这台是出口的', '整机序列号'], ['发动机序列号721999', '不能当作整机序列号'],
+    ['610000', '三点悬挂升得慢'],
+  ]) {
+    const next = await oral(q);
+    assert.ok(next.text.includes(prompt), q + ' ' + next.text);
+    assert.deepEqual(next.refs, []);
+    assert.equal(next.questions?.length, 1);
+  }
+  const slow = await oral('三点悬挂升得慢');
+  assert.deepEqual(slow.ids, group(22, 2, 'OMLVU28671-I5'));
+  assert.deepEqual(slow.questions, []);
+  assert.match(slow.text, /吸油侧滤清器.*\n.*液压泵磨损/);
+  const spoken = dialog();
+  for (const q of ['约翰迪尔3036E，发动机冒黑烟是什么原因', '手册封面上写的是OMLVU28671', '整机号是610001', '编号旁边写着 I5']) {
+    assert.deepEqual((await spoken(q)).refs, [], q);
+  }
+  assert.deepEqual((await spoken('这台车是出口的')).ids, group(9, 5, 'OMLVU28671-I5'));
+  const wrong = dialog();
+  for (const q of ['约翰迪尔3036E，发动机冒黑烟是什么原因', '手册编号是OMLVU28671 I5', '我这台是出口的']) await wrong(q);
+  const earlier = await wrong('铭牌上整机序列号609999');
+  assert.deepEqual(earlier.refs, []);
+  assert.match(earlier.text, /不符/);
   const prefix = '约翰迪尔 3036E 出口版 整机序列号610000 OMLVU28671 I5 手册，发动机运转无力，';
   const power = group(5, 13, 'OMLVU28671-I5');
   assert.deepEqual((await dialog()(prefix + '什么原因')).ids, power);

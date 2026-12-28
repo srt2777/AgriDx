@@ -305,6 +305,13 @@ html .new-version-shell[data-ui-version] .chat-composer .chat-draft:focus-visibl
   font-size: var(--ui-label); color: var(--surface-ink); line-height: 1.7;
 }
 .chat-answer .chat-answer-conditions p:first-child { margin: 0; }
+.chat-answer .chat-safety-opening {
+  margin-block-end: 1rem;
+  padding-block-end: .85rem;
+  border-block-end: 1px solid var(--surface-rule);
+}
+.chat-answer .chat-safety-opening .chat-safety { margin-block-end: .35rem; }
+.chat-answer .chat-safety-opening p:last-child { margin-block-start: .2rem; }
 .chat-answer .chat-follow-up { padding-block-start: .85rem; border-top: 1px solid var(--surface-rule); }
 .chat-answer .chat-follow-up-option { border-radius: var(--field-radius); }
 .chat-answer .chat-point-link {

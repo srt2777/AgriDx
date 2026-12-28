@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { buildDiagnosticReply, renderDiagnosticReply, hasReliableManualEvidence } from '../server/diagnosis/reply';
-import type { CoordinationDecision } from '../shared/diagnosis';
+import type { CoordinationDecision, DiagnosticReply } from '../shared/diagnosis';
+import { SAFE_SERVICE, SAFE_STOP, safetyOpening } from '../shared/diagnostic-presentation';
 import type { KnowledgeChunk } from '../server/knowledge/types';
 
 const route: CoordinationDecision = { requestedMode: 'knowledge_only', effectiveMode: 'knowledge_only', route: 'local', reason: 'local_requested', evidenceLevel: 'partial', llmConfigured: false };
@@ -264,4 +265,32 @@ test('只查蓝烟故障表时，仅保留同色通识与出处，追问版次�
   const missing = buildDiagnosticReply({ ...input, chunks: [black] });
   assert.equal(missing.supportLevel, 'none');
   assert.doesNotMatch(JSON.stringify(missing), /黑烟|OTHER-TEST/);
+});
+
+test('故障表安全提示置顶，单页引用去重，保留每条证据、适用条件和原文', () => {
+  const warning = '制动异常会影响安全停车。' + SAFE_STOP;
+  const finding = '手册中“制动力不足”的可能原因，需由维修人员现场核实。\n适用条件为原始配置，不含改款。';
+  const step = { text: SAFE_SERVICE, kind: 'professional' as const, evidenceIds: [], priority: 1 };
+  const reply: DiagnosticReply = {
+    understanding: warning + '\n\n' + finding, supportLevel: 'reference_only', questions: [], causes: [],
+    suggestions: [step], sourceNote: '测试印次 · PDF物理第64页',
+    background: [{ text: '原因甲', evidenceIds: ['TF1000-TEST-001'] }, { text: '原因乙', evidenceIds: ['TF1000-TEST-002'] }],
+  };
+  const original = JSON.stringify(reply);
+  assert.deepEqual(safetyOpening(reply), { warning, advice: SAFE_SERVICE, finding });
+  const compact = renderDiagnosticReply(reply);
+  assert.equal(compact, warning + '\n' + SAFE_SERVICE + '\n\n' + finding + '\n\n- 原因甲\n- 原因乙\n\n' + reply.sourceNote);
+  for (const variant of [{ answerStyle: 'evidence' as const }, { sourceNote: '' }, { sourceNote: '测试印次' },
+    { sourceNote: reply.sourceNote + ' · PDF物理第65页' }, { supportLevel: 'general' as const },
+    { background: [reply.background![0], { text: '另一册', evidenceIds: ['TF1000-DIFF-002'] }] }]) {
+    assert.match(renderDiagnosticReply({ ...reply, ...variant }), /TF1000-TEST-001/);
+  }
+  for (const suggestions of [[], [step, step], [{ ...step, priority: 0 }], [{ ...step, text: SAFE_SERVICE + '另有提醒' }],
+    [{ ...step, evidenceIds: ['TEST-01'] }]]) {
+    assert.equal(safetyOpening({ ...reply, suggestions }), undefined);
+  }
+  for (const text of [warning, warning + '\n ', '前文\n' + reply.understanding, finding]) {
+    assert.equal(safetyOpening(reply, text), undefined);
+  }
+  assert.equal(JSON.stringify(reply), original);
 });
