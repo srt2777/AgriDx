@@ -87,7 +87,7 @@ export function rimTreadLocator(locator: string | undefined, model: string) {
 }
 
 export function isRimTreadEntry(id: string | undefined) {
-  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:(?:OMAL\d{6}|OMETN\d{5})-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR|COL[1-6]|DIM|STOP[01]))?|P\d+-\d+)$/.test(id);
+  return !!id && /^KB-JD-6(?:(?:[MR]|MC-RC)-(?:(?:OMAL\d{6}|OMETN\d{5})-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR|COL[1-6]|DIM|STOP[01]))?|P\d+-\d+(?:-(?:WIDE|KIT|BAN))?)$/.test(id);
 }
 
 interface TreadReference {

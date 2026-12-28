@@ -2182,3 +2182,32 @@ test('6110R 同一轮距可按装载机状态单查限位长度，保留原表�
     assert.ok(mismatched.every(row => row.entryId !== id));
   }
 });
+
+test('6135M 轮辋表车宽、限位件和单胎运行限制分开选取，双星仍保留禁令', async () => {
+  const base = '约翰迪尔 6135M，随车手册 OMAL232873 J5，MW05 车架，三段式前桥版本 2，8 位标准轮辋，前胎 ';
+  const narrow = base + '420/85R28，零件号 AL242156，图组 WF8X1 位置 8，前轮距';
+  const wide = base + '320/85R28，零件号 AL242146，图组 WF8X1 位置 1，前轮距';
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6135M' };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [q, suffix, target] of [
+    [wide + '单星表示什么？', '001-WIDE', '须查当地道路法规'],
+    [narrow + '双星是什么意思？', '040-KIT', 'AL225331'],
+    [narrow + '单胎禁用条件是什么？', '040-BAN', '单胎禁止运行'],
+  ] as const) {
+    const id = 'KB-JD-6M-OMAL232873-J5-RIM-P199-' + suffix;
+    const hits = retrieve(q, 4, machine, { vectorRecall: false });
+    assert.deepEqual(hits.map(row => row.entryId), [id], q);
+    assert.match(hits[0].locator!, /物理第199/);
+    assert.ok(hits[0].text.includes(target));
+    if (suffix === '040-KIT') {
+      const ans = await diagnose({ history: [user(q)], diagnosisMode: 'auto' });
+      assert.equal(ans.knowledgeSources[0]?.entryId, id);
+      const text = ans.diagnosticReply?.understanding ?? '';
+      assert.ok(text.includes(target) && text.includes('单胎禁止运行'), text);
+    }
+  }
+  const missing = retrieve(wide + '双星是什么意思？', 3, machine, { vectorRecall: false });
+  assert.ok(missing.every(row => !row.entryId?.includes('-RIM-')));
+});

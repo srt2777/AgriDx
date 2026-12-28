@@ -4,7 +4,13 @@ import { cabRimBook, cabRimModel } from './cab-rims';
 export const clusterBook = /^OMAL23287[03]$/;
 export const clusterHint = /(?:OMAL(?:23287[03]|243(?:692|722|731|767|791|816|842|877))|\b(?:LI?16X|RF16X|L32X|WF8X|I8X)\d\b|\bAL\d{6}\b|\bM[WX]\d\d\b|图组|轮辋图号|轮辋组号)/i;
 export type ClusterField = 'book' | 'issue' | 'frame' | 'axle' | 'standard' | 'tyre' | 'part' | 'diagram' | 'position';
-export type ClusterFields = Partial<Record<ClusterField, string>>;
+export type ClusterFields = Partial<Record<ClusterField, string>> & { note?: 'wide' | 'kit' | 'ban' };
+
+const notePattern = /(?:(?:双星的)?限位件要求|(?:单星|双星)(?:号|标记|脚注|注释)?(?:是什么意思|表示什么|指什么|说明什么)?|(?:整车总宽|车宽)限制|单胎(?:禁用条件|运行限制|禁用标记|禁令|是否禁用|能不能运行))/;
+
+export function withoutClusterNote(text: string) {
+  return text.replace(notePattern, ' ');
+}
 
 const fields = [
   'book', 'issue', 'frame', 'axle', 'standard', 'tyre', 'part', 'diagram', 'position',
@@ -30,6 +36,13 @@ function columnCount(diagram: string) {
 export function clusterFields(text: string): ClusterFields | undefined {
   let q = text.normalize('NFKC').toLowerCase();
   const result: ClusterFields = {};
+  // A footnote is specific to this tyre, diagram, and column. Unknown
+  // qualifiers, conflicting requests and adjustment instructions stay in q.
+  const mark = notePattern.exec(q);
+  if (mark) {
+    result.note = mark[0].startsWith('单胎') ? 'ban' : /^(?:单星|车宽|整车)/.test(mark[0]) ? 'wide' : 'kit';
+    q = q.replace(notePattern, ' ');
+  }
   let ambiguous = false;
   const take = (pattern: RegExp, parse: (row: RegExpExecArray) => string) => {
     const values = new Set([...q.matchAll(pattern)].map(parse));
@@ -91,7 +104,7 @@ export function clusterSubjects(text: string, model?: string): Set<string> {
     if (identity && (!series || !series.frame.toLowerCase().startsWith(f.frame))) return empty;
     key = series ? series.key : f.frame.slice(0, 2);
   }
-  const selector = '轮辋表型' + f.axle + 'k' + count + key + f.part + f.diagram;
+  const selector = '轮辋表型' + f.axle + 'k' + count + key + f.part + f.diagram + (f.note ?? '');
   return new Set([selector, '轮辋胎号' + f.tyre, '轮辋栏' + f.position]);
 }
 
@@ -102,5 +115,7 @@ export function clusterQuestion(f: ClusterFields) {
   return '随车手册 ' + f.book + ' ' + f.issue + '，' + f.frame.toUpperCase() + ' 车架，' +
     axleLabel[f.axle] + '，' + columnCount(f.diagram) + ' 位' + standard + '轮辋，' +
     wheel + '胎 ' + f.tyre.toUpperCase() + '，零件号 ' + f.part.toUpperCase() + '，图组 ' +
-    f.diagram.toUpperCase() + ' 位置 ' + f.position + '，' + wheel + '轮距表列多少？';
+    f.diagram.toUpperCase() + ' 位置 ' + f.position + '，' + wheel + '轮距' +
+    (f.note === 'wide' ? '单星表示什么？' : f.note === 'kit' ? '双星表示什么？' :
+      f.note === 'ban' ? '单胎运行限制是什么？' : '表列多少？');
 }

@@ -1,7 +1,7 @@
 import { cabRimEdition, cabRimModel } from '../knowledge/cab-rims';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
-import { clusterFields, clusterHint, clusterQuestion, clusterSubjects, nextClusterField, type ClusterField } from '../knowledge/rim-cluster';
+import { clusterFields, clusterHint, withoutClusterNote, clusterQuestion, clusterSubjects, nextClusterField, type ClusterField } from '../knowledge/rim-cluster';
 import { canonicalBrand, resolveScope, type RetrievalContext } from '../knowledge/scope';
 
 const prompts: Record<ClusterField, DiagnosticReply['questions'][number]> = {
@@ -104,7 +104,7 @@ export function standaloneCluster(text: string, scope: RetrievalContext):
   const t = text.normalize('NFKC');
   if (!clusterHint.test(t) || !/轮距/.test(t) || !/轮辋|轮圈|钢圈/.test(t) ||
       !/图组|图号|零件号|\bAL\d{6}\b/i.test(t) || !/车架|OMAL(?:23287[03]|243\d{3})/i.test(t)) return;
-  const unrelated = t.replace(
+  const unrelated = withoutClusterNote(t).replace(
     /随车|说明书|原表|操作|手册|欧洲|出口|北美|英文|版本|版次|印次|标准|三段式|法兰|螺栓|分布圆|节圆|直径|轴径|前|后|轮辋|轮圈|钢圈|车架|车桥|车轴|轮胎|零件|件号|图组|图号|位置|第|个|列|多少|什么|多大|多宽|怎么查|查看|读数|数值|查表|查一下|约翰迪尔|迪尔|小厂|拖拉机|自制|拼装|改装|无驾驶室|没有驾驶室|不带驾驶室|驾驶室|驾驶台|封闭式|开放式|年款|毫米|[带有非孔式桥胎款轮号位距组表版的为是]|[0-9a-z\s.,。、:?!/()×-]/gi, '');
   if (unrelated || /\b(?!(?:issue|rim|cluster|pcd)\b)[a-z]{3,}\b/i.test(t)) return;
   const fields = clusterFields(t);
