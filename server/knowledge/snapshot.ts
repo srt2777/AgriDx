@@ -1,4 +1,4 @@
-import { readArchiveHierarchy } from './archive-index.mjs';
+import { archiveHierarchyFiles, readArchiveHierarchy } from './archive-index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { readSnapshotArchive } from './archive';
@@ -126,11 +126,35 @@ function splitByHeading(relPath: string, content: string): KnowledgeChunk[] {
 }
 
 
+// Fingerprint the complete ordered file list, including names. Always read
+// each file. A new or changed shard must go through normal schema validation.
+function readSnapshotHierarchy(): { hierarchyInput: string; hierarchyDigest: string; hierarchy: unknown } {
+  const parts = archiveHierarchyFiles(INDEX_ROOT).map(name => ({
+    name, bytes: fs.readFileSync(path.join(INDEX_ROOT, name)),
+  }));
+  const hierarchyInput = hashKnowledgeSnapshotInput(JSON.stringify(
+    parts.map(({ name, bytes }) => [name, hashKnowledgeSnapshotInput(bytes)])));
+  if (published?.hierarchyInput === hierarchyInput) {
+    return { hierarchyInput, hierarchyDigest: published.hierarchyDigest, hierarchy: published.hierarchy };
+  }
+  let i = 0;
+  const text = readArchiveHierarchy(INDEX_ROOT, name => {
+    const part = parts[i++];
+    if (part?.name !== name) throw new Error('读取期间分层导航分片发生变化');
+    return part.bytes.toString('utf8');
+  });
+  if (i !== parts.length) throw new Error('读取期间分层导航分片发生变化');
+  const hierarchyDigest = hashKnowledgeSnapshotInput(text);
+  const hierarchy: unknown = published?.hierarchyDigest === hierarchyDigest
+    ? published.hierarchy : freezeData(JSON.parse(text));
+  return { hierarchyInput, hierarchyDigest, hierarchy };
+}
+
 // Share only the validated immutable archive and its derived catalog. Metadata,
 // semantic report, learned entries and ordinary files are read for every reload.
 function readCatalogInputs() {
-  const hierarchyText = readArchiveHierarchy(INDEX_ROOT);
-  const hierarchyDigest = hashKnowledgeSnapshotInput(hierarchyText);
+  const navigation = readSnapshotHierarchy();
+  const { hierarchyInput, hierarchyDigest } = navigation;
   const commonText = fs.readFileSync(path.join(INDEX_ROOT, '通用框架.json'), 'utf8');
   const commonDigest = hashKnowledgeSnapshotInput(commonText.replace(/\r\n/g, '\n'));
   const archive = readSnapshotArchive(published?.archive);
@@ -139,21 +163,20 @@ function readCatalogInputs() {
   if (published && published.archive.chunks === archive.chunks && published.archive.sources === archive.sources &&
       hierarchyDigest === published.hierarchyDigest && commonDigest === published.commonDigest &&
       learningDigest === published.learningDigest) {
-    if (published.archive === archive) return published;
+    if (published.archive === archive && published.hierarchyInput === hierarchyInput) return published;
     // Source JSON with different line endings still has a new raw digest.
     // Keep all validated data and leave the old snapshot's identity untouched.
     const snapshotSha256 = snapshotSha256FromDigests({ 'hierarchy.json': hierarchyDigest, ...archive.indexDigests });
-    return { ...published, archive, snapshotSha256 };
+    return { ...published, archive, hierarchyInput, snapshotSha256 };
   }
-  return buildCatalogInputs(archive, learning, learningDigest, hierarchyText, hierarchyDigest, commonText, commonDigest);
+  return buildCatalogInputs(archive, learning, learningDigest, navigation, commonText, commonDigest);
 }
 
 function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, learning: ReturnType<typeof loadLearningEntries>,
-  learningDigest: string, hierarchyText: string, hierarchyDigest: string, commonText: string, commonDigest: string) {
+  learningDigest: string, navigation: ReturnType<typeof readSnapshotHierarchy>, commonText: string, commonDigest: string) {
   // The hierarchy contains no card content. Keep one immutable parse
   // across card-only updates, but validate all links against the new rows.
-  const hierarchy: unknown = published?.hierarchyDigest === hierarchyDigest
-    ? published.hierarchy : freezeData(JSON.parse(hierarchyText));
+  const { hierarchyInput, hierarchy, hierarchyDigest } = navigation;
   const commonData: unknown = JSON.parse(commonText);
   const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
@@ -176,7 +199,7 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   // on every reload, including after a standalone archive read.
   const vocabulary: ReturnType<typeof collectIndexedModels> = published?.archive === archive ? published.vocabulary :
     collectIndexedModels(archiveRecords(archive.chunks));
-  return { archive, vocabulary, hierarchy, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
+  return { archive, vocabulary, hierarchy, hierarchyInput, hierarchyDigest, commonDigest, learningDigest, learning, selectCatalog, hierarchyEntries,
     retrievalOrganization, manualSourceIds, reportDigest, snapshotSha256 };
 }
 

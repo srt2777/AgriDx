@@ -4,7 +4,8 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { observeSnapshotReads } from './helpers/snapshot-read';
 import { archiveEntryFiles, archiveHierarchyFiles } from '../server/knowledge/archive-index.mjs';
-import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
+import { evidenceEditions } from '../server/knowledge/types';
+import { loadKnowledgeBase, manualEntryViews, prepareChunk, retrieve, stats } from '../server/knowledge/retriever';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { queryWithoutIdentity } from '../server/knowledge/scope';
@@ -61,6 +62,22 @@ test('共享证据保留正文、引用、型号与配置，调用方不能污�
   assert.ok(su.entries.every(entry => entry.configuration !== 'CAB'));
   assert.throws(() => getKnowledgeCatalog({ brand: '久保田', model: 'LX2620HSDCX' }), RangeError);
   assert.equal(stats().archivedEntries, catalog.totals.archivedEntries);
+});
+
+test('按编号和预编译取得的机型资料保留相同的风险、引用和适用范围', () => {
+  const row = loadKnowledgeSnapshot().chunks.find(c => c.entryId && c.entryType === '机型资料' &&
+    !c.diagnosticMetadata && !c.faultCodes && !/现象|症状|原因/.test(c.text) && c.pages && c.editionEvidence?.length);
+  assert.ok(row?.entryId);
+  const views = manualEntryViews(row.entryId);
+  const records = evidenceEditions(row);
+  assert.equal(views.length, records.length);
+  for (const record of records) {
+    const result = views.find(view => view.sourceId === record.sourceId);
+    assert.ok(result?.diagnosticMetadata);
+    assert.deepEqual(result, prepareChunk(record).chunk);
+    if (record.pages) assert.ok(Object.isFrozen(record.pages));
+  }
+  assert.equal(row.diagnosticMetadata, undefined);
 });
 
 test('目录校验失败不会切换检索、统计、目录或型号识别，修复后可整体重载', t => {
