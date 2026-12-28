@@ -615,6 +615,22 @@ def check_editions(entry, primary, sources, body):
         require(valid, 'entry.evidence', f'分册章节链接不属于所引手册：{sid}', 'edition_evidence')
 
 
+_CARD_HEADER = re.compile(r'^##\s+([^\r\n]+)\r?\n', re.M)
+_CARD_BOUNDARY = re.compile(r'^##\s+', re.M)
+
+
+def card_sections(text):
+    """Match the original Markdown headings and stop at any next ## marker."""
+    position = 0
+    while match := _CARD_HEADER.search(text, position):
+        start = match.end()
+        boundary = _CARD_BOUNDARY.search(text, start)
+        position = boundary.start() if boundary else len(text)
+        # A malformed trailing heading is still a boundary. Never consume
+        # it as body text or change the offset used by evidence line numbers.
+        yield match[1], text[start:position], start
+
+
 class ArchiveAudit:
     def __init__(self, repo, proofs, cache_path, full):
         self.repo = Path(repo).resolve()
@@ -882,13 +898,13 @@ class ArchiveAudit:
             text = path.read_text('utf8')
             sections = {}
             offset = line = 0
-            for match in re.finditer(r'^##\s+([^\r\n]+)\r?\n(.*?)(?=^##\s+|\Z)', text, re.M | re.S):
-                key = match[1].split('｜')[0].strip()
+            for heading, body, start in card_sections(text):
+                key = heading.split('｜')[0].strip()
                 require(key not in sections, 'entry.section', f'Markdown标题键重复：{key}', 'heading')
-                body_start = match.start(2) + len(match[2]) - len(match[2].lstrip())
+                body_start = start + len(body) - len(body.lstrip())
                 line += text.count('\n', offset, body_start)
                 offset = body_start
-                sections[key] = {'heading': match[1].strip(), 'body': match[2].strip(), 'line': line}
+                sections[key] = {'heading': heading.strip(), 'body': body.strip(), 'line': line}
             self.documents[path] = sections
         return self.documents[path]
 
