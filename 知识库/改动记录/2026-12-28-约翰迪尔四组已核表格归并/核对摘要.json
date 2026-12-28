@@ -1,0 +1,89 @@
+{
+  "baseline": "8fdfbf3a2de5298d2280b8b9ed31a7c74e52dd4f",
+  "groups": [
+    [
+      65,
+      34,
+      1282,
+      2437,
+      283,
+      5881
+    ],
+    [
+      69,
+      10,
+      1756,
+      6934,
+      116,
+      33150
+    ],
+    [
+      70,
+      7,
+      7088,
+      5288,
+      206,
+      35920
+    ],
+    [
+      74,
+      14,
+      5370,
+      2957,
+      151,
+      39387
+    ]
+  ],
+  "source_count_delta": 8,
+  "unique": 15496,
+  "references": 33112,
+  "old_title_hits": 899,
+  "evidence": [
+    {
+      "group": 65,
+      "files": {
+        "分册对照.jsonl": "63b4d450eaabd23db5d3b4d81edadadad304d7b6e4a3df2dd4227661d58620c8",
+        "原件选页.jsonl": "c57c6be50dbcc81d8daa1aab62bc9e0d53347adc5e0574eb99d0e37c7505714f",
+        "既有同值.jsonl": "3dd8c9b29a109e76c296b27c790e7f4f9828792cb1b3d12822a131127ab28b4c",
+        "暂缓.jsonl": "1798805248432ce4e8dce06345a7e2b5cab85726365924f11485811749c5132f",
+        "查值复核.jsonl": "be34c7b34ebf9e149bc77ac938c36622d76878ff52b511665bc8e0278ed595cf"
+      },
+      "index": "025eac61259bcd8426c98ab42eb8738ca920fa054dfe2c15b2b202cec1f11f5b",
+      "hierarchy": "7b697d07661490439a6890fe15c2a366f3bf6dfb4ba4c3b621bbae133a9e83d5"
+    },
+    {
+      "group": 69,
+      "files": {
+        "分册对照.jsonl": "532d71adfa0d1deeb1a22e2a2927dd5dc889216b85afc318f64a839e30bfc8b0",
+        "原件选页.jsonl": "1e2000edfe3a51046cc9931af94ecd1f0eba19257afcdde92f879112171736d9",
+        "暂缓.jsonl": "2f5f86bca2918a5e16e042fe78787b9e47ca2bdf4bc42ead101af4cdeb7bef62",
+        "查值复核.jsonl": "d27a4d2c6fd5065e6dec202cd6d413adb59e7401ab78f78831e9fdfd31f1ae01"
+      },
+      "index": "976c1e2102469b9350b4d573d793bc1a25b686bd11b41301766cbf7662976401",
+      "hierarchy": "7a6cee421b84c5f9b12ff4d8cd8ff8e48652953de15f99c7a8b0acddb735f237"
+    },
+    {
+      "group": 70,
+      "files": {
+        "分册对照.jsonl": "1893ff6c37bf0b41f0ee2d6df04eb9916262835c0a2368304b1138a87658efef",
+        "原件选页.jsonl": "f058004443c3f057df766a280ca2301fc0d5cbd25d0f53d78e8143b03a6cb2b7",
+        "暂缓.jsonl": "e576ac09fb54af89d1a75ba5fd8b3303c4bbae612cf75f5ab0470c8b58a76ac4",
+        "查值复核.jsonl": "23031b1202eb979481b8296990302c69e1e4b326460c34a7b58a9af8316ea7c1"
+      },
+      "index": "44d7fddf6db9bf70abc585bc1d3a1193ebd9be8b4c4996527bb6fd4aed1eeace",
+      "hierarchy": "fe7a4e753ca1450275367d4cadeca75157bb3e320a7f17c72b0464d4ba95aad0"
+    },
+    {
+      "group": 74,
+      "files": {
+        "分册对照.jsonl": "db345ad5ab42d5edc15a156159e6abc214f393a82056a20f0e520958ee7850b7",
+        "原件选页.jsonl": "bb33c3a1402fd3c2f443c4d2af17bd83fd2014c54c10590090e9febd20e16e3a",
+        "暂缓.jsonl": "892b2eddde3175f9dee38bb7735add483ca929fe49d48033d2af62b330ede15b",
+        "查值复核.jsonl": "a6c6014d09f4ac52de12c9755c198870e321fe3c99883622beaae2c03f458b62",
+        "重复定位.jsonl": "8328038d043bebdd2d6afe825631b2cf585005151a0060e18abf3a10818e06bc"
+      },
+      "index": "3e6004157af2ec363d4de676a166c49d02b5df1862a5701e62876842fe21920b",
+      "hierarchy": "bb1a0d303412cdfdbf9e84957ae18b3918a728e02047c89e8ad830352a756ab2"
+    }
+  ]
+}
