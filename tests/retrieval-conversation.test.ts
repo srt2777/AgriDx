@@ -1565,3 +1565,48 @@ test('按故障表编号调出指定电子章节，不挪用印刷版次或跨�
     assert.ok(!retrieve(query, 3, machine).some(row => row.entryId === id), query);
   }
 });
+
+test('已核单页分项按型号、版次和问题取证，首保与定保不串用', async () => {
+  const options = { vectorRecall: false };
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '1020' };
+  const source = 'SRC-JD-1120-OML29423';
+  const genId = 'KB-JD-1020-239-FACT-002';
+  const query = '随车手册 OML29423 G3，发电机的电压和电流规格是多少？';
+  const card = retrieve(query, 5, machine, options).find(hit => hit.entryId === genId);
+  assert.ok(card, query);
+  assert.equal(card.sourceId, source);
+  assert.equal(card.applicability, 'matched');
+  assert.ok(card.text.includes('发电机 14 V、28 A'));
+  assert.match(card.locator!, /PDF物理第85页.*印刷页83/);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const request = '查阅手册条目 ' + genId + ' · ' + source;
+  const answer = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, genId);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  assert.ok(answer.choices[0].message.content.includes('发电机 14 V、28 A'));
+  const unrelated = await diagnose({ history: [user(request)], ...machine, model: '1026R', diagnosisMode: 'auto' });
+  assert.equal(unrelated.knowledgeSources.length, 0);
+  assert.ok(!unrelated.choices[0].message.content.includes('28 A'));
+  for (const q of [query.replace('G3', 'G5'), query.replace('OML29423', 'OML29424')]) {
+    assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId === genId));
+  }
+  const faultId = 'KB-JD-1020-196-CHECK-002';
+  const symptom = '随车手册 OML29423 G3，发动机老熄火，燃油滤清器堵塞是可能的原因吗？';
+  const cause = retrieve(symptom, 8, machine, options).find(hit => hit.entryId === faultId);
+  assert.ok(cause?.text.includes('原表可能原因：燃油滤清器堵塞'));
+  assert.ok(cause?.text.includes('原文处理方向：更换滤清器'));
+  assert.ok(!retrieve(symptom.replace('发动机老熄火', '没有发动机老熄火'), 8, machine, options).some(hit => hit.entryId === faultId));
+  const compact = { ...machine, model: '1023E' };
+  const tasks = [
+    ['KB-JD-1023E-136-CARE-002', '首 50 小时后，清洁变速箱吸油滤网'],
+    ['KB-JD-1023E-136-CARE-005', '每 50 小时，检查前桥油位'],
+  ];
+  for (const [id, point] of tasks) {
+    const res = retrieve('查阅 ' + id + '，随车手册 OMLVU25251 A4', 1, compact, options);
+    assert.equal(res[0]?.entryId, id);
+    assert.ok(res[0].text.includes(point));
+    assert.match(res[0].locator!, /PDF物理第46页/);
+  }
+});
