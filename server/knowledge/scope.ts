@@ -2011,7 +2011,11 @@ export function archiveApplicability(chunk: Omit<KnowledgeChunk, 'heading' | 'te
     if (publication) {
       const pattern = new RegExp(`\\b${escapeRegex(publication)}\\s*[,，(（-]?\\s*(?:ISSUE\\s+|EDITION\\s+|版次\\s*)?(${manualRevisionToken})(?![A-Z0-9])`, 'i');
       const issue = chunk.version?.match(pattern)?.[1].toUpperCase();
-      if (issue && scope.manualIssues.some(requested => requested !== issue)) return undefined;
+      // Two 3010 editions in the reviewed crosswalk record a full date
+      // instead of their printed issue code. Never reuse a date across books.
+      const coverCode = publication === 'OMR28874' && issue === '01JAN1961' ? 'A1'
+        : publication === 'OMR28875' && issue === '01SEP1960' ? 'I0' : undefined;
+      if (issue && scope.manualIssues.some(requested => requested !== issue && requested !== coverCode)) return undefined;
     }
   }
   if (scope.manualNumbers?.length && !scope.manualNumbers.every(number => publicationIdsIn(chunk.version ?? '').includes(number))) return undefined;

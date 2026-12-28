@@ -207,6 +207,7 @@ function indexChunk(chunk: KnowledgeChunk, deferReference: boolean): IndexedChun
     applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.requiresBrand,
       chunk.trialSample, chunk.spnFmiTable, Boolean(chunk.spnFmiTable && chunk.scopeBoundary?.includes('英文出口版')),
       Boolean(!chunk.engineModel && chunk.entryId?.includes('-SRI-P') && chunk.scopeBoundary?.includes('封面列 ')),
+      Boolean(chunk.scopeBoundary?.includes('非排放认证与 Tier 1/Stage I 认证发动机')),
       sriModelEngines(chunk), chunk.engineModel, chunk.requiredEngineSerialRange, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.maximumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
