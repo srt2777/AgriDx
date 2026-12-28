@@ -50,7 +50,8 @@ import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegrati
 import { identifyPlannerTopic, isPlannerTopic, plannerStepAliases } from './plannerPlans';
 import type { PlannerCheckpoint, PlannerCheckpointCommit } from '../memory/store';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { manualEntryViews, readPublication, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, unmatchedControllerReading, type KnowledgeChunk } from '../knowledge/retriever';
+import { causeRequest, matchesCause, printedGroup } from './printed-causes';
+import { manualEntryViews, printedCauseRows, readPublication, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, unmatchedControllerReading, type KnowledgeChunk } from '../knowledge/retriever';
 import { buildRoleFlow } from '../knowledge/roles';
 import { memoryPrompt, recentMessages } from '../memory/context';
 import type { LlmRouter } from '../llm/router';
@@ -476,6 +477,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // The assembled query starts with machine and condition fields. Keep
     // them intact when making the operator's literal reference explicit.
     const recordId = spokenEntryId(currentQuery);
+    const printed = canIntake && !skipRetrieval && !dependencies.retrieve && !request && !recordId &&
+      !engine?.question && !edition && !chart && !controller && !askFirst && !boltQuery && !fieldDanger(report)
+      ? causeRequest(currentQuery, scope) : undefined;
     const searchQuery = request?.fold ? evidenceQuery + ' 故障表 ' + request.subject :
       recordId ? evidenceQuery + ' 查阅 ' + recordId : evidenceQuery;
     const focusedField = report && scope.model && canIntake && !request && !edition && !chart &&
@@ -501,16 +505,21 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     let reads = 0;
     const lookup = (exact = false) => {
       reads++;
+      if (printed && exact) return search(searchQuery, Math.max(limit, SYMPTOM_LIMIT), scope,
+        { preferManualField: row => !!matchesCause(printed, row), vectorRecall: false });
       return search(searchQuery, limit, scope, exact ? { preferManualField: prefer, vectorRecall: false } :
         prefer ? { preferManualField: prefer } : undefined);
     };
     let tableHits: KnowledgeChunk[] | undefined;
-    if (request && !engine?.question && !dependencies.retrieve &&
+    let printedSection: ReturnType<typeof printedGroup>;
+    if ((request || printed) && !engine?.question && !dependencies.retrieve &&
         !scope.engineModel && !scope.faultCodes?.length && !requestedFaultCodes(query, []).length &&
         (!dependencies.prepareRetrieval || await dependencies.prepareFaultTables?.(signal))) {
       signal?.throwIfAborted();
       const keywords = lookup(true);
-      if (symptomGroup(request, keywords, resolveScope(query, scope))?.items.length) tableHits = keywords;
+      const resolved = resolveScope(query, scope);
+      if (printed) printedSection = printedGroup(printed, keywords, resolved, printedCauseRows());
+      if (printedSection || request && symptomGroup(request, keywords, resolved)?.items.length) tableHits = keywords;
     }
     if (dependencies.prepareRetrieval && !skipRetrieval && !tableHits) {
       await dependencies.prepareRetrieval(searchQuery, scope, signal);
@@ -522,7 +531,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const engineSet = engine?.question && !controller && !skipRetrieval
       ? engineGroup(lookupQuestion, found, resolveScope(query, scope)) : undefined;
     const group = request ? symptomGroup(request, found, resolveScope(query, scope)) : undefined;
-    const set = engineSet ?? (group && priorList ? selectShownItem(group, history.at(-2)!.content, position) : group);
+    const set = engineSet ?? printedSection ?? (group && priorList ? selectShownItem(group, history.at(-2)!.content, position) : group);
     // A top hit from a partial or conflicting set cannot represent a whole table or its nth item.
     const incomplete = engine?.question && !engineSet || request && !set && (!!priorList || !!request.ordinal || found.some(c => matchesSymptom(request, c)));
     const retrieved = incomplete ? [] : set ? set.items.map(item => item.chunk) : found.filter(c => !isEngineRow(c) || /KB-JD-OM[A-Z]+\d+-/i.test(currentQuery)).slice(0, config.topK);

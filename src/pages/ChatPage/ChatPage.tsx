@@ -609,6 +609,10 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     ? [chart.answerScope]
     : [...new Set(manuals.flatMap(source =>
       compactAnswerBoundaries(source.scopeBoundary ?? '', reply?.understanding ?? '')))];
+  // The row's original application condition remains in the visible
+  // answer. Keep the complete publication notes and evidence accessible.
+  const printedConditions = referenceList && manuals.length > 0 && !!reply?.understanding.includes('\n适用条件为') &&
+    manuals.every(source => source.entryId?.startsWith('TF1000-') && source.applicability === 'matched');
   const instructionsFirst = style === 'steps' || reply?.suggestions.some(step => step.priority === 0);
   const generalCauses = reply?.causes.every(cause => cause.basis === 'general_hypothesis');
   const steps = reply?.suggestions.length ? <section className="chat-steps mt-4">
@@ -650,7 +654,11 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
         ? <ul className="mt-2 list-disc space-y-1 pl-5">{reply.background?.map((item, index) =>
           <li key={index} className="whitespace-pre-wrap">{item.text}</li>)}</ul>
         : reply.background?.map((item, index) => <p key={index} className="mt-2 whitespace-pre-wrap">{item.text}</p>))}
-      {boundaries.length > 0 && <section className="chat-answer-conditions text-sm">
+      {printedConditions && boundaries.length > 0 && <details className="chat-answer-extra mt-3" open={style === 'conditions'}>
+        <summary>{t('手册版本与适用范围', 'Manual edition and scope')}</summary>
+        {boundaries.map(line => <p key={line} className="mt-2">{line}</p>)}
+      </details>}
+      {!printedConditions && boundaries.length > 0 && <section className="chat-answer-conditions text-sm">
         {style === 'conditions' && <h3 className="mb-1 font-semibold">{t('适用条件与例外', 'Conditions and exceptions')}</h3>}
         {boundaries.map(line => <p key={line} className="mt-1">{line}</p>)}
       </section>}

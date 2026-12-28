@@ -79,3 +79,14 @@ test('仅在同版手册增列具体机型且连续条件逐字一致时合并�
     assert.deepEqual(compactAnswerBoundaries(a + '\n' + other, ''), [a, other]);
   }
 });
+
+test('原表来源只折叠可逐字核对的重复范围，不吞掉另一配置或补充条件', async () => {
+  const { compactAnswerBoundaries } = await import('../src/features/chat/presentation');
+  const base = '原始配置；国四改款另核';
+  const models = '型号：LF804S、LF904S。';
+  const extra = '限机械换挡。';
+  const text = [base, '- ' + models, '- 仅适用：' + base + '。', base + '；' + extra].join('\n');
+  assert.deepEqual(compactAnswerBoundaries(text, '适用条件为' + extra), [models, base]);
+  assert.deepEqual(compactAnswerBoundaries(text, '限其他机型。'), [models, base, extra]);
+  assert.ok(compactAnswerBoundaries(text.replace('仅适用：', '仅适用：限双胎。'), '').join('').includes('限双胎。'));
+});

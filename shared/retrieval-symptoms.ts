@@ -24,6 +24,13 @@ export function isTableSource(chunk: KnowledgeChunk) {
   return chunk.sourceId === seriesFaultTable.source || chunk.sourceId === compactFaultTable.source;
 }
 
+/** Earlier imports store one row per printed cause without an ordinal.
+ * Include every row in this family, even a row held for review. The
+ * diagnostic reader must see the entire group before deciding to use it. */
+export function isPrintedCause(chunk: KnowledgeChunk) {
+  return /^TF1000-[A-Z0-9]+-\d{3}$/.test(chunk.entryId ?? '');
+}
+
 export function packFaultTables(data: Omit<RetrievalData, 'chunks'>, retrieval: string, rows: IndexedChunk[]): TableSnapshot {
   const { symptoms, entryComponents: all, editionComponents: editions } = data.retrievalOrganization;
   const entryComponents: Record<string, readonly string[]> = {};
@@ -52,8 +59,9 @@ export function readFaultTables(value: unknown, expected: GraphRevision, retriev
   }
   const chunks = data.rows.map(view => {
     const row = view?.chunk;
-    if (!row?.entryId || entries.has(row.entryId) || !isTableSource(row) || row.editionEvidence ||
-        !row.source || !row.text || !row.heading || !view.manualTopic || !view.haystack || !view.applicabilityKey) {
+    if (!row?.entryId || entries.has(row.entryId) || row.editionEvidence ||
+        !(isPrintedCause(row) && row.sourceId || isTableSource(row) && view.manualTopic) ||
+        !row.source || !row.text || !row.heading || !view.haystack || !view.applicabilityKey) {
       throw new Error('Invalid fault table row');
     }
     entries.add(row.entryId);

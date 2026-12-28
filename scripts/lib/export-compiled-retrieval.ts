@@ -1,4 +1,4 @@
-import { isTableSource, packFaultTables } from '../../shared/retrieval-symptoms';
+import { isPrintedCause, isTableSource, packFaultTables } from '../../shared/retrieval-symptoms';
 import { MANUAL_TOPIC } from '../../server/knowledge/manual-topic';
 import { selectionBand, indexedCell } from '../../server/knowledge/table-selection';
 import { publicationKey, publicationTerms } from '../../server/knowledge/publication-lookup';
@@ -159,9 +159,9 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     const intake = packIntake(data, digest, positions);
     // Copy the prepared rows, never generated answers. Keep the full reader
     // if a new edition would require alternative scope or provenance.
-    const tables = snapshot.chunks.filter(row => isTableSource(row) && MANUAL_TOPIC.test(row.text));
+    const tables = snapshot.chunks.filter(row => isPrintedCause(row) || isTableSource(row) && MANUAL_TOPIC.test(row.text));
     if (tables.length && !tables.some(row => row.editionEvidence) &&
-        !snapshot.chunks.some(row => row.editionEvidence?.some(isTableSource))) {
+        !snapshot.chunks.some(row => row.editionEvidence?.some(view => isTableSource(view) || isPrintedCause(view)))) {
       const bundle = packFaultTables(data, digest, tables.map(prepareChunk));
       intake.faultTables = { digest: emit(bundle), count: tables.length };
     }

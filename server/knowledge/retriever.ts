@@ -141,6 +141,14 @@ let seriesPendingPositions = new ScopePosting();
 let learningPositions: number[] = [];
 let generation = 0;
 let preparedSnapshot: RetrievalData | undefined;
+
+// Check the set of published IDs before a compact fault-table readout.
+// In particular, a top-k result cannot tell us whether another row was
+// excluded by applicability, review or ranking. Do not start a new read.
+export function printedCauseRows() {
+  if (!preparedSnapshot || preparedSnapshot !== peekRetrievalData()) return [];
+  return chunks.filter(row => row.entryId?.startsWith('TF1000-'));
+}
 let manualScopesByModel = new Map<string, KnowledgeChunk[]>();
 let manualSeriesScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();

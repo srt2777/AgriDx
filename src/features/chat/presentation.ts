@@ -36,7 +36,18 @@ export function compactLegacyGeneralSourceNote(note: string): string {
 export function compactAnswerBoundaries(scope: string, answer: string): string[] {
   const seen = new Set<string>();
   const result: string[] = [];
-  const lines = [...new Set(scope.split('\n').map(s => s.trim()).filter(Boolean))];
+  const raw = scope.split('\n').map(s => s.trim()).filter(Boolean);
+  // Imported fault tables repeat the same book restriction three times.
+  // Keep the model list, exceptions and any row-specific scope not already
+  // visible in the answer. Unrecognised templates are displayed in full.
+  const [base, models, qualified, complete] = raw;
+  if (raw.length === 4 && models.startsWith('- 型号：') && qualified === '- 仅适用：' + base + '。' &&
+      (complete === base || complete.startsWith(base + '；'))) {
+    const extra = complete.slice(base.length + 1);
+    const show = extra && !answer.split('\n').includes('适用条件为' + extra);
+    return [models.slice(2), base, ...(show ? [extra] : [])];
+  }
+  const lines = [...new Set(raw)];
   // Some table rows contain both the publication preamble and its
   // model-qualified form. Collapse only a verbatim, contiguous prefix,
   // preserving every later condition and the longer model list.

@@ -148,6 +148,12 @@ test('东方红同机型区分发动机无力与制动力不足，故障表只�
   assert.ok(cited.every(s => s.pages?.pdf === '64' && s.referenceVerification === 'verified'));
   assert.match(braking.diagnosticReply!.understanding, /停止危险作业.*\n+.*制动力不足.*\n.*原始配置/);
   assert.doesNotMatch(braking.choices[0].message.content, /转速也上不去|更换摩擦片|清洗制动泵|排出管内空气/);
+  const spoken = await diagnose({ machineType: '拖拉机', diagnosisMode: 'knowledge_only',
+    history: [{ role: 'user', content: '东方红LF804S，制动力不足，手册里列了哪些可能的原因？' }] });
+  assert.equal(spoken.coordination?.route, 'safe');
+  assert.deepEqual(spoken.diagnosticReply?.background, braking.diagnosticReply?.background);
+  assert.deepEqual(spoken.knowledgeSources.filter(s => s.usage === 'answer-evidence').map(s => s.entryId),
+    cited.map(s => s.entryId));
   const one = await ask('我想看看手册里写的 TF1000-YTOLF-010');
   assert.equal(one.coordination?.route, 'safe');
   assert.deepEqual(one.knowledgeSources.map(s => s.entryId), ['TF1000-YTOLF-010']);

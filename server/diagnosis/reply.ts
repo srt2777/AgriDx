@@ -353,17 +353,17 @@ function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: 
 /** Earlier table imports use one verified row per possible cause. Read
  * the matching original field, never the neighbouring intervention field.
  * These are excerpts, not an assertion that every cause has been found. */
-function printedBrakeCauses(input: DiagnosticReplyInput, exact: KnowledgeChunk[], subject: string) {
+function printedBrakeCauses(input: DiagnosticReplyInput, exact: KnowledgeChunk[]) {
   const { scope, coordination } = input;
   const question = input.currentQuery || input.query;
   if (!scope.model || !scope.brand || scope.engineModel || scope.faultCodes?.length ||
       coordination.route !== 'safe' || coordination.reason !== 'high_risk_restricted' ||
       assessSuggestedAction(question).restricted) return;
   const requested = spokenEntryId(question);
-  if (!requested && !/^(?:请问|我这台|这台车|我的车)?制动力不足(?:手册|说明书|故障表|原表)(?:里|上|中)?(?:写了|列了|列出|提到|说的)?(?:有|是|都有)?(?:哪些|什么|哪几种)(?:可能的?)?原因$/.test(subject)) return;
-  const rows = exact.filter(c => c.entryId?.startsWith('TF1000-') && (!requested || requested === c.entryId) &&
+  if (!requested?.startsWith('TF1000-')) return;
+  const rows = exact.filter(c => c.entryId === requested &&
     c.entryType === '维护/故障知识' && c.pages?.pdf && c.locator && c.sourceId && c.version && c.scopeBoundary &&
-    c.models?.includes(scope.model!) && c.retrieval?.recall !== 'vector' && !c.trialSample &&
+    c.models?.some(model => model.toUpperCase() === scope.model!.toUpperCase()) && c.retrieval?.recall !== 'vector' && !c.trialSample &&
     /^- 故障现象：制动力不足。?$/m.test(c.text) && coordination.candidates?.some(r =>
       r.entryId === c.entryId && r.sourceId === c.sourceId && !r.excluded && r.modelMatch === 'exact' &&
       r.sourceIndexed && r.referenceVerification === 'verified' && r.relevance.level === 'high'));
@@ -865,7 +865,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : '现有通识资料没有足够信息解释这个问题。请补充具体部件或工作场景。';
     return reply;
   }
-  const brakeTable = printedBrakeCauses(input, exact, specQuestion);
+  const brakeTable = printedBrakeCauses(input, exact);
   if (coordination.route === 'safe') {
     const system = brakeTable || brakeWord.test(query) ? '制动异常会影响安全停车' : /转向|方向盘/.test(query) ? '转向异常会影响车辆控制'
       : /水温|冷却|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'

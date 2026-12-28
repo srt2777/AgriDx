@@ -72,13 +72,19 @@ export function parseDiagnosticReply(value: unknown): DiagnosticReply | undefine
   if (!value.causes.every(cause => isRecord(cause) && text(cause.text) && texts(cause.evidenceIds) && oneOf(cause.basis, ['source_candidate', 'general_hypothesis']))
     || !value.suggestions.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds) && finite(item.priority) && oneOf(item.kind, ['observe', 'record', 'professional']))
     || !value.questions.every(item => isRecord(item) && text(item.text) && (item.options === undefined || texts(item.options, 8, 300)))) return undefined;
+  const background = value.background;
+  const table = value.supportLevel === 'reference_only' && Array.isArray(background) && background.length > 2;
   return {
     ...(typeof value.feedbackKey === 'string' && /^turn_[a-f0-9]{32}$/.test(value.feedbackKey)
       ? { feedbackKey: value.feedbackKey } : {}),
     ...(isAnswerStyle(value.answerStyle) ? { answerStyle: value.answerStyle } : {}),
     understanding: value.understanding, ...(text(value.topic, 220) ? { topic: value.topic } : {}), supportLevel: value.supportLevel, sourceNote: value.sourceNote,
-    ...(Array.isArray(value.background) && value.background.length <= 2 && value.background.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds))
-      ? { background: value.background.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds] })) } : {}),
+    // A cited table can have more than two rows. Preserve the same bounded
+    // list on first display, stream completion and history restoration.
+    ...(Array.isArray(background) && background.length <= (table ? 18 : 2) &&
+      background.every(item => isRecord(item) && text(item.text) && texts(item.evidenceIds) &&
+        (!table || item.evidenceIds.length > 0 && item.evidenceIds.every(id => id.trim())))
+      ? { background: background.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds] })) } : {}),
     causes: value.causes.map(item => ({ text: item.text, evidenceIds: [...item.evidenceIds], basis: item.basis })),
     suggestions: value.suggestions.map(item => ({ text: item.text, kind: item.kind, evidenceIds: [...item.evidenceIds], priority: item.priority })),
     questions: value.questions.map(item => ({ text: item.text, ...(item.options ? { options: [...item.options] } : {}) })),

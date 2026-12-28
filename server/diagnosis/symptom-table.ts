@@ -1,4 +1,5 @@
 import { seriesFaultTable as series, compactFaultTable as compact } from '../../shared/retrieval-symptoms';
+import { printedReadout } from './printed-causes';
 import { spokenTableTopic } from '../knowledge/operator-language';
 import { engineReadout } from './engine-inquiry';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
@@ -163,6 +164,7 @@ export function admissibleGroup(section: Section, routing: CoordinationDecision)
 }
 
 export function symptomReadout(section: Section, safety?: DiagnosticReply): DiagnosticReply {
+  if (section.group === 'PRINT') return printedReadout(section, safety);
   const { items, group, title, req: { book, model, explicit, ordinal } } = section;
   if (!items.length) return {
     topic: model + ' · ' + title, supportLevel: 'none', causes: [], suggestions: safety?.suggestions ?? [],

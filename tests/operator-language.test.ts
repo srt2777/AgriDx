@@ -334,3 +334,19 @@ test('同一句里说出自己机型和空载表现时命中同一故障表，�
     assert.notEqual(symptomRequest(text, context)?.subject, '空载能提升带载无力');
   }
 });
+
+test('查原表原因只移除匹配的车牌前缀，否定、加装、跨型号和维修请求不作同一条目', async () => {
+  const { causeRequest } = await import('../server/diagnosis/printed-causes');
+  const model = { brand: '东方红', model: 'lf804s' };
+  const label = '制动力不足';
+  const ask = '制动力不足，手册里列了哪些可能的原因？';
+  for (const form of [ask, '我这台' + ask, '东方红 LF804S，' + ask, '手册中制动力不足有哪些原因？']) {
+    assert.equal(causeRequest(form, model)?.subject, label);
+  }
+  for (const form of ['不是LF804S，' + ask, 'LF904S，' + ask, '国四改装的' + ask, '我把刹车改过了，' + ask,
+    label, ask + '要怎么调压', '正在下坡刹不住了，' + ask]) {
+    assert.notEqual(causeRequest(form, model)?.subject, label);
+  }
+  assert.equal(causeRequest(ask, { ...model, faultCodes: ['E08'] }), undefined);
+  assert.equal(causeRequest(ask, { brand: '中联', model: 'PL系列' }), undefined);
+});
