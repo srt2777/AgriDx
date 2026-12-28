@@ -451,7 +451,7 @@ def check_electronic_citation(source, locator, body):
     require(chapter.get('url') in links, 'entry.evidence', '电子手册章节或原文链接未登记', 'locator')
 
 
-RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:OMAL\d{6}-)?[A-Z]\d+|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR|COL1|COL5))?|P\d+-\d+)')
+RIM_ID = re.compile(r'KB-JD-6(?:(?:[MR]|MC-RC)-(?:(?:OMAL\d{6}|OMETN\d{5})-)?[A-Z]\d+|R-OMAL234(?:641|699|828)-07AUG2026|M-OMAL243(?:(?:692|722|731|767|791|816)-10JUL2026|842-30JUN2026|877-03JUL2026))-RIM-(?:FND-P\d+-\d+(?:-(?:POS|LDR|COL[1-6]|DIM|STOP[01]))?|P\d+-\d+(?:-(?:WIDE|KIT|BAN))?)')
 RIM_PAGE = re.compile(r'PDF物理第([1-9]\d*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*)页（([^（）]+)）')
 
 
@@ -613,6 +613,22 @@ def check_editions(entry, primary, sources, body):
         else:
             valid = all(url == root or url.startswith(root + '/') for url in links)
         require(valid, 'entry.evidence', f'分册章节链接不属于所引手册：{sid}', 'edition_evidence')
+
+
+_CARD_HEADER = re.compile(r'^##\s+([^\r\n]+)\r?\n', re.M)
+_CARD_BOUNDARY = re.compile(r'^##\s+', re.M)
+
+
+def card_sections(text):
+    """Match the original Markdown headings and stop at any next ## marker."""
+    position = 0
+    while match := _CARD_HEADER.search(text, position):
+        start = match.end()
+        boundary = _CARD_BOUNDARY.search(text, start)
+        position = boundary.start() if boundary else len(text)
+        # A malformed trailing heading is still a boundary. Never consume
+        # it as body text or change the offset used by evidence line numbers.
+        yield match[1], text[start:position], start
 
 
 class ArchiveAudit:
@@ -882,13 +898,13 @@ class ArchiveAudit:
             text = path.read_text('utf8')
             sections = {}
             offset = line = 0
-            for match in re.finditer(r'^##\s+([^\r\n]+)\r?\n(.*?)(?=^##\s+|\Z)', text, re.M | re.S):
-                key = match[1].split('｜')[0].strip()
+            for heading, body, start in card_sections(text):
+                key = heading.split('｜')[0].strip()
                 require(key not in sections, 'entry.section', f'Markdown标题键重复：{key}', 'heading')
-                body_start = match.start(2) + len(match[2]) - len(match[2].lstrip())
+                body_start = start + len(body) - len(body.lstrip())
                 line += text.count('\n', offset, body_start)
                 offset = body_start
-                sections[key] = {'heading': match[1].strip(), 'body': match[2].strip(), 'line': line}
+                sections[key] = {'heading': heading.strip(), 'body': body.strip(), 'line': line}
             self.documents[path] = sections
         return self.documents[path]
 

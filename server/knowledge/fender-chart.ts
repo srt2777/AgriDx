@@ -14,6 +14,29 @@ export const slotCode = /(?<![a-z0-9./+-])([a-e]-[12]-(?:out|in))(?![a-z0-9./+-]
 export const fenderHint = /前装载机(?:作业)?(?:能不能|可不可以|可以|能)用这|轮距(?:能不能|可不可以|可以|能)用(?:于)?前装载机|前装载机的?(?:推荐|轮距标记|作业范围|单星标记)|(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
 export const fenderModel = /^6\d{3}[mr]c?$/i;
 
+// An ordinal is a column, never a substitute for a row selector.
+// "IN" in a printed inch reading must not be taken as a direction.
+const otherSlot = /位置\s*(vi|iv|iii|ii|v|[二三四五六2-6])(?![a-z0-9])|第\s*([二三四五六2-6])\s*个?位置/i;
+const dimensions = /板宽(?:与|及|和)板长|板长(?:与|及|和)板宽|板型长宽|板的长宽/;
+const fieldCode = /(?<![a-z0-9./+-])([a-d][3-6]-[b-e][1-3]|in|out|ctr|tire|up|down)(?![a-z0-9./+-])/i;
+const byCode = /对应(?:的)?(?:哪些|哪几档|哪几个|多少)?(?:前)?轮距|反查(?:前)?轮距/;
+
+export function selectedFenderField(q: string) {
+  const match = otherSlot.exec(q);
+  const pair = dimensions.test(q);
+  if (!match && !pair) return;
+  const token = (match?.[1] ?? match?.[2] ?? '').toLowerCase();
+  const ordinal = ['ii', 'iii', 'iv', 'v', 'vi'].indexOf(token);
+  const index = ordinal >= 0 ? ordinal : token && '二三四五六'.includes(token)
+    ? '二三四五六'.indexOf(token) : Number(token) - 2;
+  const suffix = pair ? 'qd' : 'q' + (index + 2);
+  let text = q.replace(pair ? dimensions : otherSlot, ' ');
+  if (asksColumn.test(text.replace(/代码/g, '')) || /前装载机|调整/.test(text)) return;
+  const code = !pair && byCode.test(text) ? fieldCode.exec(text)?.[1] : undefined;
+  if (code) text = text.replace(fieldCode, ' ').replace(/哪些|哪几档|哪几个|反查/g, '');
+  return { text, suffix, code, reverse: code ? '挡泥' + '二三四五六'[index] + '位' + code : undefined };
+}
+
 export function fenderFields(text: string, model?: string) {
   let q = text.normalize('NFKC').toLowerCase();
   if (q.length > 1100 || !fenderHint.test(q)) return;
@@ -21,7 +44,9 @@ export function fenderFields(text: string, model?: string) {
     if (asksColumn.test(q)) return;
     q = q.replace(loaderQuestion, ' ');
   }
-  let code: string | undefined;
+  const field = selectedFenderField(q);
+  if (field) q = field.text;
+  let code: string | undefined = field?.code;
   if (firstSlot.test(q)) {
     q = q.replace(firstSlot, ' ');
     if (/转向(?:限位|止动)|位置|板宽|板长|板型|尺寸/.test(q)) return;
@@ -53,7 +78,7 @@ export function fenderFields(text: string, model?: string) {
   // conditions, added diagnoses, negative statements or adjustment requests.
   const rest = q.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|安装位置|位置|板长|板宽|板型|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
   if (rest || conflict || (code && (width || inch || !/轮距/.test(q)))) return;
-  return { named, book, issue, market, tyre, sri, width, inch, axle, category, style, code };
+  return { named, book, issue, market, tyre, sri, width, inch, axle, category, style, code, field };
 }
 
 export function fenderSubjects(text: string, model?: string) {
@@ -64,17 +89,17 @@ export function fenderSubjects(text: string, model?: string) {
   if (!book || !fenderBook.test(book) || !fields.issue || !tyre || !sri || (!width && !fields.code) ||
       !axle || axle === 'unconfirmed' || !category || !style) return keys;
   const group = category.startsWith('73') ? '73' : category;
-  keys.add('挡泥表型' + axle + style + group);
+  keys.add('挡泥表型' + axle + style + group + (fields.field?.suffix ?? ''));
   keys.add('挡泥胎号' + tyre + 's' + sri);
-  keys.add(fields.code ? '挡泥一位' + fields.code : '挡泥轮距' + width + (inch ? 'x' + inch : ''));
+  keys.add(fields.field?.reverse ?? (fields.code ? '挡泥一位' + fields.code : '挡泥轮距' + width + (inch ? 'x' + inch : '')));
   return keys;
 }
 
 export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
   if (groups?.length !== 3 || groups[0].length !== 1 || groups[1].length !== 1 ||
       !groups[0][0].startsWith('挡泥表型') || !groups[1][0].startsWith('挡泥胎号') ||
-      !groups[2].length || groups[2].length > 21 ||
-      !groups[2].every(t => /^挡泥(?:轮距\d{3,4}(?:x\d{2}(?:\.\d)?)?|一位[a-e]-[12]-(?:out|in)|五位[0-9]{1,3})$/i.test(t))) return;
+      !groups[2].length || groups[2].length > (/q[2-6d]$/.test(groups[0][0]) ? 49 : 21) ||
+      !groups[2].every(t => /^挡泥(?:轮距\d{3,4}(?:x\d{2}(?:\.\d)?)?|一位[a-e]-[12]-(?:out|in)|五位[0-9]{1,3}|[二三四五六]位(?:[a-d][3-6]-[b-e][1-3]|in|out|ctr|tire|up|down))$/i.test(t))) return;
   return groups[2].map(t => [groups[0][0], groups[1][0], t].join('＋'));
 }
 
@@ -84,6 +109,7 @@ export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
 export function fenderColumn(text: string) {
   if (loaderQuestion.test(text.normalize('NFKC'))) return 'loader';
   if (firstSlot.test(text.normalize('NFKC'))) return 'first';
+  if (otherSlot.test(text.normalize('NFKC')) || dimensions.test(text)) return 'detail';
   const stop = /转向(?:限位|止动)/.test(text);
   const position = /位置|板宽|板长|板型|代码|[挡档]泥[板瓦]的?尺寸/.test(text);
   return stop ? position ? 'both' : 'stop' : 'position';

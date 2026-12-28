@@ -1970,3 +1970,80 @@ test('转向灯供电条件能查阅原页并保留相邻操作，不套用其�
     assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
   }
 });
+
+test('挡泥板各列按原表单列，方向代码与英寸标记保留各自含义', async () => {
+  const early = '约翰迪尔 6140R，随车手册 OMAL211531 L3，前胎 13.6R28，挡泥板，';
+  const plate = '约翰迪尔 6105M，随车手册 OMAL213126 L5，两段式前桥 730，随动式挡泥板，前胎 11.2R28，SRI 575，';
+  const later = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，前胎 10.5/80-18-R4，SRI 425，固定式挡泥板，';
+  const second = early + '前轮距 1714 mm，位置 Ⅱ 代码是什么？';
+  const reverse = later + '位置 V 代码 IN 对应哪些前轮距？';
+  const cases = [
+    [second, '6140R', 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-001-COL2', 'D3-E1', '1714 mm'],
+    [early + '第2个位置 代码 D3-E1 对应哪些前轮距？', '6140R', 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-001-COL2', 'D3-E1', '1818 mm'],
+    [plate + '前轮距 1524 mm，板宽与板长是多少？', '6105M', 'KB-JD-6M-OMAL213126-L5-RIM-FND-P216-001-DIM', '370 mm', '1280 mm'],
+    [later + '前轮距 176 cm（69.2 in.），位置 V 代码是什么？', '6110R', 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001-COL5', '代码为 IN', '69.2 in.'],
+    [reverse, '6110R', 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001-COL5', '代码为 IN', '176 cm'],
+  ] as const;
+  for (const [q, model, id, value, detail] of cases) {
+    const hits = retrieve(q, 5, { machineType: '拖拉机', brand: '约翰迪尔', model }, { vectorRecall: false });
+    assert.deepEqual(hits.map(row => row.entryId), [id], q);
+    assert.ok(hits[0].text.includes(value) && hits[0].text.includes(detail));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(second)], diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, cases[0][2]);
+  assert.match(answer.diagnosticReply?.understanding ?? '', /D3-E1.*1714 mm/);
+  for (const q of [second.replace('1714', '1715'), second.replace('L3', 'K1'),
+    second + '还有位置 III', second + '调整', early + '位置 II 代码 D3-E1 对应哪些前轮距？前轮距 1714 mm']) {
+    const bad = retrieve(q, 5, { machineType: '拖拉机', brand: '约翰迪尔', model: '6140R' }, { vectorRecall: false });
+    assert.ok(!bad.some(row => row.entryId === cases[0][2]), q);
+  }
+});
+
+test('机具后部拖地与升起时上翘分开查阅，保留 5085M 的印次、范围和悬挂条件', async () => {
+  const machine = { brand: '约翰迪尔', model: '5085M', machineType: '拖拉机' };
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const sourceId = 'SRC-JD-5085M-5100M-5100MH-5115M-5115ML-OMSU30108';
+  for (const [suffix, claim] of [['004', '机具后部拖地——用 B 或 C 孔'], ['003', '机具后部升起时上翘过多——用 A 或 B 孔']]) {
+    const id = 'KB-JD-5085M-186-CLAUSE-' + suffix;
+    const query = '查阅手册条目 ' + id + ' · ' + sourceId;
+    const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+    const line = answer.choices[0].message.content;
+    assert.ok(line.split('\n')[0].includes(claim));
+    assert.match(line, /北美版 OMSU30108 H5，IT4/);
+    assert.match(line, /PDF物理第148页/);
+    assert.match(line, /较低孔位时可提升的机具重量略有减少/);
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, sourceId);
+    assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+    for (const [model, question] of [['5085E', query], ['5085M', query.replace('30108', '30109')]]) {
+      const other = await service({ history: [user(question)], ...machine, model, diagnosisMode: 'auto' });
+      assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+    }
+  }
+});
+
+test('SCV 单作用油缸的接头查阅保留原项号、配置、警告与原文页号', async () => {
+  const machine = { brand: '约翰迪尔', model: '6145R', machineType: '拖拉机' };
+  const id = 'KB-JD-6145R-6155R-6175R-6195R-6215R-409-ACTION-003';
+  const source = 'SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+  const content = answer.choices[0].message.content;
+  assert.match(content.split('\n')[0], /第5项：若单作用油缸连接至 SCV，将软管插入伸出侧（F）/);
+  assert.match(content, /若软管连接反向/);
+  assert.match(content, /OMAL225936 L1/);
+  assert.match(content, /PDF物理第321页/);
+  assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  const other = await service({ history: [user(query)], ...machine, model: '6145M', diagnosisMode: 'auto' });
+  assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+});

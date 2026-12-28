@@ -4830,6 +4830,27 @@
       "base": "4.1.543",
       "version": "4.1.544",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-fender-columns-20261228",
+      "kind": "knowledge",
+      "base": "4.1.544",
+      "version": "4.1.545",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-handbook-findings-20261228",
+      "kind": "knowledge",
+      "base": "4.1.545",
+      "version": "4.1.546",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-sequenced-actions-20261228",
+      "kind": "knowledge",
+      "base": "4.1.546",
+      "version": "4.1.547",
+      "date": "2026-12-28"
     }
   ]
 }

@@ -1,7 +1,7 @@
 /// <reference types="node" />
 import { changesMachine } from '../../shared/machine-change';
 import { deviceChangeNotice } from '../../server/diagnosis/field-observations';
-import { catalogJsonParts } from '../../shared/catalog-json';
+import { catalogResponse } from './catalog-response';
 import { relationJsonChunks } from '../../shared/relation-json';
 import { readPreviewAiStatus } from './ai-gateway';
 import { recordQuestion } from './telemetry';
@@ -35,19 +35,6 @@ function initialize() {
 }
 const json = (payload: unknown, status = 200) => Response.json(payload, { status });
 const refreshRequired = () => json({ error: '知识库已有新版本，请刷新页面后重新提问。', code: 'knowledge_version_changed' }, 409);
-
-// Every selection shares the immutable brand tree of its snapshot. Keep its UTF-8
-// bytes once, keyed by that tree so a reloaded snapshot always gets fresh data.
-const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Blob>();
-
-function catalogResponse(catalog: KnowledgeCatalog): Response {
-  let tree = encodedBrandTrees.get(catalog.brands);
-  if (!tree) {
-    tree = new Blob([JSON.stringify(catalog.brands)]);
-    encodedBrandTrees.set(catalog.brands, tree);
-  }
-  return new Response(new Blob(catalogJsonParts(catalog, tree), { type: 'application/json' }));
-}
 
 /** Reuse the actual catalog and local RAG without sending preview traffic to production. */
 async function dispatchPreviewFetch(input: string, options: RequestInit = {}): Promise<Response> {

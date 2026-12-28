@@ -116,7 +116,7 @@ export function fenderMiss(query: string, model?: string) {
   if (fields?.category === '755' && fields.style === 'p' && /^OMAL22596[069]$/.test(fields.book ?? '')) {
     return '这册 755 表的标题写随动式，列头却写固定式。需先核对原厂勘误。';
   }
-  if (fields?.code) return '当前条件下没有唯一的反查结果。请改用同一行的厘米和英寸轮距查位置 I，不要按相邻行调整。';
+  if (fields?.code) return '当前条件下没有唯一的反查结果。请改用同一行的厘米和英寸轮距查指定位置，不要按相邻行调整。';
   return fields?.inch ? '没有完全匹配的已核验行。请核对前桥型号、挡泥板型式和胎侧完整标记。'
     : '仅凭这组条件还不能确定表中哪一行。请核对册号、印次和胎侧后缀，再补上同一行的英寸数。';
 }

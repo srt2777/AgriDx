@@ -28,17 +28,28 @@ export function catalogComparator(expected, label) {
   return { write, finish };
 }
 
-export async function assertCatalogBody(response, expected, label) {
+let spare;
+export async function assertCatalogBody(response, expected, label, local = false) {
   assert.equal(response.status, 200, label);
   assert.match(response.headers.get('content-type') ?? '', /^application\/json\b/, label);
   assert.ok(response.body, label);
   const compare = catalogComparator(expected, label);
-  const reader = response.body.getReader();
+  // The catalogue endpoint supports a caller-owned byte buffer. Keeping
+  // one backing store per live stream avoids allocating the entire brand
+  // tree again for every request. Transferred GETs still use the default
+  // reader because MessagePort streams do not preserve BYOB mode.
+  const reader = local ? response.body.getReader({ mode: 'byob' }) : response.body.getReader();
+  let target = local ? spare ?? new Uint8Array(1024 * 1024) : undefined;
+  if (local) spare = undefined;
   try {
     for (;;) {
-      const { done, value } = await reader.read();
-      if (done) break;
+      const { done, value } = target ? await reader.read(target) : await reader.read();
+      if (done) {
+        if (target && value?.buffer.byteLength === 1024 * 1024) spare = new Uint8Array(value.buffer);
+        break;
+      }
       compare.write(value);
+      if (target) target = new Uint8Array(value.buffer);
     }
     compare.finish();
   } finally {
@@ -104,15 +115,24 @@ export function previewRuntime(api) {
     const result = await previewFetch({ verifyCatalog: true, url, expected });
     assert.equal(result.status, 204);
   }
-  return { previewFetch, verifyCatalog, close: () => worker.terminate() };
+  async function verifyChat(requests) {
+    const result = await previewFetch({ verifyChat: true, requests });
+    assert.equal(result.status, 200);
+    return result.json();
+  }
+  return { previewFetch, verifyCatalog, verifyChat, close: () => worker.terminate() };
 }
 
 if (parentPort && workerData?.api) {
   const { previewFetch } = await import(workerData.api);
   const load = connect(parentPort, async (input, ...args) => {
+    if (input?.verifyChat === true) {
+      const { verifyBrowserChat } = await import('./preview-chat.ts');
+      return Response.json(await verifyBrowserChat(previewFetch, input.requests));
+    }
     if (input?.verifyCatalog === true) {
       const actual = await previewFetch(input.url);
-      await assertCatalogBody(actual, input.expected, 'preview ' + input.url);
+      await assertCatalogBody(actual, input.expected, 'preview ' + input.url, true);
       return new Response(null, { status: 204 });
     }
     return previewFetch(input, ...args);

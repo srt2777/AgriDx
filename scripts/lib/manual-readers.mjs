@@ -88,9 +88,10 @@ export const manualReaders = Object.freeze([
 // Keep the second data set out of the manual readers' process. Members share
 // the fixture in tests/helpers/read-only-archive.ts and never mutate it.
 export const batchReaders = Object.freeze([
+  // Inspect the browser build before the long-lived retrieval data is loaded.
+  'fault-collection.test.ts',
   'knowledge-entry-roles-20261021.test.ts',
   'common-knowledge.test.ts',
-  'fault-collection.test.ts',
   'knowledge-continuation-20261016.test.ts',
   'knowledge-expansion-2000.test.ts',
   'knowledge-mahindra-20261018.test.ts',
@@ -173,4 +174,14 @@ export const calculationReaders = Object.freeze([
   'workbench-comparison.test.ts',
   'workbench-data.test.ts',
   'world-navigation.test.ts',
+]);
+
+// Ordered in their own process. A failed AGROVOC reload restores its
+// fixture before retrieval rechecks invalidation. Only then do the HTTP
+// tests start their independent servers. The temporary store closes last.
+export const sessionReaders = Object.freeze([
+  'knowledge-agrovoc-20261029.test.ts',
+  'retrieval-metadata.test.ts',
+  'chat-api.test.ts',
+  'memory-api.test.ts',
 ]);

@@ -17,7 +17,7 @@ export function createKnowledgeSnapshot(root = rootDir) {
     if (boundary.startsWith(`..${path.sep}`) || boundary === '..' || path.isAbsolute(boundary)) {
       throw new Error(`Knowledge snapshot escapes the checkout: ${relative}`);
     }
-    return readFileSync(file).toString('utf8');
+    return readFileSync(file, 'utf8');
   };
   const add = (relative) => {
     snapshot[`/${relative.replace(/\\/g, '/')}`] = read(relative);
@@ -104,7 +104,9 @@ export function knowledgeSnapshotPlugin(snapshot, { compiled = false } = {}) {
         const parts = compiled ? [] : partitionKnowledgeSnapshot(snapshot);
         const assets = parts.map((part, index) => this.emitFile({
           type: 'asset', name: parts.length === 1 ? 'knowledge-snapshot.bin' : `knowledge-snapshot-${index + 1}.bin`,
-          source: gzipSync(JSON.stringify(part)),
+          // This fallback is used only by the raw snapshot reader. Compiled
+          // production assets have a separate, content-addressed encoder.
+          source: gzipSync(JSON.stringify(part), { level: 1 }),
         }));
         const urls = assets.map(asset => `import.meta.ROLLUP_FILE_URL_${asset}`).join(',');
         const runtime = path.join(rootDir, 'src/dev-preview/filesystem.mjs').replaceAll('\\', '/');
