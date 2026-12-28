@@ -2094,3 +2094,25 @@ test('北美 IT4 的 5085M 能查到后 SCV 伸缩软管对应接头和同段检
   const other = await service({ history: [user(query)], ...machine, model: '5085E', diagnosisMode: 'auto' });
   assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
 });
+
+test('6145R 的 CommandPRO 图示标号可双向查询且不跨版本或改作维修指令', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6145R' };
+  const id = 'KB-JD-6145R-6155R-6175R-6195R-6215R-110-LEGEND-P65-Q';
+  const prefix = '随车手册 OMAL225936 L1，';
+  const forward = prefix + 'PDF 物理第 65 页图中 Q 指什么？';
+  const lookup = (text: string, model = machine.model) =>
+    retrieve(text, 4, { ...machine, model }, { vectorRecall: false }).some(hit => hit.entryId === id);
+  assert.ok(lookup(forward));
+  assert.ok(lookup(prefix + '印刷第 30-4 页图中“最高行驶速度调节轮”是哪个标号？'));
+  assert.ok(!lookup(forward.replace('L1', 'L2')));
+  assert.ok(!lookup(forward.replace('65', '64')));
+  assert.ok(!lookup(forward, '6145M'));
+  assert.ok(!lookup(forward + '还能怎么拆？'));
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await service({ history: [user(forward)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /标记 Q 指“最高行驶速度调节轮”/);
+  assert.match(answer.choices[0].message.content, /OMAL225936 L1/);
+});
