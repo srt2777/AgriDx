@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
+import { readOnlyArchive } from './helpers/read-only-archive';
 import { rawArchiveRows } from './helpers/raw-archive-rows';
 import { test } from 'node:test';
-import { ENTRY_ROLES, entryRoleSchemaError, loadArchive, type ArchiveEntry } from '../server/knowledge/archive';
+import { ENTRY_ROLES, entryRoleSchemaError, type ArchiveEntry } from '../server/knowledge/archive';
 
 const base: ArchiveEntry = {
   entry_id: 'TEST-1', source_id: 'SRC-TEST-1', brand: '测试', model: 'M1', title: '测试', knowledge_path: 'x.md',
@@ -15,7 +16,7 @@ test('角色/风险字段为可选：现有条目全部通过且原索引仍可�
     assert.equal(entryRoleSchemaError(entry), undefined, entry.entry_id);
     count++;
   }
-  assert.equal(loadArchive(undefined, { configureModels: false }).chunks.length, count);
+  assert.equal(readOnlyArchive().length, count);
 });
 
 test('角色/风险字段结构与校验工具一致', () => {
