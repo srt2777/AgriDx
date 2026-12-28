@@ -2116,3 +2116,26 @@ test('6145R 的 CommandPRO 图示标号可双向查询且不跨版本或改作�
   assert.match(answer.choices[0].message.content, /标记 Q 指“最高行驶速度调节轮”/);
   assert.match(answer.choices[0].message.content, /OMAL225936 L1/);
 });
+
+test('东方红 LF 的驾驶室工作灯查阅保留总开关联锁、印刷页和完整机型', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const id = 'KB-YTO-LF-1701-P21-006';
+  const source = 'SRC-YTO-LF-MANUAL';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  for (const model of ['LF804S', 'LF904S', 'LF954S', 'LF804-C', 'LF1004S']) {
+    const answer = await service({ history: [user(query)], machineType: '拖拉机',
+      brand: '东方红', model, diagnosisMode: 'auto' });
+    if (model === 'LF804-C' || model === 'LF1004S') {
+      assert.equal(answer.knowledgeSources.length, 0);
+      continue;
+    }
+    const content = answer.choices[0].message.content;
+    assert.match(content, /灯光总开关在 2 位.*工作灯开关 1 位接通后工作灯/);
+    assert.match(content, /2017-01.*PDF物理第21页，印刷第15页/);
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.equal(answer.knowledgeSources[0]?.sourceId, source);
+    assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  }
+});
