@@ -27,6 +27,7 @@ const parameterReview = JSON.parse(readFileSync(new URL('./historical-tractor-pa
 };
 // Replay the later specification page notes before the speed-table notes.
 const specifications = JSON.parse(readFileSync(new URL('./historical-jd-specifications-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
+const instruments = JSON.parse(readFileSync(new URL('./historical-yto-instruments-20261228.json', import.meta.url), 'utf8')) as typeof parameterReview;
 const sha = (text: string) => createHash('sha256').update(text).digest('hex');
 
 function restoreRecord(current: string, revision: Revision, id: string): string {
@@ -43,7 +44,7 @@ function restoreRecord(current: string, revision: Revision, id: string): string 
 function restoreReviewedFile(file: string, text: string, records: Record<string, Revision>): string {
   let pattern = /^## ([^｜\n]+)｜[\s\S]*?(?=^## |(?![\s\S]))/gm;
   if (file.endsWith('entries.jsonl')) pattern = /^\{[ \t]*"entry_id":[ \t]*"([^"\n]+)"[^\n]*$/gm;
-  if (file.endsWith('sources.json')) pattern = /^ {2}\{\n {4}"source_id": "([^"\n]+)",[\s\S]*?^ {2}\}/gm;
+  if (file.endsWith('sources.json')) pattern = /^ {2}\{\n(?: {4}[^\n]*\n)*? {4}"source_id": "([^"\n]+)",?[\s\S]*?^ {2}\}/gm;
   if (file.endsWith('hierarchy.json')) pattern = /^ {4}\{\n {6}"entry_id": "([^"\n]+)",[\s\S]*?^ {4}\}/gm;
   const seen = new Set<string>();
   const original = text.replace(pattern, (record: string, id: string) => {
@@ -70,6 +71,7 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/sources.json')) {
+    if (text.includes(instruments.marker)) text = restoreReviewedFile(path, text, instruments.records);
     if (text.includes(specifications.marker)) text = restoreReviewedFile(path, text, specifications.records);
     if (text.includes(parameterReview.marker)) text = restoreReviewedFile(path, text, parameterReview.records);
     const kubotaM5 = /^ {2}\{\n {4}"source_id": "SRC-KB-M5-3B79199724",[\s\S]*?^ {2}\}/m;
