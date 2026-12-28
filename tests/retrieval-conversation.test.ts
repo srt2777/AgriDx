@@ -1688,3 +1688,33 @@ test('手册文字标记区分印刷页和 PDF 物理页，查名称、反查标
   assert.ok(seven(q)?.text.includes('挡泥板开关仅限配备后挡泥板加长件的机型'));
   assert.ok(!seven(q.replace('080001', '079999')));
 });
+
+test('1020 冒白烟保留可能原因，2305 灯泡工序按指定步骤给出原页和警示', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '1020' };
+  const options = { vectorRecall: false };
+  const q = '随车手册 OML29423 G3，排气冒白烟，发动机冷机是可能的原因吗？';
+  const fuel = 'KB-JD-1020-201-PATH-002';
+  const smoke = retrieve(q, 8, machine, options).find(hit => hit.entryId === fuel);
+  assert.ok(smoke?.text.includes('原表可能原因：发动机冷机'));
+  assert.match(smoke?.locator ?? '', /PDF物理第76页/);
+  assert.ok(!retrieve(q.replace('G3', 'G5'), 8, machine, options).some(hit => hit.entryId === fuel));
+  const id = 'KB-JD-2305-191-STEP-004';
+  const manual = '随车手册 OMLVU23228 B0，';
+  const exact = manual + '更换前照灯灯泡第4步怎么取下灯泡？';
+  const lookup = (question: string) => retrieve(question, 8, { ...machine, model: '2305' }, options);
+  const step = lookup(exact).find(hit => hit.entryId === id);
+  assert.ok(step?.text.includes('向内推灯泡并逆时针旋转以取下灯泡'));
+  assert.ok(step?.text.includes('勿用裸手触摸玻璃前照灯灯泡'));
+  assert.ok(!lookup(exact.replace('第4步', '第5步')).some(hit => hit.entryId === id));
+  assert.ok(!lookup(manual + '前照灯不亮').some(hit => hit.entryId === id));
+  const request = '查阅手册条目 ' + id + ' · SRC-JD-2305-OMLVU23228';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(request)], ...machine, model: '2305', diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /逆时针旋转以取下灯泡/);
+  assert.match(answer.choices[0].message.content, /勿用裸手触摸/);
+  const miss = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!miss.knowledgeSources.some(hit => hit.entryId === id));
+});
