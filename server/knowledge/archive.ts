@@ -1,7 +1,7 @@
 import { wheelLinks } from './electronic-width';
 import { electronicCodeManual } from './controller-details';
 import { validManualIssue } from './manual-issue';
-import { hasFailedVerification, inconsistentManualTorque } from '../../shared/evidence-review';
+import { hasFailedVerification, inconsistentManualQuantity, inconsistentManualTorque } from '../../shared/evidence-review';
 import fs from 'node:fs';
 import { isRimTreadEntry, rimPageParts } from './rim-tread';
 import { parsePages } from './pages';
@@ -409,8 +409,8 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     // Keep historical approval records and the original text intact.
     // Fail closed on large paired-unit discrepancies in the reviewed set.
     status: entry.knowledge_path.includes('/20261203-第二批/') &&
-        !hasFailedVerification(entry.status) && inconsistentManualTorque(text)
-      ? '扭矩双单位核验失败。已暂停作为作答依据，须查阅原厂更正或适用原件。' : entry.status,
+        !hasFailedVerification(entry.status) && (inconsistentManualTorque(text) || inconsistentManualQuantity(text))
+      ? '手册双单位核验失败。已暂停作为作答依据，须查阅原厂更正或适用原件。' : entry.status,
     entryType: entry.entry_type,
     sourceTitle: source.title,
     sourceDocumentType: source.document_type,

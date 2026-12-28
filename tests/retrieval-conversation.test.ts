@@ -1950,3 +1950,23 @@ test('2955 灯泡分项按序号、版次和来源查阅，8RX 的冲突扭矩�
     { ...machine, model: '8RX 310' }, options);
   assert.ok(!conflict.some(row => row.entryId === 'KB-JD-8RX-189'));
 });
+
+test('转向灯供电条件能查阅原页并保留相邻操作，不套用其他机型', async () => {
+  const machine = { brand: '约翰迪尔', model: '1023E', machineType: '拖拉机' };
+  const id = 'KB-JD-1023E-080-POINT-001';
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const query = '查阅手册条目 ' + id + ' · SRC-JD-1023E-OMLVU25251';
+  const answer = await service({ history: [user(query)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  assert.match(answer.choices[0].message.content, /转向信号开关仅在点火钥匙开关处于 ON 位置时工作/);
+  assert.match(answer.choices[0].message.content, /居中位置（C）关闭灯光/);
+  assert.match(answer.choices[0].message.content, /OMLVU25251 A4/);
+  assert.match(answer.choices[0].message.content, /PDF物理第25页/);
+  for (const [model, question] of [['1025R', query], ['1023E', query.replace('25251', '25250')]] as const) {
+    const other = await service({ history: [user(question)], ...machine, model, diagnosisMode: 'auto' });
+    assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+  }
+});
