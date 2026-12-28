@@ -356,16 +356,23 @@ MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]
 def verified_controller_chapter(view, entry, source, codes):
     book = view.get('required_manual_number')
     position = re.fullmatch(r'电子手册第 [1-9][0-9]* 节，([A-Z0-9]+),([A-Z0-9]+) -19-([0-9]{2}[A-Z]{3}[0-9]{2})-([1-9][0-9]*)/([1-9][0-9]*)，网页 ([1-9][0-9]*)，表 [1-9][0-9]*，第 [1-9][0-9]* 行', view.get('locator', ''))
-    if not position or book not in ('OMAL152775', 'OMAL152844', 'OMAL152760', 'OMAL161979', 'OMAL162071'):
+    if not position or book not in ('OMAL152775', 'OMAL152844', 'OMAL152760', 'OMAL161979', 'OMAL162071',
+                                 'OMAR232106', 'OMAR224650', 'OMAR283044'):
         return False
     root = 'https://manuals.deere.com/omview/' + book + '_19'
     url = f'{root}/{position[1]}_{position[2]}_19_{position[3]}_{position[6]}.htm'
-    return (re.match(r'^KB-JD-OMAL[0-9]{6}-OMV-DC-', entry['entry_id']) and source.get('brand') == '约翰迪尔' and
+    if book.startswith('OMAL'):
+        if len(codes) != 1 or not re.match(r'^KB-JD-OMAL[0-9]{6}-OMV-DC-', entry['entry_id']):
+            return False
+    elif not entry['entry_id'].startswith('KB-JD-' + book + '-OMV-DC-'):
+        return False
+    return (source.get('brand') == '约翰迪尔' and
             source['source_id'] == 'SRC-JD-' + book + '-19-OMVIEW' and source.get('url') == root and
             source.get('verified_html_chapters', {}).get(view['locator'], {}).get('url') == url and
             not any(field in source for field in ('manual_pdf_pages', 'pdf_pages', 'required_manual_issue', 'required_market')) and
             not view.get('required_manual_issue') and not view.get('required_market') and not source.get('allow_reference_without_machine_serial') and
-            int(position[4]) <= int(position[5]) and len(codes) == 1 and re.fullmatch(r'[A-Z]{3} [0-9]{6}\.[0-9]{2}', codes[0]))
+            int(position[4]) <= int(position[5]) and
+            all(re.fullmatch(r'[A-Z]{3} [0-9]{6}\.[0-9]{2}', code) for code in codes))
 
 
 def check_controller_row(view, entry, source, body):
@@ -391,7 +398,9 @@ def check_controller_row(view, entry, source, body):
     fields = [line for line in body.splitlines() if re.match(r'^[-*]\s+(?:诊断)?故障码[：:]', line)]
     points = [line.removeprefix('- 手册要点：') for line in body.splitlines() if line.startswith('- 手册要点：')]
     require(fields == ['- 故障码：' + printed] and len(points) == 1 and points[0].startswith((printed if len(codes) == 1 else '本栏各码') + ' 对应“') and
-            (not digital or re.search(r'”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。', points[0])) and
+            (not digital or (re.search(r'”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。', points[0])
+                             if view['required_manual_number'].startswith('OMAL') else
+                             points[0].endswith('仅解释本册原表，不凭报码确诊。'))) and
             (entry is view or view.get('summary') == points[0]),
             'entry.evidence', '控制器的故障码、手册要点和分册证据须逐项相同', key)
 

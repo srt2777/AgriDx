@@ -4634,6 +4634,13 @@
       "base": "4.1.515",
       "version": "4.1.516",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-deere-7x20-9x30-code-tables-20261228",
+      "kind": "knowledge",
+      "base": "4.1.516",
+      "version": "4.1.517",
+      "date": "2026-12-28"
     }
   ]
 }

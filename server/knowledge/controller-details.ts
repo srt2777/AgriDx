@@ -92,5 +92,5 @@ export function controllerDetailAnswer(raw: string, code: string, previous?: str
 }
 
 export function electronicCodeManual(manual?: string): boolean {
-  return !!manual && /^(?:OMAL152775|OMAL152844|OMAL152760|OMAL161979|OMAL162071)$/.test(manual);
+  return !!manual && /^(?:OMAL152775|OMAL152844|OMAL152760|OMAL161979|OMAL162071|OMAR232106|OMAR224650|OMAR283044)$/.test(manual);
 }

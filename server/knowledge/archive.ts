@@ -282,9 +282,13 @@ function verifiedControllerChapter(entry: ArchiveEntry, source: ArchiveSource, c
       source.url !== 'https://manuals.deere.com/omview/' + book + '_19' || source.brand !== '约翰迪尔' ||
       source.manual_pdf_pages !== undefined || source.pdf_pages !== undefined || entry.required_manual_issue ||
       entry.required_market || source.required_market || source.required_manual_issue || source.allow_reference_without_machine_serial ||
-      !/^KB-JD-OMAL\d{6}-OMV-DC-/.test(entry.entry_id) || !isControllerCell(codes) ||
-      codes.length !== 1 || !/^[A-Z]{3} \d{6}\.\d{2}$/.test(codes[0]) ||
-      !point || !/”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。/.test(point)) return false;
+      !/^KB-JD-OM(?:AL|AR)\d{6}-OMV-DC-/.test(entry.entry_id) || !isControllerCell(codes) ||
+      !codes.every(code => /^[A-Z]{3} \d{6}\.\d{2}$/.test(code)) || !point) return false;
+  if (book.startsWith('OMAL')) {
+    if (codes.length !== 1 || !entry.entry_id.startsWith('KB-JD-OMAL') ||
+        !/”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。/.test(point)) return false;
+  } else if (!entry.entry_id.startsWith('KB-JD-' + book + '-OMV-DC-') ||
+      !point.endsWith('仅解释本册原表，不凭报码确诊。')) return false;
   const position = /^电子手册第 [1-9]\d* 节，([A-Z0-9]+),([A-Z0-9]+) -19-(\d{2}[A-Z]{3}\d{2})-([1-9]\d*)\/([1-9]\d*)，网页 ([1-9]\d*)，表 [1-9]\d*，第 [1-9]\d* 行$/.exec(entry.locator);
   return !!position && Number(position[4]) <= Number(position[5]) &&
     chapter.url === source.url + '/' + position[1] + '_' + position[2] + '_19_' + position[3] + '_' + position[6] + '.htm';

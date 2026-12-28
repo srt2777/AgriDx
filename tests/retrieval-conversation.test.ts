@@ -852,3 +852,71 @@ test('油箱能装多少升按原册和发动机区分，改装及型号条件�
     '约翰迪尔 6E-1004 (G4) OMTR115296 D6 的轴距是多少？',
   ]) assert.ok(!retrieve(question, 4, {}, { vectorRecall: false }).some(isDomesticEntry), question);
 });
+
+const diagnosticTableRows: (DisplayRow & { codes: string[] })[] = readFileSync(
+  '知识库/改动记录/2026-12-28-七千和九千系列三册报码原表/报码复核.jsonl', 'utf8',
+).trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('三册原表 199 个完整报码定位 145 行，限本册、实装控制器与相应机型', () => {
+  const entries = new Set<string>();
+  const models = new Set<string>();
+  const examples = new Set<string>();
+  const errors: string[] = [];
+  for (const sample of diagnosticTableRows) {
+    const views = manualEntryViews(sample.entry_id);
+    const item = views[0];
+    if (views.length !== 1 || !item.controllerRow || !item.singleFaultRow ||
+        item.sourceId !== sample.source_id || item.sourceUrl !== sample.source_url ||
+        item.locator !== sample.locator || !item.text.includes(sample.expected) ||
+        !sample.codes.includes(sample.code) || JSON.stringify(item.faultCodes) !== JSON.stringify(sample.codes) ||
+        JSON.stringify(item.models) !== JSON.stringify(sample.models)) errors.push(sample.entry_id);
+    entries.add(sample.entry_id);
+    for (const name of sample.models) models.add([sample.source_id, name, sample.code].join('|'));
+    const key = [sample.source_id, sample.code.split(' ')[0], sample.condition, sample.codes.length > 1].join('|');
+    if (examples.has(key)) continue;
+    examples.add(key);
+    const hits = retrieve(sample.question, 4, {}, { vectorRecall: false });
+    if (hits.length !== 1 || hits[0]?.entryId !== sample.entry_id || hits[0]?.applicability !== 'matched' ||
+        hits[0]?.sourceId !== sample.source_id || !hits[0]?.text.includes(sample.expected)) {
+      errors.push([sample.question, hits.length, hits[0]?.entryId].join(' '));
+    }
+  }
+  assert.equal(diagnosticTableRows.length, 199);
+  assert.equal(entries.size, 145);
+  assert.equal(models.size, 796);
+  assert.equal(errors.length, 0, errors.slice(0, 15).join('\n'));
+});
+
+test('电子手册区分机油低压等级和后悬挂多码同栏，配置不明时不引入具体结论', async () => {
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [printed, expected] of [
+    ['BCU 302003.31', '750 小时'], ['HCU 521001.06', '悬挂无法提升'],
+  ]) {
+    const sample = diagnosticTableRows.find(row => row.code === printed)!;
+    for (const diagnosisMode of ['knowledge_only', 'auto'] as const) {
+      const answer = await diagnose({ history: [user(sample.question)], diagnosisMode });
+      assert.equal(answer.knowledgeSources.length, 1, sample.question);
+      assert.equal(answer.knowledgeSources[0]?.entryId, sample.entry_id);
+      assert.ok(answer.diagnosticReply?.understanding.includes(expected), answer.diagnosticReply?.understanding);
+      assert.ok(answer.diagnosticReply?.sourceNote.includes(sample.locator));
+    }
+  }
+  assert.equal(external, 0);
+  for (const [code, meaning] of [['ECU 000100.01', '压力极低'], ['ECU 000100.18', '压力低']]) {
+    const sample = diagnosticTableRows.find(row => row.code === code)!;
+    const row = retrieve(sample.question, 1, {}, { vectorRecall: false })[0];
+    assert.equal(row?.entryId, sample.entry_id);
+    assert.ok(row.text.includes(meaning) && row.text.includes('停机'));
+  }
+  const valve = diagnosticTableRows.find(row => row.code === 'SCO 001975.05')!;
+  for (const query of [
+    valve.question.replace('、前置三点悬挂', ''), valve.question.replace('辅助液压控制单元 SCO、', ''),
+    valve.question.replace('实车配备', '好像装了'), valve.question.replace('9330', '9230'),
+    valve.question.replace('OMAR283044', 'OMAR309179'), valve.question.replace('SCO 001975.05', '001975.05'),
+  ]) {
+    assert.ok(!retrieve(query, 4, {}, { vectorRecall: false }).some(hit => hit.entryId === valve.entry_id), query);
+  }
+});

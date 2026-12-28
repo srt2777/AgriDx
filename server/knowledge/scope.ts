@@ -1291,7 +1291,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       '|' + option + '\\s*(?:吗|么|呢[？?]|有没有|装没装|配没配|是否配备|不确定|不清楚|记不清|未确认|没装|没配|[?？])', 'i').test(observed);
   };
   const onChineseDiagnosticBook = (name: RegExp) => pairedChineseManual && installed(name);
-  const frontPto = controllerBook ? installed(frontPtoName) : equipmentMentioned(configurationText, frontPtoName);
+  const frontPto = controllerBook || electronicController ? installed(frontPtoName) : equipmentMentioned(configurationText, frontPtoName);
   const frontAxleSuspension = installed(
     /前(?:驱动)?桥悬架|前桥悬挂|悬浮(?:式)?前(?:驱动)?桥|独立连杆(?:式)?悬[挂架]|\b(?:front[ -]axle suspension|suspended front axle|independent link suspension)\b/i);
   const frontHitch = installed(/前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
@@ -1902,13 +1902,15 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['deere_l3_trailer_brakes', onChineseDiagnosticBook(/(?:挂车|拖车)(?:气压|气|液压)?制动(?:器|系统)?|\btrailer brakes?\b/i)],
     ['deere_l3_trailer_lights', onChineseDiagnosticBook(/(?:挂车|拖车)(?:照明|灯具|灯光|泛光灯|制动灯)|\btrailer lights?\b/i)],
     ['deere_l3_itec', onChineseDiagnosticBook(/\biTEC\b/i)],
-    ['deere_l3_joystick', onChineseDiagnosticBook(/单手柄控制|\bjoystick\b/i)],
+    ['deere_l3_joystick', (pairedChineseManual || electronicController && manualNumbers[0] === 'OMAR283044') && installed(/单手柄控制|\bjoystick\b/i)],
     ['deere_l3_filter', onChineseDiagnosticBook(/排气滤清器|\bexhaust filter\b/i)],
     ['deere_l3_rtk', onChineseDiagnosticBook(/\bRTK\b/i) && onChineseDiagnosticBook(deereStarFire)],
     ['deere_l3_manual', onChineseDiagnosticBook(/手动换[档挡]变速箱|\bmanual transmission\b/i) && !deereIvt.test(configurationText) && !deerePowerShift.test(configurationText)],
     // A controller prefix printed before a number is not an equipment declaration.
-    ['deere_sco', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/辅助液压控制单元(?:\s*SCO\b)?/i)],
-    ['deere_scu', manualNumbers[0] === 'OMAR291051' && onChineseDiagnosticBook(/豪华液压控制单元(?:\s*SCU\b)?/i)],
+    ['deere_sco', (manualNumbers[0] === 'OMAR291051' && pairedChineseManual ||
+      manualNumbers[0] === 'OMAR283044' && electronicController) && installed(/辅助液压控制单元(?:\s*SCO\b)?/i)],
+    ['deere_scu', (manualNumbers[0] === 'OMAR291051' && pairedChineseManual ||
+      manualNumbers[0] === 'OMAR283044' && electronicController) && installed(/豪华液压控制单元(?:\s*SCU\b)?/i)],
     ['deere_autopowr', ((manualNumbers[0] === 'OMAR287624' && pairedChineseManual) || electronicController) && installed(/\bAutoPowr\b(?:\s*变速箱)?/i) &&
       !/(?:全)?动力换[挡档]变速箱|手动换[档挡]变速箱|\b(?:PowerShift|e23|e[ -]?19|PowrQuad|AutoQuad|CommandQuad)\b/i.test(configurationText)],
     ['deere_dtc_sco', controllerBook && installed(/选装(?:的)?选择控制阀控制单元\s*SCO\b/i)],
