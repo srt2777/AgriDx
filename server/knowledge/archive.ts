@@ -634,15 +634,32 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
 // Changed data is always parsed from the very same read as its digest.
 const validUtf8 = typeof process !== 'undefined' ? process.getBuiltinModule?.('node:buffer')?.isUtf8 : undefined;
 
-function readCardBytes(file: string): string | Buffer {
-  const bytes = fs.readFileSync(file);
+// A reload rechecks almost 2 GB of files. Give readFileSync a bounded,
+// per-pass buffer for successive large regular files. Small files and
+// unbounded inputs keep their own storage. Older Node versions ignore the
+// allocator option and still return an independent buffer.
+function snapshotBuffer() {
+  let slab: Buffer | undefined;
+  return (bytes: number) => {
+    const unit = 1024 * 1024;
+    if (bytes < 65536 || bytes > 36 * unit) return Buffer.allocUnsafeSlow(bytes);
+    if (!slab || slab.length < bytes) slab = Buffer.allocUnsafeSlow(Math.ceil(bytes / unit) * unit);
+    return slab;
+  };
+}
+
+function readCardBytes(file: string, buffer?: ReturnType<typeof snapshotBuffer>): string | Buffer {
+  const bytes = buffer ? fs.readFileSync(file, { buffer }) : fs.readFileSync(file);
   return typeof bytes === 'string' || validUtf8?.(bytes) ? bytes : bytes.toString('utf8');
 }
 
 function* snapshotPartStream(directory: string, singlePartPerFile = false) {
+  // Standalone readers expose these bytes after validation. The snapshot
+  // reader consumes one shard at a time and retains only compressed data.
+  const buffer = !singlePartPerFile && zstd?.zstdCompressSync ? snapshotBuffer() : undefined;
   const files = archiveEntryFiles(directory);
   for (const [i, file] of files.entries()) {
-    const raw = readCardBytes(path.join(directory, file));
+    const raw = readCardBytes(path.join(directory, file), buffer);
     const separator = raw.length > 0 && i + 1 < files.length &&
       (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10);
     if (separator && singlePartPerFile) yield raw.toString() + '\n';
@@ -651,10 +668,6 @@ function* snapshotPartStream(directory: string, singlePartPerFile = false) {
       if (separator) yield '\n';
     }
   }
-}
-
-function snapshotParts(directory: string, singlePartPerFile = false) {
-  return Array.from(snapshotPartStream(directory, singlePartPerFile));
 }
 
 function archiveInputs<T extends Iterable<string | Buffer | SnapshotShard>>(archiveRoot: string, readParts: (directory: string) => T) {
@@ -666,7 +679,7 @@ function archiveInputs<T extends Iterable<string | Buffer | SnapshotShard>>(arch
   };
 }
 
-function documentReader(archiveRoot: string) {
+function documentReader(archiveRoot: string, buffer?: ReturnType<typeof snapshotBuffer>) {
   // On Windows, ask the OS to resolve the whole path instead of stat-ing
   // each ancestor in JS. Check both the logical and resolved containment.
   const real = typeof process !== 'undefined' && process.platform === 'win32'
@@ -678,7 +691,7 @@ function documentReader(archiveRoot: string) {
     if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
       throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
     }
-    return readCardBytes(file);
+    return readCardBytes(file, buffer);
   };
 }
 
@@ -687,7 +700,7 @@ function documentReader(archiveRoot: string) {
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
   // Keep the original bytes until an export actually requests the text.
   // Validation decodes a shard at a time. No second read of a mutable file.
-  const inputs = archiveInputs(archiveRoot, directory => snapshotParts(directory, true));
+  const inputs = archiveInputs(archiveRoot, directory => Array.from(snapshotPartStream(directory, true)));
   let decoded: string[] | undefined;
   function entryParts() {
     if (!decoded) {
@@ -747,7 +760,12 @@ function* retainShards(parts: Iterable<string | Buffer>, result: SnapshotShard[]
         if (old?.digest === digest) retainedShards.set(old, record);
         result.push(record);
       }
-    } else result.push({ digest, raw: part });
+    } else {
+      // A large input may have shrunk between fstat and read. A short
+      // return can still be a view into a reusable slab.
+      const raw = typeof part === 'string' || !zstd?.zstdCompressSync ? part : Buffer.from(part);
+      result.push({ digest, raw });
+    }
     yield part;
   }
 }
@@ -791,7 +809,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const rolesDigest = hashKnowledgeSnapshotInput(inputs.rolesText.replace(/\r\n/g, '\n'));
   const sourceDataDigest = inputs.sourcesText.includes('\r\n')
     ? hashKnowledgeSnapshotInput(inputs.sourcesText.replace(/\r\n/g, '\n')) : indexDigests['sources.json'];
-  const read = documentReader(ARCHIVE_ROOT);
+  const read = documentReader(ARCHIVE_ROOT, validUtf8 ? snapshotBuffer() : undefined);
   const cwd = process.cwd();
   const bodies = new Map<string, string | Buffer>();
   const documents = new Map<string, VerifiedDocument>();
@@ -850,7 +868,9 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       const stable = sameSources || (previousDocument.dependencies.size > 0 &&
         [...previousDocument.dependencies].every(([id, hash]) => currentSources.get(id) === hash));
       if (stable && hashKnowledgeSnapshotInput(body) === previousDocument.digest) documents.set(file, previousDocument);
-      else bodies.set(file, body);
+      // Only changed bodies outlive this read. Preserve their exact
+      // validated bytes before the same slab is filled by the next card.
+      else bodies.set(file, typeof body === 'string' ? body : Buffer.from(body));
     }
     if (sameIndex && sameSources && !bodies.size) {
       return indexDigests['sources.json'] === prior.indexDigests['sources.json']
