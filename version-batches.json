@@ -4571,6 +4571,27 @@
       "base": "4.1.506",
       "version": "4.1.507",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-axle-cn-20261228",
+      "kind": "knowledge",
+      "base": "4.1.507",
+      "version": "4.1.508",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-gear-speeds-20261228",
+      "kind": "knowledge",
+      "base": "4.1.508",
+      "version": "4.1.509",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-speed-tyres-20261228",
+      "kind": "knowledge",
+      "base": "4.1.509",
+      "version": "4.1.510",
+      "date": "2026-12-28"
     }
   ]
 }

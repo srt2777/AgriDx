@@ -53,6 +53,8 @@ export default function KnowledgePage() {
   const collectionStats = liveProgress?.stats ?? bundledCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archivedEntries = catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries;
+  const webManuals = (catalog ? catalog.kbVersion === knowledgeVersion.kb_version : !!BUNDLED_COUNTS)
+    ? knowledgeVersion.counts : undefined;
   const manualCount = collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals;
   const pageCount = collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages;
   const keyword = params.get('q') ?? '';
@@ -133,13 +135,19 @@ export default function KnowledgePage() {
 
       {(libraryView || manualView) && <section className="archive-overview" aria-label={t('归档进度', 'Archive progress')}>
         <dl className="archive-totals" aria-live="polite">
-          <div><dt>{t('已核验手册', 'Manuals')}</dt>
+          <div><dt>{t('PDF 手册', 'PDF manuals')}</dt>
             <dd><strong key={manualCount}>{manualCount !== undefined ? formatCount(manualCount) : '—'}</strong>{t(' 册', '')}</dd></div>
           <div><dt>{t('原件页数', 'PDF pages')}</dt>
             <dd><strong key={pageCount}>{pageCount !== undefined ? formatCount(pageCount) : '—'}</strong>{t(' 页', '')}</dd></div>
           <div><dt>{t('正式归档', 'Published')}</dt>
             <dd><strong key={archivedEntries}>{archivedEntries === undefined ? '—' : formatCount(archivedEntries)}</strong>{t(' 条', '')}</dd></div>
         </dl>
+        {webManuals && webManuals.electronic_manuals > 0 && <p className="archive-online-manuals">
+          {t(
+            '电子手册 ' + formatCount(webManuals.electronic_manuals) + ' 册 · 已核对 ' + formatCount(webManuals.electronic_chapters) + ' 个章节链接',
+            formatCount(webManuals.electronic_manuals) + ' online manuals · ' + formatCount(webManuals.electronic_chapters) + ' verified chapter links',
+          )}
+        </p>}
         <div className="archive-summary-actions">
           {archivedEntries !== undefined && <div className="manual-archive-goal">
             <span id="manual-archive-goal-label">{t(`目标 ${MANUAL_ARCHIVE_TARGET / 10000} 万条`, `Target ${MANUAL_ARCHIVE_TARGET / 1000}k`)}</span>

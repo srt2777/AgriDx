@@ -187,6 +187,7 @@ test('从同一快照生成实际压缩分片，复核摘要、机型、分册�
     text: '- 图表查值：胎压规格＋胎压轴荷｜其他印次' });
   Object.assign(other[5], { entryId: 'KB-YTO-LF-1701-TEST', sourceId: 'SRC-YTO-LF-MANUAL', entryType: '机型资料',
     brand: '东方红', model: 'LF804S', models: ['LF804S'], text: '- 图表查值：中版查表速lf804s挡ll1｜测试表值' });
+  Object.assign(other[6], {"entryId":"KB-JD-OMAR177989-OMV-AX-RF30435-2146-S1-T2-R5-C2","sourceId":"SRC-JD-OMAR177989-19-OMVIEW","entryType":"机型资料","brand":"约翰迪尔","model":"9100","models":["9100"],"requiredManualNumber":"OMAR177989","text":"- 图表查值：电子轴压omar177989列单胎710/70r38166a8荷4535｜测试表值"});
   const chunks = [other[0], { ...fact, editionEvidence: [alternate] }, ...other.slice(1), hint, learning];
   const { fileCount, manualSourceIds, retrievalOrganization, causal } = data;
   const archive = { ...revision, chunks, archivedEntries: other.length + 1, fileCount, manualSourceIds, retrievalOrganization, causal };
@@ -205,6 +206,9 @@ test('从同一快照生成实际压缩分片，复核摘要、机型、分册�
   const lf = published.locationsById[published.vocabulary.referenceIds.indexOf(other[5].entryId)];
   assert.ok(lf >= 0);
   assert.deepEqual(published.tableRows?.['中版查表速lf804s'], [lf]);
+  const online = published.locationsById[published.vocabulary.referenceIds.indexOf(other[6].entryId)];
+  assert.ok(online >= 0);
+  assert.deepEqual(published.tableRows?.['电子轴压omar177989列单胎710/70r38166a8'], [online]);
   const load = compiledReader(published, expected);
   const selection = relevantParts(published, { models: ['b'] }, new Set());
   assert.ok(selection.length < published.parts.length);

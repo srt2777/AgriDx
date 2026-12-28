@@ -1,4 +1,4 @@
-import { domesticBand, domesticRequest } from '../../server/knowledge/domestic-table';
+import { selectionBand, cellRequest } from '../../server/knowledge/table-selection';
 import { standaloneTyreField } from '../../server/knowledge/tyre-lookup';
 import { engineRequest } from '../../server/knowledge/engine-trouble';
 import { wheelTableSubjects } from '../../server/knowledge/wheel-table';
@@ -56,10 +56,10 @@ export async function prepareCompiledTurn(query: string, context: RetrievalConte
     // Trial samples are evidence-level fields and must be checked on the rows.
     const requested = requestedEntryIds(query);
     let exact: number[] | undefined;
-    const cell = domesticRequest(query);
+    const cell = cellRequest(query);
     if (cell && data.tableRows && !requested.size && !context.faultCodes?.length && !scope.trial &&
         !scope.ambiguous && !scope.identityConflict && !scope.customBuild && scope.models.length === 1) {
-      exact = modelParts(data, scope.models[0], data.tableRows[domesticBand(cell.key)]);
+      exact = modelParts(data, scope.models[0], data.tableRows[selectionBand(cell.key)]);
     }
     if (!cell && data.tableRows && !requested.size && !context.faultCodes?.length && !scope.trial &&
         !scope.ambiguous && !scope.identityConflict && !scope.customBuild && scope.models.length === 1 &&

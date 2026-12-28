@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { archiveVersionState, checkKbVersion, computeKbState, nextKbVersion, validateKbVersion } from '../scripts/kb-version.mjs';
+import { electronicManualCounts, archiveVersionState, checkKbVersion, computeKbState, nextKbVersion, validateKbVersion } from '../scripts/kb-version.mjs';
 import { validateLatestChangelog } from '../scripts/check-version.mjs';
 
 test('committed kb-version.json matches knowledge content', () => {
@@ -60,4 +60,13 @@ test('latest changelog requires batch and kind; incomplete evidence warns daily 
   validateLatestChangelog(ok.replace('验证：通过。', ''), batches, { warn: message => warnings.push(message) });
   assert.match(warnings[0], /验证/);
   assert.throws(() => validateLatestChangelog(ok.replace('验证：通过。', ''), batches, { release: true }), /验证/);
+});
+
+test('电子手册按目录和章节原始链接计数，无物理页，重复表格引用只记一次', () => {
+  const root = 'https://example.com/manuals/a';
+  const record = { url: root, storage_type: 'link_and_html_source_record', verified_html_chapters: {
+    r1: { url: root + '/sec1#t1' }, r2: { url: root + '/sec1#t2' }, r3: { url: root + '/sec2' },
+  } };
+  assert.deepEqual(electronicManualCounts([record, record, { url: root + '.pdf', manual_pdf_pages: 15 }]),
+    { electronic_manuals: 1, electronic_chapters: 2 });
 });

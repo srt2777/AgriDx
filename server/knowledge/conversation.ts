@@ -1,4 +1,4 @@
-import { domesticRequest } from './domestic-table';
+import { cellRequest } from './table-selection';
 import { symptomIssue } from '../diagnosis/symptom-inquiry';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
@@ -239,7 +239,7 @@ export function resolveDiagnosticContext(
   // field so conflicting identities still fail the ordinary scope check.
   if (history.length === 1 && users.length === 1 && !hints) {
     const query = users[0].content.trim();
-    const request = domesticRequest(query);
+    const request = cellRequest(query);
     if (request) return {
       currentQuery: query, symptomQuery: query, topicRoot: query, query,
       conditions: [], clarificationNeeded: false,

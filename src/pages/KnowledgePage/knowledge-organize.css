@@ -137,6 +137,10 @@
   letter-spacing: -.035em; line-height: 1.38; color: var(--surface-ink);
 }
 .archive-totals > div:last-child dd strong { color: var(--surface-blue); }
+.knowledge-page .archive-online-manuals {
+  margin: .5rem 0 0; font-size: .8rem; line-height: 1.6; color: var(--surface-sub);
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
 .knowledge-page .archive-summary-actions { justify-content: space-between; margin-top: .48rem; gap: 1.2rem; }
 @container library (max-width: 32rem) {
   .knowledge-page .archive-overview { padding: .65rem .65rem .18rem; margin-bottom: .9rem; }

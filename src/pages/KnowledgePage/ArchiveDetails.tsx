@@ -26,7 +26,7 @@ export default function ArchiveDetails({ catalog, collectionStats, archivedEntri
   const { literatureCount, researchCount } = summary;
   const distributions = catalog ? catalogDistributions(catalog) : { roles: null, risk: null };
   const archiveStats = [
-    [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已核验手册（册）', 'Verified manuals')],
+    [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已核验 PDF 手册（册）', 'Verified PDF manuals')],
     [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('已收集原件（页）', 'Collected PDF pages')],
     [archivedEntries, t('全库正式归档（条）', 'Published entries across the archive')],
     [collectionStats?.reviewedDrafts, t('本轮已验证待入库（条）', 'Checked entries awaiting publication in this batch')],
@@ -38,8 +38,8 @@ export default function ArchiveDetails({ catalog, collectionStats, archivedEntri
         {archiveStats.map(([value, label]) => <div key={label}><strong>{value === undefined ? '—' : formatCount(value)}</strong><span>{label}</span></div>)}
       </div>
       {collectionStats?.processing && <p>{t(
-        '原件先按页拆分，再从正文逐项提取可独立检索的知识。每条核对机型、适用条件和原页，完成去重、Agent 检索验证和审核后发布。',
-        'Original manuals are first split into pages, then into individually searchable facts. Model, applicability, and source pages are checked before deduplication, Agent retrieval tests, review, and publication.',
+        'PDF 按原件物理页统计。电子手册按目录和章节链接另计，同一章节的多个表格读数共用一个链接。两类来源的知识都经去重、检索验证和审核后计入正式归档。',
+        'Only PDF manuals contribute physical pages. Online manuals are counted separately by manual and chapter URL. Both contribute published facts after deduplication, retrieval testing and review.',
       )}</p>}
       {collectionStats && <p>{t(
         `手册与待入库数据清点于 ${collectionStats.asOf}，含齐套分卷 ${formatCount(collectionStats.completeSplitManuals)} 册。全库正式归档数读取当前发布索引。`,
