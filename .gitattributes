@@ -2,3 +2,11 @@
 /public/assets/model-registry/records.json text eol=lf
 /public/assets/model-registry/*.xls binary
 /resources/hand-tracking/*.task binary
+
+# The graph and the browser compare exact index bytes across operating systems.
+/知识库/整理后的知识库/农用拖拉机知识库/sources.json text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/entries.d/part-*.jsonl text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/hierarchy.d/part-*.json text=auto eol=lf
+/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/**/*.md text=auto eol=lf
