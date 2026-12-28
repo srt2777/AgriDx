@@ -1,3 +1,5 @@
+import { loaderQuestion } from './fender-chart';
+
 /**
  * Front fender charts preceding the consolidated cm charts. A row can
  * answer a position question and independently give a steering stop.
@@ -34,10 +36,15 @@ export function steeringFields(text: string, model?: string) {
   const category = take(/(?<![\w./+-])(73[035]|74[05]|750|755(?:hd)?)(?![\w./+-])/g);
   const style = take(/(固定|随动|转动|摆动)式?/g, m => m[1] === '固定' ? 'f' : 'p');
   const market = take(/欧洲(?:\/出口)?版|欧版|北美(?:\/出口)?版/g, m => m[0].startsWith('北美') ? 'NA' : 'EU');
+  const loader = loaderQuestion.test(s);
+  if (loader) {
+    if (/位置|转向(?:限位|止动)|板宽|板长|板型|代码|尺寸|径向|安装/.test(s)) return;
+    s = s.replace(loaderQuestion, ' ');
+  }
   const stop = /转向(?:限位|止动)/.test(s);
   const position = /位置|径向|安装|板宽|板长/.test(s);
   // Reject requests for two different outputs and problem reports.
-  if (conflict || stop && position || !stop && !/[挡档]泥[板瓦]/.test(s)) return;
+  if (conflict || stop && position || !stop && !loader && !/[挡档]泥[板瓦]/.test(s)) return;
   const rest = s.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|安装位置|位置|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表值|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
   if (rest) return;
   const simple = positionsOnly.test(book);
@@ -48,7 +55,7 @@ export function steeringFields(text: string, model?: string) {
   if (simple && (axle || version || category || style || stop) || !needsSri && sri ||
       axle && !versioned && version || !dual && inch && (simple || !!axle && (!versioned || !!version))) return;
   return { book, named, issue, market, axle, version, category, style, tyre, sri, width, inch,
-    simple, versioned, cm, dual, needsSri, stop, machine };
+    simple, versioned, cm, dual, needsSri, stop, machine, loader };
 }
 
 export function steeringKeys(f: NonNullable<ReturnType<typeof steeringFields>>) {
@@ -77,6 +84,6 @@ export function steeringKeys(f: NonNullable<ReturnType<typeof steeringFields>>) 
       table = (f.cm ? 'a3' : 'f3') + style + category;
     }
   }
-  return new Set(['挡泥表型x' + table + (f.stop ? 's' : 'p'),
+  return new Set(['挡泥表型x' + table + (f.stop ? 's' : f.loader ? 'l' : 'p'),
     '挡泥胎号' + tyre + (sri ? 's' + sri : ''), '挡泥轮距' + width + (inch ? 'x' + inch : '')]);
 }

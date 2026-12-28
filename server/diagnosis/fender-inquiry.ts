@@ -2,7 +2,7 @@ import { steeringFields, steeringKeys } from '../knowledge/steering-chart';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { canonicalBrand, type RetrievalContext } from '../knowledge/scope';
-import { fenderBook, fenderFields, fenderHint, fenderModel } from '../knowledge/fender-chart';
+import { fenderBook, fenderFields, fenderHint, fenderModel, loaderQuestion } from '../knowledge/fender-chart';
 
 const prompts = {
   book: { text: '随车手册封面上 OMAL 或 OMETN 开头的编号和紧跟的印次怎么写？' },
@@ -104,6 +104,9 @@ export function fenderInquiry(history: readonly DiagnosticHistoryMessage[], scop
 }
 
 export function fenderMiss(query: string, model?: string) {
+  if (loaderQuestion.test(query.normalize('NFKC'))) {
+    return '这组条件没有可单独引用的前装载机轮距结论。请核对原表星号和作业范围。两者冲突时不要按单星选轮距，应向厂家核实。';
+  }
   if (steeringFields(query, model)) return '未找到完全吻合的已核验行。请对照随车手册核对表题、胎号、轮距及位置代号，不要按相邻行调整。';
   const fields = fenderFields(query, model);
   if (/^6175[mr]$/i.test(model ?? '')) return '这批手册的 M60LD 前桥类别在机型规格与表题中不一致。请按实车铭牌和原厂说明核实。';

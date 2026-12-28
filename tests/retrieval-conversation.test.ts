@@ -1858,3 +1858,37 @@ test('位置 I 的代码可查离散轮距，只按同条件、同一原表反�
     assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId?.endsWith('-COL1')), q);
   }
 });
+
+test('早期六系按原表区分单星才准用和没有推荐，不跨前桥或冲突行给结论', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6140R' };
+  const options = { vectorRecall: false };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const q = '约翰迪尔 6140R，随车手册 OMAL211531 L3，前挡泥板，前胎 13.6R28，前轮距 1714 mm，前装载机能不能用这个轮距？';
+  for (const [question, key, answer] of [
+    [q, '001', '本行未标单星，不可用于前装载机作业'],
+    [q.replace('1714', '1818'), '002', '前装载机作业只允许用单星轮距'],
+  ] as const) {
+    const id = 'KB-JD-6R-OMAL211531-L3-RIM-FND-P290-' + key + '-LDR';
+    const result = retrieve(question, 4, machine, options);
+    assert.deepEqual(result.map(hit => hit.entryId), [id]);
+    assert.ok(result[0].text.includes(answer));
+    assert.match(result[0].locator ?? '', /PDF物理第290页/);
+    const reply = await diagnose({ history: [user(question)], diagnosisMode: 'auto' });
+    assert.equal(reply.knowledgeSources[0]?.entryId, id);
+    assert.ok(reply.diagnosticReply?.understanding.includes(answer), question);
+  }
+  const alternate = retrieve(q.replace('OMAL211531', 'OMETN78776'), 3, machine, options);
+  assert.equal(alternate[0]?.sourceId, 'SRC-JD-OMETN78776-L3-EU');
+  assert.match(alternate[0]?.locator ?? '', /PDF物理第300页/);
+  const other = { ...machine, model: '6105M' };
+  const a = '约翰迪尔 6105M，随车手册 OMAL213126 L5，两段式前桥 730，随动式挡泥板，前胎 12.4R24，SRI 550，前轮距 1813 mm，前装载机推荐轮距标记？';
+  const plain = retrieve(a, 3, other, options);
+  assert.equal(plain[0]?.entryId, 'KB-JD-6M-OMAL213126-L5-RIM-FND-P216-019-LDR');
+  assert.match(plain[0].text, /本行未标为前装载机推荐轮距/);
+  for (const question of [a.replace('1813', '1721'), a.replace('SRI 550', ''), a.replace('L5', 'L7'),
+    a.replace('1813 mm', '1813 cm'), a + '还有点漏油', a + '怎么调转向限位？']) {
+    assert.ok(!retrieve(question, 3, other, options).some(hit => hit.entryId?.endsWith('-LDR')), question);
+  }
+});
