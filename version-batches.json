@@ -4739,6 +4739,69 @@
       "base": "4.1.530",
       "version": "4.1.531",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-review-points-20261228",
+      "kind": "knowledge",
+      "base": "4.1.531",
+      "version": "4.1.532",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-safety-checkpoints-20261228",
+      "kind": "knowledge",
+      "base": "4.1.532",
+      "version": "4.1.533",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-manual-controls-20261228",
+      "kind": "knowledge",
+      "base": "4.1.533",
+      "version": "4.1.534",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-indexed-page-labels-20261228",
+      "kind": "knowledge",
+      "base": "4.1.534",
+      "version": "4.1.535",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-checks-procedures-20261228",
+      "kind": "knowledge",
+      "base": "4.1.535",
+      "version": "4.1.536",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-answers-scope-20261228",
+      "kind": "knowledge",
+      "base": "4.1.536",
+      "version": "4.1.537",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-control-diagrams-20261228",
+      "kind": "knowledge",
+      "base": "4.1.537",
+      "version": "4.1.538",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-fender-loader-use-20261228",
+      "kind": "knowledge",
+      "base": "4.1.538",
+      "version": "4.1.539",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-fender-position-slot-20261228",
+      "kind": "knowledge",
+      "base": "4.1.539",
+      "version": "4.1.540",
+      "date": "2026-12-28"
     }
   ]
 }

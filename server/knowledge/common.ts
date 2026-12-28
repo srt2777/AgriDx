@@ -94,14 +94,26 @@ export function loadCommonDefinition(chunks: KnowledgeChunk[], hierarchy: Hierar
 /** Called only after the catalog has validated these same hierarchy/framework inputs. */
 export function buildRetrievalOrganization(hierarchy: HierarchyRecord[], definition: CommonFrameworkDefinition): RetrievalOrganization {
   const systems = new Map(definition.systems.map(system => [system.id, system]));
+  // Match the immutable navigation paths shared by a server generation.
+  // A standalone caller still gets independent, mutable arrays.
+  const projected = new WeakMap<HierarchyLink[], string[]>();
+  function componentIds(links: HierarchyLink[]): string[] {
+    if (!Object.isFrozen(hierarchy) || !Object.isFrozen(links)) return links.map(link => link.component_id);
+    const prior = projected.get(links);
+    if (prior) return prior;
+    const ids = links.map(link => link.component_id);
+    Object.freeze(ids);
+    projected.set(links, ids);
+    return ids;
+  }
   const editionComponents = Object.fromEntries(hierarchy.filter(record => record.edition_components).map(record => [
     record.entry_id, Object.fromEntries(Object.entries(record.edition_components!).map(([source, links]) => [
-      source, links.map(link => link.component_id),
+      source, componentIds(links),
     ])),
   ]));
   return {
     entryComponents: Object.fromEntries(hierarchy.map(record => [record.entry_id,
-      record.components.map(link => link.component_id)])),
+      componentIds(record.components)])),
     ...(Object.keys(editionComponents).length ? { editionComponents } : {}),
     symptoms: definition.symptoms.map(symptom => ({ id: symptom.id,
       terms: [symptom.name, ...symptom.aliases],

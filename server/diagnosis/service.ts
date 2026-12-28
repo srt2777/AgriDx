@@ -25,7 +25,7 @@ import { clutchServiceRisk, symptomInquiry } from './symptom-inquiry';
 import { symptomRequest, symptomGroup, matchesSymptom, admissibleGroup, symptomReadout, SYMPTOM_LIMIT } from './symptom-table';
 import { manualPoint, citedPoint, faultRowPoint, citeFaultRow, gradeFollowUp, missingFastener } from './manual-point';
 import { nonstandardPartQuestion, pumpServiceRisk, smallTractorOilInquiry } from '../knowledge/compact-pump';
-import { editionInquiry } from './edition-lookup';
+import { editionField, editionInquiry } from './edition-lookup';
 import { smallTyreInquiry } from './small-tyres';
 import { fenderInquiry, fenderMiss } from './fender-inquiry';
 import { rimInquiry } from './rim-inquiry';
@@ -393,7 +393,13 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // Do not cite a weak keyword match to an unrelated public card.
     // The catalogue still supports exploratory and explicit ID search.
     const limit = engine?.question ? Math.max(config.topK, TROUBLE_LIMIT) : request ? Math.max(config.topK, SYMPTOM_LIMIT) : config.topK;
-    const found = skipRetrieval ? [] : search(searchQuery, limit, scope).filter(row =>
+    // The reader already knows how to validate a single printed field
+    // against the selected book. Use the same predicate before the result
+    // limit so a new subheading cannot displace the original data row.
+    const field = edition?.question && !skipRetrieval && !useGuidance
+      ? editionField(lookupQuestion, resolveScope(query, scope)) : undefined;
+    const found = skipRetrieval ? [] : search(searchQuery, limit, scope,
+      field ? { preferManualField: row => !!field(row) } : undefined).filter(row =>
       !row.guidance || (useGuidance && row.entryId === target) || /(?:^|[^\w-])TK-\d{4}(?![\w-])/i.test(currentQuery) &&
         !!row.entryId && currentQuery.toUpperCase().includes(row.entryId));
     const engineSet = engine?.question && !controller && !skipRetrieval

@@ -29,6 +29,27 @@ const artwork = /^- 图表查值：图例印页(\d{1,3}[A-Z]?-\d{1,3})、图例�
 
 function markOf(chunk: KnowledgeChunk): Mark | undefined {
   if (!isFigureLabel(chunk)) return;
+  // Earlier reviewed attachments carry a single PDF page plus the old
+  // citation, sometimes also a plain printed page. Never derive the printed
+  // number from the PDF offset or interpret an arbitrary "(A)" as artwork.
+  if (chunk.locator?.includes('。附件定位；')) {
+    const location = /^PDF物理第([1-9]\d{0,3})页。附件定位；证据：/.exec(chunk.locator);
+    const id = /-LEGEND-P([1-9]\d{0,3})-([A-Z]{1,2})$/.exec(chunk.entryId ?? '');
+    const row = /^- 手册要点：(本页标记 ([A-Z]{1,2}) 指“([^“”\r\n｜]+?)”。见《[^《》\r\n｜]+》。)$/m.exec(chunk.text);
+    if (!location || !id || !row || !chunk.sourceId || !chunk.requiredManualNumber || !chunk.requiredManualIssue ||
+        id[1] !== location[1] || id[2] !== row[2]) return;
+    const fields = chunk.text.split('\n');
+    const marks = fields.filter(line => line.startsWith('- 标记原文：'));
+    if (marks.length !== 1 || !fields.includes('- 证据：' + chunk.sourceId + '。' + chunk.locator)) return;
+    const mark = marks[0].slice('- 标记原文：'.length);
+    const [, , slot, name] = row;
+    const afterName = mark === name + '（' + slot + '）' || mark === name + '(' + slot + ')';
+    // Also accept the literal leading key of a reviewed legend list. Do
+    // not strip the separator, since A and AA can coexist on one page.
+    if (!afterName && ![' ', ' 为', ' 为 ', ' 指', '—', '–'].some(sep => mark === slot + sep + name)) return;
+    const printed = /；印刷页(?:第)?([1-9]\d{0,3}|[0-9]{1,3}[A-Z]?-\d{1,3})(?:页)?[；。]/.exec(chunk.locator);
+    return { slot: row[2], printed: printed?.[1] ?? '', physical: location[1], name: row[3], text: row[1] };
+  }
   const match = artwork.exec(chunk.text);
   if (!match) {
     // An alternate view carries its own reviewed summary and its own
@@ -53,12 +74,13 @@ function names(mark: Mark, chunk: KnowledgeChunk): string[] {
 }
 
 function keys(mark: Mark, chunk: KnowledgeChunk) {
-  const p = mark.printed.toLowerCase();
+  const p = /^\d+$/.test(mark.printed) ? 'print:' + mark.printed : mark.printed.toLowerCase();
   const slot = 's:' + mark.slot.toLowerCase();
-  const result = new Set([p + ':' + slot, mark.physical + ':' + slot]);
+  const result = new Set([mark.physical + ':' + slot]);
+  if (p) result.add(p + ':' + slot);
   for (const name of names(mark, chunk)) {
     const label = 'n:' + normalized(name);
-    result.add(p + ':' + label);
+    if (p) result.add(p + ':' + label);
     result.add(mark.physical + ':' + label);
     result.add(label);
   }
@@ -76,12 +98,13 @@ export function figureLabelFields(chunk: KnowledgeChunk) {
   const mark = markOf(chunk);
   if (!mark) return;
   return {
-    groups: [['图例印页' + mark.printed, '图例物页' + mark.physical], ['图例标号' + mark.slot]],
+    groups: [mark.printed ? ['图例印页' + mark.printed, '图例物页' + mark.physical] : ['图例物页' + mark.physical],
+      ['图例标号' + mark.slot]],
     names: names(mark, chunk),
   };
 }
 
-const page = /^(?:(?:(?:印刷|印刷页|纸质)?第?(\d{1,3}[a-z]?-\d{1,3})页|(?:pdf物理|pdf|物理)第?([1-9]\d{0,3})页)的?)?图(?:中|里|上|示|注)(?:中|里|上)?的?(.+)$/;
+const page = /^(?:(?:(?:印刷|印刷页|纸质)?第?(\d{1,3}[a-z]?-\d{1,3})页|(?:pdf物理|pdf|物理)第?([1-9]\d{0,3})页|(?:印刷页?|纸质)第?([1-9]\d{0,3})页)的?)?图(?:中|里|上|示|注)(?:中|里|上)?的?(.+)$/;
 const forward = /^(?:字母|标记|代号|标号|编号|序号|数字)?([a-z][a-z0-9]?|[1-9]\d?)(?:号|这个标号)?(?:指的|表示的|代表的|对应的|标的)?(?:是啥|是哪个|是什么|啥意思|什么意思|代表什么|指什么|表示什么|对应什么|指哪|怎么叫|叫什么)(?:东西|部件|件|零件|元件|位置|开关|名称|意思|含义)?[呢啊嘛]?$/;
 const backward = /^(?:“(.{1,100})”|「([^」]{1,100})」|"([^"]{1,100})"|([^“”「」"]{2,100}?))(?:对应的?是?|标的是?|是|标注为|标成|用)?(?:在哪一?页|在哪页|见哪一?页|是?第几页|哪个(?:标号|字母|编号|代号|数字)|几号|标号是多少)(?:呢|啊)?$/;
 
@@ -103,10 +126,10 @@ export function figureLabelQuery(question: string, model?: string): string | und
   if (prefix) return;
   const match = page.exec(normalized(raw.slice(start)).replace(/[?。!]+$/, ''));
   if (!match) return;
-  const loc = match[1] || match[2];
-  const direct = forward.exec(match[3]);
+  const loc = match[3] ? 'print:' + match[3] : match[1] || match[2];
+  const direct = forward.exec(match[4]);
   if (direct && loc) return loc + ':s:' + direct[1];
-  const reverse = backward.exec(match[3]);
+  const reverse = backward.exec(match[4]);
   if (reverse) return (loc ? loc + ':' : '') + 'n:' + (reverse[1] || reverse[2] || reverse[3] || reverse[4]);
 }
 

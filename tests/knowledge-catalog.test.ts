@@ -265,6 +265,23 @@ test('unified library HTTP serves both original learning batches and archive evi
   }
 });
 
+test('按机型复用未关联的通用框架时不复用条目、症状或整库状态', () => {
+  const filters = { brand: '东方红', model: 'LF804S', emissionStage: '国四' as const };
+  const one = getKnowledgeCatalog(filters);
+  const two = getKnowledgeCatalog(filters);
+  assert.equal(one.common?.linkedEntries, 0);
+  assert.ok(Object.isFrozen(one.common) && Object.isFrozen(one.common!.cells));
+  assert.equal(one.common, two.common);
+  assert.notEqual(one.selected, two.selected);
+  const scoped = getKnowledgeCatalog({ ...filters, symptom: 'starter-stopped' });
+  assert.equal(scoped.common?.selectedSymptom, 'starter-stopped');
+  assert.notEqual(scoped.common, one.common);
+  const full = getKnowledgeCatalog({ brand: filters.brand, model: filters.model });
+  assert.ok(full.common!.linkedEntries > 0);
+  assert.notEqual(full.common, one.common);
+  assert.equal(getKnowledgeCatalog().common!.scope, 'archive');
+});
+
 test('通用表现HTTP入口不返回维修正文，完整型号查询与未知配置保留原范围', async () => {
   const generic = await requestCatalog('symptom=starter-stopped');
   assert.equal(generic.status, 200);
@@ -315,4 +332,20 @@ test('pasted knowledge IDs preserve substring matches, ordering and mixed editio
     assert.equal(result.total, reference.length);
     assert.deepEqual(result.entries.map(entry => entry.entryId), reference.slice((page - 1) * 20, page * 20));
   }
+});
+
+test('跨机型只复用同一条冻结证据，所选型号、组件与零件仍分别筛选', () => {
+  const details = (model: string) => getKnowledgeCatalog({ brand: '东方红', model,
+    component: 'electrical', part: 'starter' }).selected!;
+  const first = details('LF804S');
+  const next = details('LF904S');
+  const shared = next.entries.find(row => first.entries.some(prior => prior === row));
+  assert.ok(shared && Object.isFrozen(shared));
+  assert.equal(first.model, 'LF804S');
+  assert.equal(next.model, 'LF904S');
+  assert.notEqual(first.entries, next.entries);
+  assert.equal(details('LF804S').entries.find(row => row === shared), shared);
+  const radiator = getKnowledgeCatalog({ brand: '纽荷兰', model: 'WORKMASTER25',
+    component: 'cooling', part: 'radiator' }).selected!;
+  assert.ok(!radiator.entries.some(row => row.sourceId === shared.sourceId));
 });

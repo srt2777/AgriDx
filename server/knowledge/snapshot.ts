@@ -79,7 +79,11 @@ function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organiza
 /** Freeze plain data recursively so response consumers cannot corrupt cached evidence. */
 function freezeData<T>(value: T): T {
   if (value && typeof value === 'object' && !Object.isFrozen(value)) {
-    for (const child of Object.values(value)) freezeData(child);
+    // Very large JSON arrays have no named properties. Walking their
+    // elements directly avoids an equally large temporary Object.values.
+    if (Array.isArray(value)) {
+      for (const child of value) freezeData(child);
+    } else for (const child of Object.values(value)) freezeData(child);
     Object.freeze(value);
   }
   return value;
@@ -128,6 +132,38 @@ function splitByHeading(relPath: string, content: string): KnowledgeChunk[] {
 
 // Fingerprint the complete ordered file list, including names. Always read
 // each file. A new or changed shard must go through normal schema validation.
+// A single system and zero or one part covers most manual measurements.
+// Only share a complete, canonical link parsed from this same JSON input.
+// Unknown keys and malformed links still go through normal validation.
+function freezeHierarchy(value: unknown) {
+  const records = (value as { entries?: HierarchyRecord[] } | null)?.entries;
+  if (Array.isArray(records)) {
+    const paths = new Map<string, HierarchyRecord['components']>();
+    function intern(items: HierarchyRecord['components']) {
+      if (!Array.isArray(items) || items.length !== 1) return items;
+      const link = items[0];
+      if (!link || typeof link.component_id !== 'string' || !Array.isArray(link.part_ids) ||
+          link.part_ids.length > 1 || link.part_ids.length === 1 && typeof link.part_ids[0] !== 'string') return items;
+      const keys = Object.keys(link);
+      if (keys.length !== 2 || keys[0] !== 'component_id' || keys[1] !== 'part_ids') return items;
+      const key = link.part_ids.length ? JSON.stringify([link.component_id, link.part_ids[0]]) : JSON.stringify(link.component_id);
+      const prior = paths.get(key);
+      if (prior) return prior;
+      if (paths.size < 8192) paths.set(key, items);
+      return items;
+    }
+    for (const record of records) {
+      if (!record || !Array.isArray(record.components)) continue;
+      record.components = intern(record.components);
+      const editions = record.edition_components;
+      if (editions && typeof editions === 'object' && !Array.isArray(editions)) {
+        for (const source of Object.keys(editions)) editions[source] = intern(editions[source]);
+      }
+    }
+  }
+  return freezeData(value);
+}
+
 function readSnapshotHierarchy(): { hierarchyInput: string; hierarchyDigest: string; hierarchy: unknown } {
   const parts = archiveHierarchyFiles(INDEX_ROOT).map(name => ({
     name, bytes: fs.readFileSync(path.join(INDEX_ROOT, name)),
@@ -146,7 +182,7 @@ function readSnapshotHierarchy(): { hierarchyInput: string; hierarchyDigest: str
   if (i !== parts.length) throw new Error('读取期间分层导航分片发生变化');
   const hierarchyDigest = hashKnowledgeSnapshotInput(text);
   const hierarchy: unknown = published?.hierarchyDigest === hierarchyDigest
-    ? published.hierarchy : freezeData(JSON.parse(text));
+    ? published.hierarchy : freezeHierarchy(JSON.parse(text));
   return { hierarchyInput, hierarchyDigest, hierarchy };
 }
 
@@ -177,7 +213,7 @@ function buildCatalogInputs(archive: ReturnType<typeof readSnapshotArchive>, lea
   // The hierarchy contains no card content. Keep one immutable parse
   // across card-only updates, but validate all links against the new rows.
   const { hierarchyInput, hierarchy, hierarchyDigest } = navigation;
-  const commonData: unknown = JSON.parse(commonText);
+  const commonData: unknown = freezeData(JSON.parse(commonText));
   const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning, { lazy: true });
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
   // without additional disk reads or an independent hierarchy/alias registry.

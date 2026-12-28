@@ -1,3 +1,4 @@
+import { indexedTableEngines, sriModelEngines } from '../server/knowledge/sri-engines';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { sriConflictingRow, sriSpeedReading, sriSpeedIndexKeys, sriSpeedReference, sriSpeedSubjects } from '../server/knowledge/sri-speed';
@@ -455,4 +456,25 @@ test('未知手册号仅对完整、单一的查表问题使用精确查询，�
     assert.equal(unlistedSriLookup(other, model), undefined);
   }
   assert.equal(unlistedSriLookup(q, { ...model, brand: '久保田' }), undefined);
+});
+
+test('按表生成发动机映射时不跨印次、轮辋表、车速表或机型范围复用', () => {
+  const engines = indexedTableEngines();
+  const models = ['6110M', '6120M'];
+  Object.freeze(models);
+  const row = { entryId: 'KB-JD-6M-OMAL219616-L4-RIM-P292-001', requiredManualNumber: 'OMAL219616', models,
+    scopeBoundary: '仅限约翰迪尔 6110M、6120M 的 OMAL219616 L4 英文欧洲版，发动机按规格表逐型核对，轮辋与轮胎按原表。6110M 配 4045HL500，6120M 配 4045HL503。' };
+  const original = engines(row);
+  assert.deepEqual(original, { '6110m': ['4045HL500'], '6120m': ['4045HL503'] });
+  assert.equal(engines({ ...row, entryId: row.entryId + '2' }), original);
+  const editable = [...models];
+  for (const change of [{ requiredManualNumber: 'OMAL219392' }, { engineModel: '6045' },
+    { scopeBoundary: row.scopeBoundary.replace('HL503', 'HL999') }, { models: ['6110M'] },
+    { entryId: row.entryId.replace('RIM', 'SRI') }, { entryId: row.entryId + '-OLD' }, { models: editable }]) {
+    assert.deepEqual(engines({ ...row, ...change }), sriModelEngines({ ...row, ...change }));
+  }
+  editable[1] = '6145M';
+  assert.deepEqual(engines({ ...row, models: editable }), {});
+  assert.deepEqual(engines(row), original);
+  assert.notEqual(indexedTableEngines()(row), original);
 });

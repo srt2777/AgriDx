@@ -20,6 +20,12 @@ from knowledge_quality import RULES, body_checks, fingerprint, markdown_report, 
 
 
 class QualityTests(unittest.TestCase):
+    def test_manual_issue_supports_original_cover_dates_and_real_calendar_days(self):
+        for issue in ('01AUG1960', '01JAN1961', '01SEP1960', '29FEB2000', 'A1', 'I0'):
+            self.assertTrue(validator.valid_manual_issue(issue), issue)
+        for issue in ('29FEB1900', '31SEP1960', '30FEB2020', '01JAN1899', 'AUG1960', '01AUG1960R'):
+            self.assertFalse(validator.valid_manual_issue(issue), issue)
+
     def test_review_length_applies_to_the_whole_card_in_utf16(self):
         entry = dict(entry_id='KB-L', source_id='SRC-L', locator='第 1 页', entry_type='机型资料')
         for text, warn in [('甲' * 1200, False), ('甲' * 1201, True), ('甲' * 1199 + '🚜', True)]:

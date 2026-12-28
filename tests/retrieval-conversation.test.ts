@@ -1,3 +1,4 @@
+import { validManualIssue } from '../server/knowledge/manual-issue';
 import { engineGroup } from '../server/diagnosis/engine-inquiry';
 import { isEngineRow } from '../server/knowledge/engine-trouble';
 import { isFenderCell, isWheelPair, isWheelWidth, wheelChapter, wheelReading, wheelRequest } from '../server/knowledge/electronic-width';
@@ -1563,5 +1564,297 @@ test('按故障表编号调出指定电子章节，不挪用印刷版次或跨�
   for (const query of [ref.replace('080001', '080000'), ref.replace('OMRE340554，', 'OMRE340554 L3，'),
     ref + '，怎么修', ref.replace('随车手册 OMRE340554', '随车手册 OMSU31337')]) {
     assert.ok(!retrieve(query, 3, machine).some(row => row.entryId === id), query);
+  }
+});
+
+test('已核单页分项按型号、版次和问题取证，首保与定保不串用', async () => {
+  const options = { vectorRecall: false };
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '1020' };
+  const source = 'SRC-JD-1120-OML29423';
+  const genId = 'KB-JD-1020-239-FACT-002';
+  const query = '随车手册 OML29423 G3，发电机的电压和电流规格是多少？';
+  const card = retrieve(query, 5, machine, options).find(hit => hit.entryId === genId);
+  assert.ok(card, query);
+  assert.equal(card.sourceId, source);
+  assert.equal(card.applicability, 'matched');
+  assert.ok(card.text.includes('发电机 14 V、28 A'));
+  assert.match(card.locator!, /PDF物理第85页.*印刷页83/);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const request = '查阅手册条目 ' + genId + ' · ' + source;
+  const answer = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, genId);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  assert.ok(answer.choices[0].message.content.includes('发电机 14 V、28 A'));
+  const unrelated = await diagnose({ history: [user(request)], ...machine, model: '1026R', diagnosisMode: 'auto' });
+  assert.equal(unrelated.knowledgeSources.length, 0);
+  assert.ok(!unrelated.choices[0].message.content.includes('28 A'));
+  for (const q of [query.replace('G3', 'G5'), query.replace('OML29423', 'OML29424')]) {
+    assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId === genId));
+  }
+  const faultId = 'KB-JD-1020-196-CHECK-002';
+  const symptom = '随车手册 OML29423 G3，发动机老熄火，燃油滤清器堵塞是可能的原因吗？';
+  const cause = retrieve(symptom, 8, machine, options).find(hit => hit.entryId === faultId);
+  assert.ok(cause?.text.includes('原表可能原因：燃油滤清器堵塞'));
+  assert.ok(cause?.text.includes('原文处理方向：更换滤清器'));
+  assert.ok(!retrieve(symptom.replace('发动机老熄火', '没有发动机老熄火'), 8, machine, options).some(hit => hit.entryId === faultId));
+  const compact = { ...machine, model: '1023E' };
+  const tasks = [
+    ['KB-JD-1023E-136-CARE-002', '首 50 小时后，清洁变速箱吸油滤网'],
+    ['KB-JD-1023E-136-CARE-005', '每 50 小时，检查前桥油位'],
+  ];
+  for (const [id, point] of tasks) {
+    const res = retrieve('查阅 ' + id + '，随车手册 OMLVU25251 A4', 1, compact, options);
+    assert.equal(res[0]?.entryId, id);
+    assert.ok(res[0].text.includes(point));
+    assert.match(res[0].locator!, /PDF物理第46页/);
+  }
+});
+
+test('三点悬挂口语症状对应原表检查项，牵引安全条目按编号限定手册和机型', async () => {
+  const machine = { brand: '约翰迪尔', model: '2320', machineType: '拖拉机' };
+  const options = { vectorRecall: false };
+  const query = '随车手册 OMLVU20931 A4，三点悬挂升不起来，要检查下降速率阀关闭吗？';
+  const id = 'KB-JD-2320-238-VERIFY-002';
+  const hits = retrieve(query, 8, machine, options);
+  const check = hits.find(row => row.entryId === id);
+  assert.ok(check, query);
+  assert.ok(check.text.includes('原表可能原因：下降速率阀关闭'), query);
+  assert.ok(check.text.includes('不能据此确诊'));
+  assert.equal(check.sourceId, 'SRC-JD-2320-OMLVU20931');
+  assert.match(check.locator!, /物理第66页.*印刷页62/);
+  assert.ok(!retrieve(query.replace('A4', 'A5'), 8, machine, options).some(row => row.entryId === id));
+  const safety = 'KB-JD-1023E-036-RISK-002';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const request = '查阅手册条目 ' + safety + ' · SRC-JD-1023E-OMLVU25251';
+  const answer = await diagnose({ history: [user(request)], ...machine, model: '1026R', diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, safety);
+  assert.match(answer.choices[0].message.content, /牵引负载过重或牵引过快可导致失控，不论牵引负载有无制动/);
+  const wrong = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!wrong.knowledgeSources.some(source => source.entryId === safety));
+});
+
+test('滑转率百分比显示保留选装雷达限制，极湿工况的黄油嘴保养不推广到其他工况', async () => {
+  const machine = { brand: '约翰迪尔', model: '4055', machineType: '拖拉机' };
+  const id = 'KB-JD-4055-4255-4455-OM-OMRW25629-071-FEATURE-001';
+  const q = '随车手册 OMRW25629 K9，滑转率百分比显示需要选装雷达吗？';
+  const options = { vectorRecall: false };
+  const answer = retrieve(q, 8, machine, options).find(row => row.entryId === id);
+  assert.ok(answer, q);
+  assert.ok(answer.text.includes('滑转率百分比显示仅在安装可选雷达单元时工作'));
+  assert.match(answer.locator!, /物理第36页/);
+  assert.ok(!retrieve(q.replace('K9', 'K8'), 8, machine, options).some(row => row.entryId === id));
+  const task = 'KB-JD-4120-4320-4520-4720-OM-OMLVU17927-125-GUIDE-001';
+  const question = '查阅手册条目 ' + task + ' · SRC-JD-4120-4320-4520-4720-OM-OMLVU17927';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const cited = await diagnose({ history: [user(question)], ...machine, model: '4120', diagnosisMode: 'auto' });
+  assert.equal(cited.knowledgeSources[0]?.entryId, task);
+  assert.match(cited.choices[0].message.content, /极湿与泥泞条件下每 10 小时作业或每日润滑机器黄油嘴/);
+  const miss = await diagnose({ history: [user(question)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!miss.knowledgeSources.some(row => row.entryId === task));
+});
+
+test('手册文字标记区分印刷页和 PDF 物理页，查名称、反查标号并排除错版与不适用车辆', async () => {
+  const machine = { brand: '约翰迪尔', model: '4020', machineType: '拖拉机' };
+  const id = 'KB-JD-4020-OM-OMR41754-026-LEGEND-P6-L';
+  const prefix = '随车手册 OMR41754 E9，';
+  const forward = prefix + 'PDF 物理第 6 页图中 L 指什么？';
+  const reverse = prefix + '印刷第 4 页图中“燃油表”是哪个标号？';
+  const lookup = (q: string, model = machine.model) =>
+    retrieve(q, 4, { ...machine, model }, { vectorRecall: false }).some(row => row.entryId === id);
+  assert.ok(lookup(forward));
+  assert.ok(lookup(reverse));
+  assert.ok(!lookup(forward.replace('E9', 'E8')));
+  assert.ok(!lookup(forward, '3020'));
+  assert.ok(!lookup(forward.replace('PDF 物理', '印刷')));
+  assert.ok(!lookup(reverse.replace('印刷', 'PDF 物理')));
+  assert.ok(!lookup(forward + '还要怎么拆？'));
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(forward)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /标记 L 指“燃油表”/);
+  assert.match(answer.choices[0].message.content, /OMR41754 E9/);
+
+  const q = '随车手册 OMRE579770 J5，整机序列号 080001，PDF 物理第 56 页图中 E 指什么？';
+  const fender = 'KB-JD-7R-082-LEGEND-P56-E';
+  const seven = (question: string) => retrieve(question, 4, { ...machine, model: '7210R' },
+    { vectorRecall: false }).find(row => row.entryId === fender);
+  assert.ok(seven(q)?.text.includes('挡泥板开关仅限配备后挡泥板加长件的机型'));
+  assert.ok(!seven(q.replace('080001', '079999')));
+});
+
+test('1020 冒白烟保留可能原因，2305 灯泡工序按指定步骤给出原页和警示', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '1020' };
+  const options = { vectorRecall: false };
+  const q = '随车手册 OML29423 G3，排气冒白烟，发动机冷机是可能的原因吗？';
+  const fuel = 'KB-JD-1020-201-PATH-002';
+  const smoke = retrieve(q, 8, machine, options).find(hit => hit.entryId === fuel);
+  assert.ok(smoke?.text.includes('原表可能原因：发动机冷机'));
+  assert.match(smoke?.locator ?? '', /PDF物理第76页/);
+  assert.ok(!retrieve(q.replace('G3', 'G5'), 8, machine, options).some(hit => hit.entryId === fuel));
+  const id = 'KB-JD-2305-191-STEP-004';
+  const manual = '随车手册 OMLVU23228 B0，';
+  const exact = manual + '更换前照灯灯泡第4步怎么取下灯泡？';
+  const lookup = (question: string) => retrieve(question, 8, { ...machine, model: '2305' }, options);
+  const step = lookup(exact).find(hit => hit.entryId === id);
+  assert.ok(step?.text.includes('向内推灯泡并逆时针旋转以取下灯泡'));
+  assert.ok(step?.text.includes('勿用裸手触摸玻璃前照灯灯泡'));
+  assert.ok(!lookup(exact.replace('第4步', '第5步')).some(hit => hit.entryId === id));
+  assert.ok(!lookup(manual + '前照灯不亮').some(hit => hit.entryId === id));
+  const request = '查阅手册条目 ' + id + ' · SRC-JD-2305-OMLVU23228';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(request)], ...machine, model: '2305', diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /逆时针旋转以取下灯泡/);
+  assert.match(answer.choices[0].message.content, /勿用裸手触摸/);
+  const miss = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!miss.knowledgeSources.some(hit => hit.entryId === id));
+});
+
+test('历史印次保留完整书号后缀和封面日期，世纪闰年遵守公历', () => {
+  const tractor = { machineType: '拖拉机', brand: '约翰迪尔', model: '3010' };
+  const query = '随车手册 OMR28873R，01AUG1960，长时间怠速有什么影响？';
+  const scope = resolveScope(query, tractor);
+  assert.deepEqual(scope.manualNumbers, ['OMR28873R']);
+  assert.deepEqual(scope.manualIssues, ['01AUG1960']);
+  for (const date of ['01AUG1960', '29FEB1960', '29FEB2000', '31DEC1999', 'K9']) {
+    assert.equal(validManualIssue(date), true, date);
+  }
+  for (const date of ['29FEB1900', '29FEB1961', '31SEP1965', '01AUG60', '00JAN1961', '01AUG1899']) {
+    assert.equal(validManualIssue(date), false, date);
+  }
+  const id = 'KB-JD-3010-OMR28873R-081-FEATURE-002';
+  assert.ok(!retrieve(query.replace('1960', '1961'), 6, tractor, { vectorRecall: false }).some(hit => hit.entryId === id));
+});
+
+test('4640 远光指示位置附会车要求，6E 含硫条件与禁用上限同时返回', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '4640' };
+  const opts = { vectorRecall: false };
+  const id = 'KB-JD-4640-AND-4840-OM-OMR65463-167-DETAIL-003';
+  const lights = '随车手册 OMR65463 E1，前灯的变光开关是脚踏式吗，远光指示灯在哪？';
+  const lamp = retrieve(lights, 10, machine, opts).find(hit => hit.entryId === id);
+  assert.ok(lamp?.text.includes('远光指示灯在转速表内'));
+  assert.ok(lamp?.text.includes('会车前务必调暗灯光'));
+  assert.match(lamp?.locator ?? '', /PDF物理第76页/);
+  assert.ok(!retrieve(lights.replace('E1', 'E3'), 10, machine, opts).some(hit => hit.entryId === id));
+  const source = 'SRC-JD-6E-OMSU65193';
+  const entry = 'KB-JD-6E-231-DETAIL-008';
+  const query = '随车手册 OMSU65193 L3，柴油机机油，柴油硫含量大于 5000 ppm 时保养间隔怎么变？';
+  const tractor = { ...machine, model: '6110E' };
+  const lookup = (question: string) => retrieve(question, 12, tractor, opts).find(hit => hit.entryId === entry);
+  const oil = lookup(query);
+  assert.equal(oil?.sourceId, source);
+  assert.ok(oil?.text.includes('保养间隔减少 50%'));
+  assert.ok(oil?.text.includes('不得使用硫含量大于 10 000 mg/kg'));
+  for (const edition of ['Tier 2', 'Tier 4', 'Stage IIIB', 'Stage V', '并非 Tier 1']) {
+    assert.ok(!lookup(edition + '，' + query), edition);
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const request = '查阅手册条目 ' + entry + ' · ' + source;
+  const answer = await diagnose({ history: [user(request)], ...tractor, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, entry);
+  assert.match(answer.choices[0].message.content, /保养间隔减少 50%/);
+  assert.match(answer.choices[0].message.content, /不得使用硫含量大于 10 000 mg\/kg/);
+  const miss = await diagnose({ history: [user(request)], ...machine, diagnosisMode: 'auto' });
+  assert.ok(!miss.knowledgeSources.some(hit => hit.entryId === entry));
+});
+
+test('3320 带驾驶室的操纵台图例依书号、印次和页码区分 AA 与 A', () => {
+  const tractor = { machineType: '拖拉机', brand: '约翰迪尔', model: '3320' };
+  const first = 'KB-JD-3320-3520-3720-OMLVU23878-058-LEGEND-P18-AA';
+  const second = 'KB-JD-3320-3520-3720-OMLVU26141-075-LEGEND-P25-AA';
+  const lookup = (query: string, model = tractor.model) =>
+    retrieve(query, 5, { ...tractor, model }, { vectorRecall: false });
+  const a = '随车手册 OMLVU23878 I0，PDF 物理第 18 页图中 AA 指什么？';
+  const b = '随车手册 OMLVU26141 A4，PDF 物理第 25 页图中 AA 指什么？';
+  assert.ok(lookup(a).some(hit => hit.entryId === first && hit.text.includes('变速箱挡位换挡杆')));
+  assert.ok(lookup(b).some(hit => hit.entryId === second && hit.text.includes('左转弯制动踏板')));
+  assert.ok(lookup('随车手册 OMLVU26141 A4，印刷第 20 页图中“左转弯制动踏板”是哪个标号？').some(hit => hit.entryId === second));
+  for (const q of [a, b.replace('A4', 'A5'), b.replace('25', '24'), b.replace(' AA ', ' A ')]) {
+    assert.ok(!lookup(q).some(hit => hit.entryId === second));
+  }
+  assert.ok(!lookup(b, '4020').some(hit => hit.entryId === second));
+});
+
+test('前装载机单星、超过作业范围和未标推荐分别检索，混合星号及缺项不推断', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6110R' };
+  const options = { vectorRecall: false };
+  const base = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 ';
+  const lookup = (key: string) => base + key + '，这是前装载机推荐轮距吗？';
+  const prefix = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-';
+  const star = lookup('10.5/80-18-R4，SRI 425，前轮距 176 厘米（69.2 英寸）');
+  const out = lookup('270/80R36，SRI 650，前轮距 155 厘米（61.1 英寸）');
+  const plain = lookup('270/80R36，SRI 650，前轮距 175 厘米（68.8 英寸）');
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [question, cell, meaning] of [
+    [star, '001', '原表单星表示交付轮距，也是前装载机推荐轮距'],
+    [out, '002', '超出前装载机作业的 175–185 cm 范围'],
+    [plain, '006', '本行未标为前装载机推荐轮距'],
+  ] as const) {
+    const id = prefix + cell + '-LDR';
+    const result = retrieve(question, 4, machine, options);
+    assert.deepEqual(result.map(hit => hit.entryId), [id]);
+    assert.ok(result[0].text.includes(meaning));
+    assert.equal(result[0].sourceId, 'SRC-JD-OMAL225902-L1-EU');
+    assert.match(result[0].locator ?? '', /PDF物理第428页/);
+    const answer = await diagnose({ history: [user(question)], diagnosisMode: 'auto' });
+    assert.equal(answer.knowledgeSources[0]?.entryId, id);
+    assert.ok(answer.diagnosticReply?.understanding?.includes(meaning), question);
+  }
+  const alternate = star.replace('OMAL225902 L1', 'OMAL225932 L4');
+  const other = retrieve(alternate, 3, machine, options);
+  assert.equal(other[0]?.sourceId, 'SRC-JD-OMAL225932-L4-NA');
+  assert.match(other[0]?.locator ?? '', /PDF物理第419页/);
+  for (const q of [star.replace('SRI 425', ''), star.replace('L1', 'L2'),
+    star.replace('固定式', ''), star + '加了配重能用吗？', star + '顺便讲下怎么调整转向限位']) {
+    assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId?.endsWith('-LDR')));
+  }
+  const mixed = '约翰迪尔 6135R，随车手册 OMAL225902 L1，三段式前桥版本 2 750，固定式挡泥板，前胎 16.9R30-R2，SRI 725，前轮距 184 cm（72.5 英寸），前装载机推荐轮距标记？';
+  assert.ok(!retrieve(mixed, 5, { ...machine, model: '6135R' }, options).some(hit => hit.entryId?.endsWith('-LDR')));
+});
+
+test('位置 I 的代码可查离散轮距，只按同条件、同一原表反查', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6110R' };
+  const options = { vectorRecall: false };
+  const base = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 320/85R24，SRI 550，';
+  const first = base + '前轮距 193 cm（75.8 英寸），位置 I 代码是什么？';
+  const reverse = base + '位置 Ⅰ 代码 E-2-OUT 对应哪些前轮距？';
+  const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P430-005-COL1';
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const q of [first, reverse, base + '前轮距 202 厘米，第一个位置代码是什么？']) {
+    const result = retrieve(q, 4, machine, options);
+    assert.deepEqual(result.map(hit => hit.entryId), [id], q);
+    assert.match(result[0].locator ?? '', /PDF物理第430页/);
+    assert.match(result[0].text, /表列轮距 193 cm（75.8 in.）、196 cm（77.0 in.）、199 cm（78.2 in.）、202 cm（79.4 in.）/);
+    assert.match(result[0].text, /均超出前装载机作业的 175–185 cm 范围/);
+  }
+  for (const q of [first, reverse]) {
+    const answer = await diagnose({ history: [user(q)], diagnosisMode: 'auto' });
+    assert.equal(answer.knowledgeSources[0]?.entryId, id, q);
+    const value = answer.diagnosticReply?.understanding ?? '';
+    assert.ok(value.includes('E-2-OUT') && value.includes('202 cm') && value.includes('175–185 cm'), value);
+  }
+  const alternate = retrieve(reverse.replace('OMAL225902 L1', 'OMAL225932 L4'), 3, machine, options);
+  assert.equal(alternate[0]?.sourceId, 'SRC-JD-OMAL225932-L4-NA');
+  assert.match(alternate[0]?.locator ?? '', /PDF物理第421页/);
+  for (const q of [first.replace('193', '194'), first.replace('位置 I', '位置 II'),
+    reverse.replace('L1', 'L3'), reverse.replace('SRI 550', ''), reverse.replace('E-2-OUT', 'E-2-OUT-3'),
+    first + '还想知道怎么调整', reverse + '轮距 193 cm']) {
+    assert.ok(!retrieve(q, 5, machine, options).some(hit => hit.entryId?.endsWith('-COL1')), q);
   }
 });

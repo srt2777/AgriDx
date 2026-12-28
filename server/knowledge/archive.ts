@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import { isRimTreadEntry, rimPageParts } from './rim-tread';
 import { parsePages } from './pages';
 export { parsePages } from './pages';
-import { archiveEntryFiles, readArchiveEntryParts } from './archive-index.mjs';
+import { archiveEntryFiles } from './archive-index.mjs';
 import { hashArchiveParts, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import path from 'node:path';
 import { archiveRecords, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
@@ -77,7 +77,7 @@ export interface ArchiveEntry extends EvidenceScope {
 
 /** Mirrors 校验索引.py check_roles structure; the validator also checks explicit Markdown markers. */
 export function entryRoleSchemaError(entry: ArchiveEntry): string | undefined {
-  const tagged = ['roles', 'role_basis', 'risk_level', 'risk_basis'].some((field) => field in entry);
+  const tagged = 'roles' in entry || 'role_basis' in entry || 'risk_level' in entry || 'risk_basis' in entry;
   if (!tagged) return undefined;
   if (NON_DIAGNOSTIC_ENTRY_TYPES.includes(entry.entry_type ?? '')) return '资料信息类条目不标注角色或风险等级';
   if (entry.roles !== undefined || entry.role_basis !== undefined) {
@@ -185,7 +185,7 @@ export function parseArchiveSections(text: string) {
   // A lazy wildcard plus a lookahead tests for a heading at every character
   // of the body. Scan for the next marker once, keeping empty sections,
   // malformed trailing markers and duplicate detection byte-compatible.
-  const normalized = text.replace(/\r\n/g, '\n');
+  const normalized = text.includes('\r\n') ? text.replace(/\r\n/g, '\n') : text;
   const header = /^##\s+([^\r\n]+)\n/gm;
   const boundary = /^##\s+/gm;
   let match: RegExpExecArray | null;
@@ -634,19 +634,25 @@ function readCardBytes(file: string): string | Buffer {
   return typeof bytes === 'string' || validUtf8?.(bytes) ? bytes : bytes.toString('utf8');
 }
 
-function snapshotParts(directory: string) {
+function* snapshotPartStream(directory: string, singlePartPerFile = false) {
   const files = archiveEntryFiles(directory);
-  const parts: (string | Buffer)[] = [];
   for (const [i, file] of files.entries()) {
     const raw = readCardBytes(path.join(directory, file));
-    parts.push(raw);
-    if (raw.length && i + 1 < files.length &&
-        (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10)) parts.push('\n');
+    const separator = raw.length > 0 && i + 1 < files.length &&
+      (typeof raw === 'string' ? !raw.endsWith('\n') : raw[raw.length - 1] !== 10);
+    if (separator && singlePartPerFile) yield raw.toString() + '\n';
+    else {
+      yield raw;
+      if (separator) yield '\n';
+    }
   }
-  return parts;
 }
 
-function archiveInputs<T extends (string | Buffer)[]>(archiveRoot: string, readParts: (directory: string) => T) {
+function snapshotParts(directory: string, singlePartPerFile = false) {
+  return Array.from(snapshotPartStream(directory, singlePartPerFile));
+}
+
+function archiveInputs<T extends Iterable<string | Buffer>>(archiveRoot: string, readParts: (directory: string) => T) {
   const index = path.join(archiveRoot, '农用拖拉机知识库');
   return {
     sourcesText: fs.readFileSync(path.join(index, 'sources.json'), 'utf8'),
@@ -656,10 +662,14 @@ function archiveInputs<T extends (string | Buffer)[]>(archiveRoot: string, readP
 }
 
 function documentReader(archiveRoot: string) {
-  const realArchiveRoot = fs.realpathSync(archiveRoot);
+  // On Windows, ask the OS to resolve the whole path instead of stat-ing
+  // each ancestor in JS. Check both the logical and resolved containment.
+  const real = typeof process !== 'undefined' && process.platform === 'win32'
+    ? fs.realpathSync.native ?? fs.realpathSync : fs.realpathSync;
+  const realArchiveRoot = real(archiveRoot);
   return (file: string, id: string) => {
     const relative = path.relative(archiveRoot, file);
-    const realRelative = path.relative(realArchiveRoot, fs.realpathSync(file));
+    const realRelative = path.relative(realArchiveRoot, real(file));
     if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
       throw new Error(`知识文档必须位于整理后的知识库内：${id}`);
     }
@@ -670,13 +680,23 @@ function documentReader(archiveRoot: string) {
 /** Standalone readers still get independent records, including the original
  * index text on demand. Snapshot consumers never need to join every part. */
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
-  const inputs = archiveInputs(archiveRoot, readArchiveEntryParts);
+  // Keep the original bytes until an export actually requests the text.
+  // Validation decodes a shard at a time. No second read of a mutable file.
+  const inputs = archiveInputs(archiveRoot, directory => snapshotParts(directory, true));
+  let decoded: string[] | undefined;
+  function entryParts() {
+    if (!decoded) {
+      decoded = inputs.parts.map(part => part.toString());
+      inputs.parts.length = 0;
+    }
+    return decoded;
+  }
   const result = validateArchive(inputs, documentReader(archiveRoot));
   if (options.configureModels !== false) configureIndexedModels(archiveRecords(result.chunks), result.sources);
   return { ...result, indexTexts: {
     'sources.json': inputs.sourcesText,
-    get 'entries.jsonl'() { return inputs.parts.join(''); },
-  }, entryParts: inputs.parts };
+    get 'entries.jsonl'() { return entryParts().join(''); },
+  }, get entryParts() { return entryParts(); } };
 }
 
 interface VerifiedDocument {
@@ -687,7 +707,7 @@ interface VerifiedDocument {
 }
 // The logical order lives in chunks. Check each full shard and every
 // card and source dependency before reusing a range of frozen records.
-interface ArchiveRange { digest: string; start: number; end: number }
+interface ArchiveRange { digest: string; start: number; end: number; files: Set<string> }
 interface SnapshotArchive extends ReturnType<typeof validateArchive> {
   indexDigests: { 'sources.json': string; 'entries.jsonl': string };
   rolesDigest: string;
@@ -702,10 +722,24 @@ interface SnapshotArchive extends ReturnType<typeof validateArchive> {
  * are checked again before every read, even if the content is identical.
  * On a changed body, validate the exact bytes just read, never a second read. */
 export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive {
-  const inputs = archiveInputs(ARCHIVE_ROOT, snapshotParts);
+  // A cold server can hash, validate and release each index shard before
+  // reading the next. Reloads still compare every byte to the published
+  // generation first. The preview has no built-in hash and uses its own
+  // exact, portable digest. Never open an input twice for the same read.
+  const coldHash = !previous && typeof process !== 'undefined'
+    ? process.getBuiltinModule?.('node:crypto')?.createHash('sha256') : undefined;
+  const ranges: ArchiveRange[] = [];
+  function* coldParts(directory: string) {
+    for (const part of snapshotPartStream(directory)) {
+      coldHash!.update(part);
+      ranges.push({ digest: hashKnowledgeSnapshotInput(part), start: 0, end: 0, files: new Set() });
+      yield part;
+    }
+  }
+  const inputs = archiveInputs(ARCHIVE_ROOT, directory => coldHash ? coldParts(directory) : snapshotParts(directory));
   const indexDigests = {
     'sources.json': hashKnowledgeSnapshotInput(inputs.sourcesText),
-    'entries.jsonl': hashArchiveParts(inputs.parts),
+    'entries.jsonl': coldHash ? '' : hashArchiveParts(inputs.parts),
   };
   // For parsed JSON/JSONL only, CRLF and LF are the same separator.
   // Newlines inside a valid JSON string are escaped, so these replacements
@@ -721,7 +755,6 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
   const prior = previous && cwd === previous.cwd && rolesDigest === previous.rolesDigest &&
     Object.isFrozen(previous.chunks) ? previous : undefined;
   const sameIndex = prior && indexDigests['entries.jsonl'] === prior.indexDigests['entries.jsonl'];
-  const ranges: ArchiveRange[] = [];
   const matches: (ArchiveRange | undefined)[] = [];
   if (prior) {
     const sameSources = sourceDataDigest === prior.sourceDataDigest;
@@ -747,7 +780,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
       for (const part of inputs.parts) {
         const digest = hashKnowledgeSnapshotInput(part);
         const range = priorRanges.get(digest);
-        ranges.push({ digest, start: 0, end: 0 });
+        ranges.push({ digest, start: 0, end: 0, files: new Set() });
         matches.push(range);
         if (range) {
           for (let i = range.start; i < range.end; i++) {
@@ -759,7 +792,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
             if (document) retain.set(file, document);
           }
         } else {
-          for (const line of part.toString().split(/\r?\n/)) {
+          for (const line of part.toString().split('\n')) {
             if (!line.trim()) continue;
             const value: unknown = JSON.parse(line);
             if (value && typeof value === 'object' && 'knowledge_path' in value &&
@@ -781,8 +814,12 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
         ? prior : { ...prior, indexDigests };
     }
   }
-  if (!ranges.length) for (const part of inputs.parts) {
-    ranges.push({ digest: hashKnowledgeSnapshotInput(part), start: 0, end: 0 });
+  if (!coldHash && !ranges.length) for (const part of inputs.parts) {
+    const digest = hashKnowledgeSnapshotInput(part);
+    // Equal concatenated bytes do not imply equal shard boundaries.
+    const samePart = prior?.ranges[ranges.length];
+    matches.push(samePart?.digest === digest ? samePart : undefined);
+    ranges.push({ digest, start: 0, end: 0, files: new Set() });
   }
   const data = validateArchive(inputs, (file, id) => {
     const body = bodies.get(file) ?? read(file, id);
@@ -790,6 +827,7 @@ export function readSnapshotArchive(previous?: SnapshotArchive): SnapshotArchive
     documents.set(file, { id, digest: hashKnowledgeSnapshotInput(body), dependencies: new Map() });
     return body;
   }, { prior, ranges, matches, documents, sameIndex });
+  if (coldHash) indexDigests['entries.jsonl'] = coldHash.digest('hex');
   return { ...data, fileCount: documents.size, indexDigests, rolesDigest, sourceDataDigest, ranges, documents, cwd };
 }
 
@@ -802,11 +840,12 @@ interface SnapshotRows {
 }
 
 // A large manual repeats the same model lists and applicability text for
-// thousands of rows. Share exact values only inside a frozen generation.
-// Independent archive reads and validation of each row remain unchanged.
-function snapshotStrings() {
+// thousands of rows. Intern immutable strings within the current read only.
+// A standalone caller owns each mutable array, even for identical models.
+function archiveStrings(frozen: boolean) {
   const strings = new Map<string, string>();
   const lists = new Map<string, string[]>();
+  let lastModels: string[] | undefined;
   function intern(value: string) {
     const seen = strings.get(value);
     if (seen !== undefined) return seen;
@@ -818,7 +857,14 @@ function snapshotStrings() {
     if (row.model) row.model = intern(row.model);
     if (row.status) row.status = intern(row.status);
     if (row.scopeBoundary) row.scopeBoundary = intern(row.scopeBoundary);
-    if (row.models) {
+    if (frozen && row.models) {
+      // Consecutive cells of a table commonly share every model. Compare
+      // the full ordered list, including aliases, before reusing it.
+      if (lastModels && lastModels.length === row.models.length &&
+          row.models.every((model, i) => model === lastModels![i])) {
+        row.models = lastModels;
+        return;
+      }
       const key = JSON.stringify(row.models);
       const previous = lists.get(key);
       if (previous) row.models = previous;
@@ -826,6 +872,7 @@ function snapshotStrings() {
         Object.freeze(row.models);
         lists.set(key, row.models);
       }
+      lastModels = row.models;
     }
   }
   return share;
@@ -952,16 +999,17 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
-  const share = snapshot && snapshotStrings();
+  const share = archiveStrings(!!snapshot);
   // Most adjacent cells come from the same page. Never cache a mutable caller's result.
   const pageCache = new Map<string, ReturnType<typeof parsePages>>();
   const pagesOf = (locator: string) => {
-    if (!snapshot) return parsePages(locator);
-    if (pageCache.has(locator)) return pageCache.get(locator);
-    const parsed = parsePages(locator);
-    if (pageCache.size >= 8192) pageCache.clear();
-    pageCache.set(locator, parsed && Object.freeze(parsed));
-    return parsed;
+    if (!pageCache.has(locator)) {
+      const parsed = parsePages(locator);
+      if (pageCache.size >= 8192) pageCache.clear();
+      pageCache.set(locator, parsed && Object.freeze(parsed));
+    }
+    const parsed = pageCache.get(locator);
+    return snapshot || !parsed ? parsed : { ...parsed };
   };
   let partIndex = -1;
   const paths = new Map<string, string>();
@@ -976,16 +1024,37 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
   }
   for (const part of parts) {
     partIndex++;
+    // A reload owns its buffer list after the digest and range checks.
+    // Standalone exports keep all raw parts for indexTexts and entryParts.
+    if (snapshot && Array.isArray(parts)) parts[partIndex] = '';
     const range = snapshot?.ranges[partIndex];
     if (range) range.start = chunks.length;
     const match = snapshot?.matches[partIndex];
+    // A body-only edit normally affects a small minority of shards. The
+    // digest fixes row order, and retained document identity attests to
+    // every byte, source dependency, sidecar and path check above.
+    const priorArchive = snapshot?.prior;
+    if (match && range && snapshot && priorArchive &&
+        [...match.files].every(file => snapshot.documents.has(file) &&
+          snapshot.documents.get(file) === priorArchive.documents.get(file))) {
+      for (let i = match.start; i < match.end; i++) {
+        const row = priorArchive.chunks[i];
+        if (ids.has(row.entryId!)) throw new Error('知识条目编号重复：' + row.entryId);
+        ids.add(row.entryId!);
+        chunks.push(row);
+      }
+      range.files = match.files;
+      range.end = chunks.length;
+      continue;
+    }
     let offset = snapshot?.sameIndex ? chunks.length : match?.start;
     for (const raw of offset !== undefined && typeof part !== 'string'
-      ? unchangedIndexLines(part) : part.toString().split(/\r?\n/)) {
+      ? unchangedIndexLines(part) : part.toString().split('\n')) {
       if (typeof raw === 'string' && !raw.trim()) continue;
       const prior = offset === undefined ? undefined : snapshot?.prior?.chunks[offset++];
       if (prior && snapshot?.prior) {
         const file = resolveCard(prior.source);
+        range?.files.add(file);
         if (snapshot.documents.has(file) && snapshot.documents.get(file) === snapshot.prior.documents.get(file)) {
           if (ids.has(prior.entryId!)) throw new Error('知识条目编号重复：' + prior.entryId);
           ids.add(prior.entryId!);
@@ -1018,6 +1087,7 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
       validateEvidenceScope(entry, source, entry.entry_id);
       if (isRimTreadEntry(entry.entry_id)) rimPages(entry, source, entry.entry_id);
       const file = resolveCard(entry.knowledge_path);
+      range?.files.add(file);
       let document = documents.get(file);
       if (!document) {
         const sections = parseArchiveSections(read(file, entry.entry_id).toString());
@@ -1058,10 +1128,8 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
         primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
           primary.faultCodes ?? [], pagesOf);
       }
-      if (share) {
-        share(primary);
-        primary.editionEvidence?.forEach(share);
-      }
+      share(primary);
+      primary.editionEvidence?.forEach(share);
       chunks.push(primary);
     }
     if (range) range.end = chunks.length;

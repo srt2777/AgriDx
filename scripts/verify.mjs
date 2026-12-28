@@ -3,10 +3,10 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { appendSummary, knowledgeCounts } from './lib/github-test-summary.mjs';
 import { checkVersion } from './check-version.mjs';
-import { checkKbVersion, KB_VERSION_FILE } from './kb-version.mjs';
+import { KB_VERSION_FILE } from './kb-version.mjs';
 import { checkTractorLearning } from './check-tractor-learning.mjs';
 import { runTests } from './run-tests.mjs';
-import { rootDir, run } from './lib/process.mjs';
+import { rootDir } from './lib/process.mjs';
 
 // The two builds write to disjoint, ignored output directories. Both
 // already run the full TypeScript compiler. Check the Vite project and
@@ -24,13 +24,16 @@ function check(args) {
 
 async function verify() {
   checkVersion();
-  checkKbVersion();
   if (process.env.GITHUB_ACTIONS === 'true' && process.env.GITHUB_STEP_SUMMARY) {
     appendSummary(knowledgeCounts(JSON.parse(readFileSync(path.join(rootDir, KB_VERSION_FILE), 'utf8'))));
   }
   checkTractorLearning();
-  run(process.execPath, ['--import', 'tsx', 'scripts/knowledge-review/verify-component-history.ts']);
+  // The archive audit only reads source files. It can overlap compilation
+  // without touching either output. Keep all failures fatal and wait for
+  // every process before opening the integration readers.
   const results = await Promise.allSettled([
+    check(['scripts/kb-version.mjs']),
+    check(['--import', 'tsx', 'scripts/knowledge-review/verify-component-history.ts']),
     check(['scripts/build.mjs', '--client']),
     check(['scripts/build.mjs', '--server']),
     check(['node_modules/typescript/bin/tsc', '-p', 'tsconfig.node.json', '--noEmit']),

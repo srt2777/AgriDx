@@ -11,6 +11,8 @@ function normal(text: string) {
 
 function hasTerm(query: string, name: string): boolean {
   const term = normal(name.trim());
+  // The sulphur content of diesel is often asked as 柴油硫含量.
+  if (term === '燃油硫含量' && /柴油(?:中|的)?硫含量/.test(query)) return true;
   if (!term || !query.includes(term)) return false;
   // Capacity loss and drive noise are symptoms, not nameplate lookups.
   if (/^(?:蓄电池|电瓶)容量$/.test(term) && /(?:蓄电池|电瓶)容量(?:偏低|低|不足|下滑|下降|变小|不够)/.test(query)) return false;
@@ -103,6 +105,10 @@ export function manualTopicMatches(question: string, topic: string): boolean {
     return tyreMatches(question, topic);
   }
   const q = normal(question);
+  // Distinguish the beam indicator inside the tachometer from a flood
+  // light or an aiming instruction that also mentions the dip switch.
+  if (!topic.includes('＋') && topic.split('、').includes('远光灯') && topic.split('、').includes('转速显示') &&
+      /远光(?:灯)?指示(?:灯|器)|变光开关.{0,5}脚踏/.test(q)) return true;
   if (topic.startsWith('图') || topic.startsWith('电气原理图、')) {
     const callout = figureCallout(q, topic);
     if (callout !== undefined) return callout;

@@ -37,6 +37,7 @@ interface CatalogState {
   links: Map<string, HierarchyRecord>;
   chunksByModel: Map<string, Map<string, KnowledgeChunk[]>>;
   commonDefinition: CommonFrameworkDefinition;
+  projectCommon: typeof buildCommonFramework;
   library: ReturnType<typeof catalogLibrary>;
   modelLibraryRows: WeakMap<KnowledgeChunk[], readonly LibraryRow[]>;
   browsing?: {
@@ -236,6 +237,23 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
   return filters => (selector ??= assemble())(filters);
 }
 
+// Common navigation can only refer to IDs in the approved framework.
+// Keep the working set bounded by those links. Reuse an empty model grid
+// only once the snapshot has frozen it. An independently built mutable
+// catalog or a symptom selection must retain its own projection.
+function commonProjection(definition: CommonFrameworkDefinition): typeof buildCommonFramework {
+  if (!Object.isFrozen(definition)) return buildCommonFramework;
+  const ids = new Set(definition.links.map(link => link.entryId));
+  let emptyModel: ReturnType<typeof buildCommonFramework> | undefined;
+  return (current, rows, scope, symptom) => {
+    if (current !== definition) return buildCommonFramework(current, rows, scope, symptom);
+    const relevant = rows.filter(row => row.entryId !== undefined && ids.has(row.entryId));
+    if (scope !== 'model' || symptom || relevant.length) return buildCommonFramework(current, relevant, scope, symptom);
+    if (emptyModel && Object.isFrozen(emptyModel)) return emptyModel;
+    return emptyModel = buildCommonFramework(current, relevant, scope, symptom);
+  };
+}
+
 function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string, SourceMetadata>, index: HierarchyIndex,
   links: Map<string, HierarchyRecord>, commonDefinition: CommonFrameworkDefinition, learning: LearningEntry[]): CatalogSelector {
   // Populate the exact-model lists in original archive order. Brand and model
@@ -314,6 +332,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     });
     return { id: brand, name: brand, ...counts(brandChunks), models };
   });
+  const projectCommon = commonProjection(commonDefinition);
   const catalog: KnowledgeCatalog = {
     totals: {
       entries: chunks.length + learning.length, archivedEntries: chunks.length, learningEntries: learning.length,
@@ -324,7 +343,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     },
     expansion: { targetLabel: '1w+', countingUnit: 'indexed-entry', status: chunks.length + learning.length >= 10000 ? 'reached' : 'planned' },
     brands,
-    common: buildCommonFramework(commonDefinition, chunks, 'archive'),
+    common: projectCommon(commonDefinition, chunks, 'archive'),
     limitations: [
       '知识总数为归档条目与通识学习条目之和；归档含资料索引、核验及缺口记录，尚未实现从零部件到整机的全部性能覆盖。',
       '型号名称按来源保留；系列、平台与待核实范围不代表完整型号。同册型号、别名及不同配置不视为互换。',
@@ -335,7 +354,7 @@ function assembleKnowledgeCatalog(chunks: KnowledgeChunk[], sources: Map<string,
     ],
   };
   catalog.organization = organizeLibrary(chunks, learning);
-  const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition,
+  const state: CatalogState = { catalog, chunks: views, links, chunksByModel, commonDefinition, projectCommon,
     library: catalogLibrary(chunks, learning, sources), modelLibraryRows: new WeakMap() };
   const recentModels = new Map<string, KnowledgeCatalog>();
   // Keep a row budget as well as a model limit. A family with many
@@ -561,7 +580,14 @@ export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
 function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
   if (current.browsing?.rows === rows) return current.browsing;
   const components = new Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>();
+  // Adjacent models often share pages. Reuse a published projection only
+  // for the identical immutable edition object in the NEW model's own rows.
+  // Never carry over the old list, component assignments or scope filters.
+  const previous = current.browsing?.displayed;
+  const displayed = new Map<KnowledgeChunk, CatalogEntry>();
   for (const row of rows) {
+    const cached = previous?.get(row);
+    if (cached && Object.isFrozen(cached) && Object.isFrozen(row)) displayed.set(row, cached);
     for (const link of linksForSource(current.links.get(row.entryId!)!, row.sourceId!)) {
       let component = components.get(link.component_id);
       if (!component) {
@@ -576,7 +602,7 @@ function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
       }
     }
   }
-  return current.browsing = { rows, components, displayed: new Map<KnowledgeChunk, CatalogEntry>() };
+  return current.browsing = { rows, components, displayed };
 }
 
 function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters): KnowledgeCatalog {
@@ -591,7 +617,8 @@ function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters):
       const group = view.components.get(filters.component);
       return (filters.part ? group?.parts.get(filters.part) : group?.all) ?? [];
     },
-    (row, component, part) => includesLink(linksForSource(current.links.get(row.entryId!)!, row.sourceId!), component, part));
+    (row, component, part) => includesLink(linksForSource(current.links.get(row.entryId!)!, row.sourceId!), component, part),
+    current.projectCommon);
   if (result.selected) result.selected.entries = selectedRows.map(row => {
     // The server freezes published responses deeply. Standalone, mutable
     // consumers must still receive a new projection on every selection.
