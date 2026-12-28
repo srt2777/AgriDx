@@ -1,4 +1,6 @@
 import { indexedBody, snapshotModelKeys } from './index-inputs';
+import { handoffKind, publicationKey, publicationMatches, publicationPositions, publicationRequest,
+  publicationTerms, type PublicationRequest } from './publication-lookup';
 import { isWheelTable as isElectronicWheelTable, wheelChapter } from './electronic-width';
 import { snapshotSubjects, tableSubjects } from '../../shared/table-subjects';
 import { addToScope, PositionIndex, ScopePosting, scopePositions } from './position-index';
@@ -52,6 +54,7 @@ let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new PositionIndex();
+let publicationRows: PositionIndex | undefined;
 // Per-edition legend keys are intentionally separate from symptom recall.
 // null records a non-unique key: never resolve ambiguity by document order.
 let engineTables = new Map<string, KnowledgeChunk[]>();
@@ -258,7 +261,8 @@ function searchText(view: IndexedChunk): string {
 }
 
 function deferredHandbook(chunk: KnowledgeChunk) {
-  return chunk.entryType === '机型资料' || chunk.entryType === '操作/维护知识' || chunk.entryType === '安全操作';
+  return chunk.entryType === '机型资料' || chunk.entryType === '操作/维护知识' || chunk.entryType === '安全操作' ||
+    chunk.entryId?.startsWith('KB-JD-SI50-ASM-');
 }
 
 // This is also the boundary for callers that read a row without ranking it.
@@ -329,7 +333,7 @@ function requiresDirectLookup(view: IndexedChunk): boolean {
 /** One decision for the server and the sharded browser export. A mixed
  * fact remains eligible if at least one edition can explain a symptom. */
 export function directLookupOnly(first: IndexedChunk, editions?: readonly IndexedChunk[]): boolean {
-  return !!(first.chunk.singleFaultRow || isFigureLabel(first.chunk) ||
+  return !!(first.chunk.singleFaultRow || handoffKind(first.chunk.entryId) || isFigureLabel(first.chunk) ||
     (editions ? editions.every(requiresDirectLookup) : requiresDirectLookup(first)));
 }
 
@@ -425,6 +429,7 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   faultRangeViews = [];
   spnFmiTables = [];
   positionsByEntryId = new PositionIndex();
+  publicationRows = undefined;
   chartRows.clear();
   chartIndexes.clear();
   legendRows.clear();
@@ -901,6 +906,32 @@ export function manualEntryViews(entryId: string): KnowledgeChunk[] {
     (editionsByPosition.get(position) ?? [index[position]]).map(({ chunk }) => materializeHandbook(chunk)));
 }
 
+/** Build only on the first publication query in a generation. No answer text,
+ * user input, cross-generation positions or private machine state is retained. */
+export function readPublication(request: PublicationRequest, selected: RetrievalContext): KnowledgeChunk[] | undefined {
+  const snapshot = peekRetrievalData();
+  if (!snapshot) return;
+  prepareSnapshot(snapshot);
+  if (request.id) return publicationMatches(request, manualEntryViews(request.id), selected);
+  if (!publicationRows) {
+    const rows = new PositionIndex();
+    for (let i = 0; i < index.length; i++) {
+      const { chunk } = index[i];
+      if (!handoffKind(chunk.entryId)) continue;
+      for (const term of publicationTerms(chunk)) rows.add(publicationKey(term), i);
+    }
+    publicationRows = rows;
+  }
+  const positions = publicationPositions(request, key => publicationRows!.positions(key));
+  if (!positions.length && request.kind !== 'kit' &&
+      !(request.kind === 'passage' && request.keys.some(key => key.includes('｜OM')) && request.issue)) return;
+  const rows = publicationMatches(request, positions.map(i => index[i].chunk), selected);
+  // A shared book or model can have entries in other families. Hand unrelated
+  // questions back to the ordinary reader, which still enforces edition gates.
+  if (request.kind === 'passage' && !rows.length && !request.issue && !request.page) return;
+  return rows;
+}
+
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
 export function loadKnowledgeBase(): { fileCount: number; chunkCount: number } {
   const snapshot = loadRetrievalData();
@@ -1132,6 +1163,15 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   if (chunks.length === 0) return [];
   const limit = Number.isFinite(k) ? Math.max(0, Math.min(chunks.length, Math.floor(k))) : MAX_CHUNKS_IN_PROMPT;
   if (!limit) return [];
+  const publication = publicationRequest(query, context);
+  const records = publication && readPublication(publication, context);
+  if (records) {
+    // Never crop an ambiguous parts list or a label reused across figures to a single result.
+    if (records.length !== 1) return [];
+    return [cloneChunk({ ...records[0], applicability: 'pending', diagnosticEvidence: false,
+      retrieval: { tier: 'exact', basis: ['核对原册编号、标号或清单件号'], referenceOnly: true, recall: 'keyword' },
+      relevance: { score: 100, method: 'keyword-weighted-overlap', calibrated: false } })];
+  }
   // Complete, closed table selections have their own index. Returning no
   // result is safer than falling back to a nearby speed or load.
   const selectedCell = cellRequest(query);

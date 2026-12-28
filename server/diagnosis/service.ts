@@ -7,6 +7,7 @@ import { figureLabelQuery, isFigureLabel } from '../knowledge/figure-legend';
 import { guidanceReply, smallTractorTarget } from './small-tractor';
 import { parseManualReference } from '../../shared/manual-reference';
 import { manualReferenceReply } from './manual-reference';
+import { publicationReply, publicationTurn } from './publication-reply';
 import { axleInquiry } from './axle-inquiry';
 import { isAxleEntry, axleReference } from '../knowledge/axle-chart';
 import { sha256Hex } from '../../shared/sha256';
@@ -45,7 +46,7 @@ import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegrati
 import { identifyPlannerTopic, isPlannerTopic, plannerStepAliases } from './plannerPlans';
 import type { PlannerCheckpoint, PlannerCheckpointCommit } from '../memory/store';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { manualEntryViews, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, unmatchedControllerReading, type KnowledgeChunk } from '../knowledge/retriever';
+import { manualEntryViews, readPublication, retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, nextControllerQuestion, unmatchedControllerReading, type KnowledgeChunk } from '../knowledge/retriever';
 import { buildRoleFlow } from '../knowledge/roles';
 import { memoryPrompt, recentMessages } from '../memory/context';
 import type { LlmRouter } from '../llm/router';
@@ -215,6 +216,20 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       signal?.throwIfAborted();
       return manualReferenceReply(manual, (dependencies.manualEntries ?? manualEntryViews)(manual.entryId), { brand, model });
     }
+    if (!memory?.plannerCheckpoint && !telemetrySummary && !dependencies.retrieve && !dependencies.manualEntries) {
+      const selected = { machineType, brand, model, engineModel, faultCodes };
+      const lookup = publicationTurn(history, selected);
+      if (lookup) {
+        const gate = decideCoordination({ query: lookup.question, currentQuery: question, scope: selected,
+          retrieved: [], clarificationNeeded: false, requestedMode: diagnosisMode, llmConfigured: false });
+        if (gate.route !== 'safe') {
+          await dependencies.prepareRetrieval?.(lookup.question, selected, signal);
+          signal?.throwIfAborted();
+          const matches = readPublication(lookup, selected);
+          if (matches) return publicationReply(lookup, matches);
+        }
+      }
+    }
     if (dependencies.cardArchive) {
       const cards = await cardLookupReply(question, dependencies.cardArchive, signal);
       if (cards) return cards;
@@ -370,7 +385,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // hypothetical signs do not produce a wheelIssue observation.
     const wheelEmergency = report?.family === 'wheelIssue' && report.observed.parked !== '已停稳' &&
       /轮距/.test(currentQuery) && fieldDanger(report);
-    const rescue = wheelEmergency || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
+    // A live smoke/fire report has an immediate evacuation path, even
+    // inside a publication query. Do not fetch shards or wait for ranking.
+    const rescue = wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
     // A bare vehicle switch contains no symptom or identity worth searching.
     // Restrict this to the current turn. A new hazard still enters the router.
     const newVehicle = unidentified && context.switchedMachine &&

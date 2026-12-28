@@ -27,9 +27,25 @@ export function manualFocusAnswer(content: string) {
   return sentence[0] + '〔' + clause + '〕' + sentence[1];
 }
 
-/** Only the explicitly reviewed, parent-linked manual excerpts share the
- * catalogue's reference-only path. Never admit arbitrary repair advice. */
+/** Individually sourced manual records have a complete, cited point instead
+ * of a generated parent link. A prefix alone never establishes review. */
+export function handoffReferenceType(type: string | undefined, id: string | undefined, status: string | undefined, text: string) {
+  if (!id || !status?.startsWith('证据页文本已核验。') || !status.endsWith('自动复核通过。') ||
+      hasFailedVerification(status) || /待核|未核|待确认|未验证/.test(status)) return false;
+  const known = type === '机型资料'
+    ? /^KB-(?:TT50-(?:[A-Z0-9]{4,26}-)+[A-Z0-9]{4,26}|JD-(?:EF50|SI50-FIG)-[A-F0-9]{24})$/.test(id)
+    : type === '系统安装/调试' ? /^KB-JD-SI50-ASM-[A-F0-9]{24}$/.test(id)
+    : (type === '安全操作' || type === '操作/维护知识') &&
+      /^KB-(?:(?:JD-)?OG50-[A-F0-9]{22}|JD-(?:EF50|SI50-SVC)-[A-F0-9]{24})$/.test(id);
+  return known && (text.match(/^- 手册要点：\S.+$/gm)?.length === 1) && /^- 适用条件：\S.+$/m.test(text) &&
+    /^- 整理边界：\S.+$/m.test(text) && /^- 依据：SRC-[A-Z0-9-]+，PDF物理第\d+页，印刷第.+页/m.test(text);
+}
+
+/** Only explicitly reviewed manual excerpts share the reference-only path. */
 export function manualReferenceType(type: string | undefined, id: string | undefined, status: string | undefined, content: string) {
+  if (/^KB-(?:TT50-|(?:JD-)?OG50-|JD-(?:EF50|SI50)-)/.test(id ?? '')) {
+    return handoffReferenceType(type, id, status, content);
+  }
   // A focus is meaningful only inside the complete sentence. Reject a
   // partial export that has lost the neighbouring conditions or its parent.
   const focus = /^(KB-JD-[A-Z0-9-]+)-FOCUS-\d{3}$/.exec(id ?? '')?.[1];

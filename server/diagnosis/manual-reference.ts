@@ -1,3 +1,5 @@
+import { publicationReply } from './publication-reply';
+import { handoffKind } from '../knowledge/publication-lookup';
 import type { ChatKnowledgeSource, ChatResponse } from '../../shared/chat';
 import { manualFocusAnswer, manualReferenceType, type parseManualReference } from '../../shared/manual-reference';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
@@ -39,11 +41,15 @@ export function manualReferenceReply(ref: Reference, candidates: KnowledgeChunk[
     return chosen.length > 1 || (chosen.length === 1 && !!expected && chosen[0] !== expected);
   };
   if (!selected.brand || !selected.model || !row.brand || canonicalBrand(row.brand) !== canonicalBrand(selected.brand) ||
-      !archiveModelKeys(row).includes(archiveModelKey(selected.model)) ||
+      (handoffKind(row.entryId) && !row.models?.length) || !archiveModelKeys(row).includes(archiveModelKey(selected.model)) ||
       mismatch(['CAB', 'ROPS'], row.configuration) || mismatch(['2WD', '4WD'], row.driveConfiguration) ||
       mismatch(['国三', '国四'], row.emissionStage)) {
     return response(t('请先核对铭牌和当前选择的品牌、完整型号及配置。所选资料与当前车辆还不能对应。',
       'Check the make, full model and configuration against the nameplate. The selected entry could not be matched.'));
+  }
+
+  if (handoffKind(row.entryId)) {
+    return publicationReply({ kind: 'id', id: ref.entryId, keys: [], question: '', identity: '' }, [row], ref.english);
   }
 
   // Different models in the same entry can point to different printed
