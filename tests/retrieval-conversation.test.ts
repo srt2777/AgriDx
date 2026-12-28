@@ -1455,3 +1455,18 @@ test('欧洲版 7R 依随车手册回答控制器含义，回避冲突行及错�
     assert.ok(!european7RCodeRows.some(row => row.code === missing));
   }
 });
+
+test('按故障表编号调出指定电子章节，不挪用印刷版次或跨车型的处置', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '7210R' };
+  const id = 'KB-JD-OMRE340554-OMV-TS-TO84419-0000234-S20161114-T1-R3-C2';
+  const ref = '查阅 ' + id + '，随车手册 OMRE340554，整机序列号 080001';
+  const rows = retrieve(ref, 3, machine);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].entryId, id);
+  assert.equal(rows[0].sourceId, 'SRC-JD-OMRE340554-19-OMVIEW');
+  assert.match(rows[0].text, /启动操作顺序不正确/);
+  for (const query of [ref.replace('080001', '080000'), ref.replace('OMRE340554，', 'OMRE340554 L3，'),
+    ref + '，怎么修', ref.replace('随车手册 OMRE340554', '随车手册 OMSU31337')]) {
+    assert.ok(!retrieve(query, 3, machine).some(row => row.entryId === id), query);
+  }
+});
