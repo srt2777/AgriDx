@@ -112,6 +112,18 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   assert.equal(archiveById.size, 0);
 });
 
+test('主机号与版次完整时可按编号打开中文轴荷表，附加查值问题不能绕过表格选择', () => {
+  loadKnowledgeBase();
+  const context = { machineType: '拖拉机', brand: '约翰迪尔', model: '7M-2204' };
+  const id = 'KB-JD-OMRE594847-G9-AXP-P165-001';
+  const query = '中国版，版次 G9，查阅 ' + id + '，随车手册 OMRE594847 G9，整机序列号 006416';
+  assert.equal(retrieve(query, 1, context)[0]?.entryId, id);
+  for (const q of [query + '，胎压是多少？', query.replace('中国版', '简体中文出口版'),
+    query.replace('006416', '006415'), query.replaceAll('G9', 'G8')]) {
+    assert.deepEqual(retrieve(q, 1, context), [], q);
+  }
+});
+
 test('6110M 查阅原编号时区分印次与实车型号，旧版次和未通过的摘要不出值', () => {
   loadKnowledgeBase();
   const model = { brand: '约翰迪尔', model: '6110M', machineType: '拖拉机' };

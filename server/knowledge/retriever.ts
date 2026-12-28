@@ -1386,7 +1386,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           standaloneFigureId(subjectQuery, c.requiredManualIssue, scope.machineSerial)))) continue;
     const axle = isAxleEntry(c);
     if (!axle && exactAxleCell) continue;
-    if (axle && ((!exactAxleCell && !standaloneById) || !indexed.requiredSubjects || !scope.brand ||
+    // A fully specified, bare Chinese-language citation is also a request
+    // to read a row. Extra pressure, tyre or repair questions do not match
+    // this closed grammar. Edition, market and serial gates still apply.
+    const axleCitation = axle && requestedIds.size === 1 && scope.models.length === 1 &&
+      scope.manualNumbers?.length === 1 && /^(?:中国版|简体中文出口版)，/.test(query) && publicReference.test(query);
+    if (axle && ((!exactAxleCell && !standaloneById && !axleCitation) || !indexed.requiredSubjects || !scope.brand ||
         scope.customBuild || axleMarketConflict(c.requiredManualNumber, scope) ||
         axleNeedsSerial(c.requiredManualNumber) !== Boolean(scope.machineSerial) ||
         !scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== c.requiredManualIssue) ||
