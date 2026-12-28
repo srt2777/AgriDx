@@ -1,7 +1,7 @@
 import { observationDetail, observationEvidence, observationField, observationFollowUp, rankOperatorEvidence } from './observation-ranking';
 import { dimensionConflict, dimensionInquiry } from './dimension-inquiry';
 import { exhibitInquiry } from './exhibit-inquiry';
-import { emptyLiftAnswer, hitchObservation, spokenNameplate } from '../knowledge/operator-language';
+import { asksForSameTable, hitchObservation, loadComparison, slowLinkage, slowerHitchDirection, spokenNameplate } from '../knowledge/operator-language';
 import { cellRequest, isIndexedCell } from '../knowledge/table-selection';
 import { engineGroup, engineInquiry } from './engine-inquiry';
 import { isEngineRow, TROUBLE_LIMIT } from '../knowledge/engine-trouble';
@@ -382,7 +382,9 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     // A named vehicle does not supply an unreported comparison. A manual
     // request is accepted here only for a closed, single-load report.
     const narrowObservation = canIntake && !controller && !context.completedLookup && !chart && !edition &&
-      (unknownLoad || !context.switchedMachine && !!scope.model && observationFollowUp(report,
+      (unknownLoad || report?.family === 'lift' && (report.observed.motion === '空载可以提升' ||
+        report.observed.motion === '悬挂动作慢' ||
+        report.observed.when === '冷车能提升，热车时抬不动' && !/查阅|手册|说明书|参数|代码|故障码|[a-z0-9]/i.test(queryWithoutIdentity(currentQuery))) || !context.switchedMachine && !!scope.model && observationFollowUp(report,
         history.filter(turn => turn.role === 'user').map(turn => turn.content)) ||
         report?.family === 'start' && report.observed.crank === '起动机未转' && report.observed.gauge === '灯也不亮' ||
         report?.family === 'power' && report.observed.when === '带农具时没劲，卸下后能走' && report.turns > 1 ||
@@ -434,7 +436,10 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       report?.family === 'stall' && (report.observed.assembly || report.observed.when === '犁作业时熄火' ||
         /带负荷.{0,6}熄火/.test(currentQuery))) &&
       report.observed.parked !== '已停稳' && !/手册|资料|[A-Za-z0-9]/.test(currentQuery);
-    const rescue = report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
+    const immediateRisk = !!report?.precaution || report?.family === 'suspended' && !!report.observed.other ||
+      report?.family === 'heat' && !/查阅|手册|说明书|参数/.test(currentQuery) ||
+      report?.family === 'oilLight' && /滴油|油滴|滴着油/.test(currentQuery);
+    const rescue = immediateRisk || report?.family === 'starterRunOn' || warningNow || mechanicalStop || wheelEmergency || report?.family === 'fireRisk' || report?.family === 'crush' || report?.family === 'entrapment' || report?.family === 'injury' || report?.family === 'acid' || brakeEmergency;
     // A bare vehicle switch contains no symptom or identity worth searching.
     // Restrict this to the current turn. A new hazard still enters the router.
     const newVehicle = unidentified && context.switchedMachine &&
@@ -460,12 +465,21 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       previous?.role === 'user' ? previous.content : undefined;
     // Only combine consecutive user observations of this machine. The
     // assistant's suggestions are never a source for load, scope or cause.
-    const secondLoad = !context.switchedMachine && !edition && !context.completedLookup &&
-      report?.family === 'lift' && report.turns > 1 && previous?.role === 'user' &&
-      history.at(-2)?.role === 'assistant' && hitchObservation(previous.content) === 'unknown-load'
-      ? emptyLiftAnswer(currentQuery) : undefined;
-    const loadText = secondLoad === 'loaded' ? '空着能升挂上农具就提不起来' :
-      secondLoad === 'both' ? '带不带农具都不升' : undefined;
+    const sameVehicle = !context.switchedMachine && !edition && !context.completedLookup &&
+      previous?.role === 'user' && history.at(-2)?.role === 'assistant';
+    const secondLoad = sameVehicle && report?.family === 'lift' && report.turns > 1 &&
+      report.observed.implement !== '前装载机' ? loadComparison(previous.content, currentQuery) : undefined;
+    // “说明书怎么说” may immediately follow a correction. Only the
+    // driver's two complete, adjacent reports can supply the missing topic.
+    const earlier = history.at(-5);
+    const follow = sameVehicle && !report && asksForSameTable(currentQuery) &&
+      history.at(-4)?.role === 'assistant' && earlier?.role === 'user';
+    const comparison = secondLoad ?? (follow ? loadComparison(earlier.content, previous.content) : undefined);
+    const direction = follow && (slowLinkage(earlier.content) || slowerHitchDirection(earlier.content))
+      ? slowerHitchDirection(previous.content, true) : undefined;
+    const loadText = comparison === 'loaded' ? '空着能升挂上农具就提不起来' :
+      comparison === 'both' ? '带不带农具都不升' :
+      direction === 'lower' ? '悬挂架下降缓慢' : direction === 'raise' ? '悬挂架不升或升得慢' : undefined;
     const request = !skipRetrieval && canIntake && (!edition || !!faultBook?.question) && !chart && !controller &&
       !fieldDanger(report) && !boltQuery && !askFirst
       ? priorList ?? symptomRequest(context.switchedMachine ? currentQuery : loadText ?? liftReport ?? lookupQuestion, scope,
@@ -480,7 +494,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const printed = canIntake && !skipRetrieval && !dependencies.retrieve && !request && !recordId &&
       !engine?.question && !edition && !chart && !controller && !askFirst && !boltQuery && !fieldDanger(report)
       ? causeRequest(currentQuery, scope) : undefined;
-    const searchQuery = request?.fold ? evidenceQuery + ' 故障表 ' + request.subject :
+    const searchQuery = request?.fold || request && follow && loadText ? evidenceQuery + ' 故障表 ' + request.subject :
       recordId ? evidenceQuery + ' 查阅 ' + recordId : evidenceQuery;
     const focusedField = report && scope.model && canIntake && !request && !edition && !chart &&
       !controller && !boltQuery && !context.switchedMachine && !askFirst && !skipRetrieval

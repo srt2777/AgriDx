@@ -314,6 +314,10 @@ test('初次描述先识别机型，证据目录留给具体提问；保留试�
   }
   assert.ok(canIdentifyTurn({ history: [initial, initial], model: 'A1', faultCodes: ['100.02'] }));
   assert.equal(canIdentifyTurn({ history: [{ ...initial, content: '查阅 KB-A' }, initial] }), false);
+  const reply = { role: 'assistant' as const, content: '见 KB-A、SRC-b。' };
+  assert.ok(canIdentifyTurn({ history: [initial, reply, { ...initial, content: '农具下方有人' }] }));
+  assert.equal(canIdentifyTurn({ history: [initial, reply, { ...initial, content: '查 SRC-b' }] }), false);
+  assert.equal(canIdentifyTurn({ history: [reply] }), false);
 });
 
 test('故障表快速读保留原行、机型和部件，不能拼接其他版次、重复行或替代全库目录', () => {

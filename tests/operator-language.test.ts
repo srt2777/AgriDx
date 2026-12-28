@@ -350,3 +350,42 @@ test('查原表原因只移除匹配的车牌前缀，否定、加装、跨型�
   assert.equal(causeRequest(ask, { ...model, faultCodes: ['E08'] }), undefined);
   assert.equal(causeRequest(ask, { brand: '中联', model: 'PL系列' }), undefined);
 });
+
+test('空载和挂载的顺序可颠倒，温度和负载各自独立，明确改口后查相应方向', async () => {
+  const reads: string[] = [];
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: text => { reads.push(text); return []; },
+  });
+  const exchange = async (...turns: string[]) => {
+    const history: (ReturnType<typeof user> | ReturnType<typeof assistant>)[] = [];
+    reads.length = 0;
+    const replies = [];
+    for (const turn of turns) {
+      history.push(user(turn));
+      const result = await run({ history, diagnosisMode: 'knowledge_only', ...scope });
+      const answer = result.choices[0].message.content;
+      replies.push(answer);
+      history.push(assistant(answer));
+    }
+    return replies;
+  };
+  const [first] = await exchange('空车不挂东西能举起来', '挂上犁它就抬不上去，不是不能放下来');
+  assert.match(first, /挂着农具/);
+  assert.match(reads.at(-1)!, /空载能提升带载无力/);
+  await exchange('昨天还好好的，我这个车挂个东西它就是升不动', '空手可以啊', '你查一下说明书有什么原因');
+  assert.match(reads.at(-1)!, /空载能提升带载无力/);
+  await exchange('后悬挂有点慢', '我刚才说错了，升得快，放下去那个过程慢', '查一下说明书');
+  assert.match(reads.at(-1)!, /悬挂架下降缓慢/);
+  await exchange('后悬挂有点慢', '前装载机放下去慢', '查一下说明书');
+  assert.doesNotMatch(reads.at(-1) ?? '', /悬挂架下降缓慢/);
+  const warm = '我这个冷车的时候能抬起来，热了之后就基本抬不动了，什么情况';
+  const [prompt, reply] = await exchange(warm, '没带农具也这样');
+  assert.match(prompt, /回想热车时/);
+  assert.match(reply, /冷车能提升，热车时抬不动/);
+  assert.match(reply, /不能只归因于农具重/);
+  assert.doesNotMatch(reply, /空载能提升|挂上农具才/);
+  assert.equal(reads.length, 0);
+  const report = observeTurn(undefined, warm);
+  assert.equal(observeTurn(report, '只在挂上农具后')?.observed.symptom, '只在挂上农具后出现');
+  assert.notEqual(observeTurn(undefined, '如果冷车能提升，热了之后抬不动呢')?.observed.when, report?.observed.when);
+});

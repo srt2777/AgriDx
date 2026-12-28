@@ -18,8 +18,9 @@ export function spokenNameplate(text: string) {
 function description(text: string) {
   if (text.length > 150) return '';
   return compact(text)
+    .replace(/^(?:昨天|之前|前几天)还好好的(?:今天|这会儿|现在)?/, '')
     .replace(/^(?:我家|我)?(?:这个|那个)?小迪尔/, '')
-    .replace(/^(?:我这台|我这个|我的|我|这个|请问|这台|那个|车子|这车|拖拉机|吧|啊|就是){0,8}/, '')
+    .replace(/^(?:我这台|我这个|我的|我|这个|请问|这台|那个|车子?|这车|拖拉机|吧|啊|就是){0,8}/, '')
     .replace(/^(?:是说|指的是)(?=马达|起动机|启动机)/, '')
     .replace(/(?:能不能|能)?(?:帮我)?(?:看看|查查)(?:手册|说明书|书上)(?:是)?怎么说的?(?:吗|么)?$/, '')
     .replace(/(?:能不能|能)?(?:帮我)?(?:看一看|看看|查查|找找)(?:手册|说明书|书)(?:里|上)(?:都)?有(?:哪几种|哪些|什么)(?:可能的?)?原因(?:吗|么)?$/, '')
@@ -29,12 +30,15 @@ function description(text: string) {
 export type HitchObservation = 'loaded' | 'both' | 'lower' | 'unknown-load';
 const liftFail = /(?:升|抬|提|举)不(?:动|起(?:来)?|上(?:来|去)?)|(?:不|没法|没能|不能)(?:抬|提|升|举)|(?:提升|升降)(?:没反应|不动)/;
 const hasHitch = /农具|机具|犁|悬挂|旋耕机|后提升|提升臂|耙子/;
-const emptyWorks = /^(?:空载|空车|空着|没(?:有)?(?:挂|带)|不(?:挂|带))(?:上|着)?(?:农具|机具|东西|犁|旋耕机|耙子)?(?:时|的时候)?(?:它|还|都|也){0,3}(?:(?:能|可以)(?:够|正常|够正常|往上)?(?:抬|升|举|提)(?:起来|上去|上来)?|没问题|一切正常|还行|能动|没事|没毛病)/;
-const loadFails = /^(?:一?(?:挂|带|套|接|配)(?:上|着)?(?:了|个|那|这)?(?:农具|机具|东西|犁子?|旋耕机|耙子|载|重)|(?:农具|机具|犁子?|旋耕机|耙子)一(?:挂|装)(?:上|好)?|一(?:挂|带)(?:上去|上)?|重载)(?:它|了|以后|后|就|马上|根本|完全|却|再|怎么也){0,4}(?:不行|(?:升|抬|提|举)不(?:动|起(?:来)?|上(?:来|去)?)|(?:不|没法|没能|不能)(?:抬|提|升|举)|没反应)(?:了)?$/;
+const emptyWorks = /^(?:(?:空车|空着)(?:不挂|没挂|不带|没带)|空载|空车|空着|没(?:有)?(?:挂|带)|不(?:挂|带))(?:上|着)?(?:农具|机具|东西|犁|旋耕机|耙子)?(?:时|的时候)?(?:它|还|都|也){0,3}(?:(?:能|可以)(?:够|正常|够正常|往上)?(?:抬|升|举|提)(?:起来|上去|上来)?|(?:抬|举|提|升)得(?:起来|动|上去|上来)|没问题|一切正常|还行|能动|没事|没毛病)/;
+const loadFails = /^(?:一?(?:挂|带|套|接|配)(?:上|着)?(?:了|个|那|这)?(?:农具|机具|东西|犁子?|旋耕机|耙子|载|重)|(?:农具|机具|犁子?|旋耕机|耙子)一(?:挂|装)(?:上|好)?|一(?:挂|带)(?:上去|上)?|重载)(?:它|了|以后|后|就是|就|马上|根本|完全|却|再|怎么也){0,4}(?:不行|(?:升|抬|提|举)不(?:动|起(?:来)?|上(?:来|去)?)|(?:不|没法|没能|不能)(?:抬|提|升|举)|没反应)(?:了)?$/;
 const eachLoad = /^(?:带不带|挂不挂|有没有挂|带和不带|挂和不挂|不论轻重|轻重载|空载重载|空车重车)(?:农具|机具|犁|耙子|东西)?(?:都|全|均|一样|是一样|一样的|根本|完全|也){1,5}(?:(?:升|抬|提|举)不(?:动|起(?:来)?|上(?:来|去)?)|(?:不|不能|没法)(?:抬|举|提|升)|没反应|不动)$/;
 
 export function hitchObservation(raw: string, previousLift = false): HitchObservation | undefined {
   let t = description(raw).replace(/^(?:是|后头|后边|后面|在原地|手柄往上抬|后提升器|提升器|后悬挂|提升臂){0,4}/, '');
+  // This exact correction rejects a lowering problem. Retain any claim
+  // about a suspended implement or a second symptom for safety routing.
+  t = t.replace(/(?:并)?不是(?:不(?:能|会)放下来|放不下来)$/, '');
   if (!t || t.length > 90) return;
   // Remove only a vehicle description. A turning shaft, a person, an
   // attachment falling or an extra action must still fail this grammar.
@@ -50,7 +54,14 @@ export function hitchObservation(raw: string, previousLift = false): HitchObserv
     const loaded = (empty ? t.slice(split.length) : t.slice(0, -split.length)).replace(/^(?:但是|可是|但|可)/, '');
     if (loadFails.test(loaded) && /抬|提|举|升/.test(t) && (hitch || /升|抬|提|举/.test(split))) return 'loaded';
   }
-  if ((hitch || /(?:挂|带)上东西/.test(t)) && liftFail.test(t) && loadFails.test(t)) return 'unknown-load';
+  if ((hitch || /(?:挂|带)(?:上|个)东西/.test(t)) && liftFail.test(t) && loadFails.test(t)) return 'unknown-load';
+}
+
+/** An explicit, completed lift, without a load. “空车没事” alone
+ * does not say which movement the operator observed. */
+export function unloadedLift(text: string) {
+  const t = description(text);
+  return /抬|提|举|升/.test(t) && emptyWorks.exec(t)?.[0] === t;
 }
 
 /** Only after the user has reported failure WITH an implement. A reply
@@ -58,12 +69,38 @@ export function hitchObservation(raw: string, previousLift = false): HitchObserv
 export function emptyLiftAnswer(text: string) {
   const t = compact(text).replace(/^(?:刚才|之前|是的|我记得){0,2}/, '');
   if (/^(?:空着|空车|空载|没挂(?:农具|犁)|不挂(?:农具|犁))(?:时候|的?时候|时)?(?:也|都|一样|还是)?(?:(?:抬|升|提|举)不(?:动|起来)|不(?:抬|提|升|举)|没反应|不动|不行)(?:了)?$/.test(t)) return 'both';
-  if (emptyWorks.exec(t)?.[0] === t) return 'loaded';
+  if (emptyWorks.exec(t)?.[0] === t || /^空(?:载|车|着|手)(?:就|还|都)?(?:行|可以|正常|没问题)(?:啊|呀|呢|的)?$/.test(t)) return 'loaded';
+}
+
+/** Use adjacent reports from this vehicle only. Both halves must consume
+ * a complete utterance. Never use the assistant's examples as a test. */
+export function loadComparison(previous: string, current: string) {
+  if (hitchObservation(previous) === 'unknown-load') return emptyLiftAnswer(current);
+  if (unloadedLift(previous) && hitchObservation(current, true) === 'unknown-load') return 'loaded';
+}
+
+export function slowLinkage(text: string) {
+  return /^(?:三点悬挂|后悬挂|悬挂架|提升器|后提升)(?:动作|它|就|总是|有点|有点儿|很|太){0,4}慢$/.test(description(text));
+}
+
+export function slowerHitchDirection(raw: string, previousLift = false) {
+  let t = description(raw);
+  if (previousLift) t = t.replace(/^(?:我)?(?:刚才|之前)?(?:说错了|说反了|讲反了|更正一下)(?:其实|是)?/, '');
+  const linked = /^(?:三点悬挂|后悬挂|悬挂架|提升器|后提升|农具|犁)(?:它)?/.exec(t);
+  if (!linked && !previousLift) return;
+  t = t.slice(linked?.[0].length ?? 0);
+  if (/^(?:(?:往上)?(?:升|抬|提|举)(?:起来|上去|得)(?:倒是|还|很|挺)?(?:快|正常|不慢|没事)(?:是|但|但是|就是)?)?(?:往下(?:降|放)|下降|降|放下去|放下来|落下去|落下来)(?:的|这个|那个|过程|时候|时|得|有点|很|太|特别){0,6}慢$/.test(t)) return 'lower';
+  if (/^(?:往上)?(?:提升|上升|升|提|抬|举)(?:起来|上去|的|这个|那个|过程|时候|时|得|有点|很|太|特别){0,6}慢$/.test(t)) return 'raise';
+}
+
+export function asksForSameTable(text: string) {
+  return /^(?:我|你|好|那|还|能|再|能不能|就|请|帮我|给我|只想|想){0,6}(?:(?:查|看|翻)(?:一下|下|看|查)?)?(?:这本|那个|这台车的)?(?:随车)?(?:手册|说明书|故障表)(?:里|上|中)?(?:怎么(?:说|讲|写)的?|列了什么|有(?:哪些|啥|什么)(?:可能的?)?原因)?(?:吗|啊|呢|呀)?$/.test(compact(text));
 }
 
 /** The starter, rather than a wheel, is spinning. Do not treat "转"
  * alone as confirmation that it failed to turn the engine. */
 export function starterFreeSpin(text: string) {
+  if (/^(?:(?:不是|并非)(?:[启起]动机|马达)(?:没转|不转)(?:而是|是)?它|(?:[启起]动机|马达))(?:只|光|就|是|在|自己|呼呼|一直){1,5}转(?:着|了)?(?:可是|但|却)?(?:柴油机|发动机)(?:却|它)?没(?:有)?(?:被带着|跟着|跟上|跟)?转$/.test(description(text))) return true;
   return /^(?:(?:不是|并非)(?:[启起]动机|马达)(?:没转|不转)(?:而是|是)?|(?:[启起]动机|马达)(?:有声音|有声|能|在|只是|就是|一直){0,2})空转(?:它|却|但|可|就是|但是){0,3}(?:没(?:有)?带动|带不动|没有带着|没带着)(?:发动机|柴油机)(?:转)?$/.test(description(text));
 }
 
@@ -83,6 +120,9 @@ export function spokenTableTopic(raw: string, previousLift = false): string | un
   if (/^(?:车|拖拉机)?(?:换|挂)[挡档](?:怎么|也|都|老是|就是){0,3}挂不(?:上|进)(?:去)?[挡档]?$/.test(t)) return '换挡困难或挂不上挡';
   if (/^(?:家)?(?:车|拖拉机)?(?:只有|就是)?(?:车灯|照明)不亮了?(?:其他|其它)(?:电器|电气|功能)?(?:都|还)?(?:正常|好着呢?|没事)$/.test(t)) return '只有车灯不亮';
   if (/^(?:(?:这)?不是起步抖(?:它|而)?(?:就是|是)?)?(?:(?:带|挂)上(?:农具|犁|机具)(?:能提升)?(?:就)?)?(?:抬犁|升犁|往上升|农具提升)(?:时|的时候|途中|的?过程中)(?:(?:一下一下|不停|一直|老是|就)地?)?(?:哆嗦|颤动?|抖动?)$/.test(t)) return '提升途中农具颤动';
+  const direction = slowerHitchDirection(raw, previousLift);
+  if (direction === 'lower') return '悬挂架下降缓慢';
+  if (direction === 'raise') return '悬挂架不升或升得慢';
   const lift = hitchObservation(raw, previousLift);
   if (lift === 'both') return '轻重载都无法提升';
   if (lift === 'loaded') return '空载能提升带载无力';

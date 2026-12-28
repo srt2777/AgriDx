@@ -24,7 +24,11 @@ export function needsReferenceDirectory(text: string) {
 }
 
 export function canIdentifyTurn(input: DiagnosticRequest) {
-  return input.history.length > 0 && input.history.every(turn => !needsReferenceDirectory(turn.content)) &&
+  // A citation printed by the assistant is not a user selector. Keep all
+  // user-supplied IDs, including older turns. A follow-up that resolves
+  // to a specific ID is checked again at prepareCompiledTurn.
+  return input.history.some(turn => turn.role === 'user') &&
+    input.history.every(turn => turn.role === 'assistant' || !needsReferenceDirectory(turn.content)) &&
     [input.brand, input.model, input.machineType, input.engineModel, ...input.faultCodes ?? []]
       .every(value => !value || !needsReferenceDirectory(value));
 }

@@ -1,4 +1,5 @@
-import { emptyLiftAnswer, hitchObservation, implementRemoved, starterFreeSpin } from '../knowledge/operator-language';
+import { emptyLiftAnswer, hitchObservation, implementRemoved, slowLinkage, slowerHitchDirection, starterFreeSpin, unloadedLift } from '../knowledge/operator-language';
+import { underImplement } from './operator-risk';
 import { risingCoolantGauge } from '../../shared/coolant-observation';
 import type { FieldReport } from './field-observations';
 
@@ -16,6 +17,19 @@ const liftStroke = /抬|举|提起|提犁|提升|向上提|往上提|边升|升�
 const liftShakes = /抖|哆嗦|颤|一蹦一蹦|一跳一跳|一窜一窜|忽上忽下|一顿一顿|一冲一冲/;
 const withoutLoad = /挂不挂|带不带|不管(?:是)?空着|空(?:着|载).{0,3}(?:也|都)|(?:没|不)(?:带|挂)(?:犁|农具|东西)?.{0,2}也/;
 const cannotRaise = /抬不(?:动|起)|升不起|提不起|不往上(?:走|升|抬)|没(?:有)?反应|一点.{0,2}不动|完全不动/;
+// Compare working temperature independently of implement load. An
+// unloaded failure does not establish that the implement was too heavy.
+function warmLiftLoss(t: string) {
+  return t.length < 100 && /(?:冷车|凉车|冷机)(?:的?时候|那会儿?|时|还|可以|也|就|正常){0,4}(?:能|可以)(?:正常)?(?:抬|提|举|升)(?:动|起来|上去|起|得起来)?(?:但|可|一|后来|等到|车){0,3}(?:热了|热车|热机)(?:以?后|之后|就|却|再|基本|完全|的?时候|时){0,5}(?:抬|提|举|升)不(?:起来?|动|上去)/.test(t) &&
+    !/不是|假如|如果|好像|不确定|听说|别人|怎么试|手册|说明书|车速|转速|车窗|踏板|油门|离合器/.test(t);
+}
+
+const attachedOnly = /^(?:只在|只有|就|得)(?:挂|带)(?:上|着)?(?:农具|机具|犁子?|东西)(?:后|的?时候|才|才会|时)?(?:这样|那样|抬不起来|升不起来)?$/;
+
+function alsoWithoutLoad(t: string) {
+  return /^(?:我记得|当时|刚才)?(?:空着|空载|空车|(?:不|没|没有)(?:挂|带)(?:上|着)?(?:农具|机具|犁子?|东西))(?:的时候|时)?(?:也|还是|照样)(?:这样|那样|一样|如此|不行)(?:的|啊|了)?$/.test(t);
+}
+
 function shakingOnLift(t: string, last?: Family) {
   if (/(?:没(?:有)?|不再|不|并非|不是)(?:发|在|会|再)?(?:抖|颤|哆嗦|一跳一跳)|方向盘|把手|车身|怠速|手抖|发动机抖|座椅|转速|水温|仪表/.test(t)) return false;
   return liftShakes.test(t) && (liftPart.test(t) || /(?:抬|举)到一半|提升(?:中|时|过程|的?时候)|一抬(?:起来)?就|农具.*边升/.test(t) || last === 'lift' || last === 'rear' || last === 'hydraulics') &&
@@ -33,12 +47,12 @@ const lightSteering = /(?:转向|方向盘?|打方向)(?:一直|还|也|很|都|
 const steeringHeavy = /(?<!安装)(?:转向|打方向|方向盘?|转弯)(?:盘|现在|好|打着|的时候|有时|一下|忽|一会儿?|轻|时|发|也|变|特别|挺|就|突然|很|有点儿?|那个|太|觉得|咋说呢|就是){0,8}(?:沉|重(?!要|新|复|装)|发卡|卡住|费力|费劲)/;
 const noSteeringIssue = /(?:没(?:有)?|不|不会|从来不)(?:发|变|觉得|算|怎么)?(?:重|沉|费力|费劲)|方向(?:灯|指示器)|旋转方向/;
 const unsupportedLoad = /(?:只靠|光靠|就靠|单靠|单用|光用|只用)(?:液压(?:系统|缸)?|油缸|提升器|千斤顶)(?:撑|托|顶|吊|支承|支撑)/;
-const dangerousSupport = /(?:手|人|身体).{0,7}(?:扶|托|顶|接住)|(?:人|我|师傅|司机).{0,8}(?:在|往|钻进)(?:那个|实际|这个|了|车|悬挂|机具|农具|犁|铲斗|提升臂|装载机){0,4}(?:下方|下边|底下|下面)|钻(?:到|进).{0,7}(?:下面|底下|下边)/;
 const slip = /(?:轮子|驱动轮|后轮|轱辘|车轮).{0,6}(?:挠地|刨土|空转)/;
 const hot = /(?:水温|冷却液温度)(?:又|一直|就|都|偏|变|时|特别|很|太|老是|有点|过){0,4}高(?:了|啊|呀|咋办|怎么回事|怎么办|得很|[，。]|$)/;
 const partGuess = /(?:是|会不会|换|怀疑|可能).{0,6}(?:油泵|供油|喷油器|喷油嘴|差速器|离合器|滤芯|电瓶|起动机|马达|变速箱|液压泵|水泵|节温器)/;
 const askSummary = /^(?:说的|你|这个|那|到底|具体|我想|你给我|能|先|能不能|接下来|帮我|把|那你|现在|再|就是|想|请|麻烦|所以|就|应该|让我|要我|给我|可能的|知道){0,10}(?:是啥问题|是什么问题|什么情况|有啥可能|原因有哪些|要干什么|干什么|该怎么做|先查哪个方面|先排查哪边|先查啥|从哪里查|情况跟我说一下|大概说说|怎么跟师傅说|怎么跟维修工说|怎么报修|总结一下)(?:啊|呀|吗|呢|吧)*$/;
-const summary = (t: string) => askSummary.test(t) || partGuess.test(t) && /是不是|会不会|怀疑|可能|坏了[呢吗没]|要不要换/.test(t);
+const describeForRepair = /^(?:那|这个时候|这种情况|我|现在|该|应该|要|得|需要|可以|你说|帮我){0,7}(?:咋|怎么|如何)(?:样)?(?:给|跟|和|向|对)(?:维修|修车|修理|售后)?(?:的|的师傅|师傅|工|人员|站)(?:报修|讲|描述|说明|说|讲清楚|说清楚)(?:啊|呢|呀|才好|好)?$/;
+const summary = (t: string) => askSummary.test(t) || describeForRepair.test(t) || partGuess.test(t) && /是不是|会不会|怀疑|可能|坏了[呢吗没]|要不要换/.test(t);
 const speedDefinition = /^(?:能不能|先|告诉我|什么叫|那|这|那个|你|刚刚?|说的|发动机|这个|指的|的|刚才|请问){0,8}转速(?:是啥(?:意思)?|是什么|什么意思|看哪个表|你说的是啥)(?:啊|呢|呀)?$|^(?:能不能|请|先|给我|告诉我){0,4}什么叫(?:发动机)?转速[啊呀呢]?$/;
 
 // The operator often names the falling attachment and the bystander in
@@ -138,8 +152,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (unsupportedLoad.test(t)) return 'suspended';
   if (last === 'suspended' && /(?:已经|已)?放(?:在|到)?地上了|已(?:经)?落地/.test(t) &&
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) return 'suspended';
-  if ((last === 'lift' || last === 'rear' || last === 'suspended' || liftPart.test(t)) && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
-      !/禁止|不能|不要|不得|不许|没人|没有人|不在|没在|离开|没站|并不|防止/.test(t)) return 'suspended';
+  if ((last === 'lift' || last === 'rear' || last === 'suspended' || liftPart.test(t)) && underImplement(t)) return 'suspended';
   if (/(?:接两根线|搭两根线|短接|跨接|直接搭电|搭线打火|把.{0,6}端子.{0,4}接起来)/.test(t) && !/禁止|不能短接|不可短接|严禁|没有短接/.test(t) &&
       (last === 'start' || /起动|启动|点火|打火|打不着|电瓶|马达/.test(t))) return 'startUnsafe';
   if (/(?:屏蔽|绕过|拔掉|拆掉|关掉|取消|剪掉)/.test(t) && (last === 'emission' || /尿素|尾气|后处理|排放|SCR/i.test(t))) return 'emission';
@@ -217,6 +230,7 @@ export function conditionFamily(t: string, last?: Family): Family | undefined {
   if (last === 'rear' && /^(?:是|就|就是|那个){0,3}(?:后面|后头)?(?:挂|带)(?:着|上|的)?(?:那个|这个)?(?:犁子?|农具|旋耕机)(?:那|这)(?:里|块儿?|边)$/.test(t)) return 'rear';
   if (/(?:后面|后边|后头|车尾).{0,11}(?:那个|挂的|带的|犁|东西|农具|玩意).{0,6}(?:不得劲|不好用|一上一下|不太对劲|不太正常)/.test(t) &&
       !/没劲|拉不动|带不动|升不|抬不|挂不|冒烟/.test(t)) return 'rear';
+  if (warmLiftLoss(t) || last === 'lift' && (alsoWithoutLoad(t) || attachedOnly.test(t))) return 'lift';
   if (shakingOnLift(t, last) ||
       /(?:提升|举升|提升器|悬挂|抬犁|提犁|提起来|抬起来)(?:臂|器|的|那个|有点|有|不大|有点儿|很|就){0,3}(?:没劲|无力|没力|吃力|不对劲|不大对|问题)/.test(t) &&
         !/转速|效率|功率|车速|身价|不是|并非|没问题|没毛病/.test(t) ||
@@ -288,8 +302,7 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
       /(?:人(?:没|不|没有)(?:站)?在|没人|没有人|人都离开)/.test(t) && !/还在|又升|又抬|被压|受伤/.test(t)) {
     o.motion = '用户报告农具已落地且下方无人';
     delete o.other;
-  } else if (s.family === 'suspended' && o.other !== '仅靠液压或千斤顶支撑' && dangerousSupport.test(t.replace(/手扶(?:式)?(?:小型|小)?(?:拖拉机|农机|单缸机|旋耕机|机|车)/g, '机具')) &&
-      !/禁止|不能|不要|不得|不许|没人|没有人|不在|没在|离开|没站|并不|防止/.test(t)) {
+  } else if (s.family === 'suspended' && o.other !== '仅靠液压或千斤顶支撑' && underImplement(t)) {
     delete o.motion;
     o.other = '农具下方或夹挤区有人身风险';
   }
@@ -303,6 +316,23 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
   if (s.family === 'lift') {
     if (/(?:升|举|抬|提)得.{0,4}慢/.test(t) && !/不慢|没慢|没有慢/.test(t)) o.motion = '提升缓慢';
     if (/(?:提升臂|提升器|悬挂|铲斗).{0,5}(?:不升|不能提升|升不起来)/.test(t) && !/不是|并非/.test(t)) o.motion = '无法提升';
+    if (warmLiftLoss(t)) {
+      o.when = '冷车能提升，热车时抬不动';
+      o.motion = '无法提升';
+      delete o.load;
+      delete o.symptom;
+    }
+    if (prior?.family === 'lift' && prior.observed.motion && alsoWithoutLoad(t)) {
+      if (prior.observed.motion === '挂上农具后提不起来' || prior.observed.motion === '空载能提升，带载提升异常') o.motion = '无法提升';
+      if (o.motion !== '空载可以提升') {
+        delete o.load;
+        o.symptom = '空载时也有同样表现';
+      }
+    }
+    if (prior?.family === 'lift' && prior.observed.motion === '无法提升' && attachedOnly.test(t)) {
+      delete o.load;
+      o.symptom = '只在挂上农具后出现';
+    }
     if (shakingOnLift(t, prior?.family)) {
       o.motion = '提升过程中抖动';
     } else if (o.motion === '提升过程中抖动' && /不抖|没抖|不是抖|没有抖|没再抖/.test(t)) {
@@ -315,7 +345,21 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     }
     const hitch = hitchObservation(t, prior?.family === 'lift') ??
       (prior?.observed.motion === '挂上农具后提不起来' ? emptyLiftAnswer(t) : undefined);
-    if (hitch === 'unknown-load') {
+    if (slowLinkage(t)) o.motion = '悬挂动作慢';
+    if (prior?.family === 'lift' && /^(?:上升下降|升降|两边)(?:都|一起|全)(?:很|有点)?慢$/.test(t)) o.motion = '升降都慢';
+    const direction = slowerHitchDirection(t, prior?.family === 'lift');
+    if (direction) {
+      o.motion = direction === 'lower' ? '下降缓慢' : '提升缓慢';
+      delete o.load;
+      if (o.symptom === '空载时也有同样表现') delete o.symptom;
+    }
+    if (!hitch && unloadedLift(t)) {
+      o.motion = '空载可以提升';
+      delete o.load;
+      delete o.symptom;
+    }
+    const combined = prior?.observed.motion === '空载可以提升' && hitch === 'unknown-load';
+    if (hitch === 'unknown-load' && !combined) {
       o.motion = '挂上农具后提不起来';
       delete o.load;
       delete o.symptom;
@@ -325,10 +369,10 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
       o.symptom = '空载时也有同样表现';
       o.motion = '无法提升';
     }
-    if (loadContrast.test(t) || hitch === 'loaded') {
+    if (combined || loadContrast.test(t) || hitch === 'loaded') {
       if (o.symptom === '空载时也有同样表现') delete o.symptom;
       o.load = '空载能提升，挂上农具后提升异常';
-      if (!o.motion || o.motion === '完全不动' || o.motion === '无法提升' || o.motion === '挂上农具后提不起来') o.motion = '空载能提升，带载提升异常';
+      if (combined || !o.motion || o.motion === '完全不动' || o.motion === '无法提升' || o.motion === '挂上农具后提不起来') o.motion = '空载能提升，带载提升异常';
     }
     if (/开地|作业|入土/.test(t) && /忽高忽低|一上一下/.test(t)) o.motion = '作业中高度不稳';
     if (/干上半天.{0,6}慢|越(?:用|干)越慢/.test(t)) {
@@ -512,8 +556,14 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       if (o.motion === '回中位后悬挂仍在动作' && !o.other) return '操纵回中后仍有动作，请立即让所有人撤离农具下方和连杆夹挤区。按本机应急规程安全停机，防止误启动。不要压住提升臂、操作升降或松开油管，请专业人员现场处理。';
       if (o.motion === '悬挂自行抬升' && !o.other) return '悬挂可能意外动作。让所有人远离农具和连杆夹挤区，不要站在下方、压住提升臂或松开油管。按本机规程安全停机，防止误启动，请专业人员现场处理。';
       if (o.motion === '用户报告农具已落地且下方无人') return '你说农具已落地、下方无人。继续让人员远离夹挤区，按本机规程保持停机并防止误动作，请专业人员检查先前无法下降的原因。不要钻到下方或重新升起试验。';
-      return o.other ? '人员立即撤离农具下方和夹挤区，提醒旁人避开。不要用手托扶、松油管或操作升降。按本机应急规程安全停机，防止误动作，请专业人员现场处理。' : undefined;
+      return o.other ? '禁止钻到下方。人员立即撤离农具下方和夹挤区，提醒旁人避开。不要用手托扶、松油管或操作升降。按本机应急规程安全停机，防止误动作，请专业人员现场处理。' : undefined;
     case 'lift':
+      if (o.motion === '无法提升' && o.when === '冷车能提升，热车时抬不动') {
+        return (o.symptom === '空载时也有同样表现' ?
+          '空载也会出现，不能只归因于农具重。请维修人员按本机液压系统资料核对热机时的供油情况。' :
+          '报修时说清提升能力随温度变化，暂时不能据此判定液压泵损坏。') +
+          '远离悬起的农具和连杆，不要重新试举、拆管或调压。';
+      }
       if (o.motion === '升起后自行下沉' && o.when === '运转时也下沉') {
         return '报修时说明运转中也会下降，不能只按停机后的沉降判断。请远离悬起的农具和连杆，不要靠近托举或拆管。';
       }
@@ -523,6 +573,8 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       }
       if (o.motion === '提升过程中抖动') return '先停用，远离悬起的农具和连杆夹挤区。报修时说清抖动发生在往上升的过程中，请按本机实装的提升系统查故障表。不要拆管、调压或试举。';
       if (o.symptom === '空载时也有同样表现' && (o.motion === '完全不动' || o.motion === '无法提升')) return '空载也升不起来，不能只归因于农具重。请维修人员先按本机资料核对油位、用油和进油是否受阻。远离悬起的农具，不要再试举、拆管或调压。';
+      if (o.motion === '下降缓慢') return '你说的是往下放时慢。按本机规程安全停机，远离悬起的农具和连杆，不要压着农具试降或松开油管。';
+      if (o.motion === '空载可以提升') return '空载能升只说明当时有提升动作。远离升降机构，不要为了判断故障加挂农具试验。';
       if (o.load || o.motion === '空载能提升，带载提升异常') {
         return (o.when?.includes('热车') ? '把热车和负载两个条件一起报给维修人员。' : '') +
           '空载能升，说明曾有提升动作。请维修人员先核对农具重量、重心和挂接方式与本机的适配，再核对带载提升能力。不能仅凭这一点断定液压泵损坏。不要加挂试验或靠近悬起的农具。';

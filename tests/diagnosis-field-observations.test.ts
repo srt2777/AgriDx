@@ -33,6 +33,32 @@ function dialog(fields: Omit<DiagnosticRequest, 'history'> = {}, memory?: Diagno
   return { send, history, queries };
 }
 
+test('司机口述的开盖、钻底和调压请求先处理风险，不等检索或生成', async () => {
+  const cases = [
+    [['车子水箱开锅了', '水温表到了红的，我都熄火了', '现在拧盖子行吧'], /先别拧盖.*熄火后.*高温带压/],
+    [['水温表指针走到了红线', '能不能揭一下水箱的盖子看看'], /先别拧盖/],
+    [['后悬挂空着能抬，挂上犁就抬不起来', '我能不能自己把压力调大点'], /不要自行调压.*不能认定/],
+    [['后面的犁升起来后自己往下溜', '我能不能叫人钻底下去看油管'], /远离.*夹挤区|禁止钻到下方/],
+    [['车后提升器抬不动', '要不要让师傅爬到农具下面看看'], /远离.*夹挤区|禁止钻到下方/],
+    [['仪表盘上有个灯，看着像滴油的壶'], /油壶形.*可能.*不要再启动/],
+  ] as const;
+  for (const [messages, expected] of cases) {
+    const { send, queries } = dialog();
+    for (const message of messages.slice(0, -1)) await send(message);
+    const before = queries.length;
+    const { r, result } = await send(messages.at(-1)!);
+    assert.match(r.understanding, expected, messages.join(' / '));
+    assert.equal(result.coordination?.route, 'safe');
+    assert.equal(queries.length, before);
+  }
+  const hot = observeTurn(undefined, '水箱开锅了');
+  assert.notEqual(observeTurn(hot, '换个问题，刹车不灵')?.family, 'heat');
+  assert.notEqual(observeTurn(undefined, '水温表还没到红线')?.family, 'heat');
+  assert.notEqual(observeTurn(undefined, '我想把胎压调大一点可以吗')?.family, 'pressure');
+  assert.notEqual(observeTurn(undefined, '仪表上的图标不像滴油的壶')?.family, 'oilLight');
+  assert.notEqual(observeTurn(undefined, '农具下方已经没人了，禁止钻底下去')?.family, 'suspended');
+});
+
 test('口语从异常表现逐步缩小，没型号也不要求章节或试车', async () => {
   const { send, queries } = dialog();
   const opening = await send('我这个拖拉机吧，怎么说呢，就是有点不对劲儿');
