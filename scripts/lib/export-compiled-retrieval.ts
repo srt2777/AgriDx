@@ -11,7 +11,7 @@ import { gzipSync } from 'node:zlib';
 import { compileVectorStatistics } from '../../server/knowledge/vectorRecall';
 import { archiveApplicability, archiveModelKeys, canonicalBrand, collectIndexedModels, resolveScope } from '../../server/knowledge/scope';
 import { documentedFaultCodeRange } from '../../server/knowledge/fault-codes';
-import { prepareChunk } from '../../server/knowledge/retriever';
+import { directLookupOnly, prepareChunk } from '../../server/knowledge/retriever';
 import { evidenceEditions } from '../../server/knowledge/types';
 import { causalEdgesForSnapshot } from '../../server/knowledge/causal';
 import type { KnowledgeChunk } from '../../server/knowledge/types';
@@ -106,7 +106,8 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
         if (ids.at(-1) !== parts.length) ids.push(parts.length);
       }
     }
-    const fact = editions.map(view => packView(prepareChunk(view), profiles, ids));
+    const prepared = editions.map(view => prepareChunk(view));
+    const fact = prepared.map(view => packView(view, profiles, ids));
     // Include secondary manuals as well as the main one. A table row may
     // straddle a shard boundary and each edition may list different models.
     for (const [profile, evidence, terms] of fact) {
@@ -131,7 +132,8 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
         }
       }
     }
-    texts[position] = fact.length > 1 ? fact[0][2].heading : fact[0][2].haystack;
+    texts[position] = directLookupOnly(prepared[0], prepared)
+      ? '' : fact.length > 1 ? fact[0][2].heading : fact[0][2].haystack;
     rows.push(fact);
     if (rows.length === perPart) flush();
   }
