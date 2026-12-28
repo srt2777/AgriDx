@@ -2,6 +2,7 @@ import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { availableParallelism, tmpdir, totalmem } from 'node:os';
 import { batchReaders, calculationReaders, catalogReaders, manualReaders } from './lib/manual-readers.mjs';
+import { appendSummary } from './lib/github-test-summary.mjs';
 import { isMain, main, rootDir, run } from './lib/process.mjs';
 
 export function testWorkers(files, isolated = false) {
@@ -51,6 +52,24 @@ export function testParallelism({ ci, bytes, cores, flags, coverage, isolated })
   return ['--test-concurrency=4'];
 }
 
+// On the 16 GiB Linux runner, the raw preview owns two independent
+// runtimes. Its 6–7 GiB peak can coincide with two other 5 GiB readers.
+// Keep one additional reader active until the preview exits. Other files
+// retain their default concurrency, ordered by node:test in each pass.
+export function verificationPasses(workers, capacity) {
+  const { ci, platform, bytes, cores, flags, isolated, coverage } = capacity;
+  const normal = { files: workers, heap: testHeapOptions(capacity), parallel: testParallelism(capacity) };
+  if (!ci || platform !== 'linux' || isolated || coverage || cores !== 4 ||
+      bytes < 14 * 1024 ** 3 || bytes >= 19 * 1024 ** 3 ||
+      /(?:test[-_]concurrency|test[-_]coverage|max[-_](?:semi|old)[-_]space[-_]size|v8[-_]pool[-_]size)/.test(flags)) return [normal];
+  const names = ['test-browser-preview.mjs', 'test-batch-readers.mjs', 'test-manual-snapshot.mjs'];
+  const early = new Set(names.map(file => path.join(rootDir, 'scripts', file)));
+  const files = workers.filter(file => early.has(file));
+  if (files.length !== names.length || files.length === workers.length) return [normal];
+  return [{ files, heap: ['--max-semi-space-size=48', '--v8-pool-size=2'], parallel: ['--test-concurrency=2'] },
+    { ...normal, files: workers.filter(file => !early.has(file)) }];
+}
+
 export function runTests({ isolated = false } = {}) {
   const testsDir = path.join(rootDir, 'tests');
   const files = readdirSync(testsDir, { withFileTypes: true })
@@ -68,27 +87,39 @@ export function runTests({ isolated = false } = {}) {
     ci: process.env.GITHUB_ACTIONS === 'true',
     bytes: Math.min(memory, process.constrainedMemory?.() || memory),
     cores: availableParallelism(),
+    platform: process.platform,
     flags: [process.env.NODE_OPTIONS, ...process.execArgv].join(' '),
     coverage: !!process.env.NODE_V8_COVERAGE,
     isolated,
   };
-  const heap = testHeapOptions(capacity);
-  const parallelism = testParallelism(capacity);
-  if (capacity.ci) console.log('[test] cores=%d memoryMiB=%d workers=%s',
-    capacity.cores, Math.floor(capacity.bytes / (1024 ** 2)), parallelism[0]?.split('=')[1] ?? 'auto');
+  const passes = verificationPasses(isolated ? workers : scheduleWorkers(workers), capacity);
   const costs = capacity.ci && !isolated && !capacity.coverage
     ? ['--import', './scripts/lib/test-cost.mjs'] : [];
-  const args = [...heap, '--import', 'tsx', ...costs, '--test', ...parallelism, ...reporters, ...(isolated ? workers : scheduleWorkers(workers))];
+  function runAll(env) {
+    const failures = [];
+    for (const [index, pass] of passes.entries()) {
+      const { heap, parallel, files: paths } = pass;
+      if (capacity.ci) console.log('[test] cores=%d memoryMiB=%d workers=%s pass=%d/%d files=%d',
+        capacity.cores, Math.floor(capacity.bytes / (1024 ** 2)), parallel[0]?.split('=')[1] ?? 'auto',
+        index + 1, passes.length, paths.length);
+      if (passes.length > 1 && process.env.GITHUB_STEP_SUMMARY) {
+        appendSummary(index === 0 ? '## 浏览器预览和历史快照' : '## 其余独立与集成测试');
+      }
+      const args = [...heap, '--import', 'tsx', ...costs, '--test', ...parallel, ...reporters, ...paths];
+      try { run(process.execPath, args, { env }); } catch (error) { failures.push(error); }
+    }
+    if (failures.length) throw failures[0];
+  }
   // Each worker still has a fresh heap and module graph. Share only V8's
   // compiled code within this run, and leave coverage instrumentation alone.
   if (process.env.NODE_COMPILE_CACHE || process.env.NODE_DISABLE_COMPILE_CACHE ||
       process.env.NODE_V8_COVERAGE || process.env.NODE_OPTIONS?.includes('test-coverage')) {
-    run(process.execPath, args);
+    runAll(process.env);
     return;
   }
   const cache = mkdtempSync(path.join(tmpdir(), 'agridx-test-compile-'));
   try {
-    run(process.execPath, args, { env: { ...process.env, NODE_COMPILE_CACHE: cache } });
+    runAll({ ...process.env, NODE_COMPILE_CACHE: cache });
   } finally {
     rmSync(cache, { recursive: true, force: true, maxRetries: 3 });
   }

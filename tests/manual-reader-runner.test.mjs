@@ -4,7 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { batchReaders, calculationReaders, catalogReaders, manualReaders } from '../scripts/lib/manual-readers.mjs';
 import { rootDir } from '../scripts/lib/process.mjs';
-import { scheduleWorkers, testHeapOptions, testParallelism, testWorkers } from '../scripts/run-tests.mjs';
+import { verificationPasses, scheduleWorkers, testHeapOptions, testParallelism, testWorkers } from '../scripts/run-tests.mjs';
 
 const readerFiles = [...manualReaders, ...batchReaders, ...catalogReaders, ...calculationReaders].map((name) => path.join(rootDir, 'tests', name));
 
@@ -76,4 +76,26 @@ test('只在内存充足的四核 CI 上使用四个独立测试进程', () => {
     { ci: false }, { isolated: true }, { coverage: true }, { bytes: 16 * 1024 ** 3 }, { cores: 2 }, { cores: 8 },
     { flags: '--test-concurrency=2' }, { flags: '--max_old_space_size=2048' }, { flags: '--experimental-test-coverage' },
   ]) assert.deepEqual(testParallelism({ ...runner, ...patch }), []);
+});
+
+test('内存受限的 Linux 执行机分开验证浏览器和其他大目录，仍逐一执行全部入口', () => {
+  const runner = { ci: true, platform: 'linux', bytes: 16 * 1024 ** 3, cores: 4, flags: '', isolated: false, coverage: false };
+  const tests = path.join(rootDir, 'tests');
+  const files = readdirSync(tests).filter(name => /\.test\.(ts|mjs)$/.test(name)).map(name => path.join(tests, name));
+  const workers = scheduleWorkers(testWorkers(files));
+  const passes = verificationPasses(workers, runner);
+  assert.equal(passes.length, 2);
+  assert.deepEqual(passes.flatMap(pass => pass.files).sort(), [...workers].sort());
+  assert.deepEqual(passes[0].files.map(file => path.basename(file)).sort(),
+    ['test-batch-readers.mjs', 'test-browser-preview.mjs', 'test-manual-snapshot.mjs']);
+  assert.deepEqual(passes[0].parallel, ['--test-concurrency=2']);
+  assert.deepEqual(passes[1].parallel, []);
+  for (const patch of [
+    { ci: false }, { platform: 'win32' }, { coverage: true }, { isolated: true },
+    { bytes: 20 * 1024 ** 3 }, { cores: 8 }, { flags: '--test-concurrency=3' }, { flags: '--v8-pool-size=2' },
+  ]) {
+    const result = verificationPasses(workers, { ...runner, ...patch });
+    assert.equal(result.length, 1);
+    assert.deepEqual(result[0].files, workers);
+  }
 });
