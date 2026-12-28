@@ -274,7 +274,13 @@ test('hydraulic test-port labels remain in the query without conflicting with tr
 
 test('a documented Cyrillic model alias matches through the Agent and diagnosis service', async t => {
   const indexRoot = path.resolve('知识库/整理后的知识库/农用拖拉机知识库');
-  const host = loadKnowledgeSnapshot().chunks.find(chunk => chunk.sourceId === lfSource && chunk.entryId)!;
+  const before = loadKnowledgeSnapshot();
+  const host = before.chunks.find(chunk => chunk.sourceId === lfSource && chunk.entryId)!;
+  // A two-row insertion in the first file moves every following shard.
+  // Compare both the reused object and the logical position across the shift.
+  const unaffected = before.getEntry('KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001');
+  assert.ok(unaffected?.entryId);
+  const position = before.chunks.indexOf(unaffected);
   const sourceFor = (id: string, model: string, version: string) => ({
     source_id: `SRC-TEST-${id}`, brand: 'Belarus', model, models: [model],
     title: '合成资料夹具', document_type: '拖拉机整机操作说明书', version, path: host.originalPath!,
@@ -314,7 +320,11 @@ test('a documented Cyrillic model alias matches through the Agent and diagnosis 
     return data;
   });
   t.after(() => { mock.mock.restore(); reloadKnowledgeSnapshot(); });
-  reloadKnowledgeSnapshot();
+  const shifted = reloadKnowledgeSnapshot();
+  assert.equal(shifted.getEntry(unaffected.entryId), unaffected);
+  assert.ok(position >= 0);
+  assert.equal(shifted.chunks[position + entries.length], unaffected);
+  assert.notEqual(shifted.getEntry(host.entryId!), host);
 
   const executor = new ToolExecutor(buildContextRegistry());
   const diagnose = createDiagnosticService({
