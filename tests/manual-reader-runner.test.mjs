@@ -85,7 +85,10 @@ test('内存受限的 Linux 执行机分开验证浏览器和其他大目录，�
   const workers = scheduleWorkers(testWorkers(files));
   const passes = verificationPasses(workers, runner);
   assert.equal(passes.length, 2);
-  assert.deepEqual(passes.flatMap(pass => pass.files).sort(), [...workers].sort());
+  assert.deepEqual(passes.flatMap(pass => [...pass.files, ...(pass.fixtures ?? [])]).sort(), [...workers].sort());
+  assert.deepEqual(passes[0].fixtures.map(file => path.basename(file)).sort(),
+    ['tencent-deploy.test.ts', 'test-pure-readers.mjs']);
+  assert.equal(passes[1].fixtures, undefined);
   assert.deepEqual(passes[0].files.map(file => path.basename(file)).sort(),
     ['test-batch-readers.mjs', 'test-browser-preview.mjs', 'test-manual-snapshot.mjs']);
   assert.deepEqual(passes[0].parallel, ['--test-concurrency=2']);

@@ -41,7 +41,7 @@ async function verify() {
       'node_modules/.eslintcache', '--report-unused-disable-directives']),
   ]);
   for (const result of results) if (result.status === 'rejected') throw result.reason;
-  runTests();
+  await runTests();
   appendSummary('**完整验证通过** · 版本、知识库哈希、类型、测试、代码规范和构建均已完成。');
   console.log('[verify] 版本、知识库版本、前后端类型、测试、lint 和完整构建全部通过。');
 }

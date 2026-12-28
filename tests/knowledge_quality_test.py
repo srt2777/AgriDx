@@ -350,6 +350,16 @@ class QualityTests(unittest.TestCase):
                 self.assertEqual(report['summary']['errors'], 0)
                 self.assertGreaterEqual(report['body_formats'][expected], 1)
 
+    def test_card_sections_retain_empty_bodies_and_source_offsets(self):
+        import re
+        original = re.compile(r'^##\s+([^\r\n]+)\r?\n(.*?)(?=^##\s+|\Z)', re.M | re.S)
+        for text in ('', '## X', '## X\n## Y\n## Z', '##  X ｜A \r\n\n## Y\n',
+                     '### X\n  ## Y\n## Z\n  body\n\n### More\n## No newline',
+                     '## \n## X\n\n\t## P\n## \n', '## X\n## X\n异常\n##\t\n多行\n尾'):
+            with self.subTest(text=text):
+                self.assertEqual(list(validator.card_sections(text)),
+                                 [(m[1], m[2], m.start(2)) for m in original.finditer(text)])
+
     def test_body_findings_have_real_line_and_keep_uncertainty(self):
         self.card(0, '- 故障现象：\n- 故障现象：异响\n- 资料来源：SRC-TEST-0 与 SRC-OTHER\n- 针对处理：TODO\n乱码\ufffd')
         report = self.scan()
