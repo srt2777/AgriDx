@@ -4900,6 +4900,13 @@
       "base": "4.1.553",
       "version": "4.1.554",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-kioti-branch-recovery-20261228",
+      "kind": "knowledge",
+      "base": "4.1.554",
+      "version": "4.1.555",
+      "date": "2026-12-28"
     }
   ]
 }
