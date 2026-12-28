@@ -14,7 +14,10 @@ process.env.NODE_ENV = 'test';
 process.env.GEMINI_API_KEY = '';
 process.env.DEEPSEEK_API_KEY = '';
 process.env.LLM_PROVIDER = 'auto';
-const { default: app } = await import('../server/index');
+const { createApp } = await import('../server/app');
+const { createServerRuntime } = await import('../server/runtime');
+// A distinct app gives this suite a fresh rate limiter and its own runtime.
+const app = createApp(createServerRuntime());
 let server: http.Server;
 let port = 0;
 let sequence = 0;
