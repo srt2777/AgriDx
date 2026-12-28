@@ -80,6 +80,7 @@ export const manualReaders = Object.freeze([
 // Keep the second data set out of the manual readers' process. Members share
 // the fixture in tests/helpers/read-only-archive.ts and never mutate it.
 export const batchReaders = Object.freeze([
+  'knowledge-entry-roles-20261021.test.ts',
   'common-knowledge.test.ts',
   'fault-collection.test.ts',
   'knowledge-continuation-20261016.test.ts',
