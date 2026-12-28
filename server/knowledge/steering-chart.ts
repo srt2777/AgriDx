@@ -1,4 +1,4 @@
-import { loaderQuestion } from './fender-chart';
+import { firstSlot, loaderQuestion, slotCode } from './fender-chart';
 
 /**
  * Front fender charts preceding the consolidated cm charts. A row can
@@ -10,9 +10,28 @@ const withStops = /^OMAL(?:213(?:126|150|162|186)|217682|218252|21939[26]|2196(?
 
 export const steeringBook = (n: string) => positionsOnly.test(n) || withStops.test(n);
 
+const fifthSlot = /位置\s*(?:v(?![a-z0-9])|五|5(?!\d))|第\s*(?:五|5)\s*(?:个)?位置/i;
+const fifthReading = /(?<![a-z0-9./+-])(\d{1,3})\s*(?:毫米|mm\b)/;
+
 export function steeringFields(text: string, model?: string) {
   if (text.length > 1100) return;
   let s = text.normalize('NFKC').toLowerCase();
+  const target = firstSlot.test(s) ? 'i' : fifthSlot.test(s) ? 'v' : undefined;
+  let reverse: string | undefined;
+  if (target) {
+    const first = target === 'i';
+    s = s.replace(first ? firstSlot : fifthSlot, ' ');
+    if (/位置|转向(?:限位|止动)|前装载机|板宽|板长|板型|调整/.test(s)) return;
+    const value = first ? slotCode : fifthReading;
+    const reading = value.exec(s)?.[1];
+    if (reading) {
+      // A small mm value is column V only on an explicit reverse lookup.
+      // A mistyped track width must never select the other column.
+      if (!/对应(?:的)?(?:哪些|哪几档|哪几个|多少)?(?:前)?轮距|反查(?:前)?轮距/.test(s)) return;
+      reverse = (first ? '挡泥一位' : '挡泥五位') + reading;
+      s = s.replace(value, ' ').replace(/哪些|哪几档|哪几个|反查/g, '');
+    }
+  }
   let conflict = false;
   function take(re: RegExp, normalize = (m: RegExpExecArray) => m[1]) {
     const values = new Set(Array.from(s.matchAll(re), normalize));
@@ -46,7 +65,7 @@ export function steeringFields(text: string, model?: string) {
   // Reject requests for two different outputs and problem reports.
   if (conflict || stop && position || !stop && !loader && !/[挡档]泥[板瓦]/.test(s)) return;
   const rest = s.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|安装位置|位置|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表值|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
-  if (rest) return;
+  if (rest || (reverse && (width || inch))) return;
   const simple = positionsOnly.test(book);
   const versioned = axle === '3' || book === 'OMAL219616';
   const cm = version === '2' && /^OMAL2196(?:16|52)$/.test(book);
@@ -55,12 +74,13 @@ export function steeringFields(text: string, model?: string) {
   if (simple && (axle || version || category || style || stop) || !needsSri && sri ||
       axle && !versioned && version || !dual && inch && (simple || !!axle && (!versioned || !!version))) return;
   return { book, named, issue, market, axle, version, category, style, tyre, sri, width, inch,
-    simple, versioned, cm, dual, needsSri, stop, machine, loader };
+    simple, versioned, cm, dual, needsSri, stop, machine, loader, target, reverse };
 }
 
 export function steeringKeys(f: NonNullable<ReturnType<typeof steeringFields>>) {
   const { book, issue, axle, version, category, style, tyre, sri, width, inch, machine } = f;
-  if (!issue || !tyre || !width || f.needsSri !== !!sri || f.dual !== !!inch || width.length !== (f.cm ? 3 : 4)) return;
+  if (!issue || !tyre || f.needsSri !== !!sri) return;
+  if (!f.reverse && (!width || f.dual !== !!inch || width.length !== (f.cm ? 3 : 4))) return;
   let table: string;
   if (f.simple) table = 'ee';
   else {
@@ -84,6 +104,6 @@ export function steeringKeys(f: NonNullable<ReturnType<typeof steeringFields>>) 
       table = (f.cm ? 'a3' : 'f3') + style + category;
     }
   }
-  return new Set(['挡泥表型x' + table + (f.stop ? 's' : f.loader ? 'l' : 'p'),
-    '挡泥胎号' + tyre + (sri ? 's' + sri : ''), '挡泥轮距' + width + (inch ? 'x' + inch : '')]);
+  return new Set(['挡泥表型x' + table + (f.stop ? 's' : f.loader ? 'l' : f.target ?? 'p'),
+    '挡泥胎号' + tyre + (sri ? 's' + sri : ''), f.reverse ?? ('挡泥轮距' + width + (inch ? 'x' + inch : ''))]);
 }

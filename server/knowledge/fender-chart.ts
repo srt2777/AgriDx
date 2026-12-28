@@ -8,8 +8,8 @@ const asksColumn = /转向(?:限位|止动)|位置|板宽|板长|板型|代码|[
 
 // Column I can be looked up in either direction. A reverse key is
 // published only if the complete printed set has the same conditions.
-const firstSlot = /位置\s*(?:i(?![a-z0-9])|一|1(?!\d))|第\s*(?:一|1)\s*(?:个)?位置/i;
-const slotCode = /(?<![a-z0-9./+-])([a-e]-[12]-(?:out|in))(?![a-z0-9./+-])/i;
+export const firstSlot = /位置\s*(?:i(?![a-z0-9])|一|1(?!\d))|第\s*(?:一|1)\s*(?:个)?位置/i;
+export const slotCode = /(?<![a-z0-9./+-])([a-e]-[12]-(?:out|in))(?![a-z0-9./+-])/i;
 
 export const fenderHint = /前装载机(?:作业)?(?:能不能|可不可以|可以|能)用这|轮距(?:能不能|可不可以|可以|能)用(?:于)?前装载机|前装载机的?(?:推荐|轮距标记|作业范围|单星标记)|(?:档|挡)泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?/;
 export const fenderModel = /^6\d{3}[mr]c?$/i;
@@ -74,7 +74,7 @@ export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
   if (groups?.length !== 3 || groups[0].length !== 1 || groups[1].length !== 1 ||
       !groups[0][0].startsWith('挡泥表型') || !groups[1][0].startsWith('挡泥胎号') ||
       !groups[2].length || groups[2].length > 21 ||
-      !groups[2].every(t => /^挡泥(?:轮距\d{3,4}(?:x\d{2}(?:\.\d)?)?|一位[a-e]-[12]-(?:out|in))$/i.test(t))) return;
+      !groups[2].every(t => /^挡泥(?:轮距\d{3,4}(?:x\d{2}(?:\.\d)?)?|一位[a-e]-[12]-(?:out|in)|五位[0-9]{1,3})$/i.test(t))) return;
   return groups[2].map(t => [groups[0][0], groups[1][0], t].join('＋'));
 }
 

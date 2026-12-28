@@ -1892,3 +1892,35 @@ test('早期六系按原表区分单星才准用和没有推荐，不跨前桥�
     assert.ok(!retrieve(question, 3, other, options).some(hit => hit.entryId?.endsWith('-LDR')), question);
   }
 });
+
+test('早期挡泥板可由代码和位置 V 尺寸反查，0 mm 是有效的原表尺寸', async () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '6140R' };
+  const base = '约翰迪尔 6140R，随车手册 OMAL211531 L3，前挡泥板，前胎 ';
+  const options = { vectorRecall: false };
+  const prefix = 'KB-JD-6R-OMAL211531-L3-RIM-FND-';
+  const reverse = base + '13.6R28，位置 Ⅴ 尺寸 180 mm 对应哪些前轮距？';
+  const zero = base + '16.9R30/R2，位置 V 尺寸 0 mm 对应哪些前轮距？';
+  for (const [q, cell, label, width] of [
+    [base + '13.6R28，前轮距 1714 mm，位置 I 代码是什么？', 'P290-001-COL1', 'A-1-OUT', '1714 mm'],
+    [base + '13.6R28，位置 I 代码 A-1-OUT 对应哪些轮距？', 'P290-001-COL1', 'A-1-OUT', '1714 mm'],
+    [reverse, 'P290-005-COL5', '180 mm', '2114 mm'],
+    [zero, 'P293-001-COL5', '0 mm', '1511 mm'],
+  ] as const) {
+    const result = retrieve(q, 5, machine, options);
+    assert.deepEqual(result.map(row => row.entryId), [prefix + cell], q);
+    assert.ok(result[0].text.includes('为 ' + label + '。'));
+    assert.ok(result[0].text.includes('前轮距 ' + width + '。'));
+    assert.ok(result[0].text.includes('20 mm 间隙'));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const answer = await diagnose({ history: [user(reverse)], diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, prefix + 'P290-005-COL5');
+  assert.match(answer.diagnosticReply?.understanding ?? '', /180 mm.*2114 mm/);
+  for (const q of [reverse.replace('180 mm', '180 cm'), reverse.replace('180 mm', '181 mm'),
+    reverse.replace('位置 Ⅴ', '位置 Ⅵ'), reverse.replace('L3', 'L1'), reverse + '前轮距 2114 mm',
+    base + '13.6R28，前轮距 180 mm，位置 V 尺寸是多少？']) {
+    assert.ok(!retrieve(q, 3, machine, options).some(row => row.entryId?.endsWith('-COL5')), q);
+  }
+});
