@@ -580,7 +580,14 @@ export function asEntry(chunk: KnowledgeChunk): CatalogEntry {
 function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
   if (current.browsing?.rows === rows) return current.browsing;
   const components = new Map<string, { all: KnowledgeChunk[]; parts: Map<string, KnowledgeChunk[]> }>();
+  // Adjacent models often share pages. Reuse a published projection only
+  // for the identical immutable edition object in the NEW model's own rows.
+  // Never carry over the old list, component assignments or scope filters.
+  const previous = current.browsing?.displayed;
+  const displayed = new Map<KnowledgeChunk, CatalogEntry>();
   for (const row of rows) {
+    const cached = previous?.get(row);
+    if (cached && Object.isFrozen(cached) && Object.isFrozen(row)) displayed.set(row, cached);
     for (const link of linksForSource(current.links.get(row.entryId!)!, row.sourceId!)) {
       let component = components.get(link.component_id);
       if (!component) {
@@ -595,7 +602,7 @@ function browseModel(current: CatalogState, rows: KnowledgeChunk[]) {
       }
     }
   }
-  return current.browsing = { rows, components, displayed: new Map<KnowledgeChunk, CatalogEntry>() };
+  return current.browsing = { rows, components, displayed };
 }
 
 function selectKnowledgeCatalog(current: CatalogState, filters: CatalogFilters): KnowledgeCatalog {

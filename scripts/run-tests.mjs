@@ -43,7 +43,7 @@ export function testHeapOptions({ ci, bytes, cores, flags, coverage, isolated })
 // four independent processes and the preview worker. Respect explicit
 // machine, heap and coverage settings, including a local isolated run.
 export function testParallelism({ ci, bytes, cores, flags, coverage, isolated }) {
-  if (!ci || isolated || coverage || cores !== 4 || bytes < 14 * 1024 ** 3) return [];
+  if (!ci || isolated || coverage || cores !== 4 || bytes < 20 * 1024 ** 3) return [];
   if (/(?:test[-_]concurrency|test[-_]coverage|max[-_](?:semi|old)[-_]space[-_]size)/.test(flags)) return [];
   return ['--test-concurrency=4'];
 }
@@ -73,7 +73,9 @@ export function runTests({ isolated = false } = {}) {
   const parallelism = testParallelism(capacity);
   if (capacity.ci) console.log('[test] cores=%d memoryMiB=%d workers=%s',
     capacity.cores, Math.floor(capacity.bytes / (1024 ** 2)), parallelism[0]?.split('=')[1] ?? 'auto');
-  const args = [...heap, '--import', 'tsx', '--test', ...parallelism, ...reporters, ...(isolated ? workers : scheduleWorkers(workers))];
+  const costs = capacity.ci && !isolated && !capacity.coverage
+    ? ['--import', './scripts/lib/test-cost.mjs'] : [];
+  const args = [...heap, '--import', 'tsx', ...costs, '--test', ...parallelism, ...reporters, ...(isolated ? workers : scheduleWorkers(workers))];
   // Each worker still has a fresh heap and module graph. Share only V8's
   // compiled code within this run, and leave coverage instrumentation alone.
   if (process.env.NODE_COMPILE_CACHE || process.env.NODE_DISABLE_COMPILE_CACHE ||
