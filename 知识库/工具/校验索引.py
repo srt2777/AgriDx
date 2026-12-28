@@ -75,7 +75,7 @@ def valid_manual_issue(issue):
         return False
     if re.fullmatch(r'[A-Z][0-9]{1,2}', issue):
         return True
-    match = re.fullmatch(r'([0-9]{2})([A-Z]{3})(20[0-9]{2})', issue)
+    match = re.fullmatch(r'([0-9]{2})([A-Z]{3})((?:19|20)[0-9]{2})', issue)
     if not match:
         return False
     try:
