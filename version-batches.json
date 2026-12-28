@@ -4725,6 +4725,20 @@
       "base": "4.1.528",
       "version": "4.1.529",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-6r-755-fender-20261228",
+      "kind": "knowledge",
+      "base": "4.1.529",
+      "version": "4.1.530",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "kb-6series-fender-columns-20261228",
+      "kind": "knowledge",
+      "base": "4.1.530",
+      "version": "4.1.531",
+      "date": "2026-12-28"
     }
   ]
 }

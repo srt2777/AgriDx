@@ -32,5 +32,6 @@ export function selectionBand(key: string) {
   if (key.startsWith('电子行速')) return key.replace(/位.+$/, '');
   if (key.startsWith('电子轮距')) return key.split('档', 1)[0];
   if (key.startsWith('电子胎组')) return key.split('前胎', 1)[0];
+  if (key.startsWith('电子前挡')) return key.split('距', 1)[0];
   return domesticBand(key);
 }

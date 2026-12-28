@@ -31,7 +31,7 @@ export function fenderFields(text: string, model?: string) {
   const market = take(/欧洲(?:\/出口)?版|欧版|北美(?:\/出口)?版/g, m => m[0].startsWith('北美') ? 'NA' : 'EU');
   // Whitelist lookup language only. Do not discard unknown measurements,
   // conditions, added diagnoses, negative statements or adjustment requests.
-  const rest = q.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|位置|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
+  const rest = q.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|安装位置|位置|板长|板宽|板型|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
   if (rest || conflict) return;
   return { named, book, issue, market, tyre, sri, width, inch, axle, category, style };
 }
@@ -55,4 +55,28 @@ export function fenderIndexKeys(groups?: readonly (readonly string[])[]) {
       !groups[0][0].startsWith('挡泥表型') || !groups[1][0].startsWith('挡泥胎号') ||
       !groups[2].length || groups[2].length > 2 || !groups[2].every(t => t.startsWith('挡泥轮距'))) return;
   return groups[2].map(t => [groups[0][0], groups[1][0], t].join('＋'));
+}
+
+// Keep the fender type as a selector. "固定式挡泥板，转向限位多长"
+// requests just the stop, not the position. A position query may also
+// request both columns on the same manual row.
+export function fenderColumn(text: string) {
+  const stop = /转向(?:限位|止动)/.test(text);
+  const position = /位置|板宽|板长|板型|代码|[挡档]泥[板瓦]的?尺寸/.test(text);
+  return stop ? position ? 'both' : 'stop' : 'position';
+}
+
+// Reassemble only the two readings of the same printed row. Neither
+// article is mutated. Shared scope, safety notes and key appear once.
+export function pairedFenderText(stop: string, plate: string) {
+  const value = /^- 图表查值：([^｜\r\n]+｜)([^\r\n]+)$/m;
+  const first = value.exec(stop);
+  const second = value.exec(plate);
+  if (!first || !second || first[1] !== second[1]) return;
+  const start = /^(?:无前装载机时，)?转向限位螺钉图示长度[^。]+。(?:该轮距超出[^。]+。)?/.exec(first[2]);
+  const position = /^(?:固定式|随动式)挡泥板位置 I 至 V 依次为 [^。]+。(?:板宽 [^。]+。)?/.exec(second[2]);
+  if (!start || !position) return;
+  const tail = first[2].slice(start[0].length);
+  if (!tail || !second[2].endsWith(tail)) return;
+  return stop.replace(first[0], '- 图表查值：' + first[1] + start[0] + position[0] + tail);
 }
