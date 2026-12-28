@@ -1,11 +1,12 @@
-import { readArchiveHierarchy } from '../server/knowledge/archive-index.mjs';
+import { readFileSync } from 'node:fs';
+import { archiveHierarchyFiles } from '../server/knowledge/archive-index.mjs';
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import { after, before, test } from 'node:test';
 import type { CatalogCounts, CatalogEntry, KnowledgeCatalog } from '../shared/knowledge-catalog';
 import { KNOWLEDGE_ROLES } from '../shared/knowledge-catalog';
 import { loadArchive } from '../server/knowledge/archive';
-import { packArchive } from './helpers/read-only-archive';
+import { deflateRawSync, inflateRawSync } from 'node:zlib';
 import type { HierarchyRecord } from '../server/knowledge/common';
 import { evidenceEditions } from '../server/knowledge/types';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
@@ -15,16 +16,115 @@ process.env.GEMINI_API_KEY = '';
 process.env.DEEPSEEK_API_KEY = '';
 process.env.LLM_PROVIDER = 'auto';
 
-// Compute the independent counts before the live catalog is initialized.
-// Iterate the original records a block at a time when comparing evidence.
+interface Node {
+  pairs: Set<number>;
+  children: Map<string, Node>;
+  visited?: boolean;
+}
+type Fact = ReturnType<typeof loadArchive>['chunks'][number];
+type View = Pick<Fact, 'entryId' | 'sourceId' | 'brand' | 'models'>;
+
+// Read the independent hierarchy one file at a time before loading the
+// live catalog. Every row must match exactly one primary fact. Account for
+// all of its editions even if the order differs from the directory.
+function expectedPaths(views: View[], sourceModels: Map<string, string>, total: number) {
+  // Keep one integer per exact (source, fact) pair, with the same value
+  // reused across all of its models, components and parts. A lookup under
+  // a different source must fail even when that fact has several editions.
+  const pairIds = new Map<string, Map<string, number>>();
+  let pairCount = 0;
+  function register(entry: string, source: string) {
+    let ids = pairIds.get(source);
+    if (!ids) pairIds.set(source, ids = new Map());
+    let id = ids.get(entry);
+    if (id === undefined) ids.set(entry, id = pairCount++);
+    return id;
+  }
+
+  // The tree preserves each field verbatim (including punctuation in a
+  // brand/model name) without serializing every shared path for every row.
+  const root = new Map<string, Node>();
+  function child(nodes: Map<string, Node>, name: string) {
+    let node = nodes.get(name);
+    if (!node) nodes.set(name, node = { pairs: new Set(), children: new Map() });
+    return node;
+  }
+  const index = '知识库/整理后的知识库/农用拖拉机知识库';
+  const byId = new Map<string, number>();
+  for (let i = 0; i < views.length; i++) {
+    const id = views[i].entryId!;
+    if (!byId.has(id)) byId.set(id, i);
+  }
+  assert.equal(byId.size, total);
+  let matched = 0;
+  for (const file of archiveHierarchyFiles(index)) {
+    const { entries } = JSON.parse(readFileSync(`${index}/${file}`, 'utf8')) as { entries: HierarchyRecord[] };
+    for (const row of entries) {
+      const position = byId.get(row.entry_id);
+      if (position === undefined) assert.fail(`duplicate or unmatched link: ${row.entry_id}`);
+      byId.delete(row.entry_id);
+      for (let i = position; views[i]?.entryId === row.entry_id; i++) {
+        const view = views[i];
+        matched++;
+        const pair = register(view.entryId!, view.sourceId!);
+        const brand = child(root, view.brand!);
+        const links = row.edition_components?.[view.sourceId!] ?? row.components;
+        for (const name of view.models ?? [sourceModels.get(view.sourceId!)!]) {
+          const model = child(brand.children, name);
+          model.pairs.add(pair);
+          for (const link of links) {
+            const component = child(model.children, link.component_id);
+            component.pairs.add(pair);
+            for (const part of link.part_ids) child(component.children, part).pairs.add(pair);
+          }
+        }
+      }
+    }
+  }
+  assert.equal(byId.size, 0);
+  assert.equal(matched, views.length);
+  return { pairIds, root };
+}
+
+// Independent, fully validated read before initializing the live catalog.
+// Keep every applicable (fact, source, brand, models) tuple. Store every
+// primary body in UTF-8 blocks for the leakage check, but keep full objects
+// only for the two tests which inspect paragraph fields: LF804S and *all*
+// facts with more than one edition. No comparison loads data from the SUT.
 function catalogFixture() {
   const { chunks, sources } = loadArchive();
-  const sourceCount = new Set(chunks.flatMap(evidenceEditions).map(chunk => chunk.sourceId)).size;
-  const faults = chunks.filter(chunk => chunk.entryType === '维护/故障知识').length;
-  const shortestBody = chunks.reduce((minimum, chunk) => Math.min(minimum, chunk.text.length), Infinity);
-  return { archive: packArchive(chunks), sources, sourceCount, faults, shortestBody };
+  const sourceModels = new Map(sources.map(source => [source.source_id, source.model]));
+  const views: View[] = [];
+  const cited = new Map<string, Fact>();
+  const shared: Fact[] = [];
+  const sourceIds = new Set<string>();
+  const bodies: Buffer[] = [];
+  let texts: string[] = [];
+  let faults = 0, shortestBody = Infinity;
+  for (const fact of chunks) {
+    if (fact.editionEvidence?.length) shared.push(fact);
+    if (fact.entryType === '维护/故障知识') faults++;
+    shortestBody = Math.min(shortestBody, fact.text.length);
+    texts.push(fact.text);
+    if (texts.length === 2048) {
+      bodies.push(deflateRawSync(JSON.stringify(texts), { level: 1 }));
+      texts = [];
+    }
+    for (const { entryId, sourceId, brand, models } of evidenceEditions(fact)) {
+      sourceIds.add(sourceId!);
+      views.push({ entryId, sourceId, brand, models });
+      if (models ? models.includes('LF804S') : sourceModels.get(sourceId!) === 'LF804S') {
+        cited.set(fact.entryId!, fact);
+      }
+    }
+  }
+  if (texts.length) bodies.push(deflateRawSync(JSON.stringify(texts), { level: 1 }));
+  const prefixSample = views.find(chunk => chunk.entryId?.startsWith('KB-JD-5075EN-K5-P267-'))!;
+  return { length: chunks.length, prefixSample, cited, shared, bodies,
+    sourceCount: sourceIds.size, faults, shortestBody, ...expectedPaths(views, sourceModels, chunks.length) };
 }
-const { archive, sources, sourceCount, faults, shortestBody } = catalogFixture();
+const archive = catalogFixture();
+const { sourceCount, faults, shortestBody } = archive;
 const catalog = loadKnowledgeCatalog();
 const { default: app } = await import('../server/index');
 let server: http.Server;
@@ -94,9 +194,19 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   });
   // An archived Markdown body can only occur inside a JSON string. Search
   // those strings instead of rescanning the serialized catalog for each fact.
-  const candidates = [...candidateStrings];
-  for (const { text } of archive) assert.ok(candidates.every(value => !value.includes(text)),
-    'directory does not duplicate the fact bodies as the archive grows');
+  const candidates = [...candidateStrings].sort((a, b) => b.length - a.length);
+  let count = 0;
+  for (const block of archive.bodies) {
+    for (const text of JSON.parse(inflateRawSync(block).toString('utf8')) as string[]) {
+      count++;
+      for (const value of candidates) {
+        if (value.length < text.length) break;
+        assert.ok(!value.includes(text), 'directory does not duplicate the fact bodies as the archive grows');
+      }
+    }
+  }
+  assert.equal(count, archive.length);
+  archive.bodies.length = 0;
 });
 
 test('part browsing returns original evidence paragraphs and their applicability limits', () => {
@@ -105,7 +215,8 @@ test('part browsing returns original evidence paragraphs and their applicability
   assert.ok(['KB-YTO-LF-MANUAL-007', 'KB-YTO-LF-MANUAL-008', 'KB-YTO-LF-1701-T2-6-100'].every((id) => entryIds.includes(id)),
     'existing starter evidence remains available as the archive grows');
   for (const entry of selected.entries) {
-    const fact = archive.find(item => item.entryId === entry.entryId)!;
+    const fact = archive.cited.get(entry.entryId);
+    assert.ok(fact, 'only evidence explicitly covering LF804S is allowed here');
     const chunk = evidenceEditions(fact).find(view => view.sourceId === entry.sourceId)!;
     assert.equal(entry.content, chunk.text);
     assert.equal(entry.sourceId, chunk.sourceId);
@@ -153,43 +264,37 @@ test('series ranges, missing manuals and navigation systems remain distinct from
 });
 
 test('every advertised part has matching evidence and counts are independently deduplicated', () => {
-  const hierarchy: { entries: HierarchyRecord[] } = JSON.parse(readArchiveHierarchy('知识库/整理后的知识库/农用拖拉机知识库'));
-  const byId = new Map(hierarchy.entries.map(record => [record.entry_id, record]));
-  const sourceModels = new Map(sources.map(source => [source.source_id, source.model]));
-  const expected = new Map<string, Set<string>>();
-  const visited = new Set<string>();
-  function index(path: string[], pair: string) {
-    const key = JSON.stringify(path);
-    const set = expected.get(key) ?? new Set<string>();
-    set.add(pair);
-    expected.set(key, set);
-  }
-  for (const fact of archive) for (const view of evidenceEditions(fact)) {
-    const pair = JSON.stringify([view.entryId, view.sourceId]);
-    const row = byId.get(view.entryId!)!;
-    for (const model of view.models ?? [sourceModels.get(view.sourceId!)!]) {
-      const path = [view.brand!, model];
-      index(path, pair);
-      for (const link of row.edition_components?.[view.sourceId!] ?? row.components) {
-        index([...path, link.component_id], pair);
-        for (const part of link.part_ids) index([...path, link.component_id, part], pair);
+  const { pairIds, root } = archive;
+  function check(node: CatalogCounts, entries: CatalogEntry[], path: string[]) {
+    let expected = root.get(path[0]);
+    for (let i = 1; i < path.length; i++) expected = expected?.children.get(path[i]);
+    if (expected) expected.visited = true;
+    const pairs = new Set<number>();
+    const ids = new Set<string>(), faults = new Set<string>(), sources = new Set<string>(), tagged = new Set<string>();
+    const roles = new Map<string, Set<string>>();
+    for (const { entryId, sourceId, entryType, roles: labels } of entries) {
+      const pair = pairIds.get(sourceId)?.get(entryId);
+      if (pair === undefined) assert.fail(`unregistered citation: ${entryId} / ${sourceId}`);
+      pairs.add(pair);
+      ids.add(entryId);
+      sources.add(sourceId);
+      if (entryType === '维护/故障知识') faults.add(entryId);
+      if (!labels?.length) continue;
+      tagged.add(entryId);
+      for (const role of labels) {
+        let set = roles.get(role);
+        if (!set) roles.set(role, set = new Set());
+        set.add(entryId);
       }
     }
-  }
-  function check(node: CatalogCounts, entries: CatalogEntry[], path: string[]) {
-    const pairs = new Set(entries.map(entry => JSON.stringify([entry.entryId, entry.sourceId])));
-    const key = JSON.stringify(path);
-    visited.add(key);
-    assert.deepEqual(pairs, expected.get(key) ?? new Set(), key);
+    assert.equal(pairs.size, expected?.pairs.size ?? 0, JSON.stringify(path));
+    for (const id of pairs) if (!expected?.pairs.has(id)) assert.fail(`unexpected citation ${id} at ${JSON.stringify(path)}`);
     assert.equal(entries.length, pairs.size);
-    assert.equal(node.entryCount, new Set(entries.map(entry => entry.entryId)).size);
-    assert.equal(node.faultCount, new Set(entries.filter(entry => entry.entryType === '维护/故障知识').map(entry => entry.entryId)).size);
-    assert.equal(node.sourceCount, new Set(entries.map(entry => entry.sourceId)).size);
-    const tagged = new Set(entries.filter(entry => entry.roles?.length).map(entry => entry.entryId));
+    assert.equal(node.entryCount, ids.size);
+    assert.equal(node.faultCount, faults.size);
+    assert.equal(node.sourceCount, sources.size);
     assert.equal(node.roleCoverage.tagged, tagged.size);
-    for (const role of KNOWLEDGE_ROLES) {
-      assert.equal(node.roleCoverage[role], new Set(entries.filter(entry => entry.roles?.includes(role)).map(entry => entry.entryId)).size);
-    }
+    for (const role of KNOWLEDGE_ROLES) assert.equal(node.roleCoverage[role], roles.get(role)?.size ?? 0);
   }
   for (const brand of catalog.brands) {
     for (const model of brand.models) {
@@ -207,12 +312,22 @@ test('every advertised part has matching evidence and counts are independently d
       }
     }
   }
-  for (const key of expected.keys()) assert.ok(visited.has(key), `evidence has no directory node: ${key}`);
+  function checkVisited(tree: Map<string, Node>, path: string[]) {
+    for (const [name, node] of tree) {
+      const key = [...path, name];
+      if (path.length && !node.visited) assert.fail(`evidence has no directory node: ${JSON.stringify(key)}`);
+      checkVisited(node.children, key);
+    }
+  }
+  checkVisited(root, []);
+  // Do not retain millions of independent path memberships while the
+  // next tests verify citation lookups and the full text index.
+  root.clear();
+  pairIds.clear();
 });
 
 test('search for a shared fact and manual returns the cited body and locator on each applicable model', () => {
-  for (const fact of archive) {
-    if (!fact.editionEvidence?.length) continue;
+  for (const fact of archive.shared) {
     for (const view of evidenceEditions(fact)) {
       const q = `${view.entryId} ${view.sourceId}`;
       for (const model of view.models!) {
@@ -226,6 +341,7 @@ test('search for a shared fact and manual returns the cited body and locator on 
       }
     }
   }
+  archive.shared.length = 0;
 });
 
 test('read-only catalogue HTTP API rejects malformed hierarchy filters and unknown parts', async () => {
@@ -314,7 +430,7 @@ test('catalog API reports the knowledge-base version from kb-version.json', asyn
 });
 
 test('pasted knowledge IDs preserve substring matches, ordering and mixed edition search', () => {
-  const sample = archive.find(chunk => chunk.entryId?.startsWith('KB-JD-5075EN-K5-P267-'))!;
+  const sample = archive.prefixSample;
   const prefix = sample.entryId!.slice(0, -3);
   // The short token forces an ordinary scan, using the same brand and model.
   const broad = getKnowledgeCatalog({ brand: sample.brand, model: '5075EN', collection: 'archive', q: 'KB-JD' }).library!;
