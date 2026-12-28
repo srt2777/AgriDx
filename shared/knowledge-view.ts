@@ -16,6 +16,8 @@ export interface KnowledgeViewManifest extends GraphRevision {
   builtAt: string;
   catalog: string;
   points: string;
+  /** Optional compact model recognition for the offline diagnostic worker. */
+  intake?: string;
   chunks: number;
 }
 export interface PublishedCatalog {
@@ -66,7 +68,7 @@ export function isViewManifest(value: unknown): value is KnowledgeViewManifest {
   const v = value as Partial<KnowledgeViewManifest>;
   return v.schema === 1 && !!v.kbVersion && digest(v.snapshotSha256) &&
     typeof v.builtAt === 'string' && Number.isFinite(Date.parse(v.builtAt)) &&
-    digest(v.catalog) && digest(v.points) && count(v.chunks) && v.chunks >= value.archivedEntries + value.learningEntries;
+    digest(v.catalog) && digest(v.points) && (v.intake === undefined || digest(v.intake)) && count(v.chunks) && v.chunks >= value.archivedEntries + value.learningEntries;
 }
 
 export function sameRevision(a: GraphRevision, b: GraphRevision) {

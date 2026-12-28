@@ -1,9 +1,10 @@
+import { spokenNameplate, starterFreeSpin } from './operator-language';
 import { cellRequest } from './table-selection';
 import { symptomIssue } from '../diagnosis/symptom-inquiry';
 import { compactPumpInquiry } from './compact-pump';
 import { changesMachine } from '../../shared/machine-change';
 import { controllerDetailAnswer } from './controller-details';
-import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
+import { isDeclaredModelKey, manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
 import { fieldDanger, observationTopic, observeTurn, type FieldReport } from '../diagnosis/field-observations';
 import { requestedFaultCodes } from './fault-codes';
 
@@ -117,6 +118,10 @@ function modelFromText(text: string, hasBrand: boolean, hasModel: boolean): stri
   // A sidewall reading in a chart conversation must not replace the tractor.
   if (/^(?:VF|IF)?\s*\d{2,3}(?:\.\d+)?(?:\/\d{2,3})?(?:R|-)\d{2}(?:\.\d+)?(?:\s*-R[1-4])?$/i.test(bare)) return;
   const known = resolveScope(text, {}).models.filter((model) => model !== '国三' && model !== '国四');
+  // Preserve the operator's original spelling for an unknown model in
+  // a recognized family. It must remain distinct from the nearest machine.
+  if (known.length === 1 && hasBrand && bare.toLowerCase() === known[0] &&
+      /^[a-z]+\d[a-z0-9]*$/i.test(bare) && !isDeclaredModelKey(known[0])) return bare;
   if (known.length) return known.join('/');
   const explicit = text.match(/(?:型号|机型)\s*(?:是|为|[:：])?\s*([a-z0-9][a-z0-9.\-_ /()（）]*\d[a-z0-9.\-_ /()（）]*|\d+[a-z0-9.\-_ /()（）]*)/i)?.[1]?.trim();
   if (explicit) return explicit;
@@ -270,7 +275,14 @@ export function resolveDiagnosticContext(
     unavailableLookupTurns = 0;
     const switchVehicle = changesMachine(message.content);
     if (switchVehicle) switchedMachine = true;
-    const corrected = correctionText(message.content.trim());
+    const statement = message.content.trim();
+    // Keep the starter in an explicit correction. Removing the first
+    // clause alone leaves "转了不着" with no subject.
+    const correction = /^(?:我(?:这个|这台)?|这车)?(?:不是|并非)(?:马达|起动机|启动机)(?:没转|不转)[，,\s]*(?:而是|是)(?:能转|转了)(?:但|却|就是)?(?:没着|不着|打不着)(?:火)?[。.!！]?$/.test(statement);
+    // An explicit “不是马达不转，是空转带不动发动机” must retain its
+    // subject. Removing it turns the correction into apparent wheelspin.
+    const corrected = starterFreeSpin(statement) ? statement :
+      correction ? '起动机能转但发动机没着火' : correctionText(spokenNameplate(statement));
     const declaration = removeDeniedIdentities(corrected, switchedMachine ? scope : { ...explicitScope, ...scope });
     const text = declaration.text;
     const lastDeclaration = currentDeclaration;

@@ -36,7 +36,19 @@ export function compactLegacyGeneralSourceNote(note: string): string {
 export function compactAnswerBoundaries(scope: string, answer: string): string[] {
   const seen = new Set<string>();
   const result: string[] = [];
-  for (const line of new Set(scope.split('\n').map(s => s.trim()).filter(Boolean))) {
+  const lines = [...new Set(scope.split('\n').map(s => s.trim()).filter(Boolean))];
+  // Some table rows contain both the publication preamble and its
+  // model-qualified form. Collapse only a verbatim, contiguous prefix,
+  // preserving every later condition and the longer model list.
+  if (lines.length === 2) {
+    const qualified = lines.find(line => /^限OM[A-Z]+\d+ /.test(line));
+    const plain = lines.find(line => /^OM[A-Z]+\d+ /.test(line));
+    const parts = qualified?.match(/^限(OM[A-Z]+\d+ [^。，]+)，([A-Z0-9-]+(?:、[A-Z0-9-]+)*)。(.+。)$/);
+    if (qualified && plain && parts && plain.startsWith(parts[1] + '。' + parts[3])) {
+      lines.splice(0, 2, qualified + plain.slice(parts[1].length + 1 + parts[3].length));
+    }
+  }
+  for (const line of lines) {
     const parts = line.split(/(?<=。)/).filter(Boolean);
     let repeated = 0;
     while (repeated < parts.length && seen.has(parts.slice(0, repeated + 1).join(''))) repeated++;

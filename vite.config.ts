@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { manualPageTotals } from './shared/manual-page-ledger';
 import { handAssets } from './scripts/lib/hand-assets';
 import { literatureAssetsPlugin } from './scripts/lib/literature-assets.mjs';
 import { defineConfig } from 'vite';
@@ -16,9 +18,13 @@ function resolveBuildCommit() {
   } catch { return ''; }
 }
 const buildCommit = resolveBuildCommit();
+// Only small counters enter the JS bundle. The full ledger stays behind
+// the existing on-demand manual page lookup, even without the live feed.
+const ledgerPath = path.join(__dirname, '知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册逐页进度.json');
+const pageTotals = manualPageTotals(JSON.parse(readFileSync(ledgerPath, 'utf8')));
 
 export default defineConfig({
-  define: { __AGRIDX_DEV_PREVIEW__: 'false', __AGRIDX_BUILD_COMMIT__: JSON.stringify(buildCommit), __AGRIDX_GATEWAY_REQUIRED__: JSON.stringify({ minimumSchema: 2, capabilities: ['onboarding', 'modelList', 'validationState', 'readiness', 'customEndpoint'], sourceHash: gatewaySourceHash() }) },
+  define: { __AGRIDX_PAGE_TOTALS__: JSON.stringify(pageTotals), __AGRIDX_DEV_PREVIEW__: 'false', __AGRIDX_BUILD_COMMIT__: JSON.stringify(buildCommit), __AGRIDX_GATEWAY_REQUIRED__: JSON.stringify({ minimumSchema: 2, capabilities: ['onboarding', 'modelList', 'validationState', 'readiness', 'customEndpoint'], sourceHash: gatewaySourceHash() }) },
   plugins: [handAssets(__dirname), literatureAssetsPlugin(__dirname), react(), tailwindcss(), versionHistoryPlugin(__dirname), {
     name: 'agridx-build-identity',
     apply: 'build',

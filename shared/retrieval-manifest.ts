@@ -50,7 +50,7 @@ function packProfiles(profiles: RetrievalProfile[]): Profiles {
   return { templates: templates.values, metadata: metadata.values, boundaries: boundaries.values, rows };
 }
 
-function unpackProfiles({ templates, metadata, boundaries, rows }: Profiles): RetrievalProfile[] {
+export function unpackProfiles({ templates, metadata, boundaries, rows }: Profiles): RetrievalProfile[] {
   if (!Array.isArray(templates) || !Array.isArray(metadata) || !Array.isArray(boundaries) ||
       !Array.isArray(rows) || metadata.some(fields => !fields || typeof fields !== 'object' || Array.isArray(fields) ||
         Object.keys(fields).some(field => !['diagnosticMetadata', 'entryType', 'roles', 'status'].includes(field)))) {

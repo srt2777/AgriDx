@@ -6,6 +6,18 @@
 
 给新参与者的背景介绍、Jev 研究与 20 个工具链接见 [Agent 与 Jev 学习资料](research/2026-10-31-agent-jev-tool-survey.md)。该资料为研究整理，不代表这些工具已接入项目。 2026-11-04新增[分项证据核对](research/2026-11-04-jev-evidence-review.md)，借鉴Jev分项判断思路，实际以本地元数据规则展示；未接入Jev模型或改变诊断执行。
 
+## 现场观察怎样影响检索顺序
+
+用户说“打火的时候马达没转”和“马达在转，发动机没着”，可能命中同一本书里相邻的几行。先由 `server/diagnosis/field-observations.ts` 结合当前车辆和上一轮追问记录驾驶员确认的现象。对“只听见声音”“没注意”和被明确否定的现象不做肯定推断。资料检索保留原句，机型、版本、配置、页码、故障码和危险提示继续参与筛选。
+
+`agent/learning/observation-windows.ts` 把确认的部件、动作、工况和烟色编码为几个二值通道，只看手册中“故障现象”一栏。以 5、12、28 字符的一维矩形窗口统计共同出现的通道，用同组文档频率降低常见词权重。每个通道在一个窗口中最多计一次，每种尺度保留最强窗口。单个关键词、标题和维修步骤不贡献匹配分。该算法使用固定规则，无训练权重，分数无故障概率含义。
+
+`server/diagnosis/observation-ranking.ts` 仅重排本地已核验、明确匹配机型、低风险的同版同范围近分候选。每组以首个原始分数为锚，下限为其 85%。相同相关度档、召回层级和字段覆盖才能比较，答复依据和辅助参考分开排序。重跑路由后核对证据集合、适用状态、风险、证据等级和处理路径，任一变化即沿用原序。完整故障表保持印刷顺序，按序号提问不能用重排后的位次代替。高风险处置、跨车、纯向量候选、故障码和待核资料不参加。
+
+复测可执行 `node --import tsx --test tests/observation-windows.test.ts tests/operator-language.test.ts tests/deere-6e-fault-lookup.test.ts`。最后一组会加载本地档案，使用同一台 6E (G4) 的真实故障表做升降、起动方向对照，同时核对来源、等级及否定样本。后续比较训练模型时按手册、车型和场景隔离评测，单独报告检索位置、证据覆盖和越界引用。题目、反馈和参考链接均不计入正式归档。
+
+参考了 [Lucene 的 BM25Similarity](https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/search/similarities/BM25Similarity.java) 的词项区分度，以及 [Qdrant 的多路结果融合](https://github.com/qdrant/qdrant/blob/master/lib/segment/src/common/reciprocal_rank_fusion.rs) 对候选排序和来源的区分。当前保留项目原有检索器，未部署这些服务。对话工具的操作位置参考了 [Open WebUI 的单条答复组件](https://github.com/open-webui/open-webui/blob/main/src/lib/components/chat/Messages/ResponseMessage.svelte)，资料详情与反馈跟随对应答复。
+
 ## 从哪里开始
 
 | 参与工作 | 先读 | 交付重点 |

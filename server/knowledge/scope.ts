@@ -14,7 +14,7 @@ import { configureCompactControllerCodes, displayFaultCodePattern, readCompactCo
 import type { KnowledgeChunk } from './retriever';
 import type { EngineSerialRange, ServiceOption } from './types';
 import type { ArchiveSource } from './archive';
-import { indexTrialReports, matchesTrialScope, readTrialReportNumbers, readTrialScope, type TrialScope } from './trial-reports';
+import { indexTrialReports, matchesTrialScope, readTrialReportNumbers, readTrialScope, type TrialScope, type TrialSource } from './trial-reports';
 
 export interface RetrievalContext {
   machineType?: string;
@@ -24,10 +24,16 @@ export interface RetrievalContext {
   faultCodes?: string[];
 }
 
+/** Only a literal request. Preserve all normal machine and risk checks. */
+export function spokenEntryId(text: string) {
+  return /^(?:我想|想|请|请帮我|帮我)?(?:看看|看一下|查一下|读一下)(?:手册|说明书|资料)?(?:里|中)?(?:写的|说的|这条|这一条)?\s*[:：]?\s*((?:KB(?:2000)?|TF1000|TK)-[A-Z0-9-]{1,143}\d)[？?。!！]?$/i.exec(text.trim())?.[1].toUpperCase();
+}
+
 export function requestedEntryIds(query: string) {
   const lookupText = query.replace(/\[[^\]]*\]\([^)]+\)|https?:\/\/\S+/gi, ' ');
   const idPattern = /(?<![a-z0-9_-])(?:TK-\d{4}|(?:KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+)(?![a-z0-9_-])/gi;
-  const lookup = /查阅|查找|查看|查询|摘录|解释|解读|学习/.test(lookupText) || !lookupText.replace(idPattern, '').replace(/[\s\p{P}]/gu, '');
+  const rest = lookupText.replace(idPattern, '').replace(/[\s\p{P}]/gu, '');
+  const lookup = spokenEntryId(lookupText) || !rest || /查阅|查找|查看|查询|摘录|解释|解读|学习/.test(lookupText);
   return new Set(lookup ? lookupText.match(idPattern)?.map(id => id.toUpperCase()) ?? [] : []);
 }
 
@@ -375,7 +381,9 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
   configureModelVocabulary(collectIndexedModels(chunks), sources);
 }
 
-export function configureModelVocabulary(data: ReturnType<typeof collectIndexedModels>, sources: readonly ArchiveSource[]): void {
+export type IdentitySource = TrialSource & Pick<ArchiveSource, 'model_drive_types'>;
+
+export function configureModelVocabulary(data: ReturnType<typeof collectIndexedModels>, sources: readonly IdentitySource[]): void {
   const nextReportIndex = indexTrialReports(sources, data.trials);
   indexedEngineNames = new Set(data.engineNames);
   compactGroupLookups = new Set(data.compactGroupLookups);

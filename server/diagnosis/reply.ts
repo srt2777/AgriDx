@@ -1,3 +1,4 @@
+import { exhaustColour, exhaustTableQuestion, mentionsExhaustColour } from '../knowledge/operator-language';
 import { figureLabelReference, isFigureLabel } from '../knowledge/figure-legend';
 import { rimTreadSubjects } from '../knowledge/rim-tread';
 import { clutchServiceRisk } from './symptom-inquiry';
@@ -6,7 +7,7 @@ import { axleReading, axleReference } from '../knowledge/axle-chart';
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
-import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+import { spokenEntryId, manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { sriSpeedReading, sriSpeedReference, sriSpeedSubjects } from '../knowledge/sri-speed';
 import { rimTreadReference } from '../knowledge/rim-tread';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
@@ -38,6 +39,12 @@ export interface DiagnosticReplyInput {
   faultCodeClarification?: FaultCodeClarification;
   progress?: string;
   priorReports?: readonly PriorDeviceReport[];
+  focusedObservation?: {
+    label: string;
+    caution?: string;
+    condition?: string;
+    question?: DiagnosticReply['questions'][number];
+  };
 }
 
 const staticQuestions = [
@@ -81,6 +88,12 @@ function plain(text: string): string {
   // Keep numeric inequalities in checked values. Losing a leading < or >
   // can change an exclusion or safe operating limit into an exact value.
   return text.replace(/[<>](?![ \t]*=?[ \t]*[+-]?(?:\d|\.\d))/g, '').replace(/[\r\n]+/g, ' ').replace(/\*\*|`/g, '').trim();
+}
+
+// A table cell and its prose summary may differ by one final 。. Keep
+// numeric dots, signs, conditions and the wording of the first source.
+function sameClause(a: string, b: string) {
+  return a === b || a.replace(/。$/, '') === b.replace(/。$/, '');
 }
 
 function fields(text: string): { label: string; text: string }[] {
@@ -337,6 +350,40 @@ function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: 
   return faultTableDescription(chunk);
 }
 
+/** Earlier table imports use one verified row per possible cause. Read
+ * the matching original field, never the neighbouring intervention field.
+ * These are excerpts, not an assertion that every cause has been found. */
+function printedBrakeCauses(input: DiagnosticReplyInput, exact: KnowledgeChunk[], subject: string) {
+  const { scope, coordination } = input;
+  const question = input.currentQuery || input.query;
+  if (!scope.model || !scope.brand || scope.engineModel || scope.faultCodes?.length ||
+      coordination.route !== 'safe' || coordination.reason !== 'high_risk_restricted' ||
+      assessSuggestedAction(question).restricted) return;
+  const requested = spokenEntryId(question);
+  if (!requested && !/^(?:请问|我这台|这台车|我的车)?制动力不足(?:手册|说明书|故障表|原表)(?:里|上|中)?(?:写了|列了|列出|提到|说的)?(?:有|是|都有)?(?:哪些|什么|哪几种)(?:可能的?)?原因$/.test(subject)) return;
+  const rows = exact.filter(c => c.entryId?.startsWith('TF1000-') && (!requested || requested === c.entryId) &&
+    c.entryType === '维护/故障知识' && c.pages?.pdf && c.locator && c.sourceId && c.version && c.scopeBoundary &&
+    c.models?.includes(scope.model!) && c.retrieval?.recall !== 'vector' && !c.trialSample &&
+    /^- 故障现象：制动力不足。?$/m.test(c.text) && coordination.candidates?.some(r =>
+      r.entryId === c.entryId && r.sourceId === c.sourceId && !r.excluded && r.modelMatch === 'exact' &&
+      r.sourceIndexed && r.referenceVerification === 'verified' && r.relevance.level === 'high'));
+  const first = rows[0];
+  if (!first) return;
+  const condition = (c: KnowledgeChunk) => fields(c.text).find(f => f.label === '适用条件')?.text;
+  const applies = condition(first);
+  if (!applies || rows.some(c => c.sourceId !== first.sourceId || c.version !== first.version ||
+      c.locator !== first.locator || c.scopeBoundary !== first.scopeBoundary || condition(c) !== applies)) return;
+  const background: NonNullable<DiagnosticReply['background']> = [];
+  for (const row of rows) {
+    const cause = faultTableDescription(row);
+    if (!cause) return;
+    const prior = background.find(item => sameClause(item.text, cause));
+    if (prior) prior.evidenceIds.push(row.entryId!);
+    else background.push({ text: cause, evidenceIds: [row.entryId!] });
+  }
+  return { background, applies, note: [first.version, first.locator].join(' · ') };
+}
+
 function faultTableDescription(chunk: KnowledgeChunk): string | undefined {
   const text = fields(chunk.text).find(f => f.label === '原表可能原因')?.text;
   if (!text || /\d|更换|拆下|拧动|短接|调压|应当|必须/.test(text) || assessSuggestedAction(text).restricted) return;
@@ -361,7 +408,16 @@ function contradictedByReport(cause: string, progress: string): boolean {
     /电量不足|电压低|亏电|电力不足|电池损坏|电瓶损坏|蓄电池损坏/.test(cause);
 }
 
+const brakeWord = /制动|刹车|脚刹|手刹|刹不住/;
+
 function observedQuestion(query: string, progress: string): DiagnosticReply['questions'][number] {
+  if (brakeWord.test(query) && !/制动灯|刹车灯|制动阀|接头|挂车|图中/.test(query)) {
+    if (!/已(?:经)?停(?:稳|好|车)|停稳了|停好了|停着|没开车|没在开|只查|只想查/.test(progress)) {
+      return { text: '现在车已安全停稳了吗？请先确保人身安全，停稳后再回复。' };
+    }
+    return { text: '回想上次的表现，是整车难以停住、制动时跑偏，还是驻车后溜车？不要试刹。',
+      options: ['整车难以停住', '制动时跑偏', '驻车后溜车', '没留意'] };
+  }
   if (/水温|冷却|过热|温度.*高/.test(query)) {
     if (!/冷车|热车|启动后|作业.{0,8}(?:分钟|小时)|旋耕|带负荷|负荷|负载/.test(progress)) return {
       text: '水温异常是在冷车刚启动时，还是已经作业一段时间后出现？只说已经观察到的情况即可。',
@@ -791,6 +847,16 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       .slice(0, 1).map(text => ({ text, evidenceIds: [chunk.entryId!] }))).slice(0, 2);
     if (background.length) reply.background = background;
   }
+  const shade = exhaustColour(current);
+  if (shade && coordination.route === 'local' && scope.model && !scope.faultCodes?.length && !scope.engineModel &&
+      chunks.every(row => row.entryType === '通识学习') && !manualNumbersIn(current).length && exhaustTableQuestion(current)) {
+    const background = reply.background?.filter(row => mentionsExhaustColour(shade, row.text));
+    return { topic: '核对排烟现象', supportLevel: background?.length ? 'general' : 'none',
+      understanding: identity + '这次没查到能直接解释“' + shade + '”的手册条目。不同烟色对应的故障表不能互相套用。',
+      background: background?.map(item => ({ ...item, text: '从通用原理看，' + item.text + '。这不能确定本机故障。' })),
+      questions: [{ text: '随车手册封面上的编号和版次是什么？也可以提供排烟故障表的照片。' }],
+      suggestions: [], causes: [], sourceNote: '' };
+  }
   const principlesOnly = !scope.brand && !scope.model && general.length > 0 &&
     !/故障|异常|不转|不起|不着|困难|过高|过热|没劲|无力|泄漏|漏油|异响|冒烟|怎么办|排查|检查|维修|拆卸|调压/.test(query);
   if (principlesOnly && coordination.route !== 'safe') {
@@ -799,25 +865,36 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : '现有通识资料没有足够信息解释这个问题。请补充具体部件或工作场景。';
     return reply;
   }
+  const brakeTable = printedBrakeCauses(input, exact, specQuestion);
   if (coordination.route === 'safe') {
-    const system = /制动|刹车/.test(query) ? '制动异常会影响安全停车' : /转向|方向/.test(query) ? '转向异常会影响车辆控制'
-      : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
-      : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
-    reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
+    const system = brakeTable || brakeWord.test(query) ? '制动异常会影响安全停车' : /转向|方向盘/.test(query) ? '转向异常会影响车辆控制'
+      : /水温|冷却|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
+      : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险'
+      : /提升|升降|悬挂|提不起来|抬不动|举不动|能[升抬举]|自己往下掉|自行下沉/.test(query)
+        ? '农具可能突然下落，请远离悬起的农具和夹挤区'
+      : /起动机|启动机|马达|打火/.test(query) ? '防止车辆意外起动，切勿短接端子或安全开关'
+      : /热车/.test(query) ? '发动机和排气部件可能高温，注意防烫伤'
+      : '当前情况还涉及未排除的操作风险';
+    reply.understanding = `${system}。先停止危险作业，按本机规程安全停机。不安排试车、拆检或调压。`;
     const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = figureCondition + plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (publicationValue || editionSchedule || decal || bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
-    if (!readOnlyReference && tableLookup) {
+    if (brakeTable && !readOnlyReference) {
+      reply.understanding += '\n\n手册中“制动力不足”的可能原因，需由维修人员现场核实。\n适用条件为' + brakeTable.applies;
+      reply.supportLevel = 'reference_only';
+      reply.background = brakeTable.background;
+      reply.sourceNote = brakeTable.note;
+    } else if (!readOnlyReference && tableLookup) {
       const description = faultTableDescription(first);
       if (description) {
         reply.understanding += `\n\n手册对这一现象列出的可能原因：${description}`;
         reply.sourceNote = citation();
       }
     }
-    reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
+    reply.suggestions.push({ text: '远离运动、高温和带压部件，不要绕过安全联锁。请有资质的维修人员到场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
     // An explicit fault-table lookup is about the matched symptom. Other
     // candidates can concern a different system on the very same tractor.
@@ -827,7 +904,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
         if (/^(?:可能原因(?:选摘)?|原表可能原因|故障原因|故障表.*原因)$/.test(field.label)) {
           for (const text of clauses(field.text)) {
             if (assessSuggestedAction(text).restricted || contradictedByReport(text, progress)) continue;
-            const prior = reply.causes.find(cause => cause.text === text);
+            const prior = reply.causes.find(cause => sameClause(cause.text, text));
             if (prior) {
               if (!prior.evidenceIds.includes(chunk.entryId!)) prior.evidenceIds.push(chunk.entryId!);
               continue;
@@ -846,7 +923,12 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       }
     }
     if (reply.causes.length) {
-      reply.understanding = identity + systemName + '的可能原因需要结合检查结果区分，不能直接决定换件。';
+      const detail = coordination.route === 'local' && reply.supportLevel === 'manual' ? input.focusedObservation : undefined;
+      reply.understanding = detail
+        ? [identity + '你说的是' + detail.label + '。' + (detail.caution ?? ''),
+          detail.condition ? '手册列的是“' + detail.condition + '”。先核对这两个条件，再判断下列原因是否适用。'
+            : '手册列了以下可能原因，不能直接决定换件。'].join('\n')
+        : identity + systemName + '的可能原因需要结合检查结果区分，不能直接决定换件。';
     }
     reply.understanding += observationNote;
     if (!reply.suggestions.length) reply.suggestions.push({
@@ -874,11 +956,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   });
   const distinct: DiagnosticReply['suggestions'] = [];
   for (const suggestion of reply.suggestions.sort((a, b) => a.priority - b.priority)) {
-    const prior = distinct.find(item => item.text === suggestion.text && item.kind === suggestion.kind);
+    const prior = distinct.find(item => item.kind === suggestion.kind && sameClause(item.text, suggestion.text));
     if (prior) prior.evidenceIds = [...new Set([...prior.evidenceIds, ...suggestion.evidenceIds])];
     else distinct.push(suggestion);
   }
   reply.suggestions = distinct;
+  if (brakeTable && reply.background === brakeTable.background && !input.priorReports?.length &&
+      (!progress || progress.trim() === input.reportedQuestion?.trim())) return reply;
   const bookReference = !exact.length && (coordination.route === 'local' || coordination.route === 'safe') &&
     editionLimitedFaultReference(chunks[0], input);
   if (bookReference) {
@@ -894,8 +978,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const firstReport = !progress || progress.trim() === input.reportedQuestion?.trim();
   const prompt = namedRow && firstReport && !/(?:已经|确认|检查过|查过|试过|点火时|只在|转得慢|是在|已知|已检查|负荷时|油量表)/.test(progress) &&
     manualFields.find(field => field.label === '追问线索')?.text;
-  const observation = prompt && prompt.length <= 90 && prompt.includes('？') && !assessSuggestedAction(prompt).restricted
-    ? { text: plain(prompt) + '只需回忆已有情况，无需试车。' } : observedQuestion(query, progress);
+  const focusedQuestion = coordination.route === 'local' && reply.supportLevel === 'manual' &&
+    reply.causes.length && firstReport && input.focusedObservation?.question;
+  const observation = focusedQuestion || (prompt && prompt.length <= 90 && prompt.includes('？') && !assessSuggestedAction(prompt).restricted
+    ? { text: plain(prompt) + '只需回忆已有情况，无需试车。' } : observedQuestion(query, progress));
   if (namedRow) {
     reply.sourceNote = [machine, first.version, first.locator, first.entryId].join(' · ');
     reply.understanding = identity + '按“' + plain(symptom!) + '”核对。' + observationNote;

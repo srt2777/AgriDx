@@ -38,9 +38,9 @@ export function shareComponentData(brands: KnowledgeCatalog['brands']) {
   }
 }
 
-export async function decodeView({ kind, bytes, view }: DecodeJob, signal: AbortSignal) {
+export async function decodeView({ kind, bytes, view }: DecodeJob, signal: AbortSignal, progress?: (rows: number) => void) {
   const response = inflateView(bytes, signal);
-  if (kind === 'points') return readPointStream(response, view, signal);
+  if (kind === 'points') return readPointStream(response, view, signal, undefined, progress);
   const data = await response.json() as PublishedCatalog;
   signal.throwIfAborted();
   assertCatalogGeneration(data, view);

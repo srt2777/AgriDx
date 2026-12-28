@@ -48,6 +48,19 @@ test('local reply cites only actual matched reviewed candidates and preserves un
   }
 });
 
+test('同一原因和观察步骤只列一次并保留所有出处，方向和数值差异分别列出', () => {
+  const rows = ['上升油路受阻；负荷超过 1.5 t', '上升油路受阻。；下降油路受阻。；负荷超过 15 t。'].map((causes, i) => {
+    const entryId = 'TEST-00' + (i + 1);
+    return { ...manual, entryId, heading: entryId + '｜合成故障', indexedReference: { entryId, sourceId: manual.sourceId! },
+      text: '- 故障现象：合成灯光不亮。\n- 可能原因：' + causes + '\n- 诊断步骤：记录报警原文' + (i ? '。' : '') };
+  });
+  const reply = plan(rows);
+  assert.deepEqual(reply.causes.map(c => c.text), ['上升油路受阻', '负荷超过 1.5 t', '下降油路受阻。', '负荷超过 15 t。']);
+  assert.deepEqual(reply.causes[0].evidenceIds, rows.map(row => row.entryId));
+  assert.deepEqual(reply.suggestions.filter(s => s.kind === 'record' || s.kind === 'observe').map(s => s.evidenceIds),
+    [rows.map(row => row.entryId)]);
+});
+
 test('component evidence retains a real prohibition without acquiring diagnostic or parameter authority', () => {
   const component = { ...manual, retrieval: { tier: 'component' as const, basis: ['匹配部件'], referenceOnly: true } };
   const reply = plan([component]);
@@ -231,4 +244,24 @@ test('同一条目保留第四项原因、全部禁止事项、数值边界和�
   assert.match(text, /< 5 V 或 > 7 V/);
   assert.equal(text.split('TEST-001').length - 1, 1);
   assert.doesNotMatch(text, /你描述的是|目前还不能只凭/);
+});
+
+test('只查蓝烟故障表时，仅保留同色通识与出处，追问版次，不把通识写成本机结论', () => {
+  const background = (entryId: string, text: string): KnowledgeChunk => ({
+    ...manual, entryId, text, sourceId: undefined, indexedReference: undefined, entryType: '通识学习',
+    diagnosticEvidence: false, retrieval: { tier: 'general', basis: ['通用原理'], referenceOnly: true },
+  });
+  const input = { query: '我想看看手册里对发动机冒蓝烟怎么说。', scope: { brand: '约翰迪尔', model: '5E-1004' }, coordination: route };
+  const black = background('OTHER-TEST', '黑烟可能与进气限制或负荷过大有关。');
+  const blue = background('TK-1164', '蓝烟通常与润滑油进入燃烧室并部分燃烧有关，也可能来自未完全燃烧的燃油。');
+  const reply = buildDiagnosticReply({ ...input, chunks: [black, blue] });
+  assert.equal(reply.supportLevel, 'general');
+  assert.deepEqual(reply.background?.map(x => x.evidenceIds), [['TK-1164']]);
+  assert.match(reply.background![0].text, /蓝烟.*不能确定本机故障/);
+  assert.match(reply.questions[0].text, /编号和版次/);
+  assert.deepEqual(reply.causes, []);
+  assert.deepEqual(reply.suggestions, []);
+  const missing = buildDiagnosticReply({ ...input, chunks: [black] });
+  assert.equal(missing.supportLevel, 'none');
+  assert.doesNotMatch(JSON.stringify(missing), /黑烟|OTHER-TEST/);
 });

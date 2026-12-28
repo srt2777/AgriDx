@@ -1,3 +1,4 @@
+import { exhaustColour, mentionsExhaustColour } from './operator-language';
 import type { KnowledgeChunk } from './types';
 
 // Vocabulary expands retrieval only. Never use a translation hit to generate
@@ -28,6 +29,14 @@ const concepts: RegExp[] = [
   /座椅|坐椅|座位|\b(?:seat|sitz|asiento|siège)\b/i,
   /安全带|\b(?:seat belt|sicherheitsgurt|ceinture|cinturón)\b/i,
   /驾驶室|驾驶舱|\b(?:cab|kabine|cabina|cabine)\b/i,
+  /压缩空气|压缩气体|\b(?:compressed air|druckluft|aire comprimido|air comprimé)\b/i,
+  /制动阀|刹车阀|\b(?:brake valve|bremsventil|válvula de freno|valve de freinage)\b/i,
+  /管路|输气管|气管|油管|\b(?:piping|pipes?|hoses?|tuyaux?|tubería)\b/i,
+  /储气(?:罐|筒)|贮气(?:筒|罐)|\b(?:air (?:tank|reservoir)|druckluftbehälter)\b/i,
+  /蓝烟|冒蓝|蓝色烟|\b(?:blue smoke|blauer rauch|fumée bleue|humo azul)\b/i,
+  /黑烟|冒黑|黑色烟|\b(?:black smoke|schwarzer rauch|fumée noire|humo negro)\b/i,
+  /白烟|冒白|白色烟|\b(?:white smoke|weißer rauch|fumée blanche|humo blanco)\b/i,
+  /发动机|柴油机|\b(?:engine|motor|moteur|motore)\b/i,
   /雨刮|刮水|\b(?:wipers?|scheibenwischer|limpiaparabrisas)\b/i,
 ];
 
@@ -49,6 +58,10 @@ export function rankPassages(query: string, candidates: KnowledgeChunk[]): Knowl
   if (!words.size) return [];
   const requested = [...words].filter(t => t.startsWith('@'));
   const numbers = query.match(/(?<![A-Za-z0-9])\d+(?:[.,]\d+)?(?![A-Za-z0-9])/g) ?? [];
+  // A diagram number may name a different part in the very same sentence.
+  // Keep explicit component + marker pairs together in either language.
+  const smoke = exhaustColour(query);
+  const valve = /(?:制动阀|刹车阀|brake valve)\s*(?:[(（]\s*)?(\d{1,3})(?!\d)/i.exec(query)?.[1];
   const counts = new Map<string, number>();
   const items = candidates.flatMap(chunk => {
     const fact = /^- 手册要点：(.+)$/m.exec(chunk.text)?.[1] ?? '';
@@ -57,6 +70,9 @@ export function rankPassages(query: string, candidates: KnowledgeChunk[]): Knowl
     const original = [fact, helper].join(' ');
     const printed: string[] = original.match(/\d+(?:[.,]\d+)?/g) ?? [];
     if (!fact || numbers.some(n => !printed.includes(n))) return [];
+    if (valve && ![...original.matchAll(/(?:制动阀|刹车阀|brake valve)\s*(?:[(（]\s*)?(\d{1,3})(?!\d)/gi)]
+      .some(marker => marker[1] === valve)) return [];
+    if (smoke && !mentionsExhaustColour(smoke, original)) return [];
     const body = terms(original);
     const found = new Map<string, number>();
     for (const word of body) if (words.has(word)) found.set(word, (found.get(word) ?? 0) + 1);

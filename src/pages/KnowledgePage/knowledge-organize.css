@@ -19,6 +19,10 @@
 .manual-progress-panels strong { font-variant-numeric: tabular-nums; text-align: right; }
 .manual-type-track { height: 6px; margin-top: 5px; overflow: hidden; border-radius: 4px; background: var(--muted); }
 .manual-type-track span { display: block; height: 100%; border-radius: inherit; background: var(--primary); }
+.manual-page-coverage { margin-top: 14px; }
+.manual-page-coverage > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 10px; align-items: baseline; font-size: 14px; }
+.manual-page-coverage strong { color: var(--primary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.manual-page-coverage progress { display: block; width: 100%; height: 7px; margin-top: 5px; accent-color: var(--primary); }
 .manual-progress-stages li { padding: 5px 0; border-bottom: 1px solid var(--border); }
 .manual-progress-panels .manual-progress-note { margin: 8px 0 0; font-size: 13px; color: var(--muted-foreground); }
 .manual-page-lookup { grid-column: 1 / -1; overflow-wrap: anywhere; }

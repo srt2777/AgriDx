@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef } from 'react';
+import { InstancedMesh, Object3D } from 'three';
 import { useThree } from '@react-three/fiber';
 import { RoundedBox } from '@react-three/drei';
 import {
@@ -80,31 +81,48 @@ export function Tractor({ accent = '#d94a3a' }: { accent?: string }) {
   );
 }
 
-export function Seeder() {
+function SeedOpeners() {
+  const disks = useRef<InstancedMesh>(null);
+  useLayoutEffect(() => {
+    if (!disks.current) return;
+    const pose = new Object3D();
+    for (let i = 0; i < 24; i++) {
+      pose.position.set(.78 + i % 2 * .14, .22, (i - 11.5) * .08);
+      pose.rotation.x = Math.PI / 2;
+      pose.updateMatrix();
+      disks.current.setMatrixAt(i, pose.matrix);
+    }
+    disks.current.instanceMatrix.needsUpdate = true;
+  }, []);
+  return <instancedMesh ref={disks} args={[undefined, undefined, 24]} castShadow name="opener">
+    <cylinderGeometry args={[.137, .137, .036, 16]} />
+    <meshStandardMaterial color="#485d58" metalness={.46} roughness={.42} />
+  </instancedMesh>;
+}
+
+export function Seeder({ accent }: { accent?: string }) {
   return (
     <group>
       <mesh position={[-0.85, 0.42, 0]} castShadow>
         <boxGeometry args={[1.15, 0.08, 0.16]} />
         <Metal color="#9aa8b5" metal={0.7} rough={0.25} />
       </mesh>
-      <mesh name="hopper" position={[0.05, 0.95, 0]} castShadow>
-        <cylinderGeometry args={[0.28, 0.42, 0.62, 10]} />
-        <Metal color="#f4f7fb" metal={0.22} rough={0.38} />
-      </mesh>
-      <mesh position={[0.05, 1.28, 0]} castShadow>
-        <cylinderGeometry args={[0.16, 0.2, 0.1, 8]} />
-        <Metal color="#7dffa8" glow={0.28} metal={0.2} rough={0.4} />
+      <group name="hopper">
+        {accent ? <RoundedBox args={[.72, .58, 1.92]} position={[.19, .78, 0]} radius={.044} castShadow>
+          <Metal color={accent} />
+        </RoundedBox> : [-.355, .355].map(z => <mesh key={z} position={[.05, .92, z]} castShadow>
+          <cylinderGeometry args={[.283, .321, .71, 20]} /><Metal color="#f4f7fb" metal={.22} />
+        </mesh>)}
+      </group>
+      <mesh position={[.18, accent ? 1.091 : 1.307, 0]} castShadow>
+        <boxGeometry args={[.76, .071, accent ? 1.93 : 1.307]} />
+        <Metal color={accent ? '#eab13e' : '#368461'} />
       </mesh>
       <mesh position={[0.72, 0.38, 0]} castShadow>
         <boxGeometry args={[0.16, 0.1, 2.05]} />
         <Metal color="#2c3d4d" metal={0.55} rough={0.35} />
       </mesh>
-      {[-0.7, -0.35, 0, 0.35, 0.7].map((z) => (
-        <mesh key={z} position={[0.82, 0.26, z]} rotation={[0, 0, Math.PI / 2]} castShadow>
-          <cylinderGeometry args={[0.12, 0.12, 0.05, 8]} />
-          <meshStandardMaterial color="#5c6b78" metalness={0.55} roughness={0.32} />
-        </mesh>
-      ))}
+      <SeedOpeners />
       <Wheel position={[-0.15, 0.28, 0.48]} />
       <Wheel position={[-0.15, 0.28, -0.48]} />
     </group>
@@ -134,9 +152,9 @@ function HeaderAndReel({ header, accent, moving }: { header: number; accent: str
   );
 }
 
-export function Harvester({ compact = false, moving = false }: { compact?: boolean; moving?: boolean }) {
+export function Harvester({ compact = false, moving = false, color }: { compact?: boolean; moving?: boolean; color?: string }) {
   const header = compact ? 1.85 : 2.45;
-  const accent = compact ? '#ffb15a' : '#ffd36a';
+  const accent = color ?? (compact ? '#ed703c' : '#c4472e');
   return (
     <group>
       <RoundedBox args={compact ? [1.7, 0.58, 1.02] : [2.05, 0.66, 1.16]} position={[0, 0.7, 0]} radius={0.08} smoothness={2} castShadow>
@@ -151,10 +169,19 @@ export function Harvester({ compact = false, moving = false }: { compact?: boole
         <Metal color="#d5e8f6" metal={0.12} rough={0.16} />
       </mesh>
       <HeaderAndReel header={header} accent={accent} moving={moving} />
+      {compact ? <group name="tracks">{[-.52, .52].map(z => <group key={z}>
+        <RoundedBox args={[1.67, .54, .29]} position={[.032, .284, z]} radius={.139} smoothness={3} castShadow>
+          <Metal color="#1f2926" metal={.15} rough={.72} />
+        </RoundedBox>
+        {[-.53, -.16, .21, .59].map(x => <mesh key={x} position={[x,.263,z*1.278]} rotation={[Math.PI / 2, 0, 0]}>
+          <cylinderGeometry args={[.153,.153,.047,18]} /><Metal color="#839087" />
+        </mesh>)}
+      </group>)}</group> : <>
       <Wheel position={[-0.45, 0.4, 0.55]} large />
       <Wheel position={[-0.45, 0.4, -0.55]} large />
       <Wheel position={[0.5, 0.32, 0.5]} />
       <Wheel position={[0.5, 0.32, -0.5]} />
+      </>}
     </group>
   );
 }
@@ -223,8 +250,18 @@ export function Rover() {
 }
 
 export function ExhibitModel({ kind, accent, moving }: { kind: ExhibitKind; accent?: string; moving: boolean }) {
-  if (kind === 'seeder') return <Seeder />;
-  if (kind === 'harvester') return <Harvester moving={moving} />;
+  if (kind === 'guidance') return <group>
+    <mesh name="receiver" position={[-.441,1.37,0]}><cylinderGeometry args={[.245,.287,.188,32]} /><Metal color="#e7eee7" /></mesh>
+    <mesh position={[-.441,.68,0]}><cylinderGeometry args={[.045,.045,1.36,16]} /><Metal color="#415a50" /></mesh>
+    <mesh position={[.223,.35,0]}><cylinderGeometry args={[.085,.18,.66,16]} /><Metal color="#273c31" /></mesh>
+    <RoundedBox name="display" args={[.96,.642,.114]} position={[.253,.778,0]} radius={.042} castShadow>
+      <Metal color="#1b2b27" />
+    </RoundedBox>
+    <mesh position={[.253,.778,.06]}><boxGeometry args={[.87,.56,.021]} /><Metal color="#29624d" /></mesh>
+    <mesh position={[.253,.778,.08]}><boxGeometry args={[.027,.49,.017]} /><Metal color="#f8c546" /></mesh>
+  </group>;
+  if (kind === 'seeder') return <Seeder accent={accent} />;
+  if (kind === 'harvester') return <Harvester moving={moving} color={accent} />;
   if (kind === 'combine') return <Harvester compact moving={moving} />;
   if (kind === 'drone') return <Drone moving={moving} />;
   if (kind === 'rover') return <Rover />;

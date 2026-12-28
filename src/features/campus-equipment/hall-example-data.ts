@@ -71,7 +71,7 @@ export interface HallExampleDevice {
 export const HALL_EXAMPLE_DEVICES: readonly HallExampleDevice[] = [
   { id: 'a1', zone: 'A', name: '东方红 LX2204', manager: '周宁', status: 'online', specZh: '示例 · 220 马力', specEn: 'Example · 220 hp' },
   { id: 'a2', zone: 'A', name: '约翰迪尔 6M-2104', manager: '陈可', status: 'online', specZh: '示例 · 210 马力', specEn: 'Example · 210 hp' },
-  { id: 'a3', zone: 'A', name: '雷沃 P7000', manager: '林夏', status: 'online', specZh: '示例 · 200 马力', specEn: 'Example · 200 hp' },
+  { id: 'a3', zone: 'A', name: '雷沃 P7000', manager: '林夏', status: 'online', specZh: '示例 · 无级变速', specEn: 'Example · CVT' },
   { id: 'b1', zone: 'B', name: '沃得 2BF-24', manager: '赵敏', status: 'online', specZh: '示例 · 24 行', specEn: 'Example · 24 rows' },
   { id: 'b2', zone: 'B', name: '雷沃 M2004', manager: '李航', status: 'standby', specZh: '示例 · 200 马力', specEn: 'Example · 200 hp' },
   { id: 'b3', zone: 'B', name: '气吸播种机 24 行', manager: '马超', status: 'online', specZh: '示例 · 24 行', specEn: 'Example · 24 rows' },

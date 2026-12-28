@@ -68,14 +68,14 @@ async function openAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-v
 
 // Give the large, one-off JSON parse and ID validation set a short lifetime.
 // Live revisions still diff against existing columns on the main thread.
-async function unpack(job: DecodeJob, signal: AbortSignal) {
+async function unpack(job: DecodeJob, signal: AbortSignal, progress?: (rows: number) => void) {
   signal.throwIfAborted();
-  if (typeof document === 'undefined' || typeof Worker === 'undefined') return decodeView(job, signal);
+  if (typeof document === 'undefined' || typeof Worker === 'undefined') return decodeView(job, signal, progress);
   let worker: Worker;
   try {
     worker = new Worker(new URL('./decode-view.worker.ts', import.meta.url), { type: 'module' });
   } catch {
-    return decodeView(job, signal);
+    return decodeView(job, signal, progress);
   }
   let sent = false;
   let abort: () => void;
@@ -89,6 +89,8 @@ async function unpack(job: DecodeJob, signal: AbortSignal) {
             worker.postMessage(job, [job.bytes]);
             sent = true;
           } catch { resolve(null); }
+        } else if (job.kind === 'points' && Number.isSafeInteger(data.rows)) {
+          if (!signal.aborted) progress?.(data.rows);
         } else if (data.result) resolve(data.result);
         else reject(new Error(data.error || 'Invalid knowledge asset'));
       };
@@ -99,7 +101,7 @@ async function unpack(job: DecodeJob, signal: AbortSignal) {
         else resolve(null);
       };
     });
-    return value ?? decodeView(job, signal);
+    return value ?? decodeView(job, signal, progress);
   } finally {
     worker.terminate();
     signal.removeEventListener('abort', abort!);
@@ -107,9 +109,9 @@ async function unpack(job: DecodeJob, signal: AbortSignal) {
 }
 
 async function unpackAsset(kind: 'catalog', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PublishedCatalog>;
-async function unpackAsset(kind: 'points', view: KnowledgeViewManifest, signal: AbortSignal): Promise<PointIndex>;
-async function unpackAsset(kind: 'catalog' | 'points', view: KnowledgeViewManifest, signal: AbortSignal) {
-  return unpack({ kind, view, bytes: await verifiedBytes(view[kind], signal) }, signal);
+async function unpackAsset(kind: 'points', view: KnowledgeViewManifest, signal: AbortSignal, progress?: (rows: number) => void): Promise<PointIndex>;
+async function unpackAsset(kind: 'catalog' | 'points', view: KnowledgeViewManifest, signal: AbortSignal, progress?: (rows: number) => void) {
+  return unpack({ kind, view, bytes: await verifiedBytes(view[kind], signal) }, signal, progress);
 }
 
 export async function loadAsset(sha: string, signal: AbortSignal, prefix = 'knowledge-view-') {
@@ -216,14 +218,14 @@ async function checkGraphCatalog(view: KnowledgeViewManifest, signal: AbortSigna
 
 /** The graph reads straight into its display columns. The JSON API above
  * continues to expose ordinary [id, title] pairs for other callers. */
-export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
+export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void) {
   const decoding = new AbortController();
   const input = AbortSignal.any([signal, decoding.signal]);
   try {
     const [data] = await Promise.all([
       previous
-        ? openAsset(view.points, input).then(response => readPointStream(response, view, input, previous))
-        : unpackAsset('points', view, input),
+        ? openAsset(view.points, input).then(response => readPointStream(response, view, input, previous, progress))
+        : unpackAsset('points', view, input, progress),
       checkGraphCatalog(view, input),
     ]);
     signal.throwIfAborted();
@@ -252,11 +254,11 @@ export async function readPreviewPointIndex(view: KnowledgeViewManifest, signal:
 // a hidden graph must not keep a large index alive. A probe with a previous
 // generation always decodes and checks the replacement, even on retry.
 const displayedPoints = new WeakMap<KnowledgeViewManifest, WeakRef<PointIndex>>();
-export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex) {
+export async function readDisplayPoints(view: KnowledgeViewManifest, signal: AbortSignal, previous?: PointIndex, progress?: (rows: number) => void) {
   signal.throwIfAborted();
   const cached = !previous && displayedPoints.get(view)?.deref();
   if (cached) return cached;
-  const points = await readPreviewPointIndex(view, signal, previous);
+  const points = await readPreviewPointIndex(view, signal, previous, progress);
   signal.throwIfAborted();
   if (typeof WeakRef === 'function') displayedPoints.set(view, new WeakRef(points));
   return points;

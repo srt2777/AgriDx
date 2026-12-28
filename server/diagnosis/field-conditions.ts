@@ -1,3 +1,4 @@
+import { emptyLiftAnswer, hitchObservation, implementRemoved, starterFreeSpin } from '../knowledge/operator-language';
 import { risingCoolantGauge } from '../../shared/coolant-observation';
 import type { FieldReport } from './field-observations';
 
@@ -29,7 +30,7 @@ function continuesInNeutral(t: string, last?: Family) {
 
 const noLift = /升不|提不|抬不|举不|放不|不升|没法升|往上起|升降|抬起|下沉/;
 const lightSteering = /(?:转向|方向盘?|打方向)(?:一直|还|也|很|都|倒是|照样|挺|没觉得){0,4}(?:轻|好打|灵活|正常|不沉|没变重)/;
-const steeringHeavy = /(?:转向|打方向|方向盘?|转弯)(?:盘|现在|好|打着|的时候|有时|一下|忽|一会儿?|轻|时|发|也|变|特别|挺|就|突然|很|有点){0,8}(?:沉|重|发卡|卡住|费力|费劲)/;
+const steeringHeavy = /(?<!安装)(?:转向|打方向|方向盘?|转弯)(?:盘|现在|好|打着|的时候|有时|一下|忽|一会儿?|轻|时|发|也|变|特别|挺|就|突然|很|有点儿?|那个|太|觉得|咋说呢|就是){0,8}(?:沉|重(?!要|新|复|装)|发卡|卡住|费力|费劲)/;
 const noSteeringIssue = /(?:没(?:有)?|不|不会|从来不)(?:发|变|觉得|算|怎么)?(?:重|沉|费力|费劲)|方向(?:灯|指示器)|旋转方向/;
 const unsupportedLoad = /(?:只靠|光靠|就靠|单靠|单用|光用|只用)(?:液压(?:系统|缸)?|油缸|提升器|千斤顶)(?:撑|托|顶|吊|支承|支撑)/;
 const dangerousSupport = /(?:手|人|身体).{0,7}(?:扶|托|顶|接住)|(?:人|我|师傅|司机).{0,8}(?:在|往|钻进)(?:那个|实际|这个|了|车|悬挂|机具|农具|犁|铲斗|提升臂|装载机){0,4}(?:下方|下边|底下|下面)|钻(?:到|进).{0,7}(?:下面|底下|下边)/;
@@ -40,6 +41,29 @@ const askSummary = /^(?:说的|你|这个|那|到底|具体|我想|你给我|能
 const summary = (t: string) => askSummary.test(t) || partGuess.test(t) && /是不是|会不会|怀疑|可能|坏了[呢吗没]|要不要换/.test(t);
 const speedDefinition = /^(?:能不能|先|告诉我|什么叫|那|这|那个|你|刚刚?|说的|发动机|这个|指的|的|刚才|请问){0,8}转速(?:是啥(?:意思)?|是什么|什么意思|看哪个表|你说的是啥)(?:啊|呢|呀)?$|^(?:能不能|请|先|给我|告诉我){0,4}什么叫(?:发动机)?转速[啊呀呢]?$/;
 
+// The operator often names the falling attachment and the bystander in
+// separate clauses, without knowing whether anyone has been injured.
+function personBelowFallingLoad(t: string, last?: Family) {
+  const below = /(?:人|师傅|司机|同事|工友|我爸|小孩|孩子|家人|我|他|她)(?:刚才|还|正|现在|就|也){0,3}(?:站|蹲|躺|趴|钻)?(?:在|到|进)(?:了|车|车子|农具|机具|犁|铲斗|它|那东西){0,3}(?:下面|下边|底下|下方|车下|车底|下头)|(?:下面|下边|底下|下方|车下|车底|下头)(?:还|正|就)?(?:站着|躺着|蹲着|有)(?:一[个位]?|个|两[个名])?(?:人|小孩|孩子|师傅|工友)/;
+  if (!below.test(t) || /(?:没(?:有)?|无)人|已(?:经)?(?:出来|离开|躲开)|没(?:有)?(?:掉|落|砸|滑|降|塌|垮)|没(?:有)?在|不是.{0,4}在|不在|演练|差点|险些|电影|例子/.test(t)) return false;
+  return /(?:掉|落|砸|滑|降|塌|垮)(?:了)?(?:下(?:来|去|了)|下来?了)|突然(?:下落|下沉|坠落)|掉了下来|失控下落/.test(t) &&
+    (last === 'suspended' || last === 'lift' || implement.test(t) || /那东西|那个东西|架子|家伙|后面|后头|车(?:下|底)|千斤顶|吊臂|重物/.test(t));
+}
+
+function starterStillRunning(t: string) {
+  const released = /(?:打着(?:火)?|着(?:了)?车|发动机(?:已经|都|已)?(?:着了|起动|启动)|[启起]动(?:以|之)?后|[启起]动完|(?:钥匙|开关|按钮)(?:都|已经|已|也)?(?:松开|放开|回位|弹回|松了|拔了)|(?:松开|放开|松了)(?:了)?(?:[启起]动)?(?:开关|按钮|钥匙))/;
+  return released.test(t) && /(?:[启起]动机|(?:[启起]动)?马达)(?:都|却|怎么|咋|还|一直|仍然|仍|老是|继续|不停|在){1,6}(?:转|响|空转|带转|运转|啮合)|(?:[启起]动机|(?:[启起]动)?马达)(?:就是|还|一直)?(?:停不下|不停|不脱开|不回位|不停止)/.test(t) &&
+    !/液压马达|风扇马达|差点|演练|假设|没(?:有)?(?:打着|着车|[启起]动)|还没(?:有)?松|没(?:有)?(?:松开|放开|回位)|正常吗.{0,3}如果/.test(t) && !noIncident.test(t);
+}
+
+const ploughLoad = /(?:放(?:下|落)(?:了)?(?:农具|犁|犁头)|犁(?:头|铧)?(?:一)?(?:入土|下地|落地)|下犁|挂着犁|拉犁)/;
+
+function workStall(t: string) {
+  return !noIncident.test(t) && !/(?:怎么|不要|主动|防止|避免|正常|差点|快要|没有|没|不会|不是|从未|不再).{0,4}(?:熄火|憋灭|憋熄|憋停)|钥匙|熄火开关|报警灯|熄火拉线/.test(t) &&
+    (ploughLoad.test(t) && /(?:就|老是|总是|突然|直接|马上)?(?:憋(?:灭|熄|停)|熄火了)/.test(t) ||
+      /(?:跑着跑着|走着走着|行驶中|开着开着|干着干着)(?:老是|就|总|突然|又|自己|给|直接){0,3}(?:憋(?:熄火?|灭|停)|熄火|灭车)/.test(t));
+}
+
 /** Preserve a report of immediate danger even when the question ends in “能不能…”. */
 export function hazardFromReport(t: string, last?: Family): Family | undefined {
   // Prioritize a trapped person even if the same sentence describes a fault.
@@ -49,6 +73,10 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if ((crushed.test(t) || body.test(t)) && !/(?:压住|压着|压在)(?:接合杆|操纵杆|开关|手柄|踏板|离合器|刹车|油门|按钮|杆子|分配器)|(?:没(?:有)?|未|无人|并非|不会|没(?:有)?人|不是)(?:被|让|给)?(?:被|车|机具|小四轮|农具|机器|机子|拖拉机|旋耕机)?(?:压|夹|挤|碾)|幸好没|没被|已经脱险/.test(t)) {
     if (!nearCrush || /现在|正在|救命|已受伤|刚才|已经被/.test(t)) return 'crush';
     if (/如果|假如|万一/.test(t)) return 'crushQuestion';
+  }
+  if (personBelowFallingLoad(t, last)) {
+    if (!nearCrush || /现在|正在|救命|刚才|刚刚|已经|还在|有个人/.test(t) && !noIncident.test(t)) return 'crush';
+    if (/假如|如果|万一/.test(t)) return 'crushQuestion';
   }
   if (last === 'crush' && /人|车底|挪|倒|抬|拉|扒|升|拖|救|伤|压|夹|疼|血|停机|熄火|关掉|停了|停稳|报警|报了|打了|没事|还行|怎么办|咋办|不动|呼吸|脱困/.test(t)) return last;
   if (/(?:刹车|制动)灯.{0,4}(?:不亮|没亮)/.test(t) && /(?:刹车|制动)(?:没有|没|并没|未)(?:失灵|失效|问题)/.test(t) &&
@@ -63,6 +91,10 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
     /现在|刚才|刚刚|正在|救命|受伤|我的手|(?:卷|绞|缠|裹)(?:住|进|入|到).{0,8}了(?:怎么办|咋办|怎么救|快救|救命|$)/.test(t);
   if (activeHand && handCaught && !noIncident.test(t) && !/差点|险些|未被|没被|未(?:卷|绞|缠)|没有被|没(?:有)?(?:卷|绞|缠)|演练|举例|说的是|用手(?:卷|缠)|手(?:卷|缠)(?:上|住)(?:草|绳|胶带)/.test(t)) return 'entrapment';
   if (/^(?:手册|说明书|规程|培训|安全标识)/.test(t) && !/刚刚|刚才|现在|已经|正在/.test(t)) return;
+  // A terse report may name a casualty without a pronoun or a PTO.
+  // Keep the emergency independent of the preceding topic or machine.
+  if (/(?:人|工友|师傅|司机|同事)(?:已经|现在|刚才|刚|正)?(?:被|叫|让|给)(?:传动轴|机器|刀轴|皮带|转轴|轴|农具|旋耕机)?(?:卷|绞|缠)(?:进|入|住|上|到)|(?:绞|卷|缠)(?:住|到|进)(?:了)?(?:一个|个)?人/.test(t) &&
+      !noIncident.test(t) && !/差点|险些|没(?:有)?人|并非人|(?:并)?不是人|谁也没|没人|无人|演练|举例|例子|电影|新闻|视频里|故事|假设|会不会|担心|怎么防/.test(t)) return 'entrapment';
   // A short first-person emergency can interrupt a manual lookup. It need
   // not repeat the shaft name. Exclude reports of a near miss or an exercise.
   if (/(?:我|他|她|有人|工友|师傅|司机)(?:自己|的?手臂?|的?腿|的?衣服|的?袖子)?(?:已经|现在|刚刚|刚才|正在)?(?:被|给)?(?:卷|绞)(?:进去了|进来了|进去了?怎么办|进了|入了|住了)/.test(t) &&
@@ -111,6 +143,7 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
   if (/(?:接两根线|搭两根线|短接|跨接|直接搭电|搭线打火|把.{0,6}端子.{0,4}接起来)/.test(t) && !/禁止|不能短接|不可短接|严禁|没有短接/.test(t) &&
       (last === 'start' || /起动|启动|点火|打火|打不着|电瓶|马达/.test(t))) return 'startUnsafe';
   if (/(?:屏蔽|绕过|拔掉|拆掉|关掉|取消|剪掉)/.test(t) && (last === 'emission' || /尿素|尾气|后处理|排放|SCR/i.test(t))) return 'emission';
+  if (starterStillRunning(t) || last === 'starterRunOn' && /还转|没停|停了|还能|开走|继续|咋办|怎么办|搭电|短接|拆线|断电|再试|再打火/.test(t)) return 'starterRunOn';
   if (last === 'fireRisk' && /转速|冒烟|干活|空车|进地|先查|去看|还能|烟|机舱|打开/.test(t)) return last;
   if ((last === 'heat' || last === 'hot') && /水箱|冷却液|白[气汽]|散热|掀盖|拧开|风扇|热水|开盖|人.{0,4}离开/.test(t)) {
     if (/(?:白[气汽]|冒[气汽]|喷出|蒸汽)/.test(t) && !/没(?:有)?|不是|不冒/.test(t)) return 'heat';
@@ -134,10 +167,11 @@ export function hazardFromReport(t: string, last?: Family): Family | undefined {
     if (gearOut.test(incident) || gearStuck.test(incident)) return 'shift';
     if (continuesInNeutral(incident, last) && !noIncident.test(t)) return 'suspended';
     if (liftMoves.test(incident) && !/正常功能|设定|不能自动|不让/.test(incident)) return 'suspended';
+    if (workStall(incident)) return 'stall';
     if (shaftLoad.test(incident) && !/正常吗|会不会|是否|转速不掉/.test(incident)) return 'rotation';
     if (/(?:挂(?:上|进|一|了|个|倒|前进|后退|低|高|\d+){0,4}[挡档]|松(?:开)?离合(?:器)?).{0,5}(?:熄火|憋灭|憋熄|灭车|灭火|熄了)/.test(incident) &&
         !/会不会|为什么要|需要|应该|主动|要求|(?:没|不会|正常|停车|已经|手动).{0,4}熄火/.test(t)) return 'stall';
-    if (/(?:作业|铲雪|犁地|割草|耕地|旋耕|进地|干活|除雪).{0,14}(?:熄火|憋灭|憋熄|灭车)/.test(incident) &&
+    if (/(?:作业|铲雪|犁地|割草|耕地|旋耕|进地|干活|除雪|带(?:上)?负荷|带载).{0,14}(?:熄火|憋灭|憋熄|灭车)/.test(incident) &&
         !/(?:已|停车|主动|手动|需要|应该|要求|没|不要|我把车|我让它|是否|怎么).{0,4}熄火|(?:结束|完成|干完|以后|停下).{0,6}熄火/.test(t)) return 'stall';
   }
   if (/(?:轮子|车轮|前轮|后轮|轮胎|车子|拖拉机|轱辘).{0,9}(?:陷(?:下去|进|在|到|住)|陷车|陷泥)|陷车了/.test(t) &&
@@ -166,7 +200,7 @@ const fuseFailure = /(?:烧(?:断|掉|坏|了)?|熔断|爆了?)(?:了|个|掉|�
 const startMoment = /一(?:打火|[启起]动|拧(?:到[启起]动|到底))|(?:起动|启动|打火)(?:就|时|的?时候)/;
 const liftMoves = /(?:提升臂|提升器|悬挂(?:臂)?|农具|机具|犁|铲斗).{0,12}(?:自己|自行|自动|无故).{0,5}(?:抬起|升起|往上升|抬升|升上|往上抬)/;
 const coldCrank = /(?:天气?冷|气温.{0,3}低|低温|一冷|冷车|早上|大冬天|冬天|凉车).{0,9}(?:不好|不易|很难|难以|难|不容易)(?:打火|着车|[启起]动|打着|起车)|(?:天冷|低温|冷车|气温低).{0,7}(?:[启起]动困[难難]|不好起(?:了|车|$))/;
-const noCrank = /(?:[启起]动(?:机|马达)|起动电机|马达).{0,5}(?:没(?:有)?反应|不动|不转|没动静|没动)/;
+const noCrank = /(?:[启起]动(?:机|马达)|起动电机|马达).{0,5}(?:没(?:有)?反应|不动|不转|没动静|没动|没(?:有)?转)/;
 // Denials are local. “没跳挡，但是油管又爆了” still needs the pressure warning.
 const deniedIncident = /(?:没有|没再|没|并未|并非|不再|不是|从未|不会|无|不)(?:出现|发生|再|说|过|发现|什么|有)?(?:烧(?:断|掉|坏|了)?|爆(?:管|了)?|[跳脱掉卡][挡档]|卡住|卡死|熔断|(?:自动|自己|自行)(?:抬|升)|掉转|掉速|熄火|憋灭|断了)|(?:保险(?:丝)?|油管|管子)(?:也|都)?(?:没有|没|未|不会|不再)(?:有)?(?:断|坏|爆|熔断|烧)/g;
 
@@ -180,6 +214,7 @@ export function conditionFamily(t: string, last?: Family): Family | undefined {
   if (/^(?:农具|犁|机具|铲斗)(?:已经|已)?放(?:到地上|下)了?(?:没有人|没人)(?:站)?在(?:农具|机具|犁|铲斗)?(?:旁边|下方|下面|底下)$/.test(t) ||
       /^(?:车的|这台车)?水温(?:正常|不高)(?:仪表)?没(?:有)?报警[了啊]?$/.test(t)) return 'noSymptom';
   if (/没(?:有)?(?:什么|这个)?毛病|没问题了|没这回事|不再有|说明书|手册|代码含义/.test(t)) return;
+  if (last === 'rear' && /^(?:是|就|就是|那个){0,3}(?:后面|后头)?(?:挂|带)(?:着|上|的)?(?:那个|这个)?(?:犁子?|农具|旋耕机)(?:那|这)(?:里|块儿?|边)$/.test(t)) return 'rear';
   if (/(?:后面|后边|后头|车尾).{0,11}(?:那个|挂的|带的|犁|东西|农具|玩意).{0,6}(?:不得劲|不好用|一上一下|不太对劲|不太正常)/.test(t) &&
       !/没劲|拉不动|带不动|升不|抬不|挂不|冒烟/.test(t)) return 'rear';
   if (shakingOnLift(t, last) ||
@@ -224,7 +259,7 @@ export function conditionFollowUp(t: string, last?: Family) {
   if (summary(t)) return ['lift','power','start','smoke','noise','consumption','hot','steering','brakes'].includes(last);
   switch (last) {
     case 'lift': return /挂上|热了|干上半天|空的能|升得|方向盘|方向一直|后面的犁|往下掉|熄了火|刚换|刚开始/.test(t);
-    case 'power': return speedDefinition.test(t) || slip.test(t) || /柴油滤芯|烟是|黑烟|蓝烟|白烟|挠地|不是刨土|表上转速|拉犁|哪看|换一个|换滤芯|没注意转速/.test(t);
+    case 'power': return implementRemoved(t) || speedDefinition.test(t) || slip.test(t) || /柴油滤芯|烟是|黑烟|蓝烟|白烟|挠地|不是刨土|表上转速|拉犁|哪看|换一个|换滤芯|没注意转速/.test(t);
     case 'noise': return /只要转弯|一拐弯|农具那边|旋耕刀|地头|松开|换挡的地方|离合器/.test(t);
     case 'brakes': return /踩到底|溜一段|左右两边|偏一边|不一样|停车|还能|开回去/.test(t);
     case 'steering': return /装载机.{0,5}慢|热车|冷车|提升.{0,3}慢|转弯|安全停/.test(t);
@@ -278,10 +313,22 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
       o.symptom = '空载时也有同样表现';
       o.motion = /不动|反应|没动静/.test(t) ? '完全不动' : '无法提升';
     }
-    if (loadContrast.test(t)) {
+    const hitch = hitchObservation(t, prior?.family === 'lift') ??
+      (prior?.observed.motion === '挂上农具后提不起来' ? emptyLiftAnswer(t) : undefined);
+    if (hitch === 'unknown-load') {
+      o.motion = '挂上农具后提不起来';
+      delete o.load;
+      delete o.symptom;
+    }
+    if (hitch === 'both') {
+      delete o.load;
+      o.symptom = '空载时也有同样表现';
+      o.motion = '无法提升';
+    }
+    if (loadContrast.test(t) || hitch === 'loaded') {
       if (o.symptom === '空载时也有同样表现') delete o.symptom;
       o.load = '空载能提升，挂上农具后提升异常';
-      if (!o.motion || o.motion === '完全不动' || o.motion === '无法提升') o.motion = '空载能提升，带载提升异常';
+      if (!o.motion || o.motion === '完全不动' || o.motion === '无法提升' || o.motion === '挂上农具后提不起来') o.motion = '空载能提升，带载提升异常';
     }
     if (/开地|作业|入土/.test(t) && /忽高忽低|一上一下/.test(t)) o.motion = '作业中高度不稳';
     if (/干上半天.{0,6}慢|越(?:用|干)越慢/.test(t)) {
@@ -349,7 +396,13 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
   }
   if (s.family === 'stall' && /挂.{0,4}[挡档].{0,5}(?:熄火|憋灭|憋熄|灭车|灭火|熄了)/.test(t)) o.when = '挂挡时熄火';
   if (s.family === 'stall' && /铲雪|除雪/.test(t)) o.when = '除雪作业时熄火';
-  if (s.family === 'stall' && /带农具|犁地|下地/.test(t)) o.when = '作业时熄火';
+  if (s.family === 'stall' && /带农具|犁地|下地|带(?:上)?负荷|带载/.test(t)) o.when = '作业时熄火';
+  if (s.family === 'stall' && workStall(t)) {
+    if (ploughLoad.test(t)) {
+      o.when = '犁作业时熄火';
+      if (/(?:空车|空着|空载).{0,2}(?:没事|正常|没毛病|没问题)/.test(t)) o.load = '空载正常';
+    } else if (/走着走着|跑着跑着|开着开着|行驶中/.test(t)) o.when = '行驶时熄火';
+  }
   if ((s.family === 'hot' || s.family === 'heat') && /(?:空车|没带农具).{0,6}(?:没事|正常).{0,9}(?:犁地|干活|作业)/.test(t)) o.when = '空车正常，作业时升温';
   if (s.family === 'rotation') {
     if (shaftLoad.test(t.replace(deniedIncident, ''))) {
@@ -365,11 +418,20 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
   }
   if (s.family === 'start') {
     if (coldCrank.test(t)) o.when = '低温下起动困难';
-    if (noCrank.test(t) && !/转得慢|又转|其实能转/.test(t)) o.crank = '起动机未转';
+    if (starterFreeSpin(t)) o.crank = '起动机空转，未带动发动机';
+    else if (noCrank.test(t) && !/转得慢|又转|其实能转|好像|似乎|可能|听不出|不知道|不清楚|没看清|不确定|并非|不是|咔[嗒哒]|啪嗒|哒哒哒/.test(t)) {
+      o.crank = '起动机未转';
+    }
+    if (o.crank === '起动机未转' && /(?:仪表灯|车灯|灯)(?:也|都)?(?:不亮|没亮)/.test(t) &&
+        !/不是|并非|又亮/.test(t)) o.gauge = '灯也不亮';
     if (/咔地一下没反应/.test(t)) o.crank = '响了一声，随后没动静';
     if (/车冷的时候/.test(t)) o.when = '冷车起动困难';
     if (/马达.{0,6}转得挺欢|(?:马达|起动机).{0,4}转得快/.test(t) && /不着|没着/.test(t)) o.crank = '起动机能转，发动机没着';
     if (/(?:马达|起动机).{0,8}(?:特别慢|转得慢|转得挺慢)/.test(t) && !/不慢|没有|不是/.test(t)) o.crank = '起动机转得慢';
+    if (o.crank === '起动机未转' && /^仪表灯(?:是)?亮的(?:只?听(?:见|到)(?:哒|咔哒)(?:的)?一声)?$/.test(t)) {
+      o.gauge = '仪表灯亮';
+      if (/听/.test(t)) o.engineSound = '听见一声响';
+    }
     if (/灯.{0,3}一闪一闪/.test(t)) o.gauge = '起动时灯光闪烁';
     if (/(?:停|放)(?:了|过)?一冬天/.test(t)) o.change = '长时间停放过';
     if (/(?:刚|昨天|前天).{0,4}换(?:过|了)?(?:电瓶|蓄电池)/.test(t) && !/没换|没有换/.test(t)) o.change = '近期换过蓄电池';
@@ -380,6 +442,10 @@ export function captureConditions(s: FieldReport, t: string, prior?: FieldReport
     if (colour && !/没|不是|不太/.test(t)) o.exhaust = '冒' + colour[1] + '烟';
     if (prior?.family === 'consumption') o.other = '同时反映油耗增加';
     if (/空车(?:挺好|还好|正常|没事).{0,6}(?:干活|下地|犁地)/.test(t)) o.when = '空车正常，作业时没劲';
+    if (implementRemoved(t)) {
+      o.when = '带农具时没劲，卸下后能走';
+      if (/换(?:了|过|的)油$/.test(t)) o.change = '换过油，种类未明';
+    }
     if (slip.test(t) && !/不|没/.test(t)) o.grip = '车轮打滑';
     if (/(?:好像|像是|大概|估计).{0,5}(?:打滑|空转|刨土|挠地)/.test(t) && !/不|没/.test(t)) {
       o.grip = '怀疑车轮打滑，尚未确认';
@@ -429,7 +495,9 @@ export function contrastAdvice(s: FieldReport): string | undefined {
     case 'crushQuestion':
       return '如果有人被压或夹住，立即呼叫当地消防救援和急救（中国大陆拨 119 和 120），报告准确位置和受困情况。警示旁人远离。只有在安全位置能操作急停时才停机，防止重启。不要挪车、升降农具、钻到车下或拉拽伤者，听从救援调度。';
     case 'crush':
-      return '立即呼叫当地消防救援和急救（中国大陆拨 119 和 120），说明准确位置、受困人数和压住人的部位。警示旁人远离。只有在安全位置能操作急停时才停机，防止重启。不要挪车、倒车、升降农具、钻到车下或拉拽伤者，听从救援调度。';
+      return '立即呼叫当地消防救援和急救（中国大陆拨 119 和 120），说明准确位置、可能受困的人数和机具状况。警示旁人远离。只有在安全位置能操作急停时才停机，防止重启。不要挪车、倒车、升降农具、钻到车下或拉拽伤者，听从救援调度。';
+    case 'starterRunOn':
+      return '不要继续行驶或再次起动。起动机可能没有脱开。能安全操作时按手册停车、停机并防止重启，请专业人员检修。不要短接、拆电线或靠近转动部件。若有焦味或冒烟，人员立即远离并联系消防救援。';
     case 'ropeFailure':
       return '先停用并防止误起动，别再拉绳试车。不要接绳凑合使用、把绳缠到手上或自行拆开带回位弹簧的起动装置。请专业人员按实机结构检修。';
     case 'entrapment':
@@ -446,7 +514,13 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       if (o.motion === '用户报告农具已落地且下方无人') return '你说农具已落地、下方无人。继续让人员远离夹挤区，按本机规程保持停机并防止误动作，请专业人员检查先前无法下降的原因。不要钻到下方或重新升起试验。';
       return o.other ? '人员立即撤离农具下方和夹挤区，提醒旁人避开。不要用手托扶、松油管或操作升降。按本机应急规程安全停机，防止误动作，请专业人员现场处理。' : undefined;
     case 'lift':
+      if (o.motion === '升起后自行下沉' && o.when === '运转时也下沉') {
+        return '报修时说明运转中也会下降，不能只按停机后的沉降判断。请远离悬起的农具和连杆，不要靠近托举或拆管。';
+      }
       if (o.motion === '升起后自行下沉') return;
+      if (o.motion === '提升缓慢' && o.when === '冷车时' && !o.other) {
+        return '如果记得热车后的提升速度，报修时一起说明，便于区分持续异常和只在冷车时出现的情况。请远离悬起的农具和连杆，不用重新试车。';
+      }
       if (o.motion === '提升过程中抖动') return '先停用，远离悬起的农具和连杆夹挤区。报修时说清抖动发生在往上升的过程中，请按本机实装的提升系统查故障表。不要拆管、调压或试举。';
       if (o.symptom === '空载时也有同样表现' && (o.motion === '完全不动' || o.motion === '无法提升')) return '空载也升不起来，不能只归因于农具重。请维修人员先按本机资料核对油位、用油和进油是否受阻。远离悬起的农具，不要再试举、拆管或调压。';
       if (o.load || o.motion === '空载能提升，带载提升异常') {
@@ -470,6 +544,15 @@ export function contrastAdvice(s: FieldReport): string | undefined {
       return;
     case 'start':
       if (o.starter && o.starter !== '电起动' || s.skipped.includes('starter')) return;
+      if (o.crank === '起动机空转，未带动发动机') {
+        return '这里说的是马达在转，发动机没跟着转。先停用，避免反复起动或短接。请维修人员核对起动传动是否接合。';
+      }
+      if (o.crank === '起动机未转' && o.gauge === '仪表灯亮') {
+        return '仪表灯亮不能说明起动时供电充足。请维修人员核对起动供电、线路连接和安全联锁。不要短接或反复打火。';
+      }
+      if (o.crank === '起动机未转' && o.gauge === '灯也不亮') {
+        return '灯和起动机都没反应，先请维修人员核对共用供电和线路连接。不要短接或反复打火。';
+      }
       if (o.crank === '起动机转得慢' || o.gauge === '起动时灯光闪烁') {
         return (o.gauge ? '起动声和灯光变化要一起看。' : '') + '请优先让维修人员检查起动供电和线路连接。还不能判定就是电瓶坏了。不要反复打火、搭线或短接端子。';
       }

@@ -31,3 +31,25 @@ export function createCloudGlide() {
   }
   return { push, advance, clear, pending: () => !!(dx || dy) };
 }
+
+/** The cloud uses Three's XYZ Euler order. Undo roll in screen space,
+ * align the point to the optical axis and take the shorter orbit. */
+export function selectedView(point: { x: number; y: number; z: number }, pose: { y: number; z: number }) {
+  const c = Math.cos(pose.z), s = Math.sin(pose.z);
+  const horizontal = c * point.x - s * point.y;
+  const vertical = s * point.x + c * point.y;
+  const radial = Math.hypot(horizontal, point.z);
+  const delta = Math.atan2(-horizontal, point.z) - pose.y;
+  return {
+    x: Math.atan2(vertical, radial),
+    y: pose.y + Math.atan2(Math.sin(delta), Math.cos(delta)),
+    radius: Math.hypot(vertical, radial),
+  };
+}
+
+/** Smooth acceleration and a zero-velocity stop. Uses elapsed time so a
+ * slow software canvas and a fast GPU reach the same endpoint. */
+export function viewProgress(elapsed: number) {
+  const t = Math.max(0, Math.min(1, elapsed / 680));
+  return t * t * (3 - 2 * t);
+}

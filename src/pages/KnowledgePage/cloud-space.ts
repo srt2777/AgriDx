@@ -89,9 +89,9 @@ export function cloudSpace(groups: readonly PointColumns[], isolate = false) {
       const shimmer = strand && !orbit ? .34 : 0;
       const ice = Math.min(1, random() ** 4 * .88 + shimmer + .84 * Math.max(0, 1 - r * 3));
       const hue = rank === 0 ? .5 + .5 * Math.cos(a + r * .9) : rank % 2;
-      tints[at] = archive ? Math.min(255, 43 + 111 * hue + ice * 180) : 255;
-      tints[at + 1] = archive ? Math.min(255, 225 - 114 * hue + ice * 139) : 167 + ice * 69;
-      tints[at + 2] = archive ? 255 : 81 + ice * 95;
+      tints[at] = archive ? Math.min(255, 25 + 88 * hue + ice * 183) : 255;
+      tints[at + 1] = archive ? Math.min(255, 254 - 103 * hue + ice * 143) : 167 + ice * 69;
+      tints[at + 2] = archive ? 234 + 21 * hue : 67 + ice * 95;
       at += 3;
     }
   }

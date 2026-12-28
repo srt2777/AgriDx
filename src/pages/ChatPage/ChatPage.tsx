@@ -1,11 +1,14 @@
+import { exhibitReferences } from '../../features/chat/exhibit-references';
 import { sha256Hex } from '../../../shared/sha256';
 import { compactAnswerBoundaries, offerOverheatWorkspace, separateServiceNotice } from '../../features/chat/presentation';
 import { AnswerFeedback } from './AnswerFeedback';
-import { EvidenceReview } from './EvidenceReview';
+import { EvidenceReview, PointLink } from './EvidenceReview';
+import { DiagnosticTractor } from './DiagnosticTractor';
+import { ThreadTools } from './ThreadTools';
 import { useUiCopy } from '@/ui/useUiCopy';
 import type { DiagnosisMode } from '../../../shared/diagnosis';
 import { useRef, useLayoutEffect, useEffect, useCallback, useState, type ChangeEvent, type FormEvent, type KeyboardEvent } from 'react';
-import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer } from 'lucide-react';
+import { ArrowUp, ArrowDown, Trash2, Loader2, BookOpen, Tractor, Plus, Copy, Cloud, MoveVertical, Cog, Square, Paperclip, X, Settings2, Mic, Volume2, VolumeX, ArrowUpRight, Thermometer, Activity, ChevronDown } from 'lucide-react';
 import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -387,11 +390,15 @@ export default function ChatPage() {
   return (
     <div ref={workspaceRef} className="chat-glass">
       <div className="chat-toolbar">
-        <h1 className="chat-toolbar-title" data-shared-target="diagnosis">{t('智能诊断', 'Diagnosis')}</h1>
+        <h1 className="chat-toolbar-title" data-shared-target="diagnosis">
+          <Activity aria-hidden="true" size={18} />{t('智能诊断', 'Diagnosis')}
+        </h1>
         <div className="chat-toolbar-actions">
           <Button ref={contextTriggerRef} type="button" variant="ghost" size="sm" className="chat-machine-trigger" aria-label={`${t('机型与记录', 'Machine and history')}: ${[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}`} aria-expanded={contextOpen} aria-controls="chat-machine-context" onClick={() => setContextOpen(open => !open)}>
             <Tractor size={17} aria-hidden="true" /><span>{[machineType, brand, model].filter(Boolean).join(' ') || t('选择机型', 'Choose machine')}</span>
+            <ChevronDown size={14} aria-hidden="true" />
           </Button>
+          {!isEmpty && <ThreadTools key={memory.session?.id} t={t} messages={messages} thread={threadRef} busy={isLoading || memory.busy} />}
           <details ref={settingsRef} className="chat-settings">
             <summary aria-label={includeTelemetry ? t('回答设置，已附加仿真监测摘要', 'Answer settings, simulated monitoring attached') : t('回答设置', 'Answer settings')}><Settings2 size={17} aria-hidden="true" /><span>{t('设置', 'Settings')}</span>{includeTelemetry && <span className="chat-settings-active">{t('仿真已附', 'Sim on')}</span>}</summary>
             <div className="chat-settings-panel">
@@ -408,18 +415,13 @@ export default function ChatPage() {
       <div ref={threadRef} onScroll={trackScroll} className="chat-scroll" role="log" aria-label={t('诊断对话', 'Diagnosis conversation')} aria-live="polite">
         <div className="chat-message-list">
           {isEmpty && <div className="chat-empty">
-            <div className="chat-insignia" aria-hidden="true">
-              <Tractor size={35} />
-              <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
-                <path d="M1 8h7l3-5 4 11 4-13 3 7h9" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
+            <DiagnosticTractor />
             <h2>{t('农机遇到了什么问题？', 'What’s happening with your machine?')}</h2>
-            <p>{t('用自己的话说说症状，我会一步步帮你排查。', 'Describe what you see or hear. We’ll work through it together.')}</p>
+            <p>{t('说说哪里不对劲，记不清型号也可以。', 'Describe what feels off. A model number is optional.')}</p>
           </div>}
           {messages.map((msg, position) => (
             <div
-              key={msg.id}
+              key={msg.id} data-chat-index={position}
               ref={msg.id === messages.at(-1)?.id ? lastMessageRef : undefined}
               className={`chat-message ${msg.role === 'user' ? 'is-user' : msg.role === 'error' ? 'is-error' : msg.role === 'loading' ? 'is-thinking' : 'is-answer'}`}
             >
@@ -475,6 +477,10 @@ export default function ChatPage() {
           scrollToBottom();
         }}><ArrowDown size={17} /></button>}
         <form onSubmit={handleSubmit} className="chat-composer">
+          {!memory.ready && memory.error && <div className="chat-memory-error" role="alert">
+            <span>{t('诊断记忆暂不可用，尚未发送。', 'Diagnosis memory unavailable. Nothing sent.')}</span>
+            <button type="button" onClick={memory.retry}>{t('重试连接', 'Retry connection')}</button>
+          </div>}
           {attachment && <div className="chat-attachment mb-2 rounded-md border border-border p-2 text-xs"><div className="flex items-center justify-between gap-2"><span className="truncate">{attachment.name} · {attachment.text.length} {t('字符', 'characters')}</span><Button type="button" variant="ghost" size="icon" className="h-8 w-8" disabled={isLoading} aria-label={t('移除文本报告', 'Remove text report')} onClick={() => setAttachment(undefined)}><X className="h-3.5 w-3.5" /></Button></div><details><summary className="cursor-pointer">{t('预览将发送的文本', 'Preview text to send')}</summary><pre className="mt-2 max-h-32 overflow-auto whitespace-pre-wrap break-words">{attachment.text}</pre></details></div>}
           {pendingTurn && (syncStatus === 'unsaved' || syncStatus === 'recovering' || pendingTurn.recovered) && <div role="alert" className="mb-2 rounded-md border border-amber-500/40 bg-amber-500/5 p-3 text-xs leading-relaxed">
             <p className="font-medium">{pendingTurn.recovered
@@ -535,7 +541,7 @@ export default function ChatPage() {
             ) : <Button
               type="submit"
               size="icon"
-              disabled={(!input.trim() && !attachment) || composedLength > 2000 || memory.busy || sendBlocked}
+              disabled={(!input.trim() && !attachment) || composedLength > 2000 || !memory.ready || memory.busy || sendBlocked}
               className={PREMIUM_MOTION_ENABLED ? 'shrink-0 glass-press' : 'shrink-0'}
               data-motion={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined}
               aria-label={t('发送', 'Send')}
@@ -582,14 +588,22 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
   const used = sources.filter(source => source.usage === 'answer-evidence');
   const usedLabels = [...new Set(used.map(sourceLabel))];
   const style = reply?.answerStyle ?? 'balanced';
-  const mainBackground = !!reply?.background?.length && !reply.causes.length && !reply.suggestions.length && !reply.aiSupplement;
   const manuals = used.filter(source => source.evidenceKind === 'archive' && source.referenceVerification === 'verified');
+  // A safety step can accompany a read-only fault table. Its cited rows
+  // still answer the question, so keep them visible above the evidence drawer.
+  const referenceList = reply?.supportLevel === 'reference_only' && !!reply.background?.length &&
+    reply.background.every(item => item.evidenceIds.length && item.evidenceIds.every(id =>
+      manuals.some(source => source.entryId === id)));
+  const mainBackground = !!reply?.background?.length && !reply.causes.length && !reply.aiSupplement &&
+    (referenceList || !reply.suggestions.length);
+  const exhibit = exhibitReferences(reply);
   const briefCitations = [...new Set(manuals.map(source => {
     const publication = source.version?.match(/\bOM[A-Z]+\d+[A-Z]?(?: [A-Z]\d{1,2})?\b/)?.[0];
     const page = source.pages?.pdf;
     return [publication || source.sourceTitle || source.sourceId,
       page ? t('PDF 第 ' + page + ' 页', 'PDF p. ' + page) : source.entryId].filter(Boolean).join(' · ');
   }))];
+  for (const ref of exhibit?.links ?? []) briefCitations.push(ref.title);
   const chart = manuals.length === 1 && manuals[0].applicability === 'matched' ? manuals[0] : undefined;
   const boundaries = chart?.answerScope && reply?.sourceNote.startsWith(chart.answerScope)
     ? [chart.answerScope]
@@ -632,7 +646,10 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
     {safety && <p className="chat-safety" role="status">{badgeLabel}{badgeReason && ' · ' + badgeReason}</p>}
     {reply ? <>
       <p className="chat-lead whitespace-pre-wrap">{finding}</p>
-      {mainBackground && reply.background?.map((item, index) => <p key={index} className="mt-2 whitespace-pre-wrap">{item.text}</p>)}
+      {mainBackground && (referenceList
+        ? <ul className="mt-2 list-disc space-y-1 pl-5">{reply.background?.map((item, index) =>
+          <li key={index} className="whitespace-pre-wrap">{item.text}</li>)}</ul>
+        : reply.background?.map((item, index) => <p key={index} className="mt-2 whitespace-pre-wrap">{item.text}</p>))}
       {boundaries.length > 0 && <section className="chat-answer-conditions text-sm">
         {style === 'conditions' && <h3 className="mb-1 font-semibold">{t('适用条件与例外', 'Conditions and exceptions')}</h3>}
         {boundaries.map(line => <p key={line} className="mt-1">{line}</p>)}
@@ -661,7 +678,16 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
         <p>{badgeLabel}</p>
         {notice && <p>{notice}</p>}
         {usedLabels.length > 0 && <p>{t('依据：', 'Evidence: ')}{usedLabels.slice(0, 2).join('；')}{usedLabels.length > 2 ? t(`，另${usedLabels.length - 2}项见详情`, `; ${usedLabels.length - 2} more in details`) : ''}</p>}
-        {reply?.sourceNote && <p>{compactLegacyGeneralSourceNote(reply.sourceNote)}</p>}
+        {exhibit ? <><div className="chat-manual-refs">{exhibit.links.map(link => {
+          const { page } = link;
+          return <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
+            <BookOpen size={16} aria-hidden="true" />
+            <span>{link.title}{page && ' · ' + t('PDF 第 ' + page + ' 页', 'PDF p. ' + page)}
+              <small>{link.source}</small></span>
+            <span>{page ? t('原厂手册', 'Manual') : t('规格资料', 'Specifications')} ↗</span>
+          </a>;
+        })}</div>{exhibit.note && <p>{exhibit.note}</p>}</>
+          : reply?.sourceNote && <p>{compactLegacyGeneralSourceNote(reply.sourceNote)}</p>}
         {rows.length > 0 && <section aria-label={t('证据路径', 'Evidence path')}>
           <h3 className="mb-3 text-sm font-semibold text-foreground">{t('证据路径：现象 → 原因 → 检查 → 处理 → 复检', 'Evidence path: phenomenon → cause → check → action → retest')}</h3>
           <div className="chat-evidence-grid">{rows.map(row => <section key={row.id} className="rounded-md border border-border/60 p-2"><h4 className="font-medium text-foreground">{langLabel(row, t)}</h4><ul className="mt-2 space-y-2 text-xs">{row.items.map(item => <li key={item.entryId}><p className="text-foreground">{item.heading}</p><p>{item.source?.sourceTitle || item.source?.source || t('来源待核实', 'Source pending')}</p><p>{item.source?.pages?.pdf ? t(`PDF第${item.source.pages.pdf}页`, `PDF p. ${item.source.pages.pdf}`) : t('页码待核实', 'Page pending')}</p><p>{item.source?.scopeBoundary || t('适用范围待核实', 'Scope pending')}</p></li>)}</ul></section>)}</div>
@@ -682,6 +708,7 @@ function DiagnosticAnswer({ message, question, t, onAnswer, onDetail, disabled }
             toast.success(t('回答已复制', 'Answer copied'));
           } catch { toast.error(t('浏览器未允许复制，请选中文字复制。', 'Select the answer to copy it manually.')); }
         }}><Copy size={16} aria-hidden="true" /></button>
+      {manuals.length > 0 && <PointLink source={manuals[0]} compact t={t} />}
       {reply && question && <AnswerFeedback id={reply.feedbackKey ?? ('turn_' + sha256Hex(message.id).slice(0, 32))} question={question} style={style} t={t} />}
     </div>
   </div>;

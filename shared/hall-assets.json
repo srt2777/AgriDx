@@ -1,0 +1,176 @@
+{
+  "a1": {
+    "model": "28aeb4a494b3",
+    "poster": "8cf9cc98854f",
+    "triangles": 50660,
+    "assemblies": [
+      "frame",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "a2": {
+    "model": "18708f5eed17",
+    "poster": "4e2a9a080822",
+    "triangles": 61936,
+    "assemblies": [
+      "frame",
+      "frontHitch",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "a3": {
+    "model": "ae7aece4ca4e",
+    "poster": "84c76cc5ff02",
+    "triangles": 50660,
+    "assemblies": [
+      "frame",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "b1": {
+    "model": "01900dddb674",
+    "poster": "5645451d6330",
+    "triangles": 27616,
+    "assemblies": [
+      "frame",
+      "wheel",
+      "hopper",
+      "meter",
+      "opener",
+      "press"
+    ]
+  },
+  "b2": {
+    "model": "5bddaa9de801",
+    "poster": "6d6d4800e25a",
+    "triangles": 50660,
+    "assemblies": [
+      "frame",
+      "rear",
+      "front",
+      "hood",
+      "exhaust",
+      "cab",
+      "interior",
+      "hitch"
+    ]
+  },
+  "b3": {
+    "model": "9323cc2a68f4",
+    "poster": "b502e2513cd4",
+    "triangles": 51612,
+    "assemblies": [
+      "frame",
+      "wheel",
+      "hopper",
+      "meter",
+      "opener",
+      "press"
+    ]
+  },
+  "c1": {
+    "model": "32dab46d73cf",
+    "poster": "def094e5c634",
+    "triangles": 43604,
+    "assemblies": [
+      "frame",
+      "tracks",
+      "body",
+      "bin",
+      "cab",
+      "auger",
+      "header",
+      "reel"
+    ]
+  },
+  "c2": {
+    "model": "b78009f51e46",
+    "poster": "acdaf9c941d4",
+    "triangles": 47532,
+    "assemblies": [
+      "frame",
+      "front",
+      "rear",
+      "body",
+      "bin",
+      "cab",
+      "interior",
+      "auger",
+      "header",
+      "reel"
+    ]
+  },
+  "c3": {
+    "model": "8685b411a84d",
+    "poster": "a5925d499a2f",
+    "triangles": 44484,
+    "assemblies": [
+      "frame",
+      "front",
+      "rear",
+      "body",
+      "bin",
+      "cab",
+      "interior",
+      "auger",
+      "header",
+      "reel"
+    ]
+  },
+  "d1": {
+    "model": "5643751fc9fa",
+    "poster": "173fdcc99368",
+    "triangles": 14184,
+    "assemblies": [
+      "frame",
+      "tank",
+      "sensor",
+      "skids",
+      "arms",
+      "rotor",
+      "spray"
+    ]
+  },
+  "d2": {
+    "model": "dcb92cd7c064",
+    "poster": "fcefda50f390",
+    "triangles": 5412,
+    "assemblies": [
+      "mount",
+      "display",
+      "guidance",
+      "receiver",
+      "cable"
+    ]
+  },
+  "d3": {
+    "model": "f2ef157150c1",
+    "poster": "21940f029fea",
+    "triangles": 16352,
+    "assemblies": [
+      "frame",
+      "front",
+      "rear",
+      "sensor",
+      "mast"
+    ]
+  }
+}

@@ -56,7 +56,7 @@ export function NewVersionDelight() {
     let addedLabel = false;
     const restore = () => {
       if (!current) return;
-      if (savedTitle !== null) current.setAttribute('title', savedTitle);
+      if (savedTitle !== null && !current.hasAttribute('title')) current.setAttribute('title', savedTitle);
       if (addedLabel) current.removeAttribute('aria-label');
       current = null;
       savedTitle = null;
@@ -82,7 +82,7 @@ export function NewVersionDelight() {
         addedLabel = true;
       }
       timer = window.setTimeout(() => {
-        if (current !== node) return;
+        if (current !== node || !node.isConnected) return;
         setTip({ text, rect: node.getBoundingClientRect() });
       }, TOOLTIP_DELAY_MS);
     };
@@ -92,9 +92,10 @@ export function NewVersionDelight() {
       arm(node);
     };
     const onOut = (event: PointerEvent) => {
-      const node = event.target instanceof Element ? event.target.closest<HTMLElement>('[title], [data-tip]') : null;
-      if (!node || node !== current) return;
-      if (event.relatedTarget instanceof Node && node.contains(event.relatedTarget)) return;
+      // arm() temporarily removes title, so a selector would miss the
+      // active button as soon as the pointer leaves it.
+      if (!current || !(event.target instanceof Node) || !current.contains(event.target)) return;
+      if (event.relatedTarget instanceof Node && current.contains(event.relatedTarget)) return;
       hide();
     };
     const onFocus = (event: FocusEvent) => {
@@ -102,24 +103,26 @@ export function NewVersionDelight() {
       if (node) arm(node);
     };
     const onBlur = (event: FocusEvent) => {
-      const node = event.target instanceof Element ? event.target.closest<HTMLElement>('[title], [data-tip]') : null;
-      if (node && node === current) hide();
+      if (event.target instanceof Node && current?.contains(event.target)) hide();
     };
     document.addEventListener('pointerover', onOver);
     document.addEventListener('pointerout', onOut);
     document.addEventListener('focusin', onFocus);
     document.addEventListener('focusout', onBlur);
     window.addEventListener('scroll', hide, true);
+    window.addEventListener('blur', hide);
+    window.addEventListener('pointerdown', hide, true);
     return () => {
-      window.clearTimeout(timer);
-      restore();
+      hide();
+      window.removeEventListener('blur', hide);
+      window.removeEventListener('pointerdown', hide, true);
       document.removeEventListener('pointerover', onOver);
       document.removeEventListener('pointerout', onOut);
       document.removeEventListener('focusin', onFocus);
       document.removeEventListener('focusout', onBlur);
       window.removeEventListener('scroll', hide, true);
     };
-  }, []);
+  }, [location.key, lang]);
 
   useLayoutEffect(() => {
     const node = tipNode.current;

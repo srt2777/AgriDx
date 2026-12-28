@@ -107,3 +107,16 @@ test('热更新沿用完整的未变化分组，末块修改、扩容和截短�
   await assert.rejects(replace(), /repeated/);
   assert.deepEqual(old, indexPoints(before));
 });
+
+test('点云加载进度只统计已读的数据块，末尾不完整不报告全部读取', async () => {
+  const seen: number[] = [];
+  const track = (value: string) => readPointStream(new Response(value), revision,
+    new AbortController().signal, undefined, count => seen.push(count));
+  await track(encoded);
+  const total = revision.archivedEntries + revision.learningEntries;
+  assert.ok(seen.length > 1 && seen[0] > 0 && seen[0] < total);
+  assert.equal(seen.at(-1), total);
+  seen.length = 0;
+  await assert.rejects(track(encoded.trimEnd().slice(0, -2)));
+  assert.ok(seen.every(count => count < total));
+});

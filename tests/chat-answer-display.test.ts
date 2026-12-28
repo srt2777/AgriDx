@@ -65,3 +65,17 @@ test('只拆出已知的尾部服务状态，保留原结论、风险和完整�
     assert.deepEqual(separateServiceNotice(text), { finding: text });
   }
 });
+
+test('仅在同版手册增列具体机型且连续条件逐字一致时合并范围', async () => {
+  const { compactAnswerBoundaries } = await import('../src/features/chat/presentation');
+  const common = 'OMSU47928 I8 亚洲、出口目录中文本';
+  const restrictions = '不含同马力其他车、3B 系列或自行改装结构。仅适用手册所述配置。';
+  const verify = '需结合检查结果区分，不能据此调节或换件。';
+  const a = common + '。' + restrictions + verify;
+  const b = '限' + common + '，3045B、3050B。' + restrictions;
+  assert.deepEqual(compactAnswerBoundaries(a + '\n' + b, ''), [b + verify]);
+  assert.deepEqual(compactAnswerBoundaries(b + '\n' + a, ''), [b + verify]);
+  for (const other of [b.replace('I8', 'I5'), b + '限双胎。', b.replace('3B', '5B')]) {
+    assert.deepEqual(compactAnswerBoundaries(a + '\n' + other, ''), [a, other]);
+  }
+});

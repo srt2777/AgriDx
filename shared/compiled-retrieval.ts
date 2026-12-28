@@ -205,9 +205,14 @@ function unpackPart(data: CompiledRetrieval, part: number, value: unknown) {
   return facts;
 }
 
+export interface PositionComponents {
+  components: (readonly string[])[];
+  byPosition: number[];
+}
+
 /** The caller verifies each compressed resource. Commit a new selection only
  * after every part succeeds, retaining at most the current turn's selection. */
-export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewManifest) {
+export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewManifest, positions?: PositionComponents) {
   if (data?.schema !== 1 || !sameRevision(data, expected) || data.count !== expected.chunks ||
       data.causal?.kbVersion !== expected.kbVersion || data.causal?.snapshotSha256 !== expected.snapshotSha256 ||
       !Number.isSafeInteger(data.perPart) || data.perPart < 1 || data.perPart > 8192 ||
@@ -255,7 +260,16 @@ export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewM
     }
     // forEach skips the empty positions of unloaded parts. Ranking, vector
     // lengths and fault-code disambiguation now see the canonical order.
+    const selected: Record<string, readonly string[]> = {};
     ordered.forEach((fact, position) => {
+      if (positions && positions.byPosition[position] !== -1) {
+        const { entryId } = (Array.isArray(fact) ? fact[0] : fact).chunk;
+        const list = positions.components[positions.byPosition[position]];
+        if (!entryId || entryId === '__proto__' || !list || Object.hasOwn(selected, entryId)) {
+          throw new Error('Invalid selected component reference');
+        }
+        selected[entryId] = list;
+      }
       prepared.push(fact);
       lengths.push(norms[position]);
     });
@@ -266,7 +280,8 @@ export function compiledReader(data: CompiledRetrieval, expected: KnowledgeViewM
     };
     const { kbVersion, snapshotSha256, fileCount, retrievalOrganization, manualSourceIds, archivedEntries, learningEntries, causal } = data;
     cached = next;
-    previous = { kbVersion, snapshotSha256, fileCount, retrievalOrganization, manualSourceIds, archivedEntries, learningEntries,
+    previous = { kbVersion, snapshotSha256, fileCount, manualSourceIds, archivedEntries, learningEntries,
+      retrievalOrganization: positions ? { ...retrievalOrganization, entryComponents: selected } : retrievalOrganization,
       causal, chunks, prepared, vectorScan: { documents: data.count, documentFrequency, norms: lengths, textAt } };
     return previous;
   };

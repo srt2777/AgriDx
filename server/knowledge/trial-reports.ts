@@ -5,8 +5,11 @@ function hasIdentifier(text: string, id: string) {
   return text.toUpperCase().match(/[A-Z0-9]+(?:[.-][A-Z0-9]+)*/g)?.includes(id.toUpperCase()) ?? false;
 }
 
+export type TrialSource = Pick<ArchiveSource, 'source_id' | 'document_type' | 'trial_samples' | 'cites_trial_source_id' |
+  'cited_trial_model' | 'brand' | 'models' | 'verified_pdf_pages' | 'version' | 'superseded_trial_numbers'>;
+
 /** A secondary appraisal can identify its underlying trial without becoming the source of a fault row. */
-export function indexTrialReports(sources: readonly ArchiveSource[], chunks: readonly Pick<KnowledgeChunk, 'trialSample'>[] = []) {
+export function indexTrialReports(sources: readonly TrialSource[], chunks: readonly Pick<KnowledgeChunk, 'trialSample'>[] = []) {
   const byId = new Map(sources.map(source => [source.source_id, source]));
   const byNumber = new Map<string, Set<string>>();
   const serials = new Set<string>();

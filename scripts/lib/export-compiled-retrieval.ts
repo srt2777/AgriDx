@@ -1,9 +1,12 @@
+import { isTableSource, packFaultTables } from '../../shared/retrieval-symptoms';
+import { MANUAL_TOPIC } from '../../server/knowledge/manual-topic';
 import { selectionBand, indexedCell } from '../../server/knowledge/table-selection';
 import { publicationKey, publicationTerms } from '../../server/knowledge/publication-lookup';
 import { tyreChartField } from '../../server/knowledge/tyre-lookup';
 import { engineTerms, isEngineRow } from '../../server/knowledge/engine-trouble';
 import { wheelTableKeys } from '../../server/knowledge/wheel-table';
 import { figureLabelKeys } from '../../server/knowledge/figure-legend';
+import { packIntake, packPositionComponents } from '../../shared/retrieval-intake';
 import { exportRetrievalManifest } from '../../shared/retrieval-manifest';
 import { createHash } from 'node:crypto';
 import { writeFileSync } from 'node:fs';
@@ -26,7 +29,7 @@ import { controllerRowKey, figureBucket, packView, rimTyreKey, tableRowKey, type
 
 /** Compile only public, validated evidence. Neither diagnostic questions nor
  * browser sessions are inputs, and no original PDF is embedded. */
-export function exportCompiledRetrieval(snapshot: RetrievalData, sources: ArchiveSource[], directory: string) {
+export function exportCompiledRetrieval(snapshot: RetrievalData, sources: ArchiveSource[], directory: string, onIntake?: (digest: string) => void) {
   const emit = (value: unknown) => {
     const bytes = gzipSync(JSON.stringify(value));
     const sha = createHash('sha256').update(bytes).digest('hex');
@@ -150,5 +153,19 @@ export function exportCompiledRetrieval(snapshot: RetrievalData, sources: Archiv
     archivedEntries, learningEntries, retrievalOrganization, manualSourceIds, sources,
     profiles, parts, perPart, vocabulary, locationsById, ranges, tableRows, figures, ordinals: order.map(row => row.position),
     vectors: compileVectorStatistics(texts), causal: causalEdgesForSnapshot(snapshot) };
-  return exportRetrievalManifest(data, emit);
+  const digest = exportRetrievalManifest(data, emit);
+  if (onIntake) {
+    const positions = emit(packPositionComponents(data, snapshot.chunks));
+    const intake = packIntake(data, digest, positions);
+    // Copy the prepared rows, never generated answers. Keep the full reader
+    // if a new edition would require alternative scope or provenance.
+    const tables = snapshot.chunks.filter(row => isTableSource(row) && MANUAL_TOPIC.test(row.text));
+    if (tables.length && !tables.some(row => row.editionEvidence) &&
+        !snapshot.chunks.some(row => row.editionEvidence?.some(isTableSource))) {
+      const bundle = packFaultTables(data, digest, tables.map(prepareChunk));
+      intake.faultTables = { digest: emit(bundle), count: tables.length };
+    }
+    onIntake(emit(intake));
+  }
+  return digest;
 }

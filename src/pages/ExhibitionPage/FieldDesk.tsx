@@ -9,9 +9,11 @@ import { useLang } from '@/hooks/useLang';
 import { publicAsset } from '@/lib/public-asset';
 import { fieldIntent, type FieldMode } from './field-intent';
 import { FieldArt } from './FieldArt';
+import { deviceTitle, exhibit, exhibitPath } from '@/features/campus-equipment/inspection';
 import './field-desk.css';
 
 const Campus = lazy(() => import('./ExhibitionPage'));
+const EquipmentGallery = lazy(() => import('@/features/campus-equipment/EquipmentGallery'));
 
 function FieldPrompt({ zh }: { zh: boolean }) {
   const navigate = useNavigate();
@@ -54,7 +56,8 @@ function FieldPrompt({ zh }: { zh: boolean }) {
 export default function FieldDesk() {
   const [params] = useSearchParams();
   const zh = useLang() === 'zh';
-  if (params.get('view') === 'campus' || params.has('equipment')) return <Campus />;
+  if (params.get('view') === 'campus') return <Campus />;
+  if (params.has('equipment')) return <EquipmentGallery />;
 
   const tools = [
     { to: '/knowledge?view=machine', art: 'book', title: zh ? '机型手册' : 'Manuals',
@@ -86,11 +89,23 @@ export default function FieldDesk() {
         </Link>)}
       </div>
     </section>
-    <div className="field-directory">
-      <Tractor size={24} aria-hidden="true" />
-      <h2>{zh ? '装备展示' : 'Equipment'}</h2>
-      <Link to="/?equipment=all">{zh ? '装备目录' : 'Directory'}<ChevronRight size={16} /></Link>
-      <Link to="/?view=campus"><Scan size={16} />{zh ? '三维漫游' : '3D tour'}</Link>
-    </div>
+    <section aria-labelledby="field-machines">
+      <div className="field-directory">
+        <Tractor size={23} aria-hidden="true" />
+        <h2 id="field-machines">{zh ? '农机展厅' : 'Gallery'}</h2>
+        <Link to="/?equipment=all">{zh ? '全部展机' : 'All machines'}<ChevronRight size={16} /></Link>
+        <Link to="/?view=campus"><Scan size={16} />{zh ? '园区漫游' : '3D tour'}</Link>
+      </div>
+      <div className="field-showcase">
+        {['a1', 'c1', 'b3'].map(id => {
+          const item = exhibit(id)!;
+          return <Link key={id} to={'/?equipment=' + id}>
+            <img loading="lazy" src={publicAsset(exhibitPath(item.id, 'webp'))} width="960" height="662" alt="" />
+            <strong>{deviceTitle(item, zh)}</strong>
+            <ArrowUpRight size={17} aria-hidden="true" />
+          </Link>;
+        })}
+      </div>
+    </section>
   </div>;
 }

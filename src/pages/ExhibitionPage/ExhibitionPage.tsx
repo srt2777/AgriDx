@@ -54,7 +54,6 @@ import {
 import type { WorldInput } from './ExhibitionWorld';
 import CampusEquipmentCatalog from '@/features/campus-equipment/CampusEquipmentCatalog';
 import { HALL_EXAMPLE_DEVICES, HALL_ZONES, HALL_STATUS_EXAMPLE } from '@/features/campus-equipment/hall-example-data';
-import { exhibitForDevice } from '@/features/campus-equipment/campus-layout';
 import './exhibition.css';
 
 const ExhibitionWorld = lazy(() => import('./ExhibitionWorld'));
@@ -476,8 +475,7 @@ export default function ExhibitionPage() {
             <div className="expo-zone-card-top"><span>{equipmentZone ? `${equipmentZone.id} · ${t(equipmentZone.zh, equipmentZone.en)}` : t('装备详情', 'Equipment details')}</span><button ref={equipmentClose} type="button" className="expo-icon-button" aria-label={t('关闭装备详情', 'Close equipment detail')} onClick={closeEquipment}><X size={16} /></button></div>
             <h2>{equipment.name}</h2><p>{t('示例数据 · 未接实车与传感器。陈列为结构示意，不是该型号的精确模型。', 'Example data · no physical machine or sensors. The exhibit is a schematic, not an exact model.')}</p>
             <dl><dt>{t('分类', 'Category')}</dt><dd>{equipmentZone && t(equipmentZone.zh, equipmentZone.en)}</dd><dt>{t('示例状态', 'Example status')}</dt><dd>{equipmentStatus && t(equipmentStatus.zh, equipmentStatus.en)}</dd><dt>{t('示例规格', 'Example specs')}</dt><dd>{t(equipment.specZh, equipment.specEn)}</dd><dt>{t('示例管理人', 'Example manager')}</dt><dd>{equipment.manager}</dd></dl>
-            {exhibitForDevice(equipment.id)?.id !== equipment.id && <p>{t('本记录没有独立模型，镜头定位到同分类代表示意。', 'No dedicated model for this record; the camera shows a representative of its category.')}</p>}
-            <div className="expo-zone-actions"><Link className="expo-fault-link" to={`/knowledge?${new URLSearchParams({ collection: 'archive', q: equipment.name })}`}>{t('按名称查找资料', 'Search evidence by name')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/models">{t('打开模型工坊', 'Open model studio')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/fault-detection">{t('故障检测演示', 'Fault detection demo')}<ArrowRight size={15} /></Link></div>
+            <div className="expo-zone-actions"><Link className="expo-fault-link" to={'/?equipment=' + equipment.id}>{t('查看精细模型', 'Inspect model')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to={`/knowledge?${new URLSearchParams({ collection: 'archive', q: equipment.name })}`}>{t('按名称查找资料', 'Search evidence by name')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/models">{t('打开模型工坊', 'Open model studio')}<ArrowRight size={15} /></Link><Link className="expo-fault-link" to="/fault-detection">{t('故障检测演示', 'Fault detection demo')}<ArrowRight size={15} /></Link></div>
           </FloatingPanel>}</AnimatePresence>
           <AnimatePresence initial={false}>{tractorOpen && !catalogOpen && <FloatingPanel key="tractor-preview" as="aside" className="expo-zone-card" glass label={t('中央拖拉机预览', 'Central tractor preview')}>
             <div className="expo-zone-card-top"><span>{t('中央拖拉机', 'CENTRAL TRACTOR')}</span><button type="button" className="expo-icon-button" aria-label={t('关闭拖拉机预览', 'Close tractor preview')} onClick={() => setTractorOpen(false)}><X size={16} /></button></div>

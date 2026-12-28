@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { manualPageTotals, matchingPageTotals, type Ledger } from '../shared/manual-page-ledger';
 import { servePreview } from '../scripts/dev-preview-gateway/worker.js';
 import { liveManualIndexUrl, readManualProgress } from '../src/hooks/useLiveManualProgress';
 
@@ -91,6 +92,26 @@ test('农机工作台的首屏配图可通过开发网关读取', async () => {
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), image);
 });
 
+
+test('站点只携带验收统计，按物理页去重，台账换版后不能沿用旧数字', () => {
+  const dir = '../知识库/整理后的知识库/农用拖拉机知识库/采集记录/';
+  const read = (file: string) => JSON.parse(readFileSync(new URL(dir + file, import.meta.url), 'utf8'));
+  const stats = read('拖拉机手册清点.json');
+  const totals = manualPageTotals(read('拖拉机手册逐页进度.json'));
+  assert.equal(matchingPageTotals(stats, totals), totals);
+  assert.ok(totals.fullySplitPages > 0 && totals.fullySplitPages <= totals.cited + totals.draft);
+  assert.equal(matchingPageTotals(stats, { ...totals, observedAt: '2020-01-01' }), undefined);
+  assert.equal(matchingPageTotals(stats, { ...totals, cited: totals.cited + 1 }), undefined);
+  const fixture: Ledger = { schema: 1, asOf: totals.observedAt, manuals: [
+    ['fixture', '品牌', '机型', '手册', '印次', [[2, 0, 7, 0, true], [5, 0, 2, 1], [6, 4, 0, 0]]],
+  ] };
+  assert.deepEqual(manualPageTotals(fixture), { observedAt: totals.observedAt, pages: 6, cited: 5, draft: 3,
+    fullySplitPages: 2, confirmedBlankPages: 1, confirmedDuplicatePages: 0, confirmedSharedContentPages: 0,
+    confirmedFooterOnlyPages: 0 });
+  assert.throws(() => manualPageTotals({ ...fixture, manuals: [...fixture.manuals, ...fixture.manuals] }), /原件重复/);
+  fixture.manuals[0][5].push([7, 0, 0, 0, true]);
+  assert.throws(() => manualPageTotals(fixture), /验收/);
+});
 
 test('手册目录直连失败、过期、总量变化或返回无效文件时只尝试同源一次，保留校验和取消', async () => {
   const stats = JSON.parse(readFileSync(new URL(

@@ -79,6 +79,13 @@ export function publicationRequest(text: string, selected: RetrievalContext = {}
       tokens.push('@' + scope.models[0]);
     }
     subject = queryWithoutIdentity(identity);
+    // Short numeric identities such as 821 are ambiguous without a brand
+    // in ordinary prose. A selected model repeated immediately before a
+    // publication noun is a scope, not a number printed in the passage.
+    if (selectedKey && /^\d{3,4}$/.test(selectedKey)) {
+      subject = subject.replace(/^\s*(\d{3,4})(?=\s*(?:型\s*)?(?:的\s*)?(?:随车)?(?:使用)?(?:操作)?(?:说明书|手册))/,
+        (all, model) => model === selectedKey ? '' : all);
+    }
   }
   return { kind, question, keys: tokens.map(publicationKey), identity, subject,
     issue: revisions[0], marker: marker?.[1], page: page?.[2], pdf: /PDF|物理/.test(page?.[1] ?? '') };

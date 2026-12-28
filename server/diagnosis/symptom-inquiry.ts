@@ -1,9 +1,11 @@
+import { hitchObservation } from '../knowledge/operator-language';
 import type { DiagnosticReply } from '../../shared/diagnosis';
 import type { DiagnosticHistoryMessage } from '../knowledge/conversation';
 import { customBuildMentioned } from '../knowledge/compact-pump';
 import { resolveScope, type RetrievalContext } from '../knowledge/scope';
 
 const details = {
+  mechanism: '当时是三点悬挂升不起来、三点悬挂升得慢，还是其他机构？只回想以前的情况。',
   brand: '这台车的厂牌是什么？按车身或原有照片上的标识回答就行。',
   book: '随车操作手册封面是什么编号？能看到印次也请一起说。',
   issue: '封面上编号旁边的印次是什么？只说已有信息就行。',
@@ -11,6 +13,7 @@ const details = {
   serial: '已有记录里整机序列号的六位数字是什么？请保留开头的零，不用发动机号。',
 };
 const values = {
+  mechanism: /^(?:是|车后|后面的|后面|就是){0,2}三点悬挂(?:完全|根本|就|挂上农具后|只是){0,2}(?:升不起来|不能升起|无法升起|不升|提不起来|抬不起来|升得慢|升起缓慢|升得很慢)$/,
   brand: /^(?:厂牌是?|品牌是?|是)?(?:约翰迪尔|迪尔|JD|JOHNDEERE)$/,
   book: /^(?:是|手册是?|操作手册是?|编号是?)?(?:OM[A-Z]{1,5}\d{5,7})(?:[A-Z]\d)?$/,
   issue: /^(?:是|印次是?|版次是?)?[A-Z]\d$/,
@@ -61,6 +64,7 @@ export function symptomInquiry(history: readonly DiagnosticHistoryMessage[], sco
   if (!model || !['3045B', '3050B', '3036E'].includes(model) || scope.brand && scope.brand !== '约翰迪尔') return;
   let start = history.length - 1;
   const parts: string[] = [];
+  let mechanism: string | undefined;
   while (start >= 2 && parts.length < fields.length && history[start - 1].role === 'assistant') {
     const key = fields.find(name => history[start - 1].content.includes(details[name]));
     if (!key || history[start].role !== 'user') break;
@@ -68,7 +72,11 @@ export function symptomInquiry(history: readonly DiagnosticHistoryMessage[], sco
     if (/^(?:不清楚|找不到|没有|暂时不知道|不知道|看不清|不确定|没带)$/.test(value)) {
       return clarify('缺少适用条件，先保留现象。可以找已有的整机铭牌照片和随车资料，核对后再查表，无需试车。');
     }
+    if (key === 'mechanism' && /^(?:是|前面|前面的)?(?:装载机|前装载机|其他机构|农具自己的油缸|农具油缸|不是三点悬挂)$/.test(value)) {
+      return clarify('不能套用三点悬挂的故障表。请保持安全停机，远离悬起的部件，按实际装载机或农具的铭牌和配套手册核对。');
+    }
     if (!values[key].test(value)) return;
+    if (key === 'mechanism') mechanism = value.includes('慢') ? '三点悬挂升起缓慢' : '三点悬挂无法升起';
     parts.unshift(key === 'serial' ? '整机序列号' + value.slice(-6) :
       key === 'market' ? value.replace(/^是/, '').replace(/(出口|国内|中国)$/, '$1版') :
         key === 'issue' ? value.slice(-2) : key === 'book' ? value.slice(value.indexOf('OM')).replace(/(\d)([A-Z]\d)$/, '$1 $2') :
@@ -105,6 +113,12 @@ export function symptomInquiry(history: readonly DiagnosticHistoryMessage[], sco
     const need = !numbers.length ? 'book' : !issues.length ? 'issue' : !/出口(?:机型|版|市场)/.test(query) ? 'market' :
       !resolved.machineSerial ? 'serial' : undefined;
     if (need) return clarify('已记下 3036E 的现象，查故障表还要核实适用版本。', need);
+    // The compact table describes the three-point hitch. It does not
+    // distinguish loaded failure as the 3045B/3050B publication does.
+    if (hitchObservation(question) === 'loaded') {
+      if (!mechanism) return clarify('已记下空载能升、挂上农具后提升异常。请安全停机，远离悬起的农具和夹挤区，不要试车或自行调压。', 'mechanism');
+      return { question: mechanism, query: query + '，' + mechanism };
+    }
   }
   return parts.length ? { question, query } : undefined;
 }
@@ -112,7 +126,10 @@ export function symptomInquiry(history: readonly DiagnosticHistoryMessage[], sco
 /** Removing a pressure plate or separating the tractor is workshop work. */
 export function clutchServiceRisk(question: string) {
   const q = clean(question);
+  // Only an unambiguous request for the printed page may use the index.
+  // A request for removal steps or a report of work in progress stays gated.
+  if (/^(?:请问)?离合器的?分离机构的?拆卸(?:说明|章节)?在(?:维修)?(?:手册|说明书)的?(?:哪一?|第几)页$/.test(q)) return false;
   return /拆|分开|换(?:下|个|一下|上|主|副)?(?:离合|摩擦|压盘|分离轴承)|卸|自己修|断腰/.test(q) &&
-    /离合器?(?:总成|压盘|片)|(?:拆|卸)(?:下|掉)?压盘|摩擦片|分离轴承|拆(?:下|掉)?(?:主|副)?离合器|拖拉机断腰/.test(q) &&
+    /离合器?(?:总成|压盘|片|.{0,10}(?:拆|卸|分离下来|换掉))|(?:拆|卸)(?:下|掉)?压盘|摩擦片|分离轴承|拆(?:下|掉)?(?:主|副)?离合器|拖拉机断腰/.test(q) &&
     !/不(?:要|用|需|必)拆.*(?:查询|怎么查|哪个型号)/.test(q);
 }

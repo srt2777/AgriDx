@@ -41,7 +41,7 @@ function copyPrefix(group: PointColumns, prior: PointColumns, count: number) {
 /** Read the same JSON served by the API and the static preview. Only expose
  * the new snapshot once its last block, all identities and counts agree. */
 export async function readPointStream(response: Response, expected: GraphRevision, signal: AbortSignal,
-  previous?: PointIndex): Promise<PointIndex> {
+  previous?: PointIndex, progress?: (rows: number) => void): Promise<PointIndex> {
   signal.throwIfAborted();
   if (!response.body) throw new Error('Empty knowledge graph');
   const check = checkPointBlocks(expected);
@@ -53,6 +53,7 @@ export async function readPointStream(response: Response, expected: GraphRevisio
   let prior: PointColumns | undefined;
   let legacy: string[] | undefined;
   let complete = false;
+  let rowsRead = 0, reported = 0;
   let lastYield = performance.now();
   for await (const line of graphLines(response.body, signal)) {
     signal.throwIfAborted();
@@ -100,6 +101,12 @@ export async function readPointStream(response: Response, expected: GraphRevisio
         } else identical = false;
       }
       check.add({ collection: group.collection, label: group.label, entries: rows });
+      rowsRead += rows.length;
+      if (progress && (!reported || rowsRead - reported >= 16_384) &&
+          rowsRead < expected.archivedEntries + expected.learningEntries) {
+        progress(rowsRead);
+        reported = rowsRead;
+      }
       if (identical) prefix += rows.length;
       else {
         if (prefix && prior) copyPrefix(group, prior, prefix);
@@ -118,5 +125,6 @@ export async function readPointStream(response: Response, expected: GraphRevisio
   if (legacy) return indexPoints(checkedPoints(JSON.parse(legacy.join('\n')), expected), previous);
   if (!complete || !points || group) throw new Error('Incomplete knowledge graph');
   check.finish(points);
+  progress?.(rowsRead);
   return points;
 }

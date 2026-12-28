@@ -5,17 +5,21 @@ import { HALL_EXAMPLE_DEVICES, HALL_ZONES } from '../src/features/campus-equipme
 import { isWalkable, WORLD_ZONES } from '../src/pages/ExhibitionPage/world-navigation';
 import { filterCommands } from '../src/lib/command-routes';
 
-test('合并保留八个原有结构示意、十二条记录和四类装备，不把记录数冒充模型数', () => {
-  assert.deepEqual(CAMPUS_EXHIBITS.map(item => item.id), ['a1','a2','b2','b3','c3','c1','d1','d3']);
+test('十二条展品记录分属四类装备，各有唯一展台和匹配的行走或作业结构', () => {
+  assert.deepEqual(CAMPUS_EXHIBITS.map(item => item.id).sort(), HALL_EXAMPLE_DEVICES.map(item => item.id).sort());
+  assert.equal(new Set(CAMPUS_EXHIBITS.map(item => item.id)).size, 12);
   assert.equal(HALL_EXAMPLE_DEVICES.length, 12);
   assert.equal(HALL_ZONES.length, 4);
   for (const device of HALL_EXAMPLE_DEVICES) {
     const schematic = exhibitForDevice(device.id);
     assert.ok(schematic);
+    assert.equal(schematic.id, device.id);
     assert.equal(HALL_EXAMPLE_DEVICES.find(row => row.id === schematic.id)?.zone, device.zone);
   }
   assert.equal(exhibitForDevice('unknown'), null);
-  assert.notEqual(exhibitForDevice('a3')?.id, 'a3');
+  for (const [id, kind] of Object.entries({ a3: 'rig', b1: 'seeder', c1: 'combine', c2: 'harvester', d2: 'guidance' })) {
+    assert.equal(exhibitForDevice(id)?.kind, kind);
+  }
 });
 
 test('装备落在大厅地面内、避开原展台与中心道路，漫游不会穿过展品', () => {
@@ -25,6 +29,9 @@ test('装备落在大厅地面内、避开原展台与中心道路，漫游不�
     assert.ok(Math.abs(z) >= 8.5);
     for (const zone of WORLD_ZONES) assert.ok(Math.hypot(x-zone.x,z-zone.z) > 4.5);
     assert.equal(isWalkable(x,z), false);
+    for (const other of CAMPUS_EXHIBITS) if (item.id !== other.id) {
+      assert.ok(Math.hypot(x - other.position[0], z - other.position[2]) > 3.1);
+    }
   }
   assert.equal(isWalkable(0,0), true);
 });
@@ -36,7 +43,7 @@ test('设备镜头在同一园区定位，手机视角更远；非法记录不�
   assert.ok(mobile.position[1] > desktop.position[1]);
   assert.ok(Math.hypot(...mobile.position.map((v,i) => v-mobile.look[i])) > Math.hypot(...desktop.position.map((v,i) => v-desktop.look[i])));
   assert.equal(equipmentCamera('invalid', false), null);
-  assert.deepEqual(equipmentCamera('a3',false), equipmentCamera('a1',false));
+  assert.notDeepEqual(equipmentCamera('a3',false), equipmentCamera('a1',false));
 });
 
 test('快速导航不再产生独立展厅入口，旧搜索词仍能找到大厅', () => {

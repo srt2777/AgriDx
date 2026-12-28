@@ -8,7 +8,7 @@ import { announceGraphRevision, fetchPreviewRevision, previewManifest, readDispl
 import { isGraphRevision, isNewerView, sameRevision, type GraphRevision } from '@shared/knowledge-view';
 import { useUiCopy } from '@/ui/useUiCopy';
 import { rankedGroups } from './cloud-space';
-import { findPoints, type PointColumns, type PointIndex } from '@/features/knowledge/point-index';
+import { pointPage, scanPoints, resolvePoint, type PointColumns, type PointHits, type PointIndex } from '@/features/knowledge/point-index';
 import { LibraryCard } from './KnowledgeLibraryBrowser';
 import { createKnowledgePointCloud, type CloudPose } from './knowledge-point-cloud';
 import { ArrowUpRight, Focus, Hand, Maximize2, Minimize2, Minus, Pause, Play, Plus, RotateCcw, ScanLine, Search, VideoOff, X } from 'lucide-react';
@@ -18,10 +18,39 @@ import './knowledge-graph-3d.css';
 
 const groupKey = (group: PointColumns) => group.collection + '/' + group.label;
 const PAGE_SIZE = 10;
+
+// Search in short slices. Preserve the next animation / hand input frame
+// even for a query that matches nothing across the whole archive.
+function usePointSearch(groups: PointColumns[] | undefined, needle: string, page: number) {
+  const query = useMemo(() => ({ groups, needle, stamp: Symbol() }), [groups, needle]);
+  const [completed, setCompleted] = useState<{ stamp: symbol; hits: PointHits }>();
+  useEffect(() => {
+    if (!query.groups || !query.needle) return;
+    const cursor = scanPoints(query.groups, query.needle);
+    function advance() {
+      const until = performance.now() + 5;
+      do {
+        const step = cursor.next();
+        if (step.done) {
+          setCompleted({ stamp: query.stamp, hits: step.value });
+          return;
+        }
+      } while (performance.now() < until);
+      timer = window.setTimeout(advance, 0);
+    }
+    let timer = window.setTimeout(advance, 80);
+    return () => window.clearTimeout(timer);
+  }, [query]);
+  if (!groups || completed?.stamp !== query.stamp) return;
+  const last = Math.max(0, Math.ceil(completed.hits.total / PAGE_SIZE) - 1);
+  const active = Math.min(last, page);
+  return { ...pointPage(groups, completed.hits, active, PAGE_SIZE), active };
+}
 const REVISION_INTERVAL = 15_000;
 function usePoints() {
   const [data, setData] = useState<PointIndex>();
   const [failed, setFailed] = useState(false);
+  const [reading, setReading] = useState<{ rows: number; total: number }>();
   const [attempt, setAttempt] = useState(0);
   const displayed = useRef<{ revision: GraphRevision; points: PointIndex } | undefined>(undefined);
   useEffect(() => {
@@ -39,6 +68,9 @@ function usePoints() {
         const bundled = previewManifest();
         let next: PointIndex;
         let target: GraphRevision;
+        const progress = previous ? undefined : (rows: number) => {
+          if (active && !signal.aborted) setReading({ rows, total: target.archivedEntries + target.learningEntries });
+        };
         if (bundled) {
           // The initial pointer travels with the application. Later probes only read
           // the tiny manifest. Never replace active data with an older CDN copy.
@@ -50,7 +82,7 @@ function usePoints() {
           }
           const manifest = isNewerView(bundled, candidate) ? candidate : bundled;
           target = manifest;
-          next = await readDisplayPoints(manifest, signal, previous?.points);
+          next = await readDisplayPoints(manifest, signal, previous?.points, progress);
         } else {
           const version = await requestJson('/api/knowledge/graph-version', { signal, cache: 'no-store' });
           if (!isGraphRevision(version)) throw new Error('Invalid knowledge revision');
@@ -60,7 +92,7 @@ function usePoints() {
           }
           target = version;
           const response = await requestResponse('/api/knowledge/graph-points', { signal, cache: 'no-cache' });
-          next = await readPointStream(response, target, signal, previous?.points);
+          next = await readPointStream(response, target, signal, previous?.points, progress);
         }
         if (!active || signal.aborted) return;
         displayed.current = { revision: target, points: next };
@@ -86,7 +118,11 @@ function usePoints() {
       window.removeEventListener('online', refresh);
     };
   }, [attempt]);
-  return { data, failed, retry: () => setAttempt(value => value + 1) };
+  return { data, failed, reading, retry: () => {
+    setReading(undefined);
+    setFailed(false);
+    setAttempt(value => value + 1);
+  } };
 }
 
 function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: PointIndex }) {
@@ -94,7 +130,7 @@ function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: Poi
   const query = new URLSearchParams({ entry: id });
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
   const sameSource = catalog?.kbVersion === graph.kbVersion && catalog?.snapshotSha256 === graph.snapshotSha256;
-  const entry = sameSource ? catalog?.library?.entries[0] : undefined;
+  const entry = sameSource ? catalog?.library?.entries.find(item => item.entryId === id) : undefined;
   return <section className="point-cloud-detail" aria-label={t('所选知识条目', 'Selected knowledge entry')}>
     {loading && <p role="status">{t('正在读取知识条目…', 'Loading knowledge entry…')}</p>}
     {failed && <p role="alert">{t('知识条目加载失败。', 'Could not load the knowledge entry.')} <button type="button" className="catalog-action" onClick={retry}>{t('重试', 'Retry')}</button></p>}
@@ -107,7 +143,7 @@ function PointDetail({ id, lang, graph }: { id: string; lang: string; graph: Poi
 
 export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   const { t } = useUiCopy(lang);
-  const { data, failed, retry } = usePoints();
+  const { data, failed, reading, retry } = usePoints();
   const [params, setParams] = useSearchParams();
   const collection = params.get('pointsCollection') ?? params.get('graphCollection');
   const filter = collection === 'archive' || collection === 'learning' ? collection : 'all';
@@ -138,12 +174,14 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   const select = (id: string) => {
     setParams(previous => {
       const next = new URLSearchParams(previous);
-      next.set('point', id);
+      if (id) next.set('point', id); else next.delete('point');
       return next;
     }, { replace: true, preventScrollReset: true });
-    setExpanded(false);
-    requestAnimationFrame(() => detail.current?.scrollIntoView({ block: 'nearest' }));
   };
+  function openCard() {
+    setExpanded(false);
+    requestAnimationFrame(() => detail.current?.scrollIntoView({ block: 'start' }));
+  }
   const groupId = params.get('pointGroup');
   const choices = useMemo(() => rankedGroups(data?.groups.filter(g => filter === 'all' || g.collection === filter) ?? []), [data, filter]);
   const focused = choices.find(group => groupKey(group) === groupId);
@@ -163,7 +201,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     }, { replace: true, preventScrollReset: true });
   }
   const needle = search.trim();
-  const matches = useMemo(() => findPoints(groups, needle, page, PAGE_SIZE), [groups, needle, page]);
+  const matches = usePointSearch(groups, needle, page);
 
   const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   // Recheck pending application updates when the graph unmounts, even if
@@ -175,7 +213,8 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
   const cloud = useRef<ReturnType<typeof createKnowledgePointCloud> | undefined>(undefined);
   const motion = useRef(playing);
   const pose = useRef<CloudPose | undefined>(undefined);
-  const selection = useRef(pointId);
+  const selected = useMemo(() => pointId && groups ? resolvePoint(groups, pointId) : undefined, [groups, pointId]);
+  const selection = useRef(selected);
   const { active, manual, status, hits, cursor, scale, video, outline, marker, sync, ...controls } =
     useCloudControls(canvas, cloud, select, renderMode);
   const syncControls = useEffectEvent(sync);
@@ -204,9 +243,11 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     cloud.current?.wake();
   }, [playing]);
   useEffect(() => {
-    selection.current = pointId;
-    cloud.current?.highlight(pointId);
-  }, [pointId]);
+    const changed = selected && selection.current?.id !== selected.id;
+    selection.current = selected;
+    cloud.current?.highlight(selected?.index ?? -1);
+    if (changed) cloud.current?.locate();
+  }, [selected]);
   useEffect(() => {
     const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
     const onChange = () => { if (preference.matches) setPlaying(false); };
@@ -229,9 +270,10 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       const sameFrame = framing.current === frameKey;
       if (pose.current && sameFrame) renderer.restore(pose.current);
       framing.current = frameKey;
-      renderer.highlight(selection.current);
+      renderer.highlight(selection.current?.index ?? -1);
       cloud.current = renderer;
       syncControls(sameFrame);
+      if (!sameFrame && selection.current) renderer.locate();
       setGraphicsFailed(false);
     } catch {
       cloud.current = undefined;
@@ -274,16 +316,26 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       </div>}
     </header>
     {failed && <p role="alert">{data ? t('暂时无法刷新，当前显示最近一次读取的图谱。', 'Refresh failed. Showing the last loaded graph.') : t('知识点云加载失败。', 'The point cloud failed to load.')} <button type="button" className="catalog-action" onClick={retry}>{t('重试', 'Retry')}</button></p>}
-    {!data && !failed && <p role="status">{t('正在读取知识索引…', 'Loading the knowledge index…')}</p>}
+    {!data && !failed && <div className="point-cloud-stage cloud-loading">
+      <div className="cloud-loading-meter">
+        <i aria-hidden="true" />
+        <span role="status">{reading && reading.rows === reading.total
+          ? t('正在核对目录和索引…', 'Verifying catalog and index…')
+          : t('正在读取知识索引…', 'Loading the knowledge index…')}</span>
+        <progress aria-label={t('已读取知识点', 'Points read')} max={reading?.total || 1} value={reading?.rows} />
+        {reading && <small>{reading.rows.toLocaleString()} / {reading.total.toLocaleString()}</small>}
+      </div>
+    </div>}
     {data && <>
     <div ref={panel} className="cloud-panel" onBlur={event => {
       if (expanded && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setExpanded(false);
     }}>
       <div className="cloud-field">
-        <div className="point-cloud-stage" {...controls.pointerHandlers} data-renderer={renderMode} data-aiming={active || manual || undefined}>
+        <div className="point-cloud-stage" data-playing={playing} {...controls.pointerHandlers} data-renderer={renderMode} data-aiming={active || manual || undefined}>
           <canvas key={renderMode} ref={canvas} role="img" tabIndex={graphicsFailed ? -1 : 0}
             aria-label={t('知识粒子点云，可拖动旋转或点击条目', 'Knowledge particle cloud. Drag to rotate or select a point.')}
             aria-describedby="cloud-point-instructions" {...controls.handlers} />
+          {!graphicsFailed && <div className="cloud-painting" aria-hidden="true">{t('正在绘制点云…', 'Drawing the point cloud…')}</div>}
           {graphicsFailed && <p role="status">{t('设备暂时无法绘制点云，仍可通过下方搜索浏览全部条目。', 'The graphics device could not draw the cloud. Search below to browse all entries.')}</p>}
           <div className="cloud-reticle" ref={cursor} aria-hidden="true" hidden><i /><b /><span className="cloud-vector" /></div>
           <output className="cloud-magnification" ref={scale} aria-live="off" hidden />
@@ -298,6 +350,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
               style={{ left: hit.labelX * 100 + '%', top: hit.labelY * 100 + '%' }} aria-hidden="true">{i + 1}</span>
           </Fragment>)}
           <div className="cloud-landmarks" ref={landmarks}>
+            <i className="cloud-pin" hidden aria-hidden="true" />
             {labeled.map(group => <button hidden type="button" key={groupKey(group)}
               data-group={choices.indexOf(group)}
               onClick={event => { if (controls.activateGroup(event)) focusGroup(groupKey(group)); }}>
@@ -348,6 +401,15 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
           </div>
         </div>
       </div>
+      {selected && <div className="cloud-selected" data-collection={selected.collection}>
+        <button type="button" disabled={active || manual || graphicsFailed} onClick={() => cloud.current?.locate()}
+          aria-label={t('定位到所选知识点', 'Center selected point')} title={t('定位到所选知识点', 'Center selected point')}><Focus aria-hidden="true" /></button>
+        <button type="button" className="cloud-selected-card" onClick={openCard}>
+          <span aria-live="polite"><strong>{selected.title}</strong><small>{selected.label} · {selected.id}</small></span>
+          <b>{t('查看原文', 'Read entry')}</b><ArrowUpRight aria-hidden="true" />
+        </button>
+        <button type="button" onClick={() => select('')} aria-label={t('清除所选知识点', 'Clear selection')}><X aria-hidden="true" /></button>
+      </div>}
       <div className="cloud-operation" data-camera={status}>
         <div className="cloud-camera-view" data-tracked={tracked || undefined} hidden={!active}>
           <video ref={video} muted playsInline onLoadedMetadata={event => {
@@ -403,12 +465,16 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
         <input id="point-cloud-query" value={search} maxLength={100} type="search"
           placeholder={t('搜索知识点、条目编号、品牌或主题', 'Search by title, ID, brand or topic')} onChange={event => { setSearch(event.target.value); setPage(0); }} />
       </label>
-      {needle && <><p role="status">{t(`找到 ${matches.total.toLocaleString()} 条`, `${matches.total.toLocaleString()} entries found`)}</p>
-        <ul>{matches.rows.map(({ id, title, label }) => <li key={id}><button type="button" aria-pressed={pointId === id} onClick={() => select(id)}><span>{title}</span><small>{id} · {label}</small></button></li>)}</ul>
+      {needle && !matches && <p role="status">{t('正在查找知识点…', 'Searching points…')}</p>}
+      {needle && matches && <><p role="status">{t(`找到 ${matches.total.toLocaleString()} 条`, `${matches.total.toLocaleString()} entries found`)}</p>
+        <ul>{matches.rows.map(({ id, title, label }) => <li key={id}><button type="button" aria-pressed={pointId === id} onClick={() => {
+          if (pointId === id) cloud.current?.locate(); else select(id);
+          panel.current?.scrollIntoView({ block: 'nearest' });
+        }}><span>{title}</span><small>{id} · {label}</small></button></li>)}</ul>
         {matches.total > PAGE_SIZE && <nav className="library-pagination" aria-label={t('知识点搜索分页', 'Point search pages')}>
-          <button type="button" className="catalog-action" disabled={!page} onClick={() => setPage(value => value - 1)}>{t('上一页', 'Previous')}</button>
-          <span>{page + 1} / {Math.ceil(matches.total / PAGE_SIZE)}</span>
-          <button type="button" className="catalog-action" disabled={(page + 1) * PAGE_SIZE >= matches.total} onClick={() => setPage(value => value + 1)}>{t('下一页', 'Next')}</button>
+          <button type="button" className="catalog-action" disabled={!matches.active} onClick={() => setPage(matches.active - 1)}>{t('上一页', 'Previous')}</button>
+          <span>{matches.active + 1} / {Math.ceil(matches.total / PAGE_SIZE)}</span>
+          <button type="button" className="catalog-action" disabled={(matches.active + 1) * PAGE_SIZE >= matches.total} onClick={() => setPage(matches.active + 1)}>{t('下一页', 'Next')}</button>
         </nav>}
       </>}
     </div>

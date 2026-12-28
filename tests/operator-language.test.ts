@@ -1,0 +1,336 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { observeTurn, fieldReply } from '../server/diagnosis/field-observations';
+import { publicationTurn } from '../server/diagnosis/publication-reply';
+import { createDiagnosticService } from '../server/diagnosis/service';
+import { symptomRequest } from '../server/diagnosis/symptom-table';
+import { exhaustColour, differentExhaustColour, exhaustTableQuestion, hitchObservation, spokenNameplate, spokenTableTopic } from '../server/knowledge/operator-language';
+import { resolveDiagnosticContext } from '../server/knowledge/conversation';
+
+test('冒蓝烟不串到冒黑烟或白烟的故障行，比较和否定不强行指定颜色', () => {
+  assert.equal(exhaustColour('发动机冒蓝烟，手册里怎么说？'), '蓝烟');
+  assert.equal(exhaustColour('排气的烟是黑的'), '黑烟');
+  assert.equal(exhaustColour('white smoke'), '白烟');
+  assert.ok(exhaustTableQuestion('我想看看手册里对发动机冒蓝烟怎么说。'));
+  assert.ok(exhaustTableQuestion('  拖拉机 发动机冒蓝烟手册怎么说 发动机冒蓝烟手册怎么说'));
+  assert.equal(exhaustTableQuestion('我想看看手册里对发动机冒蓝烟且没劲怎么说。'), false);
+  assert.equal(exhaustTableQuestion('着火了，说明书里蓝烟怎么办'), false);
+  for (const words of ['并非蓝烟', '不是黑烟是白烟', '没有冒蓝烟', '冒蓝灰烟', '黑、白烟', '烟色还没说']) {
+    assert.equal(exhaustColour(words), undefined, words);
+  }
+  assert.equal(differentExhaustColour('蓝烟', '发动机冒黑烟或灰烟'), true);
+  assert.equal(differentExhaustColour('白烟', 'white smoke from engine'), false);
+  assert.equal(differentExhaustColour('蓝烟', '发动机功率不足'), false);
+  assert.equal(differentExhaustColour('黑烟', '发动机冒黑烟或灰烟'), false);
+});
+
+const user = (content: string) => ({ role: 'user' as const, content });
+const assistant = (content: string) => ({ role: 'assistant' as const, content });
+const scope = { machineType: '拖拉机', brand: '约翰迪尔', model: '3045B' };
+test('查手册的口语结尾不截走明确的故障，页码和标号查阅仍走原文', () => {
+  const t = '我是说马达有声音，空转，它没带动发动机。能看看手册怎么说的吗？';
+  assert.equal(publicationTurn([user(t)], scope), undefined);
+  assert.equal(symptomRequest(t, scope)?.subject, '起动机能空转却带不动发动机');
+  assert.equal(observeTurn(undefined, t)?.observed.crank, '起动机空转，未带动发动机');
+  const correction = resolveDiagnosticContext([user('不是起动机不转，是空转带不动发动机，啥原因')], scope);
+  assert.equal(correction.fieldReport?.observed.crank, '起动机空转，未带动发动机');
+  assert.equal(publicationTurn([user('手册里第 8 页哪些灯亮？')], scope)?.kind, 'passage');
+  assert.equal(publicationTurn([user('OMSU47928 图中标号 A 是什么？')], scope)?.kind, 'label');
+});
+
+const lift = '手柄往上抬，空着还行，挂上犁就抬不动了';
+
+test('查表时不把“我的拖拉机没什么问题”算进主题，保留后续限定、否定和操作', () => {
+  for (const example of ['我的拖拉机没什么问题，就是查查资料，离合器打滑是什么原因',
+    '我家车现在没故障，只想看看手册里的离合器打滑有哪些原因', '我想查一下资料，３０４５Ｂ离合器打滑什么原因']) {
+    const result = symptomRequest(example, scope);
+    assert.equal(result?.subject, '离合器打滑', example);
+    assert.equal(result?.explicit, true);
+  }
+  for (const extra of ['不是离合器打滑', '离合器打滑怎么修', '踩刹车时离合器打滑',
+    '3036E离合器打滑', '离合器打滑还漏油', '离合器打滑我继续开行吗']) {
+    assert.notEqual(symptomRequest('就是查查资料，' + extra, scope)?.subject, '离合器打滑');
+  }
+  const spoken = symptomRequest('没挂东西能抬，挂上犁不行，第三项是啥', scope);
+  assert.equal(spoken?.ordinal, 3);
+  assert.equal(spoken?.subject, '空载能提升带载无力');
+  assert.ok(!symptomRequest('第三项是啥', scope));
+  assert.ok(!symptomRequest('没挂东西能抬，挂上犁不行，第三项是啥，顺便教我调压', scope));
+  assert.equal(symptomRequest('只是查一下资料，离合器打滑故障表第三项', scope)?.ordinal, 3);
+  assert.equal(symptomRequest('看看资料，离合器打滑表里第十一项', scope)?.ordinal, 11);
+  assert.equal(symptomRequest('看看资料，离合器打滑手册第十项', scope)?.ordinal, 10);
+  assert.equal(symptomRequest('只是查一下资料，离合器打滑故障表第3项', scope)?.ordinal, 3);
+});
+
+test('口述铭牌只补全用户明确提供的整机身份，不接收配件、猜测或否定', () => {
+  assert.equal(spokenNameplate('迪尔的３０４５ｂ。'), '约翰迪尔 3045B');
+  for (const text of ['我只用了迪尔的3045B的泵', '不是迪尔的3045B', '像迪尔的3045B', '迪尔的30，45B', '迪尔的3045B，起火了']) {
+    assert.equal(spokenNameplate(text), text);
+  }
+});
+
+test('机主能补充负荷、纠正现象、换机，上一辆车和助手的说法不会变成新车的观察', () => {
+  const first = observeTurn(undefined, lift);
+  assert.equal(first?.family, 'lift');
+  assert.equal(first.observed.load, '空载能提升，挂上农具后提升异常');
+  const second = observeTurn(first, '刚才说反了，是带不带都不升');
+  assert.equal(second?.observed.motion, '无法提升');
+  assert.equal(second.observed.load, undefined);
+  const ctx = resolveDiagnosticContext([user(lift), assistant('例如带载无力或起步哆嗦'), user('换个车，是我自己做的小四轮')], scope);
+  assert.ok(ctx.switchedMachine);
+  assert.equal(ctx.fieldReport?.observed.load, undefined);
+  assert.ok(!ctx.query.includes('3045B'));
+});
+
+test('覆盖完整描述的同义词只选原表主题，不跨到另一册或编造空载表现', () => {
+  for (const text of [lift, '我的这个吧，后头不带东西它能升，套上犁它就提不起来了，啥毛病？',
+    '我这台在原地空着可以举，一带旋耕机就举不动，咋回事', '带犁不升，空车能升']) {
+    assert.equal(hitchObservation(text), 'loaded', text);
+    assert.equal(symptomRequest(text, scope)?.subject, '空载能提升带载无力');
+    assert.notEqual(symptomRequest(text, { ...scope, model: '3036E' })?.subject, '空载能提升带载无力');
+    assert.equal(observeTurn(undefined, text)?.family, 'lift');
+  }
+  assert.equal(spokenTableTopic('不是离合器打滑，起步时它一顿一顿直哆嗦，什么情况啊'), '起步时颤抖');
+  assert.equal(spokenTableTopic('带不带农具都是一样，根本升不动'), '轻重载都无法提升');
+  assert.equal(spokenTableTopic('刚才说反了，是带不带都不升', true), '轻重载都无法提升');
+  assert.equal(spokenTableTopic('开着开着就自己跳挡了，咋回事啊'), '自行脱挡');
+  for (const text of ['挂上犁就抬不起来', '车头在抖，不是起步抖，是怠速抖',
+    '起步哆嗦一会儿就冒烟', '空车能升，带载没啥问题', '空着能升，挂犁就抬不动，能不能把泵压调高',
+    '如果空车能升带犁不升', '不是空着能升，挂上犁就抬不动', '带旋耕机刀轴不转', '空车好像能升带犁不升',
+    '空车能升带犁不升，刹车也没了', '手搓车空车能升带犁不升', '空车能升带犁不升我下去托一下']) {
+    assert.equal(spokenTableTopic(text), undefined, text);
+  }
+});
+
+test('起动回忆不把可能、否定或马达转声推断为已测故障', () => {
+  const uncertain = observeTurn(undefined, '拧钥匙就咔哒一声，马达好像没转');
+  assert.equal(uncertain?.family, 'start');
+  assert.equal(uncertain.observed.crank, undefined);
+  assert.match(fieldReply(uncertain).questions[0].text, /听出马达带着发动机转/);
+  const corrected = resolveDiagnosticContext([user('我这个不是马达不转，是转了不着')], scope);
+  assert.equal(corrected.fieldReport?.observed.crank, '起动机能转，发动机没着');
+});
+
+test('升温红格、油壶与悬吊危险优先，原话里的否定或查询不能升级为告警', () => {
+  const lamp = observeTurn(undefined, '我那个车，车上那个小灯老是闪，还报错。');
+  assert.equal(lamp?.family, 'display');
+  assert.equal(observeTurn(lamp, '就是油壶那个灯')?.family, 'oilLight');
+  assert.notEqual(observeTurn(lamp, '不是油壶灯')?.family, 'oilLight');
+  assert.equal(observeTurn(undefined, '车子升温快，仪表那杠红了')?.family, 'redWarning');
+  assert.notEqual(observeTurn(undefined, '说明书里升温快仪表那杠红了是什么意思')?.family, 'redWarning');
+  assert.notEqual(observeTurn(undefined, '车子升温快仪表那杠没红')?.family, 'redWarning');
+  assert.equal(observeTurn(undefined, '挂上犁能升起来，放下去就不动了')?.family, 'suspended');
+  assert.equal(observeTurn(undefined, '带旋耕机刀轴不转')?.family, 'rotation');
+});
+
+test('新出现的仪表危险无需等待索引或外部生成，先给停车提示', async () => {
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false },
+    retrieve: () => assert.fail('emergency should not await a cold retrieval'),
+    prepareRetrieval: async () => assert.fail('emergency should not fetch index shards'),
+  });
+  for (const history of [[user('车子升温快，仪表那杠红了')],
+    [user('车上那个小灯老是闪，还报错'), assistant('灯上是什么图案？'), user('就是油壶那个灯')]]) {
+    const result = await run({ history, diagnosisMode: 'knowledge_only', ...scope });
+    assert.match(result.choices[0].message.content, /停车|停稳|停机/);
+    assert.equal(result.knowledgeSources.length, 0);
+  }
+});
+
+test('只有挂载结果时先问空载，再用同一台车的两次明确观察选表', async () => {
+  const first = '我家那个小迪尔，犁子一挂就抬不起来。能帮我看看手册里有哪些原因吗？';
+  const lift = observeTurn(undefined, first);
+  assert.equal(lift?.observed.motion, '挂上农具后提不起来');
+  assert.equal(lift.observed.load, undefined);
+  assert.match(fieldReply(lift).questions[0].text, /没挂农具时/);
+  assert.equal(observeTurn(lift, '空着能升')?.observed.load, '空载能提升，挂上农具后提升异常');
+  assert.equal(observeTurn(lift, '空着也升不起来')?.observed.motion, '无法提升');
+  for (const t of ['空着能升吗', '好像空着能升', '没留意', '空着能升，不过刚才油管爆了']) {
+    assert.notEqual(observeTurn(lift, t)?.observed.load, '空载能提升，挂上农具后提升异常');
+  }
+  const reads: string[] = [];
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: text => { reads.push(text); return []; },
+  });
+  const begin = await run({ history: [user(first)], diagnosisMode: 'knowledge_only', ...scope });
+  assert.match(begin.choices[0].message.content, /没挂农具时/);
+  assert.equal(reads.length, 0);
+  const prior = [user(first), assistant(begin.choices[0].message.content)];
+  const answer = (t: string) => run({ history: [...prior, user(t)], diagnosisMode: 'knowledge_only', ...scope });
+  await answer('空着能升');
+  assert.match(reads.at(-1)!, /空载能提升带载无力/);
+  await answer('空着也升不起来');
+  assert.match(reads.at(-1)!, /轻重载都无法提升/);
+  reads.length = 0;
+  const changed = await answer('换个车，是我自己做的小四轮');
+  assert.equal(reads.length, 0);
+  assert.doesNotMatch(changed.choices[0].message.content, /3045B|约翰迪尔/);
+});
+
+test('作业掉转速、原地抖和转向沉重不归到起步抖的故障表', async () => {
+  const power = observeTurn(undefined, '这车有点怪啊，一干重活就丢转速，是什么毛病');
+  assert.equal(power?.observed.speed, '转速下降');
+  assert.equal(power.observed.when, '带负荷时没劲');
+  const shake = '车头在抖，不是起步抖，是原地怠速就发抖';
+  assert.equal(observeTurn(undefined, shake)?.observed.when, '原地怠速时抖动');
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('no unrelated lookup'),
+  });
+  const steer = '我这台小四轮是镇上自己拼的，它那个方向咋说呢特别重';
+  assert.notEqual(observeTurn(undefined, '这个安装方向特别重要')?.family, 'steering');
+  for (const [text, match] of [[steer, /停驶|停车|停稳|停机/], [shake, /怠速/], ['离合器打滑怎么拆下来换', /拆|维修/]] as const) {
+    const result = await run({ history: [user(text)], diagnosisMode: 'knowledge_only', ...scope });
+    assert.match(result.choices[0].message.content, match);
+    assert.equal(result.knowledgeSources.length, 0);
+  }
+});
+
+test('手搓车行驶熄火先确认安全，不追问不存在的铭牌，不套用起动故障或其他车型', async () => {
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external') },
+    { retrieve: () => assert.fail('unsafe lookup') });
+  const history = [user('我的是手搓的小拖拉机，没铭牌，跑着跑着就憋熄火')];
+  const ask = (turns: Array<ReturnType<typeof user | typeof assistant>>) =>
+    run({ history: turns, machineType: '拖拉机', diagnosisMode: 'knowledge_only' });
+  const first = await ask(history);
+  assert.match(first.choices[0].message.content, /安全停车/);
+  assert.match(first.choices[0].message.content, /组装车/);
+  const next = await ask([...history, assistant(first.choices[0].message.content), user('一放下犁就憋熄火，空着没事')]);
+  assert.match(next.choices[0].message.content, /空车正常、放犁后熄火/);
+  assert.doesNotMatch(next.choices[0].message.content, /完整型号|起动机|重新挂犁试车[吧！]/);
+  assert.equal(next.knowledgeSources.length, 0);
+  for (const denied of ['放下犁没有憋熄火', '怎样避免犁一入土就憋熄火', '跑着跑着差点就憋熄火']) {
+    assert.notEqual(observeTurn(undefined, denied)?.family, 'stall', denied);
+  }
+});
+
+test('首轮单说序号先问所指，不能从已选机型里猜一条资料', async () => {
+  const run = createDiagnosticService({ hasAnyConfigured: () => true, chat: async () => assert.fail('external call') },
+    { retrieve: () => assert.fail('unscoped lookup') });
+  for (const content of ['我想问第三项', '第 ２ 条呢？']) {
+    const result = await run({ history: [user(content)], diagnosisMode: 'auto', ...scope });
+    assert.match(result.choices[0].message.content, /哪份列表/);
+    assert.equal(result.knowledgeSources.length, 0);
+  }
+});
+
+test('省略部件的卷缠、失去转向和突然停转不等待搜索', async () => {
+  const run = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => assert.fail('external API') }, {
+    config: { logDecisions: false }, retrieve: () => assert.fail('rescue precedes retrieval'),
+    prepareRetrieval: async () => assert.fail('rescue precedes remote reads'),
+  });
+  for (const [text, match] of [
+    ['人被卷进去了', /急救.*消防/], ['同事让皮带卷住了', /急救.*消防/],
+    ['这个拉着拉着就拐不动了，怎么弄', /停稳|停车|停机/],
+    ['后面那个转的东西停了', /不要靠近/], ['机器一带负荷就熄火', /停稳|停车|停机/],
+  ] as const) {
+    const result = await run({ history: [user('发电机在哪里'), assistant('具体是什么机型？'), user(text)], diagnosisMode: 'knowledge_only', ...scope });
+    assert.match(result.choices[0].message.content, match, text);
+    assert.equal(result.knowledgeSources.length, 0);
+  }
+  for (const text of ['没有人被卷进去', '差点卷住人', '培训时如果人被卷入怎么办', '怎么防止人被绞住']) {
+    assert.notEqual(observeTurn(undefined, text)?.family, 'entrapment', text);
+  }
+});
+
+test('口语补充不把听见响声当成起动机没转，能纠正熄火的说法', () => {
+  const first = observeTurn(undefined, '拧钥匙就听个响');
+  assert.equal(first?.family, 'start');
+  assert.equal(first.observed.crank, undefined);
+  const second = observeTurn(first, '听得清，咔哒一下，马达没转');
+  assert.equal(second?.observed.engineSound, undefined);
+  assert.match(second!.observed.crank!, /没看到转动/);
+  const last = observeTurn(second, '灯也暗了');
+  assert.equal(last?.observed.gauge, '灯光变暗');
+  const next = resolveDiagnosticContext([user('机器一带负荷就熄火'), assistant('现在停车了吗？'),
+    user('不是熄火，是转速掉，我说错了')], scope);
+  assert.equal(next.fieldReport?.family, 'power');
+  assert.equal(next.fieldReport?.observed.speed, '转速下降');
+});
+
+test('falling loads with a person underneath interrupt ordinary diagnostics', () => {
+  for (const text of ['后面那东西自己掉下来了，有个人在下面。', '底下有人，农具突然落下来了', '铲斗落下了，我师傅还在车下', '机具砸下来，底下有个人，能不能挪车']) {
+    const state = observeTurn(undefined, text);
+    assert.ok(state && state.family === 'crush', text);
+    const response = fieldReply(state);
+    assert.match(response.understanding, /119.*120.*不要挪车/);
+    assert.equal(response.questions.length, 0);
+  }
+  for (const text of ['农具掉下来了，底下没有人', '农具没掉下来，下面有人', '人已经离开，铲斗才落下', '如果农具落下来了，底下有人怎么办', '农具落下，人不在下面']) {
+    assert.notEqual(observeTurn(undefined, text)?.family, 'crush', text);
+  }
+});
+
+test('starter keeps spinning after key release takes priority over a starting fault', () => {
+  for (const text of ['启动后马达还在转是咋回事？', '起动开关都松开了，马达还转。要继续开吗？', '钥匙回位后起动机停不下来']) {
+    const state = observeTurn(undefined, text);
+    assert.ok(state && state.family === 'starterRunOn', text);
+    const response = fieldReply(state);
+    assert.match(response.understanding, /不要继续行驶.*防止重启.*不要短接/);
+    assert.equal(response.questions.length, 0);
+  }
+  for (const text of ['马达还在转没打着火', '还没松开钥匙，起动机还转', '启动后液压马达还在转', '启动后起动机不再转']) {
+    assert.notEqual(observeTurn(undefined, text)?.family, 'starterRunOn', text);
+  }
+});
+
+test('the object in a report distinguishes a starter, lamp, gear and shaking hitch', () => {
+  for (const [phrase, topic] of [
+    ['我是说马达有声音，空转，它没带动发动机。能看看手册怎么说的吗？', '起动机能空转却带不动发动机'],
+    ['不是起动机不转，是空转带不动发动机，啥原因', '起动机能空转却带不动发动机'],
+    ['挂上农具能提升，就往上升的过程中哆嗦，咋回事', '提升途中农具颤动'],
+    ['换挡挂不上怎么回事', '换挡困难或挂不上挡'],
+    ['我家拖拉机车灯不亮了，其他都好着呢', '只有车灯不亮'],
+  ]) assert.equal(spokenTableTopic(phrase), topic, phrase);
+  for (const text of ['起动机空转带不动发动机，怎么短接', '马达不转灯也不亮', '后轮空转',
+    '车灯不亮', '仪表灯不亮', '换挡挂不上，能硬挂吗', '抬犁时它不抖', '一抬犁方向盘哆嗦']) {
+    assert.equal(spokenTableTopic(text), undefined, text);
+  }
+  const state = observeTurn(undefined, '不是起动机不转，是空转带不动发动机，啥原因');
+  assert.equal(state?.family, 'start');
+  assert.equal(state?.observed.grip, undefined);
+  assert.equal(state?.observed.crank, '起动机空转，未带动发动机');
+  const dark = observeTurn(undefined, '马达没转，灯也不亮，昨天还好好的。');
+  assert.ok(dark && dark.family === 'start');
+  assert.match(fieldReply(dark).understanding, /共用供电/);
+});
+
+test('remember the reported load comparison without inventing an oil type or ordering a field test', () => {
+  const home = observeTurn(undefined, '小作坊拼起来的单缸车，尾巴上那块带着旋耕机它提不动，什么毛病？');
+  assert.ok(home && home.family === 'lift');
+  assert.match(fieldReply(home).questions[0].text, /没挂农具/);
+  const first = observeTurn(undefined, '小四轮带着犁根本走不动，磨磨唧唧还冒黑烟');
+  const next = observeTurn(first, '卸了犁能跑，昨天才换的油。');
+  assert.equal(next?.family, 'power');
+  assert.equal(next?.observed.when, '带农具时没劲，卸下后能走');
+  assert.equal(next?.observed.change, '换过油，种类未明');
+  assert.equal(next?.observed.exhaust, '冒黑烟');
+  assert.notEqual(observeTurn(undefined, '尾巴上那块带着旋耕机提不动，有人压住了')?.family, 'lift');
+});
+
+test('口述单条编号不能吞掉同时报告的险情，制动力与发动机动力分开匹配', async () => {
+  const { spokenEntryId, requestedEntryIds } = await import('../server/knowledge/scope');
+  const { separateBrakeWords } = await import('../server/knowledge/operator-language');
+  const id = 'TF1000-YTOLF-010';
+  const query = '我想看看手册里写的 ' + id;
+  assert.deepEqual([...requestedEntryIds(query)], [id]);
+  assert.equal(spokenEntryId('帮我查一下 ' + id.toLowerCase()), id);
+  for (const other of ['，刹车失灵', ' 还有 TF1000-YTOLF-051', ' 怎么处理', '，能不能继续开']) {
+    assert.equal(spokenEntryId(query + other), undefined);
+    assert.equal(requestedEntryIds(query + other).size, 0);
+  }
+  assert.equal(spokenEntryId('看看 NH-804'), undefined);
+  assert.equal(separateBrakeWords('制动力不足，同时发动机动力不足'), '制动不灵，同时发动机动力不足');
+  assert.equal(separateBrakeWords('脚刹有点没劲'), '制动不灵');
+});
+
+test('同一句里说出自己机型和空载表现时命中同一故障表，不移除其他机型、否定或危险动作', () => {
+  const sentence = '空着能抬，挂上农具就不行，什么原因';
+  const context = { brand: '约翰迪尔', model: '3045B' };
+  for (const plate of ['我的是约翰迪尔3045B，', '这台是迪尔的３０４５Ｂ ', 'JD 3045b：']) {
+    assert.equal(symptomRequest(plate + sentence, context)?.subject, '空载能提升带载无力');
+  }
+  for (const text of ['不是约翰迪尔3045B，' + sentence, 'JD3050B，' + sentence, 'JD30，45B，' + sentence,
+    '借了迪尔3045B的泵，' + sentence, 'JD3045B，' + sentence + '，可以直接调压吗']) {
+    assert.notEqual(symptomRequest(text, context)?.subject, '空载能提升带载无力');
+  }
+});

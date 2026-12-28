@@ -123,7 +123,7 @@ const manifest: KnowledgeViewManifest = { schema: 1, builtAt, ...revision, chunk
 if (!isViewManifest(manifest)) throw new Error('Cannot publish an unidentified knowledge generation');
 assertCatalogGeneration(published, manifest);
 if (directory && process.argv[4] === '--diagnosis') {
-  const digest = exportCompiledRetrieval(snapshot, JSON.parse(sourceText), directory);
+  const digest = exportCompiledRetrieval(snapshot, JSON.parse(sourceText), directory, sha => { manifest.intake = sha; });
   writeFileSync(join(directory, 'retrieval-digest'), digest);
 }
 if (directory) writeFileSync(join(directory, 'knowledge-view.json'), JSON.stringify(manifest) + '\n');
