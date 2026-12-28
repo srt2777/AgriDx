@@ -105,3 +105,21 @@ test('仅允许已复核且父卡、整理边界齐全的操作分项生成目�
     assert.equal(manualReferenceQuestion({ ...item, ...patch }, 'zh', ''), undefined);
   }
 });
+
+test('并列分项缺少依据、原工况或上下文时不生成手册问题', () => {
+  const parent = 'KB-JD-1023E-036';
+  const excerpt = { ...link, entryId: parent + '-FOCUS-002',
+    status: '证据页文本已核验。已审手册分项，按机型、原段、印次和所引页自动复核通过。',
+    content: '- 手册要点：检查灯具是否完好\n- 本句条件：每日检查，〔本项〕。\n- 同段提示：〔本句〕\n- 汇总条目：' + parent + '。\n- 整理边界：随车手册。' };
+  for (const entryType of ['安全操作', '机型资料', '操作/维护知识']) {
+    assert.ok(manualReferenceQuestion({ ...excerpt, entryType }, 'zh', ''));
+    for (const token of ['- 手册要点：', '检查灯具是否完好', '〔本项〕', '每日检查，', '〔本句〕', parent, '整理边界']) {
+      const content = excerpt.content.replace(token, '');
+      assert.equal(manualReferenceQuestion({ ...excerpt, entryType, content }, 'zh', ''), undefined);
+    }
+    for (const line of excerpt.content.split('\n').slice(0, 3)) {
+      const content = excerpt.content + '\n' + line;
+      assert.equal(manualReferenceQuestion({ ...excerpt, entryType, content }, 'zh', ''), undefined);
+    }
+  }
+});

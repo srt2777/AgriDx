@@ -2139,3 +2139,21 @@ test('东方红 LF 的驾驶室工作灯查阅保留总开关联锁、印刷页�
     assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
   }
 });
+
+test('6145R 便携燃油容器的独立要点按原顺序还原相邻加注条件，禁用错配机型', async () => {
+  const service = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const id = 'KB-JD-6145R-6155R-6175R-6195R-6215R-015-FOCUS-011';
+  const source = 'SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C';
+  const query = '查阅手册条目 ' + id + ' · ' + source;
+  const ask = (model: string) => service({ history: [user(query)], machineType: '拖拉机',
+    brand: '约翰迪尔', model, diagnosisMode: 'auto' });
+  const answer = await ask('6145R');
+  const content = answer.choices[0].message.content;
+  assert.match(content, /不得在带塑料衬垫.*加油前务必将容器置于地面.*〔加注时保持枪嘴与容器入口接触〕/);
+  assert.match(content, /OMAL225936 L1.*PDF物理第19页/);
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
+  assert.equal((await ask('6145M')).knowledgeSources.length, 0);
+});

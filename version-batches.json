@@ -4879,6 +4879,13 @@
       "base": "4.1.550",
       "version": "4.1.551",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-jd-manual-focus-20261228",
+      "kind": "knowledge",
+      "base": "4.1.551",
+      "version": "4.1.552",
+      "date": "2026-12-28"
     }
   ]
 }
