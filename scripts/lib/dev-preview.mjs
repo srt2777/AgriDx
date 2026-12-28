@@ -17,7 +17,7 @@ export function createKnowledgeSnapshot(root = rootDir) {
     if (boundary.startsWith(`..${path.sep}`) || boundary === '..' || path.isAbsolute(boundary)) {
       throw new Error(`Knowledge snapshot escapes the checkout: ${relative}`);
     }
-    return readFileSync(file).toString('utf8');
+    return readFileSync(file, 'utf8');
   };
   const add = (relative) => {
     snapshot[`/${relative.replace(/\\/g, '/')}`] = read(relative);

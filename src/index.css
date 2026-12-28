@@ -1,4 +1,8 @@
-@import 'tailwindcss';
+/* The utility scanner only needs the application. Scanning Markdown
+   evidence and handoff exports makes build time depend on archive size. */
+@import 'tailwindcss' source('./');
+@source '../index.html';
+@source '../shared';
 @custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
