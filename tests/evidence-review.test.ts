@@ -1,3 +1,4 @@
+import { inconsistentManualTorque } from '../shared/evidence-review';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { reviewEvidence, matchesEvidenceFilter } from '../src/features/chat/evidence-review';
@@ -33,4 +34,14 @@ test('filters retain original entries and allow overlapping review/general/refer
   for(const filter of ['all','needs-review','general','reference-only'] as const) assert.equal(matchesEvidenceFilter(review,filter),true);
   assert.equal(matchesEvidenceFilter(reviewEvidence(base),'needs-review'),false);
   assert.equal(matchesEvidenceFilter(reviewEvidence(base),'general'),false);
+});
+
+test('扭矩仅核对同一对公英制单值，保留合理舍入和不同单位', () => {
+  for (const pair of ['52 N·m（70 lb·ft）', '275 牛米（62 磅·英尺）', '550 N·m (300 lb-ft)']) {
+    assert.equal(inconsistentManualTorque(pair), true, pair);
+  }
+  for (const pair of ['400 牛·米（300 英尺·磅）', '15 Nm (10 ft-lb)', '10 N·m（89 lb-in）',
+    '23–52 N·m（70 lb·ft）', '5 MPa（725 psi）', '12 N·m。下一项：70 lb·ft']) {
+    assert.equal(inconsistentManualTorque(pair), false, pair);
+  }
 });

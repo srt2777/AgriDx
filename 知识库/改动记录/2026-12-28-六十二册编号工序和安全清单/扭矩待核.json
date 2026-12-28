@@ -1,0 +1,122 @@
+[
+  {
+    "entry": "KB-JD-3038E-COMPACT-UTILITY-OMLVU33984-144",
+    "source": "SRC-JD-3038E-COMPACT-UTILITY-OMLVU33984",
+    "document": "OMLVU33984",
+    "issue": "I8",
+    "locator": "PDF物理第64页。附件定位；证据：附加设备操作（Additional Equipment Operation）；印刷页80B-1；PDF物理第64页。",
+    "original_sha256": "07386f8143967c2991769c6c486ba16923cd69f8209bd9371ba9de1367e4b02f",
+    "pairs": [
+      "275 牛米（62 磅·英尺）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-3038E-COMPACT-UTILITY-OMLVU34009-143",
+    "source": "SRC-JD-3038E-COMPACT-UTILITY-OMLVU34009",
+    "document": "OMLVU34009",
+    "issue": "G8",
+    "locator": "PDF物理第65页。附件定位；证据：附加设备操作（Additional Equipment Operation）；印刷页80B-1；PDF物理第65页。",
+    "original_sha256": "8c9e06b0631ac3d01ee826b10e03918b2f8e15beb4aba9ae3c45425d37e82bf7",
+    "pairs": [
+      "275 牛米（62 磅·英尺）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-4055-4255-4455-4755-4955-OM-OMRW25631-269",
+    "source": "SRC-JD-4055-4255-4455-4755-4955-OMRW25631",
+    "document": "OMRW25631",
+    "issue": "K9",
+    "locator": "PDF物理第151页。附件定位；证据：车轮、轮胎与轮距（Wheels, Tires and Treads）—MECHANICAL FRONT-WHEEL DRIVE TREAD SETTINGS-STRAIGHT DISK-4755 AND 4955 TRACTORS；印刷页70-13；PDF物理第151页。",
+    "original_sha256": "77bc18c6c49d8d09d650e3dbe6a2438e7400ade841af55a97f44628bc715d0fa",
+    "pairs": [
+      "550 牛·米（300 磅·英尺）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-4055-4255-4455-4755-4955-OM-OMAR110280-277",
+    "source": "SRC-JD-4055-4255-4455-4755-4955-OMAR110280",
+    "document": "OMAR110280",
+    "issue": "K0",
+    "locator": "PDF物理第149页。附件定位；证据：车轮、轮胎与轮距（Wheels, Tires and Treads）—MECHANICAL FRONT-WHEEL DRIVE TREAD SETTINGS STRAIGHT DISK—4755 AND 4955 TRACTORS；印刷页70-14；PDF物理第149页。",
+    "original_sha256": "374368726caacfd7e9c58b272d17fda58e562db32400a6511581b412c110f3de",
+    "pairs": [
+      "550 牛·米（300 磅·英尺）",
+      "550 N·m (300 lb-ft)"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-4055-4255-4455-4755-4955-OM-OMAR110280-505",
+    "source": "SRC-JD-4055-4255-4455-4755-4955-OMAR110280",
+    "document": "OMAR110280",
+    "issue": "K0",
+    "locator": "PDF物理第265页。附件定位；证据：技术参数（Specifications）—UNIFIED INCH BOLT AND CAP SCREW TORQUE VALUES；印刷页140-7；PDF物理第265页。",
+    "original_sha256": "374368726caacfd7e9c58b272d17fda58e562db32400a6511581b412c110f3de",
+    "pairs": [
+      "470 牛·米（300 磅·英尺）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-5036D-5038D-5039D-5042D-5045D-5050D-5105-5205-5005-242",
+    "source": "SRC-JD-5036D-5038D-5039D-5042D-5045D-5050D-5105-5205-5005-OMSJ46857",
+    "locator": "PDF物理第200页。附件定位；证据：每 50 小时保养—Inspect Tires and Loose Hardware；紧固扭矩汇总表；印刷页100-6；PDF物理第200页。",
+    "original_sha256": "b01a5ad1adbcf89bb116d2cc074151a6aca4c98ec1c654a79a1549802a36e21a",
+    "pairs": [
+      "210 N·m（130 lb·ft）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-5E-198",
+    "source": "SRC-JD-5E-OMSJ301048",
+    "document": "OMSJ301048",
+    "issue": "J8",
+    "locator": "PDF物理第96页。附件定位；证据：车轮、轮胎与轮距（Wheels, Tires and Treads）—Tighten Bolts—Adjustable Front Axle；印刷页75-4；PDF物理第96页。",
+    "original_sha256": "27de3ed891895e0149f3d2dc0e8d1b9ac3855aed920db121663bf3c24a9b49f9",
+    "pairs": [
+      "210 N·m（130 lb-ft）",
+      "210 N·m（130 lb-ft）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-5E-256",
+    "source": "SRC-JD-5E-OMSJ301048",
+    "document": "OMSJ301048",
+    "issue": "J8",
+    "locator": "PDF物理第131页。附件定位；证据：保养—50 小时（Service—50 Hours）—Inspect Tractor for Loose Hardware；印刷页100-4；PDF物理第131页。",
+    "original_sha256": "27de3ed891895e0149f3d2dc0e8d1b9ac3855aed920db121663bf3c24a9b49f9",
+    "pairs": [
+      "210 N·m（130 lb-ft）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-8RX-189",
+    "source": "SRC-JD-8RX-OMRE593160",
+    "document": "OMRE593160",
+    "issue": "J1",
+    "locator": "PDF物理第141页。附件定位；证据：后 PTO（Rear PTO）—Attach PTO-Driven Implement / Change 540/1000 RPM PTO Stub Shafts；印刷页60C-2；PDF物理第141页。",
+    "original_sha256": "d55eddcb66b1c5495082bf43547df99353a54123816789ac9a0ee5e2aaa6166a",
+    "pairs": [
+      "52 N·m（70 lb·ft）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  },
+  {
+    "entry": "KB-JD-9R-316",
+    "source": "SRC-JD-9R-OMTR138000",
+    "document": "OMTR138000",
+    "issue": "I4",
+    "locator": "PDF物理第264–265页。附件定位；证据：保养—总论（Service—General Information）—Remove Engine Access Panel / Remove Front Engine Side Shield / Remove Rear Engine Side Shield / Access Battery Compartment / Remove Cab Rear Panel；印刷页210-2–210-3；PDF物理第264–265页。",
+    "original_sha256": "cdc51c47ea93a35ca5c2339389a22be12f247f25db2073ce4a593aae3abb2c6c",
+    "pairs": [
+      "37 N·m（37 lb·ft）"
+    ],
+    "status": "双单位不相符，停用这段作答依据，等原件或勘误核对"
+  }
+]

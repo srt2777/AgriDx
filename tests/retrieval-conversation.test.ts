@@ -1924,3 +1924,29 @@ test('早期挡泥板可由代码和位置 V 尺寸反查，0 mm 是有效的原
     assert.ok(!retrieve(q, 3, machine, options).some(row => row.entryId?.endsWith('-COL5')), q);
   }
 });
+
+test('2955 灯泡分项按序号、版次和来源查阅，8RX 的冲突扭矩不得作为答案', async () => {
+  const machine = { brand: '约翰迪尔', model: '2955', machineType: '拖拉机' };
+  const options = { vectorRecall: false };
+  const q = '随车手册 OML64487 G1，更换危险警告灯灯泡第二步怎么转动灯泡？';
+  const id = 'KB-JD-2955-273-ITEM-002';
+  const hit = retrieve(q, 10, machine, options).find(row => row.entryId === id);
+  assert.ok(hit?.text.includes('轻推灯泡并向左转动'));
+  assert.ok(hit?.text.includes('拆下危险警告灯玻璃'));
+  assert.match(hit?.locator ?? '', /PDF物理第147页/);
+  for (const wrong of [q.replace('G1', 'G2'), q.replace('第二步', '第三步'), '危险警告灯不亮']) {
+    assert.ok(!retrieve(wrong, 10, machine, options).some(row => row.entryId === id));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const question = '查阅手册条目 ' + id + ' · SRC-JD-2955-OML64487';
+  const answer = await diagnose({ history: [user(question)], ...machine, diagnosisMode: 'auto' });
+  assert.equal(answer.knowledgeSources[0]?.entryId, id);
+  assert.match(answer.choices[0].message.content, /轻推灯泡并向左转动/);
+  const other = await diagnose({ history: [user(question)], ...machine, model: '2755', diagnosisMode: 'auto' });
+  assert.ok(!other.knowledgeSources.some(row => row.entryId === id));
+  const conflict = retrieve('随车手册 OMRE593160 J1，KB-JD-8RX-189 后 PTO 适配器螺钉扭矩是多少？', 10,
+    { ...machine, model: '8RX 310' }, options);
+  assert.ok(!conflict.some(row => row.entryId === 'KB-JD-8RX-189'));
+});
