@@ -8,7 +8,7 @@ import { domesticCell, isDomesticEntry } from '../server/knowledge/domestic-tabl
 import assert from 'node:assert/strict';
 import { before, test } from 'node:test';
 import { resolveDiagnosticContext } from '../server/knowledge/conversation';
-import { loadKnowledgeBase, retrieve, type KnowledgeChunk } from '../server/knowledge/retriever';
+import { loadKnowledgeBase, manualEntryViews, retrieve, type KnowledgeChunk } from '../server/knowledge/retriever';
 import { resolveScope } from '../server/knowledge/scope';
 
 before(() => loadKnowledgeBase());
@@ -639,4 +639,88 @@ test('十五册轮胎车速分栏经原厂整机号和行驶方向核对，双�
   ]) assert.ok(!retrieve(query, 3, {}, { vectorRecall: false }).some(isDirectionCell), query);
   assert.deepEqual(retrieve(sample, 3, { model: '9230' }), []);
   assert.deepEqual(retrieve(sample, 3, { faultCodes: ['ECU 123'] }), []);
+});
+
+type DisplayRow = {
+  entry_id: string; source_id: string; models: string[]; code: string; condition?: string;
+  locator: string; question: string; expected: string; source_url: string; serial?: string;
+};
+const displayRows: DisplayRow[] = readFileSync(
+  '知识库/改动记录/2026-12-28-约翰迪尔五册电子手册控制器报码/报码复核.jsonl', 'utf8',
+).trim().split(/\r?\n/).map(line => JSON.parse(line));
+
+test('电子表行按册和控制器独立核对，重叠型号仅返回本册实际证据', () => {
+  const byCondition = new Map<string, DisplayRow>();
+  const keys = new Set<string>();
+  const ids = new Set<string>();
+  const errors: string[] = [];
+  for (const sample of displayRows) {
+    const { entry_id: id, source_id: source, models, code } = sample;
+    const views = manualEntryViews(id).filter(row => row.sourceId === source);
+    const chunk = views[0];
+    if (views.length !== 1 || !chunk?.singleFaultRow || !chunk.controllerRow || chunk.locator !== sample.locator ||
+        !chunk.text.includes(sample.source_url) || !chunk.text.includes(sample.expected) ||
+        chunk.faultCodes?.length !== 1 || chunk.faultCodes[0] !== code ||
+        JSON.stringify(chunk.models) !== JSON.stringify(models) || chunk.minimumMachineSerial !== sample.serial) {
+      errors.push(id + ' ' + source);
+    }
+    ids.add(id);
+    for (const model of models) {
+      const exact = [source, model, code].join('|');
+      if (keys.has(exact)) errors.push(exact);
+      keys.add(exact);
+    }
+    const key = [source, code.split(' ')[0], sample.condition, models[0]].join('|');
+    if (!byCondition.has(key)) byCondition.set(key, sample);
+  }
+  assert.equal(displayRows.length, 3281);
+  assert.equal(ids.size, 1911);
+  assert.equal(keys.size, 16643);
+  assert.equal(errors.length, 0, errors.slice(0, 6).join('\n'));
+  for (const sample of byCondition.values()) {
+    const found = retrieve(sample.question, 4, {}, { vectorRecall: false });
+    const row = found[0];
+    if (found.length !== 1 || row?.entryId !== sample.entry_id || row.sourceId !== sample.source_id ||
+        row.applicability !== 'matched' || !row.text.includes(sample.expected) || row.locator !== sample.locator) {
+      errors.push([sample.question, found.length, row?.entryId, row?.sourceId].join(' '));
+    }
+  }
+  assert.equal(errors.length, 0, errors.slice(0, 12).join('\n'));
+});
+
+test('不同册次的同一巡航电位计报码从本册回答，配置未确认、错版和改装机不借用该行', async () => {
+  const cases = displayRows.filter(row => row.code === 'ECU 000028.03');
+  assert.equal(new Set(cases.map(item => item.source_id)).size, 5);
+  let external = 0;
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { external++; throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  const misses: string[] = [];
+  for (const sample of cases) for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+    const answer = await diagnose({ history: [user(sample.question)], diagnosisMode });
+    const reply = answer.diagnosticReply;
+    if (answer.knowledgeSources.length !== 1 || answer.knowledgeSources[0]?.entryId !== sample.entry_id ||
+        !reply?.sourceNote.includes(sample.entry_id) || !reply.sourceNote.includes(sample.locator) ||
+        !reply.understanding.includes('巡航控制电位计短路') || !reply.understanding.includes('黄色')) {
+      misses.push([sample.question, diagnosisMode, answer.coordination?.reason, answer.knowledgeSources[0]?.entryId,
+        reply?.understanding?.slice(0, 130), reply?.sourceNote?.slice(0, 240)].join(' '));
+    }
+  }
+  assert.equal(misses.length, 0, misses.join('\n'));
+  assert.equal(external, 0);
+  const next = cases.find(item => item.serial)!;
+  const subject = next.question;
+  const published = next.source_id.split('-')[2];
+  assert.equal(retrieve(subject.replace('ECU 000028.03', 'ECU000028.03'), 1)[0]?.entryId, next.entry_id);
+  const withOption = displayRows.find(item => item.code.startsWith('SSU '))!;
+  const detail = '实车配备 ' + withOption.condition;
+  for (const question of [
+    subject.replace('398791', '398790'), subject.replace('整机号 398791，', ''), subject.replace(published, 'OMAL000000'),
+    subject.replace(published, published + ' J5'), subject.replace('ECU ', ''), subject.replace('ECU', 'XYZ'),
+    withOption.question.replace(detail, ''), withOption.question.replace(detail, '好像装了 AutoTrac'),
+    withOption.question.replace(detail, '没装 AutoTrac'), '这是改装车，' + subject,
+  ]) {
+    const rows = retrieve(question, 4, {}, { vectorRecall: false });
+    assert.ok(!rows.some(row => row.entryId?.includes('-OMV-DC-')), question);
+  }
 });

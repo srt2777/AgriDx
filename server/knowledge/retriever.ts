@@ -32,7 +32,7 @@ import { hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, i
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedFaultCodeRange, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, asksForPrintedFaultCodeComparison, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
-import { equipmentQuestion, serialQuestion } from './controller-details';
+import { electronicCodeManual, equipmentQuestion, serialQuestion } from './controller-details';
 import { componentsForEvidence } from './common';
 
 const MAX_CHUNKS_IN_PROMPT = 6;
@@ -546,18 +546,21 @@ export function nextControllerQuestion(request: FaultCodeQuery, query: string, c
   const candidates = chunksByFaultNumber.get(faultCodeKey(request.number));
   if (!request.controller || !candidates || !context.model || !context.brand || context.faultCodes?.length) return;
   const scope = resolveScope(query, context);
-  if (scope.models.length !== 1 || scope.manualNumbers?.length !== 1 || new Set(scope.manualIssues).size !== 1 ||
+  const electronic = electronicCodeManual(scope.manualNumbers?.[0]);
+  if (scope.models.length !== 1 || scope.manualNumbers?.length !== 1 || new Set(scope.manualIssues).size !== (electronic ? 0 : 1) ||
       scope.incompatibleChineseExport || scope.electric) return;
   const questions = new Map<string, { text: string; options?: string[] }>();
   for (const { chunk, controller } of candidates) {
     if (scope.regionalManualMarket && !(chunk.controllerRow && chunk.requiredMarket === 'CN')) continue;
     if (!chunk.singleFaultRow || controller !== request.controller || !chunk.faultCodes ||
         !matchesSingleFaultRow(chunk.faultCodes, request) || chunk.entryType === '资料核验' ||
-        !(chunk.requiredMarket === 'EXPORT' && chunk.version?.includes('简体中文出口版') ||
+        !(electronic && chunk.controllerRow && chunk.entryId?.includes('-OMV-DC-') ||
+          chunk.requiredMarket === 'EXPORT' && chunk.version?.includes('简体中文出口版') ||
           chunk.controllerRow && chunk.requiredMarket === 'CN' && chunk.version?.includes('中国版')) ||
         chunk.requiredManualNumber !== scope.manualNumbers[0] || chunk.requiredManualIssue !== scope.manualIssues?.[0] ||
         referenceVerification(chunk.status) !== 'verified' ||
-        !(chunk.status?.startsWith('自动复核通过') || chunk.status === '引用选页已核对。')) continue;
+        !(chunk.status?.startsWith('自动复核通过') || chunk.status === '引用选页已核对。' ||
+          electronic && chunk.status === '已对照网页正文。')) continue;
     // Compare only the identity fields when deciding what to ask. Preserve
     // every supplied constraint, in particular an out-of-range serial.
     const identity = { ...chunk, requiredServiceOption: undefined, requiredAttachment: undefined };

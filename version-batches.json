@@ -4592,6 +4592,13 @@
       "base": "4.1.509",
       "version": "4.1.510",
       "date": "2026-12-28"
+    },
+    {
+      "id": "kb-omview-controller-cn-20261228",
+      "kind": "knowledge",
+      "base": "4.1.510",
+      "version": "4.1.511",
+      "date": "2026-12-28"
     }
   ]
 }

@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 # The legacy command without -B must also leave the knowledge tree untouched.
 sys.dont_write_bytecode = True
 
-from archive_index import archive_entry_files, archive_hierarchy_files
+from archive_index import archive_entry_files
 from knowledge_quality import (IncrementalCache, RULES_VERSION, SCHEMA_VERSION, STATES,
                                atomic_write, body_checks, finding, fingerprint,
                                markdown_report, reference_verification, safe_output)
@@ -153,7 +153,7 @@ def require(condition, rule, message, field=''):
 
 def check_conditions(record):
     if 'required_service_option' in record:
-        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv',
+        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'powrquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'deere_ivt', 'deere_ptq', 'deere_omv_powrquad', 'deere_omv_climatrak', 'deere_omv_eicv', 'deere_omv_escv', 'deere_f5_powrquad', 'deere_f5_climatrak', 'deere_f5_tls', 'deere_f5_front_brakes', 'deere_f5_optional_scv',
                 'deere_l3_front_brakes', 'deere_l3_trailer_brakes', 'deere_l3_trailer_lights', 'deere_l3_itec', 'deere_l3_joystick',
                 'deere_dtc_sco', 'deere_dtc_scu', 'deere_dtc_hydraulic', 'deere_dtc_roof', 'deere_dtc_cab_suspension', 'deere_dtc_air_brakes', 'deere_dtc_power_quad', 'deere_dtc_auto_quad',
                 'deere_l3_filter', 'deere_l3_rtk', 'deere_l3_manual', 'deere_l3_scv', 'deere_l3_ims', 'deere_autopowr', 'deere_sco', 'deere_scu',
@@ -353,6 +353,21 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
 MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|52121611/\d{2}|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
+def verified_controller_chapter(view, entry, source, codes):
+    book = view.get('required_manual_number')
+    position = re.fullmatch(r'电子手册第 [1-9][0-9]* 节，([A-Z0-9]+),([A-Z0-9]+) -19-([0-9]{2}[A-Z]{3}[0-9]{2})-([1-9][0-9]*)/([1-9][0-9]*)，网页 ([1-9][0-9]*)，表 [1-9][0-9]*，第 [1-9][0-9]* 行', view.get('locator', ''))
+    if not position or book not in ('OMAL152775', 'OMAL152844', 'OMAL152760', 'OMAL161979', 'OMAL162071'):
+        return False
+    root = 'https://manuals.deere.com/omview/' + book + '_19'
+    url = f'{root}/{position[1]}_{position[2]}_19_{position[3]}_{position[6]}.htm'
+    return (re.match(r'^KB-JD-OMAL[0-9]{6}-OMV-DC-', entry['entry_id']) and source.get('brand') == '约翰迪尔' and
+            source['source_id'] == 'SRC-JD-' + book + '-19-OMVIEW' and source.get('url') == root and
+            source.get('verified_html_chapters', {}).get(view['locator'], {}).get('url') == url and
+            not any(field in source for field in ('manual_pdf_pages', 'pdf_pages', 'required_manual_issue', 'required_market')) and
+            not view.get('required_manual_issue') and not view.get('required_market') and not source.get('allow_reference_without_machine_serial') and
+            int(position[4]) <= int(position[5]) and len(codes) == 1 and re.fullmatch(r'[A-Z]{3} [0-9]{6}\.[0-9]{2}', codes[0]))
+
+
 def check_controller_row(view, entry, source, body):
     key = 'controller_row_codes'
     if key not in entry and key not in view:
@@ -363,17 +378,20 @@ def check_controller_row(view, entry, source, body):
             all(isinstance(code, str) and re.fullmatch(r'[A-Z][A-Z0-9]{1,7} [0-9]{1,7}\.[0-9]{1,2}', code) for code in codes),
             'entry.evidence', '控制器码栏须完整保留同一原表行的报码', key)
     page = re.fullmatch(r'PDF物理第([1-9][0-9]*)页，印刷第[0-9]+-[0-9]+页', view.get('locator', ''))
+    digital = verified_controller_chapter(view, entry, source, codes)
     require(len({code.split()[0] for code in codes}) == 1 and
             len({tuple(map(int, code.split()[1].split('.'))) for code in codes}) == len(codes) and
-            check_models(view.get('models')) and view.get('required_manual_number') and view.get('required_manual_issue') and
+            check_models(view.get('models')) and view.get('required_manual_number') and
+            (digital or (view.get('required_manual_issue') and
             source.get('required_manual_issue') == view['required_manual_issue'] and source.get('minimum_machine_serial') and
             not source.get('allow_reference_without_machine_serial') and source.get('required_market') in ('CN', 'EXPORT') and
-            source.get('manual_pdf_pages') and page and source.get('verified_pdf_pages', {}).get(page[1]),
+            source.get('manual_pdf_pages') and page and source.get('verified_pdf_pages', {}).get(page[1]))),
             'entry.evidence', '控制器码栏须核对唯一前缀、版次、机型和原印页码', key)
     printed = '、'.join(codes)
     fields = [line for line in body.splitlines() if re.match(r'^[-*]\s+(?:诊断)?故障码[：:]', line)]
     points = [line.removeprefix('- 手册要点：') for line in body.splitlines() if line.startswith('- 手册要点：')]
     require(fields == ['- 故障码：' + printed] and len(points) == 1 and points[0].startswith((printed if len(codes) == 1 else '本栏各码') + ' 对应“') and
+            (not digital or re.search(r'”。(?:原表灯色为(?:红色|黄色|蓝色)|灯色栏为横线，未注明颜色)。', points[0])) and
             (entry is view or view.get('summary') == points[0]),
             'entry.evidence', '控制器的故障码、手册要点和分册证据须逐项相同', key)
 
@@ -1137,12 +1155,8 @@ class ArchiveAudit:
             try:
                 from 校验通用框架 import validate_common_framework
                 self.track(common_path)
-                navigation = archive_hierarchy_files(self.index)
-                for file in navigation:
-                    self.track(file)
+                self.track(self.index / 'hierarchy.json')
                 common_summary = validate_common_framework(self.repo)
-                if navigation != archive_hierarchy_files(self.index):
-                    self.emit('snapshot.changed', '扫描期间分层导航分片变化', path=self.relative(common_path))
             except (ValueError, OSError, KeyError, TypeError) as error:
                 self.emit('index.json', f'通用框架：{error}', path=self.relative(common_path))
         for relative in self.changed_paths():
