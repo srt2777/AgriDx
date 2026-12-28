@@ -724,3 +724,40 @@ test('不同册次的同一巡航电位计报码从本册回答，配置未确�
     assert.ok(!rows.some(row => row.entryId?.includes('-OMV-DC-')), question);
   }
 });
+
+test('同为 7610、7710、7810 仍须凭本册型号、星级和荷重档读表', async () => {
+  const records: ElectronicCase[] = readFileSync('知识库/改动记录/2026-12-28-约翰迪尔7610至7810斜交胎和子午线胎/查值复核.jsonl', 'utf8')
+    .trim().split(/\r?\n/).map(line => JSON.parse(line));
+  const unique = new Set<string>();
+  const columns = new Map<string, ElectronicCase>();
+  for (const item of records) {
+    const key = webAxleRequest(item.question)?.key;
+    assert.ok(key && !unique.has(key), item.entry_id);
+    unique.add(key);
+    columns.set(selectionBand(key), item);
+  }
+  assert.equal(unique.size, 408);
+  assert.equal(columns.size, 23);
+  for (const item of columns.values()) {
+    const found = retrieve(item.question, 3, {}, { vectorRecall: false });
+    assert.equal(found.length, 1, item.question);
+    assert.equal(found[0].entryId, item.entry_id);
+    assert.ok(webAxleReading(item.question, found[0])?.text.includes(item.expected), item.question);
+  }
+  const sample = records.find(item => item.question.includes('148A8 2星'))!;
+  const question = sample.question;
+  for (const query of [
+    question.replace(' 2星', ''), question.replace('148A8 ', ''), question.replace('2星', '1星'),
+    question.replace('整机号 30001', ''), question.replace('30001', '30000'), question.replace('7610', '7815'),
+    question.replace('整桥轴荷', '整机总重'), question + '，轮胎鼓包了',
+  ]) assert.ok(!retrieve(query, 3, {}, { vectorRecall: false }).some(isWebAxle), query);
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const diagnosisMode of ['auto', 'knowledge_only'] as const) {
+    const answer = await diagnose({ history: [user(question.replace('7610', '7810'))], diagnosisMode });
+    assert.equal(answer.knowledgeSources[0]?.entryId, sample.entry_id);
+    assert.ok(answer.diagnosticReply?.understanding.includes(sample.expected));
+    assert.ok(answer.diagnosticReply?.sourceNote.includes(sample.entry_id));
+  }
+});
