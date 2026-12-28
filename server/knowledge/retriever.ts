@@ -25,7 +25,7 @@ import { loadRetrievalData, peekRetrievalData, type RetrievalData, type IndexedC
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, referenceVocabulary, requestedEntryIds, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { MANUAL_TOPIC, manualTopicMatches, printedFieldRequest, reportedFaultTopic } from './manual-topic';
 import { frontTreadSubjects } from './front-tread';
-import { sriModelEngines } from './sri-engines';
+import { indexedTableEngines, sriModelEngines } from './sri-engines';
 import { sriSpeedIndexKeys, sriSpeedSubjects } from './sri-speed';
 import { groundSpeedSubjects } from './ground-speed';
 import { standaloneTyreField, tyreFieldMatches } from './tyre-lookup';
@@ -260,9 +260,10 @@ function materializeHandbook(chunk: KnowledgeChunk): KnowledgeChunk {
     ? { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) } : chunk;
 }
 
-function indexChunk(chunk: KnowledgeChunk, deferReference: boolean, subjects = tableSubjects): IndexedChunk {
+function indexChunk(chunk: KnowledgeChunk, deferReference: boolean, subjects = tableSubjects,
+  engines = sriModelEngines): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
-  const manualTopic = MANUAL_TOPIC.exec(chunk.text)?.[1];
+  const manualTopic = chunk.text.includes('- 检索主题：') ? MANUAL_TOPIC.exec(chunk.text)?.[1] : undefined;
   const { figures, required } = subjects(chunk.text);
   const boxes = !chunk.text.includes('- 查表答疑：') ? [] : [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
     match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
@@ -290,7 +291,7 @@ function indexChunk(chunk: KnowledgeChunk, deferReference: boolean, subjects = t
       chunk.trialSample, chunk.spnFmiTable, Boolean(chunk.spnFmiTable && chunk.scopeBoundary?.includes('英文出口版')),
       Boolean(!chunk.engineModel && chunk.entryId?.includes('-SRI-P') && chunk.scopeBoundary?.includes('封面列 ')),
       Boolean(chunk.scopeBoundary?.includes('非排放认证与 Tier 1/Stage I 认证发动机')),
-      sriModelEngines(chunk), chunk.engineModel, chunk.requiredEngineSerialRange, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.maximumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+      engines(chunk), chunk.engineModel, chunk.requiredEngineSerialRange, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.maximumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
@@ -326,8 +327,9 @@ function prepareSnapshot(snapshot: RetrievalData | undefined): void {
   // retains its own subject, verification, citation and model gates.
   const keys = new Map<string, string>();
   const subjects = snapshot?.prepared ? tableSubjects : snapshotSubjects();
+  const engines = indexedTableEngines();
   const prepare = (chunk: KnowledgeChunk) => {
-    const view = indexChunk(chunk, !snapshot?.prepared, subjects);
+    const view = indexChunk(chunk, !snapshot?.prepared, subjects, engines);
     const key = view.applicabilityKey;
     const shared = keys.get(key);
     if (shared === undefined) keys.set(key, key);
