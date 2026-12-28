@@ -2157,3 +2157,28 @@ test('6145R 便携燃油容器的独立要点按原顺序还原相邻加注条�
   assert.equal(answer.knowledgeSources[0]?.usage, 'reference-only');
   assert.equal((await ask('6145M')).knowledgeSources.length, 0);
 });
+
+test('6110R 同一轮距可按装载机状态单查限位长度，保留原表限制和证据', async () => {
+  const base = '约翰迪尔 6110R，随车手册 OMAL225902 L1，两段式前桥 730，固定式挡泥板，前胎 10.5/80-18-R4，SRI 425，前轮距 176 厘米（69.2 英寸），';
+  const model = { machineType: '拖拉机', brand: '约翰迪尔', model: '6110R' };
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => true, chat: async () => { throw new Error('unexpected provider request'); },
+  }, { config: { logDecisions: false } });
+  for (const [state, column, expected, excluded] of [
+    ['无前装载机时', '0', '30 mm（1.18 in.）', '45 mm'],
+    ['有前装载机时', '1', '45 mm（1.77 in.）', '30 mm'],
+  ] as const) {
+    const q = base + state + '转向限位多长？';
+    const id = 'KB-JD-6R-OMAL225902-L1-RIM-FND-P428-001-STOP' + column;
+    const hits = retrieve(q, 5, model, { vectorRecall: false });
+    assert.deepEqual(hits.map(row => row.entryId), [id]);
+    assert.match(hits[0].locator!, /物理第428/);
+    const ans = await diagnose({ history: [user(q)], diagnosisMode: 'auto' });
+    assert.equal(ans.knowledgeSources[0]?.entryId, id);
+    const text = ans.diagnosticReply?.understanding ?? '';
+    assert.ok(text.includes(expected) && !text.includes(excluded), text);
+    assert.match(text, /旋入深度至少 10 mm/);
+    const mismatched = retrieve(q.replace('L1', 'L4'), 3, model, { vectorRecall: false });
+    assert.ok(mismatched.every(row => row.entryId !== id));
+  }
+});

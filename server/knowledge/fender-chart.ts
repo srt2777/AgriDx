@@ -44,6 +44,17 @@ export function fenderFields(text: string, model?: string) {
     if (asksColumn.test(q)) return;
     q = q.replace(loaderQuestion, ' ');
   }
+  // A loader recommendation (star) and a stop length are different columns.
+  // Only accept an explicit installation state with a single stop question.
+  let mounting: string | undefined;
+  if (/前装载机/.test(q)) {
+    if (!/转向(?:限位|止动)/.test(q) || /位置|板宽|板长|板型|代码|[挡档]泥[板瓦]的?尺寸/.test(q)) return;
+    const state = /(未安装|未装|没装|没安装|没有|没带|未配|不带|无|已安装|带有|配有|装有|安装了|装了|已装|有|带)前装载机(?:时|的情况下)?/g;
+    const states = new Set(Array.from(q.matchAll(state), m => /^(?:未|没|不|无)/.test(m[1]) ? 's0' : 's1'));
+    if (states.size !== 1) return;
+    mounting = states.values().next().value;
+    q = q.replace(state, ' ');
+  }
   const field = selectedFenderField(q);
   if (field) q = field.text;
   let code: string | undefined = field?.code;
@@ -78,7 +89,7 @@ export function fenderFields(text: string, model?: string) {
   // conditions, added diagnoses, negative statements or adjustment requests.
   const rest = q.replace(/\b(?:john\s*deere|jd)\b|约翰迪尔|迪尔|拖拉机|我的车|我的|我这台|这台|我想|想|麻烦|帮我|请问|请|英文版?|随车|操作|使用|手册|说明书|版次|印次|封面|书号|前桥|桥型|类别|前轮距|轮距|前胎|前轮胎|前轮|胎号|规格|前?[挡档]泥[板瓦]|转向(?:限位|止动)(?:螺钉|螺丝|螺栓|块)?|安装位置|位置|板长|板宽|板型|对应|和|跟|还有|有多长|多长|多少|哪个|什么|几号|尺寸|查一下|查下|查|看一下|原表|表列|表|读数|列|数值|长度|代码|写的|写着|写|是|为|的|上|里|这|块|呢|啊|[()\s,.。?、:]/g, '');
   if (rest || conflict || (code && (width || inch || !/轮距/.test(q)))) return;
-  return { named, book, issue, market, tyre, sri, width, inch, axle, category, style, code, field };
+  return { named, book, issue, market, tyre, sri, width, inch, axle, category, style, code, field, mounting };
 }
 
 export function fenderSubjects(text: string, model?: string) {
@@ -89,7 +100,7 @@ export function fenderSubjects(text: string, model?: string) {
   if (!book || !fenderBook.test(book) || !fields.issue || !tyre || !sri || (!width && !fields.code) ||
       !axle || axle === 'unconfirmed' || !category || !style) return keys;
   const group = category.startsWith('73') ? '73' : category;
-  keys.add('挡泥表型' + axle + style + group + (fields.field?.suffix ?? ''));
+  keys.add('挡泥表型' + axle + style + group + (fields.field?.suffix ?? fields.mounting ?? ''));
   keys.add('挡泥胎号' + tyre + 's' + sri);
   keys.add(fields.field?.reverse ?? (fields.code ? '挡泥一位' + fields.code : '挡泥轮距' + width + (inch ? 'x' + inch : '')));
   return keys;

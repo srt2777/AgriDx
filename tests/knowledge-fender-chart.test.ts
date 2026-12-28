@@ -122,3 +122,18 @@ test('辨认手册后按表头追问，机型、危险和不确定情况中断�
   assert.equal(chat(...turns.slice(0, -1), '转向失控'), undefined);
   assert.equal(chat(...turns.slice(0, -1), '6120R'), undefined);
 });
+
+test('限位螺钉按有无前装载机精确选列，保留同表两数的原查询', () => {
+  const prompt = (state: string) => query.replace('转向限位和挡泥板位置表列多少', state + '转向限位多长');
+  for (const state of ['未安装前装载机', '没有前装载机', '不带前装载机', '无前装载机时']) {
+    assert.deepEqual(read(prompt(state)), [keys[0] + 's0', keys[1], keys[2]]);
+  }
+  for (const state of ['带前装载机', '装了前装载机', '已安装前装载机', '有前装载机时']) {
+    assert.deepEqual(read(prompt(state)), [keys[0] + 's1', keys[1], keys[2]]);
+  }
+  assert.deepEqual(read(prompt('')), keys);
+  for (const state of ['无前装载机，有前装载机', '可能有前装载机', '有无前装载机',
+    '装了前装载机怎么调整', '有前装载机时挡泥板位置和', '前装载机']) {
+    assert.deepEqual(read(prompt(state)), [], state);
+  }
+});
