@@ -104,12 +104,21 @@ export function previewRuntime(api) {
     const result = await previewFetch({ verifyCatalog: true, url, expected });
     assert.equal(result.status, 204);
   }
-  return { previewFetch, verifyCatalog, close: () => worker.terminate() };
+  async function verifyChat(requests) {
+    const result = await previewFetch({ verifyChat: true, requests });
+    assert.equal(result.status, 200);
+    return result.json();
+  }
+  return { previewFetch, verifyCatalog, verifyChat, close: () => worker.terminate() };
 }
 
 if (parentPort && workerData?.api) {
   const { previewFetch } = await import(workerData.api);
   const load = connect(parentPort, async (input, ...args) => {
+    if (input?.verifyChat === true) {
+      const { verifyBrowserChat } = await import('./preview-chat.ts');
+      return Response.json(await verifyBrowserChat(previewFetch, input.requests));
+    }
     if (input?.verifyCatalog === true) {
       const actual = await previewFetch(input.url);
       await assertCatalogBody(actual, input.expected, 'preview ' + input.url);

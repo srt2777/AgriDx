@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
 import { test } from 'node:test';
 import { mkdtempSync, readFileSync, rmSync, statSync } from 'node:fs';
 import path from 'node:path';
@@ -16,6 +15,7 @@ import { knowledgeSnapshotPlugin, createKnowledgeSnapshot, partitionKnowledgeSna
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { createReadOnlyFileSystem } from '../src/dev-preview/filesystem.mjs';
 import browserPath from '../src/dev-preview/path.mjs';
+import { offlineAnswers } from './helpers/preview-oracle';
 import type { ChatResponse } from '../shared/chat';
 import type { CatalogFilters, KnowledgeCatalog } from '../shared/knowledge-catalog';
 import { createCatalogRoutes } from '../server/routes/catalog';
@@ -95,8 +95,11 @@ function responseWithoutTimings(response: ChatResponse) {
   return transported({ ...response, diagnosisTrace: trace });
 }
 
+// Inspect the same files we build. The filesystem fixture has its own map,
+// so releaseSources cannot mutate the build inputs.
+let inspected: ReturnType<typeof createKnowledgeSnapshot> | undefined;
 test('开发快照只包含已索引资料，路径不会暴露本机文件或原始说明书', () => {
-  const snapshot = createKnowledgeSnapshot();
+  const snapshot = inspected = createKnowledgeSnapshot();
   assert.ok(Object.keys(snapshot).length > 3);
   const collectionsFile = '/知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json';
   assert.ok(Object.keys(snapshot).every((file) => file === collectionsFile || file.endsWith('.md') || /\/(entries\.jsonl|entries\.d\/part-\d{6}\.jsonl|entry-roles\.jsonl|index\.jsonl|sources\.json|hierarchy\.json|kb-version\.json|通用框架\.json)$/.test(file)));
@@ -123,7 +126,8 @@ test('开发快照只包含已索引资料，路径不会暴露本机文件或�
 // over the raw files even after Vite emits the compressed assets. This
 // snapshot is private to this build and no assertion uses its text later.
 async function buildPreviewApi(directory: string): Promise<number> {
-  const knowledge = createKnowledgeSnapshot();
+  const knowledge = inspected ?? createKnowledgeSnapshot();
+  inspected = undefined;
   const parts = partitionKnowledgeSnapshot(knowledge);
   const count = parts.length;
   assert.deepEqual(parts.flatMap(part => Object.keys(part)), Object.keys(knowledge));
@@ -141,8 +145,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
   const directory = mkdtempSync(path.join(tmpdir(), 'agridx-preview-'));
   try {
     const partCount = await buildPreviewApi(directory);
-    // Finish browser chat before loading the two catalog implementations.
-    // Otherwise both ranking indexes stay live across the entire byte comparison.
+    // Build the browser's lexical index only after the last catalog read.
+    // The server and the browser still use separate processes or V8 isolates.
     const requests = ['5E-1004', '不存在的型号'].map(model => ({
       messages: [{ role: 'user', content: '发动机无法启动' }], machineType: '拖拉机', brand: '约翰迪尔', model,
     }));
@@ -186,27 +190,16 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     for (const [brand, model, content] of cells) {
       requests.push({ messages: [{ role: 'user', content }], machineType: '拖拉机', brand, model });
     }
-    execFileSync(process.execPath, ['--import', 'tsx', 'tests/helpers/preview-chat.ts', directory], {
-      input: JSON.stringify(requests), stdio: ['pipe', 'inherit', 'inherit'],
-    });
-    const { answers, health } = JSON.parse(readFileSync(path.join(directory, 'chat-results.json'), 'utf8'));
-    assert.equal(answers.length, requests.length);
-    for (const [index, [, , question, entryId]] of cells.entries()) {
-      assert.equal(answers[start + index].knowledgeSources[0]?.entryId, entryId, question);
-    }
-    // Each runtime needs the complete evidence index. Compute the server
-    // responses before creating the preview and server catalog oracles.
-    execFileSync(process.execPath, ['--import', 'tsx', 'tests/helpers/preview-oracle.ts', directory], {
-      input: JSON.stringify(requests), stdio: ['pipe', 'inherit', 'inherit'],
-    });
-    const baseline: ChatResponse[] = JSON.parse(readFileSync(path.join(directory, 'server-answers.json'), 'utf8'));
-    assert.equal(baseline.length, requests.length);
-    const { previewFetch, verifyCatalog, close } = previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href);
-    t.after(async () => { await close(); });
+    const { previewFetch, verifyCatalog, verifyChat, close } = previewRuntime(pathToFileURL(path.join(directory, 'api.mjs')).href);
+    let stopped = false;
+    t.after(async () => { if (!stopped) await close(); });
     assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
     let snapshotRequests = 0;
     const snapshotFetch = t.mock.method(globalThis, 'fetch', async (url: string) => {
       assert.match(url, /\/knowledge-snapshot(?:-[^/]+)?\.bin$/);
+      const file = fileURLToPath(url);
+      assert.equal(path.dirname(file), directory);
+      assert.match(path.basename(file), /^knowledge-snapshot(?:-[^/]+)?\.bin$/);
       if (++snapshotRequests === 1) return new Response(null, { status: 503 });
       return new Response(readFileSync(fileURLToPath(url)));
     });
@@ -359,6 +352,24 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       baseFields.clear();
       await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
     }
+    // The user can move from the catalog to chat without loading the data a
+    // second time. Keep this browser in an independent worker. During chat no
+    // additional local asset read may bypass the verified initial fetch.
+    const reload = t.mock.method(globalThis, 'fetch', async () => { throw Error('Unexpected snapshot reload during chat'); });
+    const { answers, health } = await verifyChat(requests);
+    assert.equal(reload.mock.callCount(), 0);
+    reload.mock.restore();
+    assert.equal(answers.length, requests.length);
+    for (const [index, [, , question, entryId]] of cells.entries()) {
+      assert.equal(answers[start + index].knowledgeSources[0]?.entryId, entryId, question);
+    }
+    // Compare against the real service on its own isolated server snapshot.
+    // Reuse only the server's validated, immutable generation. The browser
+    // worker is gone before the server creates its ranking index.
+    await close();
+    stopped = true;
+    const baseline: ChatResponse[] = transported(await offlineAnswers(requests));
+    assert.equal(baseline.length, requests.length);
     for (const [index, expected] of baseline.entries()) {
       const actual = answers[index];
       assert.ok(expected.diagnosticReply);
