@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
-import { loadArchive } from '../server/knowledge/archive';
+import { loadArchive, scanArchive } from '../server/knowledge/archive';
 import { readArchiveEntryParts, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { hashArchiveParts, hashKnowledgeSnapshotInput } from '../server/knowledge/snapshot-sha';
 import { hasIndexedReference, referenceVerification } from '../server/knowledge/evidence';
@@ -24,6 +24,25 @@ function fixture(t: { after: (fn: () => void) => void }) {
   write();
   return { root, source, entry, document, write };
 }
+
+test('逐条导出和独立加载保持相同顺序及证据，尾部错误不能发布为有效快照', t => {
+  const f = fixture(t);
+  const dir = path.join(f.root, '农用拖拉机知识库', 'entries.d');
+  fs.mkdirSync(dir);
+  const second = { ...f.entry, entry_id: 'TEST-002', title: '第二章', locator: '测试页2' };
+  fs.appendFileSync(f.document, '## TEST-002｜第二章\r\n已校验正文。\r\n');
+  fs.writeFileSync(path.join(dir, 'part-000001.jsonl'), JSON.stringify(second) + '\r\n');
+  const archive = loadArchive(f.root, { configureModels: false });
+  const rows: typeof archive.chunks = [];
+  const { fileCount, sources } = scanArchive(chunk => rows.push(chunk), f.root);
+  assert.equal(rows.length, 2);
+  assert.deepEqual(rows, archive.chunks);
+  assert.deepEqual(sources, archive.sources);
+  assert.equal(fileCount, archive.fileCount);
+  fs.appendFileSync(path.join(dir, 'part-000001.jsonl'), JSON.stringify(f.entry));
+  assert.throws(() => scanArchive(() => {}, f.root), /知识条目编号重复/);
+  assert.throws(() => loadArchive(f.root), /知识条目编号重复/);
+});
 
 test('archive binds provenance only after a source and exact entry section exist', t => {
   const f = fixture(t);

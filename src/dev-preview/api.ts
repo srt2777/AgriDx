@@ -43,7 +43,12 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
   const method = options.method?.toUpperCase() ?? 'GET';
   const view = previewManifest();
   const read = method === 'GET';
-  const signal = options.signal ?? AbortSignal.timeout(45_000);
+  // A published lookup has one request budget. A raw offline import
+  // instead has independently timed 40 s downloads, followed by local
+  // validation. The cumulative time of all shards isn't a network stall.
+  // An explicit caller deadline still applies to the entire operation.
+  const signal = options.signal ?? (view || typeof __AGRIDX_RETRIEVAL__ !== 'undefined'
+    ? AbortSignal.timeout(45_000) : new AbortController().signal);
   try {
     // The development site stores private memory locally. Neither a session list
     // nor the connection badge should initialize the full offline diagnosis engine.

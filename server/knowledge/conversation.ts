@@ -542,4 +542,3 @@ export function resolveDiagnosticContext(
     clarificationNeeded: pendingIdentity.size > 0,
   };
 }
-
