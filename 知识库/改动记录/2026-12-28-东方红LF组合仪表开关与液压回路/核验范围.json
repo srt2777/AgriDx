@@ -1,0 +1,81 @@
+{
+  "source_id": "SRC-YTO-LF-MANUAL",
+  "manual": "2017-01 东方红 LF804S/LF904S/LF954S 使用保养说明书",
+  "pdf": "知识库/原始农机说明书/东方红/LF系列/18143819_4481.pdf",
+  "blob": "7d4001dfd5f61674fa8060c1eaf6562ba93e172c",
+  "sha256": "023ee33ff3af76c3eeda07fd21d79fcf4514ec37a8757b319fda7ccf3ac75dc9",
+  "bytes": 5798504,
+  "pdf_pages": 78,
+  "models": [
+    "LF804S",
+    "LF904S",
+    "LF954S"
+  ],
+  "scope": "仅东方红 LF804S、LF904S、LF954S 2017 年 1 月使用保养说明书所列原配机构。选装部件以实车装配为准。不得套用于 LF1004S、LF1104S 或后续国四改款。",
+  "coverage": [
+    {
+      "pdf": 19,
+      "printed": 13,
+      "topic": "组合仪表、表针和指示灯",
+      "object": 70,
+      "text_digest": "73394d0a8e3c1a6e2701ab98f2db5a1cd4666a7da5e5f27d8603f68ce421e55b"
+    },
+    {
+      "pdf": 21,
+      "printed": 15,
+      "topic": "翘板开关挡位、联锁及转向灯",
+      "object": 87,
+      "text_digest": "8c1442e85caf322cd71876620a1b1ef6102d750e3bf094c7a2e3c5dbbbf45753"
+    },
+    {
+      "pdf": 22,
+      "printed": 16,
+      "topic": "指示灯组、工作灯插座与控制开关板",
+      "object": 106,
+      "text_digest": "fef7ad650863db15812d1148e52f7b52041dc9c490ac423af2e9ce20598bec89"
+    },
+    {
+      "pdf": 23,
+      "printed": 17,
+      "topic": "点火位置和电源总开关状态",
+      "object": 122,
+      "text_digest": "3ae8334116c6527d98b66a50c27cabacacf5e2fea5c3cff1e3070fe159238fd2"
+    },
+    {
+      "pdf": 24,
+      "printed": 18,
+      "topic": "换挡换向电磁阀、电子油门位置",
+      "object": 126,
+      "text_digest": "e704345515eddd8d26d34dd8092d44971d6e3b9ea1389ab6a35d38e27f667f0f"
+    },
+    {
+      "pdf": 37,
+      "printed": 31,
+      "topic": "提升机构、齿轮油泵和多路阀各位置油路",
+      "object": 238,
+      "text_digest": "a27c3d9ecdb353b53aaba9e6073ead9d31e37628e82f0e39a2cf9d52fc3e25d6"
+    }
+  ],
+  "checked_existing": [
+    {
+      "path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LF-201701-整机参数与易损件.md",
+      "sha256": "7b4789bd8f71b54ae629318278ff4bf046b72144260f4801366c2e1bc784b4f1"
+    },
+    {
+      "path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_LF_20261013第二批.md",
+      "sha256": "44e48492cc00b43da347793773f1aa39d4884e2e8d518d0541907ed834f9d25e"
+    },
+    {
+      "path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/故障处理1000_YTOLF_20261014.md",
+      "sha256": "cd018576513b2b1d4af12a87adcf752e78d13176bcb4d193bc5d0cd027d76e16"
+    },
+    {
+      "path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LFCOM.md",
+      "sha256": "0f5d0ad8cc9a086fcbee6ab240df1a003f00c63adbf3683007e37b98c1a87159"
+    },
+    {
+      "path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_说明书索引.md",
+      "sha256": "734a87802484bab6b27e8832e8e09acff3e4f001822f54e41be84220dca8527b"
+    }
+  ]
+}
