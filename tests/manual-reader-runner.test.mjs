@@ -59,12 +59,13 @@ test('前置预览和重载测试仍各自隔离，入口逐一映射，不漏�
   assert.equal(path.basename([...scheduled].sort()[1]), 'test-browser-preview.mjs');
 });
 
-test('全库验证仅在内存充足的 CI 上调整新生代，保留显式参数和覆盖率运行环境', () => {
+test('全库验证仅在内存充足的 CI 上调整新生代和并行回收，保留显式参数和覆盖率运行环境', () => {
   const options = { ci: true, bytes: 16 * 1024 ** 3, cores: 4, flags: '', isolated: false, coverage: false };
-  assert.deepEqual(testHeapOptions(options), ['--max-semi-space-size=32']);
+  assert.deepEqual(testHeapOptions(options), ['--max-semi-space-size=48', '--v8-pool-size=1']);
+  assert.deepEqual(testHeapOptions({ ...options, cores: 2 }), ['--max-semi-space-size=32']);
   for (const patch of [
     { ci: false }, { isolated: true }, { coverage: true }, { bytes: 8 * 1024 ** 3 }, { cores: 8 },
-    { flags: '--max_semi_space_size=12' }, { flags: '--max-old-space-size=2048' }, { flags: '--experimental-test-coverage' },
+    { flags: '--v8-pool-size=2' }, { flags: '--v8_pool_size=1' }, { flags: '--max_semi_space_size=12' }, { flags: '--max-old-space-size=2048' }, { flags: '--experimental-test-coverage' },
   ]) assert.deepEqual(testHeapOptions({ ...options, ...patch }), []);
 });
 
