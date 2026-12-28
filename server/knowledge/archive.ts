@@ -371,9 +371,9 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     heading,
     text,
     entryId: entry.entry_id,
-    sourceId: entry.source_id,
+    sourceId: source.source_id,
     trialSample: trialSampleFor(source, entry.trial_sample_number, text, entry.trial_event),
-    indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: entry.source_id }),
+    indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: source.source_id }),
     // 条目保留历史品牌标签以维持既有批次字节基线；检索与目录统一使用来源主品牌。
     brand: source.brand ?? entry.brand,
     model: entry.model,
@@ -695,6 +695,16 @@ function documentReader(archiveRoot: string, buffer?: ReturnType<typeof snapshot
   };
 }
 
+/** Independent scans for audits and exports. Use the same parser and
+ * source, role, model and duplicate checks as loadArchive. A later record
+ * can invalidate the scan, so publish results only after this returns.
+ * Does not replace the active retrieval vocabulary or retain raw files. */
+export function scanArchive(consume: (row: KnowledgeChunk, sourceModel: string | undefined) => void, archiveRoot = ARCHIVE_ROOT) {
+  const inputs = archiveInputs(archiveRoot, directory => snapshotPartStream(directory));
+  const result = validateArchive(inputs, documentReader(archiveRoot, validUtf8 ? snapshotBuffer() : undefined), undefined, consume);
+  return { sources: result.sources, fileCount: result.fileCount };
+}
+
 /** Standalone readers still get independent records, including the original
  * index text on demand. Snapshot consumers never need to join every part. */
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}) {
@@ -920,6 +930,9 @@ function archiveStrings(frozen: boolean) {
   function share(row: KnowledgeChunk) {
     row.source = intern(row.source);
     if (row.model) row.model = intern(row.model);
+    if (row.entryType) row.entryType = intern(row.entryType);
+    if (row.requiredManualNumber) row.requiredManualNumber = intern(row.requiredManualNumber);
+    if (row.requiredManualIssue) row.requiredManualIssue = intern(row.requiredManualIssue);
     if (row.status) row.status = intern(row.status);
     if (row.scopeBoundary) row.scopeBoundary = intern(row.scopeBoundary);
     if (frozen && row.models) {
@@ -962,7 +975,8 @@ function* unchangedIndexLines(part: Buffer): Generator<string | Buffer> {
 }
 
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
-function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>, snapshot?: SnapshotRows) {
+function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof archiveInputs>, read: ReturnType<typeof documentReader>,
+  snapshot?: SnapshotRows, consume?: (row: KnowledgeChunk, sourceModel: string | undefined) => void) {
   const sources: unknown = JSON.parse(sourcesText);
   if (!Array.isArray(sources)) throw new Error('sources.json 必须是数组');
   const sourceMap = new Map<string, ArchiveSource>();
@@ -1189,14 +1203,20 @@ function validateArchive({ sourcesText, rolesText, parts }: ReturnType<typeof ar
         if (citations.length || figures.length || troubleshooting.length) primaryText = mainLines.join('\n').trim();
       }
       if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
-      const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope, pagesOf);
+      // When the main and edition bodies have been separated, keeping a
+      // sliced heading alone can otherwise pin the entire original book.
+      // Rebuild only on exact equality, retaining any nonstandard heading.
+      const canonical = primaryText === section.text ? undefined : entry.entry_id + '｜' + entry.title;
+      const heading = canonical === section.heading ? canonical : section.heading;
+      const primary = evidenceChunk(entry, source, heading, primaryText, document.inheritedScope, pagesOf);
       if (entry.edition_evidence !== undefined || citations.length || figures.length || troubleshooting.length) {
-        primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, section.heading, citations, figures, troubleshooting, primaryText,
+        primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, modelKey, heading, citations, figures, troubleshooting, primaryText,
           primary.faultCodes ?? [], pagesOf);
       }
       share(primary);
       primary.editionEvidence?.forEach(share);
-      chunks.push(primary);
+      if (consume) consume(primary, source.model);
+      else chunks.push(primary);
     }
     if (range) range.end = chunks.length;
   }

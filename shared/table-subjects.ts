@@ -15,10 +15,11 @@ export function snapshotSubjects() {
     const hit = memo.get(raw);
     if (hit) return hit;
     const terms = normalizeGroup(raw, explicit);
-    if (memo.size < 8192) {
-      Object.freeze(terms);
-      memo.set(raw, terms);
-    }
+    // A later book often has an entirely new set of repeated labels.
+    // Rotate on a miss instead of pinning the first book for the whole run.
+    if (memo.size >= 8192) memo.clear();
+    Object.freeze(terms);
+    memo.set(raw, terms);
     return terms;
   }
   return (text: string) => parseGroups(text, read);

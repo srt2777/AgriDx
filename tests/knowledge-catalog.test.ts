@@ -5,8 +5,10 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 import type { CatalogCounts, CatalogEntry, KnowledgeCatalog } from '../shared/knowledge-catalog';
 import { KNOWLEDGE_ROLES } from '../shared/knowledge-catalog';
-import { loadArchive } from '../server/knowledge/archive';
-import { deflateRawSync, inflateRawSync } from 'node:zlib';
+import { scanArchive } from '../server/knowledge/archive';
+import type { KnowledgeChunk as Fact } from '../server/knowledge/types';
+import { constants, zstdCompressSync, zstdDecompressSync } from 'node:zlib';
+import { serialize, deserialize } from 'node:v8';
 import type { HierarchyRecord } from '../server/knowledge/common';
 import { evidenceEditions } from '../server/knowledge/types';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
@@ -21,13 +23,12 @@ interface Node {
   children: Map<string, Node>;
   visited?: boolean;
 }
-type Fact = ReturnType<typeof loadArchive>['chunks'][number];
 type View = Pick<Fact, 'entryId' | 'sourceId' | 'brand' | 'models'>;
 
 // Read the independent hierarchy one file at a time before loading the
 // live catalog. Every row must match exactly one primary fact. Account for
 // all of its editions even if the order differs from the directory.
-function expectedPaths(views: View[], sourceModels: Map<string, string>, total: number) {
+function expectedPaths(views: View[], sourceModels: Map<string, string | undefined>, total: number) {
   // Keep one integer per exact (source, fact) pair, with the same value
   // reused across all of its models, components and parts. A lookup under
   // a different source must fail even when that fact has several editions.
@@ -88,40 +89,53 @@ function expectedPaths(views: View[], sourceModels: Map<string, string>, total: 
 
 // Independent, fully validated read before initializing the live catalog.
 // Keep every applicable (fact, source, brand, models) tuple. Store every
-// primary body in UTF-8 blocks for the leakage check, but keep full objects
-// only for the two tests which inspect paragraph fields: LF804S and *all*
-// facts with more than one edition. No comparison loads data from the SUT.
+// primary body and every shared fact in independent, lossless blocks.
+// Full LF804S records remain available for random access. No expected
+// paragraph, locator or scope is read from the catalog under test.
 function catalogFixture() {
-  const { chunks, sources } = loadArchive();
-  const sourceModels = new Map(sources.map(source => [source.source_id, source.model]));
+  const pack = (rows: string[] | Fact[]) => zstdCompressSync(serialize(rows), {
+    params: { [constants.ZSTD_c_compressionLevel]: 1 },
+  });
+  let length = 0;
   const views: View[] = [];
   const cited = new Map<string, Fact>();
-  const shared: Fact[] = [];
+  const shared: Buffer[] = [];
+  let group: Fact[] = [];
   const sourceIds = new Set<string>();
   const bodies: Buffer[] = [];
   let texts: string[] = [];
   let faults = 0, shortestBody = Infinity;
-  for (const fact of chunks) {
-    if (fact.editionEvidence?.length) shared.push(fact);
+  const { sources } = scanArchive((fact, sourceModel) => {
+    length++;
+    if (fact.editionEvidence?.length) {
+      group.push(fact);
+      if (group.length === 256) {
+        shared.push(pack(group));
+        group = [];
+      }
+    }
     if (fact.entryType === '维护/故障知识') faults++;
     shortestBody = Math.min(shortestBody, fact.text.length);
     texts.push(fact.text);
     if (texts.length === 2048) {
-      bodies.push(deflateRawSync(JSON.stringify(texts), { level: 1 }));
+      bodies.push(pack(texts));
       texts = [];
     }
-    for (const { entryId, sourceId, brand, models } of evidenceEditions(fact)) {
+    for (const { entryId, sourceId, brand, models } of fact.editionEvidence ? [fact, ...fact.editionEvidence] : [fact]) {
       sourceIds.add(sourceId!);
       views.push({ entryId, sourceId, brand, models });
-      if (models ? models.includes('LF804S') : sourceModels.get(sourceId!) === 'LF804S') {
+      // The validator requires explicit models for each alternate edition.
+      if (models ? models.includes('LF804S') : sourceModel === 'LF804S') {
         cited.set(fact.entryId!, fact);
       }
     }
-  }
-  if (texts.length) bodies.push(deflateRawSync(JSON.stringify(texts), { level: 1 }));
+  });
+  if (group.length) shared.push(pack(group));
+  const sourceModels = new Map(sources.map(source => [source.source_id, source.model]));
+  if (texts.length) bodies.push(pack(texts));
   const prefixSample = views.find(chunk => chunk.entryId?.startsWith('KB-JD-5075EN-K5-P267-'))!;
-  return { length: chunks.length, prefixSample, cited, shared, bodies,
-    sourceCount: sourceIds.size, faults, shortestBody, ...expectedPaths(views, sourceModels, chunks.length) };
+  return { length, prefixSample, cited, shared, bodies,
+    sourceCount: sourceIds.size, faults, shortestBody, ...expectedPaths(views, sourceModels, length) };
 }
 const archive = catalogFixture();
 const { sourceCount, faults, shortestBody } = archive;
@@ -197,7 +211,7 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   const candidates = [...candidateStrings].sort((a, b) => b.length - a.length);
   let count = 0;
   for (const block of archive.bodies) {
-    for (const text of JSON.parse(inflateRawSync(block).toString('utf8')) as string[]) {
+    for (const text of deserialize(zstdDecompressSync(block)) as string[]) {
       count++;
       for (const value of candidates) {
         if (value.length < text.length) break;
@@ -327,7 +341,7 @@ test('every advertised part has matching evidence and counts are independently d
 });
 
 test('search for a shared fact and manual returns the cited body and locator on each applicable model', () => {
-  for (const fact of archive.shared) {
+  for (const block of archive.shared) for (const fact of deserialize(zstdDecompressSync(block)) as Fact[]) {
     for (const view of evidenceEditions(fact)) {
       const q = `${view.entryId} ${view.sourceId}`;
       for (const model of view.models!) {

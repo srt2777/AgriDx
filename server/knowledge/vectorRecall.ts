@@ -134,6 +134,24 @@ export function buildVectorIndex(texts: readonly string[]): VectorIndex {
  * slots. The second pass uses integer offsets instead of repeating map
  * lookups and logarithms for every posting.
  */
+// A large archive has many more features than a single query needs.
+// Keep just the span per feature. Materialize two small views only when
+// the corresponding posting is read, without changing its Float32 data.
+class VectorPosting {
+  readonly at: number;
+  readonly #first: number;
+  readonly #docsBuffer: Int32Array;
+  readonly #weightBuffer: Float32Array;
+  constructor(docs: Int32Array, weights: Float32Array, start: number, count: number) {
+    this.#docsBuffer = docs;
+    this.#weightBuffer = weights;
+    this.#first = start;
+    this.at = count;
+  }
+  get docs() { return this.#docsBuffer.subarray(this.#first, this.#first + this.at); }
+  get weights() { return this.#weightBuffer.subarray(this.#first, this.#first + this.at); }
+}
+
 function buildVectors(texts: readonly string[], lengthsOnly: true): VectorStatistics;
 function buildVectors(texts: readonly string[], lengthsOnly: false): VectorIndex;
 function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorIndex | VectorStatistics {
@@ -276,7 +294,7 @@ function buildVectors(texts: readonly string[], lengthsOnly: boolean): VectorInd
     const df = frequency[id];
     if (df < 2) continue;
     const end = cursor[id];
-    postings.set(hash, { docs: docIds.subarray(end - df, end), weights: weights.subarray(end - df, end), at: df });
+    postings.set(hash, new VectorPosting(docIds, weights, end - df, df));
   }
   return { postings, documentFrequency, documents: texts.length,
     stats: { documents: texts.length, features: postings.size, buildMs: Date.now() - started } };
@@ -336,9 +354,10 @@ export function rankVectorCandidates(index: VectorIndex | VectorScan, queryText:
     for (const item of queryItems) {
       const posting = index.postings.get(item.feature);
       if (!posting) continue;
-      for (let j = 0; j < posting.docs.length; j++) {
-        const doc = posting.docs[j];
-        if (eligibleMarks[doc]) scores[doc] += item.weight * posting.weights[j];
+      const { docs, weights } = posting;
+      for (let j = 0; j < docs.length; j++) {
+        const doc = docs[j];
+        if (eligibleMarks[doc]) scores[doc] += item.weight * weights[j];
       }
     }
   }
